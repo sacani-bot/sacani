@@ -11,6 +11,7 @@ Abra `index.html` para ver a edição mais recente.
 ```
 index.html                         capa: edição mais recente e lista das demais
 edicoes/AAAA-MM-DD/index.html      capa da edição
+edicoes/AAAA-MM-DD/edicao-completa.html   a edição inteira em um só arquivo (capa, newsletters e kits)
 edicoes/AAAA-MM-DD/edicao.json     dados da edição (link da pauta)
 edicoes/AAAA-MM-DD/NN-slug/
     index.html      newsletter em arquivo único (texto integral, figuras e fontes embutidas)
@@ -36,7 +37,18 @@ python3 tools/build_site.py
 ```
 
 O comando lê as matérias de `edicoes/` e regrava as páginas `index.html` e `kit.html` de cada
-matéria, a capa de cada edição e a capa do site.
+matéria, a capa de cada edição, a capa do site e a edição em arquivo único.
+
+## Duas formas de publicar
+
+- **Site em várias páginas** (`index.html` na raiz e as páginas de cada matéria): para hospedagem
+  comum, em que o servidor entrega todos os arquivos. Cada página é leve e abre sozinha.
+- **Edição em arquivo único** (`edicoes/AAAA-MM-DD/edicao-completa.html`): a capa, as newsletters
+  e os kits são vistas da mesma página, trocadas pela âncora (`#materia-3`, `#kit-3`, `#sumario`).
+  É a versão publicada como artefato no Claude, cujo visualizador, em alguns navegadores (Safari
+  e aplicativos do iPhone e do iPad, por exemplo), só entrega a página principal: os demais
+  arquivos são recusados e as matérias não abririam. As figuras entram em WebP (1400 px) para a
+  página caber no teto de 16 MiB; os PNG originais, em 300 dpi, ficam em `imagens/`.
 
 ## Controle de qualidade
 
