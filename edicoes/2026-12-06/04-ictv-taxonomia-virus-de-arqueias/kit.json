@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "VÍRUS DE ARQUEIAS",
+    "ICTV",
+    "TAXONOMIA DE VÍRUS",
+    "ARQUEIAS",
+    "VIROSFERA",
+    "METAGENÔMICA",
+    "CAUDOVIRICETES",
+    "DUPLODNAVIRIA",
+    "SINGELAVIRIA",
+    "PLEOMOVIRIA",
+    "ADNAVIRIA",
+    "VÍRUS FUSIFORMES",
+    "NANOHALOARCHAEOTA",
+    "HALOBACTERIA",
+    "ARCHAEOGLOBI",
+    "BATHYARCHAEIA",
+    "THERMOPROTEOTA",
+    "HALOBACTERIOTA",
+    "EXTREMÓFILOS",
+    "AMBIENTES HIPERSALINOS",
+    "DEPRESSÃO DE DANAKIL",
+    "CROSTA OCEÂNICA",
+    "MART KRUPOVIC",
+    "INSTITUT PASTEUR",
+    "JOURNAL OF GENERAL VIROLOGY",
+    "ASTROBIOLOGIA",
+    "MICRORGANISMOS EXTREMÓFILOS",
+    "AEROPYRUM PERNIX",
+    "BACTERIÓFAGOS",
+    "VIPTREE"
+  ],
+  "meta_texto": {
+    "chamada": "🦠 Um voto fez existirem oficialmente 20 famílias de vírus de arqueias, e quase nenhum desses vírus foi isolado em laboratório! 🧬",
+    "manchete": "🚨 20 NOVAS FAMÍLIAS DE VÍRUS DE ARQUEIAS GANHAM NOME OFICIAL, QUASE TODAS CONHECIDAS SÓ PELO GENOMA 🚨",
+    "paragrafos": [
+      "🧬 O vídeo mostra como o ICTV, o comitê internacional que nomeia e classifica vírus, ratificou em fevereiro de 2026 a criação de 20 famílias de vírus de arqueias, micróbios sem núcleo que formam um ramo próprio da vida.",
+      "🧂 Com uma única exceção, esses vírus foram descobertos por metagenômica, só pela sequência do DNA, a maioria em salmouras e na água que circula por rochas sob o fundo do mar. 🌊",
+      "🔭 Você também vê por que os vírus de arqueias somam só 193 das 17.224 espécies de vírus reconhecidas, cerca de 1% do total, e por que ambientes tão extremos interessam à astrobiologia. 🪐"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#VírusDeArqueias",
+      "#ICTV",
+      "#Virologia",
+      "#Arqueias",
+      "#Metagenômica",
+      "#Astrobiologia",
+      "#Extremófilos",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Vírus de arqueias ganham 20 novas famílias no catálogo oficial do ICTV",
+    "alternativos": [
+      "Vírus de arqueias: comitê oficializa 20 famílias, 19 delas só pelo genoma",
+      "Vírus de arqueias são a parte menos explorada da virosfera, diz estudo"
+    ],
+    "linha_fina": "Resumo publicado no Journal of General Virology registra as mudanças ratificadas em fevereiro de 2026, com vírus achados sobretudo em salmouras e sob o fundo do mar, e leva a classificação oficial a 193 espécies.",
+    "meta_descricao": "Vírus de arqueias: o ICTV ratificou 20 novas famílias, quase todas definidas só pelo genoma, e a classificação oficial chegou a 193 espécies.",
+    "slug": "virus-de-arqueias-20-novas-familias-ictv",
+    "palavra_chave": "vírus de arqueias",
+    "secundarias": [
+      "ICTV",
+      "taxonomia de vírus",
+      "metagenômica",
+      "ambientes hipersalinos"
+    ],
+    "contagem_palavras": 826,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, ilustração científica de partículas virais de formas variadas suspensas numa salmoura de tons âmbar e rosados, entre elas fusos parecidos com limões, cápsulas de vinte faces com cauda, esferas facetadas sem cauda, bastões longos e bolsas de membrana de contorno irregular, com cristais cúbicos de sal desfocados ao fundo, sem texto e sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, corte esquemático do fundo do oceano que mostra, de cima para baixo, a água escura, uma camada de sedimentos e o basalto fraturado da crosta, com água morna circulando pelas fendas em tons alaranjados, e um poço de perfuração vertical selado no topo por um observatório submarino com válvulas e mangueiras de amostragem, sem texto e sem pessoas.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção artística, em escala microscópica, de partículas virais em forma de fuso, com caudas curtas de comprimento variável numa das pontas, próximas à superfície de uma célula de arqueia arredondada e irregular, num meio aquoso quente sugerido por tons avermelhados e bolhas difusas, sem texto e sem pessoas.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

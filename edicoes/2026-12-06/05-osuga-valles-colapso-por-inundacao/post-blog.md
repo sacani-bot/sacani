@@ -20,7 +20,7 @@ No estudo, publicado em 20 de junho de 2026, o grupo mapeou a região com imagen
 
 Na Terra, nas margens do mar Morto, o chão desaba em dolinas quando uma camada de sal enterrada se dissolve. Em Ze’elim, em Israel, enxurradas caem nesses buracos, levam água direto ao sal e aceleram o processo, num desenho que lembra Osuga em miniatura.
 
-Pela hipótese, o sal estava enterrado sob rocha insolúvel quando as cheias chegaram e se infiltraram onde fraturas cruzam uma falha. É como um torrão de açúcar sob uma toalha grossa: a água escorre por um furo, dissolve o açúcar e a toalha afunda. Cheias maiores alargaram depois os buracos e abriram outros.
+Pela hipótese, o sal estava enterrado sob rocha insolúvel quando as cheias chegaram e se infiltraram onde fraturas cruzam uma falha. É como um torrão de açúcar sob uma toalha grossa: a água escorre por um furo, dissolve o açúcar e a toalha afunda. Cheias mais caudalosas alargaram depois os buracos e abriram outros.
 
 ## A conta que quase fecha
 
@@ -28,11 +28,11 @@ O grupo mediu o vazio com dados do MOLA, altímetro a laser da sonda Mars Global
 
 A água foi estimada pela erosão dos canais, que perderam 931 quilômetros cúbicos de material. Com sedimento de 5% a 20% da enxurrada, a estimativa conservadora dá de 3.700 a 18.200 quilômetros cúbicos de água, o que o Amazonas leva ao mar em pouco mais de meio ano a quase três anos.
 
-Entre 26 minerais testados, o grupo calculou quanto cada um perderia para essa água, no máximo. O sulfato de magnésio quase fecha a conta: com 1,5 a 1,8 vez mais água que a estimativa, explicaria todo o volume das cavi, segundo os autores.
+Para 26 minerais, o grupo calculou quanto de cada um essa água dissolveria, no máximo. O sulfato de magnésio quase fecha a conta: com 1,5 a 1,8 vez mais água que a estimativa, explicaria todo o volume das cavi, segundo os autores.
 
 Minerais compatíveis com sulfatos de magnésio afloram na vizinhança, de Aurorae Chaos, a uns 400 quilômetros, a Meridiani Planum, a uns 2.000, planície onde o jipe-robô Opportunity encontrou rochas ricas em sulfatos a partir de 2004.
 
-As idades vêm da contagem de crateras: quanto mais velha a superfície, mais impactos acumulou. O terreno das cavi teria 3,6 bilhões de anos, do Hesperiano, era intermediária de Marte; as enxurradas começaram há menos de 1,9 bilhão, no Amazônico Médio, na era atual, e as últimas, uns 100 milhões de anos.
+As idades vêm da contagem de crateras: quanto mais velha a superfície, mais impactos acumulou. O terreno das cavi teria 3,6 bilhões de anos, do Hesperiano, era intermediária de Marte; as enxurradas teriam começado há menos de 1,9 bilhão, no Amazônico Médio, na era atual, e as últimas, há uns 100 milhões.
 
 [IMAGEM 3]
 

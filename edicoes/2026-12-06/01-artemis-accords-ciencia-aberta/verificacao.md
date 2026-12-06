@@ -89,7 +89,7 @@ Confiança média:
 5. Contexto confirmado só por resumo de busca: Chang’e-5 e Chang’e-6 (§17), 2.196 amostras (§34), ano de 2012 e artigo da Nature do mapa de Shackleton (§29 e crédito da fig04), PDS4 e nós do PDS (§26–27), situação da LRO em 2026 (§28).
 6. Números que podem mudar: 78 signatários em 6 de dezembro de 2026 (§12, §15, §43, fig03); calendário das Artemis III, IV e V e metas do CLPS são planos declarados pela NASA (§39–40); entrega dos dados da Artemis II ao PDS não verificada (§38).
 7. Valores lidos em imagem, não escritos na fonte: "seis fileiras de treze" bandeiras e a do Brasil "na primeira fileira" (§43 e fig03), contados no painel; o código "AA–10.19.26" no rodapé do painel (data da adesão do Uzbequistão) não foi usado. Não há gráficos na fonte.
-8. Inferências da reportagem mantidas com marcação: "a leitura mais provável" sobre a ISRO (§19), "Tudo indica" sobre a promessa de Sydney (§20), "Na avaliação da reportagem" (§44), as contas da reportagem (§15, §17, §36, §38, §40).
+8. Inferências da reportagem mantidas com marcação: "a leitura mais provável" sobre a ISRO (§19), "É provável" (antes da revisão de texto, "Tudo indica") sobre a promessa de Sydney (§20), "Na avaliação da reportagem" (§44), as contas da reportagem (§15, §17, §36, §38, §40).
 9. Justaposição em §31: a política SPD-41a manda abrir "Science workshops and meetings", e a reportagem registra que não encontrou gravações das sessões; a página não esclarece se a regra alcança encontros com outros governos. O texto não afirma descumprimento, mas o editor pode querer explicitar isso.
 10. Direitos das figuras: fig01, fig03 e fig04 creditadas a "NASA" nas páginas de origem; fig02 a "NASA/Bill Ingalls". Imagens da NASA não têm proteção de direito autoral nos EUA, com crédito; a página da fig04 não dá ano, e o "2012" do crédito vem da busca.
 11. Endereços que não abriram: pds.nasa.gov (host não liberado, não tentado); vários endereços do astrobiology.com responderam com limite de requisições na apuração (o post de 7 de abril de 2026, o feed e as páginas 2 e 3 da etiqueta "open science"); images-assets.nasa.gov e images-api.nasa.gov recusados. Nenhum fato da matéria depende deles.
@@ -122,3 +122,53 @@ Confiança média:
 - fig04 (Shackleton). A imagem é uma vista oblíqua da cratera cortada ao meio: à esquerda, cores do azul (fundo) ao vermelho (áreas mais altas); à direita, relevo sombreado em tons de cinza, com o interior em sombra. A legenda e o texto alternativo conferem com a legenda e o texto alternativo da página dos Acordos (21 km, sombra permanente, mais de 5 milhões de medidas do altímetro a laser). O texto da matéria que descrevia a imagem foi corrigido (item 7). Crédito "NASA (2012) · domínio público": ano obtido por busca (pendência 10). Marcador entre §28 (o altímetro LOLA) e §29 (o mapa de Shackleton): posição adequada, junto dos dois parágrafos que tratam da imagem.
 - Imagem não usada: a ilustração de destaque do Astrobiology.com ("Open Science at NASA", creditada pelo site como feita com ferramenta de inteligência artificial) ficou de fora, como manda a ficha.
 - Nenhuma legenda cita outra figura pelo número; todas as legendas trazem crédito com instituição, ano e licença.
+
+## 7. Rodadas finais
+
+Auditoria de fechamento feita em 6 de dezembro de 2026, depois da revisão de texto e da produção da postagem curta e do kit.
+
+### 7.1 Numeração e contagens
+
+Os números de parágrafo (§) e as contagens das seções 1 a 6 são os da versão conferida na checagem (5.559 palavras em 45 parágrafos). A revisão de texto não juntou nem dividiu parágrafos: a matéria continua com 45 parágrafos na mesma ordem, e os § das seções anteriores apontam para os mesmos trechos. As contagens atuais estão no "Estado final", no fim desta seção.
+
+### 7.2 O que a revisão de texto mudou e o resultado da conferência
+
+A comparação parágrafo a parágrafo da versão checada com a versão revisada mostra mudanças em 43 dos 45 parágrafos (só §21 e §44 ficaram iguais). Em quase todos, a revisão foi de estilo: troca de verbos de atribuição ("segundo" por "de acordo com" ou "conforme"; "a nota de setembro" por "o comunicado" ou "a NASA"), divisão de frases longas, inversão da ordem das orações e novas frases de abertura em §5, §6, §20, §34 e §41. Mudanças com efeito sobre número, grau de certeza, relação de causa ou atribuição, todas conferidas contra as fontes:
+
+- Números: §15, "cerca de 40%" passou a "pouco mais de 40%" (78 ÷ 193 = 40,4%: correto); §17, "cerca de 1,7 kg" passou a "pouco mais de 1,7 kg" (Chang’e-5, 1.731 g: correto); §36, "cerca de 406,8 mil km" passou a "406,8 mil km" (252.756 milhas = 406.771,6 km, arredondamento correto); §14, "8" passou a "oito"; §37, "cerca de 11.500" passou a "por volta de 11.500" (nota de 5 de junho de 2026, "approximately 11,500": correto). Datas, nomes e cargos reescritos em §2, §3, §8, §14, §16, §18, §19 e §20 conferem com a lista de signatários e com as notas da NASA citadas nas seções 2 e 3.
+- Grau de certeza: §1, "ao que tudo indica, mais duradouro" passou a "talvez mais duradouro"; §20, "Tudo indica" passou a "É provável" (a inferência continua marcada; pendência 8 atualizada); §39, "a Artemis III será lançada" passou a "deve ser lançada" (mais fiel a um plano declarado). Sem correção.
+- Relação de causa: §31 passou a abrir com a premissa da SPD-41a ("investimento público significativo", "bem de confiança pública") e a ligar a ela as regras ("Com base nisso, determina..."). Confere com a página "Science Information Policy", que enuncia a premissa e, em seguida, a política. "O software de missão que não esteja sujeito a restrições" traduz "unrestricted mission software". Sem correção.
+- Citações: a fala de Jacob Bleacher em §7 foi dividida em duas paráfrases com trechos entre aspas ("tornando dados, ferramentas e resultados livremente disponíveis"; "convidando os parceiros dos Acordos Artemis [...]"); ambos os trechos são tradução fiel do comunicado (p. 1). As falas de Andrew Mitchell (§24 e §33) não mudaram; só a atribuição de §33 perdeu uma vírgula.
+- Corrigido por esta auditoria (3 trechos em que a revisão mudou o sentido ou tirou uma marcação):
+  1. §2. Estava (depois da revisão): "republicou o comunicado na íntegra, sem alterações". Ficou: "republicou o texto do comunicado na íntegra, sem alterações". Motivo: o Astrobiology.com reproduziu o texto palavra por palavra, mas não a foto da NASA, que trocou por uma imagem própria (seção 6); "o comunicado [...] sem alterações" dizia mais do que isso. A versão checada dizia "o texto na íntegra, palavra por palavra".
+  2. §38. Estava: "Feita a divisão, são mais de 130 arquivos para cada imagem da galeria". Ficou: "Pelas contas da reportagem, são mais de 130 arquivos [...]". Motivo: a revisão tirou a marcação de conta da reportagem que a checagem manteve (pendência 8).
+  3. §40. Estava: "Na mesma ocasião, falou em pausar, na forma atual, a Gateway". Ficou: "Na mesma ocasião, disse que pretende pausar, na forma atual, a Gateway". Motivo: a nota de 24 de março de 2026 diz "the agency intends to pause Gateway in its current form"; "falou em" enfraquecia uma intenção declarada. A versão checada dizia "Anunciou também a intenção de pausar".
+
+### 7.3 Auditoria da postagem curta e do kit
+
+Postagem (post-blog.md): conferidos contra a matéria e as fontes todos os números, datas e nomes (28 de julho e 8 de setembro; 11 e 16 de setembro; 6 de dezembro; 13 de outubro de 2020 e sete fundadores; 71 signatários com a adesão da Turquia em 31 de agosto; 78 em 6 de dezembro, o último o Vietnã em 28 de outubro; pouco mais de 40% de 193; Brasil em 15 de junho de 2021, 12º signatário e primeiro da América do Sul; oito sul-americanos; ISRO; adesão da Índia em 2023 e Chandrayaan-3 dois meses depois; Artemis II em abril; mais de 100 áudios e cerca de 11.500 arquivos; 382 kg em seis missões Apollo entre 1969 e 1972; Seção 8; Artemis IV em 2028). As duas citações são traduções fiéis do comunicado (p. 1) e curtas; a de Bleacher leva "disse Bleacher no comunicado", como pede a coordenação. Aspas curvas; siglas explicadas na primeira menção (PDS, ISRO); palavra-chave "Acordos Artemis" e as quatro secundárias presentes no texto; sem linha da revista (comunicado sem artigo); o "Saiba mais" é o url_principal de fonte.json. Corrigido:
+
+  4. §4 da postagem. Estava: "dez princípios, que vão dos fins pacíficos e da transparência à divulgação de dados científicos". Ficou: "dez princípios, entre eles os fins pacíficos, a transparência e a divulgação de dados científicos". Motivo: a divulgação de dados é a Seção 8, sexta de dez princípios (Seções 3 a 12); "vão de [...] a" fazia dela o último item.
+  5. §11 da postagem. Estava: "Na segunda sessão, a NASA apresentou o Planetary Data System". Ficou: "Nas sessões, a NASA apresentou o Planetary Data System". Motivo: o comunicado não diz em qual das sessões o arquivo foi apresentado, e a reportagem (§25) também não diz.
+
+Kit (kit.json). Corrigido:
+
+  6. meta_texto.chamada. Estava: "A NASA promete abrir ao mundo a ciência [...] e já mostrou aos países parceiros o arquivo que usa como modelo!". Ficou: "A NASA promete compartilhar com a comunidade científica mundial a ciência [...] e já apresentou aos países parceiros seu arquivo de dados como modelo!". Motivo: fidelidade à promessa do comunicado ("shared by the agency with the global scientific community"); a NASA apresentou o PDS como modelo aos parceiros, não "usa" um modelo.
+  7. meta_texto.paragrafos, 1º. Estava: "O vídeo mostra as duas sessões virtuais [...]". Ficou: "O vídeo explica o que a NASA discutiu em duas sessões virtuais [...]". Motivo: não há gravação nem material público das sessões (§31); "mostra as sessões" prometia imagens que não existem.
+  8. meta_texto.paragrafos, 3º. Estava: "assinado por 71 países até setembro e por 78 hoje". Ficou: "assinado por 71 países na data do comunicado e por 78 hoje". Motivo: em 28 de setembro os signatários já eram 76; "até setembro" ficava ambíguo.
+  9. seo.contagem_palavras: 830 → 829, contagem do validador depois do item 5.
+
+Conferidos sem alteração: manchete, título SEO (71 caracteres, palavra-chave no começo; a analogia 'receita' fica entre aspas simples retas, como formatos.md pede para esse campo, que o blog aceita), alternativos, linha fina, meta-descrição (142 caracteres), hashtags e briefing (cenas plausíveis, sem pessoas; posições iguais às de [IMAGEM 1], [IMAGEM 2] e [IMAGEM 3], antes dos parágrafos 1, 11 e 15).
+
+Metadados e coerência:
+
+  10. editorial.json, estimativa_palavras: 5.595 → 5.599, contagem do validador depois dos itens 1 a 3.
+  11. editorial.json, fontes: apóstrofo reto trocado pelo curvo em três títulos em inglês ("NASA’s Artemis II...", "...Tomorrow’s Discoveries", "...America’s National Space Policy").
+
+tags_blog (editorial.json) e tags_maiusculas (kit.json) idênticas: 30 itens, em maiúsculas, sem repetição. seo.contagem_palavras e seo.contagem_paragrafos (829 e 18) e estimativa_palavras (5.599) iguais aos números do validador. fonte.json traz veiculo_curto ("NASA · comunicado institucional") e licenca_curta publicáveis. As quatro figuras têm crédito com autor, ano e licença; nenhuma legenda cita figura pelo número. Nenhum arquivo da pasta da matéria traz caminho de máquina nem anotação de trabalho (busca nos .md e .json e conferência de fechamento da edição).
+
+### 7.4 Alterado por último sem nova conferência independente
+
+As onze alterações desta rodada (itens 1 a 11) foram feitas pelo próprio auditor, conferidas contra as fontes citadas em cada item e seguidas da validação abaixo; não passaram por outra conferência independente. Nenhuma pendência nova surgiu; a pendência 8 foi atualizada com o marcador atual de §20.
+
+- Estado final: reportagem com 5.599 palavras em 45 parágrafos e 4 figuras; postagem curta com 829 palavras em 18 parágrafos (836 contando o intertítulo e o “Saiba mais”; sem linha da revista). Os seis validadores (`materia`, `figuras`, `fonte`, `editorial`, `kit` e `post`, este com --sem-artigo) terminam em APROVADO, sem erros nem avisos.

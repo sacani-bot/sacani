@@ -1,7 +1,7 @@
 {
   "cartola": "ENGENHARIA ESPACIAL · MATERIAIS",
   "titulo": "Madeira suíça vai passar seis meses do lado de fora da Estação Espacial para testar seu uso em satélites",
-  "linha_fina": "Experimento ArboSat, da ETH Zurich, avalia se o material pode trocar o alumínio, que ao queimar na reentrada deixa partículas de efeito desconhecido",
+  "linha_fina": "Experimento ArboSat, da ETH Zurich, avalia se o material pode trocar o alumínio, que, ao queimar na reentrada, deixa partículas de efeito desconhecido",
   "chamada_redes": "🪵 Quatro tiras de madeira subiram num Falcon 9 rumo à Estação Espacial Internacional.\n🛰️ O ArboSat, da ETH Zurich, vai testar se madeira densificada pode trocar o alumínio dos satélites, que vira pó de alumina ao queimar na reentrada.\n🔬 As amostras voltam em 2027 para exame.\n#Satélites #EstaçãoEspacial #ISS #SpaceSustainability",
   "tags_blog": [
     "ARBOSAT",
@@ -35,7 +35,7 @@
     "RICHARD KORNFELD",
     "CABO CANAVERAL"
   ],
-  "estimativa_palavras": 5516,
+  "estimativa_palavras": 5620,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -119,7 +119,7 @@
       "papel": "estimativas de óxido de alumínio produzido por reentradas e ressalva de que o estudo não calcula a perda de ozônio (dados conferidos no comunicado da AGU e no resumo do artigo, por busca)"
     },
     {
-      "titulo": "Organização Meteorológica Mundial e ONU. Scientific Assessment of Ozone Depletion: 2022, sumário executivo",
+      "titulo": "Organização Meteorológica Mundial e Programa das Nações Unidas para o Meio Ambiente. Scientific Assessment of Ozone Depletion: 2022, sumário executivo",
       "url": "https://csl.noaa.gov/assessments/ozone/2022/executivesummary/",
       "papel": "projeções de recuperação da camada de ozônio (por busca)"
     },
