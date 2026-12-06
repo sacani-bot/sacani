@@ -1,0 +1,50 @@
+{
+  "cartola": "EXOPLANETAS · KEPLER",
+  "titulo": "Modelo recria o catálogo do Kepler e estima 2,4 planetas por estrela como o Sol em órbitas de até 300 dias",
+  "linha_fina": "Modelo ExoMOD indica que de 60% a 85% dos planetas vistos sozinhos pelo telescópio têm irmãos ocultos",
+  "chamada_redes": "🔭 No recorte de um novo estudo, o Kepler registrou 2.761 planetas em 107.983 estrelas parecidas com o Sol. Quantos ficaram de fora?\n🪐 O modelo ExoMOD estima 2,4 planetas por estrela, em média, em órbitas de 3 a 300 dias.\n👀 De 60% a 85% dos vistos sozinhos teriam irmãos ocultos.\n#Exoplanetas #Kepler #Astronomia #Exoplanets #SpaceToday",
+  "tags_blog": [
+    "EXOPLANETAS",
+    "TELESCÓPIO ESPACIAL KEPLER",
+    "MISSÃO KEPLER",
+    "NASA",
+    "EXOMOD",
+    "SISTEMAS MULTIPLANETÁRIOS",
+    "ARQUITETURA ORBITAL",
+    "MÉTODO DE TRÂNSITO",
+    "MODELO POPULACIONAL",
+    "MODELAGEM DIRETA",
+    "PLANETAS OCULTOS",
+    "PLANETAS POR ESTRELA",
+    "ETA-TERRA",
+    "ZONA HABITÁVEL",
+    "COMPLEXIDADE DE LACUNAS",
+    "RESSONÂNCIA ORBITAL",
+    "DÉFICIT DE MOMENTO ANGULAR",
+    "FORMAÇÃO PLANETÁRIA",
+    "INFERÊNCIA BAYESIANA",
+    "MULTINEST",
+    "CATÁLOGO DR25",
+    "ANÃS FGK",
+    "KEPLER-102",
+    "SATÉLITE GAIA",
+    "SUPERCOMPUTADOR ATHENA",
+    "DAVID NESVORNÝ",
+    "DAVID KIPPING",
+    "SOUTHWEST RESEARCH INSTITUTE",
+    "THE ASTROPHYSICAL JOURNAL",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 6414,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Nesvorný, D.; Yahalomi, D. A.; Kipping, D.; Beaugé, C. (2026). ExoMOD I. A Forward Model for the Orbital Architecture of Kepler Multi-Planet Systems. The Astrophysical Journal, aceito, no prelo; preprint arXiv:2608.28548 [astro-ph.EP], versão v1 de 28 de agosto de 2026 (PDF integral, 50 páginas e 14 figuras; DOI do preprint no arXiv: 10.48550/arXiv.2608.28548; sem DOI, volume ou páginas da revista conhecidos na apuração de 6 de dezembro de 2026)",
+      "url": "https://arxiv.org/abs/2608.28548"
+    },
+    {
+      "titulo": "Astrobiology.com (Keith Cowing), 5 de dezembro de 2026: post de origem, que reproduz o resumo do artigo",
+      "url": "https://astrobiology.com/2026/12/05/exomod-i-a-forward-model-for-the-orbital-architecture-of-kepler-multi-planet-systems/"
+    }
+  ]
+}

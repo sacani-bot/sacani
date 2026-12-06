@@ -1,0 +1,62 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 6,
+    "legenda_original": "Figure 1. Illustration of the interval selection procedure. (a) Time series of the normalized magnetic field fluctuations σB/|B|, computed over 40 s windows, for a representative upstream interval on 17 December 2014. The horizontal dashed line marks the selection threshold σB/|B| = 0.15 (J. S. Halekas et al. 2017). The vertical dashed lines indicates the reported bow shock crossing t1 (J. Fruchtman et al. 2023) and the estimated crossing t2 by applying the selection criterion. (b) Verification of the final upstream interval using magnetic field magnitude. Shaded region shows the final identified interval, between two bow shock crossings. (c) Spatial distribution of bow shock crossings for all identified upstream intervals, shown in the MSO cylindrical plane, normalized by the Martian radius RM. The black curve shows the nominal bow shock model of J. R. Gruesbeck et al. (2018).",
+    "legenda_pt": "Como a equipe isolou o vento solar não perturbado. Em (a) e (b), a passagem da MAVEN em 17 de dezembro de 2014: entre as travessias do choque de proa t1 e t2 (linhas tracejadas), a flutuação relativa do campo magnético fica abaixo do limite de 0,15, e o campo se acalma em poucos nanoteslas. Em (c), o mapa de todas as travessias identificadas, em raios marcianos, segue a curva preta do modelo do choque de proa diante de Marte (disco vermelho); cores claras indicam mais travessias.",
+    "alt": "Dois gráficos de série temporal do campo magnético com um trecho calmo entre duas linhas tracejadas e, ao lado, um mapa de hexágonos coloridos em forma de arco em torno de um disco vermelho que representa Marte.",
+    "credito": "Crédito: Llorca, Romanelli & Andrés (2026), arXiv:2612.03616 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 11,
+    "legenda_original": "Figure 2. Temporal distribution of (a) heliocentric distance R, (b) mean solar wind speed VSW, and (c) solar wind advection time τadv = R/VSW for the identified 90 min pristine solar wind events (gray circles). Vertical blue and red dashed lines indicate Martian perihelia and aphelia, respectively. Filled circles with vertical bars show the median and interquartile range within 30 day bins for events near perihelion (blue) and aphelion (red). The solid curve shows the Martian heliocentric distance as a function of time, colored according to R (blue:perihelion, red:aphelion). Marginal kernel density estimates for the perihelion and aphelion subsets are shown to the right of each panel.",
+    "legenda_pt": "Os 1.045 trechos de 90 minutos (círculos cinzentos), de 2014 a 2019: (a) distância de Marte ao Sol, (b) velocidade média do vento solar e (c) tempo de viagem do vento desde o Sol, com medianas e intervalos interquartis a cada 30 dias em azul (perto do periélio) e vermelho (perto do afélio). A curva colorida é a distância de Marte ao Sol, e as linhas tracejadas marcam periélios e afélios; as distribuições à direita mostram dois grupos bem separados em distância, mas quase sobrepostos em velocidade.",
+    "alt": "Três painéis empilhados de 2015 a 2019 com uma curva ondulada azul e vermelha da distância de Marte ao Sol, pontos cinzentos de eventos, barras de erro azuis e vermelhas e curvas de distribuição à direita.",
+    "credito": "Crédito: Llorca, Romanelli & Andrés (2026), arXiv:2612.03616 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 12,
+    "legenda_original": "Figure 3. MAVEN observations of a representative pristine solar wind event on 18 January 2017 (09:58 UT - 11:28 UT). (a) Magnetic field magnitude |B| (black, left axis) and proton number density np (purple, right axis). (b) Solar wind velocity components vx (right axis) and vy, vz (left axis) in MSO coordinates. (c) Magnetic field components Bx, By, Bz in MSO coordinates. The interval has mean solar wind speed ⟨VSW⟩ ∼ 326 km s−1, ion inertial length di ∼ 130 km, and advection time τadv ∼ 182 hr.",
+    "legenda_pt": "O estudo de caso de 18 de janeiro de 2017, das 9h58 às 11h28 do tempo universal, um trecho típico de vento solar calmo visto pela MAVEN: (a) intensidade do campo magnético (preto) e densidade de prótons (roxo); (b) componentes da velocidade do vento; (c) componentes do campo magnético. O campo fica em torno de 2 nanoteslas, a densidade perto de 3 prótons por centímetro cúbico e a velocidade média em cerca de 326 km/s.",
+    "alt": "Três séries temporais empilhadas, de 10h00 a 11h20, com curvas serrilhadas em preto, roxo e vermelho para campo magnético, densidade e velocidade do vento solar.",
+    "credito": "Crédito: Llorca, Romanelli & Andrés (2026), arXiv:2612.03616 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 13,
+    "legenda_original": "Figure 4. Higher-order statistics of magnetic field fluctuations for the pristine solar wind event on 18 January 2017 (09:58–11:28 UT). (a) Structure functions Sp(ℓ) of orders p = 1–6 plotted against the third-order structure function S3(ℓ) in log-log space (ESS representation). Curves have been shifted vertically by an arbitrary constant for visual clarity; only the slopes carry physical meaning. The purple and pink shaded regions indicate the R1 (20–100 di) and R2 (100–1000 di) sub-ranges, respectively. Inset: scale-dependent kurtosis κ(ℓ) as a function of spatial lag ℓ in units of di. (b) and (c) Normalized scaling exponents ζ(p)/ζ(3) as a function of moment order p for R1 and R2, respectively. Error bars indicate the standard error of the mean estimated from repeated regressions over sub-windows of the scaling range. The dashed gray line shows the K41 prediction ζ(p)/ζ(3) = p/3. The gray shaded region marks moments of order p > 4, where statistical reliability is limited by finite sample size.",
+    "legenda_pt": "As estatísticas de ordem alta do evento de 18 de janeiro de 2017. Em (a), as funções de estrutura de ordens 1 a 6 contra a de terceira ordem, nas faixas de escala R1 (roxo, 20 a 100 comprimentos inerciais dos íons) e R2 (rosa, 100 a 1.000); no quadro interno, a curtose é quase constante em R1 e cresce rumo às escalas menores em R2. Em (b) e (c), os expoentes de escala acompanham a reta de Kolmogorov (K41, tracejada) em R1 e se curvam abaixo dela em R2, marca da intermitência; a área cinza indica ordens acima de 4, menos confiáveis.",
+    "alt": "Gráfico em escala logarítmica com seis linhas ascendentes coloridas sobre fundos roxo e rosa, um quadro interno com uma curva descendente e, à direita, dois painéis pequenos comparando pontos medidos com uma reta tracejada rotulada K41.",
+    "credito": "Crédito: Llorca, Romanelli & Andrés (2026), arXiv:2612.03616 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 14,
+    "legenda_original": "Figure 5. Statistical results showing the evolution of intermittency with heliocentric distance across two spatial ranges: R1 (20–100 di; purple) and R2 (100–1000 di; pink). (a) Scale-dependent kurtosis κ(ℓ) as a function of spatial lag ℓ in units of di. Shaded error bands indicate the standard error of the mean. (b) Slope of the SDK, obtained by linear regression of κ(ℓ) versus log10 ℓ over sliding windows. (c) Normalized scaling exponents ζ(p)/ζ(3) in R1 and (d) in R2, as a function of moment order p. Each curve represents the mean over sub-intervals within the same heliocentric distance bin (bin size ∆R = 0.03 au). The dashed gray line indicates the K41 prediction ζ(p)/ζ(3) = p/3. The gray shaded region marks moment orders p > 4, where statistical reliability is limited by finite sample size.",
+    "legenda_pt": "O resultado estatístico em função da distância ao Sol (cores: azul perto do periélio, vermelho perto do afélio). Em (a), a curtose média em cada escala: as curvas vermelhas ficam acima das azuis, sobretudo na faixa R1, e todas descem rumo ao valor gaussiano (linha tracejada) nas escalas maiores; em (b), a inclinação dessas curvas. Em (c) e (d), os expoentes de escala normalizados quase seguem a reta K41 em R1 e se curvam abaixo dela em R2, sem ordenação clara pela distância.",
+    "alt": "Quatro painéis com barra de cores do azul ao vermelho: curvas de curtose que descem da esquerda para a direita, com as vermelhas acima das azuis; curvas de inclinação; e dois painéis de expoentes de escala comparados à reta tracejada K41.",
+    "credito": "Crédito: Llorca, Romanelli & Andrés (2026), arXiv:2612.03616 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 16,
+    "legenda_original": "Figure 6. Same as Figure 5 but for the evolution of intermittency with solar wind advection time τadv. Each curve represents the mean over sub-intervals within the same advection time bin (bin size ∆τadv = 17 hr).",
+    "legenda_pt": "A mesma análise da figura anterior, agora com os trechos agrupados pelo tempo de advecção, o tempo de viagem do vento desde o Sol (cores, em faixas de 17 horas). As curvas de curtose (a) e de inclinação (b) praticamente se sobrepõem, e a separação entre periélio e afélio desaparece; os expoentes de escala (c, d) repetem o padrão quase linear em R1 e curvo em R2.",
+    "alt": "Quatro painéis com barra de cores do amarelo ao preto: curvas de curtose quase sobrepostas que descem da esquerda para a direita, curvas de inclinação e dois painéis de expoentes de escala comparados à reta tracejada K41.",
+    "credito": "Crédito: Llorca, Romanelli & Andrés (2026), arXiv:2612.03616 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ASTROQUÍMICA",
+    "QUIRALIDADE",
+    "MOLÉCULAS QUIRAIS",
+    "ÓXIDO DE PROPILENO",
+    "AMÔNIA",
+    "SAGITÁRIO B2",
+    "MEIO INTERESTELAR",
+    "NUVENS MOLECULARES",
+    "TRANSFERÊNCIA DE CARGA",
+    "ARMADILHA DE ÍONS",
+    "ESPECTROMETRIA DE MASSAS",
+    "ENERGIA DE IONIZAÇÃO",
+    "QUÍMICA ÍON-MOLÉCULA",
+    "ORIGEM DA VIDA",
+    "HOMOQUIRALIDADE",
+    "AMINOÁCIDOS",
+    "ALANINA",
+    "CENTRO DA VIA LÁCTEA",
+    "RADIOASTRONOMIA",
+    "RADIOTELESCÓPIO DE GREEN BANK",
+    "UNIVERSIDADE DE MARYLAND",
+    "LEAH DODSON",
+    "GDIT",
+    "COEFICIENTE DE TAXA",
+    "TEORIA DE CAPTURA",
+    "HIDROCARBONETOS POLICÍCLICOS AROMÁTICOS",
+    "CÁTIONS",
+    "JOURNAL OF PHYSICAL CHEMISTRY LETTERS",
+    "ASTROBIOLOGIA",
+    "MOLÉCULAS ORGÂNICAS NO ESPAÇO"
+  ],
+  "meta_texto": {
+    "chamada": "🧪 Quem devolveu o elétron que faltava à primeira molécula “com mão” encontrada no espaço?",
+    "manchete": "🚨 AMÔNIA PODE EXPLICAR A PRIMEIRA MOLÉCULA QUIRAL ENCONTRADA NO ESPAÇO INTERESTELAR 🚨",
+    "paragrafos": [
+      "🔬 Num laboratório da Universidade de Maryland, íons de óxido de propileno, moléculas com um elétron a menos, ficaram presos numa armadilha por até 2,7 segundos. Com amônia por perto, recuperaram o elétron perdido.",
+      "🌌 A reação é milhares de vezes mais lenta do que a teoria previa. Mas a amônia é abundante em Sagitário B2, a nuvem perto do centro da Via Láctea onde a molécula foi detectada em 2016.",
+      "🧬 O vídeo mostra o que é quiralidade, como a medida foi feita, os limites do estudo e a hipótese da equipe: outras moléculas quirais ligadas à origem da vida podem existir no espaço como íons."
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Astroquímica",
+      "#Quiralidade",
+      "#OrigemDaVida",
+      "#SagitárioB2",
+      "#ViaLáctea",
+      "#Astronomia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Molécula quiral no espaço pode ser explicada pela amônia, aponta estudo",
+    "alternativos": [
+      "Óxido de propileno: amônia pode explicar molécula quiral no espaço",
+      "Amônia pode ser a 'peça que faltava' da primeira molécula quiral do espaço"
+    ],
+    "linha_fina": "Experimento com armadilha de íons na Universidade de Maryland mediu a reação em que a amônia devolve um elétron ao cátion de óxido de propileno, molécula detectada em 2016 perto do centro da Via Láctea.",
+    "meta_descricao": "Experimento mostra que a amônia neutraliza o cátion de óxido de propileno e pode explicar a primeira molécula quiral detectada no espaço interestelar.",
+    "slug": "molecula-quiral-espaco-amonia-oxido-de-propileno",
+    "palavra_chave": "molécula quiral",
+    "secundarias": [
+      "óxido de propileno",
+      "amônia",
+      "Sagitário B2",
+      "astroquímica"
+    ],
+    "contagem_palavras": 829,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Concepção artística em 16:9 da nuvem molecular Sagitário B2, escura e avermelhada contra o campo denso de estrelas do centro da Via Láctea, com uma molécula de óxido de propileno (anel triangular de dois carbonos e um oxigênio, mais um grupo metila) e uma de amônia em primeiro plano, em modelo de bolas e varetas, e um ponto luminoso representando o elétron que passa da amônia para a outra molécula.",
+      "paragrafo": "antes do parágrafo 1 (lide)"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Vista em corte, em 16:9, de uma armadilha de íons quadrupolar linear dentro de uma câmara de vácuo de aço inoxidável: quatro hastes metálicas paralelas com uma pequena nuvem de íons, representada como pontos luminosos, suspensa no eixo central, e ao fundo o brilho violeta de uma descarga elétrica em argônio.",
+      "paragrafo": "antes do parágrafo 7 (apresentação do aparelho GDIT)"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Cena noturna em 16:9 de um grande radiotelescópio de antena única, como o de Green Bank, apontado para a faixa da Via Láctea na direção de Sagitário, com as duas formas espelhadas da molécula de óxido de propileno desenhadas no céu lado a lado, como mão direita e mão esquerda.",
+      "paragrafo": "antes do parágrafo 15 (hipótese dos cátions quirais)"
+    }
+  ]
+}

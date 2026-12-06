@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "FORMAÇÃO PLANETÁRIA",
+    "PLANETAS EM FORMAÇÃO",
+    "PROTOPLANETAS",
+    "PLANETAS EMBUTIDOS",
+    "DISCO CIRCUMPLANETÁRIO",
+    "DISCO PROTOPLANETÁRIO",
+    "EXOPLANETAS",
+    "JÚPITER",
+    "LUAS GALILEANAS",
+    "TAXA DE ACREÇÃO",
+    "INFRAVERMELHO MÉDIO",
+    "IMAGEM DIRETA DE EXOPLANETAS",
+    "CORONÓGRAFO",
+    "ÓPTICA ADAPTATIVA",
+    "IMAGEM DIFERENCIAL ANGULAR",
+    "TRANSFERÊNCIA RADIATIVA",
+    "ERIS",
+    "METIS",
+    "VERY LARGE TELESCOPE",
+    "VLT",
+    "EXTREMELY LARGE TELESCOPE",
+    "ELT",
+    "OBSERVATÓRIO EUROPEU DO SUL",
+    "ESO",
+    "DESERTO DO ATACAMA",
+    "PDS 70",
+    "UNIVERSIDADE DE KIEL",
+    "INAF",
+    "ASTRONOMY & ASTROPHYSICS",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Dá para fotografar um planeta que ainda está nascendo, escondido no disco de poeira da própria estrela?",
+    "manchete": "🚨 72 SISTEMAS SIMULADOS MOSTRAM ONDE O VLT E O FUTURO ELT PODEM FLAGRAR PLANETAS GIGANTES NASCENDO 🚨",
+    "paragrafos": [
+      "🪐 O vídeo mostra como três astrônomos simularam 72 discos com um planeta gigante em crescimento e geraram 288 mapas no infravermelho para testar dois instrumentos no Chile: o ERIS, do VLT, e o futuro METIS, do ELT.",
+      "📊 Resultado: planetas de 1 massa de Júpiter a 50 unidades astronômicas ou mais da estrela aparecem em todas as simulações. Os mais leves dependem do ritmo de crescimento e de um disco menos massivo.",
+      "⚠️ Você também vai ver os limites: nenhum planeta real foi observado, o METIS ainda não está em operação e, perto da estrela, o ERIS quase não enxerga. É um roteiro de busca. 🔭"
+    ],
+    "hashtags": [
+      "#Astronomia",
+      "#Exoplanetas",
+      "#FormaçãoPlanetária",
+      "#Protoplanetas",
+      "#VLT",
+      "#ELT",
+      "#ESO",
+      "#METIS",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Planetas em formação: VLT e ELT podem ver a 'brasa' no disco, aponta estudo",
+    "alternativos": [
+      "Planetas em formação: simulações indicam onde VLT e ELT podem detectá-los",
+      "Simulações de 72 discos mostram onde procurar planetas gigantes em formação"
+    ],
+    "linha_fina": "Três astrônomos simularam 72 sistemas e concluíram que o ERIS, em operação no VLT, e o futuro METIS, do ELT, detectariam todos os planetas de 1 massa de Júpiter a 50 unidades astronômicas ou mais da estrela.",
+    "meta_descricao": "Simulações de 72 discos indicam que o ERIS, do VLT, e o futuro METIS, do ELT, detectariam planetas em formação de 1 massa de Júpiter em órbitas largas.",
+    "slug": "planetas-em-formacao-vlt-elt-disco-circumplanetario",
+    "palavra_chave": "planetas em formação",
+    "secundarias": [
+      "disco circumplanetário",
+      "protoplanetas",
+      "ERIS do VLT",
+      "METIS do ELT"
+    ],
+    "contagem_palavras": 823,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, disco de gás e poeira visto quase de frente, em tons de âmbar e ocre sobre fundo escuro com estrelas tênues, com uma estrela jovem alaranjada no centro, um anel escuro (a lacuna) a meia distância e, dentro dele, um ponto incandescente: um planeta do porte de Júpiter envolto por seu pequeno disco próprio.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, close do planeta gigante em formação dentro da lacuna: um globo gasoso do porte de Júpiter cercado por um disco circumplanetário achatado e opaco, em vermelho-escuro e laranja, que recebe filetes de gás das bordas do sulco e projeta sombra na poeira ao redor, com a estrela alaranjada pequena e distante ao fundo.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, Cerro Paranal no início da noite, no deserto do Atacama, com os quatro telescópios de 8,2 metros do VLT de cúpulas abertas em primeiro plano e, no horizonte, a pouco mais de 20 quilômetros, a grande cúpula do ELT ainda em construção sobre o Cerro Armazones, sob céu limpo com a Via Láctea.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}

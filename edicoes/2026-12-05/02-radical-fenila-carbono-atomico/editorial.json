@@ -1,0 +1,56 @@
+{
+  "cartola": "ASTROQUÍMICA · NUVENS MOLECULARES",
+  "titulo": "Experimento mostra como um átomo de carbono transforma anel de cinco membros em radical fenila",
+  "linha_fina": "Reação sem barreira de energia pode ocorrer, segundo os cálculos, a −263 °C, o frio das nuvens interestelares",
+  "chamada_redes": "🧪 Um átomo de carbono entra em um anel de cinco carbonos e nasce o radical fenila, peça-chave no crescimento das moléculas aromáticas do espaço.\n🌌 Experimento e cálculos indicam que a reação não tem barreira de energia e pode ocorrer a −263 °C.\n#Astroquímica #MeioInterestelar #Astrochemistry #PAHs #SpaceToday",
+  "tags_blog": [
+    "ASTROQUÍMICA",
+    "RADICAL FENILA",
+    "CARBONO ATÔMICO",
+    "CICLOPENTADIENO",
+    "HIDROCARBONETOS POLICÍCLICOS AROMÁTICOS",
+    "HPAS",
+    "PAHS",
+    "MOLÉCULAS AROMÁTICAS",
+    "NUVENS MOLECULARES",
+    "MEIO INTERESTELAR",
+    "TMC-1",
+    "RADIOTELESCÓPIO DE YEBES",
+    "EXPANSÃO DE ANEL",
+    "EDIÇÃO DE ESQUELETO",
+    "REAÇÃO SEM BARREIRA",
+    "FEIXES MOLECULARES CRUZADOS",
+    "ESPECTROMETRIA DE MASSAS",
+    "TEORIA RRKM",
+    "QUÍMICA QUÂNTICA",
+    "BENZENO",
+    "NAFTALENO",
+    "FULERENOS",
+    "ASTEROIDE BENNU",
+    "OSIRIS-REX",
+    "UNIVERSIDADE DO HAVAÍ",
+    "FLORIDA INTERNATIONAL UNIVERSITY",
+    "RALF KAISER",
+    "JOURNAL OF PHYSICAL CHEMISTRY LETTERS",
+    "ASTROBIOLOGIA",
+    "QUÍMICA DO ESPAÇO"
+  ],
+  "estimativa_palavras": 6193,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "González, D.; Hartwig, A. G.; Metya, S.; Medvedkov, I. A.; Goettl, S. J.; Mebel, A. M.; Kaiser, R. I. (2026). Barrierless Gas-Phase Formation of the Phenyl Radical (C6H5, X2A1) via Atomic Carbon Induced Ring Expansion–A Versatile Framework to Hückel Aromatic Aryl Radicals in Molecular Clouds. The Journal of Physical Chemistry Letters, 17, 12367–12375",
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03038",
+      "doi": "10.1021/acs.jpclett.6c03038"
+    },
+    {
+      "titulo": "Material suplementar (Supporting Information) do mesmo artigo (PDF, 29 páginas: Figuras S1 e S2, Tabelas S1 a S4), usado para conferir espectros, constantes RRKM e a superfície de energia potencial completa",
+      "url": "https://pubs.acs.org/doi/10.1021/acs.jpclett.6c03038",
+      "doi": "10.1021/acs.jpclett.6c03038"
+    },
+    {
+      "titulo": "Astrobiology.com (Keith Cowing), 5 de dezembro de 2026: post de origem, que reproduz o resumo do artigo",
+      "url": "https://astrobiology.com/2026/12/05/barrierless-gas-phase-formation-of-the-phenyl-radical-c6h5-x2a1-via-atomic-carbon-induced-ring-expansion-a-versatile-framework-to-huckel-aromatic-aryl-radicals-in-molecular-clouds/"
+    }
+  ]
+}

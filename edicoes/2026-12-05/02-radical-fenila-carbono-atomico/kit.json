@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "ASTROQUÍMICA",
+    "RADICAL FENILA",
+    "CARBONO ATÔMICO",
+    "CICLOPENTADIENO",
+    "HIDROCARBONETOS POLICÍCLICOS AROMÁTICOS",
+    "HPAS",
+    "PAHS",
+    "MOLÉCULAS AROMÁTICAS",
+    "NUVENS MOLECULARES",
+    "MEIO INTERESTELAR",
+    "TMC-1",
+    "RADIOTELESCÓPIO DE YEBES",
+    "EXPANSÃO DE ANEL",
+    "EDIÇÃO DE ESQUELETO",
+    "REAÇÃO SEM BARREIRA",
+    "FEIXES MOLECULARES CRUZADOS",
+    "ESPECTROMETRIA DE MASSAS",
+    "TEORIA RRKM",
+    "QUÍMICA QUÂNTICA",
+    "BENZENO",
+    "NAFTALENO",
+    "FULERENOS",
+    "ASTEROIDE BENNU",
+    "OSIRIS-REX",
+    "UNIVERSIDADE DO HAVAÍ",
+    "FLORIDA INTERNATIONAL UNIVERSITY",
+    "RALF KAISER",
+    "JOURNAL OF PHYSICAL CHEMISTRY LETTERS",
+    "ASTROBIOLOGIA",
+    "QUÍMICA DO ESPAÇO"
+  ],
+  "meta_texto": {
+    "chamada": "🧪 E se um único átomo de carbono bastasse para fabricar, no escuro e no frio do espaço, a peça que faz as moléculas aromáticas crescerem?",
+    "manchete": "🚨 ÁTOMO DE CARBONO VIRA 'EDITOR DE MOLÉCULAS' E PODE FABRICAR ANÉIS AROMÁTICOS NO FRIO DO ESPAÇO 🚨",
+    "paragrafos": [
+      "🔬 O vídeo mostra o experimento feito no Havaí: no vácuo, um jato de átomos de carbono cruza outro de ciclopentadieno, um anel de cinco carbonos, e da colisão sai o radical fenila (C₆H₅), um anel aromático de seis.",
+      "🌌 A reação não tem barreira de energia e libera, pelos cálculos, 291 kJ por mol. Por isso pode funcionar a 10 K (−263 °C), nas nuvens escuras onde a origem das moléculas aromáticas segue sem explicação.",
+      "⚠️ Você também vai ver o que falta provar: o teste não foi feito no frio de uma nuvem, e a ideia de que o carbono 'edita' moléculas maiores, um átomo por vez, ainda precisa ser confirmada. 🚀"
+    ],
+    "hashtags": [
+      "#Astroquímica",
+      "#RadicalFenila",
+      "#CarbonoAtômico",
+      "#MeioInterestelar",
+      "#NuvensMoleculares",
+      "#PAHs",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Radical fenila surge quando átomo de carbono 'edita' anel, aponta estudo",
+    "alternativos": [
+      "Átomo de carbono transforma pentágono em hexágono e forma radical fenila",
+      "Carbono atômico pode 'editar' moléculas no frio das nuvens interestelares"
+    ],
+    "linha_fina": "Experimento de colisão única no Havaí e cálculos quânticos indicam que a reação entre carbono atômico e ciclopentadieno não tem barreira de energia e pode alimentar a química aromática das nuvens interestelares a −263 °C.",
+    "meta_descricao": "Um átomo de carbono converte o ciclopentadieno em radical fenila sem barreira de energia, reação viável a −263 °C nas nuvens interestelares, diz estudo.",
+    "slug": "radical-fenila-carbono-atomico-nuvens-moleculares",
+    "palavra_chave": "radical fenila",
+    "secundarias": [
+      "carbono atômico",
+      "hidrocarbonetos policíclicos aromáticos",
+      "nuvens moleculares",
+      "astroquímica"
+    ],
+    "contagem_palavras": 830,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, interior de uma nuvem molecular escura da Via Láctea, com véus de poeira marrom-avermelhada contra um fundo de estrelas tênues, e em primeiro plano um modelo de bolas e varetas de um anel de cinco carbonos com seis hidrogênios brancos (ciclopentadieno), do qual se aproxima um único átomo de carbono cinza-escuro.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, interior de uma câmara de vácuo de aço inoxidável em laboratório, vista em corte, onde dois feixes finos de gás, representados como traços luminosos tênues, se cruzam em ângulo reto no centro, com um bastão de grafite giratório atingido por um pulso de laser de um lado e um detector giratório de espectrometria de massas do outro.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, sequência da esquerda para a direita, sobre fundo escuro de nebulosa, com três modelos de bolas e varetas: um pentágono de carbonos com um átomo extra preso de lado formando um triângulo, um hexágono de seis carbonos recém-fechado e, por último, o anel hexagonal do radical fenila, com cinco hidrogênios, enquanto um átomo de hidrogênio branco se afasta.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

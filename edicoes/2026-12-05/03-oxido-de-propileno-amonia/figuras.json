@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Figure 1. Kinetics profile of the reaction between C3H6O+ and NH3. The black data points show the m/z = 58 signal corresponding to C3H6O+ at various trapping times, while the red data points are the m/z = 17 signal from NH3+. Each data point is the average of 20 measurements and the error bars reflect the statistical error from random experimental fluctuations. The solid line shows the weighted fit of Eq. 3 to the data.",
+    "legenda_pt": "Sinal dos íons guardados na armadilha (em volts) em função do tempo de aprisionamento (em segundos), com amônia presente. Os pontos pretos (m/z = 58) mostram o cátion de óxido de propileno desaparecendo exponencialmente, enquanto os vermelhos (m/z = 17) registram o cátion NH₃⁺, produto da transferência de carga, que cresce, atinge um máximo e depois declina devagar. A linha contínua é o ajuste ponderado do modelo cinético aos pontos pretos; cada ponto é a média de 20 medidas, com barras de erro estatístico.",
+    "alt": "Gráfico de sinal iônico contra tempo: curva preta em queda exponencial para o cátion de óxido de propileno e pontos vermelhos, do cátion de amônia, que sobem e depois caem lentamente.",
+    "credito": "Crédito: Maheshwari, Kisuryna & Dodson (2026), J. Phys. Chem. Lett. / arXiv:2606.23890 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Figure 2. Two-dimensional intensity map of the time-dependent mass spectrum of the reaction of C3H6O+ with NH3. The reactant ion C3H6O+ appears at m/z = 58 and the primary product ion NH3+ appears at m/z = 17. Minor secondary products are observed at m/z = 34, 60, 75, and 90. The plot was made was collecting mass spectra at trapping times ranging from 100 ms to 2700 ms in 200 ms intervals. The plot also includes the mass spectra collected at the trapping time of 50 ms.",
+    "legenda_pt": "Mapa do espectro de massas ao longo da reação: o eixo horizontal traz a razão massa/carga (m/z, de 10 a 200); o vertical, o tempo de aprisionamento em milissegundos; e a escala de cores indica a intensidade normalizada do sinal. Sobressaem duas linhas verticais, em m/z = 58 (o cátion de óxido de propileno, reagente) e em m/z = 17 (NH₃⁺, o produto principal); os produtos secundários são muito mais fracos e só surgem nos tempos longos.",
+    "alt": "Mapa de cores em tons de azul-escuro com duas linhas verticais claras, em m/z 17 e m/z 58, ao longo do eixo de tempo de aprisionamento; barra de cores à direita.",
+    "credito": "Crédito: Maheshwari, Kisuryna & Dodson (2026), J. Phys. Chem. Lett. / arXiv:2606.23890 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 3,
+    "legenda_original": "Figure 3. Pseudo-first-order rate coefficient plot showing the dependence of k1* as a function of ammonia concentration. The data are shown with error bars representing the statistical error in measuring k1*. The solid line shows the weighted linear fit.",
+    "legenda_pt": "Taxa de desaparecimento do cátion de óxido de propileno (o coeficiente de pseudo-primeira ordem k1*, em s⁻¹, no eixo vertical) em função da concentração de amônia na armadilha (eixo horizontal). Os pontos se alinham sobre uma reta, cuja inclinação fornece o coeficiente de taxa da transferência de carga, k1 = (1,39 ± 0,03) × 10⁻¹² cm³ s⁻¹; as barras indicam o erro estatístico de cada medida. Na versão do arXiv, a escala impressa no eixo horizontal (até 2,5 × 10⁹ cm⁻³) é cerca de mil vezes menor que as concentrações citadas no texto do artigo (da ordem de 10¹² cm⁻³), divergência que a versão preliminar não esclarece.",
+    "alt": "Gráfico de dispersão com barras de erro e reta ajustada, mostrando a taxa de reação crescendo linearmente com a concentração de amônia.",
+    "credito": "Crédito: Maheshwari, Kisuryna & Dodson (2026), J. Phys. Chem. Lett. / arXiv:2606.23890 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "TOC Graphic",
+    "pagina": 6,
+    "legenda_original": "TOC Graphic (resumo gráfico; o artigo não traz legenda para esta imagem)",
+    "legenda_pt": "Resumo gráfico do artigo, em forma de cartum: à direita, a molécula de óxido de propileno (oxigênio em vermelho, carbonos em cinza, hidrogênios em branco) acaba de receber um elétron (e⁻) e volta a ser neutra; à esquerda, a amônia (nitrogênio em azul), que cedeu o elétron, fica com a carga positiva. A cena, sobre um fundo que evoca uma nuvem interestelar, resume a transferência de carga medida em laboratório.",
+    "alt": "Cartum com duas moléculas em modelo de bolas e varetas sobre fundo marrom estrelado: à esquerda, a amônia, azul e de expressão assustada, com um sinal de mais ao lado; à direita, o óxido de propileno, com um sorriso largo no oxigênio vermelho e um elétron junto ao grupo metila.",
+    "credito": "Crédito: Maheshwari, Kisuryna & Dodson (2026), J. Phys. Chem. Lett. / arXiv:2606.23890 · CC BY 4.0"
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "VENTO SOLAR",
+    "TURBULÊNCIA",
+    "INTERMITÊNCIA",
+    "MARTE",
+    "PLANETA VERMELHO",
+    "MAVEN",
+    "NASA",
+    "SOL",
+    "HELIOFÍSICA",
+    "HELIOSFERA",
+    "FÍSICA DE PLASMAS",
+    "SISTEMA SOLAR",
+    "CAMPO MAGNÉTICO INTERPLANETÁRIO",
+    "MAGNETÔMETRO",
+    "SWIA",
+    "CHOQUE DE PROA",
+    "PERIÉLIO",
+    "AFÉLIO",
+    "ÓRBITA DE MARTE",
+    "MAGNETO-HIDRODINÂMICA",
+    "CURTOSE",
+    "KOLMOGOROV",
+    "CASCATA DE ENERGIA",
+    "CLIMA ESPACIAL",
+    "PARKER SOLAR PROBE",
+    "ESCAPADE",
+    "ARXIV",
+    "UNIVERSIDADE DE BUENOS AIRES",
+    "CONICET",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🌬️ O vento que sopra do Sol chega a Marte com cara de calmaria, mas cinco anos de dados de uma sonda da NASA mostram rajadas escondidas nele.",
+    "manchete": "🚨 CALMARIA SÓ NA APARÊNCIA: DADOS DA MAVEN MOSTRAM RAJADAS ESCONDIDAS NO VENTO SOLAR QUE CHEGA A MARTE 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como três pesquisadores vasculharam 1.045 trechos de 90 minutos medidos pela sonda MAVEN, da NASA, entre 2014 e 2019, em busca de rajadas na turbulência do vento solar diante de Marte.",
+      "🌪️ O resultado: nas escalas maiores analisadas, a agitação do campo magnético se concentra em eventos raros e intensos, a chamada intermitência. Nas escalas menores, ela é fraca, quase ausente.",
+      "☀️ E a distância ao Sol? Entre 1,38 e 1,67 unidade astronômica, nenhuma tendência robusta apareceu. O estudo é um preprint, ainda sem revisão por pares, e o vídeo traz também as ressalvas dos próprios autores. 🔴"
+    ],
+    "hashtags": [
+      "#VentoSolar",
+      "#Marte",
+      "#MAVEN",
+      "#NASA",
+      "#Turbulência",
+      "#Heliofísica",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Vento solar diante de Marte esconde turbulência em 'pancadas', diz estudo",
+    "alternativos": [
+      "Turbulência do vento solar em Marte depende da escala, mostra a sonda MAVEN",
+      "Sonda MAVEN revela rajadas escondidas no vento solar que chega a Marte"
+    ],
+    "linha_fina": "Preprint com cinco anos de dados da sonda MAVEN analisa 1.045 trechos de 90 minutos e conclui que a intermitência da turbulência depende da escala observada, sem tendência robusta com a distância ao Sol entre 1,38 e 1,67 unidade astronômica.",
+    "meta_descricao": "Vento solar diante de Marte: preprint com dados da sonda MAVEN analisa 1.045 trechos e não vê tendência robusta da turbulência com a distância ao Sol.",
+    "slug": "vento-solar-marte-turbulencia-intermitencia-maven",
+    "palavra_chave": "vento solar",
+    "secundarias": [
+      "Marte",
+      "sonda MAVEN",
+      "turbulência",
+      "intermitência"
+    ],
+    "contagem_palavras": 828,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, Marte em primeiro plano à direita, com o Sol pequeno e brilhante ao fundo à esquerda, e o vento solar representado como filamentos tênues e ondulados de plasma dourado que fluem do Sol em direção ao planeta, enquanto a sonda MAVEN, com seus painéis solares em asa de gaivota, aparece pequena contra o fundo estrelado.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista lateral de Marte com o choque de proa desenhado como um arco translúcido e luminoso voltado para o Sol, o fluxo de vento solar chegando liso pela esquerda e ficando revolto depois de cruzar o arco, e a sonda MAVEN em órbita elíptica do lado de fora dessa fronteira, no vento ainda não perturbado.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, diagrama em perspectiva do Sistema Solar interno visto de cima, com o Sol ao centro, a órbita quase circular da Terra e a de Marte, um pouco mais alongada e deslocada em relação ao Sol, destacada em vermelho, o planeta mostrado em dois pontos, o mais próximo e o mais distante do Sol, e filetes de vento solar abrindo-se em espiral a partir da estrela.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

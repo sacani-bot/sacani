@@ -1,0 +1,31 @@
+{
+  "titulo_original": "ExoMOD I. A Forward Model for the Orbital Architecture of Kepler Multi-Planet Systems",
+  "autores": [
+    "David Nesvorný",
+    "Daniel A. Yahalomi",
+    "David Kipping",
+    "Cristian Beaugé"
+  ],
+  "instituicoes": [
+    "Solar System Science & Exploration Division, Southwest Research Institute (SwRI), Boulder, Colorado, EUA (Nesvorný)",
+    "MIT Kavli Institute for Astrophysics and Space Research, Cambridge, Massachusetts, EUA (Yahalomi; Juan Carlos Torres Postdoctoral Fellow)",
+    "Department of Astronomy, Columbia University, Nova York, EUA (Kipping)",
+    "Instituto de Astronomía Teórica y Experimental (IATE), Observatorio Astronómico, Universidad Nacional de Córdoba, Argentina (Beaugé)"
+  ],
+  "veiculo": "The Astrophysical Journal (no prelo); preprint no arXiv [astro-ph.EP], versão v1 de 28 de agosto de 2026",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "",
+  "arxiv": "2608.28548",
+  "url_principal": "https://arxiv.org/abs/2608.28548",
+  "url_astrobiology": "https://astrobiology.com/2026/12/05/exomod-i-a-forward-model-for-the-orbital-architecture-of-kepler-multi-planet-systems/",
+  "licenca": "Licença não exclusiva de distribuição do arXiv (arXiv.org perpetual, non-exclusive license 1.0); direitos reservados aos autores — não é Creative Commons",
+  "licenca_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "citacao_completa": "Nesvorný, D., Yahalomi, D. A., Kipping, D., & Beaugé, C. (2026). ExoMOD I. A Forward Model for the Orbital Architecture of Kepler Multi-Planet Systems. The Astrophysical Journal, no prelo. arXiv:2608.28548. https://doi.org/10.48550/arXiv.2608.28548",
+  "n_paginas": 50,
+  "n_figuras": 14,
+  "doi_arxiv": "10.48550/arXiv.2608.28548",
+  "observacoes": "Sem DOI de periódico, volume ou páginas até a data de apuração (6 de dezembro de 2026): o comentário do arXiv diz apenas 'ApJ, in press'. O campo doi fica vazio de propósito; doi_arxiv é o DOI do próprio preprint (DataCite/arXiv), não o da revista. Parte II da série: arXiv:2608.28550 (outra matéria da edição).",
+  "veiculo_curto": "The Astrophysical Journal (no prelo)",
+  "licenca_curta": "licença não exclusiva do arXiv; direitos reservados aos autores"
+}

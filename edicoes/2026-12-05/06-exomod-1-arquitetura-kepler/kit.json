@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "EXOPLANETAS",
+    "TELESCÓPIO ESPACIAL KEPLER",
+    "MISSÃO KEPLER",
+    "NASA",
+    "EXOMOD",
+    "SISTEMAS MULTIPLANETÁRIOS",
+    "ARQUITETURA ORBITAL",
+    "MÉTODO DE TRÂNSITO",
+    "MODELO POPULACIONAL",
+    "MODELAGEM DIRETA",
+    "PLANETAS OCULTOS",
+    "PLANETAS POR ESTRELA",
+    "ETA-TERRA",
+    "ZONA HABITÁVEL",
+    "COMPLEXIDADE DE LACUNAS",
+    "RESSONÂNCIA ORBITAL",
+    "DÉFICIT DE MOMENTO ANGULAR",
+    "FORMAÇÃO PLANETÁRIA",
+    "INFERÊNCIA BAYESIANA",
+    "MULTINEST",
+    "CATÁLOGO DR25",
+    "ANÃS FGK",
+    "KEPLER-102",
+    "SATÉLITE GAIA",
+    "SUPERCOMPUTADOR ATHENA",
+    "DAVID NESVORNÝ",
+    "DAVID KIPPING",
+    "SOUTHWEST RESEARCH INSTITUTE",
+    "THE ASTROPHYSICAL JOURNAL",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Visto de longe por um telescópio igual ao Kepler, o Sol pareceria uma estrela sem planeta algum para quase toda a galáxia: quantos mundos, então, ficaram escondidos nas outras estrelas?",
+    "manchete": "🚨 PARA CADA PLANETA QUE O KEPLER VIU, CERCA DE CEM FICARAM ESCONDIDOS, INDICA NOVO MODELO 🚨",
+    "paragrafos": [
+      "🪐 O vídeo mostra como o modelo ExoMOD fabrica sistemas planetários no computador, simula o que o telescópio Kepler veria em 10 milhões de estrelas e ajusta as regras até o céu simulado bater com o catálogo real.",
+      "📊 O resultado: cerca de 2,4 planetas, em média, por estrela parecida com o Sol, em órbitas de 3 a 300 dias. De 60% a 85% dos planetas vistos sozinhos teriam irmãos ocultos.",
+      "🎸 Você também vai ver por que os sistemas mais povoados e regulares podem guardar a memória de como nasceram, e as ressalvas: o modelo envolve escolhas dos autores, e a conta da zona habitável é frágil. 🚀"
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#Kepler",
+      "#ExoMOD",
+      "#Astronomia",
+      "#NASA",
+      "#PlanetasOcultos",
+      "#ZonaHabitável",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Exoplanetas: estrelas como o Sol teriam 2,4 planetas próximos, diz estudo",
+    "alternativos": [
+      "Exoplanetas: simulação estima 2,4 planetas próximos por estrela como o Sol",
+      "Exoplanetas: sistemas mais povoados guardariam 'memória' da formação"
+    ],
+    "linha_fina": "Modelo ExoMOD recria no computador o catálogo do telescópio Kepler e indica que de 60% a 85% dos planetas vistos sozinhos têm irmãos ocultos e que os sistemas mais povoados e regulares podem guardar a memória de como se formaram.",
+    "meta_descricao": "Exoplanetas: modelo recria o catálogo do telescópio Kepler e estima 2,4 planetas por estrela como o Sol em órbitas de 3 a 300 dias, quase todos ocultos.",
+    "slug": "exoplanetas-kepler-exomod-planetas-por-estrela",
+    "palavra_chave": "exoplanetas",
+    "secundarias": [
+      "telescópio Kepler",
+      "planetas por estrela",
+      "sistemas multiplanetários",
+      "modelo ExoMOD"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, o telescópio espacial Kepler, com o tubo cilíndrico do fotômetro e o painel solar envolvendo um dos lados, flutua no espaço profundo, longe da Terra, apontado para um trecho denso de estrelas da Via Láctea entre as constelações do Cisne e da Lira.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, sistema planetário visto quase de perfil, com uma estrela amarela parecida com o Sol e cinco planetas pequenos em órbitas levemente inclinadas entre si, dos quais só dois cruzam o disco da estrela como pontos escuros minúsculos, enquanto os outros três passam um pouco acima ou abaixo dele.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, sistema compacto de cinco planetas pequenos visto de cima, inspirado no Kepler-102, com órbitas quase circulares cujo espaçamento cresce em proporção regular a partir de uma estrela parecida com o Sol, cercado pelos restos tênues do disco de gás e poeira em que os planetas se formaram e migraram.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}
