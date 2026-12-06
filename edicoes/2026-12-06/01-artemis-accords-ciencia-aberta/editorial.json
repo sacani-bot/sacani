@@ -1,7 +1,7 @@
 {
   "cartola": "ARTEMIS · CIÊNCIA ABERTA",
   "titulo": "NASA promete abrir a ciência do Artemis e apresenta seu arquivo de dados como modelo aos países parceiros",
-  "linha_fina": "Sessões virtuais de julho e setembro trataram da divulgação de dados científicos; o texto assinado pelos países é mais cauteloso que o anúncio",
+  "linha_fina": "Duas sessões virtuais trataram da divulgação de dados científicos, mas o texto que os países assinaram é mais cauteloso que o anúncio da agência",
   "chamada_redes": "🌕 A NASA promete compartilhar com a comunidade científica mundial a ciência de cada rocha, dado e descoberta do Artemis.\n🗂️ Em duas sessões virtuais, mostrou aos países dos Acordos seu arquivo de dados planetários como exemplo.\n🇧🇷 O Brasil assinou os Acordos em 2021.\n#AcordosArtemis #CiênciaAberta #ArtemisAccords #OpenScience #NASA",
   "tags_blog": [
     "ACORDOS ARTEMIS",
@@ -35,7 +35,7 @@
     "EXPLORAÇÃO LUNAR",
     "COOPERAÇÃO INTERNACIONAL"
   ],
-  "estimativa_palavras": 5559,
+  "estimativa_palavras": 5598,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -134,12 +134,12 @@
       "papel": "cargos de Andrew Mitchell e Kevin Murphy e atribuições do escritório"
     },
     {
-      "titulo": "NASA's Artemis II Moon Mission Research Continues on Earth (5 de junho de 2026)",
+      "titulo": "NASA’s Artemis II Moon Mission Research Continues on Earth (5 de junho de 2026)",
       "url": "https://science.nasa.gov/missions/artemis/artemis-2/nasas-artemis-ii-moon-mission-research-continues-on-earth/",
       "papel": "plano de publicar no PDS áudios, imagens e vídeos da campanha científica da Artemis II e descrição do PDS"
     },
     {
-      "titulo": "How Open NASA Data on Comet 3I/ATLAS Will Power Tomorrow's Discoveries (20 de março de 2026)",
+      "titulo": "How Open NASA Data on Comet 3I/ATLAS Will Power Tomorrow’s Discoveries (20 de março de 2026)",
       "url": "https://science.nasa.gov/open-science/interstellar-comet-3i-atlas-data/",
       "papel": "papel do Planetary Data System na padronização de dados e ferramentas"
     },
@@ -164,7 +164,7 @@
       "papel": "data, produtor e crédito da foto de abertura"
     },
     {
-      "titulo": "NASA Unveils Initiatives to Achieve America's National Space Policy (24 de março de 2026)",
+      "titulo": "NASA Unveils Initiatives to Achieve America’s National Space Policy (24 de março de 2026)",
       "url": "https://www.nasa.gov/news-release/nasa-unveils-initiatives-to-achieve-americas-national-space-policy/",
       "papel": "base lunar em três fases, pausa da Gateway e meta de pousos do CLPS"
     },

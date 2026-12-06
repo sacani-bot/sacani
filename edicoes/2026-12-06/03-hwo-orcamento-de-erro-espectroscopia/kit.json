@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "HABITABLE WORLDS OBSERVATORY",
+    "HWO",
+    "NASA",
+    "JET PROPULSION LABORATORY",
+    "JPL",
+    "CALTECH",
+    "SLAVA TURYSHEV",
+    "EXOPLANETAS",
+    "BIOASSINATURAS",
+    "ESPECTROSCOPIA",
+    "LUZ REFLETIDA",
+    "CORONÓGRAFO",
+    "BANDA A DO OXIGÊNIO",
+    "OXIGÊNIO",
+    "ORÇAMENTO DE ERROS",
+    "COVARIÂNCIA",
+    "RUÍDO CORRELACIONADO",
+    "SPECKLES",
+    "FRENTE DE ONDA",
+    "IMAGEM DIFERENCIAL ANGULAR",
+    "ANÁLOGO DA TERRA",
+    "VIDA FORA DA TERRA",
+    "TELESCÓPIO ESPACIAL",
+    "ASTRO2020",
+    "ARXIV",
+    "FRAUNHOFER",
+    "TELESCÓPIO NANCY GRACE ROMAN",
+    "ASTROBIOLOGIA",
+    "EXOPLANETAS HABITÁVEIS",
+    "RESOLUÇÃO ESPECTRAL"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 O telescópio da NASA pensado para procurar vida em outras Terras ainda nem existe, mas já ganhou uma conta detalhada dos próprios erros!",
+    "manchete": "🚨 SIMULAÇÃO MOSTRA QUE O TREMOR DO PRÓPRIO TELESCÓPIO PODE ESCONDER O OXIGÊNIO DE OUTRAS TERRAS 🚨",
+    "paragrafos": [
+      "🪐 O vídeo mostra como Slava Turyshev, do JPL, simulou a busca de oxigênio numa Terra gêmea a 32,6 anos-luz com um telescópio do porte do Habitable Worlds Observatory, que a NASA ainda estuda.",
+      "📉 Na simulação, ignorar como o ruído se espalha pelas cores piora a precisão e mais que triplica os alarmes falsos. Já uma óptica duas vezes mais estável eleva a detecção da banda de 38,8% para 65,5%.",
+      "⚠️ É um preprint, ainda sem revisão por pares, e os números valem para o cenário simulado, não para um instrumento escolhido. Coronógrafo, speckles e covariância explicados passo a passo. 🧪"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#HabitableWorldsObservatory",
+      "#NASA",
+      "#Exoplanetas",
+      "#Bioassinaturas",
+      "#Astrobiologia",
+      "#Oxigênio",
+      "#Telescópio"
+    ]
+  },
+  "seo": {
+    "titulo": "Habitable Worlds Observatory: ruído pode esconder oxigênio, diz estudo",
+    "alternativos": [
+      "Tremor da óptica pode esconder oxigênio de outras Terras, aponta simulação",
+      "Telescópio ‘caçador de vida’ precisa conhecer o próprio tremor, diz estudo"
+    ],
+    "linha_fina": "Preprint de Slava Turyshev, do JPL, simula a busca da banda A do oxigênio numa Terra gêmea e calcula quanto o ruído espalhado pelas cores pesa na detecção.",
+    "meta_descricao": "Simulação para o Habitable Worlds Observatory: óptica duas vezes mais estável eleva de 38,8% para 65,5% a taxa de detecção de oxigênio.",
+    "slug": "habitable-worlds-observatory-ruido-pode-esconder-oxigenio",
+    "palavra_chave": "Habitable Worlds Observatory",
+    "secundarias": [
+      "bioassinaturas",
+      "banda A do oxigênio",
+      "coronógrafo",
+      "exoplanetas"
+    ],
+    "contagem_palavras": 822,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um grande telescópio espacial de desenho genérico, com espelho primário segmentado em hexágonos dourados e um para-sol prateado em camadas, flutua no espaço escuro apontado para uma estrela amarela parecida com o Sol, ao lado da qual brilha um ponto azul-pálido quase imperceptível.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, gráfico estilizado sobre fundo escuro com 29 pontos alinhados da esquerda para a direita, cada um com sua barra de erro, desenhando um vale estreito no vermelho profundo, perto de 760 nanômetros, enquanto uma faixa ondulada e translúcida, que representa o ruído do telescópio, se sobrepõe a parte do vale.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, visualização científica de uma imagem de coronógrafo: um disco central escuro onde a luz da estrela foi bloqueada, cercado por manchas de luz avermelhadas, um ponto tênue que representa o planeta e, em volta, um anel de pequenos círculos tracejados marcando as posições vizinhas usadas como referência.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

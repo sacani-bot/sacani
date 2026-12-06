@@ -35,7 +35,7 @@
     "RICHARD KORNFELD",
     "CABO CANAVERAL"
   ],
-  "estimativa_palavras": 5403,
+  "estimativa_palavras": 5516,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -116,7 +116,7 @@
     {
       "titulo": "Ferreira et al. (2024). Potential Ozone Depletion From Satellite Demise During Atmospheric Reentry in the Era of Mega-Constellations. Geophysical Research Letters",
       "url": "https://doi.org/10.1029/2024GL109280",
-      "papel": "estimativas de óxido de alumínio produzido por reentradas (dados conferidos no comunicado da AGU, por busca)"
+      "papel": "estimativas de óxido de alumínio produzido por reentradas e ressalva de que o estudo não calcula a perda de ozônio (dados conferidos no comunicado da AGU e no resumo do artigo, por busca)"
     },
     {
       "titulo": "Organização Meteorológica Mundial e ONU. Scientific Assessment of Ozone Depletion: 2022, sumário executivo",
@@ -146,7 +146,7 @@
     {
       "titulo": "Universidade de Kyoto. Sampling for sustainability in outer space, 25 de janeiro de 2024",
       "url": "https://www.kyoto-u.ac.jp/en/research-news/2024-01-25-0",
-      "papel": "ensaio de 2022 com três madeiras do lado de fora da estação (por busca)"
+      "papel": "ensaio de 2022 com três madeiras do lado de fora da estação (por busca, junto com o resumo do trabalho científico da equipe)"
     },
     {
       "titulo": "NASA. NASA Science, Cargo Launches Aboard Northrop Grumman CRS-23",
@@ -154,7 +154,7 @@
       "papel": "estreia da Cygnus XL em setembro de 2025 (por busca)"
     },
     {
-      "titulo": "AeroCorner. How many satellites are in space? (contagem baseada no catálogo de Jonathan McDowell)",
+      "titulo": "Jonathan McDowell, Jonathan's Space Pages (satélites ativos em 26 de novembro de 2026), reproduzido por AeroCorner, How many satellites are in space?",
       "url": "https://aerocorner.com/blog/how-many-satellites-are-in-space/",
       "papel": "proporção de satélites ativos da Starlink (por busca, como ordem de grandeza)"
     }
