@@ -392,6 +392,12 @@ class Materia:
         return self._img[fid]
 
 
+def veiculo_curto(f):
+    """Nome curto do veículo para a capa (sem parênteses nem complementos)."""
+    v = str(f.get("veiculo", ""))
+    return re.split(r"\s*[(;]", v)[0].strip() or v
+
+
 def ficha_tecnica(m):
     f = m.fonte
     itens = [("Fonte", esc(f.get("veiculo", "")))]
@@ -649,7 +655,7 @@ def render_capa(data, materias, prefixo, edicoes, pauta_url):
     <p class="cartola">{esc(e.get("cartola", ""))}</p>
     <h2><a href="{href}" data-leitor="materia-{m.ordem}" data-titulo="{esc(simples(m.titulo))}">{rico(m.titulo)}</a></h2>
     <p class="fina">{rico(e.get("linha_fina", ""))}</p>
-    <p class="meta">{milhar(m.palavras)} palavras · {m.minutos} min de leitura · {len(m.figuras)} {"figura" if len(m.figuras) == 1 else "figuras"} · {esc(m.fonte.get("veiculo", ""))}</p>
+    <p class="meta">{milhar(m.palavras)} palavras · {m.minutos} min de leitura · {len(m.figuras)} {"figura" if len(m.figuras) == 1 else "figuras"} · {esc(veiculo_curto(m.fonte))}</p>
     <div class="acoes"><a class="botao" href="{href}" data-leitor="materia-{m.ordem}" data-titulo="{esc(simples(m.titulo))}">Ler a newsletter</a><a class="botao vazado" href="{prefixo}{m.slug}/kit.html" data-leitor="kit-{m.ordem}" data-titulo="Kit — {esc(simples(m.titulo))}">Kit de divulgação</a></div>
   </div>
   {mini}
