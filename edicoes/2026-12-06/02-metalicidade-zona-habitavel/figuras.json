@@ -65,7 +65,7 @@
     "rotulo_original": "Figure 7",
     "pagina": 6,
     "legenda_original": "Fig. 7: The inner (red) and the outer (blue) edge of the HZ of a 1 Gyr old star with 1 M⊙, as a function of the stellar [Fe/H]. Dots represent the orbital distance of Venus, Earth, and Mars around the Sun, for which [Fe/H] = 0.",
-    "legenda_pt": "Bordas interna (vermelha) e externa (azul) da zona habitável de uma estrela com a massa do Sol e 1 bilhão de anos, conforme a metalicidade [Fe/H], no eixo vertical; o eixo horizontal traz a distância orbital em unidades astronômicas. Os pontos, na altura da metalicidade solar ([Fe/H] = 0), marcam as órbitas de Vênus, da Terra e de Marte. Com menos metais, as duas bordas se deslocam para fora: a órbita da Terra só permanece na zona para [Fe/H] a partir de −0,3, e a de Marte entra nela quando [Fe/H] é negativo.",
+    "legenda_pt": "Bordas interna (vermelha) e externa (azul) da zona habitável de uma estrela com a massa do Sol e 1 bilhão de anos, conforme a metalicidade [Fe/H], no eixo vertical; o eixo horizontal traz a distância orbital em unidades astronômicas. Os pontos, na altura da metalicidade solar ([Fe/H] = 0), marcam as órbitas de Vênus, da Terra e de Marte. Com menos metais, as duas bordas se deslocam para fora: a órbita da Terra só entra na zona entre [Fe/H] = −0,3 e −0,2 (o texto do artigo indica −0,3), e a de Marte entra nela quando [Fe/H] é negativo.",
     "alt": "Gráfico com duas linhas quase verticais, uma vermelha à esquerda e uma azul à direita, e três pontos coloridos alinhados na horizontal perto do topo.",
     "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
   },
@@ -175,8 +175,8 @@
     "rotulo_original": "Figure A.3",
     "pagina": 17,
     "legenda_original": "Fig. A.3: Same as fig. 8, but for 5 Gyr old MS stars.",
-    "legenda_pt": "Variação relativa da distância da zona habitável em relação ao caso de metalicidade solar (eixo vertical), em função da temperatura efetiva da estrela (eixo horizontal), para estrelas de sequência principal com 5 bilhões de anos. Cada curva representa uma metalicidade [Fe/H], do roxo (−2,2) ao amarelo (+0,5). Diferentemente do que ocorre com 1 bilhão de anos, as curvas sobem nas estrelas mais quentes, que se aproximam do fim da sequência principal, e o deslocamento chega perto de 100% nas de baixa metalicidade.",
-    "alt": "Quinze curvas empilhadas, do amarelo embaixo ao roxo no alto, que se curvam para cima e convergem no lado direito do gráfico, com barra de cores à direita.",
+    "legenda_pt": "Variação relativa da distância da zona habitável em relação ao caso de metalicidade solar (eixo vertical), em função da temperatura efetiva da estrela (eixo horizontal), para estrelas de sequência principal com 5 bilhões de anos. Cada curva representa uma metalicidade [Fe/H], do roxo (−2,2) ao amarelo (+0,5). Diferentemente do que ocorre com 1 bilhão de anos, nas estrelas mais quentes, que se aproximam do fim da sequência principal, as curvas de metalicidade abaixo da solar sobem e as de metalicidade acima da solar descem; o deslocamento chega perto de 100% nas de baixa metalicidade.",
+    "alt": "Quinze curvas empilhadas, do amarelo embaixo ao roxo no alto; no lado direito do gráfico, as de cima se curvam para cima e convergem, e as de baixo se curvam para baixo, com barra de cores à direita.",
     "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
   },
   {

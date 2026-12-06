@@ -18,9 +18,9 @@ O grupo partiu de simulações da evolução de estrelas de 0,1 a 2 massas solar
 
 Numa estrela com a massa do Sol e 1 bilhão de anos, a zona vai de uns 0,88 a 1,49 UA na composição solar e de 1,34 a 2,16 UA na mais pobre. Marte entra; a Terra, só se a estrela tiver ao menos metade dos metais do Sol.
 
-O afastamento máximo, de 75%, aparece, pelos gráficos, nas menores anãs vermelhas, estrelas frias com pouco mais de um décimo da massa do Sol. Pela regra da lâmpada, equivale a deixar a estrela umas três vezes mais luminosa. Nas ricas em metais, a zona se aproxima uns 10%.
+O afastamento máximo, de 75%, aparece, pelos gráficos, nas menores anãs vermelhas, estrelas frias com pouco mais de um décimo da massa do Sol. Pela regra da lâmpada, equivale a deixar a estrela umas três vezes mais luminosa. Nas ricas em metais, a aproximação chega a uns 10%.
 
-A estrela pobre em metais lembra uma fogueira mais forte, que abre a roda em volta e queima a lenha antes. Sua zona é mais larga e migra para fora mais depressa: com [Fe/H] perto de −2, um afastamento de 25% leva 25% menos tempo que perto de −1.
+A estrela pobre em metais lembra uma fogueira mais forte, que abre a roda em volta e queima a lenha antes. Sua zona é mais larga e migra mais depressa: com massa solar e [Fe/H] perto de −2, afastar-se 25% leva 25% menos tempo que perto de −1.
 
 ## O que muda para os planetas
 
@@ -44,4 +44,4 @@ Os autores prometem para trabalhos futuros perfis de vapor d’água mais realis
 
 O estudo foi aceito para publicação na revista Astronomy & Astrophysics e está disponível no arXiv.
 
-Saiba mais: https://arxiv.org/abs/2612.02692
+Saiba mais: https://doi.org/10.48550/arXiv.2612.02692
