@@ -4,8 +4,8 @@
     "RADICAL FENILA",
     "CARBONO ATÔMICO",
     "CICLOPENTADIENO",
-    "HIDROCARBONETOS AROMÁTICOS POLICÍCLICOS",
-    "HAPS",
+    "HIDROCARBONETOS POLICÍCLICOS AROMÁTICOS",
+    "HPAS",
     "PAHS",
     "MOLÉCULAS AROMÁTICAS",
     "NUVENS MOLECULARES",
@@ -63,30 +63,30 @@
     "palavra_chave": "radical fenila",
     "secundarias": [
       "carbono atômico",
-      "hidrocarbonetos aromáticos policíclicos",
+      "hidrocarbonetos policíclicos aromáticos",
       "nuvens moleculares",
       "astroquímica"
     ],
-    "contagem_palavras": 849,
+    "contagem_palavras": 830,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [
     {
       "n": 1,
       "posicao": "abertura",
-      "cena": "Interior de uma nuvem molecular escura da Via Láctea, com véus de poeira marrom-avermelhada contra um fundo de estrelas tênues, e em primeiro plano um modelo de bolas e varetas de um anel de cinco carbonos com seis hidrogênios brancos (ciclopentadieno), do qual se aproxima um único átomo de carbono cinza-escuro.",
+      "cena": "Em formato 16:9, interior de uma nuvem molecular escura da Via Láctea, com véus de poeira marrom-avermelhada contra um fundo de estrelas tênues, e em primeiro plano um modelo de bolas e varetas de um anel de cinco carbonos com seis hidrogênios brancos (ciclopentadieno), do qual se aproxima um único átomo de carbono cinza-escuro.",
       "paragrafo": "antes do parágrafo 1"
     },
     {
       "n": 2,
       "posicao": "meio",
-      "cena": "Interior de uma câmara de vácuo de aço inoxidável em laboratório, vista em corte, onde dois feixes finos de gás, representados como traços luminosos tênues, se cruzam em ângulo reto no centro, com um bastão de grafite giratório atingido por um pulso de laser de um lado e um detector giratório de espectrometria de massas do outro.",
+      "cena": "Em formato 16:9, interior de uma câmara de vácuo de aço inoxidável em laboratório, vista em corte, onde dois feixes finos de gás, representados como traços luminosos tênues, se cruzam em ângulo reto no centro, com um bastão de grafite giratório atingido por um pulso de laser de um lado e um detector giratório de espectrometria de massas do outro.",
       "paragrafo": "antes do parágrafo 7"
     },
     {
       "n": 3,
       "posicao": "parte final",
-      "cena": "Sequência da esquerda para a direita, sobre fundo escuro de nebulosa, com três modelos de bolas e varetas: um pentágono de carbonos com um átomo extra preso de lado formando um triângulo, um hexágono de seis carbonos recém-fechado e, por último, o anel hexagonal do radical fenila, com cinco hidrogênios, enquanto um átomo de hidrogênio branco se afasta.",
+      "cena": "Em formato 16:9, sequência da esquerda para a direita, sobre fundo escuro de nebulosa, com três modelos de bolas e varetas: um pentágono de carbonos com um átomo extra preso de lado formando um triângulo, um hexágono de seis carbonos recém-fechado e, por último, o anel hexagonal do radical fenila, com cinco hidrogênios, enquanto um átomo de hidrogênio branco se afasta.",
       "paragrafo": "antes do parágrafo 15"
     }
   ]

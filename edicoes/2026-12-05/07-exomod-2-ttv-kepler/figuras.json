@@ -95,7 +95,7 @@
     "rotulo_original": "Figure 10",
     "pagina": 35,
     "legenda_original": "Fig. 10.— The TTV amplitude and TTV period normalized by the orbital period of the transiting planet, P*_TTV = P_TTV/P_trans. The black dots is the analysis of Ofir et al. (2018). The model TTVs obtained from M228 are shown as red dots. No cut was applied here to eliminate the short-period TTVs.",
-    "legenda_pt": "Amplitude contra período de TTV em número de órbitas para o catálogo de Ofir et al. (2018), em pontos pretos, e para o modelo M228, em vermelho, sem nenhum corte de períodos curtos. Há um excesso modesto de sinais com menos de dez órbitas, bem menor que o do catálogo mostrado na figura 1.",
+    "legenda_pt": "Amplitude contra período de TTV em número de órbitas para o catálogo de Ofir et al. (2018), em pontos pretos, e para o modelo M228, em vermelho, sem nenhum corte de períodos curtos. Há um excesso modesto de sinais com menos de dez órbitas, bem menor que o do catálogo de Yahalomi et al. (2025), no painel esquerdo da figura 1.",
     "alt": "Diagrama de dispersão único com nuvem de pontos vermelhos do modelo e pontos pretos espalhados sobre ela, com um pequeno grupo à esquerda, em períodos curtos.",
     "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28550 · reprodução para fins jornalísticos, direitos reservados aos autores"
   },

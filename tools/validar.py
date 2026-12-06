@@ -104,6 +104,8 @@ def n_palavras(t):
 def n_frases(t):
     t2 = re.sub(r"\b(?:et al|Fig|fig|Dr|Dra|Sr|Sra|p\.ex|etc|cf|vs|aprox|ca)\.", "x", t)
     t2 = re.sub(r"(\d)\.(\d)", r"\1,\2", t2)
+    # inicial de nome próprio ("Daniel A. Yahalomi", "Instituto J. Heyrovský") não encerra frase
+    t2 = re.sub(r"\b([A-ZÀ-Ý][\wÀ-ÿ]+ [A-Z])\.(?= [A-ZÀ-Ý])", r"\1", t2)
     return max(1, len(re.findall(r"[.!?…]+[\"”’)\]]*(?:\s|$)", t2)))
 
 
@@ -285,9 +287,14 @@ def v_editorial(d):
         rel.erro("tags_blog tem itens repetidos")
     if e.get("nivel_tecnico") not in ("Iniciante", "Intermediário", "Avançado"):
         rel.erro("nivel_tecnico deve ser Iniciante, Intermediário ou Avançado")
+    lf = str(e.get("linha_fina", ""))
+    if len(lf) > 170:
+        rel.aviso(f"linha_fina longa ({len(lf)} caracteres; é um subtítulo de uma linha, até ~160)")
     ch = str(e.get("chamada_redes", ""))
     if len([ln for ln in ch.split("\n") if ln.strip()]) > 5:
         rel.erro("chamada_redes deve ter no máximo 5 linhas")
+    if len(ch) > 400:
+        rel.aviso(f"chamada_redes longa ({len(ch)} caracteres; o pedido é um texto curto, de até 5 linhas na tela)")
     nh = len(re.findall(r"#\w+", ch))
     if nh > 5 or nh < 1:
         rel.erro(f"chamada_redes deve ter de 1 a 5 hashtags (tem {nh})")

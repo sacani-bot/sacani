@@ -25,8 +25,8 @@ Material conferido: `materia.md`, `figuras.json` (com as 7 imagens abertas uma a
 8. Força do verbo. Estava: "o passo decisivo rumo a essas estruturas curvas". Ficou: "um passo-chave". Fonte (p. 3): "represents a key step".
 9. Força do verbo. Estava: "Juntos, eles demonstraram que o carbono atômico reage…". Ficou: "mostraram". O experimento estabelece a fórmula C₆H₅ e a energética; a atribuição ao fenila vem da soma com os cálculos ("evidence points to", p. 4).
 10. Data da série de experimentos. Estava: "Desde 1997, Kaiser e colaboradores cruzam feixes de carbono atômico…". Ficou: "Desde a década de 1990". A referência mais antiga da série citada no artigo é de 1997 (ref. 35), mas isso não prova que 1997 seja o início; de memória, sem busca, os primeiros trabalhos de Kaiser com feixes de carbono são de meados da década. "Década de 1990" vale nos dois casos.
-11. Definição de HAP. Estava: "vários anéis hexagonais de carbono fundidos lado a lado". Ficou: "vários anéis de carbono, quase sempre hexagonais, fundidos lado a lado". A própria matéria trata depois de HAPs com pentágonos (acenaftileno, fluoreno, fluoranteno, coranuleno, p. 1 e 3).
-12. Fração do carbono em HAPs. Estava: "estima-se que guardem de 10% a 20% do carbono interestelar". Ficou: "algo entre 10% e 20% do carbono interestelar, fração que varia de autor para autor". Não está na fonte; a literatura dá de cerca de 10% a 25% (ver seção 6).
+11. Definição de HPA. Estava: "vários anéis hexagonais de carbono fundidos lado a lado". Ficou: "vários anéis de carbono, quase sempre hexagonais, fundidos lado a lado". A própria matéria trata depois de HPAs com pentágonos (acenaftileno, fluoreno, fluoranteno, coranuleno, p. 1 e 3).
+12. Fração do carbono em HPAs. Estava: "estima-se que guardem de 10% a 20% do carbono interestelar". Ficou: "algo entre 10% e 20% do carbono interestelar, fração que varia de autor para autor". Não está na fonte; a literatura dá de cerca de 10% a 25% (ver seção 6).
 13. Regra de Hückel. Estava: "a regra formulada em 1931 pelo físico-químico alemão Erich Hückel". Ficou: "a regra que leva o nome do físico-químico alemão Erich Hückel, nascida de trabalhos que ele publicou em 1931". A teoria é de 1931; o enunciado 4n + 2 como regra veio depois.
 14. Generalização. Estava: "Só prosperam nesse frio as reações… sem barreira de entrada". Ficou: "Em regra, só prosperam…". Há exceções conhecidas (tunelamento), e a fonte não faz a afirmação absoluta.
 15. Instrumento. Estava: "Radiotelescópios o observam… em 492 e 809 gigahertz". Ficou: "Radiotelescópios que operam em ondas submilimétricas". Contexto externo; as duas linhas ficam na faixa submilimétrica.
@@ -88,7 +88,7 @@ Confiança alta, fato consolidado conferido de memória (sem busca):
 
 Confiança média:
 
-- Fração de 10% a 20% do carbono interestelar em HAPs. A busca encontrou cerca de 10% (revisões de Tielens), até 15% e 10% a 25% em outros autores. Mantido com "estima-se" e a ressalva de que varia.
+- Fração de 10% a 20% do carbono interestelar em HPAs. A busca encontrou cerca de 10% (revisões de Tielens), até 15% e 10% a 25% em outros autores. Mantido com "estima-se" e a ressalva de que varia.
 - Bandas no infravermelho médio "entre 3,3 e 11,2 micrômetros": correto para as bandas principais; há bandas mais fracas além de 11,2 µm.
 - "Bilhões de colisões por segundo" em um frasco: vale para gás à pressão atmosférica.
 - Método da medida de 1993 (acompanhar o consumo dos átomos de carbono por absorção no ultravioleta de vácuo): deduzido do título da ref. 30, sem acesso ao artigo original.

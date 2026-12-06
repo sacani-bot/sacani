@@ -57,7 +57,7 @@
       "Planetas em formação: simulações indicam onde VLT e ELT podem detectá-los",
       "Simulações de 72 discos mostram onde procurar planetas gigantes em formação"
     ],
-    "linha_fina": "Três astrônomos simularam 72 sistemas e concluíram que o ERIS, em operação no VLT, e o futuro METIS, do ELT, detectariam todos os planetas de 1 massa de Júpiter a 50 unidades astronômicas ou mais da estrela; nenhum planeta real foi observado.",
+    "linha_fina": "Três astrônomos simularam 72 sistemas e concluíram que o ERIS, em operação no VLT, e o futuro METIS, do ELT, detectariam todos os planetas de 1 massa de Júpiter a 50 unidades astronômicas ou mais da estrela.",
     "meta_descricao": "Simulações de 72 discos indicam que o ERIS, do VLT, e o futuro METIS, do ELT, detectariam planetas em formação de 1 massa de Júpiter em órbitas largas.",
     "slug": "planetas-em-formacao-vlt-elt-disco-circumplanetario",
     "palavra_chave": "planetas em formação",
@@ -67,26 +67,26 @@
       "ERIS do VLT",
       "METIS do ELT"
     ],
-    "contagem_palavras": 849,
+    "contagem_palavras": 823,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [
     {
       "n": 1,
       "posicao": "abertura",
-      "cena": "Disco de gás e poeira visto quase de frente, em tons de âmbar e ocre sobre fundo escuro com estrelas tênues, com uma estrela jovem alaranjada no centro, um anel escuro (a lacuna) a meia distância e, dentro dele, um ponto incandescente: um planeta do porte de Júpiter envolto por seu pequeno disco próprio.",
+      "cena": "Em formato 16:9, disco de gás e poeira visto quase de frente, em tons de âmbar e ocre sobre fundo escuro com estrelas tênues, com uma estrela jovem alaranjada no centro, um anel escuro (a lacuna) a meia distância e, dentro dele, um ponto incandescente: um planeta do porte de Júpiter envolto por seu pequeno disco próprio.",
       "paragrafo": "antes do parágrafo 1"
     },
     {
       "n": 2,
       "posicao": "meio",
-      "cena": "Close do planeta gigante em formação dentro da lacuna: um globo gasoso do porte de Júpiter cercado por um disco circumplanetário achatado e opaco, em vermelho-escuro e laranja, que recebe filetes de gás das bordas do sulco e projeta sombra na poeira ao redor, com a estrela alaranjada pequena e distante ao fundo.",
+      "cena": "Em formato 16:9, close do planeta gigante em formação dentro da lacuna: um globo gasoso do porte de Júpiter cercado por um disco circumplanetário achatado e opaco, em vermelho-escuro e laranja, que recebe filetes de gás das bordas do sulco e projeta sombra na poeira ao redor, com a estrela alaranjada pequena e distante ao fundo.",
       "paragrafo": "antes do parágrafo 7"
     },
     {
       "n": 3,
       "posicao": "parte final",
-      "cena": "Cerro Paranal no início da noite, no deserto do Atacama, com os quatro telescópios de 8,2 metros do VLT de cúpulas abertas em primeiro plano e, no horizonte, a pouco mais de 20 quilômetros, a grande cúpula do ELT ainda em construção sobre o Cerro Armazones, sob céu limpo com a Via Láctea.",
+      "cena": "Em formato 16:9, Cerro Paranal no início da noite, no deserto do Atacama, com os quatro telescópios de 8,2 metros do VLT de cúpulas abertas em primeiro plano e, no horizonte, a pouco mais de 20 quilômetros, a grande cúpula do ELT ainda em construção sobre o Cerro Armazones, sob céu limpo com a Via Láctea.",
       "paragrafo": "antes do parágrafo 17"
     }
   ]

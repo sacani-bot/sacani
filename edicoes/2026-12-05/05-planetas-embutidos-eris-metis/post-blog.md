@@ -2,19 +2,19 @@
 
 Planetas gigantes em formação, com 1 massa de Júpiter e a pelo menos 50 unidades astronômicas da estrela, 50 vezes a distância entre a Terra e o Sol, seriam detectados pelo ERIS e pelo futuro METIS, instrumentos do Observatório Europeu do Sul (ESO) no Chile, em todos os casos desse tipo entre 72 sistemas simulados, segundo um novo estudo.
 
-Isso importa porque flagrar um planeta enquanto ele nasce continua raro. Telescópios já registraram muitos discos de gás e poeira com anéis, lacunas e braços espirais, frequentemente atribuídos a planetas escondidos. Desta vez nenhum planeta real foi observado: o trabalho é um roteiro de busca.
+Flagrar um planeta enquanto ele nasce continua raro. Telescópios já registraram muitos discos de gás e poeira com anéis, lacunas e braços espirais, frequentemente atribuídos a planetas escondidos. Desta vez nenhum planeta real foi observado: o trabalho é um roteiro de busca.
 
-"A detecção direta de protoplanetas embutidos em discos circunstelares continua sendo um dos principais desafios dos estudos de formação planetária", escreveram os autores no artigo. Protoplaneta é o planeta que ainda cresce; embutido, o que segue encoberto pelo disco em volta da estrela jovem.
+“A detecção direta de protoplanetas embutidos em discos circunstelares continua sendo um dos principais desafios dos estudos de formação planetária”, escreveram os autores no artigo. Protoplaneta é o planeta que ainda cresce; embutido, o que segue encoberto pelo disco em volta da estrela jovem.
 
-O ERIS, câmera e espectrógrafo de infravermelho, estreou em 2022 no Yepun, um dos quatro telescópios de 8,2 metros do Very Large Telescope (VLT), no Cerro Paranal, deserto do Atacama. O METIS, seu equivalente para o infravermelho médio, vai equipar o Extremely Large Telescope (ELT), de espelho de cerca de 39 metros, em construção no Cerro Armazones.
+O ERIS, câmera e espectrógrafo de infravermelho, estreou em 2022 em um dos quatro telescópios de 8,2 metros do Very Large Telescope (VLT), no Cerro Paranal, deserto do Atacama. O METIS, seu equivalente para o infravermelho médio, vai equipar o Extremely Large Telescope (ELT), de espelho de cerca de 39 metros, em construção no Cerro Armazones.
 
-Assinam o trabalho, divulgado em 2 de dezembro de 2026, Lukas Hildebrandt e Sebastian Wolf, do Instituto de Física Teórica e Astrofísica da Universidade de Kiel, na Alemanha, e Davide Fedele, do Observatório Astrofísico de Arcetri, unidade do Instituto Nacional de Astrofísica da Itália (INAF) em Florença.
+O trabalho foi divulgado em 2 de dezembro de 2026. Assinam Lukas Hildebrandt e Sebastian Wolf, do Instituto de Física Teórica e Astrofísica da Universidade de Kiel, na Alemanha, e Davide Fedele, do Observatório Astrofísico de Arcetri, em Florença, na Itália.
 
 No computador, o trio pôs uma estrela jovem com metade da massa do Sol a 140 parsecs, cerca de 457 anos-luz. No disco em volta dela há um planeta de 0,25, 0,5 ou 1 massa de Júpiter, a 25, 50 ou 100 unidades astronômicas (au).
 
 [IMAGEM 2]
 
-O alvo não é o planeta nu. Ele abre um sulco no disco, a lacuna, e o gás que captura forma à sua volta um disco em miniatura, o disco circumplanetário, que esquenta e brilha no infravermelho. As quatro grandes luas de Júpiter seriam herança de uma estrutura assim.
+O alvo não é o planeta nu. Ele abre um sulco no disco, a lacuna, e o gás que captura forma à sua volta um disco em miniatura, o disco circumplanetário, que esquenta e brilha no infravermelho.
 
 O planeta ainda cresce, em uma de duas taxas: na alta, de 2 × 10⁻⁶ massa de Júpiter por ano, engole o equivalente a uma Lua a cada 19 anos, aproximadamente; na baixa, de 4 × 10⁻⁷, a cada 97.
 
@@ -22,13 +22,13 @@ Os 288 mapas, em quatro comprimentos de onda de 3,58 a 10,75 micrômetros (µm, 
 
 ## Meia hora de telescópio, sem sair do computador
 
-Cada observação simulada dura 30 minutos, em 31 passos, enquanto o céu gira cerca de 36 graus, um décimo de volta. Os defeitos da óptica ficam parados, como manchas numa janela suja, e descontá-los deixa só a paisagem: é a imagem diferencial angular.
+Cada observação simulada dura 30 minutos, em 31 passos, enquanto o céu gira cerca de 36 graus. Os defeitos da óptica ficam parados, como manchas numa janela suja, e descontá-los deixa só a paisagem: é a imagem diferencial angular.
 
 Os autores medem dois contrastes: o do disco circumplanetário com a lacuna escura e o dele com a estrela. Pense numa brasa num quarto, ao lado de um holofote: convém que as paredes estejam escuras e o holofote, fraco.
 
 Nenhum parâmetro pesa tanto quanto a massa do planeta. Os mais leves cavam lacunas mais rasas e têm discos mais fracos; os de 1 massa de Júpiter, a 50 au ou mais, apareceram em todas as simulações dos dois instrumentos.
 
-Para o ERIS, simulado só em 3,58 µm, tudo depende da órbita: o sinal do planeta voltou nas 24 combinações testadas a 100 au, em 22 a 50 au e em apenas duas a 25 au. "Isso sugere uma preferência do ERIS por separações orbitais maiores", escreveram os autores no artigo.
+Para o ERIS, simulado só em 3,58 µm, tudo depende da órbita: o sinal do planeta voltou nas 24 combinações testadas a 100 au, em 22 a 50 au e em apenas duas a 25 au. “Isso sugere uma preferência do ERIS por separações orbitais maiores”, escreveram os autores no artigo.
 
 O limite de detecção é de 11,85 magnitudes a 100 au, o equivalente a um objeto cerca de 55 mil vezes mais fraco que a estrela, e encolhe para 6,82 magnitudes a 25 au, um fator pouco acima de 500.
 

@@ -67,26 +67,26 @@
       "turbulência",
       "intermitência"
     ],
-    "contagem_palavras": 848,
+    "contagem_palavras": 828,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [
     {
       "n": 1,
       "posicao": "abertura",
-      "cena": "Marte em primeiro plano à direita, com o Sol pequeno e brilhante ao fundo à esquerda, e o vento solar representado como filamentos tênues e ondulados de plasma dourado que fluem do Sol em direção ao planeta, enquanto a sonda MAVEN, com seus painéis solares em asa de gaivota, aparece pequena contra o fundo estrelado.",
+      "cena": "Em formato 16:9, Marte em primeiro plano à direita, com o Sol pequeno e brilhante ao fundo à esquerda, e o vento solar representado como filamentos tênues e ondulados de plasma dourado que fluem do Sol em direção ao planeta, enquanto a sonda MAVEN, com seus painéis solares em asa de gaivota, aparece pequena contra o fundo estrelado.",
       "paragrafo": "antes do parágrafo 1"
     },
     {
       "n": 2,
       "posicao": "meio",
-      "cena": "Vista lateral de Marte com o choque de proa desenhado como um arco translúcido e luminoso voltado para o Sol, o fluxo de vento solar chegando liso pela esquerda e ficando revolto depois de cruzar o arco, e a sonda MAVEN em órbita elíptica do lado de fora dessa fronteira, no vento ainda não perturbado.",
+      "cena": "Em formato 16:9, vista lateral de Marte com o choque de proa desenhado como um arco translúcido e luminoso voltado para o Sol, o fluxo de vento solar chegando liso pela esquerda e ficando revolto depois de cruzar o arco, e a sonda MAVEN em órbita elíptica do lado de fora dessa fronteira, no vento ainda não perturbado.",
       "paragrafo": "antes do parágrafo 9"
     },
     {
       "n": 3,
       "posicao": "parte final",
-      "cena": "Diagrama em perspectiva do Sistema Solar interno visto de cima, com o Sol ao centro, a órbita quase circular da Terra e a de Marte, um pouco mais alongada e deslocada em relação ao Sol, destacada em vermelho, o planeta mostrado em dois pontos, o mais próximo e o mais distante do Sol, e filetes de vento solar abrindo-se em espiral a partir da estrela.",
+      "cena": "Em formato 16:9, diagrama em perspectiva do Sistema Solar interno visto de cima, com o Sol ao centro, a órbita quase circular da Terra e a de Marte, um pouco mais alongada e deslocada em relação ao Sol, destacada em vermelho, o planeta mostrado em dois pontos, o mais próximo e o mais distante do Sol, e filetes de vento solar abrindo-se em espiral a partir da estrela.",
       "paragrafo": "antes do parágrafo 16"
     }
   ]

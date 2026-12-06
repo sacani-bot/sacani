@@ -4,11 +4,11 @@ O vento solar que chega a Marte carrega uma turbulência que muda de caráter co
 
 Em jogo está a intermitência, a concentração da agitação em rajadas raras e intensas. Ela importa porque pesa no aquecimento do gás e na aceleração de partículas e, segundo os autores, ainda não tinha sido caracterizada no vento solar diante de Marte.
 
-O vento solar é um plasma, gás de partículas com carga elétrica que escapa do Sol, e nele a energia passa de redemoinhos grandes para outros menores. Esse repasse lembra a chuva, que pode cair em garoa constante ou em poucas pancadas fortes: a intermitência é o segundo caso.
+O vento solar é um plasma, gás de partículas com carga elétrica que escapa do Sol, e nele a energia passa de redemoinhos grandes para menores. Esse repasse lembra a chuva, que pode cair em garoa constante ou em poucas pancadas fortes: a intermitência é o segundo caso.
 
 Marte fica num ponto de virada. Dentro da órbita da Terra, a intermitência em geral aumenta com a distância ao Sol; entre 1 e 10 unidades astronômicas (au, a distância média entre a Terra e o Sol), as sondas Ulysses e Voyager 1 mostram o oposto.
 
-É aí que entra a MAVEN, sigla em inglês de atmosfera e evolução de voláteis de Marte. Lançada em novembro de 2013, a sonda chegou ao planeta em setembro de 2014; a NASA perdeu contato com ela em dezembro de 2025.
+A MAVEN, sigla em inglês de atmosfera e evolução de voláteis de Marte, foi lançada em novembro de 2013 e chegou ao planeta em setembro de 2014; a NASA perdeu contato com ela em dezembro de 2025.
 
 A órbita alongada de Marte ajuda: leva o planeta de 1,38 au, no ponto mais próximo do Sol, a 1,67 au, no mais distante, um vaivém de uns 43 milhões de quilômetros, mais de cem vezes a distância da Terra à Lua.
 
@@ -24,7 +24,7 @@ O pilar é o choque de proa, a fronteira em que o vento freia diante do planeta.
 
 ## Onde as rajadas se escondem
 
-O que sobra parece tédio. Em 18 de janeiro de 2017, a sonda registrou um campo de apenas 2 nanoteslas, mais de dez mil vezes mais fraco que o da superfície da Terra, num gás que corria a 326 quilômetros por segundo, o bastante para cruzar o Brasil de norte a sul em menos de 15 segundos.
+Em 18 de janeiro de 2017, a sonda registrou um campo de apenas 2 nanoteslas, mais de dez mil vezes mais fraco que o da superfície da Terra, num gás que corria a 326 quilômetros por segundo, o bastante para cruzar o Brasil de norte a sul em menos de 15 segundos.
 
 Para achar as rajadas nessa calmaria, os autores compararam o campo em instantes cada vez mais próximos e calcularam a curtose, que mede o peso dos saltos raros. Ela vale 3 na curva em sino, em que extremos são raríssimos, e cresce quando as pancadas ganham importância.
 
@@ -38,10 +38,10 @@ E a distância ao Sol? Na curtose, os trechos com Marte longe do Sol ficaram aci
 
 A leitura proposta é um empate. Marte fica entre a região em que a intermitência sobe e aquela em que cai, e as duas tendências estariam quase equilibradas, como rio e maré num estuário; “a ausência de um sinal global claro em nossos resultados é fisicamente plausível”, escreveram os autores no artigo.
 
-Há ressalvas. O trabalho é um preprint, ainda sem revisão por pares, e a faixa coberta, de cerca de 0,3 au, pode ser curta demais para revelar uma tendência. Ondas ligadas à atmosfera de Marte, mais frequentes com o planeta perto do Sol, podem ter sobrado nos dados e realçado artificialmente a diferença.
+O trabalho é um preprint, ainda sem revisão por pares, e a faixa coberta, de cerca de 0,3 au, pode ser curta demais para revelar uma tendência. Ondas ligadas à atmosfera de Marte, mais frequentes com o planeta perto do Sol, podem ter sobrado nos dados e realçado artificialmente a diferença.
 
-O próximo capítulo deve sair do arquivo da MAVEN e da ESCAPADE, missão de duas sondas gêmeas da NASA lançada em novembro de 2025 e a caminho de Marte, cujas medidas em mais de um ponto, segundo os autores, podem mostrar como as estruturas turbulentas evoluem perto do planeta.
+O próximo capítulo deve sair do arquivo da MAVEN e da ESCAPADE, dupla de sondas da NASA a caminho de Marte, cujas medidas em mais de um ponto podem mostrar, segundo os autores, como as estruturas turbulentas evoluem perto do planeta.
 
-O estudo está disponível no repositório de preprints arXiv e ainda não passou por revisão por pares.
+O estudo está disponível no repositório de preprints arXiv, ainda sem revisão por pares.
 
 Saiba mais: https://doi.org/10.48550/arXiv.2612.03616

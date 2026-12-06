@@ -47,5 +47,15 @@ python3 tools/validar.py tudo edicoes/AAAA-MM-DD/NN-slug
 Confere o mínimo de 4000 palavras, as expressões proibidas, o tamanho dos parágrafos, o uso de
 todas as figuras, as 30 tags, o meta-texto e as medidas da postagem curta.
 
+Critérios de medida adotados pelo validador:
+
+- Parágrafos da reportagem: a regra "de quatro a doze linhas" é medida em linhas de original
+  (cerca de 15 palavras por linha), o que dá de 45 a 185 palavras por parágrafo. Na página, em
+  coluna de 680 px, os parágrafos mais longos ocupam mais de doze linhas de tela.
+- Postagem curta: o corpo tem de 700 a 850 palavras em 16 a 20 parágrafos de 25 a 60 palavras;
+  o intertítulo, a linha da revista e o "Saiba mais" ficam fora dessa conta, mas as postagens
+  desta edição somam no máximo 850 palavras mesmo com eles.
+- Iniciais de nomes próprios ("Daniel A. Yahalomi") não contam como fim de frase.
+
 Para extrair figuras de um PDF novo: `python3 tools/figtool.py auto artigo.pdf saida/` e, para
 ajustes, `figtool.py page` e `figtool.py clip` (rode `tools/figtool.py -h`).

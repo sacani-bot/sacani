@@ -57,7 +57,7 @@
       "Planetas 'solitários' do Kepler têm companhia invisível, aponta estudo",
       "Kepler: maior parte dos atrasos rápidos em trânsitos não vem de planetas"
     ],
-    "linha_fina": "Confronto com o modelo ExoMOD mostra que 66% dos desvios de horário de mais de 10 minutos são rápidos e, na maioria, não vêm da gravidade de vizinhos, enquanto os sinais lentos indicam companheiros invisíveis e cerca de 10% dos sistemas mais populosos perto da ressonância 3:2.",
+    "linha_fina": "Confronto com o modelo ExoMOD indica que a maioria dos desvios rápidos não vem de planetas vizinhos, enquanto os sinais lentos denunciam companheiros invisíveis.",
     "meta_descricao": "Atrasos nos trânsitos do telescópio Kepler indicam planetas ocultos, mas 66% dos sinais maiores são rápidos e a maioria deles tem outra origem, diz estudo.",
     "slug": "telescopio-kepler-relogio-planetas-vizinhos-ocultos-ttv",
     "palavra_chave": "telescópio Kepler",
@@ -67,26 +67,26 @@
       "ressonância orbital",
       "exoplanetas"
     ],
-    "contagem_palavras": 848,
+    "contagem_palavras": 826,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [
     {
       "n": 1,
       "posicao": "abertura",
-      "cena": "Sistema planetário visto quase de perfil a partir do espaço: um planeta pequeno e escuro cruza o disco amarelo-claro de uma estrela parecida com o Sol, enquanto um segundo planeta, em órbita levemente inclinada, passa pouco acima da borda do disco sem cruzá-lo, contra um fundo de estrelas da Via Láctea.",
+      "cena": "Em formato 16:9, sistema planetário visto quase de perfil a partir do espaço: um planeta pequeno e escuro cruza o disco amarelo-claro de uma estrela parecida com o Sol, enquanto um segundo planeta, em órbita levemente inclinada, passa pouco acima da borda do disco sem cruzá-lo, contra um fundo de estrelas da Via Láctea.",
       "paragrafo": "antes do parágrafo 1"
     },
     {
       "n": 2,
       "posicao": "meio",
-      "cena": "O telescópio espacial Kepler em órbita ao redor do Sol, com os painéis solares iluminados e o tubo do fotômetro apontado para um campo denso de estrelas da Via Láctea, na direção das constelações do Cisne e da Lira.",
+      "cena": "Em formato 16:9, o telescópio espacial Kepler em órbita ao redor do Sol, com os painéis solares iluminados e o tubo do fotômetro apontado para um campo denso de estrelas da Via Láctea, na direção das constelações do Cisne e da Lira.",
       "paragrafo": "antes do parágrafo 8"
     },
     {
       "n": 3,
       "posicao": "parte final",
-      "cena": "Sistema compacto de cinco planetas, com tamanhos entre o da Terra e o de Netuno, em órbitas quase circulares e regularmente espaçadas ao redor de uma estrela amarelada, visto de cima em perspectiva oblíqua, com dois planetas vizinhos alinhados do mesmo lado da estrela para sugerir a ressonância 3:2.",
+      "cena": "Em formato 16:9, sistema compacto de cinco planetas, com tamanhos entre o da Terra e o de Netuno, em órbitas quase circulares e regularmente espaçadas ao redor de uma estrela amarelada, visto de cima em perspectiva oblíqua, com dois planetas vizinhos alinhados do mesmo lado da estrela para sugerir a ressonância 3:2.",
       "paragrafo": "antes do parágrafo 14"
     }
   ]

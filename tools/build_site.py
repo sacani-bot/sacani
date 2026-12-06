@@ -81,6 +81,8 @@ def rico(t):
     t = re.sub(r"\*([^*\n]+)\*", r"<em>\1</em>", t)
     t = SUB_RE.sub(lambda m: "<sub>" + "".join(SUB[c] for c in m.group(0)) + "</sub>", t)
     t = SUP_RE.sub(lambda m: "<sup>" + "".join(SUP[c] for c in m.group(0)) + "</sup>", t)
+    # "1,64 ± 0,08" e "8 × 10⁻⁹" não quebram de linha no meio
+    t = re.sub(r"(?<=[\w)>]) ([±×]) (?=[\w(<])", "\u00a0\\1\u00a0", t)
     return t
 
 
@@ -111,6 +113,16 @@ def com_links(html):
         u = m.group(0)
         return f'<a href="{u}">{u}</a>'
     return URL_RE.sub(troca, html)
+
+
+def liga_ident(h):
+    """Em um trecho já escapado, liga endereços http(s), 'DOI: 10.x/y' e 'arXiv:NNNN.NNNNN'."""
+    h = com_links(h)
+    h = re.sub(r"\bDOI: (10\.\d{4,9}/[^\s<;]+[^\s<;.,])",
+               lambda m: f'DOI: <a href="https://doi.org/{m.group(1)}">{m.group(1)}</a>', h)
+    h = re.sub(r"(?<![/\w])arXiv:(\d{4}\.\d{4,5})(v\d+)?",
+               lambda m: f'<a href="https://arxiv.org/abs/{m.group(1)}">arXiv:{m.group(1)}{m.group(2) or ""}</a>', h)
+    return h
 
 
 def blocos(path):
@@ -162,7 +174,7 @@ CSS_BASE = """
   /* Céu noturno: fundo azul-negro, texto cor de papel, um único acento âmbar (luz de sódio) e azul-gelo para links.
      Layout: coluna de leitura estreita; figuras em cartões mais largos que o texto, com o gráfico sobre passe-partout branco. */
   --fundo:#0a0d14; --fundo-2:#10151f; --fundo-3:#161d2a; --fio:#242c3c;
-  --tinta:#e9e5dc; --tinta-2:#adb1bc; --tinta-3:#747b8b;
+  --tinta:#e9e5dc; --tinta-2:#adb1bc; --tinta-3:#8d94a4;
   --ambar:#e2b25c; --gelo:#8fc1e3;
   --display:'Fraunces','Iowan Old Style','Palatino Linotype',Georgia,serif;
   --serif:'Source Serif 4','Iowan Old Style','Palatino Linotype',Georgia,serif;
@@ -188,6 +200,9 @@ sub,sup{font-size:.72em;line-height:0}
 .rodape-site{border-top:1px solid var(--fio);margin-top:72px;padding:28px clamp(16px,4vw,40px) 48px;font-family:var(--sans);
   font-size:.78rem;color:var(--tinta-3);line-height:1.6}
 .rodape-site p{max-width:680px;margin:0 auto 6px}
+/* dentro do leitor da capa, a barra de fora já traz título e botão de volta */
+html.embed .barra{justify-content:flex-end;padding-top:10px;padding-bottom:10px}
+html.embed .barra>.marca,html.embed .barra>span{display:none}
 @media (max-width:560px){body{font-size:17.5px}}
 """
 
@@ -201,6 +216,7 @@ h1{font-family:var(--display);font-weight:540;font-variation-settings:'opsz' 120
 .assina{display:flex;flex-wrap:wrap;gap:6px 18px;font-family:var(--sans);font-size:.82rem;color:var(--tinta-2);margin:0 0 30px}
 .assina strong{color:var(--tinta);font-weight:600}
 .assina .sep{color:var(--tinta-3)}
+@media (max-width:560px){.assina{flex-direction:column;gap:2px}.assina .sep{display:none}}
 .ficha{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;border-top:1px solid var(--fio);border-bottom:1px solid var(--fio);margin:0}
 .ficha div{padding:14px 18px 14px 0;min-width:0}
 .ficha dt{font-family:var(--sans);font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--tinta-3);margin:0 0 4px}
@@ -219,6 +235,21 @@ figure.fig img{margin:0 auto;border-radius:2px}
 figure.fig figcaption{font-family:var(--sans);font-size:.86rem;line-height:1.55;color:var(--tinta-2);padding:14px 4px 16px}
 figure.fig .rot{display:block;font-size:.66rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--ambar);margin-bottom:5px}
 figure.fig .cred{display:block;margin-top:8px;font-size:.72rem;color:var(--tinta-3)}
+figure.fig .passe{cursor:zoom-in}
+figure.fig .topo-leg{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:5px}
+figure.fig .topo-leg .rot{margin-bottom:0}
+.amplia{font-family:var(--sans);font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-2);background:none;
+  border:1px solid var(--fio);border-radius:4px;padding:4px 10px;cursor:zoom-in;white-space:nowrap}
+.amplia:hover{border-color:var(--ambar);color:var(--ambar)}
+#zoom{position:fixed;inset:0;z-index:30;background:rgba(5,7,12,.97);display:none;flex-direction:column}
+#zoom.aberto{display:flex}
+#zoom .zoom-topo{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px clamp(12px,3vw,24px);border-bottom:1px solid var(--fio);
+  font-family:var(--sans);font-size:.78rem;color:var(--tinta-2)}
+#zoom .zoom-topo span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#zoom .zoom-acoes{display:flex;gap:8px;flex:none}
+#zoom .rolo{flex:1;overflow:auto;display:flex;padding:12px;-webkit-overflow-scrolling:touch}
+#zoom .rolo img{margin:auto;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;background:#fff;border-radius:3px;cursor:zoom-in}
+#zoom.real .rolo img{max-width:none;max-height:none;cursor:zoom-out}
 .fonte{max-width:680px;margin:64px auto 0;padding:26px 0 0;border-top:1px solid var(--fio);font-family:var(--sans);font-size:.86rem;line-height:1.6;color:var(--tinta-2)}
 .fonte h2{font-family:var(--sans);font-size:.68rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--ambar);margin:0 0 10px}
 .fonte p{margin:0 0 12px;overflow-wrap:anywhere}
@@ -276,6 +307,8 @@ details.painel[open]>summary::after{content:'fechar'}
 .galeria img{width:100%;height:110px;object-fit:contain}
 .galeria span{display:block;font-family:var(--sans);font-size:.68rem;color:#444;text-align:center;padding-top:4px}
 .galeria a.foto span{color:var(--tinta-2)}
+.creditos{font-family:var(--sans);font-size:.76rem;line-height:1.5;color:var(--tinta-3);margin:14px 0 0}
+.creditos+.creditos{margin-top:4px}
 @media (max-width:560px){.painel dl{grid-template-columns:1fr;gap:2px 0}.painel dd{margin-bottom:10px}}
 """
 
@@ -313,6 +346,8 @@ CSS_CAPA = """
 #leitor{position:fixed;inset:0;background:var(--fundo);z-index:20;display:none;flex-direction:column}
 #leitor.aberto{display:flex}
 #leitor .topo{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px clamp(12px,3vw,24px);border-bottom:1px solid var(--fio);font-family:var(--sans);font-size:.78rem}
+#leitor-titulo{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--tinta-2)}
+#leitor-fechar{flex:none;white-space:nowrap}
 #leitor iframe{flex:1;width:100%;border:0;background:var(--fundo)}
 @media (max-width:760px){.sumario li{grid-template-columns:56px minmax(0,1fr)}.sumario .mini{grid-column:2;max-width:320px;justify-self:start}}
 """
@@ -322,12 +357,38 @@ JS_NEWS = """
   var bar=document.getElementById('progresso');
   function prog(){var h=document.documentElement;var m=h.scrollHeight-h.clientHeight;bar.style.width=(m>0?(h.scrollTop||document.body.scrollTop)/m*100:0)+'%';}
   addEventListener('scroll',prog,{passive:true});prog();
-  if(location.hash==='#embed'){
+  var embutido=location.hash==='#embed';
+  if(embutido){
+    document.documentElement.classList.add('embed');
     document.querySelectorAll('a[data-volta]').forEach(function(a){
       a.addEventListener('click',function(e){e.preventDefault();try{parent.postMessage({spacetoday:'fechar'},'*');}catch(_){}});
     });
     document.querySelectorAll('a[data-interno]').forEach(function(a){a.setAttribute('href',a.getAttribute('href')+'#embed');});
   }
+  var zoom=document.getElementById('zoom'),zrolo=zoom.querySelector('.rolo'),zimg=document.createElement('img'),zrot=document.getElementById('zoom-rotulo'),
+      zfecha=document.getElementById('zoom-fechar'),zreal=document.getElementById('zoom-real'),origem=null;
+  function abreZoom(fig,quem){
+    var im=fig.querySelector('img');zimg.src=im.currentSrc||im.src;zimg.alt=im.alt;zrolo.appendChild(zimg);
+    zrot.textContent=fig.querySelector('.rot').textContent;zoom.classList.remove('real');zreal.textContent='Tamanho real';
+    zoom.classList.add('aberto');document.documentElement.style.overflow='hidden';origem=quem||null;zfecha.focus();
+  }
+  function fechaZoom(){zoom.classList.remove('aberto');document.documentElement.style.overflow='';if(zimg.parentNode)zrolo.removeChild(zimg);if(origem){try{origem.focus();}catch(_){}}origem=null;}
+  function alterna(){var r=zoom.classList.toggle('real');zreal.textContent=r?'Ajustar à tela':'Tamanho real';}
+  document.querySelectorAll('figure.fig').forEach(function(fig){
+    var b=fig.querySelector('button.amplia');
+    if(b)b.addEventListener('click',function(){abreZoom(fig,b);});
+    var p=fig.querySelector('.passe');
+    if(p)p.addEventListener('click',function(){abreZoom(fig,b);});
+  });
+  zfecha.addEventListener('click',fechaZoom);
+  zreal.addEventListener('click',alterna);
+  zimg.addEventListener('click',alterna);
+  zoom.addEventListener('click',function(e){if(e.target===zoom||e.target.classList.contains('rolo'))fechaZoom();});
+  addEventListener('keydown',function(e){
+    if(e.key!=='Escape')return;
+    if(zoom.classList.contains('aberto')){e.preventDefault();fechaZoom();}
+    else if(embutido){try{parent.postMessage({spacetoday:'fechar'},'*');}catch(_){}}
+  });
 })();
 """
 
@@ -343,10 +404,12 @@ JS_KIT = """
     });
   });
   if(location.hash==='#embed'){
+    document.documentElement.classList.add('embed');
     document.querySelectorAll('a[data-interno]').forEach(function(a){a.setAttribute('href',a.getAttribute('href')+'#embed');});
     document.querySelectorAll('a[data-volta]').forEach(function(a){
       a.addEventListener('click',function(e){e.preventDefault();try{parent.postMessage({spacetoday:'fechar'},'*');}catch(_){}});
     });
+    addEventListener('keydown',function(e){if(e.key==='Escape'){try{parent.postMessage({spacetoday:'fechar'},'*');}catch(_){}}});
   }
 })();
 """
@@ -361,12 +424,30 @@ JS_CAPA = """
   document.getElementById('leitor-fechar').addEventListener('click',fechar);
   addEventListener('message',function(e){if(e.data&&e.data.spacetoday==='fechar')fechar();});
   addEventListener('keydown',function(e){if(e.key==='Escape'&&leitor.classList.contains('aberto'))fechar();});
+  // quando o leitor navega da newsletter para o kit (ou de volta), o título e a âncora acompanham
+  quadro.addEventListener('load',function(){
+    if(!leitor.classList.contains('aberto'))return;
+    try{
+      var cam=quadro.contentWindow.location.pathname;
+      document.querySelectorAll('a[data-leitor]').forEach(function(a){
+        if(new URL(a.getAttribute('href'),location.href).pathname===cam){
+          rot.textContent=a.getAttribute('data-titulo');
+          try{history.replaceState(null,'','#'+a.getAttribute('data-leitor'));}catch(_){}
+        }
+      });
+    }catch(_){}
+  });
+  var h=location.hash.replace('#','');
   if(emQuadro){
     document.querySelectorAll('a[data-leitor]').forEach(function(a){
       a.addEventListener('click',function(e){e.preventDefault();abrir(a.getAttribute('href'),a.getAttribute('data-titulo'),a.getAttribute('data-leitor'));});
     });
-    var h=location.hash.replace('#','');
     if(h){var a=document.querySelector('a[data-leitor="'+h+'"]');if(a)abrir(a.getAttribute('href'),a.getAttribute('data-titulo'),h);}
+  }else if(h){
+    // fora de um quadro os links abrem a página da matéria; a âncora leva ao item correspondente do sumário
+    var mm=h.match(/^(?:materia|kit)-([0-9]+)$/);
+    var li=mm&&document.getElementById('materia-'+mm[1]+'-item');
+    if(li)li.scrollIntoView();
   }
 })();
 """
@@ -428,8 +509,9 @@ def ficha_tecnica(m):
     f = m.fonte
     itens = [("Fonte", esc(f.get("veiculo_curto") or f.get("veiculo", "")))]
     ident = []
-    if f.get("doi") and not (f.get("arxiv") and str(f["doi"]).lower().startswith("10.48550/arxiv")):
-        ident.append(f'<a href="https://doi.org/{esc(f["doi"])}">DOI {esc(f["doi"])}</a>')
+    doi = f.get("doi") or f.get("doi_arxiv")
+    if doi:
+        ident.append(f'<a href="https://doi.org/{esc(doi)}">DOI {esc(doi).replace("/", "/<wbr>")}</a>')
     if f.get("arxiv"):
         ident.append(f'<a href="https://arxiv.org/abs/{esc(f["arxiv"])}">arXiv:{esc(f["arxiv"])}</a>')
     if not ident and f.get("url_principal"):
@@ -460,19 +542,25 @@ def render_newsletter(m):
             partes.append(
                 f'<figure class="{classes}" id="{esc(fig["id"])}"><div class="passe">'
                 f'<img src="data:image/jpeg;base64,{im["b64"]}" width="{im["w"]}" height="{im["h"]}" alt="{esc(simples(fig.get("alt", "")))}" loading="lazy" decoding="async"></div>'
-                f'<figcaption><span class="rot">Figura {n_fig}</span>{rico(fig.get("legenda_pt", ""))}'
+                f'<figcaption><span class="topo-leg"><span class="rot">Figura {n_fig}</span>'
+                f'<button class="amplia" type="button" aria-label="Ampliar a figura {n_fig}">Ampliar</button></span>{rico(fig.get("legenda_pt", ""))}'
                 f'<span class="cred">{rico(fig.get("credito", ""))}</span></figcaption></figure>'
             )
         else:
             cls = ' class="abre"' if primeiro else ""
             partes.append(f"<p{cls}>{rico(b)}</p>")
             primeiro = False
-    cit = rico(f.get("citacao_completa", ""))
+    cit = liga_ident(rico(f.get("citacao_completa", "")))
     links = []
-    if f.get("url_principal"):
+    if f.get("url_principal") and f'href="{esc(f["url_principal"])}"' not in cit:
         links.append(f'<a href="{esc(f["url_principal"])}">{esc(f["url_principal"])}</a>')
+    links_html = f'<p>{" · ".join(links)}</p>' if links else ""
     pauta = f'<p>Pauta: <a href="{esc(f.get("url_astrobiology", "#"))}">Astrobiology.com</a>, edição de {data_extenso(m.data)} — <em>{esc(f.get("titulo_original", ""))}</em>.</p>' if f.get("url_astrobiology") else ""
-    lic = f'<p>Figuras: {esc(f.get("licenca", ""))}.</p>' if f.get("licenca") else ""
+    lic_txt = str(f.get("licenca_curta") or f.get("licenca") or "").rstrip(". ")
+    if lic_txt and f.get("licenca_url"):
+        lic = f'<p>Licença das figuras: <a href="{esc(f["licenca_url"])}">{esc(lic_txt)}</a>.</p>'
+    else:
+        lic = f"<p>Licença das figuras: {esc(lic_txt)}.</p>" if lic_txt else ""
     corpo = f"""<div id="progresso"></div>
 <nav class="barra" aria-label="Navegação da newsletter">
   <a class="marca" href="../index.html" data-volta>Space<span>·</span>Today</a>
@@ -491,12 +579,16 @@ def render_newsletter(m):
 <section class="fonte" aria-label="Fonte">
   <h2>Fonte</h2>
   <p class="cit">{cit}</p>
-  <p>{" · ".join(links)}</p>
+  {links_html}
   {pauta}
   {lic}
   <div class="acoes"><a class="botao" href="kit.html" data-interno>Kit de divulgação desta matéria</a><a class="botao vazado" href="../index.html" data-volta>Todas as matérias da edição</a></div>
 </section>
 </main>
+<div id="zoom" role="dialog" aria-modal="true" aria-labelledby="zoom-rotulo">
+  <div class="zoom-topo"><span id="zoom-rotulo"></span><span class="zoom-acoes"><button class="botao vazado" id="zoom-real" type="button">Tamanho real</button><button class="botao vazado" id="zoom-fechar" type="button">Fechar</button></span></div>
+  <div class="rolo"></div>
+</div>
 <footer class="rodape-site"><p>Space Today · newsletter de astronomia e exploração espacial de Sérgio Sacani. Texto original em português a partir da fonte indicada acima; figuras reproduzidas com crédito aos autores.</p></footer>"""
     return pagina(simples(m.titulo), CSS_NEWS, corpo, JS_NEWS, simples(e.get("linha_fina", "")))
 
@@ -631,7 +723,7 @@ def render_kit(m):
                 partes.append(f"<p>{bb}</p>")
         titulo_post = (seo or {}).get("titulo", m.titulo)
         linha_post = (seo or {}).get("linha_fina", "")
-        texto_post = "\n\n".join([titulo_post, linha_post] + m.post)
+        texto_post = "\n\n".join([titulo_post, linha_post] + [b[3:] if b.startswith("## ") else b for b in m.post])
         blocos_html.append(painel("post", f"Postagem no estilo Universe Today / Space.com · {n_w} palavras · {n_p} parágrafos",
                                   f'<div class="post"><p class="manchete">{esc(titulo_post)}</p><p><em>{esc(linha_post)}</em></p>{"".join(partes)}</div>', texto_post))
         if brief:
@@ -645,11 +737,27 @@ def render_kit(m):
     if os.path.exists(ver):
         blocos_html.append(painel_recolhido("checagem", "Relatório de checagem de fatos (uso interno)", f'<div class="relatorio">{md_leve(ler(ver))}</div>'))
     if m.figuras:
+        # mesma ordem e numeração da newsletter (ordem de entrada no texto)
+        por_id = {x["id"]: x for x in m.figuras}
+        ordem = [mm.group(1) for mm in (FIG_RE.match(b) for b in m.blocos) if mm and mm.group(1) in por_id]
+        ordem += [x["id"] for x in m.figuras if x["id"] not in ordem]
+        num = {fid: i for i, fid in enumerate(ordem, 1)}
         gal = "".join(
             f'<a class="{"" if m.imagem(x)["branco"] else "foto"}" href="{esc(x["arquivo"])}" title="{esc(simples(x.get("legenda_pt", "")))}">'
-            f'<img src="data:image/jpeg;base64,{m.imagem(x)["mini"]}" alt="{esc(simples(x.get("alt", "")))}" loading="lazy"><span>{esc(os.path.basename(x["arquivo"]))}</span></a>'
-            for x in m.figuras)
-        blocos_html.append(painel("imagens", f"Imagens extraídas da fonte · {len(m.figuras)} arquivos PNG", f'<div class="galeria">{gal}</div>', copiar=False))
+            f'<img src="data:image/jpeg;base64,{m.imagem(x)["mini"]}" alt="{esc(simples(x.get("alt", "")))}" loading="lazy">'
+            f'<span>Figura {num[x["id"]]} · {esc(os.path.basename(x["arquivo"]))}</span></a>'
+            for x in (por_id[fid] for fid in ordem))
+        grupos = {}
+        for fid in ordem:
+            grupos.setdefault(str(por_id[fid].get("credito", "")).strip(), []).append(num[fid])
+        if len(grupos) == 1:
+            creditos = f'<p class="creditos">{rico(next(iter(grupos)))}</p>' if next(iter(grupos)) else ""
+        else:
+            creditos = "".join(
+                f'<p class="creditos">{"Figura" if len(ns) == 1 else "Figuras"} {", ".join(str(n) for n in ns)} — {rico(c)}</p>'
+                for c, ns in grupos.items() if c)
+        blocos_html.append(painel("imagens", f"Imagens extraídas da fonte · {len(m.figuras)} arquivos PNG",
+                                  f'<div class="galeria">{gal}</div>{creditos}', copiar=False))
     corpo = f"""<nav class="barra" aria-label="Navegação">
   <a class="marca" href="../index.html" data-volta>Space<span>·</span>Today</a>
   <span>Kit de divulgação · {data_extenso(m.data)}</span>
@@ -713,7 +821,7 @@ def render_capa(data, materias, prefixo, edicoes, pauta_url):
 <section class="pauta">{pauta}</section>
 {outras}
 <div id="leitor" role="dialog" aria-modal="true" aria-labelledby="leitor-titulo">
-  <div class="topo"><span id="leitor-titulo"></span><button class="botao vazado" id="leitor-fechar" type="button">Fechar e voltar à edição</button></div>
+  <div class="topo"><span id="leitor-titulo"></span><button class="botao vazado" id="leitor-fechar" type="button">Voltar à edição</button></div>
   <iframe title="Matéria da newsletter" src="about:blank"></iframe>
 </div>
 <footer class="rodape-site"><p>Space Today · newsletter de astronomia e exploração espacial de Sérgio Sacani.</p></footer>"""

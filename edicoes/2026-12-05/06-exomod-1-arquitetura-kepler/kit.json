@@ -67,26 +67,26 @@
       "sistemas multiplanetários",
       "modelo ExoMOD"
     ],
-    "contagem_palavras": 850,
+    "contagem_palavras": 825,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [
     {
       "n": 1,
       "posicao": "abertura",
-      "cena": "O telescópio espacial Kepler, com o tubo cilíndrico do fotômetro e o painel solar envolvendo um dos lados, flutua no espaço profundo, longe da Terra, apontado para um trecho denso de estrelas da Via Láctea entre as constelações do Cisne e da Lira.",
+      "cena": "Em formato 16:9, o telescópio espacial Kepler, com o tubo cilíndrico do fotômetro e o painel solar envolvendo um dos lados, flutua no espaço profundo, longe da Terra, apontado para um trecho denso de estrelas da Via Láctea entre as constelações do Cisne e da Lira.",
       "paragrafo": "antes do parágrafo 1"
     },
     {
       "n": 2,
       "posicao": "meio",
-      "cena": "Sistema planetário visto quase de perfil, com uma estrela amarela parecida com o Sol e cinco planetas pequenos em órbitas levemente inclinadas entre si, dos quais só dois cruzam o disco da estrela como pontos escuros minúsculos, enquanto os outros três passam um pouco acima ou abaixo dele.",
+      "cena": "Em formato 16:9, sistema planetário visto quase de perfil, com uma estrela amarela parecida com o Sol e cinco planetas pequenos em órbitas levemente inclinadas entre si, dos quais só dois cruzam o disco da estrela como pontos escuros minúsculos, enquanto os outros três passam um pouco acima ou abaixo dele.",
       "paragrafo": "antes do parágrafo 7"
     },
     {
       "n": 3,
       "posicao": "parte final",
-      "cena": "Sistema compacto de cinco planetas pequenos visto de cima, inspirado no Kepler-102, com órbitas quase circulares cujo espaçamento cresce em proporção regular a partir de uma estrela parecida com o Sol, cercado pelos restos tênues do disco de gás e poeira em que os planetas se formaram e migraram.",
+      "cena": "Em formato 16:9, sistema compacto de cinco planetas pequenos visto de cima, inspirado no Kepler-102, com órbitas quase circulares cujo espaçamento cresce em proporção regular a partir de uma estrela parecida com o Sol, cercado pelos restos tênues do disco de gás e poeira em que os planetas se formaram e migraram.",
       "paragrafo": "antes do parágrafo 15"
     }
   ]
