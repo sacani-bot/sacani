@@ -453,8 +453,10 @@ def v_post(d, sem_artigo=False):
     if EMOJI_RE.search("\n".join(blocos)):
         rel.erro("a postagem não pode ter emojis")
     cit = len(re.findall(r"escreveram os autores no artigo", texto, flags=re.I))
+    # artigo de um único autor: "escreveu o autor no artigo", "escreveu a autora no artigo" ou "escreveu Sobrenome no artigo"
+    cit += len(re.findall(r"[Ee]screveu (?:o autor|a autora|[A-ZÀ-Ý][\wÀ-ÿ’'.-]*(?: [A-ZÀ-Ý][\wÀ-ÿ’'.-]*){0,3}) no artigo", texto))
     if not sem_artigo and not 1 <= cit <= 2:
-        rel.erro(f"a postagem deve ter uma ou duas citações atribuídas como 'escreveram os autores no artigo' (tem {cit})")
+        rel.erro(f"a postagem deve ter uma ou duas citações atribuídas como 'escreveram os autores no artigo' (autor único: 'escreveu o autor no artigo' ou 'escreveu Sobrenome no artigo'; tem {cit})")
     if img[1] and paras and img[1][0] > paras[0][0]:
         rel.aviso("[IMAGEM 1] é a imagem de abertura — o usual é vir antes do primeiro parágrafo")
     return rel

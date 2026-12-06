@@ -210,18 +210,22 @@ figure.fig .topo-leg .rot{margin-bottom:0}
     zrot.textContent=fig.querySelector('.rot').textContent;zoom.classList.remove('real');zreal.textContent='Tamanho real';
     zoom.classList.add('aberto');document.documentElement.style.overflow='hidden';origem=quem||null;zfecha.focus();
   }
-  function fechaZoom(){zoom.classList.remove('aberto');document.documentElement.style.overflow='';if(zimg.parentNode)zrolo.removeChild(zimg);if(origem){try{origem.focus();}catch(_){}}origem=null;}
+  function fechaZoom(){zoom.classList.remove('aberto');document.documentElement.style.overflow='';if(zimg.parentNode)zrolo.removeChild(zimg);if(origem){try{origem.focus({preventScroll:true});}catch(_){}}origem=null;}
   function alterna(){var r=zoom.classList.toggle('real');zreal.textContent=r?'Ajustar à tela':'Tamanho real';}
-  document.querySelectorAll('figure.fig').forEach(function(fig){
-    var b=fig.querySelector('button.amplia');
-    if(b)b.addEventListener('click',function(){abreZoom(fig,b);});
-    var p=fig.querySelector('.passe');
-    if(p)p.addEventListener('click',function(){abreZoom(fig,b);});
+  document.addEventListener('click',function(e){
+    var alvo=e.target.closest?e.target.closest('figure.fig button.amplia, figure.fig .passe'):null;
+    if(!alvo)return;
+    var fig=alvo.closest('figure.fig');abreZoom(fig,fig.querySelector('button.amplia'));
   });
   zfecha.addEventListener('click',fechaZoom);
   zreal.addEventListener('click',alterna);
   zimg.addEventListener('click',alterna);
   zoom.addEventListener('click',function(e){if(e.target===zoom||e.target.classList.contains('rolo'))fechaZoom();});
+  // com a ampliação aberta, o Tab alterna só entre os dois botões dela
+  addEventListener('keydown',function(e){
+    if(e.key!=='Tab'||!zoom.classList.contains('aberto'))return;
+    e.preventDefault();(document.activeElement===zfecha?zreal:zfecha).focus();
+  });
   addEventListener('keydown',function(e){
     if(e.key!=='Escape')return;
     if(zoom.classList.contains('aberto')){e.preventDefault();fechaZoom();}

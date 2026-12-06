@@ -299,6 +299,7 @@ CSS_KIT = """
 .relatorio h3{font-family:var(--sans);font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta);margin:1.4em 0 .5em}
 .relatorio h3:first-child{margin-top:0}
 .relatorio ul{margin:0 0 1em;padding-left:1.2em}
+.relatorio ol{margin:0 0 1em;padding-left:2.2em}
 .relatorio li{margin:0 0 .45em}
 .relatorio p{margin:0 0 .8em}
 .relatorio pre{white-space:pre-wrap;overflow-x:auto;font-size:.78rem;background:var(--fundo-3);padding:10px;border-radius:4px}
@@ -370,18 +371,22 @@ JS_ZOOM = """  var zoom=document.getElementById('zoom'),zrolo=zoom.querySelector
     zrot.textContent=fig.querySelector('.rot').textContent;zoom.classList.remove('real');zreal.textContent='Tamanho real';
     zoom.classList.add('aberto');document.documentElement.style.overflow='hidden';origem=quem||null;zfecha.focus();
   }
-  function fechaZoom(){zoom.classList.remove('aberto');document.documentElement.style.overflow='';if(zimg.parentNode)zrolo.removeChild(zimg);if(origem){try{origem.focus();}catch(_){}}origem=null;}
+  function fechaZoom(){zoom.classList.remove('aberto');document.documentElement.style.overflow='';if(zimg.parentNode)zrolo.removeChild(zimg);if(origem){try{origem.focus({preventScroll:true});}catch(_){}}origem=null;}
   function alterna(){var r=zoom.classList.toggle('real');zreal.textContent=r?'Ajustar à tela':'Tamanho real';}
-  document.querySelectorAll('figure.fig').forEach(function(fig){
-    var b=fig.querySelector('button.amplia');
-    if(b)b.addEventListener('click',function(){abreZoom(fig,b);});
-    var p=fig.querySelector('.passe');
-    if(p)p.addEventListener('click',function(){abreZoom(fig,b);});
+  document.addEventListener('click',function(e){
+    var alvo=e.target.closest?e.target.closest('figure.fig button.amplia, figure.fig .passe'):null;
+    if(!alvo)return;
+    var fig=alvo.closest('figure.fig');abreZoom(fig,fig.querySelector('button.amplia'));
   });
   zfecha.addEventListener('click',fechaZoom);
   zreal.addEventListener('click',alterna);
   zimg.addEventListener('click',alterna);
   zoom.addEventListener('click',function(e){if(e.target===zoom||e.target.classList.contains('rolo'))fechaZoom();});
+  // com a ampliação aberta, o Tab alterna só entre os dois botões dela
+  addEventListener('keydown',function(e){
+    if(e.key!=='Tab'||!zoom.classList.contains('aberto'))return;
+    e.preventDefault();(document.activeElement===zfecha?zreal:zfecha).focus();
+  });
 """
 
 JS_NEWS = """
@@ -405,14 +410,30 @@ JS_NEWS = """
 })();
 """
 
-JS_COPIAR = """  document.querySelectorAll('button.copiar').forEach(function(b){
-    b.addEventListener('click',function(){
-      var alvo=document.getElementById(b.getAttribute('data-alvo'));
-      var txt=alvo.getAttribute('data-texto')||alvo.innerText;
-      function ok(){var t=b.textContent;b.textContent='Copiado';b.classList.add('ok');setTimeout(function(){b.textContent=t;b.classList.remove('ok');},1600);}
-      function plano(){var r=document.createRange();r.selectNodeContents(alvo);var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy');ok();}catch(_){b.textContent='Selecionado: use Ctrl+C';}}
-      try{navigator.clipboard.writeText(txt).then(ok,plano);}catch(_){plano();}
-    });
+JS_COPIAR = """  // plano B (Clipboard API recusada ou ausente): copia o mesmo texto preparado por um campo temporário
+  function copiaPorCampo(txt){
+    var ta=document.createElement('textarea'),deu=false;
+    ta.value=txt;ta.setAttribute('readonly','');ta.setAttribute('aria-hidden','true');
+    ta.style.cssText='position:fixed;top:0;left:0;width:2em;height:2em;padding:0;border:0;opacity:0;font-size:16px';
+    document.body.appendChild(ta);
+    try{ta.focus({preventScroll:true});ta.select();ta.setSelectionRange(0,txt.length);deu=document.execCommand('copy');}catch(_){}
+    document.body.removeChild(ta);return deu;
+  }
+  document.addEventListener('click',function(e){
+    var b=e.target.closest?e.target.closest('button.copiar'):null;
+    if(!b)return;
+    var alvo=document.getElementById(b.getAttribute('data-alvo'));
+    var txt=alvo.getAttribute('data-texto')||alvo.innerText;
+    var rot=b.getAttribute('data-rotulo')||b.textContent;b.setAttribute('data-rotulo',rot);
+    function diz(m,cls){b.textContent=m;if(cls)b.classList.add(cls);setTimeout(function(){b.textContent=rot;b.classList.remove('ok');},1800);}
+    function plano(){
+      var deu=copiaPorCampo(txt);try{b.focus({preventScroll:true});}catch(_){}
+      if(deu){diz('Copiado','ok');return;}
+      // nem o plano B copiou: deixa o painel selecionado para a cópia manual e diz a verdade
+      try{var r=document.createRange();r.selectNodeContents(alvo);var sel=getSelection();sel.removeAllRanges();sel.addRange(r);diz('Selecionado: copie com Ctrl+C');}
+      catch(_){diz('Não deu para copiar');}
+    }
+    try{navigator.clipboard.writeText(txt).then(function(){diz('Copiado','ok');},plano);}catch(_){plano();}
   });
 """
 
@@ -471,11 +492,15 @@ JS_CAPA = """
 CSS_UNICO = """
 /* edição em arquivo único: capa, matérias e kits são vistas da mesma página, trocadas pela âncora (#materia-N, #kit-N) */
 html{scroll-behavior:auto}  /* a troca de vista tem de parar no ponto certo de imediato, sem rolagem animada */
-.vista:focus{outline:none}
+.vista:focus,.sumario li:focus{outline:none}
 .vista:not(#v-capa)>.barra{position:sticky;top:0;z-index:4;background:rgba(10,13,20,.95);padding-top:10px;padding-bottom:10px;flex-wrap:nowrap;white-space:nowrap}
 .vista:not(#v-capa)>.barra>span{min-width:0;overflow:hidden;text-overflow:ellipsis}
-@media (max-width:640px){.vista:not(#v-capa)>.barra{letter-spacing:.06em;gap:8px 12px}.vista:not(#v-capa)>.barra>span{display:none}}
+@media (max-width:640px){.vista:not(#v-capa)>.barra{letter-spacing:.06em;gap:8px 12px}.vista:not(#v-capa)>.barra>span{display:none}
+  .vista:not(#v-capa)>.barra>a:last-child{min-width:0;overflow:hidden;text-overflow:ellipsis}}
+@media (max-width:21em){.vista:not(#v-capa)>.barra .pos{display:none}}
 .kit h1{letter-spacing:normal}
+#carregando{position:fixed;left:50%;top:14px;transform:translateX(-50%);z-index:25;background:var(--fundo-3);border:1px solid var(--ambar);color:var(--tinta);
+  font-family:var(--sans);font-size:.82rem;padding:8px 16px;border-radius:999px;box-shadow:0 6px 24px rgba(0,0,0,.5);white-space:nowrap}
 .galeria button{display:block;width:100%;background:#fff;border:0;border-radius:4px;padding:6px;cursor:zoom-in;font:inherit;text-align:center}
 .galeria button.foto{background:var(--fundo-3)}
 .galeria button.foto span{color:var(--tinta-2)}
@@ -483,12 +508,18 @@ html{scroll-behavior:auto}  /* a troca de vista tem de parar no ponto certo de i
 
 JS_UNICO = """
 (function(){
-  var doc=document.documentElement,bar=document.getElementById('progresso'),vistas=document.querySelectorAll('.vista'),
-      tituloCapa=document.title,atual=null;
+  // Este script vem ANTES das vistas: a página é grande e os botões têm de responder enquanto ela ainda chega.
+  var doc=document.documentElement,bar=document.getElementById('progresso'),aviso=document.getElementById('carregando'),
+      tituloCapa=document.title,atual=null,completo=document.readyState!=='loading',relogio=null;
   function pula(y){scrollTo(0,y);}
   function prog(){var m=doc.scrollHeight-doc.clientHeight,lendo=atual&&atual.id.indexOf('v-materia-')===0;
     bar.style.width=(lendo&&m>0?(doc.scrollTop||document.body.scrollTop)/m*100:0)+'%';}
   addEventListener('scroll',prog,{passive:true});
+  // posição de leitura de cada vista, para o Voltar/Avançar do navegador reabrir a matéria onde o leitor estava
+  var pos={},destino=null,transito=false;
+  addEventListener('scroll',function(){if(atual&&!transito)pos[atual.id]=window.pageYOffset||doc.scrollTop;},{passive:true});
+  addEventListener('popstate',function(){transito=true;});
+  document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="#"]');if(a)destino=a.getAttribute('href');},true);
 """ + JS_ZOOM + """
   // miniaturas do kit: usam a mesma imagem da newsletter, sem repetir os dados na página
   function galeria(v){
@@ -499,29 +530,48 @@ JS_UNICO = """
       if(o)ims[i].src=o.src;
     }
   }
-  document.querySelectorAll('button[data-fig]').forEach(function(b){
-    b.addEventListener('click',function(){var f=document.getElementById(b.getAttribute('data-fig'));if(f)abreZoom(f,b);});
+  document.addEventListener('click',function(e){
+    var b=e.target.closest?e.target.closest('button[data-fig]'):null;
+    if(!b)return;
+    var f=document.getElementById(b.getAttribute('data-fig'));if(f)abreZoom(f,b);
   });
 """ + JS_COPIAR + """
   // troca de vista: a âncora diz qual matéria ou kit aparece; sem âncora (ou #sumario), a capa
-  function nome(){var h=location.hash.replace('#','');return /^(materia|kit)-[0-9]+$/.test(h)&&document.getElementById('v-'+h)?h:'capa';}
+  function nome(){var h=location.hash.replace('#','');return /^(materia|kit)-[0-9]+$/.test(h)?h:'capa';}
   function mostra(){
-    var n=nome(),v=document.getElementById('v-'+n),antes=atual;
-    if(v===atual)return;
+    var n=nome(),v=document.getElementById('v-'+n),capa=document.getElementById('v-capa'),porLink=destino===location.hash;
+    if(!v){
+      // a vista pedida ainda não chegou: avisa e espera; se a página já terminou e ela não existe, fica a capa
+      if(!completo){if(n!=='capa')aviso.hidden=false;return;}
+      n='capa';v=capa;
+    }
+    aviso.hidden=true;destino=null;transito=false;
+    var antes=atual||capa;
+    if(!v||v===antes){atual=v||atual;return;}
     if(zoom.classList.contains('aberto'))fechaZoom();
+    var vistas=document.querySelectorAll('.vista');
     for(var i=0;i<vistas.length;i++)vistas[i].hidden=vistas[i]!==v;
     atual=v;document.title=v.getAttribute('data-titulo')||tituloCapa;
     if(n==='capa'){
       // de volta à edição: a página para no item da matéria que estava aberta
       var mm=antes&&antes.id.match(/-([0-9]+)$/),li=mm&&document.getElementById('materia-'+mm[1]+'-item');
       pula(li?li.getBoundingClientRect().top+(window.pageYOffset||doc.scrollTop)-8:0);
+      // o foco acompanha: o próximo Tab segue do item, em vez de recomeçar na primeira matéria
+      if(li){try{li.setAttribute('tabindex','-1');li.focus({preventScroll:true});}catch(_){}}
     }else{
-      galeria(v);pula(0);
+      galeria(v);pula(porLink?0:pos[v.id]||0);
       try{v.setAttribute('tabindex','-1');v.focus({preventScroll:true});}catch(_){}
     }
     prog();
   }
-  addEventListener('hashchange',mostra);mostra();
+  function fim(){completo=true;if(relogio)clearInterval(relogio);mostra();if(atual)galeria(atual);}
+  addEventListener('hashchange',mostra);
+  if(completo)fim();
+  else{
+    document.addEventListener('DOMContentLoaded',fim);
+    relogio=setInterval(function(){if(document.getElementById('v-'+nome()))mostra();},150);
+    mostra();
+  }
   addEventListener('keydown',function(e){
     if(e.key!=='Escape')return;
     if(zoom.classList.contains('aberto')){e.preventDefault();fechaZoom();}
@@ -660,10 +710,12 @@ def render_newsletter(m, unico=False):
     kit_href = f"#kit-{m.ordem}" if unico else "kit.html"
     proxima = f'<a class="botao vazado" href="#materia-{m.ordem + 1}">Próxima matéria</a>' if unico and m.ordem < m.total else ""
     tag = "div" if unico else "main"
+    # em tela muito estreita a página única esconde "Matéria N de M" e deixa só "ver edição"
+    pos = f'<span class="pos">Matéria {m.ordem} de {m.total} · </span>' if unico else f"Matéria {m.ordem} de {m.total} · "
     miolo = f"""<nav class="barra" aria-label="Navegação da newsletter">
   <a class="marca" href="{volta}" data-volta>Space<span>·</span>Today</a>
   <span>Newsletter · {data_extenso(m.data)}</span>
-  <a href="{volta}" data-volta>Matéria {m.ordem} de {m.total} · ver edição</a>
+  <a href="{volta}" data-volta>{pos}ver edição</a>
 </nav>
 <header class="cabeca">
   <p class="cartola">{esc(e.get("cartola", ""))}</p>
@@ -703,7 +755,10 @@ def md_leve(txt):
 
     def fecha():
         if lista:
-            out.append("<ul>" + "".join(f"<li>{x}</li>" for x in lista) + "</ul>")
+            if all(n is not None for n, _ in lista):
+                out.append("<ol>" + "".join(f'<li value="{n}">{x}</li>' for n, x in lista) + "</ol>")
+            else:
+                out.append("<ul>" + "".join(f"<li>{x}</li>" for _, x in lista) + "</ul>")
             lista.clear()
         if tabela:
             out.append("<pre>" + esc("\n".join(tabela)) + "</pre>")
@@ -721,11 +776,13 @@ def md_leve(txt):
                 fecha()
             tabela.append(s_)
         elif re.match(r"^(?:[-*•]|\d+[.)])\s+", s_):
-            if tabela:
+            num = re.match(r"^(\d+)[.)]\s+", s_)
+            num = int(num.group(1)) if num else None
+            if tabela or (lista and (lista[-1][0] is None) != (num is None)):
                 fecha()
-            lista.append(inline(re.sub(r"^(?:[-*•]|\d+[.)])\s+", "", s_)))
+            lista.append([num, inline(re.sub(r"^(?:[-*•]|\d+[.)])\s+", "", s_))])
         elif lista and ln.startswith((" ", "\t")):
-            lista[-1] += " " + inline(s_)
+            lista[-1][1] += " " + inline(s_)
         else:
             fecha()
             out.append(f"<p>{inline(s_)}</p>")
@@ -864,7 +921,7 @@ def render_kit(m, unico=False):
                 f'<p class="creditos">{"Figura" if len(ns) == 1 else "Figuras"} {", ".join(str(n) for n in ns)} — {rico(c)}</p>'
                 for c, ns in grupos.items() if c)
         if unico:
-            creditos += (f'<p class="creditos">Toque em uma figura para ampliar. Os arquivos PNG originais, em 300 dpi, ficam na pasta '
+            creditos += (f'<p class="creditos">Toque em uma figura para ampliar. Os arquivos PNG originais ficam na pasta '
                          f'<code>edicoes/{m.data}/{esc(m.slug)}/imagens/</code> do repositório.</p>')
         blocos_html.append(painel(pre + "imagens", f"Imagens extraídas da fonte · {len(m.figuras)} arquivos PNG",
                                   f'<div class="galeria">{gal}</div>{creditos}', copiar=False))
@@ -888,7 +945,7 @@ def render_kit(m, unico=False):
     return pagina("Kit — " + simples(m.titulo), CSS_KIT, corpo, JS_KIT)
 
 
-def render_capa(data, materias, prefixo, edicoes, pauta_url, unico=False):
+def render_capa(data, materias, prefixo, edicoes, pauta_url, unico=False, anteriores=()):
     itens = []
     for m in materias:
         e = m.editorial
@@ -915,6 +972,8 @@ def render_capa(data, materias, prefixo, edicoes, pauta_url, unico=False):
     total_pal = sum(m.palavras for m in materias)
     total_fig = sum(len(m.figuras) for m in materias)
     outras = ""
+    if unico and anteriores:
+        outras = '<p class="outras">Edições anteriores: ' + " · ".join(f'<a href="{esc(u)}">{data_extenso(d)}</a>' for d, u in anteriores) + "</p>"
     if len(edicoes) > 1 and not unico:
         outras = '<p class="outras">Outras edições: ' + " · ".join(f'<a href="{u}">{data_extenso(d)}</a>' for d, u in edicoes if d != data) + "</p>"
     pauta = (f'<p>Pauta do dia: o resumo diário publicado pelo <a href="{esc(pauta_url)}">@astrobiology no X</a> em {data_extenso(data)}, '
@@ -954,15 +1013,16 @@ def render_capa(data, materias, prefixo, edicoes, pauta_url, unico=False):
 LIMITE_PAGINA = 16 * 1024 * 1024  # teto de uma página publicada como artefato
 
 
-def render_unico(data, materias, pauta_url):
+def render_unico(data, materias, pauta_url, anteriores=()):
     """Edição inteira em um só arquivo: a capa, cada newsletter e cada kit são vistas trocadas pela âncora.
     Serve para publicar onde só a página principal é entregue (visualizadores que não carregam os demais arquivos)."""
-    vistas = [render_capa(data, materias, "", [], pauta_url, unico=True)]
+    vistas = [render_capa(data, materias, "", [], pauta_url, unico=True, anteriores=anteriores)]
     for m in materias:
         vistas.append(render_newsletter(m, unico=True))
         vistas.append(render_kit(m, unico=True))
-    corpo = '<div id="progresso"></div>\n<main id="conteudo">\n' + "\n".join(vistas) + "\n</main>\n" + ZOOM_HTML
-    return pagina(f"Space Today — edição de {data_extenso(data)}", CSS_NEWS + CSS_KIT + CSS_CAPA + CSS_UNICO, corpo, JS_UNICO,
+    corpo = ('<div id="progresso"></div>\n' + ZOOM_HTML + '\n<div id="carregando" role="status" hidden>Carregando a matéria…</div>\n'
+             + f"<script>\n{JS_UNICO}\n</script>\n" + '<main id="conteudo">\n' + "\n".join(vistas) + "\n</main>")
+    return pagina(f"Space Today — edição de {data_extenso(data)}", CSS_NEWS + CSS_KIT + CSS_CAPA + CSS_UNICO, corpo, "",
                   f"Newsletter Space Today de {data_extenso(data)}: {len(materias)} matérias de astronomia e astrobiologia.")
 
 
@@ -970,25 +1030,52 @@ NUMEROS = {1: "uma", 2: "duas", 3: "três", 4: "quatro", 5: "cinco", 6: "seis", 
 FONTES = ""
 
 
+# arquivos que uma matéria precisa ter para entrar na montagem
+ENTREGAS = ("materia.md", "editorial.json", "fonte.json", "figuras.json", "kit.json", "post-blog.md")
+
+
 def main():
     global FONTES
     ap = argparse.ArgumentParser()
     ap.add_argument("--raiz", default=os.path.dirname(AQUI))
     ap.add_argument("--edicoes", default="edicoes")
+    ap.add_argument("--edicao", metavar="AAAA-MM-DD", help="refaz só as páginas desta edição; das demais, apenas as capas (que listam as outras edições)")
     args = ap.parse_args()
     FONTES = fontes_css()
     base = os.path.join(args.raiz, args.edicoes)
-    datas = sorted(d for d in os.listdir(base) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d))
+    # uma matéria só entra na montagem quando todas as suas entregas existem; edição sem nenhuma matéria pronta
+    # (em produção) fica de fora das capas, para não aparecer vazia nem tomar o lugar da última edição completa
+    prontas = {}
+    for d in sorted(x for x in os.listdir(base) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", x)):
+        pasta_ed = os.path.join(base, d)
+        subs = sorted(x for x in os.listdir(pasta_ed) if os.path.isdir(os.path.join(pasta_ed, x)) and re.match(r"\d{2}-", x))
+        ok = [x for x in subs if all(os.path.isfile(os.path.join(pasta_ed, x, a)) for a in ENTREGAS)]
+        for x in subs:
+            if x not in ok:
+                print(f"AVISO: {d}/{x} ainda não tem todas as entregas ({', '.join(ENTREGAS)}) e ficou fora da montagem")
+        if ok:
+            prontas[d] = [os.path.join(pasta_ed, x) for x in ok]
+        else:
+            print(f"AVISO: edição {d} sem matéria pronta; ficou fora da montagem")
+    datas = sorted(prontas)
     if not datas:
         sys.exit("nenhuma edição encontrada")
+    if args.edicao and args.edicao not in datas:
+        sys.exit(f"edição {args.edicao} não encontrada em {base}")
     edicoes_raiz = [(d, f"{args.edicoes}/{d}/index.html") for d in reversed(datas)]
+    cfgs = {d: ler_json(os.path.join(base, d, "edicao.json"), {}) for d in datas}
     for data in datas:
         pasta_ed = os.path.join(base, data)
-        cfg = ler_json(os.path.join(pasta_ed, "edicao.json"), {})
-        pastas = sorted(os.path.join(pasta_ed, s) for s in os.listdir(pasta_ed)
-                        if os.path.isfile(os.path.join(pasta_ed, s, "materia.md")) and os.path.isfile(os.path.join(pasta_ed, s, "editorial.json")))
+        cfg = cfgs[data]
+        completa = not args.edicao or args.edicao == data
+        pastas = prontas[data]
         materias = [Materia(p, i, len(pastas), data) for i, p in enumerate(pastas, 1)]
         for m in materias:
+            usadas = {FIG_RE.match(b).group(1) for b in m.blocos if FIG_RE.match(b)}
+            soltas = [x["id"] for x in m.figuras if x["id"] not in usadas]
+            if soltas:
+                sys.exit(f"{data}/{m.slug}: figura(s) de figuras.json sem marcador no texto: {', '.join(soltas)} — rode tools/validar.py e corrija antes de montar")
+        for m in materias if completa else []:
             with open(os.path.join(m.pasta, "index.html"), "w", encoding="utf-8") as fh:
                 fh.write(render_newsletter(m))
             with open(os.path.join(m.pasta, "kit.html"), "w", encoding="utf-8") as fh:
@@ -998,12 +1085,15 @@ def main():
         edicoes_local = [(d, f"../{d}/index.html") for d in reversed(datas)]
         with open(os.path.join(pasta_ed, "index.html"), "w", encoding="utf-8") as fh:
             fh.write(render_capa(data, materias, "", edicoes_local, cfg.get("pauta_url", "")))
-        unico = render_unico(data, materias, cfg.get("pauta_url", "")).encode("utf-8")
-        if len(unico) > LIMITE_PAGINA:
-            sys.exit(f"edição {data}: a página única tem {len(unico) / 1048576:.1f} MiB e passa do teto de 16 MiB")
-        with open(os.path.join(pasta_ed, "edicao-completa.html"), "wb") as fh:
-            fh.write(unico)
-        print(f"edição {data}: página única de {len(unico) / 1e6:.1f} MB (edicao-completa.html)")
+        if completa:
+            # a capa da página única aponta para os artefatos das edições anteriores que já foram publicadas
+            anteriores = [(d, cfgs[d]["artefato_url"]) for d in reversed(datas) if d < data and cfgs[d].get("artefato_url")]
+            unico = render_unico(data, materias, cfg.get("pauta_url", ""), anteriores).encode("utf-8")
+            if len(unico) > LIMITE_PAGINA:
+                sys.exit(f"edição {data}: a página única tem {len(unico) / 1048576:.1f} MiB e passa do teto de 16 MiB")
+            with open(os.path.join(pasta_ed, "edicao-completa.html"), "wb") as fh:
+                fh.write(unico)
+            print(f"edição {data}: página única de {len(unico) / 1e6:.1f} MB (edicao-completa.html)")
         if data == datas[-1]:
             with open(os.path.join(args.raiz, "index.html"), "w", encoding="utf-8") as fh:
                 fh.write(render_capa(data, materias, f"{args.edicoes}/{data}/", edicoes_raiz, cfg.get("pauta_url", "")))

@@ -48,7 +48,7 @@ matéria, a capa de cada edição, a capa do site e a edição em arquivo único
   É a versão publicada como artefato no Claude, cujo visualizador, em alguns navegadores (Safari
   e aplicativos do iPhone e do iPad, por exemplo), só entrega a página principal: os demais
   arquivos são recusados e as matérias não abririam. As figuras entram em WebP (1400 px) para a
-  página caber no teto de 16 MiB; os PNG originais, em 300 dpi, ficam em `imagens/`.
+  página caber no teto de 16 MiB; os PNG originais ficam em `imagens/`.
 
 ## Controle de qualidade
 
