@@ -1,0 +1,54 @@
+{
+  "cartola": "HELIOFÍSICA · MARTE",
+  "titulo": "Cinco anos de dados da MAVEN mostram como a turbulência do vento solar se concentra em rajadas diante de Marte",
+  "linha_fina": "Preprint de pesquisadores de instituições da Argentina e dos Estados Unidos analisa 1.045 trechos de medidas magnéticas e conclui que esse comportamento, chamado intermitência, depende da escala observada e não segue tendência robusta com a distância ao Sol",
+  "chamada_redes": "🌬️ O vento solar que chega a Marte parece calmo, mas esconde rajadas. Onde elas estão?\n🛰️ Um preprint, ainda sem revisão por pares, vasculhou 1.045 trechos de 90 minutos medidos pela sonda MAVEN entre 2014 e 2019.\n🔴 Resultado: a turbulência muda de caráter conforme a escala observada e não mostra tendência robusta com a distância ao Sol entre 1,38 e 1,67 unidade astronômica.\n📖 Método, ressalvas dos autores e próximos passos estão na reportagem completa.\n#VentoSolar #Marte #MAVEN #SolarWind #Mars",
+  "tags_blog": [
+    "vento solar",
+    "turbulência",
+    "intermitência",
+    "Marte",
+    "planeta vermelho",
+    "MAVEN",
+    "NASA",
+    "Sol",
+    "heliofísica",
+    "heliosfera",
+    "física de plasmas",
+    "plasma espacial",
+    "campo magnético interplanetário",
+    "magnetômetro",
+    "choque de proa",
+    "periélio",
+    "afélio",
+    "órbita de Marte",
+    "magneto-hidrodinâmica",
+    "curtose",
+    "multifractalidade",
+    "Kolmogorov",
+    "cascata de energia",
+    "ondas ciclotrônicas de prótons",
+    "escape atmosférico",
+    "Parker Solar Probe",
+    "ESCAPADE",
+    "arXiv",
+    "Universidade de Buenos Aires",
+    "astronomia"
+  ],
+  "estimativa_palavras": 5873,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Llorca, I.; Romanelli, N.; Andrés, N. (2026). Intermittency in Solar Wind Turbulence Upstream of Mars: A Statistical Study based on MAVEN Observations. Preprint no arXiv, arXiv:2612.03616v1 [physics.plasm-ph], enviado em 2 de dezembro de 2026, ainda sem revisão por pares (texto integral lido para a reportagem e origem das figuras)",
+      "url": "https://arxiv.org/abs/2612.03616"
+    },
+    {
+      "titulo": "DOI do preprint: 10.48550/arXiv.2612.03616",
+      "url": "https://doi.org/10.48550/arXiv.2612.03616"
+    },
+    {
+      "titulo": "Astrobiology.com, 5 de dezembro de 2026: Intermittency in Solar Wind Turbulence Upstream of Mars: A Statistical Study based on MAVEN Observations (nota de Keith Cowing que reproduz o resumo do preprint)",
+      "url": "https://astrobiology.com/2026/12/05/intermittency-in-solar-wind-turbulence-upstream-of-mars-a-statistical-study-based-on-maven-observations/"
+    }
+  ]
+}

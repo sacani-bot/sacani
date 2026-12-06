@@ -1,0 +1,132 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 26,
+    "legenda_original": "Fig. 1.— The TTV amplitude and TTV period normalized by the orbital period of the transiting planet, P*_TTV = P_TTV/P_trans. TTVs obtained from M219 are shown as red dots. There are many model TTV points shown here because they were generated from a large ensemble of model systems. The black dots in the left panel are the original analysis of Holczer et al. (2016) TTV data from Yahalomi et al. (2025). The black dots in the right panel are the TTV data from Hadden & Lithwick (2017).",
+    "legenda_pt": "Amplitude das variações do tempo de trânsito (TTVs), em minutos, contra o período dessas variações contado em número de órbitas do planeta, ambos em escala logarítmica. Os pontos vermelhos são as previsões do modelo M219 do ExoMOD; os pretos, as medidas do Kepler na reanálise de Yahalomi et al. (2025), à esquerda, e no conjunto mais restrito de Hadden & Lithwick (2017), à direita. À esquerda, os dados se amontoam entre 2 e 5 órbitas, faixa em que o modelo prevê poucos sinais; à direita, o amontoado não aparece.",
+    "alt": "Dois diagramas de dispersão lado a lado, com nuvem de pontos vermelhos do modelo e pontos pretos das medidas; no painel esquerdo os pontos pretos se concentram na borda esquerda, em períodos curtos.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28550 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 27,
+    "legenda_original": "Fig. 2.— Following Yahalomi et al. (2025), we plot the normalized TTV period, P*_orb = P_TTV/P_trans, where P_trans is the orbital period of a transiting planet with the TTV period P_TTV, with respect to the orbital period ratio P_pert/P_trans, where P_pert is the perturbing's planet orbital period (i.e., the one causing the measured TTVs). The red dots, which follow the circus tent profile at resonances, as expected from Yahalomi et al. (2025), are obtained from M219. This generalizes the original result of Yahalomi et al. (2025) to systems with multiplicities higher than two. The black dots in the top panel are from the original analysis of Holczer et al. (2016) TTV data from Yahalomi et al. (2025). The black dots in the bottom panel show the TTV data from Hadden & Lithwick (2017).",
+    "legenda_pt": "Período da TTV em número de órbitas (eixo vertical) contra a razão entre o período orbital do planeta perturbador e o do planeta que transita (eixo horizontal). As previsões do modelo M219, em vermelho, desenham picos agudos nas ressonâncias, o perfil de “tenda de circo”; a linha tracejada marca dez órbitas. Acima dela, os sinais medidos (em preto) tendem a acompanhar as lonas da tenda. Abaixo, os do catálogo de Yahalomi et al. (2025), no painel superior, espalham-se sem relação com as ressonâncias, e o conjunto de Hadden & Lithwick (2017), no painel inferior, praticamente não tem pontos.",
+    "alt": "Dois painéis empilhados com pontos vermelhos formando picos em forma de tenda nas razões de período 0,5, 0,67, 1,5 e 2; no painel de cima há muitos pontos pretos abaixo da linha tracejada horizontal.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28550 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 28,
+    "legenda_original": "Fig. 3.— The distribution of TTV periods, normalized by the orbital periods, for Kepler planets with significant TTVs (blue histogram and blue line; A_TTV > 10 min; Yahalomi et al. 2025). The two plots show the differential (left) and cumulative distribution functions (right). The red lines are the distributions obtained from M219. The model and measured distributions are clearly different from each other (Kolmogorov-Smirnov and Anderson-Darling test p-values < 10^−6). The dashed line in the left panel is Pr(P*_TTV) ∝ (P*_TTV)^2, as expected if the distribution for P*_TTV > 2 is aliased from frequencies above the Nyquist limit (Kipping 2021).",
+    "legenda_pt": "Distribuição do período de TTV, em número de órbitas, para planetas do Kepler com amplitude acima de 10 minutos (azul-claro) e para o modelo M219 (vermelho): histograma à esquerda, curva acumulada à direita. Os dados têm pico em duas órbitas, o limite de Nyquist, e caem ao longo da curva tracejada esperada para sinais rebatidos de frequências mais altas, enquanto o modelo prevê um máximo largo em torno de 30 órbitas.",
+    "alt": "Histograma azul-claro com pico à esquerda, em duas órbitas, e queda rápida, ao lado de histograma vermelho em forma de morro centrado perto de 30 órbitas; à direita, as duas curvas acumuladas bem separadas.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28550 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 29,
+    "legenda_original": "Fig. 4.— The probability that a TTV planet in Yahalomi et al. (2025) shows TTVs due to the dynamical interaction of planets. Our two component mixing model is described in Section 3.1. Here we only consider A_TTV > 10 min. Panel (a) shows the probability as a function of the normalized TTV period, P*_orb = P_TTV/P_trans, and panel (b) shows the probability as a function of P_TTV. The long-period TTVs with P*_orb > 10 (or P_TTV > 100 d) are more likely to be dynamical, whereas the short-period TTVs with P*_orb < 10 (or P_TTV < 100 d) are more likely to have a different origin.",
+    "legenda_pt": "Probabilidade de uma TTV do catálogo de Yahalomi et al. (2025) ser de fato causada pela gravidade de outro planeta, segundo o modelo de mistura dos autores, em função do período da TTV em número de órbitas (a) e em dias (b). A curva cruza os 50% perto de dez órbitas, ou cerca de 100 dias: abaixo disso predominam sinais de outra origem; acima, as interações entre planetas.",
+    "alt": "Dois gráficos empilhados com uma curva vermelha em degraus que sobe de zero a um; linhas tracejadas marcam a probabilidade de 0,5 e os limiares de dez órbitas e de 100 dias.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28550 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 30,
+    "legenda_original": "Fig. 5.— The TTV amplitude and TTV period normalized by the orbital period of the transiting planet, P*_TTV = P_TTV/P_trans, where P_trans is the orbital period of a transiting planet with the TTV period P_TTV, TTVs obtained from M219 (left panel, Poisson) and M221 (right panel, Zipfian) are shown as red dots. The Poisson and Zipfian multiplicity models imply similar TTV distributions. The black dots show our new analysis of Holczer et al. (2016) TTV data that ignored terms with P_TTV/P_orb < 10.",
+    "legenda_pt": "O mesmo diagrama da figura 1 (amplitude contra período de TTV em órbitas), agora com a nova análise dos autores, que descarta oscilações mais rápidas que dez órbitas (pontos pretos), comparada aos modelos M219, de Poisson, à esquerda, e M221, de Zipf, à direita (vermelho). O corte elimina o amontoado antigo, mas os dados passam a se acumular logo acima de dez órbitas, sinal de que o problema persiste; os dois modelos preveem distribuições parecidas.",
+    "alt": "Dois diagramas de dispersão lado a lado com nuvem de pontos vermelhos e pontos pretos que formam uma parede vertical em dez órbitas e se espalham à direita dela.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28550 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 31,
+    "legenda_original": "Fig. 6.— The TTV period normalized by the orbital period (P*_TTV, top), TTV amplitude (A_TTV, middle), and orbital period ratio between the Kepler planets showing significant long-period TTVs (blue histograms and blue lines; P*_TTV > 10, A_TTV > 10 min; Yahalomi et al. 2025). The two columns of plots show the differential (left) and cumulative distribution functions (right). The red lines are the distributions obtained from M219.",
+    "legenda_pt": "Planetas do Kepler com TTV de período longo (mais de dez órbitas e amplitude acima de 10 minutos; azul-claro) comparados ao modelo M219 (vermelho): período da TTV em órbitas (em cima), amplitude em minutos (no meio) e razão de períodos entre planetas vizinhos (embaixo), com histogramas à esquerda e curvas acumuladas à direita. Os dados ainda se concentram junto ao limite de dez órbitas e exibem um pico na razão 1,5, a ressonância 3:2, que o modelo-base não reproduz.",
+    "alt": "Seis gráficos em três fileiras: histogramas azul-claros com linha vermelha do modelo à esquerda e curvas acumuladas à direita; no histograma de baixo, uma barra alta em 1,5.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28550 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 32,
+    "legenda_original": "Fig. 7.— The fraction of detected planets showing significant TTVs as a function of observed multiplicity, f_TTV(m_obs). The four panels show the results for M219 (top left), M220 (top right), M221 (bottom left), and M222 (bottom right); the red lines are the model TTV fractions. The Kepler TTV data from our new analysis of Holczer et al. (2016) are shown as the blue histograms.",
+    "legenda_pt": "Fração de planetas detectados com TTV significativa de período longo (eixo vertical) conforme o número de planetas em trânsito vistos no sistema (eixo horizontal), nos dados do Kepler (barras azul-claras) e nos quatro modelos-base do ExoMOD (linhas vermelhas; painéis 219 a 222). Nos dados, planetas únicos e duplos têm frações parecidas e o valor salta para cerca de 15% a 18% a partir de três planetas; os modelos preveem um degrau de um para dois planetas e um patamar depois.",
+    "alt": "Quatro painéis com barras azul-claras que sobem em degrau entre dois e três planetas e linhas vermelhas dos modelos que sobem em degrau entre um e dois planetas.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28550 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 33,
+    "legenda_original": "Fig. 8.— TTVs from M228 (m* = 4.5, f_AMD = 0.623 and f_3:2 = 0.1) are compared with Hadden & Lithwick (2017): the TTV period normalized by the orbital period (P*_TTV, top row), TTV amplitude (A_TTV, second row), and orbital period ratio between the neighbor planets showing significant TTVs – the bottom two rows for m_obs = 3 (11 cases) and m_obs ≥ 4 (9 cases). We do not plot the results for m_obs = 2, where Hadden & Lithwick (2017) only had two cases. The two columns of plots show the differential (left) and cumulative distribution functions (right).",
+    "legenda_pt": "Comparação do modelo M228 (vermelho) com o conjunto de Hadden & Lithwick (2017), em azul-claro: período da TTV em órbitas (primeira fileira), amplitude (segunda) e razão de períodos de planetas vizinhos em sistemas com três planetas detectados (terceira; 11 casos) e com quatro ou mais (quarta; 9 casos), com histogramas à esquerda e curvas acumuladas à direita. O componente de ressonância 3:2 do modelo reproduz o pico em 1,5 dos sistemas mais populosos, enquanto nos de três planetas sobressai a razão 2.",
+    "alt": "Oito gráficos em quatro fileiras, com histogramas azul-claros de poucas contagens e linhas vermelhas do modelo à esquerda e curvas acumuladas à direita.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28550 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 34,
+    "legenda_original": "Fig. 9.— The period ratio between neighbor planets showing significant TTVs (A_TTV > 10 min). The two columns of plots show the differential (left) and cumulative distribution functions (right). The three rows of plots show m_obs = 2 (top; 28 cases in Holczer et al. 2016; blue histograms and blue lines), m_obs = 3 (middle; 11 cases) and m_obs ≥ 4 (bottom; 25 cases). The red lines show the results from M228 (m* = 4.5, f_AMD = 0.623 and f_3:2 = 0.1).",
+    "legenda_pt": "Razão de períodos entre planetas vizinhos com TTV significativa (amplitude acima de 10 minutos) nos dados do Kepler (azul-claro) e no modelo M228 (vermelho), para sistemas com dois (em cima), três (no meio) e quatro ou mais planetas detectados (embaixo), com histogramas à esquerda e curvas acumuladas à direita. O pico em 1,5, a ressonância 3:2, ganha destaque à medida que cresce o número de planetas.",
+    "alt": "Seis gráficos em três fileiras; os histogramas azul-claros e as linhas vermelhas mostram um pico em 1,5 que domina a fileira de baixo, rotulada com multiplicidade observada maior ou igual a quatro.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28550 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 35,
+    "legenda_original": "Fig. 10.— The TTV amplitude and TTV period normalized by the orbital period of the transiting planet, P*_TTV = P_TTV/P_trans. The black dots is the analysis of Ofir et al. (2018). The model TTVs obtained from M228 are shown as red dots. No cut was applied here to eliminate the short-period TTVs.",
+    "legenda_pt": "Amplitude contra período de TTV em número de órbitas para o catálogo de Ofir et al. (2018), em pontos pretos, e para o modelo M228, em vermelho, sem nenhum corte de períodos curtos. Há um excesso modesto de sinais com menos de dez órbitas, bem menor que o do catálogo mostrado na figura 1.",
+    "alt": "Diagrama de dispersão único com nuvem de pontos vermelhos do modelo e pontos pretos espalhados sobre ela, com um pequeno grupo à esquerda, em períodos curtos.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28550 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 36,
+    "legenda_original": "Fig. 11.— TTVs from M228 (Poisson multiplicity, m* = 4.5, f_AMD = 0.623 and f_3:2 = 0.1) are compared with Ofir et al. (2018): the TTV period normalized by the orbital period (P*_TTV, top row), TTV amplitude (A_TTV, second row), and orbital period ratio between neighbor planets showing significant TTVs – the bottom three rows for m_obs = 2 (8 cases), m_obs = 3 (14 cases) and m_obs ≥ 4 (8 cases). The two columns of plots show the differential (left) and cumulative distribution functions (right).",
+    "legenda_pt": "Comparação do modelo M228 (vermelho) com o catálogo de Ofir et al. (2018), em azul-claro: período da TTV em órbitas (primeira fileira), amplitude (segunda) e razão de períodos de vizinhos em sistemas com dois (8 casos), três (14 casos) e quatro ou mais planetas detectados (8 casos), com histogramas à esquerda e curvas acumuladas à direita. As distribuições concordam razoavelmente, indício de que esse catálogo sofre menos com o rebatimento de frequências.",
+    "alt": "Dez gráficos em cinco fileiras, com histogramas azul-claros e linhas vermelhas do modelo à esquerda e curvas acumuladas próximas entre si à direita.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28550 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 37,
+    "legenda_original": "Fig. 12.— The orbital period and TTV amplitude of planets with P*_TTV < 10 (left panel) and P*_TTV > 10 (right panel). TTVs obtained from M228 are shown as red dots. The black dots are the original analysis of Holczer et al. (2016) TTV data from Yahalomi et al. (2025).",
+    "legenda_pt": "Amplitude da TTV (eixo vertical) contra o período orbital do planeta em dias (eixo horizontal) para sinais com período menor que dez órbitas, à esquerda, e maior, à direita; em preto, a reanálise de Yahalomi et al. (2025); em vermelho, o modelo M228. Os sinais curtos têm amplitudes que crescem com o período orbital e superam o que a interação entre planetas consegue produzir no modelo, ao passo que os longos caem dentro da nuvem prevista.",
+    "alt": "Dois diagramas de dispersão: à esquerda, pontos pretos formam uma faixa diagonal ascendente acima da nuvem vermelha; à direita, os pontos pretos ficam misturados à nuvem vermelha.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28550 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 38,
+    "legenda_original": "Fig. 13.— The distribution of TTV periods, normalized by the orbital period of transiting planets, for Kepler planets (blue histogram and blue line; Yahalomi et al. 2025). Following the method described in Section 4, we aggressively removed all planets with TTVs that can potentially result from stellar rotation or its aliases. The two plots show the differential (left) and cumulative distribution functions (right). The red lines are the distributions obtained from M228.",
+    "legenda_pt": "Distribuição do período de TTV em número de órbitas depois de removidos todos os planetas cujo sinal pode vir da rotação da estrela ou de seus rebatimentos (dados do Kepler em azul-claro), comparada ao modelo M228 (vermelho), com histograma à esquerda e curva acumulada à direita. O amontoado em períodos curtos da figura 3 desaparece e os dados assumem a forma de sino prevista pelo modelo, ao custo de um filtro que os próprios autores consideram agressivo.",
+    "alt": "Histograma azul-claro em forma de sino quase coincidente com a linha vermelha do modelo, ao lado de duas curvas acumuladas próximas uma da outra.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28550 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  }
+]

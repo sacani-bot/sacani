@@ -89,6 +89,30 @@ def simples(t):
     return re.sub(r"\*([^*\n]+)\*", r"\1", str(t)).strip()
 
 
+def fonte_txt(x):
+    """Uma fonte de editorial.json (texto ou dicionário com titulo/url/doi) -> uma linha de texto."""
+    if isinstance(x, dict):
+        t = str(x.get("titulo") or x.get("referencia") or x.get("texto") or "").strip()
+        url = str(x.get("url") or "").strip()
+        if not url and x.get("doi"):
+            url = "https://doi.org/" + str(x["doi"]).strip()
+        if url and url not in t:
+            t = (t.rstrip(" .;") + " — " + url) if t else url
+        return t
+    return str(x).strip()
+
+
+URL_RE = re.compile(r"https?://[^\s<>\"“”]+[^\s<>\"“”.,;:)\]]")
+
+
+def com_links(html):
+    """Transforma endereços http(s) de um trecho já escapado em links."""
+    def troca(m):
+        u = m.group(0)
+        return f'<a href="{u}">{u}</a>'
+    return URL_RE.sub(troca, html)
+
+
 def blocos(path):
     return [b.strip() for b in re.split(r"\n\s*\n", ler(path).replace("\r\n", "\n")) if b.strip()]
 
@@ -394,15 +418,17 @@ class Materia:
 
 def veiculo_curto(f):
     """Nome curto do veículo para a capa (sem parênteses nem complementos)."""
+    if f.get("veiculo_curto"):
+        return str(f["veiculo_curto"])
     v = str(f.get("veiculo", ""))
     return re.split(r"\s*[(;]", v)[0].strip() or v
 
 
 def ficha_tecnica(m):
     f = m.fonte
-    itens = [("Fonte", esc(f.get("veiculo", "")))]
+    itens = [("Fonte", esc(f.get("veiculo_curto") or f.get("veiculo", "")))]
     ident = []
-    if f.get("doi"):
+    if f.get("doi") and not (f.get("arxiv") and str(f["doi"]).lower().startswith("10.48550/arxiv")):
         ident.append(f'<a href="https://doi.org/{esc(f["doi"])}">DOI {esc(f["doi"])}</a>')
     if f.get("arxiv"):
         ident.append(f'<a href="https://arxiv.org/abs/{esc(f["arxiv"])}">arXiv:{esc(f["arxiv"])}</a>')
@@ -414,7 +440,7 @@ def ficha_tecnica(m):
     if aut:
         nomes = aut[0] if len(aut) == 1 else (" e ".join(aut) if len(aut) == 2 else f"{aut[0]} e mais {len(aut) - 1}")
         itens.append(("Autoria", esc(nomes)))
-    itens.append(("Figuras", f'{len(m.figuras)} · {esc(f.get("licenca", ""))}'))
+    itens.append(("Figuras", f'{len(m.figuras)} · {esc(f.get("licenca_curta") or f.get("licenca", ""))}'))
     return "<dl class=\"ficha\">" + "".join(f"<div><dt>{r}</dt><dd>{v}</dd></div>" for r, v in itens if v) + "</dl>"
 
 
@@ -536,7 +562,7 @@ def render_kit(m):
     blocos_html = []
     # metadados editoriais (FASE 5 da skill)
     tags_blog = ", ".join(e.get("tags_blog", []))
-    fontes = "".join(f"<div>{rico(x)}</div>" for x in e.get("fontes", []))
+    fontes = "".join(f"<div>{com_links(rico(fonte_txt(x)))}</div>" for x in e.get("fontes", []))
     chamada = esc(e.get("chamada_redes", "")).replace("\n", "<br>")
     meta_txt = "\n".join([
         "METADADOS EDITORIAIS", "",
@@ -546,7 +572,7 @@ def render_kit(m):
         f"Tags para blog: {tags_blog}",
         f"Estimativa de palavras: {m.palavras}",
         f"Nível técnico do texto: {e.get('nivel_tecnico', '')}",
-        "Fontes utilizadas: " + "; ".join(simples(x) for x in e.get("fontes", [])),
+        "Fontes utilizadas: " + "; ".join(simples(fonte_txt(x)) for x in e.get("fontes", [])),
     ])
     blocos_html.append(painel("meta", "Metadados editoriais", (
         f"<dl><dt>Título sugerido</dt><dd>{rico(e.get('titulo', ''))}</dd>"

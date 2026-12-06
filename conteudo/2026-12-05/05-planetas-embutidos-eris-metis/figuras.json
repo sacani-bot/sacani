@@ -1,0 +1,182 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Fig. 1",
+    "pagina": 4,
+    "legenda_original": "Fig. 1. Temperature distribution of the model with Mp = 1 MJ, rp = 50 au, Ṁp = 2 × 10⁻⁶ MJ yr⁻¹, MCPD = 10⁻³ MJ, and MCSD = 10⁻³ M⊙. Left: Midplane temperature distribution. Right: Vertical cut through the disk temperature profile at the position of the planet.",
+    "legenda_pt": "Temperatura da poeira (cores, em kelvin, escala logarítmica) no modelo com planeta de 1 massa de Júpiter a 50 au da estrela. À esquerda, o plano médio do disco visto de cima, com a estrela no centro e o planeta como ponto quente no alto; à direita, um corte vertical que passa pelo planeta e mostra a sombra projetada por seu disco circumplanetário sobre a região aquecida ao redor.",
+    "alt": "Dois mapas de temperatura em tons de laranja: disco visto de cima com ponto quente a 50 au e corte lateral do disco com a sombra do planeta.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Fig. 2",
+    "pagina": 4,
+    "legenda_original": "Fig. 2: Overview of the different radiation sources for the simulated flux maps of the model with Mp = 1 MJ, rp = 50 au, Ṁp = 2 · 10⁻⁶ MJ yr⁻¹, MCPD = 10⁻³ MJ, and MCSD = 10⁻³ M⊙ for the N band at 10.75µm. From left to right: Stellar radiation, planetary radiation, self-scattered dust emission, and unscattered dust emission.",
+    "legenda_pt": "As quatro parcelas de luz que compõem o mapa simulado em 10,75 µm (banda N2), da esquerda para a direita: luz da estrela, luz do planeta, emissão térmica da poeira que volta a ser espalhada e emissão térmica que sai da poeira sem desvio. As cores indicam o brilho em jansky (Jy) por segundo de arco quadrado, e os eixos, distâncias em au. Nesse comprimento de onda domina a emissão térmica direta; a parcela do planeta é apenas um traço fraco.",
+    "alt": "Quatro mapas lado a lado, rotulados Stellar, Planetary, Thermal (s-s) e Thermal (d), com barra de cores de fluxo.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Fig. 3",
+    "pagina": 4,
+    "legenda_original": "Fig. 3: Simulated monochromatic flux maps of the model with Mp = 1 MJ, rp = 50 au, Ṁp = 2 · 10⁻⁶ MJ yr⁻¹, MCPD = 10⁻³ MJ, and MCSD = 10⁻³ M⊙ for the L', M', N1, and N2 bands (left to right).",
+    "legenda_pt": "Mapas de fluxo ideais do mesmo sistema em 3,58, 4,73, 8,01 e 10,75 µm (bandas L', M', N1 e N2). Em todos aparecem a estrela ao centro, a lacuna como anel escuro e, dentro dela, o ponto brilhante do disco circumplanetário a 50 au; as cores dão o brilho em jansky (Jy) por segundo de arco quadrado. O destaque do ponto em relação à lacuna e à estrela muda de banda para banda.",
+    "alt": "Quatro mapas do disco em comprimentos de onda crescentes, cada um com estrela central, anel escuro e um ponto brilhante no anel.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Fig. 4",
+    "pagina": 5,
+    "legenda_original": "Fig. 4: Radial brightness profiles of the model with Mp = 1 MJ, rp = 50 au, Ṁp = 2 × 10⁻⁶ MJ yr⁻¹, MCPD = 10⁻³ MJ, and MCSD = 10⁻³ M⊙ for multiple wavelengths.",
+    "legenda_pt": "Brilho do disco (eixo vertical, em Jy por segundo de arco quadrado, escala logarítmica) em função da distância à estrela (em au) nos quatro comprimentos de onda simulados. Na lacuna, entre cerca de 40 e 60 au, o brilho despenca 14 ordens de grandeza em 3,58 µm, mas só cerca de uma ordem de grandeza na banda N.",
+    "alt": "Gráfico de linhas com quatro curvas coloridas de brilho contra distância radial; as curvas azul e laranja afundam entre 40 e 60 au.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Fig. 5",
+    "pagina": 6,
+    "legenda_original": "Fig. 5. Simulated observations for the model with Mp = 1 MJ, rp = 50 au, Ṁp = 2 · 10⁻⁶ MJ yr⁻¹, MCPD = 10⁻³ MJ, and MCSD = 10⁻² M⊙ in the L' band for ERIS (left) and in the N2 band for METIS (right).",
+    "legenda_pt": "Observações simuladas do sistema com planeta de 1 massa de Júpiter a 50 au, antes do processamento: o ERIS na banda L' (esquerda) e o METIS na banda N2 (direita). As cores mostram o fluxo normalizado em escala logarítmica, e os eixos, distâncias em au. O padrão de difração da estrela, diferente em cada instrumento, domina o campo.",
+    "alt": "Duas imagens simuladas em verde e roxo: à esquerda, estrela com padrão de difração quadriculado; à direita, estrela com anéis concêntricos.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Fig. 6",
+    "pagina": 6,
+    "legenda_original": "Fig. 6. Simulated observations for the model with Mp = 1 MJ, rp = 50 au, Ṁp = 2 · 10⁻⁶ MJ yr⁻¹, MCPD = 10⁻³ MJ, and MCSD = 10⁻³ M⊙ in the L' band for ERIS (left) and in the N2 band for METIS (right).",
+    "legenda_pt": "Resíduos depois do processamento por imagem diferencial angular, que subtrai a luz da estrela: ERIS na banda L' (esquerda) e METIS na banda N2 (direita), em fluxo normalizado, escala linear. O planeta com seu disco surge como mancha clara cerca de 50 au acima do centro, mais limpa na imagem do METIS; no ERIS sobram resíduos fortes junto à estrela.",
+    "alt": "Duas imagens residuais: à esquerda, mancha clara acima de um centro turbulento; à direita, um único ponto amarelo sobre fundo uniforme.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Fig. 7",
+    "pagina": 6,
+    "legenda_original": "Fig. 7: Gap-to-CPD contrast (top row) and CPD-to-star contrast (bottom row), grouped by planetary orbital separation (from left to right: 25 au, 50 au, and 100 au). Each box plot consists of up to four elements: (I) a red line indicating the median value; (II) a box centered on the median containing the middle 50% of the data (IQR); (III) whiskers extending from the box to points within a maximum distance ∆w from the median; and (IV) potential outliers beyond the whiskers. The whisker length ∆w is defined as 1.5 times the IQR.",
+    "legenda_pt": "Contrastes, em magnitudes, nas quatro bandas (L', M', N1 e N2), agrupados pela distância do planeta à estrela: 25, 50 e 100 au. Em cima, o contraste entre a lacuna e o disco circumplanetário (quanto maior, melhor); embaixo, entre o disco circumplanetário e a estrela (quanto menor, melhor). Em cada diagrama, a linha colorida é a mediana, a caixa reúne a metade central dos casos e os círculos são valores atípicos. Afastar o planeta faz o contraste com a lacuna disparar em L' e M'.",
+    "alt": "Seis painéis de diagramas de caixa, em duas fileiras, para planetas a 25, 50 e 100 au.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Fig. 8",
+    "pagina": 6,
+    "legenda_original": "Fig. 8: Gap-to-CPD contrast (top row) and CPD-to-star contrast (bottom row), grouped by planetary mass parameter (left to right: 1MJ, 0.5MJ, and 0.25 MJ) for all simulations with the planet positioned at 50 au separation.",
+    "legenda_pt": "Os mesmos dois contrastes, agora agrupados pela massa do planeta (1, 0,5 e 0,25 massa de Júpiter), para todos os casos com o planeta a 50 au. Planetas mais massivos abrem lacunas mais fundas, o que eleva o contraste da fileira de cima, e têm discos mais brilhantes, o que reduz a desvantagem em relação à estrela na fileira de baixo.",
+    "alt": "Seis painéis de diagramas de caixa, em duas fileiras, para planetas de 1, 0,5 e 0,25 massa de Júpiter.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Fig. 9",
+    "pagina": 7,
+    "legenda_original": "Fig. 9: Box plots of the contrast values between the gap and the CPD (left column), and between the CPD and the star (right column) for all simulations with the planet positioned at 50 au separation, grouped per row by parameter (top to bottom: CPD mass, CSD mass, and accretion rate).",
+    "legenda_pt": "Contraste entre a lacuna e o disco circumplanetário (duas colunas da esquerda) e entre o disco circumplanetário e a estrela (duas colunas da direita), em magnitudes, para os planetas a 50 au. Cada linha compara os dois valores de um parâmetro: massa do disco circumplanetário, massa do disco circunstelar e taxa de acreção. A massa do disco circumplanetário quase não altera as caixas; a taxa de acreção mais alta reduz o contraste com a estrela, sobretudo nas bandas N.",
+    "alt": "Grade de doze painéis de diagramas de caixa, em três linhas e quatro colunas, com títulos Gap : CPD e CPD : Star.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Fig. 10",
+    "pagina": 9,
+    "legenda_original": "Fig. 10: CPD-to-star contrast vs. disk inclination in the L′ band, shown as box plots for all simulations with the planet at 50 au. The colored triangles correspond to the individual contrast values of the simulations with Mp = 1 MJ, Ṁp = 4 · 10⁻⁷ MJ yr⁻¹, MCPD = 10⁻⁴ MJ, and MCSD = 10⁻ M⊙ [sic] at three orbital distances of 25, 50, and 100 au.",
+    "legenda_pt": "Contraste entre o disco circumplanetário e a estrela na banda L', em magnitudes, conforme a inclinação do disco (10 a 60 graus), para os planetas a 50 au. Os triângulos marcam um mesmo modelo com o planeta a 25 au (amarelo), 50 au (magenta) e 100 au (ciano). Até 45 graus quase nada muda; a 60 graus a mediana piora cerca de 4 magnitudes e, no modelo de exemplo, a perda é forte com o planeta a 25 au, menor a 50 au e inferior a 1 magnitude a 100 au.",
+    "alt": "Diagrama de caixa para cinco inclinações, com triângulos nas cores amarela, magenta e ciano; a caixa de 60 graus fica bem acima das demais.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Fig. 11",
+    "pagina": 11,
+    "legenda_original": "Fig. 11: Simulated ERIS (blue) and METIS (orange) CPD-to-star contrasts for the 50 au cases, with the ERIS detection limit (dashed blue line) and the ideal contrasts (green) for comparison. The parameter setup for each simulation is detailed in Appendix A.",
+    "legenda_pt": "Contraste entre o disco circumplanetário e a estrela, em magnitudes, para cada uma das 24 simulações com o planeta a 50 au, nas bandas L', M', N1 e N2. Os triângulos verdes são os valores ideais; as estrelas azuis, os recuperados nas observações simuladas do ERIS; os hexágonos laranja, os do METIS. A linha tracejada é o limite de detecção do ERIS, e as faixas de fundo separam as três massas de planeta. O ERIS recupera quase todos os casos, enquanto o METIS perde alguns planetas de 0,25 massa de Júpiter nas bandas N.",
+    "alt": "Quatro painéis empilhados com triângulos verdes, estrelas azuis e hexágonos laranja ao longo de 24 índices de simulação, e uma linha tracejada azul no painel de cima.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Fig. B.1",
+    "pagina": 13,
+    "legenda_original": "Fig. B.1: Overview of simulated flux maps at different degrees of inclination (from left to right: 10°, 30°, 45°, and 60°) for the model with Mp = 1 MJ, rp = 100 au, Ṁp = 4 · 10⁻⁷ MJ yr⁻¹, MCPD = 10⁻⁴ MJ, and MCSD = 10⁻² M⊙ in the L' band at 3.58µm.",
+    "legenda_pt": "Mapas de fluxo na banda L' (3,58 µm) de um sistema com planeta de 1 massa de Júpiter a 100 au, visto com inclinações de 10, 30, 45 e 60 graus. As cores dão o brilho em Jy por segundo de arco quadrado, e os eixos, distâncias em au. Quanto mais inclinado o disco, mais material se interpõe na linha de visada e mais apagado fica o ponto do planeta, no alto de cada painel.",
+    "alt": "Quatro mapas do disco cada vez mais inclinado, de quase circular a uma elipse achatada, com um ponto tênue acima da estrela.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Fig. C.1",
+    "pagina": 14,
+    "legenda_original": "Fig. C.1. Contrast between the gap and the CPD (top row), and the CPD and the star (bottom row), grouped by planetary mass parameter (from left to right: 1MJ, 0.5MJ, and 0.25 MJ) for all simulations with the planet positioned at 25 au separation.",
+    "legenda_pt": "Contrastes agrupados pela massa do planeta, como na figura do caso de 50 au, mas para os planetas a 25 au. Tão perto da estrela, o disco circunstelar, mais denso, apaga a diferença entre a lacuna e o disco circumplanetário: os valores da fileira de cima são os mais baixos do estudo, sobretudo para planetas de 0,5 e 0,25 massa de Júpiter e nas bandas N.",
+    "alt": "Seis painéis de diagramas de caixa para planetas a 25 au, com caixas baixas na fileira de cima, exceto para 1 massa de Júpiter.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Fig. C.2",
+    "pagina": 14,
+    "legenda_original": "Fig. C.2. Contrast between the gap and the CPD (top row), and the CPD and the star (bottom row), grouped by planetary mass parameter (from left to right: 1MJ, 0.5MJ, and 0.25 MJ) for all simulations with the planet positioned at 100 au separation.",
+    "legenda_pt": "Contrastes agrupados pela massa do planeta para os planetas a 100 au. Na fileira de cima, o contraste entre a lacuna e o disco circumplanetário chega perto de 50 magnitudes em L' e passa de 30 em M' para planetas de 1 e 0,5 massa de Júpiter; para 0,25 massa de Júpiter os valores se espalham muito. A fileira de baixo mostra o contraste com a estrela.",
+    "alt": "Seis painéis de diagramas de caixa para planetas a 100 au, com caixas no topo da escala em L' e M'.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Fig. C.3",
+    "pagina": 15,
+    "legenda_original": "Fig. C.3. Box plots of the contrast values between the gap and the CPD (left column), and the CPD and the star (right column) for all simulations with the planet positioned at 25 au separation, grouped per row by parameter (from top to bottom: CPD mass, CSD mass, and accretion rate).",
+    "legenda_pt": "Efeito da massa do disco circumplanetário (linha de cima), da massa do disco circunstelar (linha do meio) e da taxa de acreção (linha de baixo) sobre os dois contrastes, em magnitudes, para os planetas a 25 au. As colunas da esquerda mostram o contraste entre lacuna e disco circumplanetário; as da direita, entre disco circumplanetário e estrela. A essa distância, a massa do disco circunstelar pesa mais do que em órbitas largas.",
+    "alt": "Grade de doze painéis de diagramas de caixa para planetas a 25 au.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Fig. C.4",
+    "pagina": 15,
+    "legenda_original": "Fig. C.4. Box plots of the contrast values between the gap and the CPD (left column), and the CPD and the star (right column) for all simulations with the planet positioned at 100 au separation, grouped per row by parameter (from top to bottom: CPD mass, CSD mass, and accretion rate).",
+    "legenda_pt": "A mesma comparação de parâmetros (massa do disco circumplanetário, massa do disco circunstelar e taxa de acreção, de cima para baixo) para os planetas a 100 au. O contraste entre lacuna e disco circumplanetário fica alto em L' e M' quase independentemente dos parâmetros; a taxa de acreção mais alta continua a reduzir o contraste com a estrela, nas colunas da direita.",
+    "alt": "Grade de doze painéis de diagramas de caixa para planetas a 100 au.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Fig. D.1",
+    "pagina": 16,
+    "legenda_original": "Fig. D.1. Calculated CPD-to-star contrasts in the 25 au cases, from simulated ERIS (blue) and METIS (orange) observations, compared to the ERIS detection limit (dashed blue line) and the ideal contrasts (green). The parameter setup for each simulation is detailed in Appendix A.",
+    "legenda_pt": "Contraste entre o disco circumplanetário e a estrela para as 24 simulações com o planeta a 25 au, com os mesmos símbolos da figura do caso de 50 au: triângulos verdes para os valores ideais, estrelas azuis para o ERIS, hexágonos laranja para o METIS e linha tracejada para o limite do ERIS. O ERIS só recupera o sinal em dois casos, ao passo que o METIS recupera a maioria e falha nos planetas mais leves com acreção baixa e disco massivo.",
+    "alt": "Quatro painéis empilhados para planetas a 25 au; só duas estrelas azuis aparecem no painel de cima.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Fig. D.2",
+    "pagina": 16,
+    "legenda_original": "Fig. D.2. Calculated CPD-to-star contrasts in the 100 au cases, from simulated ERIS (blue) and METIS (orange) observations, compared to the ERIS detection limit (dashed blue line) and the ideal contrasts (green). The parameter setup for each simulation is detailed in Appendix A.",
+    "legenda_pt": "Contraste entre o disco circumplanetário e a estrela para as 24 simulações com o planeta a 100 au, com os mesmos símbolos das figuras anteriores. Todos os valores recuperados pelo ERIS ficam abaixo da linha tracejada, seu limite de detecção, e o METIS recupera o sinal em todas as bandas.",
+    "alt": "Quatro painéis empilhados para planetas a 100 au, com estrelas azuis e hexágonos laranja em todos os índices.",
+    "credito": "Crédito: Hildebrandt, Fedele & Wolf (2026), Astronomy & Astrophysics · CC BY 4.0"
+  }
+]

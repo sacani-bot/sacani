@@ -1,0 +1,27 @@
+{
+  "titulo_original": "Intermittency in Solar Wind Turbulence Upstream of Mars: A Statistical Study based on MAVEN Observations",
+  "autores": [
+    "Inés Llorca",
+    "Norberto Romanelli",
+    "Nahuel Andrés"
+  ],
+  "instituicoes": [
+    "Universidad de Buenos Aires, Facultad de Ciencias Exactas y Naturales, Departamento de Física (Buenos Aires, Argentina)",
+    "CONICET – Universidad de Buenos Aires, Instituto de Física Interdisciplinaria y Aplicada (INFINA) (Buenos Aires, Argentina)",
+    "Department of Astronomy, University of Maryland (College Park, EUA)",
+    "Planetary Magnetospheres Laboratory, NASA Goddard Space Flight Center (Greenbelt, EUA)",
+    "Institut Franco-Argentin de Dynamique des Fluides pour l'Environnement (IFADyFE), Universidad de Buenos Aires/CONICET/CNRS (IRL 2027) (Buenos Aires, Argentina)"
+  ],
+  "veiculo": "preprint no arXiv (arXiv:2612.03616v1 [physics.plasm-ph], enviado em 2 de dezembro de 2026); o cabeçalho do PDF traz apenas \"Draft version December 3, 2026\" e \"Typeset using LATEX preprint style in AASTeX7.0.1\" (modelo das revistas da American Astronomical Society, o que não equivale a submissão) e não indica submissão nem aceite em periódico; a página do arXiv não tem campos Comments nem Journal reference — ainda sem revisão por pares",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.03616",
+  "arxiv": "2612.03616",
+  "url_principal": "https://arxiv.org/abs/2612.03616",
+  "url_astrobiology": "https://astrobiology.com/2026/12/05/intermittency-in-solar-wind-turbulence-upstream-of-mars-a-statistical-study-based-on-maven-observations/",
+  "licenca": "Licença não exclusiva de distribuição do arXiv 1.0 — direitos reservados aos autores (não é Creative Commons)",
+  "licenca_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "citacao_completa": "Llorca, I., Romanelli, N., & Andrés, N. (2026). Intermittency in Solar Wind Turbulence Upstream of Mars: A Statistical Study based on MAVEN Observations. Preprint no arXiv, arXiv:2612.03616v1 [physics.plasm-ph]. https://doi.org/10.48550/arXiv.2612.03616",
+  "n_paginas": 22,
+  "n_figuras": 6
+}

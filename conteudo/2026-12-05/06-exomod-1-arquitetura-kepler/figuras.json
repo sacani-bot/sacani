@@ -5,7 +5,7 @@
     "rotulo_original": "Figure 1",
     "pagina": 37,
     "legenda_original": "Fig. 1.— A corner plot of posteriors from the M_219 model. See Table 2 for the definition of parameters (1) to (6), their prior bounds, and the best-fit values obtained from MultiNest.",
-    "legenda_pt": "Gráfico de cantos com as distribuições a posteriori dos seis parâmetros livres do modelo-base M219 (multiplicidade de Poisson, fração de AMD igual a 1): na diagonal, o histograma de cada parâmetro; fora dela, as nuvens que mostram como cada par varia em conjunto. Os painéis de (1) a (6) correspondem a λpl, fH, σH, Pbreak, αP e βP, e a única correlação visível é a faixa inclinada entre a quebra de período (4) e o expoente αP (5).",
+    "legenda_pt": "Gráfico de cantos com as distribuições a posteriori dos seis parâmetros livres do modelo de base M219 (multiplicidade de Poisson, fração de AMD igual a 1): na diagonal, o histograma de cada parâmetro; fora dela, as nuvens que mostram como cada par varia em conjunto. Os painéis de (1) a (6) correspondem a λpl, fH, σH, Pbreak, αP e βP, e a correlação que os autores destacam é a faixa inclinada entre a quebra de período (4) e o expoente αP (5).",
     "alt": "Matriz triangular de gráficos em tons de cinza: seis histogramas na diagonal, numerados de 1 a 6, e quinze nuvens de pontos abaixo deles.",
     "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
   },
@@ -35,7 +35,7 @@
     "rotulo_original": "Figure 4",
     "pagina": 40,
     "legenda_original": "Fig. 4.— Marginalized best-fit M_obs from the M_219 model (red lines) is compared to marginalized D_kep (blue histograms and blue lines). The two columns of plots show the differential (left) and cumulative distribution functions (right). From top to bottom, the rows of plots show: the (1) radius partitioning (Q_R), (2) radius monotonicity (M_R), and (3) gap complexity (C) (Gilbert & Fabrycky 2020, He et al. 2020).",
-    "legenda_pt": "Três métricas de arquitetura no modelo M219 (vermelho) e no Kepler (azul-claro): partição de raios (eixo logarítmico), monotonicidade de raios (a linha vertical marca o zero) e complexidade de lacunas. As duas primeiras concordam; na terceira, o Kepler exibe muito mais sistemas com complexidade próxima de zero, isto é, com planetas espaçados de modo regular, do que o modelo-base consegue produzir.",
+    "legenda_pt": "Três métricas de arquitetura no modelo M219 (vermelho) e no Kepler (azul-claro): partição de raios (eixo logarítmico), monotonicidade de raios (a linha vertical marca o zero) e complexidade de lacunas. As duas primeiras concordam; na terceira, o Kepler exibe muito mais sistemas com complexidade próxima de zero, isto é, com planetas espaçados de modo regular, do que o modelo de base consegue produzir.",
     "alt": "Seis painéis em duas colunas; no par inferior, a curva acumulada azul-clara do Kepler sobe bem acima da curva vermelha do modelo em valores baixos de complexidade.",
     "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
   },
@@ -45,7 +45,7 @@
     "rotulo_original": "Figure 5",
     "pagina": 41,
     "legenda_original": "Fig. 5.— Marginalized best-fit observed multiplicity distributions (red lines) from M_220 (top panel), M_221 (middle) and M_222 (bottom) are compared to marginalized D_kep (blue histogram and blue lines). The two columns of plots show the differential (left) and cumulative distribution functions (right).",
-    "legenda_pt": "Número de planetas por multiplicidade observada nos outros três modelos-base, em vermelho, contra o Kepler, em azul-claro: M220 (Poisson, AMD em 30% do valor crítico), M221 (Zipf, 100%) e M222 (Zipf, 30%); contagens à esquerda, frações acumuladas à direita. O M220 gera menos planetas solitários do que o observado, e o M221 é o que melhor acompanha os dados.",
+    "legenda_pt": "Número de planetas por multiplicidade observada nos outros três modelos de base, em vermelho, contra o Kepler, em azul-claro: M220 (Poisson, AMD em 30% do valor crítico), M221 (Zipf, 100%) e M222 (Zipf, 30%); contagens à esquerda, frações acumuladas à direita. O M220 gera menos planetas solitários do que o observado, e o M221 é o que melhor acompanha os dados.",
     "alt": "Três fileiras de painéis rotuladas 220, 221 e 222, cada uma com um histograma em degraus decrescentes e uma curva acumulada em escada.",
     "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
   },
@@ -65,7 +65,7 @@
     "rotulo_original": "Figure 7",
     "pagina": 43,
     "legenda_original": "Fig. 7.— A corner plot of posteriors from the M_221 model. See Table 5 for the definition of parameters (1) to (6), their prior bounds, and the best-fit values obtained from MultiNest.",
-    "legenda_pt": "Gráfico de cantos do modelo-base M221, em que o número de planetas por sistema segue uma lei de Zipf e a fração de AMD vale 1. O parâmetro (1) passa a ser o expoente βzipf, que o ajuste situa em torno de −0,76; os demais, de (2) a (6), são fH, σH, Pbreak, αP e βP, com a mesma correlação entre (4) e (5) vista no M219.",
+    "legenda_pt": "Gráfico de cantos do modelo de base M221, em que o número de planetas por sistema segue uma lei de Zipf e a fração de AMD vale 1. O parâmetro (1) passa a ser o expoente βzipf, que o ajuste situa em torno de −0,76; os demais, de (2) a (6), são fH, σH, Pbreak, αP e βP, com a mesma correlação entre (4) e (5) vista no M219.",
     "alt": "Matriz triangular em tons de cinza com seis histogramas numerados na diagonal e nuvens de pontos nos painéis inferiores.",
     "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
   },
@@ -75,7 +75,7 @@
     "rotulo_original": "Figure 8",
     "pagina": 44,
     "legenda_original": "Fig. 8.— A corner plot of posteriors from the M_228 model. See Table 7 for the definition of parameters (1) to (7), their prior bounds, and the best-fit values obtained from MultiNest.",
-    "legenda_pt": "Gráfico de cantos do modelo auxiliar M228, o preferido pelos autores, agora com sete parâmetros livres. O sétimo, no canto inferior direito, é a fração do AMD crítico distribuída entre os planetas (fAMD), que só pode ser medida quando a complexidade de lacunas entra no ajuste e se concentra em torno de 0,62.",
+    "legenda_pt": "Gráfico de cantos do modelo auxiliar M228, o preferido pelos autores, agora com sete parâmetros livres. O sétimo, no canto inferior direito, é a fração do AMD crítico distribuída entre os planetas (fAMD), que se concentra em torno de 0,62 e só pode ser medida quando a complexidade de lacunas entra no ajuste.",
     "alt": "Matriz triangular em tons de cinza com sete histogramas numerados de 1 a 7 na diagonal e vinte e uma nuvens de pontos.",
     "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
   },
@@ -105,7 +105,7 @@
     "rotulo_original": "Figure 11",
     "pagina": 47,
     "legenda_original": "Fig. 11.— Marginalized best-fit M_obs from the M_228 model (m* = 4.5, red lines) is compared to marginalized D_kep (blue histograms and blue lines). The two columns of plots show the differential (left) and cumulative distribution functions (right). From top to bottom, the rows of plots show: the (1) radius monotonicity M_R for all Kepler systems (Gilbert & Fabrycky 2020, He et al. 2020), (2) M_R for systems with R_1 < 2 R⊕, and (3) M_R for systems with R_1 > 2 R⊕. The green lines in rows (2) and (3) are plotted for reference: the M_R distribution for R_1 > 2 R⊕ in (2) and R_1 > 2 R⊕ in (3).",
-    "legenda_pt": "Monotonicidade de raios no M228 (vermelho) e no Kepler (azul-claro) para todos os sistemas (topo), para aqueles cujo planeta mais interno tem menos de 2 raios terrestres (meio) e mais de 2 (base); a linha vertical marca o zero e as curvas verdes trazem o outro grupo para comparação. Sistemas com planeta interno pequeno pendem para valores positivos, ou seja, planetas maiores mais longe da estrela.",
+    "legenda_pt": "Monotonicidade de raios no M228 (vermelho) e no Kepler (azul-claro) para todos os sistemas (topo), para aqueles cujo planeta mais interno tem menos de 2 raios terrestres (meio) e mais de 2 (base); a linha vertical marca o zero e as curvas verdes trazem o outro grupo para comparação. Sistemas com planeta interno pequeno pendem para valores positivos, ou seja, têm planetas maiores mais longe da estrela.",
     "alt": "Seis painéis em três fileiras rotuladas all radii, R1 < 2 R⊕ e R1 > 2 R⊕, com histogramas em torno de zero e curvas acumuladas em forma de S.",
     "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
   },
@@ -135,7 +135,7 @@
     "rotulo_original": "Figure 14",
     "pagina": 50,
     "legenda_original": "Fig. 14.— Marginalized best-fit M_int from the M_228 (Poisson, red lines) and M_235 (Zipfian, blue lines) models. The two columns of plots show the differential (left) and cumulative distribution functions (right). From top to bottom, the rows of plots show: the (1) radius partitioning (Q_R), (2) radius monotonicity (M_R), and (3) gap complexity (C) (Gilbert & Fabrycky 2020, He et al. 2020).",
-    "legenda_pt": "Partição de raios, monotonicidade de raios e complexidade de lacunas intrínsecas nos modelos M228 (vermelho) e M235 (azul). A monotonicidade já nasce deslocada para valores positivos, e o modelo de Zipf concentra ainda mais sistemas em complexidades muito baixas por conter mais sistemas com cinco ou mais planetas.",
+    "legenda_pt": "Partição de raios, monotonicidade de raios e complexidade de lacunas intrínsecas nos modelos M228 (vermelho) e M235 (azul). A monotonicidade já nasce deslocada para valores positivos, e o modelo de Zipf concentra ainda mais sistemas em complexidades muito baixas por conter mais arranjos com cinco ou mais planetas.",
     "alt": "Seis painéis em duas colunas com degraus vermelhos e azuis; no par inferior, a curva acumulada azul sobe mais depressa que a vermelha.",
     "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
   }

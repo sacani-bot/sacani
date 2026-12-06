@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "EXOPLANETAS",
+    "TELESCÓPIO ESPACIAL KEPLER",
+    "MISSÃO KEPLER",
+    "NASA",
+    "VARIAÇÕES DO TEMPO DE TRÂNSITO",
+    "TTV",
+    "EXOMOD",
+    "MÉTODO DE TRÂNSITO",
+    "FOTOMETRIA",
+    "SISTEMAS MULTIPLANETÁRIOS",
+    "PLANETAS OCULTOS",
+    "RESSONÂNCIA ORBITAL",
+    "RESSONÂNCIA 3:2",
+    "ARQUITETURA ORBITAL",
+    "DICOTOMIA DO KEPLER",
+    "FORMAÇÃO PLANETÁRIA",
+    "MIGRAÇÃO PLANETÁRIA",
+    "MODELO POPULACIONAL",
+    "SIMULAÇÃO DE N CORPOS",
+    "LIMITE DE NYQUIST",
+    "MANCHAS ESTELARES",
+    "EXOLUAS",
+    "CATÁLOGO DR25",
+    "KEPLER-9",
+    "DAVID NESVORNÝ",
+    "DAVID KIPPING",
+    "SOUTHWEST RESEARCH INSTITUTE",
+    "MIT",
+    "THE ASTROPHYSICAL JOURNAL",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 E se o planeta que parece sozinho estiver avisando, pelo relógio dos trânsitos, que tem vizinhos escondidos?",
+    "manchete": "🚨 RELÓGIO DOS PLANETAS DO KEPLER ENTREGA VIZINHOS OCULTOS, MAS A MAIORIA DOS SINAIS RÁPIDOS TEM ORIGEM DESCONHECIDA 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como atrasos e adiantamentos nos trânsitos, as chamadas TTVs, denunciam planetas que não passam na frente da estrela, e como o modelo ExoMOD previu esses desvios para os sistemas do telescópio Kepler.",
+      "⚠️ O resultado tem duas faces: 66% dos sinais de mais de 10 minutos oscilam em menos de dez órbitas, onde a gravidade entre planetas produziria só 12%. A maioria deles deve ter outra origem, ainda não identificada.",
+      "🪐 Já os sinais lentos indicam que planetas vistos sozinhos têm vizinhos invisíveis e que cerca de 10% dos sistemas mais populosos se formaram e sobreviveram perto da ressonância 3:2. 🚀"
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#Kepler",
+      "#TTV",
+      "#ExoMOD",
+      "#PlanetasOcultos",
+      "#RessonânciaOrbital",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Telescópio Kepler: 'relógio' de planetas acusa vizinhos ocultos, diz estudo",
+    "alternativos": [
+      "Planetas 'solitários' do Kepler têm companhia invisível, aponta estudo",
+      "Kepler: maior parte dos atrasos rápidos em trânsitos não vem de planetas"
+    ],
+    "linha_fina": "Modelo ExoMOD mostra que 66% dos desvios de horário de mais de 10 minutos são rápidos e, na maioria, não vêm da gravidade de vizinhos, enquanto os sinais lentos indicam companheiros invisíveis e cerca de 10% dos sistemas mais populosos perto da ressonância 3:2.",
+    "meta_descricao": "Atrasos nos trânsitos do telescópio Kepler indicam planetas ocultos, mas 66% dos sinais são rápidos e a maioria deles tem outra origem, aponta estudo.",
+    "slug": "telescopio-kepler-relogio-planetas-vizinhos-ocultos-ttv",
+    "palavra_chave": "telescópio Kepler",
+    "secundarias": [
+      "variações do tempo de trânsito",
+      "planetas ocultos",
+      "ressonância orbital",
+      "exoplanetas"
+    ],
+    "contagem_palavras": 848,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Sistema planetário visto quase de perfil a partir do espaço: um planeta pequeno e escuro cruza o disco amarelo-claro de uma estrela parecida com o Sol, enquanto um segundo planeta, em órbita levemente inclinada, passa pouco acima da borda do disco sem cruzá-lo, contra um fundo de estrelas da Via Láctea.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "O telescópio espacial Kepler em órbita ao redor do Sol, com os painéis solares iluminados e o tubo do fotômetro apontado para um campo denso de estrelas da Via Láctea, na direção das constelações do Cisne e da Lira.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Sistema compacto de cinco planetas, com tamanhos entre o da Terra e o de Netuno, em órbitas quase circulares e regularmente espaçadas ao redor de uma estrela amarelada, visto de cima em perspectiva oblíqua, com dois planetas vizinhos alinhados do mesmo lado da estrela para sugerir a ressonância 3:2.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

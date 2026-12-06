@@ -1,0 +1,56 @@
+{
+  "cartola": "ASTROQUÍMICA · NUVENS MOLECULARES",
+  "titulo": "Experimento mostra como um átomo de carbono transforma anel de cinco membros em radical fenila",
+  "linha_fina": "Estudada colisão a colisão por pesquisadores do Havaí e da Flórida, a reação não tem barreira de energia e, segundo os cálculos, pode ocorrer a −263 °C, nas nuvens interestelares em que a origem das moléculas aromáticas segue sem explicação",
+  "chamada_redes": "🧪 Um átomo de carbono solto encontra um anel de cinco carbonos e, em trilionésimos de segundo, nasce o radical fenila, peça-chave no crescimento das moléculas aromáticas do espaço.\n🌌 Feixes moleculares cruzados no Havaí e cálculos quânticos indicam que a reação não tem barreira de energia e pode funcionar mesmo a 10 K (−263 °C), no escuro das nuvens moleculares.\n🔬 Entenda a \"edição de esqueleto\" feita pelo carbono atômico e o que ainda falta provar.\n#Astroquímica #MeioInterestelar #Astrochemistry #PAHs #SpaceToday",
+  "tags_blog": [
+    "astroquímica",
+    "radical fenila",
+    "carbono atômico",
+    "ciclopentadieno",
+    "hidrocarbonetos aromáticos policíclicos",
+    "HAPs",
+    "PAHs",
+    "moléculas aromáticas",
+    "nuvens moleculares",
+    "meio interestelar",
+    "TMC-1",
+    "expansão de anel",
+    "edição de esqueleto",
+    "reação sem barreira",
+    "feixes moleculares cruzados",
+    "espectrometria de massas",
+    "superfície de energia potencial",
+    "teoria RRKM",
+    "química quântica",
+    "benzeno",
+    "naftaleno",
+    "mecanismo HAVA",
+    "fulerenos",
+    "coranuleno",
+    "química do espaço",
+    "astrobiologia",
+    "Universidade do Havaí",
+    "Florida International University",
+    "Ralf Kaiser",
+    "Journal of Physical Chemistry Letters"
+  ],
+  "estimativa_palavras": 6099,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "González, D.; Hartwig, A. G.; Metya, S.; Medvedkov, I. A.; Goettl, S. J.; Mebel, A. M.; Kaiser, R. I. (2026). Barrierless Gas-Phase Formation of the Phenyl Radical (C6H5, X2A1) via Atomic Carbon Induced Ring Expansion–A Versatile Framework to Hückel Aromatic Aryl Radicals in Molecular Clouds. The Journal of Physical Chemistry Letters, 17, 12367–12375",
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03038",
+      "doi": "10.1021/acs.jpclett.6c03038"
+    },
+    {
+      "titulo": "Material suplementar (Supporting Information) do mesmo artigo (PDF, 29 páginas: Figuras S1 e S2, Tabelas S1 a S4), usado para conferir espectros, constantes RRKM e a superfície de energia potencial completa",
+      "url": "https://pubs.acs.org/doi/10.1021/acs.jpclett.6c03038",
+      "doi": "10.1021/acs.jpclett.6c03038"
+    },
+    {
+      "titulo": "Astrobiology.com (Keith Cowing), 5 de dezembro de 2026: post de origem, que reproduz o resumo do artigo",
+      "url": "https://astrobiology.com/2026/12/05/barrierless-gas-phase-formation-of-the-phenyl-radical-c6h5-x2a1-via-atomic-carbon-induced-ring-expansion-a-versatile-framework-to-huckel-aromatic-aryl-radicals-in-molecular-clouds/"
+    }
+  ]
+}

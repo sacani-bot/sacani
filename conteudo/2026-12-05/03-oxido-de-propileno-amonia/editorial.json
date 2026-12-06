@@ -1,0 +1,70 @@
+{
+  "cartola": "ASTROQUÍMICA · QUIRALIDADE",
+  "titulo": "Amônia pode explicar a primeira molécula quiral encontrada no espaço interestelar",
+  "linha_fina": "Experimento na Universidade de Maryland mede a reação que devolve um elétron ao cátion de óxido de propileno e levanta a hipótese de que outras moléculas com “mão” existam no espaço na forma de íons",
+  "chamada_redes": "🧪 Como a primeira molécula “com mão” achada no espaço chegou a existir em Sagitário B2?\nNum laboratório da Universidade de Maryland, íons de óxido de propileno presos numa armadilha receberam de volta o elétron que lhes faltava. Quem cedeu foi a amônia. ⚛️\nA reação é milhares de vezes mais lenta do que a teoria previa, mas a amônia é abundante perto do centro da Via Láctea. 🌌\nA hipótese que sai daí: outras moléculas quirais ligadas às teorias de origem da vida podem existir no espaço como íons.\n#Astroquímica #Quiralidade #OrigemDaVida #Astrochemistry #SagittariusB2",
+  "tags_blog": [
+    "astroquímica",
+    "quiralidade",
+    "moléculas quirais",
+    "óxido de propileno",
+    "amônia",
+    "Sagitário B2",
+    "meio interestelar",
+    "nuvens moleculares",
+    "transferência de carga",
+    "armadilha de íons",
+    "espectrometria de massas",
+    "energia de ionização",
+    "química íon-molécula",
+    "origem da vida",
+    "homoquiralidade",
+    "aminoácidos",
+    "alanina",
+    "centro da Via Láctea",
+    "radioastronomia",
+    "Universidade de Maryland",
+    "Leah Dodson",
+    "coeficiente de taxa",
+    "teoria de captura",
+    "hidrocarbonetos policíclicos aromáticos",
+    "cátions",
+    "meteorito Murchison",
+    "Louis Pasteur",
+    "astrobiologia",
+    "química do espaço",
+    "moléculas orgânicas no espaço"
+  ],
+  "estimativa_palavras": 5729,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Maheshwari, S.; Kisuryna, D.; Dodson, L. G. (2026). Charge Transfer from Ammonia Neutralizes Propylene Oxide Cations: Implications for the Astrochemistry of Chiral Molecules. The Journal of Physical Chemistry Letters (versão publicada)",
+      "url": "https://doi.org/10.1021/acs.jpclett.6c02696"
+    },
+    {
+      "titulo": "Preprint do mesmo artigo no arXiv, arXiv:2606.23890v1, de 22 de junho de 2026 (texto integral lido para a reportagem e origem das figuras; licença CC BY 4.0)",
+      "url": "https://arxiv.org/abs/2606.23890"
+    },
+    {
+      "titulo": "Astrobiology.com, 5 de dezembro de 2026: Charge Transfer from Ammonia Neutralizes Propylene Oxide Cations: Implications for the Astrochemistry of Chiral Molecules (post de origem, com o resumo da versão publicada)",
+      "url": "https://astrobiology.com/2026/12/05/charge-transfer-from-ammonia-neutralizes-propylene-oxide-cations-implications-for-the-astrochemistry-of-chiral-molecules-2/"
+    },
+    {
+      "titulo": "Contexto (referência 14 do artigo, não relida para esta matéria): McGuire, B. A. et al. (2016). Discovery of the interstellar chiral molecule propylene oxide (CH3CHCH2O). Science 352, 1449–1452",
+      "url": "https://doi.org/10.1126/science.aae0328"
+    },
+    {
+      "titulo": "Contexto (referência 18 do artigo, não relida para esta matéria): Cheung, A. C. et al. (1968). Detection of NH3 molecules in the Interstellar Medium by their Microwave Emission. Physical Review Letters 21, 1701–1705",
+      "url": "https://doi.org/10.1103/PhysRevLett.21.1701"
+    },
+    {
+      "titulo": "Contexto (referência 1 do artigo, não relida para esta matéria): Kvenvolden, K. et al. (1970). Evidence for Extraterrestrial Amino-acids and Hydrocarbons in the Murchison Meteorite. Nature 228, 923–926",
+      "url": "https://doi.org/10.1038/228923a0"
+    },
+    {
+      "titulo": "Contexto (não citado no artigo; resumo e texto do preprint arXiv:2606.03313 conferidos na checagem): Jiménez-Serra, I. et al. (2026). Detection of a four-carbon sugar in interstellar space. Nature Astronomy",
+      "url": "https://doi.org/10.1038/s41550-026-02905-7"
+    }
+  ]
+}

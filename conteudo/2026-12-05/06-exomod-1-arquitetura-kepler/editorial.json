@@ -1,0 +1,50 @@
+{
+  "cartola": "EXOPLANETAS · KEPLER",
+  "titulo": "Modelo recria o catálogo do Kepler e estima 2,4 planetas por estrela como o Sol em órbitas de até 300 dias",
+  "linha_fina": "Descrito em artigo aceito pelo The Astrophysical Journal, o ExoMOD simula o que o telescópio veria em milhões de estrelas e indica que de 60% a 85% dos planetas detectados sozinhos têm irmãos ocultos; os sistemas mais povoados podem guardar a memória de como se formaram",
+  "chamada_redes": "🔭 No recorte de um novo estudo, o telescópio Kepler registrou 2.761 planetas em 107.983 estrelas parecidas com o Sol. Quantos ficaram de fora?\n🪐 O modelo ExoMOD recria o catálogo no computador e estima 2,4 planetas por estrela, em média, com órbitas de 3 a 300 dias.\n👀 De 60% a 85% dos planetas vistos sozinhos teriam irmãos que o telescópio não enxergou.\n🎼 E os sistemas mais povoados podem guardar a memória de como se formaram. Leia a reportagem completa.\n#Exoplanetas #Kepler #Astronomia #Exoplanets #SpaceToday",
+  "tags_blog": [
+    "exoplanetas",
+    "telescópio espacial Kepler",
+    "ExoMOD",
+    "sistemas multiplanetários",
+    "arquitetura orbital",
+    "método de trânsito",
+    "modelo populacional",
+    "modelagem direta",
+    "multiplicidade planetária",
+    "planetas ocultos",
+    "ocorrência de planetas",
+    "eta-Terra",
+    "zona habitável",
+    "complexidade de lacunas",
+    "ressonância orbital",
+    "déficit de momento angular",
+    "raio de Hill",
+    "ervilhas na vagem",
+    "monotonicidade de raios",
+    "formação planetária",
+    "migração planetária",
+    "inferência bayesiana",
+    "amostragem aninhada",
+    "distribuição de Poisson",
+    "lei de Zipf",
+    "catálogo DR25",
+    "anãs FGK",
+    "Kepler-102",
+    "David Nesvorný",
+    "astronomia"
+  ],
+  "estimativa_palavras": 6405,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Nesvorný, D.; Yahalomi, D. A.; Kipping, D.; Beaugé, C. (2026). ExoMOD I. A Forward Model for the Orbital Architecture of Kepler Multi-Planet Systems. The Astrophysical Journal, aceito, no prelo; preprint arXiv:2608.28548 [astro-ph.EP], versão v1 de 28 de agosto de 2026 (PDF integral, 50 páginas e 14 figuras; DOI do preprint no arXiv: 10.48550/arXiv.2608.28548; sem DOI, volume ou páginas da revista conhecidos na apuração de 6 de dezembro de 2026)",
+      "url": "https://arxiv.org/abs/2608.28548"
+    },
+    {
+      "titulo": "Astrobiology.com (Keith Cowing), 5 de dezembro de 2026: post de origem, que reproduz o resumo do artigo",
+      "url": "https://astrobiology.com/2026/12/05/exomod-i-a-forward-model-for-the-orbital-architecture-of-kepler-multi-planet-systems/"
+    }
+  ]
+}

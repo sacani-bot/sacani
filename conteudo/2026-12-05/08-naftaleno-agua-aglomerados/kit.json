@@ -1,0 +1,94 @@
+{
+  "tags_maiusculas": [
+    "ASTROQUÍMICA",
+    "NAFTALENO",
+    "NAFTALINA",
+    "ÁGUA",
+    "AGLOMERADOS MOLECULARES",
+    "CLUSTERS",
+    "NÚMERO MÁGICO",
+    "TETRÂMERO DE ÁGUA",
+    "HIDROCARBONETOS POLICÍCLICOS AROMÁTICOS",
+    "HPAS",
+    "PAHS",
+    "NANOGOTAS DE HÉLIO",
+    "ZERO ABSOLUTO",
+    "EXPANSÃO SUPERSÔNICA",
+    "ESPECTROMETRIA DE MASSA",
+    "TOFFY2",
+    "APARATO CLUB",
+    "UNIVERSIDADE DE INNSBRUCK",
+    "INSTITUTO HEYROVSKÝ",
+    "ACADEMIA DE CIÊNCIAS DA REPÚBLICA TCHECA",
+    "QUÍMICA QUÂNTICA",
+    "PONTES DE HIDROGÊNIO",
+    "GELO INTERESTELAR",
+    "NUVENS MOLECULARES",
+    "MEIO INTERESTELAR",
+    "TMC-1",
+    "QUÍMICA ATMOSFÉRICA",
+    "AEROSSÓIS",
+    "JOURNAL OF PHYSICAL CHEMISTRY A",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🧪 O que acontece quando a molécula da naftalina encontra a água, uma molécula de cada vez, a um passo do zero absoluto?",
+    "manchete": "🚨 QUATRO MOLÉCULAS DE ÁGUA: O 'NÚMERO MÁGICO' DO NAFTALENO SE REPETE EM DOIS LABORATÓRIOS 🚨",
+    "paragrafos": [
+      "🔬 O vídeo mostra como equipes de Innsbruck e Praga fabricaram aglomerados de naftaleno e água por quatro rotas, de gotas de hélio a 0,4 K a jatos de argônio aquecido. O resultado se repete: quatro moléculas de água.",
+      "💧 Cálculos de química quântica ajudam a explicar: as águas se juntam em roda sobre o naftaleno, e arrancar uma delas do grupo de quatro custa mais energia do que do grupo de cinco.",
+      "❄️ Você também vai ver o teste que não deu sinal: o naftaleno quase não aderiu a nanopartículas de gelo, dado que interessa à astroquímica. E a ressalva: aglomerados de laboratório não são grãos interestelares. 🚀"
+    ],
+    "hashtags": [
+      "#Astroquímica",
+      "#Naftaleno",
+      "#NúmeroMágico",
+      "#Água",
+      "#HPAs",
+      "#PAHs",
+      "#MeioInterestelar",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Naftaleno prefere 'roda' de quatro moléculas de água, aponta estudo",
+    "alternativos": [
+      "Quatro moléculas de água: o 'número mágico' do naftaleno em laboratório",
+      "Naftaleno quase não adere a nanopartículas de gelo, indica experimento"
+    ],
+    "linha_fina": "Gotas de hélio a 0,4 K em Innsbruck e feixes de gás aquecido em Praga chegam ao mesmo arranjo, e um teste com nanopartículas de gelo indica que a molécula da naftalina adere muito mal a elas.",
+    "meta_descricao": "Naftaleno e água formam aglomerados com quatro moléculas de água em gotas de hélio a 0,4 K e em jatos de gás, mostram laboratórios de Innsbruck e Praga.",
+    "slug": "naftaleno-agua-numero-magico-quatro-moleculas",
+    "palavra_chave": "naftaleno",
+    "secundarias": [
+      "número mágico",
+      "hidrocarbonetos policíclicos aromáticos",
+      "nanogotas de hélio",
+      "astroquímica"
+    ],
+    "contagem_palavras": 849,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, modelo de bolas e varetas de uma molécula de naftaleno, com dois anéis hexagonais de carbono cinza-escuro e oito hidrogênios brancos nas bordas, sobre a qual flutua um anel de quatro moléculas de água (oxigênio vermelho, hidrogênio branco) ligadas por pontes de hidrogênio tracejadas, diante de uma nuvem molecular escura, com poeira marrom e estrelas tênues ao fundo.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, interior de uma câmara de vácuo de aço inoxidável vista em corte, com um bocal metálico frio à esquerda do qual sai uma fileira de gotículas esféricas e translúcidas de hélio líquido, de brilho azulado, que atravessam duas pequenas células de vapor e carregam em seu interior moléculas de naftaleno e de água em bolas e varetas, em representação fora de escala.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma nanopartícula de gelo de água, agregado irregular de algumas centenas de moléculas em tons de branco e azul-claro, suspensa no vácuo escuro de uma câmara de laboratório, enquanto moléculas de naftaleno de dois anéis passam ao redor e seguem adiante sem se fixar à superfície.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

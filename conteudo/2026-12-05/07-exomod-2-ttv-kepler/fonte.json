@@ -1,0 +1,33 @@
+{
+  "titulo_original": "ExoMOD II. A Statistical Model of Transit Timing Variations in Kepler Multi-Planet Systems",
+  "autores": [
+    "David Nesvorný",
+    "Daniel A. Yahalomi",
+    "David Kipping",
+    "Cristian Beaugé",
+    "Sarah C. Millholland"
+  ],
+  "instituicoes": [
+    "Solar System Science & Exploration Division, Southwest Research Institute (SwRI), Boulder, Colorado, EUA",
+    "MIT Kavli Institute for Astrophysics and Space Research, Massachusetts Institute of Technology, Cambridge, Massachusetts, EUA",
+    "Department of Astronomy, Columbia University, Nova York, EUA",
+    "Instituto de Astronomía Teórica y Experimental (IATE), Observatorio Astronómico, Universidad Nacional de Córdoba, Córdoba, Argentina",
+    "Department of Physics, Massachusetts Institute of Technology, Cambridge, Massachusetts, EUA"
+  ],
+  "veiculo": "The Astrophysical Journal (no prelo); preprint no arXiv [astro-ph.EP]",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "",
+  "arxiv": "2608.28550",
+  "url_principal": "https://arxiv.org/abs/2608.28550",
+  "url_astrobiology": "https://astrobiology.com/2026/12/05/exomod-ii-a-statistical-model-of-transit-timing-variations-in-kepler-multi-planet-systems/",
+  "licenca": "Licença não exclusiva de distribuição do arXiv (arXiv.org perpetual, non-exclusive license 1.0); direitos reservados aos autores; não é Creative Commons",
+  "licenca_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "citacao_completa": "Nesvorný, D., Yahalomi, D. A., Kipping, D., Beaugé, C., & Millholland, S. C. (2026). ExoMOD II. A Statistical Model of Transit Timing Variations in Kepler Multi-Planet Systems. The Astrophysical Journal (no prelo). arXiv:2608.28550",
+  "n_paginas": 38,
+  "n_figuras": 13,
+  "doi_arxiv": "10.48550/arXiv.2608.28550",
+  "data_submissao_arxiv": "2026-08-28",
+  "data_post_astrobiology": "2026-12-05",
+  "observacoes": "Status conforme o comentário do arXiv: 'ApJ, in press'. Não há volume, páginas nem DOI do periódico; o campo doi fica vazio de propósito (doi_arxiv é o DOI do próprio preprint, não da revista). Grafias dos autores conferidas na página 1 do PDF (Nesvorný e Beaugé com acento; os metadados do arXiv trazem as formas sem acento). Parte II de uma dupla; a Parte I é arXiv:2608.28548."
+}
