@@ -1,0 +1,102 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Fig. 1 | Osuga Valles. A A false-color image of the Osuga Valles system (from HRSC image H0533_IHS). Black boxes outline the locations of B–D. See inset at the upper left for location on Mars (elevation range –5900 to +21,000 m). B The chaotic terrains at the system’s origin (THEMIS Day IR with MOLA DTM, elevation range –800 to +1,700 m). C The Osuga outflow channels (CTX mosaic with HRSC H0533DA4 DTM, elevation range –1100 to +1500 m). D The Osuga terminal cavi (CTX mosaic with HRSC H0533DA4 DTM, elevation range –2800 to +700 m). In panels B–D, warm and cool colors denote high and low elevations, respectively.",
+    "legenda_pt": "O sistema Osuga Valles visto de órbita, perto da borda leste de Valles Marineris. No painel A, imagem em falsa cor da câmera HRSC, da sonda Mars Express, com um mapa de localização no canto superior esquerdo; os retângulos pretos marcam os três trechos ampliados embaixo. B mostra os terrenos caóticos onde as enxurradas nasceram; C, os canais de escoamento escavados pela água; D, as depressões terminais, as cavi, onde o sistema acaba. Nos painéis B a D, cores quentes indicam terreno alto e cores frias, terreno baixo; o fundo das cavi fica 2.800 metros abaixo do nível de referência.",
+    "alt": "Imagem orbital de uma planície com crateras, canais entrelaçados e um grupo de depressões, com três retângulos pretos; abaixo, três recortes de relevo em cores do vermelho ao verde-claro.",
+    "credito": "Crédito: Naor et al. (2026), Communications Earth & Environment · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Fig. 2 | Study site and geologic setting. A Two regional geologic structures overlap in the study site: LB denotes the proposed ringed-ridge remnants of Ladon Basin, and VM denotes the proposed extended fracture and fault system of Valles Marineris. The background is MOLA hill-shaded DTM. B The effect of the regional geologic structures at the study site. Numbers 1, 2, and 3 mark three distinct topographic stairs in (B–D). Valley networks that dissipate at the basin on the lower stair are delineated. The thick black line is the zero-elevation contour, which closely follows the boundaries of the lower basin, here proposed to be an ancient sedimentary basin (unmarked at Osuga and Tigre Valles due to local destruction in those regions). Background is MOLA DTM overlying THEMIS Day IR. The color bar for the area enclosed within the cavi is in the legend. TV: chaotic terrain at the termini of Tigre Valles. AC: collapse and surface destruction extending south from Aurorae Chaos. C A MOLA-based elevation profile (~25 times vertically exaggerated) across the three topographic stairs (profile track is shown in (B). D A perspective view of Osuga’s three segments and their transition through LB ringed ridges along VM-associated features. Background is MOLA DTM overlying THEMIS Day IR with elevation color-coded as in panel B, three times vertically exaggerated. E A morphological map of a valley network channel that is cut by Osuga Cavi. Background is CTX underlying HRSC DTM.",
+    "legenda_pt": "O cenário geológico. Em A, duas estruturas regionais se cruzam na área de estudo: os anéis da antiga bacia de impacto Ladon (LB, círculos tracejados) e o sistema de fraturas ligado a Valles Marineris (VM). Em B e D, os números 1, 2 e 3 marcam três degraus topográficos que descem para leste; as linhas azuis são redes de vales antigas que se apagam no degrau mais baixo, e a linha preta grossa, a curva de elevação zero, contorna a bacia sedimentar proposta. C traz o perfil de elevação dos degraus; E, um vale em terraços cortado pelas cavi.",
+    "alt": "Cinco painéis: dois mapas de relevo em marrom e amarelo com círculos tracejados e linhas pretas, um perfil de elevação, uma vista em perspectiva com depressão colorida e um mapa de detalhe, além de legenda.",
+    "credito": "Crédito: Naor et al. (2026), Communications Earth & Environment · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 3,
+    "legenda_original": "Fig. 3 | Geologic map of Osuga Valles’ region. Unmapped areas are terrains beyond the lower stair’s drainage basin. Unit names starting with AH, H and HN are of inferred Hesperian-Amazonian, Hesperian, and Noachian-Hesperian age, respectively.",
+    "legenda_pt": "Mapa geológico da região de Osuga Valles. Cada cor é uma unidade: em azul e verde-água, as duas gerações de canais das enxurradas; em verde-claro e oliva, os terrenos caóticos, que aparecem tanto na origem do sistema quanto na área das cavi; em marrom-avermelhado, o terreno alto erodido; em bege, o terreno baixo de deposição, interpretado como bacia sedimentar antiga; em azul-claro, pequenos vales. As linhas pretas são lineamentos de extensão e de contração. Siglas iniciadas por AH indicam idade hesperiano-amazônica e por HN, noachiano-hesperiana; as áreas em branco ficaram fora do mapeamento.",
+    "alt": "Mapa geológico sobre relevo sombreado, com manchas marrom-avermelhadas, bege, verde-água, azuis, amarelas e oliva, linhas pretas, crateras circulares e legenda de unidades à esquerda.",
+    "credito": "Crédito: Naor et al. (2026), Communications Earth & Environment · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 4,
+    "legenda_original": "Fig. 4 | Morphology and topography of flood-related features. A Morphological map of color-coded flood events. Fluvial units are numbered 1-15 from old to young with 15 being the youngest flow. The background is a CTX mosaic. In (B–D) the CTX images are overlain by HRSC DTMs. B Two separate chaotic terrains at the system’s head (elevation range 0 to +1300 m). The association implies that the larger channel sourced from the southern chaotic terrain (label 1) postdates the outflow from the western chaotic terrain (label 2). C Smaller channels are cut by larger channels, suggesting higher-discharge outflow events that postdate earlier, lower-discharge events (elevation range –500 to +400 m). D Shallow channels on the upper plateau (label 3) are disconnected from the cavi (elevation range –2700 to +300 m). The larger channels merge in a cataract (label 4). The merged channel downcuts the primary cavus floor but is cut by the internal nested cavus (label 5). E Fluvial morphologies are observed on top of remnant collapsed blocks within the cavi (elevation range –1500 to –900 m). They are interpreted to be parts of an alluvial fan that may be associated with the sinusoidal upper channels that seem to predate the collapse.",
+    "legenda_pt": "A cronologia das enxurradas, lida no relevo. No painel A, os canais aparecem coloridos por evento, numerados de 1, o mais antigo, a 15, o mais recente, em tons que vão do azulado ao verde, sobre um mosaico da câmera CTX. Os detalhes mostram: B, os dois terrenos caóticos de origem; C, canais pequenos cortados por canais maiores, sinal de cheias posteriores mais volumosas; D, canais rasos no planalto (3) desligados das cavi, a catarata onde os canais maiores se juntam (4) e a cavus interna que corta o canal final (5); E, marcas de escoamento sobre blocos desabados.",
+    "alt": "Mapa em tons de cinza com canais sobrepostos em cores azuladas e esverdeadas, legenda e retângulos brancos; abaixo, quatro recortes de relevo com cores translúcidas e barras de escala brancas.",
+    "credito": "Crédito: Naor et al. (2026), Communications Earth & Environment · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 5,
+    "legenda_original": "Fig. 5 | Stratified outcrops in Osuga’s primary cavus. A Perspective view of Osuga Cavi. See inset at bottom right for elevations (elevation range –2800 to +1900 m). The terminal merged channel morphology outlet (label 1) continues inside the primary cavus. B Perspective view of intact terrain that superposes the bottom of the primary cavus and differs from the otherwise chaotic ruptured morphology of Osuga Cavi. Dashed lines delineate what appears as topographic benches (layers?). The merged channel on the bottom of the primary cavus (label 2) cuts the intact terrain but terminates at the rim of the internal nested cavus (label 5 in Fig. 4D). A and B are CTX images draped on MOLA DTM (×3 vertical exaggeration) (Google Earth, NASA/USGS/ESA/DLR/FU Berlin (G. Neukum)). C An outcrop at the top of the intact terrain showing a boulder-like texture. D An outcrop at the center of the intact terrain showing an additional boulder-like texture. C and D are from the HiRISE image ESP_027880_1650. E An outcrop at the primary cavus floor (i.e., the rim of the nested cavus) showing a light-toned crust-like texture overlying a boulder-like texture. Taken from HiRISE image ESP_066583_1650.",
+    "legenda_pt": "A cavus primária de Osuga em detalhe. A é uma vista em perspectiva do conjunto de depressões, com o canal final (1) entrando pela borda; B mostra um trecho de terreno intacto no fundo, cortado pelo canal (2), onde linhas tracejadas acompanham degraus que podem ser camadas. Os três recortes coloridos são imagens da câmera HiRISE: C e D revelam afloramentos com textura de blocos no topo e no centro desse terreno; E, no piso da cavus primária, exibe uma crosta clara assentada sobre material em blocos. As barras de escala vão de 5 quilômetros a 100 metros.",
+    "alt": "Vista em perspectiva, em cinza, de depressões profundas de paredes íngremes; abaixo, uma imagem cinza com linhas tracejadas e três fotos orbitais de afloramentos em tons alaranjados, esverdeados e marrons.",
+    "credito": "Crédito: Naor et al. (2026), Communications Earth & Environment · CC BY-NC-ND 4.0 · painéis A e B: Google Earth, NASA/USGS/ESA/DLR/FU Berlin (G. Neukum)"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 6,
+    "legenda_original": "Fig. 6 | Sedimentary outcrops at the bottom of Osuga’s internal secondary cavus. A A HiRISE image (ESP_060174_1650) transecting NNW-SSE along Osuga Cavi’s primary and nested cavi. The walls and floor of the primary cavus are at the top and bottom of the image, respectively. The nested cavus, also seen in B–E, is at the center of the image and its approximate boundaries are delineated by the white dashed line. See inset for elevations (elevation range –2800 to +900 m). B A polygonal surface underlying a massive (at HiRISE resolution) unit near the primary-nested cavi transition. C Blocks near the bottom of the nested cavus display discontinuous units overlain by dark eolian deposits. D A rise at the nested cavus’ bottom displays E-W sub-horizontal finely bedded layering that is cut by a conjugate set of generally N-S positive relief lineaments. E Layers outcrop from a tilted block.",
+    "legenda_pt": "Camadas sedimentares no fundo da cavus interna, aninhada dentro da primária. O painel A é uma faixa da câmera HiRISE que atravessa as duas depressões de norte-noroeste a sul-sudeste; a linha branca tracejada delimita aproximadamente a cavus aninhada, e os retângulos indicam os detalhes ao lado. B mostra uma superfície rachada em polígonos sob uma unidade maciça; C, blocos cobertos por depósitos escuros trazidos pelo vento; D, uma elevação com camadas finas quase horizontais, cortadas por lineamentos em relevo; E, camadas expostas em um bloco inclinado. Para os autores, são restos desabados do antigo piso.",
+    "alt": "Faixa orbital estreita e inclinada sobre fundo preto, em cinza com tira central colorida, linha tracejada branca e pequenos retângulos; à direita, quatro recortes de terreno rochoso com camadas.",
+    "credito": "Crédito: Naor et al. (2026), Communications Earth & Environment · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 7,
+    "legenda_original": "Fig. 7 | A terrestrial analog site for Osuga Valles. A The Dead Sea sinkhole site (31.34° N, 35.41° E). Top: Shaded relief image of the sinkhole site. Bottom: Colorized terrain model. Both are based on airborne LiDAR acquired in 2022. The dashed white rectangle shows the area in (C). B Osuga Valles. Top: THEMIS daytime IR image for Osuga Valles, Mars (15° S, 38° W). Bottom: Colorized terrain from MOLA topography. C Sinkhole evolution at the Dead Sea analog sinkhole site from 2005 to 2019. Left: Colorized terrain models. Elevation key same as in (A). Right: conceptual model for accelerated sinkhole growth following infiltration of flood waters into a subsurface salt layer facilitated by a sinkhole that captured flood waters.",
+    "legenda_pt": "O análogo terrestre. Em A, um campo de dolinas na margem do mar Morto, em relevo sombreado e em modelo de terreno colorido, obtidos por laser aerotransportado em 2022; em B, Osuga Valles em infravermelho e em altimetria, com tons frios para as partes fundas. As barras de escala medem 200 metros na Terra e 50 quilômetros em Marte: segundo o artigo, as dolinas são cerca de mil vezes menores que as cavi. Embaixo, em C, a sequência de 2005 a 2019 e os esquemas mostram a enxurrada entrando na dolina, dissolvendo o sal enterrado e ampliando o buraco.",
+    "alt": "Painéis de relevo sombreado em cinza e modelos de terreno em laranja, amarelo e azul, da Terra e de Marte; abaixo, quatro mapas datados ao lado de quatro cortes esquemáticos com camada alaranjada e setas azuis.",
+    "credito": "Crédito: Naor et al. (2026), Communications Earth & Environment · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 8,
+    "legenda_original": "Fig. 8 | Proposed model for Osuga system formation. A A sedimentary basin bounded by the inner (eastern) ringed ridge associated with Ladon Basin in the study region and an approximate E-W fracture zone. The stratigraphy of the middle and upper stairs is unconstrained and beyond the scope of the present study. B1 Relatively low-discharge outflow from a chaotic region on the upper stair carves channels in the middle stair and breaches the inner ringed ridge at the location of the fracture zone to flow down onto the lower stair. At this stage, most of the water flows on the surface, but some water infiltrates the subsurface along the intersection of the fault associated with the ringed ridge and the fracture zone. B2 The infiltrating water dissolves buried salts to form a cavity. C Upward propagation of the cavity ultimately leads to collapse of the surface to form the primary cavus, possibly after the flow has ended. D Relatively high-discharge outflow from another chaotic region carves new, deeper channels, which merge at the breach of the inner ringed ridge to flow into the primary cavus. Further buried salt dissolution produces cavities down-flow. E The cavities lead to surface collapse and formation of the peripheral cavi, with no observed relation to surface inflow or outflow. The nested cavus also formed at this stage and cut the fluvial morphology on the floor of the primary cavus (not shown). Two outflow events are shown, but a greater number of events is possible and supported by the observations.",
+    "legenda_pt": "O modelo proposto pelos autores, em blocos-diagrama. A: uma bacia com sais enterrados sob cobertura insolúvel, limitada pela crista anelar e por uma zona de fraturas. B1 e B2: a primeira enxurrada, de menor vazão, sai do terreno caótico e rompe a crista; parte da água infiltra, dissolve o sal e abre uma cavidade. C: a cavidade se propaga para cima e a superfície desaba, criando a cavus primária. D: cheias posteriores, mais fortes, deságuam direto na depressão e dissolvem mais sal. E: novos desabamentos formam as cavi periféricas. A seta indica o norte; as interrogações, subsolo desconhecido.",
+    "alt": "Seis blocos-diagrama em perspectiva, em cinza e branco com traços pretos, mostrando terreno em corte, canais sinuosos azuis, camadas listradas, manchas escuras e rótulos em inglês.",
+    "credito": "Crédito: Naor et al. (2026), Communications Earth & Environment · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 9,
+    "legenda_original": "Fig. 9 | Osuga system’s depth relative to its surroundings. A The outlines of the three segments (chaotic terrains, channels, cavi) are delineated in different colors. Dashed and dotted lines mark the alternative maximal and minimal boundaries that were used for calculating the uncertainty in each segment’s volume, respectively. The depth of the MOLA DTM below its reconstructed pre-erosion surface overlies a THEMIS DAY IR background. The higher opacity background highlights the area within the chosen boundary of the system (i.e., within the solid lines). Note that the outlined areas that are not colored according to elevation represent areas where the reconstructed pre-outflow and pre-collapse surface is lower than the MOLA DTM. B An east-northeast tilted view. The chaotic origin and the cavi are at the lower and upper parts of the image, respectively.",
+    "legenda_pt": "Quanto material falta em cada trecho do sistema. As cores mostram a profundidade do terreno atual em relação à superfície reconstruída de antes das enxurradas e dos desabamentos, de zero (vermelho) a 2.650 metros (azul-arroxeado). Os contornos separam os terrenos caóticos de origem (preto), os canais (azul) e as cavi (roxo); linhas tracejadas e pontilhadas marcam os limites máximo e mínimo usados para estimar a incerteza dos volumes. O painel B repete o mapa em vista inclinada para leste-nordeste, com a origem caótica embaixo e as cavi no alto.",
+    "alt": "Mapa de relevo cinza-claro com uma faixa colorida do vermelho ao azul ligando uma mancha grande, embaixo à esquerda, a outra azulada, no alto à direita, com contornos preto, azul e roxo; ao lado, vista inclinada.",
+    "credito": "Crédito: Naor et al. (2026), Communications Earth & Environment · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 9,
+    "legenda_original": "Fig. 10 | Comparison of observed cavi volume and the potential volume of salt dissolved. The upper gray bars denote the volume of the cavi (see text and Methods), which serves as an estimate for the subsurface volume loss. The colored envelopes show the volume of salts that could be dissolved by the estimated amount of water that carved the channel system (see text), assuming saturation of the solution with respect to the individual salts (Methods; Table S1).",
+    "legenda_pt": "O teste dos volumes. No eixo vertical, em escala logarítmica, volumes em quilômetros cúbicos; no horizontal, o pH da água. A faixa cinza no alto é o volume medido das cavi, tomado como o volume que sumiu do subsolo. As faixas coloridas indicam quanto de cada família de sais a água das enxurradas poderia dissolver: à esquerda, sulfatos de magnésio (verde-escuro), de cálcio e de ferro e alumínio; à direita, carbonatos (rosa), cloretos e percloratos (azuis). No cálculo dos autores, os sulfatos de magnésio chegam perto da faixa cinza em qualquer pH; os carbonatos, só em água muito ácida.",
+    "alt": "Dois gráficos com eixo vertical logarítmico e eixo horizontal de 2 a 10: barra cinza horizontal no alto, retângulos verdes e faixa verde-clara descendente à esquerda, retângulos azuis e faixa rosa descendente à direita.",
+    "credito": "Crédito: Naor et al. (2026), Communications Earth & Environment · CC BY-NC-ND 4.0"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1",
+    "pagina": 1,
+    "legenda_original": "Poynting crater and Keeler crater are visible side by side in the lower right portion of this image of the Moon’s far side highlands. Poynting, positioned above, is a large impact crater with a well-defined rim and relatively smooth interior, indicative of material that has settled following the initial impact. Just below it, Keeler crater appears slightly smaller, with a sharply outlined rim and a more textured interior shaped by subsequent impacts and ejecta. Both features lie within the densely cratered far side highlands, preserving a record of ancient impacts that have shaped the lunar surface over billions of years.",
+    "legenda_pt": "As terras altas do lado oculto da Lua, crivadas de crateras de impacto, na fotografia de 6 de abril de 2026 que ilustra o comunicado da NASA. Segundo a legenda da agência, as duas grandes crateras vizinhas no canto inferior direito são Poynting, acima, de borda bem definida e interior relativamente liso, e Keeler, logo abaixo, de interior mais acidentado. A NASA inclui a imagem na galeria do sobrevoo lunar da missão Artemis II.",
+    "alt": "Trecho curvo da superfície lunar, cinzento e coberto de crateras, contra o fundo negro do espaço; duas crateras grandes aparecem lado a lado no canto inferior direito.",
+    "credito": "Crédito: NASA (2026) · domínio público"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Imagem de apoio (NASA)",
+    "pagina": 1,
+    "legenda_original": "Turkish Minister of Industry and Technology, Mehmet Fatih Kacır, 3rd from left, signs the Artemis Accords for the Republic of Türkiye as NASA Administrator Jared Isaacman, left, U.S. Deputy Assistant Secretary of State for Space and Environment Connor Tomlinson, and Turkish Space Agency President, Yusuf Kıraç, right, look on, Monday, August 31, 2026, at the Mary W. Jackson NASA Headquarters building in Washington. Türkiye is the 71st country to sign the Artemis Accords, which establish a practical set of principles to guide space exploration cooperation among nations participating in NASA’s Artemis program. NASA/Bill Ingalls. Page: https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-welcomes-turkiye-as-newest-artemis-accords-signatory/",
+    "legenda_pt": "O ministro da Indústria e Tecnologia da Turquia, Mehmet Fatih Kacır, assina os Acordos Artemis em 31 de agosto de 2026, na sede da NASA, em Washington, sob o olhar do administrador da agência, Jared Isaacman (à esquerda), de Connor Tomlinson, do Departamento de Estado dos Estados Unidos, e de Yusuf Kıraç, presidente da Agência Espacial Turca (à direita). Com essa adesão o grupo chegou aos 71 países mencionados no comunicado de setembro.",
+    "alt": "Quatro homens de terno sentados a uma mesa com bandeiras dos Estados Unidos e da Turquia; um deles assina um documento, diante de um telão com a Lua e as palavras Artemis Accords.",
+    "credito": "Crédito: NASA/Bill Ingalls (2026) · domínio público"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Imagem de apoio (NASA)",
+    "pagina": 1,
+    "legenda_original": "On October 28, 2026, Vietnam became the 78th nation to sign the accords. The commitments of the Artemis Accords and efforts by the signatories to advance implementation of these principles support the safe and sustainable exploration of space. NASA. Alt text: This graphic displays the flags of the nations that have signed the Artemis Accords against a background image of the Moon in the blackness of space. The graphic is titled “Artemis Accords.” The words, “United for Peaceful Exploration of Deep Space” appear on the bottom of the image. Page: https://www.nasa.gov/artemis-accords/",
+    "legenda_pt": "Painel oficial da NASA com as bandeiras dos 78 países que haviam assinado os Acordos Artemis até outubro de 2026, quando o Vietnã aderiu, no dia 28. A bandeira do Brasil está na primeira fileira. Em setembro, quando a agência divulgou o comunicado sobre ciência aberta, os signatários eram 71.",
+    "alt": "Grade com 78 bandeiras nacionais, cada uma com o nome do país, sobre uma imagem da Lua; no alto, o título Artemis Accords e, embaixo, a frase United for Peaceful Exploration of Deep Space.",
+    "credito": "Crédito: NASA (2026) · domínio público"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Imagem de apoio (NASA)",
+    "pagina": 1,
+    "legenda_original": "Elevation (left) and shaded relief (right) image of Shackleton, a 21-km-diameter (12.5-mile-diameter) permanently shadowed crater adjacent to the lunar south pole. NASA. Alt text: Elevation (left) and shaded relief (right) image of Shackleton, a 21-km-diameter (12.5-mile-diameter) permanently shadowed crater adjacent to the lunar south pole. The structure of the crater's interior was revealed by a digital elevation model constructed from over 5 million elevation measurements from the Lunar Orbiter Laser Altimeter. Page: https://www.nasa.gov/artemis-accords/ (section “Release of Scientific Data”)",
+    "legenda_pt": "A cratera Shackleton, de 21 km de diâmetro, vizinha do polo sul da Lua e permanentemente à sombra, em mapa de elevação (à esquerda, em cores) e em relevo sombreado (à direita). O interior, que a luz do Sol não alcança, foi revelado por um modelo digital construído com mais de 5 milhões de medidas de um altímetro a laser em órbita lunar. É a imagem com que a NASA ilustra, na página dos Acordos Artemis, o princípio da divulgação de dados científicos.",
+    "alt": "Vista oblíqua de uma grande cratera lunar: a metade esquerda colorida do azul ao vermelho conforme a altitude, a metade direita em tons de cinza, com o interior tomado pela sombra.",
+    "credito": "Crédito: NASA (2012) · domínio público"
+  }
+]
