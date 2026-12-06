@@ -1,0 +1,731 @@
+#!/usr/bin/env python3
+"""build_site — monta o site da newsletter Space Today a partir das matérias de uma edição.
+
+Uso:
+  build_site.py [--raiz DIR_DO_REPO] [--edicoes edicoes]
+
+Para cada matéria em <edicoes>/<AAAA-MM-DD>/<slug>/ (materia.md, fonte.json, figuras.json,
+editorial.json e, se houver, kit.json e post-blog.md) gera:
+  <slug>/index.html   newsletter em arquivo único e autossuficiente (imagens e fontes embutidas)
+  <slug>/kit.html     pacote de divulgação: metadados, 30 tags, meta-texto, postagem curta, SEO, imagens
+e, para cada edição, <edicoes>/<data>/index.html; a capa do site (index.html na raiz) aponta
+para a edição mais recente e lista as demais.
+"""
+import argparse
+import base64
+import html
+import io
+import json
+import os
+import re
+import sys
+
+from PIL import Image
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
+DIAS = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"]
+FIG_RE = re.compile(r"^\[\[FIGURA:([a-z0-9_-]+)\]\]$")
+
+SUB = {"₀": "0", "₁": "1", "₂": "2", "₃": "3", "₄": "4", "₅": "5", "₆": "6", "₇": "7", "₈": "8", "₉": "9", "₊": "+", "₋": "−",
+       "ₐ": "a", "ₑ": "e", "ₒ": "o", "ₓ": "x", "ₕ": "h", "ₖ": "k", "ₗ": "l", "ₘ": "m", "ₙ": "n", "ₚ": "p", "ₛ": "s", "ₜ": "t", "ᵢ": "i", "ⱼ": "j"}
+SUP = {"⁰": "0", "¹": "1", "²": "2", "³": "3", "⁴": "4", "⁵": "5", "⁶": "6", "⁷": "7", "⁸": "8", "⁹": "9", "⁺": "+", "⁻": "−", "ⁿ": "n", "ⁱ": "i"}
+SUB_RE = re.compile("[" + "".join(SUB) + "]+")
+SUP_RE = re.compile("[" + "".join(SUP) + "]+")
+
+
+# ---------------------------------------------------------------- utilidades
+def esc(s):
+    return html.escape(str(s), quote=True)
+
+
+def ler(path):
+    with open(path, encoding="utf-8") as fh:
+        return fh.read()
+
+
+def ler_json(path, padrao=None):
+    if not os.path.exists(path):
+        return padrao
+    return json.loads(ler(path))
+
+
+def data_extenso(iso, com_dia=False):
+    import datetime
+    a, m, d = (int(x) for x in iso.split("-"))
+    txt = f"{d} de {MESES[m - 1]} de {a}"
+    if com_dia:
+        txt = f"{DIAS[datetime.date(a, m, d).weekday()]}, {txt}"
+    return txt
+
+
+def milhar(n):
+    return f"{int(n):,}".replace(",", ".")
+
+
+def aspas(t):
+    """Aspas retas duplas -> aspas tipográficas, alternando abertura e fechamento."""
+    out, abre = [], True
+    for ch in t:
+        if ch == '"':
+            out.append("“" if abre else "”")
+            abre = not abre
+        else:
+            out.append(ch)
+    return "".join(out)
+
+
+def rico(t):
+    """Texto da matéria -> HTML seguro: itálico com *asteriscos*, sub/sobrescritos e aspas."""
+    t = esc(aspas(t.strip())).replace("&quot;", '"')
+    t = re.sub(r"\*([^*\n]+)\*", r"<em>\1</em>", t)
+    t = SUB_RE.sub(lambda m: "<sub>" + "".join(SUB[c] for c in m.group(0)) + "</sub>", t)
+    t = SUP_RE.sub(lambda m: "<sup>" + "".join(SUP[c] for c in m.group(0)) + "</sup>", t)
+    return t
+
+
+def simples(t):
+    """Remove a marcação leve (para atributos e textos de cópia)."""
+    return re.sub(r"\*([^*\n]+)\*", r"\1", str(t)).strip()
+
+
+def blocos(path):
+    return [b.strip() for b in re.split(r"\n\s*\n", ler(path).replace("\r\n", "\n")) if b.strip()]
+
+
+def fundo_branco(im):
+    """True se a borda da imagem é majoritariamente branca (gráfico de artigo, não foto)."""
+    rgb = im.convert("RGB")
+    w, h = rgb.size
+    px = rgb.load()
+    pts = [(x, y) for x in range(0, w, max(1, w // 60)) for y in (1, h - 2)] + [(x, y) for y in range(0, h, max(1, h // 60)) for x in (1, w - 2)]
+    brancos = sum(1 for x, y in pts if min(px[x, y]) > 238)
+    return brancos / max(1, len(pts)) > 0.6
+
+
+def jpeg_b64(im, largura_max, qualidade):
+    rgb = im.convert("RGBA")
+    base = Image.new("RGB", rgb.size, (255, 255, 255))
+    base.paste(rgb, mask=rgb.split()[3])
+    if base.width > largura_max:
+        base = base.resize((largura_max, round(base.height * largura_max / base.width)), Image.LANCZOS)
+    buf = io.BytesIO()
+    base.save(buf, "JPEG", quality=qualidade, optimize=True, progressive=True)
+    return base64.b64encode(buf.getvalue()).decode("ascii"), base.size
+
+
+def fontes_css():
+    def b64(nome):
+        with open(os.path.join(AQUI, "fonts", nome), "rb") as fh:
+            return base64.b64encode(fh.read()).decode("ascii")
+    faces = [
+        ("Fraunces", "normal", "100 900", "fraunces-latin-opsz-normal.woff2"),
+        ("Source Serif 4", "normal", "200 900", "source-serif-4-latin-wght-normal.woff2"),
+        ("Source Serif 4", "italic", "200 900", "source-serif-4-latin-wght-italic.woff2"),
+        ("IBM Plex Sans", "normal", "400", "ibm-plex-sans-latin-400-normal.woff2"),
+        ("IBM Plex Sans", "normal", "600", "ibm-plex-sans-latin-600-normal.woff2"),
+    ]
+    return "\n".join(
+        f"@font-face{{font-family:'{fam}';font-style:{est};font-weight:{peso};font-display:swap;"
+        f"src:url(data:font/woff2;base64,{b64(arq)}) format('woff2');}}"
+        for fam, est, peso, arq in faces
+    )
+
+
+# ---------------------------------------------------------------- estilos
+CSS_BASE = """
+:root{
+  /* Céu noturno: fundo azul-negro, texto cor de papel, um único acento âmbar (luz de sódio) e azul-gelo para links.
+     Layout: coluna de leitura estreita; figuras em cartões mais largos que o texto, com o gráfico sobre passe-partout branco. */
+  --fundo:#0a0d14; --fundo-2:#10151f; --fundo-3:#161d2a; --fio:#242c3c;
+  --tinta:#e9e5dc; --tinta-2:#adb1bc; --tinta-3:#747b8b;
+  --ambar:#e2b25c; --gelo:#8fc1e3;
+  --display:'Fraunces','Iowan Old Style','Palatino Linotype',Georgia,serif;
+  --serif:'Source Serif 4','Iowan Old Style','Palatino Linotype',Georgia,serif;
+  --sans:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--fundo);color:var(--tinta);font-family:var(--serif);font-size:19px;line-height:1.72;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--gelo);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:#b9dcf3}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ambar);outline-offset:3px;border-radius:3px}
+img{max-width:100%;height:auto;display:block}
+sub,sup{font-size:.72em;line-height:0}
+.barra{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;
+  padding:14px clamp(16px,4vw,40px);border-bottom:1px solid var(--fio);font-family:var(--sans);font-size:.72rem;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--tinta-3)}
+.barra a{color:var(--tinta-2);text-decoration:none}
+.barra a:hover{color:var(--ambar)}
+.barra .marca{color:var(--tinta);font-weight:600;letter-spacing:.22em}
+.barra .marca span{color:var(--ambar)}
+.rodape-site{border-top:1px solid var(--fio);margin-top:72px;padding:28px clamp(16px,4vw,40px) 48px;font-family:var(--sans);
+  font-size:.78rem;color:var(--tinta-3);line-height:1.6}
+.rodape-site p{max-width:680px;margin:0 auto 6px}
+@media (max-width:560px){body{font-size:17.5px}}
+"""
+
+CSS_NEWS = """
+#progresso{position:fixed;inset:0 auto auto 0;height:2px;width:0;background:var(--ambar);z-index:5}
+.cabeca{max-width:860px;margin:0 auto;padding:clamp(40px,8vw,84px) clamp(16px,4vw,40px) 0}
+.cartola{font-family:var(--sans);font-weight:600;font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ambar);margin:0 0 20px}
+h1{font-family:var(--display);font-weight:540;font-variation-settings:'opsz' 120;font-size:clamp(2.05rem,5.4vw,3.6rem);
+  line-height:1.07;letter-spacing:-.012em;margin:0 0 22px;text-wrap:balance}
+.linha-fina{font-style:italic;font-size:clamp(1.12rem,2.2vw,1.36rem);line-height:1.5;color:var(--tinta-2);margin:0 0 30px;max-width:42em;text-wrap:pretty}
+.assina{display:flex;flex-wrap:wrap;gap:6px 18px;font-family:var(--sans);font-size:.82rem;color:var(--tinta-2);margin:0 0 30px}
+.assina strong{color:var(--tinta);font-weight:600}
+.assina .sep{color:var(--tinta-3)}
+.ficha{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;border-top:1px solid var(--fio);border-bottom:1px solid var(--fio);margin:0}
+.ficha div{padding:14px 18px 14px 0;min-width:0}
+.ficha dt{font-family:var(--sans);font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:var(--tinta-3);margin:0 0 4px}
+.ficha dd{font-family:var(--sans);font-size:.84rem;line-height:1.4;color:var(--tinta);margin:0;overflow-wrap:anywhere}
+.ficha dd a{color:var(--tinta);text-decoration-color:var(--tinta-3)}
+.corpo{padding:clamp(34px,6vw,60px) clamp(16px,4vw,40px) 0}
+.corpo>p{max-width:680px;margin:0 auto 1.35em;hyphens:manual;overflow-wrap:break-word}
+.corpo>p.abre::first-letter{font-family:var(--display);font-weight:600;font-variation-settings:'opsz' 144;color:var(--ambar);
+  float:left;font-size:5.05em;line-height:.8;padding:.06em .09em 0 0;margin-left:-.03em}
+.corpo em{font-style:italic}
+figure.fig{max-width:900px;margin:2.6em auto;background:var(--fundo-2);border:1px solid var(--fio);border-radius:6px;padding:14px 14px 0}
+figure.fig.alta{max-width:640px}
+figure.fig .passe{background:#fff;border-radius:3px;padding:12px}
+figure.fig.foto .passe{background:none;padding:0}
+figure.fig img{margin:0 auto;border-radius:2px}
+figure.fig figcaption{font-family:var(--sans);font-size:.86rem;line-height:1.55;color:var(--tinta-2);padding:14px 4px 16px}
+figure.fig .rot{display:block;font-size:.66rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--ambar);margin-bottom:5px}
+figure.fig .cred{display:block;margin-top:8px;font-size:.72rem;color:var(--tinta-3)}
+.fonte{max-width:680px;margin:64px auto 0;padding:26px 0 0;border-top:1px solid var(--fio);font-family:var(--sans);font-size:.86rem;line-height:1.6;color:var(--tinta-2)}
+.fonte h2{font-family:var(--sans);font-size:.68rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--ambar);margin:0 0 10px}
+.fonte p{margin:0 0 12px;overflow-wrap:anywhere}
+.fonte .cit{font-family:var(--serif);font-size:1rem;color:var(--tinta)}
+.fonte .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.botao{display:inline-block;font-family:var(--sans);font-size:.8rem;font-weight:600;letter-spacing:.04em;color:var(--fundo);background:var(--ambar);
+  border:1px solid var(--ambar);border-radius:4px;padding:9px 16px;text-decoration:none;cursor:pointer}
+.botao:hover{background:#efc577;color:var(--fundo)}
+.botao.vazado{background:none;color:var(--tinta);border-color:var(--fio)}
+.botao.vazado:hover{border-color:var(--ambar);color:var(--ambar)}
+"""
+
+CSS_KIT = """
+.kit{max-width:860px;margin:0 auto;padding:clamp(32px,6vw,64px) clamp(16px,4vw,40px) 0}
+.kit .cartola{font-family:var(--sans);font-weight:600;font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ambar);margin:0 0 14px}
+.kit h1{font-family:var(--display);font-weight:540;font-variation-settings:'opsz' 96;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.12;margin:0 0 12px;text-wrap:balance}
+.kit .sub{font-family:var(--sans);font-size:.9rem;color:var(--tinta-2);margin:0 0 34px}
+.painel{background:var(--fundo-2);border:1px solid var(--fio);border-radius:6px;margin:0 0 22px}
+.painel>header{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid var(--fio)}
+.painel h2{font-family:var(--sans);font-size:.7rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--ambar);margin:0}
+.painel .miolo{padding:18px;font-size:.98rem;line-height:1.65;overflow-wrap:anywhere}
+.painel .miolo p{margin:0 0 .9em}
+.painel .miolo p:last-child{margin-bottom:0}
+.painel dl{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:10px 18px;margin:0;font-family:var(--sans);font-size:.88rem}
+.painel dt{color:var(--tinta-3);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;padding-top:3px}
+.painel dd{margin:0;color:var(--tinta);overflow-wrap:anywhere}
+.tags{font-family:var(--sans);font-size:.84rem;line-height:1.9;letter-spacing:.03em;color:var(--tinta)}
+.manchete{font-family:var(--display);font-weight:600;font-size:1.3rem;line-height:1.25;margin:.2em 0 .7em}
+.copiar{font-family:var(--sans);font-size:.72rem;font-weight:600;letter-spacing:.06em;color:var(--tinta);background:none;border:1px solid var(--fio);
+  border-radius:4px;padding:6px 12px;cursor:pointer}
+.copiar:hover{border-color:var(--ambar);color:var(--ambar)}
+.copiar.ok{border-color:#7fc8a0;color:#7fc8a0}
+.integra{font-size:.95rem;line-height:1.65;max-height:420px;overflow:auto;padding-right:8px}
+.integra p{margin:0 0 1em}
+.relatorio{font-family:var(--sans);font-size:.86rem;line-height:1.6;color:var(--tinta-2)}
+.relatorio h3{font-family:var(--sans);font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta);margin:1.4em 0 .5em}
+.relatorio h3:first-child{margin-top:0}
+.relatorio ul{margin:0 0 1em;padding-left:1.2em}
+.relatorio li{margin:0 0 .45em}
+.relatorio p{margin:0 0 .8em}
+.relatorio pre{white-space:pre-wrap;overflow-x:auto;font-size:.78rem;background:var(--fundo-3);padding:10px;border-radius:4px}
+.relatorio code{font-size:.9em;background:var(--fundo-3);padding:1px 4px;border-radius:3px}
+details.painel>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px}
+details.painel>summary::-webkit-details-marker{display:none}
+details.painel>summary h2{margin:0}
+details.painel>summary::after{content:'abrir';font-family:var(--sans);font-size:.7rem;letter-spacing:.08em;color:var(--tinta-3)}
+details.painel[open]>summary{border-bottom:1px solid var(--fio)}
+details.painel[open]>summary::after{content:'fechar'}
+.post h3{font-family:var(--display);font-weight:560;font-size:1.3rem;line-height:1.25;margin:1.5em 0 .7em}
+.post .img{border:1px dashed var(--tinta-3);border-radius:4px;padding:12px 14px;margin:0 0 1em;font-family:var(--sans);font-size:.82rem;color:var(--tinta-2)}
+.post .img b{color:var(--ambar);font-weight:600;letter-spacing:.12em;font-size:.68rem;text-transform:uppercase;display:block;margin-bottom:3px}
+.galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.galeria a{display:block;background:#fff;border-radius:4px;padding:6px;text-decoration:none}
+.galeria a.foto{background:var(--fundo-3)}
+.galeria img{width:100%;height:110px;object-fit:contain}
+.galeria span{display:block;font-family:var(--sans);font-size:.68rem;color:#444;text-align:center;padding-top:4px}
+.galeria a.foto span{color:var(--tinta-2)}
+@media (max-width:560px){.painel dl{grid-template-columns:1fr;gap:2px 0}.painel dd{margin-bottom:10px}}
+"""
+
+CSS_CAPA = """
+.capa{max-width:1080px;margin:0 auto;padding:clamp(40px,8vw,90px) clamp(16px,4vw,40px) 0}
+.capa .cartola{font-family:var(--sans);font-weight:600;font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ambar);margin:0 0 18px}
+.capa h1{font-family:var(--display);font-weight:520;font-variation-settings:'opsz' 144;font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.02;letter-spacing:-.018em;margin:0 0 22px;text-wrap:balance}
+.capa .olho{font-style:italic;font-size:clamp(1.1rem,2.2vw,1.35rem);line-height:1.5;color:var(--tinta-2);max-width:40em;margin:0 0 26px;text-wrap:pretty}
+.capa .numeros{display:flex;flex-wrap:wrap;gap:8px 26px;font-family:var(--sans);font-size:.84rem;color:var(--tinta-2);padding:16px 0;border-top:1px solid var(--fio);border-bottom:1px solid var(--fio);margin:0}
+.capa .numeros b{color:var(--tinta);font-weight:600;font-variant-numeric:tabular-nums}
+.sumario{list-style:none;margin:0;padding:0}
+.sumario li{display:grid;grid-template-columns:minmax(64px,120px) minmax(0,1fr) minmax(0,230px);gap:8px clamp(16px,3vw,40px);align-items:start;
+  padding:clamp(28px,4vw,44px) 0;border-bottom:1px solid var(--fio)}
+.sumario .num{font-family:var(--display);font-weight:300;font-variation-settings:'opsz' 144;font-size:clamp(3rem,7vw,5.4rem);line-height:.86;
+  color:transparent;-webkit-text-stroke:1px var(--ambar);font-variant-numeric:tabular-nums;letter-spacing:-.03em;user-select:none}
+.sumario .cartola{margin:2px 0 10px;font-size:.7rem}
+.sumario h2{font-family:var(--display);font-weight:540;font-variation-settings:'opsz' 72;font-size:clamp(1.35rem,2.6vw,1.95rem);line-height:1.14;margin:0 0 10px;text-wrap:balance}
+.sumario h2 a{color:var(--tinta);text-decoration:none}
+.sumario h2 a:hover{color:var(--ambar)}
+.sumario .fina{font-size:1rem;line-height:1.55;color:var(--tinta-2);margin:0 0 14px;text-wrap:pretty}
+.sumario .meta{font-family:var(--sans);font-size:.76rem;color:var(--tinta-3);margin:0 0 14px}
+.sumario .acoes{display:flex;flex-wrap:wrap;gap:8px}
+.sumario .mini{background:#fff;border-radius:4px;padding:8px;align-self:center}
+.sumario .mini.foto{background:none;padding:0}
+.sumario .mini img{width:100%;max-height:190px;object-fit:contain;border-radius:2px}
+.sumario .mini.foto img{object-fit:cover;height:170px}
+.botao{display:inline-block;font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.04em;color:var(--fundo);background:var(--ambar);
+  border:1px solid var(--ambar);border-radius:4px;padding:8px 14px;text-decoration:none;cursor:pointer}
+.botao:hover{background:#efc577;color:var(--fundo)}
+.botao.vazado{background:none;color:var(--tinta);border-color:var(--fio)}
+.botao.vazado:hover{border-color:var(--ambar);color:var(--ambar)}
+.pauta{max-width:1080px;margin:36px auto 0;padding:0 clamp(16px,4vw,40px);font-family:var(--sans);font-size:.84rem;line-height:1.6;color:var(--tinta-2)}
+.pauta p{max-width:760px;margin:0 0 8px}
+.outras{max-width:1080px;margin:28px auto 0;padding:0 clamp(16px,4vw,40px);font-family:var(--sans);font-size:.84rem;color:var(--tinta-2)}
+#leitor{position:fixed;inset:0;background:var(--fundo);z-index:20;display:none;flex-direction:column}
+#leitor.aberto{display:flex}
+#leitor .topo{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px clamp(12px,3vw,24px);border-bottom:1px solid var(--fio);font-family:var(--sans);font-size:.78rem}
+#leitor iframe{flex:1;width:100%;border:0;background:var(--fundo)}
+@media (max-width:760px){.sumario li{grid-template-columns:56px minmax(0,1fr)}.sumario .mini{grid-column:2;max-width:320px;justify-self:start}}
+"""
+
+JS_NEWS = """
+(function(){
+  var bar=document.getElementById('progresso');
+  function prog(){var h=document.documentElement;var m=h.scrollHeight-h.clientHeight;bar.style.width=(m>0?(h.scrollTop||document.body.scrollTop)/m*100:0)+'%';}
+  addEventListener('scroll',prog,{passive:true});prog();
+  if(location.hash==='#embed'){
+    document.querySelectorAll('a[data-volta]').forEach(function(a){
+      a.addEventListener('click',function(e){e.preventDefault();try{parent.postMessage({spacetoday:'fechar'},'*');}catch(_){}});
+    });
+    document.querySelectorAll('a[data-interno]').forEach(function(a){a.setAttribute('href',a.getAttribute('href')+'#embed');});
+  }
+})();
+"""
+
+JS_KIT = """
+(function(){
+  document.querySelectorAll('button.copiar').forEach(function(b){
+    b.addEventListener('click',function(){
+      var alvo=document.getElementById(b.getAttribute('data-alvo'));
+      var txt=alvo.getAttribute('data-texto')||alvo.innerText;
+      function ok(){var t=b.textContent;b.textContent='Copiado';b.classList.add('ok');setTimeout(function(){b.textContent=t;b.classList.remove('ok');},1600);}
+      function plano(){var r=document.createRange();r.selectNodeContents(alvo);var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy');ok();}catch(_){b.textContent='Selecionado: use Ctrl+C';}}
+      try{navigator.clipboard.writeText(txt).then(ok,plano);}catch(_){plano();}
+    });
+  });
+  if(location.hash==='#embed'){
+    document.querySelectorAll('a[data-interno]').forEach(function(a){a.setAttribute('href',a.getAttribute('href')+'#embed');});
+    document.querySelectorAll('a[data-volta]').forEach(function(a){
+      a.addEventListener('click',function(e){e.preventDefault();try{parent.postMessage({spacetoday:'fechar'},'*');}catch(_){}});
+    });
+  }
+})();
+"""
+
+JS_CAPA = """
+(function(){
+  var leitor=document.getElementById('leitor'),quadro=leitor.querySelector('iframe'),rot=document.getElementById('leitor-titulo');
+  var emQuadro=false;try{emQuadro=window.self!==window.top;}catch(_){emQuadro=true;}
+  function abrir(href,titulo,ancora){quadro.src=href+'#embed';rot.textContent=titulo;leitor.classList.add('aberto');document.body.style.overflow='hidden';
+    if(ancora){try{history.replaceState(null,'','#'+ancora);}catch(_){location.hash=ancora;}}}
+  function fechar(){leitor.classList.remove('aberto');quadro.src='about:blank';document.body.style.overflow='';try{history.replaceState(null,'','#sumario');}catch(_){}}
+  document.getElementById('leitor-fechar').addEventListener('click',fechar);
+  addEventListener('message',function(e){if(e.data&&e.data.spacetoday==='fechar')fechar();});
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&leitor.classList.contains('aberto'))fechar();});
+  if(emQuadro){
+    document.querySelectorAll('a[data-leitor]').forEach(function(a){
+      a.addEventListener('click',function(e){e.preventDefault();abrir(a.getAttribute('href'),a.getAttribute('data-titulo'),a.getAttribute('data-leitor'));});
+    });
+    var h=location.hash.replace('#','');
+    if(h){var a=document.querySelector('a[data-leitor="'+h+'"]');if(a)abrir(a.getAttribute('href'),a.getAttribute('data-titulo'),h);}
+  }
+})();
+"""
+
+
+def pagina(titulo, css, corpo, js="", descricao=""):
+    return (
+        "<!DOCTYPE html>\n<html lang=\"pt-BR\">\n<head>\n<meta charset=\"utf-8\">\n"
+        "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n"
+        f"<title>{esc(titulo)}</title>\n"
+        + (f"<meta name=\"description\" content=\"{esc(descricao)}\">\n" if descricao else "")
+        + f"<style>\n{FONTES}\n{CSS_BASE}\n{css}\n</style>\n</head>\n<body>\n{corpo}\n"
+        + (f"<script>\n{js}\n</script>\n" if js else "")
+        + "</body>\n</html>\n"
+    )
+
+
+# ---------------------------------------------------------------- carga das matérias
+class Materia:
+    def __init__(self, pasta, ordem, total, data):
+        self.pasta, self.ordem, self.total, self.data = pasta, ordem, total, data
+        self.slug = os.path.basename(pasta)
+        self.fonte = ler_json(os.path.join(pasta, "fonte.json"), {})
+        self.figuras = ler_json(os.path.join(pasta, "figuras.json"), [])
+        self.editorial = ler_json(os.path.join(pasta, "editorial.json"), {})
+        self.kit = ler_json(os.path.join(pasta, "kit.json"))
+        self.blocos = blocos(os.path.join(pasta, "materia.md"))
+        self.paras = [b for b in self.blocos if not FIG_RE.match(b)]
+        self.palavras = sum(len(p.split()) for p in self.paras)
+        self.minutos = max(1, round(self.palavras / 200))
+        self.post = blocos(os.path.join(pasta, "post-blog.md")) if os.path.exists(os.path.join(pasta, "post-blog.md")) else None
+        self._img = {}
+
+    @property
+    def titulo(self):
+        return self.editorial.get("titulo") or self.fonte.get("titulo_original", self.slug)
+
+    def imagem(self, fig):
+        fid = fig["id"]
+        if fid not in self._img:
+            with Image.open(os.path.join(self.pasta, fig["arquivo"])) as im:
+                im.load()
+                branco = fundo_branco(im)
+                b64, (w, h) = jpeg_b64(im, 1400, 88)
+                mini, _ = jpeg_b64(im, 520, 80)
+            self._img[fid] = {"b64": b64, "w": w, "h": h, "branco": branco, "mini": mini}
+        return self._img[fid]
+
+
+def ficha_tecnica(m):
+    f = m.fonte
+    itens = [("Fonte", esc(f.get("veiculo", "")))]
+    ident = []
+    if f.get("doi"):
+        ident.append(f'<a href="https://doi.org/{esc(f["doi"])}">DOI {esc(f["doi"])}</a>')
+    if f.get("arxiv"):
+        ident.append(f'<a href="https://arxiv.org/abs/{esc(f["arxiv"])}">arXiv:{esc(f["arxiv"])}</a>')
+    if not ident and f.get("url_principal"):
+        host = re.sub(r"^https?://(www\.)?", "", f["url_principal"]).split("/")[0]
+        ident.append(f'<a href="{esc(f["url_principal"])}">{esc(host)}</a>')
+    itens.append(("Identificador", "<br>".join(ident)))
+    aut = f.get("autores") or []
+    if aut:
+        nomes = aut[0] if len(aut) == 1 else (" e ".join(aut) if len(aut) == 2 else f"{aut[0]} e mais {len(aut) - 1}")
+        itens.append(("Autoria", esc(nomes)))
+    itens.append(("Figuras", f'{len(m.figuras)} · {esc(f.get("licenca", ""))}'))
+    return "<dl class=\"ficha\">" + "".join(f"<div><dt>{r}</dt><dd>{v}</dd></div>" for r, v in itens if v) + "</dl>"
+
+
+def render_newsletter(m):
+    e, f = m.editorial, m.fonte
+    figs = {x["id"]: x for x in m.figuras}
+    partes, primeiro, n_fig = [], True, 0
+    for b in m.blocos:
+        mm = FIG_RE.match(b)
+        if mm:
+            fig = figs.get(mm.group(1))
+            if not fig:
+                continue
+            n_fig += 1
+            im = m.imagem(fig)
+            classes = "fig" + ("" if im["branco"] else " foto") + (" alta" if im["h"] / im["w"] > 1.15 else "")
+            partes.append(
+                f'<figure class="{classes}" id="{esc(fig["id"])}"><div class="passe">'
+                f'<img src="data:image/jpeg;base64,{im["b64"]}" width="{im["w"]}" height="{im["h"]}" alt="{esc(simples(fig.get("alt", "")))}" loading="lazy" decoding="async"></div>'
+                f'<figcaption><span class="rot">Figura {n_fig}</span>{rico(fig.get("legenda_pt", ""))}'
+                f'<span class="cred">{rico(fig.get("credito", ""))}</span></figcaption></figure>'
+            )
+        else:
+            cls = ' class="abre"' if primeiro else ""
+            partes.append(f"<p{cls}>{rico(b)}</p>")
+            primeiro = False
+    cit = rico(f.get("citacao_completa", ""))
+    links = []
+    if f.get("url_principal"):
+        links.append(f'<a href="{esc(f["url_principal"])}">{esc(f["url_principal"])}</a>')
+    pauta = f'<p>Pauta: <a href="{esc(f.get("url_astrobiology", "#"))}">Astrobiology.com</a>, edição de {data_extenso(m.data)} — <em>{esc(f.get("titulo_original", ""))}</em>.</p>' if f.get("url_astrobiology") else ""
+    lic = f'<p>Figuras: {esc(f.get("licenca", ""))}.</p>' if f.get("licenca") else ""
+    corpo = f"""<div id="progresso"></div>
+<nav class="barra" aria-label="Navegação da newsletter">
+  <a class="marca" href="../index.html" data-volta>Space<span>·</span>Today</a>
+  <span>Newsletter · {data_extenso(m.data)}</span>
+  <a href="../index.html" data-volta>Matéria {m.ordem} de {m.total} · ver edição</a>
+</nav>
+<header class="cabeca">
+  <p class="cartola">{esc(e.get("cartola", ""))}</p>
+  <h1>{rico(m.titulo)}</h1>
+  <p class="linha-fina">{rico(e.get("linha_fina", ""))}</p>
+  <p class="assina"><span>Por <strong>Sérgio Sacani</strong> · Space Today</span><span class="sep">/</span><span>{data_extenso(m.data)}</span><span class="sep">/</span><span>{milhar(m.palavras)} palavras · {m.minutos} min de leitura</span></p>
+  {ficha_tecnica(m)}
+</header>
+<main class="corpo">
+{chr(10).join(partes)}
+<section class="fonte" aria-label="Fonte">
+  <h2>Fonte</h2>
+  <p class="cit">{cit}</p>
+  <p>{" · ".join(links)}</p>
+  {pauta}
+  {lic}
+  <div class="acoes"><a class="botao" href="kit.html" data-interno>Kit de divulgação desta matéria</a><a class="botao vazado" href="../index.html" data-volta>Todas as matérias da edição</a></div>
+</section>
+</main>
+<footer class="rodape-site"><p>Space Today · newsletter de astronomia e exploração espacial de Sérgio Sacani. Texto original em português a partir da fonte indicada acima; figuras reproduzidas com crédito aos autores.</p></footer>"""
+    return pagina(simples(m.titulo), CSS_NEWS, corpo, JS_NEWS, simples(e.get("linha_fina", "")))
+
+
+def md_leve(txt):
+    """Markdown simples (títulos, listas, tabelas como texto, parágrafos) -> HTML para relatórios internos."""
+    out, lista, tabela = [], [], []
+
+    def inline(t):
+        t = esc(t)
+        t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
+        t = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", t)
+        t = re.sub(r"(?<![\w*])\*([^*\n]+)\*(?![\w*])", r"<em>\1</em>", t)
+        return t
+
+    def fecha():
+        if lista:
+            out.append("<ul>" + "".join(f"<li>{x}</li>" for x in lista) + "</ul>")
+            lista.clear()
+        if tabela:
+            out.append("<pre>" + esc("\n".join(tabela)) + "</pre>")
+            tabela.clear()
+
+    for ln in txt.replace("\r\n", "\n").split("\n"):
+        s_ = ln.strip()
+        if not s_:
+            fecha()
+        elif s_.startswith("#"):
+            fecha()
+            out.append(f"<h3>{inline(s_.lstrip('#').strip())}</h3>")
+        elif s_.startswith("|"):
+            if lista:
+                fecha()
+            tabela.append(s_)
+        elif re.match(r"^(?:[-*•]|\d+[.)])\s+", s_):
+            if tabela:
+                fecha()
+            lista.append(inline(re.sub(r"^(?:[-*•]|\d+[.)])\s+", "", s_)))
+        elif lista and ln.startswith((" ", "\t")):
+            lista[-1] += " " + inline(s_)
+        else:
+            fecha()
+            out.append(f"<p>{inline(s_)}</p>")
+    fecha()
+    return "".join(out)
+
+
+def painel_recolhido(pid, titulo, miolo_html, texto_copia=None):
+    attr = f' data-texto="{esc(texto_copia)}"' if texto_copia is not None else ""
+    bot = f'<p style="margin:0 0 14px"><button class="copiar" type="button" data-alvo="{pid}">Copiar</button></p>' if texto_copia is not None else ""
+    return (f'<details class="painel"><summary><h2>{esc(titulo)}</h2></summary>'
+            f'<div class="miolo">{bot}<div id="{pid}"{attr}>{miolo_html}</div></div></details>')
+
+
+def painel(pid, titulo, miolo_html, texto_copia=None, copiar=True):
+    attr = f' data-texto="{esc(texto_copia)}"' if texto_copia is not None else ""
+    bot = f'<button class="copiar" type="button" data-alvo="{pid}">Copiar</button>' if copiar else ""
+    return f'<section class="painel"><header><h2>{esc(titulo)}</h2>{bot}</header><div class="miolo" id="{pid}"{attr}>{miolo_html}</div></section>'
+
+
+def render_kit(m):
+    e, f, k = m.editorial, m.fonte, m.kit or {}
+    blocos_html = []
+    # metadados editoriais (FASE 5 da skill)
+    tags_blog = ", ".join(e.get("tags_blog", []))
+    fontes = "".join(f"<div>{rico(x)}</div>" for x in e.get("fontes", []))
+    chamada = esc(e.get("chamada_redes", "")).replace("\n", "<br>")
+    meta_txt = "\n".join([
+        "METADADOS EDITORIAIS", "",
+        f"Título sugerido: {simples(e.get('titulo', ''))}",
+        f"Linha fina sugerida: {simples(e.get('linha_fina', ''))}",
+        f"Chamada para redes sociais: {e.get('chamada_redes', '')}",
+        f"Tags para blog: {tags_blog}",
+        f"Estimativa de palavras: {m.palavras}",
+        f"Nível técnico do texto: {e.get('nivel_tecnico', '')}",
+        "Fontes utilizadas: " + "; ".join(simples(x) for x in e.get("fontes", [])),
+    ])
+    blocos_html.append(painel("meta", "Metadados editoriais", (
+        f"<dl><dt>Título sugerido</dt><dd>{rico(e.get('titulo', ''))}</dd>"
+        f"<dt>Linha fina sugerida</dt><dd>{rico(e.get('linha_fina', ''))}</dd>"
+        f"<dt>Chamada para redes</dt><dd>{chamada}</dd>"
+        f"<dt>Tags para blog</dt><dd>{esc(tags_blog)}</dd>"
+        f"<dt>Palavras</dt><dd>{milhar(m.palavras)} (contagem real do texto)</dd>"
+        f"<dt>Nível técnico</dt><dd>{esc(e.get('nivel_tecnico', ''))}</dd>"
+        f"<dt>Fontes utilizadas</dt><dd>{fontes}</dd></dl>"), meta_txt))
+    if k.get("tags_maiusculas"):
+        t = ", ".join(k["tags_maiusculas"])
+        blocos_html.append(painel("tags", "30 tags para blog", f'<p class="tags">{esc(t)}</p>', t))
+    mt = k.get("meta_texto")
+    if mt:
+        txt = "\n\n".join([mt.get("chamada", ""), mt.get("manchete", "")] + list(mt.get("paragrafos", [])) + [" ".join(mt.get("hashtags", []))])
+        miolo = (f"<p>{esc(mt.get('chamada', ''))}</p><p class=\"manchete\">{esc(mt.get('manchete', ''))}</p>"
+                 + "".join(f"<p>{esc(p)}</p>" for p in mt.get("paragrafos", []))
+                 + f"<p>{esc(' '.join(mt.get('hashtags', [])))}</p>")
+        blocos_html.append(painel("metatexto", "Meta-texto para redes sociais", miolo, txt))
+    seo = k.get("seo")
+    if seo:
+        alts = "".join(f"<div>{esc(a)}</div>" for a in seo.get("alternativos", []))
+        seo_txt = "\n".join([
+            f"Título SEO: {seo.get('titulo', '')}",
+            *[f"Título alternativo {i}: {a}" for i, a in enumerate(seo.get('alternativos', []), 1)],
+            f"Linha fina: {seo.get('linha_fina', '')}",
+            f"Meta-descrição: {seo.get('meta_descricao', '')}",
+            f"Slug: {seo.get('slug', '')}",
+            f"Palavra-chave principal: {seo.get('palavra_chave', '')}",
+            f"Palavras-chave secundárias: {', '.join(seo.get('secundarias', []))}",
+        ])
+        blocos_html.append(painel("seo", "Postagem curta · bloco SEO", (
+            f"<dl><dt>Título SEO</dt><dd>{esc(seo.get('titulo', ''))} <span style=\"color:var(--tinta-3)\">({len(seo.get('titulo', ''))} caracteres)</span></dd>"
+            f"<dt>Alternativos</dt><dd>{alts}</dd>"
+            f"<dt>Linha fina</dt><dd>{esc(seo.get('linha_fina', ''))}</dd>"
+            f"<dt>Meta-descrição</dt><dd>{esc(seo.get('meta_descricao', ''))} <span style=\"color:var(--tinta-3)\">({len(seo.get('meta_descricao', ''))} caracteres)</span></dd>"
+            f"<dt>Slug</dt><dd>{esc(seo.get('slug', ''))}</dd>"
+            f"<dt>Palavra-chave</dt><dd>{esc(seo.get('palavra_chave', ''))}</dd>"
+            f"<dt>Secundárias</dt><dd>{esc(', '.join(seo.get('secundarias', [])))}</dd></dl>"), seo_txt))
+    if m.post:
+        brief = {int(b.get("n", 0)): b for b in (k.get("briefing_imagens") or [])}
+        partes, n_p, n_w = [], 0, 0
+        for b in m.post:
+            im = re.fullmatch(r"\[IMAGEM (\d)\]", b)
+            if im:
+                br = brief.get(int(im.group(1)), {})
+                partes.append(f'<div class="img"><b>Imagem {im.group(1)} · 16:9 · {esc(br.get("posicao", ""))}</b>{esc(br.get("cena", "A definir"))}</div>')
+            elif b.startswith("## "):
+                partes.append(f"<h3>{rico(b[3:])}</h3>")
+            else:
+                if not re.match(r"(O estudo (foi|está|será) |Saiba mais:)", b):
+                    n_p += 1
+                    n_w += len(b.split())
+                bb = rico(b)
+                bb = re.sub(r"(https?://[^\s<]+)", r'<a href="\1">\1</a>', bb)
+                partes.append(f"<p>{bb}</p>")
+        titulo_post = (seo or {}).get("titulo", m.titulo)
+        linha_post = (seo or {}).get("linha_fina", "")
+        texto_post = "\n\n".join([titulo_post, linha_post] + m.post)
+        blocos_html.append(painel("post", f"Postagem no estilo Universe Today / Space.com · {n_w} palavras · {n_p} parágrafos",
+                                  f'<div class="post"><p class="manchete">{esc(titulo_post)}</p><p><em>{esc(linha_post)}</em></p>{"".join(partes)}</div>', texto_post))
+        if brief:
+            bl = "".join(f"<dt>Imagem {n} · {esc(b.get('posicao', ''))}</dt><dd>{esc(b.get('cena', ''))}<br><span style=\"color:var(--tinta-3)\">Entra: {esc(b.get('paragrafo', ''))}</span></dd>" for n, b in sorted(brief.items()))
+            bt = "\n".join(f"Imagem {n} ({b.get('posicao', '')}), 16:9: {b.get('cena', '')} — entra {b.get('paragrafo', '')}" for n, b in sorted(brief.items()))
+            blocos_html.append(painel("briefing", "Briefing de imagens (16:9)", f"<dl>{bl}</dl>", bt))
+    integra_txt = "\n\n".join(simples(p) for p in m.paras)
+    blocos_html.append(painel_recolhido("integra", f"Texto integral da reportagem para o portal · {milhar(m.palavras)} palavras",
+                                        '<div class="integra">' + "".join(f"<p>{rico(p)}</p>" for p in m.paras) + "</div>", integra_txt))
+    ver = os.path.join(m.pasta, "verificacao.md")
+    if os.path.exists(ver):
+        blocos_html.append(painel_recolhido("checagem", "Relatório de checagem de fatos (uso interno)", f'<div class="relatorio">{md_leve(ler(ver))}</div>'))
+    if m.figuras:
+        gal = "".join(
+            f'<a class="{"" if m.imagem(x)["branco"] else "foto"}" href="{esc(x["arquivo"])}" title="{esc(simples(x.get("legenda_pt", "")))}">'
+            f'<img src="data:image/jpeg;base64,{m.imagem(x)["mini"]}" alt="{esc(simples(x.get("alt", "")))}" loading="lazy"><span>{esc(os.path.basename(x["arquivo"]))}</span></a>'
+            for x in m.figuras)
+        blocos_html.append(painel("imagens", f"Imagens extraídas da fonte · {len(m.figuras)} arquivos PNG", f'<div class="galeria">{gal}</div>', copiar=False))
+    corpo = f"""<nav class="barra" aria-label="Navegação">
+  <a class="marca" href="../index.html" data-volta>Space<span>·</span>Today</a>
+  <span>Kit de divulgação · {data_extenso(m.data)}</span>
+  <a href="index.html" data-interno>Voltar à newsletter</a>
+</nav>
+<main class="kit">
+  <p class="cartola">{esc(e.get("cartola", ""))} · matéria {m.ordem} de {m.total}</p>
+  <h1>{rico(m.titulo)}</h1>
+  <p class="sub">Tudo o que acompanha a newsletter: metadados editoriais, tags, meta-texto para as redes, a postagem curta para o blog e as imagens originais.</p>
+  {chr(10).join(blocos_html)}
+</main>
+<footer class="rodape-site"><p>Space Today · {data_extenso(m.data)}</p></footer>"""
+    return pagina("Kit — " + simples(m.titulo), CSS_KIT, corpo, JS_KIT)
+
+
+def render_capa(data, materias, prefixo, edicoes, pauta_url):
+    itens = []
+    for m in materias:
+        e = m.editorial
+        href = f"{prefixo}{m.slug}/index.html"
+        mini = ""
+        if m.figuras:
+            im = m.imagem(m.figuras[0])
+            mini = (f'<a class="mini{"" if im["branco"] else " foto"}" href="{href}" data-leitor="materia-{m.ordem}" data-titulo="{esc(simples(m.titulo))}" tabindex="-1" aria-hidden="true">'
+                    f'<img src="data:image/jpeg;base64,{im["mini"]}" alt="" loading="lazy"></a>')
+        itens.append(f"""<li id="materia-{m.ordem}-item">
+  <div class="num" aria-hidden="true">{m.ordem:02d}</div>
+  <div>
+    <p class="cartola">{esc(e.get("cartola", ""))}</p>
+    <h2><a href="{href}" data-leitor="materia-{m.ordem}" data-titulo="{esc(simples(m.titulo))}">{rico(m.titulo)}</a></h2>
+    <p class="fina">{rico(e.get("linha_fina", ""))}</p>
+    <p class="meta">{milhar(m.palavras)} palavras · {m.minutos} min de leitura · {len(m.figuras)} {"figura" if len(m.figuras) == 1 else "figuras"} · {esc(m.fonte.get("veiculo", ""))}</p>
+    <div class="acoes"><a class="botao" href="{href}" data-leitor="materia-{m.ordem}" data-titulo="{esc(simples(m.titulo))}">Ler a newsletter</a><a class="botao vazado" href="{prefixo}{m.slug}/kit.html" data-leitor="kit-{m.ordem}" data-titulo="Kit — {esc(simples(m.titulo))}">Kit de divulgação</a></div>
+  </div>
+  {mini}
+</li>""")
+    total_pal = sum(m.palavras for m in materias)
+    total_fig = sum(len(m.figuras) for m in materias)
+    outras = ""
+    if len(edicoes) > 1:
+        outras = '<p class="outras">Outras edições: ' + " · ".join(f'<a href="{u}">{data_extenso(d)}</a>' for d, u in edicoes if d != data) + "</p>"
+    pauta = (f'<p>Pauta do dia: o resumo diário publicado pelo <a href="{esc(pauta_url)}">@astrobiology no X</a> em {data_extenso(data)}, '
+             'com os links do <a href="https://astrobiology.com/">Astrobiology.com</a>. Cada matéria foi escrita a partir do artigo científico original (ou do relato de campo), '
+             'que aparece citado, com DOI ou identificador do arXiv, ao pé da respectiva newsletter.</p>') if pauta_url else ""
+    corpo = f"""<nav class="barra" aria-label="Space Today">
+  <span class="marca">Space<span>·</span>Today</span>
+  <span>Newsletter diária</span>
+  <span>{data_extenso(data, com_dia=True)}</span>
+</nav>
+<header class="capa">
+  <p class="cartola">Edição de {data_extenso(data)}</p>
+  <h1>{NUMEROS.get(len(materias), str(len(materias))).capitalize()} histórias do céu, do gelo e do laboratório</h1>
+  <p class="olho">Da água sob o gelo de um lago antártico aos discos onde nascem planetas gigantes, passando pela química das nuvens interestelares e pelo vento solar que varre Marte: as newsletters do dia, cada uma com o texto integral, as figuras originais da fonte e o kit de divulgação.</p>
+  <p class="numeros"><span><b>{len(materias)}</b> matérias</span><span><b>{milhar(total_pal)}</b> palavras</span><span><b>{total_fig}</b> figuras originais</span><span><b>{sum(m.minutos for m in materias)}</b> min de leitura no total</span></p>
+</header>
+<main class="capa" id="sumario" style="padding-top:0">
+  <ol class="sumario">
+{chr(10).join(itens)}
+  </ol>
+</main>
+<section class="pauta">{pauta}</section>
+{outras}
+<div id="leitor" role="dialog" aria-modal="true" aria-labelledby="leitor-titulo">
+  <div class="topo"><span id="leitor-titulo"></span><button class="botao vazado" id="leitor-fechar" type="button">Fechar e voltar à edição</button></div>
+  <iframe title="Matéria da newsletter" src="about:blank"></iframe>
+</div>
+<footer class="rodape-site"><p>Space Today · newsletter de astronomia e exploração espacial de Sérgio Sacani.</p></footer>"""
+    return pagina(f"Space Today — edição de {data_extenso(data)}", CSS_CAPA, corpo, JS_CAPA,
+                  f"Newsletter Space Today de {data_extenso(data)}: {len(materias)} matérias de astronomia e astrobiologia.")
+
+
+NUMEROS = {1: "uma", 2: "duas", 3: "três", 4: "quatro", 5: "cinco", 6: "seis", 7: "sete", 8: "oito", 9: "nove", 10: "dez"}
+FONTES = ""
+
+
+def main():
+    global FONTES
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--raiz", default=os.path.dirname(AQUI))
+    ap.add_argument("--edicoes", default="edicoes")
+    args = ap.parse_args()
+    FONTES = fontes_css()
+    base = os.path.join(args.raiz, args.edicoes)
+    datas = sorted(d for d in os.listdir(base) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d))
+    if not datas:
+        sys.exit("nenhuma edição encontrada")
+    edicoes_raiz = [(d, f"{args.edicoes}/{d}/index.html") for d in reversed(datas)]
+    for data in datas:
+        pasta_ed = os.path.join(base, data)
+        cfg = ler_json(os.path.join(pasta_ed, "edicao.json"), {})
+        pastas = sorted(os.path.join(pasta_ed, s) for s in os.listdir(pasta_ed)
+                        if os.path.isfile(os.path.join(pasta_ed, s, "materia.md")) and os.path.isfile(os.path.join(pasta_ed, s, "editorial.json")))
+        materias = [Materia(p, i, len(pastas), data) for i, p in enumerate(pastas, 1)]
+        for m in materias:
+            with open(os.path.join(m.pasta, "index.html"), "w", encoding="utf-8") as fh:
+                fh.write(render_newsletter(m))
+            with open(os.path.join(m.pasta, "kit.html"), "w", encoding="utf-8") as fh:
+                fh.write(render_kit(m))
+            tam = os.path.getsize(os.path.join(m.pasta, "index.html")) / 1e6
+            print(f"{data}/{m.slug}: {m.palavras} palavras, {len(m.figuras)} figuras, newsletter de {tam:.1f} MB")
+        edicoes_local = [(d, f"../{d}/index.html") for d in reversed(datas)]
+        with open(os.path.join(pasta_ed, "index.html"), "w", encoding="utf-8") as fh:
+            fh.write(render_capa(data, materias, "", edicoes_local, cfg.get("pauta_url", "")))
+        if data == datas[-1]:
+            with open(os.path.join(args.raiz, "index.html"), "w", encoding="utf-8") as fh:
+                fh.write(render_capa(data, materias, f"{args.edicoes}/{data}/", edicoes_raiz, cfg.get("pauta_url", "")))
+        print(f"edição {data}: {len(materias)} matérias")
+
+
+if __name__ == "__main__":
+    main()

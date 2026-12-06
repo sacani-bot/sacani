@@ -1,0 +1,5 @@
+Fontes embutidas nas páginas da newsletter (subconjunto latino, formato WOFF2), todas sob a SIL Open Font License 1.1:
+- Fraunces (The Fraunces Project Authors) — títulos
+- Source Serif 4 (Adobe) — corpo do texto
+- IBM Plex Sans (IBM) — cartolas, legendas e interface
+Origem dos arquivos: pacotes @fontsource-variable/fraunces, @fontsource-variable/source-serif-4 e @fontsource/ibm-plex-sans (npm).

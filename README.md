@@ -1,1 +1,51 @@
-# sacani
+# Space Today — newsletter diária
+
+Site estático com as newsletters de astronomia e exploração espacial do Space Today.
+Cada edição reúne as matérias do dia, escritas em português do Brasil a partir do artigo
+científico original (ou do relato de campo) de cada item da pauta.
+
+Abra `index.html` para ver a edição mais recente.
+
+## Como o site está organizado
+
+```
+index.html                         capa: edição mais recente e lista das demais
+edicoes/AAAA-MM-DD/index.html      capa da edição
+edicoes/AAAA-MM-DD/edicao.json     dados da edição (link da pauta)
+edicoes/AAAA-MM-DD/NN-slug/
+    index.html      newsletter em arquivo único (texto integral, figuras e fontes embutidas)
+    kit.html        pacote de divulgação: metadados, 30 tags, meta-texto, postagem curta, SEO, imagens
+    materia.md      texto integral da reportagem (um parágrafo por linha; [[FIGURA:figNN]] marca cada figura)
+    editorial.json  cartola, título, linha fina, chamada para redes, tags e fontes
+    fonte.json      ficha da fonte: autores, periódico, DOI/arXiv, licença
+    figuras.json    legenda original, legenda em português, texto alternativo e crédito de cada figura
+    imagens/        figuras originais extraídas da fonte (PNG, 300 dpi)
+    kit.json        30 tags em maiúsculas, meta-texto, bloco SEO e briefing de imagens
+    post-blog.md    postagem curta no estilo Universe Today / Space.com
+    dossie.md       inventário de dados da fonte usado na redação
+    verificacao.md  relatório da checagem de fatos, com pendências para o editor
+prompts/            os prompts editoriais usados na produção
+tools/              ferramentas: extração de figuras, validação e montagem do site
+```
+
+## Como montar o site de novo
+
+```
+pip install pymupdf pillow
+python3 tools/build_site.py
+```
+
+O comando lê as matérias de `edicoes/` e regrava as páginas `index.html` e `kit.html` de cada
+matéria, a capa de cada edição e a capa do site.
+
+## Controle de qualidade
+
+```
+python3 tools/validar.py tudo edicoes/AAAA-MM-DD/NN-slug
+```
+
+Confere o mínimo de 4000 palavras, as expressões proibidas, o tamanho dos parágrafos, o uso de
+todas as figuras, as 30 tags, o meta-texto e as medidas da postagem curta.
+
+Para extrair figuras de um PDF novo: `python3 tools/figtool.py auto artigo.pdf saida/` e, para
+ajustes, `figtool.py page` e `figtool.py clip` (rode `tools/figtool.py -h`).
