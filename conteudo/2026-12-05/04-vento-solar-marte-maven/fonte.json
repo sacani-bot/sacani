@@ -23,5 +23,7 @@
   "licenca_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
   "citacao_completa": "Llorca, I., Romanelli, N., & Andrés, N. (2026). Intermittency in Solar Wind Turbulence Upstream of Mars: A Statistical Study based on MAVEN Observations. Preprint no arXiv, arXiv:2612.03616v1 [physics.plasm-ph]. https://doi.org/10.48550/arXiv.2612.03616",
   "n_paginas": 22,
-  "n_figuras": 6
+  "n_figuras": 6,
+  "veiculo_curto": "arXiv (preprint, sem revisão por pares)",
+  "licenca_curta": "licença não exclusiva do arXiv; direitos reservados aos autores"
 }

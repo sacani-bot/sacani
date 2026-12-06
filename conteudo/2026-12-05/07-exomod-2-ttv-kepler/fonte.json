@@ -29,5 +29,7 @@
   "doi_arxiv": "10.48550/arXiv.2608.28550",
   "data_submissao_arxiv": "2026-08-28",
   "data_post_astrobiology": "2026-12-05",
-  "observacoes": "Status conforme o comentário do arXiv: 'ApJ, in press'. Não há volume, páginas nem DOI do periódico; o campo doi fica vazio de propósito (doi_arxiv é o DOI do próprio preprint, não da revista). Grafias dos autores conferidas na página 1 do PDF (Nesvorný e Beaugé com acento; os metadados do arXiv trazem as formas sem acento). Parte II de uma dupla; a Parte I é arXiv:2608.28548."
+  "observacoes": "Status conforme o comentário do arXiv: 'ApJ, in press'. Não há volume, páginas nem DOI do periódico; o campo doi fica vazio de propósito (doi_arxiv é o DOI do próprio preprint, não da revista). Grafias dos autores conferidas na página 1 do PDF (Nesvorný e Beaugé com acento; os metadados do arXiv trazem as formas sem acento). Parte II de uma dupla; a Parte I é arXiv:2608.28548.",
+  "veiculo_curto": "The Astrophysical Journal (no prelo)",
+  "licenca_curta": "licença não exclusiva do arXiv; direitos reservados aos autores"
 }
