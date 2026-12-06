@@ -124,7 +124,7 @@ Confiança média (uma só confirmação por busca, ou números que variam entre
 - Viga de seção semelhante (rigidez ∝ E × A²): A_madeira ÷ A_alumínio = √2 = 1,41; massa = 0,5 × 1,41 = 0,71, 29% a menos. Confere.
 - Desgaseificação: perto de 10% de água ÷ teto de 1,0% de perda total = 10 vezes. Confere.
 - Velocidade da estação a 400 km: v = √(GM ÷ (R + h)) = √(3,986 × 10¹⁴ ÷ 6,771 × 10⁶ m) = 7.672 m/s = 27.620 km/h, "quase 28 mil km/h" e "quase 8 km/s". Período = 2π × 6.771 km ÷ 7,672 km/s = 5.545 s = 92,4 min, "a cada 90 minutos"; 1.440 min ÷ 92,4 min = 15,6 voltas por dia, "cerca de 16". Confere.
-- Voltas em seis meses: 182 dias × 16 = 2.912; 182 × 15,5 = 2.821; "perto de 2.900". Confere.
+- Voltas em seis meses: 182 dias × 15,6 = 2.839; 182 × 15,5 = 2.821; 182 × 16 = 2.912; 121 milhões de km ÷ 42.543 km por volta = 2.844; "mais de 2.800". Confere.
 - Distância em seis meses: 27.700 km/h × 4.368 h (182 dias) = 121,0 milhões de km (com 27.620 km/h, 120,6 milhões); 121 ÷ 149,6 (distância média Terra–Sol, em milhões de km) = 0,81, "quatro quintos". Confere.
 - Energia de impacto do oxigênio atômico: massa do átomo = 16 × 1,6605 × 10⁻²⁷ kg = 2,657 × 10⁻²⁶ kg; ½ × 2,657 × 10⁻²⁶ × (7.660 m/s)² = 7,79 × 10⁻¹⁹ J ÷ 1,602 × 10⁻¹⁹ J/eV = 4,9 eV, "cerca de 5 elétron-volts". Confere.
 - Estações do ano: verão do hemisfério norte (junho a setembro) de 2027 corresponde ao inverno no Brasil. Confere.
