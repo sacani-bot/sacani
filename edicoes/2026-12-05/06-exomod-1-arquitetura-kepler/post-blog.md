@@ -16,7 +16,7 @@ O grupo criou o ExoMOD, modelo que fabrica sistemas planetários no computador, 
 
 A matéria-prima vem do DR25, o catálogo final da missão: a equipe reteve 107.983 estrelas anãs dos tipos F, G e K, a família do Sol, e 2.761 planetas com raio de 0,5 a 7 vezes o da Terra e período de 3 a 300 dias, um para cada 39 estrelas.
 
-Em cada tentativa, o código cria 10 milhões de estrelas, quase cem vezes a amostra real. Nos modelos que reproduzem o catálogo, cada anã F, G ou K do campo do telescópio teria em média 2,4 planetas, com margem de 0,2, nessa faixa, e só cerca de 1,0% deles transita e é detectado.
+Numa tentativa típica, o código cria 10 milhões de estrelas, quase cem vezes a amostra real. Nos modelos que reproduzem o catálogo, cada anã F, G ou K do campo do telescópio teria em média 2,4 planetas, com margem de 0,2, nessa faixa, e só cerca de 1,0% deles transita e é detectado.
 
 Para cada planeta registrado, haveria perto de cem que escaparam, e mais de 95% das estrelas teriam ao menos um planeta. O Sistema Solar ficaria abaixo da média: pelos critérios do estudo, só Vênus entra na conta, e um observador distante teria cerca de 0,6% de chance de vê-lo cruzar o disco solar.
 
@@ -36,7 +36,7 @@ A equipe adotou então dois regimes: nos sistemas que têm de fato cinco ou mais
 
 "Os sistemas de alta multiplicidade provavelmente guardaram uma memória de suas condições de formação", escreveram os autores no artigo, sobre aqueles com mais planetas. Eles preservariam o arranjo criado pela migração no disco de gás e pelas ressonâncias, enquanto os de três planetas detectados ou menos teriam sido desarrumados por instabilidades.
 
-As ressalvas são várias. O modelo depende de escolhas que os autores chamam de semiarbitrárias, usa dados estelares anteriores aos do satélite Gaia, e o espaçamento idêntico é uma construção matemática. Quatro versões de base tiveram desempenho parecido, e nenhuma pôde ser descartada.
+As ressalvas são várias. O modelo depende de escolhas que os autores chamam de semiarbitrárias, usa um catálogo sem dados estelares do satélite Gaia, e o espaçamento idêntico é uma construção matemática. Quatro versões de base tiveram desempenho parecido, e nenhuma pôde ser descartada.
 
 A estimativa mais cobiçada pede ainda mais cautela: de 15% a 18% das estrelas teriam um planeta de 0,5 a 2 raios terrestres na zona habitável, onde água líquida poderia existir na superfície. A conta extrapola além dos 300 dias e, sem planetas depois desse limite, cai para 5%.
 
@@ -44,4 +44,4 @@ A equipe promete atualizar o modelo com os dados do Gaia em breve e, enquanto is
 
 O estudo foi aceito para publicação na revista The Astrophysical Journal e está disponível no arXiv.
 
-Saiba mais: https://arxiv.org/abs/2608.28548
+Saiba mais: https://doi.org/10.48550/arXiv.2608.28548

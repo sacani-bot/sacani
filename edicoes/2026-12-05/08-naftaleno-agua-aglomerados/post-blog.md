@@ -14,7 +14,7 @@ Como um grão de poeira tem moléculas demais e controle de menos, a equipe usou
 
 [IMAGEM 2]
 
-Em Innsbruck, no aparato TOFFY2, hélio lançado ao vácuo condensa em gotas de 1 milhão a 100 milhões de átomos, em média, do porte de um vírus. Eletrizadas, elas engolem naftaleno e água, molécula a molécula, a 0,4 K; a radiação cósmica de fundo, a 2,7 K, é quase sete vezes mais quente.
+Em Innsbruck, no aparato TOFFY2, hélio lançado ao vácuo condensa em gotas de 1 milhão a 100 milhões de átomos, em média, do porte de um vírus. Eletrizadas, elas engolem naftaleno e água, molécula a molécula, a 0,4 K; a radiação remanescente do Big Bang, a 2,7 K, é quase sete vezes mais quente.
 
 Em Praga, no CLUB (de CLUster Beam, feixe de aglomerados), argônio a 96 °C escapa para o vácuo por um bocal de 90 micrômetros, a espessura de um fio de cabelo, e arrasta naftaleno e água.
 

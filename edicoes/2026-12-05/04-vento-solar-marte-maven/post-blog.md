@@ -44,4 +44,4 @@ O próximo capítulo deve sair do arquivo da MAVEN e da ESCAPADE, missão de dua
 
 O estudo está disponível no repositório de preprints arXiv e ainda não passou por revisão por pares.
 
-Saiba mais: https://arxiv.org/abs/2612.03616
+Saiba mais: https://doi.org/10.48550/arXiv.2612.03616

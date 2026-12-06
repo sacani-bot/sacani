@@ -44,4 +44,4 @@ O próximo passo, segundo a equipe, é descobrir de onde vem o amontoado de sina
 
 O estudo foi aceito para publicação na revista The Astrophysical Journal e está disponível no arXiv.
 
-Saiba mais: https://arxiv.org/abs/2608.28550
+Saiba mais: https://doi.org/10.48550/arXiv.2608.28550
