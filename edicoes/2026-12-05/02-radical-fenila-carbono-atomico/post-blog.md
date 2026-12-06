@@ -40,7 +40,7 @@ As ressalvas pesam. A energia da colisão foi cerca de 265 vezes maior que a té
 
 A extensão a moléculas maiores é, por ora, uma hipótese: "a aplicabilidade geral desse mecanismo a outros sistemas de HAPs ainda precisa ser estabelecida", escreveram os autores no artigo. Eles também não descartam um segundo desfecho da colisão, que daria C₆H₄ e hidrogênio molecular.
 
-Resta testar a expansão de anel em outros HAPs com pentágonos e medir a reação em gases de poucos kelvins, para que os modelos digam se esse editor de um átomo só ajuda a manter cheia a caixa-d'água das moléculas aromáticas.
+Resta testar a expansão de anel em outros HAPs com pentágonos e medir a reação em gases a poucas dezenas de kelvins, para que os modelos digam se esse editor de um átomo só ajuda a manter cheia a caixa-d'água das moléculas aromáticas.
 
 O estudo foi publicado na revista The Journal of Physical Chemistry Letters.
 
