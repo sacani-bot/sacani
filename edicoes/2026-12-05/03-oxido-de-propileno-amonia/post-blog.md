@@ -26,15 +26,15 @@ Repetida para cerca de 20 concentrações de amônia, a medida rendeu um coefici
 
 O modelo ADO, sigla em inglês de orientação média do dipolo, supõe que todo encontro entre íon e molécula termina em reação e previa 8 × 10⁻⁹ cm³ s⁻¹, cerca de 5.800 vezes o valor medido. Para a equipe, a geometria da colisão provavelmente cria orientações preferenciais, como uma chave que só gira na posição certa.
 
-A lentidão não tira a amônia do jogo. Sua densidade de coluna em Sagitário B2, a contagem de moléculas na linha de visada, é de 2,0 × 10¹⁶ moléculas por centímetro quadrado, quase 3 mil vezes a da cianoetinila, um radical concorrente, medida na nuvem TMC-1.
+A lentidão não tira a amônia do jogo. Segundo a literatura, sua densidade de coluna em Sagitário B2, a contagem de moléculas na linha de visada, é de 2,0 × 10¹⁶ moléculas por centímetro quadrado, quase 3 mil vezes a da cianoetinila, um radical concorrente, medida na nuvem TMC-1.
 
 "Embora essa reação seja lenta, o NH₃ é abundante nessa nuvem molecular, o que faz dele um provável parceiro de reação ali", escreveram os autores no artigo. É o caixa lento da agência em que os outros guichês quase nunca abrem.
 
-Outras sete substâncias presentes em Sagitário B2, como monóxido de carbono e metanol, não tiveram efeito mensurável. A razão é a energia de ionização, o custo de arrancar um elétron: todas seguram os seus com mais força que o óxido de propileno, de 10,22 elétrons-volt, e a amônia, com 10,070, fica logo abaixo.
+Outras substâncias presentes em Sagitário B2, como monóxido de carbono e metanol, não tiveram efeito mensurável. A razão é a energia de ionização, o custo de arrancar um elétron: todas seguram os seus com mais força que o óxido de propileno, de 10,22 elétrons-volt, e a amônia, com 10,070, fica logo abaixo.
 
 [IMAGEM 3]
 
-Daí vem a hipótese final. Moléculas quirais como a alanina, aminoácido das proteínas, têm energia de ionização menor que a da amônia, e a troca não funciona para elas. "É provável que esses candidatos quirais existam como cátions, e não como espécies neutras, em nuvens moleculares", escreveram os autores no artigo.
+Daí vem a hipótese final. Moléculas quirais como a alanina, aminoácido das proteínas, têm energia de ionização menor que a da amônia, e a troca não funciona para elas. "É provável que esses candidatos quirais existam como cátions, e não como espécies neutras, em nuvens moleculares", escreveram os autores no artigo, com uma condição.
 
 A ideia vale se a formação dessas moléculas também passar pelo íon correspondente, o que ninguém demonstrou. A sugestão do artigo é procurar esses cátions em regiões com poucos elétrons livres e poucos PAHs, sigla em inglês dos hidrocarbonetos policíclicos aromáticos, moléculas capazes de ceder elétrons.
 
