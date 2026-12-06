@@ -1,0 +1,23 @@
+{
+  "titulo_original": "Spectroscopic Error-Budget Model for the Habitable Worlds Observatory",
+  "autores": [
+    "Slava G. Turyshev"
+  ],
+  "instituicoes": [
+    "Jet Propulsion Laboratory (JPL), California Institute of Technology, Pasadena, Califórnia, EUA"
+  ],
+  "veiculo": "preprint no arXiv (arXiv:2612.02525v1 [astro-ph.IM], com classificação cruzada em astro-ph.EP, enviado em 1 de dezembro de 2026; o PDF traz a data de 20 de novembro de 2026); o campo Comments do arXiv diz apenas \"30 pages, 1 figure, and 7 tables\" e não há referência de periódico nem indicação de submissão ou aceite — ainda sem revisão por pares",
+  "veiculo_curto": "arXiv (preprint, sem revisão por pares)",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.02525",
+  "arxiv": "2612.02525",
+  "url_principal": "https://arxiv.org/abs/2612.02525",
+  "url_astrobiology": "https://astrobiology.com/2026/12/06/spectroscopic-error-budget-model-for-the-habitable-worlds-observatory/",
+  "licenca": "Licença não exclusiva de distribuição do arXiv 1.0 (não é Creative Commons; direitos reservados ao autor). O PDF traz a nota \"© 2026. California Institute of Technology. Government sponsorship acknowledged.\"",
+  "licenca_curta": "licença não exclusiva do arXiv; direitos reservados ao autor",
+  "licenca_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "citacao_completa": "Turyshev, S. G. (2026). Spectroscopic Error-Budget Model for the Habitable Worlds Observatory. Preprint no arXiv, arXiv:2612.02525v1 [astro-ph.IM]. https://doi.org/10.48550/arXiv.2612.02525",
+  "n_paginas": 30,
+  "n_figuras": 1
+}

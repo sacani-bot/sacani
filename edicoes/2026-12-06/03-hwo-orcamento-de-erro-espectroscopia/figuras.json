@@ -1,0 +1,12 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "Figure 1",
+  "pagina": 22,
+  "legenda_original": "FIG. 1. Synthetic oxygen A-band observation. (a) Extracted flux ratios from one injected two-roll observation. Error bars are the marginal null standard deviations. The curves give the continuum-only and injected mean spectra. (b) Correlations ρij = Cij(0)/√[Cii(0)Cjj(0)] between the 29 wavelength bins. (c) Distributions of the full-GLS amplitude score za in held-out null and injected observations. The dotted line marks the 99th percentile fitted to an independent null ensemble (za = 2.35).",
+  "legenda_pt": "Simulação da banda A do oxigênio para um análogo sintético do par Sol–Terra a 10 parsecs. À esquerda, círculos com barras de erro mostram o espectro extraído de uma observação em dois giros; a linha tracejada é o planeta sem a absorção e a cheia, com ela. No centro, o mapa indica quanto o ruído dos 29 canais varia em conjunto: a mancha escura perto de 760 nanômetros vem da perturbação óptica compartilhada. À direita, histogramas da estatística de detecção sem a banda (tracejado) e com ela (cheio); a linha pontilhada marca o limiar de 1% de falsos alarmes.",
+  "alt": "Três gráficos em tons de cinza lado a lado: pontos com barras de erro e duas curvas, uma delas com um vale perto de 760 nm; uma matriz quadrada com diagonal escura e faixas em cruz; dois histogramas em forma de sino, deslocados entre si, com uma linha vertical pontilhada.",
+  "credito": "Crédito: Turyshev (2026), preprint no arXiv, arXiv:2612.02525 · reprodução para fins jornalísticos, direitos reservados ao autor"
+ }
+]

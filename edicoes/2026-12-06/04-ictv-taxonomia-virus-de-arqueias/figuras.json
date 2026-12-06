@@ -1,0 +1,73 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "Table 1",
+  "pagina": 3,
+  "paginas": "3–4",
+  "legenda_original": "Table 1 Caudoviricetes, 23 new taxa*\n*Source/full text: https://ictv.global/ictv/proposals/2025.001A.Crust_viruses_6nf.zip",
+  "legenda_pt": "Tabela com os 23 táxons criados para vírus de arqueias encontrados no fluido que circula pelo basalto sob o fundo do mar: seis famílias, seis gêneros e onze espécies. Cada linha traz o nível taxonômico, o nome novo, o nome de trabalho do vírus e o código de acesso do genoma de referência. Embora o título original cite apenas *Caudoviricetes*, a lista inclui a família de vírus fusiformes *Basaltiviridae* e a espécie *Yumkaaxvirus juandefucaense*, a única cujo gênero já existia. No artigo, a tabela ocupa duas páginas; aqui aparece reunida em uma só imagem.",
+  "alt": "Tabela de cinco colunas (operação, nível taxonômico, nome do novo táxon, nome do vírus e exemplar) e 23 linhas, em texto preto sobre fundo branco, com os nomes dos táxons em itálico.",
+  "credito": "Crédito: Krupovic et al. (2026), Journal of General Virology · CC BY 4.0"
+ },
+ {
+  "id": "fig02",
+  "arquivo": "imagens/fig02.png",
+  "rotulo_original": "Table 2 (parte 1)",
+  "pagina": 4,
+  "legenda_original": "Table 2 Caudoviricetes, 35 new taxa*\n*Source/full text: https://ictv.global/ictv/proposals/2025.002A.Archaeal_Caudoviricetes_8nf.zip",
+  "legenda_pt": "Primeira parte da tabela dos vírus de cabeça e cauda de ambientes hipersalinos, com 11 das 35 linhas. Aparecem as quatro famílias criadas para vírus associados a arqueias halófilas da classe *Halobacteria*: *Danacaviridae*, *Dallocaviridae*, *Assalcaviridae* e *Quasboviridae*, cada uma com um gênero. Os nomes de trabalho dos vírus e o epíteto *danakilense* remetem à depressão de Danakil, na Etiópia. A espécie do gênero *Cusbovirus* ficou na continuação da tabela, mostrada na imagem seguinte.",
+  "alt": "Tabela de cinco colunas (operação, nível taxonômico, nome do novo táxon, nome do vírus e exemplar) e 11 linhas, em texto preto sobre fundo branco, com os nomes dos táxons em itálico.",
+  "credito": "Crédito: Krupovic et al. (2026), Journal of General Virology · CC BY 4.0"
+ },
+ {
+  "id": "fig03",
+  "arquivo": "imagens/fig03.png",
+  "rotulo_original": "Table 2 (parte 2)",
+  "pagina": 5,
+  "legenda_original": "Table 2 Caudoviricetes, 35 new taxa*\n*Source/full text: https://ictv.global/ictv/proposals/2025.002A.Archaeal_Caudoviricetes_8nf.zip",
+  "legenda_pt": "Continuação da tabela anterior, com as 24 linhas restantes. Reúne as famílias *Gulliviridae*, *Lilliviridae*, *Blefusviridae* e *Saladoviridae*, cada uma com ao menos um vírus atribuído a Nanohaloarchaeota, grupo de arqueias minúsculas de águas saturadas de sal, e termina com quatro gêneros listados sem família nova: segundo o texto do artigo, parte dos gêneros foi incorporada a três famílias que já existiam. Além de Danakil, aparecem sequências de outras origens, como o lago Tyrrell, na Austrália, e as espécies de epítetos *alicantense* e *chilense*.",
+  "alt": "Tabela de cinco colunas (operação, nível taxonômico, nome do novo táxon, nome do vírus e exemplar) e 24 linhas, em texto preto sobre fundo branco, com os nomes dos táxons em itálico.",
+  "credito": "Crédito: Krupovic et al. (2026), Journal of General Virology · CC BY 4.0"
+ },
+ {
+  "id": "fig04",
+  "arquivo": "imagens/fig04.png",
+  "rotulo_original": "Table 3",
+  "pagina": 6,
+  "legenda_original": "Table 3 Overview of eight new taxa of tailless archaeal viruses*\n*Source/full text: https://ictv.global/ictv/proposals/2025.003A.Tailless_icosahedral_2nf.zip",
+  "legenda_pt": "Tabela dos oito táxons criados para vírus de arqueias com capsídeo icosaédrico e sem cauda: duas ordens, *Salinicovirales* e *Ducavirales*, cada uma com uma única família, um gênero e uma espécie. *Halicoviridae* recebe um vírus associado a arqueias halófilas; *Nanicoviridae*, um vírus associado a nanohaloarqueias. Criar duas ordens para apenas dois vírus dá a medida da distância entre eles e os parentes conhecidos: segundo o artigo, o parentesco só aparece em comparações sensíveis de perfis de sequência e de estrutura de proteínas.",
+  "alt": "Tabela de cinco colunas (operação, nível taxonômico, nome do novo táxon, nome do vírus e exemplar) e oito linhas, em texto preto sobre fundo branco, com os nomes dos táxons em itálico.",
+  "credito": "Crédito: Krupovic et al. (2026), Journal of General Virology · CC BY 4.0"
+ },
+ {
+  "id": "fig05",
+  "arquivo": "imagens/fig05.png",
+  "rotulo_original": "Table 4",
+  "pagina": 6,
+  "legenda_original": "Table 4 Overview of four new taxa of pleomorphic archaeal viruses*\n*Source/full text: https://ictv.global/ictv/proposals/2025.004A.Pleomorphic_1nf_2ns.zip",
+  "legenda_pt": "Tabela dos quatro táxons de vírus pleomórficos, partículas envoltas por membrana e sem forma fixa. A primeira linha acrescenta uma espécie ao gênero já existente *Betapleolipovirus*; as três seguintes criam a família *Nanopleoviridae*, com o gênero *Milaagivirus* e a espécie *Milaagivirus danakilense*, para um vírus associado a nanohaloarqueias. O grupo pertence ao domínio viral *Pleomoviria*, que até 2026 era classificado como um reino dentro de *Monodnaviria*.",
+  "alt": "Tabela de cinco colunas (operação, nível taxonômico, nome do novo táxon, nome do vírus e exemplar) e quatro linhas, em texto preto sobre fundo branco, com os nomes dos táxons em itálico.",
+  "credito": "Crédito: Krupovic et al. (2026), Journal of General Virology · CC BY 4.0"
+ },
+ {
+  "id": "fig06",
+  "arquivo": "imagens/fig06.png",
+  "rotulo_original": "Table 5",
+  "pagina": 7,
+  "legenda_original": "Table 5 Overview of seven new taxa of spindle-shaped viruses associated with halophilic archaea*\n*Source/full text: https://ictv.global/ictv/proposals/2025.005A.Spindle-shaped_viruses_2nf_3ns.zip",
+  "legenda_pt": "Tabela dos sete táxons de vírus fusiformes, de partícula em forma de fuso, associados a arqueias de ambientes hipersalinos: a família *Xigoviridae*, com uma espécie ligada a arqueias halófilas, e a família *Lomiviridae*, com duas espécies ligadas a nanohaloarqueias. As colunas indicam o nível taxonômico, o nome novo, o nome de trabalho do vírus e o código de acesso do genoma de referência. Segundo o artigo, os vírus fusiformes de arqueias seguem sem lugar nos níveis mais altos da classificação.",
+  "alt": "Tabela de cinco colunas (operação, nível taxonômico, nome do novo táxon, nome do vírus e exemplar) e sete linhas, em texto preto sobre fundo branco, com os nomes dos táxons em itálico.",
+  "credito": "Crédito: Krupovic et al. (2026), Journal of General Virology · CC BY 4.0"
+ },
+ {
+  "id": "fig07",
+  "arquivo": "imagens/fig07.png",
+  "rotulo_original": "Table 6",
+  "pagina": 8,
+  "legenda_original": "Table 6 Yamazakiviridae, three new taxa*\n*Source/full text: https://ictv.global/ictv/proposals/2025.006A.Yamazakiviridae_1nf.zip",
+  "legenda_pt": "Tabela com os três táxons criados para um único vírus: a família *Yamazakiviridae*, o gênero *Kodayamazakivirus* e a espécie *Kodayamazakivirus kyodaii*. Trata-se do Aeropyrum pernix spindle-shaped virus 1, vírus fusiforme da arqueia *Aeropyrum pernix*, que vive em temperaturas altíssimas e respira oxigênio. É a exceção do pacote de 2026: segundo o artigo, foi o único entre os recém-classificados que não veio da metagenômica, e sim da indução de um vírus temperado abrigado no hospedeiro.",
+  "alt": "Tabela de cinco colunas (operação, nível taxonômico, nome do novo táxon, nome do vírus e exemplar) e três linhas, em texto preto sobre fundo branco, com os nomes dos táxons em itálico.",
+  "credito": "Crédito: Krupovic et al. (2026), Journal of General Virology · CC BY 4.0"
+ }
+]
