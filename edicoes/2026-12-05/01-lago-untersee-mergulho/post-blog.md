@@ -20,7 +20,7 @@ O que o distingue é o teto, uma capa de gelo com cerca de 3 m de espessura, o p
 
 No lago não há peixe nem animal visível a olho nu. No fundo, tapetes de cianobactérias, micróbios que fazem fotossíntese, erguem cones de até cerca de meio metro, a altura do joelho de um adulto, descritos em 2011 por Andersen e colegas na revista Geobiology.
 
-Esses cones são estromatólitos, estruturas laminadas construídas por micróbios, e lembram formas fósseis de rochas com mais de 3 bilhões de anos. Sem animais que os pastem, os tapetes crescem intactos, como cresciam na Terra antes de existirem animais.
+Esses cones são estromatólitos, estruturas laminadas construídas por micróbios, e lembram formas fósseis de rochas com mais de 3 bilhões de anos. Sem animais que os pastem em escala relevante, os tapetes crescem intactos, como cresciam na Terra antes de existirem animais.
 
 ## O vento ditou o calendário
 
