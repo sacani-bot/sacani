@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-O Comitê Internacional de Taxonomia de Vírus, o ICTV na sigla em inglês, ratificou em fevereiro de 2026 a criação de 20 famílias de vírus de arqueias, micróbios sem núcleo que formam um ramo próprio da vida, quase todas definidas só pelo genoma, segundo um novo estudo.
+O Comitê Internacional de Taxonomia de Vírus, o ICTV na sigla em inglês, ratificou em fevereiro de 2026 a criação de 20 famílias de vírus de arqueias (micróbios sem núcleo que formam um ramo próprio da vida), quase todas definidas só pelo genoma, segundo um novo estudo.
 
 A lista importa porque os vírus de arqueias são a parte menos explorada da virosfera, o conjunto de todos os vírus do planeta. Das 17.224 espécies reconhecidas, só 193 infectam arqueias, cerca de 1%. Numa estante de cem livros sobre vírus, pouco mais de um trataria deles.
 
@@ -38,7 +38,7 @@ Só um vírus do pacote não veio da metagenômica. O Aeropyrum pernix spindle-s
 
 O artigo não fala de vida fora da Terra, e o elo com a astrobiologia é de contexto. Salmouras e aquíferos de rocha sob o mar estão entre os análogos terrestres usados para pensar o Marte antigo e os oceanos internos das luas Europa, de Júpiter, e Encélado, de Saturno.
 
-As ressalvas estão no próprio texto. Quase todos os hospedeiros aparecem como previstos, e as formas, como inferidas dos genes. O artigo fala em 30 espécies novas, mas suas seis tabelas listam 33, e não explica a diferença nem diz onde as amostras foram coletadas.
+As ressalvas estão no próprio texto. Os hospedeiros aparecem como previstos ou apenas associados aos vírus, e as formas, como inferidas dos genes. O artigo fala em 30 espécies novas, mas suas seis tabelas listam 33, e não explica a diferença nem diz onde as amostras foram coletadas.
 
 Se o rito anual se mantiver, a próxima leva de nomes em latim sairá das propostas do ciclo seguinte, e mais algumas linhas de um catálogo ainda quase todo em branco serão preenchidas.
 

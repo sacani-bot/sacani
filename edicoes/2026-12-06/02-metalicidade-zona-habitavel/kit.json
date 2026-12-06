@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ZONA HABITÁVEL",
+    "METALICIDADE ESTELAR",
+    "EXOPLANETAS",
+    "ASTROBIOLOGIA",
+    "ASTROFÍSICA",
+    "ESTRELAS POBRES EM METAIS",
+    "ANÃS VERMELHAS",
+    "ANÃS M",
+    "TRAVAMENTO DE MARÉ",
+    "ZONA HABITÁVEL CONTÍNUA",
+    "ESTUFA ÚMIDA",
+    "ESTUFA MÁXIMA",
+    "MODELO CLIMÁTICO",
+    "HELIOS",
+    "PARSEC",
+    "PHOENIX",
+    "EVOLUÇÃO ESTELAR",
+    "SEQUÊNCIA PRINCIPAL",
+    "TEMPERATURA EFETIVA",
+    "LUMINOSIDADE ESTELAR",
+    "RADIAÇÃO ULTRAVIOLETA",
+    "VAPOR D'ÁGUA",
+    "ÁGUA LÍQUIDA",
+    "PLANETAS HABITÁVEIS",
+    "VIDA FORA DA TERRA",
+    "ASTRONOMY & ASTROPHYSICS",
+    "ARXIV",
+    "INAF",
+    "OBSERVATÓRIO DE ARCETRI",
+    "UNIVERSIDADE DE FLORENÇA"
+  ],
+  "meta_texto": {
+    "chamada": "🌍 Menos metal na estrela, zona habitável mais longe: um novo cálculo mostra que a química de uma estrela muda onde um planeta pode manter água líquida! 🔭",
+    "manchete": "🚨 ZONA HABITÁVEL DE ESTRELAS POBRES EM METAIS FICA ATÉ 75% MAIS LONGE QUE A DE ESTRELAS DE COMPOSIÇÃO SOLAR, CALCULA ESTUDO 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como quatro astrofísicos italianos calcularam a zona habitável de estrelas de 0,1 a 2 massas solares, das muito pobres às ricas em metais, num estudo aceito pela revista Astronomy & Astrophysics.",
+      "🌡️ Você vai ver por que pouco metal deixa a estrela mais quente e brilhante, empurrando a zona habitável até 75% para longe, e por que a cor da luz mexe na borda interna em no máximo 4%.",
+      "🔴 No fim, o vídeo explica por que, em anãs vermelhas pobres em metais, a chance de achar planetas sem travamento de maré pode ser maior, e quais são os limites desse modelo de computador. 🪐"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#ZonaHabitável",
+      "#Exoplanetas",
+      "#Astrobiologia",
+      "#Metalicidade",
+      "#AnãsVermelhas",
+      "#Astronomia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Zona habitável se afasta até 75% em estrela pobre em metais, diz estudo",
+    "alternativos": [
+      "Zona habitável fica até 75% mais longe de estrelas pobres em metais",
+      "Zona habitável: estrela com pouco metal a afasta e alarga, aponta estudo"
+    ],
+    "linha_fina": "Cálculo de quatro astrofísicos italianos, aceito pela Astronomy & Astrophysics, indica que, em relação às estrelas de composição solar, a faixa onde pode haver água líquida também fica mais larga e migra mais depressa.",
+    "meta_descricao": "Zona habitável de estrelas pobres em metais fica até 75% mais longe que a de estrelas de composição solar, segundo cálculo de astrofísicos italianos.",
+    "slug": "zona-habitavel-estrelas-pobres-em-metais-metalicidade",
+    "palavra_chave": "zona habitável",
+    "secundarias": [
+      "estrelas pobres em metais",
+      "metalicidade",
+      "anãs vermelhas",
+      "travamento de maré"
+    ],
+    "contagem_palavras": 824,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma estrela branco-amarelada, mais quente e brilhante que o Sol, à esquerda, cercada a grande distância por um anel largo e translúcido em tom verde-azulado que marca a zona habitável, com um planeta rochoso de oceanos azuis sobre esse anel à direita e, ao fundo, o céu estrelado de uma região antiga da Via Láctea com um aglomerado globular difuso, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração científica com duas estrelas de mesma massa lado a lado sobre fundo escuro, a da esquerda amarelada como o Sol e a da direita mais branca e brilhante, cada uma com um anel verde-azulado de zona habitável, o da direita visivelmente mais distante e mais largo, com pequenos planetas rochosos sobre os anéis, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um planeta rochoso temperado em primeiro plano, com oceanos, continentes e nuvens e a linha entre o dia e a noite cortando o globo, girando sob a luz alaranjada de uma pequena anã vermelha ao fundo, no céu escuro e estrelado de uma região antiga da Galáxia, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}
