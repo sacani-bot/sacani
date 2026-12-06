@@ -25,5 +25,7 @@
   "n_paginas": 50,
   "n_figuras": 14,
   "doi_arxiv": "10.48550/arXiv.2608.28548",
-  "observacoes": "Sem DOI de periódico, volume ou páginas até a data de apuração (6 de dezembro de 2026): o comentário do arXiv diz apenas 'ApJ, in press'. O campo doi fica vazio de propósito; doi_arxiv é o DOI do próprio preprint (DataCite/arXiv), não o da revista. Parte II da série: arXiv:2608.28550 (outra matéria da edição)."
+  "observacoes": "Sem DOI de periódico, volume ou páginas até a data de apuração (6 de dezembro de 2026): o comentário do arXiv diz apenas 'ApJ, in press'. O campo doi fica vazio de propósito; doi_arxiv é o DOI do próprio preprint (DataCite/arXiv), não o da revista. Parte II da série: arXiv:2608.28550 (outra matéria da edição).",
+  "veiculo_curto": "The Astrophysical Journal (no prelo)",
+  "licenca_curta": "licença não exclusiva do arXiv; direitos reservados aos autores"
 }

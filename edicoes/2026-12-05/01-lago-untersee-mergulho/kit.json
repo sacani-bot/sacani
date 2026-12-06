@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "LAGO UNTERSEE",
+    "ANTÁRTIDA",
+    "ASTROBIOLOGIA",
+    "DALE ANDERSEN",
+    "INSTITUTO SETI",
+    "MERGULHO SOB O GELO",
+    "MERGULHO CIENTÍFICO",
+    "JESS TODD",
+    "CALTECH",
+    "ROV",
+    "ROBÔ SUBMARINO",
+    "DEEP TREKKER",
+    "NADIA DRAKE",
+    "ASTROBIOLOGY.COM",
+    "EXPEDIÇÃO ANTÁRTICA",
+    "ESTROMATÓLITOS",
+    "TAPETES MICROBIANOS",
+    "CIANOBACTÉRIAS",
+    "EXTREMÓFILOS",
+    "LAGOS ANTÁRTICOS",
+    "GELO PERENE",
+    "TERRA DA RAINHA MAUD",
+    "VENTOS CATABÁTICOS",
+    "ANÁLOGOS PLANETÁRIOS",
+    "MARTE",
+    "EUROPA",
+    "ENCÉLADO",
+    "EUROPA CLIPPER",
+    "TERRA PRIMITIVA",
+    "VIDA FORA DA TERRA"
+  ],
+  "meta_texto": {
+    "chamada": "🧊 Tem gente mergulhando embaixo de uns 3 metros de gelo na Antártida, e o motivo tem tudo a ver com Marte e com as luas geladas! 🤿",
+    "manchete": "🚨 CIENTISTAS MERGULHAM SOB O GELO DE UM LAGO DA ANTÁRTIDA QUE LEMBRA A TERRA PRIMITIVA 🚨",
+    "paragrafos": [
+      "🤿 Depois de dias de vendaval, a equipe do astrobiólogo Dale Andersen, do Instituto SETI, fez em 4 e 5 de dezembro de 2026 os primeiros mergulhos da temporada no lago Untersee, na Antártida.",
+      "🧊 O lago fica o ano inteiro sob uns 3 metros de gelo. No fundo, tapetes de micróbios erguem cones de até meio metro, parecidos com fósseis de mais de 3 bilhões de anos. 🦠",
+      "🤖 No vídeo, você vê como se abre um furo no gelo, por que um robô submarino esperava a vez de descer e o que tudo isso ensina sobre Marte, Europa e Encélado. 🔭"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Astrobiologia",
+      "#Antártida",
+      "#LagoUntersee",
+      "#Marte",
+      "#Europa",
+      "#Encélado",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Lago Untersee: cientistas mergulham sob o gelo da Antártida após vendaval",
+    "alternativos": [
+      "Lago Untersee: mergulho sob 3 m de gelo leva equipe à 'Terra primitiva'",
+      "Lago Untersee, na Antártida, tem os primeiros mergulhos da temporada"
+    ],
+    "linha_fina": "Equipe do astrobiólogo Dale Andersen entrou na água em 4 e 5 de dezembro e preparava um robô submarino para uma incursão sob o gelo do lago antártico, estudado como análogo de ambientes de Marte e de luas geladas.",
+    "meta_descricao": "Equipe de Dale Andersen fez em 4 e 5 de dezembro os primeiros mergulhos da temporada no lago Untersee, na Antártida, e preparava um robô para descer.",
+    "slug": "lago-untersee-mergulho-sob-o-gelo-antartida",
+    "palavra_chave": "lago Untersee",
+    "secundarias": [
+      "mergulho sob o gelo",
+      "Antártida",
+      "Dale Andersen",
+      "astrobiologia"
+    ],
+    "contagem_palavras": 838,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um mergulhador de roupa seca preta e máscara facial inteira vermelha está sentado na borda de um furo arredondado aberto no gelo de um lago antártico, com as nadadeiras na água azul, enquanto uma colega agasalhada, de pé atrás dele, pousa as mãos em seus ombros e um cabo amarelo repousa enrolado sobre o gelo, com planície branca, picos de rocha escura e céu sem nuvens ao fundo.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista subaquática do fundo de um lago coberto por um teto contínuo de gelo azulado, com a luz difusa do dia polar entrando pelo furo circular no alto e, no leito, tapetes microbianos que formam pequenos pináculos e cones de até meio metro, sem peixes nem plantas, enquanto um mergulhador preso a um cabo amarelo observa a certa distância.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um pequeno robô submarino preto, com hélices embutidas e cabo umbilical, está pousado na borda de um furo de água azul com cacos de gelo boiando, ao lado de um carretel amarelo, com motos de neve, trenós carregados de caixas e uma encosta rochosa ao fundo, sob o Sol do verão antártico em céu limpo.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}
