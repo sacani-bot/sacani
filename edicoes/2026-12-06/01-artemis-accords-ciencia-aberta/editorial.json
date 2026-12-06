@@ -1,0 +1,197 @@
+{
+  "cartola": "ARTEMIS · CIÊNCIA ABERTA",
+  "titulo": "NASA promete abrir a ciência do Artemis e apresenta seu arquivo de dados como modelo aos países parceiros",
+  "linha_fina": "Sessões virtuais de julho e setembro trataram da divulgação de dados científicos; o texto assinado pelos países é mais cauteloso que o anúncio",
+  "chamada_redes": "🌕 A NASA promete compartilhar com a comunidade científica mundial a ciência de cada rocha, dado e descoberta do Artemis.\n🗂️ Em duas sessões virtuais, mostrou aos países dos Acordos seu arquivo de dados planetários como exemplo.\n🇧🇷 O Brasil assinou os Acordos em 2021.\n#AcordosArtemis #CiênciaAberta #ArtemisAccords #OpenScience #NASA",
+  "tags_blog": [
+    "ACORDOS ARTEMIS",
+    "ARTEMIS ACCORDS",
+    "PROGRAMA ARTEMIS",
+    "NASA",
+    "CIÊNCIA ABERTA",
+    "OPEN SCIENCE",
+    "DADOS ABERTOS",
+    "COMPARTILHAMENTO DE DADOS",
+    "PLANETARY DATA SYSTEM",
+    "PDS4",
+    "METADADOS",
+    "INTEROPERABILIDADE",
+    "REPRODUTIBILIDADE",
+    "PRINCÍPIOS FAIR",
+    "SPD-41A",
+    "ARTEMIS II",
+    "LUA",
+    "LADO OCULTO DA LUA",
+    "CRATERA SHACKLETON",
+    "POLO SUL LUNAR",
+    "LUNAR RECONNAISSANCE ORBITER",
+    "AMOSTRAS LUNARES",
+    "APOLLO",
+    "ISRO",
+    "JACOB BLEACHER",
+    "TRATADO DO ESPAÇO EXTERIOR",
+    "DIREITO ESPACIAL",
+    "BRASIL NOS ACORDOS ARTEMIS",
+    "EXPLORAÇÃO LUNAR",
+    "COOPERAÇÃO INTERNACIONAL"
+  ],
+  "estimativa_palavras": 5559,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA Boosts Open Science, Data Sharing with Artemis Accords (NASA, 11 de setembro de 2026, atualizado em 16 de setembro de 2026)",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-boosts-open-science-data-sharing-with-artemis-accords/",
+      "papel": "fonte principal: texto integral lido para a reportagem, origem das falas de Jacob Bleacher e Andrew Mitchell e da foto de abertura (fig01)"
+    },
+    {
+      "titulo": "NASA Boosts Open Science, Data Sharing with Artemis Accords (republicação no Astrobiology.com, 6 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/06/nasa-boosts-open-science-data-sharing-with-artemis-accords/",
+      "papel": "republicação integral que motivou a matéria nesta edição; conferida com o original da NASA"
+    },
+    {
+      "titulo": "Artemis Accords (página oficial da NASA, atualizada em 29 de outubro de 2026)",
+      "url": "https://www.nasa.gov/artemis-accords/",
+      "papel": "princípios dos Acordos, contagem de signatários em dezembro de 2026 e origem das figuras fig03 e fig04"
+    },
+    {
+      "titulo": "The Artemis Accords: Principles for Cooperation in the Civil Exploration and Use of the Moon, Mars, Comets, and Asteroids for Peaceful Purposes (texto assinado em 13 de outubro de 2020)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2022/11/Artemis-Accords-signed-13Oct2020.pdf",
+      "papel": "texto integral lido; Seções 1, 4, 5, 8, 10 e 13 usadas para comparar o compromisso assinado com o anúncio"
+    },
+    {
+      "titulo": "Artemis Accords: List of the Signatories by Date (NASA, 28 de outubro de 2026)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/10/signatories-02.pdf",
+      "papel": "datas e ordem das 78 adesões, contagens por data e por ano"
+    },
+    {
+      "titulo": "NASA Welcomes Türkiye as Newest Artemis Accords Signatory (31 de agosto de 2026)",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-welcomes-turkiye-as-newest-artemis-accords-signatory/",
+      "papel": "adesão do 71º signatário e origem da figura fig02"
+    },
+    {
+      "titulo": "NASA Welcomes Djibouti as Newest Artemis Accords Signatory (14 de setembro de 2026)",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-welcomes-djibouti-as-newest-artemis-accords-signatory/",
+      "papel": "adesão do 72º signatário, anterior à atualização do comunicado"
+    },
+    {
+      "titulo": "NASA Welcomes Vietnam as Newest Artemis Accords Signatory (28 de outubro de 2026)",
+      "url": "https://www.nasa.gov/organizations/oiir/nasa-welcomes-vietnam-as-newest-artemis-accords-signatory/",
+      "papel": "adesão do 78º signatário, a mais recente em 6 de dezembro de 2026"
+    },
+    {
+      "titulo": "NASA Celebrates as Artemis Accords Surpasses 75 Signatories (28 de setembro de 2026)",
+      "url": "https://www.nasa.gov/news-release/nasa-celebrates-as-artemis-accords-surpasses-75-signatories/",
+      "papel": "contagem de 76 países, funcionamento do grupo, descrição posterior das sessões e reunião de Antália"
+    },
+    {
+      "titulo": "NASA Joins Artemis Accords Workshop as Global Signings Rise (21 de maio de 2026)",
+      "url": "https://www.nasa.gov/news-release/nasa-joins-artemis-accords-workshop-as-global-signings-rise/",
+      "papel": "oficina de Lima (13 e 14 de maio de 2026), temas, participantes e previsão de pousos lunares; página para a qual o comunicado remete ao citar a ISRO"
+    },
+    {
+      "titulo": "NASA Celebrates Five Years of Artemis Accords, Welcomes 3 New Nations (20 de novembro de 2025)",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-celebrates-five-years-of-artemis-accords-welcomes-3-new-nations/",
+      "papel": "compromisso, assumido em Sydney, de promover em 2026 uma oficina sobre transparência e compartilhamento de dados"
+    },
+    {
+      "titulo": "NASA, International Partners Deepen Commitment to Artemis Accords (30 de setembro de 2025)",
+      "url": "https://www.nasa.gov/news-release/nasa-international-partners-deepen-commitment-to-artemis-accords/",
+      "papel": "reunião de dirigentes de Sydney, com a divulgação de dados entre os temas"
+    },
+    {
+      "titulo": "NASA Supports Artemis Accords Signatories Advancing Exploration (22 de maio de 2025)",
+      "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-supports-artemis-accords-signatories-advancing-exploration/",
+      "papel": "oficinas anteriores e descrição dos Acordos como princípios não vinculantes"
+    },
+    {
+      "titulo": "NASA, International Partners Advance Cooperation with First Signings of Artemis Accords (13 de outubro de 2020)",
+      "url": "https://www.nasa.gov/news-release/nasa-international-partners-advance-cooperation-with-first-signings-of-artemis-accords/",
+      "papel": "fundação dos Acordos e países fundadores"
+    },
+    {
+      "titulo": "Brazil Signs Artemis Accords (15 de junho de 2021)",
+      "url": "https://www.nasa.gov/missions/artemis/brazil-signs-artemis-accords/",
+      "papel": "adesão do Brasil, cerimônia e autoridades presentes"
+    },
+    {
+      "titulo": "NASA Welcomes India as 27th Artemis Accords Signatory (junho de 2023)",
+      "url": "https://www.nasa.gov/news-release/nasa-welcomes-india-as-27th-artemis-accords-signatory/",
+      "papel": "adesão da Índia"
+    },
+    {
+      "titulo": "Open Science at NASA (atualizada em 3 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/open-science/",
+      "papel": "definição de ciência aberta, critérios FAIR e texto institucional retomado na fala de Andrew Mitchell"
+    },
+    {
+      "titulo": "Science Information Policy (SPD-41a)",
+      "url": "https://science.nasa.gov/researchers/science-information-policy/",
+      "papel": "regras de abertura de publicações, dados, software e reuniões da Diretoria de Missões Científicas"
+    },
+    {
+      "titulo": "Office of the Chief Science Data Officer",
+      "url": "https://science.nasa.gov/about-us/ocsdo/",
+      "papel": "cargos de Andrew Mitchell e Kevin Murphy e atribuições do escritório"
+    },
+    {
+      "titulo": "NASA's Artemis II Moon Mission Research Continues on Earth (5 de junho de 2026)",
+      "url": "https://science.nasa.gov/missions/artemis/artemis-2/nasas-artemis-ii-moon-mission-research-continues-on-earth/",
+      "papel": "plano de publicar no PDS áudios, imagens e vídeos da campanha científica da Artemis II e descrição do PDS"
+    },
+    {
+      "titulo": "How Open NASA Data on Comet 3I/ATLAS Will Power Tomorrow's Discoveries (20 de março de 2026)",
+      "url": "https://science.nasa.gov/open-science/interstellar-comet-3i-atlas-data/",
+      "papel": "papel do Planetary Data System na padronização de dados e ferramentas"
+    },
+    {
+      "titulo": "Artemis (página do programa, atualizada em 19 de novembro de 2026)",
+      "url": "https://www.nasa.gov/humans-in-space/artemis/",
+      "papel": "resultados da Artemis II e calendário declarado das Artemis III, IV e V"
+    },
+    {
+      "titulo": "Artemis II (página da missão, atualizada em 6 de outubro de 2026)",
+      "url": "https://www.nasa.gov/mission/artemis-ii/",
+      "papel": "datas e duração da missão"
+    },
+    {
+      "titulo": "Artemis II Lunar Flyby (galeria da NASA)",
+      "url": "https://www.nasa.gov/gallery/lunar-flyby/",
+      "papel": "data de divulgação e número de imagens do sobrevoo; inclusão da foto de abertura na galeria"
+    },
+    {
+      "titulo": "Poynting and Keeler Craters on the Lunar Far Side (art002e012702)",
+      "url": "https://www.nasa.gov/image-detail/amf-art002e012702/",
+      "papel": "data, produtor e crédito da foto de abertura"
+    },
+    {
+      "titulo": "NASA Unveils Initiatives to Achieve America's National Space Policy (24 de março de 2026)",
+      "url": "https://www.nasa.gov/news-release/nasa-unveils-initiatives-to-achieve-americas-national-space-policy/",
+      "papel": "base lunar em três fases, pausa da Gateway e meta de pousos do CLPS"
+    },
+    {
+      "titulo": "Moon Base (página da NASA, atualizada em 4 de dezembro de 2026)",
+      "url": "https://www.nasa.gov/moonbase/",
+      "papel": "localização da base lunar perto do polo sul"
+    },
+    {
+      "titulo": "Long History and Bright Future of Space Sample Deliveries (28 de junho de 2023)",
+      "url": "https://science.nasa.gov/blogs/osiris-rex/2023/06/28/long-history-and-bright-future-of-space-sample-deliveries/",
+      "papel": "massa das amostras Apollo e o que elas revelaram sobre a origem da Lua"
+    },
+    {
+      "titulo": "Andrea Mosie: Curating the Moon (NASA)",
+      "url": "https://www.nasa.gov/image-article/andrea-mosie-curating-moon/",
+      "papel": "curadoria das amostras Apollo no Centro Espacial Johnson"
+    },
+    {
+      "titulo": "Zuber et al. (2012), Nature 486, 378–381",
+      "url": "https://doi.org/10.1038/nature11216",
+      "papel": "contexto: estudo associado ao mapa de Shackleton (fig04), identificado por busca; artigo não lido"
+    },
+    {
+      "titulo": "Planetary Data System (documentação do PDS4)",
+      "url": "https://pds.nasa.gov/",
+      "papel": "organização em nós por disciplina e padrão PDS4, confirmados por busca; o site não pôde ser acessado pela reportagem"
+    }
+  ]
+}

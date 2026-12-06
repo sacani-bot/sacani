@@ -75,7 +75,7 @@
     "rotulo_original": "Figure 8",
     "pagina": 7,
     "legenda_original": "Fig. 8: Relative variation of the HZ orbital distance due to stellar [Fe/H] with respect to [Fe/H] = 0, as a function of the stellar effective temperature. Curves are color coded for the stellar [Fe/H], and computed for 1 Gyr old stars.",
-    "legenda_pt": "Variação relativa da distância da zona habitável em comparação com o caso de metalicidade solar (eixo vertical; 0,1 equivale a 10%), em função da temperatura efetiva da estrela (eixo horizontal), para estrelas com 1 bilhão de anos. Cada curva corresponde a uma metalicidade [Fe/H], do roxo (−2,2) ao amarelo (+0,5). Valores positivos indicam zona mais afastada; negativos, mais próxima. O deslocamento chega a cerca de 75% nas estrelas mais pobres em metais e não passa de cerca de 10% para [Fe/H] entre −0,2 e +0,5.",
+    "legenda_pt": "Variação relativa da distância da zona habitável em comparação com o caso de metalicidade solar (eixo vertical; 0,1 equivale a 10%), em função da temperatura efetiva da estrela (eixo horizontal), para estrelas com 1 bilhão de anos. Cada curva corresponde a uma metalicidade [Fe/H], do roxo (−2,2) ao amarelo (+0,5). Valores positivos indicam zona mais afastada; negativos, mais próxima. O deslocamento chega a cerca de 75% nas estrelas mais pobres em metais e fica em torno de 10%, com no máximo cerca de 13% nas estrelas mais quentes, para [Fe/H] entre −0,2 e +0,5.",
     "alt": "Quinze curvas quase horizontais empilhadas, do amarelo embaixo ao roxo no alto, com ondulações à esquerda, e barra de cores à direita.",
     "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
   },

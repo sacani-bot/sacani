@@ -1,0 +1,162 @@
+{
+  "cartola": "ENGENHARIA ESPACIAL · MATERIAIS",
+  "titulo": "Madeira suíça vai passar seis meses do lado de fora da Estação Espacial para testar seu uso em satélites",
+  "linha_fina": "Experimento ArboSat, da ETH Zurich, avalia se o material pode trocar o alumínio, que ao queimar na reentrada deixa partículas de efeito desconhecido",
+  "chamada_redes": "🪵 Quatro tiras de madeira subiram num Falcon 9 rumo à Estação Espacial Internacional.\n🛰️ O ArboSat, da ETH Zurich, vai testar se madeira densificada pode trocar o alumínio dos satélites, que vira pó de alumina ao queimar na reentrada.\n🔬 As amostras voltam em 2027 para exame.\n#Satélites #EstaçãoEspacial #ISS #SpaceSustainability",
+  "tags_blog": [
+    "ARBOSAT",
+    "ETH ZURICH",
+    "ETH ZURICH SPACE",
+    "MADEIRA DENSIFICADA",
+    "SATÉLITE DE MADEIRA",
+    "ESTAÇÃO ESPACIAL INTERNACIONAL",
+    "CYGNUS XL",
+    "NORTHROP GRUMMAN CRS-25",
+    "FALCON 9",
+    "SPACEX",
+    "NASA",
+    "SWISS WOOD SOLUTIONS",
+    "EMPA",
+    "ANAXAM",
+    "LIGNOSAT",
+    "UNIVERSIDADE DE KYOTO",
+    "JAXA",
+    "ÓXIDO DE ALUMÍNIO",
+    "ALUMINA",
+    "CAMADA DE OZÔNIO",
+    "REENTRADA ATMOSFÉRICA",
+    "MEGACONSTELAÇÕES",
+    "STARLINK",
+    "OXIGÊNIO ATÔMICO",
+    "DESGASEIFICAÇÃO",
+    "ÓRBITA BAIXA",
+    "SUSTENTABILIDADE ESPACIAL",
+    "MATERIAIS ESPACIAIS",
+    "RICHARD KORNFELD",
+    "CABO CANAVERAL"
+  ],
+  "estimativa_palavras": 5403,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Corinne Landolt (ETH Zurich, Corporate Communications). Swiss wood to fly through space for six months. ETH News, 30 de novembro de 2026",
+      "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/11/swiss-wood-to-fly-through-space-for-six-months.html",
+      "papel": "texto integral lido para a reportagem, origem dos dados do experimento, das falas citadas e das duas fotos"
+    },
+    {
+      "titulo": "Corinne Landolt (ETH Zurich, Hochschulkommunikation). Schweizer Holz fliegt sechs Monate lang durchs All. ETH News, 30 de novembro de 2026 (versão em alemão)",
+      "url": "https://ethz.ch/de/news-und-veranstaltungen/eth-news/news/2026/11/schweizer-holz-fliegt-sechs-monate-lang-durchs-all.html",
+      "papel": "conferência da tradução das falas e das diferenças entre as versões, como a aprovação do material nos testes em solo"
+    },
+    {
+      "titulo": "Swiss Wood To Fly Through Space For Six Months. Astrobiology.com (postagem assinada por Keith Cowing), 6 de dezembro de 2026",
+      "url": "https://astrobiology.com/2026/12/06/swiss-wood-to-fly-through-space-for-six-months/",
+      "papel": "republicação que trouxe o assunto à edição; conferência do texto e da legenda da foto principal"
+    },
+    {
+      "titulo": "Christoph Elhardt. Veteran NASA engineer Richard Kornfeld moves to ETH Zurich. ETH News, 1º de setembro de 2025",
+      "url": "https://ethz.ch/en/news-and-events/eth-news/news/2025/09/veteran-nasa-engineer-richard-kornfeld-moves-to-eth-zurich.html",
+      "papel": "trajetória de Richard Kornfeld na NASA e suas funções na ETH Zurich Space"
+    },
+    {
+      "titulo": "Christoph Elhardt. ETH Zurich develops its own satellite mission. ETH News, 2 de novembro de 2026",
+      "url": "https://ethz.ch/en/news-and-events/eth-news/news/2026/11/eth-zurich-develops-its-own-satellite-mission.html",
+      "papel": "número de satélites ativos em maio de 2024, usado para medir o crescimento da frota"
+    },
+    {
+      "titulo": "Building their own companies with timber and robots. ETH News, 9 de janeiro de 2017",
+      "url": "https://ethz.ch/en/news-and-events/eth-news/news/2017/01/building-their-own-companies-with-timber-and-robots.html",
+      "papel": "origem da Swiss Wood Solutions entre as empresas derivadas da ETH fundadas em 2016"
+    },
+    {
+      "titulo": "NASA. NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25 (comunicado 26-099), 29 de novembro de 2026",
+      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "papel": "missão, horário, foguete, plataforma, carga, experimentos listados, nome da nave e permanência da Cygnus XL até maio de 2027"
+    },
+    {
+      "titulo": "NASA, blog da Estação Espacial. Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew, 29 de novembro de 2026",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/",
+      "papel": "confirmação do horário do lançamento na costa leste dos Estados Unidos"
+    },
+    {
+      "titulo": "NASA, blog da Estação Espacial. Cygnus XL Cargo Craft Captured with Robotic Arm, 1º de dezembro de 2026",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/",
+      "papel": "hora da captura pelo Canadarm2 e astronautas envolvidos"
+    },
+    {
+      "titulo": "NASA, blog da Estação Espacial. Cygnus XL Installed on Station for Cargo Operations, 1º de dezembro de 2026",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/",
+      "papel": "hora da instalação no módulo Unity e duração da viagem"
+    },
+    {
+      "titulo": "NASA, blog da Estação Espacial. Notas de 2, 3 e 4 de dezembro de 2026 (Tons of New Science and Supplies Unpacked and Activated Aboard Station; Crew Studies Medicine for New Muscle and Cancer Treatments, Insights; Stem and Muscle Cell Observations on Station Advancing Human Health)",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/",
+      "papel": "verificação de que a instalação externa do experimento não havia sido noticiada até 4 de dezembro"
+    },
+    {
+      "titulo": "NASA. JAXA’s First Wooden Satellite Deploys from Space Station, 7 de janeiro de 2025",
+      "url": "https://www.nasa.gov/image-article/jaxas-first-wooden-satellite-deploys-from-space-station/",
+      "papel": "liberação do LignoSat em dezembro de 2024, materiais e encaixe dos painéis"
+    },
+    {
+      "titulo": "NASA. Ahead of Crew Return, NASA's Crew-9 Concludes Science Mission",
+      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-spacex-crew-9-scientific-mission-on-space-station-concludes/",
+      "papel": "liberação do LignoSat por dispositivo preso ao módulo japonês Kibo"
+    },
+    {
+      "titulo": "NASA. Predicting the Lifespan of Materials in Space, 19 de março de 2018",
+      "url": "https://www.nasa.gov/general/predicting-the-lifespan-of-materials-in-space/",
+      "papel": "missões MISSE, explicação do oxigênio atômico e efeito da orientação das amostras"
+    },
+    {
+      "titulo": "Murphy et al. (2023). Metals from spacecraft reentry in stratospheric aerosol particles. PNAS, 120(43)",
+      "url": "https://doi.org/10.1073/pnas.2313374120",
+      "papel": "detecção de metais de reentrada na estratosfera (dados conferidos no resumo e no comunicado da NOAA, por busca)"
+    },
+    {
+      "titulo": "Ferreira et al. (2024). Potential Ozone Depletion From Satellite Demise During Atmospheric Reentry in the Era of Mega-Constellations. Geophysical Research Letters",
+      "url": "https://doi.org/10.1029/2024GL109280",
+      "papel": "estimativas de óxido de alumínio produzido por reentradas (dados conferidos no comunicado da AGU, por busca)"
+    },
+    {
+      "titulo": "Organização Meteorológica Mundial e ONU. Scientific Assessment of Ozone Depletion: 2022, sumário executivo",
+      "url": "https://csl.noaa.gov/assessments/ozone/2022/executivesummary/",
+      "papel": "projeções de recuperação da camada de ozônio (por busca)"
+    },
+    {
+      "titulo": "Song et al. (2018). Processing bulk natural wood into a high-performance structural material. Nature, 554, 224–228",
+      "url": "https://doi.org/10.1038/nature25476",
+      "papel": "exemplo de pesquisa acadêmica em densificação de madeira (por busca)"
+    },
+    {
+      "titulo": "NASA Goddard Space Flight Center. Outgassing Database, guia do usuário",
+      "url": "https://etd.gsfc.nasa.gov/capabilities/outgassing-database/user-guide/",
+      "papel": "ensaio ASTM E595 e limites tradicionais de desgaseificação (por busca)"
+    },
+    {
+      "titulo": "Empa. A new Empa spin-off: Swiss Wood Solutions",
+      "url": "https://www.empa.ch/web/s604/swiss-wood-solutions",
+      "papel": "proposta da Swiss Wood Solutions e uso de sua madeira densificada em instrumentos (por busca)"
+    },
+    {
+      "titulo": "Paul Scherrer Institut. Anaxam has officially launched",
+      "url": "https://www.psi.ch/de/industry/news/anaxam-has-officially-launched",
+      "papel": "fundação e especialidade do centro Anaxam (por busca)"
+    },
+    {
+      "titulo": "Universidade de Kyoto. Sampling for sustainability in outer space, 25 de janeiro de 2024",
+      "url": "https://www.kyoto-u.ac.jp/en/research-news/2024-01-25-0",
+      "papel": "ensaio de 2022 com três madeiras do lado de fora da estação (por busca)"
+    },
+    {
+      "titulo": "NASA. NASA Science, Cargo Launches Aboard Northrop Grumman CRS-23",
+      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launches-aboard-northrop-grumman-crs-23/",
+      "papel": "estreia da Cygnus XL em setembro de 2025 (por busca)"
+    },
+    {
+      "titulo": "AeroCorner. How many satellites are in space? (contagem baseada no catálogo de Jonathan McDowell)",
+      "url": "https://aerocorner.com/blog/how-many-satellites-are-in-space/",
+      "papel": "proporção de satélites ativos da Starlink (por busca, como ordem de grandeza)"
+    }
+  ]
+}

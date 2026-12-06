@@ -54,9 +54,9 @@ O roteiro recebe um objeto em `args` (um objeto JSON de verdade, não um texto c
 | `rede` | não | texto com os hosts liberados no ambiente, para os agentes saberem aonde podem ir |
 | `materias` | sim | lista de matérias (abaixo) |
 
-Cada matéria: `slug` (nome da pasta, `NN-assunto-em-portugues`), `tipo` (`"artigo"` quando há artigo científico em `paper.pdf`; `"sem-artigo"` para comunicado, notícia ou relato), `titulo` (título original, com a tradução entre parênteses) e, opcionalmente, `natureza` (só no tipo sem-artigo: uma linha dizendo o que é a fonte), `notas` (recado curto para todos os agentes da matéria), `flagMateria` (opção extra de `validar.py materia`, por exemplo `"--mergulho-literal"` quando a matéria trata de um mergulho de verdade) e `flagPost` (opção de `validar.py post`; no tipo sem-artigo o padrão já é `"--sem-artigo"`).
+Cada matéria: `slug` (nome da pasta, `NN-assunto-em-portugues`), `tipo` (`"artigo"` quando há artigo científico em `paper.pdf`; `"sem-artigo"` para comunicado, notícia ou relato), `titulo` (título original, com a tradução entre parênteses) e, opcionalmente, `natureza` (só no tipo sem-artigo: uma linha dizendo o que é a fonte), `notas` (recado curto para todos os agentes da matéria), `flagMateria` (opção extra de `validar.py materia`, por exemplo `"--mergulho-literal"` quando a matéria trata de um mergulho de verdade) e `flagPost` (opção de `validar.py post`; no tipo sem-artigo o padrão já é `"--sem-artigo"`). Qualquer outro campo é ignorado pelo roteiro sem aviso: instrução específica sobre figuras, créditos ou apuração vai na ficha de apuração (abaixo), não em `args`.
 
-Exemplo real, a execução que produziu duas matérias da edição de 6 de dezembro de 2026 (só os caminhos foram trocados por marcadores):
+Exemplo enxuto, tirado da execução que produziu duas matérias da edição de 6 de dezembro de 2026 (os caminhos foram trocados por marcadores e os campos opcionais, omitidos):
 
 ```json
 {
@@ -140,7 +140,7 @@ A ferramenta responde na hora com o identificador da execução (`Run ID: wf_…
 
 ## Como retomar uma execução que falhou
 
-Se uma execução parar (agente que morreu, sessão interrompida), relance com o mesmo roteiro, **os mesmos argumentos** e o identificador da execução anterior:
+Só dá para retomar **na mesma sessão**: o registro da execução fica na pasta da sessão, e as fontes e fichas, na pasta de rascunho dela. Antes, grave um commit de andamento (para comparar depois com `git diff`). Relance com o mesmo roteiro, **os mesmos argumentos** e o identificador da execução anterior, sem alterar o roteiro no meio:
 
 ```
 Workflow({
@@ -150,27 +150,23 @@ Workflow({
 })
 ```
 
-As etapas que já tinham terminado devolvem na hora o resultado guardado; a primeira etapa que falhou ou não chegou ao fim, e todas as seguintes, rodam de novo. Qualquer mudança nos argumentos muda o texto das tarefas e faz tudo rodar do zero. Antes de retomar:
+A retomada reaproveita o registro das chamadas de agente na ordem em que foram feitas, até a primeira que falhou, mudou ou não terminou; dali em diante tudo roda de novo. Como as etapas das duas matérias do par se intercalam, etapas da outra matéria registradas depois da falha também podem rodar de novo: confira com `git diff` o que mudou nas matérias que já estavam prontas.
 
-- veja o que já existe em `edicoes/<data>/<slug>/` e o que a etapa interrompida deixou pela metade (um `materia.md` incompleto é reescrito pela etapa que rodar de novo);
-- se o retorno de uma execução concluída vier vazio ou estranho, leia `journal.jsonl` na pasta dos registros da execução: ele guarda o retorno real de cada agente. Resultado guardado pode estar vazio;
-- se só uma matéria do par falhou, a retomada refaz apenas as etapas pendentes dela; a outra matéria não é tocada.
+- O texto de cada tarefa traz o **caminho** da ficha, não o conteúdo: editar a ficha não invalida o registro. Para dar um recado aos agentes na retomada (por exemplo, "o materia.md está pela metade; reescreva"), acrescente no fim da ficha uma seção `## Aviso de retomada`. Nunca use `notas` nem outro campo dos argumentos para isso: qualquer mudança neles muda o texto das tarefas e refaz tudo desde o dossiê, por cima do que estava pronto.
+- Veja antes o que já existe em `edicoes/<data>/<slug>/` e o que a etapa interrompida deixou pela metade (um `materia.md` incompleto é reescrito pela etapa que rodar de novo).
+- Se o retorno de uma execução concluída vier vazio ou estranho, leia `journal.jsonl` na pasta dos registros da execução: ele guarda o retorno real de cada agente. Resultado guardado pode estar vazio.
+- Execução parada por limite de uso do modelo: não relance do zero; espere a liberação e retome.
+- Sessão nova depois de uma queda: não há como retomar, e as fontes e fichas se perderam com o contêiner. Rode `nova_edicao.py --continuar`, refaça a apuração (passo b da skill) só das matérias incompletas e lance execuções novas só com elas.
 
 Uma matéria com `ok: false` no retorno terminou as seis etapas, mas com erro de validador: rode `python3 tools/validar.py tudo edicoes/<data>/<slug>` (com `--sem-artigo` se for o caso), leia os erros e corrija à mão ou com um agente dedicado, sem relançar a produção inteira.
 
-## Conferir a sintaxe do roteiro sem executá-lo
+## Sem a ferramenta Workflow (plano B)
 
-O roteiro usa `export const meta` e `await` no nível mais alto, e conta com funções que só existem dentro da ferramenta Workflow (`args`, `agent`, `pipeline`, `parallel`, `phase`, `log`); por isso `node --check` direto no arquivo não serve. Para conferir depois de uma edição do roteiro, gere uma cópia temporária **fora do repositório** trocando `export const meta` por `const meta`, embrulhando o corpo em `(async () => { … })()` e definindo antes as funções de mentira:
+`node tools/qa/textos_tarefa.js ARGS.json SAIDA` monta, com os argumentos reais (o mesmo objeto de `args`, gravado num arquivo JSON fora do repositório), os seis textos de tarefa de cada matéria em `SAIDA/<slug>/etapa1.txt` … `etapa6.txt`, exatamente como o roteiro os passaria aos agentes; o da etapa 6 traz no fim o esquema do retorno. Cada texto vira a tarefa de um subagente; as seis etapas de uma matéria rodam em sequência (a seguinte só começa quando a anterior terminou) e, no máximo, dois subagentes trabalham ao mesmo tempo.
 
-```js
-const args = { raiz: '/r', data: '2026-01-01', tmp: '/t', materias: [{ slug: '01-teste', tipo: 'artigo', titulo: 'T' }, { slug: '02-teste', tipo: 'sem-artigo', titulo: 'T' }] };
-const agent = async (texto, o) => (o.schema ? { validadores_ok: true } : 'ok');
-const pipeline = async (itens, ...etapas) => Promise.all(itens.map(async (it) => { let r; for (let i = 0; i < etapas.length; i++) r = await (i ? etapas[i](r, it) : etapas[0](it)); return r; }));
-const parallel = async (fs) => Promise.all(fs.map((f) => f()));
-const phase = () => {}, log = () => {};
-```
+## Conferir o roteiro sem executá-lo
 
-Rodar essa cópia com `node` monta os doze textos de tarefa (seis por matéria, nos dois tipos) e acusa qualquer erro de sintaxe ou variável inexistente. Não altere o roteiro original para isso.
+O roteiro usa `export const meta` e `await` no nível mais alto, e conta com funções que só existem dentro da ferramenta Workflow (`args`, `agent`, `pipeline`, `parallel`, `phase`, `log`); por isso `node --check` direto no arquivo não serve. Depois de alterar o roteiro, rode `node tools/qa/textos_tarefa.js` sem argumentos: ele executa o roteiro com funções de mentira e duas matérias fictícias (uma de cada tipo), monta os doze textos de tarefa e acusa erro de sintaxe, variável inexistente ou "undefined" num texto. Não altera nada no repositório.
 
 ## Regras que o roteiro impõe aos agentes
 
@@ -178,4 +174,4 @@ Rodar essa cópia com `node` monta os doze textos de tarefa (seis por matéria, 
 - Cada agente escreve apenas na pasta da sua matéria e na pasta de rascunhos; as edições de outras datas são somente leitura.
 - Nenhum arquivo entregue pode conter caminhos da máquina nem anotações de trabalho: tudo o que está em `edicoes/` é publicável.
 - Endereço recusado pelo proxy não é contornado: o agente anota e segue. Quem pede a liberação de um host é quem coordena a edição.
-- Ninguém faz commit durante a produção; o commit é um só, ao fim da edição.
+- Os agentes do roteiro não fazem commit. Quem coordena a edição grava um commit de andamento no ramo de trabalho da sessão quando cada execução termina e, no fim da edição, o commit final, o pull request para a `main` e o merge, sem esperar clique do usuário (decisão "Automático"; comandos na seção "Git" de `CLAUDE.md`).

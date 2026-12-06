@@ -6,7 +6,7 @@
   "pagina": 3,
   "paginas": "3–4",
   "legenda_original": "Table 1 Caudoviricetes, 23 new taxa*\n*Source/full text: https://ictv.global/ictv/proposals/2025.001A.Crust_viruses_6nf.zip",
-  "legenda_pt": "Tabela com os 23 táxons criados para vírus de arqueias encontrados no fluido que circula pelo basalto sob o fundo do mar: seis famílias, seis gêneros e onze espécies. Cada linha traz o nível taxonômico, o nome novo, o nome de trabalho do vírus e o código de acesso do genoma de referência. Embora o título original cite apenas *Caudoviricetes*, a lista inclui a família de vírus fusiformes *Basaltiviridae* e a espécie *Yumkaaxvirus juandefucaense*, a única cujo gênero já existia. No artigo, a tabela ocupa duas páginas; aqui aparece reunida em uma só imagem.",
+  "legenda_pt": "Tabela com os 23 táxons criados para vírus de arqueias encontrados no fluido que circula pelo basalto sob o fundo do mar: seis famílias, seis gêneros e onze espécies. Cada linha traz o nível taxonômico, o nome novo, o nome de trabalho do vírus e o código de acesso do genoma de referência. Embora o título original cite apenas *Caudoviricetes*, a lista inclui a família de vírus fusiformes *Basaltiviridae* e a espécie *Yumkaaxvirus juandefucaense*, a única cujo gênero não é criado na tabela: pelo texto do artigo, uma espécie dessa proposta foi acrescentada a uma família já existente de vírus filamentosos. No artigo, a tabela ocupa duas páginas; aqui aparece reunida em uma só imagem.",
   "alt": "Tabela de cinco colunas (operação, nível taxonômico, nome do novo táxon, nome do vírus e exemplar) e 23 linhas, em texto preto sobre fundo branco, com os nomes dos táxons em itálico.",
   "credito": "Crédito: Krupovic et al. (2026), Journal of General Virology · CC BY 4.0"
  },
@@ -16,7 +16,7 @@
   "rotulo_original": "Table 2 (parte 1)",
   "pagina": 4,
   "legenda_original": "Table 2 Caudoviricetes, 35 new taxa*\n*Source/full text: https://ictv.global/ictv/proposals/2025.002A.Archaeal_Caudoviricetes_8nf.zip",
-  "legenda_pt": "Primeira parte da tabela dos vírus de cabeça e cauda de ambientes hipersalinos, com 11 das 35 linhas. Aparecem as quatro famílias criadas para vírus associados a arqueias halófilas da classe *Halobacteria*: *Danacaviridae*, *Dallocaviridae*, *Assalcaviridae* e *Quasboviridae*, cada uma com um gênero. Os nomes de trabalho dos vírus e o epíteto *danakilense* remetem à depressão de Danakil, na Etiópia. A espécie do gênero *Cusbovirus* ficou na continuação da tabela, mostrada na imagem seguinte.",
+  "legenda_pt": "Primeira parte da tabela dos vírus de cabeça e cauda de ambientes hipersalinos, com 11 das 35 linhas. Aparecem as quatro famílias que, a julgar pelos nomes dos vírus, são as criadas para vírus associados a arqueias halófilas da classe *Halobacteria*: *Danacaviridae*, *Dallocaviridae*, *Assalcaviridae* e *Quasboviridae*, cada uma com um gênero. Os nomes de trabalho dos vírus e o epíteto *danakilense* remetem à depressão de Danakil, na Etiópia. A espécie do gênero *Cusbovirus* ficou na continuação da tabela, mostrada na imagem seguinte.",
   "alt": "Tabela de cinco colunas (operação, nível taxonômico, nome do novo táxon, nome do vírus e exemplar) e 11 linhas, em texto preto sobre fundo branco, com os nomes dos táxons em itálico.",
   "credito": "Crédito: Krupovic et al. (2026), Journal of General Virology · CC BY 4.0"
  },
@@ -26,7 +26,7 @@
   "rotulo_original": "Table 2 (parte 2)",
   "pagina": 5,
   "legenda_original": "Table 2 Caudoviricetes, 35 new taxa*\n*Source/full text: https://ictv.global/ictv/proposals/2025.002A.Archaeal_Caudoviricetes_8nf.zip",
-  "legenda_pt": "Continuação da tabela anterior, com as 24 linhas restantes. Reúne as famílias *Gulliviridae*, *Lilliviridae*, *Blefusviridae* e *Saladoviridae*, cada uma com ao menos um vírus atribuído a Nanohaloarchaeota, grupo de arqueias minúsculas de águas saturadas de sal, e termina com quatro gêneros listados sem família nova: segundo o texto do artigo, parte dos gêneros foi incorporada a três famílias que já existiam. Além de Danakil, aparecem sequências de outras origens, como o lago Tyrrell, na Austrália, e as espécies de epítetos *alicantense* e *chilense*.",
+  "legenda_pt": "Continuação da tabela anterior, com as 24 linhas restantes. Abre com a espécie *Cusbovirus danakilense*, que completa a família *Quasboviridae*, e reúne em seguida as famílias *Gulliviridae*, *Lilliviridae*, *Blefusviridae* e *Saladoviridae*, cada uma com ao menos um vírus atribuído a Nanohaloarchaeota, grupo de arqueias minúsculas de ambientes hipersalinos, e termina com quatro gêneros listados sem família nova: segundo o texto do artigo, parte dos gêneros foi incorporada a três famílias que já existiam (*Madisaviridae*, *Pyrstoviridae* e *Graaviviridae*). Além de Danakil, aparecem sequências de outras origens, como o lago Tyrrell, na Austrália, e as espécies de epítetos *alicantense* e *chilense*.",
   "alt": "Tabela de cinco colunas (operação, nível taxonômico, nome do novo táxon, nome do vírus e exemplar) e 24 linhas, em texto preto sobre fundo branco, com os nomes dos táxons em itálico.",
   "credito": "Crédito: Krupovic et al. (2026), Journal of General Virology · CC BY 4.0"
  },

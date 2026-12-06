@@ -22,6 +22,7 @@ edicoes/AAAA-MM-DD/
     kit.json             etapa 5: tags, meta-texto, bloco de SEO, briefing de imagens
     post-blog.md         etapa 5: postagem curta
     index.html, kit.html páginas da matéria (geradas)
+    blog/postagem.html   etapas 2 e 3 do prompt 03, só quando o usuário envia as imagens do briefing
 ```
 
 - A pasta da edição tem exatamente o formato `AAAA-MM-DD`. As matérias são ordenadas pelo nome da pasta: o prefixo `NN-` decide a posição. O resto do nome é curto, em português, minúsculas, sem acento, com hífens (`04-vento-solar-marte-maven`); não é o `seo.slug` de `kit.json`.
@@ -42,7 +43,7 @@ edicoes/AAAA-MM-DD/
 }
 ```
 
-Os três primeiros campos são gravados por `tools/nova_edicao.py`. Os três últimos são acrescentados à mão depois de publicar (endereço e identificador do artefato da edição; endereço do documento das postagens curtas). O montador lê `pauta_url` (frase "Pauta do dia" da capa) e, das edições **anteriores**, `artefato_url`, para montar a lista "Edições anteriores" na capa da página única. A data exibida vem do nome da pasta.
+Os três primeiros campos são gravados por `tools/nova_edicao.py`. Os três últimos são acrescentados à mão depois de publicar (endereço e identificador do artefato da edição; endereço do documento das postagens curtas). O montador lê `pauta_url` (frase "Pauta do dia" da capa) e, das edições **anteriores**, `artefato_url`, para montar a lista "Edições anteriores" na capa da página única; por isso gravar os links da própria edição não pede remontar nem republicar, e edição anterior sem `artefato_url` fica fora dessa lista. A data exibida vem do nome da pasta.
 
 ## 3. `fonte.json`
 
@@ -55,8 +56,8 @@ Os três primeiros campos são gravados por `tools/nova_edicao.py`. Os três úl
 | `veiculo_curto` | montador (recomendado) | até 60 caracteres, para a ficha e a capa |
 | `ano` | validador: obrigatório, número | |
 | `volume_paginas` | convenção | texto ou `""` |
-| `doi` | montador | só o identificador (`10.xxxx/…`); `""` se não há DOI de periódico |
-| `doi_arxiv` | montador | opcional; DOI do arXiv, usado quando `doi` está vazio |
+| `doi` | montador | só o identificador (`10.xxxx/…`): o DOI do periódico; trabalho que só existe no arXiv pode levar o DOI do arXiv (`10.48550/arXiv.<número>`); `""` quando não há nenhum dos dois |
+| `doi_arxiv` | montador | opcional, para artigo aceito ou no prelo ainda sem DOI de periódico; usado quando `doi` está vazio |
 | `arxiv` | montador | só o número (`2612.03616`) ou `""` |
 | `url_principal` | validador: obrigatório | página da fonte (sem artigo: o texto original) |
 | `url_astrobiology` | validador: obrigatório | post do Astrobiology.com que originou a pauta |
@@ -124,6 +125,7 @@ Regras que mudam a forma de escrever:
   - "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
   - "Crédito: Dale T. Andersen (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
   - "Crédito: NASA (2026), via ETH Zurich · domínio público"
+- Licença com NC ou ND (CC BY-NC, CC BY-ND, CC BY-NC-ND): a figura entra inteira, sem separar painéis nem retocar (isolar a figura da página do PDF é permitido); o crédito traz a licença exata; a restrição vai às pendências, porque NC pode impedir o uso comercial. Sem licença aberta, a prática é o crédito "reprodução para fins jornalísticos" e a pendência (decisão em aberto do editor; ver a skill).
 - Figuras de artigo são recortadas do PDF a 300 dpi com `tools/figtool.py` (`captions`, `auto`, `page`, `clip`, `join`, `sheet`; rode `python3 tools/figtool.py -h`). O recorte automático é só ponto de partida: cada PNG final é aberto e conferido (figura inteira, com eixos e rótulos, sem texto do corpo nem a legenda). Fotos de página da web são convertidas para RGB e salvas em PNG na largura original, na ordem da fonte.
 
 ## 5. `dossie.md`
@@ -132,7 +134,7 @@ Markdown livre, ponte entre a fonte e as etapas seguintes; nem o validador nem o
 
 ## 6. `materia.md`
 
-Texto puro em UTF-8: um parágrafo por linha, linha em branco entre parágrafos. Sem título, subtítulo, lista, negrito, HTML nem bloco de metadados. Itálico só com `*asteriscos simples*` (termos em inglês indispensáveis, explicados em seguida; nomes de periódicos e naves). Fórmulas e unidades em Unicode (C₆H₅, 10⁻¹² cm³ s⁻¹, M☉, µm); números à brasileira (1,39; 1.045). Cada figura entra exatamente uma vez, sozinha num bloco `[[FIGURA:fig03]]`, entre dois parágrafos, junto do trecho que trata dela.
+Texto puro em UTF-8: um parágrafo por linha, linha em branco entre parágrafos. Citações entre aspas duplas curvas (“ ”) ou retas, que o montador converte em curvas; aspas dentro de aspas com ‘ ’; nada de « ». Sem título, subtítulo, lista, negrito, HTML nem bloco de metadados. Itálico só com `*asteriscos simples*` (termos em inglês indispensáveis, explicados em seguida; nomes de periódicos e naves). Fórmulas e unidades em Unicode (C₆H₅, 10⁻¹² cm³ s⁻¹, M☉, µm); números à brasileira (1,39; 1.045). Cada figura entra exatamente uma vez, sozinha num bloco `[[FIGURA:fig03]]`, entre dois parágrafos, junto do trecho que trata dela.
 
 | Item | Limite do validador | Consequência |
 |---|---|---|
@@ -182,7 +184,7 @@ O critério é uma versão enxuta do proposto em 2017 por Jasper Halekas e coleg
   "tags_blog": ["VENTO SOLAR", "TURBULÊNCIA", "INTERMITÊNCIA", "MARTE", "… (30 no total)"],
   "estimativa_palavras": 5953,
   "nivel_tecnico": "Avançado",
-  "fontes": [{"titulo": "Llorca, I.; Romanelli, N.; Andrés, N. (2026). … (texto integral lido para a reportagem e origem das figuras)", "url": "https://arxiv.org/abs/2612.03616"}]
+  "fontes": [{"titulo": "Llorca, I.; Romanelli, N.; Andrés, N. (2026). Intermittency in Solar Wind Turbulence Upstream of Mars …", "url": "https://arxiv.org/abs/2612.03616", "papel": "texto integral lido para a reportagem e origem das figuras"}]
 }
 ```
 
@@ -213,7 +215,7 @@ Vai para as pendências (seção 4) tudo o que o editor precisa olhar antes de p
 | `meta_texto.manchete` | começa e termina com 🚨; miolo todo em maiúsculas | "🚨 TEXTO 🚨" |
 | `meta_texto.paragrafos` | exatamente 3, cada um de 12 a 48 palavras | 20 a 40 palavras, com emoji, dizendo o que **o vídeo** mostra |
 | `meta_texto.hashtags` | de 5 a 12, no formato `#Palavra` | 6 a 10 |
-| `seo.titulo` | de 55 a 75 caracteres | 60 a 72; palavra-chave no começo; havendo artigo, pode fechar com "aponta estudo" ou "diz estudo" |
+| `seo.titulo` | de 55 a 75 caracteres | 60 a 72; palavra-chave no começo; analogia entre aspas simples retas (' '), aceitas pelo blog; havendo artigo, pode fechar com "aponta estudo" ou "diz estudo" |
 | `seo.alternativos` | exatamente 2 | |
 | `seo.linha_fina` | não vazia | uma frase |
 | `seo.meta_descricao` | até 155 caracteres | mire em 150 |
@@ -275,7 +277,7 @@ O validador separa o **corpo** dos blocos especiais (intertítulo, marcadores de
 
 Com `--sem-artigo` o validador dispensa "segundo um novo estudo", a linha da revista e a atribuição "escreveram os autores no artigo"; o resto continua valendo.
 
-Convenções que o validador não confere: o total **contando tudo** o que o editor cola no blog (corpo, intertítulo, linha da revista e "Saiba mais") não passa de 850 palavras; por isso o corpo fica entre 790 e 835, em 18 parágrafos de 40 a 50 palavras. Aspas sempre curvas (“ ”) e apóstrofo curvo (’). Fora do lide e do fecho, nenhum parágrafo de uma frase só com mais de 45 palavras. Termo técnico explicado em meia frase na primeira vez, inclusive no lide. O fecho é leve e olha para o que vem a seguir.
+Convenções que o validador não confere: o total **contando tudo** o que o editor cola no blog (corpo, intertítulo, linha da revista e "Saiba mais") não passa de 850 palavras; por isso o corpo fica entre 790 e 830 palavras, em 18 parágrafos de 40 a 50 palavras (o número exato depende do tamanho do intertítulo e da linha da revista; o que manda é o total contando tudo, até 850). Aspas sempre curvas (“ ”, e ‘ ’ dentro de aspas), apóstrofo curvo (’), nada de « ». Fora do lide e do fecho, nenhum parágrafo de uma frase só com mais de 45 palavras. Termo técnico explicado em meia frase na primeira vez, inclusive no lide. O fecho é leve e olha para o que vem a seguir.
 
 Linha da revista conforme o estágio:
 
@@ -283,7 +285,7 @@ Linha da revista conforme o estágio:
 - Aceito ou no prelo: "O estudo foi aceito para publicação na revista Astronomy & Astrophysics e está disponível no arXiv."
 - Preprint: "O estudo está disponível no repositório de preprints arXiv, ainda sem revisão por pares."
 
-"Saiba mais:" leva o DOI do periódico (`https://doi.org/…`); se só há arXiv, o DOI do arXiv (`https://doi.org/10.48550/arXiv.<número>`) ou a página do arXiv; sem artigo, o endereço do texto de origem (`url_principal`).
+"Saiba mais:" leva, nesta ordem de preferência (o prompt 03 pede "o link do DOI"): o DOI do periódico (`https://doi.org/…`); senão, o DOI do arXiv (`https://doi.org/10.48550/arXiv.<número>`); a página do arXiv só se nenhum DOI existir; sem artigo, o endereço do texto de origem (`url_principal`).
 
 Exemplo real (matéria 04, com cortes marcados):
 
@@ -351,7 +353,7 @@ Como ele conta, e as armadilhas que decorrem disso:
 - Sinal de menor seguido de letra e, adiante, sinal de maior ("a<b e c>d") é tomado por HTML: escreva "menor que" e "maior que".
 - Parágrafo começado por travessão ou hífen e espaço é tomado por item de lista.
 
-O que nenhum subcomando confere fica com `python3 tools/qa/confere_edicao.py edicoes/AAAA-MM-DD`: total da postagem contando tudo (teto de 850), contagens gravadas, tags idênticas, aspas retas, endereço do "Saiba mais", posições do briefing, palavras-chave presentes, formato do crédito, legenda que cita figura pelo número e caminhos de máquina nos arquivos.
+O que nenhum subcomando confere fica com `python3 tools/qa/confere_edicao.py edicoes/AAAA-MM-DD`: total da postagem contando tudo (teto de 850), contagens gravadas, tags idênticas, aspas retas (e, como aviso, aspas angulares e apóstrofo reto), endereço do "Saiba mais", posições do briefing, palavras-chave presentes, formato do crédito, legenda que cita figura pelo número, caminhos de máquina nos arquivos e, como aviso, a linha "Estado final:" de `verificacao.md` desatualizada.
 
 ## 12. Falhas de validação mais frequentes e o ajuste que resolve
 

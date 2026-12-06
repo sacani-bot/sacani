@@ -2,7 +2,7 @@
 """confere_edicao — conferências de fechamento que o validador (tools/validar.py) não faz.
 
 Uso:
-  python3 tools/qa/confere_edicao.py edicoes/AAAA-MM-DD [--publicada]
+  python3 tools/qa/confere_edicao.py edicoes/AAAA-MM-DD [--publicada [--sem-doc]]
 
 Só lê; não altera nada. Para cada matéria pronta da edição (a que tem as seis entregas), confere:
   - a postagem curta contando tudo o que o editor cola no blog (corpo, intertítulo, linha da revista e
@@ -10,14 +10,16 @@ Só lê; não altera nada. Para cada matéria pronta da edição (a que tem as s
   - contagens gravadas iguais às reais: estimativa_palavras (editorial.json) e seo.contagem_palavras e
     seo.contagem_paragrafos (kit.json);
   - tags_blog (editorial.json) e tags_maiusculas (kit.json) idênticas;
-  - nenhuma aspa reta dupla na postagem curta;
+  - nenhuma aspa reta dupla na postagem curta (aspas angulares e apóstrofo reto: aviso);
   - endereço do "Saiba mais" coerente com fonte.json;
   - briefing de imagens: "antes do parágrafo N" igual à posição real de [IMAGEM n] na postagem;
   - palavra-chave principal e ao menos duas secundárias presentes no texto da postagem;
   - crédito de cada figura com ano e licença; legenda que cita outra figura pelo número;
-  - nenhum caminho de máquina nem endereço local em arquivo publicável (.md e .json da matéria).
+  - nenhum caminho de máquina nem endereço local em arquivo publicável (.md e .json da matéria);
+  - a última linha "Estado final:" de verificacao.md com as contagens atuais (aviso se não tiver).
 E, da edição: edicao.json com a data da pasta e a pauta; com --publicada, também artefato_url,
-artefato_slug e doc_url preenchidos.
+artefato_slug e doc_url preenchidos (com --sem-doc, doc_url pode faltar: sessão sem ferramenta de
+documentos, postagens entregues no chat).
 
 Saída: uma linha por matéria e, abaixo dela, "ERRO :" e "AVISO:" quando houver.
 Código de saída: 0 sem erros (avisos não reprovam); 1 com erro; 2 se os argumentos são inválidos.
@@ -67,6 +69,9 @@ def confere_materia(d):
         erros.append("tags_blog (editorial.json) e tags_maiusculas (kit.json) não são a mesma lista")
     if post.count('"'):
         erros.append("%d aspa(s) reta(s) na postagem curta (use aspas curvas)" % post.count('"'))
+    outras = sum(post.count(c) for c in "«»'")
+    if outras:
+        avisos.append("%d aspa(s) angular(es) ou apóstrofo(s) reto(s) na postagem curta (use “ ”, ‘ ’ e ’)" % outras)
 
     saiba = [b for b in pb if b.startswith("Saiba mais:")]
     url = re.search(r"https?://\S+", saiba[-1]).group(0).rstrip(".") if saiba and re.search(r"https?://\S+", saiba[-1]) else ""
@@ -113,6 +118,13 @@ def confere_materia(d):
         if achado:
             erros.append("%s traz caminho de máquina ou endereço local (\"%s…\")" % (arq.name, achado.group(0)))
 
+    estado = re.findall(r"Estado final:(.*)", ler("verificacao.md")) if (d / "verificacao.md").is_file() else []
+    if estado:
+        nums = {int(x.replace(".", "")) for x in re.findall(r"\d{1,3}(?:\.\d{3})+|\d+", estado[-1])}
+        if n_mat not in nums or n_corpo not in nums:
+            avisos.append("a última linha \"Estado final:\" de verificacao.md não traz as contagens atuais "
+                          "(reportagem %d, corpo da postagem %d); regrave-a" % (n_mat, n_corpo))
+
     resumo = "reportagem %d palavras em %d parágrafos, %d figura(s); postagem %d em %d (%d contando tudo)" % (
         n_mat, len(materia), len(figuras) if isinstance(figuras, list) else 0, n_corpo, len(corpo), tudo)
     return erros, avisos, resumo
@@ -121,7 +133,7 @@ def confere_materia(d):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     opcoes = {a for a in sys.argv[1:] if a.startswith("--")}
-    if len(args) != 1 or opcoes - {"--publicada"}:
+    if len(args) != 1 or opcoes - {"--publicada", "--sem-doc"}:
         print(__doc__.strip().split("\n\n")[1], file=sys.stderr)
         return 2
     ed_dir = pathlib.Path(args[0])
@@ -145,7 +157,8 @@ def main():
         if not str(cfg.get("pauta_url", "")).startswith("http"):
             print("   ERRO : edicao.json sem pauta_url")
             total_erros += 1
-        faltam = [k for k in ("artefato_url", "artefato_slug", "doc_url") if not cfg.get(k)]
+        faltam = [k for k in ("artefato_url", "artefato_slug", "doc_url") if not cfg.get(k)
+                  and not (k == "doc_url" and "--sem-doc" in opcoes)]
         if faltam and "--publicada" in opcoes:
             print("   ERRO : edicao.json sem %s" % ", ".join(faltam))
             total_erros += 1
@@ -154,14 +167,14 @@ def main():
 
     subs = sorted(p for p in ed_dir.iterdir() if p.is_dir() and re.match(r"\d{2}-", p.name))
     prontas = [p for p in subs if all((p / a).is_file() for a in ENTREGAS)]
-    for p in subs:
-        if p not in prontas:
-            print("== %s\n   info : ainda não tem todas as entregas; ficou fora da conferência" % p.name)
     numeros = [p.name[:2] for p in subs]
     if len(set(numeros)) != len(numeros):
         print("   ERRO : duas pastas de matéria com o mesmo número")
         total_erros += 1
-    for p in prontas:
+    for p in subs:
+        if p not in prontas:
+            print("== %s\n   info : ainda não tem todas as entregas; ficou fora da conferência" % p.name)
+            continue
         erros, avisos, resumo = confere_materia(p)
         print("== %s\n   info : %s" % (p.name, resumo))
         for a in avisos:
