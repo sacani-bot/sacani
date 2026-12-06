@@ -36,7 +36,7 @@ Numa conferência com 160 mil simulações sem oxigênio e 160 mil com ele, a 1%
 
 [IMAGEM 3]
 
-Na prática, a covariância seria estimada com espectros de regiões vizinhas sem planeta, e um anel em volta da estrela só comporta 17, poucos para 29 canais. O melhor atalho testado, que ajusta um só padrão de cor, conserva 71% do ganho da análise completa, com erro-padrão de 0,574.
+Na prática, a covariância seria estimada com espectros de regiões vizinhas sem planeta, e um anel estreito perto da estrela comporta só 17, poucos para 29 canais. Supondo referências com o ruído do alvo, o melhor atalho testado, que ajusta um padrão de cor, conserva 71% do ganho da análise completa (erro-padrão de 0,574).
 
 Os números valem para a atmosfera simplificada, a resposta óptica e a sequência de observação do estudo, não para um instrumento escolhido, e a amplitude da banda “não tem conversão direta para abundância de oxigênio ou pressão atmosférica”, escreveu Turyshev no artigo.
 
@@ -44,4 +44,4 @@ Se o telescópio sair do papel, cada elétron vindo de uma Terra distante terá 
 
 O estudo está disponível no repositório de preprints arXiv, ainda sem revisão por pares.
 
-Saiba mais: https://arxiv.org/abs/2612.02525
+Saiba mais: https://doi.org/10.48550/arXiv.2612.02525

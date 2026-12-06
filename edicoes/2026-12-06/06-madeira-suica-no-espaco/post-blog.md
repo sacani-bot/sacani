@@ -26,7 +26,7 @@ A equipe tinha uma resposta. Além de densificar a madeira, tratou-a para que n�
 
 O experimento partiu de Cabo Canaveral, na Flórida, às 16h47 de 29 de novembro no horário suíço, 12h47 em Brasília, num foguete Falcon 9, da SpaceX. Seguiu a bordo da Cygnus XL, nave de carga não tripulada da Northrop Grumman, numa missão de reabastecimento da NASA.
 
-A unidade, do tamanho de um prato de sobremesa, ficará presa do lado de fora da estação, a uns 400 quilômetros de altitude. Em seis meses, as amostras darão perto de 2.900 voltas em torno da Terra, uns 121 milhões de quilômetros, quatro quintos da distância até o Sol.
+A unidade, do tamanho de um prato de sobremesa, ficará presa do lado de fora da estação, a uns 400 quilômetros de altitude. Em seis meses, as amostras darão mais de 2.800 voltas em torno da Terra, uns 121 milhões de quilômetros, quatro quintos da distância até o Sol.
 
 Quase toda volta leva a face exposta do Sol direto à sombra da Terra, num vaivém que pode ir de mais de cem graus abaixo de zero a mais de cem acima. O vácuo arranca a água que resta na madeira, e a radiação chega sem filtro.
 
