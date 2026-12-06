@@ -28,7 +28,7 @@ O experimento partiu de Cabo Canaveral, na Flórida, às 16h47 de 29 de novembro
 
 A unidade, do tamanho de um prato de sobremesa, ficará presa do lado de fora da estação, a uns 400 quilômetros de altitude. Em seis meses, as amostras darão perto de 2.900 voltas em torno da Terra, uns 121 milhões de quilômetros, quatro quintos da distância até o Sol.
 
-Cada volta leva a face exposta do Sol direto à sombra da Terra, num vaivém que pode ir de mais de cem graus abaixo de zero a mais de cem acima. O vácuo arranca a água que resta na madeira, e a radiação chega sem filtro.
+Quase toda volta leva a face exposta do Sol direto à sombra da Terra, num vaivém que pode ir de mais de cem graus abaixo de zero a mais de cem acima. O vácuo arranca a água que resta na madeira, e a radiação chega sem filtro.
 
 O adversário mais traiçoeiro é o oxigênio atômico, átomos soltos e muito reativos que surgem quando a radiação solar parte as moléculas de oxigênio. A estação vai de encontro a eles a quase 8 quilômetros por segundo, e materiais orgânicos podem ser corroídos aos poucos, como sob uma lixa finíssima.
 
