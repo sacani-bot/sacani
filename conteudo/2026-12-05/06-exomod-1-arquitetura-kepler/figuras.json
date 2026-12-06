@@ -1,0 +1,142 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 37,
+    "legenda_original": "Fig. 1.— A corner plot of posteriors from the M_219 model. See Table 2 for the definition of parameters (1) to (6), their prior bounds, and the best-fit values obtained from MultiNest.",
+    "legenda_pt": "Gráfico de cantos com as distribuições a posteriori dos seis parâmetros livres do modelo-base M219 (multiplicidade de Poisson, fração de AMD igual a 1): na diagonal, o histograma de cada parâmetro; fora dela, as nuvens que mostram como cada par varia em conjunto. Os painéis de (1) a (6) correspondem a λpl, fH, σH, Pbreak, αP e βP, e a única correlação visível é a faixa inclinada entre a quebra de período (4) e o expoente αP (5).",
+    "alt": "Matriz triangular de gráficos em tons de cinza: seis histogramas na diagonal, numerados de 1 a 6, e quinze nuvens de pontos abaixo deles.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 38,
+    "legenda_original": "Fig. 2.— Marginalized best-fit M_obs from the M_219 model (red lines) is compared to marginalized D_kep (blue histograms and blue lines). The two columns of plots show the differential (left) and cumulative distribution functions (right). From top to bottom, the rows of plots are the: (1) observed multiplicity (m_obs), (2) orbital periods of all planets (P_orb), (3) orbital periods of singles (planets in systems of observed multiplicity m_obs = 1), (4) orbital periods of multis (observed multiplicity m_obs ≥ 2), and (5) orbital period ratios of neighbor planets (P_j/P_{j−1} for 2 ≤ j ≤ m_obs). The green dashed lines in rows (3) and (4) are plotted for reference: the period distribution of multis in (3) and singles in (4). Note that the top plots show the planet multiplicity, as defined in Section 2.2.2, and not the system multiplicity as in Zhu et al. (2018) or He et al. (2020).",
+    "legenda_pt": "Planetas que o modelo M219 “detecta” (linhas vermelhas) comparados ao catálogo real do Kepler (histogramas e curvas em azul-claro), em contagens (à esquerda) e em frações acumuladas (à direita). De cima para baixo: multiplicidade observada, período orbital em dias de todos os planetas, só dos solitários, só dos que têm companheiros detectados e razão de períodos entre vizinhos. As linhas verdes tracejadas repetem a curva do outro grupo e evidenciam que os solitários tendem a períodos mais longos que os múltiplos.",
+    "alt": "Dez painéis em duas colunas: histogramas azul-claros do Kepler com degraus vermelhos do modelo à esquerda e curvas acumuladas quase sobrepostas à direita.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 39,
+    "legenda_original": "Fig. 3.— Marginalized best-fit M_obs from the M_219 model (red lines) is compared to marginalized D_kep (blue histograms and blue lines). The two columns of plots show the differential (left) and cumulative distribution functions (right). From top to bottom, the rows of plots show: the (1) planet radius (R_pl), (2) radius ratio of neighbor planets (R_j/R_{j−1} for 2 ≤ j ≤ m_obs), (3) transit depth (δ), (4) transit duration (T_dur), and (5) period-normalized transit duration ratio (ξ).",
+    "legenda_pt": "Outras cinco grandezas do modelo M219 (vermelho) confrontadas com os dados do Kepler (azul-claro): raio do planeta em raios terrestres, razão de raios entre vizinhos, profundidade do trânsito em partes por milhão, duração do trânsito em horas e razão de durações normalizada pelo período (ξ). À esquerda, contagens; à direita, frações acumuladas. As curvas quase se sobrepõem em todos os painéis, embora os parâmetros de tamanho tenham sido fixados, e não ajustados.",
+    "alt": "Dez painéis em duas colunas com histogramas azul-claros e degraus vermelhos de raio, razão de raios, profundidade e duração de trânsito, ao lado das curvas acumuladas.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 40,
+    "legenda_original": "Fig. 4.— Marginalized best-fit M_obs from the M_219 model (red lines) is compared to marginalized D_kep (blue histograms and blue lines). The two columns of plots show the differential (left) and cumulative distribution functions (right). From top to bottom, the rows of plots show: the (1) radius partitioning (Q_R), (2) radius monotonicity (M_R), and (3) gap complexity (C) (Gilbert & Fabrycky 2020, He et al. 2020).",
+    "legenda_pt": "Três métricas de arquitetura no modelo M219 (vermelho) e no Kepler (azul-claro): partição de raios (eixo logarítmico), monotonicidade de raios (a linha vertical marca o zero) e complexidade de lacunas. As duas primeiras concordam; na terceira, o Kepler exibe muito mais sistemas com complexidade próxima de zero, isto é, com planetas espaçados de modo regular, do que o modelo-base consegue produzir.",
+    "alt": "Seis painéis em duas colunas; no par inferior, a curva acumulada azul-clara do Kepler sobe bem acima da curva vermelha do modelo em valores baixos de complexidade.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 41,
+    "legenda_original": "Fig. 5.— Marginalized best-fit observed multiplicity distributions (red lines) from M_220 (top panel), M_221 (middle) and M_222 (bottom) are compared to marginalized D_kep (blue histogram and blue lines). The two columns of plots show the differential (left) and cumulative distribution functions (right).",
+    "legenda_pt": "Número de planetas por multiplicidade observada nos outros três modelos-base, em vermelho, contra o Kepler, em azul-claro: M220 (Poisson, AMD em 30% do valor crítico), M221 (Zipf, 100%) e M222 (Zipf, 30%); contagens à esquerda, frações acumuladas à direita. O M220 gera menos planetas solitários do que o observado, e o M221 é o que melhor acompanha os dados.",
+    "alt": "Três fileiras de painéis rotuladas 220, 221 e 222, cada uma com um histograma em degraus decrescentes e uma curva acumulada em escada.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 42,
+    "legenda_original": "Fig. 6.— The orbital period ratios of all Kepler planets (blue histogram and blue line) are compared to that of Kepler planets in systems with the gap complexity C < 0.1 and observed multiplicity m_obs ≥ 4 (black lines). Planets in the low gap complexity systems are often found near the 3:2 and 2:1 mean motion resonances (vertical dashed lines). These systems contribute to the divergence between the model and observed gap complexities in Fig. 4.",
+    "legenda_pt": "Razão entre os períodos de planetas vizinhos para todos os planetas do Kepler (azul-claro) e apenas para os sistemas com quatro ou mais planetas detectados e complexidade de lacunas abaixo de 0,1 (linha preta); à direita, as frações acumuladas. As linhas tracejadas verticais marcam as ressonâncias 3:2 e 2:1, perto das quais os sistemas mais regulares se acumulam.",
+    "alt": "Dois painéis: histograma azul-claro com contorno preto que forma picos junto a linhas tracejadas em 1,5 e 2, e duas curvas acumuladas, preta e azul-clara.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 43,
+    "legenda_original": "Fig. 7.— A corner plot of posteriors from the M_221 model. See Table 5 for the definition of parameters (1) to (6), their prior bounds, and the best-fit values obtained from MultiNest.",
+    "legenda_pt": "Gráfico de cantos do modelo-base M221, em que o número de planetas por sistema segue uma lei de Zipf e a fração de AMD vale 1. O parâmetro (1) passa a ser o expoente βzipf, que o ajuste situa em torno de −0,76; os demais, de (2) a (6), são fH, σH, Pbreak, αP e βP, com a mesma correlação entre (4) e (5) vista no M219.",
+    "alt": "Matriz triangular em tons de cinza com seis histogramas numerados na diagonal e nuvens de pontos nos painéis inferiores.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 44,
+    "legenda_original": "Fig. 8.— A corner plot of posteriors from the M_228 model. See Table 7 for the definition of parameters (1) to (7), their prior bounds, and the best-fit values obtained from MultiNest.",
+    "legenda_pt": "Gráfico de cantos do modelo auxiliar M228, o preferido pelos autores, agora com sete parâmetros livres. O sétimo, no canto inferior direito, é a fração do AMD crítico distribuída entre os planetas (fAMD), que só pode ser medida quando a complexidade de lacunas entra no ajuste e se concentra em torno de 0,62.",
+    "alt": "Matriz triangular em tons de cinza com sete histogramas numerados de 1 a 7 na diagonal e vinte e uma nuvens de pontos.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 45,
+    "legenda_original": "Fig. 9.— Marginalized best-fit M_obs from the M_228 model (red lines) is compared to marginalized D_kep (blue histograms and blue lines). The two columns of plots show the differential (left) and cumulative distribution functions (right). From top to bottom, the rows of plots show the: (1) observed multiplicity (m_obs), (2) orbital periods of all planets (P_orb), (3) orbital periods of singles (planets in systems of observed multiplicity m_obs = 1), (4) orbital periods of multis (observed multiplicity m_obs ≥ 2), and (5) orbital period ratios of neighbor planets (P_j/P_{j−1} for 2 ≤ j ≤ m_obs). The green dashed lines in rows (3) and (4) are plotted for reference: the period distribution of multis in (3) and singles in (4).",
+    "legenda_pt": "As mesmas cinco comparações da Figura 2, agora para o modelo auxiliar M228 (vermelho) diante do Kepler (azul-claro): multiplicidade observada, períodos de todos os planetas, dos solitários, dos múltiplos e razão de períodos entre vizinhos, com contagens à esquerda e frações acumuladas à direita. As linhas verdes tracejadas servem de referência cruzada entre solitários e múltiplos; modelo e dados coincidem em todas as fileiras.",
+    "alt": "Dez painéis em duas colunas, com histogramas azul-claros e degraus vermelhos à esquerda e curvas acumuladas vermelhas, azul-claras e verdes à direita.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 46,
+    "legenda_original": "Fig. 10.— Marginalized best-fit M_obs from the M_228 model (m* = 4.5, red lines) is compared to marginalized D_kep (blue histograms and blue lines). The two columns of plots show the differential (left) and cumulative distribution functions (right). From top to bottom, the rows of plots show: the (1) gap complexity C for all Kepler systems (Gilbert & Fabrycky 2020, He et al. 2020), (2) C for systems with m_obs = 3, and (3) C for systems with m_obs ≥ 4. The green lines in rows (2) and (3) are plotted for reference: the C distribution for m_obs ≥ 4 in (2) and m_obs = 3 in (3).",
+    "legenda_pt": "Complexidade de lacunas no modelo M228 (vermelho) e no Kepler (azul-claro) para todos os sistemas com três ou mais planetas detectados (topo), só para os de três (meio) e para os de quatro ou mais (base). As curvas verdes repetem a distribuição do outro grupo: os sistemas com quatro ou mais planetas são bem mais regulares que os de três, diferença que o modelo reproduz ao impor espaçamentos correlacionados a partir de cinco planetas intrínsecos.",
+    "alt": "Seis painéis em três fileiras rotuladas all multiplicities, m_obs = 3 e m_obs ≥ 4, com histogramas concentrados perto de zero e curvas acumuladas.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 47,
+    "legenda_original": "Fig. 11.— Marginalized best-fit M_obs from the M_228 model (m* = 4.5, red lines) is compared to marginalized D_kep (blue histograms and blue lines). The two columns of plots show the differential (left) and cumulative distribution functions (right). From top to bottom, the rows of plots show: the (1) radius monotonicity M_R for all Kepler systems (Gilbert & Fabrycky 2020, He et al. 2020), (2) M_R for systems with R_1 < 2 R⊕, and (3) M_R for systems with R_1 > 2 R⊕. The green lines in rows (2) and (3) are plotted for reference: the M_R distribution for R_1 > 2 R⊕ in (2) and R_1 > 2 R⊕ in (3).",
+    "legenda_pt": "Monotonicidade de raios no M228 (vermelho) e no Kepler (azul-claro) para todos os sistemas (topo), para aqueles cujo planeta mais interno tem menos de 2 raios terrestres (meio) e mais de 2 (base); a linha vertical marca o zero e as curvas verdes trazem o outro grupo para comparação. Sistemas com planeta interno pequeno pendem para valores positivos, ou seja, planetas maiores mais longe da estrela.",
+    "alt": "Seis painéis em três fileiras rotuladas all radii, R1 < 2 R⊕ e R1 > 2 R⊕, com histogramas em torno de zero e curvas acumuladas em forma de S.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 48,
+    "legenda_original": "Fig. 12.— Marginalized best-fit M_int from the M_228 (Poisson, red lines) and M_235 (Zipfian, blue lines) models. The two columns of plots show the differential (left) and cumulative distribution functions (right). From top to bottom, the rows of plots show the: (1) intrinsic multiplicity (m_int), (2) orbital periods of all planets (P_orb), (3) orbital periods of singles (planets in systems of intrinsic multiplicity m_int = 1), (4) orbital periods of multis (intrinsic multiplicity m_int ≥ 2), and (5) orbital period ratios of neighbor planets (P_j/P_{j−1} for 2 ≤ j ≤ m_int). Note that the top plots show the planet multiplicity, as defined in Section 2.2.2, and not the system multiplicity as in Zhu et al. (2018) or He et al. (2020).",
+    "legenda_pt": "Distribuições intrínsecas, antes de qualquer filtro de detecção, nos modelos M228 (Poisson, vermelho) e M235 (Zipf, azul): multiplicidade real, períodos de todos os planetas, dos solitários, dos múltiplos e razão de períodos entre vizinhos. Ao contrário do que o Kepler registra, a contagem de planetas cresce em direção aos períodos longos (só cerca de 30% ficam abaixo de 30 dias no M228), e no modelo de Poisson predominam os sistemas com dois a quatro planetas.",
+    "alt": "Dez painéis em duas colunas com degraus vermelhos e azuis: histogramas de multiplicidade, de período orbital crescente e de razão de períodos, e suas curvas acumuladas.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 49,
+    "legenda_original": "Fig. 13.— Marginalized best-fit M_int from the M_228 (Poisson, red lines) and M_235 (Zipfian, blue lines) models. The two columns of plots show the differential (left) and cumulative distribution functions (right). From top to bottom, the rows of plots show: the (1) planet radius (R_pl), (2) radius ratio of neighbor planets (R_j/R_{j−1} for 2 ≤ j ≤ m_int), (3) transit depth (δ),",
+    "legenda_pt": "Distribuições intrínsecas de raio planetário, razão de raios entre vizinhos e profundidade de trânsito nos modelos M228 (vermelho) e M235 (azul), praticamente sobrepostos. Sem o viés de detecção, os planetas menores são os mais numerosos, e a contagem cai de forma contínua à medida que o raio aumenta.",
+    "alt": "Seis painéis em duas colunas com curvas vermelhas e azuis sobrepostas: histogramas decrescentes de raio e de profundidade de trânsito e um pico em 1 na razão de raios.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 50,
+    "legenda_original": "Fig. 14.— Marginalized best-fit M_int from the M_228 (Poisson, red lines) and M_235 (Zipfian, blue lines) models. The two columns of plots show the differential (left) and cumulative distribution functions (right). From top to bottom, the rows of plots show: the (1) radius partitioning (Q_R), (2) radius monotonicity (M_R), and (3) gap complexity (C) (Gilbert & Fabrycky 2020, He et al. 2020).",
+    "legenda_pt": "Partição de raios, monotonicidade de raios e complexidade de lacunas intrínsecas nos modelos M228 (vermelho) e M235 (azul). A monotonicidade já nasce deslocada para valores positivos, e o modelo de Zipf concentra ainda mais sistemas em complexidades muito baixas por conter mais sistemas com cinco ou mais planetas.",
+    "alt": "Seis painéis em duas colunas com degraus vermelhos e azuis; no par inferior, a curva acumulada azul sobe mais depressa que a vermelha.",
+    "credito": "Crédito: Nesvorný et al. (2026), ApJ (no prelo), arXiv:2608.28548 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Graphical abstract (TOC graphic)",
+    "pagina": 1,
+    "legenda_original": "[No caption in the original: graphical abstract (table-of-contents graphic) printed beside the abstract on the first page.]",
+    "legenda_pt": "Resumo gráfico do artigo, publicado sem legenda: ilustração conceitual e fora de escala dos experimentos. Elétrons (rastros verdes marcados com e⁻) voam em direção a esferas granuladas douradas e verdes, que evocam as nanogotas e os aglomerados do estudo, enquanto moléculas de naftaleno (dois anéis de carbono, em preto e branco) e de água (oxigênio em vermelho) são capturadas por elas. A leitura dos elementos é da redação, pois o artigo não os descreve.",
+    "alt": "Ilustração com esferas douradas e verdes, rastros verdes de elétrons, moléculas de naftaleno em preto e branco e moléculas de água em vermelho e branco.",
+    "credito": "Crédito: Foitzik et al. (2026), J. Phys. Chem. A · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. Mass spectra of the cluster ions formed in He_N^(q+) nanodroplets after pickup of Np and water molecules: a) left-hand side column corresponds to the pickup of Np first followed by the uptake of water; b) right-hand side corresponds to the reverse pickup order. The ion series [(Np)m(H2O)n]+ are labeled by symbols and the corresponding mass peak maxima are connected by colored lines.",
+    "legenda_pt": "Espectros de massa dos íons positivos formados em nanogotas de hélio com carga positiva: à esquerda (a), o naftaleno foi capturado antes da água; à direita (b), a ordem foi invertida. Cada faixa mostra aglomerados com m = 1 a 4 moléculas de naftaleno; no eixo horizontal está a razão massa/carga (m/z) e, no vertical, a intensidade do sinal. Os símbolos coloridos marcam a série com n moléculas de água, e o pico de n = 4 sobressai em todas elas.",
+    "alt": "Oito painéis de espectros de massa em duas colunas, com picos pretos e linhas tracejadas coloridas ligando os picos das séries m = 1 a 4; o número 4 marca um máximo em cada série.",
+    "credito": "Crédito: Foitzik et al. (2026), J. Phys. Chem. A · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2. Integrated mass peak intensities of the cluster ion series [(Np)m(H2O)n]+ from the mass spectrum in Figure 1: a) Np pickup first followed by H2O molecules; b) water first and then Np (see text for details).",
+    "legenda_pt": "Intensidades integradas dos picos da Figura 1 em função do número n de moléculas de água, para íons positivos com uma a cinco moléculas de naftaleno (cores e símbolos): em (a) o naftaleno entrou primeiro na gota de hélio; em (b), a água. Nas duas ordens de captura as curvas exibem um máximo nítido em n = 4.",
+    "alt": "Dois gráficos empilhados de intensidade integrada contra número de moléculas de água, de 0 a 10, com cinco curvas coloridas que formam um pico em n = 4.",
+    "credito": "Crédito: Foitzik et al. (2026), J. Phys. Chem. A · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Figure 3. Negative ion mass spectrum of the clusters formed in anionic He-nanodroplets after pickup of Np molecules and water (I.B). The HND are ionized with 2 eV electrons. The ion series [(Np)m(H2O)n]− are labeled by symbols and the corresponding mass peak maxima are connected by colored lines.",
+    "legenda_pt": "Espectro de massa dos íons negativos formados em nanogotas de hélio carregadas com elétrons de 2 eV, depois da captura de naftaleno e, em seguida, de água. As quatro faixas correspondem a m = 1 a 4 moléculas de naftaleno; em cada série o pico mais alto está em n = 4 moléculas de água e um máximo secundário aparece em n = 8.",
+    "alt": "Quatro painéis de espectro de massa de íons negativos, com picos pretos e linhas tracejadas coloridas; os números 4 e 8 assinalam os máximos de cada série.",
+    "credito": "Crédito: Foitzik et al. (2026), J. Phys. Chem. A · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 5,
+    "legenda_original": "Figure 4. Integrated mass peak intensities of the negative ion series [(Np)m(H2O)n]− from the mass spectrum in Figure 3.",
+    "legenda_pt": "Intensidades integradas dos picos de íons negativos da Figura 3 em função do número de moléculas de água, para aglomerados com uma a cinco moléculas de naftaleno (cores e símbolos). O máximo em n = 4 domina todas as séries e é seguido por um máximo local mais fraco em n = 8.",
+    "alt": "Gráfico de intensidade integrada contra número de moléculas de água, de 0 a 10, com cinco curvas coloridas, pico alto em 4 e pico menor em 8.",
+    "credito": "Crédito: Foitzik et al. (2026), J. Phys. Chem. A · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 6,
+    "legenda_original": "Figure 5. Mass spectra of the clusters formed in coexpansion (II.A). Left column a): positive ions after electron ionization at 70 eV electron energy. Right column b): clusters generated under the same conditions charged negatively by electron attachment at 2 eV. The peak positions of the ion series [(Np)m(H2O)n]± are labeled by symbols and they are connected by the colored lines.",
+    "legenda_pt": "Espectros de massa dos aglomerados livres produzidos pela expansão conjunta de naftaleno e água em argônio: (a) íons positivos após ionização por elétrons de 70 eV, com trechos ampliados pelos fatores indicados (x20, x25, x10 e x6); (b) íons negativos gerados pela captura de elétrons de cerca de 2 eV. O espectro positivo é congestionado por fragmentos, ao passo que o negativo mostra quase só a série naftaleno–água, com destaque para n = 4.",
+    "alt": "Oito painéis de espectros de massa em duas colunas, íons positivos à esquerda e negativos à direita, com linhas tracejadas coloridas e o número 4 sobre os máximos.",
+    "credito": "Crédito: Foitzik et al. (2026), J. Phys. Chem. A · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 6,
+    "legenda_original": "Figure 6. Ion mass spectrum of the cluster ions formed after pickup of water molecules by large (Np)N, N̅ ≈ 100, clusters. Left column a): positive ions after electron ionization at 70 eV electron energy. Right column b): clusters generated under the same conditions charged negatively by electron attachment at 2 eV. The peak positions of the ion series [(Np)m(H2O)n]± are labeled by symbols and connected by the colored lines.",
+    "legenda_pt": "Espectros de massa obtidos quando grandes aglomerados de naftaleno, com cerca de 100 moléculas em média, capturam moléculas de água uma a uma: (a) íons positivos, ionização a 70 eV, com ampliações de x290 a x80; (b) íons negativos, captura de elétrons a 2 eV. As faixas mostram fragmentos com m = 2 a 5 naftalenos; mesmo com sinal fraco e ruidoso, n = 4 aparece como máximo local.",
+    "alt": "Oito painéis de espectros de massa em duas colunas, com sinal ruidoso à direita, linhas tracejadas coloridas para m = 2 a 5 e o número 4 sobre máximos locais.",
+    "credito": "Crédito: Foitzik et al. (2026), J. Phys. Chem. A · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 7,
+    "legenda_original": "Figure 7. Mass peak intensities of the negative cluster ion series [(Np)m(H2O)n]−: a) from the mass spectrum in Figure 5b after coexpansion; b) from the mass spectrum in Figure 6b after pickup.",
+    "legenda_pt": "Intensidades dos picos de íons negativos dos aglomerados livres em função do número de moléculas de água: (a) expansão conjunta de naftaleno e água (Figura 5b); (b) captura de água por grandes aglomerados de naftaleno (Figura 6b). Nos dois casos o máximo fica em n = 4; na expansão conjunta, que alcança valores maiores de n, surge também o pico de n = 8.",
+    "alt": "Dois gráficos empilhados de intensidade integrada contra número de moléculas de água, com cinco curvas coloridas e pico em n = 4 em ambos.",
+    "credito": "Crédito: Foitzik et al. (2026), J. Phys. Chem. A · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 8,
+    "legenda_original": "Figure 8. Optimized structures of [(Np)m(H2O)n]+/0/− clusters for m = 1−4, n = 1, 4, for a) cations, b) neutrals, c) anions, as obtained at the r²SCAN-3c level of theory. See the SI for further calculated structures.",
+    "legenda_pt": "Estruturas de menor energia calculadas para aglomerados com m = 1 a 4 moléculas de naftaleno (colunas, da esquerda para a direita) e uma ou quatro moléculas de água (fileira de cima e de baixo de cada bloco): (a) cátions, (b) neutros e (c) ânions. Nos cátions os naftalenos se empilham em coluna e a água fica do lado de fora da pilha; nos neutros e nos ânions os planos ficam inclinados e o grupo de quatro águas, sempre com o mesmo arranjo em anel, fica mais incorporado ao aglomerado.",
+    "alt": "Grade de modelos moleculares de bolas e varetas em três blocos (a, b, c), com naftalenos em laranja e ciano e moléculas de água com oxigênio vermelho.",
+    "credito": "Crédito: Foitzik et al. (2026), J. Phys. Chem. A · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 8,
+    "legenda_original": "Figure 9. Binding energies for evaporation of one water molecule, ΔE_1H2O, all water molecules, ΔE_ALL H2O, and one Np molecule, ΔE_1Np, for cationic, neutral and anionic clusters. Calculated at the r²SCAN-3c level of theory. For dissociation of [Np(H2O)n]− in which Np− would be obtained as a product, Np is considered instead as it is calculated to have a negative electronic affinity.",
+    "legenda_pt": "Energias de ligação calculadas, em elétron-volts, em função do número n de moléculas de água, para aglomerados positivos (coluna esquerda), neutros (centro) e negativos (direita) com m = 1 a 4 naftalenos (cores). De cima para baixo: energia para evaporar uma molécula de água, o grupo inteiro de águas e uma molécula de naftaleno. Nos aglomerados carregados, arrancar uma água custa mais energia justamente quando n = 4.",
+    "alt": "Grade de nove gráficos de energia de ligação em eV contra n de 1 a 5, com curvas azul, laranja, verde e vermelha para m = 1 a 4.",
+    "credito": "Crédito: Foitzik et al. (2026), J. Phys. Chem. A · CC BY 4.0"
+  }
+]

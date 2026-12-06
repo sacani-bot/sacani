@@ -1,0 +1,55 @@
+{
+  "titulo_original": "Different Generation and Ionization Methods Reveal Naphthalene–Water Interaction in Clusters",
+  "autores": [
+    "Florian Foitzik",
+    "Franziska Hölzler",
+    "Elisabeth Gruber",
+    "Paul Scheier",
+    "Gabriel Schöpfer",
+    "Milan Ončák",
+    "Jozef Ďurana",
+    "Barbora Kocábková",
+    "Viktoriya Poterya",
+    "Andrij Pysanenko",
+    "Eva Pluhařová",
+    "Michal Fárník"
+  ],
+  "autores_correspondentes": [
+    "Elisabeth Gruber",
+    "Milan Ončák",
+    "Michal Fárník"
+  ],
+  "instituicoes": [
+    "Institut für Ionenphysik und Angewandte Physik, Universität Innsbruck, Innsbruck, Áustria (Foitzik, Hölzler, Gruber, Scheier, Schöpfer, Ončák)",
+    "J. Heyrovský Institute of Physical Chemistry, v.v.i., Czech Academy of Sciences, Praga, República Tcheca (Ďurana, Kocábková, Poterya, Pysanenko, Pluhařová, Fárník)",
+    "University of Chemistry and Technology Prague, Praga, República Tcheca (Ďurana, Kocábková — segunda afiliação)"
+  ],
+  "veiculo": "The Journal of Physical Chemistry A (edição especial “David J. Nesbitt Festschrift”)",
+  "ano": 2026,
+  "volume_paginas": "130(45), 9127–9138",
+  "doi": "10.1021/acs.jpca.6c05674",
+  "arxiv": "",
+  "url_principal": "https://doi.org/10.1021/acs.jpca.6c05674",
+  "url_astrobiology": "https://astrobiology.com/2026/12/05/different-generation-and-ionization-methods-reveal-naphthalene-water-interaction-in-clusters/",
+  "licenca": "CC BY 4.0 (acesso aberto; © 2026 The Authors, publicado pela American Chemical Society)",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Foitzik, F.; Hölzler, F.; Gruber, E.; Scheier, P.; Schöpfer, G.; Ončák, M.; Ďurana, J.; Kocábková, B.; Poterya, V.; Pysanenko, A.; Pluhařová, E.; Fárník, M. (2026). Different Generation and Ionization Methods Reveal Naphthalene–Water Interaction in Clusters. The Journal of Physical Chemistry A, 130(45), 9127–9138. https://doi.org/10.1021/acs.jpca.6c05674",
+  "n_paginas": 12,
+  "n_figuras": 10,
+  "detalhe_figuras": "9 figuras numeradas (Figure 1 a Figure 9) + 1 resumo gráfico (TOC graphic) na página 1; nenhum esquema; Table 1 não entra. O material suplementar (si.pdf, 54 páginas) traz ainda as Figs. S1–S6, não extraídas.",
+  "data_publicacao_online": "2026-11-02",
+  "historico": {
+    "recebido": "2026-08-20",
+    "revisado": "2026-10-19",
+    "aceito": "2026-10-26",
+    "publicado": "2026-11-02"
+  },
+  "pmcid": "PMC13772733",
+  "pmid": "43018372",
+  "credito_figuras": "Crédito: Foitzik et al. (2026), J. Phys. Chem. A · CC BY 4.0",
+  "post_astrobiology": {
+    "data": "2026-12-05",
+    "autor": "Keith Cowing",
+    "origem_citada": "x-mol.net"
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1",
+    "pagina": 1,
+    "legenda_original": "DeepTrekker ROV – Dale T. Andersen",
+    "legenda_pt": "O veículo operado remotamente DeepTrekker repousa na borda do furo aberto na capa de gelo do lago Untersee, com o cabo umbilical já conectado. É o robô que a equipe preparava para percorrer a água sob o gelo logo depois dos primeiros mergulhos humanos da temporada.",
+    "alt": "Robô submarino preto, com hélices e câmera, pousado no gelo ao lado de um furo de água azul com fragmentos de gelo flutuando.",
+    "credito": "Crédito: Dale T. Andersen, via Astrobiology.com"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Foto 2",
+    "pagina": 1,
+    "legenda_original": "Jess preparing the DeepTrekker ROV for a run under the ice. – Dale T. Andersen",
+    "legenda_pt": "Ajoelhada à beira do furo de mergulho, Jess Todd prepara o DeepTrekker para uma incursão sob o gelo. Ao redor, sobre a superfície congelada do lago e diante das montanhas que o cercam, estão as motos de neve e os trenós carregados com as caixas de equipamento.",
+    "alt": "Pessoa agachada junto a um furo aberto no gelo, cercada por trenós com caixas e motos de neve, com montanhas escuras ao fundo e o Sol no canto do céu.",
+    "credito": "Crédito: Dale T. Andersen, via Astrobiology.com"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Foto 3",
+    "pagina": 1,
+    "legenda_original": "Jess Todd from Caltech made her first dive beneath Antarctic ice today at Lake Untersee- Dale T. Andersen",
+    "legenda_pt": "Jess Todd, do Caltech, na água do furo de mergulho em 5 de dezembro de 2026, dia de seu primeiro mergulho sob o gelo antártico. A máscara facial inteira e a roupa de mergulho a isolam da água, e a mão enluvada segura o cabo amarelo que acompanha a mergulhadora.",
+    "alt": "Mergulhadora com máscara facial inteira preta e luva azul, dentro da água em um furo de paredes de gelo azulado, segurando um cabo amarelo.",
+    "credito": "Crédito: Dale T. Andersen, via Astrobiology.com"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Foto 4",
+    "pagina": 1,
+    "legenda_original": "Dale Andersen entering the water Credit: Nadia Drake",
+    "legenda_pt": "Dale Andersen entra na água pelo furo aberto na capa de gelo do lago Untersee. Na borda, uma pessoa da equipe se debruça para ajudá-lo, enquanto outra, de pé, segura o cabo amarelo que liga o mergulhador à superfície e uma terceira acompanha a operação.",
+    "alt": "Mergulhador de máscara vermelha dentro de um furo no gelo, com um braço erguido; três pessoas agasalhadas o acompanham na superfície, com montanhas ao fundo.",
+    "credito": "Crédito: Nadia Drake, via Astrobiology.com"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Foto 5",
+    "pagina": 1,
+    "legenda_original": "Dale Andersen in the water preparing for his dive under the ice. Credit: Nadia Drake",
+    "legenda_pt": "Já dentro da água, Dale Andersen apoia a mão enluvada na borda do gelo e se prepara para descer. A máscara facial inteira, a roupa de mergulho e o cabo amarelo preso ao mergulhador compõem o equipamento com que ele passa para baixo da capa de gelo do lago.",
+    "alt": "Vista de cima de um mergulhador com máscara facial vermelha boiando na água azul do furo, com a mão enluvada apoiada no gelo.",
+    "credito": "Crédito: Nadia Drake, via Astrobiology.com"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Foto 6",
+    "pagina": 1,
+    "legenda_original": "Jess Todd assisting dale in his dive – Credit: Nadia Drake",
+    "legenda_pt": "Jess Todd, do Caltech, apoia Dale Andersen, sentado na borda do furo com as pernas já dentro da água. Ela atua como auxiliar de superfície do mergulho, a pessoa que ajuda o mergulhador a entrar na água e o acompanha de fora dela.",
+    "alt": "Mergulhador equipado sentado na borda de um furo no gelo, com as pernas na água, amparado por uma colega sorridente de casaco preto; montanhas ao fundo.",
+    "credito": "Crédito: Nadia Drake, via Astrobiology.com"
+  }
+]

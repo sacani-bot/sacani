@@ -1,0 +1,72 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Graphical abstract",
+    "pagina": 1,
+    "legenda_original": "[No caption in the source. Unnumbered abstract (table-of-contents) graphic printed beside the abstract on the first page. Text inside the image: axis labels \"Ion count\" and \"Time-of-flight, μs\".]",
+    "legenda_pt": "Resumo gráfico do artigo: o ciclopentadieno, anel de cinco carbonos (à esquerda), ganha um átomo de carbono, perde um de hidrogênio e se converte no radical fenila, anel aromático de seis carbonos (à direita). O gráfico inferior é um espectro de tempo de voo, com a contagem de íons em função do tempo em microssegundos: pontos brancos para as medidas e linha vermelha para o ajuste. O fundo com nebulosa é apenas ilustrativo.",
+    "alt": "Sobre um fundo de nebulosa, modelos moleculares de um anel de cinco carbonos e de um anel de seis ligados por uma seta, acima de um gráfico com um pico vermelho.",
+    "credito": "Crédito: González et al. (2026), J. Phys. Chem. Lett. · reprodução para fins jornalísticos, direitos reservados"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Scheme 1",
+    "pagina": 2,
+    "legenda_original": "Scheme 1. Molecular Structures of Cyclopentadiene (C₅H₆) along with Nonplanar Corannulene (C₂₀H₁₀) and Buckminsterfullerene (C₆₀) PAHs Carrying Five-Membered Ring(s)ᵃ. ᵃCarbon atoms of the cyclopentadiene moiety are color coded in black, while the remaining carbon and hydrogen atoms are shown in gray and white, respectively.",
+    "legenda_pt": "Três moléculas que carregam anéis de cinco carbonos: o ciclopentadieno (C₅H₆), o coranuleno (C₂₀H₁₀), curvo como uma tigela, e o buckminsterfulereno (C₆₀), a gaiola fechada de carbono. Os átomos de carbono da unidade de ciclopentadieno aparecem em preto; os demais carbonos estão em cinza e os hidrogênios, em branco.",
+    "alt": "Modelos de bolas e varetas do ciclopentadieno, do coranuleno e do fulereno C60, com um anel de cinco carbonos destacado em preto em cada um.",
+    "credito": "Crédito: González et al. (2026), J. Phys. Chem. Lett. · reprodução para fins jornalísticos, direitos reservados"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Figure 1. (a) Laboratory angular distribution and (b) time-of-flight (TOF) spectra recorded at mass to charge (m/z) of 76 for the reaction of ground state carbon atoms (C, ³P) with 1,3-cyclopentadiene (c-C₅H₆, X¹A₁). CM represents the center-of-mass angle, and 0° and 90° define the directions of the carbon atom and 1,3-cyclopentadiene beams, respectively. The black circles depict the experimental data and red lines the fits. Atoms are colored as follows: carbon (gray) and hydrogen (white).",
+    "legenda_pt": "Sinal dos produtos da colisão entre carbono atômico e 1,3-ciclopentadieno, registrado na razão massa/carga 76. Em (a), a intensidade em função do ângulo do detector no laboratório, com 0° na direção do feixe de carbono, 90° na do feixe de ciclopentadieno e CM no ângulo do centro de massa: a distribuição é larga e quase simétrica em torno de CM. Em (b), espectros de tempo de voo em seis ângulos, com círculos para os dados e linhas vermelhas para os ajustes.",
+    "alt": "Gráfico de pontos pretos com barras de erro e curva vermelha em forma de arco, acima de seis pequenos painéis com picos vermelhos de tempo de voo.",
+    "credito": "Crédito: González et al. (2026), J. Phys. Chem. Lett. · reprodução para fins jornalísticos, direitos reservados"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Figure 2. (a) CM translational energy (P(E_T)) and (b) angular flux distributions (T(θ)), as well as (c) the associated flux contour map for the reaction of ground state atomic carbon (C, ³P) with 1,3-cyclopentadiene (c-C₅H₆, X¹A₁). The red solid lines in (a) and (b) define the best-fit functions while shaded areas provide the error limits. For the T(θ), the direction of the C beam is defined as 0° and of the c-C₅H₆ as 180°. The flux contour map represents the intensity of the reactively scattered products as a function of product velocity (u) and scattering angle (θ), and the color bar indicates flux gradient from high (H) to low (L) intensity. Atoms are colored as follows: carbon (gray) and hydrogen (white).",
+    "legenda_pt": "Os mesmos dados convertidos para o referencial do centro de massa. Em (a), a distribuição da energia de translação dos produtos, com pico perto de 59 kJ/mol e corte em torno de 281 kJ/mol; em (b), a distribuição angular, simétrica e com máximo em 90°; as faixas cinzentas dão os limites de erro. Em (c), o mapa de fluxo dos produtos conforme a velocidade e o ângulo de espalhamento, do amarelo-claro (baixa intensidade, L) ao preto (alta, H), com barra de escala de 150 m/s.",
+    "alt": "Duas curvas vermelhas com faixas cinzentas à esquerda e, à direita, um mapa circular em tons de amarelo, vermelho e preto com modelos moleculares sobrepostos.",
+    "credito": "Crédito: González et al. (2026), J. Phys. Chem. Lett. · reprodução para fins jornalísticos, direitos reservados"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 4,
+    "legenda_original": "Figure 3. Schematic potential energy surface for the reaction of carbon atoms (C, ³P) and 1,3-cyclopentadiene (c-C₅H₆, X¹A₁) obtained at a level of CCSD(T)-F12/cc-pVQZ-F12//ωB97X-D/6-311G(d,p) + ZPE(ωB97X-D/6-311G(d,p)), leading to the phenyl radical, p1 (C₆H₅, X²A₁). Red color line represents the most probable pathways to p1.",
+    "legenda_pt": "Superfície de energia potencial calculada para a reação: o eixo vertical dá a energia de cada espécie, em kJ/mol, em relação aos reagentes separados (carbono atômico e ciclopentadieno, no alto à esquerda). A linha vermelha marca o caminho mais provável, que passa pelos intermediários i1, i2 e i4 e termina no radical fenila mais um átomo de hidrogênio, 291 kJ/mol abaixo do ponto de partida. Nenhuma barreira do percurso ultrapassa a energia inicial.",
+    "alt": "Diagrama de níveis de energia em degraus descendentes, com um caminho destacado em vermelho e modelos moleculares sob cada patamar numerado.",
+    "credito": "Crédito: González et al. (2026), J. Phys. Chem. Lett. · reprodução para fins jornalísticos, direitos reservados"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 5,
+    "legenda_original": "Figure 4. Computed geometries of the exit transition states leading to the phenyl radical, p1 (C₆H₅, X²A₁). Angles of the departing hydrogen atoms are given in degrees with respect to the rotation plane of the decomposing complex.",
+    "legenda_pt": "Geometrias calculadas dos estados de transição de saída, o instante em que o átomo de hidrogênio se solta para formar o radical fenila. O ângulo indica a direção de partida do hidrogênio em relação ao plano de rotação do complexo: de 71,0° a 72,4° nos caminhos que partem de i4, i5 e i6, quase perpendicular ao anel, e 38,1° no que parte de i7.",
+    "alt": "Quatro modelos de anéis de seis carbonos vistos de lado, cada um com um átomo de hidrogênio se afastando por uma linha tracejada e o ângulo de saída anotado.",
+    "credito": "Crédito: González et al. (2026), J. Phys. Chem. Lett. · reprodução para fins jornalísticos, direitos reservados"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 6,
+    "legenda_original": "Figure 5. Schematic representation of the carbon addition−ring expansion of a cyclopentadiene moiety leading to aryl radicals. (a) Conversion of cyclopentadiene into the phenyl radical, and (b) analogous ring expansion of a cyclopentadiene moiety embedded within a larger PAH, leading to the formation of an aryl radical. The carbon centers of each reactant are represented by red and blue circles.",
+    "legenda_pt": "Esquema da expansão de anel induzida por carbono. Em (a), o ciclopentadieno recebe um átomo de carbono, perde um hidrogênio e vira o radical fenila; em (b), a mesma transformação aplicada a um anel de cinco carbonos embutido em um hidrocarboneto aromático policíclico maior, o que gera um radical arila. O círculo azul marca o carbono que chega e o vermelho, um carbono do anel original; as linhas onduladas indicam que a molécula continua.",
+    "alt": "Fórmulas estruturais em traço: um pentágono que vira hexágono e, abaixo, uma molécula de vários anéis em que um pentágono também vira hexágono.",
+    "credito": "Crédito: González et al. (2026), J. Phys. Chem. Lett. · reprodução para fins jornalísticos, direitos reservados"
+  }
+]
