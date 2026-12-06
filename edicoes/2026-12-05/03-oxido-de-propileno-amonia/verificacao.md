@@ -106,3 +106,15 @@ Confiança média, mantido por estar em forma aproximada: Sagitário B2 a cerca 
 7. Licença das figuras. Conferida apenas para a versão do arXiv (CC BY 4.0); a licença da versão da ACS não foi verificada.
 8. Intercepto da Figura 3. O ponto da figura correspondente à condição da Figura 1 está em cerca de 1,63 s⁻¹, valor da taxa total (1,64 s⁻¹), não do k1* de 1,24 s⁻¹ que o texto dá depois de descontar a perda da armadilha; o intercepto de 0,23 ± 0,03 s⁻¹ é compatível com essa perda. O artigo não comenta. A matéria cita o intercepto sem interpretá-lo, o que me parece a opção segura.
 9. Gênero das autoras. A matéria usa "a equipe", "o grupo" e "o trio"; o dossiê fala em "três químicas", o que não foi verificado. Manter a forma neutra.
+
+## 9. Rodadas finais (6 de dezembro de 2026)
+
+Os números de parágrafo e as contagens de palavras das seções anteriores são os da versão conferida na checagem. Depois dela o material passou pelas etapas abaixo; o estado final está no último item.
+
+- Revisão de estilo da reportagem: 52 trechos reescritos para cumprir as regras de redação (conectivos proibidos, tamanho dos parágrafos, termos explicados no primeiro uso). Uma nova conferência dessas frases contra a fonte foi iniciada e interrompida a pedido do editor; se algum dado causar estranheza, vale o que está no artigo.
+- Auditoria da postagem curta e do kit: todas as afirmações da postagem, do bloco de SEO, do meta-texto e do briefing de imagens foram conferidas contra a reportagem e contra a fonte, e as correções foram aplicadas.
+- Revisão final de formato (texto, figuras, metadados e navegação do site), com os seguintes ajustes nesta matéria:
+  - postagem curta: o lide ganhou o número («cerca de 5.800 vezes mais lenta que o previsto»); «elétrons-volt» passou a ser explicado; «temperatura de excitação» deu lugar a «o sinal de rádio da molécula no espaço indica temperatura próxima de 5 kelvins»; a sigla em inglês PAHs foi trocada por HPAs; dois parágrafos de frase única foram divididos; cortes para o limite de 850 palavras;
+  - linha fina reduzida a uma linha, chamada para redes encurtada e tags unificadas com as do kit.
+- Os cortes e ajustes da postagem curta feitos nessa última revisão não passaram por nova conferência contra a fonte.
+- Estado final: reportagem com 5.729 palavras em 46 parágrafos e 4 figuras; postagem curta com 829 palavras em 18 parágrafos (850 com o intertítulo, a linha da revista e o «Saiba mais»). Os seis validadores (`materia`, `figuras`, `fonte`, `editorial`, `kit` e `post`) terminam em APROVADO, sem erros.

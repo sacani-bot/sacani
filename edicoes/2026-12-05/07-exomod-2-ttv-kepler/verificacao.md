@@ -80,3 +80,19 @@ Confiança média:
 6. "Kipping e Bakos (2018)" está na lista de referências só como "ArXiv", sem número; a atribuição reproduz a citação da pág. 17 e não pôde ser conferida fora dela.
 7. A autoria do termo "circus tent" não pôde ser confirmada fora do artigo; a redação atual não afirma quem o cunhou.
 8. Números compartilhados com a matéria 06 (2.761 planetas, 1.591 únicos, 2,4 ± 0,2, quase 60% e cerca de 40%, Kepler-102) conferem entre as duas matérias; a faixa "62% a 85%" usa os valores por modelo da Parte I (pág. 24), enquanto as conclusões dela arredondam para "60-85%".
+
+## 7. Rodadas finais (6 de dezembro de 2026)
+
+Os números de parágrafo e as contagens de palavras das seções anteriores são os da versão conferida na checagem. Depois dela o material passou pelas etapas abaixo; o estado final está no último item.
+
+- Revisão de estilo da reportagem: 59 trechos reescritos para cumprir as regras de redação (conectivos proibidos, tamanho dos parágrafos, termos explicados no primeiro uso). Uma nova conferência dessas frases contra a fonte foi iniciada e interrompida a pedido do editor; se algum dado causar estranheza, vale o que está no artigo.
+- Auditoria da postagem curta e do kit: todas as afirmações da postagem, do bloco de SEO, do meta-texto e do briefing de imagens foram conferidas contra a reportagem e contra a fonte, e as correções foram aplicadas.
+- Revisão final de formato (texto, figuras, metadados e navegação do site), com os seguintes ajustes nesta matéria:
+  - legenda da fig10 ajustada (referência ao painel esquerdo da figura 1);
+  - citação da fonte completada com o DOI do arXiv;
+  - reportagem: «de 60% a 85% dos planetas vistos sozinhos» e «aproximadamente 150 mil estrelas», a mesma formulação da matéria 06;
+  - linha fina do bloco de SEO reduzida a uma frase;
+  - postagem curta: «trânsito» explicado já no lide, parágrafo de autoria dividido, palavras-chave usadas literalmente (telescópio Kepler, exoplanetas, planetas ocultos, ressonância orbital) e cortes para o limite de 850 palavras;
+  - linha fina reduzida a uma linha, chamada para redes encurtada e tags unificadas com as do kit.
+- Os cortes e ajustes da postagem curta feitos nessa última revisão não passaram por nova conferência contra a fonte.
+- Estado final: reportagem com 6.381 palavras em 49 parágrafos e 13 figuras; postagem curta com 826 palavras em 18 parágrafos (849 com o intertítulo, a linha da revista e o «Saiba mais»). Os seis validadores (`materia`, `figuras`, `fonte`, `editorial`, `kit` e `post`) terminam em APROVADO, sem erros.

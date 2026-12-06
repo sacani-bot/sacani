@@ -92,3 +92,16 @@ Confiança média a alta:
 ## 6. Figuras
 
 As seis legendas em português foram comparadas com a legenda original e com a imagem: sem erros, nenhuma alteração. Os seis marcadores [[FIGURA:id]] estão junto do parágrafo que trata do assunto de cada figura (fig01 depois da passagem de 17 de dezembro de 2014; fig02 depois da distribuição temporal; fig03 depois do estudo de caso; fig04 depois dos dois testes aplicados ao caso; fig05 depois da curtose por distância; fig06 depois da análise por tempo de advecção): nenhum foi movido.
+
+## 7. Rodadas finais (6 de dezembro de 2026)
+
+Os números de parágrafo e as contagens de palavras das seções anteriores são os da versão conferida na checagem. Depois dela o material passou pelas etapas abaixo; o estado final está no último item.
+
+- Revisão de estilo da reportagem: 55 trechos reescritos para cumprir as regras de redação (conectivos proibidos, tamanho dos parágrafos, termos explicados no primeiro uso). Uma nova conferência dessas frases contra a fonte foi iniciada e interrompida a pedido do editor; se algum dado causar estranheza, vale o que está no artigo.
+- Auditoria da postagem curta e do kit: todas as afirmações da postagem, do bloco de SEO, do meta-texto e do briefing de imagens foram conferidas contra a reportagem e contra a fonte, e as correções foram aplicadas.
+- Revisão final de formato (texto, figuras, metadados e navegação do site), com os seguintes ajustes nesta matéria:
+  - reportagem: a primeira pessoa do plural deu lugar a «pelas contas da reportagem» e «lidos no gráfico pela reportagem»; a MAVEN passou a ser apresentada no segundo parágrafo;
+  - postagem curta: fecho mais leve (saíram a data de lançamento e a descrição «sondas gêmeas» da ESCAPADE), linha final sobre o arXiv encurtada e cortes para o limite de 850 palavras;
+  - linha fina reduzida a uma linha, chamada para redes encurtada e tags unificadas com as do kit.
+- Os cortes e ajustes da postagem curta feitos nessa última revisão não passaram por nova conferência contra a fonte.
+- Estado final: reportagem com 5.953 palavras em 46 parágrafos e 6 figuras; postagem curta com 828 palavras em 18 parágrafos (850 com o intertítulo, a linha da revista e o «Saiba mais»). Os seis validadores (`materia`, `figuras`, `fonte`, `editorial`, `kit` e `post`) terminam em APROVADO, sem erros.

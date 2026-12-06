@@ -42,7 +42,7 @@ Demais itens da temporada lidos na íntegra em 6 de dezembro de 2026 (abreviaç�
 - [Clipper 25/11] — https://astrobiology.com/2026/11/25/astrobiology-droid-europa-clipper-prepares-for-earth-flyby/
 - [Clipper 4/12] — https://astrobiology.com/2026/12/04/europa-clipper-astrobiology-droid-successfully-completes-earth-gravity-assist-flyby/
 
-Também consultados: as seis imagens em `imagens/`, o tuíte de divulgação (hora da postagem), busca na web para o contexto externo duvidoso e a resolução dos DOIs em doi.org. Cópias dos HTML e dos textos extraídos estão em /tmp/claude-0/s/317492773621/scratchpad/work/01-lago-untersee-mergulho/checagem/ (pastas `html/` e `txt/`); o original da matéria antes da checagem está em `antes/` na mesma pasta.
+Também consultados: as seis imagens em `imagens/`, o tuíte de divulgação (hora da postagem), busca na web para o contexto externo duvidoso e a resolução dos DOIs em doi.org. Cópias dos HTML e dos textos extraídos ficaram na pasta de trabalho da checagem, fora do repositório.
 
 ## 3. Correções no texto (como estava → como ficou)
 
@@ -177,6 +177,19 @@ Confiança MÉDIA (plausível e coerente com a literatura, mas não reconfirmado
 
 ## 9. Validadores (6 de dezembro de 2026)
 
-- `python3 /home/user/sacani/tools/validar.py materia /home/user/sacani/conteudo/2026-12-05/01-lago-untersee-mergulho --mergulho-literal` → APROVADO (0 erros, 1 aviso: parágrafo 46 com 168 palavras).
-- `python3 /home/user/sacani/tools/validar.py editorial /home/user/sacani/conteudo/2026-12-05/01-lago-untersee-mergulho` → APROVADO (0 erros, 0 avisos).
-- `python3 /home/user/sacani/tools/validar.py figuras /home/user/sacani/conteudo/2026-12-05/01-lago-untersee-mergulho` → APROVADO (0 erros, 0 avisos).
+- `python3 tools/validar.py materia edicoes/2026-12-05/01-lago-untersee-mergulho --mergulho-literal` → APROVADO (0 erros, 1 aviso: parágrafo 46 com 168 palavras).
+- `python3 tools/validar.py editorial edicoes/2026-12-05/01-lago-untersee-mergulho` → APROVADO (0 erros, 0 avisos).
+- `python3 tools/validar.py figuras edicoes/2026-12-05/01-lago-untersee-mergulho` → APROVADO (0 erros, 0 avisos).
+
+## 10. Rodadas finais (6 de dezembro de 2026)
+
+Os números de parágrafo e as contagens de palavras das seções anteriores são os da versão conferida na checagem. Depois dela o material passou pelas etapas abaixo; o estado final está no último item.
+
+- Revisão de estilo da reportagem: 53 trechos reescritos para cumprir as regras de redação (conectivos proibidos, tamanho dos parágrafos, termos explicados no primeiro uso). Uma nova conferência dessas frases contra a fonte foi iniciada e interrompida a pedido do editor; se algum dado causar estranheza, vale o que está no artigo.
+- Auditoria da postagem curta e do kit: todas as afirmações da postagem, do bloco de SEO, do meta-texto e do briefing de imagens foram conferidas contra a reportagem e contra a fonte, e as correções foram aplicadas.
+- Revisão final de formato (texto, figuras, metadados e navegação do site), com os seguintes ajustes nesta matéria:
+  - créditos das seis fotos reescritos no formato «Crédito: autor (ano), veículo · licença»;
+  - linha fina reduzida a uma linha e chamada para redes encurtada; as tags do blog passaram a ser as mesmas 30 tags em maiúsculas do kit;
+  - briefing da imagem 1 trocado por uma cena aérea genérica, para não reproduzir a foto de Nadia Drake.
+- Os cortes e ajustes da postagem curta feitos nessa última revisão não passaram por nova conferência contra a fonte.
+- Estado final: reportagem com 6.385 palavras em 50 parágrafos e 6 figuras; postagem curta com 841 palavras em 18 parágrafos (849 com o intertítulo e o «Saiba mais»). Os seis validadores (`materia`, `figuras`, `fonte`, `editorial`, `kit` e `post`) terminam em APROVADO, sem erros.

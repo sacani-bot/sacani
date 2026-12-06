@@ -116,3 +116,18 @@ As 14 imagens foram abertas e comparadas com a legenda original e com `legenda_p
 6. Linguagem estatística. No parágrafo 23, "probabilidades de 33% e 34% de que modelo e catálogo provenham da mesma distribuição" reproduz a formulação da fonte (p. 16), que é uma leitura livre do valor p.
 7. Nacionalidade de André Izidoro e frase sobre o Sistema Solar na "minoria": contexto da redação (seção 6); confirmar se a casa quer mantê-los.
 8. Extensão dos parágrafos. Sete parágrafos têm entre 160 e 165 palavras (8, 9, 10, 27, 32, 43 e 44); qualquer acréscimo neles aciona o aviso do validador, que começa em 166.
+
+## 9. Rodadas finais (6 de dezembro de 2026)
+
+Os números de parágrafo e as contagens de palavras das seções anteriores são os da versão conferida na checagem. Depois dela o material passou pelas etapas abaixo; o estado final está no último item.
+
+- Revisão de estilo da reportagem: 65 trechos reescritos para cumprir as regras de redação (conectivos proibidos, tamanho dos parágrafos, termos explicados no primeiro uso). Uma nova conferência dessas frases contra a fonte foi iniciada e interrompida a pedido do editor; se algum dado causar estranheza, vale o que está no artigo.
+- Auditoria da postagem curta e do kit: todas as afirmações da postagem, do bloco de SEO, do meta-texto e do briefing de imagens foram conferidas contra a reportagem e contra a fonte, e as correções foram aplicadas.
+- Revisão final de formato (texto, figuras, metadados e navegação do site), com os seguintes ajustes nesta matéria:
+  - legenda da fig09: referência cruzada corrigida («As mesmas cinco comparações feitas para o modelo M219, agora para o modelo auxiliar M228»);
+  - citação da fonte completada com o DOI do arXiv;
+  - reportagem: «sub-Netunos» passou a ser explicado («planetas maiores que a Terra e menores que Netuno»);
+  - postagem curta: palavras-chave usadas literalmente (exoplanetas, telescópio Kepler, planetas por estrela, modelo ExoMOD, sistemas multiplanetários) e cortes para o limite de 850 palavras (saiu a chance de 0,6% de um observador distante ver Vênus em trânsito);
+  - linha fina reduzida a uma linha, chamada para redes encurtada e tags unificadas com as do kit.
+- Os cortes e ajustes da postagem curta feitos nessa última revisão não passaram por nova conferência contra a fonte.
+- Estado final: reportagem com 6.414 palavras em 50 parágrafos e 14 figuras; postagem curta com 825 palavras em 18 parágrafos (850 com o intertítulo, a linha da revista e o «Saiba mais»). Os seis validadores (`materia`, `figuras`, `fonte`, `editorial`, `kit` e `post`) terminam em APROVADO, sem erros.

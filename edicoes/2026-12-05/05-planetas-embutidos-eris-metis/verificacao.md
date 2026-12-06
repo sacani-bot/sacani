@@ -70,3 +70,17 @@ Confiança média: "centenas de vezes por segundo" para a óptica adaptativa (or
 4. Três leituras de gráfico permanecem no texto, sempre sinalizadas ("pelo que se lê no gráfico", "o gráfico do apêndice"): os dois casos sem sinal do ERIS a 50 au, a mediana de 1 massa de Júpiter a 25 au e o valor do METIS para 0,5 massa de Júpiter a 25 au.
 5. Legendas das Figs. 5 e 6 do artigo diferem na massa do disco circunstelar (10⁻² e 10⁻³ M☉), embora o texto diga que são o mesmo modelo; a matéria e as legendas em português não citam essa massa.
 6. Status de publicação: aceito na A&A, ainda sem volume e página; o DOI 10.1051/0004-6361/202660165 já redireciona para aanda.org. As citações são traduções nossas de frases do artigo, não declarações à imprensa.
+
+## 7. Rodadas finais (6 de dezembro de 2026)
+
+Os números de parágrafo e as contagens de palavras das seções anteriores são os da versão conferida na checagem. Depois dela o material passou pelas etapas abaixo; o estado final está no último item.
+
+- Revisão de estilo da reportagem: 59 trechos reescritos para cumprir as regras de redação (conectivos proibidos, tamanho dos parágrafos, termos explicados no primeiro uso). Uma nova conferência dessas frases contra a fonte foi iniciada e interrompida a pedido do editor; se algum dado causar estranheza, vale o que está no artigo.
+- Auditoria da postagem curta e do kit: todas as afirmações da postagem, do bloco de SEO, do meta-texto e do briefing de imagens foram conferidas contra a reportagem e contra a fonte, e as correções foram aplicadas.
+- Revisão final de formato (texto, figuras, metadados e navegação do site), com os seguintes ajustes nesta matéria:
+  - créditos das 18 figuras completados com o periódico, o identificador do arXiv e a licença (CC BY 4.0);
+  - linha fina do bloco de SEO reduzida a uma frase;
+  - postagem curta: parágrafo de autoria dividido em duas frases e cortes para o limite de 850 palavras (saíram a menção às luas de Júpiter, o nome do telescópio Yepun e a sigla INAF);
+  - linha fina reduzida a uma linha, chamada para redes encurtada e tags unificadas com as do kit.
+- Os cortes e ajustes da postagem curta feitos nessa última revisão não passaram por nova conferência contra a fonte.
+- Estado final: reportagem com 6.197 palavras em 45 parágrafos e 18 figuras; postagem curta com 823 palavras em 18 parágrafos (850 com o intertítulo, a linha da revista e o «Saiba mais»). Os seis validadores (`materia`, `figuras`, `fonte`, `editorial`, `kit` e `post`) terminam em APROVADO, sem erros.

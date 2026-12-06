@@ -134,3 +134,15 @@ Conferidas contra o original: "simplest representation of a PAH molecule" (p. 1)
 6. Título ("arranjo mais estável"): sustentado pelos cálculos para os íons com até cinco águas; nos neutros, três e quatro águas praticamente empatam, e oito águas não foram calculadas. O "indicam" do título cobre a ressalva; fica a critério do editor.
 7. Fração de carbono em HPAs (parágrafo 5): dado de contexto com literatura divergente; a faixa de 5% a 20% é segura, mas não tem fonte única.
 8. Tradução de "are always bound to coagulate" por "estão sempre fadadas a coagular" (parágrafo 32): fiel, mas pesada; "tendem sempre a se aglutinar" seria alternativa de estilo.
+
+## 9. Rodadas finais (6 de dezembro de 2026)
+
+Os números de parágrafo e as contagens de palavras das seções anteriores são os da versão conferida na checagem. Depois dela o material passou pelas etapas abaixo; o estado final está no último item.
+
+- Revisão de estilo da reportagem: 56 trechos reescritos para cumprir as regras de redação (conectivos proibidos, tamanho dos parágrafos, termos explicados no primeiro uso). Uma nova conferência dessas frases contra a fonte foi iniciada e interrompida a pedido do editor; se algum dado causar estranheza, vale o que está no artigo.
+- Auditoria da postagem curta e do kit: todas as afirmações da postagem, do bloco de SEO, do meta-texto e do briefing de imagens foram conferidas contra a reportagem e contra a fonte, e as correções foram aplicadas.
+- Revisão final de formato (texto, figuras, metadados e navegação do site), com os seguintes ajustes nesta matéria:
+  - postagem curta: o lide deixou de usar «aglomerados» antes da explicação do termo; as duas citações foram reduzidas ao núcleo, com o restante em paráfrase fora das aspas; «elétrons-volt» no plural correto; cortes para o limite de 850 palavras;
+  - linha fina reduzida a uma linha, chamada para redes encurtada e tags unificadas com as do kit.
+- Os cortes e ajustes da postagem curta feitos nessa última revisão não passaram por nova conferência contra a fonte.
+- Estado final: reportagem com 6.433 palavras em 47 parágrafos e 10 figuras; postagem curta com 830 palavras em 18 parágrafos (850 com o intertítulo, a linha da revista e o «Saiba mais»). Os seis validadores (`materia`, `figuras`, `fonte`, `editorial`, `kit` e `post`) terminam em APROVADO, sem erros.
