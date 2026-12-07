@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "MARTE",
+    "OSUGA VALLES",
+    "OSUGA CAVI",
+    "VALLES MARINERIS",
+    "GEOLOGIA PLANETÁRIA",
+    "DOLINAS",
+    "CARSTE",
+    "EVAPORITOS",
+    "SULFATO DE MAGNÉSIO",
+    "DISSOLUÇÃO DE SAL",
+    "ÁGUA EM MARTE",
+    "MEGAINUNDAÇÕES",
+    "CANAIS DE ESCOAMENTO",
+    "TERRENO CAÓTICO",
+    "BACIA LADON",
+    "MAR MORTO",
+    "MARS RECONNAISSANCE ORBITER",
+    "HIRISE",
+    "MARS EXPRESS",
+    "MOLA",
+    "CRISM",
+    "THEMIS",
+    "HESPERIANO",
+    "AMAZÔNICO",
+    "OCEANO PRIMORDIAL DE MARTE",
+    "HABITABILIDADE DE MARTE",
+    "INSTITUTO WEIZMANN",
+    "NASA AMES",
+    "INSTITUTO SETI",
+    "COMMUNICATIONS EARTH & ENVIRONMENT"
+  ],
+  "meta_texto": {
+    "chamada": "🌊 Enxurradas cruzaram Osuga Valles, em Marte, e sumiram em buracos que hoje chegam a 2,8 km de desnível, sem nenhum canal de saída.",
+    "manchete": "🚨 ENXURRADAS EM MARTE PODEM TER DISSOLVIDO SAL ENTERRADO E FEITO O CHÃO DESABAR 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como cinco pesquisadores de Israel e dos Estados Unidos mapearam Osuga Valles com imagens de sondas em órbita e seguiram a água dos terrenos caóticos até as depressões finais, as Osuga Cavi.",
+      "🧂 A proposta: a água se infiltrou no subsolo, dissolveu camadas de sal, provavelmente sulfato de magnésio, e o chão desabou, como nas dolinas do mar Morto, só que cerca de mil vezes maiores.",
+      "⏳ As enxurradas teriam começado há menos de 1,9 bilhão de anos, e as últimas, há uns 100 milhões. O vídeo traz também as ressalvas: nenhum sal foi detectado diretamente nas depressões. 🔴"
+    ],
+    "hashtags": [
+      "#Marte",
+      "#Mars",
+      "#OsugaValles",
+      "#GeologiaPlanetária",
+      "#ÁguaEmMarte",
+      "#Astrobiologia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Osuga Valles: enxurradas podem ter aberto 'dolinas' em Marte, diz estudo",
+    "alternativos": [
+      "Dolinas gigantes em Marte podem ter nascido de sal dissolvido por cheias",
+      "Enxurradas em Marte terminam em buracos sem saída, e o sal pode explicar"
+    ],
+    "linha_fina": "Canais de Osuga Valles terminam em depressões de até 2,8 km de desnível; para os autores, a água dissolveu sal enterrado, provavelmente sulfato de magnésio, e o chão cedeu.",
+    "meta_descricao": "Em Osuga Valles, Marte, enxurradas terminam em buracos de até 2,8 km de desnível; estudo propõe que a água dissolveu sal enterrado e o chão desabou.",
+    "slug": "osuga-valles-marte-enxurradas-sal-dissolvido-dolinas",
+    "palavra_chave": "Osuga Valles",
+    "secundarias": [
+      "Marte",
+      "sulfato de magnésio",
+      "dolinas",
+      "mar Morto"
+    ],
+    "contagem_palavras": 831,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, vista aérea oblíqua de uma planície marciana sob céu rosado, com canais largos e rasos escavados por uma enxurrada de água barrenta que convergem, despencam por um degrau rochoso e desaparecem dentro de uma depressão funda de paredes íngremes, sem nenhum canal de saída na planície intacta do outro lado.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, margem árida de um lago muito salgado, com crostas brancas de sal na orla e um aglomerado de dolinas circulares de paredes íngremes abertas num leque de cascalho, onde um filete de enxurrada desce da encosta e despenca dentro do buraco maior, sem pessoas nem construções na cena.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, corte geológico em perspectiva do subsolo de Marte sob uma depressão desabada, mostrando na superfície a planície avermelhada e o buraco de paredes íngremes e, abaixo, uma cobertura de rocha escura sobre uma camada espessa de sal claro parcialmente dissolvida, com fraturas, cavidades e água infiltrada em profundidade.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

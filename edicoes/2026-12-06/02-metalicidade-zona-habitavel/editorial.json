@@ -1,0 +1,77 @@
+{
+  "cartola": "ASTROBIOLOGIA · ZONA HABITÁVEL",
+  "titulo": "Estrelas pobres em metais têm zona habitável até 75% mais distante",
+  "linha_fina": "Cálculo de pesquisadores italianos, aceito pela Astronomy & Astrophysics, indica também uma faixa mais larga e que migra mais depressa",
+  "chamada_redes": "🌍 Menos ferro, zona habitável mais longe. Em estrelas pobres em metais, a faixa onde um planeta pode ter água líquida fica até 75% mais distante.\n🔴 Em anãs vermelhas assim, a zona habitável pode escapar mais do travamento de maré, diz estudo aceito pela Astronomy & Astrophysics.\n#ZonaHabitável #Exoplanetas #HabitableZone #Astrobiology",
+  "tags_blog": [
+    "ZONA HABITÁVEL",
+    "METALICIDADE ESTELAR",
+    "EXOPLANETAS",
+    "ASTROBIOLOGIA",
+    "ASTROFÍSICA",
+    "ESTRELAS POBRES EM METAIS",
+    "ANÃS VERMELHAS",
+    "ANÃS M",
+    "TRAVAMENTO DE MARÉ",
+    "ZONA HABITÁVEL CONTÍNUA",
+    "ESTUFA ÚMIDA",
+    "ESTUFA MÁXIMA",
+    "MODELO CLIMÁTICO",
+    "HELIOS",
+    "PARSEC",
+    "PHOENIX",
+    "EVOLUÇÃO ESTELAR",
+    "SEQUÊNCIA PRINCIPAL",
+    "TEMPERATURA EFETIVA",
+    "LUMINOSIDADE ESTELAR",
+    "RADIAÇÃO ULTRAVIOLETA",
+    "VAPOR D'ÁGUA",
+    "ÁGUA LÍQUIDA",
+    "PLANETAS HABITÁVEIS",
+    "VIDA FORA DA TERRA",
+    "ASTRONOMY & ASTROPHYSICS",
+    "ARXIV",
+    "INAF",
+    "OBSERVATÓRIO DE ARCETRI",
+    "UNIVERSIDADE DE FLORENÇA"
+  ],
+  "estimativa_palavras": 6640,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Ciabattini, S., Pino, L., Salvadori, S. & Testi, L. — The impact of stellar metallicity on the habitable zone (arXiv:2612.02692v1, aceito para publicação na Astronomy & Astrophysics)",
+      "url": "https://arxiv.org/abs/2612.02692",
+      "papel": "texto integral (PDF de 17 páginas) lido para a reportagem e origem das 19 figuras; registro do arXiv consultado para autoria, datas, estágio de publicação e licença"
+    },
+    {
+      "titulo": "DOI do arXiv: 10.48550/arXiv.2612.02692",
+      "url": "https://doi.org/10.48550/arXiv.2612.02692",
+      "papel": "identificador persistente do artigo, conferido como redirecionamento para o registro do arXiv"
+    },
+    {
+      "titulo": "Astrobiology.com — The Impact Of Stellar Metallicity On The Habitable Zone (6 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/06/the-impact-of-stellar-metallicity-on-the-habitable-zone/",
+      "papel": "post de origem da edição, que reproduz o resumo do artigo"
+    },
+    {
+      "titulo": "Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "papel": "licença da versão do arXiv que permite reproduzir as figuras com crédito"
+    },
+    {
+      "titulo": "Kasting, J. F., Whitmire, D. P. & Reynolds, R. T. (1993) — Habitable zones around main sequence stars, Icarus 101, 108 (resumo no PubMed, PMID 11536936)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11536936/",
+      "papel": "checagem dos limites conservadores da zona habitável do Sistema Solar em 1993 (0,95 e 1,37 UA, borda externa pela formação de nuvens de CO₂)"
+    },
+    {
+      "titulo": "Kopparapu, R. K. et al. (2013) — Habitable zones around main-sequence stars: new estimates (arXiv:1301.6674)",
+      "url": "https://arxiv.org/abs/1301.6674",
+      "papel": "checagem dos limites de 0,99 e 1,70 UA para o Sistema Solar e do valor de 1,67 UA da estufa máxima no modelo de 1993"
+    },
+    {
+      "titulo": "Campante, T. L. et al. (2015) — An ancient extrasolar system with five sub-Earth-size planets (arXiv:1501.06227)",
+      "url": "https://arxiv.org/abs/1501.06227",
+      "papel": "checagem do contexto sobre Kepler-444 (idade de 11,2 ± 1,0 bilhões de anos e cinco planetas menores que a Terra)"
+    }
+  ]
+}

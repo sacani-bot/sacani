@@ -27,17 +27,55 @@ edicoes/AAAA-MM-DD/NN-slug/
     verificacao.md  relatório da checagem de fatos, com pendências para o editor
 prompts/            os prompts editoriais usados na produção
 tools/              ferramentas: extração de figuras, validação e montagem do site
+tools/nova_edicao.py    cria a pasta de uma edição nova (recusa edição que já existe)
+tools/secao_doc.py      gera o markdown do documento das postagens curtas
+tools/rotina/           roteiro de produção das matérias para a ferramenta Workflow, com LEIAME.md
+tools/qa/               conferências de fechamento e testes de navegador da edição
+CLAUDE.md               instruções permanentes para o Claude: rotina, regra de ouro e Git
+.claude/skills/edicao-diaria/   a rotina diária passo a passo (SKILL.md) e o formato de cada arquivo (formatos.md)
 ```
+
+## Rotina diária
+
+Para pedir a edição de amanhã, abra uma sessão do Claude Code neste repositório, no ambiente de
+nuvem "Space Today newsletter (X, astrobiology.com, arXiv)", e cole o link do post do dia do
+@astrobiology no X (`https://x.com/astrobiology/status/…`), ou escreva `/edicao-diaria` seguido do
+link. Não é preciso dizer mais nada: o Claude segue a skill `edicao-diaria` do começo ao fim. As
+paradas são: a edição daquele dia já existe (ou existe com outra pauta); a sessão abriu em outro
+ambiente (o Claude pede a troca, aprovada num clique) ou um site novo precisa ser liberado no
+ambiente (também um clique); a edição em página única passa de 16 MiB; o próprio sistema pede a
+aprovação de uma ferramenta. Artigo sem cópia aberta não para a edição: só aquela matéria fica
+parada, e o PDF é pedido no resumo final.
+
+O que é gerado:
+
+- a pasta `edicoes/AAAA-MM-DD/`, com uma reportagem de 4.000 palavras ou mais para cada matéria do
+  dia, as figuras da fonte, o relatório de checagem, o kit de divulgação e a postagem curta;
+- o site remontado: a capa da raiz passa a ser a edição nova e, das edições anteriores, só muda a
+  capa, que ganha o link da nova;
+- um artefato novo no Claude com a edição inteira em página única e um documento novo com as
+  postagens curtas para o blog;
+- commit, pull request e merge na `main`, feitos pelo próprio Claude;
+- um resumo com os links, a tabela das matérias e as pendências que pedem decisão.
+
+Os links de cada edição ficam em `edicoes/AAAA-MM-DD/edicao.json`: `pauta_url` (o post do X),
+`titulo_capa` e `olho_capa` (o título e o olho da capa, escritos a cada dia), `artefato_url` e `artefato_slug` (o site da edição) e `doc_url` (o documento das postagens curtas).
+As etapas 2 e 3 do prompt de postagem (distribuir as imagens e gerar o HTML do blog) esperam as
+imagens geradas a partir do briefing de cada kit: envie-as numa sessão, dizendo de que matéria são,
+e o Claude grava o HTML em `edicoes/AAAA-MM-DD/NN-slug/blog/` e entrega o ZIP das imagens.
 
 ## Como montar o site de novo
 
 ```
 pip install pymupdf pillow
-python3 tools/build_site.py
+python3 tools/build_site.py --edicao AAAA-MM-DD
 ```
 
-O comando lê as matérias de `edicoes/` e regrava as páginas `index.html` e `kit.html` de cada
-matéria, a capa de cada edição, a capa do site e a edição em arquivo único.
+O comando lê as matérias de `edicoes/AAAA-MM-DD/` e regrava as páginas `index.html` e `kit.html` de
+cada matéria, a capa da edição e a edição em arquivo único, além da capa do site e das capas das
+outras edições (que listam as demais). Sem `--edicao`, as páginas de todas as edições são refeitas, o
+que altera edições anteriores: só a pedido explícito do editor (por exemplo, depois de uma mudança no
+montador), conferindo com `git diff` o que mudou.
 
 ## Duas formas de publicar
 
@@ -62,11 +100,11 @@ todas as figuras, as 30 tags, o meta-texto e as medidas da postagem curta.
 Critérios de medida adotados pelo validador:
 
 - Parágrafos da reportagem: a regra "de quatro a doze linhas" é medida em linhas de original
-  (cerca de 15 palavras por linha), o que dá de 45 a 185 palavras por parágrafo. Na página, em
-  coluna de 680 px, os parágrafos mais longos ocupam mais de doze linhas de tela.
+  (cerca de 15 palavras por linha), o que dá de 55 a 185 palavras por parágrafo (o ideal é de 70 a
+  150). Na página, em coluna de 680 px, os parágrafos mais longos ocupam mais de doze linhas de tela.
 - Postagem curta: o corpo tem de 700 a 850 palavras em 16 a 20 parágrafos de 25 a 60 palavras;
-  o intertítulo, a linha da revista e o "Saiba mais" ficam fora dessa conta, mas as postagens
-  desta edição somam no máximo 850 palavras mesmo com eles.
+  o intertítulo, a linha da revista e o "Saiba mais" ficam fora dessa conta, mas a rotina exige que
+  a postagem, contando tudo, não passe de 850 palavras (conferido por `tools/qa/confere_edicao.py`).
 - Iniciais de nomes próprios ("Daniel A. Yahalomi") não contam como fim de frase.
 
 Para extrair figuras de um PDF novo: `python3 tools/figtool.py auto artigo.pdf saida/` e, para

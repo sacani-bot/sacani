@@ -1,0 +1,50 @@
+{
+  "titulo_original": "Flood-related surface collapse at Osuga Valles, Mars",
+  "autores": [
+    "Roy Naor",
+    "Virginia C. Gulick",
+    "Reed Spurling",
+    "Amit Mushkin",
+    "Itay Halevy"
+  ],
+  "instituicoes": [
+    "The Department of Earth and Planetary Sciences, Weizmann Institute of Science, Rehovot, Israel (Naor, Halevy)",
+    "The Geological Survey of Israel, Jerusalem, Israel (Naor, Mushkin)",
+    "NASA Ames Research Center International Internship (I²) program, Moffett Field, CA, USA (Naor)",
+    "NASA Ames Research Center, Moffett Field, CA, USA (Gulick, Spurling)",
+    "The SETI Institute, Mountain View, CA, USA (Gulick, Spurling)",
+    "Lunar and Planetary Laboratory/Department of Planetary Sciences, University of Arizona, Tucson, AZ, USA (Gulick)"
+  ],
+  "veiculo": "Communications Earth & Environment (periódico do grupo Nature Portfolio; artigo publicado, com revisão por pares, em acesso aberto)",
+  "veiculo_curto": "Communications Earth & Environment (revisado por pares)",
+  "ano": 2026,
+  "volume_paginas": "7, artigo 932",
+  "doi": "10.1038/s43247-026-03683-w",
+  "arxiv": "",
+  "url_principal": "https://doi.org/10.1038/s43247-026-03683-w",
+  "url_astrobiology": "https://astrobiology.com/2026/12/06/flood-related-surface-collapse-at-osuga-valles-mars/",
+  "licenca": "Creative Commons Atribuição-NãoComercial-SemDerivações 4.0 Internacional (CC BY-NC-ND 4.0): permite reproduzir com crédito, sem alterações e para uso não comercial",
+  "licenca_curta": "CC BY-NC-ND 4.0 (atribuição, uso não comercial, sem obras derivadas)",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "citacao_completa": "Naor, R., Gulick, V. C., Spurling, R., Mushkin, A. & Halevy, I. (2026). Flood-related surface collapse at Osuga Valles, Mars. Communications Earth & Environment, 7, 932. https://doi.org/10.1038/s43247-026-03683-w",
+  "n_paginas": 14,
+  "n_figuras": 10,
+  "n_figuras_detalhe": "10 figuras numeradas (Fig. 1 a Fig. 10); sem tabelas no corpo do artigo, sem resumo gráfico e sem figuras de apêndice",
+  "tipo_artigo": "Article (artigo de pesquisa revisado por pares, versão final publicada)",
+  "datas": {
+    "recebido": "2025-07-01",
+    "aceito": "2026-05-14",
+    "publicado": "2026-06-20"
+  },
+  "pmid": "43065470",
+  "pmcid": "PMC13785052",
+  "issn": "2662-4435",
+  "autores_correspondentes": [
+    "Virginia C. Gulick",
+    "Amit Mushkin",
+    "Itay Halevy"
+  ],
+  "material_suplementar": "Arquivo de revisão por pares (PDF, 41 páginas); tabela e figuras suplementares (PDF, 6 páginas: Tabela S1 e Figuras S1 a S5); código suplementar (PDF, 7 páginas); animação da Figura S1 (GIF)",
+  "financiamento": "Assaf Ramon Fellowship, da Agência Espacial de Israel (R. Naor); NAI grant # NNX15BB01 e recursos de coinvestigadora do MRO-HiRISE (V. C. Gulick); Helen Kimmel Center for Planetary Sciences, Instituto Weizmann de Ciências (I. Halevy)",
+  "origem_das_figuras": "Figuras 1 a 7, 9 e 10: arquivos originais da editora depositados no PubMed Central, convertidos para PNG sem alterações; Figura 8: recorte da página 8 do PDF a 300 dpi"
+}

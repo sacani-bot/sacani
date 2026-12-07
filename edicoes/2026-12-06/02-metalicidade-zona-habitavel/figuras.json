@@ -1,0 +1,192 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Fig. 1: Luminosity (top), effective temperature (middle), and radius (bottom) of stars with M = 1 M⊙ from PARSEC evolutionary tracks, as a function of the stellar age and color-coded for (absolute) metallicity (Bressan et al. 2012; Chen et al. 2014). In each panel, the red star is the solar value (see also Table 1).",
+    "legenda_pt": "Três painéis acompanham a vida de estrelas com a massa do Sol, segundo as trilhas evolutivas do código PARSEC: no alto, a luminosidade (em escala logarítmica, relativa à solar); no meio, a temperatura efetiva; embaixo, o raio. O eixo horizontal é a idade, de 1 milhão a cerca de 14 bilhões de anos, e cada cor corresponde a uma metalicidade absoluta, do roxo (0,0001) ao amarelo (0,06). A estrela vermelha marca o Sol atual. Quanto menos metais, mais luminosa e quente é a estrela e mais cedo ela deixa a fase estável.",
+    "alt": "Três gráficos de linhas empilhados, com feixes de curvas que vão do roxo ao amarelo, uma barra de cores à direita e uma pequena estrela vermelha em cada painel.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Fig. 2: Stellar age distribution of the start (green histogram) and the end (red histogram) of the MS phase for all models considered in this work. Vertical lines represent the three ages at which we performed our calculations.",
+    "legenda_pt": "Histograma das idades em que os modelos estelares do estudo entram (verde) e saem (vermelho) da sequência principal, a fase em que a estrela funde hidrogênio no núcleo. O eixo horizontal, logarítmico, vai de milhões a dezenas de bilhões de anos; o vertical conta os modelos. As linhas tracejadas indicam as três idades analisadas: 1, 5 e 10 bilhões de anos. Com 1 bilhão de anos, uma pequena parte dos modelos ainda não chegou à sequência principal; depois disso, só cresce a fração dos que já a deixaram.",
+    "alt": "Histograma com barras verdes à esquerda e vermelhas à direita, parcialmente sobrepostas, cortado por três linhas verticais tracejadas cinza com rótulos de idade.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 4,
+    "legenda_original": "Fig. 3: Temperature-pressure profiles at the radiative-convective equilibrium for the atmosphere of an Earth-like planet located at the IHZ of a 1 Gyr old Sun. Curves are color-coded according to the H2O volume mixing ratio. The shaded area is the convective part of the atmosphere in the case of the yellow profile.",
+    "legenda_pt": "Perfis de temperatura (eixo horizontal, em kelvins) em função da pressão (eixo vertical, em bar, com a superfície embaixo) calculados para a atmosfera de um planeta como a Terra na borda interna da zona habitável de um Sol com 1 bilhão de anos. Cada curva usa uma proporção diferente de vapor d'água, indicada pela escala de cores. A faixa amarela marca a camada convectiva do perfil mais úmido, entre cerca de 0,3 bar e a superfície. Quanto mais vapor d'água, mais quente fica a superfície.",
+    "alt": "Gráfico com várias curvas em forma de S, do roxo-escuro ao amarelo, uma faixa horizontal amarela na base e uma barra de cores vertical à direita.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 5,
+    "legenda_original": "Fig. 4: Relation between the effective temperature of the host star with solar metallicity, at an age of 1Gyr, and the H2O volume mixing ratio in the planet’s atmosphere at the moist greenhouse limit, resulting from our calculations at solar metallicity.",
+    "legenda_pt": "Proporção de vapor d'água (razão de mistura em volume, eixo vertical) que a atmosfera do planeta-modelo precisa ter para atingir 340 K na superfície, condição que define o limite de estufa úmida, em função da temperatura efetiva da estrela (eixo horizontal). O cálculo vale para estrelas de metalicidade solar com 1 bilhão de anos. A curva cai de 0,25 nas estrelas mais frias (2.600 K) para cerca de 0,01 nas mais quentes (7.200 K). Essa relação serve de calibração para os cálculos com estrelas de outras metalicidades.",
+    "alt": "Gráfico com uma única curva azul que desce da esquerda para a direita, primeiro de forma íngreme e depois suavemente.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 5,
+    "legenda_original": "Fig. 5: As in Fig. 3 but here the colors identify host stars with different Teff, while the H2O VMR is the same for all cases, VMR = 0.026. Solid profiles are obtained assuming the same incident flux STOA = Seff(5800 K), while dashed profiles have STOA = Seff(Teff) through Eq. (2). Shaded areas are relative to solid profiles, and identify the convective region of the atmosphere, extending from the convective boundary (P ≃ 0.4 − 0.7 bar) down to the surface (P = 1 bar).",
+    "legenda_pt": "Perfis de temperatura e pressão da atmosfera do planeta-modelo sob estrelas de quatro temperaturas efetivas: 7.000 K (amarelo), 5.800 K (verde), 4.600 K (azul) e 3.400 K (roxo), todos com a mesma proporção de vapor d'água, 0,026. As linhas cheias supõem o mesmo fluxo de energia no topo da atmosfera; as tracejadas ajustam o fluxo ao valor esperado para cada estrela na borda interna da zona habitável. As faixas horizontais indicam a região convectiva, e o quadro menor amplia a vizinhança da superfície, entre 280 e 350 K.",
+    "alt": "Gráfico com curvas cheias e tracejadas em forma de S nas cores amarela, verde, azul e roxa, faixas horizontais coloridas na base e um quadro menor de ampliação à direita.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 6,
+    "legenda_original": "Fig. 6: Orbital distance of the inner (solid) and outer (dotted) edge of the HZ around 1 Gyr old MS stars, as a function of the stellar mass and color coded for the stellar [Fe/H]. The mass range covered at a given [Fe/H] depends on the Teff of stars (see text for details).",
+    "legenda_pt": "Distância orbital das bordas interna (linhas cheias) e externa (linhas pontilhadas) da zona habitável, em unidades astronômicas, em função da massa da estrela, em massas solares, para estrelas de sequência principal com 1 bilhão de anos. Os dois eixos são logarítmicos. As cores indicam a metalicidade [Fe/H], de −2,2 (roxo) a +0,5 (amarelo). A zona habitável se afasta à medida que a massa cresce e, para uma mesma massa, fica mais distante nas estrelas pobres em metais e mais próxima nas ricas.",
+    "alt": "Dois feixes de curvas ascendentes, um de linhas cheias e outro de linhas pontilhadas, em tons que vão do roxo ao amarelo, com barra de cores à direita.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 6,
+    "legenda_original": "Fig. 7: The inner (red) and the outer (blue) edge of the HZ of a 1 Gyr old star with 1 M⊙, as a function of the stellar [Fe/H]. Dots represent the orbital distance of Venus, Earth, and Mars around the Sun, for which [Fe/H] = 0.",
+    "legenda_pt": "Bordas interna (vermelha) e externa (azul) da zona habitável de uma estrela com a massa do Sol e 1 bilhão de anos, conforme a metalicidade [Fe/H], no eixo vertical; o eixo horizontal traz a distância orbital em unidades astronômicas. Os pontos, na altura da metalicidade solar ([Fe/H] = 0), marcam as órbitas de Vênus, da Terra e de Marte. Com menos metais, as duas bordas se deslocam para fora: a órbita da Terra só entra na zona entre [Fe/H] = −0,3 e −0,2 (o texto do artigo indica −0,3), e a de Marte entra nela quando [Fe/H] é negativo.",
+    "alt": "Gráfico com duas linhas quase verticais, uma vermelha à esquerda e uma azul à direita, e três pontos coloridos alinhados na horizontal perto do topo.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 7,
+    "legenda_original": "Fig. 8: Relative variation of the HZ orbital distance due to stellar [Fe/H] with respect to [Fe/H] = 0, as a function of the stellar effective temperature. Curves are color coded for the stellar [Fe/H], and computed for 1 Gyr old stars.",
+    "legenda_pt": "Variação relativa da distância da zona habitável em comparação com o caso de metalicidade solar (eixo vertical; 0,1 equivale a 10%), em função da temperatura efetiva da estrela (eixo horizontal), para estrelas com 1 bilhão de anos. Cada curva corresponde a uma metalicidade [Fe/H], do roxo (−2,2) ao amarelo (+0,5). Valores positivos indicam zona mais afastada; negativos, mais próxima. O deslocamento chega a cerca de 75% nas estrelas mais pobres em metais e fica em torno de 10%, com no máximo cerca de 13% nas estrelas mais quentes, para [Fe/H] entre −0,2 e +0,5.",
+    "alt": "Quinze curvas quase horizontais empilhadas, do amarelo embaixo ao roxo no alto, com ondulações à esquerda, e barra de cores à direita.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 8,
+    "legenda_original": "Fig. 9: Ratio between the IHZ orbital distance around 1 Gyr old stars, resulting from our climate model, dIHZ, and the one obtained from Eqs. (1) and (2), dIHZ^K13, as a function of the host star’s effective temperature. Each panel correspond to a specific [Fe/H], increasing from left to right and color-coded as in Fig. 6.",
+    "legenda_pt": "Quinze painéis, um para cada metalicidade (de [Fe/H] = −2,2 a +0,5), comparam duas estimativas da borda interna da zona habitável em estrelas com 1 bilhão de anos. O eixo vertical é a razão entre a distância obtida com o modelo climático dos autores e a prevista pela fórmula calibrada para metalicidade solar; o horizontal, a temperatura efetiva da estrela. A linha cinza marca a igualdade. Nas estrelas pobres em metais os pontos ficam acima de 1: a borda se afasta, segundo os autores, em até 4%.",
+    "alt": "Grade de quinze pequenos gráficos de pontos, em três fileiras de cinco, com cores do roxo ao amarelo, uma linha horizontal cinza em cada um e barra de cores no alto.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 9,
+    "legenda_original": "Fig. 10: Comparison between synthetic spectra and H2O opacity as a function of wavelength, for two specific reference host star models. Top: Normalized synthetic spectra of stars with [Fe/H] = 0 (red) and [Fe/H] = −2.2 (blu). Both are normalized to 10^11 erg s−1 cm−2 µm−1, have the same Teff = 5800 K, log (g) = 4.5 (red) and 4.7 (blue) respectively, and are defined between λ1 = 0.05 µm and λ2 = 500 µm. Middle: The difference between the two spectra. Bottom: H2O opacity at T = 300 K and P = 1 bar, in the spectral range between 0.25 µm and 500 µm (purple area).",
+    "legenda_pt": "No alto, os espectros sintéticos normalizados de duas estrelas com a mesma temperatura efetiva (5.800 K): uma com metalicidade solar (vermelho) e outra com [Fe/H] = −2,2 (azul). No meio, a diferença entre os dois: a estrela pobre em metais emite mais no ultravioleta e menos no visível e no infravermelho próximo. Embaixo, a opacidade do vapor d'água a 300 K e 1 bar. O eixo horizontal comum é o comprimento de onda, em micrômetros, em escala logarítmica; a faixa lilás (de 0,25 a 500 micrômetros) é a região coberta pelas tabelas de opacidade do modelo.",
+    "alt": "Três gráficos empilhados sobre fundo lilás: duas curvas em forma de sino, vermelha e azul; uma curva laranja que sobe e desce; e uma curva verde serrilhada.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 10,
+    "legenda_original": "Fig. 11: The flux Seff at the top of the atmosphere of a planet located at d = dIHZ from the host star, as a function of the stellar effective temperature (here on the vertical axis). The flux Seff is in units of solar irradiance at the Earth orbit, S0 (see also table 1). Each panel correspond to a specific [Fe/H], color-coded as in Fig. 6. Dashed curve in each panel represent the relation at [Fe/H] = 0 according to Kopparapu et al. (2013a). The gray solid line is the tidal locking radius around 1 Gyr-old stars, as a function of the stellar Teff, and the shaded area identifies where planet are in synchronous rotation with the host star (see also Sect. 5.5 for more details).",
+    "legenda_pt": "Fluxo de energia no topo da atmosfera de um planeta situado na borda interna da zona habitável (eixo horizontal, em unidades da irradiância solar na órbita da Terra, decrescente para a direita) em função da temperatura efetiva da estrela (eixo vertical). Cada painel traz uma metalicidade. A linha colorida é o resultado do modelo climático dos autores; a tracejada, a relação de referência para metalicidade solar. A linha cinza indica o raio de travamento de maré para estrelas com 1 bilhão de anos, e a área sombreada reúne os planetas em rotação síncrona.",
+    "alt": "Grade de quinze pequenos gráficos, cada um com uma linha colorida e uma tracejada verde descendo da esquerda para a direita, uma linha cinza inclinada e a parte inferior sombreada.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 11,
+    "legenda_original": "Fig. 12: Map of the relative difference between Ltrack and Lspec, for all the models with 2600 K ≤ Teff ≤ 7200 K included in this work.",
+    "legenda_pt": "Mapas da diferença relativa entre a luminosidade obtida ao integrar o espectro sintético de cada estrela e a prevista pelas trilhas evolutivas, em função da massa estelar (eixo horizontal) e da metalicidade [Fe/H] (eixo vertical). No painel de cima a integração começa no ultravioleta próximo; no de baixo, estende-se até 0,05 micrômetro. As cores vão de −0,12 (roxo) a +0,12 (amarelo). As áreas brancas correspondem a estrelas fora da faixa de temperatura analisada. Incluir o ultravioleta mais energético reduz a discrepância nas estrelas de maior massa e pobres em metais.",
+    "alt": "Dois mapas quadriculados em tons de verde, azul e roxo, um sobre o outro, cada qual com uma grande área branca no canto inferior direito, e barra de cores vertical à direita.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 12,
+    "legenda_original": "Fig. 13: Comparison between Seff − Teff relation at the IHZ resulting of our 1-D forward climate model (orange and red solid lines) and those from 3-D models in the literature (dashed, dotted, and dashed-dotted, see the legend for references). The solid black line represents the tidal locking radius. Planets in the light orange shaded region are in synchronous rotation with their host star, while planets in the light blue shaded region are not.",
+    "legenda_pt": "Comparação entre o resultado do modelo unidimensional dos autores para a borda interna da zona habitável, nos casos mais pobre ([Fe/H] = −2,2, vermelho) e mais rico em metais (+0,5, laranja), e a literatura: o modelo unidimensional de Kopparapu e colegas (cinza contínuo) e modelos tridimensionais (linhas tracejada, pontilhada e traço-ponto). O eixo horizontal é o fluxo no topo da atmosfera, decrescente para a direita; o vertical, a temperatura efetiva da estrela. A linha preta é o raio de travamento de maré: abaixo dela, na área alaranjada, os planetas estão em rotação síncrona.",
+    "alt": "Gráfico com fundo azul-claro na parte superior e alaranjado na inferior, separados por uma linha preta inclinada, com linhas vermelha, laranja e cinza e uma caixa de legenda no canto superior esquerdo.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 13,
+    "legenda_original": "Fig. 14: Evolution of the HZ around a 1 M⊙ star, color coded for different stellar [Fe/H] (see the colorbar). The inner and the outer edge of the HZ are calculated with Eqs. (1) and (2), using the stellar luminosity and effective temperature as predicted by the PARSEC stellar evolutionary tracks. Dashed curves in each panel are the [Fe/H] = 0 case as a comparison.",
+    "legenda_pt": "Evolução da zona habitável de uma estrela com a massa do Sol, em quinze painéis, um por metalicidade. O eixo horizontal é a distância orbital em unidades astronômicas; o vertical, a idade da estrela em bilhões de anos, em escala logarítmica. A faixa colorida é a zona habitável, delimitada pelas bordas interna e externa; as curvas tracejadas repetem o caso de metalicidade solar para comparação. Com o envelhecimento da estrela a zona migra para fora, e nas estrelas pobres em metais ela fica mais distante, é mais larga e termina mais cedo.",
+    "alt": "Grade de quinze pequenos gráficos, cada um com uma faixa colorida que sobe e se curva para a direita, acompanhada de duas curvas tracejadas cinza, e barra de cores no alto.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure 15",
+    "pagina": 14,
+    "legenda_original": "Fig. 15: The continuous HZ over 4 Gyr, as a function of the stellar mass and color coded for different stellar [Fe/H] (see the colorbar). The CHZ is computed as the set of orbits that remain within the HZ over the first 4 Gyr of stellar evolution. In each panel, the dashed curve is the [Fe/H] = 0 case as a comparison, while the dotted line is the tidal locking radius after a time 4 Gyr, as a function of the stellar mass.",
+    "legenda_pt": "Zona habitável contínua, isto é, o conjunto de órbitas que permanecem habitáveis durante os primeiros 4 bilhões de anos da estrela, em quinze painéis, um por metalicidade. O eixo horizontal é a distância orbital em unidades astronômicas e o vertical, a massa da estrela em massas solares, ambos logarítmicos. A faixa colorida é a zona contínua; as curvas tracejadas mostram o caso de metalicidade solar; a linha pontilhada, o raio de travamento de maré após 4 bilhões de anos. Órbitas à esquerda dessa linha tendem a manter a mesma face do planeta voltada para a estrela.",
+    "alt": "Grade de quinze pequenos gráficos, cada um com uma faixa colorida diagonal ascendente, curvas tracejadas cinza e uma linha pontilhada preta inclinada, com barra de cores no alto.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure A.1",
+    "pagina": 17,
+    "legenda_original": "Fig. A.1: Same as fig. 6, but for 5 Gyr old MS stars.",
+    "legenda_pt": "Distância orbital das bordas interna (linhas cheias) e externa (pontilhadas) da zona habitável em função da massa da estrela, agora para estrelas de sequência principal com 5 bilhões de anos. Os eixos são logarítmicos e as cores indicam a metalicidade [Fe/H], de −2,2 (roxo) a +0,5 (amarelo). Em comparação com o cálculo para 1 bilhão de anos, as curvas mudam pouco abaixo de 0,8 massa solar, mas sobem com mais força perto de 1 massa solar, onde as estrelas se aproximam do fim da sequência principal, e terminam antes, porque as de maior massa já deixaram essa fase.",
+    "alt": "Dois feixes de curvas ascendentes, cheias e pontilhadas, do roxo ao amarelo, que terminam pouco depois da metade direita do gráfico, com barra de cores à direita.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure A.2",
+    "pagina": 17,
+    "legenda_original": "Fig. A.2: Same as fig. 6, but for 10 Gyr old MS stars.",
+    "legenda_pt": "O mesmo tipo de gráfico, com a distância das bordas interna (linhas cheias) e externa (pontilhadas) da zona habitável em função da massa da estrela, para estrelas de sequência principal com 10 bilhões de anos. As cores indicam a metalicidade [Fe/H]. Nessa idade as curvas se interrompem em massas ainda menores, porque as estrelas de maior massa já esgotaram o hidrogênio do núcleo, e a subida que antecede o fim da sequência principal aparece em massas um pouco mais baixas do que aos 5 bilhões de anos.",
+    "alt": "Dois feixes de curvas ascendentes, cheias e pontilhadas, do roxo ao amarelo, interrompidos antes do fim do eixo horizontal, com barra de cores à direita.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure A.3",
+    "pagina": 17,
+    "legenda_original": "Fig. A.3: Same as fig. 8, but for 5 Gyr old MS stars.",
+    "legenda_pt": "Variação relativa da distância da zona habitável em relação ao caso de metalicidade solar (eixo vertical), em função da temperatura efetiva da estrela (eixo horizontal), para estrelas de sequência principal com 5 bilhões de anos. Cada curva representa uma metalicidade [Fe/H], do roxo (−2,2) ao amarelo (+0,5). Diferentemente do que ocorre com 1 bilhão de anos, nas estrelas mais quentes, que se aproximam do fim da sequência principal, as curvas de metalicidade abaixo da solar sobem e as de metalicidade acima da solar descem; o deslocamento chega perto de 100% nas de baixa metalicidade.",
+    "alt": "Quinze curvas empilhadas, do amarelo embaixo ao roxo no alto; no lado direito do gráfico, as de cima se curvam para cima e convergem, e as de baixo se curvam para baixo, com barra de cores à direita.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Figure A.4",
+    "pagina": 17,
+    "legenda_original": "Fig. A.4: Same as fig. 8, but for 10 Gyr old MS stars.",
+    "legenda_pt": "Variação relativa da distância da zona habitável em relação ao caso de metalicidade solar, em função da temperatura efetiva da estrela, para estrelas de sequência principal com 10 bilhões de anos. As cores indicam a metalicidade [Fe/H], de −2,2 (roxo) a +0,5 (amarelo). O aumento nas estrelas mais quentes fica ainda mais acentuado: nas de menor metalicidade a curva ultrapassa 1,3 (130%), o que põe a zona habitável a mais de duas vezes a distância do caso de metalicidade solar.",
+    "alt": "Quinze curvas empilhadas, do amarelo embaixo ao roxo no alto, com as superiores subindo de forma íngreme no lado direito do gráfico, e barra de cores à direita.",
+    "credito": "Crédito: Ciabattini et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02692 · CC BY 4.0"
+  }
+]

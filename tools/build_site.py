@@ -945,7 +945,7 @@ def render_kit(m, unico=False):
     return pagina("Kit — " + simples(m.titulo), CSS_KIT, corpo, JS_KIT)
 
 
-def render_capa(data, materias, prefixo, edicoes, pauta_url, unico=False, anteriores=()):
+def render_capa(data, materias, prefixo, edicoes, pauta_url, unico=False, anteriores=(), capa=("", "")):
     itens = []
     for m in materias:
         e = m.editorial
@@ -977,8 +977,8 @@ def render_capa(data, materias, prefixo, edicoes, pauta_url, unico=False, anteri
     if len(edicoes) > 1 and not unico:
         outras = '<p class="outras">Outras edições: ' + " · ".join(f'<a href="{u}">{data_extenso(d)}</a>' for d, u in edicoes if d != data) + "</p>"
     pauta = (f'<p>Pauta do dia: o resumo diário publicado pelo <a href="{esc(pauta_url)}">@astrobiology no X</a> em {data_extenso(data)}, '
-             'com os links do <a href="https://astrobiology.com/">Astrobiology.com</a>. Cada matéria foi escrita a partir do artigo científico original (ou do relato de campo), '
-             'que aparece citado, com DOI ou identificador do arXiv, ao pé da respectiva newsletter.</p>') if pauta_url else ""
+             'com os links do <a href="https://astrobiology.com/">Astrobiology.com</a>. Cada matéria foi escrita a partir da fonte original (artigo científico, '
+             'comunicado, notícia institucional ou relato de campo), citada ao pé da respectiva newsletter, com DOI ou identificador do arXiv quando há artigo.</p>') if pauta_url else ""
     tag = "div" if unico else "main"
     leitor = "" if unico else """<div id="leitor" role="dialog" aria-modal="true" aria-labelledby="leitor-titulo">
   <div class="topo"><span id="leitor-titulo"></span><button class="botao vazado" id="leitor-fechar" type="button">Voltar à edição</button></div>
@@ -991,8 +991,8 @@ def render_capa(data, materias, prefixo, edicoes, pauta_url, unico=False, anteri
 </nav>
 <header class="capa">
   <p class="cartola">Edição de {data_extenso(data)}</p>
-  <h1>{NUMEROS.get(len(materias), str(len(materias))).capitalize()} histórias do céu, do gelo e do laboratório</h1>
-  <p class="olho">Da água sob o gelo de um lago antártico aos discos onde nascem planetas gigantes, passando pela química das nuvens interestelares e pelo vento solar que varre Marte: as newsletters do dia, cada uma com o texto integral, as figuras originais da fonte e o kit de divulgação.</p>
+  <h1>{esc(capa[0])}</h1>
+  <p class="olho">{esc(capa[1])}</p>
   <p class="numeros"><span><b>{len(materias)}</b> matérias</span><span><b>{milhar(total_pal)}</b> palavras</span><span><b>{total_fig}</b> figuras originais</span><span><b>{sum(m.minutos for m in materias)}</b> min de leitura no total</span></p>
 </header>
 <{tag} class="capa" id="sumario" style="padding-top:0">
@@ -1013,10 +1013,10 @@ def render_capa(data, materias, prefixo, edicoes, pauta_url, unico=False, anteri
 LIMITE_PAGINA = 16 * 1024 * 1024  # teto de uma página publicada como artefato
 
 
-def render_unico(data, materias, pauta_url, anteriores=()):
+def render_unico(data, materias, pauta_url, anteriores=(), capa=("", "")):
     """Edição inteira em um só arquivo: a capa, cada newsletter e cada kit são vistas trocadas pela âncora.
     Serve para publicar onde só a página principal é entregue (visualizadores que não carregam os demais arquivos)."""
-    vistas = [render_capa(data, materias, "", [], pauta_url, unico=True, anteriores=anteriores)]
+    vistas = [render_capa(data, materias, "", [], pauta_url, unico=True, anteriores=anteriores, capa=capa)]
     for m in materias:
         vistas.append(render_newsletter(m, unico=True))
         vistas.append(render_kit(m, unico=True))
@@ -1027,6 +1027,28 @@ def render_unico(data, materias, pauta_url, anteriores=()):
 
 
 NUMEROS = {1: "uma", 2: "duas", 3: "três", 4: "quatro", 5: "cinco", 6: "seis", 7: "sete", 8: "oito", 9: "nove", 10: "dez"}
+
+# Título e olho da capa vêm de edicao.json (titulo_capa e olho_capa), escritos a cada edição sobre as matérias do dia.
+# A edição de 5 de dezembro de 2026 foi publicada antes de esses campos existirem; como uma edição anterior não é
+# alterada (nem o edicao.json dela), o texto da capa dela fica guardado aqui. {n} é o número de matérias por extenso.
+CAPAS_ANTIGAS = {
+    "2026-12-05": ("{n} histórias do céu, do gelo e do laboratório",
+                   "Da água sob o gelo de um lago antártico aos discos onde nascem planetas gigantes, passando pela química das "
+                   "nuvens interestelares e pelo vento solar que varre Marte: as newsletters do dia, cada uma com o texto integral, "
+                   "as figuras originais da fonte e o kit de divulgação."),
+}
+OLHO_PADRAO = "As newsletters do dia, cada uma com o texto integral, as figuras originais da fonte e o kit de divulgação."
+
+
+def textos_capa(data, cfg, n):
+    """(título, olho) da capa da edição: os de edicao.json; sem eles, o texto guardado da edição antiga ou um genérico."""
+    num = NUMEROS.get(n, str(n)).capitalize()
+    antigo = CAPAS_ANTIGAS.get(data)
+    titulo = (cfg.get("titulo_capa") or "").strip() or (antigo[0].format(n=num) if antigo else f"{num} newsletters de astronomia e astrobiologia")
+    olho = (cfg.get("olho_capa") or "").strip() or (antigo[1] if antigo else OLHO_PADRAO)
+    if not antigo and not ((cfg.get("titulo_capa") or "").strip() and (cfg.get("olho_capa") or "").strip()):
+        print(f"AVISO: edição {data} sem titulo_capa ou olho_capa em edicao.json; a capa usa um texto genérico")
+    return titulo, olho
 FONTES = ""
 
 
@@ -1083,12 +1105,13 @@ def main():
             tam = os.path.getsize(os.path.join(m.pasta, "index.html")) / 1e6
             print(f"{data}/{m.slug}: {m.palavras} palavras, {len(m.figuras)} figuras, newsletter de {tam:.1f} MB")
         edicoes_local = [(d, f"../{d}/index.html") for d in reversed(datas)]
+        capa = textos_capa(data, cfg, len(materias))
         with open(os.path.join(pasta_ed, "index.html"), "w", encoding="utf-8") as fh:
-            fh.write(render_capa(data, materias, "", edicoes_local, cfg.get("pauta_url", "")))
+            fh.write(render_capa(data, materias, "", edicoes_local, cfg.get("pauta_url", ""), capa=capa))
         if completa:
             # a capa da página única aponta para os artefatos das edições anteriores que já foram publicadas
             anteriores = [(d, cfgs[d]["artefato_url"]) for d in reversed(datas) if d < data and cfgs[d].get("artefato_url")]
-            unico = render_unico(data, materias, cfg.get("pauta_url", ""), anteriores).encode("utf-8")
+            unico = render_unico(data, materias, cfg.get("pauta_url", ""), anteriores, capa).encode("utf-8")
             if len(unico) > LIMITE_PAGINA:
                 sys.exit(f"edição {data}: a página única tem {len(unico) / 1048576:.1f} MiB e passa do teto de 16 MiB")
             with open(os.path.join(pasta_ed, "edicao-completa.html"), "wb") as fh:
@@ -1096,7 +1119,7 @@ def main():
             print(f"edição {data}: página única de {len(unico) / 1e6:.1f} MB (edicao-completa.html)")
         if data == datas[-1]:
             with open(os.path.join(args.raiz, "index.html"), "w", encoding="utf-8") as fh:
-                fh.write(render_capa(data, materias, f"{args.edicoes}/{data}/", edicoes_raiz, cfg.get("pauta_url", "")))
+                fh.write(render_capa(data, materias, f"{args.edicoes}/{data}/", edicoes_raiz, cfg.get("pauta_url", ""), capa=capa))
         print(f"edição {data}: {len(materias)} matérias")
 
 

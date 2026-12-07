@@ -1,0 +1,62 @@
+{
+  "cartola": "EXOPLANETAS · HWO",
+  "titulo": "Pesquisador do JPL calcula como o ruído do próprio telescópio pode esconder o oxigênio de outras Terras",
+  "linha_fina": "Preprint de Slava Turyshev simula a busca de oxigênio num telescópio como o Habitable Worlds Observatory, em estudo na NASA, e pesa o ruído das cores",
+  "chamada_redes": "🔭 Um telescópio que ainda não existe já tem sua conta de erros. Slava Turyshev (JPL) simulou a busca de oxigênio numa Terra gêmea a 32,6 anos-luz.\n📉 Na simulação, reduzir à metade a perturbação óptica eleva de 38,8% para 65,5% as detecções da banda. Preprint ainda sem revisão.\n#Exoplanetas #Bioassinaturas #HabitableWorldsObservatory #NASA",
+  "tags_blog": [
+    "HABITABLE WORLDS OBSERVATORY",
+    "HWO",
+    "NASA",
+    "JET PROPULSION LABORATORY",
+    "JPL",
+    "CALTECH",
+    "SLAVA TURYSHEV",
+    "EXOPLANETAS",
+    "BIOASSINATURAS",
+    "ESPECTROSCOPIA",
+    "LUZ REFLETIDA",
+    "CORONÓGRAFO",
+    "BANDA A DO OXIGÊNIO",
+    "OXIGÊNIO",
+    "ORÇAMENTO DE ERROS",
+    "COVARIÂNCIA",
+    "RUÍDO CORRELACIONADO",
+    "SPECKLES",
+    "FRENTE DE ONDA",
+    "IMAGEM DIFERENCIAL ANGULAR",
+    "ANÁLOGO DA TERRA",
+    "VIDA FORA DA TERRA",
+    "TELESCÓPIO ESPACIAL",
+    "ASTRO2020",
+    "ARXIV",
+    "FRAUNHOFER",
+    "TELESCÓPIO NANCY GRACE ROMAN",
+    "ASTROBIOLOGIA",
+    "EXOPLANETAS HABITÁVEIS",
+    "RESOLUÇÃO ESPECTRAL"
+  ],
+  "estimativa_palavras": 6478,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Turyshev, S. G. (2026). Spectroscopic Error-Budget Model for the Habitable Worlds Observatory. Preprint no arXiv, arXiv:2612.02525v1 [astro-ph.IM], ainda sem revisão por pares",
+      "url": "https://arxiv.org/abs/2612.02525",
+      "papel": "texto integral (PDF, 30 páginas) lido para a reportagem, fonte de todos os dados do estudo e das citações e origem da figura do artigo"
+    },
+    {
+      "titulo": "Identificador permanente do preprint (DOI do arXiv)",
+      "url": "https://doi.org/10.48550/arXiv.2612.02525",
+      "papel": "identificador permanente atribuído pelo arXiv ao preprint; conferido em 6 de dezembro de 2026, quando já levava à página do arXiv (a cópia da página consultada pela apuração ainda indicava registro pendente no DataCite)"
+    },
+    {
+      "titulo": "Astrobiology.com: Spectroscopic Error-Budget Model For The Habitable Worlds Observatory (6 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/06/spectroscopic-error-budget-model-for-the-habitable-worlds-observatory/",
+      "papel": "post de origem que motivou a matéria; reproduz o resumo do artigo"
+    },
+    {
+      "titulo": "NASA Science: Habitable Worlds Observatory",
+      "url": "https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/",
+      "papel": "origem da imagem de apoio (simulação de um análogo do Sistema Solar a 30 anos-luz, STScI e NASA GSFC)"
+    }
+  ]
+}

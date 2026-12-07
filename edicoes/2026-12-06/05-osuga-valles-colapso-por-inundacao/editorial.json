@@ -1,0 +1,72 @@
+{
+  "cartola": "MARTE · GEOLOGIA PLANETÁRIA",
+  "titulo": "Enxurradas em Marte podem ter dissolvido sal enterrado e feito o chão desabar em Osuga Valles",
+  "linha_fina": "Canais terminam em depressões de até 2,8 km de desnível, que seriam dolinas gigantes; para os autores, o sal mais provável é o sulfato de magnésio",
+  "chamada_redes": "🌊 Enxurradas cruzaram Osuga Valles, em Marte, e terminaram em buracos que hoje chegam a 2,8 km de desnível, sem nenhum canal de saída.\n🧂 Estudo propõe que a água dissolveu sal enterrado, provavelmente sulfato de magnésio, e o chão desabou, como nas dolinas do mar Morto.\n#Marte #Mars #GeologiaPlanetária #PlanetaryScience",
+  "tags_blog": [
+    "MARTE",
+    "OSUGA VALLES",
+    "OSUGA CAVI",
+    "VALLES MARINERIS",
+    "GEOLOGIA PLANETÁRIA",
+    "DOLINAS",
+    "CARSTE",
+    "EVAPORITOS",
+    "SULFATO DE MAGNÉSIO",
+    "DISSOLUÇÃO DE SAL",
+    "ÁGUA EM MARTE",
+    "MEGAINUNDAÇÕES",
+    "CANAIS DE ESCOAMENTO",
+    "TERRENO CAÓTICO",
+    "BACIA LADON",
+    "MAR MORTO",
+    "MARS RECONNAISSANCE ORBITER",
+    "HIRISE",
+    "MARS EXPRESS",
+    "MOLA",
+    "CRISM",
+    "THEMIS",
+    "HESPERIANO",
+    "AMAZÔNICO",
+    "OCEANO PRIMORDIAL DE MARTE",
+    "HABITABILIDADE DE MARTE",
+    "INSTITUTO WEIZMANN",
+    "NASA AMES",
+    "INSTITUTO SETI",
+    "COMMUNICATIONS EARTH & ENVIRONMENT"
+  ],
+  "estimativa_palavras": 6586,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Naor, R., Gulick, V. C., Spurling, R., Mushkin, A. & Halevy, I. (2026). Flood-related surface collapse at Osuga Valles, Mars. Communications Earth & Environment, 7, 932",
+      "url": "https://doi.org/10.1038/s43247-026-03683-w",
+      "papel": "texto integral lido para a reportagem e origem das figuras"
+    },
+    {
+      "titulo": "Material suplementar do artigo: arquivo público da revisão por pares",
+      "url": "https://doi.org/10.1038/s43247-026-03683-w",
+      "papel": "pareceres dos revisores, título submetido e respostas dos autores citados no texto"
+    },
+    {
+      "titulo": "Material suplementar do artigo: Tabela S1 e Figuras S1 a S5",
+      "url": "https://doi.org/10.1038/s43247-026-03683-w",
+      "papel": "perfil que liga as cavi a detecções de sulfatos (Figura S3), sistemas candidatos (Figura S4) e constantes de solubilidade"
+    },
+    {
+      "titulo": "Material suplementar do artigo: código do cálculo da Figura 10 (minVol.m)",
+      "url": "https://doi.org/10.1038/s43247-026-03683-w",
+      "papel": "conferência dos volumes de sal e das conversões de unidade usadas no cálculo"
+    },
+    {
+      "titulo": "Registro do artigo no PubMed Central (PMC13785052; PMID 43065470)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13785052/",
+      "papel": "data de publicação e arquivos originais das figuras fornecidos pela editora"
+    },
+    {
+      "titulo": "Astrobiology.com: Flood-related Surface Collapse At Osuga Valles, Mars (6 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/06/flood-related-surface-collapse-at-osuga-valles-mars/",
+      "papel": "post de origem que destacou o artigo nesta edição"
+    }
+  ]
+}

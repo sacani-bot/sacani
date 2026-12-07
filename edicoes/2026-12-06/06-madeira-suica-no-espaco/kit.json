@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "ARBOSAT",
+    "ETH ZURICH",
+    "ETH ZURICH SPACE",
+    "MADEIRA DENSIFICADA",
+    "SATÉLITE DE MADEIRA",
+    "ESTAÇÃO ESPACIAL INTERNACIONAL",
+    "CYGNUS XL",
+    "NORTHROP GRUMMAN CRS-25",
+    "FALCON 9",
+    "SPACEX",
+    "NASA",
+    "SWISS WOOD SOLUTIONS",
+    "EMPA",
+    "ANAXAM",
+    "LIGNOSAT",
+    "UNIVERSIDADE DE KYOTO",
+    "JAXA",
+    "ÓXIDO DE ALUMÍNIO",
+    "ALUMINA",
+    "CAMADA DE OZÔNIO",
+    "REENTRADA ATMOSFÉRICA",
+    "MEGACONSTELAÇÕES",
+    "STARLINK",
+    "OXIGÊNIO ATÔMICO",
+    "DESGASEIFICAÇÃO",
+    "ÓRBITA BAIXA",
+    "SUSTENTABILIDADE ESPACIAL",
+    "MATERIAIS ESPACIAIS",
+    "RICHARD KORNFELD",
+    "CABO CANAVERAL"
+  ],
+  "meta_texto": {
+    "chamada": "🪵 Quatro tiras de madeira suíça partiram para a Estação Espacial Internacional para ajudar a responder a uma pergunta: a madeira pode substituir o alumínio nos satélites? 🛰️",
+    "manchete": "🚨 MADEIRA NO LUGAR DO ALUMÍNIO? AMOSTRAS SUÍÇAS VÃO PASSAR SEIS MESES DO LADO DE FORA DA ESTAÇÃO ESPACIAL 🚨",
+    "paragrafos": [
+      "🚀 O vídeo mostra o ArboSat, experimento da ETH Zurich lançado em 29 de novembro num Falcon 9: quatro amostras de madeira densificada numa unidade do tamanho de um prato de sobremesa, rumo à Estação Espacial.",
+      "🔥 Você vai entender o motivo: satélites têm cerca de um terço de alumínio e, ao queimar na reentrada, liberam óxido de alumínio, cujo efeito sobre a camada de ozônio ainda está em estudo.",
+      "🔬 O vídeo mostra ainda o que as amostras vão enfrentar por seis meses do lado de fora da estação, do vácuo ao oxigênio atômico, e o que os cientistas vão medir na volta, em 2027. 🌍"
+    ],
+    "hashtags": [
+      "#ArboSat",
+      "#MadeiraNoEspaço",
+      "#EstaçãoEspacial",
+      "#ISS",
+      "#Satélites",
+      "#ETHZurich",
+      "#Sustentabilidade",
+      "#Astronáutica",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Madeira densificada vai passar seis meses fora da Estação Espacial",
+    "alternativos": [
+      "ETH Zurich testa madeira fora da Estação Espacial para trocar alumínio",
+      "Satélites de madeira? Experimento ArboSat leva amostras à Estação Espacial"
+    ],
+    "linha_fina": "Quatro amostras do experimento ArboSat, da ETH Zurich, vão enfrentar vácuo, radiação, calor e frio extremos e oxigênio atômico para mostrar se a madeira pode substituir o alumínio em satélites.",
+    "meta_descricao": "Amostras de madeira densificada da ETH Zurich vão passar seis meses fora da Estação Espacial para testar se podem trocar o alumínio de satélites.",
+    "slug": "madeira-densificada-arbosat-estacao-espacial-satelites",
+    "palavra_chave": "madeira densificada",
+    "secundarias": [
+      "ArboSat",
+      "Estação Espacial Internacional",
+      "óxido de alumínio",
+      "ETH Zurich"
+    ],
+    "contagem_palavras": 829,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma pequena placa metálica com quatro tiras de madeira em tons do bege ao marrom-escuro, presa a uma estrutura treliçada do lado de fora da Estação Espacial Internacional, com a curvatura azul da Terra e o negro do espaço ao fundo, sem astronautas na cena.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração em close da superfície de uma tira de madeira escura em órbita, iluminada de lado pelo Sol e atingida por uma chuva de pontinhos luminosos que representam átomos de oxigênio vindos da direção do movimento, com a borda azul da Terra desfocada ao fundo.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um satélite genérico, sem logotipos, se desfazendo num rastro de fogo alaranjado na alta atmosfera, visto de cima à noite, com um véu tênue de partículas claras se espalhando atrás dele e a fina faixa azulada da atmosfera no horizonte.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}

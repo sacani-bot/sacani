@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "ACORDOS ARTEMIS",
+    "ARTEMIS ACCORDS",
+    "PROGRAMA ARTEMIS",
+    "NASA",
+    "CIÊNCIA ABERTA",
+    "OPEN SCIENCE",
+    "DADOS ABERTOS",
+    "COMPARTILHAMENTO DE DADOS",
+    "PLANETARY DATA SYSTEM",
+    "PDS4",
+    "METADADOS",
+    "INTEROPERABILIDADE",
+    "REPRODUTIBILIDADE",
+    "PRINCÍPIOS FAIR",
+    "SPD-41A",
+    "ARTEMIS II",
+    "LUA",
+    "LADO OCULTO DA LUA",
+    "CRATERA SHACKLETON",
+    "POLO SUL LUNAR",
+    "LUNAR RECONNAISSANCE ORBITER",
+    "AMOSTRAS LUNARES",
+    "APOLLO",
+    "ISRO",
+    "JACOB BLEACHER",
+    "TRATADO DO ESPAÇO EXTERIOR",
+    "DIREITO ESPACIAL",
+    "BRASIL NOS ACORDOS ARTEMIS",
+    "EXPLORAÇÃO LUNAR",
+    "COOPERAÇÃO INTERNACIONAL"
+  ],
+  "meta_texto": {
+    "chamada": "🌕 A NASA promete compartilhar com a comunidade científica mundial a ciência de cada amostra, dado e descoberta do programa Artemis, e já apresentou aos países parceiros seu arquivo de dados como modelo! 🗂️",
+    "manchete": "🚨 NASA PROMETE ABRIR A CIÊNCIA DE CADA ROCHA LUNAR DO ARTEMIS E MOSTRA SEU ARQUIVO DE DADOS AOS PAÍSES DOS ACORDOS 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo explica o que a NASA discutiu em duas sessões virtuais, entre 28 de julho e 8 de setembro de 2026, com especialistas de países dos Acordos Artemis sobre a divulgação de dados científicos.",
+      "🗂️ Você vai ver o que a agência apresentou como modelo, o Planetary Data System, seu arquivo de dados planetários, e por que guardar dados com método rende ciência por décadas, como as rochas da Apollo. 🪨",
+      "🇧🇷 O vídeo também compara a promessa com o texto dos Acordos, assinado por 71 países na data do comunicado e por 78 hoje, o Brasil entre eles desde 2021, e mostra o que ainda depende das próximas missões. 🚀"
+    ],
+    "hashtags": [
+      "#AcordosArtemis",
+      "#ArtemisAccords",
+      "#CiênciaAberta",
+      "#DadosAbertos",
+      "#NASA",
+      "#Artemis",
+      "#Lua",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Acordos Artemis: NASA leva aos parceiros sua 'receita' de dados abertos",
+    "alternativos": [
+      "Ciência aberta no Artemis: NASA leva seu arquivo de dados aos parceiros",
+      "Acordos Artemis: promessa de dados da NASA vai além do texto assinado"
+    ],
+    "linha_fina": "Em duas sessões virtuais, entre julho e setembro de 2026, a agência apresentou seu arquivo de dados planetários como referência aos signatários, mas o texto que eles assinaram é mais cauteloso que o anúncio.",
+    "meta_descricao": "Acordos Artemis: em sessões virtuais, a NASA apresentou seu arquivo de dados planetários como modelo de ciência aberta aos países signatários.",
+    "slug": "acordos-artemis-nasa-ciencia-aberta-dados",
+    "palavra_chave": "Acordos Artemis",
+    "secundarias": [
+      "ciência aberta",
+      "compartilhamento de dados",
+      "Planetary Data System",
+      "programa Artemis"
+    ],
+    "contagem_palavras": 829,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, as terras altas da Lua vistas de uma nave em órbita, cinzentas e saturadas de crateras sobrepostas, com o arco do horizonte lunar contra o espaço negro e a luz rasante do Sol realçando bordas e sombras, enquadradas em primeiro plano pela moldura desfocada de uma janela da nave, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma sala de arquivo de dados em penumbra, com fileiras de servidores de luzes azuladas e, numa tela grande ao fundo, o mapa de relevo de uma cratera lunar polar colorido do azul das partes baixas ao vermelho das bordas, ao lado de colunas de etiquetas de metadados, sem pessoas.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, fragmentos de rocha lunar cinzenta e poeira fina em recipientes de vidro etiquetados dentro de uma câmara de manipulação de aço inoxidável cheia de nitrogênio, com luvas de borracha presas à parede de vidro e luz branca de laboratório, sem pessoas.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

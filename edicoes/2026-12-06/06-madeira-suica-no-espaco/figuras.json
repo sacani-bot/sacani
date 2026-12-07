@@ -1,0 +1,22 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1",
+    "pagina": 1,
+    "legenda_original": "For six months, these four wood samples will be exposed to space weather on the outside of the International Space Station. (Image: ETH Zurich)",
+    "legenda_pt": "Mãos enluvadas seguram a moldura metálica em que as quatro amostras de madeira do experimento estão encaixadas lado a lado, em tons do bege-claro ao marrom-escuro. Segundo a ETH Zurich, essas quatro peças ficarão seis meses do lado de fora da Estação Espacial Internacional, expostas ao ambiente espacial.",
+    "alt": "Mãos com luvas roxas seguram uma moldura metálica clara, com furos de fixação nas bordas, que abriga quatro tiras de madeira de cores diferentes, do bege ao marrom-escuro.",
+    "credito": "Crédito: ETH Zurich (2026) · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Foto 2",
+    "pagina": 1,
+    "legenda_original": "Launch of the SpaceX Falcon 9 rocket from Cape Canaveral in Florida on 29 November 2026 – with the wood samples of ETH Zurich on board. (Image: NASA)",
+    "legenda_pt": "O foguete Falcon 9, da SpaceX, sobe de Cabo Canaveral, na Flórida, em 29 de novembro de 2026, sob céu encoberto e entre nuvens de fumaça que se espalham pela plataforma. A bordo seguiam as amostras de madeira da ETH Zurich.",
+    "alt": "Foguete branco e preto logo acima da plataforma de lançamento, com chama clara na base e grandes nuvens de fumaça ao redor; céu nublado, mar ao fundo e uma lagoa em primeiro plano.",
+    "credito": "Crédito: NASA (2026), via ETH Zurich · domínio público"
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "cartola": "VIROLOGIA · ARQUEIAS",
+  "titulo": "Comitê internacional ratifica 20 novas famílias de vírus de arqueias, quase todas conhecidas só pelo genoma",
+  "linha_fina": "Vindos sobretudo de salmouras e da água que circula por rochas sob o fundo do mar, os novos táxons levam a classificação oficial a 193 espécies",
+  "chamada_redes": "🦠 Em fevereiro de 2026, um voto criou 20 famílias de vírus de arqueias, quase nenhum deles isolado em laboratório.\n🧂 A maioria veio de salmouras e da água que circula por rochas sob o fundo do mar.\n🧬 A classificação chega a 193 espécies, cerca de 1% dos vírus reconhecidos.\n#Virologia #Arqueias #Astrobiologia #Archaea #Metagenomics",
+  "tags_blog": [
+    "VÍRUS DE ARQUEIAS",
+    "ICTV",
+    "TAXONOMIA DE VÍRUS",
+    "ARQUEIAS",
+    "VIROSFERA",
+    "METAGENÔMICA",
+    "CAUDOVIRICETES",
+    "DUPLODNAVIRIA",
+    "SINGELAVIRIA",
+    "PLEOMOVIRIA",
+    "ADNAVIRIA",
+    "VÍRUS FUSIFORMES",
+    "NANOHALOARCHAEOTA",
+    "HALOBACTERIA",
+    "ARCHAEOGLOBI",
+    "BATHYARCHAEIA",
+    "THERMOPROTEOTA",
+    "HALOBACTERIOTA",
+    "EXTREMÓFILOS",
+    "AMBIENTES HIPERSALINOS",
+    "DEPRESSÃO DE DANAKIL",
+    "CROSTA OCEÂNICA",
+    "MART KRUPOVIC",
+    "INSTITUT PASTEUR",
+    "JOURNAL OF GENERAL VIROLOGY",
+    "ASTROBIOLOGIA",
+    "MICRORGANISMOS EXTREMÓFILOS",
+    "AEROPYRUM PERNIX",
+    "BACTERIÓFAGOS",
+    "VIPTREE"
+  ],
+  "estimativa_palavras": 6057,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Krupovic, M.; Gutiérrez-Preciado, A.; López-García, P.; Mochizuki, T.; Moreira, D.; Nigro, O. D.; Prangishvili, D.; Rappé, M. S.; Spotkaeff, C. R.; Steward, G. F.; Yakimov, M. M.; Zhou, Y.; ICTV Taxonomy Summary Consortium (2026). Summary of taxonomy changes ratified by the International Committee on Taxonomy of Viruses (ICTV) from the Archaeal Viruses Subcommittee, 2026. Journal of General Virology, 107(11), 002295",
+      "url": "https://doi.org/10.1099/jgv.0.002295",
+      "papel": "texto integral lido para a reportagem, origem de todos os dados e das seis tabelas reproduzidas como imagens"
+    },
+    {
+      "titulo": "Material suplementar do mesmo artigo (planilha All_tables, que repete as seis tabelas de táxons)",
+      "url": "https://doi.org/10.1099/jgv.0.002295",
+      "papel": "conferência da contagem de famílias, gêneros e espécies e dos códigos de acesso dos genomas de referência"
+    },
+    {
+      "titulo": "Registro do artigo no PubMed (PMID 43109450) e no PubMed Central (PMC13820978)",
+      "url": "https://www.ncbi.nlm.nih.gov/pubmed/43109450",
+      "papel": "confirmação de periódico, volume, número, lista de autores e datas de recebimento, aceite e publicação"
+    },
+    {
+      "titulo": "Astrobiology.com (Keith Cowing), 6 de dezembro de 2026: post que originou a pauta e reproduz o resumo do artigo",
+      "url": "https://astrobiology.com/2026/12/06/summary-of-taxonomy-changes-ratified-by-the-international-committee-on-taxonomy-of-viruses-ictv-from-the-archaeal-viruses-subcommittee-2026/",
+      "papel": "ponto de partida da reportagem e verificação do crédito da fonte"
+    },
+    {
+      "titulo": "Nigro, O. D. et al. (2017). Viruses in the Oceanic Basement. mBio, 8(2), e02129-16 (resumo consultado no PubMed, PMID 28270584)",
+      "url": "https://doi.org/10.1128/mBio.02129-16",
+      "papel": "referência 19 do artigo; contexto sobre o fluido da crosta oceânica (temperatura, profundidade de coleta, local dos poços, partículas virais)"
+    },
+    {
+      "titulo": "Zhou, Y. et al. (2025). Viruses and virus satellites of haloarchaea and their nanosized DPANN symbionts reveal intricate nested interactions. Nature Microbiology, 10, 2673–2685 (resumo consultado no PubMed, PMID 41107452)",
+      "url": "https://doi.org/10.1038/s41564-025-02149-7",
+      "papel": "referência 23 do artigo; confirma a origem das sequências em lagos de sal da depressão de Danakil, na Etiópia, e a dependência das nanohaloarqueias em relação às haloarqueias"
+    },
+    {
+      "titulo": "Mochizuki, T.; Sako, Y.; Prangishvili, D. (2011). Provirus induction in hyperthermophilic archaea: characterization of Aeropyrum pernix spindle-shaped virus 1 and Aeropyrum pernix ovoid virus 1. Journal of Bacteriology, 193(19), 5412–5419 (resumo consultado no PubMed, PMID 21784945)",
+      "url": "https://doi.org/10.1128/JB.05101-11",
+      "papel": "referência 33 do artigo; contexto sobre a indução, as dimensões das partículas e o genoma do único vírus do pacote que não veio da metagenômica"
+    },
+    {
+      "titulo": "Simmonds, P. et al. (2017). Consensus statement: Virus taxonomy in the age of metagenomics. Nature Reviews Microbiology, 15, 161–168 (resumo consultado no PubMed, PMID 28134265)",
+      "url": "https://doi.org/10.1038/nrmicro.2016.177",
+      "papel": "referência 10 do artigo; confirma que a classificação de vírus conhecidos só por metagenômica foi proposta em declaração de consenso endossada pelo Comitê Executivo do ICTV"
+    }
+  ]
+}
