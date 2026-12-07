@@ -17,7 +17,7 @@ Só lê; não altera nada. Para cada matéria pronta da edição (a que tem as s
   - crédito de cada figura com ano e licença; legenda que cita outra figura pelo número;
   - nenhum caminho de máquina nem endereço local em arquivo publicável (.md e .json da matéria);
   - a última linha "Estado final:" de verificacao.md com as contagens atuais (aviso se não tiver).
-E, da edição: edicao.json com a data da pasta e a pauta; com --publicada, também artefato_url,
+E, da edição: edicao.json com a data da pasta e a pauta (e titulo_capa e olho_capa: aviso se faltarem); com --publicada, também artefato_url,
 artefato_slug e doc_url preenchidos (com --sem-doc, doc_url pode faltar: sessão sem ferramenta de
 documentos, postagens entregues no chat).
 
@@ -157,6 +157,9 @@ def main():
         if not str(cfg.get("pauta_url", "")).startswith("http"):
             print("   ERRO : edicao.json sem pauta_url")
             total_erros += 1
+        sem_capa = [k for k in ("titulo_capa", "olho_capa") if not str(cfg.get(k, "")).strip()]
+        if sem_capa and data != "2026-12-05":  # a de 5/12 é anterior aos campos; o texto dela está no montador
+            print("   AVISO: edicao.json sem %s (a capa sai com texto genérico)" % ", ".join(sem_capa))
         faltam = [k for k in ("artefato_url", "artefato_slug", "doc_url") if not cfg.get(k)
                   and not (k == "doc_url" and "--sem-doc" in opcoes)]
         if faltam and "--publicada" in opcoes:

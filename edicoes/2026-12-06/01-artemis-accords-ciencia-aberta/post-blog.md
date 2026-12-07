@@ -4,7 +4,7 @@ A NASA reuniu especialistas de países que assinaram os Acordos Artemis, princí
 
 O tema é quem poderá usar o que a humanidade trouxer da Lua, e em que prazo. A agência promete compartilhar com a comunidade científica mundial a ciência de cada amostra lunar, conjunto de dados e descoberta do Artemis, o programa da NASA para levar astronautas de volta à Lua.
 
-O anúncio saiu no site da NASA em 11 de setembro e foi atualizado no dia 16. Em 6 de dezembro, o Astrobiology.com, site dedicado à busca de vida no Universo, republicou o texto na íntegra, e por isso os números do comunicado valem para setembro.
+O anúncio saiu no site da NASA em 11 de setembro e foi atualizado no dia 16. Em 6 de dezembro, o Astrobiology.com, site dedicado à busca de vida no universo, republicou o texto na íntegra, e por isso os números do comunicado valem para setembro.
 
 Os Acordos Artemis foram criados em 13 de outubro de 2020 pela NASA e pelo Departamento de Estado dos Estados Unidos, com outras sete nações fundadoras. Não são um tratado, mas um compromisso político com dez princípios, entre eles os fins pacíficos, a transparência e a divulgação de dados científicos.
 

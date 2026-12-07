@@ -37,13 +37,15 @@ edicoes/AAAA-MM-DD/
   "data": "2026-12-05",
   "pauta_url": "https://x.com/astrobiology/status/2129297105747320903",
   "pauta_descricao": "Resumo diário do @astrobiology no X: Today (5 December 2026) on Astrobiology.com",
+  "titulo_capa": "Seis histórias da Lua a Marte, das estrelas aos vírus",
+  "olho_capa": "Da promessa da NASA de abrir os dados científicos do programa Artemis à madeira suíça que vai passar seis meses do lado de fora da Estação Espacial, passando por (…): as newsletters do dia, cada uma com o texto integral, as figuras originais da fonte e o kit de divulgação.",
   "artefato_url": "https://claude.ai/artifact/…",
   "artefato_slug": "…",
   "doc_url": "https://claude.ai/artifact/…"
 }
 ```
 
-Os três primeiros campos são gravados por `tools/nova_edicao.py`. Os três últimos são acrescentados à mão depois de publicar (endereço e identificador do artefato da edição; endereço do documento das postagens curtas). O montador lê `pauta_url` (frase "Pauta do dia" da capa) e, das edições **anteriores**, `artefato_url`, para montar a lista "Edições anteriores" na capa da página única; por isso gravar os links da própria edição não pede remontar nem republicar, e edição anterior sem `artefato_url` fica fora dessa lista. A data exibida vem do nome da pasta.
+Os três primeiros campos são gravados por `tools/nova_edicao.py`. `titulo_capa` e `olho_capa` são escritos por quem coordena a edição, depois da revisão final e antes da montagem: o título (h1) e o olho da capa e da página única, sobre as matérias do dia (o exemplo acima é o de 6 de dezembro de 2026, com o olho cortado). O título segue o molde "<Número> histórias …", com o número de matérias por extenso; o olho cita cada matéria em poucas palavras, sem prometer mais do que os títulos, e termina com "as newsletters do dia, cada uma com o texto integral, as figuras originais da fonte e o kit de divulgação." Sem eles a montagem avisa e usa um texto genérico; a edição de 5 de dezembro, anterior aos campos, tem o texto guardado no próprio montador. Os três últimos são acrescentados à mão depois de publicar (endereço e identificador do artefato da edição; endereço do documento das postagens curtas). O montador lê `pauta_url` (frase "Pauta do dia" da capa) e, das edições **anteriores**, `artefato_url`, para montar a lista "Edições anteriores" na capa da página única; por isso gravar os links da própria edição não pede remontar nem republicar, e edição anterior sem `artefato_url` fica fora dessa lista. A data exibida vem do nome da pasta.
 
 ## 3. `fonte.json`
 

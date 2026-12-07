@@ -59,7 +59,7 @@ O que é gerado:
 - um resumo com os links, a tabela das matérias e as pendências que pedem decisão.
 
 Os links de cada edição ficam em `edicoes/AAAA-MM-DD/edicao.json`: `pauta_url` (o post do X),
-`artefato_url` e `artefato_slug` (o site da edição) e `doc_url` (o documento das postagens curtas).
+`titulo_capa` e `olho_capa` (o título e o olho da capa, escritos a cada dia), `artefato_url` e `artefato_slug` (o site da edição) e `doc_url` (o documento das postagens curtas).
 As etapas 2 e 3 do prompt de postagem (distribuir as imagens e gerar o HTML do blog) esperam as
 imagens geradas a partir do briefing de cada kit: envie-as numa sessão, dizendo de que matéria são,
 e o Claude grava o HTML em `edicoes/AAAA-MM-DD/NN-slug/blog/` e entrega o ZIP das imagens.

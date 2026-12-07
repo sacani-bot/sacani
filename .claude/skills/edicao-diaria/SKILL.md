@@ -284,7 +284,7 @@ python3 tools/build_site.py --edicao AAAA-MM-DD
 git status --short | grep -v " edicoes/AAAA-MM-DD/"
 ```
 
-   Antes de montar, `grep -L artefato_url edicoes/*/edicao.json`: edição anterior sem o campo fica fora de "Edições anteriores" na página nova; não a altere, diga no resumo final. O segundo comando só pode mostrar o `index.html` da raiz e a capa `edicoes/<outra data>/index.html` de cada edição anterior. A montagem recusa figura sem marcador no texto e página única acima de 16 MiB (o teto de um artefato; por volta de 115 figuras). Se passar do teto, não corte nem reduza figuras e não mexa no montador: pare antes de publicar, diga ao usuário quantos MiB e quantas figuras a edição tem e pergunte como dividir.
+   Antes de montar, escreva em `edicoes/AAAA-MM-DD/edicao.json` os campos `titulo_capa` e `olho_capa` (título e olho da capa, sobre as matérias do dia; molde em `formatos.md` §2): sem eles a capa sai com texto genérico e a montagem avisa. Depois, `grep -L artefato_url edicoes/*/edicao.json`: edição anterior sem o campo fica fora de "Edições anteriores" na página nova; não a altere, diga no resumo final. O segundo comando só pode mostrar o `index.html` da raiz e a capa `edicoes/<outra data>/index.html` de cada edição anterior. A montagem recusa figura sem marcador no texto e página única acima de 16 MiB (o teto de um artefato; por volta de 115 figuras). Se passar do teto, não corte nem reduza figuras e não mexa no montador: pare antes de publicar, diga ao usuário quantos MiB e quantas figuras a edição tem e pergunte como dividir.
 4. **Testes de navegador** (todos têm de sair com código 0):
 
 ```bash
