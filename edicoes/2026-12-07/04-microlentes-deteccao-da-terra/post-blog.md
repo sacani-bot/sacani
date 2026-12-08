@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-Astrônomos hipotéticos que caçassem planetas por microlente gravitacional, efeito em que a gravidade de uma estrela amplia a luz de outra ao fundo, teriam, somado o céu inteiro, até 11,3 chances por ano de flagrar a Terra, com os melhores mirantes no centro da Via Láctea e em duas galáxias vizinhas, segundo um novo estudo.
+Astrônomos hipotéticos que caçassem planetas por microlente gravitacional, efeito em que a gravidade de uma estrela amplia a luz de outra ao fundo, teriam, somado o céu inteiro, até 11,3 chances por ano de flagrar a Terra, com as melhores direções rumo ao centro da Via Láctea e a duas galáxias vizinhas, segundo um novo estudo.
 
 A conta inverte a pergunta habitual da caça a exoplanetas, os planetas de outras estrelas, e mostra de onde o nosso seria mais fácil de notar. É um exercício de geometria, que não afirma haver alguém olhando, mas aponta alvos para o SETI, a busca por inteligência extraterrestre.
 
@@ -28,7 +28,7 @@ As direções mais favoráveis ficam no bojo galáctico, o enxame de estrelas ve
 
 O grupo dividiu o céu em 49.152 ladrilhos e chamou de nova zona de microlente da Terra o 1% com as taxas mais altas, 495 deles. Juntos, somam uns 415 graus quadrados, a área aparente de 2 mil Luas cheias, com a maior parte no céu do Hemisfério Sul.
 
-Com o DR2, o trabalho de 2022 chegara a uns 14,7 eventos por ano. O DR3 traz uns 61 milhões de estrelas a mais, mas o total caiu 23%, sobretudo porque um mapa recente indica mais poeira interestelar, que apaga a luz das estrelas como neblina.
+Com o DR2, o trabalho de 2022 chegara a uns 14,7 eventos por ano. Na conta, o DR3 traz uns 61 milhões de estrelas a mais, mas o total caiu 23%, sobretudo porque um mapa recente indica mais poeira interestelar, que apaga a luz das estrelas como neblina.
 
 Dentro da zona estão 123 exoplanetas confirmados, a maioria na direção do bojo e a milhares de parsecs, unidade de 3,26 anos-luz. O mais próximo, GJ 341 b, a uns 10 parsecs, orbita uma anã vermelha, estrela pequena e fria, mas perto demais dela para ter água líquida.
 

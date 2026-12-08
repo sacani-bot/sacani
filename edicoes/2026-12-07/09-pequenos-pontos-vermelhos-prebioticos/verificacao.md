@@ -110,7 +110,7 @@ Confiança média:
 
 ## 5. Contas refeitas
 
-- 25 parsecs × 3,2616 anos-luz = 81,5 anos-luz → "uns 81 anos-luz" (§3). Confere.
+- 25 parsecs × 3,2616 anos-luz = 81,5 anos-luz → corrigido na revisão final de "uns 81" para "uns 82 anos-luz" (§3) e, na postagem, de "81" para "81,5 anos-luz".
 - 0,37 ÷ 13,8 = 0,027 = 2,7% → "menos de 3% da idade atual" (§1). Confere.
 - z = 12: 1 + z = 13 → comprimentos de onda 13 vezes mais longos (§6). Confere.
 - Quebra de Balmer: 3.646 Å × 13 = 47.400 Å = 4,74 µm, na borda do filtro F444W (≈5 µm) → "sairia do alcance da câmera" para z maior (§6). Confere.

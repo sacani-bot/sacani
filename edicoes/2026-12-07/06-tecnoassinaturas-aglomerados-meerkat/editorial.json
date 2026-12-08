@@ -35,13 +35,13 @@
     "ASTROBIOLOGIA",
     "ASTRONOMIA"
   ],
-  "estimativa_palavras": 6142,
+  "estimativa_palavras": 6159,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
       "titulo": "Uno, Czech, Tremblay, Hashimoto, Chibueze, Chiu, Goto e Phan, The First Large-scale Search for Technosignatures in Galaxy Clusters with MeerKAT (arXiv:2612.01554v1, enviado em 1º de dezembro de 2026; aceito pela revista The Astronomical Journal)",
       "url": "https://arxiv.org/abs/2612.01554",
-      "papel": "fonte principal: texto integral lido para a reportagem, origem de todos os dados, citações e figuras (fig01 a fig08)"
+      "papel": "fonte principal: texto integral lido para a reportagem, origem dos dados do estudo, das citações e das figuras (fig01 a fig08); o contexto histórico e de referência (como a história do SETI, Zwicky e o aglomerado de Coma, a inauguração do MeerKAT, as antenas do SKA-Mid, o BLC1 e a população mundial) vem do conhecimento consolidado e de buscas na web, registrados nas seções 3 e 7 do relatório de checagem"
     },
     {
       "titulo": "DOI do artigo na revista The Astronomical Journal (10.3847/1538-3881/aeaa4c)",

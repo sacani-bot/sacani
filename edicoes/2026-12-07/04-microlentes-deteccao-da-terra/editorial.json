@@ -57,6 +57,21 @@
       "titulo": "Licença não exclusiva de distribuição do arXiv 1.0",
       "url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
       "papel": "licença da versão do arXiv; não é licença aberta, e as figuras foram reproduzidas para fins jornalísticos, com crédito"
+    },
+    {
+      "titulo": "DiTomasso, V., López-Morales, M., Peacock, S., Malavolta, L., Kirk, J., Stevenson, K. B., Fu, G. & Lustig-Yaeger, J. (2025). The Magnetically Induced Radial Velocity Variation of Gliese 341 and an Upper Limit to the Mass of Its Transiting Earth-sized Planet. The Astrophysical Journal, 979, 214",
+      "url": "https://arxiv.org/abs/2502.07867",
+      "papel": "resumo consultado na checagem: confirma que as cerca de 4 massas terrestres de GJ 341 b citadas pelo artigo são um limite superior"
+    },
+    {
+      "titulo": "Gonzalez, G., Brownlee, D. & Ward, P. (2001). The Galactic Habitable Zone I. Galactic Chemical Evolution. Icarus, 152, 185",
+      "url": "https://arxiv.org/abs/astro-ph/0103165",
+      "papel": "resumo consultado na checagem: origem do conceito de Zona Habitável Galáctica (contexto externo, não citado pelo artigo)"
+    },
+    {
+      "titulo": "Lineweaver, C. H., Fenner, Y. & Gibson, B. K. (2004). The Galactic Habitable Zone and the Age Distribution of Complex Life in the Milky Way. Science, 303, 59–62",
+      "url": "https://arxiv.org/abs/astro-ph/0401024",
+      "papel": "resumo consultado na checagem: anel de 7 a 9 quiloparsecs que se alarga com o tempo e critérios da Zona Habitável Galáctica"
     }
   ]
 }

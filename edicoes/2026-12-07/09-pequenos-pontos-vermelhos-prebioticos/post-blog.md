@@ -16,7 +16,7 @@ O trio montou a conta como um funil: começa pelos planetas formados do gás de 
 
 [IMAGEM 2]
 
-Cada episódio, a fase de 10 a 30 milhões de anos em que uma galáxia aparece como pequeno ponto vermelho, reuniria 9 × 10⁵⁴ moléculas, que somam umas 70 mil vezes a massa da Terra. Só 14% seguem intactas quando o gás vira estrelas.
+Cada episódio, a fase de 10 a 30 milhões de anos em que uma galáxia aparece como pequeno ponto vermelho, reuniria 9 × 10⁵⁴ moléculas, umas 70 mil massas terrestres, pelas contas da reportagem. Só 14% seguem intactas quando o gás vira estrelas.
 
 Dessas estrelas nasceriam 280 mil planetas rochosos na zona habitável, faixa de órbitas onde pode haver água líquida. O berço é hostil, como mostra o centro da Via Láctea, onde estrelas de grande massa evaporam 90% dos discos formadores de planetas em 1 milhão de anos; sobram 61 mil.
 
@@ -36,7 +36,7 @@ Numa galáxia como a nossa, hoje, a estimativa central é de 0,67 × pabi mundos
 
 [IMAGEM 3]
 
-Esses mundos orbitariam estrelas velhas, no centro da Galáxia ou no halo que a envolve. A menos de 25 parsecs (81 anos-luz) do Sol, haveria 1 × 10⁻⁸ × pabi: “não é surpresa que a Via Láctea contenha a Terra e que nenhuma segunda biosfera tenha sido encontrada perto dela”, escreveram os autores no artigo.
+Esses mundos orbitariam estrelas velhas, no centro da Galáxia ou no halo que a envolve. A menos de 25 parsecs (81,5 anos-luz) do Sol, haveria 1 × 10⁻⁸ × pabi: “não é surpresa que a Via Láctea contenha a Terra e que nenhuma segunda biosfera tenha sido encontrada perto dela”, escreveram os autores no artigo.
 
 É um cálculo teórico, de hipóteses encadeadas: o gás frio exigido nunca foi medido diretamente, e ninguém sabe quanto vale pabi. E “as buscas locais de bioassinaturas não podem testar o modelo diretamente”, escreveram os autores no artigo, porque ele não prevê esses sinais de vida ao alcance delas.
 
