@@ -41,12 +41,22 @@
     {
       "titulo": "Evidence that Comet Delivery in Compact Planetary Systems Is Stellar-Mass Independent (John Chambers e Shubham Kanodia, arXiv:2612.00499v1, enviado em 30 de novembro de 2026; aceito para publicação em The Astrophysical Journal)",
       "url": "https://arxiv.org/abs/2612.00499",
-      "papel": "fonte principal: texto integral lido para a reportagem, origem de todos os dados, citações e ressalvas e das figuras fig01 a fig06"
+      "papel": "fonte principal: texto integral lido para a reportagem, origem dos dados do estudo, das citações, das ressalvas e das figuras fig01 a fig06; o contexto externo (como a fração de anãs M na vizinhança solar e a razão D/H do cometa 67P) vem do conhecimento consolidado e de buscas na web, registrados nas seções 3 e 7 do relatório de checagem"
     },
     {
       "titulo": "Evidence That Comet Delivery In Compact Planetary Systems Is Stellar-Mass Independent (Astrobiology.com, 7 de dezembro de 2026)",
       "url": "https://astrobiology.com/2026/12/07/evidence-that-comet-delivery-in-compact-planetary-systems-is-stellar-mass-independent/",
       "papel": "post que reproduz o resumo do artigo e motivou a matéria nesta edição; conferido com o artigo"
+    },
+    {
+      "titulo": "NASA, comunicado RELEASE 26-071 (30 de agosto de 2026), sobre o lançamento do telescópio espacial Nancy Grace Roman",
+      "url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/",
+      "papel": "contexto: data de lançamento do telescópio Roman, conferida por resumo de busca"
+    },
+    {
+      "titulo": "Gaia Data Release 4: Astrometric orbit determination for exoplanet discovery (Sahlmann et al., arXiv:2612.02820v1, aceito na Astronomy & Astrophysics)",
+      "url": "https://arxiv.org/abs/2612.02820",
+      "papel": "contexto: resumo consultado na checagem para o catálogo de candidatos a exoplanetas do Gaia DR4"
     }
   ]
 }

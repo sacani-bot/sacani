@@ -2,11 +2,11 @@
 
 Cada pequeno ponto vermelho, galáxia compacta vista pelo telescópio espacial James Webb desde 370 milhões de anos após o Big Bang, pode ter fabricado cerca de 10⁵⁵ moléculas prebióticas, precursoras da vida, mas uma galáxia como a Via Láctea teria hoje menos de um mundo vivo abastecido por elas, segundo um novo estudo.
 
-O trabalho põe à prova, etapa por etapa, a ideia de que os primeiros ingredientes químicos da vida nasceram nesses objetos e chegaram a planetas. Se for assim, moléculas prebióticas já eram fabricadas poucas centenas de milhões de anos após o Big Bang.
+O trabalho testa a ideia de que os primeiros ingredientes químicos da vida nasceram nesses objetos e chegaram a planetas. Se for assim, moléculas prebióticas já eram fabricadas poucas centenas de milhões de anos após o Big Bang.
 
 O James Webb, da NASA e das agências europeia e canadense, foi lançado em dezembro de 2021 e observa no infravermelho. Os pontinhos abrigam buracos negros em crescimento, de 100 mil a 100 milhões de vezes a massa do Sol, e sua natureza ainda é debatida.
 
-O estudo é de Yu Wang e Remo Ruffini, do ICRA, na Universidade Sapienza de Roma, e do ICRANet, em Pescara, e de Giorgio Sonnino, da Universidade Livre de Bruxelas. O artigo chegou em 30 de novembro ao arXiv, repositório aberto de artigos.
+O estudo é de Yu Wang e Remo Ruffini, do ICRA, Centro Internacional de Astrofísica Relativística, na Universidade Sapienza de Roma, e da rede internacional ICRANet, em Pescara, e de Giorgio Sonnino, da Universidade Livre de Bruxelas. Chegou em 30 de novembro ao arXiv, repositório de artigos.
 
 A hipótese é dos próprios Ruffini e Wang. Eles compararam os pontinhos à Zona Molecular Central, região rica em moléculas orgânicas em volta do núcleo da Via Láctea: nos dois casos, um buraco negro quieto, sem a radiação que quebra moléculas, fica em gás denso e frio.
 
@@ -20,7 +20,7 @@ Cada episódio, a fase de 10 a 30 milhões de anos em que uma galáxia aparece c
 
 Dessas estrelas nasceriam 280 mil planetas rochosos na zona habitável, faixa de órbitas onde pode haver água líquida. O berço é hostil, como mostra o centro da Via Láctea, onde estrelas de grande massa evaporam 90% dos discos formadores de planetas em 1 milhão de anos; sobram 61 mil.
 
-O planeta ainda precisa seguir habitável por mais de 1 bilhão de anos, sob supernovas, surtos de raios gama e o próprio buraco negro. Essa é a maior redução da cadeia: restam 580 planetas por episódio, pouco mais de 0,2% dos candidatos iniciais.
+O planeta ainda precisa seguir habitável por mais de 1 bilhão de anos, sob supernovas, surtos de raios gama e o próprio buraco negro. É a maior redução da cadeia: restam 580 planetas por episódio, pouco mais de 0,2% dos candidatos iniciais, pelas contas da reportagem.
 
 ## O fim do funil
 

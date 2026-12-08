@@ -18,7 +18,7 @@ De julho a dezembro de 2023, foram 61 observações de 290 segundos, ou 4,9 hora
 
 Os alvos estão a desvios para o vermelho entre 0,75 e 1,6, medida de quanto a expansão do Universo esticou a radiação no caminho. Pelas contas da reportagem, as ondas captadas partiram de lá entre 6,6 e 9,5 bilhões de anos atrás, antes de a Terra existir.
 
-A equipe procurou sinais estreitos, concentrados em cerca de 1 hertz do espectro, algo que nenhum processo natural conhecido fabrica. Como o planeta emissor gira e orbita sua estrela, a frequência deriva aos poucos pelo efeito Doppler, que muda o tom da sirene de uma ambulância que passa.
+A equipe procurou sinais estreitos, com cerca de 1 hertz (uma oscilação por segundo) de largura, algo que nenhum processo natural conhecido fabrica. Como o planeta emissor gira e orbita sua estrela, a frequência deriva pelo efeito Doppler, que muda o tom da sirene de uma ambulância que passa.
 
 ## Seis peneiras, nenhum sinal
 

@@ -35,13 +35,13 @@
     "MACHINE LEARNING",
     "CIÊNCIA PLANETÁRIA"
   ],
-  "estimativa_palavras": 5966,
+  "estimativa_palavras": 5974,
   "nivel_tecnico": "Avançado",
   "fontes": [
     {
       "titulo": "Karpenko, K.; Kashinath, K.; Kurth, T.; Head, J. W., III (2026). Evaluating Mars 2.0 Across Past and Present Climates: Interpolation, Extrapolation, and Reanalysis. Aceito no NeurIPS 2026 Workshop on Sim2Science: ML with Imperfect Scientific Models; arXiv:2612.00007v1 [cs.LG], versão datada de 14 de outubro de 2026",
       "url": "https://arxiv.org/abs/2612.00007",
-      "papel": "texto integral (PDF de 15 páginas, com a lista de verificação da NeurIPS) lido para a reportagem; origem de todos os dados, citações, das duas figuras e da tabela"
+      "papel": "texto integral (PDF de 15 páginas, com a lista de verificação da NeurIPS) lido para a reportagem; origem dos dados do estudo, das citações, das duas figuras e da tabela; o contexto histórico e de referência (como a Mariner 9, as obliquidades da Terra e de Marte e os robôs Spirit, Opportunity, Curiosity e Perseverance) vem do conhecimento consolidado, de buscas na web e das fontes de contexto abaixo, registrados na seção 3 do relatório de checagem, e as contas da redação estão na seção 5"
     },
     {
       "titulo": "Evaluating Mars 2.0 Across Past and Present Climates: Interpolation, Extrapolation, and Reanalysis (Astrobiology.com, 7 de dezembro de 2026)",

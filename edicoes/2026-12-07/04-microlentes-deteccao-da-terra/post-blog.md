@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-Astrônomos hipotéticos que caçassem planetas por microlente gravitacional, efeito em que a gravidade de uma estrela amplia a luz de outra ao fundo, teriam, somado o céu inteiro, até 11,3 chances por ano de flagrar a Terra, com as melhores direções rumo ao centro da Via Láctea e a duas galáxias vizinhas, segundo um novo estudo.
+Astrônomos hipotéticos que caçassem planetas por microlente gravitacional, efeito em que a gravidade de uma estrela amplia a luz de outra ao fundo, teriam ao todo até 11,3 chances anuais de flagrar a Terra, maiores rumo ao centro da Via Láctea e a duas galáxias vizinhas, segundo um novo estudo.
 
 A conta inverte a pergunta habitual da caça a exoplanetas, os planetas de outras estrelas, e mostra de onde o nosso seria mais fácil de notar. É um exercício de geometria, que não afirma haver alguém olhando, mas aponta alvos para o SETI, a busca por inteligência extraterrestre.
 
@@ -12,7 +12,7 @@ Em 2022, parte do grupo usou o catálogo anterior, o DR2, para definir a zona de
 
 A técnica lembra a chama de uma vela vista pelo pé grosso de uma taça, que deforma e intensifica a luz. Na microlente, a gravidade da estrela da frente faz o papel do vidro, e um planeta em volta dela age como uma bolha que produz um lampejo extra.
 
-No estudo, o Sol faz o papel da estrela-lente, e a Terra, o do planeta que deixa a marca. Com três milionésimos da massa do Sol, a proporção entre uma moeda e um carro, ela ainda cria um desvio breve na curva de brilho vista de longe.
+No estudo, o Sol faz o papel da estrela-lente, e a Terra, o do planeta que deixa a marca. Com três milionésimos da massa do Sol, a proporção entre uma moeda e um carro, ela ainda cria um desvio breve na curva de luz vista de longe.
 
 Tudo depende de geometria. “A microlente da Terra exige que o observador, o Sol e a estrela-fonte estejam alinhados”, escreveram os autores no artigo. Por isso o grupo pareou cada estrela de fundo com os possíveis observadores da direção exatamente oposta do céu, a 180 graus.
 

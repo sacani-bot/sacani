@@ -6,7 +6,7 @@ As imagens foram apresentadas em 7 de dezembro de 2026, no encontro da União Ge
 
 “A equipe do Roman construiu algo extraordinário, e estas imagens iniciais são a primeira prova do que ele é capaz de fazer”, disse o administrador da NASA, Jared Isaacman, no comunicado da agência.
 
-O nome homenageia Nancy Grace Roman, primeira chefe de astronomia da NASA, a “mãe do Hubble”. Lançado em 30 de agosto de 2026 num foguete Falcon Heavy, da SpaceX, o telescópio viajou três meses até o L2, ponto de equilíbrio gravitacional a cerca de 1,6 milhão de quilômetros da Terra, umas quatro vezes a distância da Lua.
+O nome homenageia Nancy Grace Roman, primeira chefe de astronomia da NASA, a “mãe do Hubble”. Lançado em 30 de agosto de 2026 num foguete Falcon Heavy, da SpaceX, o telescópio viajou três meses até o L2, ponto de equilíbrio gravitacional a cerca de 1,5 milhão de quilômetros da Terra, quase quatro vezes a distância da Lua.
 
 A missão é gerida pelo Centro de Voo Espacial Goddard, da NASA, com o Laboratório de Propulsão a Jato (JPL), o centro de dados Caltech/IPAC e o Instituto de Ciência do Telescópio Espacial (STScI). As imagens saíram do comissionamento, a fase de testes e ajustes, e não trouxeram descobertas de peso.
 

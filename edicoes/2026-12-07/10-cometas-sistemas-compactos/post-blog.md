@@ -2,7 +2,7 @@
 
 A entrega de cometas a planetas na zona habitável, a faixa de órbitas onde pode haver água líquida, depende mais de quão compacto é o sistema do que da massa da estrela, em astros de 0,1 a 1 massa solar, segundo um novo estudo teórico.
 
-O resultado importa na busca por vida, porque a maioria das estrelas da Galáxia é de anãs vermelhas, ou anãs M, astros pequenos e frios com 0,08 a 0,6 massa solar. O Telescópio Espacial James Webb já procura atmosferas nos mundos rochosos dessas estrelas, que talvez nasçam secos.
+O resultado importa na busca por vida, porque a maioria das estrelas da Galáxia é de anãs vermelhas, ou anãs M, astros pequenos e frios com 0,08 a 0,6 massa solar. O telescópio espacial James Webb já procura atmosferas nos mundos rochosos dessas estrelas, que talvez nasçam secos.
 
 Na Terra, formada perto do Sol, numa região que se acredita ter sido bem seca, a origem da água também intriga. Parte dela pode ter vindo em cometas do cinturão de Kuiper, faixa de corpos gelados além de Netuno, entre 30 e 50 vezes a distância Terra-Sol, ou unidades astronômicas (UA).
 
