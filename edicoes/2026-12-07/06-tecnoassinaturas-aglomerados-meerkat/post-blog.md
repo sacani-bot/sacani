@@ -16,7 +16,7 @@ A equipe não reservou um minuto de telescópio. O BLUSE, sigla em inglês de eq
 
 De julho a dezembro de 2023, foram 61 observações de 290 segundos, ou 4,9 horas, em duas faixas de rádio. Cada feixe, a fatia de céu escutada numa direção, é mais estreito que um aglomerado, e cobrir cada alvo com até 61 deles lembra forrar um prato com moedas.
 
-Os alvos estão a desvios para o vermelho entre 0,75 e 1,6, medida de quanto a expansão do Universo esticou a radiação no caminho. Pelas nossas contas, as ondas captadas partiram de lá entre 6,6 e 9,5 bilhões de anos atrás, antes de a Terra existir.
+Os alvos estão a desvios para o vermelho entre 0,75 e 1,6, medida de quanto a expansão do Universo esticou a radiação no caminho. Pelas contas da reportagem, as ondas captadas partiram de lá entre 6,6 e 9,5 bilhões de anos atrás, antes de a Terra existir.
 
 A equipe procurou sinais estreitos, concentrados em cerca de 1 hertz do espectro, algo que nenhum processo natural conhecido fabrica. Como o planeta emissor gira e orbita sua estrela, a frequência deriva aos poucos pelo efeito Doppler, que muda o tom da sirene de uma ambulância que passa.
 
@@ -38,7 +38,7 @@ O limite usa a EIRP, sigla em inglês para potência isotrópica radiada equival
 
 Na prática, a busca sonda civilizações do Tipo II da escala de Kardashev, as que usariam a energia de uma estrela inteira. Como civilizações econômicas prefeririam feixes estreitos ou pulsos, os limites medem o quanto essas civilizações seriam detectáveis, “e não sua prevalência absoluta”, escreveram os autores no artigo.
 
-O resultado só vale para sinais contínuos, com deriva acima de 0,2 hertz por segundo e potência abaixo de um teto, e os feixes cobriram pequena parte de cada aglomerado. Nas próximas buscas, a equipe sugere feixes mais largos e aprendizado de máquina para resgatar sinais de deriva baixa.
+O resultado só vale para sinais contínuos, com deriva acima de 0,2 hertz por segundo e potência abaixo de um teto, e os feixes cobriram pequena parte de cada aglomerado. A equipe sugere feixes mais largos, para cobrir mais estrelas, e aprendizado de máquina para resgatar sinais de deriva baixa.
 
 Os feixes múltiplos que desmascararam tanto ruído humano podem guiar a caça nos grandes radiotelescópios do futuro, como o SKA, e a próxima escuta talvez flagre um farol aceso antes de a Terra existir.
 
