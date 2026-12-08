@@ -1,0 +1,32 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 4,
+    "legenda_original": "Figure 1: Global-mean surface temperature (top) and near-surface zonal wind (bottom) over the five evaluated Mars years at all five obliquities: GCM truth (black), the perturbed GCM realization (gray), and the Mars 2.0 rollout (orange for Tsurf, blue for u). The damped Tsurf seasonal amplitude at 37.75° and 42° is visible in the top row.",
+    "legenda_pt": "Cinco inclinações do eixo do Marte primitivo, uma por coluna: 25° e 33,5° foram usadas no treino, 29,25° testa a interpolação e 37,75° e 42° testam a extrapolação. No alto, a temperatura média global da superfície, em kelvins; embaixo, o vento zonal médio junto ao solo, em metros por segundo, ao longo de cinco anos marcianos. Em preto, o modelo climático; em cinza, sua rodada gêmea perturbada; em cores, o Mars 2.0 (laranja na temperatura, azul no vento). Nas duas colunas da direita, a curva laranja oscila menos que a preta: fora da faixa de treino, o emulador amortece o ciclo sazonal.",
+    "alt": "Grade de dez gráficos de linha em duas fileiras e cinco colunas. Na fileira de cima, curvas laranja sobrepostas a curvas pretas e cinza sobem e descem em ondas regulares; na de baixo, curvas azuis sobre pretas e cinza oscilam com picos altos e baixos alternados.",
+    "credito": "Crédito: Karpenko et al. (2026), workshop Sim2Science da NeurIPS 2026 (aceito), arXiv:2612.00007 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Table 1",
+    "pagina": 4,
+    "legenda_original": "Table 1: Results at each obliquity, from 12 rollout starts per seed for three seeds. Cells give the range of the per-seed medians over five Mars years, computed only on the stable rollouts. The stable column counts the rollouts that reach the end of the truth record.",
+    "legenda_pt": "O desempenho do emulador em cada obliquidade, com 12 pontos de partida para cada uma das três sementes de treino. Cada célula traz a faixa das medianas por semente, calculadas ao longo de cinco anos marcianos e só nas simulações estáveis. A coluna de estabilidade conta quantas das 36 simulações chegaram ao fim do registro de teste. RAUC compara o crescimento do erro do Mars 2.0 com o da rodada gêmea do modelo climático (1 significa erro igual à variabilidade natural do próprio modelo), e Rspec faz o mesmo com o espectro das variações no tempo. A última coluna dá o erro na amplitude anual da temperatura da superfície, negativo quando o ciclo sai amortecido.",
+    "alt": "Tabela em preto e branco com cinco linhas e seis colunas: obliquidade, caso de teste, número de simulações estáveis em 36, dois índices de erro e o erro de amplitude da temperatura em porcentagem.",
+    "credito": "Crédito: Karpenko et al. (2026), workshop Sim2Science da NeurIPS 2026 (aceito), arXiv:2612.00007 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2: 5.97 Mars years (MY27–32) of global-mean surface temperature and near-surface zonal wind for the model fine-tuned on 1.68 Mars years (orange for Tsurf, blue for u) against OpenMARS (black). Heavy lines are running means over a tenth of a Mars year, the raw series is faded, dashed lines show model error, and observation gaps are in gray. The rollout repeats the climatological seasonal cycle without drift, but it cannot reproduce dust-driven interannual variability, and misses the MY28 global dust storm.",
+    "legenda_pt": "Quase seis anos marcianos do Marte atual (MY27 a MY32) simulados pelo Mars 2.0 depois do ajuste fino com 1,68 ano marciano da reanálise OpenMARS. No alto, a temperatura média global da superfície; embaixo, o vento zonal médio junto ao solo. Em preto, a OpenMARS; em laranja e azul, o emulador (o traço grosso é a média móvel de um décimo de ano marciano, e o desbotado, a série bruta). As linhas tracejadas mostram o erro do modelo, na escala da direita, e as faixas cinzentas marcam lacunas nas observações. O ciclo sazonal se repete sem deriva, mas o emulador não reproduz a variação de um ano para outro causada pela poeira e não vê a tempestade global de poeira do ano marciano 28 (MY28), de 2007.",
+    "alt": "Dois gráficos de linha empilhados, com eixo horizontal de 0 a 6 anos. No de cima, ondas laranja acompanham uma curva preta; no de baixo, uma linha azul ruidosa corre sobre uma preta. Duas faixas verticais cinza marcam intervalos sem curva preta, e um traço aponta um pico isolado.",
+    "credito": "Crédito: Karpenko et al. (2026), workshop Sim2Science da NeurIPS 2026 (aceito), arXiv:2612.00007 · reprodução para fins jornalísticos"
+  }
+]

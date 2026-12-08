@@ -1,0 +1,52 @@
+{
+  "cartola": "EXOPLANETAS · COMETAS",
+  "titulo": "Sistemas compactos podem compensar a pequena massa das anãs vermelhas na entrega de cometas, indica modelo",
+  "linha_fina": "Aplicado ao Sistema Solar, a TRAPPIST-1 e a sistemas do Kepler, o cálculo aponta que gigantes gasosos atiram a maioria dos cometas para fora",
+  "chamada_redes": "☄️ De cada 100 mil cometas soltos além de Netuno, só uns 3 acertariam a Terra, segundo um novo modelo.\n🔴 Em sistemas compactos de anãs vermelhas, a fração que chega à zona habitável quase não depende da massa da estrela.\n🪐 Gigantes gasosos arremessam a maioria para fora.\n#Cometas #AnãsVermelhas #TRAPPIST1 #Exoplanets #Astrobiology",
+  "tags_blog": [
+    "COMETAS",
+    "EXOCOMETAS",
+    "ANÃS VERMELHAS",
+    "ANÃS M",
+    "ZONA HABITÁVEL",
+    "HABITABILIDADE",
+    "TRAPPIST-1",
+    "TRAPPIST-1E",
+    "KEPLER-90",
+    "KEPLER-89",
+    "SISTEMA SOLAR",
+    "CINTURÃO DE KUIPER",
+    "CINTURÃO EXO-KUIPER",
+    "DISCOS DE DETRITOS",
+    "NUVEM DE OORT",
+    "ORIGEM DA ÁGUA DA TERRA",
+    "VOLÁTEIS",
+    "CADEIA DE MARKOV",
+    "SIMULAÇÃO DE N CORPOS",
+    "DINÂMICA ORBITAL",
+    "PLANETAS GIGANTES",
+    "SUPER-TERRAS",
+    "PRÉ-SEQUÊNCIA PRINCIPAL",
+    "ASTROBIOLOGIA",
+    "EXOPLANETAS",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "CARNEGIE INSTITUTION FOR SCIENCE",
+    "THE ASTROPHYSICAL JOURNAL",
+    "JOHN CHAMBERS",
+    "SHUBHAM KANODIA"
+  ],
+  "estimativa_palavras": 6188,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Evidence that Comet Delivery in Compact Planetary Systems Is Stellar-Mass Independent (John Chambers e Shubham Kanodia, arXiv:2612.00499v1, enviado em 30 de novembro de 2026; aceito para publicação em The Astrophysical Journal)",
+      "url": "https://arxiv.org/abs/2612.00499",
+      "papel": "fonte principal: texto integral lido para a reportagem, origem de todos os dados, citações e ressalvas e das figuras fig01 a fig06"
+    },
+    {
+      "titulo": "Evidence That Comet Delivery In Compact Planetary Systems Is Stellar-Mass Independent (Astrobiology.com, 7 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/07/evidence-that-comet-delivery-in-compact-planetary-systems-is-stellar-mass-independent/",
+      "papel": "post que reproduz o resumo do artigo e motivou a matéria nesta edição; conferido com o artigo"
+    }
+  ]
+}

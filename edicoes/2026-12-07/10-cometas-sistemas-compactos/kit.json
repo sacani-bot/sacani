@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "COMETAS",
+    "EXOCOMETAS",
+    "ANÃS VERMELHAS",
+    "ANÃS M",
+    "ZONA HABITÁVEL",
+    "HABITABILIDADE",
+    "TRAPPIST-1",
+    "TRAPPIST-1E",
+    "KEPLER-90",
+    "KEPLER-89",
+    "SISTEMA SOLAR",
+    "CINTURÃO DE KUIPER",
+    "CINTURÃO EXO-KUIPER",
+    "DISCOS DE DETRITOS",
+    "NUVEM DE OORT",
+    "ORIGEM DA ÁGUA DA TERRA",
+    "VOLÁTEIS",
+    "CADEIA DE MARKOV",
+    "SIMULAÇÃO DE N CORPOS",
+    "DINÂMICA ORBITAL",
+    "PLANETAS GIGANTES",
+    "SUPER-TERRAS",
+    "PRÉ-SEQUÊNCIA PRINCIPAL",
+    "ASTROBIOLOGIA",
+    "EXOPLANETAS",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "CARNEGIE INSTITUTION FOR SCIENCE",
+    "THE ASTROPHYSICAL JOURNAL",
+    "JOHN CHAMBERS",
+    "SHUBHAM KANODIA"
+  ],
+  "meta_texto": {
+    "chamada": "☄️ Um novo modelo calcula quantos cometas chegam aos planetas das anãs vermelhas, e a resposta depende mais de quão apertado é o sistema do que da própria estrela! 🔴",
+    "manchete": "🚨 SISTEMAS COMPACTOS PODEM COMPENSAR A PEQUENA MASSA DAS ANÃS VERMELHAS NA ENTREGA DE COMETAS, INDICA MODELO 🚨",
+    "paragrafos": [
+      "🎲 O vídeo mostra como John Chambers e Shubham Kanodia, da Carnegie Institution for Science, trocaram simulações lentas por uma cadeia de Markov, um jogo de tabuleiro matemático que calcula em segundos o destino dos cometas.",
+      "🪐 Você vai ver por que planetas gigantes funcionam como estilingues: no Sistema Solar, o modelo indica que 96% dos cometas do cinturão de Kuiper são ejetados e só 0,0029% chegam à Terra.",
+      "🔴 No fim, o vídeo mostra que, numa versão ampliada de TRAPPIST-1, cerca de 1% dos cometas acertaria um planeta da zona habitável, mas cedo demais, enquanto a estrela jovem ainda castiga seus mundos com radiação. ☄️"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Cometas",
+      "#AnãsVermelhas",
+      "#TRAPPIST1",
+      "#Exoplanetas",
+      "#ZonaHabitável",
+      "#Astrobiologia",
+      "#Astronomia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Entrega de cometas depende de quão compacto é o sistema, aponta estudo",
+    "alternativos": [
+      "Massa da estrela pesa pouco na entrega de cometas a sistemas compactos",
+      "Cometas: sistema compacto compensa a massa menor das anãs vermelhas"
+    ],
+    "linha_fina": "Modelo de cadeia de Markov de dois pesquisadores da Carnegie Institution for Science, aplicado a estrelas de 0,1 a 1 massa solar, indica que sistemas compactos compensam a pequena massa das anãs vermelhas.",
+    "meta_descricao": "Entrega de cometas à zona habitável depende mais de quão compacto é o sistema do que da massa da estrela, aponta modelo aplicado a TRAPPIST-1.",
+    "slug": "entrega-de-cometas-sistemas-compactos-anas-vermelhas",
+    "palavra_chave": "entrega de cometas",
+    "secundarias": [
+      "anãs vermelhas",
+      "zona habitável",
+      "TRAPPIST-1",
+      "cadeia de Markov"
+    ],
+    "contagem_palavras": 823,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma pequena anã vermelha alaranjada à esquerda, cercada por vários planetas rochosos em órbitas muito próximas umas das outras, com um cometa de cauda azulada cruzando o sistema rumo a um planeta temperado com oceanos à direita, sobre um fundo escuro e estrelado, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um planeta gigante gasoso com faixas de nuvens em primeiro plano desviando a trajetória curva de um cometa gelado, que é lançado para fora do sistema, com o Sol pequeno e distante ao fundo e uma faixa tênue de corpos gelados nas bordas do sistema, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a superfície rochosa e árida de um planeta em primeiro plano, sob o céu dominado por uma anã vermelha jovem e grande que solta uma fulguração intensa, enquanto um cometa brilhante risca o céu acima do horizonte, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

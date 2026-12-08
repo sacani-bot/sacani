@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "MARTE",
+    "MARTE PRIMITIVO",
+    "CLIMA DE MARTE",
+    "MARS 2.0",
+    "EMULADOR CLIMÁTICO",
+    "APRENDIZADO PROFUNDO",
+    "INTELIGÊNCIA ARTIFICIAL",
+    "REDES NEURAIS",
+    "U-NET",
+    "HEALPIX",
+    "GENERIC PLANETARY CLIMATE MODEL",
+    "MODELO CLIMÁTICO GLOBAL",
+    "OBLIQUIDADE",
+    "CICLOS DE MILANKOVITCH",
+    "OPENMARS",
+    "REANÁLISE",
+    "TEMPESTADE DE POEIRA",
+    "REDES DE VALES",
+    "ÁGUA EM MARTE",
+    "QUENTE E ÚMIDO",
+    "FRIO E GELADO",
+    "SOL JOVEM FRACO",
+    "NVIDIA",
+    "EARTH-2",
+    "PHYSICSNEMO",
+    "BROWN UNIVERSITY",
+    "JAMES W. HEAD III",
+    "NEURIPS 2026",
+    "MACHINE LEARNING",
+    "CIÊNCIA PLANETÁRIA"
+  ],
+  "meta_texto": {
+    "chamada": "🔴 Uma rede neural aprendeu a imitar um modelo do clima do Marte antigo e roda em 27 segundos um ano simulado que o modelo leva umas oito horas para calcular!",
+    "manchete": "🚨 IA IMITA EM 27 SEGUNDOS UM ANO SIMULADO DO MARTE ANTIGO, MAS ACHATA AS ESTAÇÕES QUANDO SAI DO QUE APRENDEU 🚨",
+    "paragrafos": [
+      "🪐 O vídeo mostra como o Mars 2.0, rede neural de pesquisadores da NVIDIA, da Brown University e da Los Altos High School, aprendeu a imitar um modelo do clima de Marte de 3,7 bilhões de anos atrás.",
+      "🌀 Você vai ver as provas com o eixo do planeta inclinado além do treino: a rede erra pouco, mas encolhe em 6% a 9% a amplitude do ciclo anual da temperatura da superfície, achatando as estações.",
+      "🌪️ No Marte atual, ajustada com uma reconstrução do tempo marciano baseada em sondas, num volume de 8% do treino original, ela repete as estações por quase seis anos marcianos, mas não vê a tempestade global de poeira de 2007. ⚠️ É simulação, não observação."
+    ],
+    "hashtags": [
+      "#Marte",
+      "#ClimaDeMarte",
+      "#InteligênciaArtificial",
+      "#RedesNeurais",
+      "#MachineLearning",
+      "#NeurIPS",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Clima de Marte: IA imita um ano simulado em 27 segundos, aponta estudo",
+    "alternativos": [
+      "Clima de Marte: IA 'aprendiz' imita ano simulado em segundos, diz estudo",
+      "Rede neural imita modelo do Marte antigo e erra pouco fora do treino"
+    ],
+    "linha_fina": "Aceito num workshop da NeurIPS 2026, o teste do Mars 2.0 mostra que a rede erra pouco fora do treino, mas achata as estações e não vê tempestades de poeira.",
+    "meta_descricao": "Clima de Marte: a rede neural Mars 2.0 imita em 27 segundos um ano simulado do Marte antigo, mas achata as estações fora do treino e não vê a poeira.",
+    "slug": "clima-de-marte-rede-neural-mars-2-0-emulador",
+    "palavra_chave": "clima de Marte",
+    "secundarias": [
+      "Marte antigo",
+      "inteligência artificial",
+      "rede neural",
+      "Mars 2.0"
+    ],
+    "contagem_palavras": 824,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, as terras altas do sul de Marte vistas de órbita baixa sob a luz rasante do fim da tarde, cortadas por uma rede de vales ramificados e secos que desce até a bacia plana de um antigo lago, cercada de crateras, com o horizonte curvo do planeta e uma atmosfera fina e rosada, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, o Marte primitivo visto do espaço com o eixo de rotação bem inclinado em relação à órbita, indicado por uma linha fina e tênue, o polo voltado para o Sol iluminado e com o gelo recuado e o hemisfério oposto com geada nas terras altas, sob uma atmosfera mais espessa que a atual, sem pessoas.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, Marte visto do espaço durante uma tempestade global de poeira, com o disco do planeta coberto por um véu alaranjado quase uniforme que apaga as marcas do relevo e deixa à vista só os picos dos grandes vulcões, contra o fundo negro do espaço, sem pessoas.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

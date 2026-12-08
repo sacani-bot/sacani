@@ -1,0 +1,23 @@
+{
+  "titulo_original": "Evaluating Mars 2.0 Across Past and Present Climates: Interpolation, Extrapolation, and Reanalysis",
+  "autores": ["Kartik Karpenko", "Karthik Kashinath", "Thorsten Kurth", "James W. Head III"],
+  "instituicoes": [
+    "Los Altos High School, Los Altos, Califórnia, EUA",
+    "NVIDIA Corporation, Santa Clara, Califórnia, EUA",
+    "Brown University, Providence, Rhode Island, EUA"
+  ],
+  "veiculo": "Trabalho aceito no workshop Sim2Science: ML with Imperfect Scientific Models da 40ª Conferência sobre Sistemas de Processamento de Informação Neural (NeurIPS 2026), segundo o registro do arXiv; versão 1 disponível no arXiv (arXiv:2612.00007v1 [cs.LG], datada de 14 de outubro de 2026)",
+  "veiculo_curto": "Workshop Sim2Science da NeurIPS 2026 (aceito), arXiv",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.00007",
+  "arxiv": "2612.00007",
+  "url_principal": "https://arxiv.org/abs/2612.00007",
+  "url_astrobiology": "https://astrobiology.com/2026/12/07/evaluating-mars-2-0-across-past-and-present-climates-interpolation-extrapolation-and-reanalysis/",
+  "licenca": "Licença não exclusiva de distribuição do arXiv 1.0 — direitos reservados aos autores (não é Creative Commons); figuras reproduzidas para fins jornalísticos, com crédito",
+  "licenca_curta": "licença não exclusiva do arXiv; direitos reservados aos autores",
+  "licenca_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "citacao_completa": "Karpenko, K., Kashinath, K., Kurth, T., & Head, J. W., III (2026). Evaluating Mars 2.0 Across Past and Present Climates: Interpolation, Extrapolation, and Reanalysis. NeurIPS 2026 Workshop on Sim2Science: ML with Imperfect Scientific Models (aceito). arXiv:2612.00007v1 [cs.LG]. https://doi.org/10.48550/arXiv.2612.00007",
+  "n_paginas": 15,
+  "n_figuras": 2
+}
