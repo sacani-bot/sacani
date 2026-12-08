@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-Astronautas da NASA e da ESA, agências espaciais americana e europeia, passaram cotonetes no casco da Estação Espacial Internacional em 2025 e 2026 para saber se a nave solta micróbios no espaço, e dados preliminares de um congresso ligam o material genético colhido sobretudo à câmara de saída e aos trajes.
+Astronautas da NASA e da ESA, agências espaciais americana e europeia, passaram cotonetes no casco da Estação Espacial Internacional em 2025 e 2026 para saber se a nave solta micróbios no espaço, e dados preliminares ligam o material genético colhido em 2025 sobretudo à câmara de saída e aos trajes.
 
 A pergunta mira a Lua e Marte. Se uma base humana soltar micróbios pelos respiradouros e pelos trajes, exploradores poderão confundir esse rastro terrestre com vida local, um risco que a proteção planetária, conjunto de práticas para não contaminar outros mundos, tenta evitar.
 
@@ -32,11 +32,11 @@ A segunda coleta conhecida veio em 1º de setembro de 2026. Jessica Meir, da NAS
 
 Em janeiro de 2026, a NASA informou apenas que as amostras de 2025 passaram por sequenciamento de DNA. Os resultados preliminares vieram em maio, num congresso de astrobiologia, em apresentação de Regberg e colegas; comunicados e blogs da agência não os divulgaram.
 
-Sequenciar é como ler os crachás de quem passou por um lugar. As sete amostras traziam DNA de bactérias, fungos, vírus e arqueias, outro grupo de micróbios, que não aparecia no controle. As leituras, trechos decifrados pela máquina, foram de 768.651 no corrimão a 8.819.230 na cobertura térmica da câmara.
+Sequenciar é como ler os crachás de quem passou por um lugar. As sete amostras traziam DNA de bactérias, fungos, vírus e arqueias, outro grupo de micróbios, inclusive material que não aparecia nos controles. As leituras, trechos decifrados pela máquina, foram de 768.651 no corrimão a 8.819.230 na cobertura térmica da câmara.
 
 [IMAGEM 3]
 
-A interpretação preliminar, escreveram os pesquisadores, sugere que “a câmara de descompressão e os próprios trajes espaciais são as maiores fontes de DNA contaminante”. A maior parte desse DNA, se não todo, viria de organismos que já vivem dentro da estação, e os respiros seriam fonte menor.
+A interpretação preliminar, escreveram os pesquisadores no resumo, sugere que “a câmara de descompressão e os próprios trajes espaciais são as maiores fontes de DNA contaminante”. A maior parte desse DNA, se não todo, viria de organismos que já vivem dentro da estação, e os respiros seriam fonte menor.
 
 São dados preliminares, sem revisão por pares, o crivo de especialistas independentes, e só das amostras de janeiro de 2025. Parte das leituras pode ser contaminação do próprio sequenciamento, avisa a equipe, e achar DNA não prova que o organismo estava vivo ou capaz de se multiplicar.
 
