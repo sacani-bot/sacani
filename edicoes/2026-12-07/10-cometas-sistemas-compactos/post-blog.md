@@ -26,7 +26,7 @@ Com a mesma razão de massas, ir de 30 para 15 UA custa tantos passos quanto ir 
 
 Planetas gigantes funcionam como estilingues, capazes de lançar um cometa para fora num único encontro. No Sistema Solar, com quatro gigantes no caminho, o modelo indica que 96% dos cometas do cinturão de Kuiper são ejetados, 3,5% atingem outros planetas e só 0,0029% chegam à Terra.
 
-São uns três cometas em cada 100 mil, após viagens de 550 milhões de anos, em média. Com o cinturão atual, de massa pouco menor que a da Lua, a Terra receberia material equivalente a 0,04% da massa dos oceanos; com o primitivo, umas mil vezes mais massivo, perto de metade.
+São uns três cometas em cada 100 mil, após viagens de 550 milhões de anos, em média. Com o cinturão atual, de massa pouco menor que a da Lua, a Terra receberia material da ordem de um milésimo da massa dos oceanos; com o primitivo, umas mil vezes mais massivo, comparável a ela.
 
 TRAPPIST-1 é a vitrine das anãs vermelhas. A estrela ultrafria fica a uns 40 anos-luz, na constelação de Aquário, tem perto de 9% da massa do Sol, e seus sete planetas rochosos, anunciados em 2017, giram todos mais perto dela do que Mercúrio do Sol.
 

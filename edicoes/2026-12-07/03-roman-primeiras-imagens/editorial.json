@@ -35,7 +35,7 @@
     "PONTO DE LAGRANGE L2",
     "ASTROBIOLOGIA"
   ],
-  "estimativa_palavras": 6021,
+  "estimativa_palavras": 6022,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -76,7 +76,7 @@
     {
       "titulo": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster (NASA Science, 7 de dezembro de 2026)",
       "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
-      "papel": "Abell 3128, espectros do grism e levantamentos de alta latitude; falas de Yun Wang e Dominic Benford"
+      "papel": "Abell 3128, espectros do grism, lentes gravitacionais e início dos levantamentos centrais em janeiro de 2027; falas de Yun Wang e Dominic Benford"
     },
     {
       "titulo": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole (NASA Science, 7 de dezembro de 2026)",
@@ -121,7 +121,7 @@
     {
       "titulo": "Roman Wide Field Instrument (NASA Science)",
       "url": "https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/",
-      "papel": "detectores, filtros, grism e faixa de comprimentos de onda da câmera principal"
+      "papel": "detectores, campo de visão maior que a Lua cheia e comparação com as câmeras do Hubble"
     },
     {
       "titulo": "Roman and Hubble (NASA Science)",

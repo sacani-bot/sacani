@@ -32,7 +32,7 @@
     "CIÊNCIA PLANETÁRIA"
   ],
   "meta_texto": {
-    "chamada": "🔴 Uma rede neural aprendeu a imitar um modelo do clima do Marte antigo e roda em 27 segundos um ano simulado que o modelo leva umas oito horas para calcular!",
+    "chamada": "🔴 Uma rede neural aprendeu a imitar um modelo do clima do Marte antigo e roda em 27 segundos um ano simulado que o modelo leva umas oito horas para calcular num único núcleo de processador!",
     "manchete": "🚨 IA IMITA EM 27 SEGUNDOS UM ANO SIMULADO DO MARTE ANTIGO, MAS ACHATA AS ESTAÇÕES QUANDO SAI DO QUE APRENDEU 🚨",
     "paragrafos": [
       "🪐 O vídeo mostra como o Mars 2.0, rede neural de pesquisadores da NVIDIA, da Brown University e da Los Altos High School, aprendeu a imitar um modelo do clima de Marte de 3,7 bilhões de anos atrás.",
@@ -66,7 +66,7 @@
       "rede neural",
       "Mars 2.0"
     ],
-    "contagem_palavras": 824,
+    "contagem_palavras": 826,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [

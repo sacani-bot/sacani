@@ -323,3 +323,56 @@ Páginas lidas na íntegra (fornecidas pela coordenação): post do Astrobiology
 Páginas baixadas nesta etapa (www.nasa.gov): busca JSON "External Microorganisms"; ISS Daily Summary Reports de 10/10/2023, 16/10/2023, 11/6/2024, 12/6/2024 e 21/6/2024; blog de 12/10/2023, 16/10/2023 e 1º/11/2023; "NASA's SpaceX Crew-7 to Conduct Scientific Studies" (25/7/2023); "Ahead of Crew Return, NASA's Crew-9 Concludes Science Mission" (março de 2025); comunicados de 10/6/2024 e 18/6/2024; blog de 24/6/2024 (duas entradas); blog de 10/11/2026 (sem relação com o experimento: amostras de bactérias potencialmente resistentes a antibióticos dentro do Kibo).
 
 Endereços que não abriram: ntrs.nasa.gov (conexão recusada); astrobiology.com passou a responder HTTP 403 (busca, etiqueta, categoria e o post "EVA Swab Tool…", de 1º/6/2024) depois das leituras iniciais; não houve insistência. Posts do Astrobiology.com identificados por busca mas não lidos: "Monitoring Microorganisms On The International Space Station" (jan. 2024), "OffWorld Microbiology Sampling On The International Space Station" (abr. 2024), "EVA Swab Tool to Support Planetary Protection and Astrobiology Evaluations" (1º/6/2024), "Astrobiology Away Team On The Outside Of The International Space Station (Update)" (13/6/2024).
+
+---
+
+## Atualização: registro NTRS 20260004204
+
+Lido em 8 de dezembro de 2026, depois da produção: os metadados do registro NTRS 20260004204, o resumo integral e os 21 slides da apresentação. Esta seção substitui o parágrafo "Resultados preliminares (WEBSEARCH — NÃO CONFIRMADO POR LEITURA DIRETA…)" da seção 5 e a menção a ntrs.nasa.gov entre os endereços que não abriram.
+
+Identificação (FONTE: registro)
+- Título: "Does the International Space Station Leak DNA? Preliminary Results from the ISS External Microorganisms Payload". Tipo: apresentação, distribuição pública, sem revisão técnica registrada; centro de origem: Johnson Space Center. Endereço: https://ntrs.nasa.gov/citations/20260004204 (arquivo "2026_05_21_AbSciCon_Regberg2.pdf").
+- Autores, na ordem do registro: Aaron B. Regberg (Johnson Space Center), Mary Sue Bell (Amentum), Jamie Micciulla (Amentum), Patrick S. G. Chain (Laboratório Nacional de Los Alamos), Richard E. Davis (Amentum), Andrew J. Hatch e Paul Li (Los Alamos), Martin Tschirschwitz (Barrios Technology) e Sarah Wallace (Johnson Space Center). O slide de capa grafa "Miccuilla"; o registro, "Micciulla".
+- Congresso: Astrobiology Science Conference (AbSciCon) 2026, Madison, Wisconsin, de 17 a 22 de maio de 2026, com patrocínio da American Geophysical Union. Slides datados de 21 de maio de 2026 ("05/21/2026"); registro enviado em 12 de maio, distribuído em 25 de maio e modificado em 4 de junho de 2026.
+
+Método (FONTE: resumo; slides 7 a 14)
+- Hipótese testada: micro-organismos de dentro da estação são detectáveis nas superfícies externas. Premissas declaradas: naves tripuladas como a estação "leak by design"; o componente químico do vazamento é bem caracterizado, o biológico não; a estação não está sujeita a requisitos de proteção planetária, mas missões a Marte usarão sistemas semelhantes e estarão.
+- Estojo ("ISS External Microorganisms sampling kit", Rucker et al. 2018): cotonetes bucais estéreis e livres de DNA, de 23 mm de diâmetro, em recipientes próprios com filtro de teflon de 0,2 µm; o suporte ("caddy") leva 8 cotonetes. Slide 7: "Delivered for launch in August 2023"; "EVA conducted Jan. 2025".
+- Pontos amostrados (resumo): 1) vestíbulo da câmara de descompressão ("airlock vestibule"); 2) cobertura térmica da câmara ("airlock thermal cover"); 3) fresta na blindagem contra micrometeoritos perto da câmara; 4) corrimão perto da câmara (slide 12: "Handrail 0559"); 5) saída do sistema de remoção de dióxido de carbono ("Carbon Dioxide Removal Assembly vent"); 6) saída do sistema de exaustão a vácuo ("Vacuum Exhaust System vent"). O 7º cotonete ficou exposto ao vácuo sem tocar em superfície (slides 10 e 11: "'Atmosphere Sample': Open a swab at this location but do not touch it to any surface"); o 8º, controle negativo, só foi aberto na volta à Terra (slide 12: "Negative Control: Swab never opened in space"). As duas saídas de ventilação e a amostra "de atmosfera" ficam no módulo laboratório (slides 10 e 11, "Sample locations on the lab module").
+- Extração em terra com o kit QIAamp UCP Pathogen (o resumo grafa "QIamp"; slide 13: "Qiagen UCP DNA Extraction Kit"), com rompimento por esferas ("bead beating") e controles com organismos adicionados a alguns brancos ("Spike in controls (zymo) added to several blanks").
+- Sequenciamento metagenômico com o Laboratório Nacional de Los Alamos (equipe de Patrick Chain), num sequenciador Aviti, da Element Biosciences (Arslan et al. 2024); dados processados na plataforma EDGE Bioinformatics (Li et al. 2017); classificação com BLAST, GOTTCHA2, Kraken2 e PanGIA; montagem de genomas a partir do metagenoma com CONCOCT, MaxBin2 e MetaBAT2.
+
+Resultados (FONTE: resumo)
+- DNA de bactérias, arqueias, fungos e vírus extraído e sequenciado das sete amostras. O primeiro trecho do resumo fala em DNA bacteriano, fúngico e viral "that was not present in the negative controls"; o trecho de resultados acrescenta as arqueias.
+- Leituras: menor número no cotonete do corrimão (768.651); maior no da cobertura térmica da câmara (8.819.230). Razão de 11,47 (conta da reportagem).
+- Exemplos citados: bactérias associadas a humanos (o resumo grafa "Crynebacterium riegelii", erro de digitação de Corynebacterium riegelii), fungos (Penicillium rubens) e vírus (Alphapapillomavirus).
+- Slide 6 (resultados russos, citados como antecedente): "All identified organisms also found inside ISS"; "Only able to culture organisms from stained samples"; "Not able to cultivate microorganisms from beneath thermal blankets". Slide 15: "Detected similar organisms as those cultured from Russian samples".
+- Slide 16 (gráfico de leituras, "Does the atmosphere around the suit have its own microbiome?"): rótulos Burkholderia stabilis, Cutibacterium acnes, Epicoccum nigrum (grafado "Epiccocum"), Malassezia restricta e Staphylococcus hominis, além de três organismos adicionados como controle ("spike in"), e a nota "Some of these may be contaminants from sequencing". O texto extraído não permite saber a que coluna do gráfico cada rótulo pertence: não usar como resultado.
+
+Citações (originais em inglês)
+- "Preliminary interpretation suggest that the airlock and the space suits themselves are the largest sources of contaminant DNA." (resumo)
+- "Most if not all of the DNA is from organisms known to be present inside the ISS." (resumo)
+- "Vents attached to life support systems may be a lesser source of biological contamination." (resumo)
+- "Further analysis should help NASA address planetary protection knowledge gaps for crewed missions." (resumo)
+- "We successfully extracted and sequenced bacterial, archaeal, fungal and viral DNA from all seven samples." (resumo)
+- "Existing crewed spacecraft like the ISS (International Space Station) leak by design." (resumo)
+- "Vents on ISS do not appear to be leaking much if any detectable DNA" (slides 19 e 20)
+- "Crewed airlock and the suit itself do appear to be sources of DNA from inside station" (slides 19 e 20)
+- "Metagenomic sequencing has improved in recent years and appears to be a viable option for even ultra-low biomass samples." (slides 19 e 20)
+- "Some of these may be contaminants from sequencing" (slide 16)
+
+Ressalvas (FONTE e CONTEXTO)
+- Apresentação de congresso com resultados preliminares, sem revisão por pares (FONTE: título e registro).
+- Sequenciamento de DNA (metagenômica), não cultura: achar DNA não prova organismo vivo nem capaz de se multiplicar (CONTEXTO).
+- Parte das leituras pode ser contaminação do próprio sequenciamento (FONTE: slide 16).
+- Só as amostras de janeiro de 2025 foram analisadas; as de 1º de setembro de 2026 não aparecem, e a apresentação é anterior a essa data (FONTE: resumo e datas do registro).
+- Próximos passos (slide 17): comparar com dados de dentro da estação (Salido et al. 2025, Cell; Singh et al. 2023, Microbiome; Danko et al. 2021, Frontiers in Microbiology). Slides 19 e 20: falta trabalho para extrair e analisar essas amostras no espaço e para usar o método em monitoramento de rotina, com protocolos padronizados e reagentes livres de DNA.
+
+Segunda caminhada planejada (FONTE: slide 18)
+- "We are planning a second EVA • Originally Scheduled for 01/08/2026 ‒ On the timeline for 3/18/2026, but not accomplished" (8 de janeiro e 18 de março de 2026, no formato americano de data). Locais planejados: repetir a amostra "de atmosfera" com exposição maior ("30 sec. vs. 2 min."), repetir as amostras da câmara, amostrar a luva do traje. Lista de desejos: "Science Airlock on JEM"; "Sample the Human Landing System on the Moon". As fontes não dizem se a coleta de 1º de setembro de 2026 seguiu esse plano.
+
+Resolução da dúvida dos sete contra oito cotonetes
+- O estojo tem 8 cotonetes. As "seven samples" do resumo são as seis superfícies mais o 7º cotonete, aberto no vácuo sem tocar em nada; o 8º é o controle negativo, aberto só em terra. A legenda da NASA JSC2023E026246 conta 6 amostras e 2 controles, e Regberg, no podcast de 2023, descreve o 7º como exposto por "30 seconds or a minute" (o slide 18 indica 30 segundos na primeira caminhada). Não há contradição: o 7º funciona como branco de campo e, na análise, como amostra "de atmosfera".
+
+Divulgação oficial
+- Os comunicados, os blogs da estação e as páginas de imagem da NASA consultados não trazem esses resultados; "Out of This World Discoveries" (16 de janeiro de 2026) diz só que as amostras passaram por extração e sequenciamento de DNA. As duas coisas são verdade, e a reportagem diz as duas.

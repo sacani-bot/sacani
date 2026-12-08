@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-Um programa de inteligência artificial chamado Mars 2.0, treinado para imitar um modelo do clima do Marte antigo, roda em 27 segundos um ano simulado que o modelo leva umas oito horas para calcular e erra pouco fora do treino, embora achate as estações, segundo um novo estudo.
+Um programa de inteligência artificial chamado Mars 2.0, treinado para imitar um modelo climático do Marte antigo, roda em 27 segundos um ano simulado que o modelo calcula em umas oito horas num núcleo de processador e erra pouco fora do treino, embora achate as estações, segundo um novo estudo.
 
 Isso importa porque a história do clima de Marte segue em disputa. Para saber se o planeta de 3,7 bilhões de anos atrás era quente e úmido, com chuva e rios, ou frio e gelado, com degelos breves, é preciso simular muitas combinações de atmosfera e órbita.
 
@@ -36,7 +36,7 @@ Após um ajuste fino, um retreino curto com 1,68 ano marciano da OpenMARS, pouco
 
 O ponto cego é a poeira, que a rede não representa. Como só a luz do Sol muda ano a ano em suas entradas, ela repete anos quase idênticos e não viu a tempestade global de poeira de 2007, que derrubou a energia dos robôs Spirit e Opportunity.
 
-Numa placa gráfica A100, a rede é cerca de 1.070 vezes mais rápida que o modelo num núcleo, um café expresso contra um expediente de trabalho. Pelas nossas contas, um ciclo completo de inclinação do eixo, de uns 120 mil anos terrestres, caberia em menos de 20 dias, contra 58 anos do modelo.
+Numa placa gráfica A100, a rede é cerca de 1.070 vezes mais rápida que o modelo num núcleo, um café expresso contra um expediente inteiro. Pelas contas da reportagem, um ciclo completo de inclinação do eixo, de uns 120 mil anos terrestres, caberia em menos de 20 dias, contra 58 anos do modelo.
 
 O trabalho passou pela avaliação de um workshop, mais leve que a de uma revista, e vale para uma única configuração do modelo. Como a atmosfera real do Marte antigo é desconhecida, “nossa análise se limita a avaliar a generalização entre estados climáticos simulados”, escreveram os autores no artigo.
 
