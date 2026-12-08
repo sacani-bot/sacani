@@ -2,7 +2,7 @@
 
 Fonte lida integralmente: Sahlmann et al. (2026), "Gaia Data Release 4: Astrometric orbit determination for exoplanet discovery", arXiv:2612.02820v1 [astro-ph.EP], 20 páginas, 19 figuras, 2 tabelas no texto e 3 tabelas de apêndice. Também lidos: a página do arXiv e o post do Astrobiology.com de 7 de dezembro de 2026, que reproduz o resumo e não traz informação nova.
 
-Estágio de publicação: o arXiv registra "Accepted for publication by A&A as part of the Gaia DR4 special issue". O PDF traz "Received 24 September 2026; accepted 7 November 2026" e o cabeçalho "A&A proofs: manuscript no. aa63254-26". O artigo foi aceito pela revista Astronomy & Astrophysics, mas ainda não tem volume, página nem DOI de revista. Não escrever "publicado na A&A". Licença da versão do arXiv: CC BY 4.0.
+Estágio de publicação: o arXiv registra "Accepted for publication by A&A as part of the Gaia DR4 special issue". O PDF traz "Received 24 September 2026; accepted 7 November 2026" e o cabeçalho "A&A proofs: manuscript no. aa63254-26". O artigo foi aceito pela revista Astronomy & Astrophysics, mas ainda não tem volume nem página; o DOI de revista 10.1051/0004-6361/202663254, que pela numeração da revista corresponde ao manuscrito aa63254-26, já está registrado em doi.org, embora o arXiv ainda não o traga. Não escrever "publicado na A&A". Licença da versão do arXiv: CC BY 4.0.
 
 Nomes: o PDF dá só as iniciais dos autores. O primeiro autor, "J. Sahlmann", aparece no registro de envio do arXiv como "Johannes Sahlmann" (campo "From"), e o PDF o indica como autor correspondente (ESA). Usar "Johannes Sahlmann" só com essa origem; os demais autores ficam com as iniciais ou só o sobrenome.
 

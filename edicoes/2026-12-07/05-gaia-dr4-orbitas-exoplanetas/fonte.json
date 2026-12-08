@@ -42,7 +42,7 @@
   "veiculo_curto": "Astronomy & Astrophysics (aceito) · arXiv",
   "ano": 2026,
   "volume_paginas": "",
-  "doi": "",
+  "doi": "10.1051/0004-6361/202663254",
   "doi_arxiv": "10.48550/arXiv.2612.02820",
   "arxiv": "2612.02820",
   "url_principal": "https://arxiv.org/abs/2612.02820",
@@ -50,7 +50,7 @@
   "licenca": "Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), licença da versão depositada no arXiv",
   "licenca_curta": "CC BY 4.0 (versão do arXiv)",
   "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
-  "citacao_completa": "Sahlmann, J., Delisle, J.-B., Holl, B., Ségransan, D., Sozzetti, A., et al. (2026). Gaia Data Release 4: Astrometric orbit determination for exoplanet discovery. Astronomy & Astrophysics (aceito para publicação). arXiv:2612.02820. https://doi.org/10.48550/arXiv.2612.02820",
+  "citacao_completa": "Sahlmann, J., Delisle, J.-B., Holl, B., Ségransan, D., Sozzetti, A., et al. (2026). Gaia Data Release 4: Astrometric orbit determination for exoplanet discovery. Astronomy & Astrophysics (aceito para publicação; manuscrito aa63254-26). DOI: 10.1051/0004-6361/202663254; arXiv:2612.02820",
   "n_paginas": 20,
   "n_figuras": 19
 }

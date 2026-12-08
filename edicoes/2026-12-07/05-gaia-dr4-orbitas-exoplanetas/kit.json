@@ -32,7 +32,7 @@
     "HIPPARCOS"
   ],
   "meta_texto": {
-    "chamada": "🔭 Uma estrela que parece parada no céu do Brasil está balançando, puxada por um planeta gigante, e o satélite Gaia mediu esse vaivém em mais de 150 mil estrelas!",
+    "chamada": "🔭 Uma estrela que parece parada no céu do Brasil está balançando, puxada por um planeta gigante, e o satélite Gaia mediu o bamboleio de mais de 150 mil estrelas, a maioria puxada por outras estrelas!",
     "manchete": "🚨 SATÉLITE GAIA MEDE O BAMBOLEIO DE 150 MIL ESTRELAS E SEPARA 1.293 ÓRBITAS COMPATÍVEIS COM PLANETAS GIGANTES 🚨",
     "paragrafos": [
       "🛰️ O vídeo mostra como o satélite Gaia, da ESA, usou 66 meses de medidas da posição das estrelas para calcular 150.830 órbitas, a maioria de estrelas binárias que ele vê como um único ponto de luz.",
@@ -80,7 +80,7 @@
     {
       "n": 2,
       "posicao": "meio",
-      "cena": "Em formato 16:9, visualização científica sobre fundo azul-escuro estrelado mostrando o caminho de uma estrela próxima no céu como uma linha luminosa que avança em laçadas regulares, como as de um exercício de caligrafia, com um tremor fino e ondulado sobreposto à trajetória e uma pequena elipse destacada ao lado, sem pessoas e sem textos.",
+      "cena": "Em formato 16:9, visualização científica sobre fundo azul-escuro estrelado mostrando o caminho de uma estrela próxima no céu como uma linha luminosa que avança em laçadas regulares, como as de um exercício de caligrafia, com uma ondulação suave e lenta, que se completa ao longo de algumas laçadas, sobreposta à trajetória e uma pequena elipse destacada ao lado, sem pessoas e sem textos.",
       "paragrafo": "antes do parágrafo 8"
     },
     {

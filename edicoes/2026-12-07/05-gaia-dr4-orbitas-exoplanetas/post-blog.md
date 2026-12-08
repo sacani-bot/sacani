@@ -44,4 +44,4 @@ Com as medidas individuais de cada estrela abertas a qualquer pesquisador, a pr�
 
 O estudo foi aceito para publicação na revista Astronomy & Astrophysics e está disponível no arXiv.
 
-Saiba mais: https://doi.org/10.48550/arXiv.2612.02820
+Saiba mais: https://doi.org/10.1051/0004-6361/202663254
