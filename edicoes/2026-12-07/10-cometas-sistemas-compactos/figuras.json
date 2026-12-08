@@ -1,0 +1,62 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "Figure 1",
+  "pagina": 6,
+  "legenda_original": "Figure 1. Schematic of the Markov chain model for the delivery of comets to a planet located close to a single star. The square boxes in the figure represent different orbital distances for a comet. The horizontal arrows represent transitions between these boxes (changes in the orbit) due to weak planetary perturbations. The other arrows indicate removal of comets by collisions with a planet or ejection following a close encounter with a planet. The different variables used are defined in Table 1.",
+  "legenda_pt": "Esquema do modelo de cadeia de Markov. A fileira de quadrados representa as distâncias orbitais que um cometa pode ocupar, e as setas horizontais de duas pontas indicam os pequenos saltos entre elas provocados pela gravidade dos planetas. As setas para cima levam à ejeção do sistema; as setas para baixo, à colisão com um planeta. Embaixo, círculos de tamanhos diferentes mostram a arquitetura adotada: planetas pequenos por dentro, entre eles o planeta-alvo, e gigantes por fora, até o planeta mais externo, logo além do qual fica o cinturão de cometas. As linhas tracejadas marcam as fronteiras do modelo, entre elas a faixa dominada pelo alvo e, à direita, o limite além do qual o cometa se desliga da estrela.",
+  "alt": "Diagrama em preto e branco: uma fileira horizontal de quadrados com setas apontando para cima, rotuladas Ejection (ejeção), e para baixo, rotuladas Collision with planet (colisão com planeta); abaixo, uma linha de círculos pretos de tamanhos variados, separados por linhas verticais tracejadas com rótulos de distância.",
+  "credito": "Crédito: Chambers e Kanodia (2026), The Astrophysical Journal (aceito), arXiv:2612.00499 · CC BY 4.0"
+ },
+ {
+  "id": "fig02",
+  "arquivo": "imagens/fig02.png",
+  "rotulo_original": "Figure 2",
+  "pagina": 8,
+  "legenda_original": "Figure 2. Illustrative example of the Markov chain model showing the probability of planetary collision (blue) and ejection (red), and the mass of the controlling planet (green), for each non-absorbing state. The y-axis is absolute probability for the blue and red curves, and planet mass (M⊕) for green.",
+  "legenda_pt": "Exemplo do modelo em funcionamento, para um sistema com planeta-alvo de 5 massas terrestres a 1 unidade astronômica (UA), planetas pequenos até 3 UA e gigantes entre 3 e 30 UA. O eixo horizontal numera os cerca de 20 mil estados de distância; o vertical, em escala logarítmica, mostra a massa do planeta que controla cada estado (verde, em massas terrestres), a probabilidade de colisão por órbita (azul) e a de ejeção (vermelho). A ejeção só aparece a partir da região dos gigantes e dispara perto do limite em que o cometa se desliga da estrela.",
+  "alt": "Gráfico de linhas com eixo vertical logarítmico: uma curva verde em degraus no alto, uma curva azul quase horizontal embaixo e uma curva vermelha que surge à direita e sobe em forma de U; linhas verticais tracejadas marcam quatro posições.",
+  "credito": "Crédito: Chambers e Kanodia (2026), The Astrophysical Journal (aceito), arXiv:2612.00499 · CC BY 4.0"
+ },
+ {
+  "id": "fig03",
+  "arquivo": "imagens/fig03.png",
+  "rotulo_original": "Figure 3",
+  "pagina": 9,
+  "legenda_original": "Figure 3. Left: Fraction of comets that collide with a target planet as a function of the stellar mass and the distance of the target from the star. All the planets here have masses of 5M⊕, similar to super Earths. The system contains no giant planets. The black curves show the inner and outer edges of the habitable zone (R. K. Kopparapu et al. 2013). The row of circles at the top of the figure show a schematic representation of the planetary system. Right: Same as the one on the left, but the target planet is replaced by an absorbing barrier.",
+  "legenda_pt": "Mapas de cor da fração de cometas que atinge o planeta-alvo, conforme a massa da estrela (eixo vertical, de 0,1 a 1 massa solar) e a distância do alvo (eixo horizontal, em UA), num sistema de planetas de 5 massas terrestres, sem gigantes, com o último a 10 UA. O preto equivale a um cometa em um milhão; o bege claro, a alguns por cento. As curvas pretas delimitam a zona habitável. Quando o alvo fica muito perto de estrelas de maior massa, a entrega despenca. À direita, o alvo é trocado por uma barreira que absorve tudo o que chega a ela.",
+  "alt": "Dois mapas de calor lado a lado, em tons de preto, vermelho, laranja e bege, com eixos logarítmicos, uma barra de cor à direita de cada um, duas curvas pretas diagonais e uma fileira de pontos pretos acima de cada painel.",
+  "credito": "Crédito: Chambers e Kanodia (2026), The Astrophysical Journal (aceito), arXiv:2612.00499 · CC BY 4.0"
+ },
+ {
+  "id": "fig04",
+  "arquivo": "imagens/fig04.png",
+  "rotulo_original": "Figure 4",
+  "pagina": 9,
+  "legenda_original": "Figure 4. Similar to Figure 3, but now with giant planets in the outer system to show their impact on the resultant comet fraction that collides with the target planet. In each case, the outer planet is at 10 AU. Left: The region beyond 1.5 AU contains giant planets with masses decreasing from 300 to 15 M⊕. Middle: The region beyond 1.5 AU contains giant planets with masses increasing from 15 to 300 M⊕. Right: The region beyond 1.5 AU contains giant planets with masses of 300 M⊕.",
+  "legenda_pt": "Fração de cometas que atinge o planeta-alvo, por massa da estrela e distância do alvo, agora com planetas gigantes além de 1,5 UA e o planeta mais externo a 10 UA. À esquerda, gigantes cuja massa cai de 300 para 15 massas terrestres com a distância, como no Sistema Solar; no centro, massas que crescem de 15 para 300; à direita, todos com 300 massas terrestres. Os círculos no topo desenham cada arquitetura. Em todos os casos, a fração máxima fica algumas vezes menor que no sistema sem gigantes, e o arranjo de tipo solar é o que mais entrega.",
+  "alt": "Três mapas de calor lado a lado, em tons de preto, vermelho e laranja, com eixos logarítmicos, barras de cor e duas curvas pretas diagonais; acima de cada painel, uma fileira de pontos pequenos seguida de círculos pretos maiores.",
+  "credito": "Crédito: Chambers e Kanodia (2026), The Astrophysical Journal (aceito), arXiv:2612.00499 · CC BY 4.0"
+ },
+ {
+  "id": "fig05",
+  "arquivo": "imagens/fig05.png",
+  "rotulo_original": "Figure 5",
+  "pagina": 11,
+  "legenda_original": "Figure 5. We probe the effect of different outer planet configurations here, where the top row shows the comet fraction that hit the target, and the bottom row shows the mean comet lifetime. Left: We show the fraction of comets that collide with a 1 M⊕ planet in the middle of the habitable zone as a function of stellar mass, with a transition (atran) between the inner and outer systems at 3 AU. The red, green and cyan lines depict scenarios with 300 M⊕, 15 M⊕, and 1 M⊕ outer planets from atran to aout. In navy blue we show a similar configuration with 1 M⊕ planets throughout, but now where the hypothetical exo-Kuiper belt (aout) is not fixed at 30 AU, but its distance scales with the square root of the stellar luminosity so that the temperature here is fixed). Lastly, pink shows a different scenario where instead of comets from the exo-Kuiper belt we show the approximate equivalent when the system ice line is the source of material. Right: The effect of changing the outer planet mass for a 1 M⊙ star and 0.11 M⊙ late M-dwarf, now assuming a 10 M⊕ target planet, with the habitable zone (HZ) and location of the exo-Kuiper belt (aout) scaling with stellar luminosity. Takeaway: The fractional delivery of cometary material from the outer stellar system to a hypothetical planet in the habitable zone depends on the relative target and outer planet masses, and is generally favoured in more compact planetary systems (regardless of host stellar mass; comparing pink vs blue vs cyan line in the left column).",
+  "legenda_pt": "Em cima, a fração de cometas que atinge o alvo; embaixo, a vida média dos cometas, em anos. À esquerda, um alvo de 1 massa terrestre no meio da zona habitável, conforme a massa da estrela: vermelho, verde e ciano têm planetas externos de 300, 15 e 1 massa terrestre e cinturão a 30 UA; no azul-marinho, o cinturão acompanha o brilho da estrela; no rosa, a fonte é a linha do gelo, e a curva quase não varia. À direita, o efeito da massa dos planetas externos sobre um alvo de 10 massas terrestres, com zona habitável e cinturão que acompanham o brilho da estrela: em vermelho, o Sol; em verde, uma anã vermelha de 0,11 massa solar.",
+  "alt": "Quatro gráficos de linhas coloridas com eixos logarítmicos: à esquerda, curvas vermelha, verde, ciano, azul-marinho e rosa; à direita, curvas vermelha e verde. Na fileira de cima as curvas sobem, formam picos ou ficam quase planas; na de baixo seguem em diagonal.",
+  "credito": "Crédito: Chambers e Kanodia (2026), The Astrophysical Journal (aceito), arXiv:2612.00499 · CC BY 4.0"
+ },
+ {
+  "id": "fig06",
+  "arquivo": "imagens/fig06.png",
+  "rotulo_original": "Figure 6",
+  "pagina": 12,
+  "legenda_original": "Figure 6. Illustrative example of specific multi-planet systems to show the impact of system configurations and masses on the probability of cometary impact and ejection. This also serves as an example application of this framework. The solid black line depicts the adopted planetary mass function, whereas the dots are the actual planet masses at their actual semi-major axes (unless otherwise specified). The numbers in the columns on the right are fractions of comets that hit the target, other planets in the system, or get ejected; as well as the mean cometary lifetime.",
+  "legenda_pt": "O modelo aplicado a quatro sistemas: o Sistema Solar e versões ampliadas de TRAPPIST-1 (distâncias multiplicadas por 1,6), Kepler-90 (por 5) e Kepler-89 (por 15). O eixo horizontal é a distância à estrela, em escala logarítmica; os pontos são os planetas, com o alvo em vermelho, e a linha preta é a distribuição de massas adotada no modelo. As colunas da direita dão a fração de cometas que atinge o alvo, que atinge outro planeta e que é ejetada, além da vida média em anos. O alvo de TRAPPIST-1 recebe cerca de 1%; a Terra, 0,003%.",
+  "alt": "Gráfico com quatro fileiras de pontos azuis, cada uma com um ponto vermelho, ao longo de um eixo horizontal logarítmico de distância; cada fileira tem uma linha preta, reta na segunda e quebrada nas demais, um rótulo à esquerda e colunas de números à direita.",
+  "credito": "Crédito: Chambers e Kanodia (2026), The Astrophysical Journal (aceito), arXiv:2612.00499 · CC BY 4.0"
+ }
+]

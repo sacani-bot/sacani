@@ -1,0 +1,92 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1 (collage of the first images)",
+    "pagina": 1,
+    "legenda_original": "A collage of the first images from NASA’s Nancy Grace Roman Space Telescope.",
+    "legenda_pt": "Colagem das primeiras imagens do telescópio espacial Nancy Grace Roman, divulgadas pela NASA em 7 de dezembro de 2026. Da esquerda para a direita, as faixas trazem trechos das vistas do Complexo da Nebulosa de Carina, do aglomerado de galáxias Abell 3128, do centro da Via Láctea, da Grande Nuvem de Magalhães, da Nebulosa de Órion e da galáxia Fornax A; o círculo central mostra o teste do coronógrafo com a estrela Beta Carinae.",
+    "alt": "Seis faixas verticais lado a lado com nebulosas coloridas, campos de galáxias, nuvens de poeira marrom e um campo denso de estrelas, com um círculo azul pixelado sobreposto na parte de cima, ao centro.",
+    "credito": "Crédito: NASA, Caltech/IPAC, STScI; processamento: Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Joseph DePasquale (STScI), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA Goddard), Garreth Ruane (JPL), Joon Seo (JPL) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Foto 2 (Carina Nebula Complex)",
+    "pagina": 1,
+    "legenda_original": "This billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope captures a star-studded section of the Carina Nebula Complex. Roman assembled this mini mosaic in 9 hours; previous telescopes would have taken more than a month to cover such a large swath in similar resolution. The observatory’s infrared vision peers through dust that blocks optical telescopes, revealing more of the nebula’s structure. Massive stars near the center of the image blast high-energy radiation that has sculpted a bubble called Gum 31.",
+    "legenda_pt": "Trecho da imagem de mais de 1 bilhão de pixels do Complexo da Nebulosa de Carina, um pequeno mosaico que o Roman montou em 9 horas; telescópios anteriores levariam mais de um mês para cobrir área tão grande com resolução parecida. A visão infravermelha atravessa a poeira que barra os telescópios ópticos, e perto do centro a radiação de estrelas de grande massa esculpiu a bolha chamada Gum 31.",
+    "alt": "Nebulosa em tons de azul, laranja e vermelho, com uma grande cavidade clara no centro, filamentos escuros de poeira e milhares de estrelas pontuais.",
+    "credito": "Crédito: NASA, STScI, Caltech/IPAC; processamento: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Foto 3 (Large Magellanic Cloud core)",
+    "pagina": 1,
+    "legenda_original": "The Large Magellanic Cloud, a satellite galaxy of our Milky Way, is seen here in an image by NASA’s Nancy Grace Roman Space Telescope. The Roman team targeted it for calibration purposes, then spent extra observation time to reveal its dense bar of stars. The galaxy spans a sky area twice as tall and 10 times wider than a full moon, which makes it time-consuming for telescopes with smaller views to observe large sections of it. Roman spent about 28 hours imaging it with all eight filters, amassing 2.5 terabytes of data and capturing 10 to 15 million stars, dense star clusters and more distant background galaxies.",
+    "legenda_pt": "Trecho da imagem da barra da Grande Nuvem de Magalhães, galáxia satélite da Via Láctea que a equipe do Roman observou para calibrar o telescópio e, com tempo extra, para revelar a barra densa de estrelas. Foram cerca de 28 horas com os oito filtros, 2,5 terabytes de dados e de 10 a 15 milhões de estrelas registradas, além de aglomerados densos e galáxias mais distantes ao fundo.",
+    "alt": "Campo escuro coberto por um enxame denso de pequenas estrelas alaranjadas, com algumas nuvens de gás arroxeadas, uma delas em forma de S no canto inferior direito.",
+    "credito": "Crédito: NASA, STScI, Caltech/IPAC; processamento: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Vídeo (Nearby star Beta Carinae), quadro 1 de 32",
+    "pagina": 1,
+    "legenda_original": "This video from NASA’s Nancy Grace Roman Space Telescope shows its Coronagraph Instrument canceling out the light of Beta Carinae, a star visible to the naked eye from the Southern hemisphere. The team chose this star because its brightness speeds up the process of removing starlight and because it has no known planets to complicate this first test of a technique that ultimately will let Roman image planets and dusty disks around nearby stars.",
+    "legenda_pt": "Primeiro quadro do vídeo da NASA em que o coronógrafo do Roman apaga a luz de Beta Carinae, estrela visível a olho nu no Hemisfério Sul. No começo do processo, a luz da estrela que ainda escapa forma uma mancha clara e granulada no centro do campo.",
+    "alt": "Quadro quadrado em tons de azul e verde-água, com uma mancha circular clara e granulada no centro, cercada de ruído pixelado.",
+    "credito": "Crédito: NASA, JPL, Caltech/IPAC, STScI; processamento: Garreth Ruane (JPL), Joon Seo (JPL), Robert Hurt (Caltech/IPAC) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Vídeo (Nearby star Beta Carinae), quadro 32 de 32",
+    "pagina": 1,
+    "legenda_original": "This video from NASA’s Nancy Grace Roman Space Telescope shows its Coronagraph Instrument canceling out the light of Beta Carinae, a star visible to the naked eye from the Southern hemisphere. The team chose this star because its brightness speeds up the process of removing starlight and because it has no known planets to complicate this first test of a technique that ultimately will let Roman image planets and dusty disks around nearby stars.",
+    "legenda_pt": "Último quadro do mesmo vídeo da NASA: ao fim do processo, quase toda a luz de Beta Carinae foi suprimida e a mancha central praticamente desapareceu. A estrela foi escolhida por ser brilhante, o que acelera o trabalho, e por não ter planetas conhecidos que atrapalhassem este primeiro teste da técnica.",
+    "alt": "Quadro quadrado quase todo em azul-escuro uniforme, com apenas um vestígio circular muito tênue no centro.",
+    "credito": "Crédito: NASA, JPL, Caltech/IPAC, STScI; processamento: Garreth Ruane (JPL), Joon Seo (JPL), Robert Hurt (Caltech/IPAC) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Foto 4 (Ghostly galaxy Fornax A)",
+    "pagina": 1,
+    "legenda_original": "This image from NASA’s Nancy Grace Roman Space Telescope shows two galaxies about 65 million light-years away: the spiral galaxy NGC 1317, just left of center, and the lenticular galaxy NGC 1316, better known as Fornax A, in the middle. The haze of stars and concentric shells surrounding Fornax A signals a complicated merger history. Since Fornax A has interesting features across the electromagnetic spectrum, from a surplus of exploding stars called type Ia supernovae to radio lobes from its central black hole, it’s an excellent target for different missions to study in a variety of wavelengths. Roman’s broad view helps offer context by capturing the galaxy’s cosmic ecosystem: Roman captured the whole scene in a single frame in just 9 hours; other telescopes would need more than 100 images and over a month.",
+    "legenda_pt": "Trecho da imagem de duas galáxias a cerca de 65 milhões de anos-luz: a lenticular NGC 1316, mais conhecida como Fornax A, no meio, e a espiral NGC 1317, à esquerda. O halo de estrelas e as cascas concêntricas em volta de Fornax A contam uma história complicada de fusões; o Roman registrou a cena inteira num único campo em 9 horas, enquanto outros telescópios precisariam de mais de 100 imagens e de mais de um mês.",
+    "alt": "Grande galáxia oval esbranquiçada no centro, cercada por cascas e véus difusos de luz, com uma galáxia espiral menor à esquerda e estrelas com raios de difração nos cantos.",
+    "credito": "Crédito: NASA, STScI, Caltech/IPAC; processamento: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Foto 5 (Abell 3128 galaxy cluster)",
+    "pagina": 1,
+    "legenda_original": "This deep-field image from NASA’s Nancy Grace Roman Space Telescope centers on Abell 3128, a galaxy cluster with a few hundred members about 800 million light-years away. It’s the only one of Roman’s first images that includes spectra, patterns of light split by wavelength that reveal an object’s distance and composition. A handful of foreground stars in our own galaxy, marked by pointy diffraction spikes, sit in front of hundreds of thousands of galaxies. The spikes come from light interacting with the telescope’s primary mirror and the struts that support the telescope’s secondary mirror.",
+    "legenda_pt": "Trecho do campo profundo centrado em Abell 3128, aglomerado de algumas centenas de galáxias a cerca de 800 milhões de anos-luz; é a única das primeiras imagens do Roman que inclui também espectros, ausentes deste trecho. As poucas estrelas da Via Láctea em primeiro plano, diante de centenas de milhares de galáxias, se reconhecem pelos raios pontiagudos de difração.",
+    "alt": "Fundo negro salpicado de galáxias elípticas e espirais esbranquiçadas de vários tamanhos, com algumas estrelas azuladas e alaranjadas com raios em forma de estrela.",
+    "credito": "Crédito: NASA, Caltech/IPAC, STScI; processamento: Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Joseph DePasquale (STScI), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA Goddard) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Foto 6 (Milky Way core)",
+    "pagina": 1,
+    "legenda_original": "This mosaic from NASA’s Nancy Grace Roman Space Telescope contains 300 million stars. It stitches together 28 Roman fields of view to show the crowded core of the Milky Way. Roman will revisit part of this region repeatedly in its upcoming Galactic Bulge Time-Domain Survey, monitoring hundreds of millions of stars for telltale flickers that betray the presence of planets, distant stars, small icy objects in the outskirts of our solar system, isolated black holes, and more.",
+    "legenda_pt": "Trecho do mosaico do centro da Via Láctea, costurado com 28 campos de visão do Roman e que reúne 300 milhões de estrelas no total. Parte desta região será revisitada muitas vezes no levantamento do bojo galáctico (Galactic Bulge Time-Domain Survey), que vai vigiar centenas de milhões de estrelas em busca das pequenas variações de brilho que denunciam planetas, buracos negros isolados e outros objetos.",
+    "alt": "Mar de estrelas finíssimas em tons dourados e alaranjados, mais claro e azulado no alto, cortado por filamentos e manchas escuras de poeira.",
+    "credito": "Crédito: NASA, STScI, Caltech/IPAC; processamento: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Foto 7 (Orion Nebula)",
+    "pagina": 1,
+    "legenda_original": "This image of the Orion Nebula from NASA’s Nancy Grace Roman Space Telescope stitches together eight fields of view and shows a busy hub of star and planet formation. While it would have taken previous telescopes up to a few weeks to image this area in similar optical and infrared resolution and depth, Roman captured the images in just 10 hours.",
+    "legenda_pt": "Trecho da imagem da Nebulosa de Órion, montada com oito campos de visão do Roman, que mostra um centro movimentado de formação de estrelas e de planetas. O Roman fez as observações em 10 horas; telescópios anteriores levariam até algumas semanas para cobrir esta área com resolução e profundidade parecidas no visível e no infravermelho.",
+    "alt": "Nebulosa luminosa em azul no centro, envolta por nuvens avermelhadas e alaranjadas de gás e poeira, com estrelas espalhadas pelo campo escuro.",
+    "credito": "Crédito: NASA, STScI, Caltech/IPAC; processamento: Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA"
+  }
+]

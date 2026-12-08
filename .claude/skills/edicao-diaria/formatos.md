@@ -63,6 +63,7 @@ Os três primeiros campos são gravados por `tools/nova_edicao.py`. `titulo_capa
 | `arxiv` | montador | só o número (`2612.03616`) ou `""` |
 | `url_principal` | validador: obrigatório | página da fonte (sem artigo: o texto original) |
 | `url_astrobiology` | validador: obrigatório | post do Astrobiology.com que originou a pauta |
+| `titulo_astrobiology` | montador (opcional) | título do post do Astrobiology.com, quando difere de `titulo_original` (compilação ou texto republicado com outro título); vai na linha "Pauta" do rodapé |
 | `licenca` | validador: obrigatório | licença das figuras, redigida para o leitor |
 | `licenca_curta` | montador (recomendado) | até 80 caracteres |
 | `licenca_url` | montador | link da licença ou `""` |

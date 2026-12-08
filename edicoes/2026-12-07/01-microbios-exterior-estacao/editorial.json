@@ -1,0 +1,177 @@
+{
+  "cartola": "ESTAÇÃO ESPACIAL · MICROBIOLOGIA",
+  "titulo": "Astronautas passam cotonetes do lado de fora da Estação Espacial para saber se a nave solta micróbios",
+  "linha_fina": "Dados preliminares das amostras de 2025, mostrados num congresso, ligam o DNA achado no casco sobretudo à câmara de descompressão e aos trajes",
+  "chamada_redes": "🧫 Astronautas passaram cotonetes no lado de fora da Estação Espacial em 2025 e 2026.\n🚀 A NASA quer saber se a nave solta micróbios no espaço e até onde vão, de olho na Lua e em Marte.\n🔬 Dados preliminares ligam o DNA achado sobretudo à câmara de descompressão e aos trajes.\n#Astrobiologia #ProteçãoPlanetária #PlanetaryProtection #ISS #NASA",
+  "tags_blog": [
+    "ESTAÇÃO ESPACIAL INTERNACIONAL",
+    "ISS",
+    "NASA",
+    "ISS EXTERNAL MICROORGANISMS",
+    "PROTEÇÃO PLANETÁRIA",
+    "PLANETARY PROTECTION",
+    "ASTROBIOLOGIA",
+    "MICROBIOLOGIA ESPACIAL",
+    "MICRO-ORGANISMOS",
+    "MICRÓBIOS NO ESPAÇO",
+    "CAMINHADA ESPACIAL",
+    "ATIVIDADE EXTRAVEICULAR",
+    "BUTCH WILMORE",
+    "SUNI WILLIAMS",
+    "JESSICA MEIR",
+    "SOPHIE ADENOT",
+    "ESA",
+    "AARON REGBERG",
+    "CENTRO ESPACIAL JOHNSON",
+    "CÂMARA DE DESCOMPRESSÃO QUEST",
+    "LABORATÓRIO DESTINY",
+    "SUPORTE DE VIDA",
+    "SEQUENCIAMENTO DE DNA",
+    "MICROBIOMA",
+    "EXTREMÓFILOS",
+    "CONTAMINAÇÃO BIOLÓGICA",
+    "TRAJES ESPACIAIS",
+    "VIDA EM MARTE",
+    "EXPLORAÇÃO DE MARTE",
+    "PROGRAMA ARTEMIS"
+  ],
+  "estimativa_palavras": 6413,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Astronauts Conduct A Microbiology Swab Of The Space Station’s Exterior (Astrobiology.com, Keith Cowing, 7 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/07/astronauts-conduct-a-microbiology-swab-of-the-space-stations-exterior/",
+      "papel": "compilação que motivou a matéria: texto integral lido, citação sobre o processo em andamento e origem das figuras fig02 a fig06"
+    },
+    {
+      "titulo": "Astronauts Set to Swab the Exterior of Station for Microbial Life (NASA, Christine Giraldo, 21 de janeiro de 2025, atualizado em 28 de janeiro de 2025)",
+      "url": "https://www.nasa.gov/image-article/astronauts-set-to-swab-the-exterior-of-station-for-microbial-life/",
+      "papel": "fonte principal: texto institucional lido na íntegra, objetivos do experimento, citações da NASA e nota sobre a atualização a respeito da higienização"
+    },
+    {
+      "titulo": "Crew Ready for Thursday Spacewalk, Keeps Up Space Agriculture Research (blog da Estação Espacial Internacional, NASA, 29 de janeiro de 2025)",
+      "url": "https://www.nasa.gov/blogs/spacestation/2025/01/29/crew-ready-for-thursday-spacewalk-keeps-up-space-agriculture-research/",
+      "papel": "as duas tarefas principais da caminhada de 30 de janeiro de 2025 e o ensaio com o Canadarm2"
+    },
+    {
+      "titulo": "Spacewalkers Complete Radio Hardware Removal and Microbe Search (blog da Estação Espacial Internacional, NASA, 30 de janeiro de 2025)",
+      "url": "https://www.nasa.gov/blogs/spacestation/2025/01/30/spacewalkers-complete-radio-hardware-removal-and-microbe-search/",
+      "papel": "horário de término, número da caminhada, recorde de Suni Williams, módulos amostrados e altitude da estação"
+    },
+    {
+      "titulo": "Astronauts Relax After Spacewalk, Cosmonauts Work Physics and Exercise Research (blog da Estação Espacial Internacional, NASA, 31 de janeiro de 2025)",
+      "url": "https://www.nasa.gov/blogs/spacestation/2025/01/31/astronauts-relax-after-spacewalk-cosmonauts-work-physics-and-exercise-research/",
+      "papel": "duração de 5 horas e 26 minutos, tempos totais de Williams, Wilmore e Peggy Whitson, apoio de Hague e Pettit"
+    },
+    {
+      "titulo": "Out of This World Discoveries: Space Station Research in 2025 (NASA, Christine E. Giraldo, 16 de janeiro de 2026)",
+      "url": "https://www.nasa.gov/missions/station/iss-research/out-of-this-world-discoveries-space-station-research-in-2025/",
+      "papel": "coleta feita por Wilmore, extração e sequenciamento de DNA, nova rodada anunciada, números da estação em 2025 e origem da figura fig01"
+    },
+    {
+      "titulo": "Ahead of Crew Return, NASA’s Crew-9 Concludes Science Mission (NASA, março de 2025)",
+      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-spacex-crew-9-scientific-mission-on-space-station-concludes/",
+      "papel": "atribuição da coleta a Butch Wilmore"
+    },
+    {
+      "titulo": "Spacewalk Research and Technology (NASA, Melissa L. Gaskill, 15 de maio de 2025)",
+      "url": "https://www.nasa.gov/missions/station/iss-research/spacewalk-research-and-technology/",
+      "papel": "traje como nave individual e resfriamento por sublimação; registra por engano a data de 20 de janeiro de 2025"
+    },
+    {
+      "titulo": "Expedition 75 is Go for Tuesday’s Navigation and Science Maintenance Spacewalk (blog da Estação Espacial Internacional, NASA, 31 de agosto de 2026)",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/08/31/expedition-75-is-go-for-tuesdays-navigation-and-science-maintenance-spacewalk/",
+      "papel": "plano da caminhada de 1º de setembro de 2026: horário, duração prevista, tarefas e equipe de apoio"
+    },
+    {
+      "titulo": "ESA, NASA Astronauts Complete Navigation and Science Spacewalk Outside Station (blog da Estação Espacial Internacional, NASA, Mark A. Garcia, 1º de setembro de 2026)",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/09/01/esa-nasa-astronauts-complete-navigation-and-science-spacewalk-outside-station/",
+      "papel": "segunda coleta, duração, tarefas, problema no traje de Sophie Adenot, contagens de caminhadas e origem da figura fig07"
+    },
+    {
+      "titulo": "Houston We Have a Podcast, episódio 287: Science in a Spacesuit (NASA, gravado em 16 de fevereiro de 2023 e publicado em 5 de maio de 2023)",
+      "url": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/ep-287-science-in-a-spacesuit/",
+      "papel": "transcrição lida: explicações de Aaron Regberg sobre objetivos, estojo, filtro, locais de coleta, controles, congelamento, sequenciamento e proteção planetária"
+    },
+    {
+      "titulo": "Astronauts Swab The Space Station’s Exterior For Microbes (Update) (Astrobiology.com, 30 de janeiro de 2025)",
+      "url": "https://astrobiology.com/2025/01/30/astronauts-will-swab-the-space-stations-exterior-for-microbes/",
+      "papel": "versão anterior do texto da NASA, atribuição da coleta a Williams no dia e legendas da NASA sobre os oito recipientes e a demonstração do estojo"
+    },
+    {
+      "titulo": "Astronauts Will Swab The Outside Of The Space Station To See If Microbes Are Present (Astrobiology.com, 9 de outubro de 2023)",
+      "url": "https://astrobiology.com/2023/10/09/astronauts-will-swab-the-outside-of-the-space-station-see-if-microbes-are-present/",
+      "papel": "plano da primeira tentativa de coleta, com Loral O’Hara e Andreas Mogensen"
+    },
+    {
+      "titulo": "ISS Daily Summary Report – 10/10/2023 (NASA)",
+      "url": "https://www.nasa.gov/blogs/stationreport/2023/10/10/iss-daily-summary-report-10-10-2023/",
+      "papel": "identificação do vazamento no radiador reserva do Nauka"
+    },
+    {
+      "titulo": "Spacewalks Rescheduled as NASA Reviews Leak Data (blog da Estação Espacial Internacional, NASA, 12 de outubro de 2023)",
+      "url": "https://www.nasa.gov/blogs/spacestation/2023/10/12/spacewalks-rescheduled-as-nasa-reviews-leak-data/",
+      "papel": "remarcação da caminhada e data do vazamento"
+    },
+    {
+      "titulo": "ISS Daily Summary Report – 10/16/2023 (NASA)",
+      "url": "https://www.nasa.gov/blogs/stationreport/2023/10/16/iss-daily-summary-report-10-16-2023/",
+      "papel": "novo adiamento por preocupações com contaminação"
+    },
+    {
+      "titulo": "Spacewalk Dates Adjusted; Cargo Operations Begin the Crew’s Week (blog da Estação Espacial Internacional, NASA, 16 de outubro de 2023)",
+      "url": "https://www.nasa.gov/blogs/spacestation/2023/10/16/spacewalk-dates-adjusted-cargo-operations-begin-the-crews-week/",
+      "papel": "adiamento para o fim de 2023 e informação de que o líquido não era tóxico"
+    },
+    {
+      "titulo": "NASA to Discuss Upcoming Spacewalks for Station Repairs, Upgrades (NASA, 7 de junho de 2024, atualizado em 10 de junho de 2024)",
+      "url": "https://www.nasa.gov/news-release/nasa-to-discuss-upcoming-spacewalks-for-station-repairs-upgrades/",
+      "papel": "plano de coleta com Tracy C. Dyson e Matt Dominick"
+    },
+    {
+      "titulo": "NASA Updates Coverage for US Spacewalks 90, 91 Outside Space Station (NASA, 18 de junho de 2024)",
+      "url": "https://www.nasa.gov/news-release/nasa-updates-coverage-for-us-spacewalks-90-91-outside-space-station/",
+      "papel": "caminhada de 13 de junho de 2024 suspensa por desconforto com o traje e nova equipe"
+    },
+    {
+      "titulo": "U.S. Spacewalk Update e Spacewalk Cancelled Due to Spacesuit Cooling Unit Water Leak (blog da Estação Espacial Internacional, NASA, 24 de junho de 2024)",
+      "url": "https://www.nasa.gov/blogs/spacestation/2024/06/24/u-s-spacewalk-update/",
+      "papel": "caminhada de 31 minutos encerrada por vazamento de água no traje, sem coleta"
+    },
+    {
+      "titulo": "Monitoring Microorganisms (NASA, John Love, 18 de janeiro de 2024)",
+      "url": "https://www.nasa.gov/missions/station/iss-research/monitoring-microorganisms/",
+      "papel": "Microbial Tracking-2, BioRisk-MSV, TEST, efeitos da microgravidade e descrição do experimento"
+    },
+    {
+      "titulo": "Station Science 101: Microbiology (NASA, 18 de outubro de 2023)",
+      "url": "https://www.nasa.gov/science-research/microbiology-101-where-people-go-microbes-follow/",
+      "papel": "falas de Sarah Wallace, origem dos micróbios a bordo, miniPCR, Genes in Space 3, quarentena e dilema da vida em outro planeta"
+    },
+    {
+      "titulo": "Our Relationship to Microbes on the International Space Station (NASA, 2022)",
+      "url": "https://www.nasa.gov/missions/station/iss-research/our-relationship-to-microbes-on-the-international-space-station/",
+      "papel": "primeiro sequenciamento de DNA no espaço, por Kate Rubins, com o MinION"
+    },
+    {
+      "titulo": "NASA’s SpaceX Crew-7 to Conduct Scientific Studies on Space Station (NASA, 25 de julho de 2023)",
+      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-spacex-crew-7-to-conduct-scientific-studies-on-space-station/",
+      "papel": "plano de recriar ambientes da Lua e de Marte em laboratório"
+    },
+    {
+      "titulo": "Kawaguchi et al. (2020), Frontiers in Microbiology (experimento Tanpopo)",
+      "url": "https://doi.org/10.3389/fmicb.2020.02050",
+      "papel": "contexto: sobrevivência de Deinococcus radiodurans por três anos no exterior da estação; artigo não lido para esta matéria"
+    },
+    {
+      "titulo": "Sender, Fuchs e Milo (2016), PLoS Biology",
+      "url": "https://doi.org/10.1371/journal.pbio.1002533",
+      "papel": "contexto: estimativa da proporção entre células bacterianas e humanas no corpo; artigo não lido para esta matéria"
+    },
+    {
+      "titulo": "Does the International Space Station Leak DNA? Preliminary Results from the ISS External Microorganisms Payload (Aaron B. Regberg e colegas, apresentação na Astrobiology Science Conference, AbSciCon, Madison, 21 de maio de 2026; registro NTRS 20260004204)",
+      "url": "https://ntrs.nasa.gov/citations/20260004204",
+      "papel": "registro, resumo e os 21 slides lidos na íntegra: pontos amostrados em janeiro de 2025, resultados preliminares do sequenciamento (DNA de bactérias, arqueias, fungos e vírus nas sete amostras), interpretação e ressalvas da equipe e planos para a segunda coleta; apresentação de congresso, sem revisão por pares"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "cartola": "EXOPLANETAS · GAIA",
+  "titulo": "Gaia mede o bamboleio de 150 mil estrelas, e cerca de 1% das órbitas é compatível com planetas gigantes",
+  "linha_fina": "Artigo aceito pela Astronomy & Astrophysics mostra como 66 meses de medidas renderam 1.293 candidatos e admite que filtros descartaram órbitas reais",
+  "chamada_redes": "🔭 O satélite Gaia, da ESA, mediu o bamboleio de mais de 150 mil estrelas, a maioria delas em sistemas binários.\n🪐 Cerca de 1% dessas órbitas é compatível com planetas gigantes, entre elas a de Beta Pictoris c.\n📄 Artigo aceito pela Astronomy & Astrophysics expõe também os próprios tropeços.\n#Gaia #Exoplanetas #Astrometria #Exoplanets #ESA",
+  "tags_blog": [
+    "GAIA",
+    "GAIA DR4",
+    "GAIA DR3",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "DPAC",
+    "ASTROMETRIA",
+    "ÓRBITAS ASTROMÉTRICAS",
+    "EXOPLANETAS",
+    "EXOPLANETS",
+    "PLANETAS GIGANTES",
+    "GIGANTES TEMPERADOS",
+    "FUNÇÃO DE MASSA",
+    "ANÃS MARRONS",
+    "ESTRELAS BINÁRIAS",
+    "SISTEMAS TRIPLOS",
+    "PLANETAS CIRCUMBINÁRIOS",
+    "BETA PICTORIS",
+    "BETA PICTORIS C",
+    "PDS 70",
+    "GAIA-4 B",
+    "HIP 66074",
+    "VELOCIDADE RADIAL",
+    "PARALAXE",
+    "PERIODOGRAMA",
+    "CRITÉRIO DE INFORMAÇÃO BAYESIANO",
+    "NASA EXOPLANET ARCHIVE",
+    "JOHANNES SAHLMANN",
+    "DESCOBERTA DE EXOPLANETAS",
+    "HIPPARCOS"
+  ],
+  "estimativa_palavras": 6402,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Gaia Data Release 4: Astrometric orbit determination for exoplanet discovery (Sahlmann et al., arXiv:2612.02820v1, aceito na Astronomy & Astrophysics)",
+      "url": "https://arxiv.org/abs/2612.02820",
+      "papel": "fonte principal: texto integral lido para a reportagem, registro do arXiv com estágio de publicação e licença CC BY 4.0, origem das 19 figuras"
+    },
+    {
+      "titulo": "Gaia Data Release 4: Astrometric Orbit Determination For Exoplanet Discovery (Astrobiology.com, 7 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/07/gaia-data-release-4-astrometric-orbit-determination-for-exoplanet-discovery/",
+      "papel": "postagem que motivou a matéria nesta edição; reproduz o resumo do artigo"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "titulo_original": "Earth's Detectability with the Gravitational Microlensing Technique Based on the Gaia DR3 Catalogue",
+  "autores": [
+    "T. Chulikorn",
+    "S. Awiphan",
+    "N. A-thano",
+    "O. Tasuya",
+    "S. Suphapolthaworn",
+    "E. Kerins"
+  ],
+  "instituicoes": [
+    "National Astronomical Research Institute of Thailand (NARIT), Chiang Mai, Tailândia",
+    "Programa de mestrado em Astronomia, Departamento de Física e Materiais, Faculdade de Ciências, Universidade de Chiang Mai, Tailândia",
+    "Departamento de Cosmociências, Escola de Pós-Graduação em Ciências, Universidade de Hokkaido, Sapporo, Japão",
+    "Jodrell Bank Centre for Astrophysics, Departamento de Física e Astronomia, Universidade de Manchester, Reino Unido"
+  ],
+  "veiculo": "Monthly Notices of the Royal Astronomical Society (aceito para publicação, segundo o registro do arXiv, campo Comments: “Accepted by MNRAS”; ainda sem volume, páginas nem DOI da revista; versão disponível: arXiv:2612.03354v1 [astro-ph.EP], enviada em 2 de dezembro de 2026)",
+  "veiculo_curto": "MNRAS (aceito) · arXiv",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "",
+  "doi_arxiv": "10.48550/arXiv.2612.03354",
+  "arxiv": "2612.03354",
+  "url_principal": "https://arxiv.org/abs/2612.03354",
+  "url_astrobiology": "https://astrobiology.com/2026/12/07/earths-detectability-with-the-gravitational-microlensing-technique-based-on-the-gaia-dr3-catalogue/",
+  "licenca": "Licença não exclusiva de distribuição do arXiv 1.0, direitos reservados aos autores (não é licença aberta nem Creative Commons); figuras reproduzidas para fins jornalísticos",
+  "licenca_curta": "licença não exclusiva do arXiv; direitos reservados aos autores",
+  "licenca_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "citacao_completa": "Chulikorn, T., Awiphan, S., A-thano, N., Tasuya, O., Suphapolthaworn, S., & Kerins, E. (2026). Earth's Detectability with the Gravitational Microlensing Technique Based on the Gaia DR3 Catalogue. Monthly Notices of the Royal Astronomical Society (aceito para publicação). arXiv:2612.03354. https://doi.org/10.48550/arXiv.2612.03354",
+  "n_paginas": 13,
+  "n_figuras": 9
+}

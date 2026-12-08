@@ -1,0 +1,62 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "Figure 1",
+  "pagina": 4,
+  "legenda_original": "FIG. 1: The journey from Little Red Dots to living worlds. LRDs are detected from z ≈ 12, 0.37 Gyr after the Big Bang, and the JWST sample used here spans z ≈ 2.5–12 (0.4–2.7 Gyr); eight stages are ordered by cosmic time (top), and each card shows what happens and the median number that survives per LRD episode. Molecules made in an LRD are chemically short-lived outside dense ices; they reach planets in gas that forms stars during the LRD phase, in gas mixed in or thrown out by mergers, in gas returned by outflows, and on dust grains. The bars at the bottom show how the number of temperate rocky planets formed from LRD gas falls at each subsequent step; the last bar is the number around stars still shining today in a Milky-Way-mass galaxy, per unit abiogenesis probability pabi.",
+  "legenda_pt": "A cadeia completa do cálculo, em ordem de tempo cósmico. Cada um dos oito cartões descreve uma etapa (nascimento das moléculas, inventário de vida curta, planetas formados do gás, sobrevivência ao berço hostil, suprimento contínuo, química, vida e Via Láctea atual) e traz, em azul, quanto resta por episódio de pequeno ponto vermelho, de 9 × 10⁵⁴ moléculas a 300 mil planetas temperados e 2,2 × pabi mundos com vida (pabi é a probabilidade, nunca medida, de a vida surgir). As barras, em escala logarítmica, acompanham a queda dos candidatos; a última, 0,67 × pabi, vale para uma galáxia como a nossa hoje.",
+  "alt": "Diagrama com oito cartões cinza-claro lado a lado sob uma seta do tempo, cada um com um ícone colorido (galáxia avermelhada, setas, órbita, planeta entre estrelas vermelhas, setas verdes sobre um planeta, cadeia de bolinhas, planeta verde, espiral azul) e números em azul; embaixo, um gráfico de barras azuis que diminuem da esquerda para a direita.",
+  "credito": "Crédito: Wang, Ruffini e Sonnino (2026), Astronomy Reports (aceito), arXiv:2611.41482 · CC BY 4.0"
+ },
+ {
+  "id": "fig02",
+  "arquivo": "imagens/fig02.png",
+  "rotulo_original": "Figure 2",
+  "pagina": 12,
+  "legenda_original": "FIG. 2: A short-lived inventory. (A) Fraction of prebiotic organics still intact after they leave sheltered dense gas: 1, unshielded gas (UV photodissociation, ∼ 20 yr); 2, shielded gas (cosmic rays, ∼ 0.1 Myr); 3, ices in dense clouds (30–70 Myr, band). The strip above marks the timescales of the processes that move LRD gas: 4, destruction of carrier clouds in winds; 5, star formation during the LRD phase; 6, merger coalescence; 7, outflow recycling. (B) Distribution over Monte Carlo draws of the median dose ratio D (Equation 3) for the z = 7.0–7.5 bin: 1, planets formed from LRD gas (the median planet reaches D ≥ 1 in 6% of draws); 2, after merger mixing (4%); 3, organics recycled through outflows (none). The dashed line marks D = 1, a sustained supply.",
+  "legenda_pt": "À esquerda, a fração de moléculas orgânicas que segue intacta depois de deixar o gás denso e protegido, ao longo do tempo, em eixos logarítmicos. Expostas ao ultravioleta, somem em cerca de 20 anos (curva pontilhada); sob raios cósmicos, em uns 100 mil anos (tracejada); presas no gelo, duram de 30 a 70 milhões de anos (linha cheia). As barras no alto marcam a duração dos processos que transportam o gás. À direita, a distribuição, entre os sorteios, da dose de matéria-prima que chega a um planeta típico em relação à necessária (a linha tracejada marca 1). A dos planetas formados do gás do próprio objeto (azul) e após fusões (laranja) fica quase sempre abaixo de 1, e a reciclada pelos ventos (verde), cerca de cem milhões de vezes abaixo.",
+  "alt": "Dois gráficos lado a lado: à esquerda, três curvas (pontilhada vermelha, tracejada laranja e azul cheia com faixa clara) que despencam em pontos diferentes do eixo horizontal, com quatro barrinhas coloridas numeradas no alto; à direita, três histogramas em forma de sino, um verde à esquerda e dois sobrepostos, azul e laranja, à direita, junto a uma linha vertical tracejada.",
+  "credito": "Crédito: Wang, Ruffini e Sonnino (2026), Astronomy Reports (aceito), arXiv:2611.41482 · CC BY 4.0"
+ },
+ {
+  "id": "fig03",
+  "arquivo": "imagens/fig03.png",
+  "rotulo_original": "Figure 3",
+  "pagina": 16,
+  "legenda_original": "FIG. 3: Living worlds across cosmic time, in a comoving volume equal to the observable Universe. Curves are medians and bands the 16th–84th percentiles. (A) Planets per bin of formation redshift, ∆z = 0.5: 1, temperate rocky planets formed from LRD gas; 2, those that stay habitable for more than a gigayear; 3, those born able to sustain LRD-fed life, per unit pabi. (B) Cumulative number per unit pabi above redshift z: 1, planets born able to sustain LRD-fed life, by formation redshift (median); 2, those on which life has already emerged, a time tabi = 0.1–1 Gyr (log-uniform) after formation; 3 and 4, the same for a subsurface biosphere and for endogenous chemistry alone. The top axes give the cosmic age.",
+  "legenda_pt": "Mundos formados ao longo do tempo cósmico, no volume do Universo observável. À esquerda, quantos planetas surgem em cada intervalo de desvio para o vermelho, o redshift (idade do Universo no eixo de cima): rochosos temperados nascidos do gás dos pequenos pontos vermelhos (tracejada), os que seguem habitáveis por mais de um bilhão de anos (pontilhada) e os capazes de sustentar vida, por unidade de pabi (linha cheia); as faixas mostram a incerteza. À direita, a contagem acumulada de planetas aptos, dos que já teriam vida e de duas variantes otimistas. A maioria nasce entre 0,7 e 1,3 bilhão de anos após o Big Bang.",
+  "alt": "Dois gráficos de linhas com eixos verticais logarítmicos: à esquerda, três curvas em tons de azul, com faixas sombreadas, que sobem, oscilam e descem ao longo do eixo horizontal; à direita, quatro curvas (azul-escura com faixa, azul tracejada e duas cinza) que caem em direção à direita.",
+  "credito": "Crédito: Wang, Ruffini e Sonnino (2026), Astronomy Reports (aceito), arXiv:2611.41482 · CC BY 4.0"
+ },
+ {
+  "id": "fig04",
+  "arquivo": "imagens/fig04.png",
+  "rotulo_original": "Figure 4",
+  "pagina": 20,
+  "legenda_original": "FIG. 4: The Milky Way today. (A) Expected number N(< r) of LRD-fed living worlds around stars still shining within a distance r of the Sun: 1, pabi = 1 (the band spans the 16th–84th percentiles and the two density profiles of the Galaxy's oldest stars); 2, pabi = 0.1; 3, pabi = 10⁻³. Vertical lines mark the reach of searches: 4, JWST spectra of rocky planets (≲ 15 pc); 5, HWO targets (25 pc); 6, radio SETI limits (50 pc); 7, the Galactic Centre (8.2 kpc). The dashed line marks one expected world. (B) Probability of at least one LRD-fed living world as a function of pabi: 1, anywhere in the Milky Way; 2, within 50 pc; 3, within 25 pc of the Sun.",
+  "legenda_pt": "A Via Láctea atual segundo o modelo. À esquerda, o número esperado de mundos com vida alimentada pelos pequenos pontos vermelhos até certa distância do Sol (em parsecs, pc, com eixos logarítmicos), para pabi igual a 1 (linha cheia, com faixa de incerteza), 0,1 e 0,001. As linhas verticais marcam o alcance das buscas: espectros do James Webb (15 pc), alvos do futuro telescópio HWO (25 pc), limites do SETI em rádio (50 pc) e o Centro Galáctico; a horizontal tracejada indica um mundo. À direita, a chance de haver pelo menos um na Galáxia inteira, a menos de 50 pc e a menos de 25 pc do Sol.",
+  "alt": "Dois gráficos com eixos logarítmicos: à esquerda, três curvas azuis que sobem em diagonal e se achatam no fim, cruzadas por linhas verticais cinza numeradas e por uma linha horizontal tracejada; à direita, três retas inclinadas (azul cheia, verde tracejada e laranja pontilhada) com faixas coloridas em volta.",
+  "credito": "Crédito: Wang, Ruffini e Sonnino (2026), Astronomy Reports (aceito), arXiv:2611.41482 · CC BY 4.0"
+ },
+ {
+  "id": "fig05",
+  "arquivo": "imagens/fig05.png",
+  "rotulo_original": "Figure 5",
+  "pagina": 25,
+  "legenda_original": "FIG. 5: Birth. (A) UV luminosity function of the 341 LRDs used here, from our coherent 1/Va weights (filled symbols), in two redshift bins: circles, 4.5 < z < 6.5; triangles, 6.5 < z < 8.5. Open symbols are the values published by Kocevski et al. [10]. (B) Comoving number density of LRDs in bins of ∆z = 0.5 with Poisson errors; gray bars are the integrated luminosity function of Kocevski et al. [10]. (C) Mass density of prebiotic organics in LRD host gas. In (C) the solid curve is the median and the dark and light bands the 16th–84th and 5th–95th percentiles.",
+  "legenda_pt": "Os 341 pequenos pontos vermelhos da amostra. À esquerda, quantos existem por volume em cada faixa de brilho ultravioleta, com a reconstrução dos autores (símbolos cheios) ao lado dos valores publicados pela equipe do catálogo (vazios), em dois intervalos de redshift. No meio, a densidade desses objetos ao longo do redshift, com pico entre z ≈ 4,5 e 7,5. À direita, a massa de moléculas orgânicas prebióticas no gás deles por gigaparsec cúbico, com faixas de incerteza. Os eixos superiores dão a idade do Universo.",
+  "alt": "Três gráficos lado a lado: à esquerda, círculos azuis e triângulos laranja, cheios e vazios, com barras de erro, descendo para a direita; no meio, pontos azuis ligados por uma linha que sobe até um pico e cai, com duas barras cinza horizontais no alto; à direita, uma curva verde com faixas verdes claras e escuras.",
+  "credito": "Crédito: Wang, Ruffini e Sonnino (2026), Astronomy Reports (aceito), arXiv:2611.41482 · CC BY 4.0"
+ },
+ {
+  "id": "fig06",
+  "arquivo": "imagens/fig06.png",
+  "rotulo_original": "Figure 6",
+  "pagina": 30,
+  "legenda_original": "FIG. 6: What controls the count. Rank correlation of each sampled parameter with the total number of LRD-fed living worlds; the twelve most influential parameters are shown.",
+  "legenda_pt": "As hipóteses que mais pesam no resultado. Cada barra mede a correlação entre um dos doze parâmetros sorteados mais influentes e o número final de mundos com vida: azul quando valores maiores aumentam a contagem, laranja quando a reduzem. Lideram a metalicidade do gás dos pequenos pontos vermelhos (+0,57), a quantidade mínima de matéria-prima que um planeta precisa receber (−0,45) e a fração de planetas que escapa da esterilização (+0,43). Os parâmetros de ventos e fusões, fora do gráfico, quase não influem.",
+  "alt": "Gráfico de barras horizontais com doze linhas rotuladas por símbolos matemáticos; nove barras azuis apontam para a direita e três barras laranja para a esquerda, cada uma com seu valor numérico ao lado.",
+  "credito": "Crédito: Wang, Ruffini e Sonnino (2026), Astronomy Reports (aceito), arXiv:2611.41482 · CC BY 4.0"
+ }
+]

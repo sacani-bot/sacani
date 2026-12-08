@@ -1,0 +1,57 @@
+{
+  "cartola": "ASTROBIOLOGIA · JAMES WEBB",
+  "titulo": "Modelo segue moléculas dos pequenos pontos vermelhos do James Webb até planetas e estima quantos teriam vida",
+  "linha_fina": "Estudo aceito na Astronomy Reports prevê, na mediana, menos de um mundo assim na Via Láctea, longe do Sol, e depende de uma probabilidade nunca medida",
+  "chamada_redes": "🔴 Segundo uma hipótese, os pequenos pontos vermelhos do James Webb fabricaram as primeiras moléculas prebióticas do Universo.\n🧮 Estudo aceito na Astronomy Reports seguiu essas moléculas até planetas e estimou menos de um mundo vivo desse tipo na Via Láctea, longe do Sol.\n#Astrobiologia #JamesWebb #LittleRedDots #Astrobiology #ViaLáctea",
+  "tags_blog": [
+    "PEQUENOS PONTOS VERMELHOS",
+    "LITTLE RED DOTS",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "ASTROBIOLOGIA",
+    "MOLÉCULAS PREBIÓTICAS",
+    "QUÍMICA PREBIÓTICA",
+    "ORIGEM DA VIDA",
+    "ABIOGÊNESE",
+    "MOLÉCULAS ORGÂNICAS COMPLEXAS",
+    "BURACOS NEGROS",
+    "UNIVERSO PRIMITIVO",
+    "DESVIO PARA O VERMELHO",
+    "VIA LÁCTEA",
+    "ZONA MOLECULAR CENTRAL",
+    "CENTRO GALÁCTICO",
+    "ZONA HABITÁVEL",
+    "ANÃS VERMELHAS",
+    "PLANETAS ROCHOSOS",
+    "METALICIDADE",
+    "FÓSFORO",
+    "MÉTODO DE MONTE CARLO",
+    "EQUAÇÃO DE DRAKE",
+    "BIOASSINATURAS",
+    "TECNOASSINATURAS",
+    "HABITABLE WORLDS OBSERVATORY",
+    "ALMA",
+    "RYUGU",
+    "BENNU",
+    "REMO RUFFINI",
+    "ASTRONOMY REPORTS"
+  ],
+  "estimativa_palavras": 6503,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Wang, Y.; Ruffini, R.; Sonnino, G. (2026). From Little Red Dots to Living Worlds: Following the First Prebiotic Molecules Through Cosmic Time. Astronomy Reports (aceito para publicação), arXiv:2611.41482",
+      "url": "https://arxiv.org/abs/2611.41482",
+      "papel": "texto integral lido para a reportagem e origem das figuras"
+    },
+    {
+      "titulo": "Astrobiology.com (7 de dezembro de 2026). From Little Red Dots to Living Worlds: Following the First Prebiotic Molecules Through Cosmic Time",
+      "url": "https://astrobiology.com/2026/12/07/from-little-red-dots-to-living-worlds-following-the-first-prebiotic-molecules-through-cosmic-time/",
+      "papel": "post que originou a pauta; onde o resumo difere do artigo (idade em z ≈ 12 e expoentes), a reportagem segue o PDF"
+    },
+    {
+      "titulo": "NASA, comunicado RELEASE 26-071 (30 de agosto de 2026), sobre o lançamento do telescópio espacial Nancy Grace Roman",
+      "url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/",
+      "papel": "contexto: data de lançamento do telescópio Roman"
+    }
+  ]
+}

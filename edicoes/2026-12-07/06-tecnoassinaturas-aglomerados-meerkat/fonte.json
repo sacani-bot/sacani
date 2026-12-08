@@ -1,0 +1,41 @@
+{
+  "titulo_original": "The First Large-scale Search for Technosignatures in Galaxy Clusters with MeerKAT",
+  "autores": [
+    "Yuri Uno",
+    "Daniel Czech",
+    "Chenoa D. Tremblay",
+    "Tetsuya Hashimoto",
+    "James O. Chibueze",
+    "I-Non Chiu",
+    "Tomotsugu Goto",
+    "Terry Long Phan"
+  ],
+  "instituicoes": [
+    "Department of Physics, National Cheng Kung University (Tainan, Taiwan)",
+    "Department of Physics, National Chung Hsing University (Taichung, Taiwan)",
+    "Breakthrough Listen, Department of Physics, University of Oxford (Oxford, Reino Unido)",
+    "SETI Institute (Mountain View, Califórnia, EUA)",
+    "Berkeley SETI Research Center, University of California, Berkeley (EUA)",
+    "Department of Physics and Astronomy, University of New Mexico (Albuquerque, EUA)",
+    "National Radio Astronomy Observatory (Socorro, Novo México, EUA)",
+    "UNISA Centre for Astrophysics and Space Sciences (UCASS), University of South Africa (Roodepoort, África do Sul)",
+    "Centre for Space Research, North-West University (Potchefstroom, África do Sul)",
+    "Department of Physics and Astronomy, University of Nigeria (Nsukka, Nigéria)",
+    "Department of Physics e Institute of Astronomy, National Tsing Hua University (Hsinchu, Taiwan)"
+  ],
+  "veiculo": "The Astronomical Journal (aceito para publicação, segundo o registro do arXiv, que já liga o DOI da revista 10.3847/1538-3881/aeaa4c); texto lido: preprint arXiv:2612.01554v1 [astro-ph.GA], enviado em 1 de dezembro de 2026",
+  "veiculo_curto": "The Astronomical Journal (aceito)",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.3847/1538-3881/aeaa4c",
+  "doi_arxiv": "10.48550/arXiv.2612.01554",
+  "arxiv": "2612.01554",
+  "url_principal": "https://arxiv.org/abs/2612.01554",
+  "url_astrobiology": "https://astrobiology.com/2026/12/07/the-first-large-scale-search-for-technosignatures-in-galaxy-clusters-with-meerkat/",
+  "licenca": "Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), licença da versão depositada no arXiv, da qual foram extraídas as figuras",
+  "licenca_curta": "CC BY 4.0 (versão do arXiv)",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Uno, Y., Czech, D., Tremblay, C. D., Hashimoto, T., Chibueze, J. O., Chiu, I.-N., Goto, T., & Phan, T. L. (2026). The First Large-scale Search for Technosignatures in Galaxy Clusters with MeerKAT. The Astronomical Journal (aceito para publicação). https://doi.org/10.3847/1538-3881/aeaa4c. Preprint: arXiv:2612.01554 [astro-ph.GA], https://doi.org/10.48550/arXiv.2612.01554",
+  "n_paginas": 23,
+  "n_figuras": 8
+}

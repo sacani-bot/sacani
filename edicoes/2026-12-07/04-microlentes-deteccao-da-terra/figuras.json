@@ -1,0 +1,92 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "Figure 1",
+  "pagina": 3,
+  "legenda_original": "Figure 1. A 6×6×0.8 kpc³ volume centred on the Sun, located at (X, Y, Z) = (0, 0, 0). The X-axis points toward the Galactic Centre, the Y-axis follows the direction of Galactic rotation, and the Z-axis points toward the North Galactic Pole.",
+  "legenda_pt": "Esquema do trecho da Via Láctea coberto pelo mapa tridimensional de poeira interestelar usado no estudo: uma caixa de 6 por 6 quiloparsecs de lado e 0,8 quiloparsec de altura, com o Sol no centro. No sistema de eixos adotado, X aponta para o centro da Galáxia, Y segue o sentido da rotação galáctica e Z aponta para o polo norte galáctico. Para estrelas fora dessa caixa, os autores prolongam a extinção com o valor da última célula disponível.",
+  "alt": "Desenho em perspectiva de uma caixa achatada, com arestas pretas e linhas tracejadas cinza, um círculo preto rotulado Sun no centro e as cotas 6 kpc, 6 kpc e 0.8 kpc.",
+  "credito": "Crédito: Chulikorn et al. (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.03354 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig02",
+  "arquivo": "imagens/fig02.png",
+  "rotulo_original": "Figure 2",
+  "pagina": 6,
+  "legenda_original": "Figure 2. Microlensing probability, average caustic crossing time and Earth discovery rate maps for limiting G-band magnitudes of G ≤ 15.0 to 20.0. The maps exhibit a similar overall pattern across different magnitude limits, while revealing distinct structures as fainter stellar populations are included. The highest event rate regions are concentrated toward dense stellar regions, particularly the Galactic bulge, the Magellanic Clouds, and their antipodal regions.",
+  "legenda_pt": "Dezoito mapas de todo o céu em coordenadas equatoriais (ascensão reta no eixo horizontal, declinação no vertical), em seis linhas, uma para cada limite de brilho, de G ≤ 15 a G ≤ 20, e três colunas: a probabilidade de microlente, o tempo médio de travessia da cáustica, em anos, e a taxa de descoberta da Terra, em eventos por ano por grau quadrado. Tons mais escuros indicam valores maiores. Conforme estrelas mais fracas entram na conta, a faixa da Via Láctea, o bojo galáctico e as Nuvens de Magalhães ganham destaque.",
+  "alt": "Grade de dezoito mapas retangulares do céu em tons de azul sobre fundo claro, em seis linhas e três colunas, com uma faixa escura em forma de arco atravessando cada mapa e três barras de cores horizontais na base.",
+  "credito": "Crédito: Chulikorn et al. (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.03354 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig03",
+  "arquivo": "imagens/fig03.png",
+  "rotulo_original": "Figure 3",
+  "pagina": 7,
+  "legenda_original": "Figure 3. Distribution of the optical depth as a function of observer distance from Earth for different G-magnitude limits, shown as histograms with 0.1-kpc bins. The eight panels show four selected regions in the left column and their antipodal directions in the right column: the Galactic Centre, LMC, SMC, and one reference region. The reference region represents a region with low variation in probability. The same colour scheme is used for each magnitude limit across all panels.",
+  "legenda_pt": "Distribuição da profundidade óptica, a medida da chance de microlente, conforme a distância entre o observador hipotético e a Terra, em fatias de 0,1 quiloparsec. Cada cor corresponde a um limite de brilho, do roxo (G ≤ 15) ao verde-amarelado (G ≤ 20). À esquerda ficam quatro direções: bojo galáctico, Grande e Pequena Nuvem de Magalhães e uma região de referência; à direita, as direções opostas no céu. Só o bojo exibe um segundo pico, entre 6 e 7 quiloparsecs; a linha tracejada vermelha marca 8 quiloparsecs.",
+  "alt": "Oito gráficos de linhas em duas colunas, com eixo vertical logarítmico, feixes de curvas que vão do roxo ao verde-amarelado, uma legenda de cores e uma linha vertical tracejada vermelha no primeiro painel.",
+  "credito": "Crédito: Chulikorn et al. (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.03354 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig04",
+  "arquivo": "imagens/fig04.png",
+  "rotulo_original": "Figure 4",
+  "pagina": 8,
+  "legenda_original": "Figure 4. Ratio of the total event rates for the G ≤ 20.0 and G ≤ 15.0 samples. The highest ratios are found toward the LMC and SMC, reaching values of approximately 10⁴, indicating that the event rate for the G ≤ 20.0 sample is about 10⁴ times higher than that for the G ≤ 15.0 sample in these regions.",
+  "legenda_pt": "Mapa de todo o céu que divide a taxa de eventos calculada com estrelas até G = 20 pela taxa obtida só com as estrelas mais brilhantes, até G = 15. A escala de cores é logarítmica, de 1 a 10 mil. Os maiores saltos, de cerca de 10 mil vezes, aparecem nas duas manchas escuras da parte de baixo, as Nuvens de Magalhães, seguidas pela região do bojo galáctico. É ali que a inclusão de estrelas fracas mais muda o resultado.",
+  "alt": "Mapa retangular do céu em tons de azul, com um arco mais escuro atravessando a imagem, duas manchas escuras na parte inferior e uma barra de cores vertical à direita.",
+  "credito": "Crédito: Chulikorn et al. (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.03354 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig05",
+  "arquivo": "imagens/fig05.png",
+  "rotulo_original": "Figure 5",
+  "pagina": 10,
+  "legenda_original": "Figure 5. Microlensing event rate map shaded by percentile. The shaded regions represent the spatial distribution of event rates at the 75th (yellow), 90th (light blue), 95th (orange), and 99th (black) percentiles. The top 1% of pixels, shaded in black, are defined as the Earth Microlensing Zone (EMZ), representing the regions with the highest potential for detecting Earth through gravitational microlensing. This region consists of 495 HEALPix pixels selected from the full-sky map.",
+  "legenda_pt": "A zona de microlente da Terra desenhada sobre o céu. Os pixels foram classificados pela taxa de eventos: em amarelo, os que passam do percentil 75; em azul-claro, do 90; em laranja, do 95; em preto, o 1% mais alto, 495 pixels HEALPix, que os autores definem como a zona propriamente dita. As manchas pretas se concentram na direção do bojo galáctico, perto da ascensão reta de 270° e da declinação de −30°, ao longo do plano da Galáxia e nas Nuvens de Magalhães.",
+  "alt": "Mapa retangular do céu com pixels amarelos, azul-claros, laranja e pretos formando um arco largo, aglomerados pretos à direita e na parte inferior e uma legenda de cores no canto superior esquerdo.",
+  "credito": "Crédito: Chulikorn et al. (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.03354 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig06",
+  "arquivo": "imagens/fig06.png",
+  "rotulo_original": "Figure 6",
+  "pagina": 10,
+  "legenda_original": "Figure 6. Exponential fitting of the magnitude dependence of stellar counts and total Earth microlensing event rates. The top panels present the relationship between the limiting G magnitude and the number of stars (left) and the total Earth microlensing event rate (right). The bottom panels show the residuals between the data and the model predictions.",
+  "legenda_pt": "Ajuste exponencial do número de estrelas e da taxa total de descoberta da Terra em função do limite de brilho G, no eixo horizontal, de 15 a 20. Pontos azuis e curva contínua: número de estrelas, na escala da esquerda, em bilhões. Pontos verdes e curva tracejada: taxa total de eventos por ano, na escala da direita, que chega a 11,3 em G ≤ 20. O painel de baixo mostra os resíduos, a diferença entre dados e modelo; os da taxa não passam de cerca de 0,07 evento por ano.",
+  "alt": "Gráfico com duas séries de pontos, azuis e verdes, sobre curvas que sobem cada vez mais depressa, dois eixos verticais e, embaixo, um painel estreito de resíduos com pontos ligados por linhas.",
+  "credito": "Crédito: Chulikorn et al. (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.03354 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig07",
+  "arquivo": "imagens/fig07.png",
+  "rotulo_original": "Figure 7",
+  "pagina": 11,
+  "legenda_original": "Figure 7. Event rate map (top) and residual map (bottom) for the G ≤ 20.0 sample generated from the model data. The event rate map shows the same distribution pattern as the map generated from the real data. The residual map shows the difference between the event rates from the real data and the predicted model rates, with values on the order of 10⁻⁵ events yr⁻¹ deg⁻². Pink regions indicate lower event rates in the real data than in the model, while green regions indicate higher event rates. The largest residuals are concentrated along the Galactic plane, the Magellanic Clouds, and their antipodes. Most of these largest residuals are negative, as the exponential model overestimates the event rate at G ≤ 20.0 in crowded regions where the completeness of Gaia decreases at faint magnitudes.",
+  "legenda_pt": "No alto, a taxa de descoberta da Terra prevista pelo modelo exponencial para estrelas até G = 20, em eventos por ano por grau quadrado e escala de cor logarítmica; o desenho reproduz o mapa feito com os dados reais. Embaixo, os resíduos, dados reais menos modelo, da ordem de 0,00001 evento por ano por grau quadrado: rosa onde o modelo superestima, verde onde subestima. Os maiores resíduos, quase todos rosa, ficam no plano galáctico, nas Nuvens de Magalhães e nas direções opostas a elas no céu; segundo os autores, o modelo superestima a taxa nas regiões lotadas, onde o Gaia perde completude nas estrelas mais fracas.",
+  "alt": "Dois mapas retangulares do céu empilhados: o de cima em tons de roxo, com um arco escuro; o de baixo quase branco, com pontos rosa e alguns verde-água; cada um com sua barra de cores vertical.",
+  "credito": "Crédito: Chulikorn et al. (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.03354 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig08",
+  "arquivo": "imagens/fig08.png",
+  "rotulo_original": "Figure 8",
+  "pagina": 12,
+  "legenda_original": "Figure 8. Distance-dependent distributions of the microlensing probability and Earth discovery rate along the Galactic plane. The top panels show the values summed at 100 pc intervals up to a distance of 10 kpc from the Solar position, which is located at the centre of the plot. The red circles indicate Galactocentric distance intervals in units of kpc. The bottom panels show the same distributions calculated at a distance interval of 10 pc up to 1 kpc. The purple dot marks the location of the highest microlensing probability and Earth discovery rate.",
+  "legenda_pt": "O plano da Galáxia visto de cima, com o Sol no centro de cada disco e a longitude galáctica marcada na borda (0° aponta para o centro da Via Láctea). Nos discos de cima, a probabilidade de microlente (à esquerda) e a taxa de eventos (à direita) são somadas a cada 100 parsecs até 10 quiloparsecs; os arcos vermelhos dão a distância ao centro galáctico, em quiloparsecs. Embaixo, a mesma conta a cada 10 parsecs até 1 quiloparsec: os máximos, em roxo, ficam a menos de 200 parsecs do Sol.",
+  "alt": "Quatro gráficos polares circulares em duas linhas, com raios azuis irradiando do centro; os de cima têm arcos vermelhos numerados e os de baixo, um pequeno aglomerado de pontos roxos no centro; barras de cores horizontais sob cada linha.",
+  "credito": "Crédito: Chulikorn et al. (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.03354 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig09",
+  "arquivo": "imagens/fig09.png",
+  "rotulo_original": "Figure 9",
+  "pagina": 13,
+  "legenda_original": "Figure 9. Earth discovery rate map for the G ≤ 20.0 sample. Black dots mark the positions of 6,298 exoplanets confirmed as of 29 June 2026. Orange triangles indicate confirmed exoplanets located within the EMZ, and yellow stars show the ten stars with the highest event rate.",
+  "legenda_pt": "A taxa de descoberta da Terra para estrelas até G = 20, em tons de azul, com os planetas conhecidos por cima. Os pontos pretos marcam as posições de 6.298 exoplanetas confirmados até 29 de junho de 2026. Os triângulos laranja indicam os planetas que caem dentro da zona de microlente da Terra, 123 segundo o artigo, a maioria agrupada na direção do bojo galáctico. As estrelas amarelas assinalam as dez estrelas com maior taxa de eventos, entre elas Proxima Centauri; aparecem sete marcas porque algumas dessas estrelas estão quase no mesmo ponto do céu.",
+  "alt": "Mapa retangular do céu em tons de azul coberto de pontos pretos, com uma mancha preta densa no alto, triângulos laranja agrupados à direita e embaixo, estrelas amarelas no alto e uma barra de cores vertical.",
+  "credito": "Crédito: Chulikorn et al. (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.03354 · reprodução para fins jornalísticos"
+ }
+]

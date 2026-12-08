@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "MICROLENTE GRAVITACIONAL",
+    "GRAVITATIONAL MICROLENSING",
+    "ZONA DE MICROLENTE DA TERRA",
+    "EARTH MICROLENSING ZONE",
+    "GAIA DR3",
+    "MISSÃO GAIA",
+    "ESA",
+    "SETI",
+    "BUSCA POR VIDA INTELIGENTE",
+    "CIVILIZAÇÕES EXTRATERRESTRES",
+    "ASTROBIOLOGIA",
+    "EXOPLANETAS",
+    "BOJO GALÁCTICO",
+    "GRANDE NUVEM DE MAGALHÃES",
+    "PEQUENA NUVEM DE MAGALHÃES",
+    "VIA LÁCTEA",
+    "LENTE GRAVITACIONAL",
+    "ZONA DE TRÂNSITO DA TERRA",
+    "ZONA HABITÁVEL GALÁCTICA",
+    "EXTINÇÃO INTERESTELAR",
+    "PROXIMA CENTAURI B",
+    "HD 219134",
+    "ESTRELA DE BARNARD",
+    "OGLE",
+    "KMTNET",
+    "TELESCÓPIO ESPACIAL NANCY GRACE ROMAN",
+    "EUCLID",
+    "NARIT",
+    "MNRAS",
+    "ECLIPSE DE SOBRAL"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 E se alguém no centro da Via Láctea caçasse planetas com a mesma técnica que usamos aqui? Um novo estudo calcula de onde e com que frequência a Terra poderia ser notada! 🌍",
+    "manchete": "🚨 ESTUDO COM DADOS DO GAIA MAPEIA DE ONDE ASTRÔNOMOS HIPOTÉTICOS PODERIAM DESCOBRIR A TERRA POR MICROLENTE GRAVITACIONAL 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como seis pesquisadores da Tailândia, do Japão e do Reino Unido usaram 1,02 bilhão de estrelas do catálogo Gaia DR3 para calcular de onde a Terra seria detectável por microlente gravitacional.",
+      "🌌 Você vai ver por que o bojo da Via Láctea e as Nuvens de Magalhães concentram a zona mais favorável e como a taxa total sobe de 0,0692 para 11,3 eventos por ano quando entram estrelas mais fracas.",
+      "📡 No fim, o vídeo explica por que é um exercício hipotético, que não afirma haver alguém nos observando, e por que essas regiões do céu podem virar alvos de futuras buscas por inteligência extraterrestre, o SETI."
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#MicrolenteGravitacional",
+      "#Gaia",
+      "#SETI",
+      "#Exoplanetas",
+      "#ViaLáctea",
+      "#Astrobiologia",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "Microlente gravitacional: de onde a Terra seria detectável, diz estudo",
+    "alternativos": [
+      "Gaia DR3: estudo mapeia de onde observadores hipotéticos notariam a Terra",
+      "Zona de microlente da Terra se concentra no bojo da Galáxia, diz estudo"
+    ],
+    "linha_fina": "Cálculo com 1,02 bilhão de estrelas do Gaia aponta o bojo da Via Láctea e as Nuvens de Magalhães como as direções mais favoráveis do céu, num exercício hipotético que não afirma haver alguém olhando.",
+    "meta_descricao": "Com 1,02 bilhão de estrelas do Gaia DR3, estudo calcula de onde observadores hipotéticos poderiam detectar a Terra por microlente gravitacional.",
+    "slug": "microlente-gravitacional-deteccao-da-terra-gaia-dr3",
+    "palavra_chave": "microlente gravitacional",
+    "secundarias": [
+      "zona de microlente da Terra",
+      "Gaia DR3",
+      "bojo galáctico",
+      "SETI"
+    ],
+    "contagem_palavras": 815,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, ilustração conceitual vista de fora do Sistema Solar: à esquerda, uma estrela distante; no centro, o Sol, com a Terra como um ponto azul minúsculo ao lado; finos raios de luz que partem da estrela se curvam levemente ao passar perto do Sol e seguem para a direita, rumo ao brilho dourado e denso do bojo da Via Láctea ao longe, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, o céu de uma noite sem Lua no pampa do Sul do Brasil, longe das luzes urbanas, com a faixa da Via Láctea atravessando a cena, o bojo galáctico brilhante e amarelado alto no céu, na região de Sagitário, e as duas Nuvens de Magalhães como manchas leitosas baixas sobre o horizonte sul, acima da silhueta escura de um campo com poucas árvores, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a paisagem rochosa e avermelhada de um planeta hipotético em órbita de uma anã vermelha, perto da linha entre o dia e a noite, com a estrela alaranjada, maior no céu que o Sol visto da Terra, baixa no horizonte e, no céu escuro acima, o Sol como uma estrela amarelada e brilhante junto ao W da constelação de Cassiopeia, sobre a faixa da Via Láctea, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

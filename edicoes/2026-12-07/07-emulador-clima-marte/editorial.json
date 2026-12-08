@@ -1,0 +1,77 @@
+{
+  "cartola": "MARTE · CLIMA · IA",
+  "titulo": "Rede neural imita em 27 segundos um ano simulado do Marte antigo e mostra onde começa a errar",
+  "linha_fina": "Aceito em workshop da NeurIPS, o teste do Mars 2.0 expõe estações achatadas com o eixo inclinado além do treino e cegueira às tempestades de poeira",
+  "chamada_redes": "🔴 Uma rede neural chamada Mars 2.0 imita em 27 segundos um ano de simulação do Marte antigo, que o modelo físico calcula em cerca de 8 horas num núcleo de processador.\n🌪️ Fora do treino, errou pouco, mas achatou as estações. No Marte atual, não viu a tempestade de poeira de 2007.\n#Marte #ClimaDeMarte #Mars #MachineLearning #NeurIPS",
+  "tags_blog": [
+    "MARTE",
+    "MARTE PRIMITIVO",
+    "CLIMA DE MARTE",
+    "MARS 2.0",
+    "EMULADOR CLIMÁTICO",
+    "APRENDIZADO PROFUNDO",
+    "INTELIGÊNCIA ARTIFICIAL",
+    "REDES NEURAIS",
+    "U-NET",
+    "HEALPIX",
+    "GENERIC PLANETARY CLIMATE MODEL",
+    "MODELO CLIMÁTICO GLOBAL",
+    "OBLIQUIDADE",
+    "CICLOS DE MILANKOVITCH",
+    "OPENMARS",
+    "REANÁLISE",
+    "TEMPESTADE DE POEIRA",
+    "REDES DE VALES",
+    "ÁGUA EM MARTE",
+    "QUENTE E ÚMIDO",
+    "FRIO E GELADO",
+    "SOL JOVEM FRACO",
+    "NVIDIA",
+    "EARTH-2",
+    "PHYSICSNEMO",
+    "BROWN UNIVERSITY",
+    "JAMES W. HEAD III",
+    "NEURIPS 2026",
+    "MACHINE LEARNING",
+    "CIÊNCIA PLANETÁRIA"
+  ],
+  "estimativa_palavras": 5974,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Karpenko, K.; Kashinath, K.; Kurth, T.; Head, J. W., III (2026). Evaluating Mars 2.0 Across Past and Present Climates: Interpolation, Extrapolation, and Reanalysis. Aceito no NeurIPS 2026 Workshop on Sim2Science: ML with Imperfect Scientific Models; arXiv:2612.00007v1 [cs.LG], versão datada de 14 de outubro de 2026",
+      "url": "https://arxiv.org/abs/2612.00007",
+      "papel": "texto integral (PDF de 15 páginas, com a lista de verificação da NeurIPS) lido para a reportagem; origem dos dados do estudo, das citações, das duas figuras e da tabela; o contexto histórico e de referência (como a Mariner 9, as obliquidades da Terra e de Marte e os robôs Spirit, Opportunity, Curiosity e Perseverance) vem do conhecimento consolidado, de buscas na web e das fontes de contexto abaixo, registrados na seção 3 do relatório de checagem, e as contas da redação estão na seção 5"
+    },
+    {
+      "titulo": "Evaluating Mars 2.0 Across Past and Present Climates: Interpolation, Extrapolation, and Reanalysis (Astrobiology.com, 7 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/07/evaluating-mars-2-0-across-past-and-present-climates-interpolation-extrapolation-and-reanalysis/",
+      "papel": "post que reproduz o resumo do arXiv e motivou a matéria nesta edição"
+    },
+    {
+      "titulo": "Forget, F. et al. (2013). 3D modelling of the early martian climate under a denser CO2 atmosphere: Temperatures and CO2 ice clouds. Icarus 222(1), 81–99",
+      "url": "https://arxiv.org/abs/1210.4216",
+      "papel": "contexto: resumo lido no arXiv para a conclusão de que uma atmosfera de CO2 não elevaria a temperatura média anual acima de 0 °C"
+    },
+    {
+      "titulo": "Wordsworth, R. et al. (2013). Global modelling of the early martian climate under a denser CO2 atmosphere: Water cycle and ice evolution. Icarus 222(1), 1–19",
+      "url": "https://arxiv.org/abs/1207.3993",
+      "papel": "contexto: resumo lido no arXiv para o cenário frio, sem água líquida duradoura na superfície"
+    },
+    {
+      "titulo": "Karpenko, K. R.; Fastook, J. L.; Head, J. W. et al. (2026). Origin of Late Noachian–Early Hesperian valley networks on Mars: Insights from landform evolution and ice sheet modeling. Journal of Geophysical Research: Planets 131, e2025JE009478",
+      "url": "https://doi.org/10.1029/2025JE009478",
+      "papel": "contexto: citado pelo artigo para as redes de vales quase idênticas nos dois cenários; descrito pelo título e pela lista de referências, artigo não lido"
+    },
+    {
+      "titulo": "Holmes, J. A.; Lewis, S. R.; Patel, M. R. (2020). OpenMARS: A global record of martian weather from 1999 to 2015. Planetary and Space Science 188, 104962",
+      "url": "https://doi.org/10.1016/j.pss.2020.104962",
+      "papel": "contexto: reanálise usada no teste do Marte atual; descrita pelo título e pela lista de referências, artigo não lido"
+    },
+    {
+      "titulo": "Laskar, J. et al. (2004). Long term evolution and chaotic diffusion of the insolation quantities of Mars. Icarus 170(2), 343–364",
+      "url": "https://doi.org/10.1016/j.icarus.2004.04.005",
+      "papel": "contexto: variação caótica da obliquidade marciana, conforme o título e o uso no artigo; artigo não lido"
+    }
+  ]
+}

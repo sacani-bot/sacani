@@ -700,7 +700,7 @@ def render_newsletter(m, unico=False):
     if f.get("url_principal") and f'href="{esc(f["url_principal"])}"' not in cit:
         links.append(f'<a href="{esc(f["url_principal"])}">{esc(f["url_principal"])}</a>')
     links_html = f'<p>{" · ".join(links)}</p>' if links else ""
-    pauta = f'<p>Pauta: <a href="{esc(f.get("url_astrobiology", "#"))}">Astrobiology.com</a>, edição de {data_extenso(m.data)} — <em>{esc(f.get("titulo_original", ""))}</em>.</p>' if f.get("url_astrobiology") else ""
+    pauta = f'<p>Pauta: <a href="{esc(f.get("url_astrobiology", "#"))}">Astrobiology.com</a>, edição de {data_extenso(m.data)} — <em>{esc(f.get("titulo_astrobiology") or f.get("titulo_original", ""))}</em>.</p>' if f.get("url_astrobiology") else ""
     lic_txt = str(f.get("licenca_curta") or f.get("licenca") or "").rstrip(". ")
     if lic_txt and f.get("licenca_url"):
         lic = f'<p>Licença das figuras: <a href="{esc(f["licenca_url"])}">{esc(lic_txt)}</a>.</p>'
@@ -885,7 +885,7 @@ def render_kit(m, unico=False):
             bl = "".join(f"<dt>Imagem {n} · {esc(b.get('posicao', ''))}</dt><dd>{esc(b.get('cena', ''))}<br><span style=\"color:var(--tinta-3)\">Entra: {esc(b.get('paragrafo', ''))}</span></dd>" for n, b in sorted(brief.items()))
             bt = "\n".join(f"Imagem {n} ({b.get('posicao', '')}), 16:9: {b.get('cena', '')} — entra {b.get('paragrafo', '')}" for n, b in sorted(brief.items()))
             blocos_html.append(painel(pre + "briefing", "Briefing de imagens (16:9)", f"<dl>{bl}</dl>", bt))
-    integra_txt = "\n\n".join(simples(p) for p in m.paras)
+    integra_txt = "\n\n".join(simples(aspas(p)) for p in m.paras)
     blocos_html.append(painel_recolhido(pre + "integra", f"Texto integral da reportagem para o portal · {milhar(m.palavras)} palavras",
                                         '<div class="integra">' + "".join(f"<p>{rico(p)}</p>" for p in m.paras) + "</div>", integra_txt))
     ver = os.path.join(m.pasta, "verificacao.md")

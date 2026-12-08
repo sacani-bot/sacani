@@ -1,0 +1,57 @@
+{
+  "cartola": "EXOPLANETAS · PLATO",
+  "titulo": "Mais anos no céu do sul dariam à missão PLATO a melhor chance de achar gêmeos da Terra, indicam simulações",
+  "linha_fina": "Preprint ainda sem revisão por pares compara dois, quatro e oito anos no campo austral com a troca para o norte, onde estão os dados da Kepler",
+  "chamada_redes": "🔭 A missão PLATO, da ESA, tem lançamento previsto para 2027 e ainda não decidiu para onde olhar depois dos dois primeiros anos.\n🪐 Um preprint ainda sem revisão por pares indica que oito anos no céu do sul, em vez de dois, quase quadruplicariam os planetas pequenos na zona habitável.\n#PLATO #Exoplanetas #Exoplanets #ESA #Astronomia",
+  "tags_blog": [
+    "PLATO",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "EXOPLANETAS",
+    "MÉTODO DE TRÂNSITO",
+    "KEPLER",
+    "TESS",
+    "LOPS2",
+    "LOPN1",
+    "GÊMEO DA TERRA",
+    "ZONA HABITÁVEL",
+    "SUPER-TERRAS",
+    "SUB-NETUNOS",
+    "TAXA DE OCORRÊNCIA",
+    "ESTRATÉGIA DE OBSERVAÇÃO",
+    "ESTRELAS FGK",
+    "ANÃS VERMELHAS",
+    "SUBGIGANTES",
+    "ESPRESSO",
+    "VELOCIDADE RADIAL",
+    "VARIAÇÃO DO TEMPO DE TRÂNSITO",
+    "QUEBRA DE KRAFT",
+    "ATIVIDADE ESTELAR",
+    "FOTOMETRIA ESPACIAL",
+    "ASTROSSISMOLOGIA",
+    "PLANETAS DE PERÍODO LONGO",
+    "PREVISÃO DE DESCOBERTAS",
+    "PREPRINT",
+    "ASTROBIOLOGIA",
+    "BUSCA POR PLANETAS HABITÁVEIS"
+  ],
+  "estimativa_palavras": 6335,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Eschen, Y. N. E.; Kunimoto, M.; Cabrera, J. et al. (2026). Assessing PLATO's Discovery Potential across Different Observing Strategies. Preprint no arXiv, submetido à MNRAS, arXiv:2610.13686v1 [astro-ph.EP], DOI 10.48550/arXiv.2610.13686",
+      "url": "https://arxiv.org/abs/2610.13686",
+      "papel": "fonte principal: texto integral (PDF de 19 páginas, 2 tabelas) lido para a reportagem e origem das 19 figuras; registro conferido para autoria, data de envio (9 de outubro de 2026), estágio (submetido à MNRAS, sem revisão por pares) e licença"
+    },
+    {
+      "titulo": "Astrobiology.com (7 de dezembro de 2026). Assessing PLATO's Discovery Potential across Different Observing Strategies",
+      "url": "https://astrobiology.com/2026/12/07/assessing-platos-discovery-potential-across-different-observing-strategies/",
+      "papel": "post que originou a pauta; reproduz o resumo do artigo; as imagens do post não foram usadas"
+    },
+    {
+      "titulo": "Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "papel": "licença do preprint no arXiv, que permite reproduzir as figuras com crédito aos autores"
+    }
+  ]
+}

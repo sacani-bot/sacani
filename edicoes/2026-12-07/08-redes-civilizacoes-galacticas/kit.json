@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "EQUAÇÃO DE DRAKE",
+    "DRAKE EQUATION",
+    "SETI",
+    "TECNOASSINATURAS",
+    "TECHNOSIGNATURES",
+    "VIDA EXTRATERRESTRE",
+    "CIVILIZAÇÕES EXTRATERRESTRES",
+    "INTELIGÊNCIA EXTRATERRESTRE",
+    "COMUNICAÇÃO INTERESTELAR",
+    "TEMPO DE VIDA COMUNICATIVO",
+    "PARADOXO DE FERMI",
+    "PERCOLAÇÃO CONTÍNUA",
+    "TEORIA DE REDES",
+    "REDES DE CIVILIZAÇÕES GALÁCTICAS",
+    "VIA LÁCTEA",
+    "DISCO GALÁCTICO",
+    "ZONA HABITÁVEL GALÁCTICA",
+    "KOHJI TSUMURA",
+    "UNIVERSIDADE TOHOKU",
+    "TOKYO CITY UNIVERSITY",
+    "ACTA ASTRONAUTICA",
+    "ARXIV",
+    "FRANK DRAKE",
+    "RADIOASTRONOMIA",
+    "SKA",
+    "RADAR PLANETÁRIO",
+    "DISTRIBUIÇÃO LOG-NORMAL",
+    "SIMULAÇÃO COMPUTACIONAL",
+    "ASTROBIOLOGIA",
+    "BUSCA POR VIDA ALIENÍGENA"
+  ],
+  "meta_texto": {
+    "chamada": "📡 Saber quantas civilizações existem na Galáxia não basta para saber se elas conseguiriam formar uma rede de contatos.",
+    "manchete": "🚨 A EQUAÇÃO DE DRAKE CONTA AS CIVILIZAÇÕES, MAS NÃO DIZ SE ELAS FORMARIAM UMA REDE NA GALÁXIA, APONTA MODELO TEÓRICO 🚨",
+    "paragrafos": [
+      "🌌 O vídeo mostra como o pesquisador japonês Kohji Tsumura simulou civilizações hipotéticas na Via Láctea, cada uma com seu tempo de vida e seu alcance, para testar o que o tempo de vida médio da equação de Drake consegue prever.",
+      "📡 Com dispersão forte e alcance maior nas longevas, as detectáveis num instante ficam 3,1 vezes mais numerosas, a densidade mínima para formar rede cai de 63% a 80% ante civilizações iguais e a fronteira das mensagens avança uns 13 mil anos-luz.",
+      "⚠️ É um modelo teórico, sem dado de civilização real, num preprint ainda sem revisão por pares. O vídeo explica percolação, retransmissão de mensagens e por que o tempo de vida médio sozinho não basta. 👽"
+    ],
+    "hashtags": [
+      "#EquaçãoDeDrake",
+      "#SETI",
+      "#Tecnoassinaturas",
+      "#VidaExtraterrestre",
+      "#ViaLáctea",
+      "#Astrobiologia",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Equação de Drake é 'silenciosa' sobre redes de civilizações, diz estudo",
+    "alternativos": [
+      "Tempo de vida médio não basta para prever rede de civilizações na Galáxia",
+      "Equação de Drake não prevê se civilizações formariam rede, aponta estudo"
+    ],
+    "linha_fina": "Preprint do japonês Kohji Tsumura simula civilizações hipotéticas e mostra que, quando as longevas alcançam mais longe, a densidade mínima para a Galáxia formar uma rede de contatos fica 63% a 80% abaixo da exigida por civilizações iguais, no caso de maior dispersão.",
+    "meta_descricao": "Equação de Drake: modelo teórico com civilizações hipotéticas indica que o tempo de vida médio não basta para prever se a Galáxia formaria uma rede.",
+    "slug": "equacao-de-drake-redes-de-civilizacoes-tempo-de-vida",
+    "palavra_chave": "equação de Drake",
+    "secundarias": [
+      "SETI",
+      "tempo de vida comunicativo",
+      "Via Láctea",
+      "tecnoassinaturas"
+    ],
+    "contagem_palavras": 828,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, vista de cima de uma galáxia espiral como a Via Láctea, com bulbo central dourado e braços azulados, salpicada de pequenos pontos de luz, alguns mais brilhantes e outros quase apagados, cada um cercado por um anel tênue de tamanho diferente que representa o alcance dos sinais de uma civilização hipotética.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração conceitual em fundo escuro dividida em duas metades: à esquerda, pontos de luz azuis cercados por círculos de alcance todos do mesmo tamanho; à direita, pontos laranja com círculos de tamanhos muito variados, os maiores em volta dos pontos mais brilhantes e duradouros, que se sobrepõem e se ligam uns aos outros.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, visão oblíqua do disco da Via Láctea em que finas linhas de luz ligam pontos espalhados, formando uma teia que nasce nas regiões internas mais densas e se espalha para fora, com uma faixa circular tênue marcando até onde as mensagens retransmitidas chegam e um pequeno marcador na posição do Sol.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

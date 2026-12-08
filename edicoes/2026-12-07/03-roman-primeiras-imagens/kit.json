@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "TELESCÓPIO ESPACIAL NANCY GRACE ROMAN",
+    "NANCY GRACE ROMAN SPACE TELESCOPE",
+    "NASA",
+    "PRIMEIRAS IMAGENS DO ROMAN",
+    "WIDE FIELD INSTRUMENT",
+    "CORONÓGRAFO",
+    "NEBULOSA DE CARINA",
+    "NEBULOSA DE ÓRION",
+    "GRANDE NUVEM DE MAGALHÃES",
+    "FORNAX A",
+    "ABELL 3128",
+    "CENTRO DA VIA LÁCTEA",
+    "BETA CARINAE",
+    "MICROLENTES GRAVITACIONAIS",
+    "BOJO GALÁCTICO",
+    "ENERGIA ESCURA",
+    "MATÉRIA ESCURA",
+    "EXOPLANETAS",
+    "IMAGEM DIRETA DE EXOPLANETAS",
+    "ASTRONOMIA INFRAVERMELHA",
+    "SUPERNOVAS DO TIPO IA",
+    "ESTRELAS VARIÁVEIS",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "HABITABLE WORLDS OBSERVATORY",
+    "NANCY GRACE ROMAN",
+    "CENTRO DE VOO ESPACIAL GODDARD",
+    "LABORATÓRIO DE PROPULSÃO A JATO",
+    "AGU 2026",
+    "PONTO DE LAGRANGE L2",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 O telescópio Roman, da NASA, abriu os olhos, e a primeira olhada já trouxe um mosaico com 300 milhões de estrelas do coração da Via Láctea!",
+    "manchete": "🚨 TELESCÓPIO ROMAN, DA NASA, REVELA SUAS PRIMEIRAS IMAGENS: 300 MILHÕES DE ESTRELAS NUM SÓ MOSAICO 🚨",
+    "paragrafos": [
+      "🌌 O vídeo mostra as sete primeiras imagens do telescópio espacial Nancy Grace Roman, apresentadas em 7 de dezembro de 2026: o centro da Via Láctea, as nebulosas de Carina e Órion, a Grande Nuvem de Magalhães e galáxias distantes.",
+      "🔦 Você vai ver o coronógrafo do Roman bloquear mais de 99,9999% da luz da estrela Beta Carinae, um teste da técnica que um dia deve fotografar planetas de outras estrelas. 🪐",
+      "🚀 O vídeo explica ainda por que as imagens são só um ensaio: a ciência plena deve começar até 1º de janeiro de 2027, com a busca de mais de mil planetas por microlentes gravitacionais e o estudo da energia escura. ✨"
+    ],
+    "hashtags": [
+      "#TelescópioRoman",
+      "#RomanSpaceTelescope",
+      "#NASA",
+      "#ViaLáctea",
+      "#Exoplanetas",
+      "#EnergiaEscura",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Telescópio Roman, da NASA, 'acorda' e mostra 300 milhões de estrelas",
+    "alternativos": [
+      "Telescópio Roman estreia e testa técnica para fotografar outros mundos",
+      "Primeiras imagens do telescópio Roman vão do centro da galáxia a Órion"
+    ],
+    "linha_fina": "Feitas ainda na fase de testes, as sete vistas do observatório da NASA vão de nebulosas da Via Láctea a galáxias distantes e antecipam a busca por planetas e o estudo da energia escura.",
+    "meta_descricao": "Telescópio Roman: sete primeiras imagens mostram 300 milhões de estrelas da Via Láctea e um teste que bloqueou mais de 99,9999% da luz de uma estrela.",
+    "slug": "telescopio-roman-primeiras-imagens-nasa",
+    "palavra_chave": "telescópio Roman",
+    "secundarias": [
+      "primeiras imagens",
+      "centro da Via Láctea",
+      "coronógrafo",
+      "energia escura"
+    ],
+    "contagem_palavras": 837,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um telescópio espacial de tubo cilíndrico flutua no espaço profundo, com o para-sol e os painéis solares voltados para o Sol, fora do quadro, e a abertura apontada para um campo denso de estrelas douradas cortado por faixas escuras de poeira, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração esquemática de um coronógrafo em funcionamento: o feixe de luz de uma estrela amarelada parecida com o Sol entra num telescópio, passa por dois espelhos deformáveis apoiados em milhares de minúsculos atuadores na face de trás e é barrado por uma pequena máscara circular escura, enquanto o ponto fraco de luz de um planeta do tamanho de Júpiter segue até o detector, sobre fundo escuro, sem pessoas.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um aglomerado de galáxias visto em luz infravermelha, com galáxias elípticas amareladas concentradas no centro, espirais menores ao redor e arcos azulados finos de galáxias mais distantes deformadas por lente gravitacional, sobre um fundo negro salpicado de milhares de galáxias minúsculas, sem pessoas.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

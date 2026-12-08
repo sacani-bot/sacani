@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "ESTAÇÃO ESPACIAL INTERNACIONAL",
+    "ISS",
+    "NASA",
+    "ISS EXTERNAL MICROORGANISMS",
+    "PROTEÇÃO PLANETÁRIA",
+    "PLANETARY PROTECTION",
+    "ASTROBIOLOGIA",
+    "MICROBIOLOGIA ESPACIAL",
+    "MICRO-ORGANISMOS",
+    "MICRÓBIOS NO ESPAÇO",
+    "CAMINHADA ESPACIAL",
+    "ATIVIDADE EXTRAVEICULAR",
+    "BUTCH WILMORE",
+    "SUNI WILLIAMS",
+    "JESSICA MEIR",
+    "SOPHIE ADENOT",
+    "ESA",
+    "AARON REGBERG",
+    "CENTRO ESPACIAL JOHNSON",
+    "CÂMARA DE DESCOMPRESSÃO QUEST",
+    "LABORATÓRIO DESTINY",
+    "SUPORTE DE VIDA",
+    "SEQUENCIAMENTO DE DNA",
+    "MICROBIOMA",
+    "EXTREMÓFILOS",
+    "CONTAMINAÇÃO BIOLÓGICA",
+    "TRAJES ESPACIAIS",
+    "VIDA EM MARTE",
+    "EXPLORAÇÃO DE MARTE",
+    "PROGRAMA ARTEMIS"
+  ],
+  "meta_texto": {
+    "chamada": "🧫 Astronautas passaram cotonetes do lado de fora da Estação Espacial Internacional para descobrir se a própria nave espalha micróbios no espaço.",
+    "manchete": "🚨 A ESTAÇÃO ESPACIAL SOLTA MICRÓBIOS NO ESPAÇO? ASTRONAUTAS PASSAM COTONETES NO CASCO PARA DESCOBRIR 🚨",
+    "paragrafos": [
+      "🚀 O vídeo mostra como Butch Wilmore, em janeiro de 2025, e Jessica Meir e Sophie Adenot, em setembro de 2026, colheram amostras do casco da Estação Espacial Internacional durante caminhadas espaciais.",
+      "🧫 Você vai entender o método: cotonetes guardados num estojo de oito recipientes, um deles aberto no vácuo sem tocar em nada e outro mantido fechado como controle, à procura de micróbios que escapem da estação.",
+      "🔴 O vídeo mostra os resultados preliminares, ainda sem revisão por pares: DNA de bactérias, fungos e vírus nas amostras de 2025, ligado sobretudo à câmara de descompressão e aos trajes, uma pista para futuras bases em Marte."
+    ],
+    "hashtags": [
+      "#MicróbiosNoEspaço",
+      "#EstaçãoEspacial",
+      "#ISS",
+      "#NASA",
+      "#Astrobiologia",
+      "#ProteçãoPlanetária",
+      "#CaminhadaEspacial",
+      "#Marte",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Micróbios no espaço: astronautas passam cotonetes no casco da estação",
+    "alternativos": [
+      "NASA quer saber se a Estação Espacial solta micróbios no espaço",
+      "Cotonetes no casco da Estação Espacial buscam rastro microbiano da nave"
+    ],
+    "linha_fina": "Coletas de janeiro de 2025 e de setembro de 2026 alimentam um experimento da NASA sobre o risco de levar micróbios terrestres à Lua e a Marte, e dados preliminares das primeiras amostras, apresentados num congresso, apontam a câmara de descompressão e os trajes como maiores fontes de DNA.",
+    "meta_descricao": "Micróbios no espaço: dados preliminares dos cotonetes passados fora da Estação Espacial apontam a câmara de descompressão e os trajes como fontes de DNA.",
+    "slug": "microbios-no-espaco-cotonetes-casco-estacao-espacial",
+    "palavra_chave": "micróbios no espaço",
+    "secundarias": [
+      "Estação Espacial Internacional",
+      "proteção planetária",
+      "caminhada espacial",
+      "sequenciamento de DNA"
+    ],
+    "contagem_palavras": 834,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um astronauta de traje espacial branco, com o visor dourado do capacete abaixado e o rosto invisível, encosta uma haste de ponta branca no casco metálico da Estação Espacial Internacional, junto a uma pequena saída de ventilação, com a Terra azul e coberta de nuvens ao fundo.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, dois astronautas de traje branco, com os visores dourados abaixados, trabalham ao lado de uma escotilha circular da estação espacial, um deles com um estojo metálico de recipientes cilíndricos preso ao traje, sob a luz dura do Sol e com a curvatura da Terra ao fundo.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um habitat humano futuro na superfície de Marte, com a câmara de descompressão aberta soltando uma nuvem tênue de gás que se espalha sobre o solo avermelhado e pedregoso, sob o céu cor de caramelo do dia marciano, sem pessoas visíveis.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

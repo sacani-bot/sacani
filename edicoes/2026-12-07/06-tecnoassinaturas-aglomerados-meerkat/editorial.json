@@ -1,0 +1,57 @@
+{
+  "cartola": "SETI · MEERKAT",
+  "titulo": "MeerKAT escuta 18 aglomerados de galáxias e não encontra sinal de tecnologia extraterrestre",
+  "linha_fina": "Silêncio de quase dois trilhões de estrelas indica que menos de duas em cada trilhão teriam farol de rádio contínuo e potente voltado para a Terra",
+  "chamada_redes": "📡 De carona em outras observações, o MeerKAT escutou perto de dois trilhões de estrelas em 18 aglomerados de galáxias.\n🔇 Dos 6,3 milhões de detecções, nenhuma passou nos filtros, e menos de duas estrelas por trilhão teriam farol de rádio contínuo e potente voltado para nós.\n#SETI #Tecnoassinaturas #Technosignatures #MeerKAT #Astrobiologia",
+  "tags_blog": [
+    "SETI",
+    "TECNOASSINATURAS",
+    "TECHNOSIGNATURES",
+    "MEERKAT",
+    "RADIOTELESCÓPIO",
+    "RADIOASTRONOMIA",
+    "AGLOMERADOS DE GALÁXIAS",
+    "VIDA EXTRATERRESTRE",
+    "INTELIGÊNCIA EXTRATERRESTRE",
+    "CIVILIZAÇÕES EXTRATERRESTRES",
+    "BREAKTHROUGH LISTEN",
+    "BLUSE",
+    "ESCALA DE KARDASHEV",
+    "SUPERCIVILIZAÇÕES",
+    "ÁFRICA DO SUL",
+    "SQUARE KILOMETRE ARRAY",
+    "SKA-MID",
+    "INTERFERÊNCIA DE RÁDIO",
+    "EFEITO DOPPLER",
+    "SINAIS DE RÁDIO",
+    "RAJADAS RÁPIDAS DE RÁDIO",
+    "DESVIO PARA O VERMELHO",
+    "ESTRELAS INTRA-AGLOMERADO",
+    "MATÉRIA ESCURA",
+    "DARK ENERGY SURVEY",
+    "INSTITUTO SETI",
+    "UNIVERSIDADE DE OXFORD",
+    "THE ASTRONOMICAL JOURNAL",
+    "ASTROBIOLOGIA",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 6168,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Uno, Czech, Tremblay, Hashimoto, Chibueze, Chiu, Goto e Phan, The First Large-scale Search for Technosignatures in Galaxy Clusters with MeerKAT (arXiv:2612.01554v1, enviado em 1º de dezembro de 2026; aceito pela revista The Astronomical Journal)",
+      "url": "https://arxiv.org/abs/2612.01554",
+      "papel": "fonte principal: texto integral lido para a reportagem, origem dos dados do estudo, das citações e das figuras (fig01 a fig08); o contexto histórico e de referência (como a história do SETI, Zwicky e o aglomerado de Coma, a inauguração do MeerKAT, as antenas do SKA-Mid, o BLC1 e a população mundial) vem do conhecimento consolidado e de buscas na web, registrados nas seções 3 e 7 do relatório de checagem"
+    },
+    {
+      "titulo": "DOI do artigo na revista The Astronomical Journal (10.3847/1538-3881/aeaa4c)",
+      "url": "https://doi.org/10.3847/1538-3881/aeaa4c",
+      "papel": "estágio de publicação: DOI da revista ligado ao registro do arXiv e conferido pela redação no doi.org; a página da revista não foi aberta, por isso o texto diz aceito, e não publicado"
+    },
+    {
+      "titulo": "The First Large-scale Search for Technosignatures in Galaxy Clusters with MeerKAT (Astrobiology.com, 7 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/07/the-first-large-scale-search-for-technosignatures-in-galaxy-clusters-with-meerkat/",
+      "papel": "post que trouxe o estudo para esta edição; reproduz o resumo, com os expoentes perdidos (2×10¹² e 5×10²⁸ W foram conferidos no PDF)"
+    }
+  ]
+}
