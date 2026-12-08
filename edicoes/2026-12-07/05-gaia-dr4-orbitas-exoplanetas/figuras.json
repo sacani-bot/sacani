@@ -1,0 +1,192 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 7,
+    "legenda_original": "Fig. 1. Illustration of solution filtering for single-Keplerian solutions of the original run. The left column shows density histograms of the semi-major axis as a function of orbital period. The right column shows the normalised histogram of cos i, where the horizontal dashed line indicates the expected distribution of isotropic orbit orientations observed with a perfect instrument; see Sect. 5.1.1. The top row shows the candidate solutions as described in Sect. 4.1 and the second to sixth rows correspond to applying the filters 1. to 5. as described in Sect. 4.2. The number in the bottom right of the left panels indicates the number of solutions. The bottom row corresponds to the published solutions; see Table 2.",
+    "legenda_pt": "Como os filtros limparam as órbitas de um só companheiro na rodada original do processamento. À esquerda, mapas de densidade do tamanho aparente da órbita (semieixo maior, em milissegundos de arco) contra o período, em dias; cores claras indicam mais soluções. À direita, a distribuição do cosseno da inclinação; a linha tracejada marca o esperado para órbitas orientadas ao acaso. De cima para baixo, cinco filtros sucessivos reduzem 1.385.553 candidatas a 132.616 soluções publicadas, apagam as faixas verticais espúrias e achatam o histograma de inclinações.",
+    "alt": "Seis pares de painéis empilhados: à esquerda, mapas de densidade em vermelho, laranja e amarelo com eixos logarítmicos de período e semieixo maior; à direita, histogramas em linha preta que passam de um pico agudo no centro a um patamar quase plano.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 8,
+    "legenda_original": "Fig. 2. Magnitude distribution of sources with solutions from the original (black) and supplementary (blue) runs.",
+    "legenda_pt": "Quantas soluções orbitais existem em cada faixa de brilho, medido na magnitude G do Gaia (números menores indicam estrelas mais brilhantes). A curva preta é a rodada original do processamento, que perdeu quase todas as estrelas mais brilhantes que G = 5,7 por causa de um erro de configuração nos filtros de observação; a curva azul é a rodada suplementar, que recuperou essas estrelas e ainda acrescentou soluções para estrelas de magnitude entre 10 e 13. O eixo vertical está em escala logarítmica.",
+    "alt": "Histograma em degraus com eixo vertical logarítmico: uma curva preta larga em forma de cúpula entre as magnitudes 5,5 e 20,5 e uma curva azul com dois picos, um entre 2 e 7 e outro entre 10 e 13.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 8,
+    "legenda_original": "Fig. 3. Density histogram of absolute magnitude as a function of colour for sources with published solutions from the exoplanet pipeline and that have magnitude and colour information in the gaia_source table. The colour bar indicates the number of sources per bin. A few sources with extremely red, and hence possibly spurious, colours are not displayed.",
+    "legenda_pt": "Diagrama cor-magnitude das estrelas com órbitas publicadas pelo processamento de exoplanetas. No eixo horizontal, a cor medida pelo Gaia (valores maiores correspondem a estrelas mais vermelhas e frias); no vertical, o brilho intrínseco, com as estrelas mais luminosas no alto. A cor de cada célula indica quantas estrelas caem ali. Aparecem a sequência principal, o ramo das gigantes e, no canto inferior esquerdo, as anãs brancas, sinal de que as órbitas cobrem uma grande variedade de tipos estelares.",
+    "alt": "Diagrama em células hexagonais coloridas, do vermelho-escuro ao azul, formando uma faixa diagonal larga do alto à esquerda até embaixo à direita, um ramo que sobe para a direita no alto e uma faixa menor e separada no canto inferior esquerdo; barra de cores logarítmica à direita.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 9,
+    "legenda_original": "Fig. 4. Normalised distributions of cos i for ‘OrbitalAlternative’ solutions and different selection cuts that are indicated at the bottom of each panel together with the number of selected solutions. Horizontal dashed grey lines indicate a uniform distribution. The dashed black line in the bottom panel indicates the empirical model for Gaia’s sensitivity as derived in Gaia Collaboration et al. (2023a).",
+    "legenda_pt": "Teste de qualidade pelas inclinações das órbitas de um só companheiro. Se as órbitas estão orientadas ao acaso no espaço, o cosseno da inclinação se distribui de modo uniforme (linhas cinzentas tracejadas). Todas as soluções (verde) e as de período acima de 10 dias (preto) ficam perto disso; as de período abaixo de 10 dias (vermelho) formam um pico, sinal de contaminação por órbitas espúrias. Em azul, órbitas de mais de 100 dias e alta significância seguem o modelo de sensibilidade do Gaia (tracejado preto).",
+    "alt": "Quatro histogramas em degraus empilhados, em verde, preto, vermelho e azul, com o cosseno da inclinação de −1 a 1 no eixo horizontal; o vermelho forma um pico triangular no centro, os outros são quase planos, e o azul vem acompanhado de uma curva tracejada preta em forma de U raso.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 10,
+    "legenda_original": "Fig. 5. Density histogram of semi-major axis a0,1 as a function of magnitude for the 135 859 ‘OrbitalAlternative‘ solutions. The dashed blue curve shows the median robust scatter estimate (RSE, Lindegren et al. 2012) of the fit residuals for the individual sources shown here, smoothed with a rolling window across magnitudes. The grey curve shows the median astrometric measurement uncertainty for individual sources, smoothed in the same way.",
+    "legenda_pt": "Tamanho aparente das órbitas (semieixo maior do fotocentro, em milissegundos de arco, escala logarítmica) contra o brilho das estrelas para as 135.859 soluções de um só companheiro, que vão da magnitude G 2,2 à 20,8. Cores claras indicam mais soluções. A curva cinza mostra a incerteza típica de uma medida individual de posição; a azul tracejada, a dispersão típica dos resíduos depois do ajuste. A borda inferior da nuvem acompanha esse limite de precisão, que piora para as estrelas mais fracas.",
+    "alt": "Mapa de densidade em vermelho, laranja e amarelo em forma de cunha, com magnitude G de 2,5 a 20 no eixo horizontal e semieixo maior em escala logarítmica no vertical; abaixo da nuvem correm uma curva cinza contínua e uma curva azul tracejada que sobem para a direita.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 10,
+    "legenda_original": "Fig. 6. Semi-major axis a0,1 as a function of magnitude for the 1293 ‘OrbitalAlternative‘ solutions with fm,1 < 10⁻⁶ M⊙. The dashed blue and grey curves are the same as in Fig. 5.",
+    "legenda_pt": "Tamanho aparente das órbitas contra o brilho G das estrelas, só para as 1.293 soluções de um só companheiro com função de massa abaixo de um milionésimo da massa do Sol, o corte que separa os candidatos a sistemas com planetas gigantes. Cada ponto é uma estrela. Quase todas têm órbitas aparentes menores que 2 milissegundos de arco, perto do limite de precisão marcado pela curva cinza (incerteza das medidas) e pela azul tracejada (dispersão dos resíduos).",
+    "alt": "Gráfico de dispersão com pontos pretos semitransparentes concentrados entre 0,03 e 1 milissegundo de arco e entre as magnitudes 7 e 15, acima de uma curva cinza e de uma curva azul tracejada em forma de U.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 10,
+    "legenda_original": "Fig. 7. Δχ² as a function of astrometric S/N for small mass-function systems fm,1 < 10⁻⁶ M⊙ with ‘OrbitalAlternative‘ solutions. Horizontal dashed lines show threshold values of 30, 50, and 100, whereas vertical dashed lines show threshold values of 0.5, 2, and 3. Grey numbers indicate the fractions of systems contained in each of the delineated boxes. The dashed black line shows the theoretical relationship Δχ² = 14(S/N)².",
+    "legenda_pt": "Força estatística dos sinais dos candidatos a sistemas planetários. No eixo horizontal, a razão sinal-ruído astrométrica (tamanho da órbita dividido pela incerteza típica de uma medida); no vertical, o Δχ², quanto o modelo com órbita melhora o ajuste em relação a uma estrela isolada. As linhas marcam limiares usados em simulações anteriores, e os números cinzentos dão a fração de sistemas em cada caixa, com 74% acima de Δχ² = 100. A reta tracejada é a relação teórica Δχ² = 14(S/N)².",
+    "alt": "Mapa de densidade em quadrados vermelhos, laranja e amarelos formando uma faixa diagonal ascendente em eixos logarítmicos, cortada por uma reta preta tracejada, com linhas cinzentas tracejadas verticais, linhas pontilhadas horizontais e números cinzentos como 0,59 e 0,14 em cada região.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 11,
+    "legenda_original": "Fig. 8. ΔBIC as a function of astrometric S/N for small-mass function systems fm,1 < 10⁻⁶ M⊙ with ‘OrbitalAlternative‘ solutions.",
+    "legenda_pt": "Os candidatos a sistemas planetários (função de massa abaixo de um milionésimo da massa solar) medidos por outra régua estatística: no eixo vertical, a diferença no critério de informação bayesiano (ΔBIC) entre o modelo de estrela isolada e o modelo com uma órbita; no horizontal, a razão sinal-ruído astrométrica. A linha pontilhada em ΔBIC ≈ 19 e a tracejada em S/N ≈ 1,5 são os limiares de detecção de Lammers e Winn (2026); 82% dos sistemas superam os dois, e cerca de 17% ficam abaixo de ΔBIC = 19.",
+    "alt": "Mapa de densidade em quadrados vermelhos, laranja e amarelos em eixos logarítmicos, com uma linha vertical tracejada e uma horizontal pontilhada que dividem o gráfico em quatro regiões marcadas pelos números 0,01, 0,82, 0,03 e 0,14.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure A.1",
+    "pagina": 15,
+    "legenda_original": "Fig. A.1. Illustration of solution selection, where black arrows indicate a model-parameter dependency and blue arrows indicate a model-execution dependency. Every rectangle corresponds to a model evaluation and \"Pg1Circ\" corresponds to the periodogram computation to identify the first orbital component. \"Pg2Circ\" corresponds to the periodogram to identify a potential second orbital component, in which the non-linear parameters of the first orbital component (K1) are fixed and any acceleration terms are always ignored (hence always A0). Round-edged boxes indicate the applied filters. \"filter1\" corresponds to FAP_Pg1 < 0.5 and \"filter2\" corresponds to FAP_Pg2 < 0.01 & (P_Pg1 − P_Pg2)/max(P_Pg1, P_Pg2) >= 0.2 If a filter is not passed, all arrows extending from it are interrupted. Grey-filled boxes correspond to non-competing internal models that cannot be exported. Though all thick-edged models can compete in the model comparison, only the best OrbitalAlternative[*] models indicated with yellow boxes, are eligible to be exported, see Table A.1. The periodogram best-period comparison in filter2 is intended to avoid two-Keplerian models with components that would be too close in period and thus likely be spurious.",
+    "legenda_pt": "Fluxograma da escolha de modelo para cada estrela. Cada retângulo é um ajuste: do modelo de estrela isolada (K0) passa-se ao periodograma (Pg1Circ), a um filtro de falso alarme e aos modelos com uma órbita (K1), somada ou não a uma aceleração (A2) ou a uma variação da aceleração (A3); depois vem a busca de uma segunda órbita (K2). Os termos H3 e H5 testam sinais ligados ao ângulo de varredura do satélite. Caixas cinzentas são modelos internos; só as amarelas podem ir para o catálogo.",
+    "alt": "Diagrama de fluxo com três blocos de linhas de retângulos ligados por setas pretas e azuis: retângulos brancos de borda grossa à esquerda, muitos retângulos cinzentos, caixas ovais chamadas filter1 e filter2 e retângulos amarelos com rótulos como K1A0H0 e K2A0H0.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure A.2",
+    "pagina": 15,
+    "legenda_original": "Fig. A.2. Density histogram of periodogram FAP as a function of orbital period for the 132616 published single-Keplerian solutions. A few solutions have FAP values below the display limit.",
+    "legenda_pt": "Probabilidade de falso alarme do periodograma (a chance de o pico escolhido surgir só do ruído) para as 132.616 órbitas de um só companheiro publicadas na rodada original, em função do período orbital. O eixo vertical, logarítmico, desce até 10⁻¹⁶⁰. A grande população de órbitas longas, concentrada em torno de mil dias, tem probabilidades minúsculas; um grupo menor de órbitas curtas tem valores mais altos, que indicam sinais menos seguros.",
+    "alt": "Mapa de densidade em vermelho, laranja e amarelo em eixos logarítmicos, com período de 1 a cerca de 30 mil dias no eixo horizontal e probabilidade de 10⁻¹⁶⁰ para cima no vertical; a nuvem forma uma cunha, com a maior concentração no alto, por volta de mil dias.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure A.3",
+    "pagina": 15,
+    "legenda_original": "Fig. A.3. Normalised distributions of cos i for ‘OrbitalAlternativeAcceleration’ (top), ‘OrbitalAlternativeJerk’ (middle), and ‘OrbitalAlternativeMultiple’ (bottom) solutions. In the top two panels, the dashed line indicates a further selection of significance > 10 solutions. Horizontal grey dashed lines indicate a uniform distribution. The dashed line in the bottom panel shows the distribution of the ‘inclination2‘ field that corresponds to the second Keplerian.",
+    "legenda_pt": "Distribuição do cosseno da inclinação para os três tipos de solução mais complexos: órbita com aceleração (verde, 9.412 soluções), órbita com variação da aceleração (preto, 4.457) e duas órbitas (embaixo, 1.102). Nos dois painéis de cima, o pico central revela contaminação por órbitas espúrias vistas de perfil; a linha tracejada fina, que guarda só as soluções de significância acima de 10, fica mais plana. Embaixo, a primeira órbita (vermelho) e a segunda (azul tracejado) ficam perto da distribuição uniforme.",
+    "alt": "Três histogramas em degraus empilhados, um verde, um preto e um par vermelho e azul tracejado, com o cosseno da inclinação de −1 a 1 no eixo horizontal e linhas cinzentas tracejadas na altura 0,5; os dois primeiros têm um pico no centro.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure A.4",
+    "pagina": 16,
+    "legenda_original": "Fig. A.4. Density histogram of ‘SB1‘ spectroscopic period as a function of the astrometric period for ‘OrbitalAlternative‘ sources that have both independent solutions published in nss_two_body_orbit.",
+    "legenda_pt": "Comparação independente de períodos. Para as 10.531 estrelas que têm ao mesmo tempo uma órbita astrométrica deste processamento, com significância acima de 10, e uma órbita espectroscópica de binária (do tipo SB1, em que só o espectro de uma estrela é visto), o gráfico põe o período espectroscópico contra o astrométrico, em dias e escala logarítmica. A maioria cai na diagonal, onde os dois métodos concordam; o grupo abaixo dela, com período espectroscópico muito mais curto, pode corresponder a sistemas triplos.",
+    "alt": "Mapa de densidade em quadrados coloridos, de preto a amarelo, em eixos logarítmicos de 1 a 10 mil dias, com uma faixa diagonal estreita e brilhante do canto inferior esquerdo ao superior direito e uma nuvem esparsa de quadrados escuros abaixo dela, à direita.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure A.5",
+    "pagina": 16,
+    "legenda_original": "Fig. A.5. Spectroscopic periods as a function of astrometric periods for 60 systems with double-Keplerian solutions in both astrometry and spectroscopy. The blue solid symbols indicate the shorter period and the open black symbols indicate the longer period.",
+    "legenda_pt": "Os 60 sistemas que receberam duas órbitas tanto na astrometria quanto na espectroscopia. Para cada um, o período espectroscópico está no eixo vertical e o astrométrico no horizontal, em dias e escala logarítmica; círculos azuis cheios representam a órbita mais curta e círculos pretos vazados, a mais longa. Quase todos caem sobre a diagonal tracejada, sinal de que o ajuste de duas órbitas do processamento de exoplanetas recupera os mesmos períodos que a espectroscopia nesses sistemas triplos.",
+    "alt": "Gráfico de dispersão em eixos logarítmicos com círculos azuis cheios e círculos pretos vazados alinhados ao longo de uma reta diagonal cinzenta tracejada, com um único círculo vazado bem abaixo da reta, à direita.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure A.6",
+    "pagina": 16,
+    "legenda_original": "Fig. A.6. Period P2 for the second Keplerian as a function of the period P1 of the first Keplerian for 1065 ‘OrbitalAlternativeMultiple’ solutions. The symbols are coloured by the difference in orbit semi-major axes size.",
+    "legenda_pt": "Períodos das duas órbitas nas 1.065 soluções com dois companheiros da rodada original: no eixo horizontal, o período da primeira órbita; no vertical, o da segunda, ambos em dias e escala logarítmica. A diagonal tracejada marca períodos iguais. A cor indica a diferença entre os tamanhos aparentes das duas órbitas, em milissegundos de arco: tons roxos quando a segunda órbita é a maior, tons amarelos quando a primeira domina.",
+    "alt": "Gráfico de dispersão com centenas de pontos coloridos de roxo a amarelo em eixos logarítmicos, uma nuvem densa abaixo de uma diagonal cinzenta tracejada e um grupo menor de pontos arroxeados acima dela; barra de cores vertical à direita, de −20 a 20.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure A.7",
+    "pagina": 16,
+    "legenda_original": "Fig. A.7. Normalised distributions of cos i for ‘OrbitalAlternative‘ solutions with fm,1 < 10⁻⁶ M⊙.",
+    "legenda_pt": "Distribuição do cosseno da inclinação para os candidatos a sistemas planetários: as 1.293 órbitas de um só companheiro com função de massa abaixo de um milionésimo da massa solar. A linha tracejada marca a distribuição uniforme esperada para órbitas orientadas ao acaso. O histograma oscila em torno desse patamar, mais baixo no centro (órbitas vistas de perfil, às quais o Gaia é menos sensível) e caindo nas pontas; para os autores, a forma é a esperada.",
+    "alt": "Histograma em degraus preto, com o cosseno da inclinação de −1 a 1 no eixo horizontal e uma linha cinzenta tracejada na altura 0,5; as barras oscilam em torno dessa linha, mais baixas no centro e caindo a zero nas pontas.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure A.8",
+    "pagina": 16,
+    "legenda_original": "Fig. A.8. On-sky location of the sources with mass function fm,1 < 10⁻⁶ M⊙. The background is the Gaia DR3 all-sky map. The map is available from https://www.esa.int/ESA_Multimedia/Images/2020/12/The_colour_of_the_sky_from_Gaia_s_Early_Data_Release_3. Figure created with https://github.com/henrysky/milkyway_plot and https://github.com/valentinreichel/milkyway_plot/tree/Valentin_add-gaia-faceon-map.",
+    "legenda_pt": "Onde estão no céu as estrelas com função de massa abaixo de um milionésimo da massa solar, os candidatos a sistemas com planetas gigantes: cada ponto branco é uma delas. O fundo é o mapa do céu inteiro feito com dados do Gaia, em que a faixa brilhante e manchada de poeira é o disco da Via Láctea e as duas manchas abaixo, à direita, são as Nuvens de Magalhães. Os pontos se espalham de modo uniforme, como se espera para estrelas próximas do Sol.",
+    "alt": "Mapa do céu inteiro em projeção elíptica, escuro, com a faixa luminosa e empoeirada da Via Láctea atravessando o centro na horizontal, duas pequenas manchas claras abaixo e à direita e centenas de pontos brancos espalhados por toda a elipse.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0 · mapa de fundo: ESA/Gaia/DPAC (Gaia EDR3), CC BY-SA 3.0 IGO, agradecimento a A. Moitinho"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure A.9",
+    "pagina": 17,
+    "legenda_original": "Fig. A.9. Gaia DR4 astrometric orbit of Gaia-4 i.e. Gaia DR4 1457486023639239296 (left bottom panel). The orbit nss_solution_type is ‘OrbitalAlternative‘ and the period is 581 d. The single-Keplerian signal corresponds to the known Gaia DR3 exoplanet Gaia-4 b. North is up and East is left. The sky-projected orbit model about the system barycentre marked with an \"x\" is shown in grey and astrometric normal-points after subtraction of parallax and proper motion are shown in black. Only one-dimensional (\"along-scan\") astrometry was used, therefore the shown offsets are projected along Gaia’s instantaneous scan angle, whose orientation is also indicated by the error-bars. The star’s modelled parallax and proper motion are shown in the top-left panel by the solid curve, where open circles indicate the times when the star crossed the Gaia field-of-view. The arrow indicates the direction of motion. The top-right panel shows the normal points after subtraction of the parallax and proper motion as a function of time. The middle-right and bottom-right panel show the post-fit residual normal-points and individual CCD-transit data, respectively. This figure was generated on the basis of the orbital solution and epoch_astrometry from the Gaia DR4 archive. For this visualisation, normal-points are computed at every FoV transit of the star from the ∼9 individual CCD transits but do not necessarily correspond to the FoV-combined data (Sect. 2.2.1).",
+    "legenda_pt": "A órbita da estrela Gaia-4 no Gaia DR4, com período de 581 dias, causada pelo planeta gigante Gaia-4 b, já conhecido a partir de dados do Gaia DR3. No alto à esquerda, o caminho da estrela no céu, que soma o movimento próprio e a laçada anual da paralaxe; embaixo à esquerda, a pequena elipse cinzenta que sobra depois de descontar esses efeitos, com as medidas em preto e o centro de massa marcado com um x. À direita, as medidas ao longo do tempo e os resíduos do ajuste.",
+    "alt": "Painel de cinco gráficos: no alto à esquerda, uma curva preta em laçadas que avança da esquerda para a direita, com uma seta; embaixo à esquerda, uma elipse cinzenta vertical cercada de pontos pretos com barras de erro e um x no centro; à direita, três séries temporais de pontos pretos com barras de erro.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure A.10",
+    "pagina": 17,
+    "legenda_original": "Fig. A.10. Gaia DR4 astrometric orbit of the very bright star β Pic i.e. Gaia DR4 4792774797545800832 (left bottom panel). The orbit nss_solution_type is ‘OrbitalAlternative‘ and the period is 1313 d. The dominating single-Keplerian signal corresponds to planet ‘c‘ in this system. The panels show the same as Fig. A.9.",
+    "legenda_pt": "A órbita astrométrica da estrela muito brilhante Beta Pictoris (magnitude G de cerca de 3,8) no Gaia DR4, com período de 1.313 dias, dominada pelo planeta gigante Beta Pictoris c. No alto à esquerda, o caminho da estrela no céu, em laçadas empilhadas; embaixo à esquerda, a órbita vista quase de perfil, que aparece como uma elipse cinzenta muito achatada no meio das medidas em preto; à direita, as medidas ao longo do tempo e os resíduos do ajuste.",
+    "alt": "Painel de cinco gráficos: no alto à esquerda, uma curva preta em laçadas circulares empilhadas na vertical, com uma seta para cima; embaixo à esquerda, uma elipse cinzenta muito estreita e inclinada no meio de pontos pretos com longas barras de erro; à direita, três séries temporais de pontos com barras de erro.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Figure A.11",
+    "pagina": 18,
+    "legenda_original": "Fig. A.11. Gaia DR4 astrometric orbit of PDS 70 i.e. Gaia DR4 6110141563309613056 (G ≃ 11.7 mag, left bottom panel). The orbit nss_solution_type is ‘OrbitalAlternative‘ and the period is 852 d. The panels show the same as Fig. A.9.",
+    "legenda_pt": "A órbita astrométrica encontrada no Gaia DR4 para PDS 70 (magnitude G de cerca de 11,7), estrela jovem conhecida por abrigar planetas em formação, com período de 852 dias. No alto à esquerda, o caminho da estrela no céu; embaixo à esquerda, a elipse cinzenta da órbita ajustada em torno do centro de massa (x), com as medidas em preto; à direita, as medidas ao longo do tempo e os resíduos. O artigo não diz a que corpo corresponde esse sinal.",
+    "alt": "Painel de cinco gráficos: no alto à esquerda, uma curva preta em degraus que desce da esquerda para a direita, com uma seta; embaixo à esquerda, uma elipse cinzenta vertical com um x no centro e pontos pretos com barras de erro; à direita, três séries temporais de pontos pretos com barras de erro.",
+    "credito": "Crédito: Sahlmann et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.02820 · CC BY 4.0"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Figure 1. Global energy consumption and the Kardashev scale. Historical data (Ritchie et al. 2020) are well described by an exponential model (solid line). Extrapolating this trend suggests that human civilization would reach Type I (K = 1) in a few centuries, Type II (K = 2) in ∼1500 years, and Type III (K = 3) in ∼2800 years. The dashed line shows the 1% annual growth rate proposed by Kardashev (1964).",
+    "legenda_pt": "O consumo mundial de energia desde 1800, em megawatts (eixo da esquerda), e o valor equivalente na escala de Kardashev (eixo da direita). Os círculos cinzentos são os dados históricos; a curva contínua é o ajuste exponencial feito pelos autores, e a tracejada, o crescimento de 1% ao ano imaginado por Nikolai Kardashev em 1964. A humanidade está hoje perto de 0,73 na escala. Mantido o ritmo atual, chegaria ao Tipo I em alguns séculos e ao Tipo II, o de quem usa a energia de uma estrela inteira, em cerca de 1.500 anos.",
+    "alt": "Gráfico com círculos cinzentos que sobem devagar de 1800 a 1950 e depois disparam, uma curva preta contínua que acompanha os pontos e uma curva tracejada mais baixa; há um eixo vertical de cada lado.",
+    "credito": "Crédito: Uno et al. (2026), The Astronomical Journal (aceito), arXiv:2612.01554 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 4,
+    "legenda_original": "Figure 2. Distribution of angular radii for the galaxy cluster sample from Wen & Han (2022), converted from physical r₅₀₀ radii using the angular diameter distance D_A(z_cl). The median angular radius is 1.3 arcmin.",
+    "legenda_pt": "Quanto do céu ocupa cada aglomerado de galáxias do catálogo de Wen e Han (2022), que reúne 151.244 aglomerados do céu austral. O eixo horizontal é o raio aparente, em minutos de arco (a Lua cheia tem cerca de 30 minutos de arco de diâmetro); o vertical é o número de aglomerados, em escala logarítmica. A maioria tem raio entre 1 e 2 minutos de arco, com mediana de 1,3, bem mais que o feixe fino do MeerKAT, o que obrigou a equipe a cobrir cada alvo com vários feixes.",
+    "alt": "Histograma de barras cinza-escuras que descem em degraus da esquerda para a direita, com o pico logo no início do eixo horizontal e o eixo vertical marcado em potências de dez.",
+    "credito": "Crédito: Uno et al. (2026), The Astronomical Journal (aceito), arXiv:2612.01554 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 4,
+    "legenda_original": "Figure 3. Tiling pattern for the galaxy cluster J002432.6+000736 at z = 0.916. The yellow dashed circle indicates the apparent cluster size, defined by the r₅₀₀ radius (subtending ∼ 1′), within which 10 galaxy candidates are identified. The white dashed circles represent the MeerKAT synthesized beams in the UHF band. Note that a 2 km maximum baseline is assumed here solely for visualization purposes to clearly illustrate the tiling geometry; the actual MeerKAT maximum baseline is 8 km. The background optical image is from DES, retrieved via the Astro Data Lab (Fitzpatrick et al. 2014).",
+    "legenda_pt": "Como os feixes do MeerKAT ladrilham um aglomerado. O alvo é J002432.6+000736, com desvio para o vermelho de 0,916, sobre uma imagem óptica do levantamento DES obtida pelo Astro Data Lab. O círculo amarelo tracejado marca o tamanho aparente do aglomerado, de cerca de um minuto de arco, onde há 10 galáxias candidatas; os círculos brancos são os feixes sintetizados na banda UHF, dispostos em anéis. Para o desenho ficar legível, os autores supuseram uma linha de base máxima de 2 km; a real é de 8 km, e os feixes são bem menores.",
+    "alt": "Imagem do céu escuro com pontos coloridos de estrelas e galáxias, coberta no centro por uma rosácea de círculos brancos tracejados sobrepostos, sobre um círculo amarelo tracejado de tamanho parecido, com eixos de ascensão reta e declinação.",
+    "credito": "Crédito: Uno et al. (2026), The Astronomical Journal (aceito), arXiv:2612.01554 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 6,
+    "legenda_original": "Figure 4. Histogram of all detected hit frequencies across the UHF and L-band coverage (black) before applying any RFI criteria. Hatched vertical intervals denote known RFI-contaminated frequencies: orange forward-slashed bars for MeerKAT RFI and blue back-slashed bars for NRAO RFI. To ensure consistency, the RFI highlights are mapped directly to the histogram’s frequency bins; any bin containing a known RFI frequency is fully highlighted. The close alignment between the hit distribution and these intervals indicates that a substantial fraction of raw detections arises from persistent narrowband interference, rather than astronomical signals.",
+    "legenda_pt": "Onde caíram os mais de 6,3 milhões de detecções brutas antes de qualquer filtro, ao longo das bandas UHF e L, de cerca de 550 a 1.700 megahertz. As barras pretas contam as detecções em cada faixa de frequência, em escala logarítmica. As faixas hachuradas marcam interferências já conhecidas: em laranja, as catalogadas pelo próprio MeerKAT; em azul, as do banco de dados do observatório americano NRAO. Vários picos de detecções coincidem com essas faixas, sinal de que boa parte do material bruto é ruído de rádio de origem humana, e não sinal vindo do céu.",
+    "alt": "Histograma de barras pretas de alturas muito variadas ao longo do eixo de frequência, intercalado por faixas verticais estreitas hachuradas em laranja e azul; o eixo vertical vai de 1 a um milhão.",
+    "credito": "Crédito: Uno et al. (2026), The Astronomical Journal (aceito), arXiv:2612.01554 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 8,
+    "legenda_original": "Figure 5. Flowchart of the RFI-mitigation pipeline applied in this work. Starting from all detected hits, successive filters remove zero-drift-rate events, hits outside 10 < S/N < 40, signals in known RFI bands, outliers in robust Z-score, and events inconsistent across multiple beams. The remaining hits undergo visual inspection. No technosignature candidates were identified.",
+    "legenda_pt": "O funil que eliminou a interferência, lido de cima para baixo. Cada losango é um teste, e o número azul é quantas detecções chegaram a ele: 6.336.025 no início; 592.628 depois de exigir deriva de frequência diferente de zero; 342.613 após o corte de relação sinal-ruído entre 10 e 40; 50.883 fora das faixas de interferência conhecidas; 3.247 depois do teste estatístico de frequências suspeitas; 1.191 após a checagem entre feixes. À direita, a fração do total descartada em cada etapa. A inspeção visual final não deixou nenhum candidato.",
+    "alt": "Fluxograma vertical com seis losangos ligados por setas, cada um com uma pergunta e um número em azul; setas à direita levam a uma caixa “Likely RFI”, e embaixo à esquerda uma caixa indica zero candidatos.",
+    "credito": "Crédito: Uno et al. (2026), The Astronomical Journal (aceito), arXiv:2612.01554 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 17,
+    "legenda_original": "Figure 6. Transmitter-rate limits from this work (red star) compared with previous narrowband SETI surveys. The two horizontal segments (L- and UHF-band) each span EIRP_min–EIRP_max for the least sensitive target in that band; the upper bound reflects an S/N>40 cut used for RFI rejection, above which our sensitivity to bright transmitters is reduced. This EIRP_max threshold is target-dependent, ranging from ∼ 3 × 10²⁸ to ∼ 2 × 10²⁹ W across our full sample (Table 1 for UHF, Table 2 for L).",
+    "legenda_pt": "Esta busca comparada às anteriores. O eixo horizontal é a potência mínima detectável, em watts e em escala logarítmica; o vertical é a taxa de transmissores, que fica mais baixa, e mais exigente, quanto mais estrelas e mais faixa de frequência um levantamento cobre. Cada símbolo azul, lilás ou verde é uma busca anterior; os rótulos do gráfico vão de Tarter (1980) a Choza (2024). As estrelas laranja e vermelha são este trabalho, nas bandas UHF e L, com traços até o teto imposto pelo corte de sinal-ruído 40. As faixas de fundo separam as potências abaixo do Tipo I, as do Tipo I e as do Tipo II.",
+    "alt": "Gráfico de dispersão com símbolos azuis, lilás e verde espalhados numa diagonal descendente, duas estrelas laranja e vermelha embaixo à direita e três faixas de fundo com hachuras diferentes; legenda à direita.",
+    "credito": "Crédito: Uno et al. (2026), The Astronomical Journal (aceito), arXiv:2612.01554 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 19,
+    "legenda_original": "Figure 7. Schematic figure illustrating the multi-beam RFI-mitigation process for CASE 1. Top left: Relative sky positions of the hits sharing the same spectral feature, with respect to the pointing center. Most lie within the beam containing the detection, but one matching hit (upper left) falls well outside three times the synthesized beam FWHM (3 θ_syn, dashed circle; note that the full primary field of view is much larger) and is offset in frequency by more than our 1 Hz matching tolerance. This spatial and spectral mismatch alone is sufficient to classify the event as RFI; the per-antenna consistency check of CASE 2 is not required here. Top middle: Antenna positions, with the antennas shown at right highlighted. Right: Dynamic spectra for those individual antennas. Bottom: Dynamic spectrum of the hit, showing a drifting narrowband feature near 647.223 MHz.",
+    "legenda_pt": "Um falso alarme desmascarado pelo chamado caso 1. Embaixo, o espectro dinâmico da detecção: a faixa clara que atravessa o gráfico, perto de 647,223 megahertz, é um sinal estreito cuja frequência desliza com o tempo, como se esperaria de um transmissor distante. No painel do alto à esquerda, porém, o mesmo sinal reaparece num ponto do céu muito afastado, no canto superior, fora do círculo tracejado que marca três larguras de feixe, e com frequência um pouco diferente. É o comportamento típico de satélites e de outras interferências que cruzam o céu. No alto, ao centro e à direita, as antenas destacadas e o sinal registrado por cada uma.",
+    "alt": "Painel com três partes: um gráfico de posições com um grupo de cruzes dentro de um círculo tracejado e uma cruz isolada no canto oposto; um mapa de antenas com quatro destacadas e recortes roxos com linhas diagonais; embaixo, um espectro verde-azulado com uma faixa amarela inclinada.",
+    "credito": "Crédito: Uno et al. (2026), The Astronomical Journal (aceito), arXiv:2612.01554 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 20,
+    "legenda_original": "Figure 8. Same as Fig. 7, but for CASE 2, in which the signal appears within the nominal beam but is detected only by a subset of antennas. The dynamic spectrum shows a narrow drifting feature; this event is classified as RFI because of its inconsistent appearance across antennas.",
+    "legenda_pt": "O caso 2 de interferência. As três detecções, marcadas com cruzes no alto à esquerda, caem dentro do círculo tracejado, como faria um sinal verdadeiro, e o espectro dinâmico embaixo mostra uma linha estreita que desliza em frequência perto de 863,99 megahertz. O teste decisivo está à direita. Dos quatro recortes de antenas destacadas no mapa do conjunto, só um mostra o sinal com clareza. Uma fonte no céu apareceria em todas as antenas; um sinal visto por poucas nasce perto do próprio radiotelescópio.",
+    "alt": "Painel com três partes: um gráfico de posições com três cruzes no centro de um grande círculo tracejado; um mapa de antenas com quatro destacadas e quatro recortes à direita, só um com uma linha amarela nítida; embaixo, um espectro com uma linha amarela quase vertical.",
+    "credito": "Crédito: Uno et al. (2026), The Astronomical Journal (aceito), arXiv:2612.01554 · CC BY 4.0"
+  }
+]

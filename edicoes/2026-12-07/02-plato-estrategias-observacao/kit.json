@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "PLATO",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "EXOPLANETAS",
+    "MÉTODO DE TRÂNSITO",
+    "KEPLER",
+    "TESS",
+    "LOPS2",
+    "LOPN1",
+    "GÊMEO DA TERRA",
+    "ZONA HABITÁVEL",
+    "SUPER-TERRAS",
+    "SUB-NETUNOS",
+    "TAXA DE OCORRÊNCIA",
+    "ESTRATÉGIA DE OBSERVAÇÃO",
+    "ESTRELAS FGK",
+    "ANÃS VERMELHAS",
+    "SUBGIGANTES",
+    "ESPRESSO",
+    "VELOCIDADE RADIAL",
+    "VARIAÇÃO DO TEMPO DE TRÂNSITO",
+    "QUEBRA DE KRAFT",
+    "ATIVIDADE ESTELAR",
+    "FOTOMETRIA ESPACIAL",
+    "ASTROSSISMOLOGIA",
+    "PLANETAS DE PERÍODO LONGO",
+    "PREVISÃO DE DESCOBERTAS",
+    "PREPRINT",
+    "ASTROBIOLOGIA",
+    "BUSCA POR PLANETAS HABITÁVEIS"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Para onde a sonda europeia PLATO deve olhar para ter a melhor chance de flagrar um planeta como a Terra em torno de outra estrela?",
+    "manchete": "🚨 OITO ANOS NO CÉU DO SUL: SIMULAÇÕES INDICAM ONDE A MISSÃO PLATO TERIA MAIS CHANCE DE ACHAR PLANETAS COMO A TERRA 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra a missão PLATO, da Agência Espacial Europeia, com lançamento previsto para 2027, e o dilema que ela vai enfrentar depois de dois anos: continuar olhando para o céu do sul ou virar para o norte.",
+      "🪐 Você vai ver como 14 pesquisadores simularam cada estratégia e por que oito anos no sul, em vez de dois, elevariam de 11 para 43 os planetas pequenos previstos na zona habitável.",
+      "🔭 No fim, o vídeo compara a herança das missões Kepler e TESS com o ganho de ficar no sul e mostra os limites de um estudo feito com simulações e ainda sem revisão por pares. 🌍"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#PLATO",
+      "#Exoplanetas",
+      "#ESA",
+      "#ZonaHabitável",
+      "#Kepler",
+      "#TESS",
+      "#Astronomia",
+      "#Astrobiologia"
+    ]
+  },
+  "seo": {
+    "titulo": "Missão PLATO teria mais chance de achar 'outra Terra' no sul, diz estudo",
+    "alternativos": [
+      "Missão PLATO deveria ficar mais tempo no céu do sul, indicam simulações",
+      "Norte ou sul? Simulações indicam para onde a missão PLATO deve olhar"
+    ],
+    "linha_fina": "Preprint ainda sem revisão por pares indica que trocar de campo rende mais planetas no total, mas ficar no céu do sul favorece os pequenos de órbita longa.",
+    "meta_descricao": "Missão PLATO: oito anos no céu do sul, e não dois, elevariam de 11 para 43 os planetas pequenos previstos na zona habitável, indicam simulações.",
+    "slug": "missao-plato-ceu-do-sul-planetas-pequenos-zona-habitavel",
+    "palavra_chave": "missão PLATO",
+    "secundarias": [
+      "zona habitável",
+      "método de trânsito",
+      "exoplanetas",
+      "sonda Kepler"
+    ],
+    "contagem_palavras": 808,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma sonda espacial inspirada na PLATO, com 26 pequenas câmeras cilíndricas agrupadas sobre uma plataforma e apontadas em direções levemente diferentes, protegida do Sol por um painel solar em forma de escudo, flutuando no espaço profundo diante de um céu escuro e denso de estrelas, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração científica de um pequeno planeta rochoso passando diante de uma estrela amarela parecida com o Sol, visto de longe como uma silhueta escura sobre o disco estelar, com uma curva de luz estilizada logo abaixo mostrando uma queda leve e curta de brilho no momento da passagem, sem eixos numerados, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um planeta do tamanho da Terra, com oceanos, continentes e nuvens, em órbita larga de uma estrela amarela parecida com o Sol, visto de perfil com a linha entre o dia e a noite cortando o globo, contra um céu escuro cheio de estrelas, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "GAIA",
+    "GAIA DR4",
+    "GAIA DR3",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "DPAC",
+    "ASTROMETRIA",
+    "ÓRBITAS ASTROMÉTRICAS",
+    "EXOPLANETAS",
+    "EXOPLANETS",
+    "PLANETAS GIGANTES",
+    "GIGANTES TEMPERADOS",
+    "FUNÇÃO DE MASSA",
+    "ANÃS MARRONS",
+    "ESTRELAS BINÁRIAS",
+    "SISTEMAS TRIPLOS",
+    "PLANETAS CIRCUMBINÁRIOS",
+    "BETA PICTORIS",
+    "BETA PICTORIS C",
+    "PDS 70",
+    "GAIA-4 B",
+    "HIP 66074",
+    "VELOCIDADE RADIAL",
+    "PARALAXE",
+    "PERIODOGRAMA",
+    "CRITÉRIO DE INFORMAÇÃO BAYESIANO",
+    "NASA EXOPLANET ARCHIVE",
+    "JOHANNES SAHLMANN",
+    "DESCOBERTA DE EXOPLANETAS",
+    "HIPPARCOS"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Uma estrela que parece parada no céu do Brasil está balançando, puxada por um planeta gigante, e o satélite Gaia mediu esse vaivém em mais de 150 mil estrelas!",
+    "manchete": "🚨 SATÉLITE GAIA MEDE O BAMBOLEIO DE 150 MIL ESTRELAS E SEPARA 1.293 ÓRBITAS COMPATÍVEIS COM PLANETAS GIGANTES 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como o satélite Gaia, da ESA, usou 66 meses de medidas da posição das estrelas para calcular 150.830 órbitas, a maioria de estrelas binárias que ele vê como um único ponto de luz.",
+      "🪐 Você vai ver como a função de massa separou 1.293 órbitas compatíveis com planetas gigantes e como o Gaia flagrou Beta Pictoris balançando a cada 1.313 dias, puxada pelo planeta Beta Pictoris c.",
+      "⚠️ No fim, o vídeo mostra os tropeços que o próprio artigo admite, de dados descartados por engano a filtros que barraram órbitas reais, e por que candidato ainda não é planeta confirmado. 🔭"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Gaia",
+      "#GaiaDR4",
+      "#Exoplanetas",
+      "#Astrometria",
+      "#ESA",
+      "#BetaPictoris",
+      "#Astronomia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Gaia DR4: 'bamboleio' de estrelas revela 1.293 candidatos a planeta",
+    "alternativos": [
+      "Gaia DR4 reencontra Beta Pictoris c e reúne 1.293 candidatos a planeta",
+      "Gaia DR4 mede o bamboleio de 150 mil estrelas atrás de planetas gigantes"
+    ],
+    "linha_fina": "Artigo aceito pela Astronomy & Astrophysics mostra como 66 meses de medidas do satélite da ESA renderam 150.830 órbitas estelares, cerca de 1% delas compatível com companheiros de massa planetária, e admite que os filtros descartaram sinais reais.",
+    "meta_descricao": "Gaia DR4: satélite da ESA mediu o bamboleio de 150 mil estrelas, e 1.293 órbitas são compatíveis com planetas gigantes, diz estudo aceito.",
+    "slug": "gaia-dr4-orbitas-astrometricas-candidatos-exoplanetas",
+    "palavra_chave": "Gaia DR4",
+    "secundarias": [
+      "exoplanetas",
+      "astrometria",
+      "planetas gigantes",
+      "Beta Pictoris"
+    ],
+    "contagem_palavras": 822,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, o satélite Gaia, com o grande escudo solar circular em forma de saia voltado para o Sol, fora de quadro, flutuando no espaço profundo diante de um campo denso de estrelas da Via Láctea, com algumas estrelas próximas cercadas por elipses finas e luminosas que sugerem o seu leve bamboleio, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, visualização científica sobre fundo azul-escuro estrelado mostrando o caminho de uma estrela próxima no céu como uma linha luminosa que avança em laçadas regulares, como as de um exercício de caligrafia, com um tremor fino e ondulado sobreposto à trajetória e uma pequena elipse destacada ao lado, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção de um sistema jovem como o de Beta Pictoris: uma estrela branca e brilhante ao fundo, um extenso disco de poeira visto quase de perfil como uma faixa fina e clara atravessando a cena e, em primeiro plano, um planeta gigante gasoso de tons avermelhados, ainda quente da formação, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

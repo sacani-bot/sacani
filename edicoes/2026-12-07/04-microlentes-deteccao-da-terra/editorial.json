@@ -1,0 +1,62 @@
+{
+  "cartola": "MICROLENTES · SETI",
+  "titulo": "Estudo com dados do Gaia mostra de onde astrônomos hipotéticos poderiam flagrar a Terra por microlente",
+  "linha_fina": "Bojo da Via Láctea e Nuvens de Magalhães concentram a zona mais favorável, e o céu inteiro somaria até 11,3 eventos por ano",
+  "chamada_redes": "🔭 Se houvesse astrônomos lá fora com a nossa técnica de microlente, de onde eles perceberiam a Terra?\n🌌 Com o catálogo Gaia DR3, um estudo aponta o bojo da Via Láctea e as Nuvens de Magalhães, com até 11,3 eventos por ano no céu inteiro.\n#Microlente #SETI #Exoplanetas #Gaia #Microlensing",
+  "tags_blog": [
+    "MICROLENTE GRAVITACIONAL",
+    "GRAVITATIONAL MICROLENSING",
+    "ZONA DE MICROLENTE DA TERRA",
+    "EARTH MICROLENSING ZONE",
+    "GAIA DR3",
+    "MISSÃO GAIA",
+    "ESA",
+    "SETI",
+    "BUSCA POR VIDA INTELIGENTE",
+    "CIVILIZAÇÕES EXTRATERRESTRES",
+    "ASTROBIOLOGIA",
+    "EXOPLANETAS",
+    "BOJO GALÁCTICO",
+    "GRANDE NUVEM DE MAGALHÃES",
+    "PEQUENA NUVEM DE MAGALHÃES",
+    "VIA LÁCTEA",
+    "LENTE GRAVITACIONAL",
+    "ZONA DE TRÂNSITO DA TERRA",
+    "ZONA HABITÁVEL GALÁCTICA",
+    "EXTINÇÃO INTERESTELAR",
+    "PROXIMA CENTAURI B",
+    "HD 219134",
+    "ESTRELA DE BARNARD",
+    "OGLE",
+    "KMTNET",
+    "TELESCÓPIO ESPACIAL NANCY GRACE ROMAN",
+    "EUCLID",
+    "NARIT",
+    "MNRAS",
+    "ECLIPSE DE SOBRAL"
+  ],
+  "estimativa_palavras": 5918,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Chulikorn, T., Awiphan, S., A-thano, N., Tasuya, O., Suphapolthaworn, S. & Kerins, E. — Earth's Detectability with the Gravitational Microlensing Technique Based on the Gaia DR3 Catalogue (arXiv:2612.03354v1, enviado em 2 de dezembro de 2026; aceito para publicação na Monthly Notices of the Royal Astronomical Society)",
+      "url": "https://arxiv.org/abs/2612.03354",
+      "papel": "texto integral (PDF de 13 páginas) lido para a reportagem, fonte de todos os dados do estudo e das citações e origem das nove figuras; registro do arXiv consultado para autoria, data de envio, estágio de publicação (campo Comments: “Accepted by MNRAS”) e licença"
+    },
+    {
+      "titulo": "DOI do arXiv: 10.48550/arXiv.2612.03354",
+      "url": "https://doi.org/10.48550/arXiv.2612.03354",
+      "papel": "identificador permanente atribuído pelo arXiv ao artigo; a página do arXiv consultada pela apuração indicava registro ainda pendente"
+    },
+    {
+      "titulo": "Astrobiology.com — Earth's Detectability With The Gravitational Microlensing Technique Based On The Gaia DR3 Catalogue (7 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/07/earths-detectability-with-the-gravitational-microlensing-technique-based-on-the-gaia-dr3-catalogue/",
+      "papel": "post de origem que motivou a matéria nesta edição; reproduz o resumo do artigo e a lista de autores"
+    },
+    {
+      "titulo": "Licença não exclusiva de distribuição do arXiv 1.0",
+      "url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "papel": "licença da versão do arXiv; não é licença aberta, e as figuras foram reproduzidas para fins jornalísticos, com crédito"
+    }
+  ]
+}

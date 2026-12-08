@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "PEQUENOS PONTOS VERMELHOS",
+    "LITTLE RED DOTS",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "ASTROBIOLOGIA",
+    "MOLÉCULAS PREBIÓTICAS",
+    "QUÍMICA PREBIÓTICA",
+    "ORIGEM DA VIDA",
+    "ABIOGÊNESE",
+    "MOLÉCULAS ORGÂNICAS COMPLEXAS",
+    "BURACOS NEGROS",
+    "UNIVERSO PRIMITIVO",
+    "DESVIO PARA O VERMELHO",
+    "VIA LÁCTEA",
+    "ZONA MOLECULAR CENTRAL",
+    "CENTRO GALÁCTICO",
+    "ZONA HABITÁVEL",
+    "ANÃS VERMELHAS",
+    "PLANETAS ROCHOSOS",
+    "METALICIDADE",
+    "FÓSFORO",
+    "MÉTODO DE MONTE CARLO",
+    "EQUAÇÃO DE DRAKE",
+    "BIOASSINATURAS",
+    "TECNOASSINATURAS",
+    "HABITABLE WORLDS OBSERVATORY",
+    "ALMA",
+    "RYUGU",
+    "BENNU",
+    "REMO RUFFINI",
+    "ASTRONOMY REPORTS"
+  ],
+  "meta_texto": {
+    "chamada": "🔴 Pontinhos vermelhos que o James Webb enxerga no Universo jovem podem ter fabricado as primeiras moléculas prebióticas, e um novo modelo seguiu essas moléculas até os planetas! 🧪",
+    "manchete": "🚨 PEQUENOS PONTOS VERMELHOS DO JAMES WEBB PODEM TER FABRICADO AS PRIMEIRAS MOLÉCULAS PREBIÓTICAS, MAS O MODELO PREVÊ MENOS DE UM MUNDO VIVO ASSIM NA VIA LÁCTEA HOJE 🚨",
+    "paragrafos": [
+      "🔴 O vídeo mostra o que são os pequenos pontos vermelhos, galáxias compactas que o James Webb vê desde 370 milhões de anos após o Big Bang, e por que Ruffini e Wang propuseram que elas fabricaram moléculas prebióticas.",
+      "🧮 Você vai ver como o modelo segue essas moléculas, etapa por etapa, até planetas rochosos na zona habitável, e por que cada objeto, com cerca de 10⁵⁵ delas, deixaria só uns dois planetas com todas as condições. 🪐",
+      "🌌 No fim, o vídeo explica por que a conta prevê menos de um mundo assim na Via Láctea hoje, longe do Sol, e por que tudo depende de uma probabilidade que ninguém mediu: a de a vida surgir. 🧬"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#PequenosPontosVermelhos",
+      "#LittleRedDots",
+      "#JamesWebb",
+      "#Astrobiologia",
+      "#OrigemDaVida",
+      "#ViaLáctea",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "Pequenos pontos vermelhos e a origem da vida: a conta de um modelo",
+    "alternativos": [
+      "Pequenos pontos vermelhos do James Webb e a vida: modelo faz a conta",
+      "Pequenos pontos vermelhos abasteceriam menos de um mundo vivo na Galáxia"
+    ],
+    "linha_fina": "Cálculo de três físicos, aceito pela revista Astronomy Reports, encadeia hipóteses e valores publicados e depende de uma probabilidade que ninguém mediu, a de a vida surgir num planeta adequado.",
+    "meta_descricao": "Pequenos pontos vermelhos: modelo segue moléculas prebióticas até planetas e estima menos de um mundo vivo abastecido por elas na Via Láctea hoje.",
+    "slug": "pequenos-pontos-vermelhos-moleculas-prebioticas-origem-da-vida",
+    "palavra_chave": "pequenos pontos vermelhos",
+    "secundarias": [
+      "moléculas prebióticas",
+      "telescópio espacial James Webb",
+      "Via Láctea",
+      "zona habitável"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um campo profundo do céu em fundo negro, salpicado de centenas de galáxias distantes de formas e cores variadas, com um pontinho compacto e avermelhado em destaque perto do centro, levemente difuso, como num registro infravermelho de telescópio espacial, sem textos, logotipos nem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, concepção artística do núcleo de uma galáxia primitiva e compacta, com nuvens densas e escuras de gás frio e poeira em primeiro plano, grãos de poeira cobertos de gelo cintilando suavemente e, ao centro, um brilho avermelhado e tênue em volta de um buraco negro quieto, sem jatos e sem pessoas.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um planeta rochoso com oceanos rasos e pequenas ilhas vulcânicas, em órbita de uma estrela velha um pouco menor que o Sol, de luz amarelo-alaranjada, sob um céu denso de estrelas antigas da região central da Via Láctea, com a faixa luminosa da Galáxia ao fundo, sem pessoas.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

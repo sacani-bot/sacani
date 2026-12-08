@@ -1,0 +1,137 @@
+{
+  "cartola": "ROMAN · PRIMEIRAS IMAGENS",
+  "titulo": "Telescópio Roman, da NASA, estreia com mosaico de 300 milhões de estrelas e teste para fotografar planetas",
+  "linha_fina": "Ainda em fase de ajustes, o observatório mostrou sete vistas, de Órion a galáxias distantes, que antecipam a caça a planetas e à energia escura",
+  "chamada_redes": "🔭 O telescópio Nancy Grace Roman, da NASA, estreou com um mosaico de 300 milhões de estrelas do coração da Via Láctea, feito em menos de um dia.\n🌌 Nas outras vistas, nebulosas, galáxias em fusão e um coronógrafo que barrou mais de 99,9999% da luz de uma estrela.\n#TelescópioRoman #RomanSpaceTelescope #NASA #Astronomia #Exoplanetas",
+  "tags_blog": [
+    "TELESCÓPIO ESPACIAL NANCY GRACE ROMAN",
+    "NANCY GRACE ROMAN SPACE TELESCOPE",
+    "NASA",
+    "PRIMEIRAS IMAGENS DO ROMAN",
+    "WIDE FIELD INSTRUMENT",
+    "CORONÓGRAFO",
+    "NEBULOSA DE CARINA",
+    "NEBULOSA DE ÓRION",
+    "GRANDE NUVEM DE MAGALHÃES",
+    "FORNAX A",
+    "ABELL 3128",
+    "CENTRO DA VIA LÁCTEA",
+    "BETA CARINAE",
+    "MICROLENTES GRAVITACIONAIS",
+    "BOJO GALÁCTICO",
+    "ENERGIA ESCURA",
+    "MATÉRIA ESCURA",
+    "EXOPLANETAS",
+    "IMAGEM DIRETA DE EXOPLANETAS",
+    "ASTRONOMIA INFRAVERMELHA",
+    "SUPERNOVAS DO TIPO IA",
+    "ESTRELAS VARIÁVEIS",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "HABITABLE WORLDS OBSERVATORY",
+    "NANCY GRACE ROMAN",
+    "CENTRO DE VOO ESPACIAL GODDARD",
+    "LABORATÓRIO DE PROPULSÃO A JATO",
+    "AGU 2026",
+    "PONTO DE LAGRANGE L2",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 6021,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA Releases First Images From Nancy Grace Roman Space Telescope (NASA, comunicado 26-101, 7 de dezembro de 2026)",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "papel": "fonte principal: texto integral e legendas das sete vistas lidos para a reportagem, origem das falas de Jared Isaacman e Nicky Fox e de todas as figuras (fig01 a fig09)"
+    },
+    {
+      "titulo": "NASA Releases First Images From Nancy Grace Roman Space Telescope (republicação no Astrobiology.com, 7 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/07/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "papel": "republicação do comunicado que motivou a matéria nesta edição; conferida com o original da NASA"
+    },
+    {
+      "titulo": "Roman’s First Images (NASA, página especial, 7 de dezembro de 2026)",
+      "url": "https://www.nasa.gov/RomanFirstImages/",
+      "papel": "texto de apresentação das sete vistas; estrelas variáveis da Grande Nuvem, área de Órion no céu e comparação com televisores 4K"
+    },
+    {
+      "titulo": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex (NASA Science, 7 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex",
+      "papel": "detalhes da vista de Carina e do Galactic Plane Survey; falas de Josh Schlieder e Tiffany Meshkat"
+    },
+    {
+      "titulo": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud (NASA Science, 7 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
+      "papel": "estrelas variáveis, Leavitt e Fleming, barra da Grande Nuvem; falas de Rachael Beaton e Karoline Gilbert"
+    },
+    {
+      "titulo": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae (NASA Science, 7 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae",
+      "papel": "teste do coronógrafo, máscaras e espelhos deformáveis; falas de Eric Cady, Ilya Poberezhskiy e Feng Zhao"
+    },
+    {
+      "titulo": "In Single New Image, NASA’s Roman Captures Galaxy in Flux (NASA Science, 7 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux",
+      "papel": "Fornax A, NGC 1317, cascas estelares e supernovas do tipo Ia; fala de Dominic Benford"
+    },
+    {
+      "titulo": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster (NASA Science, 7 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+      "papel": "Abell 3128, espectros do grism e levantamentos de alta latitude; falas de Yun Wang e Dominic Benford"
+    },
+    {
+      "titulo": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole (NASA Science, 7 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+      "papel": "mosaico do centro galáctico e plano do levantamento do bojo; falas de Julie McEnery e Jessica Lu"
+    },
+    {
+      "titulo": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth (NASA Science, 7 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth",
+      "papel": "vista de Órion, discos protoplanetários e HOPS 99; falas de Robert Hurt e Christina Hedges"
+    },
+    {
+      "titulo": "Galactic Bulge Time-Domain Survey (NASA Science)",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/galactic-bulge-time-domain-survey/",
+      "papel": "campos, janelas de observação e previsões do levantamento do bojo galáctico"
+    },
+    {
+      "titulo": "NASA’s Dark Universe-Seeking Nancy Grace Roman Space Telescope Launches (NASA, comunicado 26-071, 30 de agosto de 2026)",
+      "url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/",
+      "papel": "dados do lançamento e fala de Jared Isaacman sobre prazo e orçamento"
+    },
+    {
+      "titulo": "NASA Roman Team Checks Out Main Instrument, Sharpens Telescope’s Focus (blog do Roman, NASA Science, 14 de outubro de 2026)",
+      "url": "https://science.nasa.gov/blogs/roman/2026/10/14/nasa-roman-team-checks-out-main-instrument-sharpens-telescopes-focus/",
+      "papel": "ativação do Instrumento de Campo Largo, ajuste do espelho secundário e foco do coronógrafo"
+    },
+    {
+      "titulo": "Roman Commissioning (NASA Science, atualizada em 30 de novembro de 2026)",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/roman-commissioning/",
+      "papel": "etapas e calendário do comissionamento"
+    },
+    {
+      "titulo": "Who is Nancy Grace Roman? (NASA Science)",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/who-is-nancy-grace-roman/",
+      "papel": "biografia da astrônoma que dá nome ao telescópio"
+    },
+    {
+      "titulo": "Roman Coronagraph Instrument (NASA Science)",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/coronagraph/",
+      "papel": "objetivos e critérios de sucesso da demonstração do coronógrafo"
+    },
+    {
+      "titulo": "Roman Wide Field Instrument (NASA Science)",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/",
+      "papel": "detectores, filtros, grism e faixa de comprimentos de onda da câmera principal"
+    },
+    {
+      "titulo": "Roman and Hubble (NASA Science)",
+      "url": "https://science.nasa.gov/roman-and-hubble/",
+      "papel": "comparação de campo de visão, resolução e velocidade entre os dois telescópios"
+    },
+    {
+      "titulo": "Roman Microlensing (NASA Science)",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/microlensing/",
+      "papel": "explicação do método de microlente gravitacional e dos planetas que ele alcança"
+    }
+  ]
+}

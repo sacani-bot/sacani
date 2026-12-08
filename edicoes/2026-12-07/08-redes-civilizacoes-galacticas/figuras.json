@@ -1,0 +1,52 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Graphical Abstract",
+    "pagina": 1,
+    "legenda_original": "[No caption in the source. Unnumbered graphical abstract on page 1 of the PDF, under the heading “Graphical Abstract”, the paper title and the author's name. Text inside the image: “Same mean lifetime. Different contact networks.” “Same lifetime distribution and mean reachable area” · “Two range models” “24 types; CV_L = 1” (axes “Range” and “Lifetime”) “Common range” “Range ∝ lifetime” “Fixed appearance rate: N = D⟨L⟩” · “Counts: one covariance” “Single-epoch detections” “1.00” “3.10” “Homogeneous = 1” “C = 0 / C = 2.10” · “Connectivity” “Audibility threshold” “0.911” “0.197” “Homogeneous = 1” “χ̄ = 0.5” · “Relay frontier in reference Galactic disc” “8.62 kpc” “+4.1 kpc” “12.76 kpc” “χ̄ = 1; η(R⊙) = 1” · “Same contact counts do not imply the same connectivity.”]",
+    "legenda_pt": "Resumo gráfico do artigo. Duas populações hipotéticas de civilizações têm a mesma distribuição de tempos de vida e a mesma área média de alcance: na azul, todas alcançam igual distância; na laranja, o alcance cresce com o tempo de vida. No centro, o número de civilizações detectáveis num mesmo instante, em relação ao de uma população homogênea (em que todas têm tempo de vida e alcance iguais), é 1,00 na azul e 3,10 na laranja; à direita, o limiar de audibilidade relativo é 0,911 e 0,197. Embaixo, a fronteira de retransmissão no disco galáctico fica a 8,62 e 12,76 quiloparsecs do centro, 4,1 quiloparsecs mais longe na laranja.",
+    "alt": "Painel infográfico em azul e laranja: à esquerda, um pequeno gráfico com uma linha horizontal de pontos azuis cruzada por uma reta inclinada de triângulos laranja; no centro e à direita, pares de barras horizontais azuis e laranja com números; embaixo, uma seta horizontal entre um ponto azul e um triângulo laranja, com distâncias em quiloparsecs.",
+    "credito": "Crédito: Tsumura (2026), preprint (submetido à Acta Astronautica), arXiv:2612.00593 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 6,
+    "legenda_original": "Figure 1: Link conditions for civilizations with unequal lifetimes and ranges. (a) Spatial structure as a function of separation d, with i the farther-reaching civilization. For d < m = min(di, dj), each civilization lies within the detection range of the other, so listening is possible in both directions. For m ≤ d < M = max(di, dj) only i can be heard by j, producing an annulus in which only one-way audibility is possible. No link exists for d ≥ M. (b) The same pair in spacetime; panels (b) and (c) assume d < m, so both spatial range conditions are satisfied. The worldlines have durations Li and Lj, and the shaded wedges show the spacetime regions reached by each transmission. The pair shown is mutually listening. (c) The worldline of j shifted in time. Each listening condition admits a window of width S = Li + Lj. The windows are offset by 2d/c. Mutual listening corresponds to their overlap, with width (S − 2d/c)+. Audibility corresponds to their union, with total width 2S − (S − 2d/c)+.",
+    "legenda_pt": "As regras de contato entre duas civilizações, i (azul, de alcance maior) e j (laranja). À esquerda, os círculos marcam o alcance de cada uma: bem próximas, as duas se ouvem; numa faixa intermediária, só i é ouvida; longe demais, nenhuma. No centro, um diagrama de espaço-tempo põe a posição na horizontal e o tempo na vertical: cada vida é uma barra, e os sinais se espalham em cunhas à velocidade da luz. À direita, as janelas de tempo em que cada uma pode ouvir a outra; a sobreposição, em verde, corresponde à escuta mútua.",
+    "alt": "Diagrama em três partes: à esquerda, três pares de círculos, um azul contínuo e um laranja tracejado, cada vez mais afastados; no centro, eixos x e t com duas barras verticais, uma azul e uma laranja, e faixas sombreadas em forma de V; à direita, um diagrama parecido com setas verticais coloridas, pequenos círculos abertos e um retângulo verde-claro.",
+    "credito": "Crédito: Tsumura (2026), preprint (submetido à Acta Astronautica), arXiv:2612.00593 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 8,
+    "legenda_original": "Figure 2: (a) The exact count relations of Section 3 as functions of C. The homogeneous spacetime model of Paper III has C = 0. (b) The lifetime distributions listed in Table 1, all normalized to the same mean lifetime. The vertical axis is logarithmic, highlighting the tail behaviour that controls the higher moments of the distribution. The homogeneous population (row 1) is a point mass at L = ⟨L⟩, while the exponential benchmark (row 4) appears as a straight line.",
+    "legenda_pt": "À esquerda, as contagens médias de contatos, em unidades da contatabilidade η, conforme cresce o coeficiente C, que mede o quanto tempo de vida e área de alcance variam juntos. Com C = 0, o caso homogêneo dos trabalhos anteriores, a contagem de escuta vale 2, as detecções num instante valem 1 e audibilidade mais escuta mútua somam 4; na distribuição exponencial com alcance proporcional ao tempo de vida, em que C = 2, esses números dobram ou triplicam. À direita, as cinco distribuições de tempo de vida comparadas, todas com a mesma média, em escala logarítmica que realça a cauda das civilizações longevas.",
+    "alt": "Dois gráficos lado a lado: à esquerda, três retas crescentes, azul contínua, verde tracejada e laranja pontilhada, com círculos abertos nas posições 0 e 2 do eixo horizontal; à direita, em escala logarítmica, curvas coloridas que sobem bruscamente perto de zero e descem para a direita, uma delas reta, além de uma linha vertical pontilhada preta.",
+    "credito": "Crédito: Tsumura (2026), preprint (submetido à Acta Astronautica), arXiv:2612.00593 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 12,
+    "legenda_original": "Figure 3: Threshold ratios ηc/ηc^hom of Table 2 for the four contact relations, at (a) CV = 0.5 and (b) CV = 1, for the lifetime-only (circles), range-only (squares) and correlated (triangles) log-normal populations at χ̄ = 0.5. The vertical axis is logarithmic, and the horizontal line marks the homogeneous population. Error bars, mostly smaller than the symbols, are the uncertainties of Table 2.",
+    "legenda_pt": "Quanto muda o limiar de percolação, a densidade mínima a partir da qual a rede se conecta em grande escala, nas quatro formas de contato. Os valores são relativos aos da população homogênea (linha horizontal no valor 1, em escala logarítmica) e valem para populações log-normais com razão de alcance média de 0,5. Círculos azuis: só o tempo de vida varia; quadrados verdes: só o alcance varia; triângulos laranja: alcance proporcional ao tempo de vida. À esquerda, dispersão moderada (CV = 0,5); à direita, dispersão forte (CV = 1), em que o limiar de audibilidade da população correlacionada cai para cerca de um quinto.",
+    "alt": "Dois painéis de pontos com eixo vertical logarítmico, uma linha horizontal cinza no valor 1 e quatro categorias no eixo horizontal; os círculos azuis ficam junto da linha, os quadrados verdes sobem ou descem conforme a categoria e os triângulos laranja ficam abaixo dela, mais baixos no painel da direita.",
+    "credito": "Crédito: Tsumura (2026), preprint (submetido à Acta Astronautica), arXiv:2612.00593 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 15,
+    "legenda_original": "Figure 4: Results for the log-normal populations of Table 2, here at χ̄ = 1, evaluated in the reference Galactic model of Papers II and III with η(R⊙) = 1. (a) First-contact probability P1(r), the probability that a civilization at Galactocentric radius r detects at least one other civilization at a given epoch. (b) Seeded relay-reachable fraction gseed of the civilizations appearing at radius r, reached by relay from the dense band of the disc. (c) Share of forwarding assignments made to the longest-lived twelfth of the population by appearance. In the earliest-arrival relay trees, each recorded forwarding assignment links a recipient to the civilization that first delivered its message. Assignments are binned by the radius of the forwarding civilization. We show only bins with at least 3 per cent of the largest bin count. The dotted line marks that subgroup’s share of appearances, 1/12; its share of the civilizations active at an epoch is larger, 18 and 31 per cent for CVL = 0.5 and 1. Shaded bands in (b) and (c) show the 16th–84th percentile range of a bootstrap over the 40 realizations.",
+    "legenda_pt": "Resultados do modelo de disco galáctico em função da distância ao centro da Via Láctea, em quiloparsecs; a linha vertical marca o raio da órbita do Sol. À esquerda, a chance de uma civilização detectar ao menos outra num dado instante; no centro, a fração alcançada por mensagens retransmitidas a partir da região densa do disco. Com alcance proporcional ao tempo de vida e dispersão forte (curva marrom), essas fronteiras ficam 3,9 e 4,1 quiloparsecs mais longe do centro que as da população homogênea (curva preta), com a qual a de alcance comum (azul tracejada) quase coincide. À direita, a parcela das retransmissões feita pelo duodécimo mais longevo da população, muito acima de 1/12.",
+    "alt": "Três gráficos de linhas lado a lado, com o raio galactocêntrico no eixo horizontal; nos dois primeiros, curvas preta, azul tracejada, laranja pontilhada e marrom descem de 1 a 0, com uma seta horizontal e uma linha vertical cinza marcada “Sun”; no terceiro, três curvas decrescentes com faixas sombreadas, acima de uma linha pontilhada marcada 1/12.",
+    "credito": "Crédito: Tsumura (2026), preprint (submetido à Acta Astronautica), arXiv:2612.00593 · reprodução para fins jornalísticos"
+  }
+]

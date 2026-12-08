@@ -1,0 +1,192 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. PLATO’s observing fields in the North (top) and South (bottom) colour-coded by the number of N-Cams. Stars of the TESS continuous viewing zones are respectively highlighted. The overlapping Kepler field in the Northern field is shown in green.",
+    "legenda_pt": "Os dois campos que o PLATO pode observar, em coordenadas galácticas: acima, o campo norte LOPN1; abaixo, o campo sul LOPS2, por onde a missão começa. As cores indicam quantas das 24 câmeras normais veem cada estrela, de 6 nas bordas a 24 no centro. Tons de azul marcam estrelas fora da zona de visão contínua do TESS; a sequência amarelo, laranja, vermelho e roxo escuro, as estrelas dentro dela. O bloco verde no campo norte é a área que a sonda Kepler vigiou de 2009 a 2013.",
+    "alt": "Dois mapas do céu em forma de quadrado arredondado, um acima do outro, com eixos de longitude e latitude galácticas. Manchas em tons de azul, amarelo, laranja, vermelho e roxo escuro se sobrepõem em forma de cruz; no mapa de cima há um bloco verde quadriculado. No topo, duas barras de cores numeradas de 6 a 24.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2. Histogram of magnitude of the dwarfs covered by PLATO (purple), TESS in the non-CVZ (blue) and CVZ (orange) in the LOPS2 field, and Kepler (green) in the LOPN1 field for our Prime(-like) samples. We show the V magnitudes from the PIC for the F, G, K, and M Dwarfs separately.",
+    "legenda_pt": "Quantas estrelas anãs de cada tipo entram na amostra principal do PLATO, distribuídas pelo brilho aparente (magnitude V; números maiores indicam estrelas mais fracas). Cada painel mostra um tipo espectral, de F a M. Em roxo, o total da amostra que o PLATO vai observar no campo sul; em azul e laranja, as estrelas que o TESS cobriu fora e dentro de sua zona de visão contínua; em verde, as que a Kepler já observou no campo norte. As anãs G, parecidas com o Sol, dominam a amostra, e as estrelas da Kepler são uma fração pequena.",
+    "alt": "Quatro histogramas lado a lado, rotulados F, G, K e M Dwarfs, com o número de estrelas no eixo vertical, até 4.000, e a magnitude V no horizontal, de 5 a 12,5. Barras roxas, azul-claras, laranja e verdes sobrepostas; as mais altas estão no painel das anãs G.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Figure 3. Same as Figure 2, but for subgiants",
+    "legenda_pt": "O mesmo tipo de contagem da figura anterior, agora para as estrelas subgigantes da amostra principal, separadas em quentes (à esquerda, acima de 5.500 K) e frias (à direita). As cores repetem a convenção: roxo para o total do PLATO, azul e laranja para as estrelas fora e dentro da zona de visão contínua do TESS, verde para as já observadas pela Kepler. As subgigantes somam algumas centenas de estrelas, contra milhares de anãs, e as quentes se concentram entre as magnitudes 7 e 9.",
+    "alt": "Dois histogramas lado a lado, Hot Subgiants e Cool Subgiants, com o número de estrelas, até cerca de 100, no eixo vertical e a magnitude V, de 4 a 14, no horizontal. Barras roxas, azul-claras, laranja e verdes sobrepostas, bem mais altas no painel da esquerda.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 8,
+    "legenda_original": "Figure 4. Detection sensitivities on a radius-period diagram of different observing durations of PLATO: 2 years , 4 years and 8 years from left to right. The sensitivity difference between of 4 and 8 years of PLATO both compared to 2 years of PLATO are shown on the right. These are shown for F dwarfs, G dwarfs, K dwarfs and M dwarfs. The Solar System planets Mercury, Venus, Earth and Mars are shown for G Dwarfs in cyan on the sensitivity maps and in black on the difference maps with their respective symbol.",
+    "legenda_pt": "Mapas de sensibilidade do PLATO: a fração de planetas que seriam detectados conforme o raio (eixo vertical, em raios terrestres) e o período orbital (horizontal, em dias). Cada linha corresponde a um tipo de estrela anã, de F a M. As três primeiras colunas mostram 2, 4 e 8 anos de observação do campo sul; as duas últimas, em laranja, o ganho de 4 e de 8 anos sobre 2 anos. Amarelo indica sensibilidade de 80% a 100%, com detecção muito provável, e roxo escuro, região fora de alcance. Os símbolos de Mercúrio, Vênus, Terra e Marte aparecem na linha das anãs G.",
+    "alt": "Grade de 20 painéis quadrados em quatro linhas, F, G, K e M Dwarfs, e cinco colunas, com raio do planeta no eixo vertical e período orbital no horizontal, ambos em escala logarítmica. Três colunas com faixas amarelas, laranja, vermelhas e roxo-escuras; duas colunas quase brancas com sombras laranja. Símbolos planetários em ciano e em preto na linha das anãs G. Barras de cores nas laterais.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 9,
+    "legenda_original": "Figure 5. Predicted planet yields in radius-period space accounting for simulated planets that transit at least 3 times. We show the yields for 2 years (left), 4 years (middle) and 8 years (right) of PLATO observations of the LOPS2 field.",
+    "legenda_pt": "Quantos planetas o PLATO deve encontrar no campo sul, exigindo pelo menos três trânsitos para cada detecção. Cada casa da grade é uma faixa de raio (vertical, em raios terrestres) e de período orbital (horizontal, em dias, escala logarítmica) e traz a média de 100 simulações com a respectiva incerteza; cores mais escuras indicam mais planetas. Da esquerda para a direita, 2, 4 e 8 anos de observação. Com mais tempo, as duas colunas de períodos mais longos deixam de ficar zeradas, e as linhas de planetas pequenos ganham contagens em períodos maiores.",
+    "alt": "Três grades de 12 por 12 casas lado a lado, intituladas 2, 4 e 8 Years PLATO, com um número e uma incerteza em cada casa. Cores de amarelo-claro a roxo e preto, mais escuras no centro-esquerda de cada grade. Barra de cores à direita, de 0 a 500.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 9,
+    "legenda_original": "Figure 6. Same as Figure 4 but comparing Kepler only to 2 years of PLATO and the combination of Kepler and 2 years of PLATO.",
+    "legenda_pt": "Mapas de sensibilidade para o campo norte, onde o PLATO cruzaria com a área da antiga sonda Kepler. Em cada linha, um tipo de estrela anã; as colunas mostram só a Kepler, só dois anos de PLATO, os dois conjuntos de dados combinados e, nas duas últimas, as diferenças. Laranja indica vantagem da Kepler ou da combinação; roxo, vantagem do PLATO sozinho. A Kepler, com quatro anos de dados, alcança órbitas mais longas, mas nas anãs F o PLATO detecta melhor os planetas pequenos.",
+    "alt": "Grade de 20 painéis em quatro linhas, F, G, K e M Dwarfs, e cinco colunas intituladas Kepler, PLATO, Kepler & PLATO, Kepler - PLATO e Kepler & PLATO - PLATO, com raio do planeta no eixo vertical e período orbital no horizontal. Três colunas em amarelo, laranja, vermelho e roxo escuro; duas quase brancas, com faixas lilás e laranja. Símbolos planetários na linha das anãs G.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 10,
+    "legenda_original": "Figure 7. Predicted planet yields for LOPN1 of 2 years of PLATO observations, accounting for Kepler data where available.",
+    "legenda_pt": "Previsão do número de planetas que dois anos de PLATO no campo norte renderiam, somando os dados da Kepler para as estrelas que as duas missões têm em comum. A grade segue a lógica das previsões do campo sul: raio na vertical, período orbital na horizontal, média e incerteza de 100 simulações em cada casa, com pelo menos três trânsitos por planeta. Como a área da Kepler cobre só uma fração do campo norte, o ganho é pequeno, e o total, de 7.717 planetas, fica praticamente igual aos 7.766 de dois anos no sul.",
+    "alt": "Grade de 12 por 12 casas intitulada 2 Years PLATO + Kepler, com um número e uma incerteza em cada casa, raio no eixo vertical e período em dias no horizontal, ambos em escala logarítmica. Cores de amarelo-claro a roxo e preto, mais escuras no centro-esquerda. Barra de cores de 0 a 500 à direita.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 11,
+    "legenda_original": "Figure 8. Same as Figure 4 but comparing the combination of TESS and 2 years of PLATO, differentiating between targets in the CVZ and non-CVZ, to only 2 years of PLATO.",
+    "legenda_pt": "O que os dados do satélite TESS acrescentam a dois anos de PLATO no campo sul. Para cada tipo de estrela anã, as duas primeiras colunas mostram a sensibilidade da combinação TESS mais PLATO, separando estrelas fora e dentro da zona de visão contínua do TESS; a terceira, o PLATO sozinho; as duas últimas, a diferença. Os painéis de diferença ficam quase brancos, sinal de que o ganho médio é pequeno, com um leve tom laranja nos períodos longos para as estrelas da zona contínua.",
+    "alt": "Grade de 20 painéis em quatro linhas, F, G, K e M Dwarfs, e cinco colunas, com raio do planeta no eixo vertical e período orbital no horizontal. Três colunas preenchidas por faixas amarelas, laranja, vermelhas e roxo-escuras; duas colunas quase inteiramente brancas, com leve tom laranja na da direita. Símbolos planetários na linha das anãs G.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 12,
+    "legenda_original": "Figure 9. Predicted planets yields for 2 years of PLATO observations combined with TESS data.",
+    "legenda_pt": "Previsão do número de planetas para dois anos de PLATO no campo sul somados aos dados que o TESS acumula na mesma região desde 2018. Cada casa traz a média e a incerteza de 100 simulações para uma faixa de raio (vertical) e de período orbital (horizontal), exigindo ao menos três trânsitos. Em relação à previsão só com o PLATO, o total passa de 7.766 para 7.939 planetas, e o ganho aparece sobretudo nas colunas de períodos mais longos.",
+    "alt": "Grade de 12 por 12 casas intitulada 2 Years PLATO + TESS, com um número e uma incerteza em cada casa, raio no eixo vertical e período em dias no horizontal, ambos em escala logarítmica. Cores de amarelo-claro a roxo e preto, mais escuras no centro-esquerda. Barra de cores de 0 a 500 à direita.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 12,
+    "legenda_original": "Figure 10. Kepler Noise Properties. Top: Reported 6-hour CDPP scaled to 1 hour of the Kepler targets. We highlight the targets of the Prime sample in orange, P1 in blue and show the P5 sample transparent in the background in green. The predicted 1-hour PLATO noise is shown in purple. Bottom: The ratios between the scaled 1-hour Kepler noise and predicted PLATO noise for the P1, Prime and P5 sample. For reference we show a ratio of one by the black line.",
+    "legenda_pt": "Ruído medido pela Kepler comparado ao previsto para o PLATO nas mesmas estrelas do campo norte. Em cima, o ruído em uma hora, em partes por milhão, contra o brilho aparente: pontos pretos são a previsão do PLATO; verdes, roxos e laranja, os valores da Kepler para três amostras do PLATO (P5, P1 e Prime). Embaixo, a razão entre os dois ruídos contra a temperatura da estrela; acima da linha pontilhada, a Kepler é mais ruidosa, o que acontece sobretudo nas estrelas brilhantes e quentes.",
+    "alt": "Dois gráficos de dispersão empilhados. No de cima, ruído em uma hora em ppm, em escala logarítmica de 10 a 1.000, contra a magnitude V de 5 a 14, com pontos pretos, verdes, roxos e laranja. No de baixo, a razão de ruído Kepler/PLATO em escala logarítmica contra a temperatura efetiva, com marcas em 4.000, 5.000 e 6.000 K, e uma linha pontilhada horizontal no valor 1.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 15,
+    "legenda_original": "Figure A1. Histogram showing the number of TESS sectors each PIC target in the LOPS2 field has been observed in.",
+    "legenda_pt": "Quantos setores de observação do TESS, de uns 27 dias, já cobriram cada estrela do catálogo de alvos do PLATO no campo sul. A maior parte das estrelas foi vista em algo como 4 a 10 setores, com colunas que passam de 30 mil estrelas. Um segundo grupo, bem menor, à direita, soma de 40 a 46 setores, aproximadamente. Esse grupo corresponde às estrelas da zona de visão contínua do TESS, que, segundo o artigo, acumulam mais de 30 setores de dados.",
+    "alt": "Histograma roxo com o número de estrelas, até 35.000, no eixo vertical e o número de setores do TESS, de 0 a 50, no horizontal. Um pico alto e estreito à esquerda, entre 4 e 10 setores, uma faixa baixa e plana no meio e um pico menor à direita, entre 40 e 46.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure B1",
+    "pagina": 15,
+    "legenda_original": "Figure B1. Averaged 2-hour CDPP from the reported and computed values of each Prime targets against their T magnitude are shown in green. The function fitting the lower boundary is shown in purple.",
+    "legenda_pt": "Como a equipe estimou o melhor ruído possível do TESS para as estrelas da amostra principal do PLATO. Cada ponto verde é o ruído fotométrico médio em duas horas (o CDPP, em partes por milhão, escala logarítmica) de uma estrela, contra seu brilho na banda do TESS, a magnitude T, em que números maiores indicam estrelas mais fracas. A curva roxa acompanha o limite inferior da nuvem de pontos e representa o cenário mais otimista de precisão do TESS, o usado nas simulações.",
+    "alt": "Gráfico de dispersão com milhares de pontos verde-claros: ruído em duas horas em ppm, em escala logarítmica, no eixo vertical, e magnitude T de 4 a 13 no horizontal. Uma curva roxa ascendente contorna a borda inferior da nuvem de pontos.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure C1",
+    "pagina": 16,
+    "legenda_original": "Figure C1. Same as Figure 4 but comparing TESS, differentiating between targets in the CVZ and non-CVZ, to 2 years of PLATO.",
+    "legenda_pt": "Sensibilidade do TESS sozinho comparada à de dois anos de PLATO, para estrelas anãs de tipos F a M no campo sul. As duas primeiras colunas mostram o TESS fora e dentro de sua zona de visão contínua; a terceira, o PLATO; as duas últimas, a diferença. As faixas roxas nos painéis de diferença mostram onde o PLATO leva vantagem, nos planetas pequenos, de menos de um a cerca de três raios terrestres conforme o período, que o TESS não alcança com sua precisão menor.",
+    "alt": "Grade de 20 painéis em quatro linhas, F, G, K e M Dwarfs, e cinco colunas, TESS Non-CVZ, TESS CVZ, PLATO e duas diferenças, com raio do planeta na vertical e período orbital na horizontal. Os três primeiros painéis de cada linha têm faixas amarelas, laranja, vermelhas e roxo-escuras; os dois últimos mostram faixas diagonais roxas sobre fundo branco. Símbolos planetários na linha das anãs G.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure D1",
+    "pagina": 17,
+    "legenda_original": "Figure D1. Same as Figure C1, but for subgiants.",
+    "legenda_pt": "A mesma comparação entre o TESS sozinho e dois anos de PLATO, agora para as estrelas subgigantes quentes (linha de cima) e frias (linha de baixo). Subgigantes são estrelas que já esgotaram o hidrogênio do núcleo e começaram a inchar; como elas são maiores, o trânsito de um planeta pequeno escurece menos a sua luz. Os painéis de diferença repetem o padrão das anãs, e a faixa roxa marca a vantagem do PLATO para planetas pequenos, aqui deslocada para raios um pouco maiores.",
+    "alt": "Duas linhas de cinco painéis quadrados, intituladas Hot Subgiants e Cool Subgiants, com raio do planeta na vertical e período orbital na horizontal. Três painéis por linha com faixas amarelas, laranja, vermelhas e roxo-escuras; dois com faixas diagonais roxas sobre fundo branco. Barras de cores nas laterais.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure D2",
+    "pagina": 17,
+    "legenda_original": "Figure D2. Same as Figure 4, but for subgiants.",
+    "legenda_pt": "Efeito de observar o campo sul por mais tempo, agora para subgigantes quentes (em cima) e frias (embaixo). As três primeiras colunas mostram a sensibilidade com 2, 4 e 8 anos de PLATO; as duas últimas, em laranja, o ganho de 4 e de 8 anos sobre 2 anos. Como nas anãs, o tempo extra estende a detecção a planetas menores e de órbitas mais longas, e o maior ganho aparece no cenário de oito anos.",
+    "alt": "Duas linhas de cinco painéis quadrados, intituladas Hot Subgiants e Cool Subgiants, com raio do planeta na vertical e período orbital na horizontal. Três painéis por linha em amarelo, laranja, vermelho e roxo escuro; dois quase brancos, com faixas laranja-claras diagonais e verticais. Barras de cores nas laterais.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure D3",
+    "pagina": 18,
+    "legenda_original": "Figure D3. Same as Figure 6, but for subgiants.",
+    "legenda_pt": "Comparação entre a Kepler, dois anos de PLATO e a combinação das duas missões para subgigantes quentes (em cima) e frias (embaixo) do campo norte. Nos painéis de diferença entre Kepler e PLATO, a faixa roxa mostra que o PLATO detecta melhor os planetas pequenos nessas estrelas; nas subgigantes frias, uma mancha laranja indica vantagem da Kepler para planetas grandes de órbita longa. A combinação dos dois conjuntos, na última coluna, traz um ganho leve, em laranja.",
+    "alt": "Duas linhas de cinco painéis, intituladas Hot Subgiants e Cool Subgiants, com as colunas Kepler, PLATO, Kepler & PLATO, Kepler - PLATO e Kepler & PLATO - PLATO. Os três primeiros painéis em amarelo, laranja, vermelho e roxo escuro; o quarto com uma faixa diagonal roxa e, na linha de baixo, uma mancha laranja no canto superior direito; o quinto quase branco, com tons laranja-claros.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure D4",
+    "pagina": 18,
+    "legenda_original": "Figure D4. Same as Figure 8, but for subgiants.",
+    "legenda_pt": "Efeito de somar os dados do TESS a dois anos de PLATO para subgigantes quentes (em cima) e frias (embaixo) do campo sul, separando estrelas fora e dentro da zona de visão contínua do TESS. Os painéis de diferença, nas duas últimas colunas, ficam quase brancos, o que mostra que, em média, o TESS pouco acrescenta à sensibilidade. Só aparece um leve tom laranja nos períodos longos para as estrelas da zona contínua, que têm mais dados acumulados.",
+    "alt": "Duas linhas de cinco painéis, intituladas Hot Subgiants e Cool Subgiants, com as colunas TESS Non-CVZ & PLATO, TESS CVZ & PLATO, PLATO e duas diferenças. Três painéis por linha em amarelo, laranja, vermelho e roxo escuro; os dois últimos quase brancos, com leve tom laranja no painel da direita.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure E1",
+    "pagina": 19,
+    "legenda_original": "Figure E1. Extrapolated Occurrence Rates from Hsu et al. (2019) for F, G and K type stars. Occurrence rates with reported values are shown by the red colormap, extrapolated occurrence rates by the blue colormap and reported upper limits that are lower than extrapolated occurrence rates are set to 0 and shown in gray.",
+    "legenda_pt": "As taxas de ocorrência de planetas usadas nas simulações para estrelas dos tipos F, G e K: cada casa dá a porcentagem de estrelas com um planeta naquela faixa de raio (vertical, em raios terrestres) e de período orbital (horizontal, em dias), com incertezas. Em vermelho, valores medidos e publicados por Hsu e colaboradores em 2019; em azul, valores extrapolados pela equipe para planetas menores e órbitas mais longas; em cinza, faixas zeradas porque o limite superior publicado era menor que a extrapolação.",
+    "alt": "Grade de 12 colunas por 15 linhas, com raio do planeta na vertical, de 0,4 a mais de 10, e período em dias na horizontal, de 1 a 1.000, em escalas logarítmicas. Cada casa traz um número com incertezas; casas em tons de vermelho, azul e cinza. No topo, duas barras de cores, uma vermelha e uma azul, de 0 a 20 por cento.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Figure E2",
+    "pagina": 19,
+    "legenda_original": "Figure E2. Extrapolated Occurrence Rates from Dressing & Charbonneau (2015) for M Dwarfs. Occurrence rates with reported values are shown by the red colormap, extrapolated occurrence rates by the blue colormap and reported upper limits that are lower than extrapolated occurrence rates are set to 0 and shown in gray.",
+    "legenda_pt": "As taxas de ocorrência de planetas usadas para as anãs vermelhas, do tipo M: cada casa dá a porcentagem de estrelas com um planeta naquela faixa de raio e de período orbital, com incertezas. Em vermelho, valores publicados por Dressing e Charbonneau em 2015, medidos para raios entre 0,5 e 4 vezes o da Terra; em azul, valores extrapolados pela equipe para planetas maiores, menores e de órbitas mais longas; em cinza, faixas zeradas porque o limite superior publicado ficava abaixo da extrapolação.",
+    "alt": "Grade de 7 colunas por 11 linhas de alturas desiguais, com raio do planeta na vertical e período em dias na horizontal, em escalas logarítmicas. Cada casa traz um número com incertezas; casas em tons de vermelho, vinho, azul e cinza. No topo, duas barras de cores, uma vermelha e uma azul, de 0 a 20 por cento.",
+    "credito": "Crédito: Eschen et al. (2026), preprint (submetido à MNRAS), arXiv:2610.13686 · CC BY 4.0"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "titulo_original": "Assessing PLATO's Discovery Potential across Different Observing Strategies",
+  "autores": [
+    "Yoshi Nike Emilia Eschen",
+    "Michelle Kunimoto",
+    "Juan Cabrera",
+    "Adrien Leleu",
+    "Thomas G. Wilson",
+    "Heike Rauer",
+    "Alex Romanec",
+    "François Bouchy",
+    "Magali Deleuil",
+    "Nicholas Jannsen",
+    "Don Pollacco",
+    "Toby Rodel",
+    "Sophia Sulis",
+    "Stéphane Udry"
+  ],
+  "instituicoes": [
+    "University of Warwick, Departamento de Física (Coventry, Reino Unido)",
+    "Isaac Newton Group of Telescopes (Santa Cruz de La Palma, Ilhas Canárias, Espanha)",
+    "University of British Columbia, Departamento de Física e Astronomia (Vancouver, Canadá)",
+    "Instituto de Pesquisa Espacial do Centro Aeroespacial Alemão, DLR (Berlim, Alemanha)",
+    "Freie Universität Berlin, Instituto de Ciências Geológicas (Berlim, Alemanha)",
+    "Observatório Astronômico da Universidade de Genebra (Versoix, Suíça)",
+    "Aix-Marseille Université, CNRS, CNES, Laboratoire d'Astrophysique de Marseille (Marselha, França)",
+    "Queen's University Belfast, Astrophysics Research Centre (Belfast, Reino Unido)"
+  ],
+  "veiculo": "preprint no arXiv (astro-ph.EP), submetido à revista Monthly Notices of the Royal Astronomical Society (MNRAS), ainda sem revisão por pares",
+  "veiculo_curto": "arXiv (preprint submetido à MNRAS, sem revisão por pares)",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2610.13686",
+  "arxiv": "2610.13686",
+  "url_principal": "https://arxiv.org/abs/2610.13686",
+  "url_astrobiology": "https://astrobiology.com/2026/12/07/assessing-platos-discovery-potential-across-different-observing-strategies/",
+  "licenca": "Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), licença da versão publicada no arXiv",
+  "licenca_curta": "CC BY 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Eschen, Y. N. E., Kunimoto, M., Cabrera, J., Leleu, A., Wilson, T. G., Rauer, H., Romanec, A., Bouchy, F., Deleuil, M., Jannsen, N., Pollacco, D., Rodel, T., Sulis, S., & Udry, S. (2026). Assessing PLATO's Discovery Potential across Different Observing Strategies. Preprint no arXiv, submetido à MNRAS, arXiv:2610.13686v1 [astro-ph.EP]. https://doi.org/10.48550/arXiv.2610.13686",
+  "n_paginas": 19,
+  "n_figuras": 19
+}

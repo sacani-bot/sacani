@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "SETI",
+    "TECNOASSINATURAS",
+    "TECHNOSIGNATURES",
+    "MEERKAT",
+    "RADIOTELESCÓPIO",
+    "RADIOASTRONOMIA",
+    "AGLOMERADOS DE GALÁXIAS",
+    "VIDA EXTRATERRESTRE",
+    "INTELIGÊNCIA EXTRATERRESTRE",
+    "CIVILIZAÇÕES EXTRATERRESTRES",
+    "BREAKTHROUGH LISTEN",
+    "BLUSE",
+    "ESCALA DE KARDASHEV",
+    "SUPERCIVILIZAÇÕES",
+    "ÁFRICA DO SUL",
+    "SQUARE KILOMETRE ARRAY",
+    "SKA-MID",
+    "INTERFERÊNCIA DE RÁDIO",
+    "EFEITO DOPPLER",
+    "SINAIS DE RÁDIO",
+    "RAJADAS RÁPIDAS DE RÁDIO",
+    "DESVIO PARA O VERMELHO",
+    "ESTRELAS INTRA-AGLOMERADO",
+    "MATÉRIA ESCURA",
+    "DARK ENERGY SURVEY",
+    "INSTITUTO SETI",
+    "UNIVERSIDADE DE OXFORD",
+    "THE ASTRONOMICAL JOURNAL",
+    "ASTROBIOLOGIA",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "📡 De carona em observações de outras equipes, o radiotelescópio MeerKAT escutou 18 aglomerados de galáxias à procura de sinais de tecnologia extraterrestre! 👽",
+    "manchete": "🚨 MEERKAT ESCUTA PERTO DE DOIS TRILHÕES DE ESTRELAS EM 18 AGLOMERADOS DE GALÁXIAS E NÃO ACHA NENHUM SINAL DE TECNOLOGIA ALIENÍGENA 🚨",
+    "paragrafos": [
+      "📡 O vídeo mostra como o MeerKAT, conjunto de 64 antenas na África do Sul, escutou de carona 18 aglomerados de galáxias em 2023, atrás de sinais de rádio estreitos que a natureza não costuma fabricar.",
+      "🔇 Você vai ver como cinco peneiras automáticas reduziram 6,3 milhões de detecções, quase todas interferência de origem humana, a 1.191, e por que nenhuma delas passou na sexta, a inspeção final da equipe. 🛰️",
+      "🌌 No fim, o vídeo explica o limite obtido: menos de duas em cada trilhão de estrelas teriam um farol de rádio contínuo, potente e voltado para a Terra, e o que esse silêncio não prova. 👽"
+    ],
+    "hashtags": [
+      "#SETI",
+      "#Tecnoassinaturas",
+      "#MeerKAT",
+      "#AglomeradosDeGaláxias",
+      "#VidaExtraterrestre",
+      "#Radioastronomia",
+      "#Astrobiologia",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Tecnoassinaturas: MeerKAT não acha sinal em 18 aglomerados de galáxias",
+    "alternativos": [
+      "MeerKAT escuta 18 aglomerados de galáxias e não acha sinal alienígena",
+      "Tecnoassinaturas: quase 2 trilhões de estrelas em ‘silêncio’, diz estudo"
+    ],
+    "linha_fina": "Escuta de carona com o radiotelescópio sul-africano alcançou perto de dois trilhões de estrelas e indica que menos de duas em cada trilhão teriam um transmissor de rádio contínuo e potente apontado para a Terra.",
+    "meta_descricao": "Tecnoassinaturas: o MeerKAT sondou perto de dois trilhões de estrelas em 18 aglomerados de galáxias e não achou sinal de tecnologia.",
+    "slug": "tecnoassinaturas-meerkat-aglomerados-de-galaxias",
+    "palavra_chave": "tecnoassinaturas",
+    "secundarias": [
+      "MeerKAT",
+      "aglomerados de galáxias",
+      "SETI",
+      "inteligência extraterrestre"
+    ],
+    "contagem_palavras": 826,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, dezenas de antenas parabólicas brancas de um radiotelescópio, espalhadas por um planalto semiárido de vegetação rasteira, apontam todas para o mesmo ponto de um céu estrelado no início da noite, com a faixa da Via Láctea ao fundo, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma sala de controle de radioastronomia em penumbra, com monitores que exibem espectros dinâmicos em tons de azul e verde, cheios de riscos verticais de interferência e de uma linha fina inclinada, e, pela janela, antenas parabólicas sob o céu noturno cruzado pelo rastro luminoso de um satélite, sem pessoas.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um aglomerado de galáxias distante contra o fundo negro do espaço, com uma galáxia elíptica gigante e amarelada no centro, dezenas de galáxias elípticas e espirais menores ao redor e um brilho difuso e tênue de estrelas soltas entre elas, sem nenhum feixe ou sinal artificial desenhado.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}
