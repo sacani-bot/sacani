@@ -24,7 +24,7 @@ O planeta ainda precisa seguir habitável por mais de 1 bilhão de anos, sob sup
 
 ## O fim do funil
 
-Depois vem a matéria-prima: pelo menos dez mil toneladas de orgânicos por ano, durante 100 milhões de anos, em lagoas mornas que secam e voltam a encher, como imaginou Darwin em 1871. Poucos a recebem: restam 14 planetas por episódio.
+Depois, a matéria-prima: pelo menos dez mil toneladas de orgânicos por ano, durante no mínimo 100 milhões de anos, em lagoas mornas, como Darwin imaginou em 1871, que secam e voltam a encher. Poucos a recebem: restam 14 planetas por episódio.
 
 A química também pede luz ultravioleta, terra firme e fósforo reativo, elemento da espinha dorsal do DNA. As anãs vermelhas, estrelas menores e mais frias que o Sol, quase nunca oferecem esse conjunto, e sobram uns dois por episódio.
 
@@ -38,7 +38,7 @@ Numa galáxia como a nossa, hoje, a estimativa central é de 0,67 × pabi mundos
 
 Esses mundos orbitariam estrelas velhas, no centro da Galáxia ou no halo que a envolve. A menos de 25 parsecs (81 anos-luz) do Sol, haveria 1 × 10⁻⁸ × pabi: “não é surpresa que a Via Láctea contenha a Terra e que nenhuma segunda biosfera tenha sido encontrada perto dela”, escreveram os autores no artigo.
 
-É um cálculo teórico, de hipóteses encadeadas: o gás frio exigido nunca foi medido diretamente, e ninguém sabe quanto vale pabi. E “as buscas locais de bioassinaturas não podem testar o modelo diretamente”, escreveram os autores no artigo, porque ele não prevê sinal de vida ao alcance delas.
+É um cálculo teórico, de hipóteses encadeadas: o gás frio exigido nunca foi medido diretamente, e ninguém sabe quanto vale pabi. E “as buscas locais de bioassinaturas não podem testar o modelo diretamente”, escreveram os autores no artigo, porque ele não prevê esses sinais de vida ao alcance delas.
 
 Os próximos testes têm endereço: o radiotelescópio ALMA, no Chile, pode procurar o gás frio desses pontinhos, o telescópio Roman, da NASA, vai contar planetas no centro da Galáxia e as amostras dos asteroides Ryugu e Bennu podem mostrar se o Sistema Solar herdou moléculas do núcleo galáctico.
 

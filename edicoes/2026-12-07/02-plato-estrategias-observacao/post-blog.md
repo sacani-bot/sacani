@@ -18,7 +18,7 @@ O estudo tem 14 autores e é liderado por Yoshi Nike Emilia Eschen, da Universid
 
 Para medir o que o PLATO veria, o grupo usou o pesto, ferramenta de sensibilidade a exoplanetas. Ela injeta 2.000 planetas artificiais nas curvas de luz, o registro do brilho de cada estrela, e conta quantos recupera, como quem testa uma rede soltando peixes marcados num lago.
 
-Somadas à frequência conhecida de planetas, essas sensibilidades dão o rendimento, o número previsto de descobertas. Exigindo três trânsitos, dois anos no LOPS2 renderiam 7.766 planetas, 11 deles com menos de 1,5 vez o raio da Terra, na zona habitável; quatro anos, 10.632 e 25; oito, 12.873 e 43.
+Somadas à frequência estimada de planetas, essas sensibilidades dão o rendimento, o número previsto de descobertas. Exigindo três trânsitos, dois anos no LOPS2 renderiam 7.766 planetas, 11 deles com menos de 1,5 vez o raio da Terra, na zona habitável; quatro anos, 10.632 e 25; oito, 12.873 e 43.
 
 Até oito anos no campo abrem “a possibilidade de detectar um planeta do tamanho da Terra com o período orbital da Terra” em torno de anãs F, G e K, estrelas parecidas com o Sol, escreveram os autores no artigo. A frase fala de alcance, não de quantos planetas assim existem.
 
@@ -28,7 +28,7 @@ No norte, o atrativo é a herança da Kepler. Dois anos de PLATO no LOPN1, somad
 
 É como completar um álbum de família com fotos de outro, úteis só para os parentes presentes nos dois. E a maior parte dos planetas pequenos de órbita longa dessa área comum, segundo o artigo, já foi achada pela Kepler em quatro anos de observação contínua.
 
-Dois anos em cada campo dariam o maior total de planetas, mas perderiam para quatro anos no sul nas órbitas acima de 100 dias, 891 contra 1.007, somando as linhas da tabela. Nos planetas menores que a Terra e nos da zona habitável, a diferença cabe na margem de erro.
+Dois anos em cada campo dariam o maior total de planetas, mas perderiam para quatro anos no sul nas órbitas acima de 100 dias, 891 contra 1.007, pelas contas da reportagem com a tabela do artigo. Nos planetas menores que a Terra e nos da zona habitável, a diferença cabe na margem de erro.
 
 O TESS, caçador de planetas da NASA que vigia os dois campos desde 2018, ajudaria pouco. Somados a dois anos de PLATO no sul, seus dados elevariam o total de 7.766 para 7.939 planetas, pouco mais de 2%, e os de órbita acima de 100 dias de 421 para 552, ou 31% a mais.
 
@@ -36,7 +36,7 @@ O TESS, caçador de planetas da NASA que vigia os dois campos desde 2018, ajudar
 
 Para a equipe, cada estratégia tem seus benefícios, e observar os dois campos rende mais planetas. Ficar mais tempo no sul, porém, permite achar e estudar “os sistemas mais empolgantes, até hoje inexplorados, de planetas pequenos e de período longo”, escreveram os autores no artigo.
 
-O trabalho, enviado em 9 de outubro de 2026 ao repositório arXiv, é um preprint, ainda sem revisão por pares, e simula uma missão ainda não lançada. As sensibilidades supõem trânsitos pelo centro da estrela, cenário que os autores chamam de otimista, e as frequências de planetas de órbita longa foram extrapoladas.
+O trabalho, enviado em 9 de outubro de 2026 ao repositório arXiv, é um preprint, versão preliminar ainda sem revisão por pares, e simula uma missão ainda não lançada. As sensibilidades supõem trânsitos pelo centro da estrela, cenário que os autores chamam de otimista, e as frequências de planetas de órbita longa foram extrapoladas.
 
 Enquanto a escolha não sai, resta esperar o lançamento e torcer para que, em algum canto do céu do sul, uma Terra distante já esteja a caminho do seu próximo trânsito.
 
