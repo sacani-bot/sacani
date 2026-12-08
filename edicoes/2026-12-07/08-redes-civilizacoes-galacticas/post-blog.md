@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-Duas populações de civilizações com o mesmo tempo de vida médio podem formar redes de contato muito diferentes na Via Láctea, e, se as longevas alcançam mais longe, as detectáveis num mesmo instante ficam 3,1 vezes mais numerosas, segundo um novo estudo teórico baseado em simulações.
+Duas populações de civilizações com o mesmo tempo de vida médio podem formar redes de contato muito diferentes na Via Láctea, e, com dispersão forte e alcance maior nas longevas, as detectáveis num mesmo instante ficam 3,1 vezes mais numerosas, segundo um novo estudo teórico baseado em simulações.
 
 O resultado mexe com a equação de Drake, a conta que orienta o SETI, sigla em inglês da busca por inteligência extraterrestre. Ela estima quantas civilizações se comunicam na Galáxia, mas não diz se um recado atravessaria o disco de vizinha em vizinha.
 
@@ -26,7 +26,7 @@ Contato não é conectividade: “uma população pode ter muitos contatos e con
 
 Nas simulações, quando o alcance cresce com o tempo de vida e a dispersão é forte, os limiares das quatro redes estudadas ficam de 63% a 80% abaixo dos de uma população de civilizações iguais. O da audibilidade, em que basta uma ouvir a outra, cai a um quinto.
 
-Quando só o alcance varia, o efeito se divide. Com dispersão forte, o limiar de audibilidade cai 55%, e o de escuta mútua, em que as duas se ouvem, mais que dobra. Fica mais fácil todos saberem uns dos outros e mais difícil todos conversarem.
+Quando só o alcance varia, o efeito se divide. Com dispersão forte, o limiar de audibilidade cai 55%, e o de escuta mútua, em que as duas se ouvem, mais que dobra. Fica mais fácil formar redes de mão única e mais difícil formar redes de diálogo.
 
 [IMAGEM 3]
 
