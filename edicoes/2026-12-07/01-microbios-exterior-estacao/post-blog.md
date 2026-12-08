@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-Astronautas da NASA e da ESA, as agências espaciais americana e europeia, passaram cotonetes no casco da Estação Espacial Internacional em janeiro de 2025 e em setembro de 2026 para descobrir se a própria nave solta micróbios no espaço, num experimento ainda sem resultados detalhados nos textos de divulgação da NASA.
+Astronautas da NASA e da ESA, agências espaciais americana e europeia, passaram cotonetes no casco da Estação Espacial Internacional em 2025 e 2026 para saber se a nave solta micróbios no espaço, e dados preliminares de um congresso ligam o material genético colhido sobretudo à câmara de saída e aos trajes.
 
 A pergunta mira a Lua e Marte. Se uma base humana soltar micróbios pelos respiradouros e pelos trajes, exploradores poderão confundir esse rastro terrestre com vida local, um risco que a proteção planetária, conjunto de práticas para não contaminar outros mundos, tenta evitar.
 
@@ -16,7 +16,7 @@ O método lembra o exame que colhe material genético com um cotonete na bochech
 
 O astronauta, com as luvas rígidas do traje, tira o cotonete de um estojo de oito recipientes usando um cabo longo. Cada recipiente tem um filtro de teflon que retém os micróbios, com poros de 0,2 micrômetro, de 250 a 500 vezes mais estreitos que um fio de cabelo.
 
-Seis recipientes guardam amostras do casco, segundo a NASA, e dois servem de controles negativos, para flagrar contaminação na montagem ou no transporte. É a lógica da perícia que examina a luva limpa que nunca tocou a cena: DNA, a molécula das instruções genéticas, achado num controle entrou por acidente.
+Seis cotonetes esfregam o casco; um sétimo só fica aberto no vácuo, e o oitavo, controle negativo, volta fechado à Terra. É a lógica da perícia que examina a luva limpa que nunca tocou a cena: DNA, a molécula das instruções genéticas, achado no controle entrou por acidente.
 
 Chegar ao casco demorou. A caminhada espacial marcada para 12 de outubro de 2023 foi adiada após um vazamento de líquido de arrefecimento num radiador do Nauka, módulo russo. Em junho de 2024, nova tentativa terminou após 31 minutos: o traje de Tracy C. Dyson soltava água.
 
@@ -30,16 +30,16 @@ Segundo a NASA, quem passou os cotonetes foi Wilmore. Na mesma saída, Williams 
 
 A segunda coleta conhecida veio em 1º de setembro de 2026. Jessica Meir, da NASA, e Sophie Adenot, da ESA, passaram 6 horas e 49 minutos do lado de fora e, entre outras tarefas, completaram a coleta de amostras, segundo o blog da estação.
 
-Pelo roteiro de 2023, o estojo iria para um congelador a 80 graus Celsius negativos, perto do recorde de frio medido na Terra, de 89,2 graus negativos, na Antártida. Em janeiro de 2026, a NASA informou que as amostras de 2025 passaram por extração e sequenciamento de DNA.
+Em janeiro de 2026, a NASA informou apenas que as amostras de 2025 passaram por sequenciamento de DNA. Os resultados preliminares vieram em maio, num congresso de astrobiologia, em apresentação de Regberg e colegas; comunicados e blogs da agência não os divulgaram.
 
-Sequenciar é como ler os crachás de quem passou por um lugar. Se os micróbios do casco forem os mesmos catalogados dentro da estação, onde dominam organismos típicos da pele humana, a explicação mais lógica, disse Regberg, é que vieram de dentro.
+Sequenciar é como ler os crachás de quem passou por um lugar. As sete amostras traziam DNA de bactérias, fungos, vírus e arqueias, outro grupo de micróbios, que não aparecia no controle. As leituras, trechos decifrados pela máquina, foram de 768.651 no corrimão a 8.819.230 na cobertura térmica da câmara.
 
 [IMAGEM 3]
 
-A órbita da estação não é Marte, mas os obstáculos à vida microbiana se parecem, segundo Regberg: radiação ultravioleta intensa, pouco ou nenhum oxigênio e grandes variações de temperatura. Os dados, diz a NASA, “podem ajudar a determinar se são necessárias mudanças nas naves tripuladas, incluindo os trajes espaciais”.
+A interpretação preliminar, escreveram os pesquisadores, sugere que “a câmara de descompressão e os próprios trajes espaciais são as maiores fontes de DNA contaminante”. A maior parte desse DNA, se não todo, viria de organismos que já vivem dentro da estação, e os respiros seriam fonte menor.
 
-A divulgação da NASA ainda não diz o que os cotonetes encontraram: não traz número de micro-organismos, espécies nem conclusões, nem informa quando as amostras de 2026 voltaram à Terra. Achar DNA também não prova que o organismo estava vivo ou capaz de se multiplicar.
+São dados preliminares, sem revisão por pares, o crivo de especialistas independentes, e só das amostras de janeiro de 2025. Parte das leituras pode ser contaminação do próprio sequenciamento, avisa a equipe, e achar DNA não prova que o organismo estava vivo ou capaz de se multiplicar.
 
-Se os cotonetes mostrarem que a estação deixa um rastro microbiano em volta da porta, os engenheiros terão argumentos para desenhar respiradouros e trajes mais limpos antes que alguém abra a primeira escotilha em Marte.
+Se as próximas análises confirmarem o rastro genético em volta da porta, os engenheiros terão argumentos para desenhar câmaras de descompressão e trajes mais limpos antes que alguém abra a primeira escotilha em Marte.
 
 Saiba mais: https://www.nasa.gov/image-article/astronauts-set-to-swab-the-exterior-of-station-for-microbial-life/

@@ -1,8 +1,8 @@
 {
   "cartola": "ESTAÇÃO ESPACIAL · MICROBIOLOGIA",
   "titulo": "Astronautas passam cotonetes do lado de fora da Estação Espacial para saber se a nave solta micróbios",
-  "linha_fina": "Coletas de 2025 e 2026 alimentam um estudo da NASA sobre o risco de contaminar outros mundos, mas os textos de divulgação ainda não trazem resultados",
-  "chamada_redes": "🧫 Astronautas passaram cotonetes no lado de fora da Estação Espacial em 2025 e em 2026.\n🚀 A NASA quer saber se a nave solta micróbios no espaço, quantos e até onde vão, pensando na Lua e em Marte.\n🔬 Os textos de divulgação da agência ainda não trazem resultados.\n#Astrobiologia #ProteçãoPlanetária #PlanetaryProtection #ISS #NASA",
+  "linha_fina": "Dados preliminares das amostras de 2025, mostrados num congresso, ligam o DNA achado no casco sobretudo à câmara de descompressão e aos trajes",
+  "chamada_redes": "🧫 Astronautas passaram cotonetes no lado de fora da Estação Espacial em 2025 e 2026.\n🚀 A NASA quer saber se a nave solta micróbios no espaço e até onde vão, de olho na Lua e em Marte.\n🔬 Dados preliminares ligam o DNA achado sobretudo à câmara de descompressão e aos trajes.\n#Astrobiologia #ProteçãoPlanetária #PlanetaryProtection #ISS #NASA",
   "tags_blog": [
     "ESTAÇÃO ESPACIAL INTERNACIONAL",
     "ISS",
@@ -35,7 +35,7 @@
     "EXPLORAÇÃO DE MARTE",
     "PROGRAMA ARTEMIS"
   ],
-  "estimativa_palavras": 5623,
+  "estimativa_palavras": 6380,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -169,9 +169,9 @@
       "papel": "contexto: estimativa da proporção entre células bacterianas e humanas no corpo; artigo não lido para esta matéria"
     },
     {
-      "titulo": "Registro NTRS 20260004204: apresentação de Aaron Regberg e colegas no congresso AbSciCon (NASA, 21 de maio de 2026)",
+      "titulo": "Does the International Space Station Leak DNA? Preliminary Results from the ISS External Microorganisms Payload (Aaron B. Regberg e colegas, apresentação na Astrobiology Science Conference, AbSciCon, Madison, 21 de maio de 2026; registro NTRS 20260004204)",
       "url": "https://ntrs.nasa.gov/citations/20260004204",
-      "papel": "só a existência de uma apresentação preliminar da equipe, confirmada por busca; o servidor não abriu para a reportagem e o conteúdo não foi usado"
+      "papel": "registro, resumo e os 21 slides lidos na íntegra: pontos amostrados em janeiro de 2025, resultados preliminares do sequenciamento (DNA de bactérias, arqueias, fungos e vírus nas sete amostras), interpretação e ressalvas da equipe e planos para a segunda coleta; apresentação de congresso, sem revisão por pares"
     }
   ]
 }

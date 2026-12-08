@@ -18,7 +18,7 @@ O estudo tem 14 autores e é liderado por Yoshi Nike Emilia Eschen, da Universid
 
 Para medir o que o PLATO veria, o grupo usou o pesto, ferramenta de sensibilidade a exoplanetas. Ela injeta 2.000 planetas artificiais nas curvas de luz, o registro do brilho de cada estrela, e conta quantos recupera, como quem testa uma rede soltando peixes marcados num lago.
 
-Somadas à frequência estimada de planetas, essas sensibilidades dão o rendimento, o número previsto de descobertas. Exigindo três trânsitos, dois anos no LOPS2 renderiam 7.766 planetas, 11 deles com menos de 1,5 vez o raio da Terra, na zona habitável; quatro anos, 10.632 e 25; oito, 12.873 e 43.
+Combinadas com a frequência estimada de planetas, essas sensibilidades dão o rendimento, o número previsto de descobertas. Exigindo três trânsitos, dois anos no LOPS2 renderiam 7.766 planetas, 11 deles com menos de 1,5 vez o raio da Terra, na zona habitável; quatro anos, 10.632 e 25; oito, 12.873 e 43.
 
 Até oito anos no campo abrem “a possibilidade de detectar um planeta do tamanho da Terra com o período orbital da Terra” em torno de anãs F, G e K, estrelas parecidas com o Sol, escreveram os autores no artigo. A frase fala de alcance, não de quantos planetas assim existem.
 
