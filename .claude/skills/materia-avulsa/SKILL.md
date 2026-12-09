@@ -16,7 +16,7 @@ Como trabalhar:
 - **Datas.** A avulsa leva a data do dia em que o editor mandou a fonte, não a do artigo; a especial, a do dia da junção. Use o dia no Brasil, `TZ=America/Sao_Paulo date +%F`, conferido com a data que a sessão informa.
 - O estado do shell não passa de um comando para o outro: redefina `REPO`, `PASTA` e `TMP` no começo de cada bloco. `PASTA` é o nome da pasta da edição (`2026-12-09-gelo-de-europa`); a data são os 10 primeiros caracteres dela.
 - Regras editoriais: os prompts de `prompts/` e as "Regras editoriais consolidadas" da diária. Formatos e limites: `.claude/skills/edicao-diaria/formatos.md` (§13 trata dos tipos de edição). Ferramenta Workflow e plano B: como em "Como trabalhar" da diária.
-- Várias fontes na mesma mensagem: uma avulsa para cada uma, com pasta, artefato, documento e pull request próprios. As produções andam lado a lado: uma execução do roteiro por matéria, todas disparadas na mesma mensagem.
+- Várias fontes na mesma mensagem: uma avulsa para cada uma, com pasta, artefato e documento próprios. As produções andam lado a lado (uma execução do roteiro por matéria, todas disparadas na mesma mensagem); o commit, o pull request e o merge do passo g saem juntos, no fim, com a mensagem "Matérias avulsas de D de mês de AAAA: <rótulo 1>, <rótulo 2>…".
 
 ## Regra de ouro
 
@@ -145,7 +145,7 @@ Workflow({
 })
 ```
 
-- `pasta` é a pasta criada no passo c e começa por `data`. **O padrão de `pasta` é `data`, a pasta da diária daquele dia: na avulsa, passe sempre `pasta` e `pauta`.**
+- `pasta` é a pasta criada no passo c e começa por `data`. **O padrão de `pasta` é `data`, a pasta da diária daquele dia: na avulsa, passe sempre `pasta` e `pauta`.** O roteiro recusa `pauta: "editor"` sem `pasta` com nome.
 - `pauta: "editor"` troca o post do Astrobiology.com por `original_editor.txt` nas tarefas, e o `fonte.json` sai com `origem_pauta: "editor"` e sem `url_astrobiology`.
 - Sem artigo: `tipo: "sem-artigo"` e `natureza: "comunicado institucional da NASA, sem artigo científico, enviado pelo editor do Space Today"`. `flagMateria`, como na diária.
 - `rede`: os hosts que o ambiente libera, inclusive os acrescentados no passo b.
@@ -227,10 +227,10 @@ python3 tools/juntar.py --data AAAA-MM-DD --nome especial-<assunto> \
   2026-12-09-gelo-de-europa 2026-12-07/03-roman-primeiras-imagens
 ```
 
-   Cada matéria vale como `edicoes/<pasta>/<NN-slug>`, `<pasta>/<NN-slug>` ou só `<pasta>` (todas as matérias prontas da edição, na ordem). A ordem dos argumentos é a ordem da especial. O programa copia cada matéria para `NN-<slug>`, grava `origem.json` em cada cópia e o `edicao.json` da especial, e nunca escreve nas pastas de origem. Códigos: 0 certo; 2 argumentos inválidos; 3 o destino existe (outro nome; se for a mesma junção, pare e pergunte); 5 origem inválida (matéria inexistente, incompleta, repetida ou dentro do destino): nada foi criado; corrija a lista (matéria incompleta fica de fora e vai para o resumo) e rode de novo.
+   Cada matéria vale como `edicoes/<pasta>/<NN-slug>`, `<pasta>/<NN-slug>` ou só `<pasta>` (todas as matérias prontas da edição, na ordem). A ordem dos argumentos é a ordem da especial. O programa copia cada matéria para `NN-<slug>`, grava `origem.json` em cada cópia e o `edicao.json` da especial, e nunca escreve nas pastas de origem. Códigos: 0 certo; 2 argumentos inválidos; 3 o destino existe (outro nome; se for a mesma junção, pare e pergunte); 5 origem inválida (matéria inexistente, incompleta, repetida ou dentro do destino): nada foi criado; corrija a lista (matéria incompleta fica de fora e vai para o resumo) e rode de novo. Código 1: a cópia falhou no meio (disco cheio, permissão); a pasta nova ficou incompleta e sem `edicao.json`. Não a apague nem a complete à mão: pare e diga ao editor o que aconteceu.
 6. **Revisão de coerência** por Workflow (carregue antes a skill `workflow-authoring`; modelo no item 5 do passo d da diária), só com a lente "coerência entre as matérias da edição", sobre as cópias, e um verificador cético para cada achado. Aplique só achados confirmados, com a menor edição possível e **só nas cópias**. Em cada cópia tocada, acrescente ao fim da seção 7 de `verificacao.md` a linha "Revisão da edição especial: <o que mudou>" e, se uma contagem mudou, nova linha "Estado final:". A repetição de contexto entre as matérias fica (cada newsletter é lida sozinha). Erro que também está na original: pendência no resumo, sem tocar a original.
 7. **Conferir**, com `PASTA=AAAA-MM-DD-especial-<assunto>`: `validar.py tudo` em cada cópia (com `--sem-artigo` nas matérias sem artigo, as que não têm linha da revista na postagem), `confere_edicao.py edicoes/$PASTA`, `build_site.py --edicao $PASTA`, a conferência do `git status` e os três testes de navegador, como no passo e. Página única acima de 16 MiB: pare antes de publicar, como na diária.
-8. **Publicar:** como no passo f, com o título "Space Today — edição especial de D de mês de AAAA"; o documento sai de `secao_doc.py edicoes/$PASTA` com uma seção por matéria.
+8. **Publicar:** como no passo f, com o título "Space Today — edição especial de D de mês de AAAA: <rótulo>"; o documento sai de `secao_doc.py edicoes/$PASTA` com uma seção por matéria.
 9. **Git:** como no passo g, com a mensagem e o título "Edição especial de D de mês de AAAA: <rótulo>".
 10. **Resumo final:**
 
@@ -252,7 +252,7 @@ Seção "Imagens do briefing" da diária, com `edicoes/<pasta>/<slug>/blog/posta
 | Armadilha | Conserto |
 |---|---|
 | Pasta da avulsa sem sufixo (`AAAA-MM-DD`) ocuparia a data de uma diária | a avulsa sempre leva `--nome`; a diária do mesmo dia continua livre em `AAAA-MM-DD` |
-| `args` do roteiro sem `pasta` | o padrão é a pasta da diária daquele dia: na avulsa, sempre `pasta` e `pauta: "editor"` |
+| `args` do roteiro sem `pasta` | o roteiro recusa `pauta: "editor"` sem `pasta` com nome: na avulsa, sempre `pasta` e `pauta: "editor"` |
 | Corrigir a avulsa original ao juntar | correção só na cópia; o achado sobre a original vai ao resumo |
 | A capa da raiz é a da última pasta na ordem do nome | `2026-12-09-gelo-de-europa` vem depois de `2026-12-09`; uma diária de data anterior montada depois da avulsa não vira a capa da raiz: diga isso no resumo |
 | `fonte.json` sem `url_astrobiology` reprova no validador | na avulsa vai `origem_pauta: "editor"` (o roteiro com `pauta: "editor"` já pede) |

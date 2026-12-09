@@ -123,7 +123,7 @@ Exemplo ilustrativo (os caminhos são marcadores):
 }
 ```
 
-O padrão de `pasta` é `data`, que é a pasta da diária daquele dia: na avulsa, `pasta` e `pauta` vão sempre.
+O padrão de `pasta` é `data`, que é a pasta da diária daquele dia: na avulsa, `pasta` e `pauta` vão sempre. O roteiro recusa `pauta: "editor"` sem `pasta` com nome (`AAAA-MM-DD-<nome>`), para a avulsa não cair na pasta da diária.
 
 ## A ficha de apuração
 
@@ -200,7 +200,7 @@ Uma matéria com `ok: false` no retorno terminou as seis etapas, mas com erro de
 
 ## Conferir o roteiro sem executá-lo
 
-O roteiro usa `export const meta` e `await` no nível mais alto, e conta com funções que só existem dentro da ferramenta Workflow (`args`, `agent`, `pipeline`, `parallel`, `phase`, `log`); por isso `node --check` direto no arquivo não serve. Depois de alterar o roteiro, rode `node tools/qa/textos_tarefa.js` sem argumentos: ele executa o roteiro com funções de mentira e duas matérias fictícias (uma de cada tipo), monta os doze textos de tarefa e acusa erro de sintaxe, variável inexistente ou "undefined" num texto. Em seguida, num bloco próprio da saída, roda de novo no modo editor (`pasta: "2026-01-01-teste"`, `pauta: "editor"`, as mesmas duas matérias) e confere que nenhum texto cita `astrobiology_post.txt` e que todos citam `/edicoes/2026-01-01-teste/`. Não altera nada no repositório.
+O roteiro usa `export const meta` e `await` no nível mais alto, e conta com funções que só existem dentro da ferramenta Workflow (`args`, `agent`, `pipeline`, `parallel`, `phase`, `log`); por isso `node --check` direto no arquivo não serve. Depois de alterar o roteiro, rode `node tools/qa/textos_tarefa.js` sem argumentos: ele executa o roteiro com funções de mentira e duas matérias fictícias (uma de cada tipo), monta os doze textos de tarefa e acusa erro de sintaxe, variável inexistente ou "undefined" num texto. Em seguida, num bloco próprio da saída, roda de novo no modo editor (`pasta: "2026-01-01-teste"`, `pauta: "editor"`, as mesmas duas matérias) e confere que nenhum texto cita `astrobiology_post.txt` nem `post.html` e que todos citam `/edicoes/2026-01-01-teste/`. Não altera nada no repositório.
 
 ## Regras que o roteiro impõe aos agentes
 

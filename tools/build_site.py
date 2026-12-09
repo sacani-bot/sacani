@@ -730,12 +730,15 @@ def render_newsletter(m, unico=False):
     kit_href = f"#kit-{m.ordem}" if unico else "kit.html"
     proxima = f'<a class="botao vazado" href="#materia-{m.ordem + 1}">Próxima matéria</a>' if unico and m.ordem < m.total else ""
     tag = "div" if unico else "main"
-    # em tela muito estreita a página única esconde "Matéria N de M" e deixa só "ver edição"
-    pos = f'<span class="pos">Matéria {m.ordem} de {m.total} · </span>' if unico else f"Matéria {m.ordem} de {m.total} · "
+    # em tela muito estreita a página única esconde "Matéria N de M" e deixa só "ver edição"; com uma matéria só
+    # (matéria avulsa) não há posição a mostrar, e os links levam à capa
+    pos = "" if m.total == 1 else (f'<span class="pos">Matéria {m.ordem} de {m.total} · </span>' if unico else f"Matéria {m.ordem} de {m.total} · ")
+    ver = "ver capa" if m.total == 1 else "ver edição"
+    todas = "Voltar à capa" if m.total == 1 else "Todas as matérias da edição"
     miolo = f"""<nav class="barra" aria-label="Navegação da newsletter">
   <a class="marca" href="{volta}" data-volta>Space<span>·</span>Today</a>
   <span>Newsletter · {data_extenso(m.data)}</span>
-  <a href="{volta}" data-volta>{pos}ver edição</a>
+  <a href="{volta}" data-volta>{pos}{ver}</a>
 </nav>
 <header class="cabeca">
   <p class="cartola">{esc(e.get("cartola", ""))}</p>
@@ -752,7 +755,7 @@ def render_newsletter(m, unico=False):
   {links_html}
   {pauta}
   {lic}
-  <div class="acoes"><a class="botao" href="{kit_href}" data-interno>Kit de divulgação desta matéria</a><a class="botao vazado" href="{volta}" data-volta>Todas as matérias da edição</a>{proxima}</div>
+  <div class="acoes"><a class="botao" href="{kit_href}" data-interno>Kit de divulgação desta matéria</a><a class="botao vazado" href="{volta}" data-volta>{todas}</a>{proxima}</div>
 </section>
 </{tag}>"""
     rodape = '<footer class="rodape-site"><p>Space Today · newsletter de astronomia e exploração espacial de Sérgio Sacani. Texto original em português a partir da fonte indicada acima; figuras reproduzidas com crédito aos autores.</p></footer>'
@@ -954,7 +957,7 @@ def render_kit(m, unico=False):
   <a href="{news_href}" data-interno>Voltar à newsletter</a>
 </nav>
 <{tag} class="kit">
-  <p class="cartola">{esc(e.get("cartola", ""))} · matéria {m.ordem} de {m.total}</p>
+  <p class="cartola">{esc(e.get("cartola", ""))}{"" if m.total == 1 else f" · matéria {m.ordem} de {m.total}"}</p>
   <h1>{rico(m.titulo)}</h1>
   <p class="sub">Tudo o que acompanha a newsletter: metadados editoriais, tags, meta-texto para as redes, a postagem curta para o blog e as imagens originais.</p>
   {chr(10).join(blocos_html)}
@@ -1121,6 +1124,7 @@ CAPAS_ANTIGAS = {
                    "as figuras originais da fonte e o kit de divulgação."),
 }
 OLHO_PADRAO = "As newsletters do dia, cada uma com o texto integral, as figuras originais da fonte e o kit de divulgação."
+OLHO_ESPECIAL = "As newsletters reunidas nesta edição especial, cada uma com o texto integral, as figuras originais da fonte e o kit de divulgação."
 
 
 def textos_capa(ed, cfg, materias):
@@ -1134,7 +1138,7 @@ def textos_capa(ed, cfg, materias):
     num = NUMEROS.get(n, str(n)).capitalize()
     antigo = CAPAS_ANTIGAS.get(ed)
     titulo = (cfg.get("titulo_capa") or "").strip() or (antigo[0].format(n=num) if antigo else f"{num} newsletters de astronomia e astrobiologia")
-    olho = (cfg.get("olho_capa") or "").strip() or (antigo[1] if antigo else OLHO_PADRAO)
+    olho = (cfg.get("olho_capa") or "").strip() or (antigo[1] if antigo else (OLHO_ESPECIAL if tipo_edicao(cfg) == "especial" else OLHO_PADRAO))
     if not antigo and not ((cfg.get("titulo_capa") or "").strip() and (cfg.get("olho_capa") or "").strip()):
         print(f"AVISO: edição {ed} sem titulo_capa ou olho_capa em edicao.json; a capa usa um texto genérico")
     return titulo, olho

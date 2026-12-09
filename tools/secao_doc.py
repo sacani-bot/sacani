@@ -2,10 +2,12 @@
 """secao_doc — gera o markdown do doc editável das postagens curtas de uma edição.
 
 Uso:
-  python3 tools/secao_doc.py edicoes/PASTA [--saida PASTA] [--hoje AAAA-MM-DD]
+  python3 tools/secao_doc.py edicoes/AAAA-MM-DD[-nome] [--saida PASTA] [--hoje AAAA-MM-DD]
 
-PASTA é AAAA-MM-DD na edição diária e AAAA-MM-DD-nome na matéria avulsa e na edição especial (o tipo
-vem do campo "tipo" de edicao.json; ausente quer dizer diária). Lê, de cada matéria da edição (subpastas NN-slug que tenham post-blog.md e kit.json), a postagem
+A pasta da edição é AAAA-MM-DD na edição diária e AAAA-MM-DD-nome na matéria avulsa e na edição
+especial (o tipo vem do campo "tipo" de edicao.json; ausente quer dizer diária).
+
+Lê, de cada matéria da edição (subpastas NN-slug que tenham post-blog.md e kit.json), a postagem
 curta e o bloco de SEO, e grava em PASTA:
 
   secaoNN.md      a seção da matéria NN: título SEO, linha fina, texto da postagem (o intertítulo
@@ -54,6 +56,11 @@ MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "a
 def extenso(iso):
     d = datetime.date.fromisoformat(iso)
     return f"{d.day} de {MESES[d.month - 1]} de {d.year}"
+
+
+def simples(texto):
+    """Texto sem a marcação leve (*itálico*), para o título do doc."""
+    return re.sub(r"\*([^*\n]+)\*", r"\1", str(texto or "")).strip()
 
 
 def cel(texto):
@@ -146,7 +153,7 @@ def como_usar(secoes, artefato_url, tipo="diaria"):
 
 def main():
     ap = argparse.ArgumentParser(description="Gera o markdown do doc das postagens curtas de uma edição.")
-    ap.add_argument("edicao", metavar="edicoes/PASTA", help="pasta da edição (AAAA-MM-DD ou AAAA-MM-DD-nome)")
+    ap.add_argument("edicao", metavar="edicoes/AAAA-MM-DD[-nome]", help="pasta da edição")
     ap.add_argument("--saida", metavar="PASTA", default="")
     ap.add_argument("--hoje", metavar="AAAA-MM-DD", default="")
     args = ap.parse_args()
@@ -203,11 +210,11 @@ def main():
             fh.write(texto)
 
     if tipo == "avulsa":
-        rotulo = str(cfg.get("rotulo") or "").strip() or secoes[0]["titulo"]
+        rotulo = simples(cfg.get("rotulo")) or simples(secoes[0]["titulo"])
         titulo = f"Postagem curta para o blog — matéria avulsa de {data_ext}: {rotulo}"
         descricao = f"da postagem curta da matéria avulsa de {data_ext}"
     elif tipo == "especial":
-        rotulo = str(cfg.get("rotulo") or "").strip() or str(cfg.get("titulo_capa") or "").strip()
+        rotulo = simples(cfg.get("rotulo")) or simples(cfg.get("titulo_capa"))
         titulo = f"Postagens curtas para o blog — edição especial de {data_ext}" + (f": {rotulo}" if rotulo else "")
         descricao = f"das postagens curtas da edição especial de {data_ext}"
     else:
