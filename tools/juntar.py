@@ -30,8 +30,9 @@ O que faz:
 O que NÃO faz:
   não apaga, não renomeia e não regrava nada, e nunca escreve nas pastas de origem. Se a pasta de
   destino já existir, recusa e termina com código 3, como tools/nova_edicao.py. Matéria inexistente,
-  incompleta (falta alguma das seis entregas), repetida ou dentro da própria pasta de destino é
-  recusada com código 5, antes de criar qualquer coisa.
+  incompleta (falta alguma das seis entregas), repetida (o mesmo caminho, ou a mesma primeira
+  publicação segundo o origem.json) ou dentro da própria pasta de destino é recusada com código 5,
+  antes de criar qualquer coisa. --data anterior à de alguma edição de origem é recusada com código 2.
 
 Opções:
   --listar           só lista; não cria nada (não se combina com as outras opções)
@@ -299,15 +300,23 @@ def main():
     destino = os.path.join(base, destino_nome)
 
     # 1. as origens: todas válidas, sem repetição, antes de criar qualquer coisa
-    escolhidas, problemas, vistas = [], [], set()
+    escolhidas, problemas, vistas = [], [], {}
     for arg in args.materias:
         achadas, erros = resolve(arg, base, args.edicoes, destino_nome)
         problemas += erros
         for par in achadas:
-            if par in vistas:
-                problemas.append(f"{arg}: matéria repetida ({par[0]}/{par[1]} já está na lista)")
+            # a identidade da matéria é a primeira publicação (origem.json de uma cópia), não o caminho
+            o = ler_json(os.path.join(base, par[0], par[1], "origem.json"))
+            chave = (o["edicao"], o["materia"]) if isinstance(o, dict) and o.get("edicao") and o.get("materia") else par
+            if chave in vistas:
+                antes = vistas[chave]
+                if antes == par:
+                    problemas.append(f"{arg}: matéria repetida ({par[0]}/{par[1]} já está na lista)")
+                else:
+                    problemas.append(f"{arg}: matéria repetida ({par[0]}/{par[1]} é a mesma matéria que {antes[0]}/{antes[1]}; "
+                                     f"primeira publicação {chave[0]}/{chave[1]})")
                 continue
-            vistas.add(par)
+            vistas[chave] = par
             escolhidas.append(par)
     if problemas:
         print("RECUSADO: há matéria de origem inválida. Nada foi criado.", file=sys.stderr)
@@ -317,6 +326,12 @@ def main():
         return 5
     if len(escolhidas) > 99:
         print(f"RECUSADO: {len(escolhidas)} matérias; uma edição tem no máximo 99. Nada foi criado.", file=sys.stderr)
+        return 2
+    # a especial é do mesmo dia ou posterior a cada edição de onde copia
+    tardias = sorted({p for p, _ in escolhidas if p[:10] > args.data})
+    if tardias:
+        print(f"RECUSADO: --data {args.data} é anterior à edição de origem {', '.join(tardias)}; "
+              "a data da especial é o dia da junção (hoje). Nada foi criado.", file=sys.stderr)
         return 2
 
     # 2. o destino: pasta nova, criada de forma exclusiva

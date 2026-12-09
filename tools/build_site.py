@@ -1066,8 +1066,8 @@ def render_capa(ed, materias, prefixo, edicoes, cfg, unico=False, anteriores=(),
         outras = '<p class="outras">Outras edições: ' + " · ".join(f'<a href="{u}">{esc(r)}</a>' for d, u, r in edicoes if d != ed) + "</p>"
     pauta = pauta_capa(ed, cfg, n)
     tag = "div" if unico else "main"
-    leitor = "" if unico else """<div id="leitor" role="dialog" aria-modal="true" aria-labelledby="leitor-titulo">
-  <div class="topo"><span id="leitor-titulo"></span><button class="botao vazado" id="leitor-fechar" type="button">Voltar à edição</button></div>
+    leitor = "" if unico else f"""<div id="leitor" role="dialog" aria-modal="true" aria-labelledby="leitor-titulo">
+  <div class="topo"><span id="leitor-titulo"></span><button class="botao vazado" id="leitor-fechar" type="button">{"Voltar à capa" if len(materias) == 1 else "Voltar à edição"}</button></div>
   <iframe title="Matéria da newsletter" src="about:blank"></iframe>
 </div>"""
     corpo = f"""<nav class="barra" aria-label="Space Today">
@@ -1125,6 +1125,7 @@ CAPAS_ANTIGAS = {
 }
 OLHO_PADRAO = "As newsletters do dia, cada uma com o texto integral, as figuras originais da fonte e o kit de divulgação."
 OLHO_ESPECIAL = "As newsletters reunidas nesta edição especial, cada uma com o texto integral, as figuras originais da fonte e o kit de divulgação."
+OLHO_ESPECIAL_UM = "A newsletter reunida nesta edição especial, com o texto integral, as figuras originais da fonte e o kit de divulgação."
 
 
 def textos_capa(ed, cfg, materias):
@@ -1137,8 +1138,8 @@ def textos_capa(ed, cfg, materias):
     n = len(materias)
     num = NUMEROS.get(n, str(n)).capitalize()
     antigo = CAPAS_ANTIGAS.get(ed)
-    titulo = (cfg.get("titulo_capa") or "").strip() or (antigo[0].format(n=num) if antigo else f"{num} newsletters de astronomia e astrobiologia")
-    olho = (cfg.get("olho_capa") or "").strip() or (antigo[1] if antigo else (OLHO_ESPECIAL if tipo_edicao(cfg) == "especial" else OLHO_PADRAO))
+    titulo = (cfg.get("titulo_capa") or "").strip() or (antigo[0].format(n=num) if antigo else f"{num} {'newsletter' if n == 1 else 'newsletters'} de astronomia e astrobiologia")
+    olho = (cfg.get("olho_capa") or "").strip() or (antigo[1] if antigo else ((OLHO_ESPECIAL_UM if n == 1 else OLHO_ESPECIAL) if tipo_edicao(cfg) == "especial" else OLHO_PADRAO))
     if not antigo and not ((cfg.get("titulo_capa") or "").strip() and (cfg.get("olho_capa") or "").strip()):
         print(f"AVISO: edição {ed} sem titulo_capa ou olho_capa em edicao.json; a capa usa um texto genérico")
     return titulo, olho
@@ -1164,6 +1165,11 @@ def main():
     prontas = {}
     for d in sorted(x for x in os.listdir(base) if PASTA_RE.fullmatch(x)):
         pasta_ed = os.path.join(base, d)
+        if len(d) > 10 and tipo_edicao(ler_json(os.path.join(pasta_ed, "edicao.json"), {})) == "diaria":
+            # pasta com nome além da data é avulsa ou especial; sem o tipo (ou sem edicao.json, como a que um juntar
+            # interrompido deixa) não é montada, para não virar capa como se fosse uma edição diária
+            print(f"AVISO: edição {d}: pasta com nome além da data sem tipo avulsa ou especial em edicao.json; ficou fora da montagem")
+            continue
         subs = sorted(x for x in os.listdir(pasta_ed) if os.path.isdir(os.path.join(pasta_ed, x)) and re.match(r"\d{2}-", x))
         ok = [x for x in subs if all(os.path.isfile(os.path.join(pasta_ed, x, a)) for a in ENTREGAS)]
         for x in subs:
@@ -1208,8 +1214,9 @@ def main():
         with open(os.path.join(pasta_ed, "index.html"), "w", encoding="utf-8") as fh:
             fh.write(render_capa(ed, materias, "", edicoes_local, cfg, capa=capa))
         if completa:
-            # a capa da página única aponta para os artefatos das edições anteriores (pela ordem das pastas) já publicadas
-            anteriores = [(d, cfgs[d]["artefato_url"], rotulos[d]) for d in reversed(nomes) if d < ed and cfgs[d].get("artefato_url")]
+            # a capa da página única aponta para os artefatos já publicados das outras edições da mesma data ou de
+            # datas anteriores, qualquer que seja a ordem do nome da pasta
+            anteriores = [(d, cfgs[d]["artefato_url"], rotulos[d]) for d in reversed(nomes) if d != ed and d[:10] <= ed[:10] and cfgs[d].get("artefato_url")]
             unico = render_unico(ed, materias, cfg, anteriores, capa).encode("utf-8")
             if len(unico) > LIMITE_PAGINA:
                 sys.exit(f"edição {ed}: a página única tem {len(unico) / 1048576:.1f} MiB e passa do teto de 16 MiB")
