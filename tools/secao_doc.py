@@ -2,7 +2,10 @@
 """secao_doc — gera o markdown do doc editável das postagens curtas de uma edição.
 
 Uso:
-  python3 tools/secao_doc.py edicoes/AAAA-MM-DD [--saida PASTA] [--hoje AAAA-MM-DD]
+  python3 tools/secao_doc.py edicoes/AAAA-MM-DD[-nome] [--saida PASTA] [--hoje AAAA-MM-DD]
+
+A pasta da edição é AAAA-MM-DD na edição diária e AAAA-MM-DD-nome na matéria avulsa e na edição
+especial (o tipo vem do campo "tipo" de edicao.json; ausente quer dizer diária).
 
 Lê, de cada matéria da edição (subpastas NN-slug que tenham post-blog.md e kit.json), a postagem
 curta e o bloco de SEO, e grava em PASTA:
@@ -16,6 +19,13 @@ curta e o bloco de SEO, e grava em PASTA:
                   (nome do doc e um bloco provisório por seção) e o campo "secoes", que diz qual
                   arquivo preenche cada bloco provisório
 
+O título do doc e o "Como usar" seguem o tipo da edição:
+  diária     "Postagens curtas para o blog — edição de D de mês de AAAA"
+  avulsa     "Postagem curta para o blog — matéria avulsa de D de mês de AAAA: RÓTULO" (rotulo de
+             edicao.json ou, sem ele, o título SEO da matéria), com o "Como usar" no singular
+  especial   "Postagens curtas para o blog — edição especial de D de mês de AAAA: RÓTULO" (rotulo ou
+             titulo_capa de edicao.json)
+
 O doc é sempre uma cópia fiel do que está no repositório: nada é escrito à mão. Rode este programa
 só depois de encerradas as conferências de post-blog.md e kit.json.
 
@@ -24,7 +34,8 @@ Opções:
                       nunca grava dentro da pasta da edição)
   --hoje AAAA-MM-DD   data que aparece na linha de data do doc (padrão: a data de hoje)
 
-Códigos de saída: 0 certo; 2 argumentos inválidos; 1 nenhuma matéria com post-blog.md e kit.json.
+Códigos de saída: 0 certo; 2 argumentos inválidos (inclusive tipo desconhecido em edicao.json); 1 nenhuma
+matéria com post-blog.md e kit.json.
 
 Só usa a biblioteca padrão do Python.
 """
@@ -36,6 +47,8 @@ import re
 import sys
 import tempfile
 
+PASTA_EDICAO = re.compile(r"^\d{4}-\d{2}-\d{2}(-[a-z0-9]+(-[a-z0-9]+)*)?$")
+TIPOS = ("diaria", "avulsa", "especial")
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
          "setembro", "outubro", "novembro", "dezembro"]
 
@@ -43,6 +56,11 @@ MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "a
 def extenso(iso):
     d = datetime.date.fromisoformat(iso)
     return f"{d.day} de {MESES[d.month - 1]} de {d.year}"
+
+
+def simples(texto):
+    """Texto sem a marcação leve (*itálico*), para o título do doc."""
+    return re.sub(r"\*([^*\n]+)\*", r"\1", str(texto or "")).strip()
 
 
 def cel(texto):
@@ -94,8 +112,25 @@ def lista_pt(itens):
     return ", ".join(itens[:-1]) + " e " + itens[-1]
 
 
-def como_usar(secoes, artefato_url):
+def como_usar(secoes, artefato_url, tipo="diaria"):
     site = f"[site da edição]({artefato_url})" if artefato_url else "site da edição"
+    if tipo == "avulsa":
+        # matéria avulsa: uma postagem só, tudo no singular
+        fim = f"O texto integral da matéria, com as figuras originais, está na newsletter do {site}."
+        if any(not s["com_artigo"] for s in secoes):
+            fim += (" A postagem parte de um texto sem artigo científico (comunicado, notícia institucional ou relato de campo): "
+                    "por isso não traz “segundo um novo estudo” nem a linha da revista, e as citações vêm do próprio texto de origem.")
+        return "\n".join([
+            "## Como usar", "",
+            "Esta seção traz a postagem de notícia de 700 a 850 palavras, escrita a partir da newsletter e conferida contra a fonte original. "
+            "Ela segue o formato Universe Today / Space.com: lide de uma frase, um único intertítulo, citações tiradas da própria fonte e fecho com a revista e o link.",
+            "",
+            "- O intertítulo aparece aqui como título de nível 3; no blog, ele é o único H2 da postagem.",
+            "- As marcas [IMAGEM 1], [IMAGEM 2] e [IMAGEM 3] indicam onde entram as três imagens do briefing.",
+            "- Abaixo do texto ficam o bloco de SEO e o briefing das três imagens em 16:9.",
+            "- As etapas 2 e 3 (distribuir as imagens e gerar o HTML do blog) ficam para quando as imagens chegarem.",
+            "", fim])
+    origem = "newsletter correspondente" if tipo == "especial" else "newsletter do dia"
     fim = f"O texto integral de cada matéria, com as figuras originais, está na newsletter correspondente do {site}."
     sem = [s["num"] for s in secoes if not s["com_artigo"]]
     if len(sem) == 1:
@@ -106,7 +141,7 @@ def como_usar(secoes, artefato_url):
                 "por isso não trazem “segundo um novo estudo” nem a linha da revista, e as citações vêm do próprio texto de origem.")
     return "\n".join([
         "## Como usar", "",
-        "Cada seção traz uma postagem de notícia de 700 a 850 palavras, escrita a partir da newsletter do dia e conferida contra a fonte original. "
+        f"Cada seção traz uma postagem de notícia de 700 a 850 palavras, escrita a partir da {origem} e conferida contra a fonte original. "
         "Todas seguem o formato Universe Today / Space.com: lide de uma frase, um único intertítulo, citações tiradas da própria fonte e fecho com a revista e o link.",
         "",
         "- O intertítulo aparece aqui como título de nível 3; no blog, ele é o único H2 da postagem.",
@@ -118,17 +153,18 @@ def como_usar(secoes, artefato_url):
 
 def main():
     ap = argparse.ArgumentParser(description="Gera o markdown do doc das postagens curtas de uma edição.")
-    ap.add_argument("edicao", metavar="edicoes/AAAA-MM-DD", help="pasta da edição")
+    ap.add_argument("edicao", metavar="edicoes/AAAA-MM-DD[-nome]", help="pasta da edição")
     ap.add_argument("--saida", metavar="PASTA", default="")
     ap.add_argument("--hoje", metavar="AAAA-MM-DD", default="")
     args = ap.parse_args()
 
     pasta_ed = os.path.abspath(args.edicao)
-    data = os.path.basename(pasta_ed.rstrip("/"))
+    nome_pasta = os.path.basename(pasta_ed.rstrip("/"))
+    data = nome_pasta[:10]
     if not os.path.isdir(pasta_ed):
         ap.error(f"pasta da edição não encontrada: {args.edicao}")
-    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", data):
-        ap.error("a pasta da edição deve se chamar AAAA-MM-DD")
+    if not PASTA_EDICAO.fullmatch(nome_pasta):
+        ap.error("a pasta da edição deve se chamar AAAA-MM-DD (diária) ou AAAA-MM-DD-nome (matéria avulsa ou edição especial)")
     try:
         data_ext = extenso(data)
         hoje = datetime.date.fromisoformat(args.hoje).isoformat() if args.hoje else datetime.date.today().isoformat()
@@ -154,6 +190,12 @@ def main():
     if os.path.isfile(arq_cfg):
         with open(arq_cfg, encoding="utf-8") as fh:
             cfg = json.load(fh)
+    tipo = cfg.get("tipo", "diaria")
+    if tipo not in TIPOS:
+        ap.error(f"edicao.json traz tipo desconhecido: {tipo!r} (use diaria, avulsa ou especial)")
+    if tipo == "avulsa" and len(secoes) > 1:
+        print(f"AVISO: a matéria avulsa tem {len(secoes)} matérias com postagem; o título e o \"Como usar\" do doc estão no singular",
+              file=sys.stderr)
 
     if args.saida:
         saida = os.path.abspath(args.saida)
@@ -161,14 +203,24 @@ def main():
             ap.error("--saida não pode ficar dentro da pasta da edição (o repositório só guarda as entregas)")
         os.makedirs(saida, exist_ok=True)
     else:
-        saida = tempfile.mkdtemp(prefix=f"space-today-doc-{data}-")
+        saida = tempfile.mkdtemp(prefix=f"space-today-doc-{nome_pasta}-")
 
     def grava(nome, texto):
         with open(os.path.join(saida, nome), "w", encoding="utf-8") as fh:
             fh.write(texto)
 
-    titulo = f"Postagens curtas para o blog — edição de {data_ext}"
-    uso = como_usar(secoes, cfg.get("artefato_url", ""))
+    if tipo == "avulsa":
+        rotulo = simples(cfg.get("rotulo")) or simples(secoes[0]["titulo"])
+        titulo = f"Postagem curta para o blog — matéria avulsa de {data_ext}: {rotulo}"
+        descricao = f"da postagem curta da matéria avulsa de {data_ext}"
+    elif tipo == "especial":
+        rotulo = simples(cfg.get("rotulo")) or simples(cfg.get("titulo_capa"))
+        titulo = f"Postagens curtas para o blog — edição especial de {data_ext}" + (f": {rotulo}" if rotulo else "")
+        descricao = f"das postagens curtas da edição especial de {data_ext}"
+    else:
+        titulo = f"Postagens curtas para o blog — edição de {data_ext}"
+        descricao = f"das postagens curtas da edição de {data_ext}"
+    uso = como_usar(secoes, cfg.get("artefato_url", ""), tipo)
     grava("como-usar.md", uso)
     for s in secoes:
         grava(f"secao{s['num']}.md", s["markdown"])
@@ -178,7 +230,8 @@ def main():
     blocos_doc = {
         "asof": {"type": "date", "value": hoje},
         "me": {"type": "mention", "user": "me"},
-        "s0": {"type": "pending", "intent": "Como usar: o que há em cada postagem (texto de 700 a 850 palavras, bloco de SEO, briefing de três imagens) "
+        "s0": {"type": "pending", "intent": f"Como usar: o que há {'na postagem' if tipo == 'avulsa' else 'em cada postagem'} "
+                                            "(texto de 700 a 850 palavras, bloco de SEO, briefing de três imagens) "
                                             "e o que falta (etapas 2 e 3, quando as imagens chegarem)"},
     }
     arquivos = {"s0": "como-usar.md"}
@@ -194,7 +247,7 @@ def main():
     }
     grava("esqueleto.json", json.dumps(esqueleto, ensure_ascii=False, indent=2) + "\n")
 
-    print(f"doc das postagens curtas da edição de {data_ext}: {len(secoes)} seções")
+    print(f"doc {descricao}: {len(secoes)} {'seção' if len(secoes) == 1 else 'seções'}")
     print(f"título do doc: {titulo}")
     print(f"pasta de saída: {saida}")
     for nome in ["esqueleto.json", "como-usar.md"] + [f"secao{s['num']}.md" for s in secoes] + ["documento.md"]:

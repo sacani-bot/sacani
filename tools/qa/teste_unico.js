@@ -4,7 +4,8 @@
 // Uso:
 //   node tools/qa/teste_unico.js CAMINHO/edicao-completa.html [PASTA_DE_CAPTURAS]
 //
-//   CAMINHO/edicao-completa.html   o arquivo único de uma edição (por exemplo edicoes/AAAA-MM-DD/edicao-completa.html)
+//   CAMINHO/edicao-completa.html   o arquivo único de uma edição (por exemplo edicoes/AAAA-MM-DD/edicao-completa.html
+//                                  ou, numa matéria avulsa ou edição especial, edicoes/AAAA-MM-DD-nome/edicao-completa.html)
 //   PASTA_DE_CAPTURAS              opcional; onde gravar seis capturas de tela (capa, matéria e kit em 1280 e 390 px).
 //                                  Sem ela, as capturas vão para uma pasta temporária do sistema, informada no fim.
 //
@@ -15,12 +16,14 @@
 // em dois kits, a ampliação pela galeria, o tamanho real e o botão de copiar. Por fim, a navegação por âncora
 // (#materia-N, #kit-N, âncora desconhecida), "Próxima matéria", o botão voltar do navegador e a barra fixa.
 //
-// O número de matérias é lido da própria capa: o teste serve para qualquer edição. Se o arquivo estiver na pasta
-// da edição, o teste confere também que a capa lista todas as matérias prontas dessa pasta.
+// O número de matérias é lido da própria capa: o teste serve para qualquer edição, inclusive a de uma matéria só
+// (matéria avulsa). Nela, a ampliação, a galeria e o copiar são conferidos na matéria 1 e no kit 1; não há
+// "Próxima matéria", e o botão voltar do navegador é conferido na volta do kit à matéria. Se o arquivo estiver
+// na pasta da edição, o teste confere também que a capa lista todas as matérias prontas dessa pasta.
 //
-// Caso esperado, que não conta como falha: ao voltar de uma das últimas matérias, a capa não tem como rolar até
-// pôr o item no topo da tela porque a página acaba antes. O teste aceita o item visível com a página rolada até
-// o fim e lista esses casos como "esperado".
+// Caso esperado, que não conta como falha: ao voltar de uma das últimas matérias (ou da única), a capa não tem
+// como rolar até pôr o item no topo da tela porque a página acaba antes. O teste aceita o item visível com a
+// página rolada até o fim e lista esses casos como "esperado".
 //
 // Saída: "X/Y verificações passaram", os casos esperados e, se houver, uma linha "FALHOU" por verificação.
 // Código de saída: 0 se tudo passou; 1 se houve falha; 2 se os argumentos são inválidos.
@@ -79,7 +82,8 @@ const ok = (nome, cond, extra) => { res.push({ nome, ok: !!cond, extra }); };
     if (naPasta !== null) ok(T + 'capa lista todas as matérias prontas da pasta da edição', naPasta === N, { na_pasta: naPasta, na_capa: N });
     if (N < 1) { await ctx.close(); continue; }
 
-    // matérias em que se testam a ampliação e a galeria: as mesmas de uma edição de oito (1 e 5; 2 e 7), em proporção
+    // matérias em que se testam a ampliação e a galeria: as mesmas de uma edição de oito (1 e 5; 2 e 7), em proporção;
+    // numa edição de uma matéria só (matéria avulsa), os dois conjuntos se reduzem à matéria 1
     const comZoom = new Set([1, Math.min(N, Math.ceil(N / 2) + 1)]);
     const comGaleria = new Set([Math.min(2, N), Math.max(1, N - 1)]);
 
@@ -174,6 +178,12 @@ const ok = (nome, cond, extra) => { res.push({ nome, ok: !!cond, extra }); };
       ok(T + 'próxima matéria', (await visiveis()).join() === `v-materia-${a + 1}` && (await p.evaluate(() => scrollY)) === 0);
       await p.goBack(); await p.waitForTimeout(150);
       ok(T + 'voltar do navegador', (await visiveis()).join() === `v-materia-${a}`);
+    } else {
+      // uma matéria só: não há "Próxima matéria"; o botão voltar do navegador é conferido na ida ao kit e na volta
+      await p.locator(`#v-materia-${a} .fonte .acoes a.botao`).first().click(); await p.waitForTimeout(120);
+      const noKit = (await visiveis()).join() === `v-kit-${a}`;
+      await p.goBack(); await p.waitForTimeout(150);
+      ok(T + 'voltar do navegador', noKit && (await visiveis()).join() === `v-materia-${a}`);
     }
     ok(T + 'última não tem próxima', (await p.locator(`#v-materia-${N} .fonte .acoes a`, { hasText: 'Próxima matéria' }).count()) === 0);
     await p.keyboard.press('Escape'); await p.waitForTimeout(150);

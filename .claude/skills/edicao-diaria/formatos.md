@@ -1,6 +1,6 @@
 # Formatos dos arquivos de uma edição e limites do validador
 
-Complemento da skill `edicao-diaria`. Descreve cada arquivo de `edicoes/AAAA-MM-DD/`, com exemplos reais e enxutos da edição de 5 de dezembro de 2026 (`edicoes/2026-12-05/`, que pode ser aberta como referência, só para leitura), os limites que `tools/validar.py` impõe e o que nenhum programa confere.
+Complemento das skills `edicao-diaria` e `materia-avulsa`. Descreve cada arquivo de `edicoes/AAAA-MM-DD/` (a matéria avulsa e a edição especial usam os mesmos arquivos, numa pasta `AAAA-MM-DD-<nome>/`: ver §13), com exemplos reais e enxutos da edição de 5 de dezembro de 2026 (`edicoes/2026-12-05/`, que pode ser aberta como referência, só para leitura), os limites que `tools/validar.py` impõe e o que nenhum programa confere.
 
 Três categorias de regra aparecem aqui: **validador** (`tools/validar.py` reprova com ERRO ou alerta com AVISO), **montador** (`tools/build_site.py` lê o campo para montar as páginas) e **convenção** (regra da redação, conferida pela etapa de auditoria e por `tools/qa/confere_edicao.py`).
 
@@ -23,9 +23,10 @@ edicoes/AAAA-MM-DD/
     post-blog.md         etapa 5: postagem curta
     index.html, kit.html páginas da matéria (geradas)
     blog/postagem.html   etapas 2 e 3 do prompt 03, só quando o usuário envia as imagens do briefing
+    origem.json          só em matéria copiada para uma edição especial (§13)
 ```
 
-- A pasta da edição tem exatamente o formato `AAAA-MM-DD`. As matérias são ordenadas pelo nome da pasta: o prefixo `NN-` decide a posição. O resto do nome é curto, em português, minúsculas, sem acento, com hífens (`04-vento-solar-marte-maven`); não é o `seo.slug` de `kit.json`.
+- A pasta da edição diária tem exatamente o formato `AAAA-MM-DD`; a da avulsa e a da especial, `AAAA-MM-DD-<nome>` (§13). As matérias são ordenadas pelo nome da pasta: o prefixo `NN-` decide a posição. O resto do nome é curto, em português, minúsculas, sem acento, com hífens (`04-vento-solar-marte-maven`); não é o `seo.slug` de `kit.json`.
 - Uma matéria só entra na montagem quando tem as seis entregas: `materia.md`, `editorial.json`, `fonte.json`, `figuras.json`, `kit.json` e `post-blog.md`. Edição sem nenhuma matéria pronta fica fora das capas.
 - Os JSON são gravados em UTF-8, com acentos literais e recuo de dois espaços (`json.dumps(dados, ensure_ascii=False, indent=2)`).
 - Tudo o que está em `edicoes/` é publicável: nenhum arquivo traz caminho da máquina, nome de pasta temporária nem anotação de trabalho. Cite arquivos só pelo nome.
@@ -45,7 +46,46 @@ edicoes/AAAA-MM-DD/
 }
 ```
 
-Os três primeiros campos são gravados por `tools/nova_edicao.py`. `titulo_capa` e `olho_capa` são escritos por quem coordena a edição, depois da revisão final e antes da montagem: o título (h1) e o olho da capa e da página única, sobre as matérias do dia (o exemplo acima é o de 6 de dezembro de 2026, com o olho cortado). O título segue o molde "<Número> histórias …", com o número de matérias por extenso; o olho cita cada matéria em poucas palavras, sem prometer mais do que os títulos, e termina com "as newsletters do dia, cada uma com o texto integral, as figuras originais da fonte e o kit de divulgação." Sem eles a montagem avisa e usa um texto genérico; a edição de 5 de dezembro, anterior aos campos, tem o texto guardado no próprio montador. Os três últimos são acrescentados à mão depois de publicar (endereço e identificador do artefato da edição; endereço do documento das postagens curtas). O montador lê `pauta_url` (frase "Pauta do dia" da capa) e, das edições **anteriores**, `artefato_url`, para montar a lista "Edições anteriores" na capa da página única; por isso gravar os links da própria edição não pede remontar nem republicar, e edição anterior sem `artefato_url` fica fora dessa lista. A data exibida vem do nome da pasta.
+Os três primeiros campos são gravados por `tools/nova_edicao.py`. `titulo_capa` e `olho_capa` são escritos por quem coordena a edição, depois da revisão final e antes da montagem: o título (h1) e o olho da capa e da página única, sobre as matérias do dia (o exemplo acima é o de 6 de dezembro de 2026, com o olho cortado). O título segue o molde "<Número> histórias …", com o número de matérias por extenso; o olho cita cada matéria em poucas palavras, sem prometer mais do que os títulos, e termina com "as newsletters do dia, cada uma com o texto integral, as figuras originais da fonte e o kit de divulgação." Sem eles a montagem avisa e usa um texto genérico; a edição de 5 de dezembro, anterior aos campos, tem o texto guardado no próprio montador. Os três últimos são acrescentados à mão depois de publicar (endereço e identificador do artefato da edição; endereço do documento das postagens curtas). O montador lê `pauta_url` (frase "Pauta do dia" da capa) e, das edições **anteriores** (ou da mesma data), `artefato_url`, para montar a lista "Edições anteriores" na capa da página única; por isso gravar os links da própria edição não pede remontar nem republicar, e edição anterior sem `artefato_url` fica fora dessa lista. A data exibida vem do nome da pasta (os 10 primeiros caracteres).
+
+O `edicao.json` da diária não tem `tipo` (`"tipo": "diaria"` também é aceito). A matéria avulsa, criada por `nova_edicao.py --tipo avulsa`:
+
+```json
+{
+  "data": "2026-12-09",
+  "tipo": "avulsa",
+  "fonte_editor": "o artigo “Title” (Nature Astronomy, 2026), enviado pelo editor pelo link do DOI",
+  "fonte_editor_url": "https://doi.org/10.xxxx/…",
+  "rotulo": "Gelo de Europa"
+}
+```
+
+- `fonte_editor` (obrigatório; `--fonte`): frase curta e publicável que diz o que o editor enviou. A capa a usa na frase "Pauta: fonte primária enviada pelo editor do Space Today — {fonte_editor} (link)".
+- `fonte_editor_url` (`--fonte-url`): o link enviado, ou `""` (PDF ou texto colado). Preenchido, começa por http.
+- `rotulo` (opcional; `--rotulo`): até 60 caracteres, para as listas de edições, o título do documento e a mensagem do commit; sem ele, vale o título da matéria.
+- `titulo_capa` e `olho_capa` são opcionais: sem eles, a capa usa o título e a linha fina da matéria, sem aviso.
+- Depois de publicar entram `artefato_url`, `artefato_slug` e `doc_url`, como na diária.
+
+A edição especial, criada por `tools/juntar.py`:
+
+```json
+{
+  "data": "2026-12-15",
+  "tipo": "especial",
+  "titulo_capa": "…",
+  "olho_capa": "…",
+  "rotulo": "Especial Marte",
+  "origem": [
+    {"pasta": "01-gelo-de-europa", "de": "2026-12-09-gelo-de-europa/01-gelo-de-europa"},
+    {"pasta": "02-roman-primeiras-imagens", "de": "2026-12-07/03-roman-primeiras-imagens"}
+  ]
+}
+```
+
+- `origem` (obrigatória): uma entrada por matéria copiada, com a pasta da cópia e a matéria de onde ela veio (`<pasta da edição>/<NN-slug>`). Cada `pasta` tem de existir.
+- `titulo_capa` e `olho_capa` funcionam como na diária: sem eles, a montagem avisa e usa texto genérico.
+- `rotulo` é opcional; nas listas de edições, vale `rotulo`, senão `titulo_capa`, senão "edição especial".
+- Os campos de publicação entram depois, como na diária.
 
 ## 3. `fonte.json`
 
@@ -62,8 +102,9 @@ Os três primeiros campos são gravados por `tools/nova_edicao.py`. `titulo_capa
 | `doi_arxiv` | montador | opcional, para artigo aceito ou no prelo ainda sem DOI de periódico; usado quando `doi` está vazio |
 | `arxiv` | montador | só o número (`2612.03616`) ou `""` |
 | `url_principal` | validador: obrigatório | página da fonte (sem artigo: o texto original) |
-| `url_astrobiology` | validador: obrigatório | post do Astrobiology.com que originou a pauta |
-| `titulo_astrobiology` | montador (opcional) | título do post do Astrobiology.com, quando difere de `titulo_original` (compilação ou texto republicado com outro título); vai na linha "Pauta" do rodapé |
+| `url_astrobiology` | validador: obrigatório, salvo com `origem_pauta: "editor"` | post do Astrobiology.com que originou a pauta; na matéria avulsa fica ausente ou `""` |
+| `titulo_astrobiology` | montador (opcional) | título do post do Astrobiology.com, quando difere de `titulo_original` (compilação ou texto republicado com outro título); vai na linha "Pauta" do rodapé; não se aplica à matéria avulsa |
+| `origem_pauta` | validador: `"astrobiology"` ou `"editor"` (outro valor é ERRO) | opcional; ausente vale `"astrobiology"`; `"editor"` na matéria avulsa, cuja fonte o editor mandou |
 | `licenca` | validador: obrigatório | licença das figuras, redigida para o leitor |
 | `licenca_curta` | montador (recomendado) | até 80 caracteres |
 | `licenca_url` | montador | link da licença ou `""` |
@@ -369,3 +410,30 @@ O que nenhum subcomando confere fica com `python3 tools/qa/confere_edicao.py edi
 | "parágrafo N longo demais (189 palavras)" na reportagem | dividir onde a ideia muda; acontece quando a checagem acrescenta dados |
 | AVISO "parágrafo N próximo do limite de doze linhas" | redistribuir frases para o vizinho ou dividir, sem passar de 50 parágrafos |
 | AVISO "dois parágrafos consecutivos começam igual" | reescrever a abertura de um dos dois |
+
+## 13. Tipos de edição, nomes de pasta e `origem.json`
+
+| Tipo | Pasta | Data | Matérias | Como nasce |
+|---|---|---|---|---|
+| diária | `AAAA-MM-DD` | a das notícias | as do dia no Astrobiology.com | `nova_edicao.py --data … --pauta-url …` (skill `edicao-diaria`) |
+| avulsa | `AAAA-MM-DD-<nome>` | o dia em que o editor mandou a fonte | uma só, `01-<assunto>` | `nova_edicao.py --tipo avulsa --data … --nome … --fonte …` (skill `materia-avulsa`) |
+| especial | `AAAA-MM-DD-<nome>` | o dia da junção | cópias, renumeradas `01-…`, `02-…` | `juntar.py --data … --nome … MATERIA …` (skill `materia-avulsa`) |
+
+- `<nome>` tem duas a quatro palavras sem acento, em minúsculas, com hífens: `2026-12-09-gelo-de-europa`, `2026-12-15-especial-marte`.
+- Toda pasta de edição casa com `^\d{4}-\d{2}-\d{2}(-[a-z0-9]+(-[a-z0-9]+)*)?$`. A data são os 10 primeiros caracteres; o resto é o nome.
+- A ordem das edições é a do nome da pasta: `2026-12-07` < `2026-12-07-x` < `2026-12-08`. O `index.html` da raiz é a capa da última pasta nessa ordem. A lista "Edições anteriores" da página única traz as outras edições já publicadas (com `artefato_url`) da mesma data ou de datas anteriores, qualquer que seja a ordem do nome. Pasta com nome além da data sem `tipo` avulsa ou especial em `edicao.json` (ou sem o arquivo) fica fora da montagem, com aviso.
+- O tipo vem do campo `tipo` de `edicao.json` (§2); ausente quer dizer diária.
+- Na página, o tipo muda o rótulo da barra ("Newsletter diária", "Matéria avulsa", "Edição especial"), a cartola, o título da página, a frase de pauta da capa e o rótulo da edição nas listas "Outras edições" e "Edições anteriores" (diária: a data por extenso; avulsa e especial: a data e o rótulo). Com uma matéria só, a linha de números da capa fica no singular.
+- Avulsas e especiais seguem a regra de ouro como as diárias: nenhuma pasta existente é sobrescrita nem apagada.
+
+`origem.json` é gravado por `tools/juntar.py` em cada matéria copiada para uma especial, e só nela:
+
+```json
+{"edicao": "2026-12-09-gelo-de-europa", "materia": "01-gelo-de-europa", "tipo": "avulsa", "data": "2026-12-09"}
+```
+
+- `edicao` e `materia`: a pasta da edição e a da matéria de onde veio a cópia; `data`: a data dessa edição.
+- `tipo` é o da edição de origem: `diaria`, `avulsa` ou `especial`.
+- Matéria que já tinha `origem.json` (veio de outra especial) mantém o original: vale a primeira publicação.
+- Montador: o rodapé da newsletter ganha a linha "Publicada antes {onde}.", em que `{onde}` é "na edição de {data}" (origem diária), "como matéria avulsa em {data}" (avulsa) ou "na edição especial de {data}" (especial); a linha "Pauta: Astrobiology.com, edição de {data}", que só aparece com `url_astrobiology`, usa a data de `origem.json`.
+- `tools/qa/confere_edicao.py` exige `origem.json` legível em toda matéria de uma especial.

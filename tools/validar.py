@@ -4,7 +4,7 @@
 Uso:
   validar.py materia   DIR [--mergulho-literal]   materia.md (>= 4000 palavras, proibições, parágrafos, figuras)
   validar.py figuras   DIR                         figuras.json + arquivos em imagens/
-  validar.py fonte     DIR                         fonte.json
+  validar.py fonte     DIR                         fonte.json (url_astrobiology dispensado com "origem_pauta": "editor")
   validar.py editorial DIR                         editorial.json (metadados editoriais)
   validar.py kit       DIR                         kit.json (30 tags maiúsculas, meta-texto, SEO, briefing)
   validar.py post      DIR [--sem-artigo]          post-blog.md (700–850 palavras, 16–20 parágrafos, um H2)
@@ -259,12 +259,26 @@ def v_figuras(d):
     return rel
 
 
+ORIGENS_PAUTA = ("astrobiology", "editor")
+
+
 def v_fonte(d):
     rel = Rel("fonte.json")
     f = ler_json(os.path.join(d, "fonte.json"), rel)
     if f is None:
         return rel
-    for k in ("titulo_original", "autores", "veiculo", "ano", "url_principal", "url_astrobiology", "licenca", "citacao_completa"):
+    # origem_pauta: "astrobiology" (padrão, pauta do resumo diário) ou "editor" (fonte primária enviada pelo
+    # editor, matéria avulsa); só nesta última url_astrobiology deixa de ser obrigatório
+    origem = f.get("origem_pauta", "astrobiology")
+    if origem not in ORIGENS_PAUTA:
+        rel.erro(f"origem_pauta inválida: {origem!r} (use \"astrobiology\" ou \"editor\"; ausente vale \"astrobiology\")")
+    obrigatorios = ["titulo_original", "autores", "veiculo", "ano", "url_principal", "url_astrobiology", "licenca", "citacao_completa"]
+    if origem == "editor":
+        obrigatorios.remove("url_astrobiology")
+        for k in ("url_astrobiology", "titulo_astrobiology"):
+            if f.get(k):
+                rel.aviso(f"origem_pauta é \"editor\", mas {k} está preenchido (deixe ausente ou vazio: não há post do Astrobiology.com nesta pauta)")
+    for k in obrigatorios:
         if not f.get(k):
             rel.erro(f"campo obrigatório vazio: {k}")
     if f.get("autores") and not isinstance(f["autores"], list):

@@ -2,7 +2,8 @@
 """confere_edicao — conferências de fechamento que o validador (tools/validar.py) não faz.
 
 Uso:
-  python3 tools/qa/confere_edicao.py edicoes/AAAA-MM-DD [--publicada [--sem-doc]]
+  python3 tools/qa/confere_edicao.py edicoes/PASTA [--publicada [--sem-doc]]
+  (PASTA é AAAA-MM-DD na edição diária e AAAA-MM-DD-nome na matéria avulsa e na edição especial)
 
 Só lê; não altera nada. Para cada matéria pronta da edição (a que tem as seis entregas), confere:
   - a postagem curta contando tudo o que o editor cola no blog (corpo, intertítulo, linha da revista e
@@ -17,9 +18,19 @@ Só lê; não altera nada. Para cada matéria pronta da edição (a que tem as s
   - crédito de cada figura com ano e licença; legenda que cita outra figura pelo número;
   - nenhum caminho de máquina nem endereço local em arquivo publicável (.md e .json da matéria);
   - a última linha "Estado final:" de verificacao.md com as contagens atuais (aviso se não tiver).
-E, da edição: edicao.json com a data da pasta e a pauta (e titulo_capa e olho_capa: aviso se faltarem); com --publicada, também artefato_url,
-artefato_slug e doc_url preenchidos (com --sem-doc, doc_url pode faltar: sessão sem ferramenta de
-documentos, postagens entregues no chat).
+E, da edição: edicao.json com a data do nome da pasta (os 10 primeiros caracteres) e o que o tipo dela
+pede (campo "tipo" de edicao.json; ausente quer dizer diária; outro valor é erro):
+  - diária (pasta AAAA-MM-DD): pauta_url, o link do resumo do @astrobiology no X; titulo_capa e
+    olho_capa (aviso se faltarem);
+  - matéria avulsa (pasta AAAA-MM-DD-nome, fonte primária enviada pelo editor): fonte_editor preenchido;
+    fonte_editor_url, se houver, com endereço http(s); aviso se houver mais de uma pasta de matéria ou se
+    o fonte.json da matéria não trouxer "origem_pauta": "editor"; titulo_capa e olho_capa são opcionais
+    (a capa usa o título e a linha fina da matéria);
+  - edição especial (pasta AAAA-MM-DD-nome, matérias copiadas por tools/juntar.py): lista origem não
+    vazia, com cada origem[].pasta existente; origem.json legível em toda pasta de matéria; titulo_capa
+    e olho_capa (aviso se faltarem).
+Com --publicada, também artefato_url, artefato_slug e doc_url preenchidos (com --sem-doc, doc_url pode
+faltar: sessão sem ferramenta de documentos, postagens entregues no chat).
 
 Saída: uma linha por matéria e, abaixo dela, "ERRO :" e "AVISO:" quando houver.
 Código de saída: 0 sem erros (avisos não reprovam); 1 com erro; 2 se os argumentos são inválidos.
@@ -130,6 +141,30 @@ def confere_materia(d):
     return erros, avisos, resumo
 
 
+PASTA_EDICAO = re.compile(r"^\d{4}-\d{2}-\d{2}(-[a-z0-9]+(-[a-z0-9]+)*)?$")
+TIPOS = {"diaria": "edição diária", "avulsa": "matéria avulsa", "especial": "edição especial"}
+CAMPOS_ORIGEM = ("edicao", "materia", "tipo", "data")
+
+
+def confere_origem(p):
+    """Erros do origem.json de uma matéria copiada para uma edição especial (lista vazia: certo)."""
+    try:
+        o = json.loads((p / "origem.json").read_text(encoding="utf-8"))
+    except (ValueError, OSError):
+        return ["origem.json ausente ou ilegível (toda matéria de edição especial diz de onde veio; tools/juntar.py o grava)"]
+    if not isinstance(o, dict):
+        return ["origem.json não é um objeto JSON"]
+    erros = []
+    faltam = [k for k in CAMPOS_ORIGEM if not str(o.get(k, "")).strip()]
+    if faltam:
+        erros.append("origem.json sem %s" % ", ".join(faltam))
+    if o.get("tipo") and o.get("tipo") not in TIPOS:
+        erros.append('origem.json traz tipo "%s" (use diaria, avulsa ou especial)' % o.get("tipo"))
+    if o.get("data") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(o.get("data"))):
+        erros.append('origem.json traz data "%s" fora do formato AAAA-MM-DD' % o.get("data"))
+    return erros
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     opcoes = {a for a in sys.argv[1:] if a.startswith("--")}
@@ -137,29 +172,78 @@ def main():
         print(__doc__.strip().split("\n\n")[1], file=sys.stderr)
         return 2
     ed_dir = pathlib.Path(args[0])
-    if not ed_dir.is_dir() or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", ed_dir.resolve().name):
-        print("pasta de edição não encontrada ou fora do padrão AAAA-MM-DD: %s" % ed_dir, file=sys.stderr)
+    if not ed_dir.is_dir() or not PASTA_EDICAO.fullmatch(ed_dir.resolve().name):
+        print("pasta de edição não encontrada ou fora do padrão AAAA-MM-DD ou AAAA-MM-DD-nome: %s" % ed_dir, file=sys.stderr)
         return 2
-    data = ed_dir.resolve().name
+    pasta = ed_dir.resolve().name
+    data = pasta[:10]
     total_erros = 0
 
-    print("== edição %s" % data)
+    subs = sorted(p for p in ed_dir.iterdir() if p.is_dir() and re.match(r"\d{2}-", p.name))
     try:
         cfg = json.loads((ed_dir / "edicao.json").read_text(encoding="utf-8"))
+        if not isinstance(cfg, dict):
+            raise ValueError("edicao.json não é um objeto")
     except (ValueError, OSError):
         cfg = None
+    tipo = cfg.get("tipo", "diaria") if cfg is not None else "diaria"
+
+    print("== edição %s" % pasta + ("" if tipo == "diaria" or tipo not in TIPOS else " (%s)" % TIPOS[tipo]))
+    if cfg is None:
         print("   ERRO : edicao.json ausente ou ilegível")
         total_erros += 1
-    if cfg is not None:
+    else:
         if cfg.get("data") != data:
-            print('   ERRO : edicao.json traz data "%s", diferente do nome da pasta' % cfg.get("data"))
+            if pasta == data:
+                print('   ERRO : edicao.json traz data "%s", diferente do nome da pasta' % cfg.get("data"))
+            else:
+                print('   ERRO : edicao.json traz data "%s", diferente da data do nome da pasta (%s)' % (cfg.get("data"), data))
             total_erros += 1
-        if not str(cfg.get("pauta_url", "")).startswith("http"):
-            print("   ERRO : edicao.json sem pauta_url")
+        if tipo not in TIPOS:
+            print('   ERRO : edicao.json traz tipo desconhecido "%s" (use diaria, avulsa ou especial; ausente quer dizer diária)' % tipo)
             total_erros += 1
-        sem_capa = [k for k in ("titulo_capa", "olho_capa") if not str(cfg.get(k, "")).strip()]
-        if sem_capa and data != "2026-12-05":  # a de 5/12 é anterior aos campos; o texto dela está no montador
-            print("   AVISO: edicao.json sem %s (a capa sai com texto genérico)" % ", ".join(sem_capa))
+        elif tipo == "diaria" and pasta != data:
+            print("   ERRO : a pasta de uma edição diária se chama só AAAA-MM-DD (com nome, ela é matéria avulsa ou edição especial e precisa do campo tipo)")
+            total_erros += 1
+        elif tipo != "diaria" and pasta == data:
+            print("   ERRO : a pasta de uma %s se chama AAAA-MM-DD-nome (AAAA-MM-DD sozinha é da edição diária)" % TIPOS[tipo])
+            total_erros += 1
+        if tipo == "diaria":
+            if not str(cfg.get("pauta_url", "")).startswith("http"):
+                print("   ERRO : edicao.json sem pauta_url")
+                total_erros += 1
+        elif tipo == "avulsa":
+            if not str(cfg.get("fonte_editor", "")).strip():
+                print("   ERRO : edicao.json sem fonte_editor (a frase que diz o que o editor enviou)")
+                total_erros += 1
+            url = str(cfg.get("fonte_editor_url") or "").strip()
+            if url and not url.startswith("http"):
+                print('   ERRO : fonte_editor_url "%s" não é um endereço http(s) (sem link, deixe "")' % url)
+                total_erros += 1
+            if len(subs) > 1:
+                print("   AVISO: a matéria avulsa tem %d pastas de matéria (o normal é uma só, 01-<assunto>)" % len(subs))
+        elif tipo == "especial":
+            origem = cfg.get("origem")
+            if not isinstance(origem, list) or not origem:
+                print("   ERRO : edicao.json sem a lista origem (de onde veio cada matéria; tools/juntar.py a grava)")
+                total_erros += 1
+            else:
+                nomes = {p.name for p in subs}
+                for item in origem:
+                    nome = item.get("pasta") if isinstance(item, dict) else None
+                    if not nome or nome not in nomes:
+                        print('   ERRO : origem cita a pasta "%s", que não existe nesta edição' % nome)
+                        total_erros += 1
+                    elif not str(item.get("de", "")).strip():
+                        print('   AVISO: origem da pasta "%s" sem o campo de' % nome)
+                listadas = {item.get("pasta") for item in origem if isinstance(item, dict)}
+                for p in subs:
+                    if p.name not in listadas:
+                        print("   AVISO: a pasta %s não está na lista origem de edicao.json" % p.name)
+        if tipo in ("diaria", "especial"):
+            sem_capa = [k for k in ("titulo_capa", "olho_capa") if not str(cfg.get(k, "")).strip()]
+            if sem_capa and pasta != "2026-12-05":  # a de 5/12 é anterior aos campos; o texto dela está no montador
+                print("   AVISO: edicao.json sem %s (a capa sai com texto genérico)" % ", ".join(sem_capa))
         faltam = [k for k in ("artefato_url", "artefato_slug", "doc_url") if not cfg.get(k)
                   and not (k == "doc_url" and "--sem-doc" in opcoes)]
         if faltam and "--publicada" in opcoes:
@@ -168,17 +252,28 @@ def main():
         elif faltam:
             print("   info : ainda sem %s (preenchidos depois de publicar)" % ", ".join(faltam))
 
-    subs = sorted(p for p in ed_dir.iterdir() if p.is_dir() and re.match(r"\d{2}-", p.name))
     prontas = [p for p in subs if all((p / a).is_file() for a in ENTREGAS)]
     numeros = [p.name[:2] for p in subs]
     if len(set(numeros)) != len(numeros):
         print("   ERRO : duas pastas de matéria com o mesmo número")
         total_erros += 1
     for p in subs:
+        extra = confere_origem(p) if tipo == "especial" else []
         if p not in prontas:
             print("== %s\n   info : ainda não tem todas as entregas; ficou fora da conferência" % p.name)
+            for e in extra:
+                print("   ERRO : " + e)
+            total_erros += len(extra)
             continue
         erros, avisos, resumo = confere_materia(p)
+        if tipo == "avulsa":
+            try:
+                origem_pauta = json.loads((p / "fonte.json").read_text(encoding="utf-8")).get("origem_pauta")
+            except (ValueError, OSError, AttributeError):
+                origem_pauta = None
+            if origem_pauta != "editor":
+                avisos.append('fonte.json sem "origem_pauta": "editor" (a pauta da matéria avulsa é a fonte enviada pelo editor)')
+        erros = erros + extra
         print("== %s\n   info : %s" % (p.name, resumo))
         for a in avisos:
             print("   AVISO: " + a)

@@ -2,14 +2,18 @@
 """build_site — monta o site da newsletter Space Today a partir das matérias de uma edição.
 
 Uso:
-  build_site.py [--raiz DIR_DO_REPO] [--edicoes edicoes]
+  build_site.py [--raiz DIR_DO_REPO] [--edicoes edicoes] [--edicao PASTA]
 
-Para cada matéria em <edicoes>/<AAAA-MM-DD>/<slug>/ (materia.md, fonte.json, figuras.json,
+Para cada matéria em <edicoes>/<pasta>/<slug>/ (materia.md, fonte.json, figuras.json,
 editorial.json e, se houver, kit.json e post-blog.md) gera:
   <slug>/index.html   newsletter em arquivo único e autossuficiente (imagens e fontes embutidas)
   <slug>/kit.html     pacote de divulgação: metadados, 30 tags, meta-texto, postagem curta, SEO, imagens
-e, para cada edição, <edicoes>/<data>/index.html; a capa do site (index.html na raiz) aponta
-para a edição mais recente e lista as demais.
+e, para cada edição, <edicoes>/<pasta>/index.html e edicao-completa.html; a capa do site
+(index.html na raiz) é a da última pasta na ordem e lista as demais.
+
+A pasta da edição é AAAA-MM-DD (edição diária, a data das notícias) ou AAAA-MM-DD-nome (matéria
+avulsa ou edição especial; o tipo vem de "tipo" em edicao.json, e sem ele a edição é diária).
+A data exibida são sempre os dez primeiros caracteres da pasta.
 """
 import argparse
 import base64
@@ -26,6 +30,9 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"]
 DIAS = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"]
 FIG_RE = re.compile(r"^\[\[FIGURA:([a-z0-9_-]+)\]\]$")
+# pasta de edição: AAAA-MM-DD (diária) ou AAAA-MM-DD-nome (avulsa ou especial)
+PASTA_RE = re.compile(r"^\d{4}-\d{2}-\d{2}(-[a-z0-9]+(-[a-z0-9]+)*)?$")
+TIPOS = ("diaria", "avulsa", "especial")
 
 SUB = {"₀": "0", "₁": "1", "₂": "2", "₃": "3", "₄": "4", "₅": "5", "₆": "6", "₇": "7", "₈": "8", "₉": "9", "₊": "+", "₋": "−",
        "ₐ": "a", "ₑ": "e", "ₒ": "o", "ₓ": "x", "ₕ": "h", "ₖ": "k", "ₗ": "l", "ₘ": "m", "ₙ": "n", "ₚ": "p", "ₛ": "s", "ₜ": "t", "ᵢ": "i", "ⱼ": "j"}
@@ -105,6 +112,11 @@ def fonte_txt(x):
 
 
 URL_RE = re.compile(r"https?://[^\s<>\"“”]+[^\s<>\"“”.,;:)\]]")
+
+
+def host_de(url):
+    """Endereço -> só o domínio, sem "www." (texto curto de link)."""
+    return re.sub(r"^https?://(www\.)?", "", url).split("/")[0]
 
 
 def com_links(html):
@@ -600,9 +612,12 @@ def pagina(titulo, css, corpo, js="", descricao=""):
 
 # ---------------------------------------------------------------- carga das matérias
 class Materia:
-    def __init__(self, pasta, ordem, total, data):
-        self.pasta, self.ordem, self.total, self.data = pasta, ordem, total, data
+    def __init__(self, pasta, ordem, total, edicao):
+        # edicao é o nome da pasta da edição; data, os dez primeiros caracteres dele (a data exibida)
+        self.pasta, self.ordem, self.total, self.edicao, self.data = pasta, ordem, total, edicao, edicao[:10]
         self.slug = os.path.basename(pasta)
+        # origem.json só existe em matéria copiada para uma edição especial: diz onde ela saiu primeiro
+        self.origem = ler_json(os.path.join(pasta, "origem.json"))
         self.fonte = ler_json(os.path.join(pasta, "fonte.json"), {})
         self.figuras = ler_json(os.path.join(pasta, "figuras.json"), [])
         self.editorial = ler_json(os.path.join(pasta, "editorial.json"), {})
@@ -659,8 +674,7 @@ def ficha_tecnica(m):
     if f.get("arxiv"):
         ident.append(f'<a href="https://arxiv.org/abs/{esc(f["arxiv"])}">arXiv:{esc(f["arxiv"])}</a>')
     if not ident and f.get("url_principal"):
-        host = re.sub(r"^https?://(www\.)?", "", f["url_principal"]).split("/")[0]
-        ident.append(f'<a href="{esc(f["url_principal"])}">{esc(host)}</a>')
+        ident.append(f'<a href="{esc(f["url_principal"])}">{esc(host_de(f["url_principal"]))}</a>')
     itens.append(("Identificador", "<br>".join(ident)))
     aut = f.get("autores") or []
     if aut:
@@ -700,7 +714,13 @@ def render_newsletter(m, unico=False):
     if f.get("url_principal") and f'href="{esc(f["url_principal"])}"' not in cit:
         links.append(f'<a href="{esc(f["url_principal"])}">{esc(f["url_principal"])}</a>')
     links_html = f'<p>{" · ".join(links)}</p>' if links else ""
-    pauta = f'<p>Pauta: <a href="{esc(f.get("url_astrobiology", "#"))}">Astrobiology.com</a>, edição de {data_extenso(m.data)} — <em>{esc(f.get("titulo_astrobiology") or f.get("titulo_original", ""))}</em>.</p>' if f.get("url_astrobiology") else ""
+    # matéria copiada para uma edição especial: a pauta e a primeira publicação têm a data da edição de origem
+    o = m.origem or {}
+    data_pauta = str(o.get("data") or str(o.get("edicao") or "")[:10] or m.data)
+    pauta = f'<p>Pauta: <a href="{esc(f.get("url_astrobiology", "#"))}">Astrobiology.com</a>, edição de {data_extenso(data_pauta)} — <em>{esc(f.get("titulo_astrobiology") or f.get("titulo_original", ""))}</em>.</p>' if f.get("url_astrobiology") else ""
+    if m.origem:
+        onde = {"avulsa": "como matéria avulsa em ", "especial": "na edição especial de "}.get(o.get("tipo"), "na edição de ")
+        pauta += f"<p>Publicada antes {onde}{data_extenso(data_pauta)}.</p>"
     lic_txt = str(f.get("licenca_curta") or f.get("licenca") or "").rstrip(". ")
     if lic_txt and f.get("licenca_url"):
         lic = f'<p>Licença das figuras: <a href="{esc(f["licenca_url"])}">{esc(lic_txt)}</a>.</p>'
@@ -710,12 +730,15 @@ def render_newsletter(m, unico=False):
     kit_href = f"#kit-{m.ordem}" if unico else "kit.html"
     proxima = f'<a class="botao vazado" href="#materia-{m.ordem + 1}">Próxima matéria</a>' if unico and m.ordem < m.total else ""
     tag = "div" if unico else "main"
-    # em tela muito estreita a página única esconde "Matéria N de M" e deixa só "ver edição"
-    pos = f'<span class="pos">Matéria {m.ordem} de {m.total} · </span>' if unico else f"Matéria {m.ordem} de {m.total} · "
+    # em tela muito estreita a página única esconde "Matéria N de M" e deixa só "ver edição"; com uma matéria só
+    # (matéria avulsa) não há posição a mostrar, e os links levam à capa
+    pos = "" if m.total == 1 else (f'<span class="pos">Matéria {m.ordem} de {m.total} · </span>' if unico else f"Matéria {m.ordem} de {m.total} · ")
+    ver = "ver capa" if m.total == 1 else "ver edição"
+    todas = "Voltar à capa" if m.total == 1 else "Todas as matérias da edição"
     miolo = f"""<nav class="barra" aria-label="Navegação da newsletter">
   <a class="marca" href="{volta}" data-volta>Space<span>·</span>Today</a>
   <span>Newsletter · {data_extenso(m.data)}</span>
-  <a href="{volta}" data-volta>{pos}ver edição</a>
+  <a href="{volta}" data-volta>{pos}{ver}</a>
 </nav>
 <header class="cabeca">
   <p class="cartola">{esc(e.get("cartola", ""))}</p>
@@ -732,7 +755,7 @@ def render_newsletter(m, unico=False):
   {links_html}
   {pauta}
   {lic}
-  <div class="acoes"><a class="botao" href="{kit_href}" data-interno>Kit de divulgação desta matéria</a><a class="botao vazado" href="{volta}" data-volta>Todas as matérias da edição</a>{proxima}</div>
+  <div class="acoes"><a class="botao" href="{kit_href}" data-interno>Kit de divulgação desta matéria</a><a class="botao vazado" href="{volta}" data-volta>{todas}</a>{proxima}</div>
 </section>
 </{tag}>"""
     rodape = '<footer class="rodape-site"><p>Space Today · newsletter de astronomia e exploração espacial de Sérgio Sacani. Texto original em português a partir da fonte indicada acima; figuras reproduzidas com crédito aos autores.</p></footer>'
@@ -922,7 +945,7 @@ def render_kit(m, unico=False):
                 for c, ns in grupos.items() if c)
         if unico:
             creditos += (f'<p class="creditos">Toque em uma figura para ampliar. Os arquivos PNG originais ficam na pasta '
-                         f'<code>edicoes/{m.data}/{esc(m.slug)}/imagens/</code> do repositório.</p>')
+                         f'<code>edicoes/{esc(m.edicao)}/{esc(m.slug)}/imagens/</code> do repositório.</p>')
         blocos_html.append(painel(pre + "imagens", f"Imagens extraídas da fonte · {len(m.figuras)} arquivos PNG",
                                   f'<div class="galeria">{gal}</div>{creditos}', copiar=False))
     volta = "#sumario" if unico else "../index.html"
@@ -934,7 +957,7 @@ def render_kit(m, unico=False):
   <a href="{news_href}" data-interno>Voltar à newsletter</a>
 </nav>
 <{tag} class="kit">
-  <p class="cartola">{esc(e.get("cartola", ""))} · matéria {m.ordem} de {m.total}</p>
+  <p class="cartola">{esc(e.get("cartola", ""))}{"" if m.total == 1 else f" · matéria {m.ordem} de {m.total}"}</p>
   <h1>{rico(m.titulo)}</h1>
   <p class="sub">Tudo o que acompanha a newsletter: metadados editoriais, tags, meta-texto para as redes, a postagem curta para o blog e as imagens originais.</p>
   {chr(10).join(blocos_html)}
@@ -945,7 +968,67 @@ def render_kit(m, unico=False):
     return pagina("Kit — " + simples(m.titulo), CSS_KIT, corpo, JS_KIT)
 
 
-def render_capa(data, materias, prefixo, edicoes, pauta_url, unico=False, anteriores=(), capa=("", "")):
+def tipo_edicao(cfg):
+    """Tipo da edição (campo "tipo" de edicao.json): diaria quando o campo falta."""
+    return str(cfg.get("tipo") or "diaria")
+
+
+def plural(n, um, varios):
+    return f"{n} {um if n == 1 else varios}"
+
+
+def titulo_pagina(ed, cfg, materias):
+    """(título, descrição) da página da capa e da página única, conforme o tipo da edição."""
+    data, tipo = data_extenso(ed[:10]), tipo_edicao(cfg)
+    if tipo == "avulsa":
+        t = simples(materias[0].titulo)
+        return f"Space Today — {t}", f"Newsletter Space Today: {t}" + ("" if t.endswith((".", "?", "!")) else ".")
+    n = plural(len(materias), "matéria", "matérias")
+    if tipo == "especial":
+        return (f"Space Today — edição especial de {data}",
+                f"Newsletter Space Today, edição especial de {data}: {n} de astronomia e astrobiologia.")
+    return f"Space Today — edição de {data}", f"Newsletter Space Today de {data}: {n} de astronomia e astrobiologia."
+
+
+def rotulo_edicao(ed, cfg, materias):
+    """Rótulo da edição nas listas "Outras edições" e "Edições anteriores": a data e, fora das diárias, o nome."""
+    data, tipo = data_extenso(ed[:10]), tipo_edicao(cfg)
+    if tipo == "avulsa":
+        return f"{data}: {simples(cfg.get('rotulo') or '') or simples(materias[0].titulo)}"
+    if tipo == "especial":
+        return f"{data}: {simples(cfg.get('rotulo') or '') or simples(cfg.get('titulo_capa') or '') or 'edição especial'}"
+    return data
+
+
+def pauta_capa(ed, cfg, n):
+    """Parágrafo da seção "pauta" da capa: de onde vieram as matérias da edição."""
+    tipo = tipo_edicao(cfg)
+    if tipo == "avulsa":
+        fonte = str(cfg.get("fonte_editor") or "").strip().rstrip(".")
+        url = str(cfg.get("fonte_editor_url") or "").strip()
+        link = f' (<a href="{esc(url)}">{esc(host_de(url))}</a>)' if url else ""
+        return (f'<p>Pauta: fonte primária enviada pelo editor do Space Today{" — " + rico(fonte) if fonte else ""}{link}. '
+                'A matéria foi escrita a partir dessa fonte, citada ao pé da newsletter, com DOI ou identificador do arXiv quando há artigo.</p>')
+    if tipo == "especial":
+        if n == 1:
+            return ('<p>Esta edição especial reúne uma matéria publicada antes pelo Space Today, como matéria avulsa ou em edição diária. '
+                    'Ela mantém o texto, as figuras e o kit de divulgação da publicação original; a origem está indicada ao pé da newsletter.</p>')
+        return (f'<p>Esta edição especial reúne {NUMEROS.get(n, str(n))} matérias publicadas antes pelo Space Today, como matérias avulsas ou em edições diárias. '
+                'Cada uma mantém o texto, as figuras e o kit de divulgação da publicação original; a origem está indicada ao pé de cada newsletter.</p>')
+    pauta_url = cfg.get("pauta_url", "")
+    return (f'<p>Pauta do dia: o resumo diário publicado pelo <a href="{esc(pauta_url)}">@astrobiology no X</a> em {data_extenso(ed[:10])}, '
+            'com os links do <a href="https://astrobiology.com/">Astrobiology.com</a>. Cada matéria foi escrita a partir da fonte original (artigo científico, '
+            'comunicado, notícia institucional ou relato de campo), citada ao pé da respectiva newsletter, com DOI ou identificador do arXiv quando há artigo.</p>') if pauta_url else ""
+
+
+# rótulo da barra e cartola da capa, por tipo de edição ({d} é a data por extenso)
+BARRA_CAPA = {"diaria": "Newsletter diária", "avulsa": "Matéria avulsa", "especial": "Edição especial"}
+CARTOLA_CAPA = {"diaria": "Edição de {d}", "avulsa": "Matéria avulsa · {d}", "especial": "Edição especial · {d}"}
+
+
+def render_capa(ed, materias, prefixo, edicoes, cfg, unico=False, anteriores=(), capa=("", "")):
+    """Capa da edição da pasta ed. edicoes e anteriores são listas de (pasta, endereço, rótulo)."""
+    data, tipo = ed[:10], tipo_edicao(cfg)
     itens = []
     for m in materias:
         e = m.editorial
@@ -969,31 +1052,34 @@ def render_capa(data, materias, prefixo, edicoes, pauta_url, unico=False, anteri
   </div>
   {mini}
 </li>""")
+    n = len(materias)
     total_pal = sum(m.palavras for m in materias)
     total_fig = sum(len(m.figuras) for m in materias)
+    # com uma matéria só (matéria avulsa), a linha de números vai para o singular e perde o "no total"
+    numeros = (f'<span><b>{n}</b> {"matéria" if n == 1 else "matérias"}</span><span><b>{milhar(total_pal)}</b> palavras</span>'
+               f'<span><b>{total_fig}</b> {"figura original" if total_fig == 1 else "figuras originais"}</span>'
+               f'<span><b>{sum(m.minutos for m in materias)}</b> min de leitura{" no total" if n > 1 else ""}</span>')
     outras = ""
     if unico and anteriores:
-        outras = '<p class="outras">Edições anteriores: ' + " · ".join(f'<a href="{esc(u)}">{data_extenso(d)}</a>' for d, u in anteriores) + "</p>"
+        outras = '<p class="outras">Edições anteriores: ' + " · ".join(f'<a href="{esc(u)}">{esc(r)}</a>' for d, u, r in anteriores) + "</p>"
     if len(edicoes) > 1 and not unico:
-        outras = '<p class="outras">Outras edições: ' + " · ".join(f'<a href="{u}">{data_extenso(d)}</a>' for d, u in edicoes if d != data) + "</p>"
-    pauta = (f'<p>Pauta do dia: o resumo diário publicado pelo <a href="{esc(pauta_url)}">@astrobiology no X</a> em {data_extenso(data)}, '
-             'com os links do <a href="https://astrobiology.com/">Astrobiology.com</a>. Cada matéria foi escrita a partir da fonte original (artigo científico, '
-             'comunicado, notícia institucional ou relato de campo), citada ao pé da respectiva newsletter, com DOI ou identificador do arXiv quando há artigo.</p>') if pauta_url else ""
+        outras = '<p class="outras">Outras edições: ' + " · ".join(f'<a href="{u}">{esc(r)}</a>' for d, u, r in edicoes if d != ed) + "</p>"
+    pauta = pauta_capa(ed, cfg, n)
     tag = "div" if unico else "main"
-    leitor = "" if unico else """<div id="leitor" role="dialog" aria-modal="true" aria-labelledby="leitor-titulo">
-  <div class="topo"><span id="leitor-titulo"></span><button class="botao vazado" id="leitor-fechar" type="button">Voltar à edição</button></div>
+    leitor = "" if unico else f"""<div id="leitor" role="dialog" aria-modal="true" aria-labelledby="leitor-titulo">
+  <div class="topo"><span id="leitor-titulo"></span><button class="botao vazado" id="leitor-fechar" type="button">{"Voltar à capa" if len(materias) == 1 else "Voltar à edição"}</button></div>
   <iframe title="Matéria da newsletter" src="about:blank"></iframe>
 </div>"""
     corpo = f"""<nav class="barra" aria-label="Space Today">
   <span class="marca">Space<span>·</span>Today</span>
-  <span>Newsletter diária</span>
+  <span>{BARRA_CAPA[tipo]}</span>
   <span>{data_extenso(data, com_dia=True)}</span>
 </nav>
 <header class="capa">
-  <p class="cartola">Edição de {data_extenso(data)}</p>
+  <p class="cartola">{CARTOLA_CAPA[tipo].format(d=data_extenso(data))}</p>
   <h1>{esc(capa[0])}</h1>
   <p class="olho">{esc(capa[1])}</p>
-  <p class="numeros"><span><b>{len(materias)}</b> matérias</span><span><b>{milhar(total_pal)}</b> palavras</span><span><b>{total_fig}</b> figuras originais</span><span><b>{sum(m.minutos for m in materias)}</b> min de leitura no total</span></p>
+  <p class="numeros">{numeros}</p>
 </header>
 <{tag} class="capa" id="sumario" style="padding-top:0">
   <ol class="sumario">
@@ -1006,24 +1092,24 @@ def render_capa(data, materias, prefixo, edicoes, pauta_url, unico=False, anteri
 <footer class="rodape-site"><p>Space Today · newsletter de astronomia e exploração espacial de Sérgio Sacani.</p></footer>"""
     if unico:
         return f'<div class="vista" id="v-capa">\n{corpo}\n</div>'
-    return pagina(f"Space Today — edição de {data_extenso(data)}", CSS_CAPA, corpo, JS_CAPA,
-                  f"Newsletter Space Today de {data_extenso(data)}: {len(materias)} matérias de astronomia e astrobiologia.")
+    titulo, descricao = titulo_pagina(ed, cfg, materias)
+    return pagina(titulo, CSS_CAPA, corpo, JS_CAPA, descricao)
 
 
 LIMITE_PAGINA = 16 * 1024 * 1024  # teto de uma página publicada como artefato
 
 
-def render_unico(data, materias, pauta_url, anteriores=(), capa=("", "")):
+def render_unico(ed, materias, cfg, anteriores=(), capa=("", "")):
     """Edição inteira em um só arquivo: a capa, cada newsletter e cada kit são vistas trocadas pela âncora.
     Serve para publicar onde só a página principal é entregue (visualizadores que não carregam os demais arquivos)."""
-    vistas = [render_capa(data, materias, "", [], pauta_url, unico=True, anteriores=anteriores, capa=capa)]
+    vistas = [render_capa(ed, materias, "", [], cfg, unico=True, anteriores=anteriores, capa=capa)]
     for m in materias:
         vistas.append(render_newsletter(m, unico=True))
         vistas.append(render_kit(m, unico=True))
     corpo = ('<div id="progresso"></div>\n' + ZOOM_HTML + '\n<div id="carregando" role="status" hidden>Carregando a matéria…</div>\n'
              + f"<script>\n{JS_UNICO}\n</script>\n" + '<main id="conteudo">\n' + "\n".join(vistas) + "\n</main>")
-    return pagina(f"Space Today — edição de {data_extenso(data)}", CSS_NEWS + CSS_KIT + CSS_CAPA + CSS_UNICO, corpo, "",
-                  f"Newsletter Space Today de {data_extenso(data)}: {len(materias)} matérias de astronomia e astrobiologia.")
+    titulo, descricao = titulo_pagina(ed, cfg, materias)
+    return pagina(titulo, CSS_NEWS + CSS_KIT + CSS_CAPA + CSS_UNICO, corpo, "", descricao)
 
 
 NUMEROS = {1: "uma", 2: "duas", 3: "três", 4: "quatro", 5: "cinco", 6: "seis", 7: "sete", 8: "oito", 9: "nove", 10: "dez"}
@@ -1038,16 +1124,24 @@ CAPAS_ANTIGAS = {
                    "as figuras originais da fonte e o kit de divulgação."),
 }
 OLHO_PADRAO = "As newsletters do dia, cada uma com o texto integral, as figuras originais da fonte e o kit de divulgação."
+OLHO_ESPECIAL = "As newsletters reunidas nesta edição especial, cada uma com o texto integral, as figuras originais da fonte e o kit de divulgação."
+OLHO_ESPECIAL_UM = "A newsletter reunida nesta edição especial, com o texto integral, as figuras originais da fonte e o kit de divulgação."
 
 
-def textos_capa(data, cfg, n):
-    """(título, olho) da capa da edição: os de edicao.json; sem eles, o texto guardado da edição antiga ou um genérico."""
+def textos_capa(ed, cfg, materias):
+    """(título, olho) da capa da edição: os de edicao.json; sem eles, o texto guardado da edição antiga, o título e a
+    linha fina da matéria (matéria avulsa, sem aviso) ou um genérico."""
+    if tipo_edicao(cfg) == "avulsa":
+        m = materias[0]
+        return ((cfg.get("titulo_capa") or "").strip() or simples(m.titulo),
+                (cfg.get("olho_capa") or "").strip() or simples(m.editorial.get("linha_fina", "")))
+    n = len(materias)
     num = NUMEROS.get(n, str(n)).capitalize()
-    antigo = CAPAS_ANTIGAS.get(data)
-    titulo = (cfg.get("titulo_capa") or "").strip() or (antigo[0].format(n=num) if antigo else f"{num} newsletters de astronomia e astrobiologia")
-    olho = (cfg.get("olho_capa") or "").strip() or (antigo[1] if antigo else OLHO_PADRAO)
+    antigo = CAPAS_ANTIGAS.get(ed)
+    titulo = (cfg.get("titulo_capa") or "").strip() or (antigo[0].format(n=num) if antigo else f"{num} {'newsletter' if n == 1 else 'newsletters'} de astronomia e astrobiologia")
+    olho = (cfg.get("olho_capa") or "").strip() or (antigo[1] if antigo else ((OLHO_ESPECIAL_UM if n == 1 else OLHO_ESPECIAL) if tipo_edicao(cfg) == "especial" else OLHO_PADRAO))
     if not antigo and not ((cfg.get("titulo_capa") or "").strip() and (cfg.get("olho_capa") or "").strip()):
-        print(f"AVISO: edição {data} sem titulo_capa ou olho_capa em edicao.json; a capa usa um texto genérico")
+        print(f"AVISO: edição {ed} sem titulo_capa ou olho_capa em edicao.json; a capa usa um texto genérico")
     return titulo, olho
 FONTES = ""
 
@@ -1061,15 +1155,21 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--raiz", default=os.path.dirname(AQUI))
     ap.add_argument("--edicoes", default="edicoes")
-    ap.add_argument("--edicao", metavar="AAAA-MM-DD", help="refaz só as páginas desta edição; das demais, apenas as capas (que listam as outras edições)")
+    ap.add_argument("--edicao", metavar="PASTA", help="pasta da edição (AAAA-MM-DD ou AAAA-MM-DD-nome): refaz só as páginas "
+                    "desta edição; das demais, apenas as capas (que listam as outras edições)")
     args = ap.parse_args()
     FONTES = fontes_css()
     base = os.path.join(args.raiz, args.edicoes)
     # uma matéria só entra na montagem quando todas as suas entregas existem; edição sem nenhuma matéria pronta
     # (em produção) fica de fora das capas, para não aparecer vazia nem tomar o lugar da última edição completa
     prontas = {}
-    for d in sorted(x for x in os.listdir(base) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", x)):
+    for d in sorted(x for x in os.listdir(base) if PASTA_RE.fullmatch(x)):
         pasta_ed = os.path.join(base, d)
+        if len(d) > 10 and tipo_edicao(ler_json(os.path.join(pasta_ed, "edicao.json"), {})) == "diaria":
+            # pasta com nome além da data é avulsa ou especial; sem o tipo (ou sem edicao.json, como a que um juntar
+            # interrompido deixa) não é montada, para não virar capa como se fosse uma edição diária
+            print(f"AVISO: edição {d}: pasta com nome além da data sem tipo avulsa ou especial em edicao.json; ficou fora da montagem")
+            continue
         subs = sorted(x for x in os.listdir(pasta_ed) if os.path.isdir(os.path.join(pasta_ed, x)) and re.match(r"\d{2}-", x))
         ok = [x for x in subs if all(os.path.isfile(os.path.join(pasta_ed, x, a)) for a in ENTREGAS)]
         for x in subs:
@@ -1079,48 +1179,54 @@ def main():
             prontas[d] = [os.path.join(pasta_ed, x) for x in ok]
         else:
             print(f"AVISO: edição {d} sem matéria pronta; ficou fora da montagem")
-    datas = sorted(prontas)
-    if not datas:
+    # nomes de pasta, na ordem do nome (2026-12-07 < 2026-12-07-x < 2026-12-08); a última é a capa da raiz
+    nomes = sorted(prontas)
+    if not nomes:
         sys.exit("nenhuma edição encontrada")
-    if args.edicao and args.edicao not in datas:
+    if args.edicao and args.edicao not in nomes:
         sys.exit(f"edição {args.edicao} não encontrada em {base}")
-    edicoes_raiz = [(d, f"{args.edicoes}/{d}/index.html") for d in reversed(datas)]
-    cfgs = {d: ler_json(os.path.join(base, d, "edicao.json"), {}) for d in datas}
-    for data in datas:
-        pasta_ed = os.path.join(base, data)
-        cfg = cfgs[data]
-        completa = not args.edicao or args.edicao == data
-        pastas = prontas[data]
-        materias = [Materia(p, i, len(pastas), data) for i, p in enumerate(pastas, 1)]
+    cfgs = {d: ler_json(os.path.join(base, d, "edicao.json"), {}) for d in nomes}
+    for d in nomes:
+        if tipo_edicao(cfgs[d]) not in TIPOS:
+            sys.exit(f"edição {d}: tipo {cfgs[d].get('tipo')!r} desconhecido em edicao.json (use {', '.join(TIPOS)} ou deixe sem tipo)")
+    mats = {d: [Materia(p, i, len(prontas[d]), d) for i, p in enumerate(prontas[d], 1)] for d in nomes}
+    rotulos = {d: rotulo_edicao(d, cfgs[d], mats[d]) for d in nomes}
+    edicoes_raiz = [(d, f"{args.edicoes}/{d}/index.html", rotulos[d]) for d in reversed(nomes)]
+    for ed in nomes:
+        pasta_ed = os.path.join(base, ed)
+        cfg = cfgs[ed]
+        completa = not args.edicao or args.edicao == ed
+        materias = mats[ed]
         for m in materias:
             usadas = {FIG_RE.match(b).group(1) for b in m.blocos if FIG_RE.match(b)}
             soltas = [x["id"] for x in m.figuras if x["id"] not in usadas]
             if soltas:
-                sys.exit(f"{data}/{m.slug}: figura(s) de figuras.json sem marcador no texto: {', '.join(soltas)} — rode tools/validar.py e corrija antes de montar")
+                sys.exit(f"{ed}/{m.slug}: figura(s) de figuras.json sem marcador no texto: {', '.join(soltas)} — rode tools/validar.py e corrija antes de montar")
         for m in materias if completa else []:
             with open(os.path.join(m.pasta, "index.html"), "w", encoding="utf-8") as fh:
                 fh.write(render_newsletter(m))
             with open(os.path.join(m.pasta, "kit.html"), "w", encoding="utf-8") as fh:
                 fh.write(render_kit(m))
             tam = os.path.getsize(os.path.join(m.pasta, "index.html")) / 1e6
-            print(f"{data}/{m.slug}: {m.palavras} palavras, {len(m.figuras)} figuras, newsletter de {tam:.1f} MB")
-        edicoes_local = [(d, f"../{d}/index.html") for d in reversed(datas)]
-        capa = textos_capa(data, cfg, len(materias))
+            print(f"{ed}/{m.slug}: {m.palavras} palavras, {len(m.figuras)} figuras, newsletter de {tam:.1f} MB")
+        edicoes_local = [(d, f"../{d}/index.html", rotulos[d]) for d in reversed(nomes)]
+        capa = textos_capa(ed, cfg, materias)
         with open(os.path.join(pasta_ed, "index.html"), "w", encoding="utf-8") as fh:
-            fh.write(render_capa(data, materias, "", edicoes_local, cfg.get("pauta_url", ""), capa=capa))
+            fh.write(render_capa(ed, materias, "", edicoes_local, cfg, capa=capa))
         if completa:
-            # a capa da página única aponta para os artefatos das edições anteriores que já foram publicadas
-            anteriores = [(d, cfgs[d]["artefato_url"]) for d in reversed(datas) if d < data and cfgs[d].get("artefato_url")]
-            unico = render_unico(data, materias, cfg.get("pauta_url", ""), anteriores, capa).encode("utf-8")
+            # a capa da página única aponta para os artefatos já publicados das outras edições da mesma data ou de
+            # datas anteriores, qualquer que seja a ordem do nome da pasta
+            anteriores = [(d, cfgs[d]["artefato_url"], rotulos[d]) for d in reversed(nomes) if d != ed and d[:10] <= ed[:10] and cfgs[d].get("artefato_url")]
+            unico = render_unico(ed, materias, cfg, anteriores, capa).encode("utf-8")
             if len(unico) > LIMITE_PAGINA:
-                sys.exit(f"edição {data}: a página única tem {len(unico) / 1048576:.1f} MiB e passa do teto de 16 MiB")
+                sys.exit(f"edição {ed}: a página única tem {len(unico) / 1048576:.1f} MiB e passa do teto de 16 MiB")
             with open(os.path.join(pasta_ed, "edicao-completa.html"), "wb") as fh:
                 fh.write(unico)
-            print(f"edição {data}: página única de {len(unico) / 1e6:.1f} MB (edicao-completa.html)")
-        if data == datas[-1]:
+            print(f"edição {ed}: página única de {len(unico) / 1e6:.1f} MB (edicao-completa.html)")
+        if ed == nomes[-1]:
             with open(os.path.join(args.raiz, "index.html"), "w", encoding="utf-8") as fh:
-                fh.write(render_capa(data, materias, f"{args.edicoes}/{data}/", edicoes_raiz, cfg.get("pauta_url", ""), capa=capa))
-        print(f"edição {data}: {len(materias)} matérias")
+                fh.write(render_capa(ed, materias, f"{args.edicoes}/{ed}/", edicoes_raiz, cfg, capa=capa))
+        print(f"edição {ed}: {plural(len(materias), 'matéria', 'matérias')}")
 
 
 if __name__ == "__main__":
