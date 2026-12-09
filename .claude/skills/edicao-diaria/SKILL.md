@@ -7,7 +7,7 @@ description: Use quando o usuário colar um link do X do @astrobiology, pedir a 
 
 O usuário (Sérgio Sacani, do Space Today) cola o link do resumo diário do perfil @astrobiology no X. A partir dele, esta rotina produz uma edição completa em `edicoes/AAAA-MM-DD/`: uma reportagem de 4.000 palavras ou mais para cada matéria publicada naquele dia pelo Astrobiology.com, com todas as figuras da fonte, o kit de divulgação e a postagem curta de blog; monta o site; publica um artefato novo e um documento novo das postagens curtas; grava tudo no repositório.
 
-Fonte enviada pelo próprio editor (artigo, PDF, link ou texto colado) ou pedido para juntar matérias numa newsletter só: a rotina é a skill `materia-avulsa` (`.claude/skills/materia-avulsa/SKILL.md`), que remete a esta no que é igual.
+Fonte enviada pelo próprio editor (artigo, PDF, link ou texto colado) ou pedido para juntar matérias numa newsletter só: a rotina é a skill `materia-avulsa` (`.claude/skills/materia-avulsa/SKILL.md`), que remete a esta no que é igual. Exceção: o PDF de uma matéria que esta rotina deixou parada segue o item 4 de "Chegar ao artigo científico" (passo b), na própria edição.
 
 Como trabalhar:
 
@@ -101,7 +101,7 @@ python3 tools/nova_edicao.py --data AAAA-MM-DD --pauta-url "https://x.com/astrob
   --pauta-descricao "Resumo diário do @astrobiology no X: Today (D Month AAAA) on Astrobiology.com"
 ```
 
-Código 0: criada. Código 3 (`RECUSADO: a edição … já existe`): **pare**, mostre ao usuário o que a mensagem lista e pergunte o que fazer; se ele pedir para completar, rode de novo com `--continuar` (não regrava nada e diz quais matérias estão completas) e produza só as incompletas. Código 4: a pasta existe com outra pauta; pare e confira o link com o usuário.
+Código 0: criada; se a saída avisar "já existe uma edição mais recente" (uma avulsa ou especial com a mesma data ou posterior), a capa da raiz continuará sendo a dela: diga isso no resumo final. Código 3 (`RECUSADO: a edição … já existe`): **pare**, mostre ao usuário o que a mensagem lista e pergunte o que fazer; se ele pedir para completar, rode de novo com `--continuar` (não regrava nada e diz quais matérias estão completas) e produza só as incompletas. Código 4: a pasta existe com outra pauta; pare e confira o link com o usuário.
 
 ## Passo b — Apurar cada matéria
 
@@ -376,7 +376,7 @@ Se a ferramenta recusar a forma da chamada, siga o guia dela; o conteúdo vem se
 
 Quando o usuário enviar as imagens geradas a partir do briefing (arquivos soltos ou ZIP), mesmo numa sessão nova e dias depois da edição:
 
-1. Identifique a edição e a matéria pelo que ele disser, pelo título SEO, pelo slug ou pela ordem do briefing (`kit.json`); pergunte só se for ambíguo (o prompt 03 pede que não se faça outra pergunta).
+1. Identifique a edição e a matéria pelo que ele disser, pelo título SEO, pelo slug ou pela ordem do briefing (`kit.json`); pergunte só se for ambíguo (o prompt 03 pede que não se faça outra pergunta). Matéria avulsa ou de edição especial: o caminho é `edicoes/<pasta>/<slug>/blog/postagem.html`, com a pasta inteira (`AAAA-MM-DD-<nome>`). Se a matéria também estiver numa edição especial (cópia com `origem.json`), grave na pasta que o usuário indicar; se ele não disser, na publicação original, a que o `origem.json` da cópia aponta.
 2. O envio é o pedido explícito que autoriza gravar naquela edição só `edicoes/<data>/<slug>/blog/postagem.html`; nada mais dela muda. Trabalhe com cópias das imagens em `$TMP/blog/<slug>/`.
 3. Faça as etapas 2 e 3 como o prompt 03 descreve, a partir de `post-blog.md` e de `kit.json` (`seo.titulo`, `seo.linha_fina`, `seo.slug`, `seo.meta_descricao`): no máximo quatro imagens, legendas "Concepção artística de… (Ilustração: Space Today)", sem os marcadores `[IMAGEM n]`; JPEG de 1400 px em base64 com `alt`, `width` e `height`; comentários iniciais e as marcas `<!-- INÍCIO DO POST -->` e `<!-- FIM DO POST -->`. O ZIP com os mesmos JPEG fica em `$TMP` e vai ao usuário como arquivo, junto com o HTML.
 4. Confira com `node tools/qa/confere_blog.js edicoes/<data>/<slug>/blog/postagem.html` (abre no Chromium e confirma que todas as imagens carregam); tem de sair com código 0.

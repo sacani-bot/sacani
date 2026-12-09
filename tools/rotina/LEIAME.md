@@ -123,7 +123,7 @@ Exemplo ilustrativo (os caminhos são marcadores):
 }
 ```
 
-O padrão de `pasta` é `data`, que é a pasta da diária daquele dia: na avulsa, `pasta` e `pauta` vão sempre. O roteiro recusa `pauta: "editor"` sem `pasta` com nome (`AAAA-MM-DD-<nome>`), para a avulsa não cair na pasta da diária.
+O padrão de `pasta` é `data`, que é a pasta da diária daquele dia: na avulsa, `pasta` e `pauta` vão sempre. O roteiro recusa `pauta: "editor"` sem `pasta` com nome (`AAAA-MM-DD-<nome>`), para a avulsa não cair na pasta da diária, e recusa `pasta` com nome sem `pauta: "editor"`, para a avulsa não receber as tarefas da diária.
 
 ## A ficha de apuração
 

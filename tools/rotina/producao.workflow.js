@@ -43,6 +43,7 @@ if (PAUTA !== 'astrobiology' && PAUTA !== 'editor') throw new Error(`args.pauta 
 // pauta do editor = matéria avulsa: a pasta leva nome e não se confunde com a da edição diária da mesma data
 const EDITOR = PAUTA === 'editor'
 if (EDITOR && PASTA === DATA) throw new Error(`com pauta 'editor', args.pasta é a pasta da matéria avulsa: AAAA-MM-DD-nome, e não ${DATA}, que é a da edição diária`)
+if (!EDITOR && PASTA !== DATA) throw new Error(`args.pasta ${PASTA} tem nome: é a pasta de uma matéria avulsa, que exige pauta: 'editor' (a edição diária usa a pasta ${DATA})`)
 
 const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']
 const DATA_EXT = `${Number(DATA.slice(8, 10))} de ${MESES[Number(DATA.slice(5, 7)) - 1]} de ${DATA.slice(0, 4)}`
@@ -103,7 +104,7 @@ Leia primeiro a skill inteira (${SKILL}). Depois: mkdir -p ${OUT}/imagens ${TMP}
 DOSSIÊ — escreva ${OUT}/dossie.md. Ele é a única ponte entre a fonte e as etapas seguintes; seja exaustivo e exato. Estrutura:
 1. Fato central em uma frase (o que aconteceu, quem fez, quando, onde, por que importa).
 2. Inventário de dados: TODOS os dados concretos da fonte — números com unidades e incertezas, datas, nomes de instrumentos, missões, softwares, pessoas e instituições, tamanhos de amostra, parâmetros, métodos, resultados e conclusões — organizados pela ordem das seções da fonte, cada item com a página (ou trecho) em que aparece. Copie os números exatamente como estão.
-3. Citações possíveis: pelo menos 8 frases curtas da fonte, no original em inglês, com a página, que possam ser traduzidas e citadas entre aspas na matéria.
+3. Citações possíveis: pelo menos 8 frases curtas da fonte, ${EDITOR ? 'no idioma original' : 'no original em inglês'}, com a página, que possam ser traduzidas e citadas entre aspas na matéria.
 4. Ressalvas e limitações declaradas pela própria fonte.
 5. Mapa de contexto: antecedentes históricos, estado da área, trabalhos anteriores que a fonte cita (autor e ano conforme a lista de referências), implicações e próximos passos apontados pela fonte.
 6. Lacunas para o leitor leigo: liste os conceitos que a matéria terá de explicar e, para cada um, a explicação correta em duas ou três frases com base em conhecimento científico consolidado. Separe com clareza o que vem da fonte ("FONTE") do que é contexto externo ("CONTEXTO"), e só registre como contexto fatos de que você tem certeza; quando não tiver certeza de uma data, número ou nome, escreva "não confirmado" em vez de arriscar.

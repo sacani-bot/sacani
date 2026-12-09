@@ -54,8 +54,9 @@ O que é gerado:
 
 - a pasta `edicoes/AAAA-MM-DD/`, com uma reportagem de 4.000 palavras ou mais para cada matéria do
   dia, as figuras da fonte, o relatório de checagem, o kit de divulgação e a postagem curta;
-- o site remontado: a capa da raiz passa a ser a edição nova e, das edições anteriores, só muda a
-  capa, que ganha o link da nova;
+- o site remontado: a capa da raiz passa a ser a da última pasta na ordem do nome (em geral, a
+  edição nova; uma avulsa ou especial da mesma data fica na frente) e, das edições anteriores, só
+  muda a capa, que ganha o link da nova;
 - um artefato novo no Claude com a edição inteira em página única e um documento novo com as
   postagens curtas para o blog;
 - commit, pull request e merge na `main`, feitos pelo próprio Claude;
