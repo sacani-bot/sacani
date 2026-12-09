@@ -4,6 +4,9 @@
 // Uso:
 //   node tools/qa/teste_lento.js CAMINHO/edicao-completa.html
 //
+//   CAMINHO/edicao-completa.html   o arquivo único de uma edição: edicoes/AAAA-MM-DD/edicao-completa.html ou, numa
+//                                  matéria avulsa ou edição especial, edicoes/AAAA-MM-DD-nome/edicao-completa.html
+//
 // O arquivo único tem vários megabytes e, no celular, chega aos poucos. Este teste sobe um servidor local
 // (127.0.0.1, porta livre escolhida pelo sistema) que entrega o arquivo em pedaços, de modo que a carga dure
 // pelo menos uns oito segundos, e confere:
@@ -16,7 +19,8 @@
 //      e só então diz "Copiado"; o rótulo volta a "Copiar";
 //   5. o relatório de checagem do kit, quando tem listas numeradas, preserva a numeração.
 //
-// O número de matérias é lido do próprio arquivo: o teste serve para qualquer edição.
+// O número de matérias é lido do próprio arquivo: o teste serve para qualquer edição, inclusive a de uma matéria
+// só (matéria avulsa), em que a matéria clicada, o último kit e o kit dos testes 4 e 5 são todos o 1.
 // Não acessa a internet. Saída: "X/Y verificações passaram" e uma linha por verificação.
 // Código de saída: 0 se tudo passou; 1 se houve falha; 2 se os argumentos são inválidos.
 // Requer o Playwright com o Chromium já instalado (require('playwright')); não instala nada.
@@ -39,8 +43,8 @@ const dados = fs.readFileSync(arq);
 const numeros = Array.from(dados.toString('utf8').matchAll(/id="v-materia-(\d+)"/g), (x) => Number(x[1]));
 const N = numeros.length ? Math.max(...numeros) : 0;
 if (N < 1) uso('o arquivo não parece ser uma edição em arquivo único (nenhuma vista "v-materia-N")');
-const M = Math.min(3, Math.max(1, N - 1)); // matéria clicada durante a carga
-const K = Math.min(3, N);                  // kit usado no teste de copiar e no do relatório
+const M = Math.min(3, Math.max(1, N - 1)); // matéria clicada durante a carga (a 1, se só houver uma)
+const K = Math.min(3, N);                  // kit usado no teste de copiar e no do relatório (o 1, se só houver um)
 
 // pedaços a cada 60 ms: cerca de 1 MB/s nos arquivos grandes; nos menores, pedaços menores para a carga durar uns 8 s
 const passo = Math.min(64 * 1024, Math.max(4 * 1024, Math.ceil(dados.length / 133)));

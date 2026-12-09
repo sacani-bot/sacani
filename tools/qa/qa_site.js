@@ -2,10 +2,11 @@
 // qa_site — confere as páginas separadas do site (capas, newsletters e kits) num navegador sem interface.
 //
 // Uso:
-//   node tools/qa/qa_site.js [RAIZ] [--edicao AAAA-MM-DD] [--edicoes NOME] [--capturas PASTA]
+//   node tools/qa/qa_site.js [RAIZ] [--edicao AAAA-MM-DD[-nome]] [--edicoes NOME] [--capturas PASTA]
 //
 //   RAIZ               raiz do repositório (padrão: duas pastas acima deste arquivo)
-//   --edicao DATA      confere só essa edição (e a capa do site); sem a opção, confere todas
+//   --edicao EDICAO    confere só essa edição (e a capa do site), pelo nome da pasta: AAAA-MM-DD (edição
+//                      diária) ou AAAA-MM-DD-nome (matéria avulsa ou edição especial); sem a opção, confere todas
 //   --edicoes NOME     nome da pasta das edições dentro da raiz (padrão: edicoes)
 //   --capturas PASTA   se informada, grava ali uma captura do alto de cada página, em cada largura
 //
@@ -16,7 +17,7 @@
 //
 // Segue a mesma regra do montador (tools/build_site.py): a matéria que ainda não tem todas as entregas
 // e a edição sem nenhuma matéria pronta ficam de fora, com um aviso. Matéria pronta sem página montada
-// é falha: rode antes "python3 tools/build_site.py --edicao AAAA-MM-DD".
+// é falha: rode antes "python3 tools/build_site.py --edicao <pasta da edição>".
 // A edição em arquivo único (edicao-completa.html) não é conferida aqui: use tools/qa/teste_unico.js.
 //
 // Saída: uma linha por página e, no fim, "todas as páginas passaram" ou "N página(s) com problema".
@@ -30,7 +31,7 @@ const ENTREGAS = ['materia.md', 'editorial.json', 'fonte.json', 'figuras.json', 
 
 function uso(msg) {
   if (msg) console.error(msg);
-  console.error('Uso: node tools/qa/qa_site.js [RAIZ] [--edicao AAAA-MM-DD] [--edicoes NOME] [--capturas PASTA]');
+  console.error('Uso: node tools/qa/qa_site.js [RAIZ] [--edicao AAAA-MM-DD[-nome]] [--edicoes NOME] [--capturas PASTA]');
   process.exit(2);
 }
 
@@ -48,7 +49,9 @@ if (livres.length > 1) uso('informe no máximo uma raiz');
 const raiz = path.resolve(livres[0] || path.join(__dirname, '..', '..'));
 const base = path.join(raiz, opcoes.edicoes);
 if (!fs.existsSync(base) || !fs.statSync(base).isDirectory()) uso(`pasta das edições não encontrada: ${base}`);
-if (opcoes.edicao && !/^\d{4}-\d{2}-\d{2}$/.test(opcoes.edicao)) uso('--edicao deve ser AAAA-MM-DD');
+// pasta de edição: AAAA-MM-DD (diária) ou AAAA-MM-DD-nome (avulsa ou especial), a mesma regra do montador
+const PASTA_RE = /^\d{4}-\d{2}-\d{2}(-[a-z0-9]+(-[a-z0-9]+)*)?$/;
+if (opcoes.edicao && !PASTA_RE.test(opcoes.edicao)) uso('--edicao deve ser AAAA-MM-DD ou AAAA-MM-DD-nome');
 
 const ehPasta = (p) => fs.existsSync(p) && fs.statSync(p).isDirectory();
 const ehArquivo = (p) => fs.existsSync(p) && fs.statSync(p).isFile();
@@ -56,13 +59,14 @@ const ehArquivo = (p) => fs.existsSync(p) && fs.statSync(p).isFile();
 // páginas a conferir, pela mesma regra do montador
 const paginas = [];
 const faltando = [];
-let datas = fs.readdirSync(base).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && ehPasta(path.join(base, d))).sort();
+let pastas = fs.readdirSync(base).filter((d) => PASTA_RE.test(d) && ehPasta(path.join(base, d))).sort();
 if (opcoes.edicao) {
-  if (!datas.includes(opcoes.edicao)) uso(`edição ${opcoes.edicao} não encontrada em ${base}`);
-  datas = [opcoes.edicao];
+  if (!pastas.includes(opcoes.edicao)) uso(`edição ${opcoes.edicao} não encontrada em ${base}`);
+  pastas = [opcoes.edicao];
 }
 let edicoesProntas = 0;
-for (const d of datas) {
+const pastaDe = new Map(); // página que falta → pasta da edição a montar
+for (const d of pastas) {
   const pastaEd = path.join(base, d);
   const subs = fs.readdirSync(pastaEd).filter((x) => /^\d{2}-/.test(x) && ehPasta(path.join(pastaEd, x))).sort();
   const prontas = subs.filter((x) => ENTREGAS.every((a) => ehArquivo(path.join(pastaEd, x, a))));
@@ -71,7 +75,8 @@ for (const d of datas) {
   edicoesProntas++;
   const esperadas = [path.join(pastaEd, 'index.html')];
   for (const x of prontas) esperadas.push(path.join(pastaEd, x, 'index.html'), path.join(pastaEd, x, 'kit.html'));
-  for (const f of esperadas) (ehArquivo(f) ? paginas : faltando).push(f);
+  for (const f of esperadas) { (ehArquivo(f) ? paginas : faltando).push(f); pastaDe.set(f, d); }
+  pastaDe.set(path.join(raiz, 'index.html'), d);
 }
 if (edicoesProntas) {
   const capa = path.join(raiz, 'index.html');
@@ -87,7 +92,7 @@ if (opcoes.capturas) fs.mkdirSync(path.resolve(opcoes.capturas), { recursive: tr
   let ruins = 0;
   for (const f of faltando) {
     ruins++;
-    console.log(`XX  ${path.relative(raiz, f)} não foi montada (rode python3 tools/build_site.py --edicao AAAA-MM-DD)`);
+    console.log(`XX  ${path.relative(raiz, f)} não foi montada (rode python3 tools/build_site.py --edicao ${pastaDe.get(f)})`);
   }
   const navegador = await chromium.launch();
   for (const largura of [1280, 390]) {

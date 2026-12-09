@@ -13,6 +13,7 @@ index.html                         capa: edição mais recente e lista das demai
 edicoes/AAAA-MM-DD/index.html      capa da edição
 edicoes/AAAA-MM-DD/edicao-completa.html   a edição inteira em um só arquivo (capa, newsletters e kits)
 edicoes/AAAA-MM-DD/edicao.json     dados da edição (link da pauta)
+edicoes/AAAA-MM-DD-nome/           matéria avulsa ou edição especial, com os mesmos arquivos
 edicoes/AAAA-MM-DD/NN-slug/
     index.html      newsletter em arquivo único (texto integral, figuras e fontes embutidas)
     kit.html        pacote de divulgação: metadados, 30 tags, meta-texto, postagem curta, SEO, imagens
@@ -27,12 +28,14 @@ edicoes/AAAA-MM-DD/NN-slug/
     verificacao.md  relatório da checagem de fatos, com pendências para o editor
 prompts/            os prompts editoriais usados na produção
 tools/              ferramentas: extração de figuras, validação e montagem do site
-tools/nova_edicao.py    cria a pasta de uma edição nova (recusa edição que já existe)
+tools/nova_edicao.py    cria a pasta de uma edição nova ou de uma matéria avulsa (recusa edição que já existe)
+tools/juntar.py         copia matérias prontas para uma edição especial nova
 tools/secao_doc.py      gera o markdown do documento das postagens curtas
 tools/rotina/           roteiro de produção das matérias para a ferramenta Workflow, com LEIAME.md
 tools/qa/               conferências de fechamento e testes de navegador da edição
 CLAUDE.md               instruções permanentes para o Claude: rotina, regra de ouro e Git
 .claude/skills/edicao-diaria/   a rotina diária passo a passo (SKILL.md) e o formato de cada arquivo (formatos.md)
+.claude/skills/materia-avulsa/  a matéria avulsa e a edição especial, passo a passo (SKILL.md)
 ```
 
 ## Rotina diária
@@ -63,6 +66,18 @@ Os links de cada edição ficam em `edicoes/AAAA-MM-DD/edicao.json`: `pauta_url`
 As etapas 2 e 3 do prompt de postagem (distribuir as imagens e gerar o HTML do blog) esperam as
 imagens geradas a partir do briefing de cada kit: envie-as numa sessão, dizendo de que matéria são,
 e o Claude grava o HTML em `edicoes/AAAA-MM-DD/NN-slug/blog/` e entrega o ZIP das imagens.
+
+## Matérias avulsas e edições especiais
+
+Fora da pauta do @astrobiology, o editor pode mandar uma fonte primária (link de artigo, DOI, arXiv,
+comunicado, PDF anexado ou texto colado) e pedir a newsletter dela. O Claude segue a skill
+`materia-avulsa` e produz uma **matéria avulsa** em `edicoes/AAAA-MM-DD-nome/` (a data é a do dia em
+que a fonte chegou), com o mesmo pacote de uma matéria da edição diária: reportagem, figuras, kit,
+postagem curta, artefato novo e documento novo. Além das paradas da rotina diária, ele só pergunta
+pelo PDF, pelo link ou por uma imagem, quando a fonte não tem cópia aberta ou imagem real. Depois,
+se o editor pedir para juntar matérias, `tools/juntar.py` copia as escolhidas para uma **edição
+especial** nova (`edicoes/AAAA-MM-DD-especial-nome/`), com artefato e documento próprios; as
+originais nunca mudam.
 
 ## Como montar o site de novo
 

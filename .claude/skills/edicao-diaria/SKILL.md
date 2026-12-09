@@ -7,6 +7,8 @@ description: Use quando o usuário colar um link do X do @astrobiology, pedir a 
 
 O usuário (Sérgio Sacani, do Space Today) cola o link do resumo diário do perfil @astrobiology no X. A partir dele, esta rotina produz uma edição completa em `edicoes/AAAA-MM-DD/`: uma reportagem de 4.000 palavras ou mais para cada matéria publicada naquele dia pelo Astrobiology.com, com todas as figuras da fonte, o kit de divulgação e a postagem curta de blog; monta o site; publica um artefato novo e um documento novo das postagens curtas; grava tudo no repositório.
 
+Fonte enviada pelo próprio editor (artigo, PDF, link ou texto colado) ou pedido para juntar matérias numa newsletter só: a rotina é a skill `materia-avulsa` (`.claude/skills/materia-avulsa/SKILL.md`), que remete a esta no que é igual.
+
 Como trabalhar:
 
 - Responda sempre em português do Brasil. Siga os seis passos do começo ao fim **sem pedir confirmações intermediárias**. Só pare para perguntar nos casos que este texto manda parar.

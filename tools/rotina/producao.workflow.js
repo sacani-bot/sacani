@@ -11,11 +11,18 @@ export const meta = {
   ],
 }
 
-// ARGS (objeto): { raiz, data, tmp, hoje?, rede?, materias: [...] } — veja tools/rotina/LEIAME.md
+// ARGS (objeto): { raiz, data, pasta?, pauta?, tmp, hoje?, rede?, materias: [...] } — veja tools/rotina/LEIAME.md
 //   raiz     caminho absoluto do repositório
-//   data     data da edição, AAAA-MM-DD (o destino é edicoes/<data>/<slug>/)
+//   data     data da edição, AAAA-MM-DD (na edição diária, o destino é edicoes/<data>/<slug>/)
+//   pasta    (opcional) nome da pasta da edição em edicoes/; o padrão é a própria data. Segue AAAA-MM-DD ou
+//            AAAA-MM-DD-nome (minúsculas sem acento, com hífens) e começa pela data: na matéria avulsa,
+//            "2026-12-09-gelo-de-europa", e o destino passa a ser edicoes/<pasta>/<slug>/
+//   pauta    (opcional) de onde veio a pauta: 'astrobiology' (padrão: edição diária, a partir do post do
+//            Astrobiology.com) ou 'editor' (matéria avulsa, a partir de uma fonte primária enviada pelo editor;
+//            exige pasta com nome, AAAA-MM-DD-nome, e a fonte de texto fica em <tmp>/src/<slug>/original_editor.txt)
 //   tmp      pasta de trabalho fora do repositório, com:
-//              <tmp>/src/<slug>/     fontes baixadas (paper.pdf, astrobiology_post.txt, post.html, fotos/ …)
+//              <tmp>/src/<slug>/     fontes baixadas (paper.pdf, astrobiology_post.txt, post.html, fotos/ …;
+//                                    com pauta 'editor', original_editor.txt no lugar de astrobiology_post.txt e post.html)
 //              <tmp>/fichas/<slug>.md ficha de apuração escrita pela coordenação (dados já apurados e instruções específicas)
 //              <tmp>/work/<slug>/    rascunhos das etapas (criado pelo roteiro)
 //   hoje     (opcional) data de hoje por extenso, só para situar os redatores
@@ -28,24 +35,45 @@ const SCR = A.tmp
 const stories = A.materias || []
 if (!REPO || !DATA || !SCR || !stories.length) throw new Error('args incompletos: informe raiz, data, tmp e materias')
 if (!/^\d{4}-\d{2}-\d{2}$/.test(DATA)) throw new Error('args.data deve ser AAAA-MM-DD')
+const PASTA = A.pasta === undefined || A.pasta === null ? DATA : String(A.pasta)
+if (!/^\d{4}-\d{2}-\d{2}(-[a-z0-9]+(-[a-z0-9]+)*)?$/.test(PASTA)) throw new Error('args.pasta deve ser AAAA-MM-DD ou AAAA-MM-DD-nome (nome em minúsculas sem acento, com hífens)')
+if (PASTA.slice(0, 10) !== DATA) throw new Error(`args.pasta deve começar pela data da edição (${DATA})`)
+const PAUTA = A.pauta === undefined || A.pauta === null ? 'astrobiology' : A.pauta
+if (PAUTA !== 'astrobiology' && PAUTA !== 'editor') throw new Error(`args.pauta deve ser 'astrobiology' ou 'editor', e não ${JSON.stringify(PAUTA)}`)
+// pauta do editor = matéria avulsa: a pasta leva nome e não se confunde com a da edição diária da mesma data
+const EDITOR = PAUTA === 'editor'
+if (EDITOR && PASTA === DATA) throw new Error(`com pauta 'editor', args.pasta é a pasta da matéria avulsa: AAAA-MM-DD-nome, e não ${DATA}, que é a da edição diária`)
 
 const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']
 const DATA_EXT = `${Number(DATA.slice(8, 10))} de ${MESES[Number(DATA.slice(5, 7)) - 1]} de ${DATA.slice(0, 4)}`
 const HOJE = A.hoje ? ` Hoje é ${A.hoje}.` : ''
-const REDE = A.rede || 'astrobiology.com, arxiv.org, doi.org e poucos outros'
+const REDE = A.rede || (EDITOR ? 'arxiv.org, doi.org e poucos outros' : 'astrobiology.com, arxiv.org, doi.org e poucos outros')
 const SKILL = `${REPO}/prompts/01-jornalismo-espacial-ptbr.md`
 
 function ctx(s) {
-  return { OUT: `${REPO}/edicoes/${DATA}/${s.slug}`, SRC: `${SCR}/src/${s.slug}`, TMP: `${SCR}/work/${s.slug}`, FICHA: `${SCR}/fichas/${s.slug}.md` }
+  return { OUT: `${REPO}/edicoes/${PASTA}/${s.slug}`, SRC: `${SCR}/src/${s.slug}`, TMP: `${SCR}/work/${s.slug}`, FICHA: `${SCR}/fichas/${s.slug}.md` }
 }
 const ehArtigo = s => s.tipo === 'artigo'
 const flagM = s => s.flagMateria || ''
 const flagP = s => s.flagPost || (ehArtigo(s) ? '' : '--sem-artigo')
 const natureza = s => ehArtigo(s) ? 'artigo científico em PDF' : (s.natureza || 'texto publicado em site, sem artigo científico (comunicado, notícia ou relato)')
+// texto de origem da matéria sem artigo: o post do Astrobiology.com (edição diária) ou o texto enviado pelo editor
+// (matéria avulsa); comHtml acrescenta, na diária, o HTML original do post
+function textoOrigem(s, comHtml) {
+  const { SRC } = ctx(s)
+  if (EDITOR) return `${SRC}/original_editor.txt`
+  return comHtml ? `${SRC}/astrobiology_post.txt, HTML em ${SRC}/post.html` : `${SRC}/astrobiology_post.txt`
+}
 
 function cabecalho(s) {
   const { OUT, SRC, TMP, FICHA } = ctx(s)
-  return `CONTEXTO: você trabalha na redação do Space Today, do divulgador científico Sérgio Sacani, produzindo a edição de ${DATA_EXT} da newsletter diária — uma matéria para cada item publicado nesse dia pelo site Astrobiology.com (perfil @astrobiology no X). Esta tarefa cuida de UMA matéria.${HOJE}
+  const contexto = EDITOR
+    ? `CONTEXTO: você trabalha na redação do Space Today, do divulgador científico Sérgio Sacani, produzindo uma matéria avulsa da newsletter, de ${DATA_EXT}, a partir de uma fonte primária enviada pelo próprio Sérgio (artigo científico, link ou texto). Não há post do Astrobiology.com nesta pauta. Esta tarefa cuida de UMA matéria.`
+    : `CONTEXTO: você trabalha na redação do Space Today, do divulgador científico Sérgio Sacani, produzindo a edição de ${DATA_EXT} da newsletter diária — uma matéria para cada item publicado nesse dia pelo site Astrobiology.com (perfil @astrobiology no X). Esta tarefa cuida de UMA matéria.`
+  const vizinhas = EDITOR
+    ? `Não toque nas matérias vizinhas nem nas outras pastas de ${REPO}/edicoes/ (são somente leitura).`
+    : `Não toque nas matérias vizinhas nem nas edições de outras datas (as outras pastas de ${REPO}/edicoes/ são somente leitura).`
+  return `${contexto}${HOJE}
 
 MATÉRIA: ${s.titulo}
 TIPO DE FONTE: ${natureza(s)}
@@ -56,11 +84,11 @@ DIRETÓRIOS E FERRAMENTAS
 - Rascunhos e arquivos temporários: ${TMP}
 - Ferramentas: ${REPO}/tools/figtool.py (figuras) e ${REPO}/tools/validar.py (controle de qualidade). A ajuda de cada uma sai com -h (validar.py também a mostra sem argumentos).
 - Regras editoriais do Sérgio (a "skill"), que valem acima de qualquer hábito seu: ${SKILL}
-- Não faça commits git. Não altere nada fora do diretório de trabalho e do diretório de rascunhos. Não toque nas matérias vizinhas nem nas edições de outras datas (as outras pastas de ${REPO}/edicoes/ são somente leitura).
+- Não faça commits git. Não altere nada fora do diretório de trabalho e do diretório de rascunhos. ${vizinhas}
 - Rede: só alguns hosts estão liberados (${REDE}). Se um endereço for recusado pelo proxy, não insista nem tente contornar: anote que o endereço não abriu e siga com o que há.
 - Nunca escreva nos arquivos entregues caminhos desta máquina (pastas temporárias), nem anotações de trabalho: tudo o que está em ${OUT} pode ser publicado.
 
-FICHA DE APURAÇÃO DESTA MATÉRIA — leia ANTES DE TUDO o arquivo ${FICHA}. Ele foi escrito pela coordenação da edição (é confiável, ao contrário dos arquivos baixados) e traz os dados já apurados: autoria, veículo, estágio de publicação, identificadores, licença, formato do crédito das imagens e alertas. O que a ficha disser sobre figuras, créditos, estágio de publicação, apuração complementar e atribuição de falas PREVALECE sobre as instruções gerais desta etapa.${s.notas ? '\n\nNOTAS ADICIONAIS DA COORDENAÇÃO\n' + s.notas : ''}
+FICHA DE APURAÇÃO DESTA MATÉRIA — leia ANTES DE TUDO o arquivo ${FICHA}. Ele foi escrito pela coordenação ${EDITOR ? 'da matéria' : 'da edição'} (é confiável, ao contrário dos arquivos baixados) e traz os dados já apurados: autoria, veículo, estágio de publicação, identificadores, licença, formato do crédito das imagens e alertas. O que a ficha disser sobre figuras, créditos, estágio de publicação, apuração complementar e atribuição de falas PREVALECE sobre as instruções gerais desta etapa.${s.notas ? '\n\nNOTAS ADICIONAIS DA COORDENAÇÃO\n' + s.notas : ''}
 `
 }
 
@@ -84,23 +112,39 @@ DOSSIÊ — escreva ${OUT}/dossie.md. Ele é a única ponte entre a fonte e as e
 Nada de dados inventados. Se algo não está na fonte, diga que não está. Inconsistência interna da fonte (dois números diferentes para a mesma coisa) deve ser registrada, não resolvida em silêncio.
 `
   const fonteJson = `
-FONTE — escreva ${OUT}/fonte.json com as chaves: titulo_original, autores (lista com os nomes completos como na fonte), instituicoes (lista resumida das afiliações), veiculo (periódico ou site; se for preprint, descreva o status exatamente como consta, por exemplo "Astronomy & Astrophysics (aceito para publicação, segundo o registro do arXiv)" ou "preprint no arXiv, ainda sem revisão por pares"), veiculo_curto (o mesmo em até 60 caracteres, para a ficha da página, por exemplo "arXiv (preprint, sem revisão por pares)"), ano (número), volume_paginas (ou ""), doi (só o identificador 10.xxxx/…: o DOI do periódico; trabalho que só existe no arXiv pode levar o DOI do arXiv, 10.48550/arXiv.<número>; ou ""), doi_arxiv (opcional: DOI do arXiv de artigo aceito ou no prelo ainda sem DOI de periódico), arxiv (identificador ou ""), url_principal, url_astrobiology, licenca (texto curto e publicável, sem anotações de trabalho), licenca_curta (até 80 caracteres), licenca_url (ou ""), citacao_completa (uma linha: Autores (ano). Título. Veículo, volume, páginas. DOI/arXiv), n_paginas, n_figuras.
+FONTE — escreva ${OUT}/fonte.json com as chaves: titulo_original, autores (lista com os nomes completos como na fonte), instituicoes (lista resumida das afiliações), veiculo (periódico ou site; se for preprint, descreva o status exatamente como consta, por exemplo "Astronomy & Astrophysics (aceito para publicação, segundo o registro do arXiv)" ou "preprint no arXiv, ainda sem revisão por pares"), veiculo_curto (o mesmo em até 60 caracteres, para a ficha da página, por exemplo "arXiv (preprint, sem revisão por pares)"), ano (número), volume_paginas (ou ""), doi (só o identificador 10.xxxx/…: o DOI do periódico; trabalho que só existe no arXiv pode levar o DOI do arXiv, 10.48550/arXiv.<número>; ou ""), doi_arxiv (opcional: DOI do arXiv de artigo aceito ou no prelo ainda sem DOI de periódico), arxiv (identificador ou ""), url_principal, ${EDITOR ? 'origem_pauta (sempre "editor": a pauta é uma fonte enviada pelo editor, e por isso o arquivo não leva a chave url_astrobiology)' : 'url_astrobiology'}, licenca (texto curto e publicável, sem anotações de trabalho), licenca_curta (até 80 caracteres), licenca_url (ou ""), citacao_completa (uma linha: Autores (ano). Título. Veículo, volume, páginas. DOI/arXiv), n_paginas, n_figuras.
 `
   const legendas = `legenda_pt (legenda própria em português do Brasil, explicativa e fiel, de 40 a 100 palavras: o que os eixos, cores e símbolos representam e qual é a leitura principal; escrita com as suas palavras, sem traduzir ao pé da letra; NUNCA cite outra figura pelo número do artigo — a página renumera as figuras —, diga "a figura anterior" ou descreva o conteúdo), alt (texto alternativo curto: descreve o que se vê — tipo de gráfico, formas, cores — sem interpretar o resultado), credito (começa por "Crédito:" e segue o formato "Crédito: Autores (ano), veículo e estágio, identificador · licença" — veja a ficha de apuração; a licença citada é a da versão de onde a imagem saiu)`
   if (!ehArtigo(s)) {
+    const fotos = `- ${SRC}/fotos/ — as imagens que acompanham a fonte (liste o diretório e leia o arquivo LEIAME.txt de lá, se existir: ele diz de onde veio cada imagem e qual é o crédito).`
+    // o que muda entre a edição diária (post do Astrobiology.com) e a matéria avulsa (texto enviado pelo editor)
+    const fontes = EDITOR
+      ? `- ${SRC}/original_editor.txt — o texto enviado pelo editor (colado no chat ou baixado do link que ele mandou). É a fonte principal desta matéria.
+- ${SRC}/original_<origem>.html e ${SRC}/original_<origem>.txt — quando existirem (liste o diretório), a versão publicada pela instituição de origem do texto; use-a para conferir autoria, data, links, ordem das imagens, legendas e créditos.
+${fotos}
+- ${SRC}/apuracao/ — páginas de apoio já baixadas pela coordenação, quando existirem; outros arquivos em ${SRC} também podem ajudar (liste o diretório).
+- Apuração complementar OBRIGATÓRIA, porque o texto de origem costuma ser curto e a reportagem precisa de contexto sólido. Siga o roteiro de apuração da ficha, se ela trouxer um. Os hosts liberados (${REDE}) podem ser lidos com curl (use -sSL e um User-Agent de navegador): procure neles as páginas oficiais da instituição de origem, da missão ou do instrumento e os trabalhos anteriores que o texto cita. Salve as páginas em ${TMP}/apuracao/ e extraia de lá, com URL e data, os fatos verificáveis. Faça poucas requisições por vez (se um site responder HTTP 429, espere um minuto e continue). Se houver a ferramenta WebSearch (procure com ToolSearch), use-a para confirmar datas, números e nomes do contexto externo, e registre no dossiê a origem de cada confirmação.`
+      : `- ${SRC}/astrobiology_post.txt — o texto integral publicado pelo Astrobiology.com em ${DATA_EXT}.
+- ${SRC}/post.html — HTML original do post (use para conferir links, ordem das imagens, legendas e créditos).
+${fotos}
+- Outros arquivos em ${SRC} (liste o diretório): versões originais do texto e páginas de apoio já baixadas, quando existirem (por exemplo a pasta apuracao/).
+- Apuração complementar OBRIGATÓRIA, porque o texto de origem é curto e a reportagem precisa de contexto sólido. Siga o roteiro de apuração da ficha, se ela trouxer um; em todo caso, o site astrobiology.com está liberado para leitura com curl (use -sSL e um User-Agent de navegador): localize e leia as matérias anteriores do próprio site sobre o mesmo assunto, as mesmas instituições e as mesmas missões (categorias, tags e busca do site; procure os links no HTML do post). Salve as páginas em ${TMP}/apuracao/ e extraia de lá, com URL e data, os fatos verificáveis. Faça poucas requisições por vez (o site limita rajadas: se vier HTTP 429, espere um minuto e continue). Se houver a ferramenta WebSearch (procure com ToolSearch), use-a para confirmar datas, números e nomes do contexto externo, e registre no dossiê a origem de cada confirmação.`
+    const paraEsta = EDITOR
+      ? `Para esta matéria: autores = quem assina o texto de origem (pessoa ou instituição), veiculo = o veículo em que o texto de origem foi publicado (a instituição ou o site de origem); url_principal = o endereço do texto original, o que a ficha indicar; origem_pauta = "editor"; n_paginas = 1; doi e arxiv vazios.`
+      : `Para esta matéria: autores = quem assina o texto de origem (pessoa ou instituição), veiculo = o veículo de origem e, se for o caso, "via Astrobiology.com"; url_principal = o endereço do texto original, se conhecido, senão o do post; url_astrobiology = a URL do post; n_paginas = 1; doi e arxiv vazios.`
+    const idioma = EDITOR ? 'no idioma original' : 'em inglês'
+    const exemploCredito = EDITOR
+      ? '"Crédito: ETH Zurich (2026) · direitos reservados, reprodução jornalística com crédito"'
+      : '"Crédito: ETH Zurich (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"'
     return `${comum}
 FONTES DISPONÍVEIS
-- ${SRC}/astrobiology_post.txt — o texto integral publicado pelo Astrobiology.com em ${DATA_EXT}.
-- ${SRC}/post.html — HTML original do post (use para conferir links, ordem das imagens, legendas e créditos).
-- ${SRC}/fotos/ — as imagens que acompanham a fonte (liste o diretório e leia o arquivo LEIAME.txt de lá, se existir: ele diz de onde veio cada imagem e qual é o crédito).
-- Outros arquivos em ${SRC} (liste o diretório): versões originais do texto e páginas de apoio já baixadas, quando existirem (por exemplo a pasta apuracao/).
-- Apuração complementar OBRIGATÓRIA, porque o texto de origem é curto e a reportagem precisa de contexto sólido. Siga o roteiro de apuração da ficha, se ela trouxer um; em todo caso, o site astrobiology.com está liberado para leitura com curl (use -sSL e um User-Agent de navegador): localize e leia as matérias anteriores do próprio site sobre o mesmo assunto, as mesmas instituições e as mesmas missões (categorias, tags e busca do site; procure os links no HTML do post). Salve as páginas em ${TMP}/apuracao/ e extraia de lá, com URL e data, os fatos verificáveis. Faça poucas requisições por vez (o site limita rajadas: se vier HTTP 429, espere um minuto e continue). Se houver a ferramenta WebSearch (procure com ToolSearch), use-a para confirmar datas, números e nomes do contexto externo, e registre no dossiê a origem de cada confirmação.
+${fontes}
 ${dossie}
 No item 6 do dossiê, o contexto externo só pode entrar se você tiver certeza; números de que você não tenha certeza devem ser dados como aproximados ou omitidos. Prefira os fatos que conseguir confirmar nas páginas lidas, e diga de qual página saiu cada um.
 ${fonteJson}
-Para esta matéria: autores = quem assina o texto de origem (pessoa ou instituição), veiculo = o veículo de origem e, se for o caso, "via Astrobiology.com"; url_principal = o endereço do texto original, se conhecido, senão o do post; url_astrobiology = a URL do post; n_paginas = 1; doi e arxiv vazios.
+${paraEsta}
 
-IMAGENS — salvo instrução diferente na ficha: abra e veja cada imagem de ${SRC}/fotos/. Use todas as que forem imagens reais do assunto (fotos, ilustrações oficiais, gráficos), na ordem em que aparecem na fonte. Imagem gerada por inteligência artificial ou meramente decorativa só entra se não houver nenhuma outra, e nesse caso a legenda diz com todas as letras o que ela é. Converta para RGB e salve em ${OUT}/imagens/fig01.png, fig02.png, … (largura original; não amplie nem retoque). Escreva ${OUT}/figuras.json: lista de objetos {id ("fig01"…), arquivo ("imagens/fig01.png"), rotulo_original ("Foto 1"… ou o rótulo da fonte), pagina (1), legenda_original (a legenda ou o texto alternativo publicado na fonte, integral, em inglês), legenda_pt (legenda própria em português do Brasil, de uma a três frases, descrevendo o que a imagem mostra de fato e por que importa — só afirme o que a legenda original ou a própria imagem sustentam), alt (texto alternativo curto e descritivo), credito (começa por "Crédito:", com o autor ou a instituição da imagem conforme a fonte, o ano e a situação de direitos, por exemplo "Crédito: ETH Zurich (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito" ou "Crédito: NASA (2026) · domínio público")}. É obrigatório haver pelo menos uma imagem.
+IMAGENS — salvo instrução diferente na ficha: abra e veja cada imagem de ${SRC}/fotos/. Use todas as que forem imagens reais do assunto (fotos, ilustrações oficiais, gráficos), na ordem em que aparecem na fonte. Imagem gerada por inteligência artificial ou meramente decorativa só entra se não houver nenhuma outra, e nesse caso a legenda diz com todas as letras o que ela é. Converta para RGB e salve em ${OUT}/imagens/fig01.png, fig02.png, … (largura original; não amplie nem retoque). Escreva ${OUT}/figuras.json: lista de objetos {id ("fig01"…), arquivo ("imagens/fig01.png"), rotulo_original ("Foto 1"… ou o rótulo da fonte), pagina (1), legenda_original (a legenda ou o texto alternativo publicado na fonte, integral, ${idioma}), legenda_pt (legenda própria em português do Brasil, de uma a três frases, descrevendo o que a imagem mostra de fato e por que importa — só afirme o que a legenda original ou a própria imagem sustentam), alt (texto alternativo curto e descritivo), credito (começa por "Crédito:", com o autor ou a instituição da imagem conforme a fonte, o ano e a situação de direitos, por exemplo ${exemploCredito} ou "Crédito: NASA (2026) · domínio público")}. É obrigatório haver pelo menos uma imagem.
 
 VALIDAÇÃO — rode e corrija até aprovar:
 python3 ${REPO}/tools/validar.py fonte ${OUT} && python3 ${REPO}/tools/validar.py figuras ${OUT}
@@ -110,8 +154,8 @@ DEVOLVA (texto curto): quantas páginas complementares você leu (com URLs), qua
   return `${comum}
 FONTES DISPONÍVEIS
 - ${SRC}/paper.pdf — o artigo científico. Leia-o INTEIRO, inclusive apêndices: extraia o texto com "pdftotext -layout" para ${TMP}/paper.txt e leia tudo; use a ferramenta Read com o parâmetro pages para olhar páginas com equações, tabelas e figuras.
-- ${SRC}/astrobiology_post.txt e ${SRC}/post.html — o post do Astrobiology.com que originou a pauta.
-- Outros arquivos em ${SRC} (liste o diretório): material suplementar (si*.pdf, planilhas), página do arXiv (abs.html), metadados (meta.json), XML do artigo (artigo.xml) e figuras originais da editora (pasta figuras_oa/), quando existirem.
+${EDITOR ? '' : `- ${SRC}/astrobiology_post.txt e ${SRC}/post.html — o post do Astrobiology.com que originou a pauta.
+`}- Outros arquivos em ${SRC} (liste o diretório): material suplementar (si*.pdf, planilhas), página do arXiv (abs.html), metadados (meta.json), XML do artigo (artigo.xml) e figuras originais da editora (pasta figuras_oa/), quando existirem.
 ${dossie}
 ${fonteJson}
 FIGURAS — salvo instrução diferente na ficha: extraia TODAS as figuras do PDF: todas as figuras numeradas, esquemas ("Scheme"), figuras de apêndice e o resumo gráfico, se houver. Tabelas não entram. O Sérgio foi enfático: todas, sem exceção. Licença com cláusula NC ou ND (por exemplo CC BY-NC-ND): a figura entra inteira, sem separar painéis nem retocar; o crédito traz a licença exata, e a restrição vai para as pendências do relatório.
@@ -131,7 +175,7 @@ function p2(s) {
   const { OUT, SRC, TMP } = ctx(s)
   const fonteTxt = ehArtigo(s)
     ? `o artigo completo (${TMP}/paper.txt, gerado na etapa anterior; se não existir, gere com "pdftotext -layout ${SRC}/paper.pdf ${TMP}/paper.txt") — o dossiê orienta, mas confira no artigo todo dado que for usar`
-    : `o texto de origem (${SRC}/astrobiology_post.txt) e a apuração complementar salva em ${TMP}/apuracao/ e em ${SRC} — só use fatos que estejam nessas fontes ou no dossiê como contexto seguro`
+    : `o texto de origem (${textoOrigem(s)}) e a apuração complementar salva em ${TMP}/apuracao/ e em ${SRC} — só use fatos que estejam nessas fontes ou no dossiê como contexto seguro`
   const estagio = ehArtigo(s)
     ? 'Diga quem fez (autores e instituições, como na fonte), onde saiu e em que estágio está (publicado, aceito, no prelo ou preprint ainda sem revisão por pares — exatamente como consta na ficha de apuração; "enviado ao arXiv em" é diferente de "publicado em").'
     : 'Diga quem informa (a instituição ou a pessoa que assina o texto de origem), quando e por qual canal; deixe claro o que é anúncio institucional e o que é resultado científico já publicado. Não há artigo científico nesta matéria: não escreva "o estudo" nem "os autores do artigo".'
@@ -173,7 +217,7 @@ function p3(s) {
   const { OUT, SRC, TMP } = ctx(s)
   const fonte = ehArtigo(s)
     ? `o artigo completo (${SRC}/paper.pdf; texto em ${TMP}/paper.txt — gere com pdftotext -layout se não existir; material suplementar e XML em ${SRC}, se houver). Use a ferramenta Read com pages para conferir tabelas, eixos de figuras e equações diretamente no PDF`
-    : `o texto de origem (${SRC}/astrobiology_post.txt, HTML em ${SRC}/post.html) e a apuração complementar em ${TMP}/apuracao/ e em ${SRC} (você pode buscar outras páginas dos hosts liberados com curl para conferir um fato)`
+    : `o texto de origem (${textoOrigem(s, true)}) e a apuração complementar em ${TMP}/apuracao/ e em ${SRC} (você pode buscar outras páginas dos hosts liberados com curl para conferir um fato)`
   return `${cabecalho(s)}
 ETAPA 3 de 6 — CHECAGEM DE FATOS (adversarial)
 
@@ -194,7 +238,7 @@ Leia a matéria (${OUT}/materia.md), o dossiê (${OUT}/dossie.md), as legendas (
    python3 ${REPO}/tools/validar.py editorial ${OUT}
    python3 ${REPO}/tools/validar.py figuras ${OUT}
 6. Escreva ${OUT}/verificacao.md, publicável (sem caminhos desta máquina), com este desenho fixo:
-   # VERIFICAÇÃO — matéria ${s.slug.slice(0, 2)} (assunto em poucas palavras) · edição de ${DATA_EXT}
+   # VERIFICAÇÃO — matéria ${s.slug.slice(0, 2)} (assunto em poucas palavras) · ${EDITOR ? 'matéria avulsa' : 'edição'} de ${DATA_EXT}
    (uma linha de abertura: quando a checagem foi feita e contra que material; o que significa "p. N")
    ## 1. Quanto foi conferido — total aproximado de afirmações por arquivo, saldo de erros, suavizações e acréscimos, resultado dos validadores
    ## 2. Correções (como estava → como ficou) — itens numerados com parágrafo, "Estava:", "Ficou:", "Motivo:" e a página da fonte, agrupados em: Erros e imprecisões; Suavização; Completude; Contexto externo acrescentado; Metadados
@@ -284,7 +328,7 @@ function p6(s) {
   const { OUT, SRC, TMP } = ctx(s)
   const fonte = ehArtigo(s)
     ? `${SRC}/paper.pdf (texto em ${TMP}/paper.txt)`
-    : `${SRC}/astrobiology_post.txt e a apuração em ${TMP}/apuracao/ e em ${SRC}`
+    : `${textoOrigem(s)} e a apuração em ${TMP}/apuracao/ e em ${SRC}`
   return `${cabecalho(s)}
 ETAPA 6 de 6 — AUDITORIA FINAL E FECHAMENTO
 
