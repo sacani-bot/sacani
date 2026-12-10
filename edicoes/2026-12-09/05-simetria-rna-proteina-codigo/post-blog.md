@@ -26,9 +26,9 @@ Um par códon/anticódon funciona como um zíper de três dentes. As letras G e 
 
 Para o tamanho, o autor usou a massa molecular, em dáltons, unidade próxima da massa de um átomo de hidrogênio. O menor aminoácido é a glicina, com 75 dáltons, e o maior, o triptofano, com 204, quase o triplo.
 
-Com os 20 aminoácidos, surgiu uma correlação moderada, com coeficiente de Pearson de 0,49, numa escala de −1 a +1 que mede quanto dois conjuntos de números variam juntos. Quanto maior o aminoácido, mais frouxo tende a ser o par, mas a reta explica só uns 24% da variação.
+Com os 20 aminoácidos, surgiu uma correlação moderada, com coeficiente de Pearson de 0,49, numa escala de −1 a +1 que mede quanto duas medidas variam juntas. Quanto maior o aminoácido, mais frouxo tende a ser o par, mas, pelas contas da reportagem, a reta explica 24% da variação.
 
-Dois pontos destoam, o triptofano e a arginina, de 174 dáltons, com pareamentos firmes demais para seu tamanho. Sem o triptofano, apontado como ponto atípico pelos diagnósticos estatísticos, o coeficiente sobe para 0,63; sem os dois, chega a 0,77, e a reta explica cerca de 59% da variação.
+Dois pontos destoam, o triptofano e a arginina, de 174 dáltons, com pareamentos firmes demais para seu tamanho. Sem o triptofano, apontado como ponto atípico pelos diagnósticos estatísticos, o coeficiente sobe para 0,63; sem os dois, chega a 0,77, e a reta explica 59% da variação, calcula a reportagem.
 
 Quando o tamanho foi trocado pelo índice de hidropatia, que mede quanto cada aminoácido evita a água, não houve correlação significativa, com coeficiente de 0,079. Sinal de que a firmeza do par acompanha o tamanho, e não a afinidade pela água.
 
@@ -40,7 +40,7 @@ Pela regra sugerida, o código genético pode ter sido distribuído de modo que 
 
 O próprio autor aponta limites: as correlações podem ser obra do acaso, não houve correção estatística para os muitos testes feitos e, das reações do modelo, só a transferência de códon foi demonstrada em laboratório. O modelo revisto “parece um tanto forçado”, escreveu Nashimoto no artigo.
 
-O teste decisivo, sugere o autor, seria recriar a tradução reversa em laboratório e trocar o encaixe firme de um aminoácido pequeno pelo frouxo de um grande, para ver se a reação perde eficiência e se a correlação esconde uma causa.
+Um teste possível, sugere o autor, seria recriar a tradução reversa em laboratório e trocar o encaixe firme de um aminoácido pequeno pelo frouxo de um grande, para ver se a reação perde eficiência e se a correlação esconde uma causa.
 
 O estudo foi publicado na revista Life.
 

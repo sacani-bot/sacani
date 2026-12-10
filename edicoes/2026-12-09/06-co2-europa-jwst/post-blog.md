@@ -20,11 +20,11 @@ Como a nossa Lua, Europa mostra sempre a mesma face ao planeta. O hemisfério an
 
 O CO₂ apareceu em toda a superfície, com absorções mais fortes no terreno caótico de baixas latitudes, que lembra gelo marinho rachado e congelado de novo. O padrão vale para os lados anterior, subjoviano e antijoviano e reforça em Powys Regio a ligação que estudos anteriores só sugeriam.
 
-Em Tara Regio, a absorção principal é pouco mais que o dobro da vista no terreno comum. A concentração mediana fica por volta de 0,023% da água, pouco mais de duas moléculas para cada 10 mil de água, e sobe a uns 0,064% perto de Tara e Powys.
+Pelas contas da reportagem, a absorção principal em Tara Regio é pouco mais que o dobro da vista no terreno comum. A concentração mediana fica por volta de 0,023% da água, pouco mais de duas moléculas para cada 10 mil de água, e sobe a uns 0,064% perto de Tara e Powys.
 
 ## O lado que Júpiter castiga
 
-No hemisfério posterior, o quadro muda. As absorções do CO₂ são mais fracas e ignoram o terreno caótico, embora esse lado também tenha regiões caóticas extensas, e a concentração estimada desce a até uns 0,008%, cerca de um terço da mediana da lua.
+No hemisfério posterior, o quadro muda. As absorções do CO₂ são mais fracas e ignoram o terreno caótico, embora esse lado também tenha regiões caóticas extensas, e a concentração estimada desce até uns 0,008%, cerca de um terço da mediana, pelas contas da reportagem.
 
 A suspeita recai sobre a magnetosfera de Júpiter, envoltório magnético que gira com o planeta a cada 9 horas e 55 minutos e arrasta um plasma de partículas carregadas. Europa, que leva 3,55 dias por volta, fica como um ciclista lento sob uma ventania que sopra por trás.
 
@@ -38,7 +38,7 @@ O artigo faz uma ressalva sutil: o carbono parece vir de dentro, mas o próprio 
 
 Resta saber em que material o CO₂ está preso. Sua absorção principal tem dois vales, perto de 4,25 e 4,27 micrômetros, ou milésimos de milímetro, e até agora “nenhuma mistura de laboratório” com substâncias já detectadas em Europa “produziu uma correspondência espectral robusta”, escreveram os autores no artigo.
 
-O estudo tem limites. Cada pixel mistura terrenos diversos, as concentrações são estimativas de ordem de grandeza e segue em aberto como o CO₂ do oceano chegaria à superfície sem se perder. Nada nos dados aponta para vida, tema que o trabalho não aborda.
+O estudo tem limites. Cada pixel cobre centenas de quilômetros, as concentrações são estimativas de ordem de grandeza e segue em aberto como o CO₂ do oceano chegaria à superfície sem se perder. Nada nos dados aponta para vida, tema que o trabalho não aborda.
 
 A próxima pista pode sair de laboratórios que testem sais e outros materiais capazes de prender o CO₂ e da sonda americana Europa Clipper, que deve chegar a Júpiter em 2030 com um espectrômetro que enxerga detalhes bem menores que os pixels do Webb.
 

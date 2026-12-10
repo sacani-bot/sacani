@@ -266,7 +266,7 @@ Analogias:
 Cenas de abertura:
 
 1. A cápsula no deserto: em 24 de setembro de 2023, a cápsula da OSIRIS-REx pousou no deserto de Utah com poeira do asteroide Bennu; em 2025 os cientistas anunciaram que ela trazia 14 dos 20 aminoácidos das proteínas e as cinco bases do DNA e do RNA. As letras e as palavras chegam prontas do espaço. O que não chega é o dicionário que liga umas às outras, e é sobre esse dicionário que trata o artigo de Nashimoto.
-2. A heresia de 2001: em março de 2001, um bioquímico japonês então ligado à Brigham Young University, em Utah, publicou no Journal of Theoretical Biology uma ideia que desafiava a regra mais famosa da biologia molecular: e se, na origem da vida, a informação também tivesse corrido da proteína para o RNA? Vinte e cinco anos depois, agora em Niigata, ele volta ao tema com uma correlação nos números do código genético.
+2. A heresia de 2001: em março de 2001, um bioquímico então ligado à Brigham Young University, em Utah, publicou no Journal of Theoretical Biology uma ideia que desafiava a regra mais famosa da biologia molecular: e se, na origem da vida, a informação também tivesse corrido da proteína para o RNA? Vinte e cinco anos depois, agora em Niigata, ele volta ao tema com uma correlação nos números do código genético.
 3. Dentro de cada célula, agora: neste instante, em cada célula do corpo do leitor, ribossomos leem trincas de letras e tRNAs encaixam anticódons em códons, 61 combinações que significam aminoácidos e três que significam "pare". A mesma tabela vale para a bactéria do iogurte e para a baleia-azul. Ninguém sabe por que GGU significa glicina e não lisina. A cena leva à pergunta que o artigo ataca.
 
 ---
