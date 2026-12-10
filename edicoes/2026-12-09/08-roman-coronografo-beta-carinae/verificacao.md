@@ -78,6 +78,7 @@ Confiança média (inferência ou simplificação da redação, marcada no texto
 8. Endereços que não abriram (na apuração, não nesta checagem): páginas de etiqueta do Astrobiology.com "coronagraph" e "beta-carinae" (HTTP 429) e export.arxiv.org (recusado pelo proxy). Nesta checagem não houve novas requisições a sites além das buscas citadas.
 9. Versão conferida: texto da NASA com data de modificação de 8/12/2026 (14h22 no horário da costa leste dos EUA), republicação do Astrobiology.com de 9/12/2026, [X1] versão 2 (24/9/2020), [X2] versão 1 (17/8/2026), página da animação e do vídeo narrado de 7/12/2026, blog do Roman de 1/9, 15/9, 30/9, 22/10 e 13/11/2026.
 10. O dossiê registra "37 autores" para [X1]; a matéria foi corrigida para 36 (correção 1), mas o dossiê não foi alterado.
+11. Contexto acrescentado pela revisão de texto depois desta checagem (definições de magnitude aparente, coordenadas celestes, espectro, difração, óptica adaptativa, oposição de fase, frente de onda, ponto L2, EMCCD, contraste, aberrações de baixa ordem, período de uso exclusivo e levantamento decenal Astro2020): conferido na auditoria final (seção 7) contra as fontes e como conhecimento consolidado, sem nova busca na web.
 
 ## 5. Contas refeitas
 
