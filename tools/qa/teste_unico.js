@@ -55,6 +55,13 @@ function prontasNaPasta() {
   return subs.filter((x) => ENTREGAS.every((a) => fs.existsSync(path.join(pasta, x, a)))).length;
 }
 
+// o título da aba guarda "CO₂" e o h1 mostra "CO<sub>2</sub>" (innerText "CO2"): compara com os índices em dígitos comuns,
+// como o montador os converte (SUB e SUP de tools/build_site.py)
+const INDICES = { '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', '₅': '5', '₆': '6', '₇': '7', '₈': '8', '₉': '9', '₊': '+', '₋': '−',
+  'ₐ': 'a', 'ₑ': 'e', 'ₒ': 'o', 'ₓ': 'x', 'ₕ': 'h', 'ₖ': 'k', 'ₗ': 'l', 'ₘ': 'm', 'ₙ': 'n', 'ₚ': 'p', 'ₛ': 's', 'ₜ': 't', 'ᵢ': 'i', 'ⱼ': 'j',
+  '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9', '⁺': '+', '⁻': '−', 'ⁿ': 'n', 'ⁱ': 'i' };
+const textoTitulo = (s) => Array.from(s, (c) => INDICES[c] || c).join('').replace(/\s+/g, ' ');
+
 const res = [];
 const esperados = [];
 const ok = (nome, cond, extra) => { res.push({ nome, ok: !!cond, extra }); };
@@ -102,7 +109,7 @@ const ok = (nome, cond, extra) => { res.push({ nome, ok: !!cond, extra }); };
         return { figs: ims.length, ruins, paras: v.querySelectorAll('.corpo > p').length, titulo: document.title, h1: v.querySelector('h1').innerText, hash: location.hash };
       }, n);
       ok(T + `matéria ${n} figuras carregam`, st.figs > 0 && st.ruins === 0, st);
-      ok(T + `matéria ${n} título da aba`, st.titulo.replace(/\s+/g, ' ') === st.h1.replace(/\s+/g, ' ') && st.hash === '#materia-' + n, st.titulo);
+      ok(T + `matéria ${n} título da aba`, textoTitulo(st.titulo) === textoTitulo(st.h1) && st.hash === '#materia-' + n, st.titulo);
       if (comZoom.has(n)) {
         // ampliação pela figura
         await p.locator(`#v-materia-${n} figure.fig button.amplia`).first().click();
