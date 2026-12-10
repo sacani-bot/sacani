@@ -1,23 +1,23 @@
 {
- "titulo_original": "Solivagant Planets with Moons as Interstellar Vessels of Life",
- "autores": [
-  "Valeri V. Makarov"
- ],
- "instituicoes": [
-  "United States Naval Observatory (Observatório Naval dos Estados Unidos), Washington, DC, EUA"
- ],
- "veiculo": "Geosciences (MDPI), 2026, 16(12), 511 (publicado, segundo o registro do arXiv: \"Published in this form in Geosciences, 2026, 16(12), 511\"); texto lido: arXiv:2612.07878v1, de 4 de dezembro de 2026, no molde da revista",
- "veiculo_curto": "Geosciences 16(12), 511 (MDPI)",
- "ano": 2026,
- "volume_paginas": "16(12), 511",
- "doi": "10.3390/geosciences16120511",
- "arxiv": "2612.07878",
- "url_principal": "https://doi.org/10.3390/geosciences16120511",
- "url_astrobiology": "https://astrobiology.com/2026/12/09/solivagant-planets-with-moons-as-interstellar-vessels-of-life/",
- "licenca": "CC BY (Creative Commons Atribuição 4.0), declarada no próprio artigo (© 2026 do autor; licenciado à MDPI); a cópia do arXiv é distribuída pelo arXiv sob a licença não exclusiva dele",
- "licenca_curta": "CC BY 4.0 (declarada no artigo; Licensee MDPI)",
- "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
- "citacao_completa": "Makarov, V. V. (2026). Solivagant Planets with Moons as Interstellar Vessels of Life. Geosciences, 16(12), 511. DOI: 10.3390/geosciences16120511; arXiv:2612.07878",
- "n_paginas": 11,
- "n_figuras": 1
+  "titulo_original": "Solivagant Planets with Moons as Interstellar Vessels of Life",
+  "autores": [
+    "Valeri V. Makarov"
+  ],
+  "instituicoes": [
+    "United States Naval Observatory (Observatório Naval dos Estados Unidos), Washington, DC, EUA"
+  ],
+  "veiculo": "Geosciences (MDPI), 2026, 16(12), 511 (publicado, segundo o registro do arXiv: \"Published in this form in Geosciences, 2026, 16(12), 511\"); texto lido: arXiv:2612.07878v1, de 4 de dezembro de 2026, no molde da revista",
+  "veiculo_curto": "Geosciences 16(12), 511 (MDPI)",
+  "ano": 2026,
+  "volume_paginas": "16(12), 511",
+  "doi": "10.3390/geosciences16120511",
+  "arxiv": "2612.07878",
+  "url_principal": "https://doi.org/10.3390/geosciences16120511",
+  "url_astrobiology": "https://astrobiology.com/2026/12/09/solivagant-planets-with-moons-as-interstellar-vessels-of-life/",
+  "licenca": "CC BY (Creative Commons Atribuição 4.0), declarada no próprio artigo (© 2026 do autor; licenciado à MDPI); a cópia do arXiv é distribuída pelo arXiv sob a licença não exclusiva dele",
+  "licenca_curta": "CC BY 4.0 (declarada no artigo, licenciado à MDPI)",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Makarov, V. V. (2026). Solivagant Planets with Moons as Interstellar Vessels of Life. Geosciences, 16(12), 511. DOI: 10.3390/geosciences16120511; arXiv:2612.07878",
+  "n_paginas": 11,
+  "n_figuras": 1
 }

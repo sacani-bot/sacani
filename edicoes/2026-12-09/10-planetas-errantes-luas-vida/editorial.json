@@ -2,7 +2,7 @@
   "cartola": "ASTROBIOLOGIA · PLANETAS ERRANTES",
   "titulo": "Luas de planetas sem estrela podem manter oceanos sob o gelo só com o calor das marés, calcula pesquisador",
   "linha_fina": "Estudo teórico do Observatório Naval dos EUA vê nesses sistemas possíveis abrigos de vida, que poderiam até levá-la a outras estrelas",
-  "chamada_redes": "🪐 Planetas sem estrela podem ter luas com oceanos sob o gelo, aquecidos só pelas marés.\n🌊 É o que calcula Valeri Makarov, do Observatório Naval dos EUA, em estudo teórico.\n🧬 Vida ali é hipótese, mas esses mundos poderiam levá-la de estrela em estrela.\n#Astrobiologia #PlanetasErrantes #RoguePlanets #Exoluas #Panspermia",
+  "chamada_redes": "🪐 Planetas sem estrela podem ter luas com oceanos sob o gelo, aquecidos só pelas marés.\n🌊 É o que calcula Valeri Makarov, do Observatório Naval dos EUA, em estudo teórico.\n🧬 Vida ali é hipótese, mas esses mundos poderiam levá-la de uma estrela a outra.\n#Astrobiologia #PlanetasErrantes #RoguePlanets #Exoluas #Panspermia",
   "tags_blog": [
     "PLANETAS ERRANTES",
     "ROGUE PLANETS",
@@ -35,7 +35,7 @@
     "RESSONÂNCIA ORBITAL",
     "VIA LÁCTEA"
   ],
-  "estimativa_palavras": 5980,
+  "estimativa_palavras": 5983,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -52,6 +52,16 @@
       "titulo": "Solivagant Planets With Moons as Interstellar Vessels Of Life (Astrobiology.com, Keith Cowing, 9 de dezembro de 2026)",
       "url": "https://astrobiology.com/2026/12/09/solivagant-planets-with-moons-as-interstellar-vessels-of-life/",
       "papel": "post que originou a matéria; reproduz o resumo e os links do arXiv e da revista"
+    },
+    {
+      "titulo": "Mróz, P. et al. (2017). No large population of unbound or wide-orbit Jupiter-mass planets. Nature, 548, 183–186",
+      "url": "https://doi.org/10.1038/nature23276",
+      "papel": "contexto: o 0,25 planeta por estrela da sequência principal como limite superior, com 95% de confiança, conferido em resumos devolvidos por busca na web; texto integral não lido"
+    },
+    {
+      "titulo": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae (NASA, equipe da missão Roman, Goddard Space Flight Center, 7 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+      "papel": "contexto: data de lançamento do telescópio Roman (30 de agosto de 2026), conferida na matéria 08 desta edição, que se apoia neste texto da NASA, e em resumos devolvidos por busca na web"
     }
   ]
 }

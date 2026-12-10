@@ -20,7 +20,7 @@ O nome coronógrafo vem dos anos 1930, quando o francês Bernard Lyot criou um e
 
 O trunfo do coronógrafo do Roman, o primeiro ajustável no espaço segundo a NASA, são os espelhos deformáveis, com milhares de atuadores, pequenos pistões que empurram e puxam a superfície. Já as máscaras, que barram a luz, vão do tamanho de uma moeda de 25 centavos de dólar à largura de um fio de cabelo.
 
-“Conseguimos controlar a superfície do espelho em aproximadamente 10 picômetros, um décimo do diâmetro de um átomo de hidrogênio”, disse Ilya Poberezhskiy, engenheiro de sistemas do projeto do coronógrafo no JPL. Num espelho de 5 centímetros esticado até a largura do Brasil, o ajuste seria um degrau de menos de um milímetro.
+“Conseguimos controlar a superfície do espelho em aproximadamente 10 picômetros, um décimo do diâmetro de um átomo de hidrogênio”, disse Ilya Poberezhskiy, engenheiro de sistemas do projeto do coronógrafo no JPL, no texto da NASA. Pelas contas da reportagem, num espelho de 5 centímetros ampliado à largura do Brasil, o ajuste seria um degrau de menos de um milímetro.
 
 ## Do buraco escuro à caça de planetas
 
@@ -38,7 +38,7 @@ As operações científicas completas do Roman devem começar até 1º de janeir
 
 O Roman poderá fotografar planetas com até vários bilhões de anos, algo inédito, segundo a NASA. A missão prepara o terreno para o Habitable Worlds Observatory, conceito de telescópio que fotografaria planetas como a Terra na zona habitável, a faixa de órbitas em que a água poderia ser líquida na superfície.
 
-Há perguntas em aberto. A NASA não informou o contraste obtido, que diria quão fundo ficou o buraco escuro, nem se a meta formal já foi alcançada, e Cady fala em níveis recordes sem número para comparar. Nenhum planeta foi fotografado até agora.
+Há perguntas em aberto. A NASA não informou o contraste obtido, que diria quão fundo ficou o buraco escuro, nem se a meta formal já foi alcançada, e Cady fala em níveis recordes sem número para comparar. O coronógrafo ainda não fotografou nenhum planeta.
 
 Se tudo correr como a equipe espera, o próximo ponto de luz a surgir num desses buracos escuros não será o resto de uma estrela, mas o brilho refletido de um mundo distante.
 
