@@ -1,0 +1,82 @@
+{
+  "cartola": "ORIGEM DA VIDA · CÓDIGO GENÉTICO",
+  "titulo": "Aminoácidos maiores tendem a ter códons de encaixe mais frouxo, sugere estudo sobre origem do código genético",
+  "linha_fina": "Masayuki Nashimoto revisa sua hipótese de 2001, em que proteínas também gerariam RNA, e vê a correlação ganhar força sem triptofano e arginina",
+  "chamada_redes": "🧬 Por que GGU significa glicina? Ninguém sabe como surgiu o código genético.\n🔬 Estudo na revista Life aponta que, em 18 dos 20 aminoácidos, os maiores tendem a ter códons de encaixe mais frouxo.\n🔄 O autor liga isso à hipótese de que, no início da vida, proteínas também gerariam RNA.\n#OrigemDaVida #CódigoGenético #GeneticCode #Astrobiology",
+  "tags_blog": [
+    "CÓDIGO GENÉTICO",
+    "GENETIC CODE",
+    "ORIGEM DA VIDA",
+    "ORIGIN OF LIFE",
+    "ASTROBIOLOGIA",
+    "TRADUÇÃO REVERSA",
+    "HIPÓTESE DA SIMETRIA RNA/PROTEÍNA",
+    "MASAYUKI NASHIMOTO",
+    "NIIGATA",
+    "REVISTA LIFE",
+    "MDPI",
+    "RNA",
+    "MUNDO DE RNA",
+    "RNA WORLD",
+    "AMINOÁCIDOS",
+    "CÓDON",
+    "ANTICÓDON",
+    "RNA TRANSPORTADOR",
+    "TRNA",
+    "RTRNA",
+    "DOGMA CENTRAL DA BIOLOGIA MOLECULAR",
+    "ENERGIA LIVRE DE GIBBS",
+    "PARÂMETROS DE TURNER",
+    "CORRELAÇÃO DE PEARSON",
+    "TRIPTOFANO",
+    "ARGININA",
+    "QUÍMICA PREBIÓTICA",
+    "PAREAMENTO DE BASES",
+    "RIBOSSOMO",
+    "BIOLOGIA MOLECULAR"
+  ],
+  "estimativa_palavras": 5863,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Nashimoto, M. (2026). The RNA/Protein Symmetry Hypothesis: Implications for the Origin of the Genetic Code. Life 16(11), 1967 (MDPI; publicado em 20 de novembro de 2026, revisado por pares, CC BY 4.0)",
+      "url": "https://doi.org/10.3390/life16111967",
+      "papel": "fonte principal: texto integral lido para a reportagem (modelo revisto, métodos, resultados, ressalvas, declarações) e origem das quatro figuras"
+    },
+    {
+      "titulo": "Material suplementar do artigo (Figuras S1 a S6 e Tabela S1)",
+      "url": "https://www.mdpi.com/article/10.3390/life16111967/s1",
+      "papel": "lido na íntegra: coeficientes de correlação com todos os pares, sem pares oscilantes, com ligações de hidrogênio e com os dez aminoácidos prebióticos, e diagnósticos de regressão do triptofano e da arginina"
+    },
+    {
+      "titulo": "Registro do artigo no PubMed Central (PMC13805563)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13805563/",
+      "papel": "XML do artigo, licença CC BY 4.0 e versões originais das figuras publicadas"
+    },
+    {
+      "titulo": "The RNA/Protein Symmetry Hypothesis: Implications for the Origin of the Genetic Code (Astrobiology.com, Keith Cowing, 9 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/09/the-rna-protein-symmetry-hypothesis-implications-for-the-origin-of-the-genetic-code/",
+      "papel": "post que motivou a matéria; reproduz o resumo do artigo"
+    },
+    {
+      "titulo": "Nashimoto, M. (2001). The RNA/protein symmetry hypothesis: experimental support for reverse translation of primitive proteins. Journal of Theoretical Biology 209(2), 181–187",
+      "url": "https://doi.org/10.1006/jtbi.2000.2253",
+      "papel": "antecedente direto: resumo e registro do PubMed lidos (pelo menos 20 rtRNAs, passos demonstrados com o rtRNA da arginina, afiliação do autor na época); texto integral não lido"
+    },
+    {
+      "titulo": "Shi, L.; Senissar, M.; Leistner, K.; Jers, C.; Mijakovic, I. (2026). From peptides to DNA: All required steps can be catalyzed. PNAS 123(9), e2534387123",
+      "url": "https://doi.org/10.1073/pnas.2534387123",
+      "papel": "estudo citado pelo artigo; resumo do PubMed lido para descrever as etapas testadas, as instituições e a conclusão; texto integral não lido"
+    },
+    {
+      "titulo": "Koonin, E. V. (2015). Why the Central Dogma: on the nature of the great biological exclusion principle. Biology Direct 10, 52",
+      "url": "https://doi.org/10.1186/s13062-015-0084-3",
+      "papel": "contraponto não citado pelo artigo: resumo do PubMed lido (impossibilidade da tradução reversa como princípio físico de exclusão)"
+    },
+    {
+      "titulo": "Glavin, D. P. et al. (2025). Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu. Nature Astronomy 9, 199–210",
+      "url": "https://doi.org/10.1038/s41550-024-02472-9",
+      "papel": "contexto da abertura: resumo do PubMed lido (14 dos 20 aminoácidos das proteínas e as cinco bases nitrogenadas nas amostras de Bennu)"
+    }
+  ]
+}

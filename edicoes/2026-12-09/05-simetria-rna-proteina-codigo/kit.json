@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "CÓDIGO GENÉTICO",
+    "GENETIC CODE",
+    "ORIGEM DA VIDA",
+    "ORIGIN OF LIFE",
+    "ASTROBIOLOGIA",
+    "TRADUÇÃO REVERSA",
+    "HIPÓTESE DA SIMETRIA RNA/PROTEÍNA",
+    "MASAYUKI NASHIMOTO",
+    "NIIGATA",
+    "REVISTA LIFE",
+    "MDPI",
+    "RNA",
+    "MUNDO DE RNA",
+    "RNA WORLD",
+    "AMINOÁCIDOS",
+    "CÓDON",
+    "ANTICÓDON",
+    "RNA TRANSPORTADOR",
+    "TRNA",
+    "RTRNA",
+    "DOGMA CENTRAL DA BIOLOGIA MOLECULAR",
+    "ENERGIA LIVRE DE GIBBS",
+    "PARÂMETROS DE TURNER",
+    "CORRELAÇÃO DE PEARSON",
+    "TRIPTOFANO",
+    "ARGININA",
+    "QUÍMICA PREBIÓTICA",
+    "PAREAMENTO DE BASES",
+    "RIBOSSOMO",
+    "BIOLOGIA MOLECULAR"
+  ],
+  "meta_texto": {
+    "chamada": "🧬 Por que a trinca GGU do RNA significa glicina? Um pesquisador no Japão propõe que o tamanho de cada aminoácido pode ter ajudado a decidir isso.",
+    "manchete": "🚨 O TAMANHO DOS AMINOÁCIDOS PODE TER AJUDADO A ESCREVER O CÓDIGO GENÉTICO, SUGERE ESTUDO 🚨",
+    "paragrafos": [
+      "🧬 O vídeo mostra o que é o código genético, o dicionário que liga as trincas de letras do RNA aos aminoácidos, e por que sua origem segue sem resposta definitiva.",
+      "🔄 Você vai conhecer a hipótese que Masayuki Nashimoto lançou em 2001: no começo da vida, a informação também iria da proteína para o RNA, a tradução reversa, algo que nenhum ser vivo atual faz.",
+      "📊 O vídeo explica a correlação publicada na revista Life: em 18 dos 20 aminoácidos, os maiores tendem a ter pares códon/anticódon menos firmes, um indício que ainda espera teste em laboratório. 🔬"
+    ],
+    "hashtags": [
+      "#CódigoGenético",
+      "#OrigemDaVida",
+      "#Astrobiologia",
+      "#RNA",
+      "#Aminoácidos",
+      "#BiologiaMolecular",
+      "#GeneticCode",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Código genético pode ter seguido o tamanho dos aminoácidos, diz estudo",
+    "alternativos": [
+      "Aminoácidos maiores tendem a ter códons de encaixe frouxo, diz estudo",
+      "Tradução reversa: hipótese liga tamanho do aminoácido ao código genético"
+    ],
+    "linha_fina": "Masayuki Nashimoto revisa sua hipótese de 2001, em que proteínas também gerariam RNA, e liga a massa de 18 aminoácidos à firmeza do par códon/anticódon.",
+    "meta_descricao": "Código genético: estudo liga o tamanho de 18 dos 20 aminoácidos à firmeza do par códon/anticódon e retoma hipótese sobre a origem da vida.",
+    "slug": "codigo-genetico-tamanho-aminoacidos-codons-traducao-reversa",
+    "palavra_chave": "código genético",
+    "secundarias": [
+      "origem da vida",
+      "tradução reversa",
+      "aminoácidos",
+      "RNA transportador"
+    ],
+    "contagem_palavras": 834,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma fita de RNA estilizada, com bases coloridas em azul, verde, vermelho e dourado, se enrola diante de um fundo azul-escuro, cercada por pequenas esferas translúcidas de tamanhos diferentes que representam aminoácidos, cada uma ligada por um fio de luz a uma trinca de bases destacada na fita.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração molecular de duas pequenas moléculas de RNA dobradas lado a lado, cada uma com as pontas unidas num curto trecho de dupla fita: a da esquerda, bem fechada, segura numa cavidade um aminoácido pequeno, e a da direita, com o trecho levemente aberto, envolve um aminoácido bem maior, sobre fundo escuro.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, bancada de laboratório de bioquímica com uma estante de microtubos, uma pipeta automática apoiada ao lado e um monitor ao fundo exibindo um gráfico de dispersão com pontos azuis e uma reta pontilhada de tendência, sob luz fria, sem pessoas.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}

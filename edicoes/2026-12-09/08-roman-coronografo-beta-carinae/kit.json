@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "TELESCÓPIO ESPACIAL NANCY GRACE ROMAN",
+    "NANCY GRACE ROMAN SPACE TELESCOPE",
+    "NASA",
+    "CORONÓGRAFO",
+    "ROMAN CORONAGRAPH INSTRUMENT",
+    "BETA CARINAE",
+    "MIAPLACIDUS",
+    "CONSTELAÇÃO DE CARINA",
+    "EXOPLANETAS",
+    "IMAGEM DIRETA DE EXOPLANETAS",
+    "ESPELHOS DEFORMÁVEIS",
+    "ATUADORES",
+    "BURACO ESCURO",
+    "SUPRESSÃO DA LUZ ESTELAR",
+    "CONTROLE ATIVO DA FRENTE DE ONDA",
+    "INTERFERÊNCIA DESTRUTIVA",
+    "PICÔMETRO",
+    "JET PROPULSION LABORATORY",
+    "GODDARD SPACE FLIGHT CENTER",
+    "CALTECH/IPAC",
+    "WIDE FIELD INSTRUMENT",
+    "CAMPO PROFUNDO",
+    "HABITABLE WORLDS OBSERVATORY",
+    "ZONA HABITÁVEL",
+    "BERNARD LYOT",
+    "DISCOS DE POEIRA",
+    "PONTO DE LAGRANGE L2",
+    "PRIMEIRAS IMAGENS DO ROMAN",
+    "TECNOLOGIA ESPACIAL",
+    "VIDA FORA DA TERRA"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 O telescópio Roman, da NASA, fez a luz de uma estrela visível a olho nu do Hemisfério Sul praticamente sumir da imagem!",
+    "manchete": "🚨 TELESCÓPIO ROMAN BLOQUEIA MAIS DE 99,9999% DA LUZ DE UMA ESTRELA E SE PREPARA PARA FOTOGRAFAR OUTROS MUNDOS 🚨",
+    "paragrafos": [
+      "🎬 O vídeo mostra como o coronógrafo do telescópio espacial Roman, da NASA, bloqueou mais de 99,9999% da luz de Beta Carinae, estrela a 113 anos-luz que se vê a olho nu do Hemisfério Sul. ✨",
+      "🪞 Você vai ver como espelhos deformáveis, com milhares de atuadores e superfície controlada a cerca de 10 picômetros, um décimo do diâmetro de um átomo de hidrogênio, “cavam o buraco escuro” em dezenas de rodadas de uma hora.",
+      "🪐 O vídeo deixa claro que foi um teste, sem planeta fotografado. Depois do início das operações científicas completas, previsto até 1º de janeiro de 2027, o Roman vai buscar gigantes do tamanho de Júpiter e discos de poeira. 🌌"
+    ],
+    "hashtags": [
+      "#TelescópioRoman",
+      "#NASA",
+      "#Exoplanetas",
+      "#Coronógrafo",
+      "#BetaCarinae",
+      "#Astronomia",
+      "#Astrobiologia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Telescópio Roman 'desliga' estrela Beta Carinae em teste do coronógrafo",
+    "alternativos": [
+      "Coronógrafo do Roman bloqueia mais de 99,9999% da luz de Beta Carinae",
+      "Telescópio Roman testa no espaço a técnica para fotografar exoplanetas"
+    ],
+    "linha_fina": "Teste com espelhos ajustados a cerca de 10 picômetros prepara o instrumento da NASA para fotografar planetas gigantes e discos de poeira.",
+    "meta_descricao": "Telescópio Roman: coronógrafo da NASA bloqueou mais de 99,9999% da luz da estrela Beta Carinae, teste que prepara fotos diretas de exoplanetas.",
+    "slug": "telescopio-roman-coronografo-beta-carinae",
+    "palavra_chave": "telescópio Roman",
+    "secundarias": [
+      "coronógrafo",
+      "Beta Carinae",
+      "exoplanetas",
+      "espelhos deformáveis"
+    ],
+    "contagem_palavras": 839,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um telescópio espacial de tubo cilíndrico, com para-sol prateado e painel solar voltado para o Sol fora do quadro, flutua no espaço profundo apontado para uma estrela branco-azulada muito brilhante, com a faixa da Via Láctea do céu austral ao fundo, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, close de um pequeno espelho quadrado de uns 5 centímetros, de superfície espelhada, montado sobre uma grade densa de minúsculos atuadores cilíndricos ligados a fios finos, numa bancada óptica limpa iluminada por um feixe de luz azulada, sem pessoas.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um planeta gigante gasoso frio, com faixas de nuvens bege e marrons parecidas com as de Júpiter, numa órbita larga em primeiro plano, iluminado de lado por uma estrela amarelada parecida com o Sol, pequena e distante, com um disco tênue de poeira ao redor dela, sem pessoas.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

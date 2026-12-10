@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "EUROPA",
+    "LUA DE JÚPITER",
+    "JÚPITER",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NIRSPEC",
+    "DIÓXIDO DE CARBONO",
+    "CARBONO",
+    "TERRENO CAÓTICO",
+    "TARA REGIO",
+    "POWYS REGIO",
+    "OCEANO SUBTERRÂNEO",
+    "ESPECTROSCOPIA",
+    "INFRAVERMELHO",
+    "HEMISFÉRIO POSTERIOR",
+    "MAGNETOSFERA DE JÚPITER",
+    "RADIÓLISE",
+    "ISÓTOPOS DE CARBONO",
+    "ASTROBIOLOGIA",
+    "HABITABILIDADE",
+    "LUAS GELADAS",
+    "MUNDOS OCEÂNICOS",
+    "GANIMEDES",
+    "CALISTO",
+    "JÁPETO",
+    "SONDA GALILEO",
+    "EUROPA CLIPPER",
+    "NASA",
+    "CALTECH",
+    "UNIVERSIDADE DA CALIFÓRNIA EM SAN DIEGO"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 O Telescópio Espacial James Webb mapeou o dióxido de carbono em toda a superfície de Europa, a lua gelada de Júpiter, e o desenho dá pistas de onde vem esse carbono.",
+    "manchete": "🚨 WEBB MAPEIA O CO₂ DA LUA EUROPA: O CARBONO SE CONCENTRA ONDE O GELO SE PARTIU E RAREIA NO LADO CASTIGADO POR JÚPITER 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como a equipe reuniu 12 observações do Webb feitas entre 2022 e 2025, de cinco ângulos, e montou com os dados do espectrógrafo NIRSpec o mapa do CO₂ em toda a superfície de Europa.",
+      "🧊 Você vai ver que o CO₂ é mais forte no terreno caótico, onde a crosta se partiu em blocos, como Tara Regio e Powys Regio, padrão que apoia a ideia de um carbono vindo do interior da lua.",
+      "☢️ O vídeo mostra também o lado posterior, castigado pela magnetosfera de Júpiter, com CO₂ mais escasso e sem ligação com o caos, e o enigma que resta: nenhuma mistura de laboratório reproduz por inteiro o espectro."
+    ],
+    "hashtags": [
+      "#Europa",
+      "#JWST",
+      "#TelescópioJamesWebb",
+      "#Júpiter",
+      "#DióxidoDeCarbono",
+      "#LuasGeladas",
+      "#Astrobiologia",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Lua Europa: mapa do Webb liga CO₂ às 'cicatrizes' do gelo, aponta estudo",
+    "alternativos": [
+      "Dióxido de carbono da lua Europa rareia no lado bombardeado por Júpiter",
+      "Webb mapeia o CO₂ de toda a lua Europa e reforça pista de origem interna"
+    ],
+    "linha_fina": "Mapa global feito com o espectrógrafo NIRSpec associa o CO₂ ao terreno caótico, apoia a origem interna do carbono e mostra o composto escasso no hemisfério posterior.",
+    "meta_descricao": "Lua Europa: o Webb mapeou o CO₂ em toda a superfície e o achou ligado ao terreno caótico, mas escasso no lado castigado pela radiação de Júpiter.",
+    "slug": "lua-europa-co2-terreno-caotico-telescopio-webb",
+    "palavra_chave": "lua Europa",
+    "secundarias": [
+      "Telescópio Espacial James Webb",
+      "dióxido de carbono",
+      "terreno caótico",
+      "oceano subterrâneo"
+    ],
+    "contagem_palavras": 823,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, a lua Europa vista do espaço em cores próximas das naturais, com a superfície de gelo branco e bege riscada por linhas avermelhadas e por manchas mais escuras de terreno caótico, e Júpiter grande e listrado ao fundo, parcialmente iluminado pelo Sol.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista rasante de uma região de terreno caótico de Europa, com blocos de gelo partidos, inclinados e presos numa matriz rugosa de gelo mais escuro e avermelhado, sob o céu negro, com Júpiter em fase crescente perto do horizonte.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, Europa em órbita com o hemisfério de trás atingido por um fluxo de partículas carregadas vindo da magnetosfera de Júpiter, representado como um véu tênue de linhas azuladas que alcança a lua pelas costas, com o planeta gigante ao fundo.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

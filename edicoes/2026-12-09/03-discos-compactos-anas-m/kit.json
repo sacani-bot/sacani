@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "ANÃS VERMELHAS",
+    "ANÃS M",
+    "EXOPLANETAS",
+    "FORMAÇÃO PLANETÁRIA",
+    "DISCO PROTOPLANETÁRIO",
+    "DISCOS COMPACTOS",
+    "ACREÇÃO DE SEIXOS",
+    "SUPERTERRAS",
+    "PLANETAS DE MASSA TERRESTRE",
+    "PLANETAS GIGANTES",
+    "GIGANTES GASOSOS",
+    "MIGRAÇÃO PLANETÁRIA",
+    "SIMULAÇÕES DE N-CORPOS",
+    "LINHA DE GELO",
+    "ZONA HABITÁVEL",
+    "TRAPPIST-1",
+    "ALMA",
+    "CARMENES",
+    "TESS",
+    "KEPLER",
+    "VELOCIDADE RADIAL",
+    "TRÂNSITOS PLANETÁRIOS",
+    "MICROLENTE GRAVITACIONAL",
+    "TELESCÓPIO ESPACIAL NANCY GRACE ROMAN",
+    "UNIVERSIDADE DE LEIDEN",
+    "ASTRONOMY & ASTROPHYSICS",
+    "ARXIV",
+    "ASTROBIOLOGIA",
+    "HABITABILIDADE",
+    "DEMOGRAFIA DE EXOPLANETAS"
+  ],
+  "meta_texto": {
+    "chamada": "🔴 Por que as estrelas mais comuns da Galáxia têm tantos planetas do porte da Terra e quase nenhum gigante? Simulações de computador apontam um suspeito: o berço desses mundos! 🪐",
+    "manchete": "🚨 DISCOS PEQUENOS E CALMOS PODEM EXPLICAR POR QUE AS ANÃS VERMELHAS MAIS LEVES TÊM TÃO POUCOS PLANETAS GIGANTES 🚨",
+    "paragrafos": [
+      "🖥️ O vídeo mostra como pesquisadores da Europa e do Chile simularam o nascimento de planetas em volta de uma estrela com um décimo da massa do Sol, por 50 milhões de anos.",
+      "🌍 Você vai ver como, nas simulações, discos compactos com pouca poeira e gás pouco turbulento formam fileiras de mundos do porte da Terra coladas à estrela, e só raros gigantes, que dão meia-volta para longe.",
+      "🔭 No fim, o vídeo compara os resultados com planetas reais vistos pelo TESS e pelo Kepler, mostra onde o modelo ainda erra e o que o telescópio Roman pode testar."
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#AnãsVermelhas",
+      "#Exoplanetas",
+      "#FormaçãoPlanetária",
+      "#Superterras",
+      "#PlanetasGigantes",
+      "#Astronomia",
+      "#Astrobiologia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Anãs vermelhas mais leves: discos 'calmos' explicariam gigantes raros",
+    "alternativos": [
+      "Simulações sugerem por que anãs vermelhas leves têm tantos mundos pequenos",
+      "Discos compactos e calmos podem explicar planetas das anãs vermelhas leves"
+    ],
+    "linha_fina": "Em 80 simulações de 50 milhões de anos, discos com poucos seixos e gás pouco turbulento em volta de uma estrela com um décimo da massa do Sol formam fileiras de mundos do porte da Terra e raros gigantes frios.",
+    "meta_descricao": "Simulações de discos compactos e calmos reproduzem em boa parte a fartura de planetas do porte da Terra e a escassez de gigantes nas anãs vermelhas leves.",
+    "slug": "anas-vermelhas-discos-compactos-planetas-pequenos-gigantes-raros",
+    "palavra_chave": "anãs vermelhas",
+    "secundarias": [
+      "formação de planetas",
+      "discos compactos",
+      "superterras",
+      "planetas gigantes"
+    ],
+    "contagem_palavras": 827,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma pequena anã vermelha alaranjada no centro, envolta por um disco fino, compacto e de aspecto sereno de gás e poeira, com vários pequenos planetas rochosos em formação bem perto da estrela, sobre um fundo escuro e estrelado, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um jovem planeta gigante gasoso, com faixas de nuvens, abre um sulco escuro em forma de anel no disco de gás em volta de uma anã vermelha e se afasta da estrela rumo às regiões frias do disco, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a superfície rochosa de um planeta do porte da Terra, coberta por uma atmosfera tênue, sob um céu avermelhado e escuro em que uma anã vermelha grande brilha baixa no horizonte, com dois pequenos planetas vizinhos visíveis como crescentes no céu, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

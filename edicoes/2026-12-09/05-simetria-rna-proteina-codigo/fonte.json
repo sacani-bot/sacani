@@ -1,0 +1,43 @@
+{
+  "titulo_original": "The RNA/Protein Symmetry Hypothesis: Implications for the Origin of the Genetic Code",
+  "autores": [
+    "Masayuki Nashimoto"
+  ],
+  "instituicoes": [
+    "RNA Therapeutics Laboratory, Faculty of Medical Technology, Niigata University of Pharmacy and Applied Life Sciences, Niigata, Japão"
+  ],
+  "veiculo": "Life (MDPI), artigo revisado por pares e publicado em 20 de novembro de 2026",
+  "veiculo_curto": "Life (MDPI, revisado por pares)",
+  "ano": 2026,
+  "volume_paginas": "16(11), 1967",
+  "doi": "10.3390/life16111967",
+  "arxiv": "",
+  "url_principal": "https://doi.org/10.3390/life16111967",
+  "url_astrobiology": "https://astrobiology.com/2026/12/09/the-rna-protein-symmetry-hypothesis-implications-for-the-origin-of-the-genetic-code/",
+  "licenca": "CC BY 4.0 (acesso aberto; © 2026 do autor, licenciado à MDPI, Basileia, Suíça)",
+  "licenca_curta": "CC BY 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Nashimoto, M. (2026). The RNA/Protein Symmetry Hypothesis: Implications for the Origin of the Genetic Code. Life, 16(11), 1967. https://doi.org/10.3390/life16111967",
+  "n_paginas": 10,
+  "n_figuras": 4,
+  "detalhe_figuras": "4 figuras numeradas (Figure 1 a Figure 4); nenhum esquema, nenhum resumo gráfico e nenhuma figura de apêndice no artigo. As imagens publicadas são as versões originais da editora depositadas no PubMed Central. O material suplementar (12 páginas) traz as Figuras S1 a S6 e a Tabela S1, não extraídas.",
+  "data_publicacao_online": "2026-11-20",
+  "historico": {
+    "recebido": "2026-10-12",
+    "revisado": "2026-11-08",
+    "aceito": "2026-11-19",
+    "publicado": "2026-11-20"
+  },
+  "editora_academica": "Izabela Makalowska",
+  "pmcid": "PMC13805563",
+  "pmid": "43090787",
+  "credito_figuras": "Crédito: Nashimoto (2026), Life 16(11), 1967 · CC BY 4.0",
+  "post_astrobiology": {
+    "data": "2026-12-09",
+    "autor": "Keith Cowing",
+    "origem_citada": "Life (MDPI)"
+  },
+  "material_suplementar": "https://www.mdpi.com/article/10.3390/life16111967/s1",
+  "financiamento": "Sem financiamento externo, segundo o artigo.",
+  "conflito_de_interesses": "O autor é consultor da Veritas In Silico Inc. e possui ações da empresa, segundo a declaração do artigo."
+}

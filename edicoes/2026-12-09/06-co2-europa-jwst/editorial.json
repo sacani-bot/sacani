@@ -1,0 +1,52 @@
+{
+  "cartola": "LUAS GELADAS · JWST",
+  "titulo": "Mapa global do Webb liga o CO₂ de Europa ao terreno caótico e o mostra escasso no lado bombardeado por Júpiter",
+  "linha_fina": "Distribuição apoia a origem interna do carbono, mas nenhuma mistura testada em laboratório reproduz por inteiro o espectro do composto",
+  "chamada_redes": "🔭 O Telescópio Espacial James Webb mapeou o CO₂ em toda a superfície de Europa, a lua de Júpiter com oceano sob o gelo.\n🧊 O composto se concentra onde a crosta se partiu, pista de carbono vindo do interior, e rareia no lado castigado pela radiação do planeta.\n#Europa #JWST #Astrobiologia #Astrobiology",
+  "tags_blog": [
+    "EUROPA",
+    "LUA DE JÚPITER",
+    "JÚPITER",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NIRSPEC",
+    "DIÓXIDO DE CARBONO",
+    "CARBONO",
+    "TERRENO CAÓTICO",
+    "TARA REGIO",
+    "POWYS REGIO",
+    "OCEANO SUBTERRÂNEO",
+    "ESPECTROSCOPIA",
+    "INFRAVERMELHO",
+    "HEMISFÉRIO POSTERIOR",
+    "MAGNETOSFERA DE JÚPITER",
+    "RADIÓLISE",
+    "ISÓTOPOS DE CARBONO",
+    "ASTROBIOLOGIA",
+    "HABITABILIDADE",
+    "LUAS GELADAS",
+    "MUNDOS OCEÂNICOS",
+    "GANIMEDES",
+    "CALISTO",
+    "JÁPETO",
+    "SONDA GALILEO",
+    "EUROPA CLIPPER",
+    "NASA",
+    "CALTECH",
+    "UNIVERSIDADE DA CALIFÓRNIA EM SAN DIEGO"
+  ],
+  "estimativa_palavras": 6302,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Goldberg, C. E., Trumbo, S. K., Davis, M. R., Brown, M. E., & Loeffler, M. J. (2026). Global JWST Observations of Europa’s CO2 Reveal Widespread Association with Chaos Terrain and a Trailing Hemisphere Depletion. Aceito para publicação em The Planetary Science Journal. arXiv:2612.07876v1 [astro-ph.EP], 4 de dezembro de 2026. DOI do arXiv: 10.48550/arXiv.2612.07876",
+      "url": "https://arxiv.org/abs/2612.07876",
+      "papel": "texto integral (PDF de 21 páginas, versão 1 do arXiv) lido para a reportagem e origem das 13 figuras; página do registro consultada para o estágio de publicação (aceito na The Planetary Science Journal), a data de envio e a licença CC BY 4.0"
+    },
+    {
+      "titulo": "Astrobiology.com (9 de dezembro de 2026). Global JWST Observations of Europa’s CO2 Reveal Widespread Association with Chaos Terrain and a Trailing Hemisphere Depletion",
+      "url": "https://astrobiology.com/2026/12/09/global-jwst-observations-of-europas-co2-reveal-widespread-association-with-chaos-terrain-and-a-trailing-hemisphere-depletion/",
+      "papel": "nota que levou o estudo à edição do dia; reproduz o resumo e a legenda de uma figura do artigo, consultada pela apuração da edição"
+    }
+  ]
+}
