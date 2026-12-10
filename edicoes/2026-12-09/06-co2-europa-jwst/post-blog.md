@@ -18,13 +18,13 @@ Como a nossa Lua, Europa mostra sempre a mesma face ao planeta. O hemisfério an
 
 [IMAGEM 2]
 
-O CO₂ apareceu em toda a superfície, com absorções mais fortes no terreno caótico de baixas latitudes, que lembra gelo marinho rachado e congelado de novo. O padrão vale para os lados anterior, subjoviano e antijoviano, onde confirma em Powys Regio o que estudos anteriores só sugeriam.
+O CO₂ apareceu em toda a superfície, com absorções mais fortes no terreno caótico de baixas latitudes, que lembra gelo marinho rachado e congelado de novo. O padrão vale para os lados anterior, subjoviano e antijoviano e reforça em Powys Regio a ligação que estudos anteriores só sugeriam.
 
 Em Tara Regio, a absorção principal é pouco mais que o dobro da vista no terreno comum. A concentração mediana fica por volta de 0,023% da água, pouco mais de duas moléculas para cada 10 mil de água, e sobe a uns 0,064% perto de Tara e Powys.
 
 ## O lado que Júpiter castiga
 
-No hemisfério posterior, o quadro muda. As absorções do CO₂ são mais fracas e ignoram o terreno caótico, embora esse lado também tenha regiões caóticas extensas, e a concentração estimada cai para uns 0,008%, cerca de um terço da mediana da lua.
+No hemisfério posterior, o quadro muda. As absorções do CO₂ são mais fracas e ignoram o terreno caótico, embora esse lado também tenha regiões caóticas extensas, e a concentração estimada desce a até uns 0,008%, cerca de um terço da mediana da lua.
 
 A suspeita recai sobre a magnetosfera de Júpiter, envoltório magnético que gira com o planeta a cada 9 horas e 55 minutos e arrasta um plasma de partículas carregadas. Europa, que leva 3,55 dias por volta, fica como um ciclista lento sob uma ventania que sopra por trás.
 
@@ -32,7 +32,7 @@ A suspeita recai sobre a magnetosfera de Júpiter, envoltório magnético que gi
 
 Esse plasma, rico em enxofre e oxigênio que os vulcões da lua Io lançam ao espaço, atinge de preferência o hemisfério posterior. Os autores sugerem que o bombardeio destrua o CO₂ ou atrapalhe sua captura, hipótese ainda sem demonstração.
 
-A ligação com o caos favorece a origem endógena, vinda do interior, e não a exógena, trazida por meteoritos. Os dados “são consistentes com a interpretação de que o CO₂ observado reflete CO₂ outrora dissolvido no oceano interno de Europa”, escreveram os autores no artigo.
+Para o grupo, a ligação com o caos favorece a origem endógena, vinda do interior, e não a exógena, trazida por meteoritos. Os dados “são consistentes com a interpretação de que o CO₂ observado reflete CO₂ outrora dissolvido no oceano interno de Europa”, escreveram os autores no artigo.
 
 O artigo faz uma ressalva sutil: o carbono parece vir de dentro, mas o próprio CO₂ pode ter nascido na superfície, de carbonatos, sais como os do calcário, ou de compostos orgânicos transformados pela radiação. O Webb, porém, não viu sinais claros desses precursores.
 
@@ -40,7 +40,7 @@ Resta saber em que material o CO₂ está preso. Sua absorção principal tem do
 
 O estudo tem limites. Cada pixel mistura terrenos diversos, as concentrações são estimativas de ordem de grandeza e segue em aberto como o CO₂ do oceano chegaria à superfície sem se perder. Nada nos dados aponta para vida, tema que o trabalho não aborda.
 
-A próxima pista pode sair de laboratórios que testem sais e outros materiais capazes de prender o gás e da sonda americana Europa Clipper, que deve chegar a Júpiter em 2030 com um espectrômetro que enxerga detalhes bem menores que os pixels do Webb.
+A próxima pista pode sair de laboratórios que testem sais e outros materiais capazes de prender o CO₂ e da sonda americana Europa Clipper, que deve chegar a Júpiter em 2030 com um espectrômetro que enxerga detalhes bem menores que os pixels do Webb.
 
 O estudo foi aceito para publicação na revista The Planetary Science Journal e está disponível no arXiv.
 

@@ -146,3 +146,41 @@ Confiança média:
 - fig10 (Extended Data Fig. 6, p. 21): confere com os títulos do gráfico (vLSR azul 7,05; vermelha 7,34; Ncol vermelho 13,17; Tex 7,07 K; FWHM 0,10 km/s; seis parâmetros; linhas azuis; histograma de Ncol azul quase plano). Marcador antes do §37, que trata do ajuste do HC₅N. Correto.
 - fig11 (Extended Data Fig. 7, p. 22): confere (vLSR vermelha 7,38; Ncol vermelho 12,46; azul em forma de U; Tex 8,98 K; FWHM 0,11 km/s; linhas vermelhas). Marcador antes do §38, que trata do HC₇N. Correto.
 - Créditos: as 11 legendas trazem "Crédito: Scibelli et al. (2026), Nature Astronomy, doi:10.1038/s41550-026-03023-0 · CC BY-NC-ND 4.0", no formato da ficha. Páginas e rótulos originais conferidos com o PDF. Nenhuma legenda cita outra figura pelo número do artigo. A imagem de destaque do post, sem crédito, não foi usada.
+
+## 7. Rodadas finais
+
+Auditoria final feita em 10 de dezembro de 2026, depois da revisão de texto e da produção da postagem curta e do kit, contra o mesmo PDF de 22 páginas e o mesmo comunicado do MPE.
+
+Referência das seções anteriores
+
+- Os números de parágrafo (§N) e as contagens das seções 1 a 6 são os da versão conferida na checagem (5.899 palavras, 44 parágrafos). A revisão de texto não juntou nem separou parágrafos nem moveu marcadores de figura: a matéria segue com 44 parágrafos e 11 figuras, e a numeração dos § continua valendo para a versão final.
+
+O que a revisão de texto mudou
+
+- materia.md: frases reescritas em 42 dos 44 parágrafos (só §35 e §36 ficaram iguais), de 5.899 para 6.127 palavras. A maior parte das mudanças explica termos na primeira menção (espectroscopia rotacional e transição, efeito Doppler, cinemática, gráfico de canto, radical CN, íons N₂H⁺ e N₂D⁺, HC¹⁷O⁺, isótopos do CO, assimetria azul, percentis 16 e 84, ordens de grandeza), desdobra siglas (MPE "na sigla em alemão"; MIT, CDMS, NSF, GBT e MCMC "na sigla em inglês"), troca verbos de atribuição e acerta concordâncias ("umas 4.000 UA"). As 24 citações diretas mantiveram o texto; só mudaram os verbos de atribuição.
+- figuras.json: legenda de fig04 reordenada, com os mesmos fatos; fig01 com concordância; fig08 a fig11 com fórmulas em subscrito (HC₅N, HC₇N).
+- editorial.json: linha fina e chamada para redes reescritas; estimativa_palavras atualizada.
+
+Conferência dessas frases contra a fonte
+
+Cada trecho alterado com número, unidade, nome, data, citação, relação de causa ou grau de certeza foi comparado com o artigo e com o comunicado. Três mudaram de sentido e foram corrigidos:
+
+1. §20. Estava (depois da revisão): "e a escala de intensidade se manteve, em geral, com precisão de 10% a 20%." Ficou: "e a precisão da escala de intensidade, em geral, não variou mais de 10% a 20%." Motivo: a revisão desfez a correção 8 da checagem; o artigo diz que a precisão da temperatura de antena "did not vary by more than 10–20%", um teto de variação, não uma precisão de 10% a 20% (p. 8).
+2. §5. Estava: "Também do ponto de vista químico, o núcleo está maduro." Ficou: "Também do ponto de vista químico, o centro do núcleo está maduro." Motivo: o artigo diz "At its centre, L1544 is also chemically evolved" (p. 2); o congelamento de mais de 90% do CO e o enriquecimento de deutério citados em seguida são do centro.
+3. §13. Estava: "TMC-1 virou um baú de aromáticos". Ficou: "TMC-1 virou um baú de moléculas em anel". Motivo: o artigo fala em "large cyclic species", e a lista dele inclui moléculas cíclicas que não são aromáticas, como o ciclopentadieno (p. 2).
+
+Conferidas e mantidas, com o sentido preservado: §2 (primeira detecção de química precursora dos PAHs numa fonte pré-estelar, p. 7); §4 (queda livre "da ordem de 10 mil anos", p. 2); §6 (feixe de 3.000 UA; picos atribuídos a Spezzano "segundo o comunicado"); §7 (nota "[Not to exact scale]" no próprio desenho, p. 2); §11 (experimentos de 2020 com o radical CN, ref. 5); §16 ("mais 1 gigahertz em dados de calibração", p. 4); §17 (bolsa Jansky, p. 12); §21 ("limiar da detecção" para "marginally detected", p. 4); §24 (100 caminhantes e 10 mil amostras; percentis, p. 8); §25 (conversões de 14 km/h e −266 °C; coluna de H₂ "ajustada" para 1.500 UA, p. 7); §26 ("principal origem de erro" para "largest source of error", p. 8); §27 (padrão local de repouso; 540 km/h); §33 (HC¹⁷O⁺ e o estudo de 2022 de Ferrer Asensio, ref. 45); §34 (Yebes, trabalho em preparação, p. 6); §37 e §38 ("Os autores evitam ir além" para "We are hesitant", p. 9); §39 ("um fator de dez, aproximadamente" para "within factors of ~10", p. 7); §41 (a demonstração "multiescala" atribuída à equipe, p. 7); §42 ("afirma o artigo"); §43 (Caselli liderou, segundo o comunicado, as observações do congelamento do CO e as do ALMA); §44 ("deve se achatar"; margem comparada à velocidade de um corredor, como na fala de Scibelli). A linha fina do editorial ("os autores supõem que ela sobreviva até a formação de planetas") corresponde a "we have hypothesized that benzonitrile can survive the gravitational collapse" (p. 7), e a chamada para redes mantém o condicional ("estaria").
+
+Auditoria da postagem curta e do kit
+
+- post-blog.md, escrita depois da checagem, conferida inteira contra a matéria e a fonte: 550 anos-luz; 2,5 trilhões de vezes mais rarefeito que o ar; mais de 90% do CO congelado; 18 pesquisadores de sete países; Scibelli no NRAO, Caselli e Spezzano no MPE; PAHs com 10% a 25% do carbono; antena de 100 metros; GLUCOSE iniciado em 2022; canais equivalentes a 36 km/h; oito linhas com 3,1 a 4,7 vezes o ruído; 34 linhas empilhadas; mais de dez vezes o ruído; 15,6 sigma; 7,354 e 7,2 km/s e os 540 km/h; pico das cadeias de carbono a umas 10.000 UA ao sul; Ryugu em 2020 com PAHs de dois a quatro anéis; uma molécula em 120 bilhões; ngVLA. As duas citações ("serve como um substituto observacionalmente conveniente para o benzeno", p. 1; "a química aromática poderia sobreviver ao colapso gravitacional", p. 6) conferem, com aspas curvas. Hipótese apresentada como hipótese; estágio de publicação certo na linha da revista; "Saiba mais" igual a url_principal de fonte.json; palavra-chave e as quatro secundárias presentes no texto; termos técnicos explicados na primeira menção.
+- Correção na postagem: §1, "molécula em anel de seis carbonos" passou a "molécula com anel de seis carbonos", porque a benzonitrila tem sete carbonos, seis no anel e um no grupo nitrila.
+- kit.json: título SEO, alternativos, linha fina, meta-descrição, manchete, chamada, os três parágrafos do meta-texto, hashtags e briefing conferidos; nada promete mais que a fonte (a ligação com o gás que cai vem "pela velocidade" e com "parece"; a chegada aos planetas aparece como hipótese). As posições "antes do parágrafo 1, 11 e 14" do briefing batem com os marcadores [IMAGEM n]. O título SEO mantém ‘pegada’ entre aspas simples retas, como pede a convenção do kit para o blog; não há aspas retas duplas em nenhum texto publicável.
+- Metadados: tags_blog e tags_maiusculas idênticas, 30 itens em maiúsculas; estimativa_palavras passou de 6127 para 6132 (número do validador depois das correções acima); seo.contagem_palavras (825) e seo.contagem_paragrafos (18) iguais aos do validador; veiculo_curto e licenca_curta presentes e publicáveis; as 11 legendas com crédito de autor, ano, revista, DOI e licença CC BY-NC-ND 4.0; nenhuma legenda cita figura pelo número do artigo; nenhum caminho de máquina nem anotação de trabalho nos arquivos da matéria.
+
+Alterado por último
+
+- As três correções da matéria, a correção da postagem e a atualização de estimativa_palavras foram conferidas contra a fonte no momento da troca. Nada foi alterado depois disso sem conferência.
+- Nenhuma pendência nova: a seção 4 continua valendo como está.
+
+Estado final: reportagem com 6.132 palavras em 44 parágrafos e 11 figuras; postagem curta com 825 palavras em 18 parágrafos no corpo (841 contando o intertítulo, a linha da revista e o "Saiba mais"). Os seis validadores (`materia`, `figuras`, `fonte`, `editorial`, `kit` e `post`) terminam em APROVADO, sem erros nem avisos; `confere_edicao.py` não aponta erro nem aviso nesta matéria.

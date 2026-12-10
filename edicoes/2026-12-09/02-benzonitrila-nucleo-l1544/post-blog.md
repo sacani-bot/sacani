@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-O radiotelescópio de Green Bank, nos Estados Unidos, detectou a benzonitrila, molécula em anel de seis carbonos que serve de marcador do benzeno, no núcleo pré-estelar L1544, nuvem fria e densa a uns 550 anos-luz, prestes a formar uma estrela, segundo um novo estudo.
+O radiotelescópio de Green Bank, nos Estados Unidos, detectou a benzonitrila, molécula com anel de seis carbonos que serve de marcador do benzeno, no núcleo pré-estelar L1544, nuvem fria e densa a uns 550 anos-luz, prestes a formar uma estrela, segundo um novo estudo.
 
 O achado ajuda a ligar a química das nuvens frias à dos planetas. Pela velocidade, a molécula parece estar no gás que cai sobre o núcleo, e os autores levantam a hipótese de que esse material aromático sobreviva ao colapso e chegue aos sistemas planetários em formação.
 
@@ -26,7 +26,7 @@ Somado, o sinal supera dez vezes o nível de ruído. Um segundo teste estatísti
 
 O que mais chamou a atenção da equipe foi o movimento. A benzonitrila se afasta de nós a 7,354 km/s, e o núcleo, a 7,2 km/s. A diferença, de uns 540 km/h, a velocidade de um avião turboélice, desloca as linhas para o vermelho, rumo a frequências mais baixas.
 
-Ela coincide com a do sinal mais forte dos cianopoliínos, cadeias de carbono com nitrogênio na ponta, cujo pico fica ao sul do centro, a umas 10.000 vezes a distância Terra-Sol. Para os autores, a molécula vista no miolo pertence ao envelope, a casca de gás que se contrai em volta do núcleo.
+Essa velocidade coincide com a do sinal mais forte dos cianopoliínos, cadeias de carbono com nitrogênio na ponta, cujo pico fica ao sul do centro, a umas 10.000 vezes a distância Terra-Sol. Para os autores, a molécula vista no miolo pertence ao envelope, a casca de gás que se contrai em volta do núcleo.
 
 Há um paradoxo. Estudos anteriores sugeriram que a benzonitrila é destruída mais facilmente nas fases seguintes da formação estelar, mas o Telescópio Espacial James Webb viu benzeno em discos onde se formam planetas, e amostras do asteroide Ryugu, trazidas à Terra em 2020, guardam PAHs de dois a quatro anéis.
 
@@ -38,7 +38,7 @@ A molécula é rara, uma para cada 120 bilhões de moléculas de hidrogênio, co
 
 O artigo expõe seus limites. A observação vem de um único apontamento da antena, sem mapa de onde a molécula está, o pico das cadeias de carbono fica fora da área observada, e a sobrevivência dos anéis ao colapso segue como hipótese.
 
-O próximo passo, segundo o comunicado do instituto alemão, é procurar a molécula em outros núcleos pré-estelares e mapeá-la em L1544, com o telescópio de Green Bank ou com o ngVLA, rede de antenas de nova geração proposta pelo NRAO.
+Os próximos passos, segundo o comunicado do instituto alemão, são procurar a molécula em outros núcleos pré-estelares e mapeá-la em L1544, com o telescópio de Green Bank ou com o ngVLA, rede de antenas de nova geração proposta pelo NRAO.
 
 Se esses anéis de carbono resistirem ao colapso, parte da química dos planetas que talvez nasçam em L1544 terá começado a ser escrita muito antes de sua estrela acender.
 

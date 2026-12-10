@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "BENZONITRILA",
+    "BENZENO",
+    "L1544",
+    "NÚCLEO PRÉ-ESTELAR",
+    "ASTROQUÍMICA",
+    "MOLÉCULAS AROMÁTICAS",
+    "HIDROCARBONETOS POLICÍCLICOS AROMÁTICOS",
+    "PAH",
+    "TELESCÓPIO DE GREEN BANK",
+    "GBT",
+    "GLUCOSE",
+    "NRAO",
+    "INSTITUTO MAX PLANCK DE FÍSICA EXTRATERRESTRE",
+    "NATURE ASTRONOMY",
+    "NUVEM MOLECULAR DE TOURO",
+    "TMC-1",
+    "CIANOPOLIÍNOS",
+    "HC7N",
+    "RADIOASTRONOMIA",
+    "ESPECTROSCOPIA ROTACIONAL",
+    "FORMAÇÃO ESTELAR",
+    "FORMAÇÃO DE PLANETAS",
+    "DISCOS PROTOPLANETÁRIOS",
+    "HERANÇA MOLECULAR",
+    "MEIO INTERESTELAR",
+    "ACREÇÃO",
+    "ASTEROIDE RYUGU",
+    "ASTROBIOLOGIA",
+    "SAMANTHA SCIBELLI",
+    "PAOLA CASELLI"
+  ],
+  "meta_texto": {
+    "chamada": "🧪 Uma molécula em anel, parente do benzeno, foi flagrada numa nuvem gelada a 550 anos-luz que está prestes a formar uma estrela.",
+    "manchete": "🚨 PARENTE DO BENZENO APARECE NUMA NUVEM GELADA PRESTES A VIRAR ESTRELA 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como a antena de 100 metros do Telescópio de Green Bank, nos Estados Unidos, captou oito linhas de rádio da benzonitrila no núcleo pré-estelar L1544, na Nuvem Molecular de Touro.",
+      "🧪 Você vai entender por que o benzeno é invisível para os radiotelescópios e por que a benzonitrila, com um grupo de carbono e nitrogênio preso ao anel, funciona como marcador dele.",
+      "🪐 O vídeo mostra também a pista da velocidade: o sinal casa com o gás que parece cair sobre o núcleo, e os autores levantam a hipótese de que esse material chegue aos futuros planetas."
+    ],
+    "hashtags": [
+      "#Benzonitrila",
+      "#Astroquímica",
+      "#L1544",
+      "#GreenBank",
+      "#FormaçãoEstelar",
+      "#Radioastronomia",
+      "#Astrobiologia",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Benzonitrila, 'pegada' do benzeno, aparece em berço estelar, diz estudo",
+    "alternativos": [
+      "Molécula parente do benzeno é achada em nuvem prestes a formar estrela",
+      "Telescópio de Green Bank flagra benzonitrila no núcleo pré-estelar L1544"
+    ],
+    "linha_fina": "Estudo publicado na Nature Astronomy liga, pela velocidade, a benzonitrila ao gás que parece cair sobre o núcleo L1544, a 550 anos-luz, e levanta a hipótese de que esse material aromático chegue aos futuros planetas.",
+    "meta_descricao": "Benzonitrila, marcador do benzeno, surge no núcleo pré-estelar L1544, a 550 anos-luz, ligada pela velocidade ao gás que parece cair sobre ele.",
+    "slug": "benzonitrila-nucleo-pre-estelar-l1544-green-bank",
+    "palavra_chave": "benzonitrila",
+    "secundarias": [
+      "núcleo pré-estelar",
+      "benzeno",
+      "Telescópio de Green Bank",
+      "moléculas aromáticas"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, a grande antena parabólica branca de um radiotelescópio de 100 metros, com estrutura de treliças e o braço receptor erguido sobre o prato, num vale arborizado sob um céu noturno estrelado, apontada para uma nuvem escura de poeira que recorta a faixa da Via Láctea, sem pessoas visíveis.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, concepção artística de uma nuvem escura e alongada de gás e poeira, com um miolo central mais denso e levemente avermelhado e filamentos de gás azulado escorrendo de uma casca externa em direção ao centro, contra um fundo de estrelas tênues.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção artística de uma protoestrela jovem e avermelhada cercada por um disco de gás e poeira com anéis e falhas onde se formam pequenos planetas, ainda envolta por um envelope tênue de gás que cai sobre o disco, contra um fundo escuro com estrelas distantes.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}
