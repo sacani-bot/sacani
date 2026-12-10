@@ -946,7 +946,7 @@ def render_kit(m, unico=False):
         if unico:
             creditos += (f'<p class="creditos">Toque em uma figura para ampliar. Os arquivos PNG originais ficam na pasta '
                          f'<code>edicoes/{esc(m.edicao)}/{esc(m.slug)}/imagens/</code> do repositório.</p>')
-        blocos_html.append(painel(pre + "imagens", f"Imagens extraídas da fonte · {len(m.figuras)} arquivos PNG",
+        blocos_html.append(painel(pre + "imagens", ("Imagem extraída da fonte · 1 arquivo PNG" if len(m.figuras) == 1 else f"Imagens extraídas da fonte · {len(m.figuras)} arquivos PNG"),
                                   f'<div class="galeria">{gal}</div>{creditos}', copiar=False))
     volta = "#sumario" if unico else "../index.html"
     news_href = f"#materia-{m.ordem}" if unico else "index.html"
@@ -1078,7 +1078,7 @@ def render_capa(ed, materias, prefixo, edicoes, cfg, unico=False, anteriores=(),
 <header class="capa">
   <p class="cartola">{CARTOLA_CAPA[tipo].format(d=data_extenso(data))}</p>
   <h1>{esc(capa[0])}</h1>
-  <p class="olho">{esc(capa[1])}</p>
+  <p class="olho">{rico(capa[1])}</p>
   <p class="numeros">{numeros}</p>
 </header>
 <{tag} class="capa" id="sumario" style="padding-top:0">
