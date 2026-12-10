@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-A estratégia de astrobiologia da NASA para a próxima década, documento de 342 páginas sobre a busca por vida fora da Terra, teve uma prévia em dezembro de 2026 no encontro da União Geofísica Americana e deve sair com leitura gratuita no início de 2027, segundo Rachel Harris, que gerenciou o projeto na NASA.
+A estratégia de astrobiologia da NASA para a próxima década, com 342 páginas sobre a busca por vida fora da Terra, teve prévia no encontro de dezembro da União Geofísica Americana e deve sair com leitura gratuita no início de 2027, segundo Rachel Harris, que gerenciou o projeto na NASA.
 
 Isso importa porque a astrobiologia, ciência que estuda a origem, a evolução, a distribuição e o futuro da vida no Universo, cresceu muito, segundo a NASA, desde 2015, ano da estratégia anterior. A ideia é reunir num só lugar o que já se sabe e as lacunas da próxima década.
 
@@ -8,9 +8,9 @@ O nome é NASA-DARES, sigla em inglês de Estratégia Decenal de Pesquisa e Expl
 
 Harris trabalha no Programa de Astrobiologia, na sede da NASA, com uma bolsa de pós-doutorado em gestão, e relatou a apresentação no LinkedIn, num texto reproduzido pelo site Astrobiology.com. “Dois anos, centenas de colaboradores e 342 páginas depois, temos uma ideia extraordinária do que é possível”, escreveu.
 
-Os números dão a escala. Segundo Harris, foram mais de 24 meses de trabalho, 130 white papers enviados pela comunidade, textos curtos em que pesquisadores defendem uma ideia, e 72 autores selecionados por concorrência, enquanto os cinco webinários públicos somaram 729 presenças, média próxima de 146 por sessão.
+Os números dão a escala. Segundo Harris, foram mais de 24 meses de trabalho, 130 white papers enviados pela comunidade, textos curtos em que pesquisadores defendem uma ideia, e 72 autores selecionados por concorrência, enquanto os cinco webinários públicos somaram 729 presenças, média próxima de 146 por sessão, pelas contas da reportagem.
 
-O resultado se organiza em nove áreas de foco, com 83 conclusões, pouco mais de nove por área em média, e 15 temas transversais, que atravessam as áreas. São 342 páginas e mais de 15 apêndices, mais do que muitos romances.
+O resultado se organiza em nove áreas de foco, com 83 conclusões e 15 temas transversais, que atravessam as áreas. São 342 páginas e mais de 15 apêndices, mais do que muitos romances.
 
 Por enquanto, o público só pode ler o rascunho aberto à consulta pública em junho de 2026, com 88 slides. Ele traz as nove áreas, da química anterior à vida e da busca de bioassinaturas, sinais que só a vida, ou quase só ela, deixaria, à formação de pesquisadores e à relação com a sociedade.
 

@@ -28,7 +28,7 @@ Depois veio o teste com planetas reais, medidos pelo CARMENES, espectrógrafo qu
 
 Caíram dois cenários, o de 30 massas terrestres em seixos e o de gás com só 1% da massa da estrela. Em órbitas de 10 a 100 dias, ambos dão pelo menos 0,7 planeta de 10 a 100 massas terrestres por estrela, contra um limite observado abaixo de 0,1.
 
-Somados, os outros sete cenários reproduzem o padrão observado: planetas de 1 a 3 massas terrestres no topo, menos superterras, de 3 a 10, e gigantes escassos e distantes da estrela. Funcionam discos compactos com menos de 30 massas terrestres em seixos e 5 a 10 massas de Júpiter em gás.
+Somados, os seis restantes e outro, de um estudo anterior do grupo, reproduzem o padrão observado: planetas de 1 a 3 massas terrestres no topo, menos superterras, de 3 a 10, e gigantes escassos e distantes da estrela. Funcionam discos compactos com menos de 30 massas terrestres em seixos e 5 a 10 massas de Júpiter em gás.
 
 O acerto não é completo. Em órbitas de 1 a 10 dias, a simulação gera bem mais planetas abaixo de 3 massas terrestres que o observado, talvez porque para aos 50 milhões de anos, antes de colisões tardias, ou porque a atividade estelar esconde planetas pequenos.
 

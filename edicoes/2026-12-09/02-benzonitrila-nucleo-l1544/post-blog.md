@@ -4,7 +4,7 @@ O radiotelescópio de Green Bank, nos Estados Unidos, detectou a benzonitrila, m
 
 O achado ajuda a ligar a química das nuvens frias à dos planetas. Pela velocidade, a molécula parece estar no gás que cai sobre o núcleo, e os autores levantam a hipótese de que esse material aromático sobreviva ao colapso e chegue aos sistemas planetários em formação.
 
-L1544 fica na Nuvem Molecular de Touro e deve o nome ao catálogo de nebulosas escuras de Beverly Lynds, de 1962. Seu centro, embora 2,5 trilhões de vezes mais rarefeito que o ar, é tão frio e denso que mais de 90% do monóxido de carbono congelou na poeira.
+L1544 fica na Nuvem Molecular de Touro e deve o nome ao catálogo de nebulosas escuras de Beverly Lynds, de 1962. Seu centro, embora 2,5 trilhões de vezes mais rarefeito que o ar, pelas contas da reportagem, é tão frio e denso que mais de 90% do monóxido de carbono congelou na poeira.
 
 A detecção é obra de 18 pesquisadores de sete países, liderados por Samantha Scibelli, do Observatório Nacional de Radioastronomia dos Estados Unidos (NRAO, na sigla em inglês). Entre os coautores estão Paola Caselli e Silvia Spezzano, do Instituto Max Planck de Física Extraterrestre, na Alemanha.
 
@@ -24,11 +24,11 @@ Somado, o sinal supera dez vezes o nível de ruído. Um segundo teste estatísti
 
 [IMAGEM 2]
 
-O que mais chamou a atenção da equipe foi o movimento. A benzonitrila se afasta de nós a 7,354 km/s, e o núcleo, a 7,2 km/s. A diferença, de uns 540 km/h, a velocidade de um avião turboélice, desloca as linhas para o vermelho, rumo a frequências mais baixas.
+O que mais intrigou a equipe foi a velocidade. Descontado o movimento do Sol diante das estrelas vizinhas, a benzonitrila se afasta a 7,354 km/s, e o núcleo, a 7,2 km/s. A diferença, de uns 540 km/h, a de um avião turboélice, desloca as linhas para o vermelho, rumo a frequências mais baixas.
 
 Essa velocidade coincide com a do sinal mais forte dos cianopoliínos, cadeias de carbono com nitrogênio na ponta, cujo pico fica ao sul do centro, a umas 10.000 vezes a distância Terra-Sol. Para os autores, a molécula vista no miolo pertence ao envelope, a casca de gás que se contrai em volta do núcleo.
 
-Há um paradoxo. Estudos anteriores sugeriram que a benzonitrila é destruída mais facilmente nas fases seguintes da formação estelar, mas o Telescópio Espacial James Webb viu benzeno em discos onde se formam planetas, e amostras do asteroide Ryugu, trazidas à Terra em 2020, guardam PAHs de dois a quatro anéis.
+Há um aparente paradoxo. Estudos anteriores sugeriram que a benzonitrila é destruída mais facilmente nas fases seguintes da formação estelar, mas o Telescópio Espacial James Webb viu benzeno em discos onde se formam planetas, e amostras do asteroide Ryugu, trazidas à Terra em 2020, guardam PAHs de dois a quatro anéis.
 
 [IMAGEM 3]
 
