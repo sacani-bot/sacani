@@ -1,0 +1,57 @@
+{
+  "cartola": "ASTROQUÍMICA · FORMAÇÃO ESTELAR",
+  "titulo": "Radiotelescópio de Green Bank detecta benzonitrila, marcador do benzeno, no núcleo pré-estelar L1544",
+  "linha_fina": "A velocidade das linhas liga a molécula ao gás que se contrai em volta do núcleo, e os autores supõem que ela sobreviva até a formação de planetas",
+  "chamada_redes": "🔭 O Telescópio de Green Bank detectou benzonitrila, parente do benzeno, no núcleo pré-estelar L1544, a 550 anos-luz.\n🧪 Pela velocidade, o anel de carbono estaria no gás que cai sobre o núcleo.\n🪐 Hipótese dos autores: essa química pode chegar aos futuros planetas.\n#Astroquímica #Benzonitrila #L1544 #Astrochemistry",
+  "tags_blog": [
+    "BENZONITRILA",
+    "BENZENO",
+    "L1544",
+    "NÚCLEO PRÉ-ESTELAR",
+    "ASTROQUÍMICA",
+    "MOLÉCULAS AROMÁTICAS",
+    "HIDROCARBONETOS POLICÍCLICOS AROMÁTICOS",
+    "PAH",
+    "TELESCÓPIO DE GREEN BANK",
+    "GBT",
+    "GLUCOSE",
+    "NRAO",
+    "INSTITUTO MAX PLANCK DE FÍSICA EXTRATERRESTRE",
+    "NATURE ASTRONOMY",
+    "NUVEM MOLECULAR DE TOURO",
+    "TMC-1",
+    "CIANOPOLIÍNOS",
+    "HC7N",
+    "RADIOASTRONOMIA",
+    "ESPECTROSCOPIA ROTACIONAL",
+    "FORMAÇÃO ESTELAR",
+    "FORMAÇÃO DE PLANETAS",
+    "DISCOS PROTOPLANETÁRIOS",
+    "HERANÇA MOLECULAR",
+    "MEIO INTERESTELAR",
+    "ACREÇÃO",
+    "ASTEROIDE RYUGU",
+    "ASTROBIOLOGIA",
+    "SAMANTHA SCIBELLI",
+    "PAOLA CASELLI"
+  ],
+  "estimativa_palavras": 6127,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Scibelli, S., Caselli, P., Xue, C., Spezzano, S. et al. (2026). Detection of the aromatic molecule benzonitrile towards an accreting prestellar core. Nature Astronomy, publicado on-line em 9 de dezembro de 2026 (acesso aberto, CC BY-NC-ND 4.0)",
+      "url": "https://doi.org/10.1038/s41550-026-03023-0",
+      "papel": "texto integral lido para a reportagem (artigo, métodos, tabelas e figuras de dados estendidos) e origem das 11 figuras"
+    },
+    {
+      "titulo": "Página do artigo na Nature Astronomy",
+      "url": "https://www.nature.com/articles/s41550-026-03023-0",
+      "papel": "conferência da data de publicação on-line, do estágio (revisado por pares, acesso aberto) e da licença"
+    },
+    {
+      "titulo": "Astrochemistry: Discovery Of Benzonitrile In Prestellar Core L1544, Astrobiology.com, 9 de dezembro de 2026 (reproduz o comunicado do Instituto Max Planck de Física Extraterrestre, MPE)",
+      "url": "https://astrobiology.com/2026/12/09/astrochemistry-discovery-of-benzonitrile-in-prestellar-core-l1544/",
+      "papel": "pauta do dia e origem das falas de Samantha Scibelli, Paola Caselli e Silvia Spezzano, além dos próximos passos citados pelo MPE"
+    }
+  ]
+}

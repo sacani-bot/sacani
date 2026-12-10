@@ -1,0 +1,57 @@
+{
+  "cartola": "EXOPLANETAS · ANÃS VERMELHAS",
+  "titulo": "Discos compactos podem explicar por que anãs vermelhas têm muitos planetas pequenos e poucos gigantes",
+  "linha_fina": "Em 80 simulações de 50 milhões de anos, seixos escassos e gás quase parado formam mundos de massa terrestre colados à estrela e raros gigantes frios",
+  "chamada_redes": "🔴 Anãs vermelhas, as estrelas mais comuns da Galáxia, têm muitos planetas pequenos e raros gigantes.\n🪐 Simulações de discos compactos em volta de uma estrela com um décimo da massa do Sol reproduzem boa parte desse padrão.\n#Exoplanetas #AnãsVermelhas #PlanetFormation #MDwarfs",
+  "tags_blog": [
+    "ANÃS VERMELHAS",
+    "ANÃS M",
+    "EXOPLANETAS",
+    "FORMAÇÃO PLANETÁRIA",
+    "DISCO PROTOPLANETÁRIO",
+    "DISCOS COMPACTOS",
+    "ACREÇÃO DE SEIXOS",
+    "SUPERTERRAS",
+    "PLANETAS DE MASSA TERRESTRE",
+    "PLANETAS GIGANTES",
+    "GIGANTES GASOSOS",
+    "MIGRAÇÃO PLANETÁRIA",
+    "SIMULAÇÕES DE N-CORPOS",
+    "LINHA DE GELO",
+    "ZONA HABITÁVEL",
+    "TRAPPIST-1",
+    "ALMA",
+    "CARMENES",
+    "TESS",
+    "KEPLER",
+    "VELOCIDADE RADIAL",
+    "TRÂNSITOS PLANETÁRIOS",
+    "MICROLENTE GRAVITACIONAL",
+    "TELESCÓPIO ESPACIAL NANCY GRACE ROMAN",
+    "UNIVERSIDADE DE LEIDEN",
+    "ASTRONOMY & ASTROPHYSICS",
+    "ARXIV",
+    "ASTROBIOLOGIA",
+    "HABITABILIDADE",
+    "DEMOGRAFIA DE EXOPLANETAS"
+  ],
+  "estimativa_palavras": 6231,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Planet formation in compact disks around low-mass M dwarfs: super-Earths abundance and giant planets scarcity (Mariana Sanchez, Nienke van der Marel, Michiel Lambrechts e Gijs D. Mulders, arXiv:2612.07419v1, 4 de dezembro de 2026; aceito para publicação na Astronomy & Astrophysics)",
+      "url": "https://arxiv.org/abs/2612.07419",
+      "papel": "fonte principal: texto integral do artigo lido para a reportagem, origem dos dados, das citações traduzidas e de todas as figuras (fig01 a fig12)"
+    },
+    {
+      "titulo": "Planet Formation In Compact Disks Around Low-mass M Dwarfs: Super-Earths Abundance And Giant Planets Scarcity (Astrobiology.com, Keith Cowing, 9 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/09/planet-formation-in-compact-disks-around-low-mass-m-dwarfs-super-earths-abundance-and-giant-planets-scarcity/",
+      "papel": "compilação que motivou a matéria: resumo do artigo e gráfico escolhido para divulgar o estudo, conferidos com o original"
+    },
+    {
+      "titulo": "NASA Releases First Images From Nancy Grace Roman Space Telescope (NASA, comunicado 26-101, 7 de dezembro de 2026)",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "papel": "contexto: datas do lançamento e das primeiras imagens do Telescópio Espacial Nancy Grace Roman, conforme a apuração desse comunicado feita para a edição do Space Today de 7 de dezembro de 2026"
+    }
+  ]
+}

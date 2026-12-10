@@ -1,0 +1,97 @@
+{
+  "cartola": "ASTROBIOLOGIA · NASA-DARES",
+  "titulo": "Estratégia da NASA para a próxima década da astrobiologia ganha prévia na AGU e sai no início de 2027",
+  "linha_fina": "Documento de 342 páginas, escrito com a comunidade científica, reúne 83 conclusões sobre a busca por vida, mas não decide missões nem verbas",
+  "chamada_redes": "🔭 Na AGU, a NASA mostrou uma prévia do NASA-DARES, a estratégia para a próxima década da busca por vida fora da Terra.\n🧬 São 342 páginas, 9 áreas de foco e 83 conclusões, da origem da vida às tecnoassinaturas.\n📖 O texto final sai em acesso aberto no início de 2027.\n#Astrobiologia #Astrobiology #NASA #BuscaPorVida",
+  "tags_blog": [
+    "ASTROBIOLOGIA",
+    "NASA",
+    "NASA-DARES",
+    "ESTRATÉGIA DECENAL DE ASTROBIOLOGIA",
+    "DECADAL ASTROBIOLOGY RESEARCH AND EXPLORATION STRATEGY",
+    "DIRETORIA DE MISSÕES CIENTÍFICAS DA NASA",
+    "BUSCA POR VIDA EXTRATERRESTRE",
+    "VIDA FORA DA TERRA",
+    "ORIGEM DA VIDA",
+    "BIOASSINATURAS",
+    "TECNOASSINATURAS",
+    "HABITABILIDADE",
+    "ORIGINABILIDADE",
+    "FUNDO ABIÓTICO",
+    "QUÍMICA PRÉ-BIÓTICA",
+    "PLANETOLOGIA COMPARADA",
+    "EXOPLANETAS",
+    "MUNDOS OCEÂNICOS",
+    "HABITABLE WORLDS OBSERVATORY",
+    "CHEYAVA FALLS",
+    "OSIRIS-REX",
+    "ENCÉLADO",
+    "K2-18B",
+    "LEVANTAMENTO DECENAL",
+    "ACADEMIAS NACIONAIS DOS EUA",
+    "AGU 2026",
+    "ABSCICON 2026",
+    "REVISTA ASTROBIOLOGY",
+    "INTELIGÊNCIA ARTIFICIAL NA CIÊNCIA",
+    "PROTEÇÃO PLANETÁRIA"
+  ],
+  "estimativa_palavras": 5881,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA DARES (Decadal Astrobiology Research and Exploration Strategy) Update (Astrobiology.com, 9 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/09/nasa-dares-decadal-astrobiology-research-and-exploration-strategy-update/",
+      "papel": "texto de origem lido na íntegra: relato de Rachel Harris publicado no LinkedIn e nota da Diretoria de Missões Científicas da NASA; origem dos números do projeto, das falas citadas e do calendário de publicação"
+    },
+    {
+      "titulo": "NASA Decadal Astrobiology Research and Exploration Strategy (NASA-DARES): Draft Report Summary For Community Feedback (NASA, Força-Tarefa 2, 2 de junho de 2026)",
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/astrobiology/for-researchers/dares/NASA-DARES_draft-strategy_02June2026.pdf",
+      "papel": "rascunho público de 88 slides lido para a reportagem: o que o documento é e não é, nove áreas de foco, conclusões preliminares, temas transversais, resumo e calendário de junho; origem de todas as figuras (fig01 a fig06)"
+    },
+    {
+      "titulo": "NASA Decadal Astrobiology Research and Exploration Strategy (página oficial do NASA-DARES)",
+      "url": "https://science.nasa.gov/astrobiology/strategy/dares/",
+      "papel": "definição oficial, motivos da atualização da estratégia de 2015, quatro fases do projeto, regras da consulta pública e calendário dos webinários"
+    },
+    {
+      "titulo": "The Astrobiology Strategy (NASA)",
+      "url": "https://science.nasa.gov/astrobiology/strategy/",
+      "papel": "perguntas da astrobiologia, temas da estratégia de 2015 e roteiros de 1998, 2003 e 2008"
+    },
+    {
+      "titulo": "NASA DARES Task Force 1 Products (NASA)",
+      "url": "https://science.nasa.gov/astrobiology/strategy/dares/task-force-1/",
+      "papel": "15 integrantes da Força-Tarefa 1, identificação das nove áreas a partir dos 130 white papers e workshop de maio de 2025"
+    },
+    {
+      "titulo": "NASA-DARES Task Force 2, páginas 1 e 2 (NASA)",
+      "url": "https://science.nasa.gov/astrobiology/strategy/dares/nasa-dares-task-force-2-page-1/",
+      "papel": "seleção com mais de 160 candidaturas, coordenadores e equipes das áreas; minibiografia de Danilo Albergaria (página 2: https://science.nasa.gov/astrobiology/strategy/dares/nasa-dares-task-force-2-page-2/)"
+    },
+    {
+      "titulo": "Call for Applications: NASA-DARES Task Force 2 (NASA, 18 de setembro de 2025)",
+      "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/call-for-applications-nasa-dares-task-force-2/",
+      "papel": "composição prevista da Força-Tarefa 2 (cerca de 47 pessoas), caráter não consensual do documento e calendário original, com publicação prevista para maio de 2026"
+    },
+    {
+      "titulo": "NASA-DARES Draft Strategy Open for Public Comment (NASA, 4 de junho de 2026)",
+      "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/nasa-dares-draft-strategy-open-for-public-comment/",
+      "papel": "prazo da consulta pública, resumo apresentado na AbSciCon 2026 e aviso de que a área 9 ainda não tinha conclusões"
+    },
+    {
+      "titulo": "NASA-DARES (página do ExoPAG, NASA)",
+      "url": "https://science.nasa.gov/astrophysics/programs/exep/exopag/nasa-dares/",
+      "papel": "prazo final, já prorrogado, dos white papers da consulta (17 de março de 2025)"
+    },
+    {
+      "titulo": "NASA Says Mars Rover Discovered Potential Biosignature Last Year (NASA, comunicado 25-061, 10 de setembro de 2025)",
+      "url": "https://www.nasa.gov/news-release/nasa-says-mars-rover-discovered-potential-biosignature-last-year/",
+      "papel": "contexto externo conferido na checagem: amostra Sapphire Canyon, da rocha Cheyava Falls, minerais vivianita e greigita e a ressalva de que explicações sem vida não podiam ser descartadas"
+    },
+    {
+      "titulo": "NASA Continues MAVEN Spacecraft Recontact Efforts (blog da missão MAVEN, NASA, 15 de dezembro de 2025)",
+      "url": "https://science.nasa.gov/blogs/maven/2025/12/15/nasa-continues-maven-spacecraft-recontact-efforts/",
+      "papel": "contexto externo conferido na checagem: perda de contato com a sonda MAVEN em 6 de dezembro de 2025"
+    }
+  ]
+}

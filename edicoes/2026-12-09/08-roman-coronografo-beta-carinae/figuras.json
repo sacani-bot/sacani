@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem fixa da animação “Roman Cancels Out Beta Carinae’s Light” (Beta Carinae Starlight Cancellation Still)",
+    "pagina": 1,
+    "legenda_original": "This image sequence from NASA’s Nancy Grace Roman Space Telescope demonstrates the mission’s starlight suppressing prowess, a skill it will ultimately use to reveal planets and dusty disks around nearby stars. The star that’s being cancelled out by Roman’s Coronagraph Instrument is Beta Carinae, which is near and bright enough that you can see it with the naked eye from the Southern Hemisphere. The team chose this star because it’s so bright, which speeds up the “dark hole digging” process, and because it doesn’t have any known planets, which would have complicated this first attempt.",
+    "legenda_pt": "Imagem divulgada pela NASA com o que sobrou da luz da estrela Beta Carinae depois da supressão feita pelo coronógrafo do telescópio espacial Roman. A mancha arredondada é o resíduo dessa luz dentro da região observada pelo instrumento. Os dados combinam exposições feitas em 12 de novembro e em 2 e 3 de dezembro de 2026, em três filtros. A estrela, a 113 anos-luz, foi escolhida por ser brilhante, o que acelera o processo, e por não ter planetas conhecidos que complicassem o primeiro teste.",
+    "alt": "Mancha arredondada azulada e granulada, com um ponto mais claro no centro, sobre fundo azul-escuro pontilhado: a luz residual da estrela Beta Carinae vista pelo coronógrafo do Roman.",
+    "credito": "Crédito: NASA, Caltech/IPAC, STScI; processamento: Garreth Ruane (JPL), Joon Seo (JPL) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Vídeo “Coronagraph CLIP.mp4” que acompanha o texto da NASA, quadro 1 de 240",
+    "pagina": 1,
+    "legenda_original": "This sequence from NASA’s Nancy Grace Roman Space Telescope demonstrates the mission’s starlight suppressing prowess, a skill it will ultimately use to reveal planets and dusty disks around nearby stars. The star that’s being cancelled out in this image sequence by Roman’s Coronagraph Instrument is Beta Carinae, which is near and bright enough that you can see it with the naked eye from the Southern Hemisphere. The team chose this star because it’s so bright, which speeds up the “dark hole digging” process, and because it doesn’t have any known planets, which would have complicated this first attempt.",
+    "legenda_pt": "Primeiro quadro de um vídeo da NASA em que o coronógrafo do Roman apaga a luz de Beta Carinae. No começo da sequência, o que resta da luz da estrela ainda forma uma mancha clara e granulada no centro do campo. A NASA não informa a escala de brilho de cada quadro, que pode ter sido ajustada na animação, e a sequência mostra a tendência, não valores medidos.",
+    "alt": "Quadro inicial do vídeo: mancha circular clara, verde-água, com estruturas internas, no centro de um fundo granulado azul e preto.",
+    "credito": "Crédito: NASA, JPL, Caltech/IPAC, STScI; processamento: Garreth Ruane (JPL), Joon Seo (JPL), Robert Hurt (Caltech/IPAC) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Vídeo “Coronagraph CLIP.mp4” que acompanha o texto da NASA, quadro 81 de 240",
+    "pagina": 1,
+    "legenda_original": "This sequence from NASA’s Nancy Grace Roman Space Telescope demonstrates the mission’s starlight suppressing prowess, a skill it will ultimately use to reveal planets and dusty disks around nearby stars. The star that’s being cancelled out in this image sequence by Roman’s Coronagraph Instrument is Beta Carinae, which is near and bright enough that you can see it with the naked eye from the Southern Hemisphere. The team chose this star because it’s so bright, which speeds up the “dark hole digging” process, and because it doesn’t have any known planets, which would have complicated this first attempt.",
+    "legenda_pt": "Quadro intermediário do mesmo vídeo da NASA, em que a luz residual de Beta Carinae já aparece bem mais fraca do que no começo da sequência. Os oito segundos do vídeo ilustram o processo que a equipe chama de “cavar o buraco escuro”, feito, segundo a NASA, em dezenas de rodadas de cerca de uma hora cada.",
+    "alt": "Quadro intermediário do vídeo: mancha circular azul, mais apagada e granulada, sobre fundo azul-escuro quase uniforme.",
+    "credito": "Crédito: NASA, JPL, Caltech/IPAC, STScI; processamento: Garreth Ruane (JPL), Joon Seo (JPL), Robert Hurt (Caltech/IPAC) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Vídeo “Coronagraph CLIP.mp4” que acompanha o texto da NASA, quadro 240 de 240",
+    "pagina": 1,
+    "legenda_original": "This sequence from NASA’s Nancy Grace Roman Space Telescope demonstrates the mission’s starlight suppressing prowess, a skill it will ultimately use to reveal planets and dusty disks around nearby stars. The star that’s being cancelled out in this image sequence by Roman’s Coronagraph Instrument is Beta Carinae, which is near and bright enough that you can see it with the naked eye from the Southern Hemisphere. The team chose this star because it’s so bright, which speeds up the “dark hole digging” process, and because it doesn’t have any known planets, which would have complicated this first attempt.",
+    "legenda_pt": "Último quadro do vídeo da NASA. Ao fim da sequência, resta só um vestígio tênue da luz de Beta Carinae no centro do campo. Segundo a agência, o coronógrafo do Roman bloqueou mais de 99,9999% da luz da estrela, que não tem planetas conhecidos, e o mesmo método será usado depois em estrelas com planetas e discos de poeira.",
+    "alt": "Quadro final do vídeo: contorno circular azul muito tênue, quase confundido com o fundo azul-escuro.",
+    "credito": "Crédito: NASA, JPL, Caltech/IPAC, STScI; processamento: Garreth Ruane (JPL), Joon Seo (JPL), Robert Hurt (Caltech/IPAC) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA"
+  }
+]

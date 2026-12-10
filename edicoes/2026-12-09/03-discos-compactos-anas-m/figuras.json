@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 4,
+    "legenda_original": "Fig. 1. Left: Initial pebble surface densities along the disk for the different initial pebble fluxes (F0 = 5 × 10⁻⁵ M⊕ yr⁻¹) and the corresponding initial pebble masses in a 30 au dust disk. Right: Time evolution of the total pebble mass for the same initial fluxes. Horizontal lines indicate representative mean dust masses for Class I disks around FGKM stars (Tychoniec et al. 2020), interpreted here as upper limits, as well as for compact Class II disks (Guerra-Alvarado et al. 2025) and Class III disks primarily around M dwarfs (Michel et al. 2021).",
+    "legenda_pt": "Quanto material sólido, na forma de seixos, os discos simulados guardam no início e como ele se esgota. À esquerda, a densidade inicial de seixos ao longo do disco, em gramas por centímetro quadrado, para quatro fluxos que equivalem a reservatórios de 10, 15, 20 e 30 massas terrestres; o salto perto de 0,3 unidade astronômica marca a linha de gelo. À direita, a massa total de seixos cai ao longo de três milhões de anos; as linhas cinzentas mostram as massas médias de poeira medidas em discos das classes I, II e III (a da classe I vale como limite superior).",
+    "alt": "Dois gráficos de linhas lado a lado. À esquerda, quatro curvas (preta, azul, laranja e verde) que descem da esquerda para a direita, com um pico estreito no meio, sobre eixo horizontal logarítmico. À direita, curvas nas mesmas cores que caem com o tempo, em eixo vertical logarítmico, e três segmentos horizontais cinzentos, tracejados e pontilhados.",
+    "credito": "Crédito: Sanchez et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.07419 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Fig. 2. Evolution of planetary mass, semi-major axis, and eccentricity for representative simulated planetary systems (embryos shown in gray; surviving planets are color-coded).(a) System with only sub-Earth (blue) and Earth-mass (red) planets. (b) System with sub-Earth or Earth-mass planet together with a super-Earth (green) and a Neptune-mass planet (orange). (c) Only a sub-Saturn (violet) planet. (d) Only a cold giant planet with mass between Saturn and Jupiter (black). The inner edge of the gas disk (0.02 au) is over-plotted (horizontal dashed line).",
+    "legenda_pt": "Quatro sistemas simulados, um por linha, acompanhados por 50 milhões de anos em eixo de tempo logarítmico. As colunas mostram a massa de cada corpo, em massas terrestres, a distância à estrela, em unidades astronômicas, e a excentricidade da órbita. Em cinza, embriões que não sobreviveram; em cores, os planetas finais por faixa de massa. Nos primeiros 300 mil anos todos migram para dentro e se acumulam perto da borda interna do disco de gás, a 0,02 unidade astronômica (linha tracejada). Na última linha, um gigante passa de 66 massas terrestres e migra de volta para fora.",
+    "alt": "Grade de doze gráficos em quatro linhas e três colunas, com eixos logarítmicos. Feixes de linhas cinzentas e linhas coloridas (azul, vermelha, verde, laranja, roxa e preta) sobem em degraus na primeira coluna, despencam na segunda e oscilam em ziguezague na terceira; legenda de cores na base.",
+    "credito": "Crédito: Sanchez et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.07419 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 6,
+    "legenda_original": "Fig. 3. Final solid masses and formation times for different initial pebble reservoirs (light blue), gas masses (orange), and embryo distributions (green). Arrows indicate trends toward longer formation times for smaller pebble reservoirs, lower gas masses, and more extended embryo distributions, with the latter yielding lower final masses.",
+    "legenda_pt": "Resumo de como cada ingrediente inicial altera o resultado das simulações. O eixo horizontal dá o tempo de formação dos sistemas, em anos, em escala logarítmica; o vertical, a massa total de rocha e gelo que termina dentro dos planetas, em massas terrestres. Cada retângulo cobre o intervalo obtido ao variar um parâmetro: o reservatório de seixos (azul), a massa do disco de gás (laranja) e a extensão inicial dos embriões (verde). As setas indicam que menos seixos, menos gás e embriões mais espalhados alongam a formação; espalhar os embriões também reduz a massa final.",
+    "alt": "Gráfico com três retângulos sombreados, em azul, laranja e verde, parcialmente encostados, sobre eixos de tempo em escala logarítmica e de massa; setas horizontais e verticais nas mesmas cores, com rótulos curtos em inglês, e legenda no canto inferior esquerdo.",
+    "credito": "Crédito: Sanchez et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.07419 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 7,
+    "legenda_original": "Fig. 4. Fraction of simulations hosting planets of each mass category (same color pallet as Fig. 2), for scenarios with different initial pebble mass reservoirs (reference values for a 30 au dust disc; left), with different initial gas-disk mass (middle), and with different initial planetary embryo distributions (right).",
+    "legenda_pt": "Em que fração das simulações aparece ao menos um planeta de cada faixa de massa: azul, abaixo de 1 massa terrestre; vermelho, de 1 a 3; verde, de 3 a 10; laranja, de 10 a 30; roxo, de 30 a 66; preto, acima de 66. À esquerda varia o reservatório inicial de seixos (6 a 30 massas terrestres); no centro, a massa inicial do disco de gás (1% a 10% da massa da estrela); à direita, a extensão inicial dos embriões (2, 5 ou 10 unidades astronômicas). Planetas de 1 a 3 massas terrestres lideram, sozinhos ou empatados, em seis dos nove cenários.",
+    "alt": "Três painéis de barras horizontais agrupadas, em azul, vermelho, verde, laranja, roxo e preto, com pequenas barras de erro cinzentas; o eixo horizontal vai de 0 a 100 por cento e cada grupo de barras tem um rótulo à esquerda.",
+    "credito": "Crédito: Sanchez et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.07419 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 7,
+    "legenda_original": "Fig. 5. Illustrative planetary compositions, showing the percentage of rock and water in the core, and accreted gas in the envelope for planets in each mass category.",
+    "legenda_pt": "Composição típica dos planetas simulados em cada faixa de massa, desenhada fora de escala como esferas concêntricas: núcleo de rocha (marrom), camada de água (azul) e envelope de gás capturado do disco (azul-claro). Embaixo, as porcentagens em massa. Os menores, abaixo de 1 massa terrestre, têm de 20% a 30% de água; nas superterras o gás vai de zero a 50%; em netunos e sub-Saturnos, de 85% a 95%; nos gigantes, de 97% a 99%. O desenho marca as divisas em 60 massas terrestres, enquanto o texto do artigo usa 66.",
+    "alt": "Quatro conjuntos de círculos concêntricos de tamanho crescente, da esquerda para a direita, com centro marrom, anel azul-escuro e halo azul-claro; títulos coloridos no alto e três linhas de porcentagens embaixo.",
+    "credito": "Crédito: Sanchez et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.07419 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 9,
+    "legenda_original": "Fig. 6. Occurrence rates, expressed as the average number of planets per star in each mass bin. Observational estimates from CARMENES are taken from Sabotta et al. (2021) (S21) for planets with masses of 10–100 M⊕ and from Kaminski et al. (2025) (K25) for planets with masses of 0.5–3 and 3–10 M⊕ (black lines). These are compared with simulated populations from the scenario where Mpeb = 30 M⊕ (orange lines) and the one where Mgas = 0.01M⋆ (green lines), each consisting of 10 systems. Shaded regions represent the observational uncertainties (grey) and the Poisson uncertainties of the simulations (orange and green). Left: orbital periods of 1–10 days (0.01 < a/au < 0.042). Right: orbital periods of 10–100 days (0.042 < a/au < 0.2), assuming a 0.1 M⊙ host star.",
+    "legenda_pt": "Média de planetas por estrela em três faixas de massa (0,5 a 3, 3 a 10 e 10 a 100 massas terrestres), em órbitas de 1 a 10 dias, à esquerda, e de 10 a 100 dias, à direita. Em preto, as estimativas do levantamento CARMENES por velocidade radial; em laranja, o cenário com 30 massas terrestres de seixos; em verde, o disco de gás com 1% da massa da estrela. Faixas sombreadas são incertezas. Os dois cenários fogem do observado: fabricam planetas de 10 a 100 massas terrestres em excesso e, nas órbitas mais longas, planetas pequenos de menos.",
+    "alt": "Dois gráficos de degraus lado a lado, com eixo horizontal de massa dividido em três intervalos e eixo vertical de ocorrência; linhas horizontais pretas, laranja e verdes sobre faixas sombreadas em cinza, laranja-claro e verde-claro.",
+    "credito": "Crédito: Sanchez et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.07419 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 9,
+    "legenda_original": "Fig. 7. Analogous to Fig. 6, comparing observed occurrence rates with those from the reduced sample of 70 simulated systems (blue lines), excluding the scenarios where Mpeb = 30 M⊕ and Mgas = 0.01M⋆.",
+    "legenda_pt": "Média de planetas por estrela em três faixas de massa (0,5 a 3, 3 a 10 e 10 a 100 massas terrestres), agora com a amostra reduzida de 70 sistemas simulados (azul), sem os dois cenários descartados. Em preto, as estimativas do levantamento CARMENES; as faixas sombreadas são incertezas. Nas órbitas de 10 a 100 dias, à direita, simulação e observação ficam próximas em todas as faixas de massa. Nas órbitas de 1 a 10 dias, à esquerda, as simulações reproduzem a queda para massas maiores, mas produzem planetas de 0,5 a 3 massas terrestres em excesso, bem acima da estimativa observacional.",
+    "alt": "Dois gráficos de degraus lado a lado, com linhas horizontais azuis e pretas sobre faixas sombreadas em azul-claro e cinza; eixo horizontal de massa dividido em três intervalos e eixo vertical de ocorrência.",
+    "credito": "Crédito: Sanchez et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.07419 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 10,
+    "legenda_original": "Fig. 8. Comparison of confirmed planets around late M dwarfs (0.08–0.2 M⊙) detected by TESS, Kepler, and K2 with simulated planets within 0.2 au from the reduced sample. Left: Planetary mass versus semi-major axis, with the isolation mass (dashed gray line), the threshold for outward migration (∼ 66 M⊕; Sanchez et al. (2025)), and the transit detection probability using TESS detection efficiency shown in the background Brandenberger et al. (2026). Vertical lines indicate the semi-major axis corresponding to orbital periods for which the Kepler mission would observe three and one transit, respectively. The white region at the bottom right represents zero probability. Right: Fraction of planets in each mass category for observed (dark colors) and simulated populations weighted by the transit detection probability accounting for the TESS detection efficiency (light colors).",
+    "legenda_pt": "À esquerda, massa contra distância à estrela para os planetas simulados até 0,2 unidade astronômica (círculos vazados) e para os 25 planetas confirmados por TESS, Kepler e K2 em anãs M de 0,08 a 0,2 massa solar (símbolos cheios), com cores por faixa de massa. O fundo colorido indica a probabilidade de detecção por trânsito; a linha roxa marca o limite de cerca de 66 massas terrestres a partir do qual a migração se inverte. À direita, a fração de planetas em cada faixa de massa: simulação ponderada pela chance de detecção, em tons claros, contra observação, em tons escuros.",
+    "alt": "À esquerda, gráfico de dispersão em escala logarítmica com muitos círculos vazados e alguns símbolos cheios (círculos, quadrados e triângulos) em azul, vermelho, verde, laranja e roxo, sobre fundo em degradê do amarelo ao lilás, com barra de cores ao lado. À direita, gráfico de barras em pares claros e escuros nas mesmas cores.",
+    "credito": "Crédito: Sanchez et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.07419 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 11,
+    "legenda_original": "Fig. 9. Comparison of simulated and observed giant planets. Top: Occurrence rates versus orbital period for simulated planets (blue) and observational estimates from radial velocity and microlensing surveys such as HARPS, OGLE, and MOA (Clanton & Gaudi (2014), black) together with recent estimates from HARPS (Mignon et al. (2025), brown). Shaded regions indicate observational (gray) and Poisson (light blue) uncertainties; bins without error bars denote upper limits. Bottom: Mass–semi-major-axis distribution of simulated planets (open blue circles) and observed planets detected by radial velocity (black circles) and microlensing (black triangles).",
+    "legenda_pt": "Planetas gigantes, acima de 100 massas terrestres, nas simulações e no céu. No alto, o número médio de gigantes por estrela em função do período orbital, em dias: azul para a amostra reduzida de simulações; preto e marrom para estimativas de levantamentos por velocidade radial e por microlentes gravitacionais. Faixas sombreadas são incertezas, e intervalos sem elas são limites superiores. As simulações não formam gigantes com períodos abaixo de mil dias. Embaixo, massa contra distância: simulados (círculos azuis vazados), detectados por velocidade radial (círculos pretos) e por microlente (triângulos).",
+    "alt": "Dois gráficos empilhados. No alto, gráfico de degraus com linhas horizontais azuis, pretas e marrons sobre faixas sombreadas, com eixo horizontal logarítmico de 1 a 10 mil dias. Embaixo, gráfico de dispersão com círculos azuis vazados, círculos pretos e triângulos pretos agrupados entre cerca de 0,3 e 4 unidades astronômicas.",
+    "credito": "Crédito: Sanchez et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.07419 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure A.1",
+    "pagina": 15,
+    "legenda_original": "Fig. A.1. Final semi-major axes of planetary systems at 50 Myr for different initial gas-disk masses: Mgas = 10, 5, and 1 MJup, corresponding to 10%, 5%, and 1% of the stellar mass, respectively. Planets are shown by category using distinct colors and sizes: sub-Earths (blue), Earth-mass (red), super-Earths (green), Neptune-mass (orange), sub-Saturns (violet), and cold Giants (black).",
+    "legenda_pt": "Retrato final, aos 50 milhões de anos, de 30 sistemas simulados, dez por painel e um por linha horizontal. Cada ponto é um planeta, posicionado pela distância à estrela, de 0,01 a 0,2 unidade astronômica em escala logarítmica, com cor e tamanho pela faixa de massa. De cima para baixo, o disco de gás começa com 10%, 5% e 1% da massa da estrela. No disco mais leve, os planetas de 10 a 30 massas terrestres (laranja) ocupam as posições mais externas de todos os sistemas.",
+    "alt": "Três painéis empilhados, cada um com dez linhas horizontais cinzentas sobre as quais se alinham pontos coloridos de tamanhos variados (azuis pequenos, vermelhos, verdes e laranja maiores), com eixo horizontal logarítmico na base de cada painel.",
+    "credito": "Crédito: Sanchez et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.07419 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure A.2",
+    "pagina": 16,
+    "legenda_original": "Fig. A.2. Final semi-major axes of planetary systems at 50 Myr for different initial pebble masses: Mpeb = 6, 10, 15, 20, and 30 M⊕, within a 30 au dust disk. Planets are shown by category using distinct colors and sizes as Fig. A.1.",
+    "legenda_pt": "Arquitetura final, aos 50 milhões de anos, dos sistemas simulados com reservatórios iniciais de seixos de 6, 10, 15, 20 e 30 massas terrestres, dez sistemas por painel e um por linha. Cada ponto é um planeta, com cor e tamanho pela faixa de massa, posicionado pela distância à estrela, de 0,01 a 5 unidades astronômicas. Os sistemas compactos ficam todos dentro de 0,2 unidade astronômica; os gigantes frios (pontos pretos), de 100 a 300 massas terrestres, ficam por volta de 1 a 5 unidades astronômicas, em geral sem companheiros.",
+    "alt": "Cinco painéis em duas fileiras, cada um com dez linhas horizontais cinzentas e pontos coloridos de tamanhos variados (azuis, vermelhos, verdes, laranja e roxos) concentrados à esquerda e alguns pontos pretos grandes à direita; eixo horizontal logarítmico de 0,01 a 5.",
+    "credito": "Crédito: Sanchez et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.07419 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure A.3",
+    "pagina": 16,
+    "legenda_original": "Fig. A.3. Final semi-major axes of planetary systems at 50 Myr for different initial planetary embryos distributions: ai < 2, 5, and 10 au. Planets are shown by category using distinct colors and sizes as Fig. A.1.",
+    "legenda_pt": "Arquitetura final, aos 50 milhões de anos, dos sistemas simulados quando os embriões planetários começam espalhados até 2, 5 ou 10 unidades astronômicas da estrela, dez sistemas por painel. Cada linha é um sistema e cada ponto, um planeta, com cor e tamanho pela faixa de massa. Com embriões até 10 unidades astronômicas há menos colisões, e predominam planetas pequenos, abaixo de 1 massa terrestre (azul) e de 1 a 3 (vermelho); um único gigante (preto) surge no cenário de 5 unidades astronômicas.",
+    "alt": "Três painéis lado a lado, cada um com dez linhas horizontais cinzentas e pontos coloridos pequenos e médios (azuis, vermelhos, verdes, laranja e um roxo) à esquerda; um único ponto preto grande no painel central; eixo horizontal logarítmico de 0,01 a 5.",
+    "credito": "Crédito: Sanchez et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.07419 · CC BY 4.0"
+  }
+]

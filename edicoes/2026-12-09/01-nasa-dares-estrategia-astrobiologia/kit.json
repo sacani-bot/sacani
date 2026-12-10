@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ASTROBIOLOGIA",
+    "NASA",
+    "NASA-DARES",
+    "ESTRATÉGIA DECENAL DE ASTROBIOLOGIA",
+    "DECADAL ASTROBIOLOGY RESEARCH AND EXPLORATION STRATEGY",
+    "DIRETORIA DE MISSÕES CIENTÍFICAS DA NASA",
+    "BUSCA POR VIDA EXTRATERRESTRE",
+    "VIDA FORA DA TERRA",
+    "ORIGEM DA VIDA",
+    "BIOASSINATURAS",
+    "TECNOASSINATURAS",
+    "HABITABILIDADE",
+    "ORIGINABILIDADE",
+    "FUNDO ABIÓTICO",
+    "QUÍMICA PRÉ-BIÓTICA",
+    "PLANETOLOGIA COMPARADA",
+    "EXOPLANETAS",
+    "MUNDOS OCEÂNICOS",
+    "HABITABLE WORLDS OBSERVATORY",
+    "CHEYAVA FALLS",
+    "OSIRIS-REX",
+    "ENCÉLADO",
+    "K2-18B",
+    "LEVANTAMENTO DECENAL",
+    "ACADEMIAS NACIONAIS DOS EUA",
+    "AGU 2026",
+    "ABSCICON 2026",
+    "REVISTA ASTROBIOLOGY",
+    "INTELIGÊNCIA ARTIFICIAL NA CIÊNCIA",
+    "PROTEÇÃO PLANETÁRIA"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Como a ciência vai procurar vida fora da Terra nos próximos dez anos? A comunidade de astrobiologia escreveu 342 páginas para responder! 📚",
+    "manchete": "🚨 342 PÁGINAS SOBRE A BUSCA POR VIDA: A ESTRATÉGIA DE ASTROBIOLOGIA DA NASA PARA A PRÓXIMA DÉCADA GANHA PRÉVIA 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra o NASA-DARES, a estratégia de astrobiologia da NASA para a próxima década, que teve uma prévia em dezembro de 2026 no encontro da União Geofísica Americana e deve sair de graça no início de 2027. 📖",
+      "🧬 Você vai ver os números do projeto, segundo Rachel Harris, que o gerenciou na NASA: 130 propostas da comunidade, 72 autores, 9 áreas de foco, 83 conclusões e 15 temas transversais, da origem da vida aos sinais de vida em outros mundos. 🪐",
+      "⚖️ O vídeo também explica o que o documento não faz: ele não escolhe missões nem define verbas. E mostra por que conhecer a química sem vida é essencial para reconhecer um sinal de vida de verdade. 🔬"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Astrobiologia",
+      "#NASA",
+      "#NASADARES",
+      "#BuscaPorVida",
+      "#VidaForaDaTerra",
+      "#Bioassinaturas",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Estratégia de astrobiologia da NASA ganha prévia e deve sair em 2027",
+    "alternativos": [
+      "Busca por vida: o 'cardápio' da NASA para a próxima década ganha prévia",
+      "NASA-DARES, estratégia de 342 páginas da busca por vida, deve sair em 2027"
+    ],
+    "linha_fina": "O NASA-DARES reúne 83 conclusões em nove áreas de foco, segundo Rachel Harris, que gerenciou o projeto, e, pelo próprio rascunho, não escolhe missões nem define verbas.",
+    "meta_descricao": "Estratégia de astrobiologia da NASA, com 342 páginas sobre a busca por vida, teve prévia em dezembro e deve sair de graça no início de 2027.",
+    "slug": "estrategia-astrobiologia-nasa-dares-previa-2027",
+    "palavra_chave": "estratégia de astrobiologia da NASA",
+    "secundarias": [
+      "NASA-DARES",
+      "busca por vida",
+      "Rachel Harris",
+      "bioassinaturas"
+    ],
+    "contagem_palavras": 829,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um painel conceitual sobre um fundo de estrelas reúne lado a lado Marte avermelhado, a lua gelada Encélado soltando uma pluma de vapor, uma lua alaranjada e enevoada como Titã e um exoplaneta azulado diante de uma estrela vermelha, ligados por linhas finas de luz, como num mapa de alvos da busca por vida.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma bancada de laboratório na penumbra mostra um pequeno fragmento de rocha avermelhada sob a lente de um microscópio, frascos de amostras etiquetados e um monitor que exibe um espectro com alguns picos destacados sobre uma linha de base ruidosa, sem pessoas na cena.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um astronauta de traje branco, de costas e com a viseira espelhada, ajoelha-se ao lado de um pequeno jipe robótico de seis rodas que coleta amostras do solo cinzento da Lua, com a Terra em fase crescente no céu negro ao fundo.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

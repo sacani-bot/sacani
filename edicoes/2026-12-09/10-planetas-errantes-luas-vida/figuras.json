@@ -1,0 +1,12 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "Figure 1",
+  "pagina": 3,
+  "legenda_original": "Figure 1. A hand drawing illustrating the configuration investigated in this paper. An icy moon orbits a solivagant planet freely traveling in the interstellar space. The cut-out shows the main strata of the moon’s composition (out of scale): a rocky core, a subsurface ocean, and a thick ice crust. The core is constantly heated by the tidal dissipation fueled by the planets gravitational pull supporting hydrothermal vents at the ocean’s bottom.",
+  "legenda_pt": "Desenho feito à mão que resume o cenário do estudo. À esquerda, um planeta errante, sem estrela; à direita, a lua aquecida por marés, que percorre uma órbita excêntrica, marcada pela linha tracejada. O corte na lua, fora de escala, expõe o núcleo rochoso, um oceano subterrâneo e uma crosta espessa de gelo. Os pontos alaranjados no núcleo sugerem as fontes hidrotermais que, segundo o autor, existiriam no fundo do oceano, alimentadas pelo calor da deformação da lua sob a gravidade do planeta.",
+  "alt": "Desenho colorido feito à mão: um grande planeta roxo com faixas magenta, envolto em halo violeta, e ao lado uma lua cinza com uma fatia recortada que mostra núcleo marrom, camada turquesa e casca azul-clara; uma linha tracejada roxa em arco marca a órbita, e rótulos em inglês nomeiam cada parte.",
+  "credito": "Crédito: Makarov (2026), Geosciences 16(12), 511, arXiv:2612.07878 · CC BY"
+ }
+]

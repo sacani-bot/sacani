@@ -1,0 +1,142 @@
+{
+  "cartola": "EXOPLANETAS · TELESCÓPIO ROMAN",
+  "titulo": "Coronógrafo do telescópio Roman, da NASA, bloqueia mais de 99,9999% da luz da estrela Beta Carinae",
+  "linha_fina": "Ensaio com espelhos controlados em frações do tamanho de um átomo prepara o instrumento para fotografar planetas gigantes e discos de poeira",
+  "chamada_redes": "🔭 O coronógrafo do telescópio Roman, da NASA, bloqueou mais de 99,9999% da luz de Beta Carinae, estrela visível a olho nu no céu do Brasil.\n🪞 Espelhos com milhares de atuadores e superfície controlada a cerca de 10 picômetros abrem caminho para fotografar planetas de outras estrelas.\n#TelescópioRoman #NASA #Exoplanetas #Coronógrafo #Astronomia",
+  "tags_blog": [
+    "TELESCÓPIO ESPACIAL NANCY GRACE ROMAN",
+    "NANCY GRACE ROMAN SPACE TELESCOPE",
+    "NASA",
+    "CORONÓGRAFO",
+    "ROMAN CORONAGRAPH INSTRUMENT",
+    "BETA CARINAE",
+    "MIAPLACIDUS",
+    "CONSTELAÇÃO DE CARINA",
+    "EXOPLANETAS",
+    "IMAGEM DIRETA DE EXOPLANETAS",
+    "ESPELHOS DEFORMÁVEIS",
+    "ATUADORES",
+    "BURACO ESCURO",
+    "SUPRESSÃO DA LUZ ESTELAR",
+    "CONTROLE ATIVO DA FRENTE DE ONDA",
+    "INTERFERÊNCIA DESTRUTIVA",
+    "PICÔMETRO",
+    "JET PROPULSION LABORATORY",
+    "GODDARD SPACE FLIGHT CENTER",
+    "CALTECH/IPAC",
+    "WIDE FIELD INSTRUMENT",
+    "CAMPO PROFUNDO",
+    "HABITABLE WORLDS OBSERVATORY",
+    "ZONA HABITÁVEL",
+    "BERNARD LYOT",
+    "DISCOS DE POEIRA",
+    "PONTO DE LAGRANGE L2",
+    "PRIMEIRAS IMAGENS DO ROMAN",
+    "TECNOLOGIA ESPACIAL",
+    "VIDA FORA DA TERRA"
+  ],
+  "estimativa_palavras": 5861,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae (NASA, equipe da missão Roman, Goddard Space Flight Center, 7 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+      "papel": "texto integral lido para a reportagem; origem dos dados centrais, das falas de Feng Zhao, Eric Cady e Ilya Poberezhskiy e do vídeo de onde saem as figuras"
+    },
+    {
+      "titulo": "Roman Space Telescope Masks The Glare of Nearby Star Beta Carinae (Astrobiology.com, 9 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/09/roman-space-telescope-masks-the-glare-of-nearby-star-beta-carinae/",
+      "papel": "republicação que trouxe o tema à edição; conferida contra o texto original da NASA, que tem trechos a mais"
+    },
+    {
+      "titulo": "Roman Cancels Out Beta Carinae’s Light (página da animação, NASA)",
+      "url": "https://science.nasa.gov/asset/roman/roman-cancels-out-beta-carinaes-light/",
+      "papel": "ficha do objeto e da observação (distância, massa, diâmetro, coordenadas, datas de exposição, filtros) e origem da imagem fixa"
+    },
+    {
+      "titulo": "Coronagraph CLIP.mp4 (animação da supressão da luz de Beta Carinae, NASA)",
+      "url": "https://assets.science.nasa.gov/content/dam/science/missions/rst/science/first-images/beta-carinae/Coronagraph%20CLIP.mp4",
+      "papel": "origem dos três quadros do vídeo usados como figuras; duração, número de quadros e resolução"
+    },
+    {
+      "titulo": "Narrated Tour of Beta Carinae (página do vídeo narrado, NASA Goddard)",
+      "url": "https://science.nasa.gov/asset/roman/narrated-tour-of-beta-carinae/",
+      "papel": "legenda, créditos de produção, informação sobre o trabalho simultâneo dos dois instrumentos e transcrição da narração (legendas oficiais)"
+    },
+    {
+      "titulo": "Roman Coronagraph Instrument (página do instrumento, NASA)",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/coronagraph/",
+      "papel": "descrição do coronógrafo, espelhos deformáveis, controle ativo da frente de onda, ganho de cem a mil vezes e duração da demonstração"
+    },
+    {
+      "titulo": "Roman Wide Field Instrument (página do instrumento, NASA)",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/",
+      "papel": "dados da câmera principal (300 megapixels, 18 detectores, campo maior que a Lua cheia)"
+    },
+    {
+      "titulo": "Roman Commissioning (página do comissionamento, NASA)",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/roman-commissioning/",
+      "papel": "definição do comissionamento e viagem até o ponto L2"
+    },
+    {
+      "titulo": "NASA Roman’s Planet Imager Has Powered On (blog do Roman, 1º de setembro de 2026)",
+      "url": "https://science.nasa.gov/blogs/roman/2026/09/01/nasa-romans-planet-imager-has-powered-on/",
+      "papel": "data e horário em que o coronógrafo foi ligado e duração das observações de demonstração"
+    },
+    {
+      "titulo": "NASA Activates Roman’s Primary Instrument, Checks Out Coronagraph (blog do Roman, 15 de setembro de 2026)",
+      "url": "https://science.nasa.gov/blogs/roman/2026/09/15/nasa-activates-romans-primary-instrument-checks-out-coronagraph/",
+      "papel": "máscaras do tamanho de uma moeda de 25 centavos de dólar, temperatura de operação, centro de comando e descontaminação"
+    },
+    {
+      "titulo": "NASA Checks Roman Guidance System, Takes First Coronagraph Observation (blog do Roman, 30 de setembro de 2026)",
+      "url": "https://science.nasa.gov/blogs/roman/2026/09/30/nasa-checks-roman-guidance-system-takes-first-coronagraph-observation/",
+      "papel": "primeira luz do coronógrafo, confirmação do apontamento e estabilidade da guiagem fina"
+    },
+    {
+      "titulo": "NASA’s Roman Space Telescope Enters Final Commissioning Phase (blog do Roman, 22 de outubro de 2026)",
+      "url": "https://science.nasa.gov/blogs/roman/2026/10/22/nasas-roman-space-telescope-enters-final-commissioning-phase/",
+      "papel": "data de entrada na fase final do comissionamento"
+    },
+    {
+      "titulo": "Instruments on NASA’s Roman Space Telescope Get in Sync for Science (blog do Roman, 13 de novembro de 2026)",
+      "url": "https://science.nasa.gov/blogs/roman/2026/11/13/instruments-on-nasas-roman-space-telescope-get-in-sync-for-science/",
+      "papel": "alinhamento das máscaras, explicações de Brian Kern e de Dominic Benford sobre a luz espalhada, a estabilidade e os campos profundos de bônus"
+    },
+    {
+      "titulo": "NASA’s Roman Mission Could Snap First Image of a Jupiter-Like World (NASA, 24 de fevereiro de 2022)",
+      "url": "https://www.nasa.gov/missions/roman-space-telescope/nasas-roman-mission-could-snap-first-image-of-a-jupiter-like-world/",
+      "papel": "estimativas de desempenho, contagem de fótons, polarimetria, HR 8799 e Upsilon Andromedae d"
+    },
+    {
+      "titulo": "NASA Successfully Integrates Coronagraph for Roman Space Telescope (NASA, 28 de outubro de 2024)",
+      "url": "https://www.nasa.gov/missions/roman-space-telescope/nasa-successfully-integrates-coronagraph-for-roman-space-telescope/",
+      "papel": "tamanho do instrumento, construção no JPL, integração no Goddard e gestão dos dados no Caltech/IPAC"
+    },
+    {
+      "titulo": "Habitable Worlds Observatory (página do programa, NASA)",
+      "url": "https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/",
+      "papel": "descrição do conceito, origem no levantamento decenal e metas científicas"
+    },
+    {
+      "titulo": "Mennesson et al. (2020), Paving the Way to Future Missions: the Roman Space Telescope Coronagraph Technology Demonstration, arXiv:2008.05624",
+      "url": "https://arxiv.org/abs/2008.05624",
+      "papel": "documento técnico lido em PDF; espelhos deformáveis, máscaras, modos de operação, detectores EMCCD e limites de contraste"
+    },
+    {
+      "titulo": "Wolff et al. (2026), The Roman Coronagraph Community Participation Program: trials and triumphs of designing an observing program for a technology demonstration instrument, arXiv:2608.17077",
+      "url": "https://arxiv.org/abs/2608.17077",
+      "papel": "trabalho de anais lido na versão HTML; requisito de contraste, tempo de observação, política de dados e lista preliminar de alvos"
+    },
+    {
+      "titulo": "Wolff et al. (2024), The Roman coronagraph community participation program: observation planning, arXiv:2411.17868",
+      "url": "https://arxiv.org/abs/2411.17868",
+      "papel": "resumo consultado na apuração, como contexto do programa de observação"
+    },
+    {
+      "titulo": "NASA Images and Media Usage Guidelines",
+      "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "papel": "condições de uso e crédito das imagens e do vídeo da NASA"
+    }
+  ]
+}

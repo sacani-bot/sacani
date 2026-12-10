@@ -1,0 +1,112 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Fig. 1 | Graphical representation of the structure of L1544. The core is embedded within an extended molecular cloud filament. Shown are the central dust kernel²⁸,³⁴ and the methanol and hydrocarbon peaks²⁴,³⁶. The dark purple oval where the dust kernel sits represents approximately the 80–90% contour of the dust peak. The medium purple and light purple elongated contours represent approximately the 25% and 20% contour levels, respectively, of the dust peak. L1544 is in the prestellar stage. Its free-fall time t_ff is ~10,000 years for a central density of ~1 × 10⁷ cm⁻³. It will soon go on to the next stages of star and planet formation, also depicted here graphically. The presence of benzonitrile towards the central dust kernel of L1544 is kinematically linked to the hydrocarbon peak and suggests that this aromatic chemistry may be directly incorporated into this molecular core from the larger contracting envelope.",
+    "legenda_pt": "A anatomia do núcleo pré-estelar L1544 e o caminho que ele deve percorrer. Embaixo, o filamento de gás em tons de lilás; no centro, o miolo de poeira (o círculo escuro, do tamanho do feixe do telescópio, cerca de 3.000 unidades astronômicas), o pico do metanol (cruz amarela, a umas 4.000 UA) e o pico dos hidrocarbonetos (mancha azul, a umas 10.000 UA). Em cima, as etapas seguintes: protoestrela, disco protoplanetário e sistema planetário. No quadro, a molécula de benzonitrila, cujo sinal no miolo os autores ligam, pela velocidade, ao pico dos hidrocarbonetos. O desenho não está em escala.",
+    "alt": "Ilustração esquemática: uma nuvem alongada em três tons de lilás com um círculo preto no centro, uma cruz amarela e uma mancha azul com cruz preta; setas amarelas levam a desenhos de uma protoestrela, de um disco com planetas e de um sistema planetário; à direita, um quadro azul com uma molécula em anel.",
+    "credito": "Crédito: Scibelli et al. (2026), Nature Astronomy, doi:10.1038/s41550-026-03023-0 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Fig. 2 | Eight individual benzonitrile transitions have been detected with confidence (S/N(T_mb) ≥ 3σ) towards L1544 with the GBT. All spectra were Hanning smoothed by two channels, representing a spectral resolution Δv ≈ 0.02 km s⁻¹, to increase the S/N. In each panel, the detection limit threshold of 3σ(T_mb) is plotted as a grey horizontal line. The purple and red vertical dashed lines are at the systemic velocity of L1544, v_LSR = 7.2 km s⁻¹, and at the redshifted velocity, v_LSR = 7.35 km s⁻¹, respectively. Overlaid with the red curve is the modelled LTE fit from molsim.",
+    "legenda_pt": "As oito linhas da benzonitrila detectadas uma a uma no centro de L1544 pelo Telescópio de Green Bank. Cada quadro corresponde a um salto entre estados de rotação da molécula: no eixo horizontal, a velocidade do gás ao longo da linha de visada; no vertical, a intensidade do sinal, em milikelvins. A linha cinza tracejada marca três vezes o nível de ruído, e a curva vermelha é o modelo ajustado. Os picos caem sobre a vertical vermelha, em 7,35 km/s, e não sobre a lilás, em 7,2 km/s, a velocidade do próprio núcleo.",
+    "alt": "Oito gráficos de espectro em duas colunas, cada um com um traço preto em degraus, um pico estreito ajustado por uma curva vermelha, uma linha cinza tracejada horizontal e duas linhas verticais tracejadas, uma lilás e uma vermelha.",
+    "credito": "Crédito: Scibelli et al. (2026), Nature Astronomy, doi:10.1038/s41550-026-03023-0 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Fig. 3 | The 34 transitions (>1 mK bright) observed across the bandwidth (37,170–43,015 MHz) used to construct velocity-stacked spectra of benzonitrile. The data have been uniformly sampled to a resolution of 0.02 km s⁻¹. The spectra with grey-background labels are the eight individual benzonitrile transitions with S/N(T_mb) > 3σ. In each panel, the best-fitting LTE model is overlaid on the individual and stacked spectra in red. Bottom left: the intensity scale of the stacked spectra is the S/N of the response function when centred at the local-standard-of-rest velocity v_LSR = 7.35 km s⁻¹. Bottom right: the impulse response, which is the minimum significance for the detection, was calculated to be 15.6σ (ref. 58).",
+    "legenda_pt": "Como 34 linhas fracas se somam numa detecção forte. Os quadros pequenos mostram cada transição da benzonitrila entre 37.170 e 43.015 MHz com brilho previsto acima de 1 milikelvin; as oito com rótulo de fundo cinza superam sozinhas três vezes o ruído. A curva vermelha é o modelo. Embaixo, à esquerda, o empilhamento de todas as linhas, alinhadas pela velocidade, produz um pico acima de dez vezes o ruído; à direita, a resposta do filtro casado chega a 15,6 sigma, a significância mínima da detecção.",
+    "alt": "Três fileiras de pequenos gráficos de espectro ruidosos, 34 ao todo, com curvas vermelhas e alguns rótulos em fundo cinza; abaixo, ligados por um colchete, dois gráficos maiores com um pico estreito no centro, um deles com a anotação de 15,6 sigma.",
+    "credito": "Crédito: Scibelli et al. (2026), Nature Astronomy, doi:10.1038/s41550-026-03023-0 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 6,
+    "legenda_original": "Fig. 4 | The ratio of non-thermal velocity dispersion σ_nt to the sound speed c_s assuming a gas temperature T_kin = 10 K versus the local-standard-of-rest velocity v_LSR for different molecular species. We include only a select number of measurements for clarity. All were taken towards the dust peak of L1544. GLUCOSE data points for HC₅N, HC₇N and c-C₆H₅CN use the modelled linewidths and v_LSR values derived from the MCMC fitting using all available transitions. These measurements are represented by the 50th percentile and the errors by the 16th and 84th percentiles (Extended Data Tables 1 and 3). Also shown are observational measurements of distinct transitions of dense gas tracers, namely, N₂H⁺ 4 → 3 (ref. 74), N₂H⁺ 1 → 0 and N₂D⁺ 2 → 1 (ref. 38), and the ‘contraction tracer’ HC¹⁷O⁺ 1 → 0 (ref. 45). For these literature measurements, the linewidth error was taken directly from their reported values; however, we assumed an error for v_LSR based on 1/2 of the observed spectral resolution. Because we assumed for each tracer that T_kin = 10 K, there is further uncertainty on the y axis not shown (see Methods for the non-thermal linewidth analysis).",
+    "legenda_pt": "No eixo vertical, a agitação do gás além do movimento térmico, dividida pela velocidade do som; no horizontal, a velocidade do gás ao longo da linha de visada. O cálculo supõe gás a 10 kelvins. Tudo abaixo da linha tracejada horizontal é subsônico. A vertical tracejada marca a velocidade própria de L1544, 7,2 km/s. A estrela lilás, da benzonitrila, fica longe dos marcadores de gás denso e junto dos pontos vermelhos dos cianopoliínos HC₅N e HC₇N, na componente desviada para o vermelho, perto de 7,35 km/s. Ao lado está também o ponto laranja da componente vermelha do HC¹⁷O⁺, marcador da contração do núcleo.",
+    "alt": "Gráfico de dispersão com pontos coloridos e barras de erro: quadrados magenta e preto e um triângulo azul-escuro no meio, pontos azuis à esquerda e, à direita, pontos laranja e vermelhos com uma estrela lilás; uma linha tracejada horizontal no alto e uma vertical no centro.",
+    "credito": "Crédito: Scibelli et al. (2026), Nature Astronomy, doi:10.1038/s41550-026-03023-0 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Extended Data Figure 1",
+    "pagina": 16,
+    "legenda_original": "Extended Data Fig. 1 | A comparison of the spectral resolution needed to resolve the c-C₆H₅CN 16₀,₁₆ - 15₀,₁₅ line at 40090.9110 MHz. Left: the spectra from the GBT’s VEGAS backend, at 0.01 km s⁻¹. Right: the spectra when smoothed to a coarser resolution of 0.1 km s⁻¹, which is typical (or a factor of a few worse) for other telescopes at these wavelengths, including ALMA Band 1.",
+    "legenda_pt": "Por que a resolução espectral decidiu a descoberta. À esquerda, uma linha da benzonitrila, em 40.090,911 MHz, como o espectrômetro VEGAS do Telescópio de Green Bank a registra, em fatias de 0,01 km/s: o pico fino ultrapassa a linha tracejada de três vezes o ruído. À direita, o mesmo dado suavizado para 0,1 km/s, resolução típica de outros telescópios nessas frequências, incluindo a Banda 1 do ALMA: o sinal se dilui e fica abaixo do limite de detecção.",
+    "alt": "Dois gráficos de espectro lado a lado: à esquerda, um traço preto denso e serrilhado com um pico fino que cruza uma linha tracejada cinza; à direita, um traço em degraus largos e baixos, abaixo da linha tracejada; ambos com uma linha vertical tracejada magenta.",
+    "credito": "Crédito: Scibelli et al. (2026), Nature Astronomy, doi:10.1038/s41550-026-03023-0 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Extended Data Figure 2",
+    "pagina": 17,
+    "legenda_original": "Extended Data Fig. 2 | Observed spectrum in black from GLUCOSE observations completed in the 37170 - 43015 MHz range. The data have been uniformly sampled to a resolution of 0.02 km s⁻¹. Overlaid in red are the synthetic spectra from the molsim LTE model. The individually identified transitions with significance ≤3σ(T_mb) are highlighted by the vertical pink bars. These detections come from the less noisy chunks of the spectrum. We note, however, that for lines predicted to be similarly as bright, they are detected but fall below the ≤3σ(T_mb) cutoff. All transitions above 1mK (dashed blue horizontal line) are presented in the stacking analysis in Fig. 3 in the main text and are used in the MCMC fit (Extended Data Table 1).",
+    "legenda_pt": "O espectro completo do levantamento GLUCOSE usado no estudo, de 37.170 a 43.015 MHz. Em preto, o sinal observado; em vermelho, o espectro sintético da benzonitrila calculado pelo modelo. As faixas rosadas verticais marcam as linhas detectadas uma a uma, todas em trechos menos ruidosos do espectro; outras linhas previstas com brilho parecido ficaram abaixo do limite. A linha azul tracejada marca 1 milikelvin: toda transição prevista acima dela entrou no empilhamento e no ajuste estatístico.",
+    "alt": "Espectro largo em preto, como uma faixa serrilhada cuja espessura varia ao longo do eixo de frequência, com muitos picos finos que ultrapassam o topo; pequenos traços vermelhos perto do zero, uma linha azul tracejada horizontal e faixas verticais rosadas.",
+    "credito": "Crédito: Scibelli et al. (2026), Nature Astronomy, doi:10.1038/s41550-026-03023-0 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Extended Data Figure 3",
+    "pagina": 18,
+    "legenda_original": "Extended Data Fig. 3 | Corner plots from the MCMC analysis show the parameter covariances and marginalized posterior distributions for benzonitrile toward L1544. The 16th, 50th, and 84th confidence intervals are shown as vertical dashed lines.",
+    "legenda_pt": "O resultado do ajuste estatístico da benzonitrila, num gráfico de canto. Na diagonal, um histograma por parâmetro, com tracejados nos percentis 16, 50 e 84: tamanho da fonte, velocidade (7,35 km/s), densidade de coluna (11,77 na escala logarítmica, cerca de 6 × 10¹¹ moléculas por centímetro quadrado), temperatura de excitação (7,11 K) e largura da linha (0,09 km/s). Os mapas de pontos mostram como cada par de parâmetros se compensa; o tamanho da fonte, de histograma quase plano, ficou mal determinado.",
+    "alt": "Matriz triangular de gráficos: cinco histogramas na diagonal e, abaixo deles, mapas de densidade de pontos cinza com contornos, cruzados por linhas magenta que marcam os valores centrais.",
+    "credito": "Crédito: Scibelli et al. (2026), Nature Astronomy, doi:10.1038/s41550-026-03023-0 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Extended Data Figure 4",
+    "pagina": 19,
+    "legenda_original": "Extended Data Fig. 4 | Line profiles of HC₅N from the GLUCOSE dataset, taken toward the dust peak of L1544 with the GBT. All spectra are hanning smoothed by two channels, representing a spectral resolution of Δv ~ 0.02 km s⁻¹. The detection limit threshold of 3σ(T_mb) is plotted as a grey horizontal line. The purple and red vertical dashed lines are at the systemic velocity of L1544, v_LSR = 7.2 km s⁻¹, and at the redshifted velocity of v_LSR = 7.35 km s⁻¹, respectively. Overlaid as blue and red curves are the modeled LTE fit from molsim for the blueshifted and redshifted components of the line, respectively.",
+    "legenda_pt": "Três linhas do HC₅N, uma molécula em cadeia de carbono da família dos cianopoliínos, observadas no mesmo ponto de L1544. Ao contrário da benzonitrila, cada linha tem dois picos: um menor, perto de 7,05 km/s, ajustado pela curva azul, e um dominante, perto de 7,35 km/s, ajustado pela vermelha. As verticais tracejadas marcam a velocidade do núcleo (7,2 km/s, lilás) e a componente desviada para o vermelho (7,35 km/s). O pico dominante fica entre 2.920 e 3.260 milikelvins, de 70 a 80 vezes o das linhas mais fortes da benzonitrila.",
+    "alt": "Três gráficos de espectro, dois em cima e um embaixo, cada um com dois picos lado a lado, o da esquerda menor e ajustado por uma curva azul, o da direita alto e ajustado por uma curva vermelha, e duas linhas verticais tracejadas, uma lilás e uma vermelha.",
+    "credito": "Crédito: Scibelli et al. (2026), Nature Astronomy, doi:10.1038/s41550-026-03023-0 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Extended Data Figure 5",
+    "pagina": 20,
+    "legenda_original": "Extended Data Fig. 5 | Line profiles of HC₇N from the GLUCOSE dataset, taken toward the dust peak of L1544 with the GBT. All spectra are hanning smoothed by two channels, representing a spectral resolution of Δv ~ 0.02 km s⁻¹. The detection limit threshold of 3σ(T_mb) is plotted as a grey horizontal line. The purple and red vertical dashed lines are at the systemic velocity of L1544, v_LSR = 7.2 km s⁻¹, and at the redshifted velocity of v_LSR = 7.35 km s⁻¹, respectively. Overlaid as blue and red curves are the modeled LTE fit from molsim for the blueshifted and redshifted components of the line, respectively.",
+    "legenda_pt": "Seis linhas do HC₇N, o cianopoliíno de massa mais próxima da benzonitrila (99 contra 103 unidades de massa atômica). Cada quadro mostra dois picos: o menor, desviado para o azul, perto de 7,05 km/s, com o modelo em azul, e o dominante, desviado para o vermelho, perto de 7,38 km/s, com o modelo em vermelho, de quatro a seis vezes mais intenso. As verticais tracejadas marcam 7,2 km/s, a velocidade do núcleo, e 7,35 km/s; a linha cinza horizontal, três vezes o ruído.",
+    "alt": "Seis gráficos de espectro em duas colunas, cada um com um pico pequeno à esquerda ajustado por uma curva azul e um pico alto à direita ajustado por uma curva vermelha, duas linhas verticais tracejadas e uma linha cinza tracejada horizontal.",
+    "credito": "Crédito: Scibelli et al. (2026), Nature Astronomy, doi:10.1038/s41550-026-03023-0 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Extended Data Figure 6",
+    "pagina": 21,
+    "legenda_original": "Extended Data Fig. 6 | Corner plots from the MCMC analysis show the parameter covariances and marginalized posterior distributions for HC₅N toward L1544, fitting for two velocity components and assuming a fixed source size (400 arcsec). The 16th, 50th, and 84th confidence intervals are shown as vertical dashed lines.",
+    "legenda_pt": "O ajuste estatístico do HC₅N com duas componentes de velocidade e o tamanho da fonte fixado em 400 segundos de arco. A componente desviada para o vermelho fica bem determinada: velocidade de 7,34 km/s e densidade de coluna de 13,17 na escala logarítmica. A azul, em 7,05 km/s, tem densidade de coluna mal restrita, com histograma quase plano. A temperatura de excitação (7,07 K) e a largura da linha (0,10 km/s) completam a diagonal; os mapas mostram como os parâmetros se compensam.",
+    "alt": "Matriz triangular de gráficos: seis histogramas na diagonal e mapas de densidade de pontos cinza com contornos abaixo deles, cruzados por linhas azuis que marcam os valores centrais.",
+    "credito": "Crédito: Scibelli et al. (2026), Nature Astronomy, doi:10.1038/s41550-026-03023-0 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Extended Data Figure 7",
+    "pagina": 22,
+    "legenda_original": "Extended Data Fig. 7 | Corner plots from the MCMC analysis show the parameter covariances and marginalized posterior distributions for HC₇N toward L1544, fitting for two velocity components and assuming a fixed source size (400 arcsec). The 16th, 50th, and 84th confidence intervals are shown as vertical dashed lines.",
+    "legenda_pt": "O ajuste estatístico do HC₇N, também com duas componentes de velocidade e o tamanho da fonte fixado em 400 segundos de arco. A componente desviada para o vermelho, em 7,38 km/s, tem densidade de coluna de 12,46 na escala logarítmica, cerca de 3 × 10¹² moléculas por centímetro quadrado, o valor usado na comparação com a benzonitrila. A azul, em 7,05 km/s, fica mal restrita, com histograma em forma de U. Fecham a diagonal a temperatura de excitação (8,98 K) e a largura da linha (0,11 km/s).",
+    "alt": "Matriz triangular de gráficos: seis histogramas na diagonal e mapas de densidade de pontos cinza com contornos abaixo deles, cruzados por linhas vermelhas que marcam os valores centrais.",
+    "credito": "Crédito: Scibelli et al. (2026), Nature Astronomy, doi:10.1038/s41550-026-03023-0 · CC BY-NC-ND 4.0"
+  }
+]
