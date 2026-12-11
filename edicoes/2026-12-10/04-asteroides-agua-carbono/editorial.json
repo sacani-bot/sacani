@@ -1,0 +1,57 @@
+{
+ "cartola": "METEORITOS · ASTROQUÍMICA",
+ "titulo": "Meteorito achado no Marrocos indica que asteroides ricos em água produziram o próprio carbono pesado",
+ "linha_fina": "Isótopos da breunnerita, último grande carbonato a cristalizar nesses corpos, ligam o excesso de carbono-13 à oxidação de gases da matéria orgânica",
+ "chamada_redes": "☄️ Meteorito achado no Marrocos em 2024 indica que o carbono pesado de asteroides do tipo CI foi fabricado dentro deles.\n🔬 Medidas na breunnerita ligam o carbono-13 à oxidação de gases da matéria orgânica.\n🌍 Esses corpos são candidatos a fonte da água e do carbono da Terra.\n#Meteoritos #Astroquímica #Asteroids #Bennu #PlanetaryScience",
+ "tags_blog": [
+  "METEORITOS",
+  "ASTEROIDES",
+  "CONDRITOS CARBONÁCEOS",
+  "CONDRITO CI",
+  "OUED CHEBEIKA 002",
+  "METEORITO DO MARROCOS",
+  "CARBONATOS",
+  "BREUNNERITA",
+  "DOLOMITA",
+  "ISÓTOPOS DE CARBONO",
+  "CARBONO-13",
+  "ISÓTOPOS DE OXIGÊNIO",
+  "ALTERAÇÃO AQUOSA",
+  "REAÇÕES REDOX",
+  "MATÉRIA ORGÂNICA",
+  "ORIGEM DA ÁGUA DA TERRA",
+  "GELO DE DIÓXIDO DE CARBONO",
+  "LINHA DE NEVE",
+  "SISTEMA SOLAR PRIMITIVO",
+  "MICROSSONDA IÔNICA",
+  "SIMS",
+  "BENNU",
+  "RYUGU",
+  "OSIRIS-REX",
+  "HAYABUSA2",
+  "UNIVERSIDADE YALE",
+  "CALTECH",
+  "SCIENCE ADVANCES",
+  "ASTROQUÍMICA",
+  "CIÊNCIA PLANETÁRIA"
+ ],
+ "estimativa_palavras": 5874,
+ "nivel_tecnico": "Avançado",
+ "fontes": [
+  {
+   "titulo": "CI chondrite carbonates record redox-controlled fluid evolution (Bhattacharjee et al., Science Advances 12(50), eaeg2831, publicado em 9 de dezembro de 2026)",
+   "url": "https://doi.org/10.1126/sciadv.aeg2831",
+   "papel": "artigo científico lido na íntegra para a reportagem: dados, métodos, ressalvas e trechos citados; origem das figuras fig01 a fig05"
+  },
+  {
+   "titulo": "Cópia de acesso aberto do artigo no PubMed Central (PMC13850555), licença CC BY-NC 4.0",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13850555/",
+   "papel": "texto integral em PDF e XML efetivamente lido, figuras originais da editora e confirmação da licença e das datas de recebimento, aceite e publicação"
+  },
+  {
+   "titulo": "Asteroids Thought To Have Brought Water To Earth Cooked Up Their Own Carbon (Astrobiology.com, 10 de dezembro de 2026, republicando comunicado da Universidade Yale)",
+   "url": "https://astrobiology.com/2026/12/10/asteroids-thought-to-have-brought-water-to-earth-cooked-up-their-own-carbon/",
+   "papel": "texto de origem da notícia: falas de Damanveer Grewal e Surjyendu Bhattacharjee, cargos da equipe de Yale, massa da rocha, contexto sobre a OSIRIS-REx e Bennu; origem da imagem fig06"
+  }
+ ]
+}

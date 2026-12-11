@@ -1,0 +1,62 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "Figure 1",
+  "pagina": 5,
+  "legenda_original": "Fig. 1. Texture and chemistry of dolomites and breunnerites in the CI chondrite OC002. (A) Backscattered electron (BSE) image showing dolomite grains embedded in epoxy resin in grain mount; bright grains are magnetites and Fe sulfides. DOL: dolomite. (B) Molar Fe (squares, dotted line) and Mn (diamonds, dashed line) content across individual dolomite grains showing limited and large variations in Fe and Mn contents, respectively. (C) Molar Mn versus Fe in dolomite defining a negative correlation [green line; coefficient of determination (R2) = 0.59]. (D) X-ray Mn map of a lenticular breunnerite grain in matrix overlain on BSE image; red dotted line indicates the A-B traverse. Color bar indicates Mn abundance. (E) Molar Fe and Mn content along the A-B traverse, showing that Mn decreases systematically from core to rim while Fe increases. (F) Mn-Fe covariation for this breunnerite grain defining a strong negative trend (gray line; R2 = 0.74). (G) Mn/Fe and Fe/Mg ratios of carbonates define a curved inverse correlation (gray line; R2 = 0.85). Inset: Modeled Mn/Fe and Fe/Mg ratio of carbonates suggesting a curved positive trend for closed-system Mn-Fe incorporation in carbonates, where starting from an initial value A, both ratios gradually decrease to lower values with increased carbonate precipitation. Scale bars in (A) and (D): 100 μm.",
+  "legenda_pt": "Os carbonatos de Oued Chebeika 002 de perto. À esquerda, no alto, grãos de dolomita em imagem de elétrons retroespalhados; embaixo, um cristal alongado de breunnerita colorido pelo teor de manganês (verde para mais, azul para menos), com barras de escala de 100 micrômetros. Os gráficos mostram que, nas dolomitas, os grãos com mais ferro têm menos manganês e que, do núcleo para a borda da breunnerita, o manganês cai enquanto o ferro sobe. No painel de baixo, a razão ferro/magnésio cresce quando a razão manganês/ferro diminui, ao contrário do que prevê o modelo de sistema fechado, sem entrada de ferro no fluido, mostrado no detalhe.",
+  "alt": "Painel com sete partes: duas imagens de microscópio em tons de cinza, uma delas com um grão alongado colorido em azul e verde, e cinco gráficos de linhas e de pontos com losangos verdes e círculos alaranjados.",
+  "credito": "Crédito: Bhattacharjee et al. (2026), Science Advances · CC BY-NC 4.0"
+ },
+ {
+  "id": "fig02",
+  "arquivo": "imagens/fig02.png",
+  "rotulo_original": "Figure 2",
+  "pagina": 6,
+  "legenda_original": "Fig. 2. Oxygen isotopic composition and Mn/Fe systematics of CI carbonates. (A) Triple oxygen isotope compositions of OC002 carbonates (breunnerite, orange circles; dolomite, green diamonds) compared with calcite and dolomite data from Ivuna (3, 24) (squares) and Orgueil (24) (triangles), plotted as Δ17O versus δ18O. OC002 carbonates cluster at Δ17O values indistinguishable from bulk OC002 (31) and CI chondrites (4) (red line and band). Magnetite field (gray line) shown on the right for reference (23, 40). (B) Comparison of Δ17O versus δ18O of OC002 carbonates with that of Ryugu (3, 23, 35). OC002 breunnerite and dolomite overlap Ryugu data, particularly where (Fe + Mn)# matrix corrections were applied (23) (symbols with thick outlines). (C) Δ17O versus Mn/Fe showing no systematic variation, indicating that fluids had equilibrated with phyllosilicates before carbonate precipitation. (D) δ18O versus Mn/Fe, defining a positive, curved array (gray line; R2 = 0.79). Inset: Within a single breunnerite grain, δ18O shows no systematic variation with Mn/Fe, indicating stable temperature and/or fluid composition during individual grain growth. BSE image of the breunnerite grain overlain by Mn x-ray map shows the Mn-rich core of the grain; the color bar below the figure indicates relative Mn content. All error bars are 2SD propagated.",
+  "legenda_pt": "Os isótopos de oxigênio dos carbonatos. Nos dois gráficos de cima, o eixo horizontal traz o δ¹⁸O e o vertical, o Δ¹⁷O, espécie de sobrenome da água: breunneritas (círculos alaranjados) e dolomitas (losangos verdes) de Oued Chebeika 002 ficam no nível da rocha como um todo (linha vermelha) e da faixa dos condritos CI (rosa), ao lado de dados dos meteoritos Ivuna e Orgueil e das amostras do asteroide Ryugu. Embaixo, o Δ¹⁷O não muda com a razão manganês/ferro, mas o δ¹⁸O cai junto com ela, da dolomita para a breunnerita; dentro de um único grão (detalhe), o δ¹⁸O não varia de forma sistemática.",
+  "alt": "Quatro gráficos de dispersão com círculos alaranjados, losangos verdes e símbolos de outras cores e faixas horizontais vermelhas; no gráfico de baixo à direita, uma curva cinza ascendente e um pequeno detalhe com a imagem colorida de um grão.",
+  "credito": "Crédito: Bhattacharjee et al. (2026), Science Advances · CC BY-NC 4.0"
+ },
+ {
+  "id": "fig03",
+  "arquivo": "imagens/fig03.png",
+  "rotulo_original": "Figure 3",
+  "pagina": 7,
+  "legenda_original": "Fig. 3. Coupled carbon isotopic composition and Mn/Fe signatures of OC002 carbonates. (A) δ13C versus Mn/Fe ratio, defining a positive, curved array (gray line; R2 = 0.75) consistent with a closed-system conversion of a finite pool of reduced carbon species to CO2. Dolomites (green diamonds) occupy the high-Mn/Fe, high-δ13C portion; breunnerites (orange circles) cluster at lower values. Inset: A single zoned breunnerite grain shows systematic δ13C-Mn/Fe covariations from core to rim (R2 = 0.69), recording progressive fluid evolution during grain growth. BSE image of the breunnerite grain overlain by Mn x-ray map shows the Mn-rich core of the grain; the color bar below the figure indicates relative Mn content. (B) δ13C versus molar FeCO3 content in a wide range of dolomites from the OC002 grain mount, showing a decrease in δ13C accompanied by increasing FeCO3 content (R2 = 0.50). Inset: The change in δ13C is positively correlated with MnCO3 of these dolomites (R2 = 0.62). (C) δ13C versus molar FeCO3 content in zoned breunnerite, showing a decrease in δ13C accompanied by increasing FeCO3 content (R2 = 0.71). Inset: The change in δ13C is positively correlated with MnCO3 of breunnerite (R2 = 0.68). Error bars for δ13C (propagated 2SD ∼1.5 to 3.0‰) are comparable to or smaller than the symbol sizes in (A).",
+  "legenda_pt": "O carbono pesado acompanha a química do fluido. No gráfico grande, o δ¹³C, que mede o excesso de carbono-13 em partes por mil, cresce com a razão manganês/ferro: as dolomitas (losangos verdes) chegam perto de +70 por mil, e as breunneritas (círculos alaranjados) ficam mais abaixo; o detalhe mostra o mesmo padrão dentro de um único grão, do núcleo para a borda. À direita, nas dolomitas e na breunnerita zonada, o δ¹³C diminui à medida que aumenta o teor de carbonato de ferro.",
+  "alt": "Três gráficos de dispersão: o maior, à esquerda, com losangos verdes no alto e círculos alaranjados embaixo ao longo de uma curva cinza ascendente, e um detalhe com a imagem de um grão colorido; dois menores, à direita, com retas cinza descendentes.",
+  "credito": "Crédito: Bhattacharjee et al. (2026), Science Advances · CC BY-NC 4.0"
+ },
+ {
+  "id": "fig04",
+  "arquivo": "imagens/fig04.png",
+  "rotulo_original": "Figure 4",
+  "pagina": 8,
+  "legenda_original": "Fig. 4. δ13C-δ18O correlations in OC002 carbonates and reconstructed fluid compositions. (A) δ13C versus δ18O in OC002 carbonates, defining a positive trend (gray line and 95% CI band; R2 = 0.81), with δ13C and δ18O decreasing systematically from dolomite to breunnerite. Average δ13C and δ18O for OC002 dolomite and breunnerite (pink diamond and circle, respectively) and bulk acid–digestion data for Orgueil dolomite and breunnerite (44) (blue hexagon and pentagon, respectively). (B) Reconstructed fluid δ13C-δ18O for OC002 showing bimodal distribution: Dolomite precipitated from 13C-18O–rich fluids and breunnerite from 13C-18O–poor fluids. Colored arrows in both plots show direction of Mn/Fe decrease from dolomite to breunnerite. All error bars are 2SD propagated except for average OC002 carbonate δ13C and δ18O values, where 2SE propagated is shown.",
+  "legenda_pt": "Carbono e oxigênio descem juntos. À esquerda, cada ponto é uma medida num carbonato, com o δ¹³C no eixo vertical e o δ¹⁸O no horizontal: as dolomitas ocupam o alto da faixa diagonal, e as breunneritas, a parte de baixo; as médias aparecem em rosa, e as medidas anteriores do meteorito Orgueil, feitas por dissolução em ácido, em azul. À direita, a composição recalculada da água que formou cada mineral se separa em dois grupos. As setas indicam a queda da razão manganês/ferro.",
+  "alt": "Dois gráficos de dispersão lado a lado: à esquerda, pontos verdes e alaranjados ao longo de uma faixa cinza diagonal, com símbolos maiores rosa e azuis; à direita, um grupo de losangos verdes no alto e outro de círculos alaranjados embaixo, com barras horizontais longas; nos dois, uma seta em degradê de rosa para azul.",
+  "credito": "Crédito: Bhattacharjee et al. (2026), Science Advances · CC BY-NC 4.0"
+ },
+ {
+  "id": "fig05",
+  "arquivo": "imagens/fig05.png",
+  "rotulo_original": "Figure 5",
+  "pagina": 10,
+  "legenda_original": "Fig. 5. Conceptual model for CI parent-body alteration and fluid isotopic evolution. Top cartoons illustrate the alteration sequence: accretion of ice- and rock-rich material; water-phyllosilicate oxygen exchange with concurrent organic oxidation (48, 50) to generate 13C-rich DIC (3, 20, 47, 51); dolomite formation from O-equilibrated fluids; and lastly, breunnerite formation as water and DIC become scarce and the body freezes (8, 18, 19, 44, 62). (A) Schematic thermal history showing prograde heating and retrograde cooling, with approximate precipitation intervals for magnetite, calcite (?), dolomite, and breunnerite. (B) Fluid Δ17O evolution as 17O-rich water exchanges oxygen with phyllosilicates (23, 93), approaching rock-buffered equilibrium before carbonate formation. (C) Coevolution of CO2 δ13C (black) and fluid δ18O (green): δ13C evolves via progressive closed-system oxidation of reduced carbon species to CO2, while δ18O tracks phyllosilicate-buffered equilibrium. Initial δ13C of the gas reservoir during prograde heating might have been set by organic oxidation (48, 50). Water/rock ratio (W/R) bar indicates transition from fluid-rich to fluid-limited conditions.",
+  "legenda_pt": "A história proposta para o asteroide de origem, com o tempo correndo da esquerda para a direita. No alto, desenhos do corpo se formando de gelo e rocha, da água trocando oxigênio com os minerais argilosos e da formação da dolomita e, por último, da breunnerita, quando a água escasseia e o corpo congela. Embaixo, curvas esquemáticas: a temperatura sobe e depois cai; a assinatura do oxigênio da água converge para a dos minerais; o δ¹³C do CO₂ cai devagar e depois despenca, à medida que o carbono reduzido se esgota, enquanto a água, antes abundante em relação à rocha, se torna escassa.",
+  "alt": "Esquema com quatro desenhos circulares no alto, de um corpo rochoso em formação a grãos verdes e rosados numa matriz bege, e três painéis de curvas sobre um eixo de tempo: uma curva vermelha em forma de sino, uma azul que desce e se achata, uma preta e uma verde que descem, e uma barra em degradê de azul para laranja.",
+  "credito": "Crédito: Bhattacharjee et al. (2026), Science Advances · CC BY-NC 4.0"
+ },
+ {
+  "id": "fig06",
+  "arquivo": "imagens/fig06.png",
+  "rotulo_original": "Imagem do post do Astrobiology.com (Asteroids1.jpg)",
+  "pagina": 1,
+  "legenda_original": "Oued Chebeika 002 Size: 99.6 kb, 1024 x 768 pixels Public domain image. Credit: Jerome Gattacceca — LPI",
+  "legenda_pt": "Uma seção polida de Oued Chebeika 002 vista ao microscópio, em tons de cinza: grãos claros, muitos deles arredondados e reunidos em cachos, sobre uma matriz escura de grão fino. A barra de escala marca 10 micrômetros, medida várias vezes menor que a espessura de um fio de cabelo. A imagem acompanha o comunicado republicado pelo Astrobiology.com, que não informa quais minerais aparecem nem como a imagem foi obtida.",
+  "alt": "Imagem de microscópio em tons de cinza com muitos grãos claros, vários arredondados e agrupados, sobre fundo cinza-escuro, e barra de escala branca de 10 µm no canto inferior direito.",
+  "credito": "Crédito: Jérôme Gattacceca, via LPI (Lunar and Planetary Institute); domínio público, segundo o Astrobiology.com"
+ }
+]
