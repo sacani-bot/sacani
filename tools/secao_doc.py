@@ -26,6 +26,9 @@ O título do doc e o "Como usar" seguem o tipo da edição:
   especial   "Postagens curtas para o blog — edição especial de D de mês de AAAA: RÓTULO" (rotulo ou
              titulo_capa de edicao.json)
 
+O "Como usar" aponta para o site da edição (artefato_url de edicao.json); na edição dividida em partes,
+com artefatos_partes, cita cada parte, com o link de cada uma.
+
 O doc é sempre uma cópia fiel do que está no repositório: nada é escrito à mão. Rode este programa
 só depois de encerradas as conferências de post-blog.md e kit.json.
 
@@ -112,8 +115,16 @@ def lista_pt(itens):
     return ", ".join(itens[:-1]) + " e " + itens[-1]
 
 
-def como_usar(secoes, artefato_url, tipo="diaria"):
+PARTES = {2: "duas", 3: "três", 4: "quatro", 5: "cinco", 6: "seis"}
+
+
+def como_usar(secoes, artefato_url, tipo="diaria", artefatos_partes=None):
     site = f"[site da edição]({artefato_url})" if artefato_url else "site da edição"
+    # edição dividida em partes (artefatos_partes de edicao.json, um artefato por parte): o site cita cada parte
+    urls = [str(x.get("url") or "").strip() if isinstance(x, dict) else "" for x in artefatos_partes or []]
+    if len(urls) >= 2 and all(urls):
+        site = (f"site da edição, publicado em {PARTES.get(len(urls), str(len(urls)))} partes ("
+                + lista_pt([f"[parte {i}]({u})" for i, u in enumerate(urls, 1)]) + ")")
     if tipo == "avulsa":
         # matéria avulsa: uma postagem só, tudo no singular
         fim = f"O texto integral da matéria, com as figuras originais, está na newsletter do {site}."
@@ -220,7 +231,7 @@ def main():
     else:
         titulo = f"Postagens curtas para o blog — edição de {data_ext}"
         descricao = f"das postagens curtas da edição de {data_ext}"
-    uso = como_usar(secoes, cfg.get("artefato_url", ""), tipo)
+    uso = como_usar(secoes, cfg.get("artefato_url", ""), tipo, cfg.get("artefatos_partes"))
     grava("como-usar.md", uso)
     for s in secoes:
         grava(f"secao{s['num']}.md", s["markdown"])

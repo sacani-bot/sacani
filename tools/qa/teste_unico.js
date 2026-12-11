@@ -1,11 +1,14 @@
 #!/usr/bin/env node
-// teste_unico — teste de comportamento da edição em arquivo único (edicao-completa.html).
+// teste_unico — teste de comportamento da edição em arquivo único (edicao-completa.html, ou cada parte da edição dividida).
 //
 // Uso:
 //   node tools/qa/teste_unico.js CAMINHO/edicao-completa.html [PASTA_DE_CAPTURAS]
+//   node tools/qa/teste_unico.js CAMINHO/edicao-completa-parte1.html [PASTA_DE_CAPTURAS]   (uma vez por parte)
 //
 //   CAMINHO/edicao-completa.html   o arquivo único de uma edição (por exemplo edicoes/AAAA-MM-DD/edicao-completa.html
-//                                  ou, numa matéria avulsa ou edição especial, edicoes/AAAA-MM-DD-nome/edicao-completa.html)
+//                                  ou, numa matéria avulsa ou edição especial, edicoes/AAAA-MM-DD-nome/edicao-completa.html);
+//                                  na edição dividida pelo campo "partes" de edicao.json, cada arquivo de parte
+//                                  (edicoes/AAAA-MM-DD/edicao-completa-parte1.html, …-parte2.html…), um de cada vez
 //   PASTA_DE_CAPTURAS              opcional; onde gravar seis capturas de tela (capa, matéria e kit em 1280 e 390 px).
 //                                  Sem ela, as capturas vão para uma pasta temporária do sistema, informada no fim.
 //
@@ -16,10 +19,16 @@
 // em dois kits, a ampliação pela galeria, o tamanho real e o botão de copiar. Por fim, a navegação por âncora
 // (#materia-N, #kit-N, âncora desconhecida), "Próxima matéria", o botão voltar do navegador e a barra fixa.
 //
-// O número de matérias é lido da própria capa: o teste serve para qualquer edição, inclusive a de uma matéria só
-// (matéria avulsa). Nela, a ampliação, a galeria e o copiar são conferidos na matéria 1 e no kit 1; não há
-// "Próxima matéria", e o botão voltar do navegador é conferido na volta do kit à matéria. Se o arquivo estiver
+// As matérias (e a numeração delas) são lidas da própria capa: o teste serve para qualquer edição, inclusive a de
+// uma matéria só (matéria avulsa). Nela, a ampliação, a galeria e o copiar são conferidos na matéria 1 e no kit 1;
+// não há "Próxima matéria", e o botão voltar do navegador é conferido na volta do kit à matéria. Se o arquivo estiver
 // na pasta da edição, o teste confere também que a capa lista todas as matérias prontas dessa pasta.
+//
+// Parte de uma edição dividida: a capa traz só as matérias da parte, com a numeração da edição (a parte 2 começa
+// no número seguinte ao da última matéria da parte 1), e uma faixa ("Parte 1 de 2") que cita as matérias das outras
+// partes. O teste confere que a faixa é a do arquivo (parte1 diz "Parte 1"), que as matérias da capa e as citadas
+// na faixa são, juntas, todas as matérias prontas da pasta, cada uma uma vez, numeradas de 1 em diante, que a
+// última matéria da parte não tem "Próxima matéria" e que a âncora de uma matéria de outra parte cai na capa.
 //
 // Caso esperado, que não conta como falha: ao voltar de uma das últimas matérias (ou da única), a capa não tem
 // como rolar até pôr o item no topo da tela porque a página acaba antes. O teste aceita o item visível com a
@@ -37,7 +46,7 @@ const ENTREGAS = ['materia.md', 'editorial.json', 'fonte.json', 'figuras.json', 
 
 function uso(msg) {
   if (msg) console.error(msg);
-  console.error('Uso: node tools/qa/teste_unico.js CAMINHO/edicao-completa.html [PASTA_DE_CAPTURAS]');
+  console.error('Uso: node tools/qa/teste_unico.js CAMINHO/edicao-completa.html (ou CAMINHO/edicao-completa-parteN.html) [PASTA_DE_CAPTURAS]');
   process.exit(2);
 }
 if (process.argv.length < 3 || process.argv.length > 4 || process.argv[2].startsWith('--')) uso();
@@ -46,6 +55,8 @@ if (!fs.existsSync(arquivo) || !fs.statSync(arquivo).isFile()) uso(`arquivo não
 const capturas = process.argv[3] ? path.resolve(process.argv[3]) : fs.mkdtempSync(path.join(os.tmpdir(), 'space-today-unico-'));
 fs.mkdirSync(capturas, { recursive: true });
 const alvo = 'file://' + arquivo;
+// número da parte, pelo nome do arquivo (edicao-completa-parteN.html); null na página única de sempre
+const parteDoArquivo = (path.basename(arquivo).match(/^edicao-completa-parte(\d+)\.html$/) || [])[1] || null;
 
 // matérias prontas na pasta do arquivo (mesma regra do montador); null se o arquivo está fora de uma edição
 function prontasNaPasta() {
@@ -81,20 +92,40 @@ const ok = (nome, cond, extra) => { res.push({ nome, ok: !!cond, extra }); };
     const transborda = () => p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
     ok(T + 'abre na capa', (await visiveis()).join() === 'v-capa');
     ok(T + 'capa sem transbordar', (await transborda()) <= 0, await transborda());
-    const N = await p.locator('#v-capa .sumario li').count();
+    // números das matérias da capa, na ordem (1 a N na página única; numa parte, os da parte, com a numeração da edição)
+    const nums = await p.evaluate(() => Array.from(document.querySelectorAll('#v-capa .sumario li'), (li) => Number((li.id.match(/^materia-(\d+)-item$/) || [])[1])));
+    const N = nums.length;
+    const num = (i) => nums[i - 1]; // a i-ésima matéria da capa (i de 1 a N)
     total = N;
-    const contagem = await p.evaluate(() => ({ materias: document.querySelectorAll('[id^="v-materia-"]').length, kits: document.querySelectorAll('[id^="v-kit-"]').length }));
-    ok(T + `capa com ${N} itens, uma vista de matéria e uma de kit para cada`, N >= 1 && contagem.materias === N && contagem.kits === N, { itens: N, ...contagem });
+    const contagem = await p.evaluate((nums) => ({ materias: document.querySelectorAll('[id^="v-materia-"]').length, kits: document.querySelectorAll('[id^="v-kit-"]').length,
+      faltam: nums.filter((x) => !document.getElementById('v-materia-' + x) || !document.getElementById('v-kit-' + x)) }), nums);
+    const seguidos = nums.every((x, i) => x > 0 && (i === 0 || x === nums[i - 1] + 1));
+    ok(T + `capa com ${N} itens numerados em sequência, uma vista de matéria e uma de kit para cada`,
+      N >= 1 && seguidos && contagem.materias === N && contagem.kits === N && !contagem.faltam.length, { itens: nums.join(), ...contagem });
+    // faixa das partes (só na edição dividida): número da parte e matérias citadas das outras partes
+    const faixa = await p.evaluate(() => {
+      const f = document.querySelector('#v-capa .partes');
+      return f && { parte: f.getAttribute('data-parte'), partes: f.getAttribute('data-partes'), rotulo: f.querySelector('.partes-rot').textContent,
+        outras: Array.from(f.querySelectorAll('li[data-materia]'), (li) => Number(li.getAttribute('data-materia'))) };
+    });
+    if (parteDoArquivo) ok(T + `faixa "Parte ${parteDoArquivo} de …" na capa`, faixa && faixa.parte === parteDoArquivo && faixa.rotulo === `Parte ${faixa.parte} de ${faixa.partes}`, faixa);
+    else ok(T + 'sem faixa de partes (página única da edição inteira)', !faixa, faixa);
     const naPasta = prontasNaPasta();
-    if (naPasta !== null) ok(T + 'capa lista todas as matérias prontas da pasta da edição', naPasta === N, { na_pasta: naPasta, na_capa: N });
+    if (naPasta !== null) {
+      // na parte, as matérias da capa e as que a faixa cita somam todas as da pasta, cada uma uma vez, de 1 em diante
+      const todas = nums.concat(faixa ? faixa.outras : []).sort((x, y) => x - y);
+      ok(T + (faixa ? 'capa e faixa das partes listam, juntas, todas as matérias prontas da pasta da edição' : 'capa lista todas as matérias prontas da pasta da edição'),
+        naPasta === todas.length && todas.every((x, i) => x === i + 1), { na_pasta: naPasta, na_capa: nums.join(), em_outras_partes: faixa ? faixa.outras.join() : '' });
+    }
     if (N < 1) { await ctx.close(); continue; }
 
     // matérias em que se testam a ampliação e a galeria: as mesmas de uma edição de oito (1 e 5; 2 e 7), em proporção;
-    // numa edição de uma matéria só (matéria avulsa), os dois conjuntos se reduzem à matéria 1
-    const comZoom = new Set([1, Math.min(N, Math.ceil(N / 2) + 1)]);
-    const comGaleria = new Set([Math.min(2, N), Math.max(1, N - 1)]);
+    // numa edição de uma matéria só (matéria avulsa), os dois conjuntos se reduzem à matéria 1; numa parte, as posições
+    // valem dentro da parte
+    const comZoom = new Set([num(1), num(Math.min(N, Math.ceil(N / 2) + 1))]);
+    const comGaleria = new Set([num(Math.min(2, N)), num(Math.max(1, N - 1))]);
 
-    for (let n = 1; n <= N; n++) {
+    for (const n of nums) {
       // abre a matéria pelo botão da capa
       await p.locator(`#materia-${n}-item a.botao:not(.vazado)`).click();
       await p.waitForTimeout(120);
@@ -177,7 +208,7 @@ const ok = (nome, cond, extra) => { res.push({ nome, ok: !!cond, extra }); };
     }
 
     // próxima matéria, Esc e botão voltar do navegador
-    const a = N >= 2 ? Math.min(3, N - 1) : 1;
+    const a = num(N >= 2 ? Math.min(3, N - 1) : 1);
     await p.goto(alvo + `#materia-${a}`); await p.waitForTimeout(150);
     ok(T + `abre direto em #materia-${a}`, (await visiveis()).join() === `v-materia-${a}`);
     if (N >= 2) {
@@ -192,16 +223,22 @@ const ok = (nome, cond, extra) => { res.push({ nome, ok: !!cond, extra }); };
       await p.goBack(); await p.waitForTimeout(150);
       ok(T + 'voltar do navegador', noKit && (await visiveis()).join() === `v-materia-${a}`);
     }
-    ok(T + 'última não tem próxima', (await p.locator(`#v-materia-${N} .fonte .acoes a`, { hasText: 'Próxima matéria' }).count()) === 0);
+    ok(T + 'última não tem próxima', (await p.locator(`#v-materia-${num(N)} .fonte .acoes a`, { hasText: 'Próxima matéria' }).count()) === 0);
     await p.keyboard.press('Escape'); await p.waitForTimeout(150);
     ok(T + 'Esc volta à capa', (await visiveis()).join() === 'v-capa');
-    const k = Math.min(6, N);
+    if (faixa && faixa.outras.length) {
+      // matéria de outra parte: não está nesta página, e a âncora dela cai na capa
+      const fora = faixa.outras[0];
+      await p.goto(alvo + `#materia-${fora}`); await p.waitForTimeout(150);
+      ok(T + `âncora da matéria ${fora}, de outra parte, cai na capa`, (await visiveis()).join() === 'v-capa' && (await p.evaluate(() => document.getElementById('carregando').hidden)));
+    }
+    const k = num(Math.min(6, N));
     await p.goto(alvo + `#kit-${k}`); await p.waitForTimeout(150);
     ok(T + `abre direto em #kit-${k}`, (await visiveis()).join() === `v-kit-${k}` && /^Kit — /.test(await p.title()));
     await p.goto(alvo + '#qualquer'); await p.waitForTimeout(100);
     ok(T + 'âncora desconhecida cai na capa', (await visiveis()).join() === 'v-capa');
     // barra fixa da matéria em uma linha
-    const m = Math.max(1, N - 1);
+    const m = num(Math.max(1, N - 1));
     await p.goto(alvo + `#materia-${m}`); await p.waitForTimeout(150);
     const barra = await p.evaluate((m) => { const b = document.querySelector(`#v-materia-${m} > .barra`); scrollTo(0, 3000); const r = b.getBoundingClientRect(); return { h: Math.round(r.height), top: Math.round(r.top), sw: b.scrollWidth, cw: b.clientWidth }; }, m);
     ok(T + 'barra da matéria fixa e em uma linha', barra.top === 0 && barra.h <= 52 && barra.sw <= barra.cw, barra);
@@ -209,7 +246,7 @@ const ok = (nome, cond, extra) => { res.push({ nome, ok: !!cond, extra }); };
     if (w !== 320) {
       await p.screenshot({ path: path.join(capturas, `unico-${w}-materia.png`) });
       await p.goto(alvo); await p.waitForTimeout(100); await p.screenshot({ path: path.join(capturas, `unico-${w}-capa.png`) });
-      const kc = Math.min(5, N);
+      const kc = num(Math.min(5, N));
       await p.goto(alvo + `#kit-${kc}`); await p.waitForTimeout(200);
       const imagens = p.locator(`#k${kc}-imagens`);
       if (await imagens.count()) { await imagens.scrollIntoViewIfNeeded(); await p.waitForTimeout(300); }

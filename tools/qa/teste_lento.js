@@ -3,9 +3,12 @@
 //
 // Uso:
 //   node tools/qa/teste_lento.js CAMINHO/edicao-completa.html
+//   node tools/qa/teste_lento.js CAMINHO/edicao-completa-parte1.html      (edição dividida: uma vez por parte)
 //
 //   CAMINHO/edicao-completa.html   o arquivo único de uma edição: edicoes/AAAA-MM-DD/edicao-completa.html ou, numa
-//                                  matéria avulsa ou edição especial, edicoes/AAAA-MM-DD-nome/edicao-completa.html
+//                                  matéria avulsa ou edição especial, edicoes/AAAA-MM-DD-nome/edicao-completa.html;
+//                                  na edição dividida pelo campo "partes" de edicao.json, cada arquivo de parte
+//                                  (edicoes/AAAA-MM-DD/edicao-completa-parte1.html, …-parte2.html…)
 //
 // O arquivo único tem vários megabytes e, no celular, chega aos poucos. Este teste sobe um servidor local
 // (127.0.0.1, porta livre escolhida pelo sistema) que entrega o arquivo em pedaços, de modo que a carga dure
@@ -19,8 +22,10 @@
 //      e só então diz "Copiado"; o rótulo volta a "Copiar";
 //   5. o relatório de checagem do kit, quando tem listas numeradas, preserva a numeração.
 //
-// O número de matérias é lido do próprio arquivo: o teste serve para qualquer edição, inclusive a de uma matéria
-// só (matéria avulsa), em que a matéria clicada, o último kit e o kit dos testes 4 e 5 são todos o 1.
+// As matérias são lidas do próprio arquivo: o teste serve para qualquer edição, inclusive a de uma matéria só
+// (matéria avulsa), em que a matéria clicada, o último kit e o kit dos testes 4 e 5 são todos o 1. Numa parte da
+// edição dividida, as matérias são as da parte, com a numeração da edição (a parte 2 começa no número seguinte ao
+// da última matéria da parte 1), e as posições (terceira matéria, último kit) valem dentro da parte.
 // Não acessa a internet. Saída: "X/Y verificações passaram" e uma linha por verificação.
 // Código de saída: 0 se tudo passou; 1 se houve falha; 2 se os argumentos são inválidos.
 // Requer o Playwright com o Chromium já instalado (require('playwright')); não instala nada.
@@ -31,7 +36,7 @@ const path = require('path');
 
 function uso(msg) {
   if (msg) console.error(msg);
-  console.error('Uso: node tools/qa/teste_lento.js CAMINHO/edicao-completa.html');
+  console.error('Uso: node tools/qa/teste_lento.js CAMINHO/edicao-completa.html (ou CAMINHO/edicao-completa-parteN.html)');
   process.exit(2);
 }
 if (process.argv.length !== 3 || process.argv[2].startsWith('--')) uso();
@@ -39,12 +44,13 @@ const arq = path.resolve(process.argv[2]);
 if (!fs.existsSync(arq) || !fs.statSync(arq).isFile()) uso(`arquivo não encontrado: ${arq}`);
 const dados = fs.readFileSync(arq);
 
-// número de matérias, lido das vistas do arquivo
-const numeros = Array.from(dados.toString('utf8').matchAll(/id="v-materia-(\d+)"/g), (x) => Number(x[1]));
-const N = numeros.length ? Math.max(...numeros) : 0;
-if (N < 1) uso('o arquivo não parece ser uma edição em arquivo único (nenhuma vista "v-materia-N")');
-const M = Math.min(3, Math.max(1, N - 1)); // matéria clicada durante a carga (a 1, se só houver uma)
-const K = Math.min(3, N);                  // kit usado no teste de copiar e no do relatório (o 1, se só houver um)
+// números das matérias, lidos das vistas do arquivo (1 a N; numa parte, os da parte, com a numeração da edição)
+const numeros = [...new Set(Array.from(dados.toString('utf8').matchAll(/id="v-materia-(\d+)"/g), (x) => Number(x[1])))].sort((a, b) => a - b);
+const Q = numeros.length;
+if (Q < 1) uso('o arquivo não parece ser uma edição em arquivo único (nenhuma vista "v-materia-N")');
+const N = numeros[Q - 1];                               // a última matéria (o último kit) do arquivo
+const M = numeros[Math.min(3, Math.max(1, Q - 1)) - 1]; // matéria clicada durante a carga (a 1, se só houver uma)
+const K = numeros[Math.min(3, Q) - 1];                  // kit usado no teste de copiar e no do relatório (o 1, se só houver um)
 
 // pedaços a cada 60 ms: cerca de 1 MB/s nos arquivos grandes; nos menores, pedaços menores para a carga durar uns 8 s
 const passo = Math.min(64 * 1024, Math.max(4 * 1024, Math.ceil(dados.length / 133)));
@@ -127,7 +133,7 @@ srv.listen(0, '127.0.0.1', async () => {
   if (b) await b.close();
   srv.close();
   const f = res.filter((r) => !r.ok);
-  console.log(`${path.basename(path.dirname(arq))}/${path.basename(arq)}: ${N} matéria(s), ${(dados.length / 1048576).toFixed(1)} MiB em pedaços de ${Math.round(passo / 1024)} KiB`);
+  console.log(`${path.basename(path.dirname(arq))}/${path.basename(arq)}: ${Q} matéria(s), ${(dados.length / 1048576).toFixed(1)} MiB em pedaços de ${Math.round(passo / 1024)} KiB`);
   console.log(`${res.length - f.length}/${res.length} verificações passaram`);
   for (const r of res) console.log(r.ok ? 'ok   ' : 'FALHOU', r.n, JSON.stringify(r.x || ''));
   process.exit(f.length ? 1 : 0);

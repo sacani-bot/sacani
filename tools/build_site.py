@@ -11,6 +11,14 @@ editorial.json e, se houver, kit.json e post-blog.md) gera:
 e, para cada edição, <edicoes>/<pasta>/index.html e edicao-completa.html; a capa do site
 (index.html na raiz) é a da última pasta na ordem e lista as demais.
 
+A página única (edicao-completa.html) tem de caber no teto de 16 MiB de um artefato; acima dele a montagem
+recusa e mostra quanto daria cada parte. Com o campo "partes" em edicao.json (o editor decide), a página
+única sai dividida em edicao-completa-parte1.html, edicao-completa-parte2.html…, uma por parte:
+  "partes": 2         duas partes de matérias consecutivas, com os cortes que deixam a maior parte menor
+  "partes": [5, 4]    o número de matérias de cada parte, na ordem
+Cada parte é uma página única completa, com a capa, as newsletters e os kits só das matérias dela, e uma
+faixa na capa que cita as outras partes (com link quando há "artefatos_partes", gravado depois de publicar).
+
 A pasta da edição é AAAA-MM-DD (edição diária, a data das notícias) ou AAAA-MM-DD-nome (matéria
 avulsa ou edição especial; o tipo vem de "tipo" em edicao.json, e sem ele a edição é diária).
 A data exibida são sempre os dez primeiros caracteres da pasta.
@@ -684,7 +692,9 @@ def ficha_tecnica(m):
     return "<dl class=\"ficha\">" + "".join(f"<div><dt>{r}</dt><dd>{v}</dd></div>" for r, v in itens if v) + "</dl>"
 
 
-def render_newsletter(m, unico=False):
+def render_newsletter(m, unico=False, ultima=None):
+    """Newsletter da matéria m. ultima é o número da última matéria da mesma página (numa parte da edição dividida,
+    a última da parte); sem ele, a última da edição. "Próxima matéria" só aparece antes dela."""
     e, f = m.editorial, m.fonte
     pre = f"m{m.ordem}-" if unico else ""
     figs = {x["id"]: x for x in m.figuras}
@@ -728,7 +738,7 @@ def render_newsletter(m, unico=False):
         lic = f"<p>Licença das figuras: {esc(lic_txt)}.</p>" if lic_txt else ""
     volta = "#sumario" if unico else "../index.html"
     kit_href = f"#kit-{m.ordem}" if unico else "kit.html"
-    proxima = f'<a class="botao vazado" href="#materia-{m.ordem + 1}">Próxima matéria</a>' if unico and m.ordem < m.total else ""
+    proxima = f'<a class="botao vazado" href="#materia-{m.ordem + 1}">Próxima matéria</a>' if unico and m.ordem < (ultima or m.total) else ""
     tag = "div" if unico else "main"
     # em tela muito estreita a página única esconde "Matéria N de M" e deixa só "ver edição"; com uma matéria só
     # (matéria avulsa) não há posição a mostrar, e os links levam à capa
@@ -977,17 +987,19 @@ def plural(n, um, varios):
     return f"{n} {um if n == 1 else varios}"
 
 
-def titulo_pagina(ed, cfg, materias):
-    """(título, descrição) da página da capa e da página única, conforme o tipo da edição."""
+def titulo_pagina(ed, cfg, materias, parte=None):
+    """(título, descrição) da página da capa e da página única, conforme o tipo da edição. Numa parte da edição
+    dividida (parte, de Parte), título e descrição ganham "(parte I de N)" e o número é o das matérias da parte."""
     data, tipo = data_extenso(ed[:10]), tipo_edicao(cfg)
+    suf = f" (parte {parte.i} de {parte.n})" if parte else ""
     if tipo == "avulsa":
         t = simples(materias[0].titulo)
         return f"Space Today — {t}", f"Newsletter Space Today: {t}" + ("" if t.endswith((".", "?", "!")) else ".")
     n = plural(len(materias), "matéria", "matérias")
     if tipo == "especial":
-        return (f"Space Today — edição especial de {data}",
-                f"Newsletter Space Today, edição especial de {data}: {n} de astronomia e astrobiologia.")
-    return f"Space Today — edição de {data}", f"Newsletter Space Today de {data}: {n} de astronomia e astrobiologia."
+        return (f"Space Today — edição especial de {data}{suf}",
+                f"Newsletter Space Today, edição especial de {data}{suf}: {n} de astronomia e astrobiologia.")
+    return f"Space Today — edição de {data}{suf}", f"Newsletter Space Today de {data}{suf}: {n} de astronomia e astrobiologia."
 
 
 def rotulo_edicao(ed, cfg, materias):
@@ -1026,22 +1038,19 @@ BARRA_CAPA = {"diaria": "Newsletter diária", "avulsa": "Matéria avulsa", "espe
 CARTOLA_CAPA = {"diaria": "Edição de {d}", "avulsa": "Matéria avulsa · {d}", "especial": "Edição especial · {d}"}
 
 
-def render_capa(ed, materias, prefixo, edicoes, cfg, unico=False, anteriores=(), capa=("", "")):
-    """Capa da edição da pasta ed. edicoes e anteriores são listas de (pasta, endereço, rótulo)."""
-    data, tipo = ed[:10], tipo_edicao(cfg)
-    itens = []
-    for m in materias:
-        e = m.editorial
-        href = f"#materia-{m.ordem}" if unico else f"{prefixo}{m.slug}/index.html"
-        href_kit = f"#kit-{m.ordem}" if unico else f"{prefixo}{m.slug}/kit.html"
-        dl = "" if unico else f' data-leitor="materia-{m.ordem}" data-titulo="{esc(simples(m.titulo))}"'
-        dl_kit = "" if unico else f' data-leitor="kit-{m.ordem}" data-titulo="Kit — {esc(simples(m.titulo))}"'
-        mini = ""
-        if m.figuras:
-            im = m.imagem(m.figuras[0])
-            mini = (f'<a class="mini{"" if im["branco"] else " foto"}" href="{href}"{dl} tabindex="-1" aria-hidden="true">'
-                    f'<img src="data:image/jpeg;base64,{im["mini"]}" alt="" loading="lazy"></a>')
-        itens.append(f"""<li id="materia-{m.ordem}-item">
+def item_sumario(m, prefixo, unico=False):
+    """Item da matéria m no sumário da capa."""
+    e = m.editorial
+    href = f"#materia-{m.ordem}" if unico else f"{prefixo}{m.slug}/index.html"
+    href_kit = f"#kit-{m.ordem}" if unico else f"{prefixo}{m.slug}/kit.html"
+    dl = "" if unico else f' data-leitor="materia-{m.ordem}" data-titulo="{esc(simples(m.titulo))}"'
+    dl_kit = "" if unico else f' data-leitor="kit-{m.ordem}" data-titulo="Kit — {esc(simples(m.titulo))}"'
+    mini = ""
+    if m.figuras:
+        im = m.imagem(m.figuras[0])
+        mini = (f'<a class="mini{"" if im["branco"] else " foto"}" href="{href}"{dl} tabindex="-1" aria-hidden="true">'
+                f'<img src="data:image/jpeg;base64,{im["mini"]}" alt="" loading="lazy"></a>')
+    return f"""<li id="materia-{m.ordem}-item">
   <div class="num" aria-hidden="true">{m.ordem:02d}</div>
   <div>
     <p class="cartola">{esc(e.get("cartola", ""))}</p>
@@ -1051,7 +1060,54 @@ def render_capa(ed, materias, prefixo, edicoes, cfg, unico=False, anteriores=(),
     <div class="acoes"><a class="botao" href="{href}"{dl}>Ler a newsletter</a><a class="botao vazado" href="{href_kit}"{dl_kit}>Kit de divulgação</a></div>
   </div>
   {mini}
-</li>""")
+</li>"""
+
+
+class Parte:
+    """Uma das páginas de uma edição dividida (campo "partes" de edicao.json): a parte i de n. grupos traz as matérias
+    de cada parte, na ordem da edição; urls, o endereço do artefato de cada parte ("" enquanto não há)."""
+    def __init__(self, i, grupos, urls):
+        self.i, self.n, self.grupos, self.urls = i, len(grupos), grupos, urls
+        self.total = sum(len(g) for g in grupos)
+
+
+def e_lista(itens):
+    return itens[0] if len(itens) == 1 else ", ".join(itens[:-1]) + " e " + itens[-1]
+
+
+def quais_materias(g):
+    """'a matéria 06' ou 'as matérias 01 a 05', com a numeração da edição."""
+    return f"a matéria {g[0].ordem:02d}" if len(g) == 1 else f"as matérias {g[0].ordem:02d} a {g[-1].ordem:02d}"
+
+
+def faixa_partes(parte, tipo):
+    """Faixa da capa de uma parte: qual parte é, o que ela traz e o título de cada matéria das outras partes, com o
+    link do artefato da outra parte quando ele já existe (artefatos_partes de edicao.json)."""
+    outras, blocos_ = [j for j in range(1, parte.n + 1) if j != parte.i], []
+    for j in outras:
+        g, url = parte.grupos[j - 1], parte.urls[j - 1]
+        rot = f'<a href="{esc(url)}">Parte {j}</a>' if url else f"Parte {j}"
+        itens = "".join(
+            f'<li data-materia="{m.ordem}"><span class="n">{m.ordem:02d}</span><span class="t">'
+            + (f'<a href="{esc(url)}">{rico(m.titulo)}</a>' if url else rico(m.titulo)) + "</span></li>"
+            for m in g)
+        blocos_.append(f'<div class="partes-outra" data-parte="{j}"><p class="partes-tit">{rot} · {quais_materias(g)}'
+                       f'{"" if url else " · publicada em outra página"}</p><ol>{itens}</ol></div>')
+    edicao = "Esta edição especial" if tipo == "especial" else "Esta edição"
+    return (f'<section class="partes" data-parte="{parte.i}" data-partes="{parte.n}" aria-labelledby="partes-rot">\n'
+            f'  <p class="partes-rot" id="partes-rot">Parte {parte.i} de {parte.n}</p>\n'
+            f'  <p>{edicao} tem {NUMEROS.get(parte.total, str(parte.total))} matérias e saiu em {NUMEROS.get(parte.n, str(parte.n))} páginas, '
+            f'porque com todas as figuras ela não cabe numa só. Esta é a parte {parte.i}, com '
+            f'{quais_materias(parte.grupos[parte.i - 1])}, no sumário abaixo. As outras estão '
+            f'{"na parte" if len(outras) == 1 else "nas partes"} {e_lista([str(j) for j in outras])}:</p>\n  '
+            + "\n  ".join(blocos_) + "\n</section>")
+
+
+def render_capa(ed, materias, prefixo, edicoes, cfg, unico=False, anteriores=(), capa=("", ""), parte=None):
+    """Capa da edição da pasta ed. edicoes e anteriores são listas de (pasta, endereço, rótulo). parte (de Parte), só
+    na página única de uma edição dividida: a capa traz só as matérias da parte e a faixa que cita as outras."""
+    data, tipo = ed[:10], tipo_edicao(cfg)
+    itens = [item_sumario(m, prefixo, unico) for m in materias]
     n = len(materias)
     total_pal = sum(m.palavras for m in materias)
     total_fig = sum(len(m.figuras) for m in materias)
@@ -1059,12 +1115,17 @@ def render_capa(ed, materias, prefixo, edicoes, cfg, unico=False, anteriores=(),
     numeros = (f'<span><b>{n}</b> {"matéria" if n == 1 else "matérias"}</span><span><b>{milhar(total_pal)}</b> palavras</span>'
                f'<span><b>{total_fig}</b> {"figura original" if total_fig == 1 else "figuras originais"}</span>'
                f'<span><b>{sum(m.minutos for m in materias)}</b> min de leitura{" no total" if n > 1 else ""}</span>')
+    if parte:
+        # numa parte, os totais são os da parte, e a linha diz isso
+        numeros = (f'<span>Nesta parte: <b>{n}</b> das {parte.total} matérias</span><span><b>{milhar(total_pal)}</b> palavras</span>'
+                   f'<span><b>{total_fig}</b> {"figura original" if total_fig == 1 else "figuras originais"}</span>'
+                   f'<span><b>{sum(m.minutos for m in materias)}</b> min de leitura</span>')
     outras = ""
     if unico and anteriores:
         outras = '<p class="outras">Edições anteriores: ' + " · ".join(f'<a href="{esc(u)}">{esc(r)}</a>' for d, u, r in anteriores) + "</p>"
     if len(edicoes) > 1 and not unico:
         outras = '<p class="outras">Outras edições: ' + " · ".join(f'<a href="{u}">{esc(r)}</a>' for d, u, r in edicoes if d != ed) + "</p>"
-    pauta = pauta_capa(ed, cfg, n)
+    pauta = pauta_capa(ed, cfg, parte.total if parte else n)
     tag = "div" if unico else "main"
     leitor = "" if unico else f"""<div id="leitor" role="dialog" aria-modal="true" aria-labelledby="leitor-titulo">
   <div class="topo"><span id="leitor-titulo"></span><button class="botao vazado" id="leitor-fechar" type="button">{"Voltar à capa" if len(materias) == 1 else "Voltar à edição"}</button></div>
@@ -1076,10 +1137,10 @@ def render_capa(ed, materias, prefixo, edicoes, cfg, unico=False, anteriores=(),
   <span>{data_extenso(data, com_dia=True)}</span>
 </nav>
 <header class="capa">
-  <p class="cartola">{CARTOLA_CAPA[tipo].format(d=data_extenso(data))}</p>
+  <p class="cartola">{CARTOLA_CAPA[tipo].format(d=data_extenso(data))}{f" · parte {parte.i} de {parte.n}" if parte else ""}</p>
   <h1>{esc(capa[0])}</h1>
   <p class="olho">{rico(capa[1])}</p>
-  <p class="numeros">{numeros}</p>
+  <p class="numeros">{numeros}</p>{chr(10) + faixa_partes(parte, tipo) if parte else ""}
 </header>
 <{tag} class="capa" id="sumario" style="padding-top:0">
   <ol class="sumario">
@@ -1099,17 +1160,122 @@ def render_capa(ed, materias, prefixo, edicoes, cfg, unico=False, anteriores=(),
 LIMITE_PAGINA = 16 * 1024 * 1024  # teto de uma página publicada como artefato
 
 
-def render_unico(ed, materias, cfg, anteriores=(), capa=("", "")):
+CSS_PARTES = """
+/* edição dividida em partes: a faixa da capa diz qual parte é e cita as matérias das outras */
+.capa .partes{margin:26px 0 0;padding:16px 20px;background:var(--fundo-2);border:1px solid var(--ambar);border-left-width:4px;border-radius:6px;
+  font-family:var(--sans);font-size:.86rem;line-height:1.55;color:var(--tinta-2)}
+.capa .partes p{max-width:760px;margin:0 0 10px}
+.capa .partes .partes-rot{font-weight:600;font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ambar)}
+.capa .partes .partes-tit{font-weight:600;color:var(--tinta);margin:14px 0 6px}
+.capa .partes ol{list-style:none;margin:0;padding:0}
+.capa .partes li{display:flex;gap:10px;padding:3px 0}
+.capa .partes li .n{flex:none;color:var(--ambar);font-variant-numeric:tabular-nums}
+.capa .partes li .t{min-width:0;overflow-wrap:anywhere}
+"""
+
+
+def render_unico(ed, materias, cfg, anteriores=(), capa=("", ""), parte=None):
     """Edição inteira em um só arquivo: a capa, cada newsletter e cada kit são vistas trocadas pela âncora.
-    Serve para publicar onde só a página principal é entregue (visualizadores que não carregam os demais arquivos)."""
-    vistas = [render_capa(ed, materias, "", [], cfg, unico=True, anteriores=anteriores, capa=capa)]
+    Serve para publicar onde só a página principal é entregue (visualizadores que não carregam os demais arquivos).
+    Com parte (de Parte), materias são só as da parte, e a página é uma das partes da edição dividida."""
+    ultima = materias[-1].ordem if parte else None
+    vistas = [render_capa(ed, materias, "", [], cfg, unico=True, anteriores=anteriores, capa=capa, parte=parte)]
     for m in materias:
-        vistas.append(render_newsletter(m, unico=True))
+        vistas.append(render_newsletter(m, unico=True, ultima=ultima))
         vistas.append(render_kit(m, unico=True))
     corpo = ('<div id="progresso"></div>\n' + ZOOM_HTML + '\n<div id="carregando" role="status" hidden>Carregando a matéria…</div>\n'
              + f"<script>\n{JS_UNICO}\n</script>\n" + '<main id="conteudo">\n' + "\n".join(vistas) + "\n</main>")
-    titulo, descricao = titulo_pagina(ed, cfg, materias)
-    return pagina(titulo, CSS_NEWS + CSS_KIT + CSS_CAPA + CSS_UNICO, corpo, "", descricao)
+    titulo, descricao = titulo_pagina(ed, cfg, materias, parte)
+    return pagina(titulo, CSS_NEWS + CSS_KIT + CSS_CAPA + CSS_UNICO + (CSS_PARTES if parte else ""), corpo, "", descricao)
+
+
+def peso_unico(m):
+    """Bytes que a matéria m ocupa na página única: item do sumário, newsletter e kit (a medida da divisão em partes)."""
+    return sum(len(x.encode("utf-8")) + 1 for x in (item_sumario(m, "", True), render_newsletter(m, unico=True), render_kit(m, unico=True)))
+
+
+def melhor_divisao(pesos, n):
+    """Tamanhos de n grupos consecutivos que minimizam o maior grupo (soma dos pesos); no empate, a primeira divisão."""
+    import itertools
+    k, melhor = len(pesos), None
+    for cortes in itertools.combinations(range(1, k), n - 1):
+        lim = (0,) + cortes + (k,)
+        maior = max(sum(pesos[a:b]) for a, b in zip(lim, lim[1:]))
+        if melhor is None or maior < melhor[0]:
+            melhor = (maior, [b - a for a, b in zip(lim, lim[1:])])
+    return melhor[1]
+
+
+def agrupa(materias, tamanhos):
+    """Lista de matérias -> grupos consecutivos com os tamanhos dados."""
+    grupos, i = [], 0
+    for t in tamanhos:
+        grupos.append(materias[i:i + t])
+        i += t
+    return grupos
+
+
+def pastas_de(g):
+    """'pastas 02 a 06' ou 'pasta 07': as pastas das matérias de um grupo, para as mensagens ao editor."""
+    return f"pasta {g[0].slug[:2]}" if len(g) == 1 else f"pastas {g[0].slug[:2]} a {g[-1].slug[:2]}"
+
+
+def pedido_partes(ed, cfg, k):
+    """Campo "partes" de edicao.json, conferido para uma edição de k matérias prontas: None (campo ausente ou 1, uma
+    página só), um inteiro N >= 2 (N páginas; os cortes saem do tamanho de cada matéria) ou a lista dos tamanhos
+    das partes, na ordem. Valor inválido encerra a montagem."""
+    p = cfg.get("partes")
+    if p is None or (type(p) is int and p == 1):
+        return None
+    if k < 2:
+        sys.exit(f'edição {ed}: "partes" em edicao.json, mas a edição tem uma matéria só e não há o que dividir; apague o campo')
+    if type(p) is int and 2 <= p <= k:
+        return p
+    if isinstance(p, list) and len(p) >= 2 and all(type(x) is int and x >= 1 for x in p) and sum(p) == k:
+        return p
+    sys.exit(f'edição {ed}: "partes" inválido em edicao.json ({json.dumps(p, ensure_ascii=False)}). A edição tem {k} matérias prontas: '
+             f'use um inteiro de 2 a {k} (o número de páginas; o montador escolhe os cortes pelo tamanho) ou uma lista com o número '
+             f'de matérias de cada parte, na ordem, somando {k} (por exemplo [{k - k // 2}, {k // 2}]); para uma página só, apague o campo')
+
+
+def links_partes(ed, cfg, n):
+    """Endereço do artefato de cada uma das n partes (campo artefatos_partes de edicao.json, gravado depois de
+    publicar); "" onde ainda não há. Lista com outro número de entradas (divisão mudada depois) é ignorada, com aviso."""
+    ap = cfg.get("artefatos_partes")
+    if ap is None:
+        return [""] * n
+    if not isinstance(ap, list) or len(ap) != n:
+        print(f"AVISO: edição {ed}: artefatos_partes em edicao.json não tem uma entrada por parte ({n}); as partes saem sem link entre si")
+        return [""] * n
+    urls = [str(x.get("url") or "").strip() if isinstance(x, dict) else "" for x in ap]
+    return [u if u.startswith(("https://", "http://")) else "" for u in urls]
+
+
+def recusa_teto(ed, materias, tam, pesos):
+    """Mensagem da página única acima do teto, sem "partes": tamanho, figuras e a estimativa de cada parte com
+    "partes": 2 (e 3, se 2 não couber). A divisão é decisão do editor; o montador não divide sozinho."""
+    figs = sum(len(m.figuras) for m in materias)
+    linhas = [f"edição {ed}: a página única tem {tam / 1048576:.1f} MiB ({plural(len(materias), 'matéria', 'matérias')}, "
+              f"{plural(figs, 'figura', 'figuras')}) e passa do teto de 16 MiB de um artefato"]
+    if len(materias) < 2:
+        return linhas[0] + "; com uma matéria só, dividir em partes não resolve"
+    linhas.append('O editor decide como dividir. Com a resposta, grave o campo "partes" em edicao.json e monte de novo. Estimativas:')
+    base, exemplo = tam - sum(pesos), None
+    for n in (2, 3):
+        if n > len(materias):
+            break
+        tamanhos = melhor_divisao(pesos, n)
+        exemplo = exemplo or tamanhos
+        grupos, cabe = [], True
+        for i, g in enumerate(agrupa(list(zip(materias, pesos)), tamanhos), 1):
+            est = base + sum(p for _, p in g)
+            cabe = cabe and est <= LIMITE_PAGINA
+            grupos.append(f"parte {i}, {pastas_de([m for m, _ in g])}, cerca de {est / 1048576:.1f} MiB")
+        linhas.append(f'  "partes": {n} -> ' + "; ".join(grupos) + ("" if cabe else " (não cabe)"))
+        if cabe:
+            break
+    linhas.append(f'  ou a lista com o número de matérias de cada parte, na ordem: "partes": {json.dumps(exemplo)}')
+    return "\n".join(linhas)
 
 
 NUMEROS = {1: "uma", 2: "duas", 3: "três", 4: "quatro", 5: "cinco", 6: "seis", 7: "sete", 8: "oito", 9: "nove", 10: "dez"}
@@ -1190,6 +1356,8 @@ def main():
         if tipo_edicao(cfgs[d]) not in TIPOS:
             sys.exit(f"edição {d}: tipo {cfgs[d].get('tipo')!r} desconhecido em edicao.json (use {', '.join(TIPOS)} ou deixe sem tipo)")
     mats = {d: [Materia(p, i, len(prontas[d]), d) for i, p in enumerate(prontas[d], 1)] for d in nomes}
+    # divisão da página única (campo "partes"), conferida antes de gravar qualquer coisa, só nas edições montadas inteiras
+    pedidos = {d: pedido_partes(d, cfgs[d], len(mats[d])) for d in nomes if not args.edicao or args.edicao == d}
     rotulos = {d: rotulo_edicao(d, cfgs[d], mats[d]) for d in nomes}
     edicoes_raiz = [(d, f"{args.edicoes}/{d}/index.html", rotulos[d]) for d in reversed(nomes)]
     for ed in nomes:
@@ -1217,12 +1385,38 @@ def main():
             # a capa da página única aponta para os artefatos já publicados das outras edições da mesma data ou de
             # datas anteriores, qualquer que seja a ordem do nome da pasta
             anteriores = [(d, cfgs[d]["artefato_url"], rotulos[d]) for d in reversed(nomes) if d != ed and d[:10] <= ed[:10] and cfgs[d].get("artefato_url")]
-            unico = render_unico(ed, materias, cfg, anteriores, capa).encode("utf-8")
-            if len(unico) > LIMITE_PAGINA:
-                sys.exit(f"edição {ed}: a página única tem {len(unico) / 1048576:.1f} MiB e passa do teto de 16 MiB")
-            with open(os.path.join(pasta_ed, "edicao-completa.html"), "wb") as fh:
-                fh.write(unico)
-            print(f"edição {ed}: página única de {len(unico) / 1e6:.1f} MB (edicao-completa.html)")
+            pedido = pedidos[ed]
+            if pedido is None:
+                unico = render_unico(ed, materias, cfg, anteriores, capa).encode("utf-8")
+                if len(unico) > LIMITE_PAGINA:
+                    sys.exit(recusa_teto(ed, materias, len(unico), [peso_unico(m) for m in materias]))
+                gravados = ["edicao-completa.html"]
+                with open(os.path.join(pasta_ed, gravados[0]), "wb") as fh:
+                    fh.write(unico)
+                print(f"edição {ed}: página única de {len(unico) / 1e6:.1f} MB (edicao-completa.html)")
+            else:
+                # edição dividida: uma página única por parte, cada uma com a capa, as newsletters e os kits só das
+                # matérias dela; nada é gravado se alguma parte passar do teto
+                tamanhos = melhor_divisao([peso_unico(m) for m in materias], pedido) if type(pedido) is int else pedido
+                grupos = agrupa(materias, tamanhos)
+                urls = links_partes(ed, cfg, len(grupos))
+                paginas = [render_unico(ed, g, cfg, anteriores, capa, Parte(i, grupos, urls)).encode("utf-8") for i, g in enumerate(grupos, 1)]
+                for i, (g, pg) in enumerate(zip(grupos, paginas), 1):
+                    if len(pg) > LIMITE_PAGINA:
+                        sys.exit(f'edição {ed}: a parte {i} de {len(grupos)} ({pastas_de(g)}) tem {len(pg) / 1048576:.1f} MiB e passa do teto de 16 MiB; '
+                                 f'divida em mais partes ("partes": {len(grupos) + 1} em edicao.json) ou mude os tamanhos da lista')
+                gravados = [f"edicao-completa-parte{i}.html" for i in range(1, len(grupos) + 1)]
+                for i, (nome, g, pg) in enumerate(zip(gravados, grupos, paginas), 1):
+                    with open(os.path.join(pasta_ed, nome), "wb") as fh:
+                        fh.write(pg)
+                    print(f"edição {ed}: parte {i} de {len(grupos)}, {plural(len(g), 'matéria', 'matérias')} ({pastas_de(g)}), "
+                          f"página de {len(pg) / 1e6:.1f} MB, {len(pg) / 1048576:.1f} MiB ({nome})")
+            # página única de uma montagem anterior com outra divisão: fica onde está (nada é apagado), com aviso
+            sobras = sorted(x for x in os.listdir(pasta_ed) if re.fullmatch(r"edicao-completa(-parte\d+)?\.html", x) and x not in gravados)
+            if sobras:
+                um = len(sobras) == 1
+                print(f"AVISO: edição {ed}: {', '.join(sobras)} {'é' if um else 'são'} de uma montagem anterior, com outra divisão, e não "
+                      f"{'foi apagado' if um else 'foram apagados'}; o que vale agora é {', '.join(gravados)}")
         if ed == nomes[-1]:
             with open(os.path.join(args.raiz, "index.html"), "w", encoding="utf-8") as fh:
                 fh.write(render_capa(ed, materias, f"{args.edicoes}/{ed}/", edicoes_raiz, cfg, capa=capa))

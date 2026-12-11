@@ -18,7 +18,8 @@
 // Segue a mesma regra do montador (tools/build_site.py): a matéria que ainda não tem todas as entregas
 // e a edição sem nenhuma matéria pronta ficam de fora, com um aviso. Matéria pronta sem página montada
 // é falha: rode antes "python3 tools/build_site.py --edicao <pasta da edição>".
-// A edição em arquivo único (edicao-completa.html) não é conferida aqui: use tools/qa/teste_unico.js.
+// A edição em arquivo único (edicao-completa.html ou, na edição dividida em partes, edicao-completa-parte1.html,
+// edicao-completa-parte2.html…) não é conferida aqui: use tools/qa/teste_unico.js e tools/qa/teste_lento.js.
 //
 // Saída: uma linha por página e, no fim, "todas as páginas passaram" ou "N página(s) com problema".
 // Código de saída: 0 se tudo passou; 1 se houve problema; 2 se os argumentos são inválidos.

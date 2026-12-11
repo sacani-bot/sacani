@@ -11,6 +11,8 @@ edicoes/AAAA-MM-DD/
   edicao.json            dados da edição (criado por tools/nova_edicao.py)
   index.html             capa da edição (gerado)
   edicao-completa.html   a edição inteira em um arquivo só; é o que vira o artefato (gerado)
+  edicao-completa-parte1.html, -parte2.html…   só na edição dividida (campo partes, §2): uma página única
+                         por parte, no lugar de edicao-completa.html; cada uma vira um artefato (gerado)
   NN-slug/
     dossie.md            etapa 1: inventário da fonte (uso interno, mas vai para o repositório)
     fonte.json           etapa 1: ficha bibliográfica da fonte
@@ -47,6 +49,24 @@ edicoes/AAAA-MM-DD/
 ```
 
 Os três primeiros campos são gravados por `tools/nova_edicao.py`. `titulo_capa` e `olho_capa` são escritos por quem coordena a edição, depois da revisão final e antes da montagem: o título (h1) e o olho da capa e da página única, sobre as matérias do dia (o exemplo acima é o de 6 de dezembro de 2026, com o olho cortado). O título segue o molde "<Número> histórias …", com o número de matérias por extenso; o olho cita cada matéria em poucas palavras, sem prometer mais do que os títulos, e termina com "as newsletters do dia, cada uma com o texto integral, as figuras originais da fonte e o kit de divulgação." Sem eles a montagem avisa e usa um texto genérico; a edição de 5 de dezembro, anterior aos campos, tem o texto guardado no próprio montador. Os três últimos são acrescentados à mão depois de publicar (endereço e identificador do artefato da edição; endereço do documento das postagens curtas). O montador lê `pauta_url` (frase "Pauta do dia" da capa) e, das edições **anteriores** (ou da mesma data), `artefato_url`, para montar a lista "Edições anteriores" na capa da página única; por isso gravar os links da própria edição não pede remontar nem republicar, e edição anterior sem `artefato_url` fica fora dessa lista. A data exibida vem do nome da pasta (os 10 primeiros caracteres).
+
+**Edição dividida em partes.** Quando a página única passa do teto de 16 MiB de um artefato, a montagem recusa e mostra quanto daria cada parte; o editor decide a divisão, e ela é gravada à mão em `edicao.json`, antes de montar de novo:
+
+```json
+{
+  "partes": [5, 4],
+  "artefato_url": "https://claude.ai/artifact/…",
+  "artefato_slug": "…",
+  "artefatos_partes": [
+    {"url": "https://claude.ai/artifact/…", "slug": "…"},
+    {"url": "https://claude.ai/artifact/…", "slug": "…"}
+  ]
+}
+```
+
+- `partes` (montador): um inteiro de 2 em diante (o número de páginas; as matérias seguem a ordem da edição, e o montador escolhe os cortes que deixam a maior parte menor, em bytes) ou a lista do número de matérias de cada parte, na ordem, somando as matérias da edição (`[5, 4]`: as cinco primeiras na parte 1, as quatro seguintes na parte 2). Ausente, ou `1`, a edição sai numa página só, como sempre; valor inválido encerra a montagem com a explicação.
+- Com `partes`, a montagem grava `edicao-completa-parte1.html`, `edicao-completa-parte2.html`… no lugar de `edicao-completa.html` (que, se sobrou de uma montagem anterior, não é apagado: a montagem avisa). Cada parte é uma página única completa, com a capa, as newsletters e os kits só das matérias dela: o mesmo título e o mesmo olho da edição, a faixa "Parte 1 de 2" com o título das matérias das outras partes, o sumário com a numeração da edição (a parte 2 começa no número seguinte ao da última matéria da parte 1), a linha de números com os totais da parte e "(parte 1 de 2)" no título da página. Parte acima de 16 MiB encerra a montagem, que sugere mais partes.
+- `artefatos_partes` (montador e `confere_edicao.py --publicada`): uma entrada por parte, na ordem, com `url` e `slug` do artefato da parte, gravada depois de publicar as partes (skill `edicao-diaria`, passo e). Com ela, a faixa de cada parte leva o link das outras; por isso, depois de gravá-la, a edição é remontada e cada parte republicada sobre o próprio artefato. `artefato_url` e `artefato_slug` continuam a existir e são os da parte 1: as edições seguintes citam `artefato_url` em "Edições anteriores". `secao_doc.py` usa `artefatos_partes` no "Como usar" do documento, com o link de cada parte.
 
 O `edicao.json` da diária não tem `tipo` (`"tipo": "diaria"` também é aceito). A matéria avulsa, criada por `nova_edicao.py --tipo avulsa`:
 

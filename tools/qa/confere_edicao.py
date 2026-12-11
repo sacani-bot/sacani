@@ -30,7 +30,10 @@ pede (campo "tipo" de edicao.json; ausente quer dizer diária; outro valor é er
     vazia, com cada origem[].pasta existente; origem.json legível em toda pasta de matéria; titulo_capa
     e olho_capa (aviso se faltarem).
 Com --publicada, também artefato_url, artefato_slug e doc_url preenchidos (com --sem-doc, doc_url pode
-faltar: sessão sem ferramenta de documentos, postagens entregues no chat).
+faltar: sessão sem ferramenta de documentos, postagens entregues no chat). Edição dividida em partes (campo
+"partes" de edicao.json, um inteiro de 2 em diante ou a lista do número de matérias de cada parte): com
+--publicada, também artefatos_partes com uma entrada por parte, cada uma com url e slug, e artefato_url e
+artefato_slug iguais aos da parte 1.
 
 Saída: uma linha por matéria e, abaixo dela, "ERRO :" e "AVISO:" quando houver.
 Código de saída: 0 sem erros (avisos não reprovam); 1 com erro; 2 se os argumentos são inválidos.
@@ -165,6 +168,34 @@ def confere_origem(p):
     return erros
 
 
+def numero_de_partes(cfg):
+    """(número de partes, erro) pelo campo "partes" de edicao.json: (None, None) sem o campo ou com 1 (uma página só)."""
+    p = cfg.get("partes")
+    if p is None or (type(p) is int and p == 1):
+        return None, None
+    if type(p) is int and p >= 2:
+        return p, None
+    if isinstance(p, list) and len(p) >= 2 and all(type(x) is int and x >= 1 for x in p):
+        return len(p), None
+    return None, 'edicao.json traz "partes" inválido (%s): use um inteiro de 2 em diante ou a lista do número de matérias de cada parte' % json.dumps(p, ensure_ascii=False)
+
+
+def confere_partes(cfg, n):
+    """Erros de artefatos_partes numa edição publicada em n partes (lista vazia: certo)."""
+    ap = cfg.get("artefatos_partes")
+    if not isinstance(ap, list) or len(ap) != n:
+        return ["edicao.json sem artefatos_partes com uma entrada por parte (%d), cada uma com url e slug do artefato da parte" % n]
+    erros = []
+    for i, x in enumerate(ap, 1):
+        x = x if isinstance(x, dict) else {}
+        if not str(x.get("url") or "").startswith("http") or not str(x.get("slug") or "").strip():
+            erros.append("artefatos_partes: a parte %d está sem url (http) ou sem slug" % i)
+    p1 = ap[0] if isinstance(ap[0], dict) else {}
+    if cfg.get("artefato_url") != p1.get("url") or cfg.get("artefato_slug") != p1.get("slug"):
+        erros.append("artefato_url e artefato_slug têm de ser os da parte 1 (a primeira entrada de artefatos_partes)")
+    return erros
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     opcoes = {a for a in sys.argv[1:] if a.startswith("--")}
@@ -246,11 +277,21 @@ def main():
                 print("   AVISO: edicao.json sem %s (a capa sai com texto genérico)" % ", ".join(sem_capa))
         faltam = [k for k in ("artefato_url", "artefato_slug", "doc_url") if not cfg.get(k)
                   and not (k == "doc_url" and "--sem-doc" in opcoes)]
+        n_partes, erro_partes = numero_de_partes(cfg)
+        if erro_partes:
+            print("   ERRO : " + erro_partes)
+            total_erros += 1
+        elif n_partes and not isinstance(cfg.get("artefatos_partes"), list):
+            faltam.append("artefatos_partes")
         if faltam and "--publicada" in opcoes:
             print("   ERRO : edicao.json sem %s" % ", ".join(faltam))
             total_erros += 1
         elif faltam:
             print("   info : ainda sem %s (preenchidos depois de publicar)" % ", ".join(faltam))
+        if n_partes and "--publicada" in opcoes and isinstance(cfg.get("artefatos_partes"), list):
+            for e in confere_partes(cfg, n_partes):
+                print("   ERRO : " + e)
+                total_erros += 1
 
     prontas = [p for p in subs if all((p / a).is_file() for a in ENTREGAS)]
     numeros = [p.name[:2] for p in subs]
