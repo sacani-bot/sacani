@@ -26,9 +26,10 @@ O título do doc e o "Como usar" seguem o tipo da edição:
   especial   "Postagens curtas para o blog — edição especial de D de mês de AAAA: RÓTULO" (rotulo ou
              titulo_capa de edicao.json)
 
-O "Como usar" aponta para o site da edição (artefato_url de edicao.json); na edição dividida em partes,
-com artefatos_partes, cita cada parte, com o link de cada uma e, quando "partes" é a lista do número de
-matérias de cada parte, as postagens que estão nela (com a numeração das seções deste doc).
+O "Como usar" aponta para o site da edição (artefato_url de edicao.json); na edição dividida em partes
+(campo "partes", com uma entrada de artefatos_partes por parte, cada uma com url http(s)), cita cada parte,
+com o link de cada uma e, quando "partes" é a lista do número de matérias de cada parte, as postagens que
+estão nela (com a numeração das seções deste doc).
 
 O doc é sempre uma cópia fiel do que está no repositório: nada é escrito à mão. Rode este programa
 só depois de encerradas as conferências de post-blog.md e kit.json.
@@ -133,7 +134,11 @@ def como_usar(secoes, artefato_url, tipo="diaria", artefatos_partes=None, partes
     # edição dividida em partes (artefatos_partes de edicao.json, um artefato por parte): o site cita cada parte e,
     # quando partes é a lista dos tamanhos (a divisão explícita), as postagens que estão em cada uma
     urls = [str(x.get("url") or "").strip() if isinstance(x, dict) else "" for x in artefatos_partes or []]
-    if len(urls) >= 2 and all(urls):
+    # como no montador, quem diz se a edição está dividida é "partes"; artefatos_partes sem ele ou com outro número
+    # de entradas (sobra de uma divisão anterior) é ignorado, e o "Como usar" cita só artefato_url
+    n = partes if type(partes) is int and partes >= 2 else len(partes) if (
+        isinstance(partes, list) and len(partes) >= 2 and all(type(x) is int and x >= 1 for x in partes)) else 0
+    if n and len(urls) == n and all(u.startswith(("https://", "http://")) for u in urls):
         itens = [f"[parte {i}]({u})" for i, u in enumerate(urls, 1)]
         if (isinstance(partes, list) and len(partes) == len(urls) and all(type(x) is int and x >= 1 for x in partes)
                 and sum(partes) == len(secoes)):
