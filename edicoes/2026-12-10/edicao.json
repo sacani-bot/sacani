@@ -7,5 +7,17 @@
   "partes": [
     5,
     4
-  ]
+  ],
+  "artefatos_partes": [
+    {
+      "url": "https://claude.ai/artifact/FY4q8jxB6wpAN4tf193yE8",
+      "slug": "75b65bbd-9780-49df-9c24-b1e1c1fe65a9"
+    },
+    {
+      "url": "https://claude.ai/artifact/DGj1efyJrxXMSJAp89A3b3",
+      "slug": "635fb5f6-63ff-49c1-bef1-4e50f7c03c86"
+    }
+  ],
+  "artefato_url": "https://claude.ai/artifact/FY4q8jxB6wpAN4tf193yE8",
+  "artefato_slug": "75b65bbd-9780-49df-9c24-b1e1c1fe65a9"
 }
