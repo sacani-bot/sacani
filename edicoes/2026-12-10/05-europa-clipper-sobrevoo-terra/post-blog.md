@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-A sonda Europa Clipper, da NASA, a agência espacial americana, passou a 3.228 quilômetros de altitude sobre a Terra em 3 de dezembro de 2026 para ganhar velocidade rumo a Júpiter e aproveitou para ensaiar os instrumentos, medir o calor do planeta e fotografar a Terra crescente com uma câmera feita para estrelas.
+A sonda Europa Clipper, da NASA, a agência espacial americana, passou a 3.228 quilômetros de altitude sobre a Terra em 3 de dezembro de 2026 para ganhar velocidade rumo a Júpiter e ensaiou os instrumentos, mediu o calor do planeta e fotografou a Terra crescente com uma câmera de estrelas.
 
 O ensaio importa porque os mesmos instrumentos vão estudar Europa, lua de Júpiter com um provável oceano de água salgada sob a casca de gelo. A missão busca os ingredientes para a vida, não a vida em si, e a Terra, de respostas conhecidas, serviu de régua para as medidas.
 
@@ -26,7 +26,7 @@ A segunda imagem saiu de um rastreador de estrelas, uma das duas câmeras de eng
 
 Os rastreadores são fixos e ficam do lado oposto ao dos instrumentos científicos, por isso miravam o céu durante o sobrevoo da Terra. Depois das observações, os navegadores giraram a sonda para que um deles olhasse para trás, como quem se vira para ver a casa que deixou.
 
-Não havia garantia de bom resultado, porque esses sensores não foram projetados para imagens científicas. “Usá-los para fotografar qualquer coisa que não sejam estrelas é como tentar tirar uma foto do pôr do sol com a câmera de ré de um carro”, compara a NASA.
+Não havia garantia de bom resultado, porque esses sensores não foram projetados para imagens científicas. “Usá-los para fotografar qualquer coisa que não sejam estrelas é como tentar tirar uma foto ao pôr do sol com a câmera de ré de um carro”, compara a NASA.
 
 A foto, com exposição de 2 segundos, mostra a borda iluminada da Terra crescente, com cerca de 620 quilômetros por pixel. Pelas contas da reportagem, o diâmetro do planeta caberia em uns 20 pixels, e a distância em linha reta de São Paulo ao Rio cabe folgada num ponto só.
 

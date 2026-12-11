@@ -18,11 +18,11 @@ Imagine uma bola listrada girando tão longe que vira um ponto: só se vê o bri
 
 Todas as curvas variaram, com oscilações de 0,5% a 1,9% em relação ao brilho médio; 1,9% é como uma lâmpada de 100 watts que flutuasse entre uns 99 e 101 watts. Os picos ficaram em 1,25 micrômetro (1,71%) e em 2,35 micrômetros (1,89%), este numa faixa de sinal fraco.
 
-Surgiram dois ritmos, um de cerca de 6 horas, compatível com o que o telescópio Hubble mediu em 2019, e outro de cerca de 12 horas. Os periodogramas, ferramentas que caçam ritmos testando ondas de várias durações, deram respostas diferentes de uma faixa de cor para outra.
+Surgiram dois ritmos, um de cerca de 6 horas, compatível com a medição do telescópio Hubble publicada em 2019, e outro de cerca de 12 horas. Os periodogramas, ferramentas que caçam ritmos testando ondas de várias durações, deram respostas diferentes de uma faixa de cor para outra.
 
 ## O relógio e os andares
 
-O problema lembra um farol com duas lâmpadas em lados opostos, que pisca duas vezes por volta e parece girar duas vezes mais depressa. O ritmo de 6 horas seria esse lampejo duplo, não a rotação; por isso, “periodogramas devem ser usados com cautela”, escreveram os autores no artigo.
+O problema lembra um farol de duas lâmpadas opostas, que pisca duas vezes por volta e parece girar duas vezes mais depressa. O ritmo de 6 horas seria esse lampejo duplo, não a rotação; por isso, com dados de poucas cores, “periodogramas devem ser usados com cautela”, escreveram os autores no artigo.
 
 Com processos gaussianos, método que descreve um sinal sem impor forma à curva, a equipe estimou o período de rotação em 11,20 ± 0,59 horas, perto das 11,57 horas de outro estudo de 2026. O dia local seria pouco mais longo que o de Júpiter, de 9 horas e 55 minutos.
 
@@ -36,9 +36,9 @@ O tamanho das oscilações em cada cor aponta suspeitos: o pico perto de 1,25 mi
 
 O dado mais intrigante está entre 4,5 e 5,0 micrômetros, onde o monóxido de carbono absorve luz. Ali a variação cresce até se comparar à de 1,25 micrômetro, algo que nem nuvens nem pontos quentes explicam bem e que pode indicar um mecanismo adicional, ainda não identificado.
 
-Os próprios autores apontam limites. A observação cobriu só uma volta e meia, pouco para estreitar a margem de uns 35 minutos do período, e os modelos que ligam cores a camadas supõem atmosfera sem nuvens e em equilíbrio químico, o que provavelmente não vale para Ross 458c.
+Os próprios autores apontam limites. A observação cobriu menos de duas voltas completas, pouco para estreitar a margem de uns 35 minutos do período, e os modelos que ligam cores a camadas supõem atmosfera sem nuvens e em equilíbrio químico, o que provavelmente não vale para Ross 458c.
 
-As próximas respostas devem vir de observações longas o bastante para ver Ross 458c girar várias vezes e de modelos que testem nuvens, auroras e misturas químicas trazidas das profundezas, capazes de dizer o que agita cada andar dessa atmosfera sem chão.
+As próximas respostas devem vir de observações longas o bastante para ver Ross 458c girar várias vezes e de modelos que testem nuvens, auroras e misturas químicas trazidas das profundezas, para entender o que agita cada andar dessa atmosfera sem chão.
 
 O estudo foi aceito para publicação na revista The Astronomical Journal e está disponível no arXiv.
 
