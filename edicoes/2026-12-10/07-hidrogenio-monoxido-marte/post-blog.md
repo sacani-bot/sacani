@@ -14,7 +14,7 @@ Para estimar o potencial dessa dieta, chamada aerotrofia, Spacek comparou dois s
 
 O ar rarefeito de Marte tem menos moléculas, mas cada uma se espalha mais depressa. Pense num corredor de shopping: vazio, todos andam rápido; lotado, todos se arrastam. Quantos clientes de camisa vermelha chegam à loja do fundo depende sobretudo da fração que veste vermelho.
 
-No ar de Marte, a fração de hidrogênio é dezenas de vezes a terrestre, e a de monóxido de carbono, milhares. Pelas contas, o solo marciano receberia cerca de 17 vezes mais hidrogênio que o antártico, e quase 92% da energia em Marte viria do monóxido.
+No ar de Marte, estima o Space Today, a fração de hidrogênio é dezenas de vezes a terrestre, e a de monóxido de carbono, milhares. Pelas contas de Spacek, o solo marciano receberia umas 17 vezes mais hidrogênio que o antártico, e quase 92% da energia ali viria do monóxido.
 
 [IMAGEM 2]
 
@@ -26,7 +26,7 @@ Estudos de 2000 e de 2019 calcularam quanto consumo biológico a atmosfera marci
 
 A primeira pista vem de um modelo de clima e química de Marte, publicado em 2026, em que o hidrogênio subiu sem parar por dez anos marcianos. É como uma caixa-d’água enchendo: ou a torneira, a produção pela luz solar, está exagerada, ou falta contar um ralo.
 
-Se o gás estiver estável na atmosfera real e as demais taxas estiverem certas, falta um sumidouro de cerca de 300 mil toneladas de hidrogênio por ano terrestre, quase 10 quilos por segundo. Seriam umas dez vezes a maior absorção que modelos anteriores admitiam, mas só 0,6% do consumo microbiano na Terra.
+Se o gás estiver estável na atmosfera real e as demais taxas estiverem certas, falta um sumidouro de cerca de 300 mil toneladas de hidrogênio por ano terrestre. Seriam umas dez vezes a maior absorção que modelos anteriores admitiam, mas só 0,6% do consumo microbiano na Terra.
 
 A segunda pista vem do rover Curiosity, da NASA, que pousou na cratera Gale em agosto de 2012. Em 11 amostras de ar, seu laboratório químico, o SAM, mediu em média 580 partes por milhão de monóxido de carbono, contra umas 800 estimadas de órbita.
 
@@ -40,7 +40,7 @@ O teste direto seria a missão Gungnir, ainda uma proposta: penetradores, sondas
 
 Há ressalvas. O hidrogênio da baixa atmosfera marciana nunca foi medido diretamente, ajustes no modelo poderiam reduzir ou apagar o excedente, e a vida no solo teria de superar estresses além dos limites já demonstrados para a vida conhecida, como secura e frio extremos.
 
-Se a missão Gungnir sair do papel antes que a Tianwen-3, missão chinesa que deve trazer amostras de Marte à Terra em 2031, entregue seu material, pequenas amostras de solo marciano poderão dizer se há alguém lá embaixo vivendo do céu.
+Se a missão Gungnir sair do papel antes que a Tianwen-3, missão chinesa que deve trazer amostras de Marte à Terra em 2031, entregue seu material, pequenas amostras de solo marciano poderão revelar quem estiver lá embaixo vivendo do céu.
 
 O estudo está disponível no arXiv como preprint, ainda sem revisão por pares.
 

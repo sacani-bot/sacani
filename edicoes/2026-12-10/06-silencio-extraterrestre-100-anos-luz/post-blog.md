@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-Um farol de rádio ou laser de algumas dezenas de megawatts, mantido apontado para a Terra por vizinhos a menos de 100 anos-luz, distância que a luz cobre em um século, já teria sido captado pelas buscas por inteligência extraterrestre (SETI) e por mapas comuns do céu, segundo um novo estudo.
+Um farol de rádio ou laser de dezenas de megawatts (milhões de watts), mantido apontado para cá por vizinhos a até 100 anos-luz, distância que a luz cobre num século, já teria sido captado pelas buscas por inteligência extraterrestre (SETI) e por mapas comuns do céu, segundo um novo estudo.
 
 A conta importa porque a Terra seria detectável. Civilizações extraterrestres com telescópios só 2 a 10 vezes mais capazes que os nossos, atuais ou planejados, poderiam ver de lá o oxigênio, os oceanos e os continentes do planeta, e o silêncio pesa contra vizinhos que quisessem contato.
 
@@ -18,17 +18,17 @@ Sobra a luz do planeta, cujo espectro revelaria o oxigênio, enquanto lampejos d
 
 Uma civilização interessada teria então uma opção barata e persistente, um farol de rádio ou laser apontado para cá. Uma lâmpada nua mal ilumina um campo de futebol à noite, mas a mesma energia, concentrada no facho de um holofote, é vista a quilômetros.
 
-Marcy se apoia em equipamento real. O radar militar americano AN/FPS-85 irradia picos de 32 megawatts, e a usina de Itaipu tem 14.000 megawatts, mais de 400 vezes isso. No modelo, essa potência sai de antenas espalhadas por 1.000 quilômetros, trabalhando em fase como se fossem uma só.
+Marcy parte de equipamento real ou proposto. O radar militar americano AN/FPS-85 irradia picos de 32 megawatts, e a usina de Itaipu tem 14.000 megawatts, mais de 400 vezes isso. No modelo, essa potência sai de antenas espalhadas por 1.000 quilômetros, em fase, como se fossem uma só.
 
 ## Décadas de escuta, nenhum farol
 
 [IMAGEM 2]
 
-Numa frequência de rádio de 1 gigahertz, o feixe chegaria aqui com 2,31 unidades astronômicas (distâncias Terra-Sol) de diâmetro, mais largo que a órbita da Terra. A intensidade seria de 11 bilhões de janskys num canal de 3 hertz, e o jansky, unidade dos radioastrônomos, vale 10⁻²⁶ watt por metro quadrado por hertz.
+Numa frequência de 1 gigahertz, um bilhão de oscilações por segundo, o feixe chegaria aqui com 2,31 unidades astronômicas (distâncias Terra-Sol) de diâmetro, mais largo que a órbita terrestre. A intensidade seria de 11 bilhões de janskys num canal de 3 hertz, e o jansky vale 10⁻²⁶ watt por metro quadrado por hertz.
 
 O Breakthrough Listen, programa financiado pelo empresário Yuri Milner, observou umas 1.700 estrelas próximas, entre elas quase todas as de tipo solar num raio de 100 anos-luz, sem sinal confirmado acima de uns 9 janskys. Pelas contas do Space Today, o farol superaria esse limiar mais de um bilhão de vezes.
 
-A astronomia que não procura ninguém reforça o silêncio. Mapas do céu do VLA, rede de 27 radiotelescópios no Novo México, detectam fontes abaixo de um milésimo de jansky, e o farol, mesmo diluído numa faixa larga de frequências, teria 113 janskys, mais de 100 mil vezes acima.
+A astronomia que não procura ninguém reforça o silêncio. Mapas do VLA, rede de radiotelescópios no Novo México, detectam fontes abaixo de um milésimo de jansky, e o farol, mesmo diluído numa faixa larga de frequências, teria 113 janskys, pela mesma conta mais de 100 mil vezes acima.
 
 Os levantamentos comuns, do rádio aos raios gama, “descobriram numerosos fenômenos inesperados, como quasares, pulsares e rajadas rápidas de rádio, mas nenhum feixe extraterrestre”, escreveu Marcy no artigo. Quasares são núcleos de galáxias movidos por buracos negros; pulsares, estrelas de nêutrons que giram depressa; e rajadas, clarões de milissegundos.
 
