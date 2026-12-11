@@ -1,0 +1,32 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "Foto 1 (PIA26821)",
+  "pagina": 1,
+  "legenda_original": "During Europa Clipper’s Earth gravity assist on Dec. 3, its E-THEMIS instrument recorded dozens of frames that were compiled into this infrared image of the planet. At left, Earth’s heat radiation is captured at two wavelengths; South America is visible. At right, a version of the longer-wavelength image uses red to represent the warmest areas and blue the coldest. Credit: NASA/JPL-Caltech/ASU",
+  "legenda_pt": "A Terra vista no infravermelho térmico pelo instrumento E-THEMIS, da Europa Clipper, em 3 de dezembro de 2026, num mosaico de dezenas de quadros com cerca de 25 km por pixel. À esquerda, o calor emitido em dois comprimentos de onda, com as regiões quentes em tons claros e rosados e as frias em tons escuros e azulados; as nuvens altas se destacam em silhueta sobre a superfície, e a América do Sul ocupa a porção centro-esquerda do disco. À direita, uma versão da imagem no comprimento de onda mais longo, com cores aplicadas pelos cientistas (vermelho mais quente, azul mais frio), em que os continentes somem porque a atmosfera barra a radiação da superfície.",
+  "alt": "Dois globos terrestres lado a lado sobre fundo preto: à esquerda, a Terra em tons de branco e cinza-azulado coberta de nuvens em redemoinho; à direita, o mesmo disco num mapa térmico em vermelho, amarelo e azul.",
+  "credito": "Crédito: NASA/JPL-Caltech/ASU (2026) · domínio público (imagem da NASA)"
+ },
+ {
+  "id": "fig02",
+  "arquivo": "imagens/fig02.png",
+  "rotulo_original": "Foto 2 (PIA26822)",
+  "pagina": 1,
+  "legenda_original": "This image of crescent Earth was captured by a stellar reference unit, or star tracker, aboard NASA’s Europa Clipper after the spacecraft flew by the planet on Dec. 3, 2026, for a gravity assist maneuver. Credit: NASA/JPL-Caltech",
+  "legenda_pt": "A Terra crescente fotografada por um dos dois rastreadores de estrelas da Europa Clipper, câmeras de engenharia de baixa resolução, depois do sobrevoo de 3 de dezembro de 2026, quando a sonda foi girada para olhar para trás. Com exposição de 2 segundos e cerca de 620 km por pixel, a foto mostra como um filete claro a borda do planeta iluminada pelo Sol. A imagem é pequena (320 por 180 pixels) porque esse é o tamanho do arquivo original divulgado pela NASA.",
+  "alt": "Fundo cinza-escuro uniforme com um fino crescente branco e curvo no centro da imagem.",
+  "credito": "Crédito: NASA/JPL-Caltech (2026) · domínio público (imagem da NASA)"
+ },
+ {
+  "id": "fig03",
+  "arquivo": "imagens/fig03.png",
+  "rotulo_original": "Animação PIA26825, quadro 12 de 23",
+  "pagina": 1,
+  "legenda_original": "This sequence showing NASA’s Europa Clipper streak across the night sky about 36 hours after its Dec. 3 Earth gravity assist was stitched together from multiple observations captured by the mission team using the Wafer-Scale camera for Prime (WaSP) camera on the 200-inch Hale Telescope at Caltech’s Palomar Observatory in San Diego County. Credit: R.DeColibus/B.Buratti, NASA/JPL-Caltech/Palomar Observatory",
+  "legenda_pt": "Um quadro (o 12º de 23) da animação montada pela equipe da Europa Clipper com observações da câmera WaSP no telescópio Hale, de 200 polegadas, do Observatório Palomar, feitas cerca de 36 horas depois do sobrevoo da Terra. Na animação, segundo a NASA, a sonda é o ponto brilhante que cruza o centro do campo de estrelas, e acima dela passa, bem mais devagar, o asteroide 2000 FW46, do cinturão principal. Num quadro isolado, o movimento não aparece, e a sonda se confunde com as estrelas.",
+  "alt": "Campo de estrelas em preto e branco, com dezenas de pontos brancos de tamanhos variados sobre fundo cinza-escuro.",
+  "credito": "Crédito: R. DeColibus/B. Buratti, NASA/JPL-Caltech/Palomar Observatory (2026), quadro da animação PIA26825 · imagem da NASA, uso com crédito"
+ }
+]
