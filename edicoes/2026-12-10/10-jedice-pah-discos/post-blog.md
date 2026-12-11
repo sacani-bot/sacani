@@ -20,7 +20,7 @@ Como a água da panela pequena, que ferve antes na mesma chama, um PAH pequeno e
 
 Nos três discos com detecção, Oph 163131, ESO-Hα 574 e HV Tau C, a emissão acompanha a forma do disco. Nos outros três, OphE MM3, o Disco Voador e LkHα 263C, o sinal parece vir da nuvem em volta ou à frente.
 
-## Moléculas com memória da nuvem
+## Uma possível memória da nuvem
 
 [IMAGEM 2]
 
@@ -28,7 +28,7 @@ Os PAHs detectados medem algo da ordem de um nanômetro, dezenas de milhares de 
 
 Outra régua mede a fração alifática, a parcela de carbono em cadeias abertas penduradas nos anéis, como franjas de tapete que a luz ultravioleta desfia. No meio interestelar processado, ela fica entre 4% e 6%. No conjunto do disco, ESO-Hα 574 marca 9,96%, e HV Tau C, 8,72%.
 
-Em Oph 163131, na região de Rho Ophiuchi, a uns 450 anos-luz, o tamanho sobe de uns 30 átomos de carbono no centro para perto de 100 longe dele. As medidas se estabilizam além de umas 100 vezes a distância Terra-Sol, mais de três vezes o raio da órbita de Netuno.
+Em Oph 163131, na região de Rho Ophiuchi, o tamanho sobe de uns 30 átomos de carbono no centro para perto de 100 longe dele. As medidas se estabilizam além de umas 100 vezes a distância Terra-Sol, mais de três vezes o raio da órbita de Netuno, pelas contas da reportagem.
 
 Nos mapas desse disco e de ESO-Hα 574, o centro parece ter menos brilho de PAHs que o entorno, provavelmente por blindagem: o material denso barraria a luz ultravioleta que excita as moléculas. Os espectros do centro de Oph 163131 ainda mostram as bandas, e o vazio é relativo.
 
@@ -38,7 +38,7 @@ A distribuição de tamanhos parece notavelmente constante entre os três discos
 
 A herança interessa à astrobiologia. Os PAHs são quimicamente importantes como “potenciais precursores de material orgânico complexo mais rico em carbono”, escreveram os autores no artigo. O Sistema Solar guarda essas moléculas no meteorito Murchison e em grãos do cometa Wild 2 trazidos pela sonda Stardust.
 
-Os autores admitem limites. É uma análise empírica, sem os cálculos de transferência radiativa que seguem a luz no disco, e não mede quanto PAH há ali. A atenuação pela poeira pode baixar a razão entre as bandas de 3,3 e 11,3 micrômetros e inflar o tamanho estimado das moléculas.
+Os autores admitem limites. É uma análise empírica, sem os cálculos de transferência radiativa que seguem a luz no disco, e não mede quanto PAH há ali. A atenuação pela poeira, se ignorada, baixaria a razão entre 3,3 e 11,3 micrômetros e superestimaria o tamanho; a equipe a corrigiu no ajuste, mas resta incerteza.
 
 Se modelos mais completos, o próximo passo apontado pela equipe, confirmarem a hipótese da herança, os planetas que um dia surgirem nesses discos vão nascer com um pouco de carbono mais velho que suas próprias estrelas, como pode ter acontecido com a Terra.
 

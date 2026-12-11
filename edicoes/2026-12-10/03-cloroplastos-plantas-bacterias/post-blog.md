@@ -38,7 +38,7 @@ Quando a máquina fica ociosa, fatores de hibernação a travam: PSRP1, na mosta
 
 [IMAGEM 3]
 
-A pesquisa tem limites. As funções propostas vêm da leitura das estruturas e de comparações de sequências, sem experimentos que as confirmem, e só uma planta e uma cianobactéria foram resolvidas; o resto vem de buscas em genomas e de previsões de computador.
+A pesquisa tem limites. As funções propostas vêm da leitura das estruturas e de comparações de sequências, sem experimentos que as confirmem, e só uma planta e uma cianobactéria foram resolvidas; o resto vem de estruturas anteriores, buscas genômicas e previsões de computador.
 
 O próximo capítulo, segundo o comunicado, é descobrir como essas pequenas fábricas reagem ao estresse do ambiente e repõem as peças que a luz do sol desgasta todos os dias.
 
