@@ -1,0 +1,102 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "Figure 1",
+  "pagina": 5,
+  "legenda_original": "Figure 1. The two NIRCam filters (F162M and F250M; shaded regions) are overlaid on normalized, theoretical SEDs (F. Allard et al. 2012; T.-O. Husser et al. 2013) of planetary-mass, substellar, and stellar objects to illustrate the bandpass coverage of these observations. Legend labels give the model effective temperature and the approximate mass corresponding to that temperature at an age of 1 Myr, using the Sonora/Bobcat or BHAC15 evolutionary grids (M. Marley et al. 2018; M. S. Marley et al. 2021; I. Baraffe et al. 2015a). Each spectrum is normalized independently in Fν. The spectra are included only to illustrate representative SEDs and filter placement and are not used for fitting individual ONC sources or as inputs to the retrieval analysis described in Section 5.",
+  "legenda_pt": "Espectros teóricos de cinco objetos com 1 milhão de anos, de um planeta de cerca de 6 massas de Júpiter (2.000 K) a uma estrela de meia massa solar (3.800 K): no eixo vertical, o brilho de cada um, normalizado; no horizontal, o comprimento de onda, de 0,6 a 4 micrômetros. As faixas cinzentas são os dois filtros da NIRCam usados no levantamento, perto de 1,6 e de 2,5 micrômetros, escolhidos em faixas onde esses corpos frios brilham relativamente bem sem que o clarão da nebulosa sature o detector.",
+  "alt": "Gráfico de linhas coloridas (roxo, marrom, vermelho, laranja e amarelo) que sobem e descem entre 0,6 e 4 micrômetros, com duas faixas cinzentas estreitas, de contorno preto, perto de 1,6 e de 2,5 micrômetros e uma legenda no canto superior esquerdo.",
+  "credito": "Crédito: Limbach et al. (2026), The Astrophysical Journal Letters, arXiv:2612.13877 · CC BY 4.0"
+ },
+ {
+  "id": "fig02",
+  "arquivo": "imagens/fig02.png",
+  "rotulo_original": "Figure 2",
+  "pagina": 6,
+  "legenda_original": "Figure 2. A single-frame image of NIRCam/F250M data obtained as part of this survey. We used the FULLP time-series subarray, which provides a field of view of 128′′ × 128′′ in the long-wavelength (F250M) channel and 64′′ × 64′′ in the short-wavelength (F162M) channel (only the Trapezium quadrant was imaged in F162M in this dataset). Regions of the image are labeled for ease of reference. Unsaturated F250M sources for which we constructed light curves are marked with cyan circles (252 sources). The field contains a comparable number of saturated sources, for a total source count of ∼500. At 390 pc, the full F250M field of view spans just 0.24 pc across, yet contains ∼500 sources. Assuming a comparable line-of-sight depth, this corresponds to a stellar number density a few ×10⁵ times that of the solar neighborhood. NaN values have been replaced via simple interpolation for visualization purposes only in this figure.",
+  "legenda_pt": "Um único quadro da NIRCam no filtro de 2,5 micrômetros sobre o coração do Aglomerado da Nebulosa de Órion, com a escala de cores do preto (fundo fraco) ao branco (nebulosa mais brilhante). Os círculos azul-claros marcam as 252 fontes não saturadas que ganharam curva de luz; as estrelas com raios de difração são, em geral, as saturadas. O campo foi dividido em quadrante empoeirado, quadrante do Trapézio e setor de céu limpo, e cerca de 500 fontes cabem em apenas 0,24 parsec de lado.",
+  "alt": "Imagem infravermelha em tons de laranja, marrom e branco de uma nebulosa com muitas estrelas, algumas com raios de difração; dezenas de pequenos círculos azul-claros espalhados, linhas brancas dividindo o quadro em três regiões rotuladas, barra de escala, setas de orientação e barra de cores embaixo.",
+  "credito": "Crédito: Limbach et al. (2026), The Astrophysical Journal Letters, arXiv:2612.13877 · CC BY 4.0"
+ },
+ {
+  "id": "fig03",
+  "arquivo": "imagens/fig03.png",
+  "rotulo_original": "Figure 3",
+  "pagina": 11,
+  "legenda_original": "Figure 3. The FOV of GTO 1256 with the GO 8155 FOV overlaid. The F162M field is the smaller square whereas the F250M field is the larger.",
+  "legenda_pt": "O grande retângulo é o mosaico do programa GTO 1256, que fotografou a parte central do Aglomerado da Nebulosa de Órion com a NIRCam em 12 filtros; nos eixos estão as coordenadas celestes, com a declinação em cima e a ascensão reta à esquerda. Os dois quadrados brancos mostram onde o monitoramento apontou: o maior é o campo de 2,5 micrômetros e o menor, que cobre só um quarto dele, o de 1,6 micrômetro, sobre o quadrante do Trapézio.",
+  "alt": "Imagem vertical, em tons de laranja escuro, de uma nebulosa com estrelas, com eixos de coordenadas; no centro, sobre a parte mais brilhante, um quadrado branco grande com um quadrado menor encaixado no canto superior direito; barra de escala e setas de orientação no topo.",
+  "credito": "Crédito: Limbach et al. (2026), The Astrophysical Journal Letters, arXiv:2612.13877 · CC BY 4.0"
+ },
+ {
+  "id": "fig04",
+  "arquivo": "imagens/fig04.png",
+  "rotulo_original": "Figure 4",
+  "pagina": 13,
+  "legenda_original": "Figure 4. Representative examples of the broad light curve morphology classes identified in GO 8155, including light curves with no clearly detected astrophysical variability, rotational or quasi-periodic variability, flares or bursts, dipper-like behavior, transit-like events, and mixtures of multiple phenomena. F250M measurements are shown in red and F162M measurements in blue. The classifications are not mutually exclusive, and several sources exhibit more than one type of behavior. Note the 29.5 hour gap between the two observing visits. All sources here with detected variability are likely ONC members. STORMs 116 and 230 may be dust clumps.",
+  "legenda_pt": "Exemplos dos tipos de curva de luz encontrados no levantamento: no eixo vertical, o brilho normalizado; no horizontal, o tempo em dias, com as barras duplas marcando as 29,5 horas de pausa entre as duas visitas. Pontos vermelhos são medidas em 2,5 micrômetros e azuis, em 1,6 micrômetro. Há curvas planas, uma erupção que salta perto de 10% e decai, as quedas de trânsito de STORM 58, ondulações de rotação, a variação lenta e ampla de um dipper e uma mistura de fenômenos; entre parênteses, a massa de cada objeto, em massas de Júpiter.",
+  "alt": "Oito gráficos de dispersão com pontos vermelhos ou azuis ao longo do tempo, agrupados sob títulos em negrito; alguns formam faixas retas, um tem um pico agudo seguido de queda lenta, outro tem quedas bruscas, outros ondulam em arcos; cada painel é cortado ao meio por um intervalo.",
+  "credito": "Crédito: Limbach et al. (2026), The Astrophysical Journal Letters, arXiv:2612.13877 · CC BY 4.0"
+ },
+ {
+  "id": "fig05",
+  "arquivo": "imagens/fig05.png",
+  "rotulo_original": "Figure 5",
+  "pagina": 14,
+  "legenda_original": "Figure 5. GO 8155 F250M light curve of STORM 553 (2MASS J05351802-0522052), a saturated source previously identified as an eclipsing binary in the ONC (T. S. Rice et al. 2015). Black points show the corrected photometry and the lower panel shows the residuals after subtraction of a simple eclipse model. The robust point-to-point scatter, estimated from the median absolute deviation of adjacent-point differences, is 1.2 ppt (including the points during the eclipse).",
+  "legenda_pt": "Curva de luz em 2,5 micrômetros de STORM 553, binária eclipsante já conhecida e tão brilhante que satura o detector. No painel de cima, o brilho sobe a partir de cerca de 73% do normal no começo da série, quando termina um eclipse, e despenca no fim, quando começa outro; a linha vermelha é um modelo simples de eclipse. Embaixo estão os resíduos, a diferença entre dados e modelo, com dispersão de 1,2 parte por mil: até fontes saturadas rendem medidas precisas.",
+  "alt": "Gráfico com pontos pretos: no painel superior, uma rampa que sobe à esquerda, um patamar plano e uma rampa que desce à direita, separados por um intervalo; no painel inferior, mais estreito, pontos espalhados em torno de uma linha horizontal cinza.",
+  "credito": "Crédito: Limbach et al. (2026), The Astrophysical Journal Letters, arXiv:2612.13877 · CC BY 4.0"
+ },
+ {
+  "id": "fig06",
+  "arquivo": "imagens/fig06.png",
+  "rotulo_original": "Figure 6",
+  "pagina": 21,
+  "legenda_original": "Figure 6. Example SED fits for two objects in our sample, STORMs 246 and 273.",
+  "legenda_pt": "Ajustes da distribuição espectral de energia de dois objetos: em cima, STORM 246, uma fonte com erupção de cerca de 21 massas de Júpiter; embaixo, STORM 273, um dipper de cerca de 7 massas de Júpiter. Os círculos laranja são medidas de brilho em filtros do Hubble e do Webb; a linha azul é o modelo total, a tracejada cinza é a fotosfera atenuada pela poeira e a verde, o excesso infravermelho, que cresce além de 4 micrômetros em STORM 246, sugerindo um disco, e fica perto de zero em STORM 273. À direita, gráficos de cantos mostram as incertezas dos parâmetros ajustados e como eles se correlacionam.",
+  "alt": "Dois gráficos de espectro, um acima do outro, com uma linha azul serrilhada, faixas azuis e verdes sombreadas e círculos laranja com barras de erro; à direita de cada um, uma matriz triangular de pequenos histogramas e manchas em preto e cinza.",
+  "credito": "Crédito: Limbach et al. (2026), The Astrophysical Journal Letters, arXiv:2612.13877 · CC BY 4.0"
+ },
+ {
+  "id": "fig07",
+  "arquivo": "imagens/fig07.png",
+  "rotulo_original": "Figure 7",
+  "pagina": 22,
+  "legenda_original": "Figure 7. Mass distribution of the 57 out of 252 unsaturated sources in our sample for which we compute physical parameters. Masses were computed for (1) sources with dual-band observations, (2) sources with dipper, flare, or transit candidates, and (3) a few additional objects of interest. This is therefore an incomplete (and potentially biased) subsample of the survey rather than a mass-complete sample. In the absence of extinction, sources begin to saturate at masses of ∼20–30 MJup, which explains the decline in the distribution beyond this range. The unsaturated sources at higher masses generally have substantial extinction.",
+  "legenda_pt": "Histograma das massas estimadas para 57 das 252 fontes não saturadas, em escala logarítmica de 2 a 200 massas de Júpiter. As linhas pontilhadas marcam 13 massas de Júpiter, o limite usado para objetos de massa planetária, e 75 massas de Júpiter, perto da fronteira das estrelas. A amostra não é completa: reúne fontes vistas nas duas bandas, candidatas a dipper, erupção ou trânsito e alguns casos de interesse, e a queda acima de 20 a 30 massas de Júpiter vem da saturação do detector.",
+  "alt": "Histograma em azul-claro com barras de alturas entre 1 e 13, eixo horizontal logarítmico de 2 a 200 e duas linhas verticais pontilhadas azuis rotuladas 13 e 75 massas de Júpiter.",
+  "credito": "Crédito: Limbach et al. (2026), The Astrophysical Journal Letters, arXiv:2612.13877 · CC BY 4.0"
+ },
+ {
+  "id": "fig08",
+  "arquivo": "imagens/fig08.png",
+  "rotulo_original": "Figure 8",
+  "pagina": 23,
+  "legenda_original": "Figure 8. To enable PSF subtraction of the brightest stars in our field of view, we obtained imaging of three reference stars. Shown here is one such reference, υ Orionis (HD 36512), observed in the F250M band. This image was also used to estimate the number of background sources expected in our field of view (see text). Note the different color scale and non-linear stretch relative to Figure 2.",
+  "legenda_pt": "Campo de referência em torno da estrela υ Orionis (HD 36512), fotografado no filtro de 2,5 micrômetros, a cerca de 2 graus do Trapézio, com escala de cores e contraste diferentes dos da imagem do campo principal. A estrela brilhante, com os raios de difração típicos do Webb, serve de modelo para subtrair a luz das estrelas fortes do campo de Órion; as poucas fontes fracas espalhadas, longe da nebulosa, ajudaram a estimar quantos objetos de fundo poderiam contaminar o levantamento.",
+  "alt": "Imagem quadrada em tons de laranja e marrom com uma estrela muito brilhante à direita e longos raios de difração cruzando o quadro, poucas fontes fracas espalhadas, barra de escala, setas de orientação e barra de cores embaixo.",
+  "credito": "Crédito: Limbach et al. (2026), The Astrophysical Journal Letters, arXiv:2612.13877 · CC BY 4.0"
+ },
+ {
+  "id": "fig09",
+  "arquivo": "imagens/fig09.png",
+  "rotulo_original": "Figure 9",
+  "pagina": 26,
+  "legenda_original": "Figure 9. The measure orbital periods of the STORM 58 exomoon and exoring candidates compared with the TRAPPIST-1 planets and the moon systems of Jupiter, Saturn, and Uranus. For STORM 58 moon i, the filled diamond marks the most highly favored 0.8 day period, while the open diamonds mark the two additional allowed aliases at 1.2 and 2.4 days. The compact spacing of the STORM 58 candidates resembles the architectures of the Solar System giant planet moons and the TRAPPIST-1 resonant chain.",
+  "legenda_pt": "Períodos orbitais, em dias e em escala logarítmica, das candidatas a lua de STORM 58 (losangos laranja) comparados com os dos planetas de TRAPPIST-1 e das luas de Júpiter, Saturno e Urano; à esquerda, a massa do corpo central em massas de Júpiter. Para a lua I, o losango cheio marca o período mais provável, de 0,8 dia, e os vazados, as alternativas de 1,2 e 2,4 dias. A forma sombreada indica o disco ou anel interno inferido, posto ao lado dos anéis principais de Saturno.",
+  "alt": "Diagrama com cinco linhas horizontais pontilhadas, uma por sistema, com círculos coloridos (azuis, verdes, amarelos) e losangos laranja dispostos ao longo de um eixo logarítmico de 0,2 a 100 dias; formas em meia-lua sombreadas à esquerda em duas linhas.",
+  "credito": "Crédito: Limbach et al. (2026), The Astrophysical Journal Letters, arXiv:2612.13877 · CC BY 4.0"
+ },
+ {
+  "id": "fig10",
+  "arquivo": "imagens/fig10.png",
+  "rotulo_original": "Figure 10",
+  "pagina": 29,
+  "legenda_original": "Figure 10. Mass estimates for YSES-1b at assumed ages of 15 ± 3 Myr and 27 ± 3 Myr. Our photometry-based estimates are compared with values reported in the literature. Points indicate the adopted values, and horizontal error bars show the uncertainty.",
+  "legenda_pt": "Teste do método de estimar massas aplicado a YSES-1b, companheiro jovem de uma estrela de massa solar, em duas idades supostas, 15 e 27 milhões de anos. Cada linha é uma estimativa publicada (Bohn e colaboradores, Wood e colaboradores, Darcis e colaboradores) ou a deste trabalho, com o ponto no valor adotado e a barra horizontal na incerteza, em massas de Júpiter. Nas duas idades, a estimativa da equipe cai entre os valores da literatura, com incerteza mais larga.",
+  "alt": "Dois painéis lado a lado com pontos coloridos e barras horizontais, um por linha, para quatro referências listadas no eixo vertical; eixo horizontal de massa.",
+  "credito": "Crédito: Limbach et al. (2026), The Astrophysical Journal Letters, arXiv:2612.13877 · CC BY 4.0"
+ }
+]

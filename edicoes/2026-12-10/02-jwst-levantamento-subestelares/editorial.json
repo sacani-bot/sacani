@@ -1,0 +1,92 @@
+{
+  "cartola": "JWST · MUNDOS SUBESTELARES",
+  "titulo": "Webb vigia centenas de mundos recém-nascidos em Órion e flagra erupções, poeira e candidatas a exolua",
+  "linha_fina": "Em 36 horas, o telescópio acompanhou o brilho de anãs marrons e de objetos de massa planetária, um dos quais pode ter três luas",
+  "chamada_redes": "🔭 O Webb vigiou por 36 horas cerca de 500 corpos recém-nascidos na Nebulosa de Órion, de estrelas de pouca massa a objetos com massa de planeta.\n⚡ Achou erupções, poeira em órbita e, em STORM 58, três candidatas a lua que ainda precisam de confirmação.\n#JamesWebb #NebulosaDeÓrion #Exoluas #Exomoons #Astronomia",
+  "tags_blog": [
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NIRCAM",
+    "NEBULOSA DE ÓRION",
+    "AGLOMERADO DA NEBULOSA DE ÓRION",
+    "TRAPÉZIO DE ÓRION",
+    "ANÃS MARRONS",
+    "OBJETOS DE MASSA PLANETÁRIA",
+    "PLANETAS LIVRES",
+    "EXOLUAS",
+    "STORM 58",
+    "CURVAS DE LUZ",
+    "ERUPÇÕES ESTELARES",
+    "CAMPOS MAGNÉTICOS",
+    "DIPPERS",
+    "DISCOS PROTOPLANETÁRIOS",
+    "MÉTODO DE TRÂNSITO",
+    "GO 8155",
+    "UNIVERSIDADE DE MICHIGAN",
+    "UNIVERSIDADE HARVARD",
+    "THE ASTROPHYSICAL JOURNAL LETTERS",
+    "TELESCÓPIO ESPACIAL NANCY GRACE ROMAN",
+    "WESTERLUND 2",
+    "TRAPPIST-1",
+    "LUAS DE JÚPITER",
+    "FORMAÇÃO DE SATÉLITES",
+    "ASTRONOMIA INFRAVERMELHA",
+    "VARIABILIDADE ATMOSFÉRICA",
+    "FORMAÇÃO ESTELAR",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 6254,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Storms are Brewing in Orion: JWST Reveals Substellar Variability, Flares, Dippers, and Transiting Exomoon Candidates (Limbach et al., arXiv:2612.13877, 8 de dezembro de 2026)",
+      "url": "https://arxiv.org/abs/2612.13877",
+      "papel": "fonte primária: artigo de panorama do GO 8155, lido na íntegra; origem dos dados da reportagem e de todas as figuras (fig01 a fig10), sob licença CC BY 4.0"
+    },
+    {
+      "titulo": "Versão publicada em The Astrophysical Journal Letters (DOI 10.3847/2041-8213/aec003)",
+      "url": "https://doi.org/10.3847/2041-8213/aec003",
+      "papel": "registro da publicação na revista; a página da revista não foi aberta, e o texto lido foi o do arXiv"
+    },
+    {
+      "titulo": "JWST's Sweeping Survey Of Substellar Worlds (Astrobiology.com, 10 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/10/jwsts-sweeping-survey-of-substellar-worlds/",
+      "papel": "pauta da edição; republica o comunicado da Universidade de Michigan, origem das falas de Limbach, Vanderburg, Ju e McCarthy"
+    },
+    {
+      "titulo": "Storms are Brewing in Orion: multiple candidate exomoons transiting the super-Jupiter STORM 58 (Vanderburg et al., arXiv:2612.13875)",
+      "url": "https://arxiv.org/abs/2612.13875",
+      "papel": "estudo das candidatas a exolua de STORM 58, lido em parte: raios, períodos, massas mínimas, disco interno e hipótese alternativa de poeira"
+    },
+    {
+      "titulo": "Storms are Brewing in Orion: Discovery of Multiple Candidate Occultations around Super Jupiter STORM 58 (Ashtari et al., arXiv:2612.13876)",
+      "url": "https://arxiv.org/abs/2612.13876",
+      "papel": "resumo consultado: descoberta dos quatro eventos de STORM 58 e contexto sobre exoluas ainda não confirmadas"
+    },
+    {
+      "titulo": "Storms are Brewing in Orion: Nineteen Years of Imaging Confirms ONC Membership for the Candidate Exomoon Host STORM 58 (Franson et al., arXiv:2612.13874)",
+      "url": "https://arxiv.org/abs/2612.13874",
+      "papel": "resumo consultado: astrometria de 18,8 anos e pertencimento de STORM 58 ao aglomerado"
+    },
+    {
+      "titulo": "Storms are Brewing in Orion: Survival of Exomoon Atmospheres Exposed to External Photoevaporation and Supernovae in the Orion Nebula Cluster (Rogers et al., arXiv:2612.13871)",
+      "url": "https://arxiv.org/abs/2612.13871",
+      "papel": "resumo consultado: perda dos envelopes das luas candidatas sob a radiação de θ¹ Orionis C e de uma futura supernova"
+    },
+    {
+      "titulo": "Storms are Brewing in Orion: Substellar Dipper Candidates in the Orion Nebula Cluster (Garza et al., arXiv:2612.13870)",
+      "url": "https://arxiv.org/abs/2612.13870",
+      "papel": "estudo dos dippers, consultado: número de candidatos, morfologias, amplitudes e indícios de grãos maiores"
+    },
+    {
+      "titulo": "Storms are Brewing in Orion: The First Near-Infrared Catalog of Flaring Substellar Objects in the Orion Nebula Cluster (Ju et al., arXiv:2612.15026)",
+      "url": "https://arxiv.org/abs/2612.15026",
+      "papel": "estudo das erupções, consultado: 13 eventos em 11 fontes, energias e campos magnéticos mínimos"
+    },
+    {
+      "titulo": "Catálogo STORM e curvas de luz do GO 8155 (Zenodo)",
+      "url": "https://doi.org/10.5281/zenodo.24443008",
+      "papel": "repositório público dos dados citado no artigo; não foi aberto pela reportagem"
+    }
+  ]
+}

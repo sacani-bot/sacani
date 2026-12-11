@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NIRCAM",
+    "NEBULOSA DE ÓRION",
+    "AGLOMERADO DA NEBULOSA DE ÓRION",
+    "TRAPÉZIO DE ÓRION",
+    "ANÃS MARRONS",
+    "OBJETOS DE MASSA PLANETÁRIA",
+    "PLANETAS LIVRES",
+    "EXOLUAS",
+    "STORM 58",
+    "CURVAS DE LUZ",
+    "ERUPÇÕES ESTELARES",
+    "CAMPOS MAGNÉTICOS",
+    "DIPPERS",
+    "DISCOS PROTOPLANETÁRIOS",
+    "MÉTODO DE TRÂNSITO",
+    "GO 8155",
+    "UNIVERSIDADE DE MICHIGAN",
+    "UNIVERSIDADE HARVARD",
+    "THE ASTROPHYSICAL JOURNAL LETTERS",
+    "TELESCÓPIO ESPACIAL NANCY GRACE ROMAN",
+    "WESTERLUND 2",
+    "TRAPPIST-1",
+    "LUAS DE JÚPITER",
+    "FORMAÇÃO DE SATÉLITES",
+    "ASTRONOMIA INFRAVERMELHA",
+    "VARIABILIDADE ATMOSFÉRICA",
+    "FORMAÇÃO ESTELAR",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 O Telescópio Espacial James Webb passou 36 horas de olho em centenas de mundos recém-nascidos na Nebulosa de Órion, e um deles pode ter três luas.",
+    "manchete": "🚨 WEBB VIGIA MUNDOS RECÉM-NASCIDOS EM ÓRION E FLAGRA CLARÕES, POEIRA E TRÊS POSSÍVEIS LUAS 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como o Webb fotografou o coração da Nebulosa de Órion a cada 64 segundos, por 36 horas, e acompanhou o brilho de centenas de objetos jovens, de estrelas pequenas a mundos com massa de planeta.",
+      "⚡ Você vai ver erupções magnéticas que chegam, provavelmente pela primeira vez, a um mundo com massa de planeta, e cerca de 25 dippers, objetos cujo brilho afunda quando grumos de poeira passam na frente.",
+      "🌙 O vídeo mostra também STORM 58, objeto de umas 8,5 massas de Júpiter com quedas de brilho que podem ser três luas, ainda não confirmadas, e o que falta para tirar a dúvida."
+    ],
+    "hashtags": [
+      "#JamesWebb",
+      "#JWST",
+      "#NebulosaDeÓrion",
+      "#Exoluas",
+      "#AnãsMarrons",
+      "#PlanetasLivres",
+      "#Astronomia",
+      "#Astrobiologia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Nebulosa de Órion: Webb vê clarões e possíveis luas em 'mundos bebês'",
+    "alternativos": [
+      "'Superjúpiter' bebê na Nebulosa de Órion pode ter três luas, diz estudo",
+      "Webb vigia centenas de mundos jovens em Órion e flagra erupções e poeira"
+    ],
+    "linha_fina": "Em 36 horas de monitoramento, o telescópio acompanhou o brilho de anãs marrons e de objetos de massa planetária e achou erupções, poeira em órbita e três candidatas a lua em volta de STORM 58.",
+    "meta_descricao": "Nebulosa de Órion: em 36 horas, o Webb vigiou centenas de mundos recém-nascidos e viu clarões, poeira e três possíveis luas em volta de um deles.",
+    "slug": "nebulosa-de-orion-webb-claroes-possiveis-luas-mundos-bebes",
+    "palavra_chave": "Nebulosa de Órion",
+    "secundarias": [
+      "Telescópio Espacial James Webb",
+      "anãs marrons",
+      "objetos de massa planetária",
+      "exolua"
+    ],
+    "contagem_palavras": 824,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística do coração da Nebulosa de Órion, com nuvens de gás em tons de laranja, rosa e azul iluminadas pelas estrelas brilhantes e azuladas do Trapézio ao fundo e, em primeiro plano, dezenas de pontos avermelhados e tênues, anãs marrons e mundos de massa planetária recém-formados, alguns cercados por discos de poeira.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um objeto jovem de massa planetária, sem estrela por perto, com atmosfera avermelhada e faixas de nuvens escuras, disparando um clarão magnético branco-azulado numa região da superfície, com o brilho difuso da Nebulosa de Órion ao fundo.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, o jovem superjúpiter STORM 58, avermelhado e brilhando com o próprio calor, cercado por um disco fino de poeira e por três luas grandes e enevoadas em órbitas próximas, uma delas passando diante do planeta, com as nuvens da Nebulosa de Órion ao fundo.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}
