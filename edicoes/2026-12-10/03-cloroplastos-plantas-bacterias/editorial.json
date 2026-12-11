@@ -1,0 +1,57 @@
+{
+  "cartola": "EVOLUÇÃO · CLOROPLASTOS",
+  "titulo": "Ribossomo do cloroplasto ainda lembra o das cianobactérias, cerca de 2 bilhões de anos após a endossimbiose",
+  "linha_fina": "Estruturas quase atômicas da mostarda-branca e de uma cianobactéria separam heranças, perdas e inovações do ribossomo na linhagem das plantas",
+  "chamada_redes": "🌱 O ribossomo do cloroplasto, que fabrica proteínas da fotossíntese, continua parecido com o das cianobactérias que originaram a organela há cerca de 2 bilhões de anos.\n🔬 Imagens quase atômicas da mostarda-branca e de uma cianobactéria mostram o que as plantas herdaram, perderam e inventaram.\n#Fotossíntese #Cloroplastos #CryoEM #Evolution",
+  "tags_blog": [
+    "RIBOSSOMO",
+    "CLOROPLASTO",
+    "CIANOBACTÉRIAS",
+    "ENDOSSIMBIOSE",
+    "TEORIA ENDOSSIMBIÓTICA",
+    "FOTOSSÍNTESE",
+    "FOTOSSÍNTESE OXIGÊNICA",
+    "CRIOMICROSCOPIA ELETRÔNICA",
+    "CRYO-EM",
+    "CRIOTOMOGRAFIA ELETRÔNICA",
+    "MOSTARDA-BRANCA",
+    "SINAPIS ALBA",
+    "SYNECHOCYSTIS",
+    "ESPINAFRE",
+    "CHLAMYDOMONAS REINHARDTII",
+    "ESCHERICHIA COLI",
+    "GLOEOMARGARITA LITHOPHORA",
+    "CARYOPHYLLALES",
+    "PLANTAS TERRESTRES",
+    "RNA RIBOSSÔMICO",
+    "TÚNEL DE SAÍDA DO PEPTÍDEO",
+    "HIBERNAÇÃO DO RIBOSSOMO",
+    "PROTEÍNAS RIBOSSÔMICAS",
+    "EVOLUÇÃO MOLECULAR",
+    "BIOLOGIA ESTRUTURAL",
+    "JOHN INNES CENTRE",
+    "NATURE PLANTS",
+    "ALPHAFOLD",
+    "ASTROBIOLOGIA",
+    "BIOASSINATURAS"
+  ],
+  "estimativa_palavras": 6286,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Conservation and evolution of the ribosome across the photosynthetic lineage (Pearce et al., Nature Plants, 2026)",
+      "url": "https://doi.org/10.1038/s41477-026-02470-x",
+      "papel": "texto integral (PDF) lido para a reportagem; origem dos dados, das citações dos autores e das 15 figuras"
+    },
+    {
+      "titulo": "Chloroplasts In Plants And Bacteria Have A Deep Similarity (Astrobiology.com, 10 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/10/chloroplasts-in-plants-and-bacteria-have-a-deep-similarity/",
+      "papel": "republicação do comunicado do John Innes Centre; falas de Tasker-Brown e Turner, história do supermercado de Eaton e próximos passos do grupo"
+    },
+    {
+      "titulo": "Página do artigo na Nature Plants",
+      "url": "https://www.nature.com/articles/s41477-026-02470-x",
+      "papel": "conferida na apuração: data de publicação on-line (9 de dezembro de 2026) e licença CC BY 4.0"
+    }
+  ]
+}

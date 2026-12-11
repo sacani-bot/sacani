@@ -1,0 +1,42 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "Figure 1",
+  "pagina": 4,
+  "legenda_original": "Fig. 1. Frequency coverage and approximate target counts of representative radio SETI surveys. Horizontal bars show the observed frequency ranges; the vertical axis gives the approximate number of stars observed at all distances. Typical flux-density thresholds were 5–20 Jy at a frequency resolution near 3 Hz. Coverage is extensive from 1 to 10 GHz but sparse outside this range.",
+  "legenda_pt": "Panorama das buscas por sinais de rádio artificiais, reunido pelo autor. Cada cor corresponde a um levantamento, identificado por autores e ano na legenda à direita; alguns ocupam mais de uma barra, e um deles aparece como ponto. A extensão de cada barra no eixo horizontal mostra as frequências observadas, em gigahertz (GHz), e o eixo salta de 20 para 90 GHz. A altura indica, em escala logarítmica de 10 a 100 milhões, quantas estrelas foram observadas, a qualquer distância. Os limites típicos de detecção ficaram entre 5 e 20 janskys, em canais de uns 3 hertz. A cobertura é densa entre 1 e 10 GHz e rala fora dessa faixa.",
+  "alt": "Gráfico com eixo horizontal de frequência de 0 a 100 gigahertz, interrompido entre 20 e 90, e eixo vertical logarítmico de 10 a 100 milhões de estrelas. Barras horizontais coloridas de larguras variadas, quase todas entre 1 e 10 gigahertz, e um ponto azul; à direita, legenda com 13 nomes de autores e anos.",
+  "credito": "Crédito: Marcy (2026), arXiv:2612.12114 (preprint) · CC BY-NC-SA 4.0"
+ },
+ {
+  "id": "fig02",
+  "arquivo": "imagens/fig02.png",
+  "rotulo_original": "Figure A.1",
+  "pagina": 10,
+  "legenda_original": "Fig. A.1. Schematic sky projection of nearby stars within 100 ly, and a hypothetical directed beacon. The location of stars was drawn from the Gaia catalog (DR3). It contains 1418 Sun-like stars, with spectral types F8 – M2.",
+  "legenda_pt": "Esquema da vizinhança do Sol num raio de 100 anos-luz. O ponto amarelo no centro é a nossa estrela, e os pontos azuis representam estrelas próximas, com posições tiradas do catálogo Gaia DR3; segundo a legenda original, o conjunto reúne 1.418 estrelas parecidas com o Sol, dos tipos F8 a M2. As elipses tracejadas dão a perspectiva da esfera, e uma linha aponta para o centro da Galáxia. O cone verde ilustra o feixe de um farol hipotético, que parte de uma estrela da periferia rumo à Terra; nenhum sinal assim foi observado.",
+  "alt": "Esfera de milhares de pontinhos azuis sobre fundo azul-claro, dentro de uma moldura azul, cortada por elipses tracejadas e linhas cinza. No centro, um ponto amarelo, ligado por um cone verde estreito ao rótulo ETI Beacon. Textos em inglês: 100 light-year radius e To Galactic Centre.",
+  "credito": "Crédito: Marcy (2026), arXiv:2612.12114 (preprint) · CC BY-NC-SA 4.0"
+ },
+ {
+  "id": "fig03",
+  "arquivo": "imagens/fig03.png",
+  "rotulo_original": "Figure A.2",
+  "pagina": 10,
+  "legenda_original": "Fig. A.2. Schematic of an infrared nulling Interferometer used by advanced civilizations. It has four collecting mirrors and a central collector to gather the interference fringes. The baseline is 1 km, operating at a wavelength of 10 μm. Its resolution is 0.002 arcsec. Advanced civilizations could use such an interferometer to detect the Earth and obtain spectra of its atmosphere, detect biosignatures such as molecular oxygen. The image is only illustrative, but similar to the Terrestrial Planet Finder and the Large Interferometer for Exoplanets (LIFE).",
+  "legenda_pt": "Desenho de um interferômetro infravermelho de anulação que uma civilização avançada poderia usar para estudar a Terra. Quatro espelhos coletores, distribuídos por uma linha de base de 1 quilômetro, captam a luz em 10 micrômetros (feixes avermelhados) e a enviam a um combinador central. Na combinação, as ondas vindas da estrela se anulam e sobra a luz do planeta. Com resolução de 0,002 segundo de arco, o instrumento poderia obter o espectro da atmosfera terrestre e buscar oxigênio. O desenho é só ilustrativo, mas lembra os projetos humanos Terrestrial Planet Finder e LIFE.",
+  "alt": "Ilustração sobre céu estrelado, com moldura escura: quatro cilindros dourados recebem feixes verticais avermelhados, marcados por setas para baixo, e mandam linhas vermelhas a uma nave retangular no meio. Uma seta tracejada branca traz o rótulo 1 km Baseline; à direita, uma estrela amarela. No alto, o título Advanced IR Nulling Interferometer; embaixo, uma frase sobre a resolução de 0.002 arcsec.",
+  "credito": "Crédito: Marcy (2026), arXiv:2612.12114 (preprint) · CC BY-NC-SA 4.0"
+ },
+ {
+  "id": "fig04",
+  "arquivo": "imagens/fig04.png",
+  "rotulo_original": "Figure A.3",
+  "pagina": 11,
+  "legenda_original": "Fig. A.3. Illustration of a synthetic emission feature from a mock high-power laser from an extraterrestrial civilization, added to a published stellar spectrum. High-power lasers emit non-monochromatic light, i.e. with finite wavelength width as shown. The added emission line demonstrates the visibility of laser beacons in normal astrophysics work but obviously is not an injection–recovery sensitivity test. Adapted from Klein et al. [46].",
+  "legenda_pt": "Simulação, não observação. O autor acrescentou a um espectro já publicado (de Klein e colegas, 2021, num estudo sobre berílio em anãs brancas) uma linha de emissão fictícia, como a que um laser extraterrestre potente produziria. O eixo horizontal é o comprimento de onda, em angstroms, e o vertical, o brilho normalizado. As quedas estreitas são absorções reais de cromo, berílio e ferro ionizados, e o pico liso entre 3.133 e 3.134 angstroms é o laser inventado, com largura finita. A montagem mostra como um farol se destacaria, sem medir a sensibilidade de nenhuma busca.",
+  "alt": "Espectro com eixo horizontal de 3.128 a 3.136 angstroms e eixo vertical de fluxo normalizado de 0,4 a 1,2. Uma linha preta ruidosa oscila em torno de 1,0 e tem quedas estreitas rotuladas Cr II, Be II e Fe II, acompanhadas por curvas vermelha e azul; à direita do centro, um pico preto liso sobe a quase 1,3. No topo, o cabeçalho da revista The Astrophysical Journal.",
+  "credito": "Crédito: Marcy (2026), arXiv:2612.12114 (preprint), figura adaptada de Klein et al. (2021) · CC BY-NC-SA 4.0"
+ }
+]

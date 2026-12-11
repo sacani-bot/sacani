@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "RIBOSSOMO",
+    "CLOROPLASTO",
+    "CIANOBACTÉRIAS",
+    "ENDOSSIMBIOSE",
+    "TEORIA ENDOSSIMBIÓTICA",
+    "FOTOSSÍNTESE",
+    "FOTOSSÍNTESE OXIGÊNICA",
+    "CRIOMICROSCOPIA ELETRÔNICA",
+    "CRYO-EM",
+    "CRIOTOMOGRAFIA ELETRÔNICA",
+    "MOSTARDA-BRANCA",
+    "SINAPIS ALBA",
+    "SYNECHOCYSTIS",
+    "ESPINAFRE",
+    "CHLAMYDOMONAS REINHARDTII",
+    "ESCHERICHIA COLI",
+    "GLOEOMARGARITA LITHOPHORA",
+    "CARYOPHYLLALES",
+    "PLANTAS TERRESTRES",
+    "RNA RIBOSSÔMICO",
+    "TÚNEL DE SAÍDA DO PEPTÍDEO",
+    "HIBERNAÇÃO DO RIBOSSOMO",
+    "PROTEÍNAS RIBOSSÔMICAS",
+    "EVOLUÇÃO MOLECULAR",
+    "BIOLOGIA ESTRUTURAL",
+    "JOHN INNES CENTRE",
+    "NATURE PLANTS",
+    "ALPHAFOLD",
+    "ASTROBIOLOGIA",
+    "BIOASSINATURAS"
+  ],
+  "meta_texto": {
+    "chamada": "🌱 A fábrica de proteínas que trabalha dentro de cada cloroplasto ainda carrega a marca da cianobactéria que deu origem a essa organela, cerca de 2 bilhões de anos atrás.",
+    "manchete": "🚨 CERCA DE 2 BILHÕES DE ANOS DEPOIS, O CLOROPLASTO AINDA USA UMA FÁBRICA DE PROTEÍNAS HERDADA DAS CIANOBACTÉRIAS 🚨",
+    "paragrafos": [
+      "🔬 O vídeo mostra como uma equipe do John Innes Centre, na Inglaterra, usou criomicroscopia eletrônica para ver com detalhe quase atômico os ribossomos da mostarda-branca e da cianobactéria Synechocystis.",
+      "🌿 Você vai entender o que o cloroplasto herdou das cianobactérias, como a proteína bS23, o que perdeu pelo caminho e o que as plantas terrestres ganharam ao conquistar a terra firme.",
+      "🥬 O vídeo mostra também por que o túnel de saída das proteínas no espinafre, a planta que servia de modelo até agora, é um desvio de família, e quais limites os próprios autores apontam."
+    ],
+    "hashtags": [
+      "#Cloroplasto",
+      "#Ribossomo",
+      "#Cianobactérias",
+      "#Fotossíntese",
+      "#Endossimbiose",
+      "#CryoEM",
+      "#Evolução",
+      "#Astrobiologia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Ribossomo do cloroplasto ainda tem 'cara' de cianobactéria, diz estudo",
+    "alternativos": [
+      "Fábrica de proteínas do cloroplasto ainda lembra a das cianobactérias",
+      "Mostarda-branca revela o que o ribossomo do cloroplasto herdou e mudou"
+    ],
+    "linha_fina": "Estudo publicado na Nature Plants compara, com detalhe quase atômico, os ribossomos da mostarda-branca e de uma cianobactéria e separa o que o cloroplasto herdou, perdeu e ganhou em cerca de 2 bilhões de anos.",
+    "meta_descricao": "Ribossomo do cloroplasto segue parecido com o das cianobactérias, cerca de 2 bilhões de anos após a endossimbiose, mostram imagens quase atômicas.",
+    "slug": "ribossomo-cloroplasto-cianobacterias-endossimbiose-mostarda-branca",
+    "palavra_chave": "ribossomo do cloroplasto",
+    "secundarias": [
+      "cianobactérias",
+      "endossimbiose",
+      "criomicroscopia eletrônica",
+      "mostarda-branca"
+    ],
+    "contagem_palavras": 833,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística do interior de um cloroplasto numa folha iluminada pelo sol, com pilhas de membranas verdes ao fundo e, em primeiro plano, ribossomos como aglomerados arredondados de duas subunidades enfileirados sobre uma fita fina de RNA, cada um soltando uma curta corrente de aminoácidos, em tons de verde e dourado, sem textos nem rótulos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, composição dividida ao meio: à esquerda, plântulas de mostarda-branca de uma semana, com folhas verdes arredondadas, numa bandeja de laboratório sob luz de cultivo; à direita, células esféricas verde-azuladas de cianobactéria como vistas ao microscópio óptico; no centro, unindo os dois lados, um modelo molecular estilizado de ribossomo em verde e azul, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, ilustração de uma árvore evolutiva ramificada que nasce de cianobactérias unicelulares num mar primitivo, passa por uma célula maior que engloba uma cianobactéria, segue por algas verdes e chega a musgos, samambaias e plantas com flores em terra firme, com um pequeno ribossomo estilizado brilhando em cada ramo, sem textos nem rótulos.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}
