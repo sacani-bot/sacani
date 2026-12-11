@@ -10,7 +10,8 @@ Três categorias de regra aparecem aqui: **validador** (`tools/validar.py` repro
 edicoes/AAAA-MM-DD/
   edicao.json            dados da edição (criado por tools/nova_edicao.py)
   index.html             capa da edição (gerado)
-  edicao-completa.html   a edição inteira em um arquivo só; é o que vira o artefato (gerado)
+  edicao-completa.html   a edição inteira em um arquivo só; é o que vira o artefato (gerado; leva no <head> o
+                         <meta name="claude:search"> que o serviço de artefatos pede, escrito pelo montador)
   edicao-completa-parte1.html, -parte2.html…   só na edição dividida (campo partes, §2): uma página única
                          por parte, no lugar de edicao-completa.html; cada uma vira um artefato (gerado)
   NN-slug/

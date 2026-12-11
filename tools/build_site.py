@@ -607,11 +607,14 @@ ZOOM_HTML = """<div id="zoom" role="dialog" aria-modal="true" aria-labelledby="z
 </div>"""
 
 
-def pagina(titulo, css, corpo, js="", descricao=""):
+def pagina(titulo, css, corpo, js="", descricao="", busca=""):
+    # busca: o texto de <meta name="claude:search">, que o serviço de artefatos pede logo depois do <title>; só a
+    # página única (e cada parte), que é o que se publica como artefato, o recebe: as demais páginas saem como antes
     return (
         "<!DOCTYPE html>\n<html lang=\"pt-BR\">\n<head>\n<meta charset=\"utf-8\">\n"
         "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n"
         f"<title>{esc(titulo)}</title>\n"
+        + (f"<meta name=\"claude:search\" content=\"{esc(busca)}\">\n" if busca else "")
         + (f"<meta name=\"description\" content=\"{esc(descricao)}\">\n" if descricao else "")
         + f"<style>\n{FONTES}\n{CSS_BASE}\n{css}\n</style>\n</head>\n<body>\n{corpo}\n"
         + (f"<script>\n{js}\n</script>\n" if js else "")
@@ -1007,6 +1010,22 @@ def titulo_pagina(ed, cfg, materias, parte=None):
     return f"Space Today — edição de {data}{suf}", f"Newsletter Space Today de {data}{suf}: {n} de astronomia e astrobiologia."
 
 
+def busca_artefato(ed, cfg, materias, parte=None):
+    """Texto de <meta name="claude:search"> da página única: de duas a quatro frases, abaixo de 600 caracteres, sobre o
+    que a página é e como se usa, sem nome de pessoa nem nada que a própria página não mostre."""
+    data, tipo = data_extenso(ed[:10]), tipo_edicao(cfg)
+    suf = f" (parte {parte.i} de {parte.n})" if parte else ""
+    if tipo == "avulsa":
+        o_que = f"Newsletter Space Today em português, matéria avulsa de {data}: reportagem de astronomia ou astrobiologia em texto integral, com as figuras originais da fonte, legendas, créditos e o kit de divulgação."
+    else:
+        n = plural(len(materias), "matéria", "matérias")
+        nome = "edição especial" if tipo == "especial" else "edição"
+        o_que = f"Newsletter Space Today em português, {nome} de {data}{suf}: {n} de astronomia e astrobiologia em texto integral, cada uma com as figuras originais da fonte, legendas, créditos e o kit de divulgação."
+    t = (o_que + " O leitor escolhe a matéria no sumário da capa, lê a reportagem, abre as figuras em tamanho real e copia os textos do kit."
+         " Página de leitura longa, como a edição digital de uma revista de divulgação científica.")
+    return t if len(t) < 600 else o_que
+
+
 def rotulo_edicao(ed, cfg, materias):
     """Rótulo da edição nas listas "Outras edições" e "Edições anteriores": a data e, fora das diárias, o nome."""
     data, tipo = data_extenso(ed[:10]), tipo_edicao(cfg)
@@ -1195,7 +1214,8 @@ def render_unico(ed, materias, cfg, anteriores=(), capa=("", ""), parte=None):
     corpo = ('<div id="progresso"></div>\n' + ZOOM_HTML + '\n<div id="carregando" role="status" hidden>Carregando a matéria…</div>\n'
              + f"<script>\n{JS_UNICO}\n</script>\n" + '<main id="conteudo">\n' + "\n".join(vistas) + "\n</main>")
     titulo, descricao = titulo_pagina(ed, cfg, materias, parte)
-    return pagina(titulo, CSS_NEWS + CSS_KIT + CSS_CAPA + CSS_UNICO + (CSS_PARTES if parte else ""), corpo, "", descricao)
+    return pagina(titulo, CSS_NEWS + CSS_KIT + CSS_CAPA + CSS_UNICO + (CSS_PARTES if parte else ""), corpo, "", descricao,
+                  busca_artefato(ed, cfg, materias, parte))
 
 
 def peso_unico(m):
