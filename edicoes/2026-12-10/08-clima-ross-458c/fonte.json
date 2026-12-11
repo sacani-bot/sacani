@@ -1,0 +1,40 @@
+{
+  "titulo_original": "The Pressure-dependent Weather on the Cold, Planetary-mass Companion, Ross 458c",
+  "autores": [
+    "Jared Bull",
+    "Elena Manjavacas",
+    "Paulo Miles-Páez",
+    "Natalia Oliveros-Gomez",
+    "Theodora Karalidi",
+    "Ben W. P. Lew",
+    "Zhoujian Zhang",
+    "Yifan Zhou",
+    "Daniel Apai",
+    "Xianyu Tan"
+  ],
+  "instituicoes": [
+    "Departamento de Física e Astronomia, Universidade Johns Hopkins (Baltimore, Maryland, EUA) (Bull, Manjavacas, Oliveros-Gomez)",
+    "AURA para a Agência Espacial Europeia (ESA), Escritório da ESA no Space Telescope Science Institute (Baltimore, Maryland, EUA) (Manjavacas)",
+    "Centro de Astrobiología, CSIC-INTA (Villanueva de la Cañada, Madri, Espanha) (Miles-Páez)",
+    "Departamento de Física, Universidade da Flórida Central (Orlando, Flórida, EUA) (Karalidi)",
+    "Bay Area Environmental Research Institute e Centro de Pesquisa Ames da NASA (Moffett Field, Califórnia, EUA) (Lew)",
+    "Departamento de Física e Astronomia, Universidade de Rochester (Rochester, Nova York, EUA) (Zhang)",
+    "Universidade da Virgínia (Charlottesville, Virgínia, EUA) (Zhou)",
+    "Observatório Steward e Laboratório Lunar e Planetário, Universidade do Arizona (Tucson, Arizona, EUA) (Apai)",
+    "Instituto Tsung-Dao Lee e Escola de Física e Astronomia, Universidade Jiao Tong de Xangai (Xangai, China) (Tan)"
+  ],
+  "veiculo": "The Astronomical Journal (aceito para publicação), arXiv",
+  "veiculo_curto": "The Astronomical Journal (aceito)",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.12190",
+  "arxiv": "2612.12190",
+  "url_principal": "https://arxiv.org/abs/2612.12190",
+  "url_astrobiology": "https://astrobiology.com/2026/12/10/the-pressure-dependent-weather-on-the-cold-planetary-mass-companion-ross-458c/",
+  "licenca": "CC BY 4.0",
+  "licenca_curta": "CC BY 4.0 (versão do arXiv)",
+  "licenca_url": "http://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Bull, J., Manjavacas, E., Miles-Páez, P., Oliveros-Gomez, N., Karalidi, T., Lew, B. W. P., Zhang, Z., Zhou, Y., Apai, D., & Tan, X. (2026). The Pressure-dependent Weather on the Cold, Planetary-mass Companion, Ross 458c. The Astronomical Journal (aceito para publicação). arXiv:2612.12190v1 [astro-ph.SR]. https://doi.org/10.48550/arXiv.2612.12190",
+  "n_paginas": 30,
+  "n_figuras": 16
+}

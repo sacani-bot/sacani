@@ -12,6 +12,7 @@ Abra `index.html` para ver a edição mais recente.
 index.html                         capa: edição mais recente e lista das demais
 edicoes/AAAA-MM-DD/index.html      capa da edição
 edicoes/AAAA-MM-DD/edicao-completa.html   a edição inteira em um só arquivo (capa, newsletters e kits)
+edicoes/AAAA-MM-DD/edicao-completa-parte1.html …   só na edição dividida em partes, no lugar do anterior
 edicoes/AAAA-MM-DD/edicao.json     dados da edição (link da pauta)
 edicoes/AAAA-MM-DD-nome/           matéria avulsa ou edição especial, com os mesmos arquivos
 edicoes/AAAA-MM-DD/NN-slug/
@@ -57,13 +58,13 @@ O que é gerado:
 - o site remontado: a capa da raiz passa a ser a da última pasta na ordem do nome (em geral, a
   edição nova; uma avulsa ou especial da mesma data fica na frente) e, das edições anteriores, só
   muda a capa, que ganha o link da nova;
-- um artefato novo no Claude com a edição inteira em página única e um documento novo com as
-  postagens curtas para o blog;
+- um artefato novo no Claude com a edição inteira em página única (ou um por parte, quando o
+  editor pede a divisão) e um documento novo com as postagens curtas para o blog;
 - commit, pull request e merge na `main`, feitos pelo próprio Claude;
 - um resumo com os links, a tabela das matérias e as pendências que pedem decisão.
 
 Os links de cada edição ficam em `edicoes/AAAA-MM-DD/edicao.json`: `pauta_url` (o post do X),
-`titulo_capa` e `olho_capa` (o título e o olho da capa, escritos a cada dia), `artefato_url` e `artefato_slug` (o site da edição) e `doc_url` (o documento das postagens curtas).
+`titulo_capa` e `olho_capa` (o título e o olho da capa, escritos a cada dia), `artefato_url` e `artefato_slug` (o site da edição), `doc_url` (o documento das postagens curtas) e, só na edição dividida, `partes` e `artefatos_partes` (a divisão e o artefato de cada parte).
 As etapas 2 e 3 do prompt de postagem (distribuir as imagens e gerar o HTML do blog) esperam as
 imagens geradas a partir do briefing de cada kit: envie-as numa sessão, dizendo de que matéria são,
 e o Claude grava o HTML em `edicoes/AAAA-MM-DD/NN-slug/blog/` e entrega o ZIP das imagens.
@@ -102,7 +103,10 @@ montador), conferindo com `git diff` o que mudou.
   É a versão publicada como artefato no Claude, cujo visualizador, em alguns navegadores (Safari
   e aplicativos do iPhone e do iPad, por exemplo), só entrega a página principal: os demais
   arquivos são recusados e as matérias não abririam. As figuras entram em WebP (1400 px) para a
-  página caber no teto de 16 MiB; os PNG originais ficam em `imagens/`.
+  página caber no teto de 16 MiB; os PNG originais ficam em `imagens/`. Edição grande demais para
+  esse teto sai dividida, se o editor pedir (campo `partes` de `edicao.json`), em
+  `edicao-completa-parte1.html`, `edicao-completa-parte2.html`…: uma página única por parte, cada
+  uma num artefato, com uma faixa na capa que cita as matérias das outras partes.
 
 ## Controle de qualidade
 

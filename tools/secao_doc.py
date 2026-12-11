@@ -26,6 +26,11 @@ O título do doc e o "Como usar" seguem o tipo da edição:
   especial   "Postagens curtas para o blog — edição especial de D de mês de AAAA: RÓTULO" (rotulo ou
              titulo_capa de edicao.json)
 
+O "Como usar" aponta para o site da edição (artefato_url de edicao.json); na edição dividida em partes
+(campo "partes", com uma entrada de artefatos_partes por parte, cada uma com url http(s)), cita cada parte,
+com o link de cada uma e, quando "partes" é a lista do número de matérias de cada parte, as postagens que
+estão nela (com a numeração das seções deste doc).
+
 O doc é sempre uma cópia fiel do que está no repositório: nada é escrito à mão. Rode este programa
 só depois de encerradas as conferências de post-blog.md e kit.json.
 
@@ -112,8 +117,37 @@ def lista_pt(itens):
     return ", ".join(itens[:-1]) + " e " + itens[-1]
 
 
-def como_usar(secoes, artefato_url, tipo="diaria"):
+PARTES = {2: "duas", 3: "três", 4: "quatro", 5: "cinco", 6: "seis"}
+
+
+def quais_postagens(nums):
+    """'a postagem 07', 'as postagens 09 e 10', 'as postagens 02 a 06' ou, com buraco na numeração, 'as postagens 02, 03 e 05'."""
+    if len(nums) == 1:
+        return f"a postagem {nums[0]}"
+    if len(nums) > 2 and all(int(b) == int(a) + 1 for a, b in zip(nums, nums[1:])):
+        return f"as postagens {nums[0]} a {nums[-1]}"
+    return "as postagens " + lista_pt(nums)
+
+
+def como_usar(secoes, artefato_url, tipo="diaria", artefatos_partes=None, partes=None):
     site = f"[site da edição]({artefato_url})" if artefato_url else "site da edição"
+    # edição dividida em partes (artefatos_partes de edicao.json, um artefato por parte): o site cita cada parte e,
+    # quando partes é a lista dos tamanhos (a divisão explícita), as postagens que estão em cada uma
+    urls = [str(x.get("url") or "").strip() if isinstance(x, dict) else "" for x in artefatos_partes or []]
+    # como no montador, quem diz se a edição está dividida é "partes"; artefatos_partes sem ele ou com outro número
+    # de entradas (sobra de uma divisão anterior) é ignorado, e o "Como usar" cita só artefato_url
+    n = partes if type(partes) is int and partes >= 2 else len(partes) if (
+        isinstance(partes, list) and len(partes) >= 2 and all(type(x) is int and x >= 1 for x in partes)) else 0
+    if n and len(urls) == n and all(u.startswith(("https://", "http://")) for u in urls):
+        itens = [f"[parte {i}]({u})" for i, u in enumerate(urls, 1)]
+        if (isinstance(partes, list) and len(partes) == len(urls) and all(type(x) is int and x >= 1 for x in partes)
+                and sum(partes) == len(secoes)):
+            inicio = [sum(partes[:i]) for i in range(len(partes))]
+            itens = [f"{x}, com {quais_postagens([s['num'] for s in secoes[a:a + t]])}" for x, a, t in zip(itens, inicio, partes)]
+            lista = (", e " if len(itens) == 2 else "; e ").join(["; ".join(itens[:-1]), itens[-1]])
+        else:
+            lista = lista_pt(itens)
+        site = f"site da edição, publicado em {PARTES.get(len(urls), str(len(urls)))} partes ({lista})"
     if tipo == "avulsa":
         # matéria avulsa: uma postagem só, tudo no singular
         fim = f"O texto integral da matéria, com as figuras originais, está na newsletter do {site}."
@@ -220,7 +254,7 @@ def main():
     else:
         titulo = f"Postagens curtas para o blog — edição de {data_ext}"
         descricao = f"das postagens curtas da edição de {data_ext}"
-    uso = como_usar(secoes, cfg.get("artefato_url", ""), tipo)
+    uso = como_usar(secoes, cfg.get("artefato_url", ""), tipo, cfg.get("artefatos_partes"), cfg.get("partes"))
     grava("como-usar.md", uso)
     for s in secoes:
         grava(f"secao{s['num']}.md", s["markdown"])

@@ -1,0 +1,52 @@
+{
+  "cartola": "ASTROBIOLOGIA · MARTE",
+  "titulo": "Vida no solo de Marte poderia se alimentar do hidrogênio e do monóxido de carbono do ar, propõe estudo",
+  "linha_fina": "Em preprint ainda sem revisão por pares, Jan Spacek calcula quanta energia o ar marciano entregaria ao solo e propõe uma missão para testar a ideia",
+  "chamada_redes": "🔴 E se micróbios no solo de Marte vivessem do hidrogênio e do monóxido de carbono do próprio ar?\n🧪 Um preprint calcula a energia que o ar marciano entregaria ao chão, revê pistas da Viking e do Curiosity e propõe penetradores para testar a ideia.\n#Marte #Astrobiologia #Mars #Astrobiology",
+  "tags_blog": [
+    "MARTE",
+    "ASTROBIOLOGIA",
+    "VIDA EM MARTE",
+    "HIDROGÊNIO",
+    "MONÓXIDO DE CARBONO",
+    "AEROTROFIA",
+    "BIOASSINATURA",
+    "SUMIDOURO ATMOSFÉRICO",
+    "ATMOSFERA DE MARTE",
+    "SOLO MARCIANO",
+    "REGOLITO",
+    "QUIMIOLITOTROFIA",
+    "MICRO-ORGANISMOS",
+    "HIDROGENASES",
+    "ATIVIDADE DE ÁGUA",
+    "GLICEROL",
+    "FOTOQUÍMICA",
+    "ROVER CURIOSITY",
+    "CRATERA GALE",
+    "INSTRUMENTO SAM",
+    "SONDAS VIKING",
+    "MAVEN",
+    "TIANWEN-3",
+    "MISSÃO GUNGNIR",
+    "PENETRADORES PLANETÁRIOS",
+    "IMPRESS SPACEWORKS",
+    "JAN SPACEK",
+    "ANTÁRTIDA",
+    "VIDA EXTRATERRESTRE",
+    "PREPRINT"
+  ],
+  "estimativa_palavras": 7046,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Atmospheric hydrogen and carbon monoxide sinks as potential biosignatures on Mars (Jan Spacek, preprint arXiv:2612.13446, 2026)",
+      "url": "https://arxiv.org/abs/2612.13446",
+      "papel": "fonte primária: texto integral lido para a reportagem e origem das quatro figuras; página do registro consultada para data de envio, estágio (preprint, sem revisão por pares) e licença CC BY 4.0"
+    },
+    {
+      "titulo": "Atmospheric Hydrogen And Carbon Monoxide Sinks As Potential Biosignatures On Mars (Astrobiology.com, 10 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/10/atmospheric-hydrogen-and-carbon-monoxide-sinks-as-potential-biosignatures-on-mars/",
+      "papel": "nota que levou o estudo à edição do dia; reproduz o resumo do arXiv"
+    }
+  ]
+}

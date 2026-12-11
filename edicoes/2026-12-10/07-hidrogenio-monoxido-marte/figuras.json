@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. Hypothetical Martian H₂ and CO cycles and the gradient hypothesis. Ultraviolet-driven atmospheric photochemistry supplies H₂, CO and oxidants from water and CO₂. Hypothetical aerobic microbes below the surface obtain energy from H₂ oxidation and produce water (H₂ + ½O₂ → H₂O). The horizontal line marks the soil surface. Aerobic CO oxidation follows the same coupling between photochemistry and microbial energy recovery, but its net reaction produces CO₂ without metabolic water (CO + ½O₂ → CO₂). If soil life is a sink, H₂, CO and O₂ produced in the atmosphere should decrease toward the ground, as H₂ does above soils on Earth, where soil microorganisms consume it. Photochemistry is represented by balanced net reactions of multistep processes; relative gas depletions are not shown.",
+    "legenda_pt": "Esquema hipotético proposto pelo autor, que não representa observações. Acima da linha horizontal, que representa a superfície, a luz ultravioleta quebra vapor de água e gás carbônico e libera hidrogênio (H₂), monóxido de carbono (CO) e oxigênio. Abaixo, no regolito, micróbios aeróbios hipotéticos recombinariam esses gases para obter energia: o H₂ viraria água metabólica e o CO voltaria a ser gás carbônico. À direita, a previsão que permite testar a ideia: se o solo consumir esses gases, os três devem rarear perto do chão. As reações aparecem como balanços líquidos de processos de várias etapas, e o tamanho das quedas não está representado.",
+    "alt": "Diagrama em preto e branco com dois ciclos de setas e fórmulas químicas, H2 cycle e CO cycle, cortados por uma linha horizontal entre Atmosphere e Regolith, que descem até uma caixa Energy for metabolism; à direita, uma seta de Higher para Lower.",
+    "credito": "Crédito: Spacek (2026), arXiv:2612.13446 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 4,
+    "legenda_original": "Figure 2. The ratio of chemical power on Mars to that on Earth varies with pore radius. Combined H₂ and CO oxidation, H₂ oxidation alone and CO oxidation alone are shown for matched gas-filled pores at 253.15 K. At a pore radius of 10 µm the respective ratios are 193, 15.7 and about 6,580. Both axes are logarithmic; the unity line marks equal supply ceilings. Chemical power is a local supply ceiling.",
+    "legenda_pt": "Quantas vezes mais energia química a atmosfera de Marte entregaria a um solo do que o ar da Antártida a um solo idêntico, ambos a −20 °C, conforme o raio dos poros (eixo horizontal, em micrômetros). Os dois eixos são logarítmicos, e a linha fina no valor 1 marca empate. Laranja: só o monóxido de carbono; azul: hidrogênio e monóxido somados; preto tracejado: só o hidrogênio. Com poros de 10 micrômetros, a vantagem de Marte seria de cerca de 6.580, 193 e 15,7 vezes, respectivamente. Os valores são tetos teóricos de suprimento, e nenhum consumo foi medido.",
+    "alt": "Gráfico de linhas em escala logarítmica com três curvas crescentes que se achatam à direita, laranja no alto, azul no meio e preta tracejada embaixo; uma linha vertical pontilhada em 10 marca os pontos 6,580×, 193× e 15.7×.",
+    "credito": "Crédito: Spacek (2026), arXiv:2612.13446 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 6,
+    "legenda_original": "Figure 3. Hydrogen removal rates and the modeled Martian residual. Bars compare absolute hydrogen mass rates per Earth year on separate linear scales (Earth values × 10⁹ kg and Mars values × 10⁶ kg of hydrogen). *Conditional model residual of 3.02 × 10⁸ kg H₂, required if atmospheric H₂ is steady and the other rates modeled by Luo et al. (2026) are correct; the interval spans model cases, and the mechanism is unknown. †Chemical and biological removal. Earth: microbial soil uptake, (5.0 ± 1.8) × 10¹⁰ kg H₂, and atmospheric OH oxidation, (1.84 ± 0.22) × 10¹⁰ kg H₂ (Ouyang et al., 2025); intervals indicate ±1 standard deviation. Mars: chemical loss by reaction with OH and O(¹D), 4.33 × 10⁷ kg H₂, from a separate photochemical model (Krasnopolsky, 2019). ‡Escape to space. Earth: about 9 × 10⁷ kg of hydrogen (Catling and Zahnle, 2009). Mars: mean thermal atomic-H escape derived from MAVEN, 7.4 × 10⁶ kg H (Mayyasi et al., 2023); the interval spans rates near aphelion and perihelion (Clarke et al., 2024). Nonthermal escape and the higher EMUS estimates (Brines et al., 2026b) are not shown. The Mars bars must not be summed: atomic-H escape can follow chemical H₂ destruction or come directly from water.",
+    "legenda_pt": "Para onde vai o hidrogênio, em escalas diferentes: Terra à esquerda, em bilhões de quilos por ano; Marte à direita, em milhões. Na Terra, micróbios do solo retiram cerca de 50 bilhões de quilos de H₂ por ano, mais que as reações químicas do ar e muito mais que a fuga para o espaço. Em Marte, a barra hachurada é o sumidouro extra, de causa desconhecida, que uma simulação recente exige se o estoque de H₂ for estável e as demais taxas dela estiverem certas: cerca de 302 milhões de quilos por ano, com o intervalo entre os casos simulados. As outras barras marcianas são a perda química calculada por outro modelo (43,3 milhões) e a fuga térmica de hidrogênio atômico estimada com a sonda MAVEN (7,4 milhões); elas não devem ser somadas.",
+    "alt": "Dois painéis de barras horizontais, EARTH e MARS, cada um com três barras, escala própria e valores ao lado; a barra de cima, hachurada e com barra de erro, é a mais longa dos dois lados.",
+    "credito": "Crédito: Spacek (2026), arXiv:2612.13446 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 10,
+    "legenda_original": "Figure 4. Atmospheric gases and temperature at Gale crater through sol 1000. Panels (a) and (b) show the original O₂ and CO mixing ratios and their reported uncertainties for the same 11 SAM samples. Teal symbols denote daytime measurements (Trainer et al., 2019, Table S1). Panel (c) shows daily maximum and mean ground temperatures and mean air temperature from the Rover Environmental Monitoring Station (REMS), sampled every 10–20 sols. Blue and orange dotted lines mark aphelion and perihelion. Gray dashed lines mark the start of Mars year 32. Shading in (b) marks solar longitudes 225–315°, when the modeled daytime boundary layer spends the longest above the crater rim (Fonseca et al., 2018).",
+    "legenda_pt": "O ar da cratera Gale nos primeiros mil sóis (dias marcianos) do rover Curiosity. Em cima, o oxigênio; no meio, o monóxido de carbono, ambos em partes por milhão, nas mesmas 11 amostras do instrumento SAM, com as incertezas relatadas; pontos pretos são noturnos e verde-azulados, diurnos. As faixas bege do painel do meio marcam a época (longitudes solares de 225° a 315°) em que, num modelo, a camada de ar misturada durante o dia passa mais tempo acima da borda da cratera. Embaixo, as temperaturas da estação REMS: máxima do chão (vermelho), média do chão (roxo) e média do ar (verde). Pontilhados marcam periélio e afélio; o tracejado cinza, o início do ano marciano 32. O monóxido fica mais baixo na estação fria, perto do afélio, e acompanha a máxima do chão; a causa não foi testada.",
+    "alt": "Três gráficos empilhados sobre o mesmo eixo de 0 a 1.000 sóis: dois com pontos pretos e alguns verde-azulados com barras de erro, o do meio com duas faixas bege, e um com linhas vermelha, roxa e verde; linhas verticais pontilhadas e tracejadas cruzam os três.",
+    "credito": "Crédito: Spacek (2026), arXiv:2612.13446 (preprint) · CC BY 4.0"
+  }
+]

@@ -20,7 +20,7 @@ Como trabalhar:
 
 1. A edição nova vai numa pasta nova, `edicoes/AAAA-MM-DD/`. Nada é escrito dentro da pasta de outra data. Achados sobre uma edição anterior vão para o resumo final, como pendência; só se mexe nela a pedido explícito do usuário (enviar as imagens do briefing é esse pedido, só para `blog/`: ver "Imagens do briefing").
 2. Se a pasta do dia já existir com matérias, **pare e pergunte**. Só complete o que falta, com `--continuar`, se o usuário pedir; matéria completa não é refeita.
-3. Cada edição ganha um artefato **novo** e um documento **novo**. O identificador (`artefato_slug`) e o documento de outra edição nunca são passados a uma ferramenta de escrita.
+3. Cada edição ganha um artefato **novo** (na edição dividida em partes, um por parte) e um documento **novo**. O identificador (`artefato_slug` e, na edição dividida, cada `slug` de `artefatos_partes`) e o documento de outra edição nunca são passados a uma ferramenta de escrita.
 4. Depois de montar o site, das edições anteriores só pode mudar a capa `edicoes/<outra data>/index.html` (ela lista as demais edições), além do `index.html` da raiz. Se qualquer outro arquivo de edição anterior aparecer modificado, pare e descubra por quê antes de gravar.
 
 ## Passo a — Preparar
@@ -286,7 +286,7 @@ python3 tools/build_site.py --edicao AAAA-MM-DD
 git status --short | grep -v " edicoes/AAAA-MM-DD/"
 ```
 
-   Antes de montar, escreva em `edicoes/AAAA-MM-DD/edicao.json` os campos `titulo_capa` e `olho_capa` (título e olho da capa, sobre as matérias do dia; molde em `formatos.md` §2): sem eles a capa sai com texto genérico e a montagem avisa. Depois, `grep -L artefato_url edicoes/*/edicao.json`: edição anterior sem o campo fica fora de "Edições anteriores" na página nova; não a altere, diga no resumo final. O segundo comando só pode mostrar o `index.html` da raiz e a capa `edicoes/<outra data>/index.html` de cada edição anterior. A montagem recusa figura sem marcador no texto e página única acima de 16 MiB (o teto de um artefato; por volta de 115 figuras). Se passar do teto, não corte nem reduza figuras e não mexa no montador: pare antes de publicar, diga ao usuário quantos MiB e quantas figuras a edição tem e pergunte como dividir.
+   Antes de montar, escreva em `edicoes/AAAA-MM-DD/edicao.json` os campos `titulo_capa` e `olho_capa` (título e olho da capa, sobre as matérias do dia; molde em `formatos.md` §2): sem eles a capa sai com texto genérico e a montagem avisa. Depois, `grep -L artefato_url edicoes/*/edicao.json`: edição anterior sem o campo fica fora de "Edições anteriores" na página nova; não a altere, diga no resumo final. O segundo comando só pode mostrar o `index.html` da raiz e a capa `edicoes/<outra data>/index.html` de cada edição anterior. A montagem recusa figura sem marcador no texto e página única acima de 16 MiB (o teto de um artefato; por volta de 115 figuras). Se passar do teto, não corte nem reduza figuras e não mexa no montador: pare antes de publicar, diga ao usuário quantos MiB e quantas figuras a edição tem, mostre a estimativa de cada parte que a mensagem da montagem traz e pergunte como dividir. Com a resposta, grave em `edicoes/AAAA-MM-DD/edicao.json` o campo `partes` (`2`: duas partes de matérias seguidas, com o corte que deixa a maior parte menor; `[5, 4]`: o número de matérias de cada parte, na ordem; `formatos.md` §2) e monte de novo com `--edicao`. Prefira a lista, como a mensagem da montagem a mostra (`"partes": [5, 4]`): a divisão fica explícita, não muda sozinha se uma correção mexer no tamanho das matérias, e o "Como usar" do documento diz quais postagens estão em cada parte. no lugar de `edicao-completa.html` saem `edicao-completa-parte1.html`, `edicao-completa-parte2.html`…, cada uma com a capa, as newsletters e os kits só das matérias dela e uma faixa "Parte 1 de 2" que cita as outras. Sem a resposta do editor, não grave `partes`.
 4. **Testes de navegador** (todos têm de sair com código 0):
 
 ```bash
@@ -295,7 +295,7 @@ node tools/qa/teste_unico.js edicoes/AAAA-MM-DD/edicao-completa.html
 node tools/qa/teste_lento.js edicoes/AAAA-MM-DD/edicao-completa.html
 ```
 
-   No `teste_unico`, linhas "esperado" (o último item da capa não tem como rolar até o topo) não são falha.
+   No `teste_unico`, linhas "esperado" (o último item da capa não tem como rolar até o topo) não são falha. Edição dividida (`partes`): os dois últimos rodam em cada arquivo de parte, no lugar de `edicao-completa.html` (`node tools/qa/teste_unico.js edicoes/AAAA-MM-DD/edicao-completa-parte1.html`, depois `…-parte2.html`, e o mesmo com `teste_lento.js`).
 5. **Revisão final da edição inteira**, por um Workflow de revisão escrito na hora (carregue antes a skill `workflow-authoring`; a estrutura de `tools/rotina/producao.workflow.js` serve de modelo): revisores que só leem, em paralelo, cada um com uma lente, e para cada achado um verificador cético que tenta refutá-lo antes de você aplicar a correção. As lentes:
    - *coerência entre as matérias da edição*: mesma sigla, mesmo nome e mesmos números quando duas matérias tratam de trabalhos irmãos ou do mesmo objeto; nenhuma contradiz a outra;
    - *títulos e SEO*: título, linha fina, título SEO, alternativos, meta-descrição, manchete e chamada não prometem mais do que a fonte sustenta (simulação não é observação, anúncio não é resultado, porcentagem com a base certa, estágio de publicação exato);
@@ -309,7 +309,7 @@ node tools/qa/teste_lento.js edicoes/AAAA-MM-DD/edicao-completa.html
 
 ## Passo e — Publicar
 
-**Artefato novo, com um arquivo só.** Chame antes `mcp__claude-artifacts__guide` (com `intent: "other"` e depois o tópico `pages`). Então:
+**Artefato novo, com um arquivo só.** Chame antes `mcp__claude-artifacts__guide` (com `intent: "other"` e depois o tópico `pages`). Na edição dividida (campo `partes` em `edicao.json`) não há `edicao-completa.html`: pule a chamada e o trecho de Python abaixo e siga "Edição dividida em partes". Nas demais:
 
 ```
 mcp__claude-artifacts__publish_files({
@@ -332,7 +332,26 @@ json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=2); open
 EOF
 ```
 
-Gravar esses links não muda a página desta edição (o montador só usa o `artefato_url` das edições anteriores): não remonte nem republique por isso. Para corrigir a página depois de publicada: remonte com `--edicao`, repita os testes do passo d, chame `mcp__claude-artifacts__list_files` e `mcp__claude-artifacts__get_artifact` com o `artefato_slug` **desta** edição (lido de `edicao.json`) e publique com `publish_files({ slug, base_version: <version do get_artifact>, mode: "replace", files: [ { as: "index.html", path: "<REPO>/edicoes/AAAA-MM-DD/edicao-completa.html" } ] })`, acrescentando `shared_live` com o valor de `read` quando ele não for `owner`. Se a correção tocou `post-blog.md` ou `kit.json`, corrija também o documento.
+Gravar esses links não muda a página desta edição (o montador só usa o `artefato_url` das edições anteriores): não remonte nem republique por isso. A exceção é a edição dividida, abaixo. Para corrigir a página depois de publicada: remonte com `--edicao`, repita os testes do passo d, chame `mcp__claude-artifacts__list_files` e `mcp__claude-artifacts__get_artifact` com o `artefato_slug` **desta** edição (lido de `edicao.json`) e publique com `publish_files({ slug, base_version: <version do get_artifact>, mode: "replace", files: [ { as: "index.html", path: "<REPO>/edicoes/AAAA-MM-DD/edicao-completa.html" } ] })`, acrescentando `shared_live` com o valor de `read` quando ele não for `owner`. Na edição dividida, faça isso com cada parte: o `slug` de cada uma está em `artefatos_partes`, na ordem, e o arquivo é o da parte. Se a correção tocou `post-blog.md` ou `kit.json`, corrija também o documento.
+
+**Edição dividida em partes** (campo `partes` em `edicao.json`, passo d, item 3). Cada parte é um artefato novo, também de um arquivo só:
+
+1. Publique cada parte, na ordem, sem `slug`, com `icon: "Press"`, o título "Space Today — newsletters de D de mês de AAAA (parte 1 de 2)" (e "parte 2 de 2"…) e `files: [ { as: "index.html", path: "<REPO>/edicoes/AAAA-MM-DD/edicao-completa-parte1.html" } ]` (o arquivo da parte). Guarde `url` e `slug` de cada resposta.
+2. Grave os links: `artefatos_partes` com uma entrada por parte, na ordem, e `artefato_url` e `artefato_slug` iguais aos da parte 1 (é o `artefato_url` que as edições seguintes citam em "Edições anteriores"):
+
+```bash
+python3 - edicoes/AAAA-MM-DD/edicao.json "<url da parte 1>" "<slug da parte 1>" "<url da parte 2>" "<slug da parte 2>" <<'EOF'
+import json, sys
+p, links = sys.argv[1], sys.argv[2:]
+d = json.load(open(p, encoding="utf-8"))
+d["artefatos_partes"] = [{"url": u, "slug": s} for u, s in zip(links[::2], links[1::2])]
+d["artefato_url"], d["artefato_slug"] = links[0], links[1]
+json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=2); open(p, "a").write("\n")
+EOF
+```
+
+3. Remonte com `--edicao` (agora a faixa de cada parte leva o link das outras, e a última matéria de cada parte, menos a da última, termina com "Continua na parte N"), repita nos arquivos de parte os testes do item 4 do passo d e republique cada parte sobre o **próprio** `slug`, como na correção acima (`list_files`, `get_artifact` e `publish_files` com `base_version`, `mode: "replace"` e o arquivo da parte). Só assim as partes se ligam.
+4. O documento vem depois disso, como abaixo: `secao_doc.py` lê `artefatos_partes`, e o "Como usar" cita cada parte, com o link de cada uma (e, com `partes` em lista, as postagens que estão nela). `doc_url` é gravado com o primeiro trecho de Python (url e slug vazios, o endereço do documento no quarto argumento), e `confere_edicao.py --publicada` exige `artefatos_partes` completo.
 
 **Documento novo das postagens curtas.** Só depois de encerradas as conferências de `post-blog.md` e `kit.json`, e depois de gravado `artefato_url` (a seção "Como usar" do documento aponta para o site):
 
@@ -358,11 +377,11 @@ Se a ferramenta recusar a forma da chamada, siga o guia dela; o conteúdo vem se
 ## Passo f — Entregar
 
 1. **Commit e envio** no ramo de trabalho da sessão, com a mensagem "Edição de D de mês de AAAA: N matérias, site e kits" gravada em `$TMP/commit.txt` e `git commit -F "$TMP/commit.txt"`, como na seção "Git" de `CLAUDE.md`. A mensagem termina com as linhas de atribuição que a sessão do dia informar (não copie as de outro dia). Antes, `git status --short` não pode mostrar arquivo de edição anterior além das capas.
-2. **Pull request e merge** na `main`, feitos por você, sem pedir confirmação nem esperar clique do usuário (decisão "Automático"): escreva a descrição do pull request em `$TMP/pr.md` (o que entrou na edição, matérias, links do artefato e do documento, terminando com as linhas de atribuição que a sessão do dia indicar); abra o pull request pela API REST do `gh`; confira que `mergeable_state` é `clean`; faça o merge; traga a `main` de volta ao ramo de trabalho com `git merge --ff-only` e envie. Os comandos exatos e o que fazer quando algo falha estão na seção "Git" de `CLAUDE.md`.
+2. **Pull request e merge** na `main`, feitos por você, sem pedir confirmação nem esperar clique do usuário (decisão "Automático"): escreva a descrição do pull request em `$TMP/pr.md` (o que entrou na edição, matérias, links do artefato (na edição dividida, de cada parte) e do documento, terminando com as linhas de atribuição que a sessão do dia indicar); abra o pull request pela API REST do `gh`; confira que `mergeable_state` é `clean`; faça o merge; traga a `main` de volta ao ramo de trabalho com `git merge --ff-only` e envie. Os comandos exatos e o que fazer quando algo falha estão na seção "Git" de `CLAUDE.md`.
 3. **Resumo final ao usuário**, em português, neste molde:
 
 ```markdown
-**Links:** site <url> · documento <url> · PR #N <url> (merge na main: feito / não feito, porque…). O site e o documento são privados até você compartilhar.
+**Links:** site <url> (edição dividida: parte 1 <url> · parte 2 <url>) · documento <url> · PR #N <url> (merge na main: feito / não feito, porque…). O site e o documento são privados até você compartilhar.
 | Nº | Título | Palavras da reportagem | Figuras | Postagem (corpo / total) |
 **Licenças:** Creative Commons: …; sem licença aberta, embutidas com "reprodução para fins jornalísticos": … (o prompt 01 pede para não embutir: decida); NC/ND: …
 **Pendências que pedem sua decisão:** uma linha por matéria (seção 4 de verificacao.md e pendências da auditoria e da revisão final), mais as decisões em aberto do fim da skill.
@@ -423,7 +442,8 @@ Siga a prática até o usuário decidir outra coisa e repita cada item no resumo
 | Cortes pequenos no fim derrubam contagens gravadas ou estouram limites | depois de qualquer edição, rodar o subcomando do validador e regravar as contagens |
 | Parágrafo da postagem começado por "O estudo foi/está/será" some da contagem sem aviso | não começar parágrafo do corpo assim |
 | "M☉" na postagem reprova como emoji; asterisco literal reprova como itálico; duas iniciais seguidas contam como frases | escrever "massas solares"; evitar o asterisco; prenome por extenso |
-| Artefato publicado com várias páginas abre em branco em alguns navegadores | publicar só `edicao-completa.html` como `index.html` |
+| Artefato publicado com várias páginas abre em branco em alguns navegadores | publicar só `edicao-completa.html` como `index.html` (na edição dividida, cada `edicao-completa-parteN.html` como `index.html` do artefato da parte) |
+| Página única acima de 16 MiB (muitas figuras) | parar e perguntar ao editor; com a resposta, `partes` em `edicao.json` (de preferência a lista, `[5, 4]`), um artefato por parte, `artefatos_partes` gravado e cada parte republicada para que as faixas se liguem (passo e) |
 | Documento preenchido cedo exige repetir nele cada correção | preencher uma vez, no fim; trocar bloco já preenchido exige `ifHash` e `ifRev` da última leitura |
 | `git push` recusado com 403 | o usuário precisa conectar o GitHub e instalar o aplicativo do Claude no repositório; diga isso e mantenha os commits locais |
 | Atalhos `gh pr …` recusados na sessão de nuvem | usar `gh api` (REST), como na seção "Git" de `CLAUDE.md` |

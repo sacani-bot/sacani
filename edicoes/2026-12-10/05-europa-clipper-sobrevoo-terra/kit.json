@@ -1,0 +1,93 @@
+{
+ "tags_maiusculas": [
+  "EUROPA CLIPPER",
+  "NASA",
+  "JPL",
+  "SOBREVOO DA TERRA",
+  "ASSISTÊNCIA GRAVITACIONAL",
+  "ESTILINGUE GRAVITACIONAL",
+  "E-THEMIS",
+  "INFRAVERMELHO TÉRMICO",
+  "IMAGEM TÉRMICA",
+  "RASTREADOR DE ESTRELAS",
+  "STAR TRACKER",
+  "TERRA CRESCENTE",
+  "TELESCÓPIO HALE",
+  "OBSERVATÓRIO PALOMAR",
+  "CALTECH",
+  "ASTEROIDE 2000 FW46",
+  "EUROPA",
+  "LUA DE JÚPITER",
+  "JÚPITER",
+  "OCEANO SUBTERRÂNEO",
+  "ASTROBIOLOGIA",
+  "HABITABILIDADE",
+  "MAGNETÔMETRO",
+  "EUROPA-UVS",
+  "GEOCORONA",
+  "SONDA GALILEO",
+  "CARL SAGAN",
+  "ARIZONA STATE UNIVERSITY",
+  "EXPLORAÇÃO ESPACIAL",
+  "MUNDOS OCEÂNICOS"
+ ],
+ "meta_texto": {
+  "chamada": "🌍 A caminho de Júpiter, a sonda Europa Clipper, da NASA, voltou por algumas horas para perto de casa e mediu o calor da Terra numa luz que os nossos olhos não veem.",
+  "manchete": "🚨 A CAMINHO DE JÚPITER, A EUROPA CLIPPER MEDE O CALOR DA TERRA E FOTOGRAFA O PLANETA COM UMA CÂMERA FEITA PARA OLHAR ESTRELAS 🚨",
+  "paragrafos": [
+   "🛰️ O vídeo mostra como a Europa Clipper passou a 3.228 km da Terra em 3 de dezembro de 2026 e usou a gravidade do planeta para ganhar velocidade rumo a Júpiter e à lua Europa.",
+   "🌡️ Você vai ver a Terra no infravermelho térmico, registrada pelo instrumento E-THEMIS, com nuvens altas e frias em silhueta, a América do Sul no disco e continentes que somem quando a atmosfera bloqueia o calor.",
+   "🔭 O vídeo mostra também a Terra crescente vista por um rastreador de estrelas, câmera de navegação que a NASA compara a uma câmera de ré, e a própria sonda flagrada pelo telescópio Hale, de Palomar."
+  ],
+  "hashtags": [
+   "#EuropaClipper",
+   "#NASA",
+   "#Terra",
+   "#Júpiter",
+   "#LuaEuropa",
+   "#Infravermelho",
+   "#Astrobiologia",
+   "#ExploraçãoEspacial",
+   "#SpaceToday"
+  ]
+ },
+ "seo": {
+  "titulo": "Europa Clipper vê a Terra no infravermelho em sobrevoo rumo a Júpiter",
+  "alternativos": [
+   "Europa Clipper mede o calor da Terra e a fotografa com 'câmera de ré'",
+   "Sonda Europa Clipper passa pela Terra e ensaia instrumentos para Europa"
+  ],
+  "linha_fina": "No sobrevoo de 3 de dezembro, a sonda da NASA ganhou impulso rumo a Júpiter, ensaiou os instrumentos e fotografou a Terra crescente com um rastreador de estrelas.",
+  "meta_descricao": "Europa Clipper passou a 3.228 km da Terra, mediu o calor do planeta no infravermelho e fotografou a Terra crescente com um rastreador de estrelas.",
+  "slug": "europa-clipper-sobrevoo-terra-infravermelho-rastreador-de-estrelas",
+  "palavra_chave": "Europa Clipper",
+  "secundarias": [
+   "sobrevoo da Terra",
+   "assistência gravitacional",
+   "E-THEMIS",
+   "rastreador de estrelas"
+  ],
+  "contagem_palavras": 830,
+  "contagem_paragrafos": 17
+ },
+ "briefing_imagens": [
+  {
+   "n": 1,
+   "posicao": "abertura",
+   "cena": "Em formato 16:9, a sonda Europa Clipper, com os longos painéis solares retangulares abertos e a grande antena parabólica voltada para trás, passa sobre o oceano Atlântico a oeste da África, com a Terra parcialmente iluminada pelo Sol e coberta de nuvens ocupando a metade inferior do quadro e o espaço negro acima.",
+   "paragrafo": "antes do parágrafo 1"
+  },
+  {
+   "n": 2,
+   "posicao": "meio",
+   "cena": "Em formato 16:9, ilustração didática da Terra vista do espaço em falsas cores térmicas, com nuvens altas e frias em tons de azul-escuro sobre oceanos e continentes mais quentes em rosa e branco, e a pequena silhueta da sonda Europa Clipper no canto superior esquerdo, voltada para o planeta.",
+   "paragrafo": "antes do parágrafo 8"
+  },
+  {
+   "n": 3,
+   "posicao": "parte final",
+   "cena": "Em formato 16:9, a cúpula aberta de um grande observatório no alto de uma montanha arborizada, à noite, com o tubo do telescópio apontado para um céu estrelado e nenhuma pessoa na cena.",
+   "paragrafo": "antes do parágrafo 15"
+  }
+ ]
+}

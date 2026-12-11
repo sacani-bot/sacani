@@ -1,0 +1,92 @@
+{
+ "tags_maiusculas": [
+  "SETI",
+  "TECNOASSINATURAS",
+  "TECHNOSIGNATURES",
+  "BIOASSINATURAS",
+  "PARADOXO DE FERMI",
+  "VIDA EXTRATERRESTRE",
+  "INTELIGÊNCIA EXTRATERRESTRE",
+  "CIVILIZAÇÕES EXTRATERRESTRES",
+  "GEOFFREY MARCY",
+  "BREAKTHROUGH LISTEN",
+  "TELESCÓPIO GREEN BANK",
+  "RADIOTELESCÓPIO PARKES",
+  "FARÓIS DE RÁDIO",
+  "SETI ÓPTICO",
+  "LASER",
+  "RADIOASTRONOMIA",
+  "VLASS",
+  "INTERFEROMETRIA DE ANULAÇÃO",
+  "LARGE INTERFEROMETER FOR EXOPLANETS",
+  "HABITABLE WORLDS OBSERVATORY",
+  "GAIA DR3",
+  "OXIGÊNIO ATMOSFÉRICO",
+  "SONDAS INTERESTELARES",
+  "ÓRBITA GEOESTACIONÁRIA",
+  "TELESCÓPIO KECK",
+  "ESTRELAS PRÓXIMAS",
+  "VIZINHANÇA SOLAR",
+  "ARXIV",
+  "ASTROBIOLOGIA",
+  "ASTRONOMIA"
+ ],
+ "meta_texto": {
+  "chamada": "🌍 De até 100 anos-luz, telescópios de 2 a 10 vezes melhores que os nossos, atuais ou planejados, poderiam ver o oxigênio da Terra. Então por que nenhum vizinho deu sinal até hoje? 📡",
+  "manchete": "🚨 VIZINHOS A ATÉ 100 ANOS-LUZ QUE QUISESSEM CONTATO JÁ TERIAM SIDO OUVIDOS, CALCULA ESTUDO 🚨",
+  "paragrafos": [
+   "🔭 O vídeo mostra como eventuais astrônomos em qualquer uma das cerca de 1.400 estrelas parecidas com o Sol num raio de 100 anos-luz poderiam ver o oxigênio, os oceanos e os continentes da Terra.",
+   "📡 Você vai ver as contas de Geoffrey Marcy e do Space Today: um farol de rádio de 32 megawatts apontado para cá chegaria mais de um bilhão de vezes acima do limite do Breakthrough Listen. Nada apareceu. 🔇",
+   "🛰️ No fim, o vídeo explica o que esse silêncio não prova: civilizações caladas ficam fora da conta, e sondas de poucos metros poderiam circular em órbita alta sem ser reconhecidas. O estudo ainda não foi revisado por pares. 👽"
+  ],
+  "hashtags": [
+   "#SETI",
+   "#ParadoxoDeFermi",
+   "#Tecnoassinaturas",
+   "#VidaExtraterrestre",
+   "#BreakthroughListen",
+   "#Astrobiologia",
+   "#Astronomia",
+   "#SpaceToday"
+  ]
+ },
+ "seo": {
+  "titulo": "SETI teria ouvido quem quisesse contato a até 100 anos-luz, diz estudo",
+  "alternativos": [
+   "Civilizações comunicativas a até 100 anos-luz são improváveis, diz estudo",
+   "Paradoxo de Fermi: nenhum 'farol' captado num raio de 100 anos-luz"
+  ],
+  "linha_fina": "Preprint de Geoffrey Marcy calcula que faróis de rádio ou laser de dezenas de megawatts, apontados para a Terra de até 100 anos-luz, já teriam sido captados, mas deixa em aberto a hipótese de pequenas sondas em órbita alta.",
+  "meta_descricao": "SETI: preprint calcula que faróis de dezenas de megawatts apontados para a Terra por vizinhos a até 100 anos-luz já teriam sido captados. Nada apareceu.",
+  "slug": "seti-silencio-extraterrestre-100-anos-luz",
+  "palavra_chave": "SETI",
+  "secundarias": [
+   "civilizações extraterrestres",
+   "paradoxo de Fermi",
+   "tecnoassinaturas",
+   "Breakthrough Listen"
+  ],
+  "contagem_palavras": 827,
+  "contagem_paragrafos": 18
+ },
+ "briefing_imagens": [
+  {
+   "n": 1,
+   "posicao": "abertura",
+   "cena": "Em formato 16:9, quatro grandes espelhos de um observatório espacial flutuam em formação no espaço escuro, banhados pela luz alaranjada de uma estrela anã próxima, todos voltados para uma estrela amarela distante ao lado da qual brilha um pontinho azul-claro, sem pessoas.",
+   "paragrafo": "antes do parágrafo 1"
+  },
+  {
+   "n": 2,
+   "posicao": "meio",
+   "cena": "Em formato 16:9, um feixe estreito e esverdeado, desenhado como um cone translúcido, parte de um vasto conjunto de antenas na superfície rochosa de um planeta em órbita de uma estrela laranja e cruza o espaço estrelado rumo a um pontinho azul distante, sem pessoas.",
+   "paragrafo": "antes do parágrafo 11"
+  },
+  {
+   "n": 3,
+   "posicao": "parte final",
+   "cena": "Em formato 16:9, a Terra vista de dezenas de milhares de quilômetros de altura, cercada por satélites de comunicação, um estágio de foguete e pequenos detritos em órbita alta, e entre eles um objeto escuro de poucos metros, sem detalhes nítidos, iluminado pelo Sol.",
+   "paragrafo": "antes do parágrafo 16"
+  }
+ ]
+}

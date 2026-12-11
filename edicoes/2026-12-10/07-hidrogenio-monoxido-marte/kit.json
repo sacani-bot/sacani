@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "MARTE",
+    "ASTROBIOLOGIA",
+    "VIDA EM MARTE",
+    "HIDROGÊNIO",
+    "MONÓXIDO DE CARBONO",
+    "AEROTROFIA",
+    "BIOASSINATURA",
+    "SUMIDOURO ATMOSFÉRICO",
+    "ATMOSFERA DE MARTE",
+    "SOLO MARCIANO",
+    "REGOLITO",
+    "QUIMIOLITOTROFIA",
+    "MICRO-ORGANISMOS",
+    "HIDROGENASES",
+    "ATIVIDADE DE ÁGUA",
+    "GLICEROL",
+    "FOTOQUÍMICA",
+    "ROVER CURIOSITY",
+    "CRATERA GALE",
+    "INSTRUMENTO SAM",
+    "SONDAS VIKING",
+    "MAVEN",
+    "TIANWEN-3",
+    "MISSÃO GUNGNIR",
+    "PENETRADORES PLANETÁRIOS",
+    "IMPRESS SPACEWORKS",
+    "JAN SPACEK",
+    "ANTÁRTIDA",
+    "VIDA EXTRATERRESTRE",
+    "PREPRINT"
+  ],
+  "meta_texto": {
+    "chamada": "🔴 E se micróbios escondidos no solo de Marte vivessem do hidrogênio e do monóxido de carbono do próprio ar?",
+    "manchete": "🚨 MICRÓBIOS NO SOLO DE MARTE PODERIAM VIVER DO AR? NOVO ESTUDO PROPÕE COMO TESTAR A IDEIA 🚨",
+    "paragrafos": [
+      "🧪 O vídeo mostra a hipótese de Jan Spacek: micróbios nos primeiros centímetros do solo marciano tirariam energia do hidrogênio e do monóxido de carbono do ar, como algumas bactérias de desertos da Antártida fazem na Terra.",
+      "📊 O vídeo mostra também as contas do preprint: num solo idealizado, o chão de Marte receberia cerca de 17 vezes mais hidrogênio e 200 vezes mais energia química que o da Antártida, e as pistas de um modelo climático e do rover Curiosity.",
+      "⚠️ E mostra os limites: é um preprint sem revisão por pares, as pistas admitem explicações sem vida e o autor é fundador da empresa que pretende desenvolver a missão Gungnir, proposta para testar a ideia. 🚀"
+    ],
+    "hashtags": [
+      "#Marte",
+      "#Mars",
+      "#VidaEmMarte",
+      "#Astrobiologia",
+      "#Astrobiology",
+      "#Curiosity",
+      "#Bioassinatura",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Vida em Marte poderia 'comer' hidrogênio e monóxido de carbono do ar",
+    "alternativos": [
+      "Micróbios no solo de Marte poderiam viver de gases do ar, propõe preprint",
+      "Missão de penetradores testaria se o solo de Marte consome gases do ar"
+    ],
+    "linha_fina": "Em preprint ainda sem revisão por pares, Jan Spacek calcula que, num solo idealizado, o ar de Marte entregaria muito mais energia química que o ar da Antártida e propõe uma missão para testar a ideia.",
+    "meta_descricao": "Vida em Marte: micróbios do solo poderiam viver do hidrogênio e do monóxido de carbono do ar, propõe preprint que sugere teste com penetradores.",
+    "slug": "vida-em-marte-hidrogenio-monoxido-de-carbono-aerotrofia",
+    "palavra_chave": "vida em Marte",
+    "secundarias": [
+      "monóxido de carbono",
+      "bioassinatura",
+      "rover Curiosity",
+      "missão Gungnir"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, corte transversal de uma planície marciana ao amanhecer, com a superfície avermelhada, poeirenta e pedregosa no alto e, poucos centímetros abaixo, grãos de regolito separados por poros onde pequenas células microbianas hipotéticas, estilizadas, recebem moléculas de hidrogênio e de monóxido de carbono que descem de um céu rosado e tênue.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração dividida ao meio: à esquerda, o solo gelado e pedregoso de um vale seco da Antártida sob céu azul-claro; à direita, o solo avermelhado de Marte sob céu rosado; nos dois lados, um corte mostra os poros entre os grãos e setas luminosas de gás descendo, bem mais numerosas do lado marciano.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, pequenas sondas metálicas em forma de projétil cravadas em ângulo no solo avermelhado e pedregoso de Marte, cada uma com uma antena curta e a parte traseira exposta, espalhadas em rede até o horizonte sob um céu alaranjado com um Sol pequeno e pálido.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

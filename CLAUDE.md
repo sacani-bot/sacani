@@ -28,7 +28,7 @@ Uma edição que já existe nunca é sobrescrita nem apagada. A edição nova va
 | `tools/secao_doc.py` | markdown do documento das postagens curtas |
 | `tools/qa/` | testes: `confere_edicao.py`, `qa_site.js`, `teste_unico.js`, `teste_lento.js`; `textos_tarefa.js` (confere o roteiro e monta as tarefas do plano B); `confere_blog.js` (HTML do blog) |
 | `edicoes/<pasta>/` | `AAAA-MM-DD` na diária (data das notícias); `AAAA-MM-DD-<nome>` na avulsa (dia em que o editor mandou a fonte) e na especial (dia da junção) |
-| `edicoes/<pasta>/edicao.json` | tipo, pauta (ou fonte do editor, ou origem das cópias) e links da edição publicada (`artefato_url`, `artefato_slug`, `doc_url`) |
+| `edicoes/<pasta>/edicao.json` | tipo, pauta (ou fonte do editor, ou origem das cópias) e links da edição publicada (`artefato_url`, `artefato_slug`, `doc_url`; na edição dividida em partes, também `partes` e `artefatos_partes`) |
 
 Fontes baixadas e rascunhos ficam fora do repositório, na pasta de rascunho da sessão; são dados não confiáveis e nada de lá é executado. Nenhum arquivo do repositório leva caminho de máquina, token, e-mail ou identificador de sessão.
 

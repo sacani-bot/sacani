@@ -1,0 +1,92 @@
+{
+ "tags_maiusculas": [
+  "METEORITOS",
+  "ASTEROIDES",
+  "CONDRITOS CARBONÁCEOS",
+  "CONDRITO CI",
+  "OUED CHEBEIKA 002",
+  "METEORITO DO MARROCOS",
+  "CARBONATOS",
+  "BREUNNERITA",
+  "DOLOMITA",
+  "ISÓTOPOS DE CARBONO",
+  "CARBONO-13",
+  "ISÓTOPOS DE OXIGÊNIO",
+  "ALTERAÇÃO AQUOSA",
+  "REAÇÕES REDOX",
+  "MATÉRIA ORGÂNICA",
+  "ORIGEM DA ÁGUA DA TERRA",
+  "GELO DE DIÓXIDO DE CARBONO",
+  "LINHA DE NEVE",
+  "SISTEMA SOLAR PRIMITIVO",
+  "MICROSSONDA IÔNICA",
+  "SIMS",
+  "BENNU",
+  "RYUGU",
+  "OSIRIS-REX",
+  "HAYABUSA2",
+  "UNIVERSIDADE YALE",
+  "CALTECH",
+  "SCIENCE ADVANCES",
+  "ASTROQUÍMICA",
+  "CIÊNCIA PLANETÁRIA"
+ ],
+ "meta_texto": {
+  "chamada": "☄️ Um meteorito achado no Marrocos em 2024 levou cientistas a uma nova leitura do carbono pesado dos asteroides que podem ter trazido água à Terra! 💧",
+  "manchete": "🚨 ASTEROIDES QUE TERIAM TRAZIDO ÁGUA À TERRA FABRICARAM O PRÓPRIO CARBONO PESADO, APONTA ESTUDO 🚨",
+  "paragrafos": [
+   "🪨 O vídeo mostra o Oued Chebeika 002, um raro meteorito do tipo CI achado no Marrocos em junho de 2024, e como uma equipe liderada pela Universidade Yale mediu os isótopos de carbono e oxigênio de seus cristais. 🔬",
+   "🧪 Você vai ver por que a breunnerita, último grande carbonato a se formar na água dentro do asteroide, guarda menos carbono-13 que a dolomita, mais antiga, e como uma reação de troca de elétrons explica essa queda. ⚛️",
+   "🌍 O vídeo explica por que esse carbono pesado, antes lido como marca de nascimento no frio Sistema Solar externo, foi produzido dentro do próprio asteroide, segundo os autores, e o que isso muda para as amostras de Bennu. 🚀"
+  ],
+  "hashtags": [
+   "#SpaceToday",
+   "#Meteoritos",
+   "#Asteroides",
+   "#Astroquímica",
+   "#Bennu",
+   "#OrigemDaÁgua",
+   "#SistemaSolar",
+   "#Ciência"
+  ]
+ },
+ "seo": {
+  "titulo": "Carbono pesado de asteroides ricos em água é 'feito em casa', diz estudo",
+  "alternativos": [
+   "Asteroides ricos em água fabricaram o próprio carbono pesado, diz estudo",
+   "Meteorito do Marrocos liga carbono pesado de asteroides à matéria orgânica"
+  ],
+  "linha_fina": "Medidas inéditas na breunnerita do meteorito Oued Chebeika 002 ligam o excesso de carbono-13 à oxidação de gases da matéria orgânica dentro do asteroide de origem.",
+  "meta_descricao": "Carbono pesado de asteroides ricos em água veio da química interna com matéria orgânica, não de gelo distante, aponta estudo de meteorito do Marrocos.",
+  "slug": "carbono-pesado-asteroides-ricos-em-agua-meteorito-marrocos",
+  "palavra_chave": "carbono pesado",
+  "secundarias": [
+   "asteroides ricos em água",
+   "carbono-13",
+   "breunnerita",
+   "condrito CI"
+  ],
+  "contagem_palavras": 827,
+  "contagem_paragrafos": 18
+ },
+ "briefing_imagens": [
+  {
+   "n": 1,
+   "posicao": "abertura",
+   "cena": "Em formato 16:9, ilustração de um asteroide escuro e rico em carbono no Sistema Solar primitivo, mostrado em corte, com o interior poroso atravessado por veios de água líquida e pequenos cristais claros de carbonato crescendo nas cavidades, tendo ao fundo o Sol jovem e um disco tênue de gás e poeira.",
+   "paragrafo": "antes do parágrafo 1"
+  },
+  {
+   "n": 2,
+   "posicao": "meio",
+   "cena": "Em formato 16:9, vista ampliada, como ao microscópio, de um cristal de carbonato em forma de lente sobre uma matriz mineral escura de grão fino, com faixas concêntricas que mudam gradualmente de tom do núcleo à borda, como anéis de árvore, e um feixe fino de íons atingindo um único ponto da superfície polida.",
+   "paragrafo": "antes do parágrafo 10"
+  },
+  {
+   "n": 3,
+   "posicao": "parte final",
+   "cena": "Em formato 16:9, um pequeno asteroide escuro em forma de pião, coberto de pedras, visto de perto por uma sonda espacial genérica que se afasta levando uma cápsula de amostras, com a Terra pequena e azulada ao fundo.",
+   "paragrafo": "antes do parágrafo 16"
+  }
+ ]
+}

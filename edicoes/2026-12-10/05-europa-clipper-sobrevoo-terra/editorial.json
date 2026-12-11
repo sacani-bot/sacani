@@ -1,0 +1,137 @@
+{
+  "cartola": "EUROPA CLIPPER · SOBREVOO DA TERRA",
+  "titulo": "Europa Clipper vê a Terra no infravermelho e com uma câmera de estrelas ao ganhar impulso rumo a Júpiter",
+  "linha_fina": "No sobrevoo de 3 de dezembro, a sonda da NASA ensaiou os nove instrumentos e acabou flagrada pelo telescópio Hale, de Palomar",
+  "chamada_redes": "🌍 A Europa Clipper, da NASA, passou a 3.228 km da Terra em 3 de dezembro e ganhou impulso rumo a Júpiter.\n🌡️ Mediu o calor do planeta no infravermelho e fotografou a Terra crescente com uma câmera feita para olhar estrelas.\n🔭 Depois, foi flagrada por um telescópio de Palomar.\n#EuropaClipper #NASA #Astrobiologia #Astrobiology",
+  "tags_blog": [
+    "EUROPA CLIPPER",
+    "NASA",
+    "JPL",
+    "SOBREVOO DA TERRA",
+    "ASSISTÊNCIA GRAVITACIONAL",
+    "ESTILINGUE GRAVITACIONAL",
+    "E-THEMIS",
+    "INFRAVERMELHO TÉRMICO",
+    "IMAGEM TÉRMICA",
+    "RASTREADOR DE ESTRELAS",
+    "STAR TRACKER",
+    "TERRA CRESCENTE",
+    "TELESCÓPIO HALE",
+    "OBSERVATÓRIO PALOMAR",
+    "CALTECH",
+    "ASTEROIDE 2000 FW46",
+    "EUROPA",
+    "LUA DE JÚPITER",
+    "JÚPITER",
+    "OCEANO SUBTERRÂNEO",
+    "ASTROBIOLOGIA",
+    "HABITABILIDADE",
+    "MAGNETÔMETRO",
+    "EUROPA-UVS",
+    "GEOCORONA",
+    "SONDA GALILEO",
+    "CARL SAGAN",
+    "ARIZONA STATE UNIVERSITY",
+    "EXPLORAÇÃO ESPACIAL",
+    "MUNDOS OCEÂNICOS"
+  ],
+  "estimativa_palavras": 5614,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Kristy Hutchings (2026). NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon. NASA, Jet Propulsion Laboratory, notícia 2026-094, 9 de dezembro de 2026",
+      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+      "papel": "texto de origem, lido na íntegra; base da reportagem, das citações traduzidas e das legendas das três figuras"
+    },
+    {
+      "titulo": "Astrobiology.com (10 de dezembro de 2026). Europa Clipper Astrobiology Mission Images During Flyby of Earth",
+      "url": "https://astrobiology.com/2026/12/10/europa-clipper-astrobiology-mission-images-during-flyby-of-earth/",
+      "papel": "republicação que levou a notícia à edição do dia; conferida contra o texto da NASA"
+    },
+    {
+      "titulo": "NASA Photojournal, PIA26821: NASA’s Europa Clipper Captures Earth in Infrared During Flyby (9 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
+      "papel": "descrição oficial e arquivo original da imagem térmica da Terra feita pelo E-THEMIS (primeira figura)"
+    },
+    {
+      "titulo": "NASA Photojournal, PIA26822: NASA’s Europa Clipper Captures Crescent Earth (9 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/",
+      "papel": "descrição oficial e arquivo original da foto da Terra crescente feita pelo rastreador de estrelas (segunda figura)"
+    },
+    {
+      "titulo": "NASA Photojournal, PIA26825: NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope (9 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
+      "papel": "descrição oficial e animação de onde saiu o quadro usado na terceira figura; identificação do asteroide 2000 FW46"
+    },
+    {
+      "titulo": "NASA (25 de novembro de 2026). NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon (blog da missão)",
+      "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+      "papel": "antevisão do sobrevoo: distâncias previstas, horário, objetivos de calibração do magnetômetro, do E-THEMIS e do Europa-UVS e falas de cientistas, usadas em paráfrase"
+    },
+    {
+      "titulo": "NASA (3 de dezembro de 2026). NASA’s Europa Clipper Successfully Completes Earth Gravity Assist (blog da missão)",
+      "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+      "papel": "altitude efetiva de 3.228 km, horário da passagem e estado da sonda"
+    },
+    {
+      "titulo": "NASA. Earth Flyby: Ways to Participate (página do sobrevoo da Terra)",
+      "url": "https://science.nasa.gov/mission/europa-clipper/earth-flyby/",
+      "papel": "frase da NASA citada no fechamento, datas do lançamento e do sobrevoo de Marte e poema da placa do cofre"
+    },
+    {
+      "titulo": "NASA (14 de outubro de 2024). Liftoff! NASA’s Europa Clipper Sails Toward Ocean Moon of Jupiter (comunicado 24-129)",
+      "url": "https://www.nasa.gov/news-release/liftoff-nasas-europa-clipper-sails-toward-ocean-moon-of-jupiter/",
+      "papel": "lançamento, dimensões e massa da sonda, 49 sobrevoos a partir de 2031, oceano de Europa e frase sobre mundos habitáveis citada"
+    },
+    {
+      "titulo": "NASA/JPL (25 de fevereiro de 2025). NASA’s Europa Clipper Uses Mars to Go the Distance",
+      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-uses-mars-to-go-the-distance/",
+      "papel": "velocidades e altitude no sobrevoo de Marte, papel das assistências gravitacionais, Voyager, manobras de correção e duração da missão"
+    },
+    {
+      "titulo": "NASA/JPL (12 de maio de 2025). NASA’s Europa Clipper Captures Mars in Infrared",
+      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-captures-mars-in-infrared/",
+      "papel": "teste do E-THEMIS em Marte, comparação com o THEMIS da Mars Odyssey e falas de Phil Christensen, usadas em paráfrase"
+    },
+    {
+      "titulo": "NASA/JPL (1º de agosto de 2025). NASA’s Europa Clipper Radar Instrument Proves Itself at Mars",
+      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-radar-instrument-proves-itself-at-mars/",
+      "papel": "teste do radar REASON em Marte e fração da luz solar que chega a Europa"
+    },
+    {
+      "titulo": "NASA/JPL (4 de fevereiro de 2025). En Route to Jupiter, NASA’s Europa Clipper Captures Images of Stars",
+      "url": "https://www.nasa.gov/missions/europa-clipper/en-route-to-jupiter-nasas-europa-clipper-captures-images-of-stars/",
+      "papel": "função dos rastreadores de estrelas (orientação da sonda) e primeiras imagens feitas por eles, na constelação do Corvo"
+    },
+    {
+      "titulo": "NASA/JPL (25 de novembro de 2024). NASA’s Europa Clipper: Millions of Miles Down, Instruments Deploying",
+      "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-millions-of-miles-down-instruments-deploying/",
+      "papel": "braço do magnetômetro, tampas protetoras dos instrumentos e analogia da NASA para a assistência gravitacional"
+    },
+    {
+      "titulo": "NASA (18 de dezembro de 2025). NASA’s Europa Clipper Observes Comet 3I/ATLAS (blog da missão)",
+      "url": "https://science.nasa.gov/blogs/europa-clipper/2025/12/18/nasas-europa-clipper-observes-comet-3i-atlas/",
+      "papel": "observação do cometa interestelar 3I/ATLAS pelo Europa-UVS"
+    },
+    {
+      "titulo": "NASA. Europa Clipper Spacecraft Instruments",
+      "url": "https://science.nasa.gov/mission/europa-clipper/spacecraft-instruments/",
+      "papel": "lista e funções dos nove instrumentos, objetivos da missão e frase sobre a ausência de instrumentos de busca de vida"
+    },
+    {
+      "titulo": "NASA. E-THEMIS (página do instrumento)",
+      "url": "https://science.nasa.gov/mission/europa-clipper/spacecraft-instruments-e-themis/",
+      "papel": "funcionamento do E-THEMIS, inércia térmica e falas de Sylvain Piqueux, Julie Rathbun e Phil Christensen, usadas em paráfrase"
+    },
+    {
+      "titulo": "NASA. Europa Clipper (página principal da missão)",
+      "url": "https://science.nasa.gov/mission/europa-clipper/",
+      "papel": "volume estimado do oceano de Europa e operação simultânea dos instrumentos em cada sobrevoo"
+    },
+    {
+      "titulo": "Sagan, C., Thompson, W. R., Carlson, R., Gurnett, D. & Hord, C. (1993). A search for life on Earth from the Galileo spacecraft. Nature 365, 715–721",
+      "url": "https://www.nature.com/articles/365715a0",
+      "papel": "página do artigo (resumo) consultada para o contexto histórico da observação da Terra pela sonda Galileo em 1990"
+    }
+  ]
+}

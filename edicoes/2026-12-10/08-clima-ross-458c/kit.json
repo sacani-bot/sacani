@@ -1,0 +1,92 @@
+{
+ "tags_maiusculas": [
+  "ROSS 458C",
+  "JWST",
+  "TELESCÓPIO ESPACIAL JAMES WEBB",
+  "NIRSPEC",
+  "ANÃ MARROM",
+  "BROWN DWARF",
+  "ANÃ T",
+  "ANÃ T TARDIA",
+  "OBJETO DE MASSA PLANETÁRIA",
+  "COMPANHEIRO DE MASSA PLANETÁRIA",
+  "CURVAS DE LUZ",
+  "VARIABILIDADE ATMOSFÉRICA",
+  "PERÍODO DE ROTAÇÃO",
+  "NUVENS DE SULFETO",
+  "PONTOS QUENTES",
+  "AURORAS",
+  "QUÍMICA FORA DE EQUILÍBRIO",
+  "MONÓXIDO DE CARBONO",
+  "METANO",
+  "K-MEANS",
+  "LOMB-SCARGLE",
+  "PROCESSOS GAUSSIANOS",
+  "ESPECTROSCOPIA RESOLVIDA NO TEMPO",
+  "INFRAVERMELHO",
+  "TELESCÓPIO ESPACIAL HUBBLE",
+  "UNIVERSIDADE JOHNS HOPKINS",
+  "THE ASTRONOMICAL JOURNAL",
+  "ATMOSFERAS DE EXOPLANETAS",
+  "TRANSIÇÃO L/T",
+  "ASTRONOMIA"
+ ],
+ "meta_texto": {
+  "chamada": "🔭 O telescópio James Webb passou 16,6 horas de olho num mundo do tamanho de Júpiter e encontrou sinais de que o tempo lá muda conforme a profundidade!",
+  "manchete": "🚨 WEBB ACHA SINAIS DE TEMPO EM TRÊS ANDARES NA ATMOSFERA DE ROSS 458C, MUNDO NA FRONTEIRA ENTRE PLANETA E ANÃ MARROM 🚨",
+  "paragrafos": [
+   "🔭 O vídeo mostra como o telescópio espacial James Webb vigiou por 16,6 horas Ross 458c, objeto de massa planetária do tamanho de Júpiter que acompanha um par de anãs vermelhas, a 37,5 anos-luz da Terra. 🌌",
+   "🌡️ Você vai ver como o brilho oscilou em todo o espectro, de 0,5% a 1,9% da média, e como um algoritmo separou as curvas de luz em três famílias, provavelmente ligadas a camadas de pressão diferentes. ☁️",
+   "⏱️ O vídeo explica por que o dia por lá deve durar cerca de 11,2 horas e por que nuvens irregulares e pontos quentes parecem agir juntos, com um sinal ainda sem explicação na faixa do monóxido de carbono. 🔥"
+  ],
+  "hashtags": [
+   "#SpaceToday",
+   "#JamesWebb",
+   "#JWST",
+   "#AnãMarrom",
+   "#Ross458c",
+   "#Astronomia",
+   "#Astrofísica",
+   "#Ciência"
+  ]
+ },
+ "seo": {
+  "titulo": "Ross 458c tem tempo atmosférico 'em três andares', aponta estudo",
+  "alternativos": [
+   "Webb vigia Ross 458c por 16,6 horas e acha três padrões de variação",
+   "Dia em Ross 458c deve durar cerca de 11,2 horas, estima estudo do Webb"
+  ],
+  "linha_fina": "Em 16,6 horas de observação do James Webb, o brilho do objeto oscilou de 0,5% a 1,9% em relação à média, e a análise indicou um dia de cerca de 11,2 horas, com nuvens e pontos quentes provavelmente agindo juntos.",
+  "meta_descricao": "Ross 458c: o Webb viu o brilho oscilar até 1,9% da média e três padrões de variação, que devem vir de camadas de pressão distintas, aponta estudo.",
+  "slug": "ross-458c-tempo-atmosferico-tres-andares-james-webb",
+  "palavra_chave": "Ross 458c",
+  "secundarias": [
+   "anã marrom",
+   "James Webb",
+   "período de rotação",
+   "pontos quentes"
+  ],
+  "contagem_palavras": 824,
+  "contagem_paragrafos": 17
+ },
+ "briefing_imagens": [
+  {
+   "n": 1,
+   "posicao": "abertura",
+   "cena": "Em formato 16:9, concepção artística de um globo de gás do tamanho de Júpiter, em tons escuros de magenta e vinho, com faixas de nuvens irregulares e manchas levemente mais brilhantes, visto de perto contra o céu negro, com duas pequenas estrelas vermelhas bem distantes ao fundo.",
+   "paragrafo": "antes do parágrafo 1"
+  },
+  {
+   "n": 2,
+   "posicao": "meio",
+   "cena": "Em formato 16:9, a mesma anã marrom magenta mostrada em quatro momentos da rotação, lado a lado, com as faixas claras e escuras mudando de posição a cada quadro, e abaixo delas uma linha de brilho que sobe e desce suavemente, como um gráfico.",
+   "paragrafo": "antes do parágrafo 8"
+  },
+  {
+   "n": 3,
+   "posicao": "parte final",
+   "cena": "Em formato 16:9, corte ilustrado da atmosfera de uma anã marrom fria, sem chão sólido, com três camadas horizontais empilhadas, de um fundo alaranjado e quente a um topo escuro e arroxeado, véus de nuvens irregulares na camada do meio e uma região mais clara e aquecida no alto.",
+   "paragrafo": "antes do parágrafo 13"
+  }
+ ]
+}

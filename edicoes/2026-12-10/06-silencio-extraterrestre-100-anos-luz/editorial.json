@@ -1,0 +1,57 @@
+{
+ "cartola": "SETI · PARADOXO DE FERMI",
+ "titulo": "Vizinhos num raio de 100 anos-luz que quisessem contato já teriam sido ouvidos, calcula preprint",
+ "linha_fina": "Geoffrey Marcy compara faróis de rádio e laser de dezenas de megawatts com décadas de buscas vazias; sondas pequenas em órbita alta escapam ao teste",
+ "chamada_redes": "🔭 Num raio de 100 anos-luz há umas 1.400 estrelas como o Sol; de lá, telescópios 2 a 10 vezes melhores que os nossos, atuais ou planejados, poderiam ver o oxigênio da Terra.\n📡 Um farol de dezenas de megawatts apontado para cá já teria sido captado, calcula um preprint. Nada apareceu.\n#SETI #ParadoxoDeFermi #Technosignatures #Astrobiologia",
+ "tags_blog": [
+  "SETI",
+  "TECNOASSINATURAS",
+  "TECHNOSIGNATURES",
+  "BIOASSINATURAS",
+  "PARADOXO DE FERMI",
+  "VIDA EXTRATERRESTRE",
+  "INTELIGÊNCIA EXTRATERRESTRE",
+  "CIVILIZAÇÕES EXTRATERRESTRES",
+  "GEOFFREY MARCY",
+  "BREAKTHROUGH LISTEN",
+  "TELESCÓPIO GREEN BANK",
+  "RADIOTELESCÓPIO PARKES",
+  "FARÓIS DE RÁDIO",
+  "SETI ÓPTICO",
+  "LASER",
+  "RADIOASTRONOMIA",
+  "VLASS",
+  "INTERFEROMETRIA DE ANULAÇÃO",
+  "LARGE INTERFEROMETER FOR EXOPLANETS",
+  "HABITABLE WORLDS OBSERVATORY",
+  "GAIA DR3",
+  "OXIGÊNIO ATMOSFÉRICO",
+  "SONDAS INTERESTELARES",
+  "ÓRBITA GEOESTACIONÁRIA",
+  "TELESCÓPIO KECK",
+  "ESTRELAS PRÓXIMAS",
+  "VIZINHANÇA SOLAR",
+  "ARXIV",
+  "ASTROBIOLOGIA",
+  "ASTRONOMIA"
+ ],
+ "estimativa_palavras": 6128,
+ "nivel_tecnico": "Intermediário",
+ "fontes": [
+  {
+   "titulo": "Geoffrey W. Marcy, Extraterrestrial Silence within 100 Light-Years Despite Earth’s Detectable Biosphere (arXiv:2612.12114v1, enviado em 7 de dezembro de 2026; preprint, sem revisão por pares; licença CC BY-NC-SA 4.0)",
+   "url": "https://arxiv.org/abs/2612.12114",
+   "papel": "fonte principal: texto integral (PDF) lido para a reportagem, origem dos dados, das citações e das quatro figuras (fig01 a fig04); a página do registro deu data de envio, categorias, comentários e licença; as comparações e conversões marcadas como da reportagem foram recalculadas a partir das equações e tabelas do artigo"
+  },
+  {
+   "titulo": "Extraterrestrial Silence Within 100 Light Years Despite Earth’s Detectable Biosphere (Astrobiology.com, 10 de dezembro de 2026)",
+   "url": "https://astrobiology.com/2026/12/10/extraterrestrial-silence-within-100-light-years-despite-earths-detectable-biosphere/",
+   "papel": "post que trouxe o estudo para esta edição; reproduz o resumo da página do arXiv, que fala em espectroscopia de centenas de milhares de estrelas, enquanto o corpo do PDF, usado na reportagem, dá mais de 6.000 estrelas no Keck e centenas de milhares de espectros só nos levantamentos históricos"
+  },
+  {
+   "titulo": "Uno e colegas, The First Large-scale Search for Technosignatures in Galaxy Clusters with MeerKAT (arXiv:2612.01554), conforme a matéria da edição do Space Today de 7 de dezembro de 2026",
+   "url": "https://arxiv.org/abs/2612.01554",
+   "papel": "contexto: número de aglomerados, de estrelas e limite de potência (5 × 10²⁸ watts) da busca do MeerKAT, conferidos na matéria publicada pelo Space Today em 7 de dezembro de 2026; o artigo não foi reaberto nesta etapa"
+  }
+ ]
+}

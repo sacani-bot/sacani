@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "MARTE",
+    "CRATERA JEZERO",
+    "FORMAÇÃO SÉÍTAH",
+    "FORMAÇÃO MÁAZ",
+    "ROVER PERSEVERANCE",
+    "MARS 2020",
+    "ROVER SPIRIT",
+    "CRATERA GUSEV",
+    "SUPERCAM",
+    "PIXL",
+    "RIMFAX",
+    "HIRISE",
+    "MOLA",
+    "OLIVINA",
+    "CUMULADO DE OLIVINA",
+    "KOMATIITO",
+    "VISCOSIDADE DA LAVA",
+    "LAGO DE LAVA",
+    "VULCANISMO EM MARTE",
+    "FLOWGO",
+    "NILI FOSSAE",
+    "BACIA DE ISIDIS",
+    "NOAQUIANO",
+    "HESPERIANO",
+    "MANTO DE MARTE",
+    "GEOLOGIA PLANETÁRIA",
+    "ASTROBIOLOGIA",
+    "NASA",
+    "LABORATÓRIO NACIONAL DE LOS ALAMOS",
+    "COMMUNICATIONS EARTH & ENVIRONMENT"
+  ],
+  "meta_texto": {
+    "chamada": "🌋 Uma rocha rara no chão da cratera Jezero, em Marte, guarda a memória de uma lava antiga que escorria com facilidade.",
+    "manchete": "🚨 LAVA ANTIGA DE MARTE PODE TER FORMADO UM LAGO DE ROCHA DERRETIDA NA CRATERA JEZERO 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como 28 cientistas usaram a química medida pelo rover Perseverance para calcular a viscosidade da lava que formou Séítah, uma rocha cheia de cristais de olivina, rara até na Terra.",
+      "🌋 Nas simulações, essa lava pouco viscosa escoa mais longe que basaltos mais jovens analisados pelo rover Spirit e pode ter enchido um lago onde cristais verdes forraram o fundo.",
+      "⚠️ O vídeo traz também as ressalvas: as distâncias do modelo servem só para comparar, a estimativa do lago depende de uma suposição e outro grupo atribui o relevo de Séítah a magma que a empurrou por baixo. 🔴"
+    ],
+    "hashtags": [
+      "#Marte",
+      "#Mars",
+      "#Perseverance",
+      "#CrateraJezero",
+      "#Vulcanismo",
+      "#GeologiaPlanetária",
+      "#Astrobiologia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Cratera Jezero: rocha rara pode ter nascido num lago de lava, diz estudo",
+    "alternativos": [
+      "Lava antiga de Séítah escoava mais que basaltos do Spirit em simulações",
+      "Rocha de olivina do Perseverance sugere lava fluida no Marte antigo"
+    ],
+    "linha_fina": "Cálculos com a química medida pelo rover Perseverance indicam uma lava pouco viscosa, que escoa mais longe em simulações que basaltos do Spirit e pode ter forrado de olivina o fundo de um lago.",
+    "meta_descricao": "Na cratera Jezero, a lava que formou Séítah era pouco viscosa e pode ter enchido um lago com fundo de olivina, diz estudo com dados do Perseverance.",
+    "slug": "cratera-jezero-lava-seitah-lago-de-lava-olivina",
+    "palavra_chave": "cratera Jezero",
+    "secundarias": [
+      "formação Séítah",
+      "rover Perseverance",
+      "lago de lava",
+      "olivina"
+    ],
+    "contagem_palavras": 820,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, vista ao entardecer de um lago de lava no chão de uma cratera marciana antiga, com uma crosta escura e rachada por onde brilham fissuras alaranjadas, um vapor tênue subindo, a parede da cratera ao fundo e um céu rosado e empoeirado.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, corte em perspectiva de um lago de lava em Marte, com a crosta sólida e escura no topo, uma faixa pastosa logo abaixo onde nascem pequenos cristais verdes de olivina, a lava alaranjada girando em correntes de convecção e, no fundo, uma camada espessa de cristais verdes acumulados.",
+      "paragrafo": "antes do parágrafo 12"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um rover robótico de seis rodas, com mastro de câmeras e braço articulado, retira um cilindro de rocha de uma laje esverdeada e acinzentada em camadas, à beira de um campo de dunas avermelhadas alinhadas, sob o céu alaranjado de Marte.",
+      "paragrafo": "antes do parágrafo 18"
+    }
+  ]
+}

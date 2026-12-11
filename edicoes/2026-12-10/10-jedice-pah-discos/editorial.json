@@ -1,0 +1,52 @@
+{
+  "cartola": "ASTROQUÍMICA · JWST",
+  "titulo": "James Webb detecta hidrocarbonetos aromáticos em três discos de formação planetária vistos de perfil",
+  "linha_fina": "Moléculas de 30 a 100 átomos de carbono podem ter sido herdadas da nuvem que originou os discos, sugerem os autores do levantamento JEDIce",
+  "chamada_redes": "🔭 O James Webb achou hidrocarbonetos aromáticos, parentes da fuligem, em três discos de formação planetária vistos de perfil.\n🧪 São moléculas de 30 a 100 átomos de carbono que, segundo os autores, podem ter vindo da nuvem que deu origem aos discos.\n#JWST #Astroquímica #PAHs #DiscosProtoplanetários #Astrobiology",
+  "tags_blog": [
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NASA",
+    "NIRSPEC",
+    "MIRI",
+    "ESPECTROSCOPIA DE CAMPO INTEGRAL",
+    "JEDICE",
+    "HIDROCARBONETOS POLICÍCLICOS AROMÁTICOS",
+    "PAHS",
+    "ASTROQUÍMICA",
+    "ASTROBIOLOGIA",
+    "DISCOS PROTOPLANETÁRIOS",
+    "FORMAÇÃO PLANETÁRIA",
+    "ESTRELAS T TAURI",
+    "MEIO INTERESTELAR",
+    "CARBONO ORGÂNICO",
+    "MOLÉCULAS ORGÂNICAS",
+    "ESPECTROSCOPIA INFRAVERMELHA",
+    "ALMA",
+    "RHO OPHIUCHI",
+    "OPH 163131",
+    "HV TAU C",
+    "DISCOS DE PERFIL",
+    "GELO INTERESTELAR",
+    "CARBONO ALIFÁTICO",
+    "RADIAÇÃO ULTRAVIOLETA",
+    "ESTRELAS JOVENS",
+    "UNIVERSIDADE NACIONAL TSING HUA",
+    "THE ASTROPHYSICAL JOURNAL",
+    "ARXIV"
+  ],
+  "estimativa_palavras": 5999,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "JWST Edge-on Disk Ice (JEDIce): An Analysis of PAH Signatures in Edge-on Class II T Tauri Disks (Charles Mentzer, Daniel Harsono, Jennifer B. Bergner e outros 11 autores, arXiv:2611.38452v1, 28 de novembro de 2026; aceito para publicação no The Astrophysical Journal)",
+      "url": "https://arxiv.org/abs/2611.38452",
+      "papel": "fonte principal: texto integral do artigo lido para a reportagem, origem dos dados, das citações traduzidas e de todas as figuras (fig01 a fig19)"
+    },
+    {
+      "titulo": "JWST Edge-on Disk Ice (JEDIce): An Analysis of PAH Signatures in Edge-on Class II T Tauri Disks (Astrobiology.com, Keith Cowing, 10 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/10/jwst-edge-on-disk-ice-jedice-an-analysis-of-pah-signatures-in-edge-on-class-ii-t-tauri-disks/",
+      "papel": "publicação que motivou a matéria: resumo do artigo, lista de autores e identificadores, conferidos com o original"
+    }
+  ]
+}

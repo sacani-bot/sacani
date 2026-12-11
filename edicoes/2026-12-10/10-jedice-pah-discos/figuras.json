@@ -1,0 +1,192 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 6,
+    "legenda_original": "Figure 1. PAH emission at 3.3, 7.7, and 11.3 µm seen in logarithmic intensity maps normalized to neighboring PAH-free wavelength channels. Blue contours correspond to PAH emission at 3.3 µm for 2, 5, and 10 σRMS while the inner black/white contours show the 30% 70% and 90% of the peak intensity of the ALMA millimeter continuum observations of ESO-Hα574: 225 GHz, HV TAU C: 284 GHz, and Oph 163131: 224 GHz. For Oph 163131 an Off-Source aperture is placed to investigate any possible background PAH emission that is examined in § 3.5.",
+    "legenda_pt": "Mapas dos três discos em que o JWST encontrou PAHs, um por linha: Oph 163131, ESO-Hα 574 e HV Tau C. Cada coluna mostra o excesso de brilho numa banda dos PAHs (3,3, 7,7 e 11,3 micrômetros) em relação a um comprimento de onda vizinho sem PAHs, em escala logarítmica; tons claros indicam mais emissão. Os contornos azuis delimitam a emissão de 3,3 micrômetros em três níveis acima do ruído, e as pequenas elipses centrais, o disco de poeira visto pelo ALMA. Em Oph 163131, o centro escurece nas bandas de 3,3 e 11,3 micrômetros.",
+    "alt": "Grade de nove mapas coloridos em três linhas e três colunas, em tons de roxo, laranja e amarelo sobre fundo preto, com contornos azuis irregulares, pequenas elipses brancas ou pretas no centro e barras de cor à direita; na linha de cima, um retângulo branco inclinado com a inscrição Off Source; na de baixo, setas brancas com a palavra Neighbor.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 7,
+    "legenda_original": "Figure 2. Logarithmic normalized intensity maps for targets without conclusive PAH detection. Contour definitions remain consistent with Figure 1 using ALMA millimeter continuum observations of Flying Saucer: 347 GHz and OphE MM3: 671 GHz. ALMA data for LkHα 263C were not available. For OphE MM3 an Off-Source aperture is placed to investigate the foreground cloud not in the direction of the disk that is examined in § 3.5.",
+    "legenda_pt": "Os três alvos em que a detecção de PAHs ficou inconclusiva. Da esquerda para a direita: OphE MM3 nas bandas de 3,3 e 7,7 micrômetros, o Disco Voador (Flying Saucer) e LkHα 263C na banda de 3,3 micrômetros. Cores e contornos seguem a convenção dos mapas dos discos com detecção. Aqui a emissão de PAHs se espalha pelo campo ou se concentra numa nuvem vizinha. Em OphE MM3, a 7,7 micrômetros, ela aparece sobre o objeto, mas não dá para separar o disco da nuvem à frente; para LkHα 263C não havia dados do ALMA. O círculo branco marca a abertura fora da fonte em OphE MM3.",
+    "alt": "Quatro mapas coloridos lado a lado, em roxo, laranja e amarelo sobre fundo preto, com contornos azuis; os dois primeiros têm um círculo branco com a inscrição Off Source, o terceiro mostra contornos azuis alongados na horizontal e o quarto, contornos azuis irregulares.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 8,
+    "legenda_original": "Figure 3. PAHFIT results for PAH emission localized to the disks. The spectra show the individual components used in the spectral decomposition: red, modified blackbody components representing thermal dust emission; magenta, stellar emission; blue, Drude profiles representing general molecular emission, with PAH aromatic and aliphatic emission features shown in purple and yellow, respectively, to distinguish these components from other molecular emission; silver, amorphous silicate emission; dashed black, the extinction profile; and green, the total model including all fitted components.",
+    "legenda_pt": "Decomposição dos espectros dos discos com PAHs: Oph 163131 (região interna e região total), ESO-Hα 574 e HV Tau C. À esquerda, o infravermelho próximo do NIRSpec; à direita, o médio do MIRI. O dado é a curva preta; o modelo total, a verde, que soma poeira aquecida (vermelho), estrela (magenta), bandas aromáticas (roxo) e alifáticas (amarelo), outras moléculas (azul) e silicato (cinza). A linha tracejada é a extinção, com os mergulhos dos gelos de água, dióxido de carbono e monóxido de carbono no infravermelho próximo e a banda larga do silicato, perto de 10 micrômetros, no médio. Os rótulos trazem a fração alifática e as razões entre bandas.",
+    "alt": "Grade de oito gráficos de espectros em quatro linhas e duas colunas; em cada um, uma curva preta ruidosa coberta por uma curva verde, curvas vermelhas e magenta mais abaixo, pequenos picos roxos, azuis e amarelos e uma linha preta tracejada no alto com mergulhos estreitos.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 9,
+    "legenda_original": "Figure 4. PAHFIT results for disks where non-localized PAHs were found. Line definitions remain consistent with Figure 1.",
+    "legenda_pt": "A mesma decomposição espectral aplicada aos três alvos sem PAHs presos ao disco: OphE MM3, o Disco Voador e LkHα 263C, com o infravermelho próximo à esquerda e o médio à direita. Nesses casos, as bandas aromáticas vêm sobretudo da nuvem ao redor ou do fundo e servem de referência para o ambiente. Os rótulos trazem a fração alifática, as razões entre bandas e as profundidades ópticas dos gelos; em OphE MM3, a do gelo de água chega a 13,42, sinal de um objeto muito encoberto.",
+    "alt": "Grade de seis gráficos de espectros em três linhas e duas colunas, com curvas pretas ruidosas, curvas verdes sobrepostas, curvas vermelhas e magenta abaixo e uma linha preta tracejada no alto; no primeiro gráfico, a curva sobe da esquerda para a direita.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 10,
+    "legenda_original": "Figure 5. Grid constructed for this work from the M31 model of B. T. Draine et al. (2021), selecting the lowest-energy model available in NC–ϕion space. The horizontal axis spans NC = 19–209, and the vertical axis spans ϕion = 0 (fully neutral) to ϕion = 1 (fully ionized). Band ratios associated with the disk are indicated in red, whereas those corresponding to background-dominated or otherwise inconclusive regions are indicated in blue.",
+    "legenda_pt": "Grade teórica que traduz razões entre bandas em tamanho e carga dos PAHs, construída a partir de um modelo de Draine e colegas (2021) para o bojo da galáxia de Andrômeda, com a radiação mais fraca disponível. O eixo horizontal é a razão 3,3/11,3 micrômetros, ligada ao número de átomos de carbono (de 209 a 19, nas linhas quase verticais); o vertical, a razão 11,3/7,7, ligada à fração ionizada (de 0, neutro, no alto, a 1, totalmente ionizado). Estrelas vermelhas são medidas dos discos; azuis, de fundo ou inconclusivas.",
+    "alt": "Gráfico com eixos logarítmicos e uma rede curva de linhas pretas, deformada como uma folha dobrada; números vermelhos de 0 a 1 ao longo da borda esquerda da rede e números pretos de 209 a 19 ao longo da base; estrelas vermelhas e azuis com barras de erro e rótulos com os nomes dos alvos.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 10,
+    "legenda_original": "Figure 6. ηali in four orthogonal directions from the central point (red solid: upper surface, blue dotted: lower surface, green dashed: eastward, purple dash-dotted: westward) for ESO-Hα 574, HV TAU C, and Oph 163131. Each point represents the ηali derived from the PAHFIT spectral decomposition at the position and distance for its aperture (see Appendix D & E). Varying uncertainties arise from not only the differing S/N but also the quality of the spectral decomposition via PAHFIT.",
+    "legenda_pt": "Como a fração alifática, a parcela de carbono em cadeias abertas em relação ao carbono em anéis, varia com a distância à estrela nos três discos com PAHs (de cima para baixo: ESO-Hα 574, HV Tau C e Oph 163131). Cada cor é uma direção a partir do centro, indicada pelas setas do mapa em miniatura: vermelho para a superfície de cima, azul para a de baixo, verde e roxo para leste e oeste. As faixas marcam o valor da região total e, em Oph 163131, da interna; os segmentos laranja e roxo, a resolução a 3,3 e 3,4 micrômetros.",
+    "alt": "Três gráficos de linhas empilhados, com eixo horizontal de distância em unidades astronômicas e eixo vertical em porcentagem; linhas vermelha contínua, azul pontilhada, verde tracejada e roxa traço-ponto com barras de erro, uma faixa horizontal rosada, dois segmentos horizontais laranja e roxo e um pequeno mapa colorido com quatro setas.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 11,
+    "legenda_original": "Figure 7. Similar to Figure 6 with identical arrow definitions, showing the 3.3/11.3 µm and 11.3/7.7 µm band ratios of Oph 163131. Each point represents the ratio measured within the larger PSF justified apertures at the indicated position and distance from the star (see Appendix D & E).",
+    "legenda_pt": "Variação das razões entre bandas com a distância à estrela em Oph 163131, nas quatro direções usadas para a fração alifática. As razões foram medidas em aberturas maiores, compatíveis com a resolução a 11,3 micrômetros. Em cima, a razão 3,3/11,3: alta no centro, sugerindo predomínio de PAHs pequenos, ela cai com a distância, sinal de moléculas maiores por fora. Embaixo, a razão 11,3/7,7 sobe para fora, indicando PAHs mais neutros. As faixas horizontais marcam os valores das regiões interna e total; as setas pretas apontam o sentido de PAHs maiores e mais neutros.",
+    "alt": "Dois gráficos de linhas empilhados, com eixo horizontal de distância em unidades astronômicas; linhas vermelha, azul, verde e roxa partem de pontos à esquerda e se aproximam à direita, sobre faixas horizontais rosada e azulada, com setas pretas verticais e pequenos mapas com quatro setas coloridas.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 12,
+    "legenda_original": "Figure 8. PAHFIT fits to spectra extracted from external apertures in Figures 1 and 2 for Oph 163131 and OphE MM3, where off-source PAH emission could be extracted. Line definitions remain consistent with Figure 1.",
+    "legenda_pt": "Espectros extraídos de aberturas colocadas fora dos discos, para medir os PAHs do ambiente. À esquerda e ao centro, a abertura de Oph 163131, no infravermelho próximo e no médio; à direita, a de OphE MM3, só no próximo, porque ondas estacionárias prejudicaram os dados do MIRI. As cores dos componentes seguem a convenção da decomposição espectral dos discos. Em Oph 163131, os picos de 3,3 e de 11,3 micrômetros aparecem nítidos, e a fração alifática, de 5,87%, é praticamente igual à medida no disco.",
+    "alt": "Três gráficos de espectros lado a lado, com curvas pretas ruidosas, curvas verdes sobrepostas e curvas vermelhas, roxas e azuis; o primeiro tem um pico alto e estreito, o segundo vários picos e o terceiro uma curva que sobe e se achata.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 12,
+    "legenda_original": "Figure 9. Normalized near-IR spectra for all PAH-confirmed targets, comparing the aromatic 3.3 µm and aliphatic 3.4 µm emission features. Spectra are vertically offset for clarity. A representative model determined from Figure 5 is shown for comparison of the typical ISM FWHM.",
+    "legenda_pt": "Comparação da banda aromática de 3,3 micrômetros com a alifática de 3,4 micrômetros nos discos com PAHs, depois de retirado o contínuo, com as curvas deslocadas na vertical para não se sobreporem. No alto, em roxo, o perfil de um modelo de PAH neutro com 63 átomos de carbono, típico do meio interestelar. Em HV Tau C e na parte interna de Oph 163131 a banda é mais larga e se funde com a de 3,4 micrômetros, possível sinal, segundo os autores, de PAHs menos compactos que os dos modelos.",
+    "alt": "Gráfico com cinco curvas horizontais empilhadas, azul, laranja, verde, vermelha e roxa, cada uma com uma elevação perto do centro do eixo horizontal; a curva roxa do alto é lisa e as demais têm muitos picos estreitos.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 12,
+    "legenda_original": "Figure 10. Comparison of the derived ηali values for all six disks. As in Figure 5, red denotes disk-bound PAHs, while blue denotes PAHs associated with background regions. The derived values are compared with the typical interstellar range of ηali = 4–6%. (X. J. Yang & A. Li 2023).",
+    "legenda_pt": "Fração alifática medida nos seis discos e nas regiões de fundo, comparada com a faixa típica do meio interestelar, de 4% a 6% (área rosada). Estrelas vermelhas indicam PAHs ligados ao disco; azuis, PAHs associados ao fundo, embora a medida fora da fonte de Oph 163131 apareça em vermelho. ESO-Hα 574 (cerca de 10%) e HV Tau C (cerca de 8,7%) ficam bem acima da faixa; Oph 163131 fica no limite de cima dela, dentro e fora do disco. A seta preta indica o sentido de mais processamento por radiação ultravioleta, que reduz a parcela alifática.",
+    "alt": "Gráfico de pontos com eixo vertical em porcentagem, de 4 a 10, nove estrelas vermelhas e azuis com barras de erro e nomes escritos na vertical, uma faixa horizontal rosada na parte de baixo com a inscrição Typical ISM Levels e uma seta preta apontando para baixo.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 15,
+    "legenda_original": "Figure 11. Spatial distribution of the O- and S-branch H2 emission (green) for ESO-Hα 574, HV Tau C, and Oph 163131, overlaid with the PAH emission and ALMA continuum contours from Figure 1. The H2 emission traces the O(2), O(3), and S(3) transitions at 2.627, 2.803, and 1.958 µm, respectively.",
+    "legenda_pt": "Onde brilha o hidrogênio molecular aquecido nos três discos com PAHs (linhas: HV Tau C, Oph 163131 e ESO-Hα 574), em três transições do infravermelho próximo, a 2,627, 2,803 e 1,958 micrômetros (colunas). O verde marca a emissão do gás; os contornos azuis, a emissão dos PAHs a 3,3 micrômetros; as elipses brancas, o disco de poeira visto pelo ALMA. Em Oph 163131 e ESO-Hα 574 os PAHs se espalham bem além do gás, e os autores não encontram correlação espacial clara entre os dois.",
+    "alt": "Grade de nove mapas em três linhas e três colunas, com manchas verdes sobre fundo preto, contornos azuis irregulares e pequenas elipses brancas no centro; no alto, rótulos das transições com setas e números em micrômetros.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 16,
+    "legenda_original": "Figure 12. Comparison of the 11.3/7.7 µm PAH band ratio with the [NeIII]/[NeII] line ratio. The 11.3/7.7 µm ratio traces the PAH ionization state, while [NeIII]/[NeII] provides a complementary tracer of the hardness of the local radiation field. [NeIII] emission is detected in only the brightest regions of the sample because production requires photons with energies ≳41 eV (A. E. Glassgold et al. 2007; M. Güdel et al. 2010).",
+    "legenda_pt": "Relação entre a carga dos PAHs e a dureza da radiação. O eixo vertical é a razão 11,3/7,7 micrômetros, que sobe quando os PAHs são mais neutros; o horizontal, a razão entre as linhas do neônio duas vezes e uma vez ionizado, que cresce com a presença de fótons acima de uns 41 elétron-volts. HV Tau C e ESO-Hα 574 ficam embaixo, à esquerda; as três medidas de Oph 163131 (interna, externa e fora da fonte) ficam no alto, à direita, com razões do neônio entre 0,66 e 0,79.",
+    "alt": "Gráfico de dispersão com cinco estrelas vermelhas e barras de erro: duas no canto inferior esquerdo e três no canto superior direito, cada uma com um rótulo de texto.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 18,
+    "legenda_original": "Figure 13. Radial flux plots generated to provide a quantitative justification for the selected 2,5 and 10σRMS levels.",
+    "legenda_pt": "Perfis do brilho da banda de 3,3 micrômetros a partir do centro de cada um dos seis alvos, em escala logarítmica, usados para justificar os limiares de 2, 5 e 10 vezes o ruído. Cada linha preta é um corte radial; a faixa cinza marca o fundo, a amarela, a emissão estendida, e a rosada, a região central, acima de 10. Em ESO-Hα 574 e LkHα 263C o brilho despenca rápido; em HV Tau C e OphE MM3 surgem patamares e picos secundários longe do centro.",
+    "alt": "Seis gráficos em duas linhas e três colunas, cada um com várias curvas pretas em forma de pico centradas no zero, sobre faixas horizontais rosada, amarela e cinza, com rótulos de (a) a (f) abaixo.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 19,
+    "legenda_original": "Figure 14. Annuli constructed and the results of the background subtraction to the data as well as the regions outside the contours to determine validity of the background. The contours are also applied to the integrated 11.3/11.0 and 7.7/∼10 MIRI image to determine the validity of these contours in the MIR.",
+    "legenda_pt": "Teste da subtração do fundo nos seis alvos. As duas linhas de cima mostram, em tons de cinza, o anel entre o contorno externo (vermelho) e o interno (azul), usado para estimar a emissão do entorno. As duas de baixo mostram o espectro do disco menos o anel (verde) e os espectros de fora dos contornos antes (vermelho) e depois (roxo) da subtração. Quando o resíduo cai abaixo de zero, há subtração em excesso: nos discos com detecção, os autores a interpretam como provável sinal da estrutura estendida do disco; em LkHα 263C, ela reforça que os PAHs estão na nuvem vizinha.",
+    "alt": "Grade de doze painéis em quatro linhas e três colunas: nas duas linhas de cima, manchas pretas em forma de anel sobre fundo branco, contornadas por linhas vermelhas e azuis, com barras em tons de cinza; nas duas de baixo, gráficos com uma curva verde alta e curvas vermelha e roxa perto do zero; rótulos de (a) a (l).",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure 15",
+    "pagina": 20,
+    "legenda_original": "Figure 15. Apertures used for all sources determined to have localized PAH to the disks. Smaller apertures (Left three) are for the smaller FWHM of the PSF at 3.4 µm while the larger right-most apertures used for Oph 163131 are set to minimize the PSF smearing at 11.3 µm.",
+    "legenda_pt": "Posição das aberturas retangulares usadas para medir como as propriedades dos PAHs mudam ao longo dos discos, desenhadas sobre as imagens dos alvos. As três primeiras colunas mostram fendas estreitas, de 0,176 segundo de arco, em ESO-Hα 574, HV Tau C e Oph 163131, com a distância de cada uma ao centro e a fração alifática medida. A última coluna traz as aberturas largas, de 0,60 segundo de arco, usadas em Oph 163131 para a banda de 11,3 micrômetros, com as razões entre bandas anotadas.",
+    "alt": "Oito imagens em duas linhas e quatro colunas, com manchas coloridas em roxo, laranja e amarelo sobre fundo escuro, cobertas por retângulos brancos paralelos e inclinados com pequenas anotações de texto dentro.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure 16",
+    "pagina": 21,
+    "legenda_original": "Figure 16. PAHFIT results for ESO-Hα 574 for the near-IR of all regions examined to calculate the ηali.",
+    "legenda_pt": "Galeria dos ajustes espectrais no infravermelho próximo para as dez aberturas de ESO-Hα 574, de onde saem os valores de fração alifática que descrevem a variação ao longo do disco. Cada painel mostra o espectro observado entre 2,9 e 5 micrômetros (preto), o modelo ajustado e seus componentes, a curva de extinção tracejada e, no alto, as profundidades ópticas dos gelos e a fração alifática, que vai de 8,70% a 36,17% conforme a região.",
+    "alt": "Grade de dez pequenos gráficos de espectros em duas linhas e cinco colunas, cada um com uma curva preta ruidosa, curvas coloridas finas e uma linha tracejada no alto com um mergulho estreito.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure 17",
+    "pagina": 21,
+    "legenda_original": "Figure 17. PAHFIT results for HV TAU C for the near-IR all regions examined to calculate the ηali.",
+    "legenda_pt": "Galeria dos ajustes espectrais no infravermelho próximo para as dez aberturas de HV Tau C, base dos valores de fração alifática ao longo do disco. Cada painel traz o espectro entre 2,9 e 5 micrômetros (preto), o modelo e seus componentes, a extinção tracejada com os mergulhos dos gelos e, no alto, as profundidades ópticas e a fração alifática. Ela fica entre 7,97% e 9,84% em nove regiões e chega a 14,85% na mais afastada ao longo da superfície de baixo.",
+    "alt": "Grade de dez pequenos gráficos de espectros em duas linhas e cinco colunas, com curvas pretas, curvas coloridas finas, uma linha tracejada no alto com dois mergulhos e um feixe denso de linhas verticais no lado direito de cada espectro.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure 18",
+    "pagina": 21,
+    "legenda_original": "Figure 18. PAHFIT results for Oph 163131 for the near-IR used to calculated the ηali for all regions.",
+    "legenda_pt": "Galeria dos ajustes espectrais no infravermelho próximo para as 23 aberturas estreitas de Oph 163131, dez na vertical e treze na horizontal em relação ao disco, que permitem mapear a fração alifática em detalhe. Cada painel mostra o espectro entre 2,9 e 3,9 micrômetros, com o pico aromático de 3,3 e o ombro alifático de 3,4 micrômetros, o modelo e seus componentes; no alto, a profundidade óptica do gelo de água e a fração alifática, que varia de 4,67% a 12,45%.",
+    "alt": "Grade de 23 pequenos gráficos de espectros em cinco linhas, com curvas pretas que exibem um ou dois picos perto do centro, curvas azuis e vermelhas finas e uma linha tracejada no alto.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Figure 19",
+    "pagina": 22,
+    "legenda_original": "Figure 19. PAHFIT results for Oph 163131 for both the near- and mid- IR used to calculated the ratios involving 11.3 µm (3.3/11.3 µm & 11.3/7.7 µm)",
+    "legenda_pt": "Ajustes espectrais das dez aberturas largas de Oph 163131, usadas para as razões que envolvem a banda de 11,3 micrômetros. As duas linhas de cima mostram o infravermelho próximo, entre 2,9 e 3,9 micrômetros, com a fração alifática; as duas de baixo, o infravermelho médio, entre 5 e 14 micrômetros, com as razões 11,3/7,7 e 3,3/11,3. Nas aberturas centrais, a razão 3,3/11,3 chega a 2,22 e 1,54, contra 0,17 a 0,53 nas de fora, queda que os autores associam a PAHs maiores.",
+    "alt": "Grade de vinte pequenos gráficos de espectros em quatro linhas e cinco colunas; nas duas linhas de cima, curvas pretas com picos perto do centro; nas duas de baixo, curvas pretas ruidosas que sobem para a direita, com picos estreitos e curvas azuis e vermelhas.",
+    "credito": "Crédito: Mentzer et al. (2026), The Astrophysical Journal (aceito), arXiv:2611.38452 · CC BY 4.0"
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NASA",
+    "NIRSPEC",
+    "MIRI",
+    "ESPECTROSCOPIA DE CAMPO INTEGRAL",
+    "JEDICE",
+    "HIDROCARBONETOS POLICÍCLICOS AROMÁTICOS",
+    "PAHS",
+    "ASTROQUÍMICA",
+    "ASTROBIOLOGIA",
+    "DISCOS PROTOPLANETÁRIOS",
+    "FORMAÇÃO PLANETÁRIA",
+    "ESTRELAS T TAURI",
+    "MEIO INTERESTELAR",
+    "CARBONO ORGÂNICO",
+    "MOLÉCULAS ORGÂNICAS",
+    "ESPECTROSCOPIA INFRAVERMELHA",
+    "ALMA",
+    "RHO OPHIUCHI",
+    "OPH 163131",
+    "HV TAU C",
+    "DISCOS DE PERFIL",
+    "GELO INTERESTELAR",
+    "CARBONO ALIFÁTICO",
+    "RADIAÇÃO ULTRAVIOLETA",
+    "ESTRELAS JOVENS",
+    "UNIVERSIDADE NACIONAL TSING HUA",
+    "THE ASTROPHYSICAL JOURNAL",
+    "ARXIV"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 O James Webb achou, em três discos onde planetas se formam, moléculas de carbono que também estão na fuligem de uma vela! 🕯️",
+    "manchete": "🚨 JAMES WEBB ACHA MOLÉCULAS DE CARBONO DA FAMÍLIA DA FULIGEM EM DISCOS ONDE NASCEM PLANETAS 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como o James Webb observou seis discos de formação planetária vistos de perfil e encontrou hidrocarbonetos aromáticos policíclicos, os PAHs, presos a três deles, em volta de estrelas jovens.",
+      "🧪 Você vai ver como o brilho infravermelho dessas moléculas revela o tamanho delas, de 30 a 100 átomos de carbono, quantas perderam elétrons e quanto carbono ainda está em cadeias abertas.",
+      "🌍 No fim, o vídeo explica por que os autores suspeitam que boa parte desse carbono veio da nuvem que formou os discos, o que isso pode significar para futuros planetas e os limites do estudo."
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#JamesWebb",
+      "#JWST",
+      "#PAHs",
+      "#Astroquímica",
+      "#DiscosProtoplanetários",
+      "#FormaçãoPlanetária",
+      "#Astrobiologia",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "James Webb acha moléculas da 'fuligem' em discos que formam planetas",
+    "alternativos": [
+      "Hidrocarbonetos aromáticos surgem em três discos protoplanetários de perfil",
+      "Discos de estrelas jovens podem herdar carbono aromático da nuvem de origem"
+    ],
+    "linha_fina": "O levantamento JEDIce achou moléculas de 30 a 100 átomos de carbono em três de seis discos vistos de perfil, e para os autores boa parte delas pode ter vindo da nuvem de origem.",
+    "meta_descricao": "O James Webb detectou PAHs, moléculas de anéis de carbono, em três de seis discos protoplanetários vistos de perfil em volta de estrelas T Tauri.",
+    "slug": "james-webb-pahs-discos-protoplanetarios-estrelas-t-tauri",
+    "palavra_chave": "James Webb",
+    "secundarias": [
+      "hidrocarbonetos aromáticos policíclicos",
+      "discos protoplanetários",
+      "estrelas T Tauri",
+      "PAHs"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um disco protoplanetário visto exatamente de perfil no espaço, com uma faixa escura e fina de poeira no meio separando duas lâminas curvas de luz difusa, a estrela jovem escondida atrás da faixa e um brilho infravermelho tênue, em tons alaranjados, nas superfícies do disco, sobre um fundo de nuvem escura salpicada de estrelas, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a representação ampliada de uma molécula de hidrocarboneto aromático policíclico, com cerca de duas dezenas de anéis hexagonais de carbono unidos como um favo de mel, átomos de hidrogênio na borda e poucas cadeias curtas penduradas como franjas, brilhando suavemente ao ser atingida por um raio de luz ultravioleta vindo de uma estrela jovem desfocada ao fundo, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma estrela jovem cercada por um disco de gás e poeira visto de cima, em ângulo, com anéis claros e faixas escuras onde pequenos planetas rochosos se formam e uma névoa tênue de poeira rica em carbono nas regiões externas, sob a luz amarelada da estrela, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}
