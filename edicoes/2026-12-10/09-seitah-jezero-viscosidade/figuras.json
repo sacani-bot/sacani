@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Fig. 1 | a MOLA image showing the relationship of the western edge of the Isidis Basin complex, giving the relative positions of Syrtis Major, Nili Fossae and Jezero Crater. b HiRISE map of Jezero Crater showing the delta and Octavia E. Butler landing site and Séítah and Máaz Formations along with the location of Fig. 2a.",
+    "legenda_pt": "Onde fica a formação Séítah. À esquerda, mapa de relevo da borda oeste da grande bacia de impacto de Isidis, feito com o altímetro a laser MOLA. Os tons laranja marcam o terreno alto do planalto vulcânico de Syrtis Major, e os azuis, a planície baixa de Isidis. A seta aponta a cratera Jezero, ao lado do sistema de fossas Nili Fossae. À direita, mosaico da câmera HiRISE com o antigo delta de Jezero, o ponto de pouso Octavia E. Butler, as formações Séítah e Máaz e o retângulo da área percorrida pelo rover, ampliada na próxima figura.",
+    "alt": "Dois painéis lado a lado: à esquerda, mapa de relevo colorido do laranja ao azul, com grade de coordenadas, nomes em preto, uma seta e uma barra de escala; à direita, imagem orbital em tons de cinza de um leque de sedimentos, com rótulos amarelos e brancos e um pequeno retângulo branco.",
+    "credito": "Crédito: Brown et al. (2026), Communications Earth & Environment (Article in Press) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 2,
+    "legenda_original": "Fig. 2 | a HiRISE overview map of the Séítah traverse showing the three key workspaces: Bastide, Brac, and Issole, and the Sol counts at each. The background map image was produced using the CAMP mapping Tool by Calef et al.54 b Navcam image of Bastide Workspace taken on Sol 204. c Navcam image of Brac Workspace on Sol 248, before samples were taken d Mastcam-Z image of Issole on Sol 333 after Robine and Pauls samples and Quartier abrasion were taken but before sample Malay was obtained. Photo credit: NASA/JPL/ASU/MSSS.",
+    "legenda_pt": "A passagem do Perseverance por Séítah. No painel a, imagem orbital da HiRISE com o trajeto do rover (linha clara) e as três paradas de trabalho, com os sóis (dias marcianos) de cada uma: Bastide (204 a 210), Brac (238 a 279) e Issole (286 a 340). A barra de escala equivale a 100 metros. Em b, placas de rocha de Bastide, vistas pela Navcam no sol 204; em c, as camadas de Brac no sol 248, antes da coleta; em d, a rocha de Issole vista pela Mastcam-Z no sol 333, com dois furos de coleta e uma marca de abrasão. Segundo o artigo, as fotos do rover são de NASA/JPL/ASU/MSSS.",
+    "alt": "Quatro painéis: um mapa orbital avermelhado com dunas, uma trilha branca pontilhada e rótulos coloridos; uma foto de placas de rocha clara com parte do rover em primeiro plano; uma foto de rochas amareladas em camadas com setas verdes; uma rocha acinzentada com dois furos redondos e uma marca circular, com rótulos brancos e vermelhos.",
+    "credito": "Crédito: Brown et al. (2026), Communications Earth & Environment (Article in Press) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 4,
+    "legenda_original": "Fig. 3 | a Thermal model of a lava lake with layers representing solid crust/cap, mushy layer (where crystals form), molten lava (with convection taking place) and the floor. b Final fractional height of floor layer, hf, where crystals accumulate (relative to the height of the chamber height, H) plotted against the lava viscosity (normalised relative to liquid diopside-anorthite). Two cases are shown, one in which bottom cooling occurs, and one in which it does not (insulated bottom). The grey box indicates the viscosity of typical terrestrial basalt relative to a pure diopside-anorthite melt, after Worster et al.42 The viscosities calculated at 1400 K in this paper are shown as red boxes on the x-axis. The parental melt 65-3 and 65-5 cases are shown in bold.",
+    "legenda_pt": "À esquerda, o esquema do lago de lava modelado: crosta sólida no topo, uma camada pastosa onde nascem os cristais, lava derretida em convecção (setas circulares) e, no fundo, a camada onde os cristais se acumulam. À direita, a espessura final dessa camada, como fração da profundidade do lago, em função da viscosidade da lava em relação a uma mistura fundida de diopsídio e anortita. Curva azul: fundo que perde calor; curva vermelha: fundo isolado. Os traços vermelhos no eixo marcam as viscosidades calculadas no estudo, a 1.400 kelvin, e o retângulo cinza, a do basalto terrestre típico. Lavas mais fluidas deixam camadas mais grossas.",
+    "alt": "Dois painéis: à esquerda, diagrama com retângulos empilhados e rotulados e quatro setas curvas no meio; à direita, gráfico com eixo horizontal logarítmico, uma curva azul com pontos, uma curva vermelha tracejada com estrelas, várias setas coloridas inclinadas apontando para traços vermelhos no eixo e um retângulo cinza.",
+    "credito": "Crédito: Brown et al. (2026), Communications Earth & Environment (Article in Press) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 5,
+    "legenda_original": "Fig. 4 | Plot of variations in calculated Martian flow distance versus B and C coefficients for Máaz, Artuby, and Séítah rocks compared with Martian basalts (Adirondack, Backstay and Irvine from Chevrel et al. (2014)). Di90An10 is a model Diopside-Anorthite from Worster et al.42 Flow lengths for viscosities were all conducted using the publicly available PyFLOWGO under Martian conditions described in Rowland et al.30 The overlapping points labelled 65-3 and 65-5 (black labels in the centre) indicate the two best parent melt compositions of Treiman et al.11.",
+    "legenda_pt": "Mapa das distâncias de escoamento calculadas pelo programa PyFLOWGO em condições marcianas. Os eixos são os coeficientes B (vertical) e C (horizontal) da equação de viscosidade usada no estudo, que dependem da composição da lava. A cor do fundo indica a distância máxima prevista, do roxo (cerca de 150 km) ao vermelho (cerca de 250 km). As cruzes marcam as rochas de Jezero, os dois modelos da lava-mãe (65-3 e 65-5), três basaltos analisados pelo rover Spirit e uma mistura de referência. Séítah fica isolada numa zona de escoamento maior. As distâncias servem só para comparação e não representam percursos reais.",
+    "alt": "Gráfico em mapa de cores com blocos retangulares roxos, azuis, verdes, amarelos e vermelhos, grade cinza, cruzes pretas com rótulos brancos e pretos e uma barra de cores vertical à direita.",
+    "credito": "Crédito: Brown et al. (2026), Communications Earth & Environment (Article in Press) · CC BY-NC-ND 4.0"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "cartola": "ANÃS MARRONS · JWST",
+  "titulo": "Webb indica que o tempo atmosférico de Ross 458c muda com a profundidade, em três camadas de ritmos próprios",
+  "linha_fina": "Em 16,6 horas de observação, o brilho oscilou até 1,9%, e a análise apontou um dia de 11,2 horas e sinais de nuvens e de pontos quentes",
+  "chamada_redes": "🔭 O James Webb vigiou por 16,6 horas Ross 458c, mundo frio do tamanho de Júpiter na fronteira entre planeta e anã marrom.\n🌡️ O brilho varia em todo o espectro, e as curvas formam três famílias, provavelmente ligadas a camadas de pressão distintas.\n☁️ Nuvens e pontos quentes parecem agir juntos.\n#JWST #AnãMarrom #BrownDwarf #Astronomia",
+  "tags_blog": [
+    "ROSS 458C",
+    "JWST",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "NIRSPEC",
+    "ANÃ MARROM",
+    "BROWN DWARF",
+    "ANÃ T",
+    "ANÃ T TARDIA",
+    "OBJETO DE MASSA PLANETÁRIA",
+    "COMPANHEIRO DE MASSA PLANETÁRIA",
+    "CURVAS DE LUZ",
+    "VARIABILIDADE ATMOSFÉRICA",
+    "PERÍODO DE ROTAÇÃO",
+    "NUVENS DE SULFETO",
+    "PONTOS QUENTES",
+    "AURORAS",
+    "QUÍMICA FORA DE EQUILÍBRIO",
+    "MONÓXIDO DE CARBONO",
+    "METANO",
+    "K-MEANS",
+    "LOMB-SCARGLE",
+    "PROCESSOS GAUSSIANOS",
+    "ESPECTROSCOPIA RESOLVIDA NO TEMPO",
+    "INFRAVERMELHO",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "UNIVERSIDADE JOHNS HOPKINS",
+    "THE ASTRONOMICAL JOURNAL",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "TRANSIÇÃO L/T",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 6221,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "The Pressure-dependent Weather on the Cold, Planetary-mass Companion, Ross 458c (Bull et al., arXiv:2612.12190, aceito para publicação em The Astronomical Journal)",
+      "url": "https://arxiv.org/abs/2612.12190",
+      "papel": "artigo científico lido na íntegra (versão 1 do arXiv, 30 páginas, licença CC BY 4.0): origem dos dados, das falas traduzidas dos autores e de todas as figuras (fig01 a fig16)"
+    },
+    {
+      "titulo": "The Pressure-dependent Weather on the Cold Planetary-mass Companion Ross 458c (Astrobiology.com, 10 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/10/the-pressure-dependent-weather-on-the-cold-planetary-mass-companion-ross-458c/",
+      "papel": "pauta: post que reproduz o resumo do artigo e os links para o arXiv, sem informação além do resumo"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 5,
+    "legenda_original": "Figure 1. Time-averaged NIRSpec PRISM spectra of Ross 458c. Notable absorption features are indicated by the brackets and their labels. The colored bands represent the 0.2 µm bins used when creating the light curves used in the analysis.",
+    "legenda_pt": "O espectro médio de Ross 458c registrado pelo NIRSpec, do telescópio James Webb, ao longo das 16,6 horas de observação. O eixo vertical mostra o fluxo de luz recebido; o horizontal, o comprimento de onda, de 0,6 a 5,3 micrômetros. Os colchetes indicam as regiões em que água, metano, monóxido e dióxido de carbono e o hidrogênio molecular absorvem luz. As faixas coloridas, do ciano ao magenta, são as 21 fatias de 0,2 micrômetro usadas para montar as curvas de luz. O brilho se concentra em picos estreitos abaixo de 2 micrômetros, com uma elevação mais baixa e larga perto de 4 micrômetros.",
+    "alt": "Gráfico de linha preta sobre faixas verticais em degradê do ciano ao magenta, com três picos altos e estreitos à esquerda, uma linha quase plana à direita e colchetes com nomes de moléculas acima da curva.",
+    "credito": "Crédito: Bull et al. (2026), The Astronomical Journal (aceito), arXiv:2612.12190 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 6,
+    "legenda_original": "Figure 2. Binned light curves from the NIRSpec PRISM data using 0.2 µm bins and a cadence of 70 s. The data points within each visit are normalized by their respective median values to highlight relative variations. For some wavelength bins, the error bars are smaller than the plot markers and are not visible.",
+    "legenda_pt": "As 21 curvas de luz de Ross 458c, uma para cada fatia de 0,2 micrômetro do espectro, empilhadas do menor comprimento de onda (embaixo, em ciano) ao maior (no alto, em magenta). O eixo horizontal é o tempo, em horas; o vertical, o brilho normalizado, com deslocamentos para separar as curvas. Cada ponto corresponde a um espectro tomado a cada 70 segundos. A pequena falha perto de 8,3 horas marca a troca entre as duas visitas do telescópio. Todas as faixas oscilam, mas cada uma desenha a sua própria forma.",
+    "alt": "Vinte e uma faixas horizontais de pontos com barras de erro, empilhadas e coloridas do ciano, embaixo, ao magenta, no alto, com rótulos de comprimento de onda à direita e uma falha vertical estreita no meio.",
+    "credito": "Crédito: Bull et al. (2026), The Astronomical Journal (aceito), arXiv:2612.12190 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 11,
+    "legenda_original": "Figure 3. Trend-corrected light curves with their best-fit models overplotted (black line) for each wavelength bin. The residuals for the best-fit models are shown in the subplots underneath each light curve.",
+    "legenda_pt": "As curvas de luz das 21 fatias do espectro depois da correção das tendências instrumentais, cada uma com o modelo de Fourier mais bem ajustado (linha preta), uma soma de ondas senoidais. Abaixo de cada painel aparecem os resíduos, a diferença entre os dados e o modelo, que oscilam em torno de zero. Entre 1,0 e 2,2 micrômetros e perto de 4 micrômetros, a curva desenha dois picos a cada ciclo de cerca de 11 horas; em faixas como a de 4,8 a 5,0 micrômetros, predomina um pico único.",
+    "alt": "Grade de 21 painéis em sete linhas e três colunas, cada um com pontos coloridos e uma curva preta ondulada, e uma faixa estreita de resíduos logo abaixo de cada painel.",
+    "credito": "Crédito: Bull et al. (2026), The Astronomical Journal (aceito), arXiv:2612.12190 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 12,
+    "legenda_original": "Figure 4. LS periodogram results for all wavelength bins, with the wavelength for each periodogram corresponding to the line color. The 1% FAP is shown by the red dashed line. The average values of the two identified dominant periodogram peaks are labeled with the solid and dashed black lines.",
+    "legenda_pt": "Periodogramas de Lomb-Scargle de todas as fatias do espectro, sobrepostos e coloridos pelo comprimento de onda (escala à direita). O eixo horizontal é o período testado, em horas; o vertical, a força do sinal naquele período. A linha vermelha tracejada é o limiar de 1% de probabilidade de alarme falso. As linhas pretas marcam as médias dos dois picos dominantes: 5,7 ± 0,1 horas (tracejada) e 11,6 ± 0,7 horas (contínua). Muitas fatias exibem os dois picos, com alturas diferentes conforme a cor.",
+    "alt": "Gráfico com muitas curvas sobrepostas em tons de ciano a magenta, com picos estreitos perto de 6 horas e picos largos perto de 12 horas, duas linhas verticais pretas e uma linha horizontal vermelha tracejada junto à base.",
+    "credito": "Crédito: Bull et al. (2026), The Astronomical Journal (aceito), arXiv:2612.12190 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 12,
+    "legenda_original": "Figure 5. BGLS periodogram results for all wavelength bins, with the wavelength for each periodogram corresponding to the line color. The average values of the two identified dominant periodogram peaks are labeled with the solid and dashed black lines.",
+    "legenda_pt": "Resultado do periodograma bayesiano generalizado de Lomb-Scargle (BGLS) para cada fatia do espectro, colorida pelo comprimento de onda. Em vez da força do sinal, o eixo vertical mostra a probabilidade relativa de cada período, indicado em horas no eixo horizontal. Cada fatia tende a eleger um único período: as mais curtas, em ciano, e algumas perto de 3 e de 4 micrômetros ficam junto de 5,7 horas (a de 0,8 a 1,0 micrômetro, pouco acima de 6); as demais se espalham entre cerca de 10,5 e 13 horas. As linhas pretas marcam as médias, 5,7 ± 0,1 e 11,6 ± 0,7 horas.",
+    "alt": "Gráfico com picos finos em forma de agulha, coloridos de ciano a magenta: um grupo junto a 6 horas e outro espalhado entre 10 e 13 horas, com duas linhas verticais pretas e os valores escritos no alto.",
+    "credito": "Crédito: Bull et al. (2026), The Astronomical Journal (aceito), arXiv:2612.12190 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 13,
+    "legenda_original": "Figure 6. MCLS results for all wavelength bins, plotting the 50th percentile and shaded to include the 16th and 84th percentiles of the distribution. The 1% false alarm probability (FAP) is shown by the red dashed line in each subplot. The two most significant peaks (if applicable) are labeled with the solid and dashed black lines.",
+    "legenda_pt": "Periodogramas de Monte Carlo das 21 fatias, em painéis separados. Para cada fatia, a equipe gerou mil curvas de luz sintéticas com ruído aleatório; a linha mostra a mediana dos periodogramas e a faixa sombreada, o intervalo entre os percentis 16 e 84. A linha vermelha tracejada é o limiar de 1% de alarme falso, e as linhas pretas marcam os dois picos mais significativos, com valores na legenda de cada painel. Abaixo de 2,2 micrômetros vence o período de cerca de 6 horas (de 5,6 a 6,0); acima de 4,2, o de 11 a 12 horas.",
+    "alt": "Vinte e um pequenos gráficos de linha em duas grades, com curvas sombreadas em verde-azulado, azul, roxo e magenta, linhas verticais pretas contínuas e tracejadas e uma linha horizontal vermelha tracejada em cada painel.",
+    "credito": "Crédito: Bull et al. (2026), The Astronomical Journal (aceito), arXiv:2612.12190 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 14,
+    "legenda_original": "Figure 7. Uncorrected light curves with their best-fit GP models overplotted (black line) for each wavelength bin. The residuals for the best-fit models are shown in the subplots underneath each light curve.",
+    "legenda_pt": "As curvas de luz originais, sem correção de tendências, ajustadas por processos gaussianos (linha preta), um método estatístico flexível que descreve sinais quase periódicos sem impor uma forma fixa à curva. Cada painel corresponde a uma fatia de 0,2 micrômetro; abaixo dele, os resíduos. O ajuste acompanha tanto as curvas de dois picos das faixas mais curtas quanto as de pico único das mais longas e, em quase todas as fatias, aponta um período entre cerca de 10 e 13 horas.",
+    "alt": "Grade de 21 painéis em sete linhas e três colunas, cada um com pontos coloridos e uma curva preta ondulada, e uma faixa estreita de resíduos abaixo de cada painel.",
+    "credito": "Crédito: Bull et al. (2026), The Astronomical Journal (aceito), arXiv:2612.12190 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 15,
+    "legenda_original": "Figure 8. Clustered light curves assigned by the k-means clustering algorithm. Each light curve is colored according to its wavelength. Cluster 1 includes the bins within 0.8−1.8 µm, 2.0−2.2 µm, and 3.8−4.2 µm, cluster 2 includes the bins within 1.8−2.0 µm, 2.8−3.2 µm, 3.6−3.8 µm, and 4.2−5.0 µm, and cluster 3 includes the bins within 2.2−2.8 µm and 3.2−3.6 µm.",
+    "legenda_pt": "As curvas de luz separadas pelo algoritmo k-means em três famílias de formas parecidas, coloridas pelo comprimento de onda (escala à direita). O grupo 1, embaixo, reúne curvas de dois picos, de 0,8 a 1,8, 2,0 a 2,2 e 3,8 a 4,2 micrômetros. O grupo 2, no meio, tem um pico único por ciclo de cerca de 12 horas. O grupo 3, no alto e mais ruidoso, mostra dois picos, um deles enfraquecido. Os picos das três famílias aparecem defasados entre si.",
+    "alt": "Três faixas horizontais de pontos com barras de erro, rotuladas Cluster 1, 2 e 3 de baixo para cima, em tons de ciano, magenta e roxo, com uma barra de cores vertical à direita.",
+    "credito": "Crédito: Bull et al. (2026), The Astronomical Journal (aceito), arXiv:2612.12190 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 15,
+    "legenda_original": "Figure 9. Contribution function from 0.8−5.0 µm from a Sonora Bobcat model with Teff = 700 K, log g = 4.5 (cgs), solar metallicity, and solar C/O. The average pressure probed is represented by the dashed line and the upper and lower limits of the characteristic pressures are highlighted in gray. The upper and lower limits are defined by the pressure range containing ∼95% of the emitted flux, which is computed following the methods in Phillippe et al. (2026). The assigned clusters of each wavelength bin are overlaid onto the average pressure probed in each region. Prominent absorption features are highlighted on the plot for reference.",
+    "legenda_pt": "De que profundidade sai a luz de cada comprimento de onda, segundo um modelo de atmosfera Sonora Bobcat a 700 kelvins. O eixo vertical é a pressão em bar, invertida: quanto mais para cima, mais alta e rarefeita a camada. A linha tracejada é a pressão média sondada; a área cinza contém cerca de 95% da luz emitida. Os retângulos indicam a família de cada fatia: a azul vem do fundo, entre 2 e 10 bar; a magenta, de 1 a 2 bar; a laranja, de 0,1 a 1 bar.",
+    "alt": "Gráfico com eixo vertical logarítmico invertido, uma área cinza irregular, uma linha preta tracejada e retângulos horizontais azuis, magenta e laranja sobre faixas verticais coloridas rotuladas com nomes de moléculas.",
+    "credito": "Crédito: Bull et al. (2026), The Astronomical Journal (aceito), arXiv:2612.12190 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 16,
+    "legenda_original": "Figure 10. (Top) The time-averaged spectra of Ross 458c with highlighted absorption features. (Bottom) Maximum flux deviation as a function of wavelength for 0.1 µm binned light curves. We highlight regions with S/N < 60 as gray points (which includes the 0.85 µm and 2.0−3.0 µm points), noting the measured amplitudes may be overestimated. Prominent absorption features are highlighted on the plot for reference.",
+    "legenda_pt": "No alto, o espectro médio de Ross 458c, com as faixas de absorção destacadas e, marcadas por colchetes, as bandas J e H e as de 3,6 e 4,5 micrômetros. Embaixo, a amplitude da variação de brilho, em porcentagem, medida em fatias de 0,1 micrômetro. Os picos ficam em 1,25 micrômetro (1,71%) e 2,35 micrômetros (1,89%); os menores valores, em 0,85 e 4,45 micrômetros. Os pontos cinza têm relação sinal-ruído abaixo de 60 e podem estar superestimados. Entre 4,5 e 5,0 micrômetros, onde o monóxido de carbono absorve, a variação volta a subir.",
+    "alt": "Dois gráficos empilhados: em cima, um espectro em linha preta sobre faixas verticais coloridas; embaixo, pontos pretos e cinza ligados por uma faixa sombreada que sobe e desce entre cerca de 0,5% e 1,9%.",
+    "credito": "Crédito: Bull et al. (2026), The Astronomical Journal (aceito), arXiv:2612.12190 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 18,
+    "legenda_original": "Figure 11. Phase folded light curves when applying both 5.7 hr (left) and 11.4 hr (right) as the rotational period for the 0.8-1.0 µm bin through the 2.0-2.2 µm bin. The data points are colored according to the “rotation” number within the observations. | Figure 11 (Continued). Phase folded light curves when applying both 5.7 hr (left) and 11.4 hr (right) as the rotational period for bins 2.2−2.4 µm through 3.4−3.6 µm. | Figure 11 (Continued). Phase folded light curves when applying both 5.7 hr (left) and 11.4 hr (right) as the rotational period for bins 3.6−3.8 µm through 4.8−5.0 µm.",
+    "legenda_pt": "O teste da dobra: as curvas de luz das 21 fatias foram cortadas em ciclos e sobrepostas, supondo um período de 5,7 horas (coluna da esquerda) ou de cerca de 11 horas (direita). Cada cor é um ciclo. Se o período estiver certo, os ciclos se encaixam. Com 5,7 horas, o primeiro e o segundo ciclos se desencontram em várias faixas; com o período longo, eles coincidem muito melhor. A figura ocupa três páginas no artigo, aqui reunidas. A legenda original fala em 11,4 horas, mas os painéis trazem 11,8.",
+    "alt": "Três blocos empilhados de painéis em duas colunas, com pontos azuis, rosa e dourados sobrepostos; à direita de cada linha, o rótulo da faixa de comprimento de onda, de 0,8 a 5,0 micrômetros.",
+    "credito": "Crédito: Bull et al. (2026), The Astronomical Journal (aceito), arXiv:2612.12190 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 24,
+    "legenda_original": "Figure A1. Example trend-corrected light curve of the 1.2−1.4 µm bin. The top figure shows a comparison between the original data (black) and the corrected data with the systematics term divided out (red). The bottom figure shows the systematics term as a function of time with the best-fit parameters from the nested sampling analysis.",
+    "legenda_pt": "Exemplo da correção instrumental, na faixa de 1,2 a 1,4 micrômetro. No alto, a curva de luz original (preto) e a corrigida (vermelho), depois de dividida pelo termo de sistemática; as duas quase se sobrepõem, com diferença maior no fim da observação. Embaixo, o próprio termo de sistemática ao longo da observação: uma queda lenta e quase linear, de cerca de 0,2% acima para 0,3% abaixo do nível de referência, que a equipe considera de origem provavelmente instrumental.",
+    "alt": "Dois gráficos empilhados: em cima, pontos pretos e vermelhos sobrepostos formando uma onda com dois picos altos; embaixo, pontos cinza alinhados numa reta que desce da esquerda para a direita.",
+    "credito": "Crédito: Bull et al. (2026), The Astronomical Journal (aceito), arXiv:2612.12190 · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure B1",
+    "pagina": 26,
+    "legenda_original": "Figure B1. Posterior distribution of the GP model fit to the 0.8-1.0 µm bin light curve with the 16th, 50th, and 84th percentiles labeled.",
+    "legenda_pt": "Gráfico de canto com as distribuições de probabilidade dos seis parâmetros livres do ajuste por processo gaussiano (o sétimo ficou fixo) na faixa de 0,8 a 1,0 micrômetro, de sinal relativamente fraco. Os histogramas da diagonal mostram cada parâmetro isolado, com os percentis 16, 50 e 84 tracejados; os painéis abaixo mostram como os parâmetros variam juntos. No período P, a distribuição tem um pico perto de 6 a 7 horas e um ombro perto de 11, sinal de que os dados não decidem entre as duas soluções.",
+    "alt": "Matriz triangular de gráficos: histogramas em degraus na diagonal, com linhas tracejadas verticais, e nuvens de pontos pretos com contornos abaixo dela.",
+    "credito": "Crédito: Bull et al. (2026), The Astronomical Journal (aceito), arXiv:2612.12190 · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure B2",
+    "pagina": 27,
+    "legenda_original": "Figure B2. Posterior distribution of the GP model fit to the 1.6-1.8 µm bin light curve with the 16th, 50th, and 84th percentiles labeled.",
+    "legenda_pt": "Gráfico de canto do ajuste por processo gaussiano na faixa de 1,6 a 1,8 micrômetro. Cada histograma da diagonal mostra a distribuição de um parâmetro, com os percentis 16, 50 e 84 tracejados; os painéis de baixo cruzam pares de parâmetros. A distribuição do período P tem duas corcovas bem separadas, uma perto de 6 horas e outra, mais alta, perto de 10,6 horas. A equipe divide a distribuição no vale entre elas e registra os dois valores.",
+    "alt": "Matriz triangular de gráficos com histogramas em degraus na diagonal e nuvens de pontos pretos com contornos; vários painéis mostram duas manchas separadas.",
+    "credito": "Crédito: Bull et al. (2026), The Astronomical Journal (aceito), arXiv:2612.12190 · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure B3",
+    "pagina": 28,
+    "legenda_original": "Figure B3. Posterior distribution of the GP model fit to the 1.8-2.0 µm bin light curve with the 16th, 50th, and 84th percentiles labeled.",
+    "legenda_pt": "Gráfico de canto do ajuste por processo gaussiano na faixa de 1,8 a 2,0 micrômetros. Os histogramas da diagonal mostram a distribuição de cada parâmetro, com os percentis 16, 50 e 84 tracejados, e os painéis de baixo cruzam pares de parâmetros. Aqui o período P também é bimodal, com duas corcovas, mas a corcova mais alta fica perto de 5,6 horas, e a menor, perto de 10,8 horas: nesta faixa, a maior parte da probabilidade está na solução curta.",
+    "alt": "Matriz triangular de gráficos com histogramas em degraus na diagonal e nuvens de pontos pretos com contornos; no histograma do período há um pico alto à esquerda e um menor à direita.",
+    "credito": "Crédito: Bull et al. (2026), The Astronomical Journal (aceito), arXiv:2612.12190 · CC BY 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure B4",
+    "pagina": 29,
+    "legenda_original": "Figure B4. Light curves for the 0.8−1.0 µm, 1.6−1.8 µm, and 1.8−2.0 µm bins with the GP models for both period solutions overplotted. The best-fit models for both period solutions overlap closely for each wavelength bin, visualizing the degeneracies of period solutions at these wavelengths.",
+    "legenda_pt": "As curvas de luz das três faixas ambíguas (0,8 a 1,0, 1,6 a 1,8 e 1,8 a 2,0 micrômetros) com os dois modelos por processo gaussiano: um com período curto, de 5,56 a 6,59 horas (linha azul), e outro com período longo, de 10,59 a 11,33 horas (pontilhado laranja). As duas linhas praticamente coincidem, o que mostra por que, nessas faixas, os dados sozinhos não escolhem entre um ciclo de cerca de 6 horas e outro de cerca de 12.",
+    "alt": "Três gráficos empilhados de pontos pretos com barras de erro cinza, cada um com duas linhas quase idênticas, uma azul contínua e uma laranja pontilhada, e uma pequena legenda no canto inferior direito.",
+    "credito": "Crédito: Bull et al. (2026), The Astronomical Journal (aceito), arXiv:2612.12190 · CC BY 4.0"
+  }
+]
