@@ -10,7 +10,7 @@ Ali convivem estrelas de pouca massa e corpos menores. As anãs marrons, abaixo 
 
 O trabalho reúne 31 pesquisadores e é liderado por Mary Anne Limbach, pesquisadora assistente da Universidade de Michigan e investigadora principal do GO 8155, programa de observação geral do Webb. Andrew Vanderburg, da Universidade Harvard, coliderou os estudos das candidatas a exolua, as luas de fora do Sistema Solar.
 
-A ferramenta foi a NIRCam, câmera do Webb para o infravermelho próximo, luz invisível além do vermelho, que fotografou o campo a cada 64 segundos em 2,5 micrômetros e, num quarto dele, também em 1,6. Das cerca de 500 fontes, 252 renderam as curvas de luz analisadas, registros do brilho ao longo do tempo.
+A NIRCam, câmera do Webb para o infravermelho próximo, luz invisível além do vermelho, fotografou o campo a cada 64 segundos em 2,5 micrômetros, ou milésimos de milímetro, e, num quarto dele, também em 1,6. Das cerca de 500 fontes, 252 renderam as curvas de luz analisadas, registros do brilho ao longo do tempo.
 
 Quase 40 desses objetos têm menos de 13 massas de Júpiter, o que, segundo os autores, mais que dobra o total publicado de curvas de luz de mundos de massa planetária. Mais da metade das curvas varia, em parte possivelmente por manchas e nuvens que giram com o objeto.
 
@@ -18,7 +18,7 @@ Quase 40 desses objetos têm menos de 13 massas de Júpiter, o que, segundo os a
 
 O achado mais inesperado são as erupções, clarões súbitos de energia magnética como os do Sol. No objeto de menor massa com erupção, STORM 80, de 9,3 massas de Júpiter, o evento é “provavelmente a primeira erupção relatada num mundo de massa planetária”, escreveram os autores no artigo.
 
-O estudo dedicado, liderado por Maggie Ju, da Universidade de Wisconsin, contou 13 erupções candidatas em 11 fontes. Conforme o modelo, as energias pedem campos magnéticos de no mínimo 12 a 228 gauss, unidade de intensidade magnética; o de Júpiter, lembrou Ju no comunicado, tem cerca de 10.
+O estudo dedicado, liderado por Maggie Ju, da Universidade de Wisconsin, contou 13 erupções candidatas em 11 fontes. Se nascerem na superfície, exigem, conforme o modelo, campos de no mínimo 12 a 228 gauss, unidade de intensidade magnética; o de Júpiter, lembrou Ju no comunicado, tem uns 10.
 
 ## Quando algo passa na frente
 
@@ -30,7 +30,7 @@ O destaque é STORM 58, de umas 8,5 massas de Júpiter, ou cerca de 2.700 massas
 
 [IMAGEM 3]
 
-Na interpretação preferida da equipe, seriam três luas, com raios de 4,56, 6,52 e 8,88 vezes o da Terra, entre os tamanhos de Netuno e de Saturno, e períodos mais prováveis de 0,82, uns 1,5 e uns 3 dias. Inchadas por gás, teriam de 0,5 a 10 massas terrestres.
+Na interpretação preferida da equipe, seriam três luas, com raios de 4,56, 6,52 e 8,88 vezes o da Terra, com margens largas, e períodos mais prováveis de 0,82, uns 1,5 e uns 3 dias. Inchadas por gás, teriam de 0,5 a 10 massas terrestres.
 
 Numa conta simples, a lua de 0,82 dia giraria a uns 515 mil quilômetros do planeta, um terço a mais que a distância Terra-Lua. O comunicado fala em velocidades de até 45 quilômetros por segundo, o bastante para cruzar o Brasil de norte a sul em menos de dois minutos.
 

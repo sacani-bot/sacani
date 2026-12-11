@@ -2,7 +2,7 @@
   "cartola": "JWST · MUNDOS SUBESTELARES",
   "titulo": "Webb vigia centenas de mundos recém-nascidos em Órion e flagra erupções, poeira e candidatas a exolua",
   "linha_fina": "Em 36 horas, o telescópio acompanhou o brilho de anãs marrons e de objetos de massa planetária, um dos quais pode ter três luas",
-  "chamada_redes": "🔭 O Webb vigiou por 36 horas cerca de 500 corpos recém-nascidos na Nebulosa de Órion, de estrelas de pouca massa a objetos com massa de planeta.\n⚡ Achou erupções, poeira em órbita e, em STORM 58, três candidatas a lua que ainda precisam de confirmação.\n#JamesWebb #NebulosaDeÓrion #Exoluas #Exomoons #Astronomia",
+  "chamada_redes": "🔭 O Webb vigiou por 36 horas centenas de corpos recém-nascidos na Nebulosa de Órion, de estrelas de pouca massa a objetos com massa de planeta.\n⚡ Achou erupções, poeira em órbita e, em STORM 58, três candidatas a lua que ainda precisam de confirmação.\n#JamesWebb #NebulosaDeÓrion #Exoluas #Exomoons #Astronomia",
   "tags_blog": [
     "TELESCÓPIO ESPACIAL JAMES WEBB",
     "JWST",
@@ -35,7 +35,7 @@
     "FORMAÇÃO ESTELAR",
     "ASTROBIOLOGIA"
   ],
-  "estimativa_palavras": 6254,
+  "estimativa_palavras": 6256,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -84,9 +84,9 @@
       "papel": "estudo das erupções, consultado: 13 eventos em 11 fontes, energias e campos magnéticos mínimos"
     },
     {
-      "titulo": "Catálogo STORM e curvas de luz do GO 8155 (Zenodo)",
-      "url": "https://doi.org/10.5281/zenodo.24443008",
-      "papel": "repositório público dos dados citado no artigo; não foi aberto pela reportagem"
+      "titulo": "NASA Releases First Images From Nancy Grace Roman Space Telescope (NASA, comunicado 26-101, 7 de dezembro de 2026), conforme a matéria da edição do Space Today de 7 de dezembro de 2026",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "papel": "contexto: lançamento do Telescópio Espacial Nancy Grace Roman em 30 de agosto de 2026 e divulgação das primeiras imagens em 7 de dezembro de 2026, ainda em comissionamento, conferidos na matéria publicada pelo Space Today em 7 de dezembro de 2026; o comunicado não foi reaberto nesta etapa"
     }
   ]
 }
