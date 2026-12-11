@@ -8,13 +8,13 @@ O meteorito se chama Oued Chebeika 002, ou OC002, e é um condrito carbonáceo d
 
 Os fragmentos foram coletados num deserto do Marrocos em junho de 2024, meses depois de uma queda inferida no começo do ano, sem sinais do intemperismo típico do Saara. Segundo o comunicado da Universidade Yale, a rocha estudada pesa entre 418 e 420 gramas, menos que um pacote de meio quilo de café.
 
-O trabalho reúne 11 pesquisadores de Yale, da Universidade de Wisconsin-Madison, do Caltech, o Instituto de Tecnologia da Califórnia, e da Universidade do Estado do Arizona. O primeiro autor é Surjyendu Bhattacharjee, pós-doutorando no laboratório de Damanveer Grewal, professor assistente em Yale e autor sênior.
+O trabalho reúne 11 pesquisadores de Yale, da Universidade de Wisconsin-Madison, do Caltech, o Instituto de Tecnologia da Califórnia, e da Universidade Estadual do Arizona. O primeiro autor é Surjyendu Bhattacharjee, pós-doutorando no laboratório de Damanveer Grewal, professor assistente em Yale e autor sênior.
 
-Os alvos foram carbonatos, minerais em que o carbono se liga a oxigênio e a metais, crescidos em água líquida dentro do asteroide há mais de 4,5 bilhões de anos. A dolomita, de cálcio e magnésio, cristalizou antes; a breunnerita, de magnésio com ferro e manganês, foi o último grande carbonato.
+Os alvos foram carbonatos, minerais de carbono e oxigênio combinados com metais, crescidos em água líquida dentro do asteroide há mais de 4,5 bilhões de anos. A dolomita, de cálcio e magnésio, cristalizou antes; a breunnerita, de magnésio com ferro e manganês, foi o último grande carbonato.
 
 A ferramenta foi a microssonda iônica, ou SIMS, sigla em inglês de espectrometria de massa de íons secundários. Ela dispara um feixe de íons de 10 micrômetros, várias vezes mais fino que um fio de cabelo, e separa por massa os isótopos, versões do mesmo elemento, arrancados de um ponto do cristal.
 
-O aparelho distorce as medidas conforme o mineral, como um termômetro que erra de modo distinto em cada líquido. Com padrões desenvolvidos por Bhattacharjee, segundo o comunicado, o grupo fez as primeiras medidas pontuais dos isótopos de carbono e oxigênio da breunnerita em qualquer condrito CI.
+O aparelho distorce as medidas conforme o mineral, como um termômetro com erro distinto em cada líquido. Com padrões de calibração desenvolvidos por Bhattacharjee, segundo o comunicado, o grupo fez as primeiras medidas pontuais dos isótopos de carbono e oxigênio da breunnerita em qualquer condrito CI.
 
 Em média, a proporção entre carbono-13 e carbono-12 fica 61,0 partes por mil, ou 6,1%, acima da de um padrão internacional nas dolomitas, e só 31,9 nas breunneritas, que também têm menos manganês em relação ao ferro.
 
@@ -38,7 +38,7 @@ O estudo não diz que esses asteroides nasceram perto do Sol e mantém que acumu
 
 A leitura alcança amostras de sondas, como as do asteroide Ryugu, da sonda japonesa Hayabusa2, e as de Bennu, entregues em 2023 pela OSIRIS-REx, da NASA. O laboratório de Grewal estuda as de Bennu, e ele disse no comunicado que os resultados mudam a leitura de seus carbonatos.
 
-Os próprios autores apontam limites. Tudo vem de um único meteorito, as temperaturas foram emprestadas de outro condrito CI, o Orgueil, e as diferenças de carbono-13 entre os gases no frio saíram de cálculos teóricos, porque não eram conhecidas a essas temperaturas.
+Os próprios autores apontam limites. A equipe mediu um único meteorito, as temperaturas foram emprestadas de outro condrito CI, o Orgueil, e as diferenças de carbono-13 entre os gases no frio saíram de cálculos teóricos, porque não eram conhecidas a essas temperaturas.
 
 A mesma leitura pode ser aplicada a outros meteoritos e às amostras das sondas, para saber se cada asteroide rico em água cozinhou o próprio carbono do mesmo jeito.
 

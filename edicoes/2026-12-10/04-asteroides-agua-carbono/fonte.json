@@ -17,8 +17,8 @@
     "Departamento de Ciências da Terra e Planetárias, Universidade Yale, New Haven, EUA (Bhattacharjee, Thakur, Manilal, Wostbrock, Grewal)",
     "WiscSIMS, Departamento de Geociência, Universidade de Wisconsin-Madison, EUA (Kita, Hammett, Kitajima)",
     "Divisão de Ciências Geológicas e Planetárias, Instituto de Tecnologia da Califórnia (Caltech), Pasadena, EUA (Guan)",
-    "Eyring Materials Center, Universidade do Estado do Arizona, Tempe, EUA (Wittmann)",
-    "Buseck Center for Meteorite Studies, Universidade do Estado do Arizona, Tempe, EUA (Garvie)"
+    "Eyring Materials Center, Universidade Estadual do Arizona, Tempe, EUA (Wittmann)",
+    "Buseck Center for Meteorite Studies, Universidade Estadual do Arizona, Tempe, EUA (Garvie)"
   ],
   "veiculo": "Science Advances, volume 12, número 50 (publicado em 9 de dezembro de 2026)",
   "veiculo_curto": "Science Advances",
@@ -30,7 +30,7 @@
   "url_astrobiology": "https://astrobiology.com/2026/12/10/asteroids-thought-to-have-brought-water-to-earth-cooked-up-their-own-carbon/",
   "titulo_astrobiology": "Asteroids Thought To Have Brought Water To Earth Cooked Up Their Own Carbon",
   "licenca": "CC BY-NC 4.0",
-  "licenca_curta": "CC BY-NC 4.0 (Creative Commons Atribuição-NãoComercial)",
+  "licenca_curta": "CC BY-NC 4.0 (figuras 1 a 5, do artigo); figura 6: domínio público, segundo o Astrobiology.com",
   "licenca_url": "https://creativecommons.org/licenses/by-nc/4.0/",
   "citacao_completa": "Bhattacharjee, S., Thakur, H., Manilal, V., Kita, N., Guan, Y., Hammett, M., Wostbrock, J. A. G., Wittmann, A., Kitajima, K., Garvie, L. A. J., & Grewal, D. S. (2026). CI chondrite carbonates record redox-controlled fluid evolution. Science Advances, 12(50), eaeg2831. https://doi.org/10.1126/sciadv.aeg2831",
   "n_paginas": 16,

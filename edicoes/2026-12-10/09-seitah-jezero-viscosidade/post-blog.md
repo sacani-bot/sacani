@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-A lava que formou Séítah, na cratera Jezero, em Marte, tinha, pelos cálculos, a viscosidade de um mel comum, escoava mais longe em simulações que basaltos mais jovens e pode ter enchido um lago onde cristais de olivina, mineral esverdeado, ocupariam até 40% do volume, segundo um novo estudo.
+A lava que formou Séítah, na cratera Jezero, em Marte, era, pelos cálculos, pouco viscosa, escoava mais longe em simulações que basaltos mais jovens e pode ter enchido um lago onde cristais de olivina, mineral esverdeado, ocupariam até 40% do volume, segundo um novo estudo.
 
 O achado importa porque a viscosidade, a resistência a escoar que separa a água do mel, indica como uma lava se espalhou e de onde veio. Entender Séítah ajuda a reconstruir o Marte jovem e o passado de Jezero, onde se buscam sinais de vida antiga.
 
@@ -14,11 +14,11 @@ O trabalho tem 28 autores, liderados por Adrian J. Brown, da Plancius Research, 
 
 Para calcular a viscosidade, a equipe partiu da química medida pelo SuperCam, instrumento que vaporiza pontinhos de rocha com laser a metros de distância, e aplicou um modelo de 2008 que converte composição e temperatura em viscosidade.
 
-A 1.400 kelvin, ou 1.127 graus Celsius, Séítah fica em uns 14 Pa·s, ou pascal-segundo, mais de dez mil vezes a viscosidade da água. Máaz, a formação de cima, tem umas 50 vezes mais. Dois basaltos do rover Spirit, que pousou na cratera Gusev em 2004, ficam entre 1,6 e 1,8 Pa·s.
+A 1.400 kelvin, ou 1.127 graus Celsius, Séítah fica, pelas contas da reportagem, em uns 14 Pa·s, ou pascal-segundo, como um mel comum. Máaz, a formação de cima, tem umas 50 vezes mais. Dois basaltos do rover Spirit, que pousou na cratera Gusev em 2004, ficam entre 1,6 e 1,8 Pa·s.
 
 Para comparar alcances, o grupo usou o PyFLOWGO, programa que simula um derrame descendo um canal enquanto esfria, com a gravidade menor de Marte. É como um teste de consumo, que aponta o carro mais econômico sem dizer até onde cada um iria de verdade.
 
-Séítah lidera, com alcance máximo de 198,6 quilômetros no modelo, 36% a mais que o basalto Backstay, do Spirit, com 145,7. Backstay é menos viscoso a 1.400 kelvin, mas outro coeficiente da equação, que pesa no resfriamento, faz o derrame simulado parar antes.
+Séítah lidera, com alcance máximo de 198,6 quilômetros no modelo, contra 145,7 do basalto Backstay, do Spirit, 36% a mais pelas contas da reportagem. Backstay é menos viscoso a 1.400 kelvin, mas outro coeficiente da equação, ligado ao resfriamento, encurta o derrame simulado.
 
 ## Um lago de lava em Jezero
 
