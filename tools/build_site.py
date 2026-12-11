@@ -17,7 +17,8 @@ recusa e mostra quanto daria cada parte. Com o campo "partes" em edicao.json (o 
   "partes": 2         duas partes de matérias consecutivas, com os cortes que deixam a maior parte menor
   "partes": [5, 4]    o número de matérias de cada parte, na ordem
 Cada parte é uma página única completa, com a capa, as newsletters e os kits só das matérias dela, e uma
-faixa na capa que cita as outras partes (com link quando há "artefatos_partes", gravado depois de publicar).
+faixa na capa que cita as outras partes (com link quando há "artefatos_partes", gravado depois de publicar;
+com ele, a última matéria da parte termina com o botão "Continua na parte N", menos na última parte).
 
 A pasta da edição é AAAA-MM-DD (edição diária, a data das notícias) ou AAAA-MM-DD-nome (matéria
 avulsa ou edição especial; o tipo vem de "tipo" em edicao.json, e sem ele a edição é diária).
@@ -692,9 +693,11 @@ def ficha_tecnica(m):
     return "<dl class=\"ficha\">" + "".join(f"<div><dt>{r}</dt><dd>{v}</dd></div>" for r, v in itens if v) + "</dl>"
 
 
-def render_newsletter(m, unico=False, ultima=None):
+def render_newsletter(m, unico=False, ultima=None, seguinte=None):
     """Newsletter da matéria m. ultima é o número da última matéria da mesma página (numa parte da edição dividida,
-    a última da parte); sem ele, a última da edição. "Próxima matéria" só aparece antes dela."""
+    a última da parte); sem ele, a última da edição. "Próxima matéria" só aparece antes dela. seguinte, só numa parte
+    da edição dividida que não é a última e cuja parte seguinte já tem artefato: (número, endereço) da parte seguinte,
+    para o botão "Continua na parte N" no fim da última matéria da parte."""
     e, f = m.editorial, m.fonte
     pre = f"m{m.ordem}-" if unico else ""
     figs = {x["id"]: x for x in m.figuras}
@@ -739,6 +742,8 @@ def render_newsletter(m, unico=False, ultima=None):
     volta = "#sumario" if unico else "../index.html"
     kit_href = f"#kit-{m.ordem}" if unico else "kit.html"
     proxima = f'<a class="botao vazado" href="#materia-{m.ordem + 1}">Próxima matéria</a>' if unico and m.ordem < (ultima or m.total) else ""
+    if unico and seguinte and m.ordem == ultima:
+        proxima = f'<a class="botao vazado" href="{esc(seguinte[1])}">Continua na parte {seguinte[0]}</a>'
     tag = "div" if unico else "main"
     # em tela muito estreita a página única esconde "Matéria N de M" e deixa só "ver edição"; com uma matéria só
     # (matéria avulsa) não há posição a mostrar, e os links levam à capa
@@ -1076,8 +1081,10 @@ def e_lista(itens):
 
 
 def quais_materias(g):
-    """'a matéria 06' ou 'as matérias 01 a 05', com a numeração da edição."""
-    return f"a matéria {g[0].ordem:02d}" if len(g) == 1 else f"as matérias {g[0].ordem:02d} a {g[-1].ordem:02d}"
+    """'a matéria 06', 'as matérias 08 e 09' ou 'as matérias 01 a 05', com a numeração da edição."""
+    if len(g) == 1:
+        return f"a matéria {g[0].ordem:02d}"
+    return f"as matérias {g[0].ordem:02d} {'e' if len(g) == 2 else 'a'} {g[-1].ordem:02d}"
 
 
 def faixa_partes(parte, tipo):
@@ -1179,9 +1186,11 @@ def render_unico(ed, materias, cfg, anteriores=(), capa=("", ""), parte=None):
     Serve para publicar onde só a página principal é entregue (visualizadores que não carregam os demais arquivos).
     Com parte (de Parte), materias são só as da parte, e a página é uma das partes da edição dividida."""
     ultima = materias[-1].ordem if parte else None
+    # fim da última matéria da parte: botão para a parte seguinte, quando ela já tem endereço
+    seguinte = (parte.i + 1, parte.urls[parte.i]) if parte and parte.i < parte.n and parte.urls[parte.i] else None
     vistas = [render_capa(ed, materias, "", [], cfg, unico=True, anteriores=anteriores, capa=capa, parte=parte)]
     for m in materias:
-        vistas.append(render_newsletter(m, unico=True, ultima=ultima))
+        vistas.append(render_newsletter(m, unico=True, ultima=ultima, seguinte=seguinte))
         vistas.append(render_kit(m, unico=True))
     corpo = ('<div id="progresso"></div>\n' + ZOOM_HTML + '\n<div id="carregando" role="status" hidden>Carregando a matéria…</div>\n'
              + f"<script>\n{JS_UNICO}\n</script>\n" + '<main id="conteudo">\n' + "\n".join(vistas) + "\n</main>")
@@ -1216,8 +1225,10 @@ def agrupa(materias, tamanhos):
 
 
 def pastas_de(g):
-    """'pastas 02 a 06' ou 'pasta 07': as pastas das matérias de um grupo, para as mensagens ao editor."""
-    return f"pasta {g[0].slug[:2]}" if len(g) == 1 else f"pastas {g[0].slug[:2]} a {g[-1].slug[:2]}"
+    """'pasta 07', 'pastas 09 e 10' ou 'pastas 02 a 06': as pastas das matérias de um grupo, para as mensagens ao editor."""
+    if len(g) == 1:
+        return f"pasta {g[0].slug[:2]}"
+    return f"pastas {g[0].slug[:2]} {'e' if len(g) == 2 else 'a'} {g[-1].slug[:2]}"
 
 
 def pedido_partes(ed, cfg, k):
@@ -1260,12 +1271,11 @@ def recusa_teto(ed, materias, tam, pesos):
     if len(materias) < 2:
         return linhas[0] + "; com uma matéria só, dividir em partes não resolve"
     linhas.append('O editor decide como dividir. Com a resposta, grave o campo "partes" em edicao.json e monte de novo. Estimativas:')
-    base, exemplo = tam - sum(pesos), None
+    base = tam - sum(pesos)
     for n in (2, 3):
         if n > len(materias):
             break
         tamanhos = melhor_divisao(pesos, n)
-        exemplo = exemplo or tamanhos
         grupos, cabe = [], True
         for i, g in enumerate(agrupa(list(zip(materias, pesos)), tamanhos), 1):
             est = base + sum(p for _, p in g)
@@ -1274,7 +1284,13 @@ def recusa_teto(ed, materias, tam, pesos):
         linhas.append(f'  "partes": {n} -> ' + "; ".join(grupos) + ("" if cabe else " (não cabe)"))
         if cabe:
             break
-    linhas.append(f'  ou a lista com o número de matérias de cada parte, na ordem: "partes": {json.dumps(exemplo)}')
+    # o exemplo de lista é a divisão que cabe; se nenhuma das estimadas cabe, a mensagem diz isso em vez de sugerir uma
+    if cabe:
+        linhas.append(f'  ou a lista com o número de matérias de cada parte, na ordem: "partes": {json.dumps(tamanhos)}')
+    elif len(tamanhos) < len(materias):
+        linhas.append(f'  nenhuma dessas divisões cabe: é preciso dividir em mais partes ("partes": {len(tamanhos) + 1} ou mais, ou uma lista com partes menores)')
+    else:
+        linhas.append("  nem com uma matéria por parte a edição cabe: dividir em partes não resolve")
     return "\n".join(linhas)
 
 
@@ -1402,9 +1418,13 @@ def main():
                 urls = links_partes(ed, cfg, len(grupos))
                 paginas = [render_unico(ed, g, cfg, anteriores, capa, Parte(i, grupos, urls)).encode("utf-8") for i, g in enumerate(grupos, 1)]
                 for i, (g, pg) in enumerate(zip(grupos, paginas), 1):
+                    if len(pg) > LIMITE_PAGINA and len(g) == 1:
+                        # uma matéria sozinha acima do teto: mais partes não resolvem
+                        sys.exit(f'edição {ed}: a parte {i} de {len(grupos)} ({pastas_de(g)}) tem {len(pg) / 1048576:.1f} MiB só com essa matéria e '
+                                 f'passa do teto de 16 MiB; dividir em mais partes não resolve (o editor decide)')
                     if len(pg) > LIMITE_PAGINA:
                         sys.exit(f'edição {ed}: a parte {i} de {len(grupos)} ({pastas_de(g)}) tem {len(pg) / 1048576:.1f} MiB e passa do teto de 16 MiB; '
-                                 f'divida em mais partes ("partes": {len(grupos) + 1} em edicao.json) ou mude os tamanhos da lista')
+                                 f'divida em mais partes ("partes": {min(len(grupos) + 1, len(materias))} em edicao.json) ou mude os tamanhos da lista')
                 gravados = [f"edicao-completa-parte{i}.html" for i in range(1, len(grupos) + 1)]
                 for i, (nome, g, pg) in enumerate(zip(gravados, grupos, paginas), 1):
                     with open(os.path.join(pasta_ed, nome), "wb") as fh:

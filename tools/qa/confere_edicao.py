@@ -31,9 +31,10 @@ pede (campo "tipo" de edicao.json; ausente quer dizer diária; outro valor é er
     e olho_capa (aviso se faltarem).
 Com --publicada, também artefato_url, artefato_slug e doc_url preenchidos (com --sem-doc, doc_url pode
 faltar: sessão sem ferramenta de documentos, postagens entregues no chat). Edição dividida em partes (campo
-"partes" de edicao.json, um inteiro de 2 em diante ou a lista do número de matérias de cada parte): com
---publicada, também artefatos_partes com uma entrada por parte, cada uma com url e slug, e artefato_url e
-artefato_slug iguais aos da parte 1.
+"partes" de edicao.json, conferido com as regras do montador: um inteiro de 2 até o número de matérias prontas
+ou a lista do número de matérias de cada parte, somando esse número; valor inválido é erro): com --publicada,
+também artefatos_partes com uma entrada por parte, cada uma com url e slug, e artefato_url e artefato_slug
+iguais aos da parte 1.
 
 Saída: uma linha por matéria e, abaixo dela, "ERRO :" e "AVISO:" quando houver.
 Código de saída: 0 sem erros (avisos não reprovam); 1 com erro; 2 se os argumentos são inválidos.
@@ -168,16 +169,21 @@ def confere_origem(p):
     return erros
 
 
-def numero_de_partes(cfg):
-    """(número de partes, erro) pelo campo "partes" de edicao.json: (None, None) sem o campo ou com 1 (uma página só)."""
+def numero_de_partes(cfg, k):
+    """(número de partes, erro) pelo campo "partes" de edicao.json, numa edição de k matérias prontas, com as regras
+    do montador: (None, None) sem o campo ou com 1 (uma página só)."""
     p = cfg.get("partes")
     if p is None or (type(p) is int and p == 1):
         return None, None
-    if type(p) is int and p >= 2:
+    if k < 2:
+        return None, 'edicao.json traz "partes", mas a edição tem %s e não há o que dividir; apague o campo' % (
+            "só uma matéria pronta" if k == 1 else "nenhuma matéria pronta")
+    if type(p) is int and 2 <= p <= k:
         return p, None
-    if isinstance(p, list) and len(p) >= 2 and all(type(x) is int and x >= 1 for x in p):
+    if isinstance(p, list) and len(p) >= 2 and all(type(x) is int and x >= 1 for x in p) and sum(p) == k:
         return len(p), None
-    return None, 'edicao.json traz "partes" inválido (%s): use um inteiro de 2 em diante ou a lista do número de matérias de cada parte' % json.dumps(p, ensure_ascii=False)
+    return None, ('edicao.json traz "partes" inválido (%s): a edição tem %d matérias prontas; use um inteiro de 2 a %d ou a lista '
+                  'do número de matérias de cada parte, na ordem, somando %d' % (json.dumps(p, ensure_ascii=False), k, k, k))
 
 
 def confere_partes(cfg, n):
@@ -211,6 +217,7 @@ def main():
     total_erros = 0
 
     subs = sorted(p for p in ed_dir.iterdir() if p.is_dir() and re.match(r"\d{2}-", p.name))
+    prontas = [p for p in subs if all((p / a).is_file() for a in ENTREGAS)]
     try:
         cfg = json.loads((ed_dir / "edicao.json").read_text(encoding="utf-8"))
         if not isinstance(cfg, dict):
@@ -277,7 +284,7 @@ def main():
                 print("   AVISO: edicao.json sem %s (a capa sai com texto genérico)" % ", ".join(sem_capa))
         faltam = [k for k in ("artefato_url", "artefato_slug", "doc_url") if not cfg.get(k)
                   and not (k == "doc_url" and "--sem-doc" in opcoes)]
-        n_partes, erro_partes = numero_de_partes(cfg)
+        n_partes, erro_partes = numero_de_partes(cfg, len(prontas))
         if erro_partes:
             print("   ERRO : " + erro_partes)
             total_erros += 1
@@ -293,7 +300,6 @@ def main():
                 print("   ERRO : " + e)
                 total_erros += 1
 
-    prontas = [p for p in subs if all((p / a).is_file() for a in ENTREGAS)]
     numeros = [p.name[:2] for p in subs]
     if len(set(numeros)) != len(numeros):
         print("   ERRO : duas pastas de matéria com o mesmo número")

@@ -236,7 +236,7 @@ python3 tools/juntar.py --data AAAA-MM-DD --nome especial-<assunto> \
 10. **Resumo final:**
 
 ```markdown
-**Links:** site <url> · documento <url> · PR #N <url> (merge na main: feito / não feito, porque…). O site e o documento são privados até você compartilhar.
+**Links:** site <url> (especial dividida: parte 1 <url> · parte 2 <url>) · documento <url> · PR #N <url> (merge na main: feito / não feito, porque…). O site e o documento são privados até você compartilhar.
 | Nº | Título | Publicada antes em | Mudou na cópia? |
 **Escolha:** o que você pediu e o que entrou ("junta tudo": as avulsas ainda não reunidas); o que ficou de fora e por quê.
 **Revisão de coerência:** o que mudou nas cópias; achados não confirmados.

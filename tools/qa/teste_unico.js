@@ -28,7 +28,10 @@
 // no número seguinte ao da última matéria da parte 1), e uma faixa ("Parte 1 de 2") que cita as matérias das outras
 // partes. O teste confere que a faixa é a do arquivo (parte1 diz "Parte 1"), que as matérias da capa e as citadas
 // na faixa são, juntas, todas as matérias prontas da pasta, cada uma uma vez, numeradas de 1 em diante, que a
-// última matéria da parte não tem "Próxima matéria" e que a âncora de uma matéria de outra parte cai na capa.
+// última matéria da parte não tem "Próxima matéria" (e, quando a faixa já leva o link da parte seguinte, tem
+// "Continua na parte N" com esse link) e que a âncora de uma matéria de outra parte cai na capa. O número da parte
+// vem do nome do arquivo (edicao-completa-parteN.html); edicao-completa.html não pode ter faixa; com outro nome
+// (por exemplo index.html, como a parte é publicada no artefato), a faixa, se houver, só é conferida quanto à coerência.
 //
 // Caso esperado, que não conta como falha: ao voltar de uma das últimas matérias (ou da única), a capa não tem
 // como rolar até pôr o item no topo da tela porque a página acaba antes. O teste aceita o item visível com a
@@ -109,7 +112,8 @@ const ok = (nome, cond, extra) => { res.push({ nome, ok: !!cond, extra }); };
         outras: Array.from(f.querySelectorAll('li[data-materia]'), (li) => Number(li.getAttribute('data-materia'))) };
     });
     if (parteDoArquivo) ok(T + `faixa "Parte ${parteDoArquivo} de …" na capa`, faixa && faixa.parte === parteDoArquivo && faixa.rotulo === `Parte ${faixa.parte} de ${faixa.partes}`, faixa);
-    else ok(T + 'sem faixa de partes (página única da edição inteira)', !faixa, faixa);
+    else if (path.basename(arquivo) === 'edicao-completa.html') ok(T + 'sem faixa de partes (página única da edição inteira)', !faixa, faixa);
+    else if (faixa) ok(T + `faixa "Parte ${faixa.parte} de ${faixa.partes}" coerente`, faixa.rotulo === `Parte ${faixa.parte} de ${faixa.partes}` && +faixa.parte >= 1 && +faixa.parte <= +faixa.partes, faixa);
     const naPasta = prontasNaPasta();
     if (naPasta !== null) {
       // na parte, as matérias da capa e as que a faixa cita somam todas as da pasta, cada uma uma vez, de 1 em diante
@@ -224,6 +228,16 @@ const ok = (nome, cond, extra) => { res.push({ nome, ok: !!cond, extra }); };
       ok(T + 'voltar do navegador', noKit && (await visiveis()).join() === `v-materia-${a}`);
     }
     ok(T + 'última não tem próxima', (await p.locator(`#v-materia-${num(N)} .fonte .acoes a`, { hasText: 'Próxima matéria' }).count()) === 0);
+    if (faixa && +faixa.parte < +faixa.partes) {
+      // parte que não é a última: se a faixa já leva o link da parte seguinte, a última matéria da parte termina com ele
+      const seg = await p.evaluate(({ m, j }) => {
+        const a = document.querySelector(`#v-capa .partes-outra[data-parte="${j}"] .partes-tit a`);
+        const b = Array.from(document.querySelectorAll(`#v-materia-${m} .fonte .acoes a`)).find((x) => /^Continua na parte /.test(x.textContent));
+        return { faixa: a ? a.getAttribute('href') : null, botao: b ? b.getAttribute('href') : null, texto: b ? b.textContent : null };
+      }, { m: num(N), j: +faixa.parte + 1 });
+      ok(T + `fim da parte ${faixa.parte}: ${seg.faixa ? `"Continua na parte ${+faixa.parte + 1}" com o link da faixa` : 'sem link da parte seguinte, como a faixa'}`,
+        seg.faixa ? seg.botao === seg.faixa && seg.texto === `Continua na parte ${+faixa.parte + 1}` : seg.botao === null, seg);
+    }
     await p.keyboard.press('Escape'); await p.waitForTimeout(150);
     ok(T + 'Esc volta à capa', (await visiveis()).join() === 'v-capa');
     if (faixa && faixa.outras.length) {

@@ -58,13 +58,13 @@ O que é gerado:
 - o site remontado: a capa da raiz passa a ser a da última pasta na ordem do nome (em geral, a
   edição nova; uma avulsa ou especial da mesma data fica na frente) e, das edições anteriores, só
   muda a capa, que ganha o link da nova;
-- um artefato novo no Claude com a edição inteira em página única e um documento novo com as
-  postagens curtas para o blog;
+- um artefato novo no Claude com a edição inteira em página única (ou um por parte, quando o
+  editor pede a divisão) e um documento novo com as postagens curtas para o blog;
 - commit, pull request e merge na `main`, feitos pelo próprio Claude;
 - um resumo com os links, a tabela das matérias e as pendências que pedem decisão.
 
 Os links de cada edição ficam em `edicoes/AAAA-MM-DD/edicao.json`: `pauta_url` (o post do X),
-`titulo_capa` e `olho_capa` (o título e o olho da capa, escritos a cada dia), `artefato_url` e `artefato_slug` (o site da edição) e `doc_url` (o documento das postagens curtas).
+`titulo_capa` e `olho_capa` (o título e o olho da capa, escritos a cada dia), `artefato_url` e `artefato_slug` (o site da edição), `doc_url` (o documento das postagens curtas) e, só na edição dividida, `partes` e `artefatos_partes` (a divisão e o artefato de cada parte).
 As etapas 2 e 3 do prompt de postagem (distribuir as imagens e gerar o HTML do blog) esperam as
 imagens geradas a partir do briefing de cada kit: envie-as numa sessão, dizendo de que matéria são,
 e o Claude grava o HTML em `edicoes/AAAA-MM-DD/NN-slug/blog/` e entrega o ZIP das imagens.
