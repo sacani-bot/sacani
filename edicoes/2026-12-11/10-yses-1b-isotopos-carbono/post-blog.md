@@ -6,7 +6,7 @@ Isso importa porque a proporção entre os dois tipos de carbono pode guardar pi
 
 YSES 1 b é um exoplaneta, planeta que orbita outra estrela que não o Sol, descoberto em 2020 pelo Levantamento de Exoplanetas de Sóis Jovens (YSES, em inglês). A busca usou o Very Large Telescope (VLT), conjunto de quatro grandes telescópios do Observatório Europeu do Sul (ESO), no Chile.
 
-A estrela fica a 307 anos-luz e tem 17 milhões de anos: se a idade do Sol coubesse num dia, a dela duraria pouco mais de cinco minutos. O planeta, de cerca de 14 massas de Júpiter, aparece a 160 vezes a distância Terra-Sol, ou 5,3 vezes a de Netuno.
+A estrela fica a 307 anos-luz e tem 17 milhões de anos, embora uma análise de 2023 sugira 27 milhões. Com a idade maior, a massa estimada do planeta sobe de cerca de 14 para 21,8 massas de Júpiter. Ele aparece a 160 vezes a distância Terra-Sol, ou 5,3 vezes a de Netuno.
 
 A pesquisa reúne 13 cientistas liderados por Silvia Spezzano, do Instituto Max Planck de Física Extraterrestre, em Garching, na Alemanha. Há coautores do Instituto de Pesquisa Espacial da Academia Austríaca de Ciências, do Observatório Astrofísico de Turim, do ESO e do Observatório de Paris.
 
@@ -36,7 +36,7 @@ Para a diferença com o CRIRES+, a equipe sugere uma pista: os trechos usados em
 
 No disco protoplanetário, o berço de gás e poeira dos planetas, o fracionamento isotópico, triagem química entre as versões leve e pesada do carbono, pode deixar gás e gelo com proporções diferentes de carbono-13. Essa química “oferece uma visão nova da formação de planetas”, escreveram os autores no artigo.
 
-A medida tem limites: diante de um modelo com a proporção terrestre, a vantagem do carbono-13 extra fica em pouco mais de seis para um. Nuvens e a evolução da atmosfera também mexem na razão, e a ligação dela com o local de formação “permanece incerta”, escreveram os autores no artigo.
+A medida tem limites: contra um modelo com a proporção terrestre, a vantagem do carbono-13 extra, pelas contas da reportagem, fica pouco acima de seis para um. Nuvens e a evolução atmosférica mexem na razão, e a ligação dela com o local de formação “permanece incerta”, escreveram os autores no artigo.
 
 As próximas respostas devem vir de novas visitas ao planeta com o mesmo instrumento, de uma amostra maior de mundos medidos e de modelos que acompanhem o carbono desde as nuvens onde nascem as estrelas até a atmosfera dos planetas.
 

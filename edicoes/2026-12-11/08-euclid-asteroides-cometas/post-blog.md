@@ -12,7 +12,7 @@ A pesquisa é do Consórcio Euclid, que constrói e explora a missão, e tem 164
 
 Dois instrumentos observam juntos o mesmo pedaço do céu: o VIS, câmera de 600 megapixels para luz visível, e o NISP, espectrômetro e fotômetro de infravermelho próximo. Em cada visita, de uns 70 minutos, o VIS faz quatro exposições longas, de 566 segundos.
 
-Em movimento, o asteroide vira um risco, como os carros numa foto de longa exposição de uma avenida à noite, em que os prédios saem nítidos. A 30 segundos de arco (1/120 de grau) por hora, ele desenha um risco de 47 pixels numa exposição longa.
+Em movimento, o asteroide vira um risco, como os carros numa foto de longa exposição de uma avenida à noite, em que os prédios saem nítidos. Pelas contas da reportagem, a 30 segundos de arco (1/120 de grau) por hora, são 47 pixels numa exposição longa.
 
 [IMAGEM 2]
 
@@ -24,23 +24,23 @@ Desses, 11.992 pertencem a 2.720 objetos catalogados, 98% deles do cinturão pri
 
 ## Os 4.300 desconhecidos
 
-Os 4.300 registros sem identificação não equivalem a 4.300 asteroides novos, pois um corpo pode aparecer em várias visitas. Na mediana, são 1,4 magnitude mais fracos que os conhecidos, ou 3,6 vezes menos luz, na escala invertida dos astrônomos, em que número maior indica objeto mais fraco.
+Os 4.300 registros sem identificação não equivalem a 4.300 asteroides novos, pois um corpo pode aparecer em várias visitas. Na mediana, são 1,4 magnitude mais fracos que os conhecidos, na escala invertida em que número maior indica menos brilho; pelas contas da reportagem, 3,6 vezes menos luz.
 
-A completude, fração dos objetos que o sistema acha, é de 96% nos brilhantes. Cai a 50% na magnitude 24,02, ou já na 23,32 para objetos mais rápidos que 50 segundos de arco por hora, que espalham a luz em riscos mais longos.
+A completude por visita, fração dos objetos conhecidos achados, é de 96% nos brilhantes. Cai a 50% na magnitude 24,02, ou já na 23,32 para objetos mais rápidos que 50 segundos de arco por hora, que espalham a luz em riscos mais longos.
 
-Seria a distância? Na mediana, os desconhecidos ficam só um pouco mais longe do Euclid que os conhecidos e, corrigidos distância e iluminação, seguem 1,3 magnitude mais fracos, o que é “compatível com objetos desconhecidos menores ou mais escuros, e não mais distantes”, escreveram os autores no artigo.
+Seria a distância? Pelas estimativas, os desconhecidos ficam, na mediana, pouco mais longe do Euclid que os conhecidos e, corrigidos distância e iluminação, seguem 1,3 magnitude mais fracos, o que é “compatível com objetos desconhecidos menores ou mais escuros, e não mais distantes”, escreveram os autores no artigo.
 
 Entre eles há até um candidato a cometa, de riscos mais largos que o esperado para seu brilho. Lento, a uns 12 segundos de arco por hora, ele estaria de 4 a 6 vezes mais longe do Sol que a Terra, provavelmente numa órbita controlada por Júpiter.
 
-Com um acerto de 9,64 segundos no relógio das imagens, as posições ficaram precisas. Medidas seguidas do mesmo objeto variam 35 milissegundos de arco ao longo do movimento e 13 na perpendicular, o tamanho aparente de uma moeda de 1 centímetro vista a quase 60 e 160 quilômetros.
+Acertado o relógio das imagens em 9,64 segundos, as posições bateram em média com as previstas. Medidas seguidas do mesmo objeto variam 35 milissegundos de arco ao longo do movimento e 13 perpendicularmente, o tamanho aparente de uma moeda de 1 centímetro a quase 60 e 160 quilômetros.
 
 [IMAGEM 3]
 
-As cores funcionam como impressões digitais da composição, e 991 asteroides conhecidos ganharam sua primeira classificação só com dados do Euclid. Os do tipo S, ricos em silicatos, dominam o cinturão interno e o médio, e os C, escuros e associados ao carbono, ficam mais comuns para fora.
+As cores servem de pistas sobre a composição, e 991 asteroides conhecidos ganharam sua primeira classificação só com dados do Euclid. Os do tipo S, ricos em silicatos, dominam o cinturão interno e o médio, e os C, escuros e associados ao carbono, ficam mais comuns para fora.
 
 O trabalho é um preprint, versão divulgada antes de concluída a revisão por pares. Ligados entre visitas, os tracklets formam arcos, trechos observados da trajetória, de no máximo cerca de um dia, “curtos demais para órbitas bem determinadas”, escreveram os autores no artigo.
 
-Os próximos capítulos dependem de telescópios em solo, como o Observatório Vera C. Rubin, no Chile, e de uma futura campanha do Euclid que acompanhe os mesmos asteroides por vários dias, até que alguns desses desconhecidos ganhem órbita, número e nome.
+Os próximos capítulos dependem de telescópios em solo, como o Observatório Vera C. Rubin, no Chile, e de uma eventual campanha do Euclid que acompanhe os mesmos asteroides por vários dias, até que alguns desses desconhecidos sejam identificados e ganhem órbita.
 
 O estudo foi submetido à revista Astronomy & Astrophysics e está disponível no arXiv, ainda sem revisão por pares concluída.
 
