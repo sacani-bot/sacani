@@ -33,9 +33,9 @@
   ],
   "meta_texto": {
     "chamada": "🛰️ Depois de 25 anos em órbita de Marte, a sonda que achou gelo de água sob o solo marciano se despediu, e um rover foi encarregado de mandar a ela um agradecimento!",
-    "manchete": "🚨 ADEUS, MARS ODYSSEY: A SONDA QUE ACHOU GELO EM MARTE ENCERRA A MISSÃO DEPOIS DE 25 ANOS EM ÓRBITA 🚨",
+    "manchete": "🚨 ADEUS, MARS ODYSSEY: A SONDA QUE ACHOU GELO SOB O SOLO DE MARTE ENCERRA A MISSÃO DEPOIS DE 25 ANOS EM ÓRBITA 🚨",
     "paragrafos": [
-      "⚙️ O vídeo mostra por que a NASA encerrou a missão da 2001 Mars Odyssey em 7 de dezembro de 2026: uma roda de reação falhou em novembro, sobraram duas e a hidrazina dava para um ou dois dias. ⛽",
+      "⚙️ O vídeo mostra por que a NASA encerrou a missão da 2001 Mars Odyssey em 7 de dezembro de 2026: uma roda de reação falhou em novembro, sobraram duas e a estimativa era de hidrazina para um ou dois dias. ⛽",
       "🧊 Você vai ver como a sonda detectou da órbita o gelo de água escondido no primeiro metro do solo de Marte, achado confirmado pela Phoenix em 2008, e mapeou o planeta com a câmera térmica THEMIS. 🗺️",
       "📡 O vídeo também conta como a Odyssey serviu de ponte de rádio para Spirit, Opportunity, Curiosity e Perseverance, rover que recebeu o comando de enviar, em 8 de dezembro, uma mensagem de agradecimento à veterana. 🙏"
     ],
@@ -52,12 +52,12 @@
     ]
   },
   "seo": {
-    "titulo": "Mars Odyssey, a “torre de celular” de Marte, encerra missão após 25 anos",
+    "titulo": "Mars Odyssey, a 'torre de celular' de Marte, encerra missão após 25 anos",
     "alternativos": [
-      "Sonda que achou gelo em Marte, a Mars Odyssey, encerra missão após 25 anos",
+      "Sonda que achou gelo sob o solo de Marte, a Mars Odyssey, encerra missão",
       "Com duas rodas e hidrazina no fim, NASA encerra a missão da Mars Odyssey"
     ],
-    "linha_fina": "Com duas rodas de reação, uma a menos que o mínimo, e hidrazina para um ou dois dias, a sonda que circulava Marte desde 2001 recebeu da NASA os comandos de fim de missão em 7 de dezembro.",
+    "linha_fina": "Com duas rodas de reação, uma a menos que o mínimo, e hidrazina para um ou dois dias, a sonda que circulava Marte desde 2001 chegou ao fim da missão em 7 de dezembro, dia em que a NASA lhe enviou os comandos finais.",
     "meta_descricao": "Mars Odyssey: a sonda da NASA que achou gelo sob o solo de Marte encerrou as operações em 7 de dezembro de 2026, depois de 25 anos em órbita.",
     "slug": "mars-odyssey-nasa-encerra-missao-25-anos-marte",
     "palavra_chave": "Mars Odyssey",
@@ -67,7 +67,7 @@
       "exploração de Marte",
       "fim de missão"
     ],
-    "contagem_palavras": 836,
+    "contagem_palavras": 838,
     "contagem_paragrafos": 17
   },
   "briefing_imagens": [

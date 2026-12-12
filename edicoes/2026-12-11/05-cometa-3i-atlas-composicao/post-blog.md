@@ -26,11 +26,11 @@ Cometas veteranos criam uma crosta de poeira que isola o gelo, como uma caixa de
 
 A outra frente do estudo é o espectro de refletância, quanta luz um corpo devolve em cada cor, uma impressão digital colhida de longe. O do cometa, de um trabalho anterior de Bin Yang e colegas com o telescópio Gemini Sul, no Chile, foi cedido por Yang.
 
-Na comparação entraram 14 meteoritos, a maior parte da coleção antártica da NASA, rochas recolhidas no gelo da Antártida. Onze eram condritos carbonáceos, pedras escuras e ricas em carbono vindas de asteroides que nunca se fundiram, entre os materiais mais primitivos do Sistema Solar.
+No artigo aparecem 14 meteoritos, a maior parte da coleção antártica da NASA, rochas recolhidas no gelo da Antártida. Onze são condritos carbonáceos, pedras escuras e ricas em carbono vindas de asteroides que nunca se fundiram, entre os materiais mais primitivos do Sistema Solar.
 
 Os mais parecidos são os condritos dos grupos CR e CH, salpicados de metal nativo, ferro e níquel em estado metálico. O 3I “pode ser semelhante, mas não idêntico, a um objeto carbonáceo primitivo, potencialmente enriquecido em metal nativo”, escreveram os autores no artigo.
 
-O meteorito LAP 02342 deu o par mais próximo e seria um bom análogo de um antigo objeto transnetuniano, corpo gelado que orbita além de Netuno. Essa semelhança refuta a hipótese de um objeto artificial, disse Trigo-Rodríguez no comunicado do Conselho Superior de Investigações Científicas da Espanha.
+O meteorito LAP 02342 deu um par próximo e seria um bom análogo de um antigo objeto transnetuniano, corpo gelado que orbita além de Netuno. Essa semelhança refuta a hipótese de um objeto artificial, disse Trigo-Rodríguez no comunicado do Conselho Superior de Investigações Científicas da Espanha.
 
 A luz polarizada, que vibra numa direção preferida, sugere que o 3I reflete cerca de metade da luz da maioria dos cometas, talvez menos de 5% da luz solar que recebe, abaixo do asfalto. Objetos tão escuros são mais difíceis de detectar, alertou Gritsevich no comunicado.
 
