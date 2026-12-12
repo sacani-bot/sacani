@@ -2,7 +2,7 @@
 
 Na atmosfera do jovem planeta gigante YSES 1 b, o monóxido de carbono com carbono-12, a forma comum do átomo, é 39 vezes mais abundante que o monóxido de carbono com carbono-13, a forma pesada, contra 89 no Sistema Solar, segundo um novo estudo com o instrumento GRAVITY, no Chile.
 
-Isso importa porque a proporção entre os dois tipos de carbono pode guardar pistas de como o planeta juntou seu material no disco de gás e poeira em que nasceu. Lá, uma em cada 40 moléculas de monóxido de carbono leva o átomo pesado; no Sistema Solar, uma em cada 90.
+Isso importa porque a proporção entre os dois tipos de carbono pode guardar pistas de como o planeta juntou seu material no disco de gás e poeira em que nasceu. Em YSES 1 b, uma em cada 40 moléculas de monóxido de carbono leva o átomo pesado; no Sistema Solar, uma em cada 90.
 
 YSES 1 b é um exoplaneta, planeta que orbita outra estrela que não o Sol, descoberto em 2020 pelo Levantamento de Exoplanetas de Sóis Jovens (YSES, em inglês). A busca usou o Very Large Telescope (VLT), conjunto de quatro grandes telescópios do Observatório Europeu do Sul (ESO), no Chile.
 
@@ -18,7 +18,7 @@ O planeta aparece a 1,7 segundo de arco da estrela, o ângulo de uma moeda de 25
 
 A luz do planeta foi decomposta em suas cores, como faz um prisma, formando o espectro. Cada molécula deixa nele linhas que funcionam como um código de barras, e a versão pesada do monóxido de carbono vibra mais devagar, como um baixo que repete a canção de um barítono.
 
-Os dados cobrem a banda K, faixa do infravermelho próximo de 1,98 a 2,4 micrômetros (milésimos de milímetro), em resolução média, de 4.000. Para ler o espectro, o programa Pyrat Bay testou um número enorme de atmosferas sintéticas, como um cozinheiro que reconstrói uma receita provando o prato.
+Os dados cobrem a banda K, faixa do infravermelho próximo de 1,98 a 2,4 micrômetros (milésimos de milímetro), com resolução de 4.000, nível médio de detalhe. Para ler o espectro, o programa Pyrat Bay testou um número enorme de atmosferas sintéticas, como um cozinheiro que reconstrói uma receita provando o prato.
 
 ## Um planeta, três respostas
 

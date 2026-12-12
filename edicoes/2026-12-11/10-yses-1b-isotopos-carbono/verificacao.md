@@ -104,6 +104,9 @@ Confiança média:
 12. Inferências da redação, sinalizadas no texto como contas ou leitura da reportagem: 2,3 vezes e 1,7 vez mais carbono-13 (§3); preferência "da ordem de 10 bilhões para um" e "cerca de seis para um" (§26, §27), que tratam o fator de Bayes como razão de chances com chances iguais de partida; luz que partiu "por volta de 1717" (§44); comparações da moeda (§14) e do dia comprimido (§5). Também é leitura da redação a frase "a medida trata da formação do planeta" (§42), coerente com o artigo.
 13. Prenome da primeira autora (Silvia) vem do registro de submissão do arXiv; o PDF dá só iniciais.
 14. Versão conferida: arXiv:2612.15195v1.
+15. Numeração e inferências depois da revisão de texto (acrescentado na auditoria final, seção 7): na versão final, o antigo §39 virou dois parágrafos, e os números citados acima a partir do §40 correspondem ao parágrafo seguinte (o §42 do item 12 é hoje o §43, com a redação "o interesse da medida está na formação do planeta"; o §44 é hoje o §45). A revisão trouxe duas inferências novas da redação, conferidas e mantidas por estarem em tom de hipótese: "E ali a formação talvez nem tenha terminado" (§7, apoiada no disco circumplanetário relatado por Hoch et al. 2025, conferido só no resumo) e "o material que forma um planeta pode chegar com assinaturas bem distintas" (§40, síntese da p. 2 do artigo).
+16. Margem da postagem: o total com intertítulo, linha da revista e "Saiba mais" é de 844 palavras, a 6 do teto de 850; qualquer acréscimo pede corte equivalente.
+17. dossie.md é documento de apuração, anterior à checagem, e mantém redações que a matéria abandonou (por exemplo, "confirmando o resultado do SINFONI", trocado na matéria por "reforça"); o texto publicável é o da matéria, da postagem e do kit.
 
 ## 5. Contas refeitas
 

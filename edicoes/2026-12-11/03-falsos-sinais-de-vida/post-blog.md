@@ -14,7 +14,7 @@ A equipe deu ao planeta um ar como o da Terra arqueana, de 4 a 2,5 bilhões de a
 
 [IMAGEM 2]
 
-A vida entra de forma indireta, pela rapidez com que o chão retira gases do ar. O solo age como esponja e, nos casos com vida, fica sedento de monóxido de carbono, hidrogênio e oxigênio, como fariam micróbios que os consomem. Sem vida, a retirada de monóxido fica 12 mil vezes mais lenta.
+A vida entra de forma indireta, pela rapidez com que o chão retira gases do ar. A superfície age como esponja e, nos casos com vida, fica sedenta de monóxido de carbono, hidrogênio e oxigênio, como fariam micróbios que os consomem. Sem vida, a retirada de monóxido fica 12 mil vezes mais lenta.
 
 O ponto fraco está na estrela. O ultravioleta move a química do ar, mas o de TRAPPIST-1 é tênue, só pode ser medido do espaço e é conhecido por reconstruções que misturam medidas e modelos. É como julgar a cor de um tecido numa foto sem saber que lâmpada o iluminava.
 

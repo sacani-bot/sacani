@@ -20,7 +20,7 @@
   "Space Research Institute, Academia Austríaca de Ciências, Graz, Áustria (Cubillos, Carone, Helling, Woitke)",
   "INAF – Osservatorio Astrofisico di Torino, Pino Torinese, Itália (Cubillos)",
   "European Southern Observatory (ESO), Garching, Alemanha (Kammerer)",
-  "Laboratoire d'Instrumentation et de Recherche en Astrophysique (LIRA), Observatoire de Paris, PSL University, CNRS, Sorbonne Université, Université Paris Cité, Meudon, França (Lacour)"
+  "Laboratoire d’Instrumentation et de Recherche en Astrophysique (LIRA), Observatoire de Paris, PSL University, CNRS, Sorbonne Université, Université Paris Cité, Meudon, França (Lacour)"
  ],
  "veiculo": "Astronomy & Astrophysics (aceito para publicação; versão do arXiv)",
  "veiculo_curto": "Astronomy & Astrophysics (aceito)",
@@ -38,5 +38,5 @@
  "citacao_completa": "Spezzano, S., Cubillos, P. E., Caselli, P., Carone, L., Kammerer, J., Helling, Ch., Bourdarot, G., Bunn, H. A., Eisenhauer, F., Kravchenko, K., Lacour, S., Sipilä, O., & Woitke, P. (2026). Sub-Solar ¹²CO/¹³CO ratio detected in the atmosphere of YSES 1 b with GRAVITY at VLTI. Astronomy & Astrophysics (aceito para publicação). arXiv:2612.15195 [astro-ph.EP]. https://doi.org/10.48550/arXiv.2612.15195",
  "n_paginas": 11,
  "n_figuras": 4,
- "observacoes": "Versão v1 do arXiv, enviada em 9 de dezembro de 2026; o campo Comments diz \"Accepted for publication in A&A\". Ainda sem volume, páginas nem DOI da revista: o campo doi fica vazio e doi_arxiv é o DOI do próprio preprint. O PDF tem três figuras numeradas no corpo (Fig. 1 a 3) e uma no apêndice (Fig. A.1), quatro no total, além de três tabelas. O PDF traz os autores só com as iniciais; o registro de submissão do arXiv identifica a primeira autora como Silvia Spezzano."
+ "observacoes": "Versão v1 do arXiv, enviada em 9 de dezembro de 2026; o campo Comments diz “Accepted for publication in A&A”. Ainda sem volume, páginas nem DOI da revista: o campo doi fica vazio e doi_arxiv é o DOI do próprio preprint. O PDF tem três figuras numeradas no corpo (Fig. 1 a 3) e uma no apêndice (Fig. A.1), quatro no total, além de três tabelas. O PDF traz os autores só com as iniciais; o registro de submissão do arXiv identifica a primeira autora como Silvia Spezzano."
 }
