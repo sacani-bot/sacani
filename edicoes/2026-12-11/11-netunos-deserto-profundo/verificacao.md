@@ -86,6 +86,8 @@ Confiança média (inferência razoável da redação, sinalizada ou coerente co
 6. Inferências da redação a validar: interpretação de "deserto profundo" como o miolo da região (§5); quais são os dois HTS "confirmados" do resumo (§42); "O RAVEN, desenvolvido em Warwick" (§38); custo de telescópio pela magnitude 14,46 (§26).
 7. Endereços que não abriram: a página da MNRAS em academic.oup.com não é acessível nesta sessão (segundo a apuração da edição); não foi tentada de novo.
 8. Versão conferida: arXiv:2612.13499v1 (PDF com cabeçalho "Preprint 9 December 2026"), página do resumo no arXiv e post do Astrobiology.com de 11 de dezembro de 2026.
+9. Temperatura de equilíbrio (§24 da versão final): o artigo dá 1.073 K (+16 e −17) sem dizer como a calculou. A conta da reportagem com calor espalhado por igual pelo planeta e albedo zero, 4.585 K × √(0,76 R☉ / (2 × 0,032 UA)), dá cerca de 1.077 K, coerente com o valor publicado; por isso a matéria diz só que o número não considera o efeito estufa, sem afirmar nada sobre a circulação de calor.
+10. "Quase 800" candidatos no deserto (p. 2): o artigo os conta desde o lançamento do TESS, sem dizer que todos são do TESS. Na auditoria final, a postagem e o fecho da matéria (§46) deixaram de atribuir os 800 ao satélite; o §7 ("O TESS multiplicou os suspeitos, e o estudo situa 'quase 800' deles no deserto") foi mantido.
 
 ## 5. Contas refeitas
 
@@ -131,3 +133,42 @@ Confiança média (inferência razoável da redação, sinalizada ou coerente co
 - fig09 (Figure B1, p. 21): legenda correta; os painéis do SOAR trazem os números TIC 242120884 (TOI-1966), 310105752 (TOI-4285) e 228694725 (TOI-4873), conferidos na tabela A1. Marcador depois do §17, descrito no §18: posição correta.
 - fig10 (Figure C1, p. 21): legenda correta (linha laranja do processo gaussiano, modelo de trânsito em verde, resíduos). Marcador depois do §34 (TOI-1966), descrito no §35: posição correta.
 - Créditos: os 10 seguem o formato da ficha de apuração (autores, ano, revista, versão do arXiv, licença não exclusiva do arXiv, reprodução jornalística). Nenhuma legenda cita outra figura pelo número do artigo.
+
+## 7. Rodadas finais
+
+Auditoria final feita em 12 de dezembro de 2026, sobre os arquivos atuais da matéria, com o texto integral do artigo ao lado (arXiv:2612.13499v1). A auditoria foi refeita inteira depois de uma interrupção da sessão; esta é a única seção 7.
+
+### Numeração
+
+Os números de parágrafo (§N) e as contagens das seções 1 a 6 são os da versão conferida na checagem (5.883 palavras, 45 parágrafos). A revisão de texto dividiu o antigo §23 em dois (o atual §23, com excentricidade, período e semieixo, e o atual §24, com inclinação, parâmetro de impacto, temperatura e insolação). Por isso, de §1 a §23 a numeração não mudou e, a partir do antigo §24, o número atual é uma unidade maior (o antigo §45 é o atual §46). Os itens 9 e 10 da seção 4 e esta seção usam a numeração final.
+
+### O que a revisão de texto mudou
+
+- Mexeu em 43 dos 45 parágrafos e levou a reportagem de 5.883 para 6.224 palavras e de 45 para 46 parágrafos. Dividiu frases longas, trocou verbos de atribuição ("afirmam", "alertam os autores", "conclui o artigo", "segundo o grupo") e acrescentou explicações para o leitor leigo: cromaticidade, tipo espectral, curva de luz, nanômetro, análise de Fourier, escala de magnitudes, paralaxe, excentricidade, temperatura de equilíbrio, leo-vetter, semiamplitude, isócronas, movimento próprio e missão Kepler. Acrescentou um dado de contexto externo, de confiança alta: Mercúrio leva 88 dias para dar uma volta no Sol (§23).
+- Conferência contra a fonte, frase a frase, de cada trecho alterado com número, unidade, nome, data, citação, causa ou grau de certeza. Todos os números, incertezas, nomes e datas das frases reescritas são iguais aos da versão checada, e as citações entre aspas mantêm texto e autoria. Os arredondamentos novos estão certos: "pouco mais de 800 anos-luz" (804; §1), "pouco menos de 800 graus Celsius" (1.073 K = 799,9 °C; §24), "quase 5 sigma" (4,9 na tabela 8; §30), "À distância de 703 parsecs" (tabela A1; §32). As relações de causa novas estão na fonte: "Por isso, o cálculo foi refeito com órbita circular" (excentricidade compatível com zero dentro de 1,5 sigma, p. 8); o RAVEN "aplicou também a setores posteriores aos 55 primeiros, os únicos usados no treinamento" (seção 5.2, p. 9).
+- Três frases da revisão mudaram de sentido e foram corrigidas:
+  1. §24. Estava: "Trata-se de um valor de referência, calculado apenas com o calor que o planeta recebe, sem levar em conta efeito estufa nem ventos que espalhem esse calor pela atmosfera." Ficou: "[...] calculado apenas com o calor que o planeta recebe da estrela, sem levar em conta o efeito estufa de uma atmosfera." Motivo: o artigo não diz como calculou os 1.073 K, e a fórmula usual, coerente com esse valor, supõe o calor espalhado por igual pelo planeta, o contrário do que a frase afirmava (ver o item 9 da seção 4).
+  2. §27. Estava: "Dos planetas confirmados na região, 32% orbitam anãs K". Ficou: "cerca de 32%". Motivo: a fonte dá "∼ 32%" (seção 7.1, p. 14); a revisão tirou a aproximação.
+  3. §42. Estava: "tendências assim ainda não foram estudadas no deserto". Ficou: "ainda não foram estudadas em detalhe no deserto". Motivo: "have not been studied in detail for the Neptunian desert" (seção 7.4, p. 15).
+- Uma correção fora da revisão, no fecho: §46. Estava: "Num deserto onde o TESS apontou quase 800 suspeitos". Ficou: "Num deserto onde já se contam quase 800 suspeitos". Motivo: o artigo conta os candidatos do deserto desde o lançamento do TESS, sem dizer que todos vieram do satélite (p. 2; item 10 da seção 4).
+
+### Postagem curta e kit
+
+Conferidos contra a matéria e a fonte: os números, nomes, datas e citações da postagem (804 anos-luz; 9,9 a 10,9 partes por mil; 9,3 raios terrestres; 53,9 horas; 4,8 milhões de quilômetros; 12 vezes; 1.073 kelvins; uma chance em 43 mil; 58 massas terrestres; 32 m/s e 115 km/h; 9,8 raios terrestres; 0,4 e 13,0 partes por mil; 3,7 e 4 segundos de arco; sete falsos positivos e dois sem veredito; 7,74 raios terrestres; 38% e 16%; 0,1 a 10 dias; 29 vezes, 30% e 1%; 22 pesquisadores; Szabó e Kiss em 2011; fevereiro a agosto de 2025); as duas citações, curtas, fiéis e com aspas curvas; a linha da revista e o "Saiba mais", iguais aos da ficha e ao url_principal de fonte.json; a palavra-chave e as quatro secundárias, todas presentes na postagem; o briefing (marcadores antes dos parágrafos 1, 9 e 15, como dizem as posições); título SEO e alternativos (as aspas simples retas da analogia seguem a convenção do blog), linha fina, meta-descrição, manchete, chamada e hashtags, sem mudança. Correções:
+
+1. Postagem, 4º parágrafo. Estava: "Ele já apontou quase 800 suspeitos no deserto, onde perto de 38% dos candidatos foram declarados falsos positivos". Ficou: "No deserto, já são quase 800 suspeitos, e perto de 38% dos candidatos dali foram declarados falsos positivos". Motivo: o mesmo do §46.
+2. Postagem, 11º parágrafo (primeiro depois do intertítulo). Estava: "a queda ficou perto de 1%, de 9,9 a 10,9 partes por mil, com diferenças dentro da margem de erro, a mesma que Júpiter causaria passando diante do Sol". Ficou: "a queda ficou perto de 1%, a mesma que Júpiter causaria passando diante do Sol: de 9,9 a 10,9 partes por mil, com diferenças dentro da margem de erro". Motivo: "a mesma" parecia se referir à margem de erro, e não à queda de 1%.
+3. Postagem, 15º parágrafo. Estava: "mais de 30 vezes maior". Ficou: "cerca de 30 vezes maior". Motivo: a razão é conta da reportagem (13,0 / 0,4 = 32,5), e as incertezas (13,0 ± 0,7 e 0,4 ± 0,1) a deixam entre cerca de 25 e 46.
+4. Postagem, 17º parágrafo. Estava: "os autores admitem que, em cada impostor, um par de estrelas mais distante, alinhado por acaso, não pode ser descartado". Ficou: "em cinco dos sete". Motivo: a ressalva sobre binária de fundo aparece para TOI-4285, TOI-4873, TOI-5936, TOI-6747 e TOI-6775 (seções 6.2.1 a 6.2.3, 6.2.5 e 6.2.6); para TOI-6447 e TOI-7295, os autores defendem o cenário de estrelas ligadas, com apoio do Gaia, e só pedem a checagem de vizinha eclipsante do solo.
+5. kit.json, primeiro parágrafo do meta-texto. Estava: "e por que perto de 38% dos candidatos do satélite TESS ali já foram descartados". Ficou: "e a suspeita dos autores para o descarte de perto de 38% dos candidatos do satélite TESS ali". Motivo: a causa é hipótese do artigo ("We hypothesise", p. 2), não explicação estabelecida.
+6. Contagens gravadas: kit.json, seo.contagem_palavras, de 817 para 818 (seo.contagem_paragrafos segue 18); editorial.json, estimativa_palavras, de 6224 para 6226.
+
+### Metadados
+
+tags_blog (editorial.json) e tags_maiusculas (kit.json) idênticas, com 30 itens em maiúsculas e sem repetição. veiculo_curto ("MNRAS (aceito)") e licenca_curta presentes e publicáveis em fonte.json. Os dez créditos trazem autores, ano, revista, versão do arXiv e licença, no formato da ficha. Nenhuma legenda cita figura pelo número do artigo. Nenhum arquivo da pasta da matéria traz caminho de máquina nem anotação de trabalho.
+
+### Alterado por último
+
+As correções desta seção foram as últimas alterações da matéria, da postagem e do kit. Todas foram conferidas contra a fonte, mas não passaram por uma segunda leitura independente.
+
+Estado final: reportagem com 6.226 palavras, 46 parágrafos e 10 figuras; corpo da postagem com 818 palavras em 18 parágrafos; 846 palavras contando tudo (corpo, intertítulo, linha da revista e "Saiba mais"); validadores fonte, figuras, materia, editorial, kit e post APROVADOS, com 0 erro e 0 aviso.

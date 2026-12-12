@@ -10,13 +10,13 @@ O fim foi anunciado em 8 de dezembro no blog do Programa de Exploração de Mart
 
 A Odyssey partiu com quatro rodas de reação, e uma falhou em 2013. Outra deu defeito no início de novembro e, após numerosos testes, a equipe concluiu que ela “não é mais viável para as operações da missão”, escreveu a NASA. Sobraram duas, e são necessárias pelo menos três.
 
-Uma cadeira giratória ajuda a entender a peça. Quem senta nela segurando pelo eixo uma roda de bicicleta e a põe para girar sente a cadeira virar no sentido contrário. Na sonda, quando as rodas aceleram ou freiam, a nave gira para compensar, sem gastar combustível.
+Uma cadeira giratória ajuda a entender a peça. Quem senta nela segurando pelo eixo, na vertical, uma roda de bicicleta e a põe para girar sente a cadeira virar no sentido contrário. Na sonda, quando as rodas aceleram ou freiam, a nave gira para compensar, sem gastar combustível.
 
-Como a nave gira em torno de três eixos, cada um controlado por uma roda, duas não bastam. Restavam os propulsores, pequenos jatos que queimam hidrazina, combustível líquido de foguetes. A Odyssey partiu com 225,3 quilos de hidrazina, perto de um terço do peso total de 725 quilos informado pela NASA.
+Como a nave gira em torno de três eixos, cada um controlado por uma roda, duas não bastam. Restavam os propulsores, pequenos jatos movidos a hidrazina, combustível líquido de foguetes. A Odyssey partiu com 225,3 quilos de hidrazina, perto de um terço do peso total de 725 quilos informado pela NASA.
 
 A nave não tinha medidor de combustível. Em órbita, o líquido flutua nos tanques, e uma boia como a do carro não teria o que medir. Um dos métodos era aquecer os tanques e cronometrar a subida da temperatura, como numa chaleira, que esquenta mais depressa quando está quase vazia.
 
-A conta indicava hidrazina para um a dois meses, mas a NASA avisou que ela podia acabar “a qualquer momento”. Em 6 de dezembro, a equipe viu nos tanques a queda de pressão esperada no fim do combustível. No dia 7, enviou à sonda a sequência de comandos de fim de missão.
+A estimativa inicial dava hidrazina para um a dois meses, mas era incerta, e o combustível podia acabar “a qualquer momento”, escreveu a NASA. Em 6 de dezembro, a equipe viu nos tanques a queda de pressão esperada no fim do combustível. No dia 7, enviou à sonda a sequência de comandos de fim de missão.
 
 ## O que a Odyssey deixa
 

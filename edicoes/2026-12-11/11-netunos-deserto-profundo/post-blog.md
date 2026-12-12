@@ -6,7 +6,7 @@ O resultado importa porque a maioria dos outros parece ser eclipse de estrelas d
 
 O vazio foi notado em 2011 pelos astrônomos Szabó e Kiss: planetas menores e gigantes como Júpiter são comuns em órbitas de poucos dias, mas os do porte de Netuno quase somem.
 
-Em órbita desde 2018, o TESS busca trânsitos, a queda de brilho quando um planeta passa diante da sua estrela. Ele já apontou quase 800 suspeitos no deserto, onde perto de 38% dos candidatos foram declarados falsos positivos, sinais que imitam trânsitos, contra 16% no total.
+Em órbita desde 2018, o TESS busca trânsitos, a queda de brilho quando um planeta passa diante da sua estrela. No deserto, já são quase 800 suspeitos, e perto de 38% dos candidatos dali foram declarados falsos positivos, sinais que imitam trânsitos, contra 16% no total.
 
 O trabalho é liderado por Isobel S. Lockley, da Universidade de Warwick, no Reino Unido, e reúne 22 pesquisadores. Há coautores do Centro de Pesquisa Ames da NASA, do MIT e da Universidade de Tóquio, entre outros.
 
@@ -24,7 +24,7 @@ Para isso, a equipe usou as câmeras MuSCAT3 e MuSCAT4, em telescópios de 2 met
 
 ## A mesma sombra em todas as cores
 
-TOI-3255 b orbita uma anã alaranjada, menor e mais fria que o Sol, a 804 anos-luz. Nas quatro faixas, a queda ficou perto de 1%, de 9,9 a 10,9 partes por mil, com diferenças dentro da margem de erro, a mesma que Júpiter causaria passando diante do Sol.
+TOI-3255 b orbita uma anã alaranjada, menor e mais fria que o Sol, a 804 anos-luz. Nas quatro faixas, a queda ficou perto de 1%, a mesma que Júpiter causaria passando diante do Sol: de 9,9 a 10,9 partes por mil, com diferenças dentro da margem de erro.
 
 O planeta tem 9,3 vezes o raio da Terra, quase o tamanho de Saturno, e dá uma volta a cada 53,9 horas a uns 4,8 milhões de quilômetros da estrela; Mercúrio fica 12 vezes mais longe do Sol. Só com o calor recebido, chegaria a 1.073 kelvins, perto de 800 graus Celsius.
 
@@ -34,11 +34,11 @@ Relações entre massa e raio preveem 58 massas terrestres, o bastante para faze
 
 [IMAGEM 3]
 
-A maioria dos outros candidatos contou outra história. TOI-4285 b, tido como um super-Netuno de 9,8 raios terrestres, mostrou queda de 0,4 parte por mil no azul e de 13,0 no infravermelho próximo, mais de 30 vezes maior, e um planeta não muda de tamanho conforme a cor.
+A maioria dos outros candidatos contou outra história. TOI-4285 b, tido como um super-Netuno de 9,8 raios terrestres, mostrou queda de 0,4 parte por mil no azul e de 13,0 no infravermelho próximo, cerca de 30 vezes maior, e um planeta não muda de tamanho conforme a cor.
 
 Em TOI-6447 e TOI-7295, o eclipse estava numa estrela vizinha, a 3,7 e 4 segundos de arco, cerca de um milésimo de grau, dentro do mesmo pixel do TESS. Nos dois casos, dados do satélite europeu Gaia sugerem que as duas estrelas estejam ligadas.
 
-Ao todo, sete candidatos viraram falsos positivos, e dois ficaram sem veredito. A amostra é pequena, e os autores admitem que, em cada impostor, um par de estrelas mais distante, alinhado por acaso, não pode ser descartado. O próprio artigo traz números divergentes, como um segundo raio de 7,74 vezes o da Terra para TOI-3255 b.
+Ao todo, sete candidatos viraram falsos positivos, e dois ficaram sem veredito. A amostra é pequena, e os autores admitem que, em cinco dos sete, um par de estrelas mais distante, alinhado por acaso, não pode ser descartado. O próprio artigo traz números divergentes, como um segundo raio de 7,74 vezes o da Terra para TOI-3255 b.
 
 O próximo passo cabe aos espectrógrafos, que agora podem dedicar suas noites a TOI-3255 b em busca do balanço capaz de confirmar o novo morador do deserto netuniano.
 
