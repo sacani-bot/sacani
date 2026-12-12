@@ -1,16 +1,16 @@
 [IMAGEM 1]
 
-Dos dez candidatos a planeta que o satélite TESS, caçador de planetas da NASA, apontou no deserto netuniano, região onde quase não há mundos do porte de Netuno em órbitas muito curtas, só TOI-3255 b passou num teste que mede a queda de brilho em quatro cores, segundo um novo estudo.
+Entre dez candidatos a planeta apontados pelo satélite TESS, caçador de planetas da NASA, no deserto netuniano, região onde quase não há mundos do porte de Netuno em órbitas muito curtas, só TOI-3255 b passou num teste que mede a queda de brilho em quatro cores, segundo um novo estudo.
 
-O resultado importa porque a maioria dos outros parece ser eclipse de estrelas disfarçado pela luz de uma terceira. Tomados por planetas, impostores assim distorceriam as estimativas de quantos mundos existem ali, as fronteiras do deserto e as teorias sobre a sua origem.
+O resultado importa porque a maioria dos outros parece ser eclipse de estrelas disfarçado pela luz de uma terceira. Tomados por planetas, impostores distorceriam as estimativas de quantos mundos existem ali e talvez as fronteiras do deserto e as teorias sobre sua origem.
 
 O vazio foi notado em 2011 pelos astrônomos Szabó e Kiss: planetas menores e gigantes como Júpiter são comuns em órbitas de poucos dias, mas os do porte de Netuno quase somem.
 
 Em órbita desde 2018, o TESS busca trânsitos, a queda de brilho quando um planeta passa diante da sua estrela. No deserto, já são quase 800 suspeitos, e perto de 38% dos candidatos dali foram declarados falsos positivos, sinais que imitam trânsitos, contra 16% no total.
 
-O trabalho é liderado por Isobel S. Lockley, da Universidade de Warwick, no Reino Unido, e reúne 22 pesquisadores. Há coautores do Centro de Pesquisa Ames da NASA, do MIT e da Universidade de Tóquio, entre outros.
+O trabalho é liderado por Isobel S. Lockley, da Universidade de Warwick, no Reino Unido, e reúne 22 pesquisadores. Há coautores da NASA, do Instituto de Tecnologia de Massachusetts e da Universidade de Tóquio, entre outros.
 
-A suspeita recai sobre os sistemas triplos hierárquicos, em que duas estrelas giram coladas uma à outra em poucos dias e uma terceira circula o par de longe. Se ela brilhar 29 vezes mais, um eclipse que apaga 30% da luz do par vira uma queda de 1%.
+A suspeita recai sobre os sistemas triplos hierárquicos, em que duas estrelas giram coladas uma à outra em poucos dias e uma terceira circula o par de longe. Pelas contas da reportagem, se ela brilhar 29 vezes mais, um eclipse que apaga 30% do par cai para 1%.
 
 O disfarce funciona no deserto porque esses pares têm períodos de 0,1 a 10 dias, a mesma faixa. Com estrelas de massas parecidas, os dois eclipses de cada volta ficam quase iguais, e a busca automática pode registrar metade do período verdadeiro.
 
@@ -38,7 +38,7 @@ A maioria dos outros candidatos contou outra história. TOI-4285 b, tido como um
 
 Em TOI-6447 e TOI-7295, o eclipse estava numa estrela vizinha, a 3,7 e 4 segundos de arco, cerca de um milésimo de grau, dentro do mesmo pixel do TESS. Nos dois casos, dados do satélite europeu Gaia sugerem que as duas estrelas estejam ligadas.
 
-Ao todo, sete candidatos viraram falsos positivos, e dois ficaram sem veredito. A amostra é pequena, e os autores admitem que, em cinco dos sete, um par de estrelas mais distante, alinhado por acaso, não pode ser descartado. O próprio artigo traz números divergentes, como um segundo raio de 7,74 vezes o da Terra para TOI-3255 b.
+Ao todo, sete candidatos viraram falsos positivos, e dois ficaram sem veredito. A amostra é pequena, e os autores admitem que, em cinco dos sete, um par de estrelas mais distante, alinhado por acaso, não pode ser descartado. O próprio artigo traz números divergentes, como oito falsos positivos nas conclusões e 7,74 raios terrestres para TOI-3255 b.
 
 O próximo passo cabe aos espectrógrafos, que agora podem dedicar suas noites a TOI-3255 b em busca do balanço capaz de confirmar o novo morador do deserto netuniano.
 
