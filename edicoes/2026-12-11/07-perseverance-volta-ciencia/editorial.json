@@ -35,7 +35,7 @@
     "EXPLORAÇÃO DE MARTE",
     "MARS 2020"
   ],
-  "estimativa_palavras": 5336,
+  "estimativa_palavras": 5341,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -79,9 +79,14 @@
       "papel": "funcionamento da Rede de Retransmissão de Marte, complexos da DSN, antena de 3 metros da MRO, orbitadores de apoio ao Perseverance e explicação de Roy Gladden sobre o agendamento das passagens, usada em paráfrase"
     },
     {
+      "titulo": "Mars Relay Network (NASA Science, atualizada em 10 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/mars/mars-relay-network/",
+      "papel": "distância entre Marte e a Terra e tempo do sinal, de cerca de 3 a cerca de 22 minutos-luz"
+    },
+    {
       "titulo": "Daniel Raible (2021). Mars Perseverance Communications 2021 revised (apresentação Space Communications and Navigation, NASA Glenn Research Center). NASA Technical Reports Server, 20210010148",
       "url": "https://ntrs.nasa.gov/api/citations/20210010148/downloads/Mars%20Perseverance%20Communications%202021%20revised.pdf",
-      "papel": "três formas de comunicação do jipe, taxas do UHF e da banda X, 99,9% dos dados pelo UHF, cerca de 8 minutos de visibilidade dos orbitadores, frequências e atraso de 5 a 20 minutos do sinal"
+      "papel": "três formas de comunicação do jipe, taxas do UHF e da banda X, 99,9% dos dados pelo UHF, cerca de 8 minutos de visibilidade dos orbitadores e frequências"
     },
     {
       "titulo": "Iona (Brockie) Tirona (2021). Why and How Perseverance Abrades Rocks. NASA Science, 27 de agosto de 2021",

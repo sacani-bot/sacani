@@ -24,7 +24,7 @@ O modelo encadeia de uma a seis grandes transições evolutivas, numa janela que
 
 Com etapas lentas, o teto cai exponencialmente. Uma única etapa com, no máximo, uma transição a cada 10 bilhões de anos dá 0,107, pouco mais de uma chance em dez. Seis etapas 10 mil vezes mais lentas dão 3,43 × 10⁻²⁹, algo entre acertar a Mega-Sena três e quatro vezes seguidas.
 
-Extinções em massa pioram o quadro, como as casas de um jogo de tabuleiro que mandam o peão para trás. Num exemplo com seis etapas lentas, a chance de 3,26 × 10⁻¹¹ cai quase 40 vezes com um recuo por bilhão de anos e quase 200 bilhões de vezes com cem.
+Extinções em massa pioram o quadro, como casas de tabuleiro que mandam o peão para trás. Num exemplo com seis etapas lentas, a chance de 3,26 × 10⁻¹¹ cai quase 40 vezes com um recuo por bilhão de anos e quase 200 bilhões de vezes com cem, pelas contas da reportagem.
 
 Com etapas rápidas, a vida tecnológica chegaria antes da janela, e a queda é duplamente exponencial: o próprio número de zeros depois da vírgula cresce exponencialmente. Se cada etapa durar no máximo 100 milhões de anos em média, o teto mais alto é de 2,38 × 10⁻¹¹, uma chance em 42 bilhões.
 
