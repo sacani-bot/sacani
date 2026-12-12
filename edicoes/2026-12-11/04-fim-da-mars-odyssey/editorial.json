@@ -1,0 +1,152 @@
+{
+ "cartola": "MARTE · MARS ODYSSEY",
+ "titulo": "Mars Odyssey, a sonda que achou gelo sob o solo de Marte, encerra a missão depois de 25 anos em órbita",
+ "linha_fina": "Com duas rodas de reação, uma a menos que o mínimo, e hidrazina para um ou dois dias, a NASA mandou os comandos finais em 7 de dezembro",
+ "chamada_redes": "🛰️ Depois de 25 anos e mais de 100 mil voltas em torno de Marte, a sonda Mars Odyssey, da NASA, encerrou a missão em 7 de dezembro.\n🧊 Foi ela que achou gelo de água sob o solo marciano e levou à Terra dados de seis missões de superfície.\n#Marte #MarsOdyssey #NASA #Mars #ExploraçãoEspacial",
+ "tags_blog": [
+  "MARS ODYSSEY",
+  "2001 MARS ODYSSEY",
+  "NASA",
+  "MARTE",
+  "EXPLORAÇÃO DE MARTE",
+  "FIM DE MISSÃO",
+  "RODAS DE REAÇÃO",
+  "HIDRAZINA",
+  "COMBUSTÍVEL DE SONDAS",
+  "JPL",
+  "LOCKHEED MARTIN",
+  "THEMIS",
+  "ESPECTRÔMETRO DE RAIOS GAMA",
+  "GELO DE ÁGUA EM MARTE",
+  "NÊUTRONS EPITÉRMICOS",
+  "MARIE",
+  "RADIAÇÃO ESPACIAL",
+  "REDE DE RETRANSMISSÃO DE MARTE",
+  "PERSEVERANCE",
+  "CURIOSITY",
+  "SPIRIT E OPPORTUNITY",
+  "PHOENIX",
+  "MAVEN",
+  "MARS RECONNAISSANCE ORBITER",
+  "MONTE OLIMPO",
+  "FOBOS E DEIMOS",
+  "ORBITADOR MARCIANO",
+  "ARTHUR C. CLARKE",
+  "SONDAS ESPACIAIS",
+  "ASTROBIOLOGIA"
+ ],
+ "estimativa_palavras": 5625,
+ "nivel_tecnico": "Intermediário",
+ "fontes": [
+  {
+   "titulo": "NASA’s 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science (NASA Science Editorial Team, blog do Programa de Exploração de Marte, 8 de dezembro de 2026)",
+   "url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
+   "papel": "texto de origem lido na íntegra: falha da roda de reação, combustível, queda de pressão em 6 de dezembro e comandos de fim de missão em 7 de dezembro; origem da ilustração fig01 (PIA04244)"
+  },
+  {
+   "titulo": "2001 Mars Odyssey Ceases Operations (Astrobiology.com, 11 de dezembro de 2026, por Keith Cowing)",
+   "url": "https://astrobiology.com/2026/12/11/2001-mars-odyssey-ceases-operations/",
+   "papel": "republicação da parte sobre a Odyssey que deu origem à pauta; conferência do texto republicado"
+  },
+  {
+   "titulo": "NASA’s Perseverance, Odyssey Teams Investigate Technical Issues (NASA Science Editorial Team, 19 de novembro de 2026)",
+   "url": "https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/",
+   "papel": "modo de segurança de 4 a 6 de novembro, roda parada, teste em que a roda se moveu, funcionamento das rodas de reação, papéis do JPL e da Lockheed Martin, legado da missão"
+  },
+  {
+   "titulo": "NASA’s Perseverance Returns to Normal Radio Operations (NASA Science Editorial Team, 11 de dezembro de 2026)",
+   "url": "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/",
+   "papel": "mensagem simbólica do Perseverance à Odyssey em 8 de dezembro e datas do retorno do rádio do rover"
+  },
+  {
+   "titulo": "Mars Odyssey, página da missão (NASA Science, atualizada em 9 de dezembro de 2026)",
+   "url": "https://science.nasa.gov/mission/odyssey/",
+   "papel": "data do fim da missão, datas de lançamento e inserção em órbita, recorde de atividade contínua, ficha técnica da nave (dimensões, peso, computador, propulsão, comunicações)"
+  },
+  {
+   "titulo": "Mars Odyssey Science Instruments (NASA Science)",
+   "url": "https://science.nasa.gov/mission/odyssey/science-instruments/",
+   "papel": "funcionamento e especificações da THEMIS, do GRS e do MARIE"
+  },
+  {
+   "titulo": "Mars Odyssey Science (NASA Science)",
+   "url": "https://science.nasa.gov/mission/odyssey/science/",
+   "papel": "estratégia “seguir a água” e objetivos científicos da missão"
+  },
+  {
+   "titulo": "Mars Odyssey Science Highlights (NASA Science)",
+   "url": "https://science.nasa.gov/mission/odyssey/science-highlights/",
+   "papel": "gelo raso confirmado pela Phoenix, ciclo da água, mapa global da THEMIS, observações matinais, Fobos e Deimos, riscos de radiação"
+  },
+  {
+   "titulo": "Odyssey Celebrates 25 Years at Mars (NASA Science, 15 de abril de 2026)",
+   "url": "https://science.nasa.gov/mission/odyssey/odyssey-celebrates-25-years/",
+   "papel": "primeiros dados científicos em 19 de fevereiro de 2002 e comemoração dos 25 anos"
+  },
+  {
+   "titulo": "Odyssey Team Celebrates on a Global Map of Mars (NASA Photojournal, PIA26722, 30 de abril de 2026)",
+   "url": "https://science.nasa.gov/photojournal/odyssey-team-celebrates-on-a-global-map-of-mars/",
+   "papel": "origem da fotografia fig04 e de sua legenda"
+  },
+  {
+   "titulo": "Global Map of Epithermal Neutrons (NASA Photojournal, PIA03800, 28 de maio de 2002)",
+   "url": "https://science.nasa.gov/photojournal/global-map-of-epithermal-neutrons/",
+   "papel": "origem do mapa fig02 e da interpretação do gelo polar e do hidrogênio equatorial"
+  },
+  {
+   "titulo": "Odyssey’s THEMIS Views the Horizon of Mars (NASA Photojournal, PIA26203, 28 de novembro de 2023)",
+   "url": "https://science.nasa.gov/photojournal/odysseys-themis-views-the-horizon-of-mars/",
+   "papel": "origem do panorama fig03 e dos detalhes da manobra de 9 de maio de 2023"
+  },
+  {
+   "titulo": "Map of Martian Polar Hydrogen (NASA Photojournal, PIA04254, 13 de março de 2003)",
+   "url": "https://science.nasa.gov/photojournal/map-of-martian-polar-hydrogen/",
+   "papel": "legenda sobre o gelo do norte sob solo seco e a hipótese de deposição com poeira"
+  },
+  {
+   "titulo": "Odyssey’s Accomplishments at Its 100,000th Orbit (NASA Photojournal, PIA26361, 27 de junho de 2024)",
+   "url": "https://science.nasa.gov/photojournal/odysseys-accomplishments-at-its-100000th-orbit/",
+   "papel": "volume de dados enviados e retransmitidos e as seis missões de superfície atendidas"
+  },
+  {
+   "titulo": "NASA Moves Longest-Serving Mars Spacecraft for New Observations (NASA, 12 de fevereiro de 2014)",
+   "url": "https://www.nasa.gov/news-release/nasa-moves-longest-serving-mars-spacecraft-for-new-observations/",
+   "papel": "história da órbita, manobra de 2014, previsão de propelente e fala de Jeffrey Plaut"
+  },
+  {
+   "titulo": "Veteran NASA Spacecraft Nears 60,000th Lap Around Mars, No Pit Stops (NASA, 19 de junho de 2015)",
+   "url": "https://www.nasa.gov/news-release/veteran-nasa-spacecraft-nears-60000th-lap-around-mars-no-pit-stops/",
+   "papel": "recorde de 2010, distância percorrida, fala de David Lehman, Phoenix, retransmissão do Opportunity e origem do nome"
+  },
+  {
+   "titulo": "NASA’s Odyssey Orbiter Marks 20 Historic Years of Mapping Mars (JPL, 7 de abril de 2021)",
+   "url": "https://www.nasa.gov/centers-and-facilities/jpl/nasas-odyssey-orbiter-marks-20-historic-years-of-mapping-mars/",
+   "papel": "horário do lançamento, bênção de Arthur C. Clarke ao nome, falas de Jeffrey Plaut, Laura Kerber e Chris Potts, história da retransmissão e MMX"
+  },
+  {
+   "titulo": "Engineers Keep an Eye on Fuel Supply of NASA’s Oldest Mars Orbiter (NASA, 15 de março de 2023)",
+   "url": "https://www.nasa.gov/missions/odyssey/engineers-keep-an-eye-on-fuel-supply-of-nasas-oldest-mars-orbiter/",
+   "papel": "medição do combustível sem medidor, episódio de 2021 e 2022, descarga de momento e falas de Jared Call e Joseph Hunt"
+  },
+  {
+   "titulo": "NASA’s Mars Odyssey Captures Huge Volcano, Nears 100,000 Orbits (NASA, 27 de junho de 2024)",
+   "url": "https://www.nasa.gov/missions/odyssey/nasas-mars-odyssey-captures-huge-volcano-nears-100000-orbits/",
+   "papel": "imagem do Monte Olimpo, origem das vistas do horizonte, 100 mil órbitas e fala de Steve Sanders"
+  },
+  {
+   "titulo": "Mars Relay Network (NASA Science, atualizada em 10 de dezembro de 2026)",
+   "url": "https://science.nasa.gov/mars/mars-relay-network/",
+   "papel": "funcionamento da retransmissão, distâncias, Rede do Espaço Profundo, composição atual da rede, médias de dados por orbitador e fim da MAVEN"
+  },
+  {
+   "titulo": "NASA Says Farewell to MAVEN Mars Mission, Hosts Media Call Today (NASA, 3 de junho de 2026)",
+   "url": "https://www.nasa.gov/news-release/nasa-says-farewell-to-maven-mars-mission-hosts-media-call-today/",
+   "papel": "perda de sinal da MAVEN em 6 de dezembro de 2025 e declaração do fim da missão"
+  },
+  {
+   "titulo": "25 Years of Continuous Robotic Mars Exploration – From Pathfinder to Perseverance (NASA History, 13 de setembro de 2022)",
+   "url": "https://www.nasa.gov/history/25-years-of-continuous-robotic-mars-exploration-from-pathfinder-to-perseverance/",
+   "papel": "perdas de 1999, aerofrenagem, pouso da Phoenix, entrada em órbita do MRO e da Mars Express"
+  }
+ ]
+}

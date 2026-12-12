@@ -1,0 +1,77 @@
+{
+ "cartola": "EXOPLANETAS · ASTROQUÍMICA",
+ "titulo": "Planeta gigante jovem tem mais carbono-13 que o Sistema Solar, indica medida feita com o GRAVITY no Chile",
+ "linha_fina": "Razão de 39 entre as formas leve e pesada do monóxido de carbono em YSES 1 b reforça resultado de 2021 e contraria o de 2024",
+ "chamada_redes": "🔭 Os quatro telescópios do VLT, combinados no GRAVITY, mediram o carbono pesado no jovem planeta gigante YSES 1 b.\n🪐 Lá, cerca de 1 em cada 40 moléculas de monóxido de carbono leva carbono-13; no Sistema Solar, 1 em 90.\n🧪 A proporção pode guardar pistas de como o planeta se formou.\n#Exoplanetas #Astroquímica #Exoplanets #VLT #Astronomia",
+ "tags_blog": [
+  "YSES 1 B",
+  "YSES 1",
+  "TYC 8998-760-1",
+  "EXOPLANETAS",
+  "PLANETA GIGANTE JOVEM",
+  "IMAGEM DIRETA",
+  "CARBONO-13",
+  "ISÓTOPOS DE CARBONO",
+  "ISOTOPÓLOGOS",
+  "MONÓXIDO DE CARBONO",
+  "RAZÃO 12CO/13CO",
+  "FRACIONAMENTO ISOTÓPICO",
+  "RAZÃO C/O",
+  "DISCO PROTOPLANETÁRIO",
+  "LINHA DE NEVE",
+  "FORMAÇÃO DE PLANETAS",
+  "ATMOSFERAS DE EXOPLANETAS",
+  "ESPECTROSCOPIA",
+  "BANDA K",
+  "INTERFEROMETRIA",
+  "GRAVITY",
+  "VLTI",
+  "VERY LARGE TELESCOPE",
+  "SINFONI",
+  "CRIRES+",
+  "ESO",
+  "INSTITUTO MAX PLANCK",
+  "ASTRONOMY & ASTROPHYSICS",
+  "ASTROQUÍMICA",
+  "ASTROBIOLOGIA"
+ ],
+ "estimativa_palavras": 6195,
+ "nivel_tecnico": "Avançado",
+ "fontes": [
+  {
+   "titulo": "Sub-Solar ¹²CO/¹³CO ratio detected in the atmosphere of YSES 1 b with GRAVITY at VLTI (Spezzano et al., aceito para publicação na Astronomy & Astrophysics; arXiv:2612.15195, enviado em 9 de dezembro de 2026), licença CC BY 4.0",
+   "url": "https://arxiv.org/abs/2612.15195",
+   "papel": "artigo científico lido na íntegra para a reportagem: dados das observações, métodos, resultados, ressalvas e trechos citados; origem das figuras fig01 a fig04"
+  },
+  {
+   "titulo": "Sub-Solar 12CO/13CO Ratio Detected In The Atmosphere Of YSES 1 b With GRAVITY At VLTI (Astrobiology.com, 11 de dezembro de 2026)",
+   "url": "https://astrobiology.com/2026/12/11/sub-solar-12co-13co-ratio-detected-in-the-atmosphere-of-yses-1-b-with-gravity-at-vlti/",
+   "papel": "pauta da reportagem: postagem que divulgou o artigo e reproduz o resumo"
+  },
+  {
+   "titulo": "The Young Suns Exoplanet Survey: Detection of a wide orbit planetary mass companion to a solar-type Sco-Cen member (Bohn et al., Monthly Notices of the Royal Astronomical Society, 2020)",
+   "url": "https://arxiv.org/abs/1912.04284",
+   "papel": "contexto: levantamento YSES com o SPHERE em 70 estrelas jovens, massa da estrela (1,00 ± 0,02 massa solar) e filiação a Lower Centaurus-Crux"
+  },
+  {
+   "titulo": "Two Directly Imaged, Wide-orbit Giant Planets around the Young, Solar Analog TYC 8998-760-1 (Bohn et al., The Astrophysical Journal Letters 898, L16, 2020)",
+   "url": "https://arxiv.org/abs/2007.10991",
+   "papel": "contexto: descoberta de YSES 1 c e do primeiro sistema multiplanetário fotografado diretamente em torno de um análogo solar jovem"
+  },
+  {
+   "titulo": "The ¹³CO-rich atmosphere of a young accreting super-Jupiter (Zhang et al., Nature, 2021)",
+   "url": "https://arxiv.org/abs/2107.06297",
+   "papel": "contexto: primeira detecção do ¹³CO em YSES 1 b com o SINFONI, razão de 31 (+17/−10) e hipótese dos gelos enriquecidos em carbono-13"
+  },
+  {
+   "titulo": "The ESO SupJup Survey III: Confirmation of ¹³CO in YSES 1 b and Atmospheric Detection of YSES 1 c with CRIRES+ (Zhang et al., The Astronomical Journal, 2024)",
+   "url": "https://arxiv.org/abs/2409.16660",
+   "papel": "contexto: medida com o CRIRES+ (12,6 sigmas, razão de 88 ± 13) que contrariou o valor baixo de 2021"
+  },
+  {
+   "titulo": "Silicate clouds and a circumplanetary disk in the YSES-1 exoplanet system (Hoch et al., Nature 643, 938–942, 2025)",
+   "url": "https://arxiv.org/abs/2507.18861",
+   "papel": "contexto: observações do telescópio espacial James Webb com silicatos no disco em volta de YSES 1 b e nuvens de silicato em YSES 1 c"
+  }
+ ]
+}

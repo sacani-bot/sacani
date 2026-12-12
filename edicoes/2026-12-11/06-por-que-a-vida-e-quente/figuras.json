@@ -1,0 +1,62 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Figure 1. Sketch of actin polymerization. Yellow spheres denote ATP-actin, orange spheres denote ADP-actin and the individual purple sphere denotes inorganic phosphate (Pi). The thickness of the arrows indicates the magnitude of the reaction rate.",
+    "legenda_pt": "Como cresce e se desfaz um filamento de actina, a proteína que dá forma ao esqueleto interno das células. As esferas amarelas são unidades de actina carregando ATP; as laranja, unidades que já trocaram o ATP por ADP; a pequena esfera roxa solta é o fosfato liberado nessa troca. Unidades entram e saem pelas duas pontas, a farpada (+) e a afilada (−), em ritmos que mudam conforme a ponta e o tipo de unidade: a espessura de cada seta indica a velocidade da reação. É a quebra do ATP dentro do filamento que estreita a variação de comprimento entre os filamentos.",
+    "alt": "Esquema com uma fileira de seis esferas, duas amarelas e quatro laranja, sobre uma faixa cinza em forma de flecha; esferas roxas menores sobre cada uma; esferas avulsas amarelas e laranja nos cantos, ligadas à fileira por setas grossas e finas; rótulos em inglês.",
+    "credito": "Crédito: Schilling, Warren e Poon (2026), Journal of the Royal Society Interface · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Figure 2. Illustration of mass action rate laws in terms of graphs. Vertices represent concentrations, and edges represent rate coefficients. (a) A tree-like graph, i.e. a graph that does not contain cycles. (b) The nodes c₂, c₃ and c₄ form a cycle (blue arrows). We removed the labels for the rate coefficients to avoid cluttering the graph. (c) The concentrations at the nodes c₃ and c₄ are fixed by means of particle reservoirs (indicated by the red dashed circles). This creates a cycle indirectly (red arrows), because the reservoirs need to be maintained by means of another chemical reaction network (indicated by the ellipsis).",
+    "legenda_pt": "Redes de reações químicas desenhadas como grafos: cada vértice, de c1 a c4, é a concentração de uma substância, e cada par de setas, os coeficientes de velocidade da reação nos dois sentidos. À esquerda, uma rede em forma de árvore, sem nenhum caminho que volte ao ponto de partida. No centro, c2, c3 e c4 fecham um ciclo, em azul. À direita, reservatórios externos (círculos vermelhos) fixam c3 e c4, o que cria um ciclo indireto, porque outra rede de reações precisa reabastecê-los.",
+    "alt": "Três diagramas lado a lado, marcados a, b e c, cada um com quatro nós rotulados c1 a c4 ligados por pares de setas opostas; no segundo, um triângulo de setas azuis; no terceiro, dois nós dentro de círculos vermelhos pontilhados ligados por setas vermelhas e reticências.",
+    "credito": "Crédito: Schilling, Warren e Poon (2026), Journal of the Royal Society Interface · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Figure 3. Reaction network coupled to a heat bath, which fixes the temperature T, and to three particle reservoirs (indicated by dashed circles), which control the concentrations of the species NTP, NDP and P.",
+    "legenda_pt": "O modelo mínimo do estudo. Uma enzima ou máquina molecular, E, passa em ciclo pelos estados ET (presa a um trifosfato) e ED (presa a um difosfato), dentro de um banho térmico de temperatura fixa. Três reservatórios, nos círculos verdes pontilhados, mantêm constantes as concentrações de NTP (um trifosfato como ATP ou GTP), NDP (o difosfato) e P (fosfato). Os rótulos k são as constantes de velocidade de cada passo. Cada volta completa converte um NTP em NDP e fosfato e solta calor no banho.",
+    "alt": "Diagrama dentro de um retângulo com a inscrição heat bath: um triângulo de setas duplas ligando os estados E, ET e ED, com rótulos de constantes k; três círculos verdes pontilhados com NTP, NDP e P ligados ao triângulo por linhas curvas.",
+    "credito": "Crédito: Schilling, Warren e Poon (2026), Journal of the Royal Society Interface · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 5,
+    "legenda_original": "Figure 4. Actin treadmilling. Yellow spheres with three purple spheres denote ATP-actin, orange spheres with two purple spheres denote ADP-actin and individual purple spheres denote Pi.",
+    "legenda_pt": "A esteira rolante da actina (treadmilling, em inglês), encaixada no mesmo ciclo de três estados do modelo mínimo. Unidades com ATP (amarelas, com três esferas roxas) entram por uma ponta do filamento; dentro dele, o ATP se quebra e o fosfato inorgânico (esferas roxas soltas) sai para o meio; unidades com ADP (laranja, com duas esferas roxas) se soltam pela outra ponta. Em regime estacionário, as subunidades atravessam o filamento enquanto ele mantém o tamanho.",
+    "alt": "Diagrama triangular com os estados E, ET e ED ligados por setas duplas; em cada vértice, uma fileira de esferas amarelas e laranja com pequenas esferas roxas; nos cantos, regiões pontilhadas com esferas amarelas, esferas laranja e pontos roxos soltos, ligadas por setas curvas.",
+    "credito": "Crédito: Schilling, Warren e Poon (2026), Journal of the Royal Society Interface · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 6,
+    "legenda_original": "Figure 5. Sketch of the kinetic proofreading cycle [17,18]. The reaction network consists of two cycles of the form shown in figure 3, one for the correct amino acid (red) and one for the wrong amino acid (blue). The fitness function that is optimized is the ratio of the ‘wrong current’ to the ‘correct current’ at the node of the ribosome.",
+    "legenda_pt": "A revisão cinética no ribossomo, desenhada como dois ciclos do mesmo tipo: em vermelho, o do aminoácido correto; em azul, o do errado. Em cada ciclo, o ribossomo recebe o aminoácido junto com uma molécula de GTP, quebra o GTP em GDP soltando fosfato (Pi) e, nesse estado, ou incorpora o aminoácido à proteína ou o devolve com o GDP. A grandeza otimizada é a razão entre a corrente do aminoácido errado e a do correto.",
+    "alt": "Diagrama com a palavra Ribosome no centro e dois triângulos de setas duplas, um acima com textos em azul e uma seta circular azul, outro abaixo com textos em vermelho e uma seta circular vermelha; elipses verdes tracejadas nas laterais, círculos com Pi no alto e embaixo, setas para a palavra protein.",
+    "credito": "Crédito: Schilling, Warren e Poon (2026), Journal of the Royal Society Interface · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 8,
+    "legenda_original": "Figure 6. Kinetic proofreading model: summed cycle flux (red) and error rate (blue), expressed as a function of K/Q for the GTP hydrolysis equilibrium. The error rate saturates at K/Q ≃ 10¹⁰. The shaded area indicates the range of K/Q observed in living organisms [36]. For the calculation, the GTP : GDP ratio is varied, constraining c_GTP + c_GDP and c_Pi to 1 mM. EF complex concentrations are 0.1 mM for both ‘C’ (correct) and ‘D’ (wrong) amino acid types. A copy number of 5000 ribosomes is assumed in a cell volume 2 µm³ (concentration ≃ 4.2 µM). Detachment rates of the complexes are enhanced by a factor f = 100 for the ‘wrong’ amino acid type. For the saturated total cycle flux, Jˢ/[R]_tot = kˢ ≃ 10 s⁻¹, similar to the range quoted in the main text above equation (3.7). For more details of the model, see appendix A.3.",
+    "legenda_pt": "O modelo numérico de revisão cinética. No eixo horizontal, em escala logarítmica de 1 a 10 elevado a 12, a razão K/Q mede quanto a quebra do GTP está longe do equilíbrio. A curva vermelha (eixo esquerdo) é o fluxo total dos ciclos; a azul (eixo direito, logarítmico) é a taxa de erro, que cai de cerca de um erro em cem para pouco mais de um em dez mil e satura perto de 10 elevado a 10. As curvas pretas mostram GTP, GDP e fosfato; a faixa cinza, os valores encontrados nos seres vivos.",
+    "alt": "Gráfico com eixo horizontal logarítmico de 1 a 10 elevado a 12, uma curva vermelha que sobe em forma de S, uma curva azul que desce em forma de S, uma linha preta contínua que sobe, uma tracejada que desce e uma pontilhada horizontal; faixa cinza vertical à direita; dois eixos verticais e legenda em inglês.",
+    "credito": "Crédito: Schilling, Warren e Poon (2026), Journal of the Royal Society Interface · CC BY 4.0"
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "EXOPLANETAS",
+    "DESERTO NETUNIANO",
+    "TESS",
+    "TOI-3255 B",
+    "NETUNOS QUENTES",
+    "MÉTODO DE TRÂNSITO",
+    "FALSOS POSITIVOS",
+    "SISTEMAS TRIPLOS HIERÁRQUICOS",
+    "BINÁRIAS ECLIPSANTES",
+    "FOTOMETRIA MULTICOLOR",
+    "MUSCAT3",
+    "MUSCAT4",
+    "LAS CUMBRES OBSERVATORY",
+    "TELESCÓPIO FAULKES SUL",
+    "GEMINI SUL",
+    "TELESCÓPIO SOAR",
+    "IMAGEM SPECKLE",
+    "VELOCIDADE RADIAL",
+    "HARPS",
+    "RAVEN",
+    "TRICERATOPS+",
+    "APRENDIZADO DE MÁQUINA",
+    "GAIA DR3",
+    "ANÃ K",
+    "UNIVERSIDADE DE WARWICK",
+    "MONTHLY NOTICES OF THE ROYAL ASTRONOMICAL SOCIETY",
+    "NASA",
+    "VALIDAÇÃO DE PLANETAS",
+    "DISCO FINO DA VIA LÁCTEA",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Dez candidatos a planeta no deserto netuniano passaram por um teste que compara a sombra em quatro cores ao mesmo tempo, e só um deles saiu validado.",
+    "manchete": "🚨 DE DEZ CANDIDATOS A PLANETA NO DESERTO NETUNIANO, SÓ UM PASSOU NO TESTE DAS CORES 🚨",
+    "paragrafos": [
+      "🪐 O vídeo mostra o deserto netuniano, região onde quase não há planetas do porte de Netuno em órbitas curtíssimas, e por que perto de 38% dos candidatos do satélite TESS ali já foram descartados.",
+      "🌈 Você vai ver como as câmeras MuSCAT3 e MuSCAT4 registram o mesmo trânsito em quatro cores ao mesmo tempo: a sombra de um planeta é igual em todas, a de estrelas misturadas não.",
+      "⭐ O vídeo mostra também TOI-3255 b, planeta validado com 9,3 vezes o raio da Terra e volta de 54 horas, e os eclipses de estrelas, provavelmente em sistemas triplos, que se passavam por planetas."
+    ],
+    "hashtags": [
+      "#DesertoNetuniano",
+      "#Exoplanetas",
+      "#TESS",
+      "#NASA",
+      "#TOI3255b",
+      "#Astronomia",
+      "#Astrofísica",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Deserto netuniano: só 1 de 10 candidatos passa no 'teste das cores'",
+    "alternativos": [
+      "Trios de estrelas imitam planetas no deserto netuniano, aponta estudo",
+      "Só TOI-3255 b passa no 'teste das cores' entre dez candidatos do TESS"
+    ],
+    "linha_fina": "Câmeras que registram o mesmo trânsito em quatro cores ao mesmo tempo validaram TOI-3255 b; a maioria dos outros candidatos parece ser eclipse de estrelas diluído pela luz de uma terceira.",
+    "meta_descricao": "Deserto netuniano: teste em quatro cores valida só TOI-3255 b entre dez candidatos do TESS; sete parecem eclipses de estrelas disfarçados.",
+    "slug": "deserto-netuniano-teste-das-cores-toi-3255-b-tess",
+    "palavra_chave": "deserto netuniano",
+    "secundarias": [
+      "TOI-3255 b",
+      "satélite TESS",
+      "falsos positivos",
+      "sistemas triplos hierárquicos"
+    ],
+    "contagem_palavras": 817,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de um planeta gasoso do tamanho de Saturno, sem anéis, com atmosfera enevoada e avermelhada, passando bem perto de uma estrela anã alaranjada que ocupa boa parte do quadro, contra um fundo de estrelas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a cúpula aberta de um telescópio de 2 metros no alto de uma montanha, sob um céu noturno estrelado, com a luz de uma estrela entrando no instrumento e se separando, de forma estilizada, em quatro feixes que vão do azul ao vermelho-escuro, cada um rumo a um detector.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção artística de um sistema triplo de estrelas: em primeiro plano, duas estrelas pequenas e avermelhadas quase encostadas, uma passando diante da outra, e, mais afastada, uma terceira estrela maior, branco-azulada e muito mais brilhante, que domina a luz da cena.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

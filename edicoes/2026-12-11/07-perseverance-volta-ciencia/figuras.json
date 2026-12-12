@@ -1,0 +1,32 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem do texto da NASA de 11 de dezembro de 2026 (Hazcam traseira esquerda, sol 2.063)",
+    "pagina": 1,
+    "legenda_original": "NASA’s Mars Perseverance rover captured this image of the area behind the six-wheeled scientist using its rear left hazard avoidance camera on Dec. 9 (the 2,063rd sol, or Martian day, of the mission).",
+    "legenda_pt": "O terreno arenoso e pedregoso atrás do Perseverance, fotografado pela câmera traseira esquerda de prevenção de riscos (Hazcam) em 9 de dezembro de 2026, o 2.063º sol (dia marciano) da missão, data em que o jipe voltou ao uso normal do rádio UHF principal. No canto inferior esquerdo aparecem uma das seis rodas e parte da suspensão. À direita, veem-se a sombra do próprio jipe e as marcas das rodas no solo, com colinas baixas no horizonte.",
+    "alt": "Paisagem marciana arenosa e pedregosa vista por lente grande-angular, com uma roda do jipe no canto inferior esquerdo, a sombra do veículo à direita e rastros de rodas curvando-se ao fundo sob um céu enevoado.",
+    "credito": "Crédito: NASA/JPL-Caltech (2026) · imagem da NASA, uso livre com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "PIA26820 (página da missão Mars 2020 Perseverance, science.nasa.gov)",
+    "pagina": 1,
+    "legenda_original": "Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover.",
+    "legenda_pt": "Técnicos de sala limpa, de roupa branca e luvas, limpam e inspecionam um transceptor de rádio UHF Electra-Lite em 6 de dezembro de 2018, durante os preparativos para o lançamento do Perseverance. A caixa dourada sobre a bancada azul é um rádio do tipo que manda os dados do jipe aos orbitadores de Marte. O Perseverance leva dois, um principal e um reserva.",
+    "alt": "Dois técnicos em trajes brancos de sala limpa seguram e limpam com um pano uma caixa metálica dourada, o transceptor de rádio, sobre uma bancada azul ao lado de um ventilador ionizador.",
+    "credito": "Crédito: NASA/JPL-Caltech (foto de 2018) · imagem da NASA, uso livre com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "PIA26812 (texto da NASA de 12 de outubro de 2026 sobre o recorde de distância)",
+    "pagina": 1,
+    "legenda_original": "One of Perseverance’s navigation cameras captured this shot on Oct. 11, 2026, the Martian day, or sol, that a 299.6-foot (91.31-meter) drive pushed the rover’s total mileage past Opportunity’s 28.06-mile (45.16-kilometer) record on Mars.",
+    "legenda_pt": "Vista de uma das câmeras de navegação (Navcam) do Perseverance em 11 de outubro de 2026, o sol em que um trajeto de 91,31 metros levou a quilometragem total do jipe além do recorde de 45,16 quilômetros que pertencia ao Opportunity. Os rastros das rodas se afastam pela encosta clara, salpicada de rochas achatadas.",
+    "alt": "Encosta marciana de areia clara e rochas achatadas, cortada por rastros paralelos de rodas que se afastam em direção ao fundo, sob um céu amarelado.",
+    "credito": "Crédito: NASA/JPL-Caltech (2026) · imagem da NASA, uso livre com crédito"
+  }
+]

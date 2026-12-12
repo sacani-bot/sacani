@@ -1,0 +1,52 @@
+{
+  "cartola": "EUCLID · PEQUENOS CORPOS",
+  "titulo": "Em uma semana na eclíptica, Euclid flagra 2.720 objetos conhecidos e 4.300 registros sem identificação",
+  "linha_fina": "Preprint do Consórcio Euclid testa em imagens reais um detector de rastros, mede sua eficiência e dá classe pela cor a 991 asteroides",
+  "chamada_redes": "🔭 Feito para estudar o universo escuro, o Euclid passou uma semana de dezembro de 2023 olhando para a faixa do céu onde se concentram os asteroides.\n☄️ Achou 2.720 objetos conhecidos, entre eles um cometa com cauda, e 4.300 registros sem correspondência, ainda sem órbita definida.\n#Euclid #Asteroides #Asteroids #SistemaSolar",
+  "tags_blog": [
+    "EUCLID",
+    "TELESCÓPIO ESPACIAL EUCLID",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "ESA",
+    "CONSÓRCIO EUCLID",
+    "ASTEROIDES",
+    "COMETAS",
+    "CINTURÃO PRINCIPAL DE ASTEROIDES",
+    "ECLÍPTICA",
+    "LEVANTAMENTO DA ECLÍPTICA DO EUCLID",
+    "PEQUENOS CORPOS DO SISTEMA SOLAR",
+    "VIS",
+    "NISP",
+    "STREAKDET",
+    "TRACKLETS",
+    "ASTROMETRIA",
+    "FOTOMETRIA",
+    "TAXONOMIA DE ASTEROIDES",
+    "COMETA 472P/NEAT-LINEAR",
+    "COMETA C/2026 S1 (EUCLID)",
+    "2024 AF2",
+    "ASTEROIDES PRÓXIMOS DA TERRA",
+    "ASTEROIDES HILDA",
+    "CINTURÃO DE KUIPER",
+    "FAMÍLIA DE VESTA",
+    "MINOR PLANET CENTER",
+    "OBSERVATÓRIO VERA C. RUBIN",
+    "UNIVERSIDADE DE HELSINQUE",
+    "DEFESA PLANETÁRIA",
+    "INFRAVERMELHO PRÓXIMO"
+  ],
+  "estimativa_palavras": 6370,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Euclid: Asteroid and comet detections from the Euclid Ecliptic Survey (Pöntinen et al., Consórcio Euclid, arXiv:2612.13845, 8 de dezembro de 2026; submetido à Astronomy & Astrophysics)",
+      "url": "https://arxiv.org/abs/2612.13845",
+      "papel": "fonte primária: texto integral lido para a reportagem e origem das 19 figuras (fig01 a fig19), sob licença CC BY 4.0; preprint ainda sem revisão por pares concluída"
+    },
+    {
+      "titulo": "Euclid: Asteroid And Comet Detections From The Euclid Ecliptic Survey (Astrobiology.com, 11 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/11/euclid-asteroid-and-comet-detections-from-the-euclid-ecliptic-survey/",
+      "papel": "pauta da edição; o post reproduz o resumo do artigo"
+    }
+  ]
+}

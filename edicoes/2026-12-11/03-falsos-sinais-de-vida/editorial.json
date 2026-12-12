@@ -1,0 +1,57 @@
+{
+  "cartola": "ASTROBIOLOGIA · TRAPPIST-1",
+  "titulo": "Luz ultravioleta de TRAPPIST-1 pode imitar sinais de vida no ar de um planeta morto, indicam simulações",
+  "linha_fina": "Em uma das quatro reconstruções do ultravioleta da estrela, metano e ozônio convivem sem vida, e o excesso de monóxido de carbono denuncia o engano",
+  "chamada_redes": "🪐 Metano ao lado de ozônio é um dos sinais de vida mais procurados no ar de outros mundos.\n🔬 Simulações da UC Riverside indicam que o ultravioleta de TRAPPIST-1 pode fazer a dupla aparecer num planeta sem vida, e que o monóxido de carbono ajuda a desfazer o engano.\n#TRAPPIST1 #Bioassinaturas #Biosignatures #Astrobiologia",
+  "tags_blog": [
+    "TRAPPIST-1",
+    "TRAPPIST-1 E",
+    "BIOASSINATURAS",
+    "FALSOS POSITIVOS",
+    "ANTIBIOASSINATURAS",
+    "MONÓXIDO DE CARBONO",
+    "METANO",
+    "OZÔNIO",
+    "OXIGÊNIO",
+    "DESEQUILÍBRIO QUÍMICO",
+    "ANÃS VERMELHAS",
+    "ANÃS M ULTRAFRIAS",
+    "RADIAÇÃO ULTRAVIOLETA",
+    "FOTOQUÍMICA ATMOSFÉRICA",
+    "TERRA ARQUEANA",
+    "EXOPLANETAS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "NIRSPEC",
+    "MIRI",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "MEGA-MUSCLES",
+    "MODELO ATMOS",
+    "ZONA HABITÁVEL",
+    "UNIVERSIDADE DA CALIFÓRNIA EM RIVERSIDE",
+    "NASA",
+    "THE ASTROPHYSICAL JOURNAL",
+    "VIDA EXTRATERRESTRE",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 6073,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Ultraviolet-Driven Atmospheric Degeneracies Challenge Conventional Biosignature Frameworks for Terrestrial Planets with Ultracool M Dwarf Hosts: An Archean-Analog TRAPPIST-1 e Case Study (Sneed et al., arXiv:2606.05451v1, 3 de junho de 2026)",
+      "url": "https://arxiv.org/abs/2606.05451",
+      "papel": "fonte primária: versão do manuscrito anterior à revisão por pares, lida na íntegra; origem dos dados da reportagem e das figuras fig02 a fig08, sob a licença não exclusiva do arXiv"
+    },
+    {
+      "titulo": "Versão publicada em The Astrophysical Journal (DOI 10.3847/1538-4357/aeb937)",
+      "url": "https://doi.org/10.3847/1538-4357/aeb937",
+      "papel": "registro da publicação na revista, em acesso aberto segundo o comunicado; a página da revista não foi aberta, e o texto lido foi o do arXiv"
+    },
+    {
+      "titulo": "Fake Signs Of Life From Faraway Planets (Astrobiology.com, 11 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/11/fake-digns-of-life-from-faraway-planets/",
+      "papel": "pauta da edição; republica o comunicado da Universidade da Califórnia em Riverside, origem das falas de Sneed e Schwieterman e da ilustração da NASA (fig01)"
+    }
+  ]
+}

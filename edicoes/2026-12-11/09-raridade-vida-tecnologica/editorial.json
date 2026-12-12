@@ -1,0 +1,62 @@
+{
+  "cartola": "ASTROBIOLOGIA · VIDA TECNOLÓGICA",
+  "titulo": "Releitura matemática do modelo de Carter encontra pouco apoio à ideia de que a vida tecnológica seja comum",
+  "linha_fina": "Sem os atalhos de análises anteriores, preprint calcula tetos ínfimos de probabilidade para etapas lentas ou rápidas e deixa o meio-termo em aberto",
+  "chamada_redes": "🧮 A vida tecnológica é comum no cosmo? Um preprint refaz as contas do modelo dos “passos difíceis” de Brandon Carter.\n📉 Com etapas evolutivas lentas ou rápidas, o teto da chance de ela surgir na janela habitável da Terra despenca; no meio-termo, o cálculo fica inconclusivo.\n#Astrobiologia #VidaInteligente #SETI #Astrobiology",
+  "tags_blog": [
+    "ASTROBIOLOGIA",
+    "VIDA TECNOLÓGICA",
+    "VIDA INTELIGENTE",
+    "VIDA EXTRATERRESTRE",
+    "BRANDON CARTER",
+    "MODELO DOS PASSOS DIFÍCEIS",
+    "HARD STEPS",
+    "PRINCÍPIO ANTRÓPICO",
+    "GRANDES TRANSIÇÕES EVOLUTIVAS",
+    "ABIOGÊNESE",
+    "EUCARIOGÊNESE",
+    "MULTICELULARIDADE",
+    "ORIGEM DA VIDA",
+    "BIOLOGIA EVOLUTIVA",
+    "JANELA HABITÁVEL",
+    "SEQUÊNCIA PRINCIPAL",
+    "EVOLUÇÃO DO SOL",
+    "CAMADA DE OZÔNIO",
+    "EXTINÇÕES EM MASSA",
+    "ESTATÍSTICA BAYESIANA",
+    "MÁXIMA ENTROPIA",
+    "CADEIAS DE MARKOV",
+    "DISTRIBUIÇÕES DE TIPO FASE",
+    "PROBABILIDADE",
+    "AJUSTE FINO",
+    "EQUAÇÃO DE DRAKE",
+    "SETI",
+    "TECNOASSINATURAS",
+    "DANIEL ANDRÉS DÍAZ-PACHÓN",
+    "ARXIV"
+  ],
+  "estimativa_palavras": 5825,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "On the rarity of technological life under major evolutionary transitions (Daniel Andrés Díaz-Pachón, arXiv:2612.04955v1 [q-bio.PE], enviado em 3 de dezembro de 2026; preprint sem revisão por pares)",
+      "url": "https://arxiv.org/abs/2612.04955",
+      "papel": "fonte primária: texto integral do PDF (v1) lido para a reportagem, origem de todos os dados, citações e contas conferidas, das duas figuras e da Tabela 3 (licença CC BY-NC-ND 4.0); a página do resumo deu data de envio, categorias e licença"
+    },
+    {
+      "titulo": "On The Rarity Of Technological Life Under Major Evolutionary Transitions (Astrobiology.com, 11 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/11/on-the-rarity-of-technological-life-under-major-evolutionary-transitions/",
+      "papel": "pauta da edição; reproduz o resumo e os metadados do arXiv"
+    },
+    {
+      "titulo": "Lista de referências do próprio preprint (Carter 1974 e 1983; Carter 2008; Spiegel e Turner 2012; Kipping 2020; Snyder-Beattie e colegas 2021; Snyder-Beattie e Bonsall 2022; Tegmark e Bostrom 2005; Caldeira e Kasting 1992; Catling e colegas; Mills e colegas 2025; Raup e Sepkoski 1982; Jablonski 2001; Jaynes 1957; Bernoulli 1713; Neuts 1981)",
+      "url": "https://arxiv.org/abs/2612.04955",
+      "papel": "contexto histórico e trabalhos anteriores citados na reportagem tal como aparecem nas referências e no texto do PDF; esses trabalhos não foram abertos"
+    },
+    {
+      "titulo": "A reassessment of the \"hard-steps\" model for the evolution of intelligent life (Daniel B. Mills, Jennifer L. Macalady, Adam Frank e Jason T. Wright; página do resumo no arXiv, arXiv:2408.10293)",
+      "url": "https://arxiv.org/abs/2408.10293",
+      "papel": "contexto: resumo consultado na checagem para descrever a alternativa dos portões ambientais; o preprint de Díaz-Pachón cita o trabalho como publicado na Science Advances em 2025"
+    }
+  ]
+}

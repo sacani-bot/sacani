@@ -1,0 +1,32 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 7,
+    "legenda_original": "Figure 1: Log-scale plot of the exact pure-forward upper bounds P^λ_{k,N}(ℓ) on ℓ = [3.8, 5.5] Gyr for N = 1, . . . , 6 and k = −4, −3, . . . , 0.",
+    "legenda_pt": "Quanto mais numerosas e mais lentas as etapas evolutivas difíceis, menor o teto da chance de a vida tecnológica surgir na janela habitável da Terra, entre 3,8 e 5,5 bilhões de anos após a formação do planeta. O eixo horizontal, k, marca a velocidade máxima de cada etapa: cada passo para a esquerda torna as transições dez vezes mais lentas. O eixo vertical dá o expoente de dez do teto de probabilidade. Cada cor corresponde a um número N de transições, de 1 a 6; com seis etapas e k = −4, o teto cai a 3,43 × 10⁻²⁹.",
+    "alt": "Gráfico de linhas com seis retas coloridas (azul, vermelha, marrom, preta, verde-azulada e vinho), cada uma com marcadores próprios, todas subindo da esquerda para a direita e mais separadas à esquerda; eixo horizontal de −4 a 0, eixo vertical de −30 a 0 e legenda de N = 1 a N = 6 no canto inferior direito.",
+    "credito": "Crédito: Díaz-Pachón (2026), arXiv:2612.04955 (preprint) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 9,
+    "legenda_original": "Figure 2: Log-scale phase-type absorption probabilities P(τ ∈ ℓ) on ℓ = [3.8, 5.5] for constant forward rate λ_k = 10^(k−1) and constant nearest-neighbor reverse rate µ_{x,x−1} = µ. Solid curves: µ = 0 (Table 1); dashed curves: µ = 5 (Table 2).",
+    "legenda_pt": "Chance de a vida tecnológica surgir na janela habitável da Terra quando catástrofes podem empurrá-la um degrau para trás, com todas as etapas avançando no mesmo ritmo. As linhas cheias mostram o cenário sem extinções; as tracejadas incluem uma taxa de retrocesso µ = 5, isto é, cinco recuos por bilhão de anos enquanto a vida está numa etapa intermediária. O eixo horizontal, k, mede a velocidade das transições em potências de dez, e o vertical, o expoente de dez da probabilidade de completar todas elas dentro da janela. Com uma única etapa, as linhas azuis coincidem; a partir de duas, as extinções rebaixam cada curva sem mudar sua inclinação.",
+    "alt": "Gráfico de linhas em seis cores, cada cor com uma linha cheia e uma tracejada logo abaixo, todas subindo da esquerda para a direita; na cor azul as duas linhas se sobrepõem. Eixo horizontal de −3 a −1, eixo vertical de −30 a 0 e legenda no canto inferior direito com N = 1 a 6 e os estilos de linha para µ = 0 e µ = 5.",
+    "credito": "Crédito: Díaz-Pachón (2026), arXiv:2612.04955 (preprint) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Table 3",
+    "pagina": 9,
+    "legenda_original": "Table 3: Rarity estimator of the probability of completing N major evolutionary transitions inside ℓ = [3.8, 5.5] for the total-time C2 crossover band [λ0, λ1] = [0.1, 1] and the dual C1 families F̃^λ_{k,N}, for k = 1, 2, 3.",
+    "legenda_pt": "Teto da probabilidade de completar N grandes transições evolutivas (de 1 a 6, nas linhas) dentro da janela habitável da Terra, para ritmos intermediários e rápidos. A primeira coluna de valores é a faixa em que o tempo total da evolução se compara à vida do Sol (taxas de 0,1 a 1 por bilhão de anos); ali o teto fica entre 0,47 e 0,92, valores que não certificam raridade nem apoiam abundância. Nas colunas seguintes, cada etapa tem um piso de velocidade cada vez mais alto: em k = 1, o teto vai de 0,02 a 0,82; em k = 2, despenca abaixo de um em 10 bilhões; e, em k = 3, a números com mais de 150 zeros após a vírgula.",
+    "alt": "Tabela em preto e branco com seis linhas numeradas de 1 a 6 e quatro colunas de valores: a primeira com números entre 0,471 e 0,917 e as outras três com potências de dez de expoentes negativos cada vez maiores, até −166.",
+    "credito": "Crédito: Díaz-Pachón (2026), arXiv:2612.04955 (preprint) · CC BY-NC-ND 4.0"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "titulo_original": "Why life is hot",
+  "autores": [
+    "Tanja Schilling",
+    "Patrick Warren",
+    "Wilson C. K. Poon"
+  ],
+  "instituicoes": [
+    "Faculdade de Matemática e Física, Universidade de Freiburg (Freiburg, Alemanha) — Tanja Schilling",
+    "Hartree Centre, Sci-Tech Daresbury (Daresbury, Reino Unido) — Patrick Warren",
+    "Universidade de Edimburgo (Edimburgo, Reino Unido) — Wilson C. K. Poon"
+  ],
+  "veiculo": "Journal of the Royal Society Interface, volume 23, número 245, artigo 20260171 (publicado em dezembro de 2026)",
+  "veiculo_curto": "Journal of the Royal Society Interface",
+  "ano": 2026,
+  "volume_paginas": "23(245), 20260171",
+  "doi": "10.1098/rsif.2026.0171",
+  "arxiv": "",
+  "url_principal": "https://doi.org/10.1098/rsif.2026.0171",
+  "url_astrobiology": "https://astrobiology.com/2026/12/11/why-life-is-hot/",
+  "titulo_astrobiology": "Why Life Is Hot",
+  "licenca": "CC BY 4.0 (Creative Commons Atribuição 4.0)",
+  "licenca_curta": "CC BY 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Schilling, T., Warren, P. & Poon, W. C. K. (2026). Why life is hot. Journal of the Royal Society Interface, 23(245), 20260171. https://doi.org/10.1098/rsif.2026.0171",
+  "n_paginas": 12,
+  "n_figuras": 6
+}

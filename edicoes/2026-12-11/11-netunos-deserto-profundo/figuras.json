@@ -1,0 +1,102 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. Radius-period plot for all known exoplanets, zoomed in to show the location of our sample targets in the Neptunian desert. The black dashed line indicates the boundaries of the desert with the desert being to the left (Castro-González et al. 2024). The grey points and contours show the distribution of exoplanets. The larger labelled points show where the targets in our sample lie in the desert.",
+    "legenda_pt": "Mapa de raio contra período orbital dos exoplanetas conhecidos, recortado na região do deserto netuniano. O eixo horizontal traz o período orbital, em dias, e o vertical, o raio do planeta, em raios terrestres, ambos em escala logarítmica. Pontos cinzentos e manchas coloridas mostram onde estão os planetas já descobertos (cores mais escuras indicam maior concentração); a linha tracejada preta marca a fronteira do deserto, que fica à esquerda dela. Os dez círculos maiores, com etiquetas, são os candidatos estudados, todos na região quase vazia.",
+    "alt": "Gráfico de dispersão com fundo bege, manchas em tons de laranja, vinho e roxo à direita, centenas de pontos cinzentos, uma linha preta tracejada em forma de bico e dez círculos maiores com etiquetas TOI.",
+    "credito": "Crédito: Lockley et al. (2026), Monthly Notices of the Royal Astronomical Society (figura da versão do arXiv, arXiv:2612.13499) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 4,
+    "legenda_original": "Figure 2. Phasefolded light curves from TESS for each target in our sample. The black lines show the best fitting models generated with exoplanet. The lower right corner of each subplot has the resulting observational disposition from this study; FP is False Positive, VPC, is Validated Planet Candidate, and I is Inconclusive. All FPs are likely to be hierarchical triple systems as discussed in Section 6.2.",
+    "legenda_pt": "Curvas de luz do satélite TESS para os dez candidatos, dobradas em fase: as medidas de muitas órbitas foram sobrepostas como se fossem um único trânsito, centrado na fase 0,5. Pontos verdes são as medidas, cruzes pretas são médias por intervalo e a linha preta é o melhor modelo de trânsito planetário. A sigla no canto de cada painel resume o veredito final do estudo, obtido com observações adicionais: VPC (candidato validado, só TOI-3255), FP (falso positivo) ou I (inconclusivo).",
+    "alt": "Dez painéis com nuvens de pontos verdes e cruzes pretas; em cada um, uma linha preta horizontal desce num pequeno vale no centro. Cada painel tem um rótulo TOI no alto e uma sigla no canto inferior direito.",
+    "credito": "Crédito: Lockley et al. (2026), Monthly Notices of the Royal Astronomical Society (figura da versão do arXiv, arXiv:2612.13499) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Figure 3. Light curves from the ground-based MuSCAT3 or MuSCAT4 instruments, which observe in four (SDSS) wavebands, g′ (blue), r′ (purple), i′ (pink), zs (red). The best fitting models of a planetary transit, generated with exoplanet, for each waveband is plotted as a black line and the best fitting planetary models from the TESS data (Figure 2) are plotted as a green line. The light curves are shifted to lower relative fluxes for visual comparison. The lower right corner of each subplot has the resulting observational disposition from this study; FP is False Positive, VPC, is Validated Planet Candidate, and I is Inconclusive. All FPs are likely to be hierarchical triple systems as discussed in Section 6.2. TOI-6447 and TOI-7295 have two plots each to show the ground-based light curves with apertures around the target (left) and a nearby target (right). The plotted TESS models are the same for the target and nearby target.",
+    "legenda_pt": "Observações feitas do solo pelas câmeras MuSCAT3 e MuSCAT4, que registram o mesmo evento ao mesmo tempo em quatro faixas de cor: azul (g′), roxa (r′), rosa (i′) e vermelha (zs), deslocadas na vertical para facilitar a comparação. A linha preta é o ajuste de cada cor e a verde, o trânsito previsto pelo TESS. Em TOI-3255, as quatro quedas têm praticamente a mesma profundidade; na maioria dos falsos positivos, a queda cresce do azul para o vermelho. Em TOI-6447 e TOI-7295, o painel da direita mostra a estrela vizinha onde o eclipse de fato acontece; no painel do alvo TOI-7295, as curvas foram ampliadas 20 vezes na vertical.",
+    "alt": "Doze painéis com quatro faixas horizontais de pontos, de cima para baixo azul, roxa, rosa e vermelha, cada uma com uma linha preta e uma verde; em alguns painéis as linhas formam vales, rasos ou profundos.",
+    "credito": "Crédito: Lockley et al. (2026), Monthly Notices of the Royal Astronomical Society (figura da versão do arXiv, arXiv:2612.13499) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 6,
+    "legenda_original": "Figure 4. Visualisation of the difference in event depth between wavebands. The width of the boxes represent the wavelength ranges of the waveband and height represents the 68% confidence interval. The lower right corner of each subplot has the resulting observational disposition from this study; FP is False Positive, VPC, is Validated Planet Candidate, and I is Inconclusive. All FPs are likely to be hierarchical triple systems as discussed in Section 6.2.",
+    "legenda_pt": "Profundidade do trânsito, em partes por mil, em função do comprimento de onda, em nanômetros, para cada candidato. Cada caixa colorida corresponde a uma faixa das câmeras MuSCAT (azul, roxa, rosa e vermelha): a largura cobre o intervalo de cores da faixa, e a altura, o intervalo de confiança de 68%. A faixa verde é a medida do TESS. Num planeta, as caixas ficam praticamente na mesma altura, como em TOI-3255; na maioria dos falsos positivos, elas sobem em escada rumo ao vermelho.",
+    "alt": "Doze painéis com retângulos coloridos semitransparentes, azuis, roxos, rosados e vermelhos, dispostos lado a lado ao longo de um eixo de comprimento de onda, e uma faixa verde horizontal larga em cada painel.",
+    "credito": "Crédito: Lockley et al. (2026), Monthly Notices of the Royal Astronomical Society (figura da versão do arXiv, arXiv:2612.13499) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 7,
+    "legenda_original": "Figure 5. Plot showing the 5σ speckle imaging contrast curves in both filters as a function of the angular separation out to 1.2″. The inset shows the reconstructed 832nm image with a 1″ scale bar. The star, TOI-3255, was found to have no close companions from the diffraction limit out to 1.2″ to within the contrast levels achieved.",
+    "legenda_pt": "Curvas de contraste da imagem de alta resolução pela técnica de speckle, obtida para a estrela TOI-3255 com o instrumento Zorro, no telescópio Gemini Sul, de 8 metros. O eixo horizontal é a distância angular à estrela, em segundos de arco; o vertical é a maior diferença de brilho, em magnitudes, com que uma companheira ainda seria detectada (limite de 5 sigma), a 562 nm (azul) e a 832 nm (vermelho). No detalhe, a imagem reconstruída a 832 nm, com barra de escala de 1″: nenhuma companheira aparece.",
+    "alt": "Gráfico com uma curva azul e uma vermelha que despencam perto do zero e depois se achatam; no canto superior direito, um quadro azul com um ponto luminoso central e uma barra branca de escala.",
+    "credito": "Crédito: Lockley et al. (2026), Monthly Notices of the Royal Astronomical Society (figura da versão do arXiv, arXiv:2612.13499) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 8,
+    "legenda_original": "Figure 6. Spectral energy distribution (SED) fit for TOI-3255 showing the observed broadband photometry and the best-fit stellar atmosphere model with corresponding band-integrated model fluxes. The SED-derived parameters are listed in Table 2",
+    "legenda_pt": "Distribuição espectral de energia da estrela TOI-3255: o brilho medido em várias bandas fotométricas, até o infravermelho médio (cruzes vermelhas com barras de erro), comparado com o melhor modelo de atmosfera estelar (curva preta). O eixo horizontal é o comprimento de onda, em micrômetros, e o vertical, o fluxo em escala logarítmica. Pontos azuis são os fluxos que o modelo prevê para cada banda. O quadro menor amplia o trecho entre 0,4 e 0,9 micrômetro. Desse ajuste saem o raio e a luminosidade da estrela, além da extinção, o escurecimento causado pela poeira no caminho da luz.",
+    "alt": "Curva preta em forma de colina, recortada por muitos picos estreitos à esquerda, com cruzes vermelhas e pontos azuis sobre ela; no canto superior direito, um quadro menor com outra curva preta e uma faixa cinzenta.",
+    "credito": "Crédito: Lockley et al. (2026), Monthly Notices of the Royal Astronomical Society (figura da versão do arXiv, arXiv:2612.13499) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 15,
+    "legenda_original": "Figure 7. Toomre diagram. Our targets are shown in black with the validated planet TOI-3255 highlighted as a star. The APOGEE sample colour-coded by its kinematic galactic memberships is shown in the background.",
+    "legenda_pt": "Diagrama de Toomre, que classifica estrelas pelo movimento em relação ao padrão local de repouso, a referência de velocidade da vizinhança do Sol. O eixo horizontal é a velocidade no sentido da rotação da Galáxia e o vertical combina as outras duas componentes, em quilômetros por segundo. Os pontos de fundo vêm do levantamento APOGEE: verdes para o disco fino, roxos para o disco espesso e laranja para o halo. Círculos pretos são os alvos do estudo, e a estrela vazada marca TOI-3255, no disco fino.",
+    "alt": "Gráfico de dispersão com milhares de pontinhos verdes, roxos e laranja, arcos tracejados concêntricos, oito círculos pretos e um símbolo de estrela vazada perto da base.",
+    "credito": "Crédito: Lockley et al. (2026), Monthly Notices of the Royal Astronomical Society (figura da versão do arXiv, arXiv:2612.13499) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 20,
+    "legenda_original": "Figure A1. The average image across the time series in the Target Pixel File (TPF) for a single TESS sector for each target; showing each target (white cross), the aperture mask used by SPOC (red squares), and other nearby Gaia DR3 sources (red circles). Created using TPFPLOTTER (Aller et al. 2020)",
+    "legenda_pt": "Imagens médias de pixels do TESS em torno de cada alvo, um setor de observação por painel. Cada quadradinho é um pixel da câmera, cuja cor indica o fluxo de luz recebido; os eixos numeram linhas e colunas do detector. A cruz branca marca o alvo, os quadrados de contorno vermelho formam a máscara de abertura usada pelo SPOC para somar a luz, e os círculos vermelhos numerados são estrelas vizinhas do catálogo Gaia DR3, maiores quanto mais brilhantes. Em vários campos, há vizinhas dentro ou perto da máscara.",
+    "alt": "Dez mapas de pixels quadrados em tons de roxo, verde e amarelo, cada um com escala de cor ao lado, quadrados de contorno vermelho no centro, uma cruz branca e números brancos espalhados sobre pontos vermelhos.",
+    "credito": "Crédito: Lockley et al. (2026), Monthly Notices of the Royal Astronomical Society (figura da versão do arXiv, arXiv:2612.13499) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure B1",
+    "pagina": 21,
+    "legenda_original": "Figure B1. Plots showing the 5σ detection sensitivities and speckle auto-correlation functions (inset) from the observations from Gemini South and SOAR described in Sections 3.1 and 3.2. The stars, TOI-1966, TOI-4285, and TOI-4873 were found to have no bright close companions within 3″ and TOI-3255, TOI-6747, and TOI-6775 were found to have no bright close companions within 1.2″.",
+    "legenda_pt": "Limites de detecção de companheiras próximas para seis alvos. Os três gráficos com linha preta e pontos vêm do imageador speckle do telescópio SOAR, na banda I, identificados pelos números TIC de TOI-1966, TOI-4873 e TOI-4285, com a função de autocorrelação no detalhe; os três com curvas azul (562 nm) e vermelha (832 nm) vêm do Gemini Sul (TOI-3255, TOI-6747 e TOI-6775), com a imagem reconstruída no detalhe. O eixo horizontal é a separação angular e o vertical, a diferença de brilho alcançável.",
+    "alt": "Seis gráficos em duas fileiras: três com uma linha preta descendente e pontos pretos, com quadros de fundo escuro e mancha alaranjada; três com curvas azul e vermelha, com quadros azuis e um ponto luminoso.",
+    "credito": "Crédito: Lockley et al. (2026), Monthly Notices of the Royal Astronomical Society (figura da versão do arXiv, arXiv:2612.13499) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure C1",
+    "pagina": 21,
+    "legenda_original": "Figure C1. Light curves of TOI-1966 from TESS sectors 11, 38, and 64 to show the detrending performed on the data before phasefolding and further analyses. The top row of panels shows the raw light curve with the best-fit Gaussian Process (GP) model overplotted (orange line). The middle row shows the residuals of the GP model with the best-fit transit model overplotted (green line). The GP and transit models were generated by exoplanet. The bottom row of panels shows the residuals of both the GP and transit models.",
+    "legenda_pt": "Curvas de luz da estrela TOI-1966 em três setores do TESS (11, 38 e 64), ao longo do tempo em dias. Na fileira de cima, o brilho bruto oscila com a variabilidade da própria estrela, e a linha laranja é o modelo de processo gaussiano que descreve essa oscilação. Na fileira do meio, os dados já sem essa variabilidade, com o modelo de trânsito em verde, feito de quedas rasas e regulares. Embaixo, o que sobra depois de subtrair os dois modelos: ruído sem estrutura aparente.",
+    "alt": "Nove painéis em três colunas e três fileiras com pontos cinzentos ao longo do tempo; no alto, uma linha laranja ondulada; no meio, uma linha verde com pequenos dentes para baixo; embaixo, apenas faixas cinzentas.",
+    "credito": "Crédito: Lockley et al. (2026), Monthly Notices of the Royal Astronomical Society (figura da versão do arXiv, arXiv:2612.13499) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  }
+]

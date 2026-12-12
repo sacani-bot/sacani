@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem do post do Astrobiology.com (Is-a-nearby.jpg)",
+    "pagina": 1,
+    "legenda_original": "The TRAPPIST-1 star system compared with the inner portion of our star system. — NASA",
+    "legenda_pt": "Trata-se de uma ilustração. No alto, o sistema TRAPPIST-1: a pequena estrela vermelha no centro e seus sete planetas, rotulados de b a h, em órbitas muito apertadas. Embaixo, a parte interna do Sistema Solar, de Mercúrio a Marte. Como avisa a própria imagem, o desenho de TRAPPIST-1 foi ampliado 25 vezes. Na escala de baixo, todo o conjunto caberia no minúsculo disco central de onde partem as linhas pontilhadas, bem dentro da órbita de Mercúrio.",
+    "alt": "Ilustração sobre fundo preto com dois discos achatados de órbitas: no alto, uma pequena estrela vermelha cercada por sete planetas rotulados de b a h; embaixo, Mercúrio, Vênus, Terra e Marte em órbitas amarelas em torno de um minúsculo disco central, sobre faixas avermelhada, verde e azulada. Linhas pontilhadas ligam os dois discos, com a inscrição Enlarged 25x.",
+    "credito": "Crédito: NASA/JPL-Caltech (ilustração), via Astrobiology.com · imagem da NASA, uso livre com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. Comparison of input SEDs used in this study and molecular photoabsorption cross sections relevant to Archean-analog photochemistry. The horizontal bars indicate the FUV and NUV wavelength intervals used to compute the stellar FUV/NUV ratios in Figures 5 and 7. Top: Top-of-atmosphere (ToA) stellar energy fluxes at TRAPPIST-1 e from 120–350 nm for five SEDs: Peacock+2019 (P19) Median (orange) (S. Peacock et al. 2019), Mega-MUSCLES (W21) Adaptive (yellow), Mega-MUSCLES (W21) SEM (light blue) (D. J. Wilson et al. 2021), a “Revised PHOENIX” model (dark blue) constrained by the HST observations published in D. J. Wilson et al. (2021), and a scaled modern Sun (red) (G. Thuillier et al. 2004). All SEDs are scaled to TRAPPIST-1 e’s ToA irradiance. Bottom: Representative molecular cross sections for CH4 (pink), CO2 (black), H2O (green), O2 (light blue), and O3 (dark blue) are shown, highlighting the wavelength overlap between the cross sections and the stellar UV output. Where both the flux and the cross section are large, photolysis rates increase and influence production and loss pathways throughout the atmosphere.",
+    "legenda_pt": "Em cima, a luz ultravioleta que chega ao topo da atmosfera de TRAPPIST-1 e, segundo cinco espectros: quatro reconstruções da estrela e, em vermelho, o Sol de hoje ajustado à mesma irradiação total, para comparação. A escala vertical é logarítmica, e em alguns trechos as curvas se afastam por várias potências de dez. A barra no alto separa o ultravioleta distante (120 a 175 nanômetros) do próximo (175 a 312,5). Embaixo, quanto metano, gás carbônico, água, oxigênio e ozônio absorvem em cada comprimento de onda: onde luz forte encontra absorção alta, as moléculas se quebram mais.",
+    "alt": "Dois gráficos empilhados com eixo horizontal de comprimento de onda de 120 a 350 nanômetros: no de cima, cinco curvas coloridas muito irregulares, cheias de picos, em escala logarítmica, sob uma barra preta com os rótulos FUV e NUV; no de baixo, cinco curvas em degraus, nas cores rosa, preta, verde, azul-clara e azul-escura.",
+    "credito": "Crédito: Sneed et al. (2026), The Astrophysical Journal (figura da versão do arXiv, arXiv:2606.05451) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 6,
+    "legenda_original": "Figure 2. Vertical volume mixing ratio profiles of CH4 (pink), CO (orange), HNO3 (yellow), O2 (light blue), and O3 (dark blue), from Atmos photochemical simulations. Line styles denote imposed methane surface fluxes FCH4 = 10⁸ (dotted), FCH4 = 10⁹ (dash-dotted), 10¹⁰ (dashed), and 10¹¹ molecules cm⁻² s⁻¹ (solid). The rows show four TRAPPIST-1 spectral energy distributions (top to bottom: Peacock+2019 (P19) Median, Mega-MUSCLES (W21) Adaptive, Mega-MUSCLES (W21) SEM, and “Revised PHOENIX”) while the columns compare abiotic (left) and biotic (right) deposition velocities. CH4 fluxes of 10⁸ through 10¹⁰ molecules cm⁻² s⁻¹ are shown in the abiotic column, while fluxes of 10⁹ through 10¹¹ molecules cm⁻² s⁻¹ are shown in the biotic column. For the biotic Mega-MUSCLES Adaptive case, the nominal FCH4 = 10¹⁰ molecules cm⁻² s⁻¹ run did not converge in Atmos; we therefore show the nearest converged solution, FCH4 = 1.5 × 10¹⁰ molecules cm⁻² s⁻¹. Higher FCH4 increases atmospheric CH4 and can drive CO buildup in cases with abiotic deposition velocities, whereas enhanced deposition of CO in the cases with biotic deposition velocities suppresses CO buildup. O2 and O3 mixing ratios are generally higher at lower FCH4 and for spectra with elevated FUV/NUV ratios.",
+    "legenda_pt": "Como cinco gases se distribuem na atmosfera simulada de TRAPPIST-1 e, do chão a 100 quilômetros de altitude. O eixo horizontal, logarítmico, dá a fração de cada gás no ar. Cada fileira usa um dos quatro espectros da estrela. A coluna da esquerda mostra a superfície sem consumo biológico de gases; a da direita, com micróbios que retiram gases do ar. O tipo de traço indica quanto metano sai do solo; na fileira da Adaptive com micróbios, o traço de 10¹⁰ mostra a rodada de 1,5 × 10¹⁰, porque a simulação com 10¹⁰ não chegou a uma solução estável. Sem os micróbios, mais metano traz mais monóxido de carbono (laranja); com eles, o monóxido fica contido.",
+    "alt": "Grade de oito painéis em quatro fileiras e duas colunas, cada um com curvas rosa, laranja, amarela, azul-clara e azul-escura, pontilhadas, tracejadas ou contínuas, que sobem de 0 a 100 quilômetros de altitude sobre um eixo horizontal logarítmico de 10⁻¹⁰ a 1.",
+    "credito": "Crédito: Sneed et al. (2026), The Astrophysical Journal (figura da versão do arXiv, arXiv:2606.05451) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 8,
+    "legenda_original": "Figure 3. Synthetic transmission spectra of Archean-analog TRAPPIST-1 e atmospheres with abiotic deposition velocities generated with SMART for the four adopted TRAPPIST-1 SEDs. Panels spanning the JWST/NIRSpec (0.6 µm to 5.3 µm) and MIRI (5.0 µm to 12.0 µm) wavelength ranges are shown for each generated spectrum. Colored regions within the shaded bar indicate broad spectral features of CH4 (pink), CO (orange), CO2 (gray), H2O (green), and O3 (light blue). Hatched regions indicate wavelength intervals where important spectral features from multiple molecules overlap. Modeled atmospheres with FCH4 = 10⁸, 10⁹, and 10¹⁰ molecules cm⁻² s⁻¹ are represented as light blue, yellow, and red lines, respectively. The high-FCH4 Peacock+2019 (P19) Median case shows a strong CO feature at 4.6 µm. Additionally, the transmission spectrum for the two lower CH4 fluxes in the W21 SEM scenarios display simultaneous CH4 and O3 spectral features, though they are accompanied by strong CO features at 2.3 and 4.6 µm.",
+    "legenda_pt": "Espectros de transmissão simulados de TRAPPIST-1 e sem consumo biológico de gases: quanto a atmosfera bloqueia da luz da estrela num trânsito, em partes por milhão, em cada comprimento de onda do infravermelho. Cada painel usa um espectro da estrela; as linhas azul, amarela e vermelha indicam fluxos crescentes de metano. A faixa no alto marca as bandas de cada gás e o alcance dos instrumentos NIRSpec e MIRI, do James Webb. No terceiro painel, com os dois fluxos menores de metano, metano e ozônio (perto de 9,7 micrômetros) aparecem juntos, com fortes sinais de monóxido de carbono.",
+    "alt": "Quatro painéis empilhados com espectros em linhas azul, amarela e vermelha entre 5000 e 5150 partes por milhão, de 0,6 a 12 micrômetros, sob uma faixa de retângulos coloridos e hachurados com os rótulos NIRSpec e MIRI.",
+    "credito": "Crédito: Sneed et al. (2026), The Astrophysical Journal (figura da versão do arXiv, arXiv:2606.05451) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 10,
+    "legenda_original": "Figure 4. Synthetic transmission spectra of Archean-analog TRAPPIST-1 e atmospheres with biotic deposition velocities generated with SMART for the four adopted TRAPPIST-1 SEDs. Panels spanning the JWST/NIRSpec (0.6 µm to 5.3 µm) and MIRI (5.0 µm to 12.0 µm) wavelength ranges are shown for each generated spectrum. Colored regions within the shaded bar indicate broad spectral features of CH4 (pink), C2H6 (yellow), CO (orange), CO2 (gray), H2O (green), and O3 (light blue). Hatched regions indicate wavelength intervals where important spectral features from multiple molecules overlap. Modeled atmospheres with FCH4 = 10⁹, 10¹⁰, and 10¹¹ molecules cm⁻² s⁻¹ are represented as yellow, red, and purple lines, respectively. For the Mega-MUSCLES Adaptive case, the nominal FCH4 = 10¹⁰ molecules cm⁻² s⁻¹ run did not converge in Atmos; we therefore show the nearest converged solution, FCH4 = 1.5 × 10¹⁰ molecules cm⁻² s⁻¹. In the biotic cases, CO features are substantially reduced because enhanced surface uptake suppresses atmospheric CO, while in the MIRI wavelength range several low-FCH4 cases retain appreciable O3 absorption near 9.7 µm, though this feature weakens as FCH4 increases.",
+    "legenda_pt": "Os mesmos espectros de transmissão simulados, agora para um TRAPPIST-1 e com micróbios que retiram monóxido de carbono, hidrogênio e oxigênio do ar na superfície. As linhas amarela, vermelha e roxa correspondem a fluxos de metano dez vezes maiores a cada passo; no painel da Adaptive, a vermelha é a rodada de 1,5 × 10¹⁰, porque a simulação com 10¹⁰ não chegou a uma solução estável. Em comparação com o caso sem consumo biológico, as bandas do monóxido de carbono ficam bem mais fracas, enquanto vários casos com pouco metano mantêm a absorção do ozônio perto de 9,7 micrômetros, que enfraquece à medida que o metano aumenta.",
+    "alt": "Quatro painéis empilhados com espectros em linhas amarela, vermelha e roxa entre 5000 e 5150 partes por milhão, de 0,6 a 12 micrômetros, sob uma faixa de retângulos coloridos e hachurados com os rótulos NIRSpec e MIRI.",
+    "credito": "Crédito: Sneed et al. (2026), The Astrophysical Journal (figura da versão do arXiv, arXiv:2606.05451) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 12,
+    "legenda_original": "Figure 5. The range of planetary surface volume mixing ratios of CH4, CO, O2 and O3 are plotted as a function of the FUV/NUV ratio, where the far-ultraviolet is defined from 120.0 to 175.0 nm and the near-ultraviolet is defined from 175.0 to 312.5 nm. Whiskers span the three imposed methane surface fluxes for each of the four TRAPPIST-1 spectral energy distributions as well as a scaled version of the modern Sun’s spectrum (G. Thuillier et al. 2004). Cases with abiotic deposition velocities, using CH4 fluxes of 10⁸, 10⁹, and 10¹⁰ molecules cm⁻² s⁻¹ are plotted on the left and cases with biotic deposition velocities, using CH4 fluxes of 10⁹, 10¹⁰, and 10¹¹ molecules cm⁻² s⁻¹, are plotted on the right.",
+    "legenda_pt": "Resumo das simulações: a fração de metano, monóxido de carbono, oxigênio e ozônio junto à superfície (eixo vertical, logarítmico) em função da razão entre o ultravioleta distante e o próximo emitidos pela estrela (eixo horizontal). Cada barra cobre os três fluxos de metano testados com um espectro; o Sol, com a menor razão, serve de referência. A coluna da esquerda reúne os casos sem consumo biológico de gases; a da direita, os casos com micróbios. Sem consumo biológico, só o espectro de maior razão (azul-claro) leva, com pouco metano, oxigênio e ozônio a níveis muito acima dos demais.",
+    "alt": "Grade de oito painéis em quatro fileiras e duas colunas, com barras verticais coloridas de alturas diferentes sobre eixos logarítmicos; o eixo horizontal vai de 10⁻⁴ a 10², e uma legenda no alto lista cinco espectros em vermelho, laranja, amarelo, azul-claro e azul-escuro.",
+    "credito": "Crédito: Sneed et al. (2026), The Astrophysical Journal (figura da versão do arXiv, arXiv:2606.05451) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 16,
+    "legenda_original": "Figure 6. Fraction of total O3 loss attributable to the NO + O3 reaction as a function of imposed methane surface flux, shown for abiotic (left) and biotic (right) deposition velocities. The abiotic panel uses FCH4 equal to 10⁸, 10⁹, and 10¹⁰ molecules cm⁻² s⁻¹, while the biotic panel uses FCH4 equal to 10⁹, 10¹⁰, and 10¹¹ molecules cm⁻² s⁻¹. Colored lines correspond to a scaled modern solar spectrum and the four SEDs considered for TRAPPIST-1. The contribution of NO + O3 to total ozone loss is set not only by the prescribed NO source but also by the stellar-SED-dependent photochemical environment. It is generally limited in most of the cases with abiotic deposition velocities but becomes a non-negligible ozone sink in several low- and intermediate-FCH4 cases with biotic deposition velocities. In both regimes, this pathway is most important for scenarios using the Mega-MUSCLES (W21) SEM input stellar spectrum.",
+    "legenda_pt": "Parcela da destruição do ozônio causada pela reação com o óxido nítrico, que no modelo vem dos relâmpagos, em função do fluxo de metano na superfície. Os dois eixos são logarítmicos: no vertical, 10⁻¹ equivale a 10% da perda total. Cada cor é um espectro estelar, Sol incluído. Sem consumo biológico de gases (à esquerda), essa contribuição costuma ser pequena; com micróbios (à direita), ganha peso em vários casos de metano baixo ou intermediário. Nos dois regimes, o espectro de maior razão entre ultravioleta distante e próximo (azul-claro) é o que mais depende dessa via.",
+    "alt": "Dois painéis lado a lado com linhas tracejadas coloridas ligando pontos, em geral descendentes da esquerda para a direita, sobre eixos logarítmicos de fluxo de metano e de fração da perda de ozônio.",
+    "credito": "Crédito: Sneed et al. (2026), The Astrophysical Journal (figura da versão do arXiv, arXiv:2606.05451) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 17,
+    "legenda_original": "Figure 7. Atmospheric column densities of CH4, CO, O2, and O3 are plotted as a function of stellar FUV/NUV ratio for the same photochemical model suite shown in Figure 5. The far-ultraviolet is defined from 120.0 to 175.0 nm, and the near-ultraviolet is defined from 175.0 to 312.5 nm. Whiskers span FCH4 = 1 × 10⁸–1 × 10¹⁰ molecule cm⁻² s⁻¹ for cases with abiotic deposition velocities (left) and FCH4 = 1 × 10⁹–1 × 10¹¹ molecule cm⁻² s⁻¹ for cases with biotic deposition velocities (right). The column-depth trends broadly mirror the surface mixing ratio trends in Figure 5.",
+    "legenda_pt": "A mesma comparação entre espectros estelares e razão de ultravioleta distante e próximo, agora com a quantidade total de cada gás em toda a coluna de ar, em moléculas por centímetro quadrado, em vez da fração junto à superfície. Cada barra cobre os três fluxos de metano testados com um espectro, e o Sol entra como referência. As tendências se repetem: sem consumo biológico, o espectro de maior razão (azul-claro) fica entre as maiores colunas de oxigênio e ozônio; com micróbios, as colunas de monóxido de carbono encolhem.",
+    "alt": "Grade de oito painéis em quatro fileiras e duas colunas, com barras verticais coloridas sobre eixos logarítmicos de densidade de coluna; o eixo horizontal vai de 10⁻⁴ a 10².",
+    "credito": "Crédito: Sneed et al. (2026), The Astrophysical Journal (figura da versão do arXiv, arXiv:2606.05451) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  }
+]
