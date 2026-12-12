@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "MARS ODYSSEY",
+    "2001 MARS ODYSSEY",
+    "NASA",
+    "MARTE",
+    "EXPLORAÇÃO DE MARTE",
+    "FIM DE MISSÃO",
+    "RODAS DE REAÇÃO",
+    "HIDRAZINA",
+    "COMBUSTÍVEL DE SONDAS",
+    "JPL",
+    "LOCKHEED MARTIN",
+    "THEMIS",
+    "ESPECTRÔMETRO DE RAIOS GAMA",
+    "GELO DE ÁGUA EM MARTE",
+    "NÊUTRONS EPITÉRMICOS",
+    "MARIE",
+    "RADIAÇÃO ESPACIAL",
+    "REDE DE RETRANSMISSÃO DE MARTE",
+    "PERSEVERANCE",
+    "CURIOSITY",
+    "SPIRIT E OPPORTUNITY",
+    "PHOENIX",
+    "MAVEN",
+    "MARS RECONNAISSANCE ORBITER",
+    "MONTE OLIMPO",
+    "FOBOS E DEIMOS",
+    "ORBITADOR MARCIANO",
+    "ARTHUR C. CLARKE",
+    "SONDAS ESPACIAIS",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🛰️ Depois de 25 anos em órbita de Marte, a sonda que achou gelo de água sob o solo marciano se despediu, e um rover foi encarregado de mandar a ela um agradecimento!",
+    "manchete": "🚨 ADEUS, MARS ODYSSEY: A SONDA QUE ACHOU GELO SOB O SOLO DE MARTE ENCERRA A MISSÃO DEPOIS DE 25 ANOS EM ÓRBITA 🚨",
+    "paragrafos": [
+      "⚙️ O vídeo mostra por que a NASA encerrou a missão da 2001 Mars Odyssey em 7 de dezembro de 2026: uma roda de reação falhou em novembro, sobraram duas e a estimativa era de hidrazina para um ou dois dias. ⛽",
+      "🧊 Você vai ver como a sonda detectou da órbita o gelo de água escondido no primeiro metro do solo de Marte, achado confirmado pela Phoenix em 2008, e mapeou o planeta com a câmera térmica THEMIS. 🗺️",
+      "📡 O vídeo também conta como a Odyssey serviu de ponte de rádio para Spirit, Opportunity, Curiosity e Perseverance, rover que recebeu o comando de enviar, em 8 de dezembro, uma mensagem de agradecimento à veterana. 🙏"
+    ],
+    "hashtags": [
+      "#MarsOdyssey",
+      "#Marte",
+      "#NASA",
+      "#Mars",
+      "#ExploraçãoEspacial",
+      "#Perseverance",
+      "#Astronomia",
+      "#Astrobiologia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Mars Odyssey, a 'torre de celular' de Marte, encerra missão após 25 anos",
+    "alternativos": [
+      "Sonda que achou gelo sob o solo de Marte, a Mars Odyssey, encerra missão",
+      "Com duas rodas e hidrazina no fim, NASA encerra a missão da Mars Odyssey"
+    ],
+    "linha_fina": "Com duas rodas de reação, uma a menos que o mínimo, e hidrazina para um ou dois dias, a sonda que circulava Marte desde 2001 chegou ao fim da missão em 7 de dezembro, dia em que a NASA lhe enviou os comandos finais.",
+    "meta_descricao": "Mars Odyssey: a sonda da NASA que achou gelo sob o solo de Marte encerrou as operações em 7 de dezembro de 2026, depois de 25 anos em órbita.",
+    "slug": "mars-odyssey-nasa-encerra-missao-25-anos-marte",
+    "palavra_chave": "Mars Odyssey",
+    "secundarias": [
+      "rodas de reação",
+      "gelo de água",
+      "exploração de Marte",
+      "fim de missão"
+    ],
+    "contagem_palavras": 838,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma sonda orbital de corpo envolto em manta térmica dourada, com painéis solares escuros, antena parabólica e uma longa haste treliçada com um sensor na ponta, vista de trás sobre a curva avermelhada de Marte ao amanhecer, com a calota polar norte esbranquiçada no horizonte e o espaço negro e estrelado ao fundo, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, corte transversal do solo de uma planície marciana de alta latitude, com uma camada fina de terra seca alaranjada na superfície e, logo abaixo, gelo de água esbranquiçado misturado aos grãos até cerca de um metro de profundidade, sob um céu rosado onde passa, pequena e distante, uma sonda em órbita, sem pessoas.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um rover de seis rodas parado no chão rochoso e alaranjado de uma cratera marciana ao entardecer, com a antena de rádio voltada para o céu azulado do pôr do sol de Marte, onde o ponto brilhante de uma sonda em órbita cruza entre as primeiras estrelas, sem pessoas.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

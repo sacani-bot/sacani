@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "YSES 1 B",
+    "YSES 1",
+    "TYC 8998-760-1",
+    "EXOPLANETAS",
+    "PLANETA GIGANTE JOVEM",
+    "IMAGEM DIRETA",
+    "CARBONO-13",
+    "ISÓTOPOS DE CARBONO",
+    "ISOTOPÓLOGOS",
+    "MONÓXIDO DE CARBONO",
+    "RAZÃO 12CO/13CO",
+    "FRACIONAMENTO ISOTÓPICO",
+    "RAZÃO C/O",
+    "DISCO PROTOPLANETÁRIO",
+    "LINHA DE NEVE",
+    "FORMAÇÃO DE PLANETAS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "ESPECTROSCOPIA",
+    "BANDA K",
+    "INTERFEROMETRIA",
+    "GRAVITY",
+    "VLTI",
+    "VERY LARGE TELESCOPE",
+    "SINFONI",
+    "CRIRES+",
+    "ESO",
+    "INSTITUTO MAX PLANCK",
+    "ASTRONOMY & ASTROPHYSICS",
+    "ASTROQUÍMICA",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 Um planeta gigante jovem, a 307 anos-luz, tem proporcionalmente mais que o dobro do carbono pesado do Sistema Solar!",
+    "manchete": "🚨 PLANETA GIGANTE JOVEM TEM MAIS QUE O DOBRO DA PROPORÇÃO DE CARBONO PESADO DO SISTEMA SOLAR 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como uma equipe europeia usou o GRAVITY, que combina os quatro telescópios de 8,2 metros do VLT, no Chile, para decompor a luz de YSES 1 b, planeta gigante jovem a 307 anos-luz. 🪐",
+      "🧪 Você vai ver como o monóxido de carbono denuncia os dois tipos de carbono: no planeta, uma em cada 40 moléculas leva carbono-13; no Sistema Solar, uma em cada 90. ⚖️",
+      "🤔 O vídeo explica por que o resultado reforça uma medida de 2021, contraria outra de 2024 e por que essa proporção pode dar pistas, ainda incertas, de como o planeta se formou. 🌌"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Exoplanetas",
+      "#YSES1b",
+      "#VLT",
+      "#ESO",
+      "#Astroquímica",
+      "#Astronomia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "YSES 1 b tem 'carbono pesado' acima do padrão solar, aponta estudo",
+    "alternativos": [
+      "GRAVITY mede carbono-13 em excesso no planeta gigante jovem YSES 1 b",
+      "YSES 1 b tem mais que o dobro da fatia de carbono-13 do Sistema Solar"
+    ],
+    "linha_fina": "Com a luz dos quatro telescópios do VLT combinada, equipe europeia mediu razão de 39 entre o monóxido de carbono comum e o pesado do planeta, abaixo dos 89 do Sistema Solar, reforçando um resultado de 2021 e contrariando um de 2024.",
+    "meta_descricao": "YSES 1 b: medida com o GRAVITY aponta razão de 39 entre carbono-12 e carbono-13 no monóxido de carbono do planeta, abaixo dos 89 do Sistema Solar.",
+    "slug": "yses-1b-carbono-13-monoxido-de-carbono-gravity-vlt",
+    "palavra_chave": "YSES 1 b",
+    "secundarias": [
+      "carbono-13",
+      "monóxido de carbono",
+      "GRAVITY",
+      "exoplaneta"
+    ],
+    "contagem_palavras": 824,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de um planeta gigante jovem, quente e de brilho avermelhado, cercado por um tênue disco de poeira, com uma estrela amarela parecida com o Sol pequena e distante ao fundo e um segundo planeta, menor, visível como um ponto de luz mais afastado.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, quatro grandes telescópios em cúpulas no alto de uma montanha desértica, sob um céu noturno estrelado, com feixes de luz estilizados saindo de cada cúpula e convergindo para um ponto central, sugerindo a luz dos quatro combinada num único instrumento.",
+      "paragrafo": "antes do parágrafo 6"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção artística de um disco protoplanetário visto levemente inclinado, com uma estrela jovem brilhante no centro, a região interna em tons quentes, uma faixa externa azulada e coberta de gelo e um planeta gigante em formação abrindo um sulco na parte externa do disco.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "cartola": "COMETAS INTERESTELARES",
+  "titulo": "Luz do cometa interestelar 3I/ATLAS lembra a de meteoritos primitivos, ricos em carbono e metal",
+  "linha_fina": "Telescópios na Catalunha flagraram o despertar brusco dos gelos do visitante, um corpo escuro que pode ter até 11 bilhões de anos",
+  "chamada_redes": "☄️ O cometa interestelar 3I/ATLAS teve um salto súbito de brilho em seis dias de setembro de 2025, quando seus gelos despertaram de vez.\n🪨 Seu espectro se parece com o de meteoritos antárticos primitivos, com carbono, metal e sinais da ação da água.\n#3IATLAS #CometaInterestelar #InterstellarComet #Meteoritos #Astronomia",
+  "tags_blog": [
+    "3I/ATLAS",
+    "COMETA INTERESTELAR",
+    "OBJETOS INTERESTELARES",
+    "1I/‘OUMUAMUA",
+    "2I/BORISOV",
+    "CONDRITOS CARBONÁCEOS",
+    "CONDRITOS CR",
+    "CONDRITOS CH",
+    "METEORITOS",
+    "COLEÇÃO ANTÁRTICA DA NASA",
+    "ESPECTRO DE REFLETÂNCIA",
+    "FOTOMETRIA",
+    "CURVA DE LUZ",
+    "TELESCÓPIO JOAN ORÓ",
+    "OBSERVATÓRIO ASTRONÔMICO DO MONTSEC",
+    "GEMINI SUL",
+    "CSIC",
+    "INSTITUTO DE CIÊNCIAS DO ESPAÇO",
+    "SUBLIMAÇÃO",
+    "GELO DE ÁGUA",
+    "DIÓXIDO DE CARBONO",
+    "ALTERAÇÃO AQUOSA",
+    "FISCHER-TROPSCH",
+    "POLARIMETRIA",
+    "ALBEDO",
+    "OBJETOS TRANSNETUNIANOS",
+    "PLANETESIMAIS",
+    "COMET INTERCEPTOR",
+    "FRONTIERS IN ASTRONOMY AND SPACE SCIENCES",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 6692,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Spectrophotometric observations of interstellar comet 3I/ATLAS and implications for its activity and composition (Trigo-Rodríguez, Gritsevich e Blum, Frontiers in Astronomy and Space Sciences 13:1908441, DOI 10.3389/fspas.2026.1908441, 10 de dezembro de 2026)",
+      "url": "https://www.frontiersin.org/journals/astronomy-and-space-sciences/articles/10.3389/fspas.2026.1908441/full",
+      "papel": "fonte primária: artigo publicado, lido na íntegra; origem dos dados da reportagem, das citações do texto do artigo e das seis figuras (fig01 a fig06), sob licença CC BY 4.0"
+    },
+    {
+      "titulo": "Interstellar Comet 3I/ATLAS Is Composed Of Similar Materials To Our Solar System’s (Astrobiology.com, 11 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/11/interstellar-comet-3i-atlas-is-composed-of-similar-materials-to-our-solar-systems/",
+      "papel": "pauta da edição; republica o comunicado do CSIC, origem das falas de Trigo-Rodríguez, Gritsevich e Blum, da faixa de tamanho de 0,3 a 5,6 quilômetros e da informação sobre o ICE-CSIC como repositório da coleção antártica da NASA na Espanha"
+    },
+    {
+      "titulo": "Spectrophotometric evidence for a metal-bearing, carbonaceous, and pristine interstellar comet 3I/ATLAS (arXiv:2511.19112, novembro de 2025)",
+      "url": "https://arxiv.org/abs/2511.19112",
+      "papel": "versão preliminar, com outro título, citada só para registrar que circulou em novembro de 2025; os dados da reportagem vêm da versão publicada"
+    }
+  ]
+}

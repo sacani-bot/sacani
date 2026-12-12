@@ -1,0 +1,57 @@
+{
+  "cartola": "EXOPLANETAS · TESS",
+  "titulo": "Teste em quatro cores valida só um de dez candidatos do TESS no deserto netuniano",
+  "linha_fina": "A maioria dos outros sinais parece vir de eclipses de estrelas diluídos pela luz de uma terceira, disfarce que engana até a velocidade radial",
+  "chamada_redes": "🔭 Dez candidatos a planeta do satélite TESS no deserto netuniano, região onde quase não há planetas do porte de Netuno em órbitas curtas, passaram por um teste de cores.\n🪐 Só TOI-3255 b foi validado; a maioria dos outros parece ser eclipse de estrelas disfarçado pelo brilho de uma terceira.\n#Exoplanetas #Exoplanets #TESS #DesertoNetuniano",
+  "tags_blog": [
+    "EXOPLANETAS",
+    "DESERTO NETUNIANO",
+    "TESS",
+    "TOI-3255 B",
+    "NETUNOS QUENTES",
+    "MÉTODO DE TRÂNSITO",
+    "FALSOS POSITIVOS",
+    "SISTEMAS TRIPLOS HIERÁRQUICOS",
+    "BINÁRIAS ECLIPSANTES",
+    "FOTOMETRIA MULTICOLOR",
+    "MUSCAT3",
+    "MUSCAT4",
+    "LAS CUMBRES OBSERVATORY",
+    "TELESCÓPIO FAULKES SUL",
+    "GEMINI SUL",
+    "TELESCÓPIO SOAR",
+    "IMAGEM SPECKLE",
+    "VELOCIDADE RADIAL",
+    "HARPS",
+    "RAVEN",
+    "TRICERATOPS+",
+    "APRENDIZADO DE MÁQUINA",
+    "GAIA DR3",
+    "ANÃ K",
+    "UNIVERSIDADE DE WARWICK",
+    "MONTHLY NOTICES OF THE ROYAL ASTRONOMICAL SOCIETY",
+    "NASA",
+    "VALIDAÇÃO DE PLANETAS",
+    "DISCO FINO DA VIA LÁCTEA",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 6248,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "To be or not to be a Planet: multi-wavelength verification of deep desert Neptunes (Lockley et al., arXiv:2612.13499v1, enviado em 8 de dezembro de 2026)",
+      "url": "https://arxiv.org/abs/2612.13499",
+      "papel": "texto integral lido para a reportagem (versão do arXiv do artigo aceito na Monthly Notices of the Royal Astronomical Society) e origem das dez figuras, sob licença não exclusiva do arXiv; reprodução para fins jornalísticos, com crédito"
+    },
+    {
+      "titulo": "Versão da Monthly Notices of the Royal Astronomical Society, aceita em 4 de dezembro de 2026 e publicada on-line em versão antecipada (DOI 10.1093/mnras/stag2376)",
+      "url": "https://doi.org/10.1093/mnras/stag2376",
+      "papel": "registro da publicação na revista; a página da revista não abriu nesta sessão, e o texto lido foi o do arXiv"
+    },
+    {
+      "titulo": "Multi-wavelength Verification Of Deep Desert Neptunes (Astrobiology.com, 11 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/11/multi-wavelength-verification-of-deep-desert-neptunes/",
+      "papel": "pauta da edição; reproduz o resumo do artigo"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ASTROBIOLOGIA",
+    "VIDA TECNOLÓGICA",
+    "VIDA INTELIGENTE",
+    "VIDA EXTRATERRESTRE",
+    "BRANDON CARTER",
+    "MODELO DOS PASSOS DIFÍCEIS",
+    "HARD STEPS",
+    "PRINCÍPIO ANTRÓPICO",
+    "GRANDES TRANSIÇÕES EVOLUTIVAS",
+    "ABIOGÊNESE",
+    "EUCARIOGÊNESE",
+    "MULTICELULARIDADE",
+    "ORIGEM DA VIDA",
+    "BIOLOGIA EVOLUTIVA",
+    "JANELA HABITÁVEL",
+    "SEQUÊNCIA PRINCIPAL",
+    "EVOLUÇÃO DO SOL",
+    "CAMADA DE OZÔNIO",
+    "EXTINÇÕES EM MASSA",
+    "ESTATÍSTICA BAYESIANA",
+    "MÁXIMA ENTROPIA",
+    "CADEIAS DE MARKOV",
+    "DISTRIBUIÇÕES DE TIPO FASE",
+    "PROBABILIDADE",
+    "AJUSTE FINO",
+    "EQUAÇÃO DE DRAKE",
+    "SETI",
+    "TECNOASSINATURAS",
+    "DANIEL ANDRÉS DÍAZ-PACHÓN",
+    "ARXIV"
+  ],
+  "meta_texto": {
+    "chamada": "🧮 Civilizações tecnológicas como a nossa seriam comuns no cosmo? Um novo estudo refez as contas de um famoso argumento de 1983 e encontrou pouco apoio para essa ideia! 🔭",
+    "manchete": "🚨 NOVAS CONTAS DÃO POUCO APOIO À IDEIA DE QUE CIVILIZAÇÕES TECNOLÓGICAS SEJAM COMUNS 🚨",
+    "paragrafos": [
+      "🌍 O vídeo mostra o argumento do físico Brandon Carter, de 1983: a evolução levou, até a humanidade, um tempo comparável à vida do Sol, sinal de etapas difíceis e de vida tecnológica rara. ⏳",
+      "🧮 Você vai ver como um preprint de Daniel Andrés Díaz-Pachón refaz as contas sem atalhos estatísticos e calcula o teto da chance de a vida tecnológica surgir na janela habitável da Terra. 📉",
+      "⚖️ O vídeo explica por que esse teto despenca com etapas evolutivas lentas ou rápidas, por que o meio-termo fica inconclusivo e o que o estudo ainda não responde. 🔭"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Astrobiologia",
+      "#VidaInteligente",
+      "#VidaExtraterrestre",
+      "#SETI",
+      "#Tecnoassinaturas",
+      "#Evolução",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Vida tecnológica comum tem pouco apoio no modelo de Carter, diz estudo",
+    "alternativos": [
+      "Passos difíceis: novas contas dão pouco apoio a civilizações comuns",
+      "Teto da chance de vida tecnológica despenca fora de faixa estreita"
+    ],
+    "linha_fina": "Preprint refaz sem atalhos estatísticos o argumento de Brandon Carter: o teto da chance de vida tecnológica despenca com etapas evolutivas lentas ou rápidas, e o meio-termo fica sem veredito.",
+    "meta_descricao": "Preprint refaz o modelo dos passos difíceis: teto da chance de vida tecnológica cai com etapas lentas ou rápidas; meio-termo fica em aberto.",
+    "slug": "vida-tecnologica-passos-dificeis-brandon-carter-estudo",
+    "palavra_chave": "vida tecnológica",
+    "secundarias": [
+      "passos difíceis",
+      "Brandon Carter",
+      "janela habitável",
+      "grandes transições evolutivas"
+    ],
+    "contagem_palavras": 827,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, a Terra vista do espaço à noite, com luzes de cidades no lado escuro e o Sol despontando na borda do planeta, diante de um campo estrelado profundo, com estrelas de várias cores ao fundo.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração conceitual de uma escada de pedra iluminada cujos degraus representam a origem da vida, as células com núcleo, os seres multicelulares e uma cidade moderna no topo, com uma ampulheta gigante de areia dourada ao fundo, alusão à vida do Sol.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um conjunto de radiotelescópios de prato numa planície desértica sob um céu noturno limpo, com as antenas apontadas para a faixa da Via Láctea, em busca de sinais de tecnologia de outros mundos, sem pessoas na cena.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "cartola": "MARTE · PERSEVERANCE",
+  "titulo": "Perseverance volta à ciência em Marte depois de mais de um mês de pane nos rádios UHF",
+  "linha_fina": "O rádio principal, que silenciou em 30 de outubro, voltou ao uso normal em 9 de dezembro, e a equipe prepara a análise de uma rocha nova",
+  "chamada_redes": "📡 O Perseverance ficou mais de um mês sem fazer ciência depois que o rádio principal, que manda dados aos orbitadores, silenciou em 30 de outubro.\n🔴 Em 9 de dezembro, o aparelho voltou ao uso normal, e o jipe da NASA se prepara para analisar uma rocha nova.\n#Perseverance #Marte #NASA #MarsRover",
+  "tags_blog": [
+    "PERSEVERANCE",
+    "JIPE PERSEVERANCE",
+    "NASA",
+    "JPL",
+    "MARTE",
+    "CRATERA JEZERO",
+    "RÁDIO UHF",
+    "ELECTRA-LITE",
+    "BANDA X",
+    "DEEP SPACE NETWORK",
+    "MARS RECONNAISSANCE ORBITER",
+    "2001 MARS ODYSSEY",
+    "MAVEN",
+    "REDE DE RETRANSMISSÃO DE MARTE",
+    "MODO DE SEGURANÇA",
+    "PROTEÇÃO CONTRA FALHAS",
+    "REDUNDÂNCIA",
+    "ANTENA DE ALTO GANHO",
+    "HAZCAM",
+    "ABRASÃO DE ROCHA",
+    "AMOSTRAS DE MARTE",
+    "TUBOS DE AMOSTRA",
+    "IDUBI",
+    "RECORDE DE DISTÂNCIA",
+    "AUTONAV",
+    "CHEYAVA FALLS",
+    "BIOASSINATURAS",
+    "ASTROBIOLOGIA",
+    "EXPLORAÇÃO DE MARTE",
+    "MARS 2020"
+  ],
+  "estimativa_palavras": 5341,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA Science Editorial Team (2026). NASA’s 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science. NASA Science, blog do Programa de Exploração de Marte, 8 de dezembro de 2026",
+      "url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
+      "papel": "texto de origem, lido na íntegra: pausa de 30 de outubro, troca para o rádio reserva, meia potência, volta da ciência em 1º de dezembro, 70% a 80% do volume de dados, teste com a MRO em 3 de dezembro e fim da Odyssey"
+    },
+    {
+      "titulo": "NASA Science Editorial Team (2026). NASA’s Perseverance Returns to Normal Radio Operations. NASA Science, blog do Programa de Exploração de Marte, 11 de dezembro de 2026",
+      "url": "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/",
+      "papel": "atualização lida na íntegra: uso normal do rádio principal desde 9 de dezembro, preparação da abrasão de um novo alvo, rádio reserva disponível e mensagem à Odyssey; origem da imagem da Hazcam de 9 de dezembro"
+    },
+    {
+      "titulo": "Astrobiology.com (11 de dezembro de 2026). Perseverance Rover Returns to Science",
+      "url": "https://astrobiology.com/2026/12/11/perseverance-rover-returns-to-science/",
+      "papel": "republicação que levou a notícia à edição do dia; conferida palavra por palavra com o texto da NASA de 8 de dezembro"
+    },
+    {
+      "titulo": "NASA Science Editorial Team (2026). NASA’s Perseverance, Odyssey Teams Investigate Technical Issues. NASA Science, blog do Programa de Exploração de Marte, 19 de novembro de 2026",
+      "url": "https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/",
+      "papel": "primeiro relato da pane: batimentos, 25 batimentos perdidos e cerca de 100 segundos de silêncio, fala de Steven Lee citada, potência do reserva, comunicação em banda X pela DSN, pausa nas imagens e roda de reação da Odyssey"
+    },
+    {
+      "titulo": "NASA Science Editorial Team (2026). NASA’s Perseverance Sets Off-World Record for Total Distance Driven. NASA Science, blog do Perseverance, 12 de outubro de 2026",
+      "url": "https://science.nasa.gov/blogs/perseverance-mars-rover/2026/10/12/nasas-perseverance-sets-off-world-record-for-total-distance-driven/",
+      "papel": "recorde de distância, AutoNav, histórico dos jipes e da Lua, Idubi e Lac de Charmes, 29 amostras, extensão da missão e fala de Steven Lee usada em paráfrase; origem da foto da Navcam de 11 de outubro"
+    },
+    {
+      "titulo": "NASA. Mars 2020 Perseverance (página da missão em NASA Science), lida em 12 de dezembro de 2026",
+      "url": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+      "papel": "resumo de 9 de dezembro com a menção à anomalia resolvida, foto do transceptor Electra-Lite, datas da missão, cratera Jezero, objetivos, Ingenuity, MOXIE e amostra Sapphire Canyon"
+    },
+    {
+      "titulo": "Jet Propulsion Laboratory (2026). NASA’s Mars Rovers Close Out Year of Records, New Science. NASA, 8 de dezembro de 2026",
+      "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+      "papel": "balanço do ano apresentado na reunião da American Geophysical Union: terreno a oeste da borda de Jezero, Idubi, tubos de amostra, próximas paradas, marca de longevidade do Curiosity e falas de Katie Stack Morgan e Tiffany Morgan"
+    },
+    {
+      "titulo": "Jet Propulsion Laboratory (2021). The Mars Relay Network Connects Us to NASA’s Martian Explorers. NASA, 16 de fevereiro de 2021",
+      "url": "https://www.nasa.gov/missions/the-mars-relay-network-connects-us-to-nasas-martian-explorers/",
+      "papel": "funcionamento da Rede de Retransmissão de Marte, complexos da DSN, antena de 3 metros da MRO, orbitadores de apoio ao Perseverance e explicação de Roy Gladden sobre o agendamento das passagens, usada em paráfrase"
+    },
+    {
+      "titulo": "Mars Relay Network (NASA Science, atualizada em 10 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/mars/mars-relay-network/",
+      "papel": "distância entre Marte e a Terra e tempo do sinal, de cerca de 3 a cerca de 22 minutos-luz"
+    },
+    {
+      "titulo": "Daniel Raible (2021). Mars Perseverance Communications 2021 revised (apresentação Space Communications and Navigation, NASA Glenn Research Center). NASA Technical Reports Server, 20210010148",
+      "url": "https://ntrs.nasa.gov/api/citations/20210010148/downloads/Mars%20Perseverance%20Communications%202021%20revised.pdf",
+      "papel": "três formas de comunicação do jipe, taxas do UHF e da banda X, 99,9% dos dados pelo UHF, cerca de 8 minutos de visibilidade dos orbitadores e frequências"
+    },
+    {
+      "titulo": "Iona (Brockie) Tirona (2021). Why and How Perseverance Abrades Rocks. NASA Science, 27 de agosto de 2021",
+      "url": "https://science.nasa.gov/blog/why-and-how-perseverance-abrades-rocks/",
+      "papel": "técnica de abrasão: furadeira, broca de abrasão, área de 5 centímetros, ferramenta de remoção de poeira a gás e comparação com o Rock Abrasion Tool"
+    },
+    {
+      "titulo": "NASA. MAVEN (página da missão em NASA Science), lida em 12 de dezembro de 2026",
+      "url": "https://science.nasa.gov/mission/maven/",
+      "papel": "perda de sinal em 6 de dezembro de 2025, fim de missão declarado em 3 de junho de 2026 e pacote de comunicação UHF Electra"
+    },
+    {
+      "titulo": "NASA. Mars Reconnaissance Orbiter (página da missão em NASA Science), lida em 12 de dezembro de 2026",
+      "url": "https://science.nasa.gov/mission/mars-reconnaissance-orbiter/",
+      "papel": "lançamento, entrada em órbita, massa, papel de retransmissão e resolução da câmera de alta resolução"
+    },
+    {
+      "titulo": "Maki et al. (2020). The Mars 2020 Engineering Cameras and Microphone on the Perseverance Rover: A Next-Generation Imaging System for Mars Exploration. Space Science Reviews",
+      "url": "https://doi.org/10.1007/s11214-020-00765-9",
+      "papel": "número e posição das câmeras de engenharia (duas Navcams no mastro, quatro Hazcams na frente e duas atrás), conferidos no texto integral do artigo no PubMed Central (PMC7686239)"
+    }
+  ]
+}

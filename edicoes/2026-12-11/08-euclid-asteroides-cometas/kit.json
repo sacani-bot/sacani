@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "EUCLID",
+    "TELESCÓPIO ESPACIAL EUCLID",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "ESA",
+    "CONSÓRCIO EUCLID",
+    "ASTEROIDES",
+    "COMETAS",
+    "CINTURÃO PRINCIPAL DE ASTEROIDES",
+    "ECLÍPTICA",
+    "LEVANTAMENTO DA ECLÍPTICA DO EUCLID",
+    "PEQUENOS CORPOS DO SISTEMA SOLAR",
+    "VIS",
+    "NISP",
+    "STREAKDET",
+    "TRACKLETS",
+    "ASTROMETRIA",
+    "FOTOMETRIA",
+    "TAXONOMIA DE ASTEROIDES",
+    "COMETA 472P/NEAT-LINEAR",
+    "COMETA C/2026 S1 (EUCLID)",
+    "2024 AF2",
+    "ASTEROIDES PRÓXIMOS DA TERRA",
+    "ASTEROIDES HILDA",
+    "CINTURÃO DE KUIPER",
+    "FAMÍLIA DE VESTA",
+    "MINOR PLANET CENTER",
+    "OBSERVATÓRIO VERA C. RUBIN",
+    "UNIVERSIDADE DE HELSINQUE",
+    "DEFESA PLANETÁRIA",
+    "INFRAVERMELHO PRÓXIMO"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Um telescópio feito para estudar o universo escuro passou uma semana olhando para a faixa do céu onde se concentram os asteroides e voltou com milhares de rastros!",
+    "manchete": "🚨 TELESCÓPIO DA MATÉRIA ESCURA VIRA CAÇADOR DE ASTEROIDES: 2.720 OBJETOS CONHECIDOS E 4.300 REGISTROS SEM IDENTIFICAÇÃO 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como o Euclid, telescópio espacial da ESA feito para mapear a matéria escura e a energia escura, fez 149 visitas à faixa da eclíptica, rica em asteroides, entre 23 e 31 de dezembro de 2023. ☄️",
+      "🔍 Você vai ver como um programa criado para caçar lixo espacial achou 16.292 sequências de rastros: 11.992 de 2.720 objetos conhecidos, entre eles quatro asteroides próximos da Terra e um cometa com cauda. 🪨",
+      "🤔 O vídeo explica por que os 4.300 registros sem identificação ainda não são asteroides novos confirmados e como as cores do visível ao infravermelho deram a primeira classificação a 991 asteroides. 🌈"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Euclid",
+      "#ESA",
+      "#Asteroides",
+      "#Cometas",
+      "#SistemaSolar",
+      "#Astronomia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Telescópio Euclid flagra 'enxame' de asteroides numa semana, diz estudo",
+    "alternativos": [
+      "Euclid vê 2.720 objetos conhecidos e 4.300 registros sem identificação",
+      "Em uma semana na eclíptica, Euclid testa caçador de asteroides e cometas"
+    ],
+    "linha_fina": "Preprint do Consórcio Euclid testa em imagens reais um caçador de rastros, mede o que ele deixa escapar e dá a primeira classificação pela cor a 991 asteroides conhecidos.",
+    "meta_descricao": "Telescópio Euclid passou uma semana na eclíptica e flagrou 2.720 objetos conhecidos e 4.300 registros sem identificação, ainda sem órbita definida.",
+    "slug": "telescopio-euclid-asteroides-cometas-ecliptica",
+    "palavra_chave": "telescópio Euclid",
+    "secundarias": [
+      "asteroides",
+      "eclíptica",
+      "cinturão principal",
+      "cometa"
+    ],
+    "contagem_palavras": 822,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, ilustração do telescópio espacial Euclid no espaço profundo, com o escudo solar coberto de painéis voltado para um Sol fora do quadro e o tubo do telescópio apontado para uma faixa do céu salpicada de estrelas, galáxias distantes e pequenos pontos de luz que representam asteroides.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, imagem astronômica de longa exposição em tons de cinza azulado, com estrelas nítidas como pontos, galáxias distantes como pequenas manchas ovais, uma estrela brilhante com raios de difração e alguns riscos curtos e retos de luz, de comprimentos e direções ligeiramente diferentes, que representam asteroides em movimento.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, três asteroides de formas irregulares mostrados lado a lado, como numa comparação, um de tom acinzentado e claro, um escuro, quase preto, e um de tom ligeiramente avermelhado, sobre um fundo de estrelas com o Sol pequeno e distante, sugerindo as composições diferentes do cinturão principal.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

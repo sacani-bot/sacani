@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "TRAPPIST-1",
+    "TRAPPIST-1 E",
+    "BIOASSINATURAS",
+    "FALSOS POSITIVOS",
+    "ANTIBIOASSINATURAS",
+    "MONÓXIDO DE CARBONO",
+    "METANO",
+    "OZÔNIO",
+    "OXIGÊNIO",
+    "DESEQUILÍBRIO QUÍMICO",
+    "ANÃS VERMELHAS",
+    "ANÃS M ULTRAFRIAS",
+    "RADIAÇÃO ULTRAVIOLETA",
+    "FOTOQUÍMICA ATMOSFÉRICA",
+    "TERRA ARQUEANA",
+    "EXOPLANETAS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "NIRSPEC",
+    "MIRI",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "MEGA-MUSCLES",
+    "MODELO ATMOS",
+    "ZONA HABITÁVEL",
+    "UNIVERSIDADE DA CALIFÓRNIA EM RIVERSIDE",
+    "NASA",
+    "THE ASTROPHYSICAL JOURNAL",
+    "VIDA EXTRATERRESTRE",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 E se um dos sinais de vida mais procurados no ar de outros planetas pudesse ser fabricado pela luz da própria estrela?",
+    "manchete": "🚨 PLANETA MORTO COM CARA DE VIVO: SIMULAÇÕES INDICAM QUE A LUZ DE TRAPPIST-1 PODE FALSIFICAR SINAIS DE VIDA 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como uma equipe da Universidade da Califórnia em Riverside simulou TRAPPIST-1 e, planeta rochoso a cerca de 40 anos-luz, com um ar parecido com o da Terra de bilhões de anos atrás.",
+      "☀️ O vídeo explica por que a luz ultravioleta da estrela pesa tanto: em uma das quatro reconstruções testadas, metano e ozônio, dupla tida como sinal de vida, aparecem juntos sem nenhum ser vivo.",
+      "🦠 O vídeo mostra também o delator do engano, o monóxido de carbono, e por que separar um mundo vivo de um morto só com o Telescópio Espacial James Webb será difícil."
+    ],
+    "hashtags": [
+      "#TRAPPIST1",
+      "#Bioassinaturas",
+      "#Exoplanetas",
+      "#Astrobiologia",
+      "#JamesWebb",
+      "#VidaExtraterrestre",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Falsos sinais de vida podem nascer da luz de TRAPPIST-1, aponta estudo",
+    "alternativos": [
+      "Luz de TRAPPIST-1 pode fazer planeta sem vida parecer habitado, diz estudo",
+      "Monóxido de carbono pode expor falsas bioassinaturas em torno de TRAPPIST-1"
+    ],
+    "linha_fina": "Em uma das quatro reconstruções do ultravioleta da estrela, metano e ozônio convivem num planeta simulado sem vida, e o excesso de monóxido de carbono denuncia o engano.",
+    "meta_descricao": "Simulações indicam que a luz de TRAPPIST-1 pode criar falsos sinais de vida, com metano e ozônio juntos, e o monóxido de carbono denuncia o engano.",
+    "slug": "falsos-sinais-de-vida-trappist-1-metano-ozonio",
+    "palavra_chave": "falsos sinais de vida",
+    "secundarias": [
+      "TRAPPIST-1",
+      "bioassinaturas",
+      "monóxido de carbono",
+      "James Webb"
+    ],
+    "contagem_palavras": 829,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um planeta rochoso com fina atmosfera azulada em primeiro plano, iluminado de lado por uma pequena estrela vermelho-escura ao fundo, com a linha entre o dia e a noite bem marcada e dois outros planetas do sistema visíveis como pontos no céu estrelado.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a superfície de um planeta parecido com a Terra primitiva, com mar raso e calmo, rochas vulcânicas escuras e tapetes de micróbios esverdeados na margem, sob um céu pálido com uma grande estrela vermelha baixa no horizonte.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um telescópio espacial com espelho dourado de segmentos hexagonais e grande escudo térmico em camadas, apontado para uma estrela vermelha distante diante da qual um pequeno planeta passa como silhueta escura.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

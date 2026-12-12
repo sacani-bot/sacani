@@ -1,0 +1,57 @@
+{
+  "cartola": "BIOFÍSICA · TERMODINÂMICA",
+  "titulo": "O calor da vida seria o preço de afinar a química das células, propõe estudo teórico",
+  "linha_fina": "Pelas contas dos autores, a revisão cinética que confere os aminoácidos no ribossomo responderia sozinha por fração significativa do calor da E. coli",
+  "chamada_redes": "🔥 Os seres vivos devolvem como calor de 60% a 90% da energia que processam, e a maioria nem precisa se aquecer.\n🧬 Estudo teórico propõe que esse calor seja o preço de manter a química das células precisa e flexível.\n#Biofísica #Termodinâmica #Astrobiologia #Biophysics #Thermodynamics",
+  "tags_blog": [
+    "TERMODINÂMICA",
+    "TERMODINÂMICA ESTOCÁSTICA",
+    "BIOFÍSICA",
+    "BIOENERGÉTICA",
+    "METABOLISMO",
+    "TAXA METABÓLICA",
+    "CALOR METABÓLICO",
+    "DISSIPAÇÃO DE CALOR",
+    "REVISÃO CINÉTICA",
+    "KINETIC PROOFREADING",
+    "ESCHERICHIA COLI",
+    "RIBOSSOMO",
+    "SÍNTESE DE PROTEÍNAS",
+    "ATP",
+    "GTP",
+    "ACTINA",
+    "CITOESQUELETO",
+    "REDES DE REAÇÕES QUÍMICAS",
+    "ENERGIA LIVRE DE GIBBS",
+    "ENTROPIA",
+    "SEGUNDA LEI DA TERMODINÂMICA",
+    "ESTADO ESTACIONÁRIO FORA DO EQUILÍBRIO",
+    "CALORIMETRIA",
+    "ANÁLISE DE BALANÇO DE FLUXOS",
+    "JOHN HOPFIELD",
+    "TANJA SCHILLING",
+    "UNIVERSIDADE DE FREIBURG",
+    "UNIVERSIDADE DE EDIMBURGO",
+    "JOURNAL OF THE ROYAL SOCIETY INTERFACE",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 5841,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Why life is hot (Schilling, Warren e Poon, Journal of the Royal Society Interface 23(245): 20260171, publicado em 9 de dezembro de 2026)",
+      "url": "https://doi.org/10.1098/rsif.2026.0171",
+      "papel": "fonte primária: texto integral lido para a reportagem, origem de todos os dados, das citações dos autores e das seis figuras, sob licença CC BY 4.0"
+    },
+    {
+      "titulo": "Registro do artigo no PubMed Central (PMC13847680)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13847680/",
+      "papel": "cópia de acesso aberto do PDF e do XML do artigo, usada para conferir datas (recebido em 13 de fevereiro, aceito em 7 de outubro e publicado em 9 de dezembro de 2026), afiliações e licença, e arquivos originais das figuras da editora"
+    },
+    {
+      "titulo": "Why Life Is Hot (Astrobiology.com, 11 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/11/why-life-is-hot/",
+      "papel": "pauta da edição; reproduz o comunicado da Universidade de Freiburg, origem das falas de Tanja Schilling citadas na reportagem (o texto do post chega truncado ao fim)"
+    }
+  ]
+}

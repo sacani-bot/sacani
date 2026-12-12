@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "TERMODINÂMICA",
+    "TERMODINÂMICA ESTOCÁSTICA",
+    "BIOFÍSICA",
+    "BIOENERGÉTICA",
+    "METABOLISMO",
+    "TAXA METABÓLICA",
+    "CALOR METABÓLICO",
+    "DISSIPAÇÃO DE CALOR",
+    "REVISÃO CINÉTICA",
+    "KINETIC PROOFREADING",
+    "ESCHERICHIA COLI",
+    "RIBOSSOMO",
+    "SÍNTESE DE PROTEÍNAS",
+    "ATP",
+    "GTP",
+    "ACTINA",
+    "CITOESQUELETO",
+    "REDES DE REAÇÕES QUÍMICAS",
+    "ENERGIA LIVRE DE GIBBS",
+    "ENTROPIA",
+    "SEGUNDA LEI DA TERMODINÂMICA",
+    "ESTADO ESTACIONÁRIO FORA DO EQUILÍBRIO",
+    "CALORIMETRIA",
+    "ANÁLISE DE BALANÇO DE FLUXOS",
+    "JOHN HOPFIELD",
+    "TANJA SCHILLING",
+    "UNIVERSIDADE DE FREIBURG",
+    "UNIVERSIDADE DE EDIMBURGO",
+    "JOURNAL OF THE ROYAL SOCIETY INTERFACE",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🔥 Os seres vivos devolvem como calor de 60% a 90% da energia que processam, e a maioria nem precisa se aquecer. Por quê?",
+    "manchete": "🚨 POR QUE A VIDA É QUENTE? ESTUDO PROPÕE QUE O CALOR É O PREÇO DA PRECISÃO DAS CÉLULAS 🚨",
+    "paragrafos": [
+      "🧬 O vídeo mostra por que, segundo o estudo, bactérias, plantas e animais transformam tanta energia em calor e por que a explicação dos livros-texto, baseada na entropia, fica longe dos números medidos.",
+      "⚙️ Você vai ver como o ribossomo confere cada aminoácido gastando GTP e como os autores calcularam que essa revisão rende 0,2 picowatt por bactéria E. coli em crescimento, fração significativa do calor medido.",
+      "📉 O vídeo mostra também por que o ganho de precisão satura, por que a natureza parece operar perto desse limite e o que ainda falta testar neste trabalho teórico."
+    ],
+    "hashtags": [
+      "#Biofísica",
+      "#Termodinâmica",
+      "#Metabolismo",
+      "#EColi",
+      "#RevisãoCinética",
+      "#Astrobiologia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Calor dos seres vivos seria o 'preço da precisão' celular, diz estudo",
+    "alternativos": [
+      "Por que a vida é quente? Calor seria o custo de afinar a química celular",
+      "Revisão cinética explicaria parte do calor da E. coli, aponta estudo"
+    ],
+    "linha_fina": "Estudo teórico calcula que a conferência dos aminoácidos no ribossomo responderia por fração significativa do calor da bactéria E. coli e propõe que esse calor seja o custo de manter a química das células precisa e flexível.",
+    "meta_descricao": "Calor dos seres vivos seria o custo de afinar a química celular: estudo teórico calcula a parcela da revisão cinética no calor da E. coli.",
+    "slug": "calor-dos-seres-vivos-preco-da-precisao-celular",
+    "palavra_chave": "calor dos seres vivos",
+    "secundarias": [
+      "revisão cinética",
+      "Escherichia coli",
+      "taxa metabólica",
+      "termodinâmica estocástica"
+    ],
+    "contagem_palavras": 828,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de bactérias em forma de bastonete flutuando num caldo de cultura, vistas bem de perto, cada uma cercada por um halo alaranjado e tênue de calor que se dissipa na água azulada ao redor.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, concepção artística do interior de uma célula em que uma enzima em forma de roda gira entre moléculas de ATP, desenhadas como cadeias de três esferas de fosfato, solta um fosfato a cada volta e libera ondas suaves de calor, numa alusão visual a uma roda-d’água.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção artística de um ribossomo, com suas duas subunidades, percorrendo uma fita de RNA mensageiro e encaixando aminoácidos coloridos numa cadeia de proteína, enquanto um aminoácido de cor diferente, o errado, se desprende e um leve brilho de calor escapa do conjunto.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

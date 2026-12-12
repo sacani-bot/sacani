@@ -1,0 +1,31 @@
+{
+  "titulo_original": "On the rarity of technological life under major evolutionary transitions",
+  "autores": [
+    "Daniel Andrés Díaz-Pachón"
+  ],
+  "instituicoes": [],
+  "veiculo": "arXiv (preprint, sem revisão por pares)",
+  "veiculo_curto": "arXiv · preprint",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.04955",
+  "arxiv": "2612.04955",
+  "url_principal": "https://arxiv.org/abs/2612.04955",
+  "url_astrobiology": "https://astrobiology.com/2026/12/11/on-the-rarity-of-technological-life-under-major-evolutionary-transitions/",
+  "licenca": "CC BY-NC-ND 4.0 (Atribuição, Não Comercial, Sem Derivações): figuras reproduzidas inteiras, sem alteração",
+  "licenca_curta": "CC BY-NC-ND 4.0 (atribuição, uso não comercial, sem derivações)",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "citacao_completa": "Díaz-Pachón, D. A. (2026). On the rarity of technological life under major evolutionary transitions. Preprint no arXiv, arXiv:2612.04955v1 [q-bio.PE]. https://doi.org/10.48550/arXiv.2612.04955",
+  "n_paginas": 17,
+  "n_figuras": 2,
+  "n_figuras_detalhe": "2 figuras numeradas (Figure 1 e Figure 2) e 3 tabelas; sem resumo gráfico e sem apêndices. A Tabela 3, única com os resultados dos regimes de taxas rápidas e comparáveis, foi reproduzida inteira como imagem; as Tabelas 1 e 2 têm seus dados representados nas duas figuras.",
+  "tipo_artigo": "Artigo teórico (modelagem matemática e estatística), versão v1",
+  "categorias_arxiv": "q-bio.PE (Populations and Evolution); secundária: stat.ME (Methodology)",
+  "datas": {
+    "enviado_arxiv": "2026-12-03",
+    "post_astrobiology": "2026-12-11"
+  },
+  "codigo_e_dados": "Código para reproduzir tabelas, figuras e verificações numéricas: https://github.com/danielandresgp/carter-phase-type (arquivado no Zenodo, DOI 10.5281/zenodo.24730395)",
+  "observacoes": "O PDF do preprint não informa a afiliação do autor.",
+  "origem_das_figuras": "Figuras 1 e 2 e Tabela 3: recortes das páginas 7 e 9 do PDF do arXiv (v1), renderizados a 300 dpi, sem alteração do conteúdo"
+}

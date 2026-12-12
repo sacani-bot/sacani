@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 4,
+    "legenda_original": "Fig. 1. YSES 1 b spectrum observed with GRAVITY (green markers with 1σ error bars) and SINFONI (red, from Zhang et al. 2021). The blue curves show the atmospheric-retrieval fit (median of posterior) to the observations. The black labels mark the wavelength regions where H2O, 12CO, and 13CO have their largest impact on the observed spectrum. The gray shaded areas further show the location of the strongest 13CO lines.",
+    "legenda_pt": "O espectro de YSES 1 b no infravermelho próximo, de 1,98 a 2,45 micrômetros (eixo horizontal), com o fluxo de luz do planeta no eixo vertical. Os círculos verdes são as medidas do GRAVITY, de 2024, e os vermelhos, as do SINFONI, publicadas em 2021; as curvas azuis mostram o modelo de atmosfera ajustado a cada série. A água domina até cerca de 2,29 micrômetros, o monóxido de carbono comum cava degraus no brilho a partir daí, e as faixas cinza apontam as linhas mais fortes da versão com carbono-13. Os autores atribuem a diferença de altura entre as séries à calibração do fluxo do GRAVITY.",
+    "alt": "Gráfico de pontos e linhas: uma faixa de círculos verdes embaixo e outra de círculos vermelhos em cima, cada uma acompanhada por uma curva azul serrilhada que cai em degraus à direita; setas pretas e faixas verticais cinza marcam trechos do eixo horizontal.",
+    "credito": "Crédito: Spezzano et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15195 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Fig. 2. YSES 1 b atmospheric retrieval characterization. Left: marginal parameter posteriors under different retrieval configurations (labelled rows). Posteriors are colour coded to denote parameters derived from GRAVITY (green), SINFONI (red), or a shared joint fit (blue). Numbers above panels indicate the median and 1σ span of the posterior (also vertical dashed line and shaded area, respectively). For δ13CO, the additional vertical dashed lines mark the values for the Earth (gray) and from Zhang et al. (2021). The full list of free parameters is summarized in Table 2. Center: retrieved volume-mixing-ratio abundances for H2O and CO derived from the respective posteriors from the left panels. Dark and light-shaded regions mark the 1σ and 2σ span of the VMR posterior at each pressure, respectively. Right: retrieved temperature profiles for the respective posteriors from the left panels. The solid curve denotes the median temperature at each pressure for each instrument (see legend). The dark and light shaded areas denote the 1σ and 2σ span of the temperature posterior, respectively. The curves at the left edge of the panels show the pressure layers probed by the observations.",
+    "legenda_pt": "A análise da atmosfera feita de três maneiras, uma por faixa: ajuste conjunto dos dois instrumentos, ajuste conjunto com composição própria para cada um e ajustes totalmente separados. Os histogramas da esquerda mostram a distribuição dos valores plausíveis de massa, raio, metalicidade, razão C/O, fração de carbono-13 no monóxido de carbono e altura do topo das nuvens (o primeiro bloco aparece em duas versões, com e sem nuvens irregulares). Azul indica parâmetro comum, verde o GRAVITY, vermelho o SINFONI. Nos painéis do carbono-13, a linha cinza marca o valor terrestre, longe dos picos, e a preta, o resultado de 2021. Ao centro, água (amarelo) e monóxido de carbono (roxo) por pressão; à direita, os perfis de temperatura.",
+    "alt": "Painel composto: à esquerda, grade de pequenos histogramas azuis, verdes e vermelhos em três blocos horizontais; ao centro, faixas verticais amarelas e roxas em gráficos de pressão; à direita, curvas verdes e vermelhas de temperatura em gráficos de pressão.",
+    "credito": "Crédito: Spezzano et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15195 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 6,
+    "legenda_original": "Fig. 3. YSES 1 b joint-fit atmospheric retrieval comparing two adopting mass priors. The top panels show the retrieval marginal posteriors for the mass, radius, and composition parameters assuming a mass prior from Bohn et al. (2020b, in blue) and from Wood et al. (2023, in black). Values in each panel denote the median and 1σ span of the posterior (vertical dashed line and shaded area, respectively). The bottom-left panels show the corresponding abundance posteriors of H2O and CO (1σ and 2σ credible regions). The bottom-right panels show the thermal-structure posteriors for each observation (same as in Fig. 2). The black dashed lines denote the median profile of the alternative mass prior (Wood et al. values in Bohn et al. panel, and vice versa). The full set of parameters is listed in Table 3.",
+    "legenda_pt": "Teste da massa suposta para o planeta. Na fileira de cima, em azul, a análise parte de 14 massas de Júpiter, valor ligado à idade de 17 milhões de anos; na segunda, em cinza, de 21,8 massas de Júpiter, ligado à idade de 27 milhões de anos. Raio, razão C/O e fração de carbono-13 quase não mudam; só a metalicidade sobe um pouco com a massa maior. Nos painéis do carbono-13, a linha cinza marca o valor terrestre e a preta, o resultado de 2021. Embaixo, água, monóxido de carbono e temperatura para cada hipótese.",
+    "alt": "Duas fileiras de cinco histogramas, a de cima azul e a de baixo cinza, e embaixo quatro gráficos de pressão: dois com faixas verticais amarelas e roxas e dois com curvas verdes e vermelhas acompanhadas de linhas pretas tracejadas.",
+    "credito": "Crédito: Spezzano et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15195 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure A.1",
+    "pagina": 11,
+    "legenda_original": "Fig. A.1. Cross-correlation functions (CCFs) between the CO model templates and the residual spectra of YSES 1 b, as a function of radial velocity in the planet rest frame. The panels show SINFONI (left column) and GRAVITY (right column) data correlated with the 12CO (top row) and 13CO (bottom row) templates. In each panel, the solid black curve is the cross-correlation of the data with the template. The dashed blue curve is the autocorrelation of the template, shown for reference.",
+    "legenda_pt": "A correlação cruzada, teste complementar, compara o resíduo do espectro ao padrão de linhas previsto para cada molécula, deslocado em velocidade (eixo horizontal). À esquerda, o SINFONI; à direita, o GRAVITY; em cima, o monóxido de carbono comum; embaixo, a versão com carbono-13. A curva preta é o sinal medido, e a azul tracejada, a forma que teria um sinal perfeito. O monóxido de carbono comum aparece nítido no zero nos dois instrumentos; a versão com carbono-13 surge só de modo marginal no SINFONI e se perde no ruído do GRAVITY.",
+    "alt": "Quatro gráficos de linhas em grade dois por dois, cada um com uma curva preta ondulada e uma curva azul tracejada; nos dois de cima há um pico estreito no centro do eixo horizontal.",
+    "credito": "Crédito: Spezzano et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15195 · CC BY 4.0"
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "PERSEVERANCE",
+    "JIPE PERSEVERANCE",
+    "NASA",
+    "JPL",
+    "MARTE",
+    "CRATERA JEZERO",
+    "RÁDIO UHF",
+    "ELECTRA-LITE",
+    "BANDA X",
+    "DEEP SPACE NETWORK",
+    "MARS RECONNAISSANCE ORBITER",
+    "2001 MARS ODYSSEY",
+    "MAVEN",
+    "REDE DE RETRANSMISSÃO DE MARTE",
+    "MODO DE SEGURANÇA",
+    "PROTEÇÃO CONTRA FALHAS",
+    "REDUNDÂNCIA",
+    "ANTENA DE ALTO GANHO",
+    "HAZCAM",
+    "ABRASÃO DE ROCHA",
+    "AMOSTRAS DE MARTE",
+    "TUBOS DE AMOSTRA",
+    "IDUBI",
+    "RECORDE DE DISTÂNCIA",
+    "AUTONAV",
+    "CHEYAVA FALLS",
+    "BIOASSINATURAS",
+    "ASTROBIOLOGIA",
+    "EXPLORAÇÃO DE MARTE",
+    "MARS 2020"
+  ],
+  "meta_texto": {
+    "chamada": "📡 O rádio que manda os dados do Perseverance para os orbitadores de Marte simplesmente se calou, e o jipe da NASA ficou mais de um mês sem fazer ciência.",
+    "manchete": "🚨 O RÁDIO DO PERSEVERANCE SE CALOU EM MARTE, O JIPE REAGIU SOZINHO E AGORA VOLTA À CIÊNCIA 🚨",
+    "paragrafos": [
+      "🤖 O vídeo mostra o que aconteceu em 30 de outubro, quando o rádio principal do Perseverance parou de dar sinal de vida e o computador do jipe trocou de rádio e pôs o robô em modo de segurança por conta própria.",
+      "📉 Você vai entender por que a ciência parou: o rádio reserva transmitia com cerca de metade da potência, e a ligação direta com a Terra, pela banda X, é muito mais lenta que a dos orbitadores. 🛰️",
+      "🪨 O vídeo mostra ainda a volta do rádio principal ao uso normal em 9 de dezembro, a mensagem de agradecimento à sonda Mars Odyssey e a próxima tarefa do jipe: desgastar um pedaço da superfície de uma rocha nova. 🔴"
+    ],
+    "hashtags": [
+      "#Perseverance",
+      "#Marte",
+      "#NASA",
+      "#MarsRover",
+      "#JPL",
+      "#ExploraçãoEspacial",
+      "#Astronomia",
+      "#Astrobiologia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Perseverance volta à ciência em Marte depois de pane nos rádios UHF",
+    "alternativos": [
+      "Rádio principal do Perseverance volta ao uso normal 40 dias depois da pane",
+      "Jipe da NASA retoma a ciência em Marte e prepara análise de rocha nova"
+    ],
+    "linha_fina": "O rádio que manda os dados do jipe aos orbitadores silenciou em 30 de outubro e voltou ao uso normal em 9 de dezembro, e a equipe já prepara a análise de uma rocha nova.",
+    "meta_descricao": "Perseverance volta ao uso normal do rádio UHF principal em 9 de dezembro, 40 dias após a pane, e se prepara para analisar uma rocha nova em Marte.",
+    "slug": "perseverance-volta-ciencia-marte-radio-uhf",
+    "palavra_chave": "Perseverance",
+    "secundarias": [
+      "rádio UHF",
+      "Marte",
+      "Mars Reconnaissance Orbiter",
+      "modo de segurança"
+    ],
+    "contagem_palavras": 841,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, ilustração de um jipe-robô de seis rodas parado no solo avermelhado e pedregoso da borda de uma cratera marciana, sob um céu enevoado cor de caramelo, com ondas de rádio estilizadas saindo de uma pequena antena do veículo rumo a um ponto brilhante no céu, um orbitador distante.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista do espaço com a superfície de Marte na parte de baixo do quadro e um orbitador com uma grande antena parabólica passando acima dela, ligado por uma linha tênue de sinal a um ponto do chão e, por outra, à Terra, pequena e azulada ao fundo.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, close de uma rocha marciana acinzentada com uma área circular recém-desgastada de uns 5 centímetros, lisa e mais clara que o resto da superfície, junto à ponta de um braço robótico com broca, com poeira fina no ar e o chão avermelhado desfocado ao fundo.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

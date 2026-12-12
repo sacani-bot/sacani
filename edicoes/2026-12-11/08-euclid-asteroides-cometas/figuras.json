@@ -1,0 +1,192 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Fig. 1. Map of the EES fields in ecliptic coordinates (J2000 mean ecliptic), with a grid of RA and Dec every 1° (dotted). Each outline contains the four exposures of one visit and is coloured by the starting time of its first exposure, from 23 December 20:37 UTC (the bottom of the colour bar) to 31 December 13:07 UTC. Field 66333, which yielded no tracklets, is not shown. The arrow shows the mean apparent motion of the 16 292 tracklets over the 7.7 d between the first and last visit. Right: mean number of visits covering a sky point, as a function of ecliptic latitude, averaged over the longitude range of the survey. A visit counts as covering a point if at least three of its four exposures include it.",
+    "legenda_pt": "Mapa da região observada pelo Euclid de 23 a 31 de dezembro de 2023, em coordenadas eclípticas: a longitude cresce para a esquerda e a latitude mede a distância à eclíptica. Cada contorno é uma visita de quatro exposições, colorida pela data de início, do roxo (dia 23) ao verde-claro (dia 31). A seta mostra o deslocamento médio dos 16.292 tracklets detectados ao longo dos 7,7 dias entre a primeira e a última visita. À direita, quantas visitas cobrem cada latitude: os picos marcam onde fileiras vizinhas de campos se sobrepõem.",
+    "alt": "Mapa retangular com dezenas de contornos quase quadrados sobrepostos em três fileiras, coloridos em degradê do roxo ao verde-claro, grade pontilhada inclinada e uma seta preta horizontal no alto; à direita, um gráfico estreito de linha com dois picos e uma barra de cores.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Fig. 2. Distribution of the astrometric precision, in RA and Dec, of the EES VIS exposures: the RMS of each exposure's SCAMP solution against Gaia DR3 stars.",
+    "legenda_pt": "Precisão da calibração de posições de cada exposição da câmera visível do Euclid, medida contra estrelas do catálogo do satélite Gaia. O eixo horizontal traz o erro quadrático médio, em milissegundos de arco; o vertical, o número de exposições. Azul é a ascensão reta e laranja, a declinação. As médias, nas linhas tracejadas, ficam em 11,9 e 12,3 milissegundos de arco, pouco mais de um décimo de pixel da câmera, pelas contas da reportagem.",
+    "alt": "Histograma em degraus com duas curvas, azul e laranja, entre 10 e 16 no eixo horizontal, com picos perto de 12 e duas linhas verticais tracejadas próximas do centro.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 4,
+    "legenda_original": "Fig. 3. Asteroid (110482) 2001 TG59 passing an edge-on disc galaxy in field 66244. The image is the weighted mean of the four 566-s VIS exposures of the field, taken over about 63 min on 26 December 2023, each resampled once from its own astrometric solution onto a common grid of 0.″1 pixels. North is up, and east is to the left. The intensity scale is an asinh stretch. Since the stack is fixed on the sky, the asteroid appears as four streaks, one from each exposure, numbered in time order. Because the image is a mean of four exposures, each streak is about a quarter as bright as in its own exposure. Where at least three exposures overlap, we rejected pixels that stand out in only one exposure, such as image artefacts, except along the asteroid's predicted streak in its own exposure. StreakDet detected streaks in exposures one, three, and four, but not in the second, whose streak lies on the galaxy's edge.",
+    "legenda_pt": "O asteroide (110482) 2001 TG59 passa diante de uma galáxia de disco vista de perfil, numa imagem que combina as quatro exposições de 566 segundos feitas pelo Euclid em cerca de 63 minutos, em 26 de dezembro de 2023. Como a imagem está fixa no céu, o asteroide aparece como quatro tracinhos, numerados na ordem do tempo. O programa de detecção achou os traços 1, 3 e 4, mas não o 2, que caiu sobre a borda luminosa da galáxia. A barra marca 5 segundos de arco; norte para cima, leste à esquerda.",
+    "alt": "Imagem em tons de cinza, de fundo escuro, com uma galáxia alongada e brilhante na vertical; quatro traços curtos e claros, numerados de 1 a 4, alinhados na diagonal na parte de baixo, um deles sobre a borda da galáxia; setas de norte e leste e barra de escala.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 7,
+    "legenda_original": "Fig. 4. Curve-of-growth photometry for asteroid (142255) 2002 RQ106 in the H_E exposure of the fourth dither of visit 66210. Top: NISP cutout with the selected elliptical aperture and the outer edge of the background annulus, aligned with the trajectory of the object. Bottom: net flux as a function of the semi-minor axis b. The dashed line indicates the selected aperture (b = 3.0 pixels), where the plateau condition is met.",
+    "legenda_pt": "Como o brilho de um asteroide é medido nas imagens infravermelhas do instrumento NISP, aqui para (142255) 2002 RQ106. Em cima, o recorte da imagem com a abertura elíptica (verde), alinhada ao movimento, e a borda externa (ciano) do anel usado para medir o fundo do céu. Embaixo, a luz total captada, em elétrons, conforme a elipse cresce: a curva sobe depressa e depois quase se achata. A linha tracejada marca o tamanho escolhido, com semieixo menor de 3 pixels, onde a luz aumenta menos de 1,5% sobre a medida anterior, sinal de que o asteroide inteiro está na elipse.",
+    "alt": "Acima, recorte quadriculado em tons de cinza com mancha branca central, uma elipse verde e uma elipse tracejada ciano ao redor, e setas de norte e leste; abaixo, gráfico de pontos azuis ligados por linha que sobe rápido e depois quase se achata, com linha vertical tracejada.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 9,
+    "legenda_original": "Fig. 5. Direction of motion of the tracklets on the VIS detector, modulo 180°, measured from the pixel rows towards the columns, per 2° bin on a logarithmic scale: the final tracklets (black line) and those removed by the image-stationarity check (orange). The dotted lines mark the diffraction-spike directions, at −39°, 21°, and 81° on the detector (position angles of 20°, 80°, and 140° on the sky). The roll of the focal plane changed by less than 1° during the survey.",
+    "legenda_pt": "Direção em que os rastros se movem sobre o detector, em escala logarítmica. A curva preta mostra os tracklets aceitos, concentrados em torno da direção típica do movimento dos asteroides. As barras laranja são os candidatos descartados por estarem parados no céu: amontoam-se sobre as linhas pontilhadas, as direções dos picos de difração das estrelas brilhantes, cujos pedaços alinhados imitavam objetos em movimento. O grupo perto de 90 graus segue as colunas de pixels do detector.",
+    "alt": "Histograma em degraus preto em forma de pico, em escala logarítmica, e barras laranja estreitas em quatro posições, três delas sobre linhas verticais pontilhadas.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 9,
+    "legenda_original": "Fig. 6. Position angle of motion, measured east of north, against apparent speed, one point per object at the median over its tracklets, each tracklet's motion taken from its first to its last detection. The distributions above and on the right count objects, and the one above also shows the unknown objects (dashed). Top: known objects, coloured by orbital class (Table 2); the few NEAs, Mars-crossers, Hungarias, and the comet are drawn as open symbols over the other points and are not counted in the distribution panels. Bottom: unknown objects. Unknown tracklets that we linked between visits count as one object, and every other unknown tracklet as one, so an object observed in several visits but never linked can count more than once. 2024 AF2, at a median of 226 arcsec h−1, lies outside the plotted range.",
+    "legenda_pt": "Velocidade aparente (eixo horizontal, em segundos de arco por hora) e direção do movimento (eixo vertical) de cada objeto detectado. No painel de cima, os conhecidos, coloridos por região do cinturão principal (o azul, da parte externa, inclui também os grupos Cybele e Hilda, mais distantes). Os do cinturão interno são os mais rápidos e os do externo, os mais lentos; símbolos vazados marcam asteroides próximos da Terra, asteroides que cruzam a órbita de Marte, asteroides Hungaria e o cometa. No painel de baixo, os desconhecidos. Os histogramas laterais contam objetos em cada faixa.",
+    "alt": "Dois gráficos de dispersão empilhados, com histogramas no topo e à direita: em cima, pontos amarelos, rosados e azul-escuros com alguns quadrados, losangos, triângulos e uma estrela vazados; embaixo, uma nuvem de pontos laranja; legenda de símbolos na base.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 10,
+    "legenda_original": "Fig. 7. All detected tracklets in ecliptic coordinates (J2000 mean ecliptic), drawn as arrows from the first to the last detection, 10 times longer than the motion. Right: number of detected tracklets per 0.°05 bin of ecliptic latitude (black line) and the number expected from the coverage of Fig. 1 alone, for a uniform latitudinal density, scaled to the same total (grey area).",
+    "legenda_pt": "Todos os 16.292 tracklets da semana, desenhados como setas do primeiro ao último registro e alongados dez vezes para ficarem visíveis. Azul são objetos já catalogados; laranja, os sem correspondência conhecida, espalhados por todo o campo. Quase todas as setas apontam para a esquerda, no sentido do movimento médio. À direita, o número de tracklets por faixa de latitude (linha preta), comparado ao esperado só pela cobertura das visitas (área cinza): os picos vêm das áreas observadas mais vezes.",
+    "alt": "Faixa retangular coberta por milhares de pequenas setas azuis e laranja apontando para a esquerda; à direita, histograma vertical estreito em linha preta sobre área cinza, com dois picos.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 10,
+    "legenda_original": "Fig. 8. Tracklets detected in field 66244, drawn as arrows from the first to the last detection, 5 times longer than the motion.",
+    "legenda_pt": "Ampliação de um único campo da campanha, o 66244, com cada tracklet desenhado como uma seta cinco vezes maior que o deslocamento real do objeto durante a visita. Azul indica asteroides já catalogados; laranja, objetos sem correspondência nos catálogos. O comprimento das setas depende da velocidade aparente de cada corpo e do intervalo entre o primeiro e o último registro, e quase todas apontam no mesmo sentido, o de longitude crescente, que é o movimento típico dos asteroides nessa região do céu.",
+    "alt": "Gráfico com cerca de cem setas curtas, azuis e laranja, espalhadas num retângulo, quase todas apontando para a esquerda; eixos de longitude e latitude eclípticas.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 11,
+    "legenda_original": "Fig. 9. Detected tracklets against their StreakDet magnitude m_I, the median over the tracklet's streaks. Bottom: tracklets per 0.1 mag bin, stacked by whether they match a known object. Top: unknown tracklets as a percentage of all tracklets in each bin; the dashed line marks 50%. The counts are tracklets, so an object seen in several fields counts once in each.",
+    "legenda_pt": "Quantos tracklets foram detectados em cada faixa de brilho medida pelo programa StreakDet (magnitude maior significa objeto mais fraco). Embaixo, azul são objetos conhecidos e laranja, os desconhecidos, empilhados. Em cima, a porcentagem de desconhecidos em cada faixa: quase zero até a magnitude 22, ela cruza os 50% (linha tracejada) perto de 23,3 e se aproxima de 100% nas faixas mais fracas. Os objetos sem correspondência são, na grande maioria, os mais apagados.",
+    "alt": "Dois gráficos empilhados: em cima, linha laranja em degraus que sobe de zero a perto de cem na direita, com linha tracejada horizontal no meio; embaixo, histograma de barras azuis com barras laranja empilhadas à direita, pico perto de 23.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 11,
+    "legenda_original": "Fig. 10. Comet 472P/NEAT-LINEAR in field 66295, stacked as in Fig. 3 from the four 566-s VIS exposures of 28 December 2023, with the same upper limit of the asinh stretch. North is up, and east is to the left. Each of the four streaks, numbered in time order, has a fan of diffuse light to the north. Most of the fourth streak lies where only three exposures overlap, so there it is about a third as bright as in its own exposure, not a quarter. The pixel rejection spares the pixels within 5″ of the comet's predicted streak in its own exposure. StreakDet detected the comet in all four exposures.",
+    "legenda_pt": "O cometa 472P/NEAT-LINEAR registrado pelo Euclid em 28 de dezembro de 2023, numa imagem que combina quatro exposições de 566 segundos. Cada um dos quatro traços, numerados na ordem do tempo, carrega um leque de luz difusa voltado para o norte, sinal da atividade que distingue um cometa de um asteroide comum. O quarto traço parece mais forte porque caiu numa área coberta por apenas três exposições. O programa de detecção encontrou o cometa nas quatro.",
+    "alt": "Imagem em tons de cinza, de fundo escuro, com quatro traços brilhantes curtos e quase horizontais, numerados de 1 a 4, cada um com um leque esbranquiçado acima; setas de norte e leste, barra de escala e um ponto brilhante abaixo.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 11,
+    "legenda_original": "Fig. 11. Completeness for known objects against their SkyBoT V magnitude. Top: fraction of predicted tracklets found per 0.25 mag bin, with nominal 68% Wilson score intervals that treat the predicted tracklets as independent. The solid line is the fitted curve of Eq. (10), and the dashed line marks V50, where the fitted completeness falls to 50%. Bottom: predicted tracklets per bin. Predicted tracklets with V fainter than 25.5, none of which were found, are included in the fit but not shown.",
+    "legenda_pt": "Que fração dos asteroides conhecidos que deveriam estar nas imagens o sistema encontrou, conforme o brilho previsto (magnitude V; número maior indica objeto mais fraco). Os pontos azuis são as medidas, com barras de incerteza; a curva laranja é o ajuste, que fica em 96% para objetos brilhantes e cai a 50% na magnitude 24,02 (linha tracejada). Abaixo, quantos tracklets eram esperados em cada faixa de brilho: o pico, numa leitura aproximada do gráfico, fica entre as magnitudes 22 e 23.",
+    "alt": "Gráfico de pontos azuis com barras verticais que formam um patamar próximo de 100 e despencam à direita, com curva laranja suave e linha vertical tracejada laranja; abaixo, histograma em degraus azul com pico perto de 22,5.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 13,
+    "legenda_original": "Fig. 12. Top: median difference along the direction of motion against apparent speed, in bins with edges at 10, 20, 25, 30, 35, 40, 45, 50, 60, and 80 arcsec h−1, drawn at the mean speed of each bin, with the epochs of the image headers (open circles) and with the start-up delay of 9.64 s added (filled circles). The line is the apparent speed multiplied by the delay, and the dashed line marks zero. A further delay fitted to the corrected differences is (−0.31 ± 0.26) s (bootstrap uncertainty). Bottom: differences between our streak midpoints and the JPL Horizons positions (ours minus JPL), along the direction of motion predicted by JPL (positive in the direction of motion) and across it (positive to the left of the motion). The differences are for the 37 326 streaks in the astrometry sample, that is, the streaks of the identified tracklets that match the predicted tracklets found in Sect. 3.2. The bins are 0.″01 wide, and the dashed line marks zero. Outside the plotted range lie 560 streaks along the motion and 17 across it. The box used in this match limits the differences across the motion.",
+    "legenda_pt": "Precisão das posições medidas. Em cima, o desvio mediano ao longo do movimento contra a velocidade do objeto: com os horários do cabeçalho das imagens (círculos vazios), o erro cresce com a velocidade, como prevê a reta de um atraso de 9,64 segundos; somado esse atraso (círculos cheios), o desvio cai a quase zero. Embaixo, a distribuição das diferenças em relação às posições previstas pelo JPL, bem mais estreita na direção perpendicular ao movimento (laranja) que ao longo dele (azul).",
+    "alt": "Acima, gráfico com círculos vazios subindo ao longo de uma reta azul e círculos pretos alinhados perto de zero; abaixo, dois histogramas em escala logarítmica, azul e laranja, com pico agudo no centro, o laranja mais estreito.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 15,
+    "legenda_original": "Fig. 13. Stacked, three-dimensional orbital-element PDFs based on Euclid astrometry only. Left: with a flat prior distribution. Right: with a prior distribution based on all known small bodies in the Solar System as of 21 August 2026, applied on a per-object basis before stacking. The plotted probability density amounts to 99.999% of the total probability in the area shown.",
+    "legenda_pt": "Mapas de probabilidade das órbitas calculadas só com as observações do Euclid, somadas para todos os objetos: excentricidade (em cima) e inclinação (embaixo) contra o semieixo maior, em unidades astronômicas. Cores claras indicam maior probabilidade, em escala logarítmica. À esquerda, sem informação prévia, as soluções se espalham num grande V, sinal de arcos curtos demais. À direita, com as órbitas de todos os pequenos corpos conhecidos como referência, a probabilidade se concentra no cinturão principal, entre cerca de 2 e 3,3 unidades astronômicas.",
+    "alt": "Quatro mapas de calor quadriculados, dois por linha, em tons de roxo, rosa e amarelo-claro; à esquerda, manchas amplas em forma de V e uma faixa larga; à direita, manchas mais concentradas e pixels esparsos; barras de cores verticais ao lado de cada mapa.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 16,
+    "legenda_original": "Fig. 14. Formal 1 σ-equivalent uncertainties (the central 68% of the total probability) and actual errors for the topocentric distance, Δ, for known objects detected by Euclid. The nominal distance estimate from Euclid and the associated uncertainties are computed based on Euclid astrometry only. The uncertainty distributions are multiplied by a prior distribution. Left: flat prior. Right: prior based on all known small bodies in the Solar System as of 21 August 2026, applied on a per-object basis. Top: errors. Middle: uncertainties. Bottom: uncertainties against errors. The bin width used in the histograms is 0.1 au.",
+    "legenda_pt": "Quão bem a distância entre o Euclid e cada asteroide conhecido pode ser estimada só com os dados da campanha, em unidades astronômicas. Na linha de cima, o erro real (diferença para a distância verdadeira); no meio, a incerteza calculada; embaixo, uma contra a outra. À esquerda, sem informação prévia, parte dos objetos é posta perto demais, com erros que, numa leitura aproximada do gráfico, vão de cerca de 1,5 a 3,5 unidades astronômicas; à direita, com as órbitas conhecidas como referência, erros e incertezas se concentram perto de zero.",
+    "alt": "Seis gráficos em preto e branco, em duas colunas: quatro histogramas de barras cinza com picos estreitos perto de zero e, embaixo, dois gráficos de pontos pretos com aglomerado vertical perto de zero.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure 15",
+    "pagina": 16,
+    "legenda_original": "Fig. 15. StreakDet magnitude m_I against apparent speed for the tracklets of the photometric sample, in 2 arcsec h−1 by 0.1 mag cells. White cells hold no tracklets. Four tracklets faster than 90 arcsec h−1 lie outside the plot.",
+    "legenda_pt": "Brilho dos tracklets (eixo vertical, magnitude medida pelo StreakDet; para baixo é mais fraco) contra a velocidade aparente, em segundos de arco por hora. Tons mais escuros indicam mais tracklets em cada célula. Pela leitura do gráfico, a maior concentração fica entre 20 e 40 segundos de arco por hora e entre as magnitudes 22 e 24. A borda inferior da distribuição sobe à direita: objetos rápidos espalham a luz por rastros mais longos e precisam ser mais brilhantes para serem detectados.",
+    "alt": "Mapa de calor em tons de azul, com eixo vertical de 16 a 24 crescendo para baixo e eixo horizontal de 20 a 80; concentração azul-escura na parte inferior esquerda; barra de cores à direita.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure 16",
+    "pagina": 18,
+    "legenda_original": "Fig. 16. (a) and (b): distribution of Euclid colours with classification. Black letters indicate the colours of the template classes of Mahlke et al. (2022). (c): resulting reflectance pseudo-spectra (thin lines) and the median of each class (thick lines with symbols), with template spectra (dotted lines). (d): reference colours from the templates.",
+    "legenda_pt": "Cores dos asteroides medidas nas quatro bandas do Euclid, do visível ao infravermelho próximo, e a classificação resultante. À esquerda, cada ponto é um asteroide no espaço de duas cores, colorido pela classe atribuída: S (laranja), C (azul), X, B, V e D; as letras pretas marcam as cores típicas de cada classe. À direita, em cima, os espectros de refletância aproximados e a mediana de cada classe; embaixo, as cores de referência. O tipo V, basáltico, se destaca pela queda no último filtro.",
+    "alt": "Quatro painéis: à esquerda, dois gráficos de dispersão com nuvem de quadrados laranja, círculos azuis, triângulos marrons, losangos vermelhos, triângulos roxos e xis verdes, com letras pretas; à direita, dois gráficos de linhas coloridas com marcadores e curvas tracejadas de filtros na base.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure 17",
+    "pagina": 19,
+    "legenda_original": "Fig. 17. Proper elements of the known SSOs classified as S, C, and V types. The dashed lines mark the main-belt divisions of Table 2, for reference. Top and middle: proper inclination and eccentricity against proper semi-major axis. Bottom: number of objects per bin of proper semi-major axis. Proper elements are taken from SsODNet (Berthier et al. 2023).",
+    "legenda_pt": "Onde ficam, no cinturão principal, os asteroides classificados como S (rochosos, laranja), C (carbonáceos, azul) e V (basálticos, verde). O eixo horizontal traz o semieixo maior próprio, a distância média ao Sol em unidades astronômicas; os verticais, a inclinação e a excentricidade próprias e, embaixo, a contagem. Os tipos S dominam o cinturão interno e médio, os C ficam mais comuns para fora, e os V se agrupam no interno, onde fica a família do asteroide Vesta. As linhas tracejadas marcam as divisões do cinturão.",
+    "alt": "Três painéis empilhados que compartilham o eixo horizontal de 2 a 3,75: dois gráficos de dispersão com quadrados laranja, círculos azuis e xis verdes e linhas verticais tracejadas; embaixo, histogramas em degraus laranja, azul e verde.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure 18",
+    "pagina": 19,
+    "legenda_original": "Fig. 18. Reflectance colours of the 19 known KBOs with detections in all four bands.",
+    "legenda_pt": "Cores de 19 objetos conhecidos do cinturão de Kuiper, além de Netuno, detectados nas quatro bandas do Euclid e convertidas em refletância, com valor 1 na segunda banda. As linhas coloridas são os três tipos espectrais definidos com o telescópio espacial James Webb; a linha preta é a mediana do Euclid. No infravermelho, a tendência bate com a do Webb. Na banda visível, a refletância fica abaixo das curvas, diferença que os autores consideram provavelmente só aparente: muitos desses corpos são intensamente vermelhos no visível, faixa que os espectros do Webb não cobrem por inteiro.",
+    "alt": "Gráfico de refletância contra comprimento de onda com curvas azul contínua, laranja tracejada e verde pontilhada, colunas verticais de pontos azuis, um quadrado laranja, xis verdes e losangos vermelhos, uma linha preta e curvas tracejadas claras na base.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Figure A.1",
+    "pagina": 27,
+    "legenda_original": "Fig. A.1. MACC over-read of the trail of 2024 AF2, computed from the fitted model. Top: Noise-free group means G_k − G_1 of three pixels (squares in the bottom panel): a sky pixel, a trail pixel mostly illuminated during a single group interval, and a trail pixel illuminated across two intervals. The dashed lines end at the onboard signal estimates, to be compared with the linear estimates G_N − G_1 (last points); their ratio is given in the legend. Bottom: Ratio of the onboard and linear signal estimates of each pixel, with the source positions at the four group mean times (crosses). The over-read is largest between these positions, and is diluted by the sky background.",
+    "legenda_pt": "Por que o instrumento infravermelho superestima o brilho de objetos em movimento, no exemplo do asteroide próximo da Terra 2024 AF2. Em cima, a carga acumulada em três pixels ao longo da exposição, calculada sem ruído por um modelo ajustado à imagem do rastro. No céu (azul), ela cresce de forma regular; nos pixels cruzados pelo asteroide (laranja e verde), cresce aos saltos, e o cálculo feito a bordo, que supõe fluxo constante, devolve valores até 16% maiores. Embaixo, essa razão pixel a pixel ao longo do rastro, maior entre as posições marcadas pelas cruzes.",
+    "alt": "Acima, gráfico de linhas com pontos azuis, laranja e verdes subindo e linhas tracejadas; abaixo, mapa de pixels escuro com faixa diagonal colorida do roxo ao amarelo, cruzes ciano, quadrados brancos e barra de cores horizontal.",
+    "credito": "Crédito: Pöntinen et al. (2026), Consórcio Euclid, arXiv:2612.13845 (submetido à Astronomy & Astrophysics) · CC BY 4.0"
+  }
+]
