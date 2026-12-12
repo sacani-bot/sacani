@@ -18,7 +18,7 @@ Para o trio, as células acoplam suas redes de reações químicas a estoques de
 
 Os autores usaram a termodinâmica estocástica, ramo da física que trata de calor e entropia em sistemas minúsculos. A lógica lembra uma roda-d’água: o calor depende de quantas voltas o ciclo dá por segundo, cada uma quebrando um ATP ou GTP, e da altura da queda.
 
-A queda é alta. Nas células, a razão K/Q, que mede a distância do equilíbrio, vai de um bilhão a um trilhão, e um mol de ATP, perto de meio quilo, libera de 50 a 70 quilojoules, o bastante para acender uma lâmpada LED de 10 watts por mais de uma hora.
+A queda é alta. Nas células, a razão K/Q, medida do desequilíbrio, vai de um bilhão a um trilhão, e um mol de ATP, perto de meio quilo, libera de 50 a 70 quilojoules. Pelas contas da reportagem, daria para acender uma lâmpada LED de 10 watts por mais de uma hora.
 
 O primeiro exemplo é a actina, proteína dos filamentos do esqueleto interno das células, que gastam ATP numa esteira rolante: ganham unidades numa ponta e as perdem na outra. Nas bordas de células em migração, ricas em actina, esse calor chegaria a uns 5 watts por quilo.
 
@@ -28,13 +28,13 @@ O centro do argumento é a revisão cinética, proposta por John Hopfield em 197
 
 Pela teoria clássica, a revisão pode, no limite, levar o erro de um em 100 aminoácidos a um em 10 mil. Com até 55 mil ribossomos por bactéria em crescimento, cada um dando de 20 a 35 voltas por segundo, a conta dá 0,2 picowatt.
 
-Diante dos 1 a 4 picowatts medidos, a revisão responderia por 5% a 20% do total. Somado o reabastecimento do ATP, estimado em 0,3 a 0,4 picowatt pela análise de balanço de fluxos, um cálculo do metabolismo inteiro, a contribuição seria significativa ou até dominante, dizem os autores.
+Pelas contas da reportagem, a revisão responderia por 5% a 20% dos 1 a 4 picowatts medidos. Somado o reabastecimento do ATP, estimado em 0,3 a 0,4 picowatt pela análise de balanço de fluxos, um cálculo do metabolismo inteiro, a contribuição seria significativa ou até dominante, dizem os autores.
 
 [IMAGEM 3]
 
 Por que manter a represa tão cheia? Numa simulação, o erro despenca a partir de K/Q da ordem de 10 milhões e se estabiliza perto de 10 bilhões; acima disso, “nada mais se ganha convertendo ainda mais energia química em calor”, escreveram os autores no artigo.
 
-É como pisar fundo num carro que já bateu no limitador de velocidade. Os seres vivos parecem operar perto desse limiar, e, como as constantes do ciclo não variam muito entre enzimas, isso explicaria, para o grupo, taxas metabólicas parecidas em seres tão diferentes.
+É como pisar fundo num carro já no limitador de velocidade. A natureza parece operar perto desse limiar, e, como as constantes do ciclo não variam muitas ordens de grandeza entre enzimas, isso explicaria, para o grupo, taxas metabólicas parecidas em seres tão diferentes.
 
 As contas cobrem só a bactéria e a actina, e os autores chamam de bastante grosseira a conta do ATP. No comunicado da Universidade de Freiburg, Schilling diz que o mecanismo é universal e ocorre até em arqueias, micróbios de um ramo próprio da vida, que o artigo não menciona.
 
