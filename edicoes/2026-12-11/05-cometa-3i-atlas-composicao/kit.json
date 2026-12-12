@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "3I/ATLAS",
+    "COMETA INTERESTELAR",
+    "OBJETOS INTERESTELARES",
+    "1I/‘OUMUAMUA",
+    "2I/BORISOV",
+    "CONDRITOS CARBONÁCEOS",
+    "CONDRITOS CR",
+    "CONDRITOS CH",
+    "METEORITOS",
+    "COLEÇÃO ANTÁRTICA DA NASA",
+    "ESPECTRO DE REFLETÂNCIA",
+    "FOTOMETRIA",
+    "CURVA DE LUZ",
+    "TELESCÓPIO JOAN ORÓ",
+    "OBSERVATÓRIO ASTRONÔMICO DO MONTSEC",
+    "GEMINI SUL",
+    "CSIC",
+    "INSTITUTO DE CIÊNCIAS DO ESPAÇO",
+    "SUBLIMAÇÃO",
+    "GELO DE ÁGUA",
+    "DIÓXIDO DE CARBONO",
+    "ALTERAÇÃO AQUOSA",
+    "FISCHER-TROPSCH",
+    "POLARIMETRIA",
+    "ALBEDO",
+    "OBJETOS TRANSNETUNIANOS",
+    "PLANETESIMAIS",
+    "COMET INTERCEPTOR",
+    "FRONTIERS IN ASTRONOMY AND SPACE SCIENCES",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "☄️ Um visitante de outra estrela acordou de repente, e a luz dele lembra a de rochas recolhidas no gelo da Antártida!",
+    "manchete": "🚨 COMETA DE OUTRA ESTRELA TEM LUZ PARECIDA COM A DE METEORITOS DO SISTEMA SOLAR 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como telescópios na Catalunha acompanharam o cometa interestelar 3I/ATLAS de julho a novembro de 2025 e flagraram o brilho dele subir quase seis vezes em seis dias de setembro.",
+      "🪨 Você vai ver a comparação da luz do cometa com 14 meteoritos: os mais parecidos são condritos ricos em carbono e em grãos de ferro e níquel, semelhantes, mas não idênticos, ao visitante.",
+      "🌑 O vídeo explica ainda por que o 3I/ATLAS parece tão escuro, por que a semelhança pode ser só da superfície e como futuras missões podem estudar de perto os próximos visitantes."
+    ],
+    "hashtags": [
+      "#3IATLAS",
+      "#CometaInterestelar",
+      "#InterstellarComet",
+      "#Meteoritos",
+      "#Cometas",
+      "#Astronomia",
+      "#Astrobiologia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Cometa interestelar 3I/ATLAS lembra meteoritos primitivos, diz estudo",
+    "alternativos": [
+      "Luz do cometa interestelar 3I/ATLAS lembra a de meteoritos antárticos",
+      "Brilho do 3I/ATLAS saltou quase seis vezes em seis dias, aponta estudo"
+    ],
+    "linha_fina": "Telescópios na Catalunha flagraram o despertar brusco do visitante, e a comparação com rochas da coleção antártica da NASA sugere um corpo rico em carbono e talvez em metal.",
+    "meta_descricao": "Cometa interestelar 3I/ATLAS tem espectro parecido com o de meteoritos ricos em carbono e ficou quase seis vezes mais brilhante em seis dias.",
+    "slug": "cometa-interestelar-3i-atlas-lembra-meteoritos-primitivos",
+    "palavra_chave": "cometa interestelar 3I/ATLAS",
+    "secundarias": [
+      "meteoritos primitivos",
+      "condritos carbonáceos",
+      "espectro de refletância",
+      "objeto interestelar"
+    ],
+    "contagem_palavras": 827,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística do cometa interestelar 3I/ATLAS no espaço profundo: um núcleo pequeno, escuro e irregular, de superfície porosa e granulada, soltando jatos de gás e poeira que formam uma cabeleira esverdeada e difusa, com o Sol pequeno e distante de um lado e um campo de estrelas ao fundo.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, bancada de laboratório de espectroscopia com fragmentos escuros de meteorito rico em carbono, salpicados de pequenos grãos metálicos brilhantes e de côndrulos arredondados, iluminados por um feixe de luz branca, com uma curva de refletância numa tela ao fundo e nenhuma pessoa em cena.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma nave espacial genérica, sem logotipos nem bandeiras, com painéis solares abertos, estacionada no espaço profundo à espera de um cometa que se aproxima ao longe com uma cauda tênue, e a Terra pequena e azulada ao fundo.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}
