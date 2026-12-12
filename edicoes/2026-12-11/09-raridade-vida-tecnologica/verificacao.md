@@ -79,7 +79,7 @@ Confiança média:
 
 ## 4. Pendências para o editor humano
 
-1. Estágio de publicação: preprint v1, sem revisão por pares; números, teoremas e figuras podem mudar numa versão futura ou na versão de revista. A página do arXiv indicava o DOI 10.48550/arXiv.2612.04955 como "pending registration" no momento do download; conferir se o link do DOI já resolve antes de publicar.
+1. Estágio de publicação: preprint v1, sem revisão por pares; números, teoremas e figuras podem mudar numa versão futura ou na versão de revista. A página do arXiv indicava o DOI 10.48550/arXiv.2612.04955 como "pending registration" no momento do download; na auditoria final, em 12 de dezembro de 2026, o link https://doi.org/10.48550/arXiv.2612.04955 já resolvia (redireciona para a página do resumo no arXiv).
 2. Versão conferida: v1, enviada em 3 de dezembro de 2026.
 3. Inconsistência da fonte (p. 5): o artigo diz que a esterilização cósmica foi estimada "with rate µx0 at least one in a billion years with 99.9% confidence", citando Tegmark e Bostrom (2005). O resumo do trabalho de Tegmark e Bostrom (versão arXiv astro-ph/0512204, conferido por busca) fala em limite superior de um evento por bilhão de anos, com 99,9% de confiança. A frase do preprint parece invertida ou ambígua; a matéria não reproduz o número.
 4. Diferença de redação na fonte: o texto diz que em k = 2 o limite cai "below 2.38 × 10⁻¹¹" (p. 10 e p. 11), mas na Tabela 3 esse é o próprio valor máximo (N = 6). A matéria escreve "no máximo 2,38 × 10⁻¹¹".
@@ -95,6 +95,8 @@ Confiança média:
 14. Grafias erradas nas referências do PDF ("M. S. Longhair", "Amededo Balbi", "Ren Asmussen"): não reproduzidas na matéria.
 15. Valores lidos em gráficos: nenhum. Todos os números da matéria e das legendas vêm do texto ou das tabelas do artigo.
 16. Endereços que não abriram: nenhum.
+17. Postagem curta no limite: 848 palavras contando tudo o que o editor cola (corpo, intertítulo, linha da revista e "Saiba mais"), a duas do teto de 850. Qualquer acréscimo na postagem exige corte equivalente.
+18. Atribuição na postagem: a ficha da edição pedia "escreve Díaz-Pachón", mas o validador exige a forma "escreveu Díaz-Pachón no artigo" para a citação da postagem; ficou a forma do validador.
 
 ## 5. Contas refeitas
 
@@ -130,3 +132,41 @@ Confiança média:
 - fig02 (Figure 2, p. 9): imagem inteira; linhas cheias para µ = 0, tracejadas para µ = 5, e as azuis (N = 1) sobrepostas, como diz a legenda original. Legenda reescrita para não depender da figura anterior (item 19). Texto alternativo correto. Marcador depois do parágrafo 25 (valores com recuos) e antes do parágrafo 26, que descreve o gráfico: posição correta.
 - fig03 (Table 3, p. 9): tabela inteira com cabeçalho, sem a legenda impressa, valores idênticos aos do PDF. Legenda corrigida (item 20). Texto alternativo correto. Marcador depois do parágrafo 36 (valores da Tabela 3) e antes do parágrafo 37, que a comenta: posição correta.
 - As três legendas trazem o crédito "Crédito: Díaz-Pachón (2026), arXiv:2612.04955 (preprint) · CC BY-NC-ND 4.0" e nenhuma cita figura ou tabela pelo número do artigo.
+
+## 7. Rodadas finais
+
+Auditoria final feita em 12 de dezembro de 2026, sobre os arquivos atuais, com o PDF integral da v1 ao lado.
+
+### Referência das seções anteriores
+
+Os números de parágrafo e as contagens das seções 1 a 6 são os da versão conferida na checagem (5.602 palavras, 45 parágrafos, 3 figuras). A revisão de texto manteve os 45 parágrafos, na mesma ordem, e as três figuras nas mesmas posições, de modo que os números de parágrafo continuam valendo; só as contagens mudaram (5.825 palavras na versão final).
+
+### Revisão de texto e conferência das frases reescritas
+
+- A revisão de texto mexeu em 43 dos 45 parágrafos (só o 4 e o 20 ficaram intactos) e acrescentou 223 palavras. As mudanças foram de três tipos: reordenação e troca de palavras; glosas para o leigo (cadeia de Markov, janela habitável, prior de suporte limitado, tempo contínuo, distribuições de tipo fase, número de Euler, letra µ, Arqueano, Fanerozoico, escala de 0 a 1 da probabilidade); e arredondamentos verbais ("cerca de" virou "quase" ou "pouco mais de").
+- A comparação foi feita parágrafo a parágrafo entre a versão conferida e a revisada, e cada trecho alterado com número, unidade, nome, data, citação, relação de causa ou grau de certeza foi conferido contra o PDF. Conferem: "quase 40 vezes" (39,8), "quase 840 vezes menor" (839), "quase uma chance em 20" (0,0495), "pouco mais de uma chance em três" (0,345), "um fator próximo de 3.100" (3.124), o expoente −38 e −380 com o número de Euler (Tabela 3), "trabalhos divulgados entre 2021 e 2026" (referências 17 a 21), "o trecho de 1 a 10 pesa tanto quanto o de 1.000 a 10.000" (log-uniforme), a forma algébrica em µ (prova do Teorema 4, p. 14), o Gemini na demonstração de um teorema e na formalização de outro (Teoremas 2 e 4, agradecimentos, p. 15), o caso de k = −1 com taxa 100 no regime severo (Tabela 2 e Teorema 4.2), a idade dos indícios mais antigos de vida no trabalho de Spiegel e Turner (p. 2), os 16 trechos entre aspas (todos idênticos aos da versão conferida) e os demais números das tabelas; o único número que saiu do texto foi o "3,8 bilhões de anos" do parágrafo 32, trocado por "o marco do ozônio", que o parágrafo 31 já define.
+- Dois trechos mudaram de sentido e foram corrigidos:
+  1. Parágrafo 8. A revisão trocou "a última costuma cair não muito antes do fim da janela" por "a última costuma cair pouco antes de seu fim, com a vela já no toco", o que aproxima demais o último passo do fim do prazo num resultado de contexto externo de confiança média (seção 3, item 15). Ficou: "a última costuma cair não muito antes de seu fim, com a vela já baixa".
+  2. Parágrafo 31. A revisão trocou "regido pelos mesmos resultados" por "sujeito às conclusões anteriores", que, logo depois do cenário rápido, podia ser lido como as conclusões do cenário rápido. O artigo diz que a cadeia mista se reduz a um processo lento de M etapas, regido pelo Teorema 3 (p. 8). Ficou: "como um cenário lento com menos degraus, sujeito às mesmas conclusões".
+
+### Postagem curta e kit
+
+- Conferidos contra a matéria e o PDF todos os números, nomes, datas e a citação da postagem (0,107; 3,43 × 10⁻²⁹; 3,26 × 10⁻¹¹ e as quedas de quase 40 e quase 200 bilhões de vezes; 2,38 × 10⁻¹¹ e uma chance em 42 bilhões; 0,471 a 0,917; 0,345; 3,8 e 5,5 bilhões de anos; 9h07, 10h54 e 13h12; 1983, 2012, 2025, 3 e 11 de dezembro de 2026), o título SEO, os alternativos, a linha fina, a meta-descrição, a manchete, a chamada, os três parágrafos do meta-texto e o briefing. Aspas curvas, palavra-chave e as quatro secundárias presentes, linha da revista conforme a ficha, "Saiba mais" igual ao DOI do arXiv de fonte.json, posições do briefing (antes dos parágrafos 1, 10 e 16) iguais às reais.
+- Corrigido na postagem:
+  1. Parágrafo 7. Estava: "eles contam só as histórias em que a vida tecnológica surge dentro da janela e precisam fixar limites arbitrários [...]". Ficou: "[...] dentro da janela, ou fixam limites arbitrários para a velocidade das etapas, limites que mudam a resposta, ou fazem as duas coisas". Motivo: o artigo diz que a literatura esbarra em L1, em L2 "or both" (p. 1 e p. 2), a mesma correção feita na matéria (seção 2, item 4).
+  2. Parágrafo 2. Estava: "uma conclusão estatística sobre a frequência de civilizações no cosmo". Ficou: "sobre quão comuns seriam as civilizações no cosmo". Motivo: "frequência" sugeria uma estimativa numérica, que o estudo não faz (ele mesmo diz, no parágrafo 16, que não estima quantas civilizações existem).
+  3. Parágrafo 17 (fecho). Estava: "A palavra final pode vir da busca por tecnoassinaturas [...]". Ficou: "O teste mais direto está na busca por tecnoassinaturas [...]". Motivo: uma detecção acrescentaria um segundo exemplo, mas não daria a palavra final sobre quão comum é a vida tecnológica; promessa maior que a matéria sustenta.
+- Corrigido no kit:
+  1. briefing_imagens, imagem 1. Estava: "diante de um campo estrelado com sistemas planetários distantes, escuros e sem sinais de luz artificial". Ficou: "diante de um campo estrelado profundo, com estrelas de várias cores ao fundo". Motivo: a cena sugeria "estamos sozinhos", leitura que o estudo não sustenta.
+  2. seo.contagem_palavras de 822 para 827 (contagem do validador depois das correções da postagem); seo.contagem_paragrafos continua 17.
+- Mantido: a citação da postagem atribuída como "escreveu Díaz-Pachón no artigo", forma exigida pelo validador (a ficha sugeria "escreve Díaz-Pachón"; ver pendência 18).
+
+### Metadados
+
+tags_blog (editorial.json) e tags_maiusculas (kit.json) idênticas, 30 itens, todos em maiúsculas e sem repetição; estimativa_palavras igual a 5825; seo.contagem_palavras e seo.contagem_paragrafos iguais a 827 e 17; veiculo_curto ("arXiv · preprint") e licenca_curta presentes e publicáveis em fonte.json; os três créditos de figura com autor, ano, veículo e estágio e licença; nenhuma legenda cita figura ou tabela pelo número do artigo; nenhum caminho de máquina nem anotação de trabalho nos arquivos da pasta. O DOI do arXiv já resolve (pendência 1 atualizada).
+
+### Alterado por último, sem nova conferência independente
+
+As correções desta auditoria (parágrafos 8 e 31 da matéria; parágrafos 2, 7 e 17 da postagem; imagem 1 do briefing; contagem do kit) foram conferidas contra o PDF por quem as fez, mas não passaram por nova checagem independente.
+
+Estado final: reportagem com 5.825 palavras, 45 parágrafos e 3 figuras; postagem com 827 palavras e 17 parágrafos no corpo, 848 contando tudo (corpo, intertítulo, linha da revista e "Saiba mais"); validadores fonte, figuras, materia, editorial, kit e post APROVADOS, com 0 erro e 0 aviso cada.

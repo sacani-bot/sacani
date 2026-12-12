@@ -6,7 +6,7 @@ Isso importa porque esse calor não é sobra miúda: pelos dados reunidos no art
 
 Para os demais, parece desperdício. Outro enigma é a taxa metabólica, o ritmo de gasto de energia, que fica entre 1 e 100 watts por quilo em seres cuja massa varia 20 ordens de grandeza, a distância entre uma bactéria e uma baleia.
 
-Cada Escherichia coli em crescimento entrega ao caldo de 1 a 4 picowatts, trilionésimos de watt, segundo medidas em microcalorímetros, aparelhos que medem calores ínfimos. O entorno mal percebe: 1 picowatt aquece a água a um milésimo de milímetro em um décimo de milionésimo de grau.
+Cada Escherichia coli em crescimento entrega ao caldo de 1 a 4 picowatts, trilionésimos de watt, segundo medidas em microcalorímetros, aparelhos que medem calores ínfimos. O entorno mal percebe: 1 picowatt aquece a água a um milésimo de milímetro de distância em um décimo de milionésimo de grau.
 
 Os livros-texto costumam explicar o calor pela entropia, medida da desordem: a célula se organiza por dentro e, pela segunda lei da termodinâmica, exporta calor que desarruma o entorno. Contas de 2013 mostram que isso subestima o calor real por um fator da ordem de cem.
 
@@ -18,7 +18,7 @@ Para o trio, as células acoplam suas redes de reações químicas a estoques de
 
 Os autores usaram a termodinâmica estocástica, ramo da física que trata de calor e entropia em sistemas minúsculos. A lógica lembra uma roda-d’água: o calor depende de quantas voltas o ciclo dá por segundo, cada uma quebrando um ATP ou GTP, e da altura da queda.
 
-A queda é alta. A razão K/Q, que mede a distância do equilíbrio, vai de um bilhão a um trilhão, e um mol de ATP, perto de meio quilo, libera de 50 a 70 quilojoules, o bastante para acender uma lâmpada LED de 10 watts por mais de uma hora.
+A queda é alta. Nas células, a razão K/Q, que mede a distância do equilíbrio, vai de um bilhão a um trilhão, e um mol de ATP, perto de meio quilo, libera de 50 a 70 quilojoules, o bastante para acender uma lâmpada LED de 10 watts por mais de uma hora.
 
 O primeiro exemplo é a actina, proteína dos filamentos do esqueleto interno das células, que gastam ATP numa esteira rolante: ganham unidades numa ponta e as perdem na outra. Nas bordas de células em migração, ricas em actina, esse calor chegaria a uns 5 watts por quilo.
 
@@ -32,7 +32,7 @@ Diante dos 1 a 4 picowatts medidos, a revisão responderia por 5% a 20% do total
 
 [IMAGEM 3]
 
-Por que manter a represa tão cheia? Num modelo, o erro despenca a partir de K/Q da ordem de 10 milhões e se estabiliza perto de 10 bilhões; acima disso, “nada mais se ganha convertendo ainda mais energia química em calor”, escreveram os autores no artigo.
+Por que manter a represa tão cheia? Numa simulação, o erro despenca a partir de K/Q da ordem de 10 milhões e se estabiliza perto de 10 bilhões; acima disso, “nada mais se ganha convertendo ainda mais energia química em calor”, escreveram os autores no artigo.
 
 É como pisar fundo num carro que já bateu no limitador de velocidade. Os seres vivos parecem operar perto desse limiar, e, como as constantes do ciclo não variam muito entre enzimas, isso explicaria, para o grupo, taxas metabólicas parecidas em seres tão diferentes.
 
@@ -40,7 +40,7 @@ As contas cobrem só a bactéria e a actina, e os autores chamam de bastante gro
 
 Para o grupo, os seres vivos não buscam meio-termo entre poupar energia e afinar sua química: pagam o necessário para operar o mecanismo no ótimo, mesmo que a maior parte vire calor. “A vida é quente porque é versátil e adaptável”, escreveram os autores no artigo.
 
-O próximo teste pode vir de um calorímetro apontado para fragmentos que se soltam de células da pele de peixes e deslizam como pedaços de esqueleto celular puro, capazes de dizer se a conta da actina fecha.
+O próximo teste pode vir de um calorímetro apontado para fragmentos que se soltam de células da pele de peixes e deslizam como pedaços de esqueleto celular puro, para ver se a conta da actina fecha.
 
 O estudo foi publicado na revista Journal of the Royal Society Interface.
 
