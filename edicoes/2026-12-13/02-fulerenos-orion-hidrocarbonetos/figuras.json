@@ -1,0 +1,82 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "Figure 1",
+  "pagina": 3,
+  "legenda_original": "Figure 1. NIRCam/F360M map of the HEFE field (intensity in MJy/sr; Gutermuth et al., in prep). Sources having C₆₀ detection highlighted with green triangles and non-detection shown in red circles. The dashed concentric rings indicate projected radial distances (from 1.0 to 3.0 pc) from the primary UV source, θ¹ Ori C, assuming a distance to Orion of 390 pc. NU Ori, the ionizing star of M 43, lies 0.37 pc east of HOPS 56, may contribute to their UV field. The yellow arrow designates the direction toward θ¹ Ori C and d132-183 (with C₆₀ detection) is not covered in the image. Image is oriented north is to the right and east up.",
+  "legenda_pt": "Mapa do trecho norte do Filamento em Forma de Integral, em Órion, feito pela câmera NIRCam do Webb no filtro F360M. As cores vão do preto e do roxo, onde há pouca emissão, ao amarelo-claro, onde ela é mais intensa. Triângulos verdes marcam os campos com C₆₀; círculos vermelhos, os campos sem a molécula. Os arcos tracejados indicam distâncias projetadas de 1 a 3 parsecs da estrela θ¹ Ori C, para onde aponta a seta amarela. O norte fica à direita. O quinto campo com C₆₀, o disco d132–183, está fora do mapa.",
+  "alt": "Mapa retangular inclinado em tons de amarelo, laranja e roxo sobre fundo preto, com rótulos HOPS ao lado de triângulos verdes e círculos vermelhos, arcos brancos tracejados marcados de 1 pc a 3 pc, uma seta amarela com o texto To θ¹ Ori C, setas de orientação E e N e uma barra de cores de 0 a 14 MJy/sr.",
+  "credito": "Crédito: Arun et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.16267 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig02",
+  "arquivo": "imagens/fig02.png",
+  "rotulo_original": "Figure 2",
+  "pagina": 4,
+  "legenda_original": "Figure 2. Continuum-subtracted MIRI spectra (normalized to the 11.2 µm PAH peak) of five C₆₀-detected sources. The 18.9 µm C₆₀ features are clearly detected, along with the 17.4 and 7.0 µm bands, which are blended with PAHs, while the 8.5 µm C₆₀ feature is completely masked by intense PAHs. Red shaded regions indicate the positions of 7.0, 8.5, 17.4, and 18.9 µm C₆₀ features and blue shaded regions the PAH bands.",
+  "legenda_pt": "Espectros no infravermelho médio, obtidos pelo instrumento MIRI do Webb, dos cinco campos com C₆₀, com o contínuo removido e a intensidade dividida pelo pico da banda de PAH de 11,2 micrômetros. Cada cor corresponde a um campo. As faixas vermelhas marcam as posições das quatro bandas do C₆₀ (7,0; 8,5; 17,4 e 18,9 micrômetros), e as azuis, as bandas dos PAH. No painel da direita, em escala ampliada, o pico isolado em 18,9 micrômetros é a assinatura mais limpa do C₆₀; a banda de 8,5 fica encoberta pelos PAH.",
+  "alt": "Dois gráficos de linhas lado a lado com cinco curvas coloridas (cinza, azul, laranja, vermelha e verde) de intensidade normalizada contra comprimento de onda, de 5 a 13 e de 15 a 20 micrômetros, com faixas verticais sombreadas em azul e em vermelho, estas rotuladas C60 7,0, 8,5, 17,4 e 18,9 µm.",
+  "credito": "Crédito: Arun et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.16267 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig03",
+  "arquivo": "imagens/fig03.png",
+  "rotulo_original": "Figure 3",
+  "pagina": 4,
+  "legenda_original": "Figure 3. Continuum-subtracted, 7.7 µm-normalized MIRI spectra of the five C₆₀-detected sources (solid lines) compared with the Orion Bar atomic-PDR template (dashed black line) and NGC 7023 data. The 7.0 µm C₆₀ band is shaded in red and the main PAH features (7.7, 8.6 µm) in blue.",
+  "legenda_pt": "Detalhe, entre 6,8 e 9,2 micrômetros, dos espectros dos cinco campos com C₆₀ (linhas contínuas coloridas), normalizados pelo pico de 7,7 micrômetros. Eles são comparados ao espectro de referência da Barra de Órion obtido pelo Webb (tracejado cinza) e a dados do telescópio Spitzer da nebulosa NGC 7023 (azul-escuro), onde o C₆₀ já era conhecido. A faixa vermelha marca a banda de 7,0 micrômetros do C₆₀; as azuis, as bandas de PAH de 7,7 e 8,6. Os campos de Órion mostram um excesso em 7,0 micrômetros que não aparece na Barra.",
+  "alt": "Gráfico de linhas com várias curvas coloridas, uma linha tracejada cinza e uma linha azul-escura, de 6,8 a 9,2 micrômetros, com uma faixa vertical vermelha rotulada C60 à esquerda e duas faixas azuis rotuladas PAH.",
+  "credito": "Crédito: Arun et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.16267 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig04",
+  "arquivo": "imagens/fig04.png",
+  "rotulo_original": "Figure 4",
+  "pagina": 6,
+  "legenda_original": "Figure 4. PAH and C₆₀ diagnostics plotted against projected distance from θ¹ Ori C. Green triangles mark the five C₆₀ detections and red circles the non-detections. Pale red circle with down arrow are upper limits. From top: total PAH intensity, 18.9 µm C₆₀ intensity, and the 11.0/11.2, 17.4/16.4, 7.7/8.6 and 3.3/11.2 ratios. Fields in which the 11.0, 16.4 and 17.4 µm bands were undetected are omitted from those panels.",
+  "legenda_pt": "Seis medidas em função da distância projetada até a estrela θ¹ Ori C, de cerca de 0,55 a 3 parsecs, em escala logarítmica. De cima para baixo: brilho total dos PAH, brilho do C₆₀ em 18,9 micrômetros e as razões entre bandas 11,0/11,2 (ligada à carga elétrica dos PAH), 17,4/16,4 (ligada à ionização dos PAH grandes, mas misturada ao C₆₀), 7,7/8,6 e 3,3/11,2 (ligadas ao tamanho). Triângulos verdes são campos com C₆₀; círculos vermelhos, campos sem a molécula; círculos claros com seta, limites superiores. O brilho cai com a distância, e os campos com C₆₀, todos perto da estrela, têm as menores razões 7,7/8,6.",
+  "alt": "Seis painéis empilhados de gráficos de pontos com o mesmo eixo horizontal de distância projetada em parsecs, com triângulos verdes, círculos vermelhos e círculos vermelho-claros com setas para baixo, alguns com barras de erro.",
+  "credito": "Crédito: Arun et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.16267 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig05",
+  "arquivo": "imagens/fig05.png",
+  "rotulo_original": "Figure 5",
+  "pagina": 8,
+  "legenda_original": "Figure 5. The PAH charge-size comparison in the HEFE fields. Green triangles mark the five C₆₀ detections and red circles the non-detections. Left: Direct band ratios, 11.0/11.2 (charge) against 7.7/8.6 (size). Right: the same fields on the 6 eV charge–size grid of A. Maragkoudakis et al. (2020), with NGC 7023 shown as the star symbol.",
+  "legenda_pt": "Dois diagnósticos de carga e tamanho dos PAH. À esquerda, a razão 11,0/11,2, que cresce com a fração de moléculas ionizadas, aparece contra a razão 7,7/8,6, que diminui quando as moléculas são maiores. Os campos com C₆₀ (triângulos verdes) se agrupam na faixa sombreada, com 7,7/8,6 entre 3 e 4 e razão 11,0/11,2 mais alta que a dos campos sem a molécula (círculos vermelhos). Entre estes, a exceção é HOPS 394, o círculo vermelho logo à direita da faixa. Os círculos claros com seta são limites superiores. À direita, os mesmos campos sobre uma grade teórica de carga e tamanho, com curvas que vão de moléculas neutras a totalmente ionizadas. A estrela amarela é a nebulosa NGC 7023.",
+  "alt": "Dois gráficos de pontos lado a lado. À esquerda, triângulos verdes e círculos vermelhos com barras de erro, alguns círculos claros com setas para baixo e uma faixa vertical verde-clara. À direita, em escala logarítmica, curvas coloridas ligadas por linhas tracejadas cinza, uma estrela amarela, triângulos verdes, círculos vermelhos e uma seta azul com o texto increasing PAH size.",
+  "credito": "Crédito: Arun et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.16267 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig06",
+  "arquivo": "imagens/fig06.png",
+  "rotulo_original": "Figure A1",
+  "pagina": 10,
+  "legenda_original": "Figure A1. JAFA continuum-subtracted 18.9 µm C₆₀ maps for the five regions with secure detection. The white circle marks the 0.8″ aperture centered on the cross symbol from which the spectra were extracted. The maps show the spatial location of the 18.9 µm emission used to define the spectral extraction apertures. White square shapes in the figure are, masked protostellar/stellar sources.",
+  "legenda_pt": "Mapas da emissão do C₆₀ em 18,9 micrômetros nos cinco campos em que a molécula foi detectada, montados pixel a pixel a partir dos cubos de dados do MIRI com o programa JAFA, dos próprios autores. As cores vão do azul-escuro, onde há menos emissão, ao vermelho-escuro, onde há mais. Cada painel tem escala de cor própria. O círculo branco marca a abertura de 0,8 segundo de arco de raio, centrada na cruz, de onde saíram os espectros. Os quadrados brancos são protoestrelas e estrelas mascaradas. A emissão vem do gás iluminado em volta, e não das protoestrelas.",
+  "alt": "Cinco mapas pixelados, rotulados de (a) a (e), cada um com uma barra de cores do azul-escuro ao vermelho-escuro e um círculo branco com uma cruz; quatro deles têm também quadrados brancos vazios.",
+  "credito": "Crédito: Arun et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.16267 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig07",
+  "arquivo": "imagens/fig07.png",
+  "rotulo_original": "Figure B1",
+  "pagina": 12,
+  "legenda_original": "Figure B1. Continuum subtraction and band integration for d132–183. Left: NIRSpec around the 3.3 µm band. Right: MIRI/MRS, 5–20 µm. Top: extracted spectrum (black), the morphological baseline (blue) and the fitted continuum with its anchor points (red). Bottom: continuum-subtracted spectrum, with the integration ranges shaded in blue for the PAH bands and red for the C₆₀ bands.",
+  "legenda_pt": "Exemplo do tratamento dos espectros, aplicado ao campo de d132–183. À esquerda, dados do NIRSpec em volta da banda de 3,3 micrômetros; à direita, do MIRI, de 5 a 20 micrômetros. Em cima, o espectro medido (preto), uma linha de base que apaga as linhas estreitas do gás (azul) e o contínuo estimado a partir de pontos de ancoragem (círculos e tracejado vermelhos). Embaixo, o que sobra depois de subtrair o contínuo, com os intervalos usados para medir as bandas dos PAH em azul e as do C₆₀ em vermelho.",
+  "alt": "Quatro painéis de espectros: em cima, curvas preta e azul com uma linha vermelha tracejada e círculos vermelhos; embaixo, curvas pretas com faixas verticais sombreadas em azul e vermelho, rotuladas com números de 3,3 a 18,9.",
+  "credito": "Crédito: Arun et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.16267 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig08",
+  "arquivo": "imagens/fig08.png",
+  "rotulo_original": "Figure B2",
+  "pagina": 13,
+  "legenda_original": "Figure B2. Continuum-subtracted spectra of all 14 fields, normalized to the 7.7 µm PAH peak and offset by unity, ordered by projected distance from θ¹ Ori C with d132–183 at the bottom. Red shaded region marks the C₆₀ bands at 7.0, 8.5, 17.4 and 18.9 µm, and blue shaded region the PAH bands. The 16–20 µm panel is scaled by a factor of 10.",
+  "legenda_pt": "Os espectros dos 14 campos estudados, empilhados e normalizados pelo pico de 7,7 micrômetros, do mais próximo de θ¹ Ori C (o campo de d132–183, embaixo) ao mais distante (HOPS 96, no topo). São três janelas: de 3,0 a 3,5, de cerca de 5,5 a 13 e de 16 a 20 micrômetros, esta última com a escala ampliada dez vezes. Faixas vermelhas marcam as bandas do C₆₀, e azuis, as dos PAH. O pico de 18,9 micrômetros só se destaca em campos da parte de baixo, os mais próximos da estrela, e a banda de 8,6 perde força nos mais distantes.",
+  "alt": "Catorze espectros coloridos empilhados verticalmente, cada um rotulado com o nome do campo, em três painéis lado a lado (de 3,0 a 3,5, de cerca de 5,5 a 13 e de 16 a 20 micrômetros), com faixas verticais azuis e vermelhas.",
+  "credito": "Crédito: Arun et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.16267 · reprodução para fins jornalísticos"
+ }
+]

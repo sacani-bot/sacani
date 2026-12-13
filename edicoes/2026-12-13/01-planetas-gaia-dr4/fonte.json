@@ -1,0 +1,36 @@
+{
+  "titulo_original": "Gaia Data Release 4: Exploring the brown-dwarf desert and the architectures of multiple systems from stellar companions down to giant planets",
+  "titulo_astrobiology": "The First Confirmed Planets From Gaia DR4",
+  "autores": [
+    "Gaia Collaboration",
+    "D. Ségransan",
+    "J.-B. Delisle",
+    "J. Sahlmann",
+    "T. Mazeh",
+    "B. Holl",
+    "C. Cantero Mitjans",
+    "F. Arenou"
+  ],
+  "autores_nota": "e outros (453 nomes no registro do arXiv)",
+  "instituicoes": [
+    "Departamento de Astronomia, Universidade de Genebra, Versoix, Suíça",
+    "Agência Espacial Europeia (ESA), European Space Astronomy Centre (ESAC), Villanueva de la Cañada, Madri, Espanha",
+    "Escola de Física e Astronomia, Universidade de Tel Aviv, Israel",
+    "Observatoire de Paris, Université PSL, CNRS (UNIDIA e LIRA), Meudon, França",
+    "Consórcio de Processamento e Análise de Dados do Gaia (DPAC), com instituições de toda a Europa"
+  ],
+  "veiculo": "Astronomy & Astrophysics (aceito; edição especial do Gaia DR4), arXiv:2612.06171; nota do NASA Exoplanet Archive de 11 de dezembro de 2026, republicada pelo Astrobiology.com",
+  "veiculo_curto": "A&A (aceito) · arXiv",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.06171",
+  "arxiv": "2612.06171",
+  "url_principal": "https://doi.org/10.48550/arXiv.2612.06171",
+  "url_astrobiology": "https://astrobiology.com/2026/12/13/the-first-confirmed-planets-from-gaia-dr4/",
+  "licenca": "CC BY 4.0 (versão do arXiv)",
+  "licenca_curta": "CC BY 4.0 (versão do arXiv)",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Gaia Collaboration, Ségransan, D., Delisle, J.-B., Sahlmann, J., Mazeh, T., Holl, B., Cantero Mitjans, C., Arenou, F., et al. (2026). Gaia Data Release 4: Exploring the brown-dwarf desert and the architectures of multiple systems from stellar companions down to giant planets. Astronomy & Astrophysics (aceito para publicação na edição especial do Gaia DR4). arXiv:2612.06171v1 [astro-ph.EP]. https://doi.org/10.48550/arXiv.2612.06171",
+  "n_paginas": 47,
+  "n_figuras": 46
+}

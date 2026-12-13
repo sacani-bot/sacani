@@ -1,0 +1,57 @@
+{
+  "cartola": "ASTROQUÍMICA · JAMES WEBB",
+  "titulo": "Webb detecta fulerenos em Órion com indícios de que nascem da quebra de hidrocarbonetos aromáticos",
+  "linha_fina": "A molécula C₆₀ aparece em 5 de 14 regiões de um filamento de gás e falta na Barra de Órion, que recebe muito mais ultravioleta",
+  "chamada_redes": "⚽ O James Webb flagrou o C₆₀, molécula de carbono com forma de bola de futebol, em 5 de 14 regiões de um filamento de Órion.\n🔬 Os dados sugerem que ela nasce ali, de hidrocarbonetos maiores desgastados pelo ultravioleta. O processo em si não foi visto.\n#Fulerenos #Fullerenes #JamesWebb #Astroquímica #Orion",
+  "tags_blog": [
+    "FULERENOS",
+    "BUCKMINSTERFULERENO",
+    "C60",
+    "HIDROCARBONETOS AROMÁTICOS POLICÍCLICOS",
+    "PAH",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "MIRI",
+    "NIRSPEC",
+    "NIRCAM",
+    "PROGRAMA HEFE",
+    "NEBULOSA DE ÓRION",
+    "FILAMENTO EM FORMA DE INTEGRAL",
+    "TRAPÉZIO DE ÓRION",
+    "THETA-1 ORIONIS C",
+    "BARRA DE ÓRION",
+    "REGIÕES DE FOTODISSOCIAÇÃO",
+    "ULTRAVIOLETA DISTANTE",
+    "ESPECTROSCOPIA DE CAMPO INTEGRAL",
+    "ASTROQUÍMICA",
+    "MOLÉCULAS INTERESTELARES",
+    "PROTOESTRELAS",
+    "D132–183",
+    "NGC 7023",
+    "TELESCÓPIO ESPACIAL SPITZER",
+    "TATA INSTITUTE OF FUNDAMENTAL RESEARCH",
+    "UNIVERSIDAD DIEGO PORTALES",
+    "UNIVERSIDADE CIDADE DE SÃO PAULO",
+    "THE ASTROPHYSICAL JOURNAL LETTERS",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 6021,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Fullerenes in Orion with HEFE: Evidence for Top-Down Formation from Polycyclic Aromatic Hydrocarbons (Arun, Manoj, Shridharan, Prasoon, Megeath e outros 24 autores; arXiv:2612.16267v1, enviado em 10 de dezembro de 2026; aceito na The Astrophysical Journal Letters segundo o registro do arXiv)",
+      "url": "https://doi.org/10.48550/arXiv.2612.16267",
+      "papel": "fonte primária: texto integral (PDF da versão 1, com apêndices e referências) lido para a reportagem; origem dos dados, das citações traduzidas e das oito figuras"
+    },
+    {
+      "titulo": "Página do artigo no arXiv (arXiv:2612.16267)",
+      "url": "https://arxiv.org/abs/2612.16267",
+      "papel": "registro do estágio de publicação (campo Comments: aceito na The Astrophysical Journal Letters), da data de envio e da licença da versão do arXiv"
+    },
+    {
+      "titulo": "Fullerenes In Orion with HEFE: Evidence for Top-Down Formation From Polycyclic Aromatic Hydrocarbons (Astrobiology.com, 13 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/13/fullerenes-in-orion-with-hefe-evidence-for-top-down-formation-from-polycyclic-aromatic-hydrocarbons/",
+      "papel": "origem da matéria na edição; reproduz o resumo do artigo e a lista de autores"
+    }
+  ]
+}

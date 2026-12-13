@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "FULERENOS",
+    "BUCKMINSTERFULERENO",
+    "C60",
+    "HIDROCARBONETOS AROMÁTICOS POLICÍCLICOS",
+    "PAH",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "MIRI",
+    "NIRSPEC",
+    "NIRCAM",
+    "PROGRAMA HEFE",
+    "NEBULOSA DE ÓRION",
+    "FILAMENTO EM FORMA DE INTEGRAL",
+    "TRAPÉZIO DE ÓRION",
+    "THETA-1 ORIONIS C",
+    "BARRA DE ÓRION",
+    "REGIÕES DE FOTODISSOCIAÇÃO",
+    "ULTRAVIOLETA DISTANTE",
+    "ESPECTROSCOPIA DE CAMPO INTEGRAL",
+    "ASTROQUÍMICA",
+    "MOLÉCULAS INTERESTELARES",
+    "PROTOESTRELAS",
+    "D132–183",
+    "NGC 7023",
+    "TELESCÓPIO ESPACIAL SPITZER",
+    "TATA INSTITUTE OF FUNDAMENTAL RESEARCH",
+    "UNIVERSIDAD DIEGO PORTALES",
+    "UNIVERSIDADE CIDADE DE SÃO PAULO",
+    "THE ASTROPHYSICAL JOURNAL LETTERS",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "⚽ O James Webb encontrou “bolas de futebol” de carbono num filamento de gás de Órion, e o lugar onde elas faltam dá pistas de como nascem.",
+    "manchete": "🚨 JAMES WEBB ENCONTRA “BOLAS DE FUTEBOL” DE CARBONO EM ÓRION E PISTAS DE COMO ELAS NASCEM 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como o James Webb achou o C60, molécula de 60 átomos de carbono com forma de bola de futebol, em 5 de 14 regiões de um filamento de gás de Órion.",
+      "🧪 Você vai entender por que os pesquisadores ligam essas gaiolas a moléculas maiores, parecidas com fuligem, que perdem hidrogênio e carbono sob o ultravioleta de uma estrela muito quente.",
+      "⚠️ O vídeo mostra ainda o enigma da Barra de Órion, mais iluminada e sem sinal da molécula, e deixa claro que a formação local é a explicação compatível com os dados, não um flagrante."
+    ],
+    "hashtags": [
+      "#Fulerenos",
+      "#C60",
+      "#JamesWebb",
+      "#JWST",
+      "#Órion",
+      "#Astroquímica",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Fulerenos em Órion: Webb vê 'bolas de futebol' de carbono, diz estudo",
+    "alternativos": [
+      "Webb acha fulerenos em Órion e pistas de que nascem da quebra de moléculas",
+      "Bolas de futebol de carbono em Órion podem vir de fuligem cósmica, aponta estudo"
+    ],
+    "linha_fina": "A molécula C₆₀ aparece em 5 de 14 regiões de um filamento de gás de Órion e falta na Barra de Órion, muito mais iluminada, o que sugere que ela se forma no local a partir de moléculas maiores.",
+    "meta_descricao": "Fulerenos: o James Webb achou a molécula C60 em 5 de 14 regiões de Órion, e os dados sugerem que ela se forma ali, da quebra de moléculas maiores.",
+    "slug": "fulerenos-orion-webb-bolas-de-futebol-carbono",
+    "palavra_chave": "fulerenos",
+    "secundarias": [
+      "James Webb",
+      "buckminsterfulereno",
+      "hidrocarbonetos aromáticos policíclicos",
+      "Barra de Órion"
+    ],
+    "contagem_palavras": 815,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de um longo filamento de gás e poeira avermelhado, iluminado de um lado pela luz branco-azulada de uma estrela muito quente fora do quadro, com protoestrelas envoltas em poeira ao fundo e, em primeiro plano e fora de escala, pequenas gaiolas esféricas de carbono feitas de pentágonos e hexágonos brilhando em tom âmbar na borda iluminada do gás.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, sequência da esquerda para a direita, sobre fundo escuro, de uma grande molécula plana em favo de mel, de anéis hexagonais de carbono com átomos de hidrogênio nas bordas, que perde os hidrogênios, se curva ao perder pares de átomos de carbono e termina fechada numa gaiola esférica de 60 átomos com 12 pentágonos e 20 hexágonos, sob feixes de luz ultravioleta violeta vindos da esquerda.",
+      "paragrafo": "antes do parágrafo 13"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, vista ampla de uma parede de gás muito brilhante, vista de perfil e próxima de uma estrela branco-azulada intensa à esquerda, sem nenhuma gaiola de carbono, contrastando com nuvens de gás menos iluminadas à direita, mais longe da estrela, pontilhadas de pequenas gaiolas esféricas de carbono, fora de escala, que brilham em tom âmbar.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

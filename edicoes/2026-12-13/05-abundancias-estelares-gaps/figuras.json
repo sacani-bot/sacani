@@ -1,0 +1,142 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 7,
+    "legenda_original": "Fig. 1. C/O (upper panel) and Fe/Mg (lower panel) vs. Mg/Si. The dashed horizontal lines at C/O=0.4 (red) and 0.8 (green), and the vertical line at Mg/Si=1 (grey) are taken from Suárez-Andrés et al. (2018), while the horizontal blue dashed line at Fe/Mg = 0.9 is taken from Wang et al. (2022).",
+    "legenda_pt": "Cada símbolo é uma estrela da amostra do GAPS. Os símbolos de estrela azuis são as 17 analisadas agora, os círculos e quadrados cinzas vêm de dois estudos anteriores da equipe e o ponto amarelo é o Sol. Em cima, a razão carbono/oxigênio contra a razão magnésio/silício: nenhuma estrela passa da linha verde de 0,8, acima da qual se esperariam planetas de carbetos, e a linha vermelha marca outro limiar, em 0,4. A linha vertical em 1 separa a mineralogia de ortopiroxênio e feldspatos (à esquerda) da de olivina e piroxênio (à direita). Embaixo, ferro/magnésio: acima da linha azul de 0,9, planetas rochosos teriam núcleos de ferro proporcionalmente maiores que o da Terra.",
+    "alt": "Dois gráficos de dispersão empilhados com eixo horizontal comum: estrelas azuis com barras de erro pretas, círculos e quadrados cinzas e um ponto amarelo, cortados por linhas tracejadas horizontais verde, vermelha e azul e por uma linha vertical cinza.",
+    "credito": "Crédito: Baratella et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15672 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 8,
+    "legenda_original": "Fig. 2. Distribution of various key abundance ratios as a function of the total mass M_P (M_J) of the planetary system, as computed in Filomeno et al. (2024). The x-axis is in logarithmic scale to improve visualisation. The top row shows the three X/Y vs. M_P panels, and the bottom row shows the [X/Fe] ratios and [Fe/H] as a function of M_P. The Spearman correlation coefficient and p value are reported in the top right corner of each panel. The figure only shows the statistically significant trends, with a p-value threshold of 0.05.",
+    "legenda_pt": "Seis razões químicas das estrelas contra a massa total dos planetas de cada sistema, em massas de Júpiter e em escala logarítmica. Os símbolos de estrela azuis são as 17 novas, e os círculos e quadrados cinzas, os dois estudos anteriores do GAPS. Só aparecem as tendências que passaram no teste de correlação de Spearman, com o coeficiente e o valor-p no canto de cada painel: C/O, [Ni/Fe] e [Fe/H] sobem com a massa; O/Si, O/S e [O/Fe] descem. Os próprios autores mostram que essas tendências enfraquecem quando se desconta a metalicidade das estrelas.",
+    "alt": "Seis gráficos de dispersão em duas linhas de três, com eixo horizontal logarítmico, estrelas azuis, círculos e quadrados cinzas e um pequeno texto azul com dois números no canto superior direito de cada painel.",
+    "credito": "Crédito: Baratella et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15672 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 8,
+    "legenda_original": "Fig. 3. C/Si vs. O/Si (left panels) and C/S vs. O/S (right panels) for the three samples as indicated in the legend. The symbols are colour-coded according to M_P. The red filled symbols indicate stars with only low-mass planets (M_P < 30 M⊕), and the black filled symbols represent stars with low-mass and giant planets. The empty symbols are stars hosting giant planets (M_P > 30 M⊕). The grey dashed lines represent the solar values as computed from the abundances in Biazzo et al. (2022).",
+    "legenda_pt": "Razões entre elementos voláteis (carbono e oxigênio) e elementos que formam rocha (silício e enxofre): C/Si contra O/Si à esquerda e C/S contra O/S à direita, com as linhas tracejadas marcando os valores do Sol. Símbolos vermelhos cheios são estrelas só com planetas pequenos, de menos de 30 massas terrestres; pretos cheios, sistemas com planetas pequenos e gigantes; vazios, estrelas com gigantes. As estrelas de planetas pequenos aparecem mais ricas em oxigênio em relação ao silício e ao enxofre, mas não em carbono.",
+    "alt": "Dois gráficos de dispersão lado a lado com barras de erro cinzas, símbolos vazios, quadrados e círculos vermelhos e pretos cheios, e duas linhas tracejadas cinzas, uma horizontal e uma vertical, em cada painel.",
+    "credito": "Crédito: Baratella et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15672 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 9,
+    "legenda_original": "Fig. 4. Distribution of the normalised X/Y*, as reported in Table 3. The vertical grey dashed line represents equal planetary and stellar values (X/Y* = 1). The light grey empty symbols of C/O* for HD 189733 and HD 209458 are taken from the JWST results published in Zhang et al. (2025) and Xue et al. (2024), respectively. The coloured empty symbols indicate stellar ratios involving N for which [N/H] is assumed equal to [O/H] (HAT-P-11 and WASP-12); no uncertainties are shown for these ratios. The values for HAT-P-12, WASP-10, HAT-P-26, and WASP-39 are taken from Biazzo et al. (2022).",
+    "legenda_pt": "Química de nove planetas gigantes comparada à de suas estrelas. Cada painel traz uma razão do planeta dividida pela mesma razão da estrela (C/O, N/O e C/N, em escala logarítmica); a linha tracejada em 1 indica composição igual à estelar, e valores maiores indicam enriquecimento. Os quatro sistemas de baixo vêm de um estudo anterior do grupo. Símbolos cinzas vazios são medidas mais recentes do telescópio James Webb para HD 189733 b e HD 209458 b; símbolos coloridos vazios marcam estrelas cujo nitrogênio foi estimado a partir do oxigênio.",
+    "alt": "Três painéis lado a lado com nove linhas rotuladas com nomes de sistemas planetários; em cada linha, um marcador colorido com barra de erro horizontal, e uma linha vertical tracejada cinza no meio de cada painel.",
+    "credito": "Crédito: Baratella et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15672 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 9,
+    "legenda_original": "Fig. 5. Comparison of pairs of normalised X/Y*. The values are taken from Table 3. The vertical and horizontal grey dashed lines represent the stellar values. The symbols are the same as in Fig. 4.",
+    "legenda_pt": "As mesmas razões normalizadas entre planeta e estrela, agora cruzadas duas a duas: C/N contra C/O, C/N contra N/O e N/O contra C/O. A legenda no alto identifica os nove sistemas por cor e forma, e as linhas tracejadas marcam a composição da estrela. Os pontos do primeiro painel se alinham ao longo da diagonal, mas os autores alertam que isso não é um resultado independente: decorre de N/O ficar perto de 1, em parte porque o nitrogênio de várias estrelas foi suposto proporcional ao oxigênio.",
+    "alt": "Três gráficos de dispersão com eixos logarítmicos e uma legenda horizontal no topo com nove símbolos coloridos; marcadores com barras de erro finas, linhas tracejadas cinzas e, no primeiro painel, uma reta diagonal cinza.",
+    "credito": "Crédito: Baratella et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15672 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 10,
+    "legenda_original": "Fig. 6. Correlation between the formation efficiency of giant planets, here defined as the fraction of giant planets that formed from the initial 5 × 10^4 seeds, and the solids reservoir of their planet-forming environments. The symbols are colour-coded according to the stellar metallicity Z.",
+    "legenda_pt": "Resultado das simulações de formação planetária: no eixo vertical, a fração de embriões que se tornaram gigantes gasosos, com mais de 30 massas terrestres; no horizontal, o reservatório de sólidos do disco, em escala logarítmica. Círculos representam discos com 5% da massa da estrela e quadrados, discos com 10%; o tamanho indica a massa da estrela (0,8, 1,2 ou 1,6 massa solar) e a cor, a metalicidade da estrela usada como modelo. Quanto mais sólidos no disco, mais eficiente a formação de gigantes.",
+    "alt": "Gráfico de dispersão com círculos e quadrados de tamanhos variados em tons de bege, amarelo e laranja, que sobem da esquerda para a direita, e uma barra de cores vertical à direita com três faixas rotuladas.",
+    "credito": "Crédito: Baratella et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15672 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 10,
+    "legenda_original": "Fig. 7. Partition of the synthetic populations of giant planets between sub-Jovians, super-Jovians, and brown dwarfs (see the main text for the definitions) depending on the host star characteristics. The size of the circles above every histogram bar represents M*, while cases with low or high disc masses are indicated using smaller (LDM) or larger (HDM) bars across the stars. The lower x-axis reports the values of the solid reservoir obtained from the specific stellar metallicity, and on the upper x-axis, we report the gas reservoir.",
+    "legenda_pt": "As 18 populações simuladas, ordenadas do maior para o menor reservatório de sólidos (eixo de baixo; o de cima dá o reservatório de gás). Cada barra mostra como os gigantes formados se dividem entre sub-Júpiteres (bege), super-Júpiteres (salmão) e anãs marrons (vinho). Acima das barras, o tamanho do círculo indica a massa da estrela, a largura da faixa horizontal indica a massa do disco, e cores mais escuras indicam maior metalicidade. Discos ricos em sólidos geram anãs marrons e super-Júpiteres; os pobres, quase só sub-Júpiteres.",
+    "alt": "Gráfico de 18 barras empilhadas de mesma altura, em vinho, salmão e bege, com dois eixos horizontais numéricos, e uma fileira de círculos laranja, amarelos e bege sobre faixas horizontais acima das barras.",
+    "credito": "Crédito: Baratella et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15672 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 11,
+    "legenda_original": "Fig. 8. Box plots showing the distributions of the various abundance ratios (on the [X/Y] and X/Y scales) for the three main classes of exoplanets of the GAPS sample: low-mass (M_P < 30 M⊕ in blue), sub-Jovian (30 M⊕ < M_P < 1.0 M_J in green) and super-Jovian (M_P > 1 M_J in red) planets. Above each pair of box plots, we report the p value from the Mann-Whitney test to verify whether the difference in abundances between the various classes is significant: ns stands for 'not significant', and the asterisk stands for significant.",
+    "legenda_pt": "Diagramas de caixa com seis medidas químicas das estrelas, separadas pelo tipo de planeta que abrigam: baixa massa (azul, menos de 30 massas terrestres), sub-Júpiteres (verde) e super-Júpiteres (vermelho). A caixa reúne a metade central dos valores, o traço grosso marca a mediana, os pontos são as estrelas e N é quantas há em cada grupo. Os valores-p do teste de Mann-Whitney dizem se dois grupos diferem: asterisco, diferença significativa; 'ns', não significativa. O grupo de planetas de baixa massa reúne só cinco estrelas.",
+    "alt": "Seis painéis em duas linhas, cada um com três caixas azul, verde e vermelha, pontos coloridos espalhados sobre elas e traços horizontais pretos acima com valores-p escritos.",
+    "credito": "Crédito: Baratella et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15672 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure B.1",
+    "pagina": 15,
+    "legenda_original": "Fig. B.1. Comparison between input (y-axis) and spectroscopically derived (x-axis) parameters. The blue dashed line represents the 1:1 relation. The details of the computation of the y-axis variables are described in Sect. 3.1.",
+    "legenda_pt": "Teste de consistência do método. Em cada painel, um parâmetro estimado antes da análise, com fotometria, paralaxes do Gaia e relações empíricas (eixo vertical), contra o mesmo parâmetro obtido do espectro (eixo horizontal): temperatura efetiva, gravidade superficial (log g) e velocidade de microturbulência. A linha tracejada azul marca a igualdade perfeita; quanto mais perto dela, maior a concordância. A temperatura concorda muito bem; na gravidade, duas estrelas ficam cerca de 0,25 dex fora da linha, e a microturbulência se afasta nas estrelas mais quentes, além do limite de validade da relação usada.",
+    "alt": "Três gráficos de dispersão lado a lado com estrelas brancas de contorno preto e barras de erro, distribuídas ao longo de uma linha diagonal tracejada azul.",
+    "credito": "Crédito: Baratella et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15672 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure B.2",
+    "pagina": 16,
+    "legenda_original": "Fig. B.2. Comparison of [Fe/H] vs. Teff (left panel) and the histogram of [Fe/H] (right panel). There is no correlation between the metallicity and temperatures (Spearman p-value is 0.45), meaning that there are no systematics in our analysis.",
+    "legenda_pt": "À esquerda, a metalicidade ([Fe/H], a abundância de ferro em relação ao Sol, em escala logarítmica) de cada uma das 17 estrelas novas contra sua temperatura efetiva; a linha tracejada azul marca o valor solar. À direita, o histograma das mesmas metalicidades, deitado. A maioria das estrelas é um pouco mais rica em metais que o Sol, e não há relação entre metalicidade e temperatura (valor-p de 0,45), sinal de que a análise não carrega um viés ligado à temperatura.",
+    "alt": "À esquerda, gráfico de dispersão com estrelas brancas de contorno preto, barras de erro e uma linha horizontal tracejada azul; à direita, um histograma horizontal em contorno preto.",
+    "credito": "Crédito: Baratella et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15672 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure B.3",
+    "pagina": 16,
+    "legenda_original": "Fig. B.3. [Mg/Si] as a function of [Fe/H] for the complete sample.",
+    "legenda_pt": "Razão entre magnésio e silício em relação ao Sol ([Mg/Si]) contra a metalicidade [Fe/H], na amostra completa do GAPS. Os símbolos de estrela azuis são as 17 novas, e os círculos e quadrados cinzas, os estudos anteriores. A linha tracejada é o ajuste linear, e o canto superior traz o coeficiente de Spearman (−0,31) e o valor-p (0,022). Estrelas mais ricas em metais tendem a ter menos magnésio em relação ao silício, efeito esperado da evolução química da Galáxia, enriquecida em silício por supernovas do tipo Ia.",
+    "alt": "Gráfico de dispersão com estrelas azuis, círculos e quadrados cinzas, uma linha pontilhada vertical cinza e uma reta tracejada azul levemente descendente.",
+    "credito": "Crédito: Baratella et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15672 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure B.4",
+    "pagina": 16,
+    "legenda_original": "Fig. B.4. Discrepancies between the GAPS and Ariel samples for the stars in common, as a function of the values derived in GAPS: atmospheric parameters (top row, 34 stars) and abundance ratios [C/Fe], [N/Fe], and [O/Fe] (bottom row). The text in red reports the mean value with the respective rms, indicated as the red continuous and dashed lines, respectively.",
+    "legenda_pt": "Diferença entre os valores do GAPS e os do catálogo estelar preparado para a missão Ariel, da ESA, nas estrelas em comum (34 na linha de cima). Em cima, temperatura efetiva, gravidade superficial, microturbulência e metalicidade; embaixo, as razões [C/Fe], [N/Fe] e [O/Fe]. A linha vermelha contínua é a diferença média, escrita em vermelho no alto de cada painel, e as tracejadas marcam a dispersão. Só o carbono mostra desvio claro: o GAPS dá, em média, 0,17 dex a menos, o que pode vir dos diagnósticos diferentes usados por cada equipe.",
+    "alt": "Sete gráficos de dispersão, quatro em cima e três embaixo, com estrelas brancas e barras de erro pretas, uma linha horizontal vermelha contínua entre duas tracejadas e números em vermelho no topo de cada painel.",
+    "credito": "Crédito: Baratella et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15672 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure B.5",
+    "pagina": 17,
+    "legenda_original": "Fig. B.5. [X/H] as a function of [Fe/H], where the dashed lines represent the solar values. The grey dots display the published abundances of the comparison samples, each referred to the Sun as analysed in the original works: the Ariel stellar catalogue (da Silva et al. 2024) for C, N, and O; Costa Silva et al. (2020) for S; Adibekyan et al. (2012) for Mg, Si, neutral and ionised Ti, and Ni. Our abundances are referred to the solar scale of Biazzo et al. (2022).",
+    "legenda_pt": "Abundâncias de nove espécies químicas (carbono, nitrogênio pela banda CN, oxigênio, magnésio, silício, enxofre, titânio neutro e ionizado e níquel) contra a metalicidade [Fe/H]. Os símbolos de estrela brancos são as estrelas novas, e os pontos cinzas, estrelas da vizinhança solar tiradas de catálogos publicados; as linhas tracejadas indicam os valores do Sol. As novas seguem as tendências da vizinhança, com desvios medianos de até 0,07 dex para magnésio, silício, enxofre, titânio e níquel, e desvios maiores para carbono, nitrogênio e oxigênio.",
+    "alt": "Grade de nove pequenos gráficos de dispersão em três linhas, cada um com uma nuvem de pontos cinzas em diagonal ascendente, estrelas brancas com barras de erro pretas e linhas tracejadas cinzas em cruz.",
+    "credito": "Crédito: Baratella et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15672 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure B.6",
+    "pagina": 17,
+    "legenda_original": "Fig. B.6. Abundances of C (left panel) and O (right panel) as a function of Teff. The blue circles stand for the values obtained with the EW, while the orange squares represent abundances derived with the synthesis method.",
+    "legenda_pt": "Abundâncias de carbono (à esquerda) e oxigênio (à direita) das estrelas novas contra a temperatura efetiva, cada uma obtida por dois caminhos. Círculos azuis vêm da largura equivalente de linhas atômicas (carbono neutro; tripleto do oxigênio perto de 7.774 ångströms); quadrados laranja, da síntese espectral (banda molecular CH; linha do oxigênio em 6.300 ångströms). Nas estrelas mais frias, as linhas atômicas dão valores bem mais altos, e por isso os autores preferiram a síntese nesses casos.",
+    "alt": "Dois gráficos de dispersão lado a lado com círculos azuis vazados e quadrados laranja vazados, barras de erro cinzas e uma legenda no canto superior direito de cada painel.",
+    "credito": "Crédito: Baratella et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.15672 · reprodução para fins jornalísticos"
+  }
+]
