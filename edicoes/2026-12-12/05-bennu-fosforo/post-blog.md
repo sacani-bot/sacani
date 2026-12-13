@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-Em 20 miligramas do asteroide Bennu trazidos pela sonda OSIRIS-REx, da NASA, cientistas acharam trifosfato, a cadeia de três fosfatos do ATP, molécula que guarda energia nas células, e ligações fosfoéster, a ponte carbono-oxigênio-fósforo do esqueleto do DNA, pela primeira vez em material extraterrestre, segundo um novo estudo.
+Em 20 miligramas do asteroide Bennu trazidos pela sonda OSIRIS-REx, da NASA, cientistas acharam trifosfato, a cadeia de três fosfatos do ATP, molécula que guarda energia nas células, e ligações fosfoéster, a ponte carbono-oxigênio-fósforo do DNA, pela primeira vez em material extraterrestre, segundo um novo estudo e seu trabalho irmão.
 
 O fósforo está nas membranas das células, no DNA e nas moléculas que levam energia, quase sempre como fosfato, um fósforo cercado por quatro oxigênios. Achar essas ligações numa rocha espacial mostra que peças químicas da vida podem se formar sem seres vivos.
 
@@ -16,7 +16,7 @@ A extração lembra o preparo de um chá, e a equipe de Hirakawa a chama de “c
 
 Ali, a cromatografia de íons faz o líquido atravessar uma coluna em que cada molécula sai num tempo próprio, como numa corrida cronometrada com padrões de laboratório servindo de corredores de referência. Um espectrômetro de massas confirma cada identificação pela massa das moléculas.
 
-No material mosqueado, a água revelou cadeias de dois a sete fosfatos. Num grão claro do tamanho de areia fina, os fosfatos solúveis eram perto de um quarto da massa estimada, e o pó mosqueado liberou quase 40 vezes mais fosfato que uma amostra de material misturado.
+No material mosqueado, a água revelou cadeias de dois a sete fosfatos. Num grão claro do tamanho de areia fina, os fosfatos solúveis eram perto de um quarto da massa estimada. Pelas contas da reportagem, o pó mosqueado liberou quase 40 vezes mais fosfato que uma amostra de material misturado.
 
 [IMAGEM 2]
 
@@ -28,7 +28,7 @@ Hirakawa passou anos estudando compostos orgânicos de fósforo e quis saber se 
 
 As quantidades de fosfoésteres são minúsculas, de 30 a 200 picomols por grama, e um picomol é um trilionésimo de mol, unidade com que químicos contam moléculas. No valor mais alto, é como dissolver uns 55 gramas de açúcar, quatro colheres de sopa, numa piscina olímpica.
 
-Testes com sílica limpa e com fosfato e metanol na bancada indicam que os compostos são provavelmente da própria rocha. O mesmo método também achou fosfoésteres no meteorito Murchison, a uns 10 picomols por grama, e o pó mosqueado de Bennu tem quase 14 vezes mais fosfato de metila.
+Testes com sílica limpa e com fosfato e metanol na bancada indicam que os compostos são provavelmente da própria rocha. O mesmo método também achou fosfoésteres no meteorito Murchison, mas, pelas contas da reportagem, o pó mosqueado de Bennu tem quase 14 vezes mais fosfato de metila.
 
 Os autores apontam a evaporação como o mecanismo mais plausível. Na água, metade dos fosfoésteres se desfaz em cerca de uma semana a 100 °C, e eles só sobreviveriam se a água que os desmonta fosse embora enquanto se formavam, como numa salina que seca.
 

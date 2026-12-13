@@ -32,11 +32,11 @@
     "ASTROBIOLOGIA"
   ],
   "meta_texto": {
-    "chamada": "🌙 Três possíveis luas recém-nascidas em volta de um planeta gigante na Nebulosa de Órion: o James Webb captou os sinais, mas a prova final ainda depende de uma terceira passagem.",
+    "chamada": "🌙 Três possíveis luas recém-nascidas em volta de um planeta gigante na Nebulosa de Órion: o James Webb captou os sinais, mas a confirmação ainda depende de novas passagens diante do planeta.",
     "manchete": "🚨 WEBB VÊ SINAIS DE TRÊS POSSÍVEIS LUAS RECÉM-NASCIDAS EM VOLTA DE UM SUPER-JÚPITER EM ÓRION 🚨",
     "paragrafos": [
       "🔭 O vídeo mostra como o James Webb vigiou o coração da Nebulosa de Órion por 36 horas e viu o brilho de STORM 58, um super-Júpiter com cerca de 1 milhão de anos, cair quatro vezes.",
-      "🌙 Você vai entender por que os autores preferem explicar essas quedas com três luas candidatas, inchadas de gás e de 3 a 7 vezes o tamanho da Terra, e como descartaram falhas do telescópio.",
+      "🌙 Você vai entender por que os autores preferem explicar essas quedas com três luas candidatas, inchadas de gás e com raios mais prováveis de 3 a 7 vezes o da Terra, e como descartaram falhas do telescópio.",
       "⚠️ O vídeo mostra também o que ainda falta: só a lua mais rápida passou duas vezes, nuvens de poeira continuam na disputa e a confirmação depende de um terceiro trânsito."
     ],
     "hashtags": [
@@ -52,12 +52,12 @@
     ]
   },
   "seo": {
-    "titulo": "Exoluas: Webb vê sinais de três luas ‘bebês’ em Órion, diz estudo",
+    "titulo": "Exoluas: Webb vê sinais de três luas 'bebês' em Órion, diz estudo",
     "alternativos": [
       "Super-Júpiter de Órion pode ter três luas recém-nascidas, aponta estudo",
       "Quatro quedas de brilho num planeta jovem de Órion podem ser três luas"
     ],
-    "linha_fina": "Quatro quedas no brilho de STORM 58, super-Júpiter de 1 milhão de anos na Nebulosa de Órion, sugerem três luas candidatas, mas falta um terceiro trânsito e a poeira ainda não foi descartada.",
+    "linha_fina": "Quatro quedas no brilho de STORM 58, super-Júpiter com cerca de 1 milhão de anos na Nebulosa de Órion, sugerem três luas candidatas, mas falta um terceiro trânsito e a poeira ainda não foi descartada.",
     "meta_descricao": "Exoluas: o Webb viu o brilho de um super-Júpiter jovem em Órion cair quatro vezes, sinal de três possíveis luas que ainda pedem confirmação.",
     "slug": "exoluas-webb-sinais-tres-luas-bebes-orion",
     "palavra_chave": "exoluas",
@@ -67,14 +67,14 @@
       "super-Júpiter",
       "STORM 58"
     ],
-    "contagem_palavras": 831,
+    "contagem_palavras": 829,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [
     {
       "n": 1,
       "posicao": "abertura",
-      "cena": "Em formato 16:9, concepção artística de um planeta gigante jovem, sem estrela por perto, que brilha em vermelho e laranja com o próprio calor, cercado por um anel fino de poeira quente rente a ele e por três luas grandes de atmosferas espessas e enevoadas, iluminadas de um lado pelo brilho avermelhado do planeta, tendo ao fundo as nuvens rosadas e azuladas de um berçário de estrelas pontilhado de estrelas jovens muito brilhantes.",
+      "cena": "Em formato 16:9, concepção artística de um planeta gigante jovem que brilha em vermelho e laranja com o próprio calor, cercado por um anel fino de poeira quente rente a ele e por três luas grandes de atmosferas espessas e enevoadas, iluminadas de um lado pelo brilho avermelhado do planeta, tendo ao fundo as nuvens rosadas e azuladas de um berçário de estrelas pontilhado de estrelas jovens muito brilhantes.",
       "paragrafo": "antes do parágrafo 1"
     },
     {

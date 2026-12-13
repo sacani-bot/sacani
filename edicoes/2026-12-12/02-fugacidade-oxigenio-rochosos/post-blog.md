@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-A fugacidade do oxigênio, medida de quanto um ambiente tende a oxidar o que está nele, sobe cerca de um milhão de vezes da base ao topo do manto em sub-Netunos simulados, planetas maiores que a Terra e menores que Netuno, segundo um novo estudo baseado num modelo de ferro e oxigênio.
+A fugacidade do oxigênio, medida de quanto um ambiente tende a oxidar, sobe cerca de um milhão de vezes da base ao topo do manto em sub-Netunos simulados, planetas maiores que a Terra e menores que Netuno, segundo um novo estudo baseado num modelo de ferro e oxigênio.
 
 Isso importa porque o estado de oxidação do magma influi nos gases que ele solta para a atmosfera, processo chamado degaseificação. São esses gases que telescópios como o James Webb tentam ler em planetas de outras estrelas, e muitos modelos ainda supõem um valor único para o manto inteiro.
 
@@ -28,11 +28,11 @@ Antes de mirar outras estrelas, a equipe testou o modelo em casa. Ele reproduziu
 
 Para ir além, o grupo usou uma população sintética criada em computador por Rogers e Owen, submetida a 3 bilhões de anos de fotoevaporação, a perda de gás causada pela radiação da estrela. Dela, o grupo separou 1.555 sub-Netunos de 2 a 5 massas terrestres, todos simulados, sem planeta real medido.
 
-Só a fração de massa do núcleo ficou livre, sorteada entre 30% e 70% da massa rochosa. Num exemplo de 4 massas terrestres, a superfície do manto fica a 3.042 kelvins e 0,7 gigapascal, mais de seis vezes a pressão no fundo da Fossa das Marianas, e a base passa de 350 gigapascals.
+Só a fração de massa do núcleo ficou livre, sorteada entre 30% e 70%. Num exemplo de 4 massas terrestres, a superfície do manto fica a 3.042 kelvins, quase 2.770 °C, e 0,7 gigapascal, mais de seis vezes a pressão no fundo da Fossa das Marianas, e a base, pela leitura da reportagem, supera 350 gigapascals.
 
 Medida contra a régua ferro-wustita, a fugacidade sobe cerca de seis ordens de grandeza do fundo ao topo, um fator de um milhão, a distância entre um milímetro e um quilômetro. “Supor que ela tenha um valor constante no manto é uma aproximação ruim”, escreveram os autores no artigo.
 
-Na superfície, os valores variam sobretudo com a temperatura, e superfícies mais quentes saem menos oxidantes. Se o valor da base valesse para o manto todo, a razão entre vapor d’água e hidrogênio liberados sairia subestimada em 100 a 1.000 vezes, e a de dióxido para monóxido de carbono, em 100 a 10.000.
+Na superfície, os valores variam sobretudo com a temperatura, e superfícies mais quentes saem menos oxidantes. Com o valor da base no manto todo, a razão entre vapor d’água e hidrogênio liberados sairia subestimada em cerca de 100 a 1.000 vezes, e a de dióxido para monóxido de carbono, em cerca de 100 a 10.000.
 
 [IMAGEM 3]
 

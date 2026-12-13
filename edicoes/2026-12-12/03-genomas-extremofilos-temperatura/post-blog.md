@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-Os genomas de extremófilos, micróbios que prosperam no calor extremo ou no frio, guardam famílias próprias de palavras de DNA com seis letras, num padrão visto em 598 genomas de bactérias e arqueias mesmo descontado o parentesco entre as espécies, segundo um novo estudo.
+Os genomas de extremófilos, micróbios do calor extremo ou do frio, guardam famílias próprias de palavras de DNA com seis letras, mesmo descontado o parentesco, segundo um novo estudo com 598 genomas de bactérias e arqueias, os dois ramos de micróbios sem núcleo.
 
 Isso importa porque a temperatura limita todos os seres vivos, e ainda se entende mal como ela se reflete no genoma, o conjunto completo do DNA. Para a astrobiologia, ciência que investiga a vida no Universo, esses micróbios são modelos de vida em ambientes extremos.
 
@@ -34,11 +34,11 @@ Nas arqueias termófilas surgiu outra família, de 16 hexâmeros em torno do tre
 
 O teste mais curioso comparou dois pares de ramos opostos da vida. Num deles estão a bactéria Thermotoga petrophila, de um reservatório de petróleo quente no Japão, e a arqueia Geoglobus acetivorans, de um campo hidrotermal a 4.100 metros de profundidade no Atlântico, quase cinco vezes a altura do Burj Khalifa, em Dubai.
 
-Nas três famílias do calor, bactéria e arqueia de cada par ficaram mais parecidas que dois termófilos do mesmo domínio, em média, com distâncias cerca de 12% a 61% menores, conforme o caso. Troca direta de genes explicaria pouco: um teste anterior achou correspondência em só 1% a 2% da sequência.
+Nas três famílias do calor, bactéria e arqueia de cada par ficaram mais parecidas que dois termófilos do mesmo domínio, em média, com distâncias cerca de 12% a 61% menores. Um teste anterior achou correspondência em só 1% a 2% da sequência, pouco indício de troca extensa e recente de genes.
 
 Há ressalvas. A análise é estatística e computacional, sem medidas de laboratório da estabilidade ou da flexibilidade dessas palavras, e não demonstra causa. Só oito arqueias psicrófilas entraram no conjunto, os pares foram escolhidos por já serem parecidos num trabalho anterior, e falta a revisão por pares.
 
-Os próximos capítulos dependem do laboratório, que terá de dizer se essas palavras endurecem ou amolecem a dupla hélice, e de mais arqueias amantes do frio, que a dupla de Waterloo pretende reunir.
+Os próximos capítulos dependem do laboratório, que terá de dizer se essas palavras endurecem ou amolecem a dupla hélice, e de mais arqueias amantes do frio, que a dupla de Waterloo recomenda reunir.
 
 O estudo está disponível no repositório de preprints bioRxiv, ainda sem revisão por pares.
 

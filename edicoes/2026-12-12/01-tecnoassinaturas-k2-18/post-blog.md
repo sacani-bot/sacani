@@ -4,23 +4,23 @@ Um filtro que compara sete feixes do radiotelescópio FAST, a antena chinesa de 
 
 O resultado sobre K2-18 é nulo; o interesse está no método. Buscas de tecnoassinaturas em rádio produzem montanhas de candidatos, e a interferência de origem humana, de satélites, radares e aviões, é a principal adversária. O artigo propõe uma peneira com regras explícitas e perdas medidas.
 
-K2-18 é uma anã M, estrela menor e mais fria que o Sol, a 38,03 parsecs, cerca de 124 anos-luz. Seu planeta K2-18 b, descoberto pela missão K2 do telescópio espacial Kepler, da NASA, tem uns 2,37 raios terrestres e completa a órbita em 32,94 dias.
+K2-18 é uma anã M, estrela menor e mais fria que o Sol, a 38,03 parsecs, cerca de 124 anos-luz. Seu planeta K2-18 b, descoberto em 2015 pela missão K2 do telescópio espacial Kepler, da NASA, tem uns 2,37 raios terrestres e órbita de 32,94 dias.
 
 A fama do planeta vem da atmosfera: em 2023, uma equipe de Cambridge relatou com o telescópio James Webb um indício fraco de sulfeto de dimetila, molécula produzida na Terra sobretudo por organismos marinhos, leitura contestada por outros grupos. O artigo trata esses estudos como independentes de sua busca.
 
 A escuta em rádio pergunta outra coisa: se chegou de lá, nos minutos observados, certo tipo de sinal artificial. Como o FAST não separa os planetas da estrela, a resposta vale para o sistema inteiro, incluindo o candidato a segundo planeta, K2-18 c.
 
-O trabalho é de oito pesquisadores da Universidade de Dezhou e da Universidade Normal de Pequim, com Zhen-Zhao Tao como primeiro autor. Parte do grupo faz SETI, a busca por inteligência extraterrestre, com o FAST desde 2022, já comparando feixes para separar o alvo do resto do céu.
+O trabalho é de oito pesquisadores da Universidade de Dezhou e da Universidade Normal de Pequim, com Zhen-Zhao Tao como primeiro autor. Parte do grupo faz SETI, a busca por inteligência extraterrestre, com o FAST há anos, já comparando feixes para separar o alvo do resto do céu.
 
 O FAST, sigla em inglês de Radiotelescópio Esférico de Abertura de Quinhentos Metros, ocupa uma depressão de calcário em Guizhou. Seu receptor tem 19 feixes, como 19 ouvidos voltados para pontos vizinhos do céu, cada um cobrindo uns 3 minutos de arco, um décimo do diâmetro da Lua cheia.
 
-O feixe central, M01, apontou para K2-18, e seis vizinhos, fora do alvo, serviram de referência. Pense num técnico de som que, num estádio lotado, quer flagrar um sussurro no palco: o que soa em todos os microfones vem dos alto-falantes; interessa o que só o principal capta.
+O feixe central, M01, apontou para K2-18, e seis vizinhos, fora do alvo, serviram de referência. Pense num técnico de som que, num estádio lotado, quer flagrar um sussurro no palco: o que soa em todos os microfones costuma vir dos alto-falantes; interessa o que só o principal capta.
 
 [IMAGEM 2]
 
 Um sinal de banda estreita concentra a energia em poucos hertz, coisa rara na natureza. Se transmissor e antena aceleram um em relação ao outro, a frequência escorrega aos poucos, como a sirene da ambulância que passa; é a deriva de frequência, um efeito Doppler.
 
-As escutas ocorreram em 9 de maio, 10 de julho e 18 de julho de 2025, somando uns 40 minutos de céu. Os 500 megahertz vasculhados viraram 67.108.864 canais de 7,45 hertz, quase 27 mil vezes mais estreitos que o canal de uma rádio FM.
+As escutas ocorreram em 9 de maio, 10 de julho e 18 de julho de 2025, somando uns 40 minutos de céu. Os 500 megahertz vasculhados viraram 67.108.864 canais de 7,45 hertz; pelas contas da reportagem, quase 27 mil deles cabem num canal de FM.
 
 ## A peneira de sete feixes
 
@@ -38,9 +38,9 @@ Dos 3.000 sinais plantados, 2.815 chegaram ao fim, ou 93,83%. Nas sessões de ju
 
 Restou o olho humano. Um dos autores examinou as 5.257 trilhas nos sete feixes, e a inspeção “não encontrou nenhum candidato de banda estreita crível com deriva de frequência aproximadamente linear”, escreveram os autores no artigo. Uma busca independente com o programa turboSETI chegou ao mesmo resultado.
 
-O próprio artigo aponta os limites. Os 93,83% valem para sinais relativamente fortes, postos só no feixe central, e não dizem quantos sinais fracos, perto do limiar de detecção, a busca conseguiria achar. “Três observações curtas não podem excluir emissão intermitente”, escreveram os autores no artigo.
+O artigo aponta limites. Os 93,83% valem para sinais relativamente fortes, postos só no feixe central, e nada dizem sobre sinais fracos, perto do limiar de detecção. “Três observações curtas não podem excluir emissão intermitente ou de outro modo não testada”, escreveram os autores no artigo.
 
-Com o código aberto, falta submeter a peneira, como reconhecem os autores, a sinais mais fracos e espalhados pela banda inteira, e K2-18 continua à espera de escutas mais longas.
+Com o código público, falta submeter a peneira, como reconhecem os autores, a sinais mais fracos e espalhados pela banda inteira, e K2-18 continua à espera de escutas mais longas.
 
 O estudo foi aceito para publicação na revista The Astronomical Journal e está disponível no arXiv.
 

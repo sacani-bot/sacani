@@ -54,7 +54,7 @@
     "titulo": "Tecnoassinaturas em K2-18: busca do FAST termina sem candidato crível",
     "alternativos": [
       "Filtro do FAST reduz 761.896 alarmes na direção de K2-18 a 5.257 trilhas",
-      "'Peneira' do FAST recupera 2.815 de 3.000 sinais plantados nos dados de K2-18"
+      "'Peneira' do FAST recupera 2.815 de 3.000 sinais-teste nos dados de K2-18"
     ],
     "linha_fina": "Testado em três observações de 2025, o filtro de sete feixes reduziu 761.896 detecções a 5.257 trilhas, e a inspeção humana não encontrou nenhum candidato crível.",
     "meta_descricao": "Tecnoassinaturas: filtro de sete feixes do FAST reduziu 761.896 alarmes a 5.257 na busca em K2-18; a inspeção não achou candidato crível.",
@@ -66,14 +66,14 @@
       "banda estreita",
       "SETI"
     ],
-    "contagem_palavras": 823,
+    "contagem_palavras": 824,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [
     {
       "n": 1,
       "posicao": "abertura",
-      "cena": "Em formato 16:9, um grande radiotelescópio de prato encaixado numa depressão entre morros de calcário cobertos de vegetação, ao anoitecer, com a cabine de receptores suspensa por cabos sobre o centro do refletor e, no céu ainda azulado, uma estrela avermelhada discreta, sem pessoas na cena.",
+      "cena": "Em formato 16:9, um grande radiotelescópio de prato encaixado numa depressão entre morros de calcário cobertos de vegetação, ao anoitecer, com a cabine de receptores suspensa por cabos sobre o centro do refletor, sob um céu ainda azulado, sem estrelas em destaque e sem pessoas na cena.",
       "paragrafo": "antes do parágrafo 1"
     },
     {
