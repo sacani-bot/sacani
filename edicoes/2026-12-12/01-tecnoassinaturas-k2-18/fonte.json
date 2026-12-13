@@ -1,0 +1,34 @@
+{
+  "titulo_original": "A Multibeam Track-Score Filtering Framework for FAST Narrowband Technosignature Searches toward K2-18",
+  "autores": [
+    "Zhen-Zhao Tao",
+    "Yong-Zheng Li",
+    "Jian-Kang Li",
+    "Bo-Lun Huang",
+    "Hong-Feng Wang",
+    "Kai Hu",
+    "Dan-Dan Zhang",
+    "Tong-Jie Zhang"
+  ],
+  "instituicoes": [
+    "Faculdade de Engenharia de Computação e Informação, Universidade de Dezhou (Dezhou, China) (Tao, Y.-Z. Li, Wang, Hu)",
+    "Instituto de Ciência Astronômica, Universidade de Dezhou (Dezhou, China) (Tao, Y.-Z. Li, Wang, Hu, D.-D. Zhang, T.-J. Zhang)",
+    "Escola de Física e Informação Eletrônica, Universidade de Dezhou (Dezhou, China) (D.-D. Zhang)",
+    "Escola de Física e Astronomia, Universidade Normal de Pequim (Pequim, China) (J.-K. Li, Huang, T.-J. Zhang)",
+    "Instituto de Fronteiras em Astronomia e Astrofísica, Universidade Normal de Pequim (Pequim, China) (J.-K. Li, Huang, T.-J. Zhang)"
+  ],
+  "veiculo": "The Astronomical Journal (aceito para publicação), versão no arXiv",
+  "veiculo_curto": "AJ (aceito) · arXiv",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.05154",
+  "arxiv": "2612.05154",
+  "url_principal": "https://arxiv.org/abs/2612.05154",
+  "url_astrobiology": "https://astrobiology.com/2026/12/12/a-multibeam-track-score-filtering-framework-for-fast-narrowband-technosignature-searches-toward-k2-18/",
+  "licenca": "Licença padrão do arXiv (não exclusiva), sem Creative Commons; figuras reproduzidas para fins jornalísticos",
+  "licenca_curta": "licença não exclusiva do arXiv; reprodução para fins jornalísticos",
+  "licenca_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "citacao_completa": "Tao, Z.-Z., Li, Y.-Z., Li, J.-K., Huang, B.-L., Wang, H.-F., Hu, K., Zhang, D.-D., & Zhang, T.-J. (2026). A Multibeam Track-Score Filtering Framework for FAST Narrowband Technosignature Searches toward K2-18. The Astronomical Journal (aceito para publicação). arXiv:2612.05154v1 [astro-ph.IM]. https://doi.org/10.48550/arXiv.2612.05154",
+  "n_paginas": 23,
+  "n_figuras": 7
+}
