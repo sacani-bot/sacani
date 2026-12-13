@@ -93,8 +93,8 @@ Confiança média:
 7. Inconsistências internas da fonte, sem efeito no texto: o valor p do teste KS é 2 × 10⁻²⁸ no texto (p. 13) e 2,4 × 10⁻²⁸ na anotação da Fig. 11 (a matéria usa o do texto; a legenda diz "da ordem de 10⁻²⁸"); o eixo da Fig. 22 diz "MG raw", embora a legenda fale em diagrama corrigido pela metalicidade; a p. 21 descreve uma "lacuna larga (~54 UA)", enquanto a legenda da Fig. 25 dá ~54 UA como raio do anel (a matéria segue a legenda); na Fig. 24, a curva de 10% tem amplitude comparável ao resíduo observado, de modo que o teste exclui uma quase gêmea, não qualquer companheira luminosa.
 8. Para Gaia-14 há duas soluções no artigo: a do catálogo, supondo companheiros escuros (1.353 dias, 0,018 massa solar ou 18,7 MJup), e a do ajuste conjunto (1.344 dias, 0,0194 massa solar ou cerca de 20 MJup). A matéria cita as duas, dizendo de onde vem cada uma (§18).
 9. O trabalho de Harrison et al. sobre a imagem residual está submetido, não publicado.
-10. O contexto externo da seção 3 não foi buscado na web nesta etapa.
-11. O dossiê de apuração que acompanha a matéria diz que PDS 70 e ficaria "entre as órbitas da Terra e de Marte"; o certo é pouco além de Marte (1,76 UA contra 1,52 UA). A matéria está correta; o dossiê não foi alterado nesta etapa.
+10. O contexto externo da seção 3, e as definições de manual que a revisão de texto acrescentou (listadas na seção 7), não foi buscado na web.
+11. Resolvida nas rodadas finais: o dossiê de apuração dizia que PDS 70 e ficaria "entre as órbitas da Terra e de Marte"; agora diz pouco além da órbita de Marte (1,76 UA contra 1,52 UA), como a matéria.
 12. O validador avisa que as figuras D.1 e D.2 aparecem seguidas antes do §48. Elas não foram intercaladas porque o texto chegou ao limite de 50 parágrafos e o §48 comenta as duas.
 
 ## 5. Contas refeitas
@@ -143,3 +143,44 @@ Legendas suavizadas ou marcadas como leitura:
 - fig36, fig17, fig19 e fig08: valores e cores marcados como leitura aproximada do gráfico.
 
 Conferidas sem mudança: fig02, fig03, fig04, fig05, fig06, fig10, fig14, fig15, fig16, fig18, fig20, fig21, fig22, fig26, fig27, fig28, fig30, fig31, fig32, fig34, fig35, fig40, fig41, fig42 e fig43.
+
+## 7. Rodadas finais
+
+Auditoria final de 13 de dezembro de 2026, feita depois da revisão de texto, com o PDF do artigo, as notas do NASA Exoplanet Archive de 3 e 11 de dezembro e a página da missão Gaia no mesmo arquivo ao lado.
+
+### Numeração
+
+Os números de parágrafo (§N) e as contagens das seções 1 a 6 são os da versão conferida na checagem (50 parágrafos, 6.359 palavras). A revisão de texto manteve os 50 parágrafos, a ordem dos assuntos e a ordem das 46 figuras, de modo que a numeração continua valendo, com dois deslocamentos: a frase sobre a escassez de companheiros entre 15 e 35 massas de Júpiter passou do fim do §41 para a abertura do §42, logo depois do gráfico de massa contra período; e o gráfico dos candidatos a anã branca passou de entre o §13 e o §14 para entre o §14 e o §15.
+
+### O que a revisão de texto mudou e a conferência dessas frases
+
+- Comparação parágrafo a parágrafo entre a versão checada e a revisada: 49 dos 50 parágrafos mudaram em algum ponto, e o texto passou de 6.359 para 6.729 palavras. A maior parte é estilo: ordem das frases, "cerca de" trocado por "uns", "perto de" ou "por volta de", "a equipe" por "os pesquisadores" ou "o grupo", "o artigo" por "o estudo".
+- A revisão acrescentou explicações curtas, todas definições de manual, de confiança alta e não buscadas na web: DR4 como *Data Release 4*; arXiv como repositório aberto; KOI como objeto de interesse do Kepler; efeméride; RVS como *Radial Velocity Spectrometer* e o efeito Doppler pela sirene de ambulância; sequência principal como as estrelas que queimam hidrogênio no núcleo; associação como grupo de estrelas jovens nascidas juntas; classificação espectral O, B, A, F, G, K e M, com o Sol no tipo G; binárias eclipsantes; marés; "dinamicamente mais frios"; nodos; fragmentação gravitacional; deutério como forma pesada do hidrogênio; interferometria; Júpiter com quase um milésimo da massa do Sol.
+- Cada trecho alterado com número, unidade, nome, data, citação, relação de causa ou grau de certeza foi conferido com a fonte. Conferem sem mudança, entre outros: inclinação de PDS 70 e "próxima de 121 graus" (121,2, +13,4/−10,0, Tabela 9, p. 22); medianas de 15,5 e 109,4 graus para o ângulo com o disco e a solução inclinada "permitida pelos dados" ("remains allowed by the astrometry", p. 22); período de Gaia-14 b de 1.344 dias "com margem de algumas dezenas de dias" (+67/−42, Tabela 10, p. 25); concentração da inclinação mútua de Gaia-14 perto de 5 graus, com segundo pico fraco perto de 160 (5,1, +3,3/−2,5; "a strong mode at zero, and a weak mode around 160°", p. 25); os fatores de escala de 0,76 e 0,21, que a revisão devolveu ao §22 sem o "bem abaixo" retirado na checagem (Tabela 11 e p. 26); a amplitude de velocidade "umas cinco vezes maior" (p. 26); a fração significativa de soluções espúrias no §6, agora sem "avisa o artigo", mas dentro de um parágrafo inteiramente atribuído ao estudo (resumo, p. 1); "e por isso" no §48, fiel a "The companion mass alone therefore does not identify" (p. 15); "a transição quase não se move e fica em 23,3" (p. 13); Kepler-94 c e TOI-2537 c como planetas externos de sistemas com planetas em trânsito (p. 20); os três companheiros do California Legacy Survey entre 1 e 4 UA (p. 12); e o "No gráfico acima" do §42, que agora aponta corretamente para o gráfico de massa contra período.
+- Corrigido na matéria (6):
+  1. §5. Estava: "8,6 ± 1,3 massas de Júpiter (o planeta tem quase um milésimo da massa do Sol)". Ficou: "(Júpiter tem quase um milésimo da massa do Sol)". Motivo: o parêntese, acrescentado na revisão, podia ser lido como a massa de PDS 70 e, que tem cerca de 0,008 massa solar.
+  2. §13. Estava: "as pequenas quedas de brilho que o telescópio espacial Kepler, da NASA, registrava quando o planeta passava diante da estrela". Ficou: "quando um corpo passava diante da estrela". Motivo: a revisão atribuiu os trânsitos a um planeta; o artigo conclui que trânsitos e sinal do Gaia vêm do mesmo companheiro, provavelmente uma anã branca (p. 21).
+  3. §14. Estava: "nenhum brilho extra no diagrama cor-magnitude". Ficou: "quase nenhum brilho extra". Motivo: "a companion that contributes little to the observed light", com Pdark = 0,928 e Cbright = 0,0044 (p. 21).
+  4. §15. Estava: "Medidas de velocidade radial [...] já haviam revelado anãs brancas companheiras em KOI-74 e em KOI-256". Ficou: "já haviam confirmado". Motivo: "Radial-velocity follow-up observations of Kepler targets have also confirmed white-dwarf companions" (p. 21).
+  5. §15. Estava: "Os histogramas da figura anterior". Ficou: "da figura acima". Motivo: depois do deslocamento da figura, o gráfico dos candidatos a anã branca fica logo acima do §15; "anterior" podia ser lido como o gráfico de Kepler-1541.
+  6. §42. Estava: "1.800 companheiros de até 120 massas de Júpiter". Ficou: "abaixo de 120 massas de Júpiter". Motivo: "1800 companions below 120 MJup" (resumo, p. 1).
+- Legendas: a revisão mexeu em 28 legendas de figuras.json, só na redação (por exemplo, "cerca de" por "uns" ou "perto de", "duas vezes maior que" por "aproximadamente o dobro do"). Conferidas com a versão checada e com a fonte; nenhuma mudou de sentido, e os valores lidos em gráficos seguem marcados como leitura aproximada.
+
+### Auditoria da postagem e do kit
+
+- Conferidos contra a matéria, o artigo e as notas do arquivo da NASA todos os números, nomes, datas e citações de post-blog.md e kit.json: oito planetas descobertos por astrometria, seis pelo Gaia (nota de 3/12); anúncio de 11/12 e republicação de 13/12; aceite em 27/11; DR4 em 2/12/2026; 5,4 milhões de anos; 369 anos-luz; 9,2 massas de Júpiter; 865 ± 26 dias; 1,76 UA; Gaia-14 a 293 anos-luz, com anã vermelha de 0,335 massa solar e 34,5 dias; Gaia-14 b com cerca de 20 massas de Júpiter e 1.344 dias; 8,4069 e 8,4076 dias; 150.059 estrelas; 200 parsecs, uns 650 anos-luz; 1.800, 566 e 553; 15 a 35 e 23,1 massas de Júpiter; 730 sistemas; 45 e 135 graus; tabela de candidatos no início de 2027; DR5 não antes do fim de 2030. As duas citações ("rejeitam a interpretação..." e "considerados tão bons quanto confirmados porque...") são traduções fiéis e completas (pp. 1 e 22). O "Saiba mais" é o url_principal de fonte.json; a linha da revista é a da ficha; a palavra-chave e as quatro secundárias aparecem no corpo; não há aspas retas na postagem.
+- Corrigido:
+  7. post-blog.md, parágrafo de Kepler-1541. Estava: "um companheiro de cerca de 0,93 massa solar e quase sem luz". Ficou: "um companheiro com massa de estrela e quase sem luz". Motivo: 0,93 massa solar é a solução do catálogo; a distribuição de probabilidades dá valor mais provável de 0,45 e mediana de 0,50 (Tabela 8, p. 22). A postagem dava 0,93 como a massa medida, sem a nuance que a matéria traz no §14.
+  8. kit.json, seo.alternativos. Estava: aspas retas em 'bamboleio'. Ficou: “bamboleio”.
+  9. kit.json, meta_texto, terceiro parágrafo. Estava: "que os autores tratam como quase confirmados". Ficou: "que os autores consideram tão bons quanto confirmados". Motivo: fidelidade a "considered as good as confirmed".
+  10. kit.json, seo.contagem_palavras: de 822 para 820, a contagem do validador depois da correção 7.
+  11. editorial.json, linha_fina. Estava: "põe uma anã branca no lugar de Kepler-1541 b". Ficou: "favorece uma anã branca no lugar de Kepler-1541 b". Motivo: o artigo diz "favors"; "põe" soava como conclusão fechada.
+  12. editorial.json, fontes: aspas retas no título da nota de 3 de dezembro trocadas por curvas.
+  13. dossie.md: "entre as órbitas da Terra e de Marte" trocado por "pouco além da órbita de Marte (1,52 UA)" (pendência 11).
+- Metadados: tags_blog e tags_maiusculas idênticas, 30 itens em maiúsculas; estimativa_palavras (6.729) e seo.contagem_palavras e contagem_paragrafos (820 e 18) iguais aos números do validador; veiculo_curto ("A&A (aceito) · arXiv") e licenca_curta ("CC BY 4.0 (versão do arXiv)") presentes; os 46 créditos têm autor, ano, veículo e estágio e licença; nenhuma legenda cita figura pelo número do artigo; nenhum arquivo da pasta (textos e metadados dos PNG) traz caminho de máquina ou anotação de trabalho.
+
+### Alterado por último sem nova conferência
+
+As 13 correções desta rodada foram conferidas contra a fonte por esta auditoria e passaram pelos validadores; nenhuma outra revisão veio depois delas. O aviso de duas figuras seguidas (pendência 12) continua: resolvê-lo exigiria reescrever as remissões do §48 e do §49.
+
+Estado final: reportagem com 6.729 palavras, 50 parágrafos e 46 figuras; corpo da postagem com 820 palavras e 18 parágrafos; total da postagem, contando intertítulo, linha da revista e "Saiba mais", de 843 palavras; validadores: fonte, figuras, matéria (1 aviso, duas figuras seguidas), editorial, kit e postagem aprovados, sem nenhum erro.
