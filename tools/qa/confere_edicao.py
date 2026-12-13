@@ -20,7 +20,8 @@ Só lê; não altera nada. Para cada matéria pronta da edição (a que tem as s
   - a última linha "Estado final:" de verificacao.md com as contagens atuais (aviso se não tiver).
 E, da edição: edicao.json com a data do nome da pasta (os 10 primeiros caracteres) e o que o tipo dela
 pede (campo "tipo" de edicao.json; ausente quer dizer diária; outro valor é erro):
-  - diária (pasta AAAA-MM-DD): pauta_url, o link do resumo do @astrobiology no X; titulo_capa e
+  - diária (pasta AAAA-MM-DD): pauta_url, o link do resumo do @astrobiology no X (ou o arquivo do dia
+    do Astrobiology.com, quando o editor manda os links soltos); titulo_capa e
     olho_capa (aviso se faltarem);
   - matéria avulsa (pasta AAAA-MM-DD-nome, fonte primária enviada pelo editor): fonte_editor preenchido;
     fonte_editor_url, se houver, com endereço http(s); aviso se houver mais de uma pasta de matéria ou se
