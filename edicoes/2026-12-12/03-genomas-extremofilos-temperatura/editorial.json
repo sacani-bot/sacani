@@ -1,0 +1,77 @@
+{
+  "cartola": "EXTREMÓFILOS · GENÔMICA",
+  "titulo": "Micróbios do calor e do frio carregam no DNA famílias próprias de palavras curtas, sugere estudo",
+  "linha_fina": "Preprint da Universidade de Waterloo, no Canadá, aplica a 598 genomas uma técnica de análise de textos e acha padrões compatíveis com a física do DNA",
+  "chamada_redes": "🔥❄️ Micróbios do calor extremo e do frio guardam no DNA famílias próprias de palavras de seis letras, sugere preprint da Universidade de Waterloo.\n🧬 Uma técnica criada para analisar textos achou o padrão ao comparar 598 genomas, mesmo com o parentesco entre as espécies levado em conta.\n#Extremófilos #DNA #Astrobiologia #Extremophiles",
+  "tags_blog": [
+    "EXTREMÓFILOS",
+    "TERMÓFILOS",
+    "PSICRÓFILOS",
+    "HIPERTERMÓFILOS",
+    "GENÔMICA",
+    "GENOMA",
+    "DNA",
+    "DUPLA HÉLICE",
+    "EMPILHAMENTO DE BASES",
+    "FLEXIBILIDADE DO DNA",
+    "CONTEÚDO DE G+C",
+    "K-MERS",
+    "HEXÂMEROS",
+    "MOTIVOS DE DNA",
+    "ASSINATURA GENÔMICA",
+    "FILOGENIA",
+    "BACTÉRIAS",
+    "ARQUEIAS",
+    "MODELAGEM DE TÓPICOS",
+    "PROCESSAMENTO DE LINGUAGEM NATURAL",
+    "BIOINFORMÁTICA",
+    "G-QUÁDRUPLEX",
+    "TEMPERATURA ÓTIMA DE CRESCIMENTO",
+    "FONTES HIDROTERMAIS",
+    "THERMOTOGA",
+    "TRANSFERÊNCIA HORIZONTAL DE GENES",
+    "UNIVERSIDADE DE WATERLOO",
+    "BIORXIV",
+    "LIMITES DA VIDA",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 5952,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Beyond phylogeny: pervasive temperature-associated sequence patterns in extremophile genomes suggest links to DNA physical properties (Safari e Kari, bioRxiv, versão 2, 10 de dezembro de 2026)",
+      "url": "https://doi.org/10.64898/2026.06.16.732181",
+      "papel": "fonte primária: preprint sem revisão por pares, PDF oficial de 19 páginas lido na íntegra; origem dos dados da reportagem e das três figuras, sob licença CC BY 4.0 (o material suplementar no Figshare não foi consultado)"
+    },
+    {
+      "titulo": "Beyond Phylogeny: Pervasive Temperature-associated Sequence Patterns In Extremophile Genomes Suggest Links To DNA Physical Properties (Astrobiology.com, 12 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/12/beyond-phylogeny-pervasive-temperature-associated-sequence-patterns-in-extremophile-genomes-suggest-links-to-dna-physical-properties/",
+      "papel": "pauta da edição; reproduz o resumo do preprint e aponta para a versão 2 no bioRxiv"
+    },
+    {
+      "titulo": "Life at the extremes: maximally divergent microbes with similar genomic signatures linked to extreme environments (Safari et al., NAR Genomics and Bioinformatics, 2025; resumo no PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41446505/",
+      "papel": "contexto sobre o estudo anterior do grupo: 693 genomas, 15 pares bactéria–arqueia, palavras de seis letras e amostras de 100 kbp"
+    },
+    {
+      "titulo": "Thermotoga petrophila sp. nov. and Thermotoga naphthophila sp. nov., two hyperthermophilic bacteria from the Kubiki oil reservoir in Niigata, Japan (Takahata et al., IJSEM, 2001; resumo no PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11594624/",
+      "papel": "origem e faixa de temperatura de Thermotoga petrophila; base da ressalva sobre a legenda do artigo que descreve o par 2 como de ambientes hidrotermais"
+    },
+    {
+      "titulo": "Geoglobus acetivorans sp. nov., an iron(III)-reducing archaeon from a deep-sea hydrothermal vent (Slobodkina et al., IJSEM, 2009; resumo no PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19628601/",
+      "papel": "origem (campo hidrotermal de Ashadze, 4.100 m), tamanho das células e temperaturas de crescimento de Geoglobus acetivorans, usados na abertura"
+    },
+    {
+      "titulo": "Caldisphaera lagunensis gen. nov., sp. nov., a novel thermoacidophilic crenarchaeote isolated from a hot spring at Mt Maquiling, Philippines (Itoh et al., IJSEM, 2003; resumo no PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12892143/",
+      "papel": "origem, temperatura e pH ótimos de Caldisphaera lagunensis, arqueia do par 1"
+    },
+    {
+      "titulo": "Distribution and physiological characteristics of hyperthermophiles in the Kubiki oil reservoir in Niigata, Japan (Takahata et al., Applied and Environmental Microbiology, 2000; resumo no PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10618205/",
+      "papel": "temperatura do reservatório de petróleo de Kubiki (de 50 °C a 58 °C), usada na ressalva sobre a origem da bactéria do par 2"
+    }
+  ]
+}

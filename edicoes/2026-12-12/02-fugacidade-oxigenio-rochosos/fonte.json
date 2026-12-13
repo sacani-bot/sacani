@@ -1,0 +1,33 @@
+{
+  "titulo_original": "The Oxygen Fugacity Gradient of Rocky Worlds",
+  "autores": [
+    "Meng Tian",
+    "Kevin Heng",
+    "Fabrice Gaillard",
+    "Marie-Louise Lykke Nielsen",
+    "Stephen J. Mojzsis"
+  ],
+  "instituicoes": [
+    "Universidade Ludwig Maximilian de Munique (Faculdade de Física e Munich Center for Geoastronomy), Alemanha",
+    "University College London, Reino Unido",
+    "Universidade de Warwick, Reino Unido",
+    "Institut des Sciences de la Terre d'Orléans (CNRS/Université d'Orléans/BRGM), França",
+    "Bavarian Geoinstitute, Universidade de Bayreuth, Alemanha",
+    "Research Center for Astronomy and Earth Sciences (CSFK), Budapeste, Hungria",
+    "Departamento de Ciências da Terra, Universidade do Colorado, Boulder, EUA"
+  ],
+  "veiculo": "arXiv (preprint, sem revisão por pares)",
+  "veiculo_curto": "arXiv · preprint",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.06151",
+  "arxiv": "2612.06151",
+  "url_principal": "https://arxiv.org/abs/2612.06151",
+  "url_astrobiology": "https://astrobiology.com/2026/12/12/the-oxygen-fugacity-gradient-of-rocky-worlds/",
+  "licenca": "CC BY 4.0",
+  "licenca_curta": "CC BY 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Tian, M., Heng, K., Gaillard, F., Nielsen, M.-L. L., & Mojzsis, S. J. (2026). The Oxygen Fugacity Gradient of Rocky Worlds. Preprint no arXiv, arXiv:2612.06151v1 [astro-ph.EP]. https://doi.org/10.48550/arXiv.2612.06151",
+  "n_paginas": 17,
+  "n_figuras": 10
+}

@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "FUGACIDADE DO OXIGÊNIO",
+    "SUB-NETUNOS",
+    "EXOPLANETAS",
+    "PLANETAS ROCHOSOS",
+    "MANTO PLANETÁRIO",
+    "OCEANO DE MAGMA",
+    "FRONTEIRA NÚCLEO-MANTO",
+    "TAMPÃO FERRO-WUSTITA",
+    "FERRO FÉRRICO",
+    "FERRO FERROSO",
+    "ESTADO DE OXIDAÇÃO",
+    "DEGASEIFICAÇÃO",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "ATMOSFERAS SECUNDÁRIAS",
+    "FOTOEVAPORAÇÃO",
+    "POPULAÇÃO SINTÉTICA",
+    "FRAÇÃO DE MASSA DO NÚCLEO",
+    "GEOQUÍMICA",
+    "GEOASTRONOMIA",
+    "TERMODINÂMICA",
+    "VAPOR D'ÁGUA",
+    "DIÓXIDO DE CARBONO",
+    "SISTEMA SOLAR",
+    "MARTE",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "MISSÃO KEPLER",
+    "UNIVERSIDADE LUDWIG MAXIMILIAN DE MUNIQUE",
+    "CONSELHO EUROPEU DE PESQUISA",
+    "ARXIV",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🪨 Dentro de um planeta rochoso, o oxigênio não se comporta do mesmo jeito no fundo e no topo do manto, e isso muda a previsão dos gases que o magma solta.",
+    "manchete": "🚨 DA BASE AO TOPO DO MANTO: A FUGACIDADE DO OXIGÊNIO SOBE CERCA DE UM MILHÃO DE VEZES EM SUB-NETUNOS SIMULADOS 🚨",
+    "paragrafos": [
+      "🔬 O vídeo mostra o que é a fugacidade do oxigênio, a medida de quanto um ambiente tende a oxidar, e por que ela muda com a temperatura e a pressão dentro de um planeta.",
+      "🪐 O vídeo explica o modelo de ferro e oxigênio de um grupo com pesquisadores da Universidade Ludwig Maximilian de Munique, testado com perfis calculados para Terra, Marte e Lua e aplicado a 1.555 sub-Netunos simulados em computador.",
+      "💨 O vídeo mostra também por que usar o valor do fundo do manto para o manto inteiro subestimaria de 100 a 10 mil vezes as razões entre gases liberados, num estudo ainda sem revisão por pares."
+    ],
+    "hashtags": [
+      "#FugacidadeDoOxigênio",
+      "#SubNetunos",
+      "#Exoplanetas",
+      "#Exoplanets",
+      "#Geoquímica",
+      "#OceanoDeMagma",
+      "#Astrobiologia",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Fugacidade do oxigênio sobe 1 milhão de vezes em sub-Netunos simulados",
+    "alternativos": [
+      "Fugacidade do oxigênio muda com a profundidade no manto, diz estudo",
+      "Manto de sub-Netunos simulados fica mais oxidante no topo, aponta estudo"
+    ],
+    "linha_fina": "Modelo de ferro e oxigênio aplicado a 1.555 planetas simulados indica que supor um valor único para o manto distorce a previsão dos gases liberados.",
+    "meta_descricao": "Modelo indica que a fugacidade do oxigênio sobe cerca de um milhão de vezes no manto de sub-Netunos simulados, o que muda a previsão dos gases.",
+    "slug": "fugacidade-do-oxigenio-manto-sub-netunos",
+    "palavra_chave": "fugacidade do oxigênio",
+    "secundarias": [
+      "sub-Netunos",
+      "degaseificação",
+      "oceano de magma",
+      "estado de oxidação"
+    ],
+    "contagem_palavras": 826,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um planeta maior que a Terra envolto num envelope nebuloso azul-acinzentado de hidrogênio, iluminado de lado por uma estrela amarelada distante, com um brilho alaranjado tênue de rocha derretida transparecendo entre as nuvens do lado noturno.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, corte transversal didático de um sub-Netuno mostrando, de dentro para fora, um núcleo de ferro cinza-metálico, um espesso manto de magma em convecção com correntes em tons de laranja e vermelho e um envelope externo de hidrogênio azulado e translúcido.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a superfície de um oceano de magma incandescente sob um céu denso e enevoado, com bolhas estourando e plumas de gás e vapor subindo em direção à atmosfera espessa, iluminada por uma estrela difusa atrás da névoa.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

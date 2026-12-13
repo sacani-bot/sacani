@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "EXTREMÓFILOS",
+    "TERMÓFILOS",
+    "PSICRÓFILOS",
+    "HIPERTERMÓFILOS",
+    "GENÔMICA",
+    "GENOMA",
+    "DNA",
+    "DUPLA HÉLICE",
+    "EMPILHAMENTO DE BASES",
+    "FLEXIBILIDADE DO DNA",
+    "CONTEÚDO DE G+C",
+    "K-MERS",
+    "HEXÂMEROS",
+    "MOTIVOS DE DNA",
+    "ASSINATURA GENÔMICA",
+    "FILOGENIA",
+    "BACTÉRIAS",
+    "ARQUEIAS",
+    "MODELAGEM DE TÓPICOS",
+    "PROCESSAMENTO DE LINGUAGEM NATURAL",
+    "BIOINFORMÁTICA",
+    "G-QUÁDRUPLEX",
+    "TEMPERATURA ÓTIMA DE CRESCIMENTO",
+    "FONTES HIDROTERMAIS",
+    "THERMOTOGA",
+    "TRANSFERÊNCIA HORIZONTAL DE GENES",
+    "UNIVERSIDADE DE WATERLOO",
+    "BIORXIV",
+    "LIMITES DA VIDA",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🔥❄️ O calor e o frio parecem deixar marcas no DNA dos micróbios que vivem nos extremos do planeta.",
+    "manchete": "🚨 CALOR E FRIO DEIXAM PALAVRAS PRÓPRIAS NO DNA DE MICRÓBIOS EXTREMOS, SUGERE ESTUDO 🚨",
+    "paragrafos": [
+      "🧬 O vídeo mostra como uma dupla da Universidade de Waterloo, no Canadá, usou uma técnica criada para analisar textos e comparou palavras de seis letras no DNA de 598 genomas de bactérias e arqueias.",
+      "🔥 O vídeo mostra que só 56 das 720 palavras ricas em G e C possíveis aparecem ligadas às bactérias do calor, e 26 ricas em A e T, às do frio, padrões compatíveis com a física do DNA.",
+      "🌋 O vídeo mostra ainda uma bactéria e uma arqueia termófilas, de ramos opostos da vida, com uso parecido dessas palavras, e explica por que o preprint, sem revisão por pares, ainda precisa do laboratório."
+    ],
+    "hashtags": [
+      "#Extremófilos",
+      "#DNA",
+      "#Genômica",
+      "#Termófilos",
+      "#Astrobiologia",
+      "#Bioinformática",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Genomas de extremófilos têm ‘sotaque’ do calor e do frio, aponta estudo",
+    "alternativos": [
+      "DNA de micróbios do calor e do frio tem palavras próprias, sugere estudo",
+      "Técnica que analisa textos acha marcas do calor e do frio no DNA"
+    ],
+    "linha_fina": "Preprint da Universidade de Waterloo analisa 598 genomas de bactérias e arqueias e encontra famílias seletivas de palavras de DNA compatíveis com a física da dupla hélice.",
+    "meta_descricao": "Preprint analisa 598 genomas de bactérias e arqueias e acha palavras de DNA ligadas ao calor e ao frio, compatíveis com a física da dupla hélice.",
+    "slug": "genomas-de-extremofilos-sotaque-calor-frio-dna",
+    "palavra_chave": "genomas de extremófilos",
+    "secundarias": [
+      "termófilos",
+      "psicrófilos",
+      "bactérias e arqueias",
+      "modelagem estrutural de tópicos"
+    ],
+    "contagem_palavras": 824,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de uma chaminé hidrotermal no fundo do oceano soltando fluido quente e escuro, com micróbios arredondados e em forma de bastonete ampliados em primeiro plano e uma dupla hélice de DNA translúcida e luminosa atravessando a cena.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, concepção artística de uma longa fita de DNA da qual se soltam pequenos fragmentos, como recortes de páginas de um livro, com sequências de seis letras A, C, G e T destacadas em brilho sobre um fundo azul-escuro.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção artística dividida ao meio, com uma bactéria em forma de bastonete num fluido quente e alaranjado de reservatório de petróleo à esquerda e uma arqueia arredondada junto a uma chaminé hidrotermal do fundo do mar à direita, unidas por uma faixa de letras de DNA parecidas.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}
