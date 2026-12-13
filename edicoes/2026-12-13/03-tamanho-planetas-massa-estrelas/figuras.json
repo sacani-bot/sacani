@@ -1,0 +1,142 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Figure 1. Distributions of Planet Candidates across stellar effective temperature, comparing between Kepler and TESS. Note that the TESS planet candidates are more abundant for small M dwarfs (between 3000-4000K) and for large F stars (between 6000-7000K) compared to Kepler+K2 planet candidates, which enables this study.",
+    "legenda_pt": "Quantos candidatos a planeta cada missão encontrou em cada faixa de temperatura estelar. No painel grande, a linha vermelha soma os candidatos do Kepler e de sua extensão K2; a azul, os Objetos de Interesse do TESS. As faixas sombreadas marcam as anãs M frias (3.000 a 4.000 kelvin, em verde) e as estrelas mais quentes (6.000 a 7.000 kelvin, em lilás), ampliadas nos dois quadros da direita. Nos dois extremos, o TESS reúne muito mais candidatos do que o Kepler, e é essa vantagem que torna o estudo possível.",
+    "alt": "Histograma em degraus com linhas vermelha e azul ao longo da temperatura estelar, de 2.000 a 7.000 kelvin, com faixas sombreadas verde e lilás, e dois quadros menores à direita que ampliam essas faixas.",
+    "credito": "Crédito: Yaptangco, Mulders e Parashivamurthy (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.13843 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Figure 2. Histograms comparing the distributions of TOIs that host mini-Neptunes versus our stellar sample for injection and recovery. In grey, corresponding to the righthand y-axis, is the unfiltered CTL sample that we drew our control stellar sample from. Our stellar sample contains no known planets. The distributions of TESS Magnitude, Stellar Radius, Effective Temperature, and Number of TESS Sectors Observed are similarly distributed between the TOI mini-Neptunes host stellar sample and our control stellar sample.",
+    "legenda_pt": "Os quatro histogramas comparam as estrelas que abrigam os mini-Netunos do TESS (linha azul) com a amostra de controle, sem planetas conhecidos, usada nos testes de injeção e recuperação (linha dourada). De cima para baixo: brilho na banda do TESS, raio da estrela, temperatura efetiva e número de setores observados. O cinza, lido no eixo da direita, é o catálogo de alvos do qual o controle foi sorteado. As linhas azul e dourada quase se sobrepõem, sinal de que o controle imita bem as estrelas reais.",
+    "alt": "Quatro histogramas empilhados, cada um com contornos azul e dourado quase sobrepostos e barras cinzentas ao fundo, com títulos sobre magnitude, raio estelar, temperatura e setores observados.",
+    "credito": "Crédito: Yaptangco, Mulders e Parashivamurthy (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.13843 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 4,
+    "legenda_original": "Figure 3. Example of simulated injected planets into one TESS lightcurve (TIC 319431116). Dots in green are detected and dots in red are not detected by our recovery pipeline as detailed in subsection 2.5.",
+    "legenda_pt": "Um teste de injeção numa única estrela, a TIC 319431116, de 6.762 kelvin. Cada círculo é um planeta falso inserido na curva de luz real, com o período orbital no eixo horizontal (escala logarítmica, de 0,6 a 25 dias) e o raio no vertical (de 1,8 a 4 raios terrestres). Os verdes foram reencontrados pelo programa de busca; os vermelhos escaparam. Os planetas perdidos se concentram nos períodos mais longos e nos tamanhos menores.",
+    "alt": "Gráfico de dispersão com círculos verdes e vermelhos sobre grade cinza; eixo horizontal de período em dias e eixo vertical de raio em raios terrestres.",
+    "credito": "Crédito: Yaptangco, Mulders e Parashivamurthy (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.13843 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 5,
+    "legenda_original": "Figure 4. Sample of our completeness maps across spectral type, with contour lines that follow the 50% and 80% recovery lines, respectively. The detection contours shift towards larger radii and shorter periods for hotter stars.",
+    "legenda_pt": "Mapas de completude para três faixas de temperatura estelar: 3.000 a 3.500 kelvin (anãs M), 5.000 a 5.500 kelvin (estrelas um pouco mais frias que o Sol) e 6.500 a 7.000 kelvin (estrelas F). Cada célula cruza período orbital (horizontal) e raio do planeta (vertical); a cor dá a porcentagem de planetas falsos recuperados. As linhas preta e branca marcam 80% e 50% de recuperação. Nas estrelas quentes, essas linhas recuam para planetas maiores e órbitas mais curtas, sinal de que ali os mini-Netunos pequenos escapam com mais facilidade.",
+    "alt": "Três mapas de calor lado a lado, em tons de rosa, dourado e bege acinzentado, com grade de período por raio, barras de cor de 0 a 100 e curvas pretas e brancas rotuladas 80% e 50%.",
+    "credito": "Crédito: Yaptangco, Mulders e Parashivamurthy (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.13843 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 5,
+    "legenda_original": "Figure 5. Sample of planet radius histograms across spectral type, showing observed versus completeness corrected versions. All of the corrections shift the median planet size per effective temperature bin to be smaller. However, the shifts are typically small for mini-Neptunes, and fairly consistent across spectral types.",
+    "legenda_pt": "Histogramas dos raios de mini-Netunos em três faixas de temperatura: 3.000 a 3.500 kelvin (31 planetas), 5.000 a 5.500 kelvin (121) e 6.500 a 7.000 kelvin (18). As barras hachuradas mostram o observado; as claras, a distribuição corrigida pela completude. A linha tracejada marca a mediana observada e a contínua, a corrigida: de 2,17 para 2,10 raios terrestres na faixa mais fria, de 2,68 para 2,45 na intermediária e de 2,89 para 2,80 na mais quente. A correção sempre puxa a mediana para baixo.",
+    "alt": "Três histogramas lado a lado em vermelho, dourado e bege, com barras hachuradas e claras sobrepostas, linhas verticais tracejada e contínua e legendas com valores de mediana.",
+    "credito": "Crédito: Yaptangco, Mulders e Parashivamurthy (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.13843 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 6,
+    "legenda_original": "Figure 6. Comparison of stellar effective temperature versus stellar mass and versus the median mini Neptune. The grey dots in the background are the individual planets in the TOI sample across radius/stellar effective temperature space. Error bars are derived from bootstrapping.",
+    "legenda_pt": "O resultado central. Os pontos cinzentos são os planetas individuais, distribuídos por temperatura da estrela (eixo horizontal) e raio (eixo azul, à esquerda). A curva azul liga as medianas observadas; a verde, as medianas corrigidas pela completude, com barras de erro obtidas por reamostragem. Os círculos coloridos dão a massa típica da estrela em cada temperatura (eixo dourado, à direita), que cresce sem parar. O raio dos mini-Netunos sobe entre as anãs M, fica quase plano nas estrelas K e G e volta a subir nas F, ainda como indício provisório.",
+    "alt": "Gráfico com nuvem de pontos cinzentos, duas linhas com barras de erro em azul e verde, uma sequência ascendente de círculos que vão do vermelho ao bege e as letras M, K, G e F sob o eixo horizontal.",
+    "credito": "Crédito: Yaptangco, Mulders e Parashivamurthy (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.13843 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 6,
+    "legenda_original": "Figure 7. We show the means of the completeness-corrected mini-Neptune distribution, as well as KDEs for the sample at different stellar effective temperature bins, using the bandwidth factor “silverman.”",
+    "legenda_pt": "Curvas suavizadas da distribuição de raios dos mini-Netunos, já corrigida pela completude, para oito faixas de 500 kelvin entre 3.000 e 7.000 kelvin, cada uma com sua cor. O círculo marca o pico de cada curva, e as linhas pontilhadas verticais, a média ponderada. As faixas mais frias (azul e laranja) têm o pico pouco acima de 2 raios terrestres; a mais quente (cinza) tem o pico perto de 2,9; as intermediárias se amontoam entre as duas.",
+    "alt": "Oito curvas coloridas em forma de sino sobre o eixo de raio planetário, de 1,8 a 4, cada uma com um círculo no pico, e linhas verticais pontilhadas; legenda à direita com faixas de temperatura.",
+    "credito": "Crédito: Yaptangco, Mulders e Parashivamurthy (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.13843 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 7,
+    "legenda_original": "Figure 8. Visualization of the weighted medians of each of the 1000 samples generated for each of four underlying models: flat plateau, straight sloped line, plateau with one sloping section, and plateau with two sloping sections. In blue are discrete examples of binned medians for visualisation purposes (the null hypothesis tests are not conducted on the binned points. They are conducted directly on the data points. The bins are included for visualisation only.) This plot shows the variability among different samples. An example of an individual sample for each underlying model is shown in Figure E1.",
+    "legenda_pt": "O teste estatístico em quatro cenários. Em cada painel, os autores supõem uma forma verdadeira para a relação entre temperatura da estrela e raio mediano (linha preta tracejada): plana, reta inclinada, um trecho inclinado seguido de platô e platô entre dois trechos inclinados. As faixas coloridas reúnem mil levantamentos simulados; as linhas azuis são exemplos; os círculos brancos, os dados reais. A caixa no canto informa quantas simulações chegam a um padrão tão marcado quanto o observado, e nos dois cenários sem quebra são só 7 e 2 em mil.",
+    "alt": "Quatro painéis em grade dois por dois com feixes de linhas finas em rosa, cinza, marrom e laranja, linhas azuis com pontos, uma linha preta com círculos brancos e linhas pretas tracejadas.",
+    "credito": "Crédito: Yaptangco, Mulders e Parashivamurthy (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.13843 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 8,
+    "legenda_original": "Figure 9. The D statistic as described in Equation 4, as calculated for each of the four underlying models. In most cases, the best structured model outperforms the best unstructured model (negative D), but this is not necessarily an indicator that the structured case is truly better. It may just fit the noise better. Up until roughly D = −19, the best unstructured and structured models are statistically indistinguishable. However, past D = −28, where our true observed sample lies, it is statistically unlikely p ≤ 0.007 that an unstructured underlying model would reproduce such a large preference for a structured model.",
+    "legenda_pt": "Distribuição da estatística D, que mede quanto um modelo com quebras se ajusta melhor aos dados do que um modelo simples. As barras rosa e cinza vêm de simulações em que a verdade é uma reta plana ou inclinada; os contornos marrom e laranja, de simulações com um ou dois trechos inclinados. A linha preta vertical marca o valor dos dados reais, −28, e a área sombreada à esquerda é o território ainda mais extremo. Quase nenhuma simulação sem quebra chega lá, com probabilidades de 0,007 e 0,002.",
+    "alt": "Histogramas sobrepostos em rosa, cinza, marrom e laranja ao longo de um eixo de −42 a 8, com linha vertical preta grossa em −28, área cinza sombreada à esquerda e linha pontilhada em zero.",
+    "credito": "Crédito: Yaptangco, Mulders e Parashivamurthy (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.13843 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 9,
+    "legenda_original": "Figure 10. Mini-Neptune median relationship and stellar mass, for a comparison of two different planet mass-planet radius relationships. (Left) Comparison to Wolfgang et al. (2016), R ∝ M^0.77, showing that it fits well at the extremes of the main sequence but performs poorly in the middle. (Right) Comparison to Müller et al. (2024), R ∝ M^0.27, showing that even a shallow mass-radius relationship does not reproduce the plateau. Error bars are derived from bootstrapping.",
+    "legenda_pt": "Raio mediano dos mini-Netunos, já corrigido, contra a massa da estrela (eixo de baixo, em massas solares); o eixo de cima converte essa massa em massa planetária, de 1 a 4 massas terrestres, supondo uma relação linear entre as duas. A faixa verde abrange a amostra corrigida dentro de um desvio-padrão. À esquerda, linhas tracejadas, em três alturas diferentes, seguem uma relação massa-raio íngreme (raio proporcional à massa elevada a 0,77), que acompanha as pontas e falha no meio. À direita, uma relação suave (expoente 0,27) também não reproduz o platô central.",
+    "alt": "Dois gráficos lado a lado com pontos cinzentos, faixa verde-clara e linha verde com barras de erro; à esquerda, três linhas tracejadas em azul e vermelho; à direita, uma curva tracejada roxa; eixo superior de massa planetária.",
+    "credito": "Crédito: Yaptangco, Mulders e Parashivamurthy (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.13843 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 10,
+    "legenda_original": "Figure A1. Stellar Temperature versus median mini-Neptune radius using the homogeneously derived stellar parameters from the Bioverse catalogue (Hardegree-Ullman et al. 2023).",
+    "legenda_pt": "Um teste de robustez: a mesma relação entre temperatura da estrela e raio mediano dos mini-Netunos, agora com raios e temperaturas estelares recalculados de modo uniforme pelo catálogo Bioverse, e sem correção de completude. Os pontos cinzentos são os planetas; a linha verde liga as medianas de cada faixa de 500 kelvin, com o número de planetas anotado, de 44 na faixa mais fria a apenas 3 na mais quente. O desenho lembra o da análise principal, com subida entre as anãs M, trecho quase plano e salto no fim.",
+    "alt": "Gráfico de dispersão com pontos cinzentos e linha verde com barras de erro ligando oito medianas, cada uma anotada com N igual a um número, de 44 a 3.",
+    "credito": "Crédito: Yaptangco, Mulders e Parashivamurthy (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.13843 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure B1",
+    "pagina": 11,
+    "legenda_original": "(a) RUWE fraction for the TOI sample. (b) RUWE fraction for the control sample. Figure B1. Comparison of RUWE score across spectral type for our planetary sample and control sample used for injection and recovery. We note that the RUWE fraction is relatively consistent across spectral type.",
+    "legenda_pt": "Fração de estrelas com sinal de possível companheira, por faixa de temperatura: à esquerda, as estrelas com mini-Netunos do TESS; à direita, a amostra de controle. O indicador é o RUWE, calculado a partir das medidas do satélite Gaia. Em vermelho, RUWE acima de 1,4, sinal de possível estrela dupla; em verde, até 1,4; em cinza, sem dado. As proporções mudam pouco de uma faixa para outra, o que reduz o risco de estrelas binárias fabricarem a tendência.",
+    "alt": "Dois gráficos de barras empilhadas lado a lado, com segmentos verdes, vermelhos e cinzentos e porcentagens escritas em cada segmento, para oito faixas de temperatura.",
+    "credito": "Crédito: Yaptangco, Mulders e Parashivamurthy (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.13843 · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure E1",
+    "pagina": 12,
+    "legenda_original": "Figure E1. Individual samples (one out of 1000), generated based on four different underlying models: flat plateau, straight line, plateau with one slope, and plateau with two slopes. These datapoints represent one sample of 1000 as shown by Figure 8.",
+    "legenda_pt": "Um único levantamento simulado para cada um dos quatro cenários do teste estatístico, com todos os 673 planetas. Os pontos cinzentos claros são os planetas reais; os coloridos, as versões simuladas, com raios deslocados para seguir a forma suposta (linha preta tracejada): plana, reta inclinada, um trecho inclinado ou dois trechos inclinados. A linha com círculos liga as medianas ponderadas de cada faixa de temperatura e mostra como o acaso, sozinho, já produz desvios em relação à forma verdadeira.",
+    "alt": "Quatro gráficos de dispersão em grade dois por dois, com pontos cinzentos e pontos em vermelho, cinza-escuro, marrom e laranja, linhas pretas tracejadas e linhas com círculos.",
+    "credito": "Crédito: Yaptangco, Mulders e Parashivamurthy (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.13843 · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure E2",
+    "pagina": 12,
+    "legenda_original": "Figure E2. This is a step-by-step guide of the process we use to generate new samples that resemble our 673 TOI planets, with shifted medians based on different underlying models. Panel 4 shows different ways of re-drawing the distribution using weights, versus the one used for this analysis: accounting for the detectability of the donor planet and for the detectability of the new planet.",
+    "legenda_pt": "Passo a passo de como se monta um levantamento simulado, aqui com o modelo de platô entre duas inclinações. Primeiro, a curva é ajustada aos planetas reais; depois, registra-se a distância de cada planeta até ela; todos são postos sobre a curva; sorteia-se para cada um uma nova distância, levando em conta a chance de detecção do planeta de origem e a do novo; as distâncias são devolvidas; e os pesos de completude são recalculados. O resultado imita a amostra real em torno de uma forma conhecida.",
+    "alt": "Seis painéis em duas linhas: gráficos de dispersão com linha laranja quebrada, um histograma marrom, curvas coloridas de probabilidade e um histograma cinza com contorno laranja, cada painel com título numerado.",
+    "credito": "Crédito: Yaptangco, Mulders e Parashivamurthy (2026), Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.13843 · CC BY 4.0"
+  }
+]

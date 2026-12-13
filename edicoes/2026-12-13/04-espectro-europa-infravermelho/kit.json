@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "EUROPA",
+    "LUA DE JÚPITER",
+    "JÚPITER",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NIRSPEC",
+    "DIÓXIDO DE CARBONO",
+    "GELO DE ÁGUA",
+    "TERRENO DE CAOS",
+    "TARA REGIO",
+    "POWYS REGIO",
+    "ANNWN REGIO",
+    "INÉRCIA TÉRMICA",
+    "REGOLITO",
+    "ADSORÇÃO",
+    "ALBEDO DE BOND",
+    "ESPECTROSCOPIA NO INFRAVERMELHO",
+    "ESPECTROSCOPIA DE CAMPO INTEGRAL",
+    "DECOMPOSIÇÃO EM VALORES SINGULARES",
+    "HEMISFÉRIO POSTERIOR",
+    "MAGNETOSFERA DE JÚPITER",
+    "RADIÓLISE",
+    "OCEANO SUBTERRÂNEO",
+    "ASTROBIOLOGIA",
+    "HABITABILIDADE",
+    "SONDA GALILEO",
+    "EUROPA CLIPPER",
+    "CALTECH",
+    "JET PROPULSION LABORATORY",
+    "SETI INSTITUTE"
+  ],
+  "meta_texto": {
+    "chamada": "🧊 O CO₂ que o Telescópio Espacial James Webb enxerga na lua Europa pode contar duas histórias ao mesmo tempo: quanto gás existe ali e como é o gelo que o segura.",
+    "manchete": "🚨 O CO₂ DA LUA EUROPA, SOZINHO, NÃO BASTA PARA LER O OCEANO: A TEXTURA DO GELO TAMBÉM PESA 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como dois cientistas do Caltech analisaram dados do Telescópio Espacial James Webb em quatro vistas de Europa, deixando os próprios espectros apontarem os padrões antes de compará-los com mapas de geologia e brilho.",
+      "🧊 Você vai ver os três pontos onde o CO₂ apaga mais luz, em Tara, Powys e Annwn, e por que um gelo de baixa inércia térmica, talvez poroso, pode reforçar esse sinal em Powys.",
+      "🌊 O vídeo explica o que isso muda na busca pelo oceano: o CO₂, sozinho, não diz de onde veio. A sonda Europa Clipper, prevista para chegar a Júpiter em 2030, deve ajudar. 📄 É um preprint."
+    ],
+    "hashtags": [
+      "#Europa",
+      "#LuaEuropa",
+      "#JWST",
+      "#TelescópioJamesWebb",
+      "#Júpiter",
+      "#DióxidoDeCarbono",
+      "#Astrobiologia",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Lua Europa: sinal de CO₂ depende também da textura do gelo, sugere estudo",
+    "alternativos": [
+      "CO₂ da lua Europa reflete quantidade de gás e textura do gelo, diz estudo",
+      "Gelo fofo pode reforçar o sinal de CO₂ na lua Europa, aponta estudo"
+    ],
+    "linha_fina": "Análise estatística de dados do Telescópio Espacial James Webb liga, de forma modesta, a absorção mais forte do CO₂ em Powys Regio a gelo de baixa inércia térmica, talvez poroso, e conclui que a banda, sozinha, não diz se o gás vem do oceano.",
+    "meta_descricao": "Lua Europa: sinal de CO₂ visto pelo Webb reflete a quantidade de gás e a textura do gelo e, sozinho, não diz se vem do oceano, sugere estudo.",
+    "slug": "lua-europa-co2-textura-gelo-telescopio-webb",
+    "palavra_chave": "lua Europa",
+    "secundarias": [
+      "dióxido de carbono",
+      "Telescópio Espacial James Webb",
+      "inércia térmica",
+      "terreno de caos"
+    ],
+    "contagem_palavras": 823,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, a lua Europa vista do espaço diante de Júpiter, com a superfície de gelo claro riscada por linhas avermelhadas e grandes manchas escuras e amarronzadas de terreno de caos no hemisfério iluminado, sob um céu negro e estrelado.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, Europa em sua órbita vista de lado, com o hemisfério da frente claro e o de trás mais escuro e amarronzado, atingido por um fluxo tênue de partículas carregadas, desenhado como um véu azulado que gira com o campo magnético de Júpiter, com o planeta listrado ao fundo.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, vista bem de perto do gelo da superfície de Europa, com grãos soltos e porosos, como neve fofa, ao lado de uma placa de gelo compacto e liso, sob a luz rasante de um Sol pequeno e distante e com Júpiter desfocado no horizonte.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}
