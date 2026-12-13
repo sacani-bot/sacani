@@ -1,0 +1,72 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 4,
+    "legenda_original": "Figure 1. Science workflow and injection validation. Solid boxes trace the uninjected science analysis, and dashed boxes trace the injection branch. The intensity products use Hierarchical Data Format version 5 (HDF5). Synthetic signals are added to a copy of the original M01 intensity product before a new BLISS search, while the six OFF products and their hit catalogues remain unchanged. Both branches undergo band restriction, multibeam pre-selection, and scoring. Only uninjected science candidates determine each epoch’s score scaling, HDBSCAN hierarchy, and cluster-retention decisions. These quantities are then frozen, and injection-run candidates are assigned by approximate prediction without refitting or changing thresholds. Retained candidate rows and recovered injection IDs are different counting units. Recovery is conditional on the tested M01-only population with q = 100–150 and does not measure general search completeness. The point-only ablation and independent turboSETI search are omitted from the diagram.",
+    "legenda_pt": "O caminho do filtro, do dado bruto ao veredito. As caixas de linha cheia seguem a análise científica: os sete feixes do FAST passam pela busca inicial com o programa BLISS entre 1.000 e 1.500 MHz, pelo corte das bordas da banda, pela comparação entre feixes, pelo cálculo das duas pontuações e pelo agrupamento. Depois vem a inspeção das 5.257 trilhas retidas, que terminou sem nenhum candidato crível. As caixas tracejadas mostram a via de teste: sinais artificiais postos só no feixe central, com 2.815 dos 3.000 recuperados ao fim.",
+    "alt": "Fluxograma com nove caixas de linha cheia ligadas por setas e quatro caixas tracejadas, com textos em inglês sobre etapas de busca, filtragem, inspeção e injeção de sinais.",
+    "credito": "Crédito: Tao et al. (2026), The Astronomical Journal (aceito), arXiv:2612.05154 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2. Idealized FAST 19-beam focal-plane geometry using published beam numbering and nominal separations (P. Jiang et al. 2020; Z.-Z. Tao et al. 2022). M01 (red) is the target beam, and M08, M10, M12, M14, M16, and M18 (teal) are the six OFF references. Gray circles mark beams omitted from the primary seven-beam analysis. The 3.0′ circle diameters illustrate a representative width rather than measured beam contours. The center-to-reference and nearest-neighbor separations are 11.6′ and 5.8′, respectively. The orientation is conventional, and sidelobes are omitted.",
+    "legenda_pt": "Esquema dos 19 feixes do receptor de banda L do FAST, com a numeração publicada na literatura. O feixe central, M01, em vermelho, apontava para K2-18; os seis feixes verde-azulados, nos vértices externos do hexágono, a cerca de 11,6 minutos de arco do centro, observavam ao mesmo tempo o céu vizinho e serviram de referência. Os feixes cinza ficaram fora da análise principal. O desenho é idealizado: a orientação é convencional e não reproduz o céu de cada sessão, e os círculos indicam uma largura típica, e não o contorno medido de cada feixe.",
+    "alt": "Diagrama de 19 círculos rotulados de M01 a M19 dispostos em hexágono: o círculo central é vermelho, seis círculos externos são verde-azulados e os demais são cinza, com barras de escala em minutos de arco.",
+    "credito": "Crédito: Tao et al. (2026), The Astronomical Journal (aceito), arXiv:2612.05154 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 9,
+    "legenda_original": "Figure 3. M01 dynamic spectra for (a) 2025 May 09, (b) July 10, and (c) July 18. Red boxes mark regions excluded from injection placement, which are included in science vetting. Colors are normalized independently within each panel and do not represent calibrated beam gains.",
+    "legenda_pt": "Espectros dinâmicos do feixe central nas três sessões de observação, 9 de maio, 10 de julho e 18 de julho de 2025. O eixo horizontal é a frequência, de 1.050 a 1.450 MHz, e o vertical, o tempo em segundos; cores claras indicam mais intensidade, e as faixas verticais brilhantes são interferência de rádio. Os retângulos vermelhos marcam os trechos evitados na hora de injetar sinais de teste, mas que continuaram na busca científica. As cores foram normalizadas painel a painel e não representam ganhos calibrados dos feixes.",
+    "alt": "Três faixas horizontais de espectro dinâmico em tons de roxo, verde e amarelo, com a frequência de 1.050 a 1.450 MHz no eixo horizontal, retângulos vermelhos sobre faixas verticais brilhantes e uma barra de cores à direita.",
+    "credito": "Crédito: Tao et al. (2026), The Astronomical Journal (aceito), arXiv:2612.05154 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 13,
+    "legenda_original": "Figure 4. Science-derived score spaces and injection recovery. Gray and orange points are excluded and retained uninjected science candidates, respectively. Circles mark recovered rows associated with injections, and crosses mark injections associated with scored rows but not recovered after hierarchy retention, numbering 13, 6, and 11 across the epochs. Injection rows do not participate in fitting. Threshold guides use raw score coordinates. Cluster-level guides apply to cluster medians rather than to every individual point.",
+    "legenda_pt": "O espaço das duas pontuações em cada sessão. No eixo horizontal, a pontuação de voto, que mede o excesso de intensidade junto à trilha prevista; no vertical, a de continuidade, a fração do tempo em que esse excesso aparece. Pontos cinza são candidatos reais descartados, e os laranja, os retidos; os círculos roxos são sinais de teste recuperados, concentrados no alto do gráfico, e os xis marcam os 30 sinais de teste que chegaram às pontuações e se perderam depois (13, 6 e 11 nas três sessões). À direita, os totais e a recuperação de 90,0%, 96,4% e 95,1%.",
+    "alt": "Três gráficos de dispersão empilhados, com pontos cinza, laranja e roxos e alguns xis, eixos de pontuação, o vertical de 0 a 1 e o horizontal de 0 a 0,75, linhas-guia tracejadas e totais escritos à direita de cada painel.",
+    "credito": "Crédito: Tao et al. (2026), The Astronomical Journal (aceito), arXiv:2612.05154 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 18,
+    "legenda_original": "Figure 5. Sensitivity to the OFF-envelope multiplier, Gaussian vote scale, and continuity half-width (columns). Vertical dotted lines mark the nominal settings (2, 15, 15 Hz), with the other two parameters remaining nominal in each column. Each configuration uses the same search and pre-selection populations, with scores recomputed and the science-derived model refitted before freezing it for injection evaluation. Top panels show recovered injection IDs divided by 1,000 per epoch or 3,000 combined. The tested population is M01-only with q = 100–150 in usable subbands. Bottom panels show retained science rows divided by 109,013, 30,891, and 29,572, respectively, or 169,476 combined. Science retention measures candidate workload, not a false-positive rate.",
+    "legenda_pt": "Quanto o resultado depende das escolhas de parâmetro. Cada coluna varia um único ajuste: o multiplicador k do envelope de referência, de 1,5 a 3,0, o desvio-padrão da curva gaussiana da pontuação de voto e a meia-largura do corredor de continuidade, estes dois de 7,5 a 22,5 Hz. Em cima, a porcentagem de sinais de teste recuperados; embaixo, a porcentagem de candidatos reais retidos, que mede a carga de trabalho. As linhas pontilhadas marcam a configuração adotada. Aumentar k encolhe a lista, mas derruba a recuperação, sobretudo em maio.",
+    "alt": "Seis gráficos de linhas em duas fileiras, com quatro séries marcadas por círculos azuis, quadrados laranja, triângulos roxos e losangos pretos, e uma linha vertical pontilhada no valor central de cada eixo.",
+    "credito": "Crédito: Tao et al. (2026), The Astronomical Journal (aceito), arXiv:2612.05154 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 19,
+    "legenda_original": "Figure 6. Empirical score distributions for control trajectories and preselected science candidates. Main panels show the low-score region of the vote (top row, 0–0.10) and continuity (bottom row, 0–0.20) distributions, with insets showing the full [0, 1] score range. Columns correspond to the three epochs. Blue solid and orange dashed curves represent controls and science candidates, respectively. Each view uses the same populations of 4,480 controls across 1050–1450 MHz and 109,013, 30,891, and 29,572 science rows in May, July 10, and July 18, respectively. Every curve uses all finite valid scores in its population as the denominator, including exact zeros. Enlarging the low-score region neither removes values nor renormalizes the ECDF. Controls include real RFI and bypass detection and pre-selection, so their selection differs from that of science candidates. Neither population calibrates a full-pipeline false-positive rate.",
+    "legenda_pt": "Distribuições cumulativas das pontuações de dois grupos: trajetórias de controle sorteadas ao acaso sobre os dados reais (linha azul contínua) e candidatos científicos que passaram pela pré-seleção (linha laranja tracejada). Na fileira de cima, a pontuação de voto; na de baixo, a de continuidade; cada coluna é uma sessão de observação. Os painéis principais ampliam a região de valores baixos, e os quadros menores mostram a escala inteira, de 0 a 1. Em maio as curvas quase coincidem; em julho os candidatos tendem a pontuar mais alto. Nenhum dos grupos fornece taxa de falsos positivos.",
+    "alt": "Seis gráficos de curvas cumulativas em duas fileiras, cada um com uma linha azul contínua, uma linha laranja tracejada e um pequeno gráfico inserido no canto inferior direito.",
+    "credito": "Crédito: Tao et al. (2026), The Astronomical Journal (aceito), arXiv:2612.05154 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 20,
+    "legenda_original": "Figure 7. Two retained-list examples excluded after seven-beam inspection, showing structured multibeam interference around 1179.330017 MHz on May 09 and comb-like multibeam structure around 1265.180510 MHz on July 10. The M01 trial track is repeated in each OFF panel as a positional guide. Beam-wise robust display scaling and clipping reveal morphology but do not express calibrated relative beam intensities. The interpretation relies on combined spectral and spatial context. Near-zero drift by itself is not a veto.",
+    "legenda_pt": "Dois candidatos que sobreviveram ao filtro automático e caíram na inspeção visual. Cada coluna mostra a mesma janela de 3 kHz nos sete feixes, do central M01 aos seis de referência, com o tempo no eixo vertical; a linha tracejada repete, como guia, a trilha testada no M01. À esquerda, em 9 de maio, perto de 1.179,330017 MHz, interferência estruturada; à direita, em 10 de julho, perto de 1.265,180510 MHz, uma estrutura em pente. O mesmo padrão aparece em todos os feixes, o que reprova os dois candidatos no critério de origem localizada no feixe central.",
+    "alt": "Duas colunas de sete espectros dinâmicos empilhados, rotulados M01, M08, M10, M12, M14, M16 e M18, com listras diagonais e verticais verdes e amarelas sobre fundo roxo e uma barra de cores embaixo.",
+    "credito": "Crédito: Tao et al. (2026), The Astronomical Journal (aceito), arXiv:2612.05154 · reprodução para fins jornalísticos"
+  }
+]

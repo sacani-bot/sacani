@@ -1,6 +1,6 @@
 ---
 name: edicao-diaria
-description: Use quando o usuário colar um link do X do @astrobiology, pedir a edição do dia da newsletter Space Today ou enviar as imagens do briefing de uma edição; produz a edição inteira, da leitura da pauta à publicação e à entrega, sem alterar as edições anteriores.
+description: Use quando o usuário colar um link do X do @astrobiology, mandar os links das matérias do dia do Astrobiology.com, pedir a edição do dia da newsletter Space Today ou enviar as imagens do briefing de uma edição; produz a edição inteira, da leitura da pauta à publicação e à entrega, sem alterar as edições anteriores.
 ---
 
 # Edição diária da newsletter Space Today
@@ -93,6 +93,7 @@ EOF
 
   Se houver página 2, baixe `…/AAAA/MM/DD/page/2/` do mesmo jeito (404 quer dizer que não há). **Ordem da edição**: as matérias que o post lista ficam na ordem do post; as que só aparecem no arquivo do dia entram depois, na ordem da página.
 - Se o `curl` devolver `CONNECT tunnel failed, response 403`, o host não está liberado: veja "Rede" no passo b.
+- **Links soltos em vez do post do X.** Quando o editor mandar os links das matérias do dia (sem um resumo único no X), a pauta é a lista dele: a data da edição sai do caminho dos links (`astrobiology.com/AAAA/MM/DD/…`), a ordem é a da mensagem, e o arquivo do dia é conferido do mesmo jeito (o que ele acrescentar entra depois). Na criação, `--pauta-url` é o arquivo do dia (`https://astrobiology.com/AAAA/MM/DD/`) e `--pauta-descricao` diz que os links vieram do editor; a capa troca sozinha o texto da pauta.
 
 **Criar a edição.**
 

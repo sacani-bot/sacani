@@ -1,0 +1,272 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Ilustração do comunicado do CfA (artist's conception)",
+    "pagina": 1,
+    "legenda_original": "An artist's conception of the three candidate exomoons that astronomers have discovered circling a Jupiter-like planet in the Orion Nebula, about 1,500 light-years from Earth.",
+    "legenda_pt": "Concepção artística do CfA, e não imagem real, das três exoluas candidatas em volta de STORM 58, planeta gigante jovem da Nebulosa de Órion. Uma das luas aparece como silhueta escura diante do disco do planeta, como num trânsito, e as outras duas surgem dos lados. Nenhum telescópio consegue ver o sistema assim, e as luas foram inferidas apenas por pequenas quedas no brilho do planeta.",
+    "alt": "Ilustração de um planeta gigante avermelhado com faixas, diante de um fundo de nebulosa azul e estrelas brilhantes. Um disco escuro cobre parte do planeta, e dois pequenos corpos avermelhados aparecem à esquerda e à direita dele.",
+    "credito": "Crédito: Melissa Weiss/Center for Astrophysics | Harvard & Smithsonian (2026) · reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Imagem da Nebulosa de Órion do telescópio Roman, no comunicado do CfA",
+    "pagina": 1,
+    "legenda_original": "This recent image of the Orion Nebula captured by NASA's Nancy Grace Roman Space Telescope shows a busy hub of star and planet formation. Outlined in red is the approximate footprint of the region that researchers captured using Webb's near-infrared camera.",
+    "legenda_pt": "A Nebulosa de Órion fotografada pelo telescópio espacial Nancy Grace Roman, da NASA, com nuvens de gás e poeira iluminadas por estrelas recém-nascidas num dos berçários estelares mais próximos da Terra. O pequeno contorno vermelho perto do centro marca, de forma aproximada, a região observada pela câmera de infravermelho próximo do Webb, que inclui o Aglomerado do Trapézio e o planeta STORM 58.",
+    "alt": "Imagem colorida de uma nebulosa em tons de laranja, violeta e azul, salpicada de estrelas, com um pequeno quadrado vermelho perto do centro mais brilhante. As bordas da imagem são pretas e irregulares.",
+    "credito": "Crédito: NASA, STScI, Caltech/IPAC; processamento: Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Dario Fadda (STScI) e Maxime Rizzo (NASA-GSFC), via CfA (2026) · imagem da NASA, uso livre com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. Light curve of the planet STORM 58. The top light blue curve shows JWST observations in the F162M bandpass (1.6 microns), while the bottom pink light curve shows simultaneous observations in the F250M bandpass (2.5 microns). Black points show averages in time. Four significant events are visible in the light curves, which we label A, B, C, and D. The light curves used in this paper are given as Data Behind The Figure.",
+    "legenda_pt": "A curva de luz de STORM 58 medida pelo Webb ao longo de cerca de 36 horas em setembro de 2025, em duas faixas do infravermelho, 1,6 micrômetro (em cima, azul) e 2,5 micrômetros (embaixo, rosa). Pontos pretos são médias. Quatro quedas de brilho, batizadas A, B, C e D e anotadas com sua significância estatística, são mais nítidas na faixa de 1,6 micrômetro, a mais precisa. Um intervalo de 29,5 horas sem dados separa as duas visitas do telescópio.",
+    "alt": "Gráfico com duas séries de pontos, azul em cima e rosa embaixo, de brilho relativo contra o tempo, divididas em dois blocos (Visit 1 e Visit 2) separados por um intervalo marcado como 29,5 horas. Quatro quedas estão marcadas com as letras A, B, C e D, com significâncias anotadas, e linhas tracejadas verticais.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2. JWST F162M image of the region surrounding STORM 58. STORM 58 is labeled and noted by a magenta circle. Several nearby unsaturated sources are also shown and noted by orange circles; we extract light curves for each of these objects and show them in Figure 4. We also label the bright Trapezium stars θ¹ Ori C and A. Note that while STORM 58 is located near a diffraction spike from the nearby bright O-star θ¹ Ori C, other objects are located even closer and do not show similar signals, indicating that contamination from the θ¹ Ori C is not the explanation for the apparent transits in the STORM 58 light curve.",
+    "legenda_pt": "Imagem do Webb, na faixa de 1,6 micrômetro, da vizinhança de STORM 58 (círculo magenta). Os círculos laranja marcam objetos próximos cujas curvas de luz foram comparadas com a do planeta, e aparecem também as estrelas brilhantes θ¹ Ori C e θ¹ Ori A, do Trapézio. Os raios de difração cruzam a imagem; objetos ainda mais perto deles não mostram quedas parecidas. A barra de escala de 5 segundos de arco equivale a 1.950 unidades astronômicas.",
+    "alt": "Imagem em tons de azul com várias estrelas brancas brilhantes e longos raios de difração em diagonal. Círculos laranja marcam objetos rotulados STORM 64, 233, 63, 83, 85 e 61, e um círculo magenta marca STORM 58. Há rótulos para θ¹ Ori A e θ¹ Ori C, uma seta de orientação norte-leste e uma barra de escala de 5 segundos de arco, ou 1950 AU.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 6,
+    "legenda_original": "Figure 3. Light curve of the planet STORM 58 (top) compared with various instrumental diagnostics (all other panels). In all plots, light blue points represent measurements from the F162M images, and light red points represent measurements from the F250M images. We plot the background flux measured by the OMG pipeline, as well as diagnostics from the OMG Gaussian PSF fits. In addition to the instrumental diagnostics, we also show a light curve extracted from part of the diffraction spike from the nearby bright O-type star θ¹ Ori C, one of the four bright members of the Trapezium system. The diffraction spike comes within about 20-40 pixels of the position of STORM 58, but it shows no similar signals, indicating that contamination from the diffraction spike is not responsible for the apparent transits we see.",
+    "legenda_pt": "Teste do instrumento, com a curva de luz de STORM 58 no alto e, abaixo, diagnósticos registrados ao mesmo tempo, como o brilho do fundo, a posição, a largura e a rotação da imagem da fonte. Outro diagnóstico é a luz de um raio de difração da estrela θ¹ Ori C, que passa entre 20 e 40 pixels do planeta. Nenhum desses registros mostra quedas parecidas, indício de que os trânsitos não vêm de falhas de apontamento ou de foco nem de contaminação pelo raio.",
+    "alt": "Pilha de oito painéis de séries temporais, com pontos azuis e rosa e médias pretas, divididos em dois blocos de tempo. O painel do alto mostra quedas de brilho; os de baixo, rotulados como fluxo de fundo, centroides X e Y, larguras da PSF, rotação da PSF e curva do raio de difração de θ¹ Ori C, são quase planos.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 6,
+    "legenda_original": "Figure 4. Light curve of the planet STORM 58 (top) compared with the light curves of the nearest unsaturated sources in the GO 8155 images. No other light curves show similar signals to STORM 58.",
+    "legenda_pt": "A curva de luz de STORM 58, no alto, comparada às de sete objetos vizinhos não saturados registrados nas mesmas imagens do Webb, a distâncias de 6 a 15 segundos de arco do planeta. Alguns vizinhos variam lentamente, mas nenhum mostra quedas curtas e isoladas como as do planeta, sinal de que elas não são um efeito que atinge toda a região observada.",
+    "alt": "Oito painéis empilhados de curvas de luz em azul e rosa, cada um rotulado com o nome do objeto e a distância: STORM 58 (alvo) e STORM 61, 85, 63, 83, 64, 57 e 233, de 6,34 a 14,56 segundos de arco. Só o painel do alto tem quedas estreitas; dois painéis mostram tendências suaves de subida ou descida.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 8,
+    "legenda_original": "Figure 5. Summary of possible crosstalk contaminants for STORM 58. Left half: Diagnostics for the F162M band images. Right half: Diagnostics for the F250M band images. Within each set of diagnostic plots, we show: Upper left: Full image showing the location of STORM 58 (noted S58) as well as the three locations from which crosstalk can originate (O1,O2,O3). The red dashed lines distinguish regions of the detector that are read out by the different amplifiers. Upper right: Predicted crosstalk in terms of absolute numbers of electrons at the location surrounding STORM 58. No point sources are visible in the predicted crosstalk image, indicating no obvious contaminants are present. Bottom right: Predicted crosstalk in terms of the fraction of the measured flux at the location of STORM 58. The crosstalk is typically less than 10⁻⁴ of the measured flux from the region surrounding STORM 58, so any crosstalk-induced signals would have to be smaller than this amplitude. Bottom left: Four panels showing STORM 58 and zoom-ins of the three locations that can contribute crosstalk signals. None of the possible locations from which crosstalk might originate show any point sources. All in all, these diagnostics conclusively rule out crosstalk as an origin for the transit signals of STORM 58.",
+    "legenda_pt": "Verificação de diafonia, o vazamento eletrônico de sinal entre partes do detector durante a leitura, na faixa de 1,6 micrômetro (à esquerda) e na de 2,5 micrômetros (à direita). Para cada faixa aparecem a posição de STORM 58, os três pontos do detector que poderiam vazar sinal para ela e a previsão desse vazamento. Nenhuma fonte pontual surge nesses pontos, e a contaminação prevista fica, em geral, abaixo de um décimo de milésimo do brilho medido.",
+    "alt": "Dois conjuntos de painéis lado a lado, intitulados STORM 58 [F162M] e STORM 58 [F250M]. Cada um tem uma imagem do campo completo em cinza com marcas O1, O2, O3 e S58, mapas coloridos de diafonia prevista e quatro recortes pequenos da posição do alvo e dos três possíveis pontos de origem.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 9,
+    "legenda_original": "Figure 6. Example of transit response map analysis. Top row: The left panel shows the median-combined image of STORM 58 in F162M band, the middle panel shows the best-fit PSF model to that image, and the right panel shows the residuals to that best fit. Bottom row: Same as the top row, except that the left panel shows the transit response map for dip B, and the middle and right panels show the best-fit model and residuals to that transit response map. The best fit centroid position of the transit response in this case is only 0.004 pixels away both horizontally and vertically from the position of STORM 58. This corresponds to a shift of only 1.7 × 10⁻⁴ arcseconds (170 microarcseconds), indicating extreme confidence the transits originate from STORM 58.",
+    "legenda_pt": "Como os pesquisadores localizaram a origem de uma das quedas. Em cima, a imagem média de STORM 58, o modelo ajustado e a diferença entre os dois. Embaixo, o mesmo para o mapa de resposta da queda B, que mostra em quais pixels a luz diminuiu. O centro desse mapa coincide com o planeta dentro de 0,004 pixel em cada eixo, ou 170 milionésimos de segundo de arco, sinal de que a queda vem de STORM 58.",
+    "alt": "Seis mapas quadrados de pixels em duas linhas, com colunas rotuladas Data, Model e Residuals. Os mapas de dados e de modelo mostram uma mancha brilhante central em fundo escuro; os de resíduos são mosaicos em azul e vermelho claros. A linha de baixo traz a indicação de deslocamentos X e Y de 0,004 pixel.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 10,
+    "legenda_original": "Figure 7. F162M Light curves of STORM 58 centered on the midtransit times of dips A (top, offset by 3% upwards) and D (bottom, offset by 3% downwards). The best-fit models from each transit are shown as purple curves, and averages in 15 minute bins are shown as red points. The two transits appear nearly identical in depth and duration by eye, and their transit parameters are all consistent at the < 1σ level, indicating that these events could be repeated transits from the same object.",
+    "legenda_pt": "As quedas A e D, separadas por pouco menos de dois dias e meio, comparadas na faixa de 1,6 micrômetro. Cada curva está centrada no meio do trânsito e deslocada na vertical para não se sobrepor à outra. A linha roxa é o melhor modelo, e os pontos vermelhos são médias de 15 minutos. Profundidade e duração coincidem dentro das incertezas, o que sugere um mesmo corpo passando duas vezes diante do planeta.",
+    "alt": "Gráfico de brilho relativo contra tempo em horas a partir do meio do trânsito, de −2 a +2. Pontos azuis (queda A) em cima e laranja (queda D) embaixo, cada série com uma curva roxa e pontos vermelhos de média, ambas com uma depressão rasa centrada em zero.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 11,
+    "legenda_original": "Figure 8. Posterior probability distributions of the transit duration (left) and companion/host radius ratio Rm/Rp (right) for dips A and D using only the F162M light curves. The probability distributions are nearly identical, suggesting that the two transits could have been caused by the same object transiting multiple times during our observations.",
+    "legenda_pt": "Distribuições de probabilidade da duração do trânsito (à esquerda) e da razão entre o raio do corpo que passa e o do planeta (à direita), calculadas separadamente para as quedas A e D na faixa de 1,6 micrômetro. Os dois histogramas quase se sobrepõem, como se espera se as duas quedas forem causadas pelo mesmo objeto, visto em trânsito duas vezes durante as observações.",
+    "alt": "Dois painéis de histogramas sobrepostos, em azul (primeiro trânsito, A) e laranja (segundo trânsito, D). À esquerda, eixo de duração do trânsito em horas, de 0,8 a 2,0; à direita, razão de raios, de 0,08 a 0,22. As duas cores têm picos quase no mesmo lugar.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 12,
+    "legenda_original": "Figure 9. Best fit light curves in F162M (left column) and F250M (right column) for dips A and D (top row), B (middle row) and C (bottom row). The individual exposures are shown in transparent light blue (F162M) and pink (F250M), binned points (averaged over ∼15 minutes) are shown in red, and the best-fit models are shown as a solid purple curve. We include a gray horizontal line at the minimum value of the model curve in F162M to highlight the shallower transits in F250M for all three rows.",
+    "legenda_pt": "Os três tipos de queda modelados nas duas cores do infravermelho: A e D juntas (em cima), B (no meio) e C (embaixo); à esquerda, 1,6 micrômetro, à direita, 2,5 micrômetros. A linha roxa é o melhor modelo, e a linha cinza horizontal marca o fundo do trânsito em 1,6 micrômetro. Em 2,5 micrômetros as quedas ficam sistematicamente mais rasas, o que os autores atribuem, na interpretação preferida, à luz extra de poeira quente ao redor do planeta.",
+    "alt": "Grade de seis painéis em três linhas e duas colunas, rotuladas F162M (pontos azuis) e F250M (pontos rosa), com títulos Dips A and D, Dip B e Dip C. Cada painel mostra brilho relativo contra horas a partir do meio do trânsito, uma curva roxa com depressão e uma linha cinza tracejada horizontal; os painéis de Dip C começam no meio de uma queda e sobem.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 13,
+    "legenda_original": "Figure 10. Posterior probability distributions of the ratio between the transit depths in F250M and F162M for each of the dips. We measure the ratio for dips A and D together because they are detected at low SNR (≈3σ) in F250M. We also show the posterior probability on the F250M/F162M depth ratio that would be expected based on the best-fit dusty disk model from SED modeling performed by M. A. Limbach et al. (2026). The predicted F250M/F162M depth ratio from the SED fits is consistent with the ratio we observe, suggesting a possible explanation for the chromaticity.",
+    "legenda_pt": "Distribuições de probabilidade da razão entre as profundidades das quedas em 2,5 e em 1,6 micrômetro, que mostram quanto elas ficam mais rasas na faixa mais vermelha, para A e D (juntas), B e C. Todas se concentram abaixo de 1, o valor de quedas iguais. O contorno preto é a previsão de um ajuste anterior das cores do planeta com um disco de poeira, e um dos dois modos previstos coincide com o que foi medido.",
+    "alt": "Histogramas sobrepostos em azul (Dips A and D), laranja (Dip B) e verde (Dip C), com picos entre cerca de 0,5 e 0,8, e um histograma em contorno preto (Predicted from SED fit) entre cerca de 0,55 e 1,0, com um pico perto de 0,8 e uma barra muito alta junto de 1,0. O eixo horizontal é a razão de profundidade F250/F162, de −0,5 a 1,5.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 15,
+    "legenda_original": "Figure 11. Un-folded light curve of STORM 58 compared to planetary transits as well as transiting dust clumps. Top panel: F162M light curve of STORM 58, as shown elsewhere in the paper. Middle panel: K2 light curve of the multi-planet hot Jupiter system WASP-47 (J. C. Becker et al. 2015). We show a segment of the light curve with the same duration and spacing of the JWST STORM 58 observations for comparison. We intentionally chose to show a portion of the K2 light curve that happens to mimic the rough location of transits in STORM 58 to facilitate comparison. Bottom panel: TESS light curves of PTFO 8-8695 from three different sectors of observation taken between 2019 and 2026. We reduced the light curves following A. Vanderburg et al. (2019) and process them following L. G. Bouma et al. (2020) to isolate the transit periodicity. Because the signal-to-noise ratio for individual transits is low to see, we phase-fold on 2× the transit period and repeat the light curve to cover the full duration of the JWST observations. In all panels, individual light curve points are shown as faint grey dots, while averages are shown as black circles. The light curve of STORM 58 shows isolated transit events, more reminiscent of planetary transits than the broad light curve features of transiting dust systems like PTFO 8-8695.",
+    "legenda_pt": "Comparação da curva de luz completa de STORM 58 (em cima) com dois casos conhecidos. No meio, um trecho da curva do sistema WASP-47 obtida pela missão K2 do telescópio Kepler, com trânsitos de planetas verdadeiros, recortado com a mesma duração e o mesmo intervalo das observações do Webb. Embaixo, a estrela jovem PTFO 8-8695 vista pelo satélite TESS em três épocas, em curvas que sobrepõem ciclos sucessivos, repetidas até cobrir a duração das observações do Webb, com quedas largas e onduladas atribuídas a poeira. As quedas de STORM 58 são isoladas e curtas, mais parecidas com trânsitos planetários.",
+    "alt": "Três painéis empilhados de brilho relativo. O de cima, rotulado STORM 58, mostra pontos cinza e pretos com quedas marcadas A, B, C e D. O do meio, WASP-47, mostra quedas estreitas marcadas WASP-47 b, d e e. O de baixo, PTFO 8-8695, tem três curvas onduladas rotuladas TESS Sector 6 (2018-2019), Sector 32 (2020) e Sector 98 (2025-2026), contra tempo em dias de 0 a 2,5.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 16,
+    "legenda_original": "Figure 12. Phase-folded light curve of STORM 58 compared to several transiting dust clump systems. Top panel: The light curve of STORM 58 phase-folded on the tentative shortest-possible orbital period implied by the A/D transits (0.81707 days). We have applied an offset between the two visits to align the A and D transits. Individual points are shown in grey dots, and 20-minute bins are shown in dark blue (visit 1) and dark red (visit 2) points. Lower panels: Phase-folded light curves of known dust transit systems. The second panel shows PTFO 8-8695, the third panel shows EPIC 205483258 (T. J. David et al. 2017), and the fourth panel shows EPIC 246938594 (L. M. Rebull et al. 2020). The dust clump systems tend to have a single periodicity shared between the apparent transits and the high-amplitude variability in the light curve. In contrast, STORM 58 does not show strong variability at the 0.82 day period and has additional transits that do not fall at the same periodicity. We note that this figure was inspired by the excellent Figure 7 of L. G. Bouma et al. (2020), to which we refer the interested reader.",
+    "legenda_pt": "A curva de STORM 58 dobrada no período mais curto possível sugerido pelas quedas A e D, 0,81707 dia, que as alinha (em cima), comparada à de três estrelas jovens com trânsitos de poeira, PTFO 8-8695, EPIC 205483258 e EPIC 246938594. Nos sistemas de poeira, quedas e variações largas de brilho seguem um único ritmo. Em STORM 58 não há variação forte nesse período, e as quedas B e C não seguem o mesmo compasso.",
+    "alt": "Quatro painéis empilhados de brilho relativo contra fase orbital, de −0,4 a 0,4. O de cima, STORM 58 com P = 0,81707 d, tem pontos azuis (visita 1) e vermelhos (visita 2) e quedas marcadas A/D, B e C. Os de baixo mostram PTFO 8-8695 (P = 0,44841 d), EPIC 205483258 (P = 5,64927 d) e EPIC 246938594 (P = 1,08482 d), com ondulações largas e quedas.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 19,
+    "legenda_original": "Figure 13. Spectrum of STORM 58 with transit-informed prior. The photometric measurements (from GTO 1256 and this program; M. A. Limbach et al. 2026) are shown as orange points with error bars in the Y direction showing the uncertainty on the measurement, and error bars in the X direction showing the width of the filter. The best-fit total model and uncertainties are shown with a shaded blue region, while the best-fit IR excess component is shown as a green shaded region.",
+    "legenda_pt": "O espectro de STORM 58 montado com medidas de brilho em várias faixas do infravermelho, de 1 a 5 micrômetros (pontos laranja; as barras horizontais indicam a largura de cada filtro). A faixa azul é o modelo total ajustado, com a atmosfera do planeta e um componente extra; a faixa verde é esse excesso infravermelho, atribuído a poeira a cerca de 1.000 kelvins, que ganha peso nos comprimentos de onda maiores.",
+    "alt": "Gráfico de densidade de fluxo em microjanskys contra comprimento de onda de 1 a 5 micrômetros. Uma curva azul serrilhada com faixa sombreada passa por pontos laranja com barras de erro; uma faixa verde mais suave sobe da esquerda para a direita, e linhas tracejadas pretas acompanham parte do gráfico.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 21,
+    "legenda_original": "Figure 14. Best fit light curves in F162M (top, light blue) and F250M (bottom, light pink). The individual exposures are shown in transparent light blue (F162M) and pink (F250M), binned points (averaged over ∼20 minutes) are shown in red, and the best-fit models are shown as a solid purple curve. The light curves have been flattened by removing the best-fit spline.",
+    "legenda_pt": "O ajuste final com as três luas candidatas ao mesmo tempo nas duas visitas do Webb, com a faixa de 1,6 micrômetro em cima e a de 2,5 micrômetros embaixo. A variação lenta de brilho foi retirada, e só as quedas ficaram. A linha roxa é o modelo, e os pontos vermelhos são médias de cerca de 20 minutos. As marcas junto ao eixo indicam qual lua candidata responde por cada queda.",
+    "alt": "Gráfico de brilho relativo contra tempo (BJD − 2460000) de 943,0 a 945,5, com pontos azuis (F162M) em cima e rosa (F250M) embaixo, curvas roxas e pontos vermelhos de média, em dois blocos separados por um intervalo. Linhas tracejadas verticais ligam as quedas a rótulos Moon i, Moon ii, Moon iii e Moon i.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure 15",
+    "pagina": 23,
+    "legenda_original": "Figure 15. Posterior probability distributions on the radius of the three possible lunar companions. Moon i is shown in blue and peaks at the smallest radius values around 3 R⊕, moon ii is shown in orange and peaks around 5 R⊕, and moon iii is shown in green and peaks around 7 R⊕. Each posterior has a substantial tail towards larger radii because our fits cannot completely rule out grazing transits.",
+    "legenda_pt": "Distribuições de probabilidade para o raio das três luas candidatas, em raios terrestres. A lua i, em azul, tem pico perto de 3, a ii, em laranja, perto de 5, e a iii, em verde, perto de 7. As três têm caudas longas para valores maiores porque os ajustes não descartam trânsitos rasantes, em que só parte do corpo passa diante do planeta e um objeto grande pode produzir uma queda pequena.",
+    "alt": "Três histogramas sobrepostos, azul (Moon i), laranja (Moon ii) e verde (Moon iii), contra raio da lua em raios terrestres, de 0 a 30. Os picos ficam perto de 3, 5 e 7, e as três distribuições descem lentamente para a direita.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure 16",
+    "pagina": 23,
+    "legenda_original": "Figure 16. Posterior probability distributions on the orbital period of the three possible lunar companions. Left: Possible periods for Moon i. The blue histogram shows the probability distribution derived by the transit shape only, and the red vertical lines show the discrete possible periods inferred from the detection of two transits. The 0.82 day period is somewhat favored over the 1.23 day period (roughly 2:1 odds) and strongly favored over the 2.45 day period (roughly 50:1 odds). Middle: probability distribution for the period of moon ii. Right: probability distribution for the period of moon iii. The gaps in the probability distributions of moon ii and iii correspond to orbital periods where transits would have been detected in the other visit to the ONC field.",
+    "legenda_pt": "Distribuições de probabilidade para o período orbital das três luas candidatas, deduzidas da forma de cada trânsito. À esquerda, a lua i, com linhas vermelhas nos três períodos permitidos pelas duas passagens (cerca de 0,82, 1,23 e 2,45 dias), dos quais o mais curto é o favorito. No centro e à direita, as luas ii e iii, cujas curvas têm buracos nos períodos que teriam produzido outro trânsito durante as observações.",
+    "alt": "Três painéis de histogramas contra período orbital em dias. À esquerda, Moon i em azul, com pico perto de 0,8 e três linhas verticais vermelhas rotuladas P ≈ 0,82 d, P ≈ 1,23 d e P ≈ 2,45 d. No centro, Moon ii em laranja, com pico perto de 1,5 e um segundo grupo a partir de 2,5. À direita, Moon iii em verde, com uma barra estreita perto de 1 e um pico entre 2 e 2,5 que decai até 14.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Figure 17",
+    "pagina": 24,
+    "legenda_original": "Figure 17. Radius as a function of mass and age for moon candidates i (left), ii (middle), and iii (right). Each subplot shows multiple curves (as described in Section 6.4.1) calculated at different ages, where darker colors signify younger ages. We interpolate these relationships to estimate the masses of the moon candidates in Section 6.4.3.",
+    "legenda_pt": "Modelos de evolução usados para estimar as massas das luas candidatas i, ii e iii, da esquerda para a direita. Cada curva liga massa e raio de um mundo com envoltório de hidrogênio e hélio numa certa idade, das mais jovens (cores escuras) às mais velhas (claras). Quanto mais jovem, mais inchado o envoltório pode estar, e nas massas mais baixas o raio fica pequeno em todas as idades. Cruzando o raio medido com essas curvas, os autores inferem as massas prováveis.",
+    "alt": "Três painéis, Moon i, Moon ii e Moon iii, de raio (em raios terrestres, até 80) contra massa (em massas terrestres, até 25 ou 30). Cada painel tem cinco curvas em tons de vinho a pêssego, legendadas 0,1; 0,5; 1,0; 2,0 e 10,0 Myr. As curvas mais escuras chegam a raios de dezenas de vezes o da Terra; as mais claras ficam perto de 10 ou abaixo.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig20",
+    "arquivo": "imagens/fig20.png",
+    "rotulo_original": "Figure 18",
+    "pagina": 26,
+    "legenda_original": "Figure 18. Posterior probability distributions on the masses of the exomoon candidates. Like before, moon i is shown in blue, moon ii is shown in orange, and moon iii is shown in green. All three moon candidates are consistent with having masses in the range 0.5M⊕ ≲ m ≲ 10M⊕, and each have a long tail towards high possible masses (due to the tails towards large radii in our posterior distributions). At the low-mass end, the posteriors are truncated at the minimum mass value for our model grids, indicating that the true masses may be lower than what we show here. The larger uncertainty in the mass of moon iii is likely because of the additional uncertainty in its radius because of the partial transit. We also show in black the probability distribution for moon masses from population synthesis of Galilean moon formation (scaled up by a factor of 8.5 to account for STORM 58’s higher mass compared to than Jupiter). The moon masses we infer are typically larger than, but not entirely inconsistent with, the predictions for Galilean moon formation.",
+    "legenda_pt": "Distribuições de probabilidade para a massa das três luas candidatas (azul, laranja e verde para i, ii e iii), em massas terrestres. As luas i e ii se concentram entre cerca de meia massa e três massas terrestres; a lua iii, cujo trânsito foi visto só em parte, tem também um segundo grupo de soluções perto de dez massas terrestres. As distribuições são cortadas à esquerda no limite da grade de modelos, e as massas reais podem ser menores. A curva preta mostra a previsão de simulações de formação das luas de Júpiter, ampliada para a massa de STORM 58.",
+    "alt": "Histogramas sobrepostos em azul (Moon i), laranja (Moon ii) e verde (Moon iii) contra massa da lua em massas terrestres, de 0 a 13, e uma curva preta (Cilibrasi et al. 2021 population synthesis) que cai rapidamente a partir do zero. Azul e laranja têm picos perto de 1; o verde tem um pico perto de 1 e uma elevação larga entre 8 e 12.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig21",
+    "arquivo": "imagens/fig21.png",
+    "rotulo_original": "Figure 19",
+    "pagina": 27,
+    "legenda_original": "Figure 19. Posterior probability distributions on the masses of the exomoon candidates as a function of age (from top to bottom, 0.1 Myr, 0.5 Myr, 1 Myr, and 1.5 Myr). The colors and labels are the same as Figure 18, but here we show the results assuming four different ages. If the moons formed very recently (within the last 0.1 Myr), the masses of all three moons would be consistent with the upper end of Galilean moon formation. If the moons are older, they would likely have to be more massive.",
+    "legenda_pt": "As mesmas estimativas de massa das luas candidatas, refeitas para quatro idades fixas: 100 mil, 500 mil, 1 milhão e 1,5 milhão de anos, de cima para baixo. Se as luas se formaram muito recentemente, as massas ficam pequenas e compatíveis com o extremo superior das simulações de formação das luas de Júpiter (curva preta). Se forem mais velhas, precisariam ter mais massa para continuar tão grandes.",
+    "alt": "Quatro painéis empilhados de densidade de probabilidade contra massa da lua (0 a 13 massas terrestres), rotulados Moon age = 0.1 Myr, 0.5 Myr, 1.0 Myr e 1.5 Myr, com histogramas azul, laranja e verde e uma curva preta que cai a partir do zero. De cima para baixo, os picos coloridos se deslocam para a direita.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig22",
+    "arquivo": "imagens/fig22.png",
+    "rotulo_original": "Figure 20",
+    "pagina": 28,
+    "legenda_original": "Figure 20. The orbital periods of the STORM 58 candidates compared to the orbital periods of large objects (R > 225 km) around Solar System planets and the low-mass star TRAPPIST-1. The position of each object on the Y axis shows the mass of the host (note that we have offset the STORM 58 candidates slightly from its position on the Y axis for visual clarity). For STORM 58, we show the three possible orbital periods of moon i with blue points (with opacity proportional to the relative probability of each period), while for moons ii and iii we show the 95% credible interval. Objects in these systems tend to have tightly packed orbital periods, several of which show orbital resonances (e.g. the Galilean moons of Jupiter and the 7-planet resonant chain in TRAPPIST-1).",
+    "legenda_pt": "Arquitetura comparada dos períodos orbitais das luas candidatas de STORM 58, das grandes luas de Júpiter, Saturno e Urano e dos planetas de TRAPPIST-1, com cada sistema numa altura que indica a massa do corpo central. Para a lua i aparecem os três períodos possíveis, e para ii e iii, faixas de 95% de probabilidade. Esses sistemas tendem a ter períodos próximos entre si, e vários mostram ressonâncias orbitais.",
+    "alt": "Gráfico de massa do corpo central (em massas terrestres, escala logarítmica) contra período orbital em dias (escala logarítmica). Fileiras horizontais de pontos coloridos rotulados com nomes de planetas ou luas, para TRAPPIST-1, STORM 58 (pontos e barras azuis rotulados STORM 58 i, ii e iii), Jupiter, Saturn e Uranus.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig23",
+    "arquivo": "imagens/fig23.png",
+    "rotulo_original": "Figure 21",
+    "pagina": 29,
+    "legenda_original": "Figure 21. The orbital periods and companion/host mass ratios of the STORM 58 candidates compared to large objects (R > 225 km) around Solar System planets and the low-mass star TRAPPIST-1. For STORM 58, we show the three possible orbital periods of moon i with blue points (with opacity proportional to the relative probability of each period), while for moons ii and iii we show the 95% credible interval in orbital period. For all three moon candidates, we show the 95% credible interval for the mass. While the orbital periods of the STORM 58 candidates are similar, the mass ratios of the STORM 58 candidates are nominally an order of magnitude larger than objects in these other systems.",
+    "legenda_pt": "Razão entre a massa de cada lua ou planeta e a do corpo central, contra o período orbital, para as candidatas de STORM 58 e para grandes luas de Júpiter, Saturno e Urano e planetas de TRAPPIST-1. Os períodos das candidatas se parecem com os desses sistemas, mas suas razões de massa ficam nominalmente cerca de dez vezes acima; para os autores, talvez a explicação mais provável para a diferença seja que as massas estimadas estejam sistematicamente erradas.",
+    "alt": "Gráfico de dispersão de razão de massa (escala logarítmica, de 10⁻⁶ a 10⁻³) contra período orbital em dias (escala logarítmica), com círculos coloridos para Saturn, Uranus, Jupiter e TRAPPIST-1 e símbolos azul-claros com barras de erro para STORM 58, no alto do gráfico, perto de 10⁻³.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig24",
+    "arquivo": "imagens/fig24.png",
+    "rotulo_original": "Figure 22",
+    "pagina": 30,
+    "legenda_original": "Figure 22. Probability distributions of the orbital period (left) and mass (right) of the STORM 58 moons, after removing dynamically unstable system realizations. Requiring dynamical stability sculpts the posterior distributions for orbital period, shifting the period of moon i more strongly towards the 0.82 day option and shifting moon iii towards longer periods. The mass distributions are less affected, although the high mass tail for moon iii is somewhat reduced in prominence.",
+    "legenda_pt": "Períodos (à esquerda) e massas (à direita) das luas candidatas depois de descartar, por simulação, as configurações que se desestabilizariam em 3 milhões de anos. A exigência de estabilidade empurra a lua i para o período de cerca de 0,82 dia e a lua iii para órbitas mais longas, com mais peso entre uns 3 e 5 dias, valores lidos no gráfico pela reportagem; as massas mudam pouco. No painel da esquerda, a legenda original repete por engano o rótulo da lua ii: a curva azul é a da lua i.",
+    "alt": "Dois painéis de histogramas. À esquerda, Dynamically Stable Orbital Periods, contra período orbital de 0 a 14 dias: uma barra azul estreita perto de 0,8, um pico laranja perto de 1,5 e uma distribuição verde larga com pico perto de 4; a legenda lista Moon ii, Moon ii e Moon iii. À direita, Dynamically Stable Masses, contra massa de 0 a 15 massas terrestres, com picos azul e laranja perto de 1 e verde com pico perto de 1 e elevação larga entre 8 e 14.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig25",
+    "arquivo": "imagens/fig25.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 34,
+    "legenda_original": "Figure A1. Corner plot for STORM 58 with transit-informed prior. The dashed lines are the 16th, 50th and 84th percentile values for each individual parameter and the shaded regions are the 1σ and 2σ contours in the 2D parameter spaces. The lightest green shading is not the 3σ contour, but rather just a style choice. Note if the methane detection is real, we suspect it may be due to spectroscopic features from the disk, rather than the host, as hydrocarbons are common in substellar disks. However, the methane detection is very low significance, as opposed to the water opacity, which is much more confident detection and is expected in the atmosphere of young planets (see R. Ashtari et al. in press, for more detail).",
+    "legenda_pt": "Gráfico de canto do ajuste das cores do planeta: cada quadro mostra como dois parâmetros variam juntos, e as curvas no topo de cada coluna dão a probabilidade de cada um. Entram luminosidade, extinção por poeira, abundâncias de água, metano, monóxido e dióxido de carbono e amônia, e a fração da luz que vem do disco em três comprimentos de onda. A água aparece com confiança; o metano é uma detecção fraca, talvez vinda do disco.",
+    "alt": "Matriz triangular de pequenos gráficos em tons de verde, com título no alto, histogramas no topo de cada coluna, valores numéricos acima deles e contornos verdes nos painéis de baixo, para dez parâmetros.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig26",
+    "arquivo": "imagens/fig26.png",
+    "rotulo_original": "Figure B1",
+    "pagina": 35,
+    "legenda_original": "Figure B1. Transit response map analysis for the F162M bandpass. Top row: The left panel shows the median-combined image of STORM 58 in F162M band, the middle panel shows the best-fit PSF model to that image, and the right panel shows the residuals to that best fit. Bottom three rows: Same as the top row, except that the left panel shows the transit response map for dips A and D (second row), B (third row), and C (bottom row). The middle and right panels show the best-fit model and residuals to each transit response map.",
+    "legenda_pt": "A análise de localização aplicada a todas as quedas na faixa de 1,6 micrômetro. Na primeira linha, a imagem média de STORM 58, o modelo ajustado e a diferença entre ambos; nas três linhas seguintes, o mesmo para os mapas de resposta das quedas A e D (juntas), B e C. Em todos os casos, a região que escurece tem a forma de uma fonte pontual centrada no planeta.",
+    "alt": "Grade de doze mapas quadrados de pixels em quatro linhas e três colunas (Data, Model, Residuals). Os mapas das duas primeiras colunas mostram uma mancha brilhante central em fundo escuro; os da terceira são mosaicos em azul e vermelho claros. Barras de cor acompanham cada mapa.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig27",
+    "arquivo": "imagens/fig27.png",
+    "rotulo_original": "Figure B2",
+    "pagina": 37,
+    "legenda_original": "Figure B2. Transit response map analysis for the F250M bandpass. Top row: The left panel shows the median-combined image of STORM 58 in F162M band, the middle panel shows the best-fit PSF model to that image, and the right panel shows the residuals to that best fit. Bottom three rows: Same as the top row, except that the left panel shows the transit response map for dips A and D (second row), B (third row), and C (bottom row). The middle and right panels show the best-fit model and residuals to each transit response map.",
+    "legenda_pt": "A mesma análise de localização na faixa de 2,5 micrômetros: imagem média, modelo e diferença na primeira linha, e mapas de resposta das quedas A e D, B e C nas seguintes. O sinal é mais ruidoso nessa faixa, que tem pixels maiores e quedas mais rasas, mas continua centrado em STORM 58. A legenda original cita por engano a faixa de 1,6 micrômetro ao descrever a imagem média da primeira linha.",
+    "alt": "Grade de doze mapas quadrados de pixels em quatro linhas e três colunas (Data, Model, Residuals). Os mapas das duas primeiras colunas mostram uma mancha brilhante central em fundo escuro, mais granulada nas linhas de baixo; os da terceira são mosaicos em azul e vermelho claros. Barras de cor acompanham cada mapa.",
+    "credito": "Crédito: Vanderburg, Limbach et al. (2026), The Astrophysical Journal Letters, versão do arXiv:2612.13875 · reprodução para fins jornalísticos"
+  }
+]

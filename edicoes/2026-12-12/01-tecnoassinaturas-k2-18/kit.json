@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "SETI",
+    "TECNOASSINATURAS",
+    "TECHNOSIGNATURES",
+    "BUSCA POR INTELIGÊNCIA EXTRATERRESTRE",
+    "RADIOTELESCÓPIO FAST",
+    "RADIOASTRONOMIA",
+    "SINAIS DE RÁDIO",
+    "K2-18",
+    "K2-18 B",
+    "K2-18 C",
+    "EXOPLANETAS",
+    "ANÃS M",
+    "SINAIS DE BANDA ESTREITA",
+    "DERIVA DOPPLER",
+    "INTERFERÊNCIA DE RADIOFREQUÊNCIA",
+    "RECEPTOR DE 19 FEIXES",
+    "BANDA L",
+    "BREAKTHROUGH LISTEN",
+    "BLISS",
+    "TURBOSETI",
+    "SETIGEN",
+    "HDBSCAN",
+    "AGRUPAMENTO POR DENSIDADE",
+    "INJEÇÃO DE SINAIS SINTÉTICOS",
+    "ESPECTRO DINÂMICO",
+    "UNIVERSIDADE DE DEZHOU",
+    "UNIVERSIDADE NORMAL DE PEQUIM",
+    "THE ASTRONOMICAL JOURNAL",
+    "VIDA EXTRATERRESTRE",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "📡 A maior antena de rádio de prato único do mundo escutou o sistema K2-18 e colheu 761.896 alarmes num só feixe: veja como uma peneira de sete feixes encolheu essa pilha!",
+    "manchete": "🚨 FAST ESCUTA K2-18, PENEIRA 761.896 ALARMES E NÃO ACHA NENHUM CANDIDATO CRÍVEL 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como o radiotelescópio chinês FAST observou o sistema K2-18 em três sessões de 2025, com o feixe central apontado para a estrela e seis feixes vizinhos servindo de referência.",
+      "🧹 Você vai ver o filtro em ação: comparação entre feixes, duas pontuações, agrupamento por densidade e regras fixas reduziram 761.896 detecções a 5.257 trilhas, e a inspeção humana não encontrou nenhum candidato crível. 🚫",
+      "🧪 O vídeo explica o teste com 3.000 sinais artificiais plantados nos dados: 2.815 foram recuperados, ou 93,83%, resultado que vale para sinais relativamente fortes e não mede o desempenho com os fracos, perto do limiar de detecção. 📉"
+    ],
+    "hashtags": [
+      "#SETI",
+      "#Tecnoassinaturas",
+      "#K218",
+      "#FAST",
+      "#Radioastronomia",
+      "#Exoplanetas",
+      "#Astrobiologia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Tecnoassinaturas em K2-18: busca do FAST termina sem candidato crível",
+    "alternativos": [
+      "Filtro do FAST reduz 761.896 alarmes na direção de K2-18 a 5.257 trilhas",
+      "'Peneira' do FAST recupera 2.815 de 3.000 sinais-teste nos dados de K2-18"
+    ],
+    "linha_fina": "Testado em três observações de 2025, o filtro de sete feixes reduziu 761.896 detecções a 5.257 trilhas, e a inspeção humana não encontrou nenhum candidato crível.",
+    "meta_descricao": "Tecnoassinaturas: filtro de sete feixes do FAST reduziu 761.896 alarmes a 5.257 na busca em K2-18; a inspeção não achou candidato crível.",
+    "slug": "tecnoassinaturas-k2-18-fast-filtro-sete-feixes",
+    "palavra_chave": "tecnoassinaturas",
+    "secundarias": [
+      "K2-18",
+      "radiotelescópio FAST",
+      "banda estreita",
+      "SETI"
+    ],
+    "contagem_palavras": 824,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um grande radiotelescópio de prato encaixado numa depressão entre morros de calcário cobertos de vegetação, ao anoitecer, com a cabine de receptores suspensa por cabos sobre o centro do refletor, sob um céu ainda azulado, sem estrelas em destaque e sem pessoas na cena.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, visualização artística de um espectro dinâmico em cascata, com fundo azul-escuro de ruído granulado, faixas verticais largas e brilhantes de interferência e um risco fino, claro e levemente inclinado atravessando o quadro de cima a baixo, como um sinal de banda estreita com deriva de frequência.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção artística de uma pequena estrela anã vermelha ao fundo e, em primeiro plano, um planeta maior que a Terra envolto em atmosfera espessa e enevoada, diante de um campo estrelado, sem feixes, ondas ou sinais saindo do planeta.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

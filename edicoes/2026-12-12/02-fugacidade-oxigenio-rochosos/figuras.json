@@ -1,0 +1,102 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Figure 1. Schematic of a rocky body considered in the current study. The parameters are the mass of the rocky body M, its radius R, the mass density of the core ρc and the core mass fraction f, as well as the temperature Ts and pressure Ps at the surface of the mantle. The radius of the core Rc, the mass density of the mantle ρm and the pressure at the core-mantle boundary PCMB may be calculated using a structure model (see text).",
+    "legenda_pt": "O corpo rochoso idealizado pelos autores: um núcleo de ferro puro (laranja), de raio Rc, envolto por um manto (marrom) de densidade ρm, com óxidos de ferro (o ferroso FeO e o férrico Fe₂O₃) e outras espécies. À direita, os quatro parâmetros do modelo de estrutura: massa M, raio R, densidade do núcleo e fração de massa do núcleo f. Com eles, mais a temperatura e a pressão na superfície do manto, o modelo calcula o raio do núcleo, a densidade do manto e a pressão na fronteira entre núcleo e manto.",
+    "alt": "Esquema em corte de um corpo esférico: disco laranja central com a palavra Fe e o rótulo Core, envolto por um anel marrom com degradê escuro, rotulado Mantle e FeO, Fe2O3; setas brancas indicam os raios Rc e R, e à direita há uma lista de parâmetros.",
+    "credito": "Crédito: Tian et al. (2026), arXiv:2612.06151 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Figure 2. Difference between the pressures at the core-mantle boundary and surface of the mantle, as a function of the mass of a sub-Neptune. The mass-radius relation of Chen & Kipping (2017) is used as an illustration. We assume M ≈ Mp, R = 0.8Rp and ρc = 10 g cm−3.",
+    "legenda_pt": "Quanto a pressão na base do manto supera a da superfície, em gigapascals (eixo vertical), para sub-Netunos de 2 a 5 massas terrestres (eixo horizontal). A linha azul contínua vale para um núcleo com 30% da massa do corpo, fração parecida com a da Terra; a pontilhada verde, para um núcleo com 70%. Com núcleo menor, o manto é mais maciço e a diferença chega a cerca de 390 GPa, contra 145 a 160 GPa no outro caso; a massa do planeta quase não muda o resultado. A relação entre massa e raio usada aqui é só ilustrativa.",
+    "alt": "Gráfico de linhas com duas curvas quase horizontais: uma azul contínua perto de 390 no eixo vertical e uma verde pontilhada que sobe levemente de cerca de 145 para 160, ao longo de massas de 2 a 5 no eixo horizontal.",
+    "credito": "Crédito: Tian et al. (2026), arXiv:2612.06151 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 4,
+    "legenda_original": "Figure 3. Left panel: difference in temperature between the core-mantle boundary and the surface of the mantle for two different core mass fractions (f = 0.3 and 0.7). The mass-radius relation of Chen & Kipping (2017) is used as an illustration. Right panel: examples of mantle temperature-pressure profiles for M = 3.5 M⊕. In both panels, “K23” and “DKS” refer to the formulations of Korenaga (2023) (thick curves) and De Koker et al. (2013) (thin curves), respectively. For illustration, we assume Ts = 3000 K, Ps = 1 GPa, M ≈ Mp, R = 0.8Rp and ρc = 10 g cm−3.",
+    "legenda_pt": "Duas receitas para o aquecimento do manto com a profundidade. À esquerda, quanto a base do manto é mais quente que a superfície, em kelvins, para sub-Netunos de 2 a 5 massas terrestres, com núcleo de 30% (azul) ou 70% (verde) da massa. À direita, a temperatura ao longo do raio de um corpo de 3,5 massas terrestres, de 3.000 K na superfície (r/R igual a 1) até a fronteira com o núcleo. Linhas grossas seguem Korenaga (2023), que os autores adotam; as finas, De Koker e colegas (2013), com aquecimento bem mais íngreme, até cerca de 7.000 K.",
+    "alt": "Dois gráficos lado a lado. À esquerda, quatro linhas quase horizontais em azul e verde, grossas e finas, em níveis entre cerca de 1.000 e 4.000. À direita, quatro curvas que partem juntas do canto superior esquerdo e descem para a direita com inclinações diferentes; as grossas terminam perto de 4.000 a 4.200, as finas se estendem até 5.400 e 7.000.",
+    "credito": "Crédito: Tian et al. (2026), arXiv:2612.06151 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 5,
+    "legenda_original": "Figure 4. Left panel: variation of the oxygen fugacity at the core-mantle boundary across temperature and pressure. Right panel: variation of the component of the oxygen fugacity, at the surface of the mantle, that does not depend on x (see text for detailed explanation).",
+    "legenda_pt": "Mapas do modelo termodinâmico. À esquerda, a fugacidade do oxigênio na fronteira entre núcleo e manto, em escala logarítmica relativa ao tampão ferro-wustita, conforme a temperatura (2.000 a 6.000 K) e a pressão (até cerca de 450 GPa) ali: os valores ficam todos entre −0,96 e −0,16, pouco abaixo do tampão. À direita, a parte da fugacidade na superfície do manto que depende só da temperatura e da pressão locais, de 3,9 a mais de 6,9; as faixas quase horizontais mostram que a temperatura pesa muito mais que a pressão.",
+    "alt": "Dois mapas de cor com contornos pontilhados rotulados. À esquerda, faixas vermelhas e laranja na borda esquerda, uma região amarelo-clara no meio e tons de azul no alto e embaixo à direita. À direita, faixas horizontais que vão do azul no topo ao vermelho-escuro numa elipse na parte de baixo.",
+    "credito": "Crédito: Tian et al. (2026), arXiv:2612.06151 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 8,
+    "legenda_original": "Figure 5. Left panel: oxygen fugacity profiles calculated based on assuming various cold thermal profiles. Right panel: adiabatic temperature-pressure or thermal profiles corresponding to different assumed compositions (see text for details). The “cold” vs. “hot” profiles correspond to assumed surface temperatures of Ts = 2100 vs. 2500 K, respectively. In both panels, DKS13 and K23 refer to the formulations of De Koker et al. (2013) and Korenaga (2023), respectively. Curves from Deng et al. (2020) are reproduced for comparison. “MO” refers to “magma ocean”.",
+    "legenda_pt": "O teste com Terra, Marte e Lua. À esquerda, a fugacidade do oxigênio, relativa ao tampão ferro-wustita, ao longo da profundidade de um oceano de magma, da superfície (no alto) até 55 GPa na Terra, 14 GPa em Marte e 5 GPa na Lua. A cor identifica o corpo, e o tipo de traço, o perfil térmico frio adotado; em cinza, os resultados de Deng e colegas (2020). À direita, os perfis de temperatura testados, frios (azul, 2.100 K na superfície) e quentes (vermelho, 2.500 K), ao lado dos de Deng e colegas (cinza, o frio, e preto, o quente).",
+    "alt": "Dois gráficos com o eixo vertical de pressão crescendo para baixo. À esquerda, curvas verdes curtas, vermelhas médias e azuis longas, contínuas, tracejadas e pontilhadas, ao lado de faixas cinza. À direita, feixes de curvas azuis, vermelhas, cinza e preta que descem da esquerda para a direita.",
+    "credito": "Crédito: Tian et al. (2026), arXiv:2612.06151 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 9,
+    "legenda_original": "Figure 6. Examples of pressure (left panel), temperature (middle panel) and oxygen fugacity (right panel) profiles from the synthetic sub-Neptune population. For M = 2M⊕, we have 1.3R⊕, Ts = 2689 K and Ps = 0.8 GPa. For M = 4M⊕, we have 1.5R⊕, Ts = 3042 K and Ps = 0.7 GPa. For M = 5M⊕, we have 1.6R⊕, Ts = 2989 K and Ps = 0.6 GPa. A core mass fraction of f = 0.3 is assumed.",
+    "legenda_pt": "Três sub-Netunos simulados, com núcleo de 30% da massa: 2 (vermelho), 4 (verde) e 5 (azul) massas terrestres. Nos três painéis, o eixo vertical é a posição no corpo rochoso, de 1 na superfície do manto até a fronteira com o núcleo. À esquerda, a pressão cresce até valores entre 180 e 435 GPa, aproximadamente; no centro, a temperatura sobe de 2.700 a 3.000 K para 3.800 a 4.300 K. À direita, a fugacidade do oxigênio, relativa ao tampão ferro-wustita, cai de perto de +5,8 na superfície para algo entre −0,5 e −0,7 na base, uma diferença de cerca de seis ordens de grandeza.",
+    "alt": "Três gráficos lado a lado, cada um com três curvas em vermelho, verde e azul. À esquerda, retas que descem do canto superior esquerdo para a direita; no centro, curvas que se inclinam e caem quase na vertical à direita; à direita, curvas que sobem de um ponto perto de zero, à esquerda, até o canto superior direito.",
+    "credito": "Crédito: Tian et al. (2026), arXiv:2612.06151 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 10,
+    "legenda_original": "Figure 7. Oxygen fugacities at the core-mantle boundary (top row) and surface of the mantle (bottom row) for a synthetic population of sub-Neptunes as functions of the planetary mass. Top row: f_O2^CMB versus planetary mass and displaying x (top left panel) and f (top right panel) in color. Bottom row: f_O2^surface versus planetary mass and displaying Ts (bottom left panel) and f (bottom right panel) in color.",
+    "legenda_pt": "Fugacidade do oxigênio numa população simulada de sub-Netunos de 2 a 5 massas terrestres (eixo horizontal), em escala logarítmica relativa ao tampão ferro-wustita. Em cima, o valor na fronteira entre núcleo e manto, entre −0,3 e −0,8, colorido pela razão entre ferro férrico e ferroso (à esquerda) e pela fração de massa do núcleo (à direita). Embaixo, o valor na superfície do manto, entre 3,9 e 6,8, colorido pela temperatura da superfície (à esquerda) e pela fração do núcleo (à direita): superfícies mais frias saem mais oxidantes.",
+    "alt": "Quatro gráficos de dispersão com centenas de pontos coloridos. Na fileira de cima, nuvens que descem da esquerda para a direita, com escala de roxo a amarelo à esquerda e de azul a vermelho à direita. Na de baixo, nuvens mais altas, com pontos azuis no topo e vermelhos embaixo à esquerda e cores misturadas à direita.",
+    "credito": "Crédito: Tian et al. (2026), arXiv:2612.06151 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 11,
+    "legenda_original": "Figure 8. Ratio of fugacities if the oxygen fugacity at the core-mantle boundary (circles) vs. mantle surface (triangles) is used. The correct calculations use fO2 values associated with the latter. Top row: ratio of water to hydrogen fugacities. Bottom row: ratio of carbon dioxide to carbon monoxide fugacities. The left and right columns show the mantle surface temperature and core mass fraction in color, respectively. For comparison, we display the corresponding values for the Earth benchmark (see Section 3.1 for details). In all of the panels, we have used ∆IW ≡ log fO2 − IW.",
+    "legenda_pt": "O que muda nos gases liberados pelo manto conforme a fugacidade do oxigênio adotada. Cada sub-Netuno simulado aparece duas vezes: calculado com o valor da base do manto (círculos) e com o da superfície (triângulos), que é o cálculo correto segundo os autores. Em cima, a razão entre vapor d'água e hidrogênio; embaixo, entre dióxido e monóxido de carbono, em escala logarítmica. As cores indicam a temperatura da superfície (à esquerda) e a fração de massa do núcleo (à direita). Os símbolos isolados em 1 massa terrestre mostram o caso de referência da Terra.",
+    "alt": "Quatro gráficos de dispersão com eixo vertical logarítmico. Em cada um, uma faixa larga de triângulos coloridos no alto e uma faixa estreita de círculos bem mais abaixo, entre massas de 2 e 5; à esquerda, um triângulo e um círculo isolados em 1.",
+    "credito": "Crédito: Tian et al. (2026), arXiv:2612.06151 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 12,
+    "legenda_original": "Figure A1. Sub-selection of synthetic population of sub-Neptunes originally generated by Rogers & Owen (2021). The distribution of temperatures and pressures at the surfaces of the mantles are shown in the top left panel. The histogram distributions of Rp (top right panel), ratio of R/Rp (middle left panel), ratio of M/Mp (middle right panel), ρ (bottom left panel) and R (bottom right panel) are shown.",
+    "legenda_pt": "Retrato da amostra de sub-Netunos simulados usada no estudo, um recorte da população calculada por Rogers e Owen em 2021. No alto, à esquerda, a temperatura na superfície do manto (cerca de 1.100 a 4.000 K) contra a pressão ali (de menos de mil a dezenas de milhares de bar), com a massa em cores. Os histogramas mostram o raio total do planeta, a razão entre o raio da parte rochosa e o raio total (perto de 0,8), a razão entre as massas (acima de 0,98), a densidade da parte rochosa (5,5 a 6,9 g/cm³) e o raio rochoso.",
+    "alt": "Seis painéis: no alto à esquerda, uma nuvem diagonal de pontos coloridos de roxo a amarelo subindo para a direita; os outros cinco são histogramas de barras em laranja, rosa, azul, mostarda e vermelho, com formas de sino, de rampa crescente, de rampa decrescente e de arco largo.",
+    "credito": "Crédito: Tian et al. (2026), arXiv:2612.06151 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure C2",
+    "pagina": 16,
+    "legenda_original": "Figure C2. Additional numerical check of the Solar System benchmarks using the Deng et al. (2020) thermal profile and our thermodynamic model. The resulting oxygen fugacity profiles are shown as colored curves. Shown for comparison are the oxygen fugacity profiles (gray curves) published by Deng et al. (2020). Note that the iron content associated with the equation of state are different for Earth and the Moon vs. Mars (see Appendix C text). “MO” refers to “magma ocean”.",
+    "legenda_pt": "Checagem extra do teste com o Sistema Solar. Os autores digitalizaram o perfil de temperatura publicado por Deng e colegas em 2020 e o passaram pelo próprio modelo termodinâmico. As curvas coloridas (Terra em azul, Marte em vermelho, Lua em verde) mostram a fugacidade do oxigênio, relativa ao tampão ferro-wustita, ao longo da pressão e da profundidade do oceano de magma; as faixas cinza por baixo são os perfis originais de Deng e colegas. As duas versões se sobrepõem quase por completo.",
+    "alt": "Gráfico com eixo vertical de pressão crescendo para baixo e três curvas finas, verde, vermelha e azul, de comprimentos crescentes, cada uma sobreposta a uma faixa cinza mais larga que acompanha seu traçado.",
+    "credito": "Crédito: Tian et al. (2026), arXiv:2612.06151 (preprint) · CC BY 4.0"
+  }
+]

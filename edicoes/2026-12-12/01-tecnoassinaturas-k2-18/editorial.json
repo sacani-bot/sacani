@@ -1,0 +1,52 @@
+{
+  "cartola": "SETI · RADIOASTRONOMIA",
+  "titulo": "Filtro de sete feixes do FAST enxuga 761.896 alarmes na direção de K2-18, e a busca não acha candidato crível",
+  "linha_fina": "Testado com 3.000 sinais artificiais plantados nos dados reais, o método recuperou 93,83% deles, numa validação restrita a sinais relativamente fortes",
+  "chamada_redes": "📡 O radiotelescópio chinês FAST escutou o sistema K2-18 em três sessões de 2025, e a busca no feixe central rendeu 761.896 alarmes.\n🧹 Um filtro que compara sete feixes reduziu a lista a 5.257 linhas, e a inspeção não achou nenhum candidato crível.\n#SETI #Tecnoassinaturas #Technosignatures #K218 #Radioastronomia",
+  "tags_blog": [
+    "SETI",
+    "TECNOASSINATURAS",
+    "TECHNOSIGNATURES",
+    "BUSCA POR INTELIGÊNCIA EXTRATERRESTRE",
+    "RADIOTELESCÓPIO FAST",
+    "RADIOASTRONOMIA",
+    "SINAIS DE RÁDIO",
+    "K2-18",
+    "K2-18 B",
+    "K2-18 C",
+    "EXOPLANETAS",
+    "ANÃS M",
+    "SINAIS DE BANDA ESTREITA",
+    "DERIVA DOPPLER",
+    "INTERFERÊNCIA DE RADIOFREQUÊNCIA",
+    "RECEPTOR DE 19 FEIXES",
+    "BANDA L",
+    "BREAKTHROUGH LISTEN",
+    "BLISS",
+    "TURBOSETI",
+    "SETIGEN",
+    "HDBSCAN",
+    "AGRUPAMENTO POR DENSIDADE",
+    "INJEÇÃO DE SINAIS SINTÉTICOS",
+    "ESPECTRO DINÂMICO",
+    "UNIVERSIDADE DE DEZHOU",
+    "UNIVERSIDADE NORMAL DE PEQUIM",
+    "THE ASTRONOMICAL JOURNAL",
+    "VIDA EXTRATERRESTRE",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 6188,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "A Multibeam Track-Score Filtering Framework for FAST Narrowband Technosignature Searches toward K2-18 (Tao et al., arXiv:2612.05154v1 [astro-ph.IM], enviado em 3 de dezembro de 2026; aceito para publicação na The Astronomical Journal, segundo o registro do arXiv)",
+      "url": "https://arxiv.org/abs/2612.05154",
+      "papel": "fonte primária: texto integral (PDF de 23 páginas) lido para a reportagem; origem de todos os dados do estudo, das citações traduzidas e das sete figuras, reproduzidas para fins jornalísticos sob a licença não exclusiva do arXiv"
+    },
+    {
+      "titulo": "A Multibeam Track-Score Filtering Framework for FAST Narrowband Technosignature Searches toward K2-18 (Astrobiology.com, 12 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/12/a-multibeam-track-score-filtering-framework-for-fast-narrowband-technosignature-searches-toward-k2-18/",
+      "papel": "pauta da edição; o post reproduz o resumo do artigo e aponta para o arXiv"
+    }
+  ]
+}

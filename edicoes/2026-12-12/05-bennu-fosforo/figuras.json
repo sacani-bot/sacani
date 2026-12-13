@@ -1,0 +1,272 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto do comunicado da NASA",
+    "pagina": 1,
+    "legenda_original": "A top-down view of one of the containers holding rocks and dust from asteroid Bennu, with hardware scale marked in centimeters. Toward the upper right is a mottled Bennu particle (OREX-800023-0) found to contain organophosphorus compounds, including the first detections of phosphoesters and triphosphate in an extraterrestrial sample.",
+    "legenda_pt": "Vista de cima de um dos recipientes da NASA que guardam rochas e poeira do asteroide Bennu, com a escala em centímetros gravada no metal. No canto superior direito está a partícula mosqueada OREX-800023-0, de onde saíram frações em que os dois estudos acharam trifosfato e compostos com ligação fosfoéster, as primeiras detecções desse tipo numa amostra extraterrestre, segundo o comunicado da NASA.",
+    "alt": "Bandeja metálica em forma de cunha, vista de cima, cheia de fragmentos e grãos escuros de rocha de vários tamanhos sobre fundo claro; nas bordas do metal, marcas de escala e a inscrição OREX A3.",
+    "credito": "Crédito: NASA/Erika Blumenfeld e Joseph Aebersold, via NASA Science (2026) · imagem da NASA, uso livre com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Infográfico do comunicado da NASA",
+    "pagina": 1,
+    "legenda_original": "All components that make up the energy source of our cells, adenosine triphosphate (ATP), have now been discovered in the sample grabbed from the asteroid Bennu.",
+    "legenda_pt": "Gráfico explicativo da NASA, e não um resultado de laboratório. Reúne uma foto da bandeja com a amostra, uma pedra rica em fosfato de magnésio e as estruturas químicas das peças do ATP, a molécula que guarda energia nas células: trifosfato, fosfoésteres, ribose e adenina. O título diz que todos os componentes do ATP já apareceram em Bennu, mas o ATP em si não foi encontrado: foram achadas peças separadas, em estudos diferentes.",
+    "alt": "Infográfico em fundo escuro com o título em inglês “All components in ATP discovered in asteroid Bennu samples”; à esquerda, a foto de uma bandeja com fragmentos de rocha; ao lado, a foto de uma pedra escura com pontos claros e, num quadro vermelho, a estrutura química do trifosfato de adenosina; embaixo, quatro quadros coloridos com as estruturas do trifosfato, de um fosfoéster, da ribose e da adenina; no rodapé, a nota “Including phosphate ester linkages”.",
+    "credito": "Crédito: NASA Goddard/OSIRIS-REx/Dan Gallagher (2026) · imagem da NASA, uso livre com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Fig. 1 (Nature Astronomy)",
+    "pagina": 2,
+    "legenda_original": "Fig. 1 | Phosphate occurrence in mottled Bennu samples. a–h, Top row: visible microscopy. Bottom row: fluorescence microscopy. a, OREX-800073-114, a sample consisting of mottled particles. b, Residue of split OREX-800073-115 after water extraction. c,d, Enlarged views of a imaged by visible microscopy (c) and fluorescence microscopy (d). e,f, Single phosphate-rich grain OREX-800073-117 separated from OREX-800073-114 and imaged by visible microscopy (e) and fluorescence microscopy (f). g,h, OREX-800073-117 residue after water extraction imaged by visible microscopy (g) and fluorescence microscopy (h). All images taken by H.N.",
+    "legenda_pt": "Os grãos claros que brilham. Fotos ao microscópio, do artigo da Nature Astronomy, de partículas mosqueadas de Bennu sob luz comum (fileira de cima) e sob luz que faz o material fluorescer (fileira de baixo). O material claro, inclusive um grão isolado rico em fosfato, brilha forte; depois da extração com água, o brilho quase some e o grão fica mais fino, sinal de que a camada fluorescente, feita principalmente de fosfatos e polifosfatos, se dissolveu.",
+    "alt": "Oito fotos de microscópio em duas fileiras: em cima, grãos e fragmentos acinzentados sob luz comum; embaixo, cenas correspondentes em fundo escuro, com pontos e manchas brilhantes, o mais intenso num grão oval isolado que aparece branco e amarelado; barras de escala de 2 mm a 80 µm.",
+    "credito": "Crédito: Naraoka et al. (2026), Nature Astronomy · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Fig. 2 (Nature Astronomy)",
+    "pagina": 3,
+    "legenda_original": "Fig. 2 | Anion chromatograms of water extracts from the Bennu samples. Three splits of mottled parent sample OREX-800073-114. a, OREX-800073-115. b, OREX-800073-116. c, OREX-00073-117 (single phosphate-rich grain). d, An SiO₂ procedural blank.",
+    "legenda_pt": "A primeira pista dos polifosfatos. Cromatogramas de íons, do artigo da Nature Astronomy, da água usada para lavar três frações de uma amostra mosqueada de Bennu (a última, um único grão rico em fosfato) e de um branco de sílica tratado do mesmo modo. Cada pico é um íon que sai da coluna num tempo próprio: fosfato, difosfato, trifosfato e tetrafosfato aparecem nas amostras, com cloreto, sulfato e tiossulfato nas frações maiores; o branco não mostra esses picos.",
+    "alt": "Quatro gráficos empilhados de condutividade em função do tempo de retenção, de 0 a 60 minutos; nos três primeiros, picos estreitos rotulados com fórmulas de íons como Cl⁻, SO₄²⁻, S₂O₃²⁻, PO₄³⁻, P₂O₇⁴⁻, P₃O₁₀⁵⁻ e P₄O₁₃⁶⁻; o quarto mostra só uma linha de base com ondulações suaves.",
+    "credito": "Crédito: Naraoka et al. (2026), Nature Astronomy · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Fig. 3 (Nature Astronomy)",
+    "pagina": 5,
+    "legenda_original": "Fig. 3 | Enlarged ion-extracted mass chromatograms from FT-ICR/MS showing polyphosphates in the water extract of mottled sample OREX-800023-105. a, [Diphosphate + Na]⁻; m/z = 198.91790. b, [Diphosphate + 2Na]⁻; m/z = 220.89984. c, [Diphosphate + 3Na]⁻; m/z = 242.88178. d, [Triphosphate + 3Na]⁻; m/z = 322.84812. e, [Tetraphosphate + 4Na]⁻; m/z = 424.79639. f, [Pentaphosphate + 2Na]⁻; m/z = 460.79884. g, [Pentaphosphate + 3Na]⁻; m/z = 482.78078. h, [Pentaphosphate + 4Na]⁻; m/z = 504.76272. i, [Hexaphosphate + 4Na]⁻; m/z = 584.72906. j, [Heptaphosphate + 5Na]⁻; m/z = 686.67733. A comprehensive validation of the formula assignment was performed to identify these compositions using a database containing 12.3 million formulae.",
+    "legenda_pt": "Cadeias de até sete fosfatos. Trechos de espectros de massa de altíssima resolução (FT-ICR/MS), do artigo da Nature Astronomy, obtidos da água de extração de outra fração mosqueada de Bennu. Cada quadro procura a massa exata de um polifosfato ligado a átomos de sódio, do difosfato ao heptafosfato; a linha tracejada marca a massa esperada, e o pico que cai sobre ela indica a molécula. A atribuição foi conferida contra um banco de 12,3 milhões de fórmulas.",
+    "alt": "Dez pequenos gráficos em duas colunas, cada um com um espectro azul de intensidade contra razão massa/carga numa janela estreita, uma linha vertical tracejada vermelha na massa-alvo e um rótulo com o nome do íon, de “Diphosphate + Na” a “Heptaphosphate + 5Na”.",
+    "credito": "Crédito: Naraoka et al. (2026), Nature Astronomy · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Fig. 4 (Nature Astronomy)",
+    "pagina": 6,
+    "legenda_original": "Fig. 4 | Polyphosphate occurrence related to main cations in the water extracts of Bennu samples. a,b, Plots of [NH₄⁺ + Mg²⁺]/Na⁺ (by mol) (a) and NH₄⁺/Na⁺ (by mol) (b) versus polyphosphate P/total soluble phosphate P for OREX-800073-117, OREX-800073-116, OREX-800073-115, OREX-800023-100 and OREX-800107-106.",
+    "legenda_pt": "Mais polifosfato onde há mais magnésio e amônio. Dois gráficos do artigo da Nature Astronomy relacionam a parte do fósforo solúvel que está em polifosfatos com a proporção de cátions na água de extração de cinco amostras de Bennu. À esquerda, essa parte cresce com a soma de amônio e magnésio em relação ao sódio; à direita, cai quando sobe a razão entre amônio e magnésio (é o que diz o eixo; a legenda original fala em amônio sobre sódio).",
+    "alt": "Dois gráficos de dispersão com cinco pontos pretos rotulados com códigos de amostra e uma reta tracejada; no da esquerda, o eixo horizontal é [NH₄⁺ + Mg²⁺]/Na⁺ e os pontos sobem da esquerda para a direita; no da direita, o eixo é NH₄⁺/Mg²⁺ e os pontos descem.",
+    "credito": "Crédito: Naraoka et al. (2026), Nature Astronomy · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Extended Data Fig. 1 (Nature Astronomy)",
+    "pagina": 11,
+    "legenda_original": "Extended Data Fig. 1 | Photos of Bennu samples, OREX-800023-0 and OREX-800107-0. a, Photo of the bulk Bennu sample containing OREX-800023-0 in the tray. Image taken by the Advanced Imaging and Visualization of Astromaterials (AIVA) procedure (ref. 23). b, Photo of a mottled grain, OREX-800023-0. Image taken by the AIVA procedure (ref. 23). c, Photo of an aggregate sample, OREX-800107-0. Image taken by J. P. Dworkin. d, XCT image slice of top down view of Bennu aggregate sample OREX-800107-0 in the glass vial shown in c). The method is given in ref. 49.",
+    "legenda_pt": "De onde vieram as amostras. Fotos reunidas no artigo da Nature Astronomy: a bandeja com material de Bennu onde está a partícula mosqueada OREX-800023-0; essa partícula em detalhe, com veios e crostas claros sobre a rocha escura. Também aparecem o frasco de vidro com a amostra agregada OREX-800107-0, material solto e misturado, e uma fatia de tomografia de raios X do mesmo frasco, vista de cima.",
+    "alt": "Quatro imagens: uma bandeja metálica em cunha com fragmentos escuros e a inscrição OREX A3; um frasco de vidro com tampa metálica cheio de grãos escuros; o close de uma rocha escura com manchas e veios brancos; e uma imagem circular em tons de cinza com fragmentos vistos em corte.",
+    "credito": "Crédito: Naraoka et al. (2026), Nature Astronomy · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Extended Data Fig. 2 (Nature Astronomy)",
+    "pagina": 12,
+    "legenda_original": "Extended Data Fig. 2 | Mass chromatograms of water extracts from the three splits of Bennu mottled sample and of phosphate and polyphosphate standards. a, OREX-800073-115. b, OREX-800073-116. c, OREX-800073-117 (single grain). d, Phosphate and polyphosphate standards. The mass range was calculated for 3 ppm mass precision, defined as [(exact mass m/z) – (calculated m/z)]/(exact mass m/z) × 10⁶ = 3 (ppm).",
+    "legenda_pt": "A confirmação pela massa exata. Cromatogramas de massas, do artigo da Nature Astronomy, das três frações da amostra mosqueada de Bennu e de padrões de laboratório. Cada linha acompanha só os íons com a massa de uma espécie, com precisão de 3 partes por milhão: fosfato, difosfato, trifosfato, tetrafosfato e o trimetafosfato, forma em anel. As amostras mostram as formas lineares; o trimetafosfato, que fica mais concentrado depois de um aquecimento a 100 °C, não aparece.",
+    "alt": "Quatro blocos de traços horizontais empilhados contra o tempo de retenção, cada traço identificado por um valor de m/z à direita. Nos três primeiros blocos aparecem picos estreitos em tempos crescentes; o quarto, dos padrões, traz desenhos de estruturas químicas acima dos picos. O último traço, em m/z 238,8917, é quase só ruído nos três blocos das amostras e, no bloco dos padrões, mostra um pico nítido perto de 45 minutos.",
+    "credito": "Crédito: Naraoka et al. (2026), Nature Astronomy · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Extended Data Fig. 3 (Nature Astronomy)",
+    "pagina": 13,
+    "legenda_original": "Extended Data Fig. 3 | Mass chromatograms of the water extracts from Bennu mottled sample split OREX-800073-115 using a long analytical program. The mass range was calculated for 3 ppm mass precision, defined as [(exact mass m/z) – (calculated m/z)]/(exact mass m/z) × 10⁶ = 3 (ppm).",
+    "legenda_pt": "Uma corrida mais longa revela o pentafosfato. Cromatogramas de massas, do artigo da Nature Astronomy, de uma fração mosqueada de Bennu analisada com um programa estendido. Fosfato, difosfato, trifosfato e tetrafosfato saem em sequência, cada vez mais tarde e com sinal menor, e o pentafosfato surge no mesmo passo regular, indício de cadeia reta. Na linha do hexafosfato só há ruído, com sinal cerca de 200 mil vezes mais fraco que o do fosfato, pelas contas da reportagem.",
+    "alt": "Seis traços empilhados contra o tempo de retenção, de 30 a 80 minutos, rotulados de H₂PO₄⁻ a H₇P₆O₁₉⁻, com valores de m/z e de intensidade à direita; os cinco primeiros têm um pico principal cada vez mais à direita; o último mostra só barras finas espalhadas.",
+    "credito": "Crédito: Naraoka et al. (2026), Nature Astronomy · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Extended Data Fig. 4 (Nature Astronomy)",
+    "pagina": 14,
+    "legenda_original": "Extended Data Fig. 4 | Anion chromatograms of the water and sequential hot water extracts from Bennu samples and SiO₂ blank. a, OREX-800023-100 (mottled, homogenized) water extract. b, OREX-800107-106 (aggregate, homogenized) water extract. c, SiO₂ blank water extract. d–f, as in a–c, but for hot water extracts.",
+    "legenda_pt": "Mosqueada contra agregada. Cromatogramas de íons, do artigo da Nature Astronomy, da água fria e depois da água quente, a 80 °C, usadas em duas amostras homogeneizadas de Bennu, uma mosqueada e uma agregada, e no branco de sílica. Na água fria, a mosqueada mostra, além do cloreto, picos de fosfato e de polifosfatos; na agregada, domina o sulfato, e o fosfato é mínimo. Na água quente, o tiossulfato dispara nas duas amostras, e o sulfato cresce na mosqueada.",
+    "alt": "Seis gráficos de condutividade empilhados em dois grupos de três, contra o tempo de retenção; picos rotulados com Cl⁻, SO₄²⁻, S₂O₃²⁻, PO₄³⁻ e fórmulas de polifosfatos nas amostras OREX-800023-100 e OREX-800107-106; os do branco de sílica, em escala bem menor, têm só uma ondulação e uma linha de base que sobe devagar, sem os picos dos íons.",
+    "credito": "Crédito: Naraoka et al. (2026), Nature Astronomy · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Extended Data Fig. 5 (Nature Astronomy)",
+    "pagina": 15,
+    "legenda_original": "Extended Data Fig. 5 | Mass chromatograms of the water and sequential hot water extracts from Bennu samples and SiO₂ blank. a, OREX-800023-100 (mottled, homogenized) water extract. b, OREX-800107-106 (aggregate, homogenized) water extract. c, SiO₂ blank water extract. d–f, as in a–c, but for hot water extracts. The mass range was calculated for 3 ppm mass precision, defined as [(exact mass m/z) – (calculated m/z)]/(exact mass m/z) × 10⁶ = 3 (ppm).",
+    "legenda_pt": "Traços que só a massa exata enxerga. Cromatogramas de massas, do artigo da Nature Astronomy, das mesmas extrações em água fria e quente das amostras mosqueada e agregada de Bennu e do branco. Cada traço segue a massa de uma espécie de fosfato. Na extração quente da mosqueada, em que a cromatografia comum só via fosfato, surgem traços de difosfato e trifosfato; para os autores, a água fria já tinha levado a maior parte dos polifosfatos.",
+    "alt": "Seis blocos de traços finos empilhados contra o tempo de retenção, cada traço com um rótulo de m/z e de intensidade à direita; alguns traços têm picos estreitos isolados, outros apenas ruído.",
+    "credito": "Crédito: Naraoka et al. (2026), Nature Astronomy · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Extended Data Fig. 6 (Nature Astronomy)",
+    "pagina": 16,
+    "legenda_original": "Extended Data Fig. 6 | Models for precipitation of Na-phosphates during evaporation of water. Model 1 (left): Precipitation is suppressed. Model 2 (right): Solid Na-P phases are included, but only Na₂HPO₄·12H₂O is solidated. a, Main dissolved phosphates and diphosphates. b, Ion strength. c, Total phosphate to total diphosphate ratio.",
+    "legenda_pt": "A evaporação simulada no computador. Modelos do artigo da Nature Astronomy simulam uma salmoura alcalina, rica em sódio e fosfato, que perde água de 1 quilo até 25 gramas. À esquerda, nenhum sal de fósforo precipita; à direita, um fosfato de sódio hidratado pode cristalizar. Nos dois casos o fosfato dissolvido dispara no fim, a força iônica chega a 3,2 e 2,8 molar, e a razão entre fosfato e difosfato cai de milhares para 11,8 e 22,7.",
+    "alt": "Seis gráficos em duas colunas, “Model 1” e “Model 2”, com a água restante em quilos no eixo horizontal, de 0,5 a 0: no alto, curvas coloridas de espécies de fosfato que sobem no fim; no meio, curvas vermelhas de força iônica que disparam no fim; embaixo, curvas vermelhas da razão fosfato/difosfato que caem até perto de zero, com setas indicando “final ratio = 11.8” e “final ratio = 22.7”.",
+    "credito": "Crédito: Naraoka et al. (2026), Nature Astronomy · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Extended Data Fig. 7 (Nature Astronomy)",
+    "pagina": 17,
+    "legenda_original": "Extended Data Fig. 7 | Relationship between diphosphate/phosphate and triphosphate/phosphate ratios in the Bennu samples. Plot of OREX-800073-117, OREX-800073-116, OREX-800073-115, OREX-800023-100 and OREX-800107-106.",
+    "legenda_pt": "Mais fosfato condensado, cadeias mais longas. Gráfico do artigo da Nature Astronomy que compara, em cinco amostras de Bennu, a razão entre difosfato e fosfato com a razão entre trifosfato e fosfato. As amostras com mais difosfato têm proporcionalmente ainda mais trifosfato, numa curva que se acentua; o grão isolado rico em fosfato fica no extremo. Para os autores, o alongamento das cadeias por desidratação no fim da evaporação pode explicar a tendência.",
+    "alt": "Gráfico de dispersão com cinco pontos pretos e uma curva tracejada que sobe cada vez mais rápido; eixo horizontal “diphosphate/phosphate”, de 0 a 0,6; eixo vertical “triphosphate/phosphate”, de 0 a 0,14.",
+    "credito": "Crédito: Naraoka et al. (2026), Nature Astronomy · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Fig. 1 (Nature)",
+    "pagina": 2,
+    "legenda_original": "Fig. 1 | Analysed asteroid samples and detected organophosphorus compounds. a, Asteroid Bennu, the target of the OSIRIS-REx mission. Figure adapted from NASA, OSIRIS-REx Mission Gallery (https://science.nasa.gov/mission/osiris-rex/). b, An aggregate Bennu sample (OREX-800013-0), from which the aggregate sample analysed in this study (OREX-800107-106) originated. Figure adapted from NASA Johnson Space Center, OSIRIS-REx Sample Database (https://curator.jsc.nasa.gov/osirisrex/sample_details.cfm?sample=sample-1078). c, A mottled Bennu particle (OREX-800023-0) from which the mottled sample analysed in this study (OREX-800023-100) originated. Figure adapted from NASA Johnson Space Center, OSIRIS-REx Sample Database (https://curator.jsc.nasa.gov/osirisrex/sample_details.cfm?sample=sample-1077). d, The detected molecules in the extracted solutions from the Bennu samples.",
+    "legenda_pt": "O asteroide, as amostras e as moléculas achadas. Painel do artigo da Nature: o asteroide Bennu fotografado pela OSIRIS-REx; um lote de material agregado da coleção; a partícula mosqueada de onde saiu a amostra analisada; e as estruturas das cinco moléculas detectadas, os fosfoésteres de metila e de etila e três fosfonatos, de metila, etila e propila. As três fotos foram adaptadas pelos autores de imagens da NASA.",
+    "alt": "Três fotos lado a lado: um asteroide cinzento em forma de pião sobre fundo preto, com barra de 100 m; um amontoado de fragmentos escuros, com barra de 1 cm; e uma rocha escura com veios e manchas brancas, com barra de 2 mm. Abaixo, cinco estruturas químicas em vermelho e preto, com os nomes methyl phosphate, ethyl phosphate, methyl phosphonate, ethyl phosphonate e propyl phosphonate.",
+    "credito": "Crédito: Hirakawa et al. (2026), Nature 660, 59–64, com fotos adaptadas de imagens da NASA · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Fig. 2 (Nature)",
+    "pagina": 2,
+    "legenda_original": "Fig. 2 | Identification of organophosphorus compounds in the water extract of the mottled Bennu sample (OREX-800023-100) with IC-HRMS. a, Detection of methyl phosphate and methyl phosphonate. b, Detection of ethyl phosphate and ethyl phosphonate. The top, middle and bottom chromatograms display the data for the mottled Bennu sample we analysed, the SiO₂ blank and each standard, respectively.",
+    "legenda_pt": "A identificação dos fosfoésteres na amostra mosqueada. Cromatogramas do artigo da Nature que acompanham a massa exata de cada molécula. Em cada coluna, a linha de cima é a amostra de Bennu; a do meio, o branco de sílica processado do mesmo modo; a de baixo, o padrão comprado. O pico de Bennu sai no mesmo tempo que o do padrão e o branco fica limpo, para fosfato e fosfonato de metila e para fosfato e fosfonato de etila.",
+    "alt": "Doze pequenos cromatogramas vermelhos em duas metades, cada uma com três linhas e duas colunas; nas linhas de cima e de baixo há picos estreitos na mesma posição; nas do meio, rotuladas “SiO2 blank”, só linha de base; nos de baixo, estruturas químicas desenhadas ao lado dos picos.",
+    "credito": "Crédito: Hirakawa et al. (2026), Nature 660, 59–64 · CC BY 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Fig. 3 (Nature)",
+    "pagina": 3,
+    "legenda_original": "Fig. 3 | Concentrations of organophosphorus compounds measured in the water extracts and hot water extracts of the aggregate (OREX-800107-106) and mottled (OREX-800023-100) Bennu samples and the Murchison meteorite. Each bar represents the abundances of organophosphorus compounds. Blue and red colours show alkyl phosphates and alkyl phosphonates, respectively. The Bennu samples show comparable amounts of alkyl phosphate and alkyl phosphonate. By contrast, the Murchison meteorite shows abundant alkyl phosphonate and scarce alkyl phosphate. ND, not detected.",
+    "legenda_pt": "Quanto de cada composto. Barras em escala logarítmica, do artigo da Nature, com as concentrações de fosfoésteres (azuis) e fosfonatos (do vinho ao amarelo) nas extrações em água fria e quente das amostras agregada e mosqueada de Bennu e do meteorito Murchison. Em Bennu, as duas famílias aparecem em quantidades parecidas, de alguns a poucas centenas de picomols por grama; no Murchison, os fosfonatos passam de mil, e os fosfoésteres ficam perto de dez.",
+    "alt": "Gráfico de barras verticais com eixo logarítmico de 1 a 10.000 picomols por grama e seis grupos de barras, quatro de amostras de Bennu e dois do meteorito Murchison; barras azuis para fosfatos de metila e de etila e barras vinho, vermelhas, laranja e amarelas para fosfonatos; a sigla ND marca os compostos não detectados.",
+    "credito": "Crédito: Hirakawa et al. (2026), Nature 660, 59–64 · CC BY 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Fig. 4 (Nature)",
+    "pagina": 4,
+    "legenda_original": "Fig. 4 | Dehydration-driven phosphoester formation in the parent body of Bennu. Extensive alteration processes involving fluids with carbonate ions liberated abundant soluble phosphates from insoluble phosphate minerals (apatite)⁵. Subsequent evaporation of the fluids induced dehydration of the soluble phosphate and organic molecules², forming phosphoester compounds.",
+    "legenda_pt": "Como os fosfoésteres teriam se formado, segundo o artigo da Nature. À esquerda, o corpo-mãe de Bennu cortado por veios de água. No centro, a água com carbonato dissolve a apatita, mineral de fosfato pouco solúvel, e carrega fosfato e moléculas orgânicas pelas fraturas. À direita, depois da evaporação, restam minerais de fosfato solúveis e carbonato; com a perda de água, um álcool como o metanol se liga ao fosfato e forma o fosfoéster.",
+    "alt": "Esquema em três partes: um corpo rochoso irregular com veios azuis ramificados e um quadrado de detalhe; um painel ampliado com canais azuis de fluido atravessando rocha cinzenta, cristais laranja de apatita, um verde de carbonato e setas brancas; e, depois de uma seta, o mesmo trecho com os canais secos e claros, cristais vermelhos e verdes e a reação química de metanol com fosfato formando um fosfoéster com perda de água.",
+    "credito": "Crédito: Hirakawa et al. (2026), Nature 660, 59–64 · CC BY 4.0"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Extended Data Fig. 1 (Nature)",
+    "pagina": 9,
+    "legenda_original": "Extended Data Fig. 1 | Appearance of the analysed samples. The left sample is the powder of the mottled Bennu sample (OREX-800023-100). The centre sample is a SiO₂ blank, which was also analysed to evaluate possible contamination during the extraction process. The right sample is a powdered Murchison sample (obtained from the University of Illinois at Chicago) for comparison with Bennu.",
+    "legenda_pt": "As amostras, em frascos. Foto do artigo da Nature com três frascos de vidro diante de uma régua e de uma cartela de cores. À esquerda, o pó da amostra mosqueada de Bennu; no centro, o branco de sílica, processado do mesmo modo para revelar qualquer contaminação; à direita, o pó do meteorito Murchison, usado para comparação. Cada amostra de Bennu analisada no estudo tinha cerca de 20 miligramas.",
+    "alt": "Três frascos de vidro com tampa preta lado a lado sobre uma superfície branca, à frente de uma régua e de uma cartela de cores; o da esquerda e o da direita têm pó escuro no fundo, o do centro tem pó branco.",
+    "credito": "Crédito: Hirakawa et al. (2026), Nature 660, 59–64 · CC BY 4.0"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Extended Data Fig. 2 (Nature)",
+    "pagina": 10,
+    "legenda_original": "Extended Data Fig. 2 | Extraction procedures. a, Overview of the extraction workflow. b, Detailed steps of the water extraction. c, Detailed steps of the hot water extraction.",
+    "legenda_pt": "O passo a passo da extração em água. Fotos e esquemas do artigo da Nature mostram como as moléculas foram tiradas do pó: cerca de 20 miligramas em 200 microlitros de água pura, banho de ultrassom por 15 minutos e centrifugação por 5 minutos, três vezes seguidas. Depois, o resíduo vai a 80 °C por 20 horas em água para a extração quente. O líquido filtrado segue para a análise de compostos de fósforo.",
+    "alt": "Três fotos de laboratório ligadas por setas: tubos num banho de ultrassom com visor em 15 minutos, uma centrífuga com visor em 150 e 5 minutos, e uma pessoa de luvas roxas e roupa de sala limpa manuseando material. Abaixo, dois fluxogramas com tubos, frascos de tampa azul, líquido amarelo e setas rotuladas com tempos, volumes e a temperatura de 80 °C.",
+    "credito": "Crédito: Hirakawa et al. (2026), Nature 660, 59–64 · CC BY 4.0"
+  },
+  {
+    "id": "fig20",
+    "arquivo": "imagens/fig20.png",
+    "rotulo_original": "Extended Data Fig. 3 (Nature)",
+    "pagina": 11,
+    "legenda_original": "Extended Data Fig. 3 | Identification of organophosphorus compounds in the water extract of the Bennu aggregate sample (OREX-800107-106) using IC/HRMS. a, Detection of methyl phosphate and methyl phosphonate. b, Detection of ethyl phosphate and ethyl phosphonate.",
+    "legenda_pt": "A mesma busca na amostra agregada. Cromatogramas do artigo da Nature para a amostra de material solto e misturado de Bennu. Como na amostra mosqueada, cada coluna compara a amostra, o branco de sílica e o padrão comercial; picos no tempo certo indicam fosfato e fosfonato de metila e fosfato e fosfonato de etila também nessa porção, enquanto o branco não mostra nada.",
+    "alt": "Doze cromatogramas vermelhos dispostos em duas metades de três linhas e duas colunas, rotulados OREX-800107-106, SiO2 blank e padrões; picos estreitos nas linhas da amostra e dos padrões, linhas planas no branco.",
+    "credito": "Crédito: Hirakawa et al. (2026), Nature 660, 59–64 · CC BY 4.0"
+  },
+  {
+    "id": "fig21",
+    "arquivo": "imagens/fig21.png",
+    "rotulo_original": "Extended Data Fig. 4 (Nature)",
+    "pagina": 12,
+    "legenda_original": "Extended Data Fig. 4 | Identification of ethyl phosphate with its product ion spectra. a, Product ion spectrum of ethyl phosphate. Both the precursor ion (C₂H₆O₄P; m/z = 125.001) and product ion (PO₃; m/z = 78.959) were obtained. The relative intensity of the precursor ion to product ion (C₂H₆O₄P/PO₃) was ~0.03. b, Product ion spectrum of ethyl phosphonate. Both the precursor ion (C₂H₆O₃P; m/z = 109.006) and product ion (PO₃; m/z = 78.959) were obtained. The relative intensity of the precursor ion to product ion (C₂H₆O₃P/PO₃) was ~0.6. c, Product ion spectrum of Bennu’s mottled sample (OREX-800023-100). The precursor ion (C₂H₆O₄P; m/z = 125.001) and product ion (PO₃; m/z = 78.959) were obtained. The relative intensity of the parent peak to product peak (C₂H₆O₄P/PO₃) was ~0.02, which corresponds to that of ethyl phosphate. The large unknown ions were introduced due to the low mass resolution of the first quadrupole in the product ion analysis.",
+    "legenda_pt": "A impressão digital do fosfato de etila. Espectros de fragmentação, do artigo da Nature: a molécula é quebrada dentro do aparelho e se medem a massa original e a do pedaço PO₃ que se solta. A proporção entre os dois sinais é de cerca de 0,03 no padrão de fosfato de etila, de 0,6 no de fosfonato de etila e de 0,02 na amostra mosqueada de Bennu, o que a aproxima do fosfato de etila.",
+    "alt": "Três espectros de massa em barras pretas: dois no alto, dos padrões, com uma barra alta perto de m/z 79 e outra menor perto de 109 ou 125, acompanhados da estrutura química; um embaixo, da amostra de Bennu, com várias barras altas e um detalhe ampliado ao lado que mostra um pequeno pico em m/z 125,001.",
+    "credito": "Crédito: Hirakawa et al. (2026), Nature 660, 59–64 · CC BY 4.0"
+  },
+  {
+    "id": "fig22",
+    "arquivo": "imagens/fig22.png",
+    "rotulo_original": "Extended Data Fig. 5 (Nature)",
+    "pagina": 13,
+    "legenda_original": "Extended Data Fig. 5 | Identification of organophosphorus compounds in the water extract of Bennu samples using LC/HRMS and no detection in the Orgueil meteorite. The left and right panels show methyl phosphates and methyl phosphonates, respectively.",
+    "legenda_pt": "Uma segunda técnica para conferir. Cromatogramas de cromatografia líquida com espectrometria de massas, do artigo da Nature, para fosfato de metila (à esquerda) e fosfonato de metila (à direita) nas amostras agregada e mosqueada de Bennu, no meteorito Orgueil, no branco de sílica e nos padrões. As amostras de Bennu mostram picos no tempo dos padrões; o Orgueil, meteorito de composição parecida com a de Bennu, não mostra nenhum.",
+    "alt": "Dez cromatogramas vermelhos em duas colunas de cinco linhas, rotulados OREX-800107-106, OREX-800023-100, Orgueil, SiO2 blank e padrão; picos nítidos nas duas primeiras linhas e na última; linhas planas para o Orgueil e para o branco.",
+    "credito": "Crédito: Hirakawa et al. (2026), Nature 660, 59–64 · CC BY 4.0"
+  },
+  {
+    "id": "fig23",
+    "arquivo": "imagens/fig23.png",
+    "rotulo_original": "Extended Data Fig. 6 (Nature)",
+    "pagina": 14,
+    "legenda_original": "Extended Data Fig. 6 | Identification of organophosphorus compounds in the water extract of Bennu samples using LC/HRMS. a, Detection of ethyl phosphate in the Bennu samples. b, LC/HRMS analysis of methyl phosphate and hydroxymethyl phosphonate standards, showing their distinct retention times and excluding hydroxymethyl phosphonate as an isomeric assignment of the corresponding peak in the Bennu samples. c, LC/HRMS analysis of ethyl phosphate, dimethyl phosphate, and 2-hydroxyethyl phosphonate standards, showing their distinct retention times and excluding 2-hydroxyethyl phosphonate as an isomeric assignment of the ethyl phosphate peak in the Bennu samples. The minor peak at ~6 min between the dimethyl phosphate and ethyl phosphate peaks in the upper chromatogram is a fragment ion derived from diethyl phosphate produced in the HESI source. The difference in the retention time of ethyl phosphate between a and c is attributable to the use of different column lots and analysis dates.",
+    "legenda_pt": "Descartando moléculas impostoras. Cromatogramas do artigo da Nature mostram o fosfato de etila nas amostras de Bennu e comparam padrões de compostos com a mesma massa, mas outra estrutura. O fosfato de metila e o hidroximetilfosfonato saem da coluna em tempos diferentes, assim como o fosfato de etila e o 2-hidroxietilfosfonato. Isso exclui essas moléculas parecidas como explicação para os picos vistos em Bennu.",
+    "alt": "Sete cromatogramas vermelhos: quatro à esquerda, com amostras de Bennu, branco e padrão de fosfato de etila; três à direita, com padrões cujos picos aparecem em tempos distintos, acompanhados de estruturas químicas desenhadas.",
+    "credito": "Crédito: Hirakawa et al. (2026), Nature 660, 59–64 · CC BY 4.0"
+  },
+  {
+    "id": "fig24",
+    "arquivo": "imagens/fig24.png",
+    "rotulo_original": "Extended Data Fig. 7 (Nature)",
+    "pagina": 15,
+    "legenda_original": "Extended Data Fig. 7 | No detection of organophosphorus compounds in the instrumental background of IC/HRMS before and after the injection of the Bennu samples. The right and left panels show alkyl phosphates and alkyl phosphonates, respectively. a, Before the injection of the Bennu sample. b, After the injection of the Bennu sample. The peak around 50 min in the chromatogram of m/z = 139.0166 is an artefact produced by the reaction between isopropanol for ionization and pyrophosphate, resulting from the memory effect of the Bennu sample.",
+    "legenda_pt": "O aparelho estava limpo. Cromatogramas do artigo da Nature com água ultrapura injetada antes e depois das amostras de Bennu, para checar se o equipamento guardava restos de compostos de fósforo. Nenhum fosfoéster ou fosfonato aparece; o pico nítido perto de 50 minutos, que só surge depois da injeção de Bennu, é atribuído pelos autores a uma reação do isopropanol usado na ionização com pirofosfato deixado pela amostra.",
+    "alt": "Duas metades com oito cromatogramas vermelhos cada, em duas colunas e quatro linhas, com rótulos de m/z; quase todos são linhas planas com ruído; em um traço da segunda metade aparece um pico isolado perto de 50 minutos.",
+    "credito": "Crédito: Hirakawa et al. (2026), Nature 660, 59–64 · CC BY 4.0"
+  },
+  {
+    "id": "fig25",
+    "arquivo": "imagens/fig25.png",
+    "rotulo_original": "Extended Data Fig. 8 (Nature)",
+    "pagina": 16,
+    "legenda_original": "Extended Data Fig. 8 | Identification of organophosphorus compounds in the water extract of the Murchison meteorite using IC/HRMS. a, Detection of methyl phosphate and methyl phosphonate. b, Detection of propyl phosphonate and butyl phosphonate.",
+    "legenda_pt": "O meteorito de comparação. Cromatogramas do artigo da Nature para a água de extração do meteorito Murchison, comparada ao branco de sílica e aos padrões. Aparecem fosfato e fosfonato de metila e também fosfonatos de propila e de butila, este último não detectado em Bennu. No Murchison, os fosfonatos dominam, ao contrário de Bennu, em que as duas famílias aparecem em quantidades parecidas.",
+    "alt": "Doze cromatogramas vermelhos em duas metades de três linhas e duas colunas, rotulados Murchison, SiO2 blank e padrões, com picos nas linhas do meteorito e dos padrões e linhas planas no branco.",
+    "credito": "Crédito: Hirakawa et al. (2026), Nature 660, 59–64 · CC BY 4.0"
+  },
+  {
+    "id": "fig26",
+    "arquivo": "imagens/fig26.png",
+    "rotulo_original": "Extended Data Fig. 9 (Nature)",
+    "pagina": 17,
+    "legenda_original": "Extended Data Fig. 9 | Control experiments assessing potential extraction artefacts. a, Control experiment assessing the formation of phosphoester compounds during extraction using methanol and inorganic phosphate under the same conditions as the Bennu extraction. b, Control extraction of the Orgueil meteorite using an aqueous solution containing inorganic phosphates and deuterium-labelled methanol (CD₃OD). c, No methyl phosphate or deuterium-labelled methyl phosphate was detected, confirming that phosphoesters were not formed artefactually during the extraction procedure.",
+    "legenda_pt": "Teste de formação artificial de fosfoésteres durante a extração. Esquemas e cromatogramas do artigo da Nature: soluções com fosfatos nas concentrações dos extratos de Bennu e metanol na abundância do meteorito Murchison, já que o álcool não foi detectado em Bennu, passaram pelo mesmo ultrassom e pela mesma centrifugação. O meteorito Orgueil foi lavado com fosfatos e metanol marcado com deutério. Em nenhum caso surgiu fosfato de metila, comum ou marcado; só o padrão mostra o pico. Para os autores, os fosfoésteres não nasceram no laboratório.",
+    "alt": "Dois fluxogramas com tubos, setas e listas de reagentes e concentrações, seguidos de quatro cromatogramas vermelhos empilhados entre 20 e 40 minutos: três linhas planas de produtos experimentais e, embaixo, o padrão de fosfato de metila com um pico perto de 27 minutos e a estrutura química desenhada.",
+    "credito": "Crédito: Hirakawa et al. (2026), Nature 660, 59–64 · CC BY 4.0"
+  },
+  {
+    "id": "fig27",
+    "arquivo": "imagens/fig27.png",
+    "rotulo_original": "Extended Data Fig. 10 (Nature)",
+    "pagina": 18,
+    "legenda_original": "Extended Data Fig. 10 | Laboratory experiments verifying potential phosphoester synthesis. a, Detailed procedure for the experiment forming methyl phosphate from methanol and inorganic phosphates. b, Identification of methyl phosphate in the experimental products using IC/HRMS. Each panel displays the chromatogram of the experimental products and the methyl phosphate standard. c, Abundances of methyl phosphate relative to inorganic phosphate in the experimental products. The addition of pyrophosphate or urea increased the yields of methyl phosphate. S1: Containing both pyrophosphate and urea. S2: Containing pyrophosphate. S3: Containing urea. S4: Containing neither pyrophosphate nor urea. #12: Water extraction. #13: Hot water extraction.",
+    "legenda_pt": "Fosfoéster feito em laboratório. No experimento do artigo da Nature, metanol e fosfato de sódio aquecidos a 80 °C por 24 horas, com ou sem pirofosfato e ureia, formaram fosfato de metila. As barras, em escala logarítmica, comparam a quantidade de fosfato de metila em relação ao fosfato nos quatro ensaios e nas extrações de Bennu. Sem aditivos, essa razão fica abaixo de um décimo de milionésimo; com pirofosfato e ureia juntos, sobe centenas de vezes, em valores lidos no gráfico pela reportagem.",
+    "alt": "No alto, esquema de um tubo com metanol, fosfato, pirofosfato e ureia, aquecido a 80 °C por 24 horas, diluído cem vezes e levado à análise. Embaixo à esquerda, cinco cromatogramas vermelhos rotulados S1 a S4 e STD, com picos perto de 27 minutos. À direita, gráfico de barras em escala logarítmica com quatro barras azuis dos produtos experimentais e quatro vermelhas das amostras de Bennu, agregada e mosqueada.",
+    "credito": "Crédito: Hirakawa et al. (2026), Nature 660, 59–64 · CC BY 4.0"
+  }
+]

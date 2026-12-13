@@ -1,0 +1,52 @@
+{
+  "cartola": "EXOPLANETAS · GEOQUÍMICA",
+  "titulo": "Fugacidade do oxigênio cresce cerca de um milhão de vezes do fundo ao topo do manto de sub-Netunos simulados",
+  "linha_fina": "Modelo de ferro e oxigênio reproduz perfis calculados para Terra, Marte e Lua e indica que ignorar essa variação distorce a previsão dos gases",
+  "chamada_redes": "🪨 Dentro de um planeta rochoso, o “apetite” químico do oxigênio muda da base ao topo do manto.\n🔬 Num modelo aplicado a sub-Netunos simulados, ele cresce cerca de um milhão de vezes da base ao topo do manto, o que altera a previsão dos gases liberados. Preprint, sem revisão por pares.\n#SubNetunos #Exoplanetas #Exoplanets #Geoquímica",
+  "tags_blog": [
+    "FUGACIDADE DO OXIGÊNIO",
+    "SUB-NETUNOS",
+    "EXOPLANETAS",
+    "PLANETAS ROCHOSOS",
+    "MANTO PLANETÁRIO",
+    "OCEANO DE MAGMA",
+    "FRONTEIRA NÚCLEO-MANTO",
+    "TAMPÃO FERRO-WUSTITA",
+    "FERRO FÉRRICO",
+    "FERRO FERROSO",
+    "ESTADO DE OXIDAÇÃO",
+    "DEGASEIFICAÇÃO",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "ATMOSFERAS SECUNDÁRIAS",
+    "FOTOEVAPORAÇÃO",
+    "POPULAÇÃO SINTÉTICA",
+    "FRAÇÃO DE MASSA DO NÚCLEO",
+    "GEOQUÍMICA",
+    "GEOASTRONOMIA",
+    "TERMODINÂMICA",
+    "VAPOR D'ÁGUA",
+    "DIÓXIDO DE CARBONO",
+    "SISTEMA SOLAR",
+    "MARTE",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "MISSÃO KEPLER",
+    "UNIVERSIDADE LUDWIG MAXIMILIAN DE MUNIQUE",
+    "CONSELHO EUROPEU DE PESQUISA",
+    "ARXIV",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 6042,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "The Oxygen Fugacity Gradient of Rocky Worlds (Tian, Heng, Gaillard, Nielsen e Mojzsis, arXiv:2612.06151v1, enviado em 3 de dezembro de 2026)",
+      "url": "https://arxiv.org/abs/2612.06151",
+      "papel": "fonte primária: preprint ainda sem revisão por pares, lido na íntegra em PDF; origem de todos os dados, citações e das dez figuras, reproduzidas sob a licença CC BY 4.0"
+    },
+    {
+      "titulo": "The Oxygen Fugacity Gradient Of Rocky Worlds (Astrobiology.com, 12 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/12/the-oxygen-fugacity-gradient-of-rocky-worlds/",
+      "papel": "post que levou o estudo à edição; reproduz o resumo do artigo e o esquema do corpo rochoso, que na matéria foi recortado do próprio PDF"
+    }
+  ]
+}

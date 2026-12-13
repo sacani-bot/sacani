@@ -1,0 +1,62 @@
+{
+  "cartola": "ASTROQUÍMICA · BENNU",
+  "titulo": "Amostra de Bennu guarda trifosfato e fosfoésteres, compostos com as ligações de fósforo do ATP e do DNA",
+  "linha_fina": "Dois estudos liderados no Japão ligam os compostos a reações sem vida em salmouras que secaram no corpo-mãe do asteroide; o ATP em si não foi achado",
+  "chamada_redes": "☄️ Em 20 miligramas de Bennu trazidos pela OSIRIS-REx, duas equipes acharam trifosfato, a cadeia de fosfatos do ATP, e fosfoésteres, com a ligação do esqueleto do DNA.\n🧂 Para os autores, eles se formaram sem vida, em salmouras que secaram no corpo-mãe do asteroide. O ATP em si não apareceu.\n#Bennu #OSIRISREx #Astrobiologia #Astrobiology",
+  "tags_blog": [
+    "BENNU",
+    "OSIRIS-REX",
+    "NASA",
+    "JAXA",
+    "JAMSTEC",
+    "UNIVERSIDADE DE KYUSHU",
+    "FÓSFORO",
+    "FOSFATO",
+    "POLIFOSFATOS",
+    "TRIFOSFATO",
+    "FOSFOÉSTERES",
+    "FOSFONATOS",
+    "ATP",
+    "FOSFORILAÇÃO ABIÓTICA",
+    "QUÍMICA PREBIÓTICA",
+    "ORIGEM DA VIDA",
+    "ASTROBIOLOGIA",
+    "ASTROQUÍMICA",
+    "ASTEROIDES",
+    "CONDRITOS CARBONÁCEOS",
+    "METEORITO MURCHISON",
+    "METEORITO ORGUEIL",
+    "RYUGU",
+    "SALMOURAS",
+    "EVAPORITOS",
+    "ESPECTROMETRIA DE MASSAS",
+    "CROMATOGRAFIA DE ÍONS",
+    "NATURE ASTRONOMY",
+    "NATURE",
+    "RETORNO DE AMOSTRAS"
+  ],
+  "estimativa_palavras": 6397,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Polyphosphates in samples from asteroid Bennu (Naraoka et al., Nature Astronomy, publicado on-line em 11 de dezembro de 2026)",
+      "url": "https://doi.org/10.1038/s41550-026-03037-8",
+      "papel": "fonte primária: artigo revisado por pares, em acesso aberto (CC BY 4.0), lido na íntegra com métodos e figuras estendidas; origem dos dados sobre polifosfatos e das figuras fig03 a fig13"
+    },
+    {
+      "titulo": "Evidence of abiotic phosphorylation in samples from asteroid Bennu (Hirakawa et al., Nature 660, 59–64, 2026)",
+      "url": "https://doi.org/10.1038/s41586-026-11329-2",
+      "papel": "fonte primária: artigo irmão revisado por pares, em acesso aberto (CC BY 4.0), lido na íntegra com métodos e figuras estendidas; origem dos dados sobre fosfoésteres e fosfonatos e das figuras fig14 a fig27"
+    },
+    {
+      "titulo": "NASA’s Asteroid Bennu Sample Yields Phosphorous Critical for Life (NASA Science, 11 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/missions/osiris-rex/asteroid-bennu-sample-phosphourous-critical-for-life/",
+      "papel": "comunicado da NASA; origem das falas de Glavin e Naraoka, do relato sobre Hirakawa e o “chá de Bennu”, do contexto da missão e das imagens fig01 e fig02"
+    },
+    {
+      "titulo": "NASA’s Asteroid Bennu Sample Yields Phosphorous Critical for Life (Astrobiology.com, 12 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/12/nasas-asteroid-bennu-sample-yields-phosphorous-critical-for-life/",
+      "papel": "pauta da edição; republica o comunicado da NASA com os links dos dois artigos"
+    }
+  ]
+}
