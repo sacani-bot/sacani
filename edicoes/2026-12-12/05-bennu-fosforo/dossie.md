@@ -56,7 +56,7 @@ Em amostras do asteroide Bennu trazidas à Terra pela sonda OSIRIS-REx, da NASA,
 - Mosqueada (OREX-800023-100), água fria: PO₄³⁻ 10,05 ± 1,08; P₂O₇⁴⁻ 2,16 ± 0,30; P₃O₁₀⁵⁻ 0,18 ± 0,03; tetrafosfato em quantidade menor; Cl⁻ 19,63; SO₄²⁻ 3,07; S₂O₃²⁻ 0,25; Na⁺ 65,93; NH₄⁺ 9,82; Mg²⁺ 9,67; K⁺ 1,51; Ca²⁺ 0,63.
 - Mosqueada, água quente (80 °C por 20 h): PO₄³⁻ 8,98 ± 0,61; difosfato e trifosfato só em traços (vistos por IC/HRMS); sulfato 7,77 e tiossulfato 15,19.
 - Agregada (OREX-800107-106), água fria: PO₄³⁻ 0,26; difosfato em traços; trifosfato não detectado; SO₄²⁻ 22,96 e S₂O₃²⁻ 3,59 superam o fosfato; Na⁺ 99,51.
-- Agregada, água quente: PO₄³⁻ 0,02; nenhum polifosfato.
+- Agregada, água quente: PO₄³⁻ 0,02; o texto diz que não houve polifosfato, mas a Tabela 1 marca traço (tr., por IC/HRMS) de difosfato.
 - Frações mosqueadas não homogeneizadas: OREX-800073-115, PO₄³⁻ 66,30, P₂O₇⁴⁻ 21,21, P₃O₁₀⁵⁻ 2,26; OREX-800073-116, 82,00, 33,67 e 3,06; grão OREX-800073-117, 1215 ± 300, 610 ± 170 e 136 ± 37 (com Na⁺ 2485, Mg²⁺ 844 e NH₄⁺ 230; K⁺ e Ca²⁺ não detectados).
 - Os autores inferem que a água fria retirou a maior parte dos polifosfatos, já que o trifosfato de sódio dissolvido tem meia-vida de cerca de 14 horas a 80 °C (Van Wazer et al., 1955).
 
@@ -67,7 +67,7 @@ Em amostras do asteroide Bennu trazidas à Terra pela sonda OSIRIS-REx, da NASA,
 
 **Fósforo solúvel e cátions (A p. 3–4).**
 - Fósforo solúvel em água: 740 ppm na mosqueada homogeneizada; 8,6 ppm na agregada. Com fósforo total de 1.052 a 1.567 ppm em amostras de Bennu (1.310 ± 364 ppm; Lauretta et al., 2024), isso dá 50–70% do fósforo solúvel na mosqueada e menos de 1% na agregada, em que o fósforo está sobretudo em minerais insolúveis, como a apatita.
-- Cátions: sódio > magnésio > amônio em todos os extratos. As mosqueadas são enriquecidas em magnésio e amônio e têm menos potássio e cálcio que a agregada. Bennu é rico em amônio (Glavin et al., 2025); um extrato em água quente de pó de Bennu tem pH 8,23 ± 0,02 (Furukawa et al., 2026), ao contrário de Ryugu, rico em enxofre e pobre em amônio.
+- Cátions: o sódio lidera em todos os extratos. O texto põe magnésio em segundo e amônio em terceiro, mas a Tabela 1 só mostra essa ordem nas frações mosqueadas não homogeneizadas e no grão; nos dois pós homogeneizados, o amônio supera o magnésio. As mosqueadas são enriquecidas em magnésio e amônio e têm menos potássio e cálcio que a agregada. Bennu é rico em amônio (Glavin et al., 2025); um extrato em água quente de pó de Bennu tem pH 8,23 ± 0,02 (Furukawa et al., 2026), ao contrário de Ryugu, rico em enxofre e pobre em amônio.
 - Fosfatos de magnésio e sódio ocorrem como veios, crostas e grãos, o que indica fluido tardio rico em fósforo no corpo-mãe.
 
 **Formação (A p. 4–6).**
@@ -125,7 +125,7 @@ Em amostras do asteroide Bennu trazidas à Terra pela sonda OSIRIS-REx, da NASA,
 - Orgueil (CI, cerca de 83% de filossilicatos) tem pouco fosfato solúvel; os autores sugerem perda de evaporitos por modificação terrestre e destruição de regiões frágeis ricas em carbonato na entrada atmosférica ou no impacto. Proposta a testar com outros CI e com Ryugu.
 - Moléculas orgânicas solúveis costumam diminuir com a alteração aquosa (Bennu tem menos que Murchison), mas fosfoésteres são mais abundantes em Bennu: o padrão reflete a formação, não só a preservação.
 - Três caminhos considerados: (1) fotoquímica em gelos interestelares antes da formação do asteroide; (2) reações com fósforo reduzido (schreibersita, já identificada em Bennu) durante a alteração aquosa; (3) desidratação por evaporação do fluido no fim da alteração aquosa.
-- Restrição: fosfoésteres hidrolisam em água (meia-vida de cerca de uma semana em pH 7 e 100 °C; suposta da ordem de um ano a cerca de 25 °C). Moléculas pré-acreção teriam enfrentado até milhões de anos de alteração aquosa; a schreibersita se oxida em cerca de 1 a 10 mil anos; amidofosfatos têm meias-vidas de 16,5 h e 190 h a pH 6,5 e 25 °C. Esses caminhos explicariam melhor os fosfonatos, mais estáveis; a evaporação é o mecanismo "mais plausível" para os fosfoésteres, porque a água que os destruiria vai embora. A sequência evaporítica de Bennu (McCoy et al., 2025) e a maior abundância na mosqueada apoiam a ideia.
+- Restrição: fosfoésteres hidrolisam em água (meia-vida de cerca de uma semana em pH 7 e 100 °C; suposta da ordem de um ano a cerca de 25 °C). Moléculas pré-acreção teriam enfrentado até milhões de anos de alteração aquosa; a schreibersita se oxida em cerca de 1 a 10.000 anos (1–10⁴ anos); amidofosfatos têm meias-vidas de 16,5 h e 190 h a pH 6,5 e 25 °C. Esses caminhos explicariam melhor os fosfonatos, mais estáveis; a evaporação é o mecanismo "mais plausível" para os fosfoésteres, porque a água que os destruiria vai embora. A sequência evaporítica de Bennu (McCoy et al., 2025) e a maior abundância na mosqueada apoiam a ideia.
 - Álcoois ainda não foram detectados em Bennu, mas existem no Murchison; metanol é o principal volátil em regiões interestelares e em cometas. Ureia: cerca de 171 nmol/g na amostra OREX-800107-108 (Oba et al., 2026). Carbamato teria existido no início da alteração (Sandford et al., 2025).
 - Polifosfatos achados em Bennu (artigo A) reforçam o cenário evaporítico, mas não se sabe se contribuíram diretamente para formar os fosfoésteres.
 

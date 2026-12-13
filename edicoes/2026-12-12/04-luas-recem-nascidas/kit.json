@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "EXOLUAS",
+    "STORM 58",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NIRCAM",
+    "NEBULOSA DE ÓRION",
+    "AGLOMERADO DO TRAPÉZIO",
+    "SUPER-JÚPITER",
+    "PLANETAS LIVRES",
+    "MÉTODO DO TRÂNSITO",
+    "CURVAS DE LUZ",
+    "LUAS CANDIDATAS",
+    "FORMAÇÃO DE LUAS",
+    "LUAS GALILEANAS",
+    "DISCO CIRCUMPLANETÁRIO",
+    "ANDREW VANDERBURG",
+    "MARY ANNE LIMBACH",
+    "CENTER FOR ASTROPHYSICS",
+    "UNIVERSIDADE HARVARD",
+    "UNIVERSIDADE DE MICHIGAN",
+    "THE ASTROPHYSICAL JOURNAL LETTERS",
+    "GO 8155",
+    "PTFO 8-8695",
+    "FALSOS POSITIVOS",
+    "ESFERA DE HILL",
+    "FOTOEVAPORAÇÃO",
+    "ASTRONOMIA INFRAVERMELHA",
+    "FORMAÇÃO PLANETÁRIA",
+    "EXOPLANETAS",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🌙 Três possíveis luas recém-nascidas em volta de um planeta gigante na Nebulosa de Órion: o James Webb captou os sinais, mas a prova final ainda depende de uma terceira passagem.",
+    "manchete": "🚨 WEBB VÊ SINAIS DE TRÊS POSSÍVEIS LUAS RECÉM-NASCIDAS EM VOLTA DE UM SUPER-JÚPITER EM ÓRION 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como o James Webb vigiou o coração da Nebulosa de Órion por 36 horas e viu o brilho de STORM 58, um super-Júpiter com cerca de 1 milhão de anos, cair quatro vezes.",
+      "🌙 Você vai entender por que os autores preferem explicar essas quedas com três luas candidatas, inchadas de gás e de 3 a 7 vezes o tamanho da Terra, e como descartaram falhas do telescópio.",
+      "⚠️ O vídeo mostra também o que ainda falta: só a lua mais rápida passou duas vezes, nuvens de poeira continuam na disputa e a confirmação depende de um terceiro trânsito."
+    ],
+    "hashtags": [
+      "#Exoluas",
+      "#JamesWebb",
+      "#JWST",
+      "#NebulosaDeÓrion",
+      "#STORM58",
+      "#SuperJúpiter",
+      "#Exoplanetas",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Exoluas: Webb vê sinais de três luas ‘bebês’ em Órion, diz estudo",
+    "alternativos": [
+      "Super-Júpiter de Órion pode ter três luas recém-nascidas, aponta estudo",
+      "Quatro quedas de brilho num planeta jovem de Órion podem ser três luas"
+    ],
+    "linha_fina": "Quatro quedas no brilho de STORM 58, super-Júpiter de 1 milhão de anos na Nebulosa de Órion, sugerem três luas candidatas, mas falta um terceiro trânsito e a poeira ainda não foi descartada.",
+    "meta_descricao": "Exoluas: o Webb viu o brilho de um super-Júpiter jovem em Órion cair quatro vezes, sinal de três possíveis luas que ainda pedem confirmação.",
+    "slug": "exoluas-webb-sinais-tres-luas-bebes-orion",
+    "palavra_chave": "exoluas",
+    "secundarias": [
+      "James Webb",
+      "Nebulosa de Órion",
+      "super-Júpiter",
+      "STORM 58"
+    ],
+    "contagem_palavras": 831,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de um planeta gigante jovem, sem estrela por perto, que brilha em vermelho e laranja com o próprio calor, cercado por um anel fino de poeira quente rente a ele e por três luas grandes de atmosferas espessas e enevoadas, iluminadas de um lado pelo brilho avermelhado do planeta, tendo ao fundo as nuvens rosadas e azuladas de um berçário de estrelas pontilhado de estrelas jovens muito brilhantes.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, comparação de tamanhos sobre fundo escuro, com a Terra pequena à esquerda e, em fila, três luas inchadas, de atmosferas espessas e enevoadas, com cerca de 3, 5 e 7 vezes o diâmetro dela, diante da borda curva e avermelhada de um planeta gigante que ocupa o lado direito do quadro.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, cena dividida ao meio diante do disco avermelhado e brilhante de um planeta jovem, com a silhueta redonda e nítida de uma lua passando à frente dele à esquerda e, à direita, um aglomerado difuso e irregular de poeira, como fumaça, cruzando o mesmo disco.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

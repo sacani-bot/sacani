@@ -213,6 +213,8 @@ Confiança média
     - as frases biográficas de Vanderburg e Limbach.
 11. A conta de "mais de 500 trânsitos" desde setembro de 2025 supõe o período de 0,82 dia. Com os períodos alternativos de 1,23 ou 2,45 dias, seriam cerca de 360 ou 180. O texto diz "já teria feito", no condicional.
 12. Os dados de contexto confirmados só por resumos de busca (274 luas de Saturno, PTFO 8-8695 em 25 Orionis) podem ser reconferidos numa fonte primária, se o editor quiser.
+13. Postagem curta no limite: com corpo, intertítulo, linha da revista e "Saiba mais", são 848 palavras, para um teto de 850. Qualquer acréscimo do editor pede corte equivalente.
+14. Na postagem curta, a velocidade da lua i aparece como "quase 46 quilômetros por segundo", conta da reportagem (a mesma da matéria), sem a ressalva de que o comunicado fala em "até 45". Se o editor preferir o número do comunicado, basta trocar por "uns 45".
 
 ## 5. Contas refeitas
 
@@ -280,3 +282,74 @@ Todos os 27 marcadores estão junto do parágrafo que trata da figura, e nenhum 
 | fig07 | §16 | fig16 | §32 | fig25 | §43 |
 | fig08 | §17 | fig17 | §33 | fig26 | §44 |
 | fig09 | §18 | fig18 | §34 | fig27 | §45 |
+
+## 7. Rodadas finais
+
+Auditoria final feita em 13 de dezembro de 2026, depois da revisão de texto.
+
+Numeração. Os números de parágrafo (§N), as contagens e a tabela de marcadores das seções 1 a 6 são os da versão conferida na checagem, com 47 parágrafos e 5.936 palavras. A revisão de texto dividiu dois parágrafos, e a versão final tem 49:
+- o antigo §41 (origem das luas e de STORM 58) virou §41 e §42, este com as estatísticas de formação e a explicação de microlentes gravitacionais. O antigo §42 (vizinhança do Trapézio) passou a §43, e os seguintes andam uma casa;
+- o antigo §46 (próximos passos) virou §47 e §48, este com a fala de Agol e a explicação de probabilidade de alarme falso. O fechamento passou a §49;
+- por isso, fig25, fig26 e fig27 estão agora depois dos §44, §45 e §46. Nenhum marcador mudou de lugar em relação ao texto.
+
+O que a revisão de texto mudou. Ela reescreveu frases em quase todos os parágrafos, para dar ritmo, desfazer inversões e explicar termos. Acrescentou cerca de 410 palavras, quase todas explicativas:
+- termos explicados: arXiv, parsec, "visitas", JWST, filtro casado, unidade astronômica, kelvin, falsos positivos, *dippers*, anã marrom, dobra da curva, excentricidade, fotoevaporação, órbitas coplanares, microlentes e probabilidade de alarme falso;
+- frase nova no §47: "a candidata mais rápida soma dois trânsitos registrados, e as outras duas, um cada";
+- no §30, o argumento dos eclipses ganhou o complemento do artigo: não haveria razão para ver só eclipses.
+
+Conferência dessas frases contra a fonte. Todos os trechos alterados que têm número, unidade, nome, data, citação, relação de causa ou grau de certeza foram relidos contra o PDF (arXiv v1) e o comunicado do CfA. Conferem, entre outros:
+- §2: o departamento de Harvard "which is part of the Center for Astrophysics";
+- §6: a proposta recusada e a seguinte, para o Webb, centrada em clima e rotação;
+- §8: a colaboração é "the first to use an infrared telescope" para acompanhar uns 40 objetos;
+- §9: quatro pipelines, duas de abertura e duas de ajuste de PSF (p. 3);
+- §10: "reran the data";
+- §11: "pouco mais de duas horas e meia" (2,56 h);
+- §17: "menos de 1 milissegundo de arco" e "menos de 0,4 unidade astronômica" (0,78 mas e 0,30 au);
+- §18: "pouco menos de dois dias e meio" (2,4512 d);
+- §21: as duas soluções do ajuste espectral (bimodalidade, p. 18);
+- §22: pertencimento "highly secure" (p. 13);
+- §23: p ≳ 0,999;
+- §24: rotação de 20 a 30 horas ou mais;
+- §30: eclipses (p. 17);
+- §35: fluxo de 10⁴ vezes o solar vindo de θ¹ Orionis C (p. 23);
+- §38: quase 46 km/s, e Io com mais que o dobro do período da lua i (1,77 ÷ 0,817 = 2,17);
+- §39: as razões de massa de Ganimedes, Titã e TRAPPIST-1 b;
+- §43: "virtually certain", traduzido como "praticamente certo".
+
+Corrigido nesta rodada, porque a revisão tinha deslocado o sentido ou tirado a incerteza:
+1. §12. "Medidos um a um" → "Detectados um a um". O artigo diz "individually detected".
+2. §15. "achou quedas parciais no início das observações de outros objetos" → "achou possíveis quedas parciais no começo das visitas em outros objetos". A nota 18 diz "possible partial transits at the start of visits".
+3. §21. "trânsitos 27% mais rasos" → "uns 27%". A razão é 0,73 ± 0,06.
+4. §31. "ou 2.700 massas terrestres" → "ou umas 2.700". São 2.702, e a massa é estimativa.
+5. §32. "e 35% em 2,5 micrômetros" → "e uns 35%". A Tabela 2 dá 0,35, com +0,23 e −0,16.
+6. §37. "Para Limbach, esses mundos lembram a Terra primitiva." → "Limbach compara essas luas à Terra primitiva." A frase atribuía a ela uma opinião que não disse. A comparação com a Terra jovem é do texto do comunicado, e a fala dela traça o paralelo.
+7. §46. "Em sistemas em ressonância [...] as luas se puxam [...]" → "Caso estejam em ressonância [...] elas se puxarão [...]". O artigo condiciona: "If [...] the moons are in mean-motion resonances, transit timing variations should be measurable" (p. 31).
+
+Auditoria da postagem curta e do kit. Números, nomes, datas e citações de post-blog.md, kit.json e editorial.json foram conferidos contra a matéria, o artigo e o comunicado:
+- as duas citações do artigo e as duas falas do comunicado são fiéis e curtas;
+- o estágio de publicação está correto ("publicado na revista The Astrophysical Journal Letters");
+- o "Saiba mais" é igual a url_principal de fonte.json;
+- a palavra-chave "exoluas" e as quatro secundárias aparecem no texto;
+- o parágrafo de ressalvas diz que são candidatas, que falta o terceiro trânsito e que a poeira não foi descartada;
+- o briefing aponta os parágrafos certos (1, 11 e 16).
+
+Corrigido na postagem e no kit:
+8. Postagem, §10. "O sinal vem da posição exata do planeta" → "da posição do planeta". "Exata" prometia mais que os desvios medidos.
+9. Postagem, §10. "uma chance em 50 milhões" → "cerca de uma chance em 50 milhões". O artigo diz "about 1 in 5 × 10⁷".
+10. Postagem, §14. "a uns 45 quilômetros por segundo" → "a quase 46". É a mesma conta da matéria (45,8 km/s). Ver pendência 14.
+11. Postagem, §15. "Quedas 27% mais rasas" → "Quedas uns 27% mais rasas". Mesmo motivo do item 3.
+12. Postagem, §17. Agol "quer mais passagens" → "diz que faltam passagens". O comunicado diz "said [...] that more transits are needed".
+13. kit.json, seo.titulo. Aspas retas em 'bebês' → aspas curvas ‘bebês’.
+14. kit.json, seo.contagem_palavras. 828 → 831, o número do validador depois dos itens 8 a 12.
+
+Coerência dos metadados, sem correção necessária:
+- tags_blog (editorial.json) e tags_maiusculas (kit.json) são idênticas: 30 itens em maiúsculas, sem repetição;
+- estimativa_palavras (6.350) e seo.contagem_paragrafos (18) batem com o validador;
+- veiculo_curto ("ApJL") e licenca_curta estão presentes em fonte.json;
+- os 27 créditos têm autor, ano, veículo ou estágio e licença, no formato da ficha;
+- nenhuma legenda cita figura pelo número do artigo;
+- nenhum arquivo da pasta traz caminho de máquina ou anotação de trabalho.
+
+O que foi alterado por último e não passou por nova conferência: nada. As 14 alterações desta rodada são pontuais, foram conferidas contra a fonte e revalidadas. As frases da revisão que esta rodada não mexeu foram conferidas como descrito acima.
+
+Estado final: reportagem com 6.350 palavras, 49 parágrafos e 27 figuras. Corpo da postagem com 831 palavras em 18 parágrafos; total colado de 848 palavras, contando intertítulo (4), linha da revista (10) e "Saiba mais" (3). Os seis validadores aprovaram, com 0 erro e 0 aviso: fonte, figuras, materia, editorial, kit e post.

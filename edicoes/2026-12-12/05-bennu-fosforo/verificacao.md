@@ -84,6 +84,8 @@ Confiança média:
 10. O dossiê da matéria, que fica na mesma pasta, ainda traz "nenhum polifosfato" no agregado na água quente e "1 a 10 mil anos" para a schreibersita. A matéria foi corrigida; o dossiê não fazia parte desta etapa.
 11. Endereços que não abriram: nenhum. A checagem não abriu endereços novos além das buscas e trabalhou com as cópias das fontes baixadas pela apuração.
 12. Versão conferida: PDFs e páginas das revistas baixados em 13 de dezembro de 2026; comunicado da NASA na versão de 11 de dezembro de 2026.
+13. Item 10 resolvido nas rodadas finais: o dossiê foi corrigido nos três pontos (traço de difosfato no agregado na água quente, ordem dos cátions conforme a Tabela 1 e oxidação da schreibersita em 1 a 10.000 anos). Ver seção 7.
+14. Explicações didáticas acrescentadas pela revisão de texto, depois da checagem, de conhecimento consolidado e sem fonte primária aberta: regolito como o manto de poeira e cascalho da superfície; fumarola como abertura por onde escapam gases do subsolo; apatita como da família de fosfatos de cálcio de ossos e dentes; fosfolipídios como as gorduras das membranas; tampão como mistura que resiste a mudanças de acidez; gelos interestelares que recobrem grãos de poeira nas nuvens entre as estrelas; Ceres como planeta anão do cinturão de asteroides. O nome por extenso da OSIRIS-REx e o da MMX (Exploração das Luas Marcianas) vêm do comunicado.
 
 ## 5. Contas refeitas
 

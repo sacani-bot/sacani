@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "BENNU",
+    "OSIRIS-REX",
+    "NASA",
+    "JAXA",
+    "JAMSTEC",
+    "UNIVERSIDADE DE KYUSHU",
+    "FÓSFORO",
+    "FOSFATO",
+    "POLIFOSFATOS",
+    "TRIFOSFATO",
+    "FOSFOÉSTERES",
+    "FOSFONATOS",
+    "ATP",
+    "FOSFORILAÇÃO ABIÓTICA",
+    "QUÍMICA PRÉ-BIÓTICA",
+    "ORIGEM DA VIDA",
+    "ASTROBIOLOGIA",
+    "ASTROQUÍMICA",
+    "ASTEROIDES",
+    "CONDRITOS CARBONÁCEOS",
+    "METEORITO MURCHISON",
+    "METEORITO ORGUEIL",
+    "RYUGU",
+    "SALMOURAS",
+    "EVAPORITOS",
+    "ESPECTROMETRIA DE MASSAS",
+    "CROMATOGRAFIA DE ÍONS",
+    "NATURE ASTRONOMY",
+    "NATURE",
+    "RETORNO DE AMOSTRAS"
+  ],
+  "meta_texto": {
+    "chamada": "☄️ Vinte miligramas de pó do asteroide Bennu guardavam a cadeia de fosfatos que as células usam para armazenar energia.",
+    "manchete": "🚨 PELA PRIMEIRA VEZ FORA DA TERRA: PÓ DE BENNU REVELA TRIFOSFATO, A CADEIA DE FOSFATOS DO ATP 🚨",
+    "paragrafos": [
+      "🔬 O vídeo mostra como duas equipes lideradas por pesquisadores japoneses lavaram com água o pó de Bennu trazido pela OSIRIS-REx e acharam trifosfato e fosfoésteres, compostos de fósforo nunca vistos em material extraterrestre.",
+      "🧂 Você vai ver por que os autores ligam essas moléculas a salmouras que secaram no corpo-mãe do asteroide, abaixo de 100 °C, sem nenhuma participação de seres vivos.",
+      "⚠️ O vídeo também mostra os limites: o ATP em si não foi encontrado, as quantidades de fosfoésteres são minúsculas e nada indica vida em Bennu, só ingredientes que se formam naturalmente no espaço."
+    ],
+    "hashtags": [
+      "#Bennu",
+      "#OSIRISREx",
+      "#Astrobiologia",
+      "#Fósforo",
+      "#ATP",
+      "#OrigemDaVida",
+      "#NASA",
+      "#JAXA",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Asteroide Bennu tem trifosfato, peça do ATP formada sem vida, diz estudo",
+    "alternativos": [
+      "Amostra do asteroide Bennu revela trifosfato e fosfoésteres inéditos fora da Terra",
+      "Pó do asteroide Bennu guarda ligações de fósforo do ATP e do DNA, sem sinal de vida"
+    ],
+    "linha_fina": "Dois estudos liderados no Japão ligam o trifosfato e os fosfoésteres das amostras da OSIRIS-REx a salmouras que secaram no corpo-mãe do asteroide, e o ATP em si não apareceu.",
+    "meta_descricao": "Asteroide Bennu: amostras da OSIRIS-REx têm trifosfato e fosfoésteres, inéditos fora da Terra; não há sinal de vida, e o ATP não foi achado.",
+    "slug": "asteroide-bennu-trifosfato-fosfoesteres-osiris-rex",
+    "palavra_chave": "asteroide Bennu",
+    "secundarias": [
+      "trifosfato",
+      "fosfoésteres",
+      "OSIRIS-REx",
+      "química pré-biótica"
+    ],
+    "contagem_palavras": 822,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, vista ampliada de um fragmento escuro de rocha de asteroide, cortado por veios e crostas esbranquiçados de sais de fosfato que brilham em violeta sob a luz de um microscópio de fluorescência, sobre fundo preto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, reconstrução artística em corte do corpo-mãe de Bennu há bilhões de anos, com fraturas na rocha escura e rica em carbono preenchidas por salmoura que seca e deixa crostas e veios brancos de sais de fosfato nas paredes.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, reconstrução artística de um asteroide escuro e rico em carbono se partindo depois de uma colisão no Sistema Solar primitivo, com fragmentos rochosos lançados ao espaço e o Sol jovem ao fundo.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}
