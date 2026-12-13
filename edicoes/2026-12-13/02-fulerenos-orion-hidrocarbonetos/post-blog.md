@@ -6,7 +6,7 @@ O achado interessa a quem reconstrói a história do carbono das nuvens de gás,
 
 A molécula é o buckminsterfulereno, ou C₆₀, com 60 átomos de carbono nos vértices de 12 pentágonos e 20 hexágonos, o desenho de uma bola de futebol. Cada uma ocupa perto de 1 nanômetro, e uma fila de 1 milhão delas cobriria um milímetro.
 
-Descoberta em laboratório em 1985, ela rendeu o Nobel de Química de 1996 a Harold Kroto, Robert Curl e Richard Smalley. No espaço, foi confirmada em 2010, numa nebulosa planetária, e, até onde os autores sabem, o Webb nunca a tinha detectado.
+Descoberta em laboratório em 1985, ela rendeu o Nobel de Química de 1996 a Harold Kroto, Robert Curl e Richard Smalley. No espaço, foi confirmada em 2010, numa nebulosa planetária, e, até onde os autores sabem, nenhuma detecção pelo Webb tinha sido relatada.
 
 O estudo, assinado por 29 pesquisadores de instituições da América, da Europa e da Ásia e liderado por Roy Arun, da Universidad Diego Portales, no Chile, tem um elo brasileiro: o coautor S. A. Prasoon, do NAT–Universidade Cidade de São Paulo.
 
@@ -32,7 +32,7 @@ Esse quadro se encaixa na rota de cima para baixo. Nela, PAH grandes, com 60 ou 
 
 A rota inversa, de baixo para cima, montaria a gaiola peça por peça, mas o gás ali é rarefeito demais. Os PAH dos campos com C₆₀, de 50 a 200 átomos de carbono, incluem a faixa de 60 a 66 que um modelo aponta como berço da gaiola.
 
-O argumento central é uma ausência. A Barra de Órion, parede de gás a quase 0,8 ano-luz da estrela, recebe de 20 a 350 vezes mais ultravioleta que esses campos e tem PAH maiores, mas “as bandas do C₆₀ não são detectadas”, escreveram os autores no artigo.
+Outro argumento é uma ausência. A Barra de Órion, parede de gás a quase 0,8 ano-luz da estrela, recebe de 20 a 350 vezes mais ultravioleta que esses campos e tem PAH maiores, mas “as bandas do C₆₀ não são detectadas”, escreveram os autores no artigo.
 
 [IMAGEM 3]
 

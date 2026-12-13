@@ -198,6 +198,7 @@ Confiança média (plausível e coerente, mas formulação da reportagem):
 12. Contexto confirmado só por resumo de busca na web: a distância entre centros de C₆₀ vizinhos num cristal (§6), a data de lançamento e a faixa espectral do SPHEREx (§35) e o significado da sigla HOPS (§15).
 13. Endereços: nesta etapa não houve acesso recusado; a checagem usou as cópias já baixadas do PDF, da página do arXiv e do post. Nenhuma versão de periódico foi consultada: o registro do arXiv não traz DOI da revista.
 14. Versão conferida: arXiv:2612.16267v1, enviada em 10 de dezembro de 2026. Se sair v2 ou a versão da revista, os números da Tabela B2, a média de 0,47 e o estágio de publicação devem ser conferidos de novo.
+15. Numeração e contexto depois da checagem: os §N desta seção e das seções 1 a 6 são os da versão checada (45 parágrafos). Na versão final (46 parágrafos), a numeração é a mesma até o §22; do antigo §23 em diante, some 1 (o §30 citado no item 4 é o §31 final; o §23 do item 5 é o §24; o §32 do item 8 é o §33; os §43, §44 e §45 dos itens 9 e 10 são os §44, §45 e §46). A revisão de texto acrescentou definições curtas (elétron-volt, nebulosa de reflexão, unidade de Habing, nuvens moleculares OMC-2/3, tipo B inicial, segundo de arco, unidade astronômica, esferorradiano, limite superior, desvio padrão, extinção, zona atômica, frente de dissociação, frente de ionização) e a auditoria corrigiu a sigla MRS. É contexto consolidado, conferido pela auditoria sem nova busca na web (seção 7).
 
 ## 5. Contas refeitas
 
@@ -237,3 +238,101 @@ Confiança média (plausível e coerente, mas formulação da reportagem):
 - fig07 (Figura B1, p. 12), subtração do contínuo em d132–183. Corrigido "disco" para "campo" (item 16). Confere: NIRSpec à esquerda; MIRI de 5 a 20 µm à direita, em escala logarítmica no painel de cima; linha de base azul; contínuo e pontos de ancoragem em vermelho; intervalos de integração azuis (PAH) e vermelhos (C₆₀). Marcador depois do §26 (método do contínuo): correto.
 - fig08 (Figura B2, p. 13), os 14 espectros empilhados. Corrigidos "disco" (item 16) e o alcance do pico de 18,9 µm (item 17). Confere: ordem de baixo para cima igual à da Tabela B2 (d132–183, HOPS 56, 60, 108, 394, 73, 75, 78, 87, 88, 91, 383, 95, 96); três janelas; a de 16 a 20 µm ampliada dez vezes. Marcador depois do §31 (a banda de 8,6 µm enfraquece com a distância nos espectros empilhados): correto.
 - Créditos das 8 figuras: "Crédito: Arun et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.16267 · reprodução para fins jornalísticos", como manda a ficha. Páginas e rótulos originais conferidos no PDF. Nenhuma legenda cita outra figura pelo número do artigo. As tabelas não entram como imagem.
+
+## 7. Rodadas finais
+
+Auditoria final feita em 13 de dezembro de 2026, depois da revisão de texto, contra o PDF do arXiv v1, a página do artigo no arXiv e a republicação do Astrobiology.com.
+
+Numeração e contagens
+
+- Os números de parágrafo (§N) e as contagens das seções 1 a 6 são os da versão conferida na checagem: 5.659 palavras e 45 parágrafos.
+- A revisão de texto levou a matéria a 6.021 palavras e 46 parágrafos; a auditoria, a 6.024 palavras e 46 parágrafos.
+- Correspondência: até o §22 a numeração não muda. O antigo §22 virou os §22 e §23 finais: a frase "Com os espectros extraídos, era hora de ouvir as notas do C₆₀" passou a abrir um parágrafo próprio, que recebeu também as duas primeiras frases do antigo §23. Do antigo §23 em diante, parágrafo final = antigo + 1. A frase "Para localizar a emissão" passou do fim do §19 para o começo do §20.
+- Os oito marcadores de figura continuam junto dos mesmos trechos descritos na seção 6. Pela numeração final: fig01 depois do §16, fig06 depois do §20, fig02 depois do §23, fig03 depois do §26, fig07 depois do §27, fig08 depois do §32, fig04 depois do §33 e fig05 depois do §35.
+
+O que a revisão de texto mudou e a conferência dessas frases
+
+- A revisão reescreveu frases nos 45 parágrafos. A comparação parágrafo a parágrafo com a cópia guardada antes da revisão mostrou cinco tipos de mudança:
+  - troca de verbo e de sujeito nas atribuições ("escrevem os pesquisadores", "resume o artigo", "descreve o texto", "afirma o estudo", "conclui a equipe");
+  - variação nas aproximações ("umas", "perto de", "aproximadamente", "na casa de", "algo como", "em números redondos");
+  - frases longas divididas e uma divisão de parágrafo;
+  - o nome em inglês do filamento e a sigla JWST levados ao §2, e a explicação de O7V separada em frase própria no §13;
+  - definições curtas acrescentadas (lista na pendência 15).
+- Conferido contra a fonte todo trecho alterado com número, unidade, nome, data, citação, relação de causa ou grau de certeza:
+  - as 21 citações entre aspas estão idênticas às da versão checada;
+  - nenhum número mudou de valor (só "sessenta" passou a "60");
+  - nomes, datas, programas e instrumentos conferem com o PDF.
+- Sete frases tinham mudado de sentido ou de grau de certeza e foram corrigidas (numeração final):
+  1. §3.
+     - Estava: "Os autores apresentam o resultado como um indício que se encaixa nessa rota."
+     - Ficou: "Os autores apresentam o resultado como um indício compatível com essa rota."
+     - Motivo: o termo dos autores é "consistent with" (p. 1–2, p. 8–9); volta à formulação checada.
+  2. §4.
+     - Estava: "O programa de observação que forneceu os dados é coordenado por S. Thomas Megeath".
+     - Ficou: "O programa de observação que forneceu a maior parte dos dados é coordenado por S. Thomas Megeath".
+     - Motivo: os dados de d132–183 vêm do programa GO 1741 (PI: A. Potapov), não do HEFE (p. 3).
+  3. §14.
+     - Estava: "bolhas cujas cascas absorvem boa parte da radiação dessas estrelas".
+     - Ficou: "bolhas cujas cascas absorvem boa parte do ultravioleta dessas estrelas".
+     - Motivo: o artigo fala da fração do ultravioleta distante ("FUV output"), não de toda a radiação (p. 2).
+  4. §16.
+     - Estava: "Visto de perfil, é um disco protoplanetário".
+     - Ficou: "É um disco protoplanetário visto de perfil".
+     - Motivo: a ordem nova dava a entender que o objeto só é um disco quando visto de perfil; o artigo diz "an edge-on protoplanetary disk" (p. 3).
+  5. §18.
+     - Estava: "no modo de espectroscopia de resolução média (MRS, de *Medium Resolution Spectroscopy*)".
+     - Ficou: "com seu espectrômetro de resolução média (MRS, de *Medium Resolution Spectrometer*)".
+     - Motivo: a revisão expandiu a sigla errado. MRS é o espectrômetro de resolução média do MIRI, descrito por Wells et al. (2015, PASP 127, 646), trabalho citado pelo artigo (p. 3). Contexto externo de confiança alta.
+  6. §19.
+     - Estava: "do pacote oficial do Webb, que corrige pixels defeituosos e franjas residuais".
+     - Ficou: "do pacote oficial do Webb, com correção de pixels defeituosos e de franjas residuais".
+     - Motivo: o artigo descreve as duas correções (pixels pelo algoritmo mingrad; franjas residuais) como passos aplicados pela equipe no processamento (p. 3), não como algo que o pacote padrão faz sozinho.
+  7. §44.
+     - Estava: "O disco d132–183 mostra que planetas nascem nesses ambientes".
+     - Ficou: "O disco d132–183 lembra que planetas nascem nesses ambientes".
+     - Motivo: grau de certeza. O artigo não trata de formação de planetas; volta à formulação checada.
+- Também na auditoria:
+  - Legenda da fig01.
+    - Estava: "O quinto campo com C₆₀, o disco d132–183, está fora do mapa."
+    - Ficou: "O quinto campo com C₆₀, o do disco d132–183, está fora do mapa."
+    - Motivo: o mesmo dos itens 5 e 16 da seção 2; o C₆₀ está no gás em volta, não no disco.
+  - editorial.json: "estimativa_palavras" passou de 6.021 para 6.024, o número do validador.
+- As definições acrescentadas pela revisão foram conferidas com conhecimento consolidado, sem nova busca na web. Estão certas:
+  - elétron-volt, nebulosa de reflexão, unidade de Habing, OMC-2/3 como nuvens moleculares 2 e 3 de Órion;
+  - tipo B inicial como o mais quente do tipo B, segundo de arco como 1/3.600 de grau, unidade astronômica, esferorradiano;
+  - limite superior, três desvios padrão, extinção, zona atômica, frente de dissociação como transição de hidrogênio atômico para molecular, frente de ionização.
+
+Auditoria da postagem curta e do kit
+
+- post-blog.md: conferidos contra a matéria e o PDF todos os números, nomes, datas e as duas citações:
+  - números: 5 de 14 regiões; 60 átomos, 12 pentágonos e 20 hexágonos; 1985, 1996 e 2010; 29 autores; 13 protoestrelas e o 14º campo; 390 parsecs e 1.270 anos-luz; O7V; as quatro bandas; HOPS 56, 60, 73 e 108; 0,55 a 1,9 parsec e 1,8 a 6,2 anos-luz; G₀ de 200 a 1.000; 60 ou mais átomos; 50 a 200; 60 a 66; quase 0,8 ano-luz; 20 a 350 vezes;
+  - citações: “as bandas do C₆₀ não são detectadas” traduz "yet the C60 bands are not detected" (p. 7); “nossos dados não estabelecem por que a Barra não tem C₆₀ detectável” traduz "Our data do not establish why the Bar has no detectable C60" (p. 8);
+  - aspas curvas, linha da revista com o estágio pedido pela ficha e "Saiba mais" igual a url_principal de fonte.json.
+- Duas correções na postagem:
+  1. Parágrafo 4.
+     - Estava: "e, até onde os autores sabem, o Webb nunca a tinha detectado."
+     - Ficou: "e, até onde os autores sabem, nenhuma detecção pelo Webb tinha sido relatada."
+     - Motivo: o artigo fala em ausência de relatos ("there have not been any reports of new C60 detection with JWST", p. 2), não em ausência de detecção.
+  2. Parágrafo 15.
+     - Estava: "O argumento central é uma ausência."
+     - Ficou: "Outro argumento é uma ausência."
+     - Motivo: o artigo não hierarquiza as evidências; é a mesma suavização do item 20 da seção 2.
+- kit.json e editorial.json (título, linha fina, chamada para redes, título SEO, alternativos, linha fina e meta-descrição SEO, manchete e parágrafos do meta-texto, briefing): nenhuma promessa além da fonte.
+  - Todos usam "indícios", "sugere", "pistas", "podem" ou "compatível" para a formação local, e o meta-texto diz que ela não é um flagrante.
+  - O título SEO usa aspas simples retas na analogia, como o formato permite.
+  - A palavra-chave "fulerenos" e as quatro secundárias aparecem na postagem.
+  - As posições do briefing (antes dos parágrafos 1, 13 e 16) batem com os marcadores.
+  - As cenas são concepções artísticas plausíveis.
+- Metadados:
+  - tags_blog e tags_maiusculas idênticas (30, em maiúsculas, sem repetição);
+  - estimativa_palavras (6.024) e seo.contagem_palavras/contagem_paragrafos (815 e 18) iguais aos números do validador;
+  - veiculo_curto ("ApJL (aceito) · arXiv") e licenca_curta presentes e publicáveis;
+  - créditos das oito figuras com autor, ano, veículo, estágio e licença, no formato da ficha;
+  - nenhuma legenda cita figura pelo número do artigo;
+  - nenhum caminho de máquina nem anotação de trabalho nos arquivos da matéria (conferido também nos textos embutidos das imagens).
+
+O que foi alterado por último e não passou por nova conferência
+
+- Nada. As correções da auditoria foram conferidas contra o PDF no momento em que foram feitas. Depois delas rodaram os seis validadores e a conferência de fechamento da edição (total da postagem, contagens, tags, aspas, "Saiba mais", briefing, palavras-chave, créditos e caminhos de máquina), sem erro nem aviso para esta matéria.
+
+Estado final: reportagem com 6.024 palavras, 46 parágrafos e 8 figuras; postagem com 815 palavras em 18 parágrafos no corpo e 844 palavras contando tudo (corpo, intertítulo, linha da revista e "Saiba mais"); validadores fonte, figuras, materia, editorial, kit e post APROVADOS, sem erro nem aviso.
