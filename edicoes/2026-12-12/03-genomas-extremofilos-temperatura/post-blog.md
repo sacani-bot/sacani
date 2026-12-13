@@ -24,9 +24,9 @@ Para achar padrões, a dupla usou a modelagem estrutural de tópicos, técnica d
 
 Nas bactérias termófilas surgiram duas famílias, de 30 e de 26 hexâmeros ricos em G e C: uma de letras empilhadas, como CCCCCC e GGGCCC, outra com C e G alternados, como CGCGCG. Juntas, somam só 56 dos 720 hexâmeros ricos em G e C possíveis, menos de 1 em cada 12.
 
-Isso sugere que o sinal “envolve arquiteturas de sequência específicas, em vez de apenas a composição de nucleotídeos”, escreveram Safari e Kari no artigo. Nenhuma das 56 palavras traz um T seguido de um A, o passo TpA, uma das dobradiças mais flexíveis do DNA, sinal de menos trechos maleáveis no calor.
+Isso sugere que o sinal “envolve arquiteturas de sequência específicas, em vez de apenas a composição de nucleotídeos”, escreveram os autores no artigo. Nenhuma das 56 palavras traz um T seguido de um A, o passo TpA, uma das dobradiças mais flexíveis do DNA, sinal de menos trechos maleáveis no calor.
 
-Do lado do frio, as bactérias psicrófilas ganharam uma única família de 26 hexâmeros ricos em A e T, quase uma gagueira, como AAAAAA e TTTAAA, só 3,6% dos 720 possíveis. Menos estáveis, esses trechos “podem ajudar a manter a flexibilidade local do DNA em baixas temperaturas”, escreveram Safari e Kari no artigo.
+Do lado do frio, as bactérias psicrófilas ganharam uma única família de 26 hexâmeros ricos em A e T, quase uma gagueira, como AAAAAA e TTTAAA, só 3,6% dos 720 possíveis. Menos estáveis, esses trechos “podem ajudar a manter a flexibilidade local do DNA em baixas temperaturas”, escreveram os autores no artigo.
 
 Nas arqueias termófilas surgiu outra família, de 16 hexâmeros em torno do trecho CTAG, 3,41 vezes mais frequente nelas do que nas mesófilas. Só que o CTAG tem no meio um passo TpA, a dobradiça ligada ao frio nas bactérias, e, para a dupla, o calor pode deixar marcas diferentes em cada domínio.
 
