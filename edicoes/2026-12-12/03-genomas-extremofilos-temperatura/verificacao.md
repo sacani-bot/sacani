@@ -92,6 +92,7 @@ Confiança média:
 9. Endereços que não abriram ou não foram tentados: a página HTML do bioRxiv devolveu verificação antirrobô e, por orientação da ficha, não foi tentada de novo; o Figshare e o Zenodo não foram baixados.
 10. Versão conferida: PDF oficial da versão 2, 19 páginas (artigo nas p. 1 a 16; figuras repetidas sem legenda nas p. 17 a 19), cabeçalho "this version posted December 10, 2026".
 11. Temperatura do reservatório de Kubiki (§37): medida nos anos 1990 (trabalho publicado em 2000); o texto a dá no presente, como característica do reservatório.
+12. Atribuição das citações da postagem curta (acrescentada na auditoria final): a ficha de apuração pede atribuição neutra quanto a gênero ("escreveram Safari e Kari no artigo") e veta "os autores" e "as autoras"; o prompt 03 e o validador pedem a fórmula "escreveram os autores no artigo" e aceitam o sobrenome só em artigo de um único autor. A postagem segue a ficha nas duas citações, e por isso `validar.py post` acusa 1 erro (nenhuma citação na fórmula reconhecida). O editor escolhe: manter assim (o mais exato, já que a forma no masculino supõe o gênero das duas pessoas) ou trocar uma ou as duas atribuições por "escreveram os autores no artigo", o que zera o erro e tira uma palavra da postagem a cada troca (seo.contagem_palavras, em kit.json, teria de ser regravada).
 
 ## 5. Contas refeitas
 
