@@ -1,0 +1,67 @@
+{
+  "cartola": "EXOPLANETAS · GAIA DR4",
+  "titulo": "Terceiro planeta de PDS 70 e um gigante que orbita duas estrelas abrem a lista de confirmados do Gaia DR4",
+  "linha_fina": "O estudo que os descreve, aceito pela Astronomy & Astrophysics, favorece uma anã branca no lugar de Kepler-1541 b e mede o deserto das anãs marrons",
+  "chamada_redes": "🔭 Pelo bamboleio da estrela, o satélite Gaia, da ESA, achou um terceiro planeta em PDS 70, com cerca de 9 massas de Júpiter.\n🪐 Gaia-14 b, que gira em torno de duas estrelas, também estreia na lista de confirmados, e Kepler-1541 b virou falso positivo.\n#Gaia #Exoplanetas #Astrometria #Exoplanets #ESA",
+  "tags_blog": [
+    "GAIA",
+    "GAIA DR4",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "ASTROMETRIA",
+    "EXOPLANETAS",
+    "EXOPLANETS",
+    "PDS 70",
+    "PDS 70 E",
+    "GAIA-14 B",
+    "KEPLER-1541 B",
+    "PLANETAS GIGANTES",
+    "ANÃS MARRONS",
+    "DESERTO DAS ANÃS MARRONS",
+    "ANÃ BRANCA",
+    "PLANETA CIRCUMBINÁRIO",
+    "METALICIDADE",
+    "SISTEMAS TRIPLOS",
+    "EFEITO VON ZEIPEL-LIDOV-KOZAI",
+    "BINÁRIAS GÊMEAS",
+    "FALSO POSITIVO",
+    "HARPS",
+    "VELOCIDADE RADIAL",
+    "DISCO PROTOPLANETÁRIO",
+    "NASA EXOPLANET ARCHIVE",
+    "ASTRONOMY & ASTROPHYSICS",
+    "UNIVERSIDADE DE GENEBRA",
+    "FORMAÇÃO DE PLANETAS",
+    "DIAGRAMA COR-MAGNITUDE",
+    "GAIA-ASOI"
+  ],
+  "estimativa_palavras": 6749,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Gaia Data Release 4: Exploring the brown-dwarf desert and the architectures of multiple systems from stellar companions down to giant planets (Gaia Collaboration, Ségransan et al., arXiv:2612.06171, aceito na Astronomy & Astrophysics)",
+      "url": "https://doi.org/10.48550/arXiv.2612.06171",
+      "papel": "fonte principal: texto integral lido para a reportagem, estágio de publicação, licença CC BY 4.0 e origem das 46 figuras"
+    },
+    {
+      "titulo": "Nota do NASA Exoplanet Archive de 11 de dezembro de 2026 sobre os primeiros planetas confirmados do Gaia DR4",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/docs/exonews_archive.html#11Dec2026",
+      "papel": "anúncio de PDS 70 e e Gaia-14 b como planetas confirmados, novos parâmetros de PDS 70 b e c e rebaixamento de Kepler-1541 b a falso positivo"
+    },
+    {
+      "titulo": "Nota do NASA Exoplanet Archive de 3 de dezembro de 2026, “Gaia DR4: The Age of Astrometry Is Here!”",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/docs/exonews_archive.html#3Dec2026",
+      "papel": "contexto: número de planetas do arquivo descobertos por astrometria antes do DR4 e a frase sobre a era da astrometria"
+    },
+    {
+      "titulo": "Gaia Mission Data in the Exoplanet Archive (NASA Exoplanet Archive)",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/docs/GaiaMission.html",
+      "papel": "contexto: datas da missão e das divulgações de dados, número de observações e previsão da tabela de candidatos e do DR5"
+    },
+    {
+      "titulo": "The First Confirmed Planets From Gaia DR4 (Astrobiology.com, 13 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/13/the-first-confirmed-planets-from-gaia-dr4/",
+      "papel": "postagem que motivou a matéria nesta edição; reproduz a nota do arquivo de exoplanetas da NASA"
+    }
+  ]
+}

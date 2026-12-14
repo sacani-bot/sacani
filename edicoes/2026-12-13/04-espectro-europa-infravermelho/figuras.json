@@ -1,0 +1,132 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. Normalized, disk-integrated reflectance spectra of Europa obtained with JWST/NIRSpec G235H/F170LP and G395H/F290LP at four observing geometries. The inset shows the 3.0–4.45 µm region independently peak-normalized. Gray shaded intervals indicate the regions analyzed, while the orange intervals mark the wavelength gaps between the NRS1 and NRS2 detectors: (a) the 2 µm H2O band, (b) the 2.7 µm CO2 feature, (c) the 3 µm H2O band, (d) broadband continuum feature I (Continuum I), (e) the 3.1 µm H2O Fresnel peak, (f) broadband continuum feature II (Continuum II), and (g) the 4.25 µm CO2 absorption complex. Labels above the panel identify the molecular bands and continuum regions.",
+    "legenda_pt": "Espectros de Europa inteira, vista como um disco, medidos pelo NIRSpec do Webb em quatro posições da lua: face anterior (azul-escuro), antijoviana (roxo), posterior (rosa) e subjoviana (laranja). O eixo horizontal vai de cerca de 1,7 a 4,5 micrômetros; o vertical é a refletância normalizada. As faixas cinza marcam os sete trechos analisados, do gelo de água em 2 e 3 µm às bandas de CO₂ em 2,7 e 4,25 µm; as faixas laranja, lacunas entre os dois detectores. O quadro ampliado mostra a região de 3 a 4,45 µm.",
+    "alt": "Gráfico de linhas em quatro cores (azul-escuro, roxo, rosa e laranja) que descem de valores altos à esquerda para quase zero à direita, com faixas verticais cinza e duas faixas laranja, e um quadro ampliado no canto superior direito com as mesmas quatro curvas em escala maior.",
+    "credito": "Crédito: Yoffe e Lunine (2026), preprint no arXiv:2612.15726 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 4,
+    "legenda_original": "Figure 2. Illustration of the spatial–spectral decomposition applied to each spectral band. (a) The IFU data cube is represented as a spaxel-by-wavelength matrix, S, with mapped chaos units shown for spatial context (E. J. Leonard et al. 2024). (b) Singular value decomposition, S = UΣV⊤, separates the dominant variability into spatial modes, u(i), and corresponding principal spectra, v(i), with the diagonal singular values, Σii, setting the contribution of each component to S. (c) Example reconstructed spectra at surface locations A and B, obtained from the weighted sum of the retained components, Σi u(i) Σii v(i).",
+    "legenda_pt": "Esquema do método. À esquerda, o cubo de dados: para cada pixel do disco de Europa, um espectro inteiro, aqui sobre o mapa das regiões de caos. No centro, a decomposição em valores singulares separa os dados em pares de um mapa (u) e uma forma espectral (v): o par de ordem zero traz a forma média da banda, modulada pelo brilho; o seguinte, a principal mudança de forma de um lugar para outro. À direita, os espectros de dois pontos, A e B, reconstruídos pela soma ponderada desses pares.",
+    "alt": "Diagrama em três partes ligadas por setas: uma pilha de grades quadriculadas com um disco verde e cinza; dois discos pixelados em tons de cinza ao lado de duas curvas pretas; e duas curvas coloridas, uma roxa e uma laranja, rotuladas A e B.",
+    "credito": "Crédito: Yoffe e Lunine (2026), preprint no arXiv:2612.15726 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Figure 3. Surface-process maps used in this study. Panels (a) and (b) show the mottled-chaos (chm) and low-relative-brightness chaos (chl) units, respectively, from the global geologic map. Panel (c) shows the Bond-albedo field. The geologic masks identify morphologically defined chaos terrains independently of the JWST spectra, whereas Bond albedo traces continuous variations in surface state. The orange contour encloses ≈75% of the modeled trailing-hemisphere electron flux (G. Yoffe et al. 2026).",
+    "legenda_pt": "Os três mapas de referência, em latitude contra longitude oeste. No alto, o caos mosqueado (verde-claro), crosta partida em blocos com brilho em manchas; no meio, o caos de baixo brilho relativo (verde-escuro); embaixo, o albedo de Bond, a fração da luz do Sol refletida, de 0,22 (preto) a 0,80 (branco). O contorno laranja envolve cerca de 75% do fluxo modelado de elétrons que atinge o hemisfério posterior, centrado perto de 270° oeste, sobre a região mais escura do mapa de albedo.",
+    "alt": "Três mapas retangulares de Europa empilhados: manchas verde-claras sobre fundo cinza-claro, manchas verde-escuras sobre fundo cinza-claro e um mosaico em tons de cinza com barra de cores, os três com um contorno laranja em forma de lente à esquerda.",
+    "credito": "Crédito: Yoffe e Lunine (2026), preprint no arXiv:2612.15726 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 7,
+    "legenda_original": "Figure 4. Surface associations of dominant spectral variability across observing geometries. For each of seven spectral bands, cells show the surface-field assignment of the first spatial mode, u(1), obtained from the corresponding geometry stack. Columns represent the four individual observing geometries, six pairs, four triples, and the complete four-geometry stack; black dots above the matrix indicate the geometries included in each decomposition. Cell colors distinguish mottled chaos material (chm), low-relative-brightness chaos material (chl), and Bond albedo (A). Gray cells indicate statistically unresolved alternatives or no retained association (none); dashes indicate excluded cases. Multiple-field assignments represent unresolved alternatives. Colored dots within cells indicate the paired-bootstrap separation significance, |Z∆|, between competing surface-field assignments.",
+    "legenda_pt": "Quadro-resumo das associações. Cada linha é uma das sete bandas; cada coluna, uma combinação das quatro vistas do Webb, indicada pelos pontos pretos no alto. A cor da célula diz qual mapa melhor explica o padrão dominante de mudança de forma: verde-claro, caos mosqueado; verde-escuro, caos de baixo brilho; azul, albedo de Bond; cinza, empate ou nenhum. O ponto colorido mede a firmeza da preferência, de menos de 1 sigma (vermelho) a mais de 3 sigma (verde). As bandas de CO₂ pendem para o caos mosqueado; as do gelo, para o albedo.",
+    "alt": "Tabela colorida de sete linhas e quinze colunas, com células verde-claras, verde-escuras, azuis e cinza, cada uma com uma sigla e um pequeno círculo vermelho, laranja, amarelo ou verde, sob uma grade de pontos pretos que indica as colunas.",
+    "credito": "Crédito: Yoffe e Lunine (2026), preprint no arXiv:2612.15726 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 8,
+    "legenda_original": "Figure 5. Spectral shapes and surface associations for the G235H/F170LP bands: (a) 2 µm H2O, (b) 2.7 µm CO2, and (c) 3 µm H2O. Each row connects the recovered spectral variability (left) to the observed spectral contrast (middle) and its spatial distribution (right). For each band, the upper and lower rows show the geometry stacks with the strongest controlled association with a chaos unit and Bond albedo (or another chaos unit), respectively. Left: principal spectra v(0) and v(1), compared with those selected for the alternative association (\"opp.\"). Curves are rescaled for presentation; the ordinates indicate their respective extrema, with black and gray squares identifying the corresponding spectra. Middle: spectra sampled at the positive and negative extrema of the first spatial mode, u(1). Blue and red squares identify the spectra corresponding to the left and right ordinates, respectively. Uncertainties are shown but are generally smaller than the plotted line widths. Right: measured spaxel values of u(1) overlaid on the corresponding surface field. Green outlines mark the sampled spaxels; labels give the sub-observer west longitude, and color scales indicate u(1). White and black contours enclose regions with mean Bond albedo below 0.45 and ≈75% of the modeled trailing-hemisphere electron flux, respectively.",
+    "legenda_pt": "Bandas medidas na configuração G235H do espectrógrafo: gelo de água em 2 µm (a), CO₂ em 2,7 µm (b) e gelo em 3 µm (c). Em cada linha, à esquerda, as formas recuperadas pelo método; no meio, espectros reais dos pixels nos dois extremos do padrão dominante (azul e vermelho); à direita, o mapa desse padrão sobre o disco de Europa. A linha de cima de cada banda traz a combinação mais ligada a um tipo de caos; a de baixo, ao albedo ou a outro caos. Linhas branca e preta delimitam o terreno escuro e a área mais bombardeada.",
+    "alt": "Painel com três blocos de duas linhas: em cada linha, um gráfico com curvas cinza, preta, lilás e rosa, um gráfico com uma curva azul e outra vermelha em forma de vale, e dois discos de Europa cobertos por quadrados coloridos de rosa a azul-arroxeado, com quadrados verdes de contorno e barras de cores.",
+    "credito": "Crédito: Yoffe e Lunine (2026), preprint no arXiv:2612.15726 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 9,
+    "legenda_original": "Figure 6. Spectral shapes and surface associations of Europa's first spatial mode, u(1), for the G395H/F290LP bands: (a) Continuum I, (b) the 3.1 µm H2O Fresnel peak, (c) Continuum II, and (d) the 4.25 µm CO2 absorption complex. The layout follows Figure 5.",
+    "legenda_pt": "Mesma montagem da figura das bandas G235H, agora para as bandas da configuração G395H: contínuo I (a), pico de Fresnel do gelo em 3,1 µm (b), contínuo II (c) e complexo de CO₂ em 4,25 µm (d). À esquerda, formas recuperadas; no meio, espectros dos pixels extremos; à direita, mapas do padrão dominante. No pico de Fresnel, a forma de dois lóbulos fica realçada no caos do lado anterior e apagada no terreno escuro do lado posterior; no CO₂, o realce da absorção ocupa só parte das regiões de caos mapeadas.",
+    "alt": "Painel com quatro blocos de duas linhas: gráficos de curvas cinza, preta, lilás e rosa; gráficos com uma curva azul e outra vermelha; e pares de discos de Europa cobertos por quadrados coloridos de rosa a azul-arroxeado, com contornos verdes, linhas branca e preta e barras de cores.",
+    "credito": "Crédito: Yoffe e Lunine (2026), preprint no arXiv:2612.15726 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 10,
+    "legenda_original": "Figure 7. Residual spectral shapes of the 4.25 µm CO2 absorption complex across geometry stacks. A common reference spectrum, v⋆(0), derived from the joint four-geometry decomposition, is projected out of each stack and recomputed in each bootstrap realization. (a) Average-linkage hierarchy of the mean-centered, unit-normalized residual spectra, using the spectral-shape distance. Colored labels identify the silhouette-optimal k = 3 PAM partition; dashed lines mark its division in the hierarchy. (b) Leading residual spectra, v⊥,i(0), recovered after removal of the common reference and colored by cluster, with medoids identified in the legend and departures from each medoid shown below. Shaded regions contain 80% of the morphological variance; the common reference, v⋆(0), is shown in gray. Spectra are normalized and sign-aligned for comparison. (c) Mean silhouette width for each number of clusters, k. Diamonds mark observed values. Gray violins show paired IFU-error bootstrap distributions, with black circles marking their medians and bars spanning the 16th–84th percentiles. Annotations give the significance of rejecting a common shape, H(k ≠ 1), and the preference for the selected number of clusters over the next-best alternative. (d) The two individual geometries with the greatest residual-shape separation. Left: the leading residual spectrum of geometry i, v⊥,i(0) (black), the common reference, v⋆(0) (gray), and the residual spectrum of the other geometry, v⊥,j(0) (pink). Middle: spectra sampled at the extrema of the spatial mode, u⊥,i(0). Right: maps of u⊥,i(0), with sampled spaxels outlined in green. Surface fields provide spatial context. White and black contours enclose regions with mean Bond albedo below 0.45 and ≈75% of the modeled trailing-hemisphere electron flux, respectively.",
+    "legenda_pt": "Análise das formas da banda de CO₂ em 4,25 µm nas 15 combinações de vistas, depois de retirada uma forma comum. No alto à esquerda, uma árvore agrupa as combinações por semelhança em três grupos, um deles só com a vista do hemisfério posterior (laranja). À direita, as formas residuais de cada grupo, que variam sobretudo perto de 4,23 e 4,27 µm. No meio, a nota de qualidade dos agrupamentos para 2 a 14 grupos. Embaixo, as duas vistas mais diferentes, com espectros e mapas.",
+    "alt": "Composição de quatro painéis: um dendrograma cinza com rótulos inclinados em azul, roxo e laranja; curvas coloridas em forma de vale com faixas cinza; um gráfico de losangos azuis e círculos pretos sobre eixo de 2 a 14; e, embaixo, gráficos de curvas e dois discos de Europa coloridos.",
+    "credito": "Crédito: Yoffe e Lunine (2026), preprint no arXiv:2612.15726 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 11,
+    "legenda_original": "Figure 8. Dominant residual spectral morphology of the 3.1 µm H2O Fresnel peak across the 15 geometry stacks, presented as in Figure 7. Panels (a)–(c) compare the leading residual spectra after removal of the common four-geometry spectrum, v⋆(0), and show the silhouette-optimal k = 3 partition. Panel (d) compares the spectral and spatial modes of the two individual geometries with the largest residual-shape separation.",
+    "legenda_pt": "Análise das formas do pico de Fresnel do gelo de água em 3,1 µm, sensível à cristalinidade do gelo na camada mais externa, nas 15 combinações de vistas, depois de retirada uma forma comum. A árvore no alto separa três grupos: combinações só com vistas do lado anterior (azul-escuro), combinações com a vista subjoviana de baixo albedo (roxo) e as que têm a vista posterior sem a subjoviana (laranja). A forma comum aparece em cinza. Embaixo, a comparação entre as vistas de 94° e 254° oeste, as mais diferentes entre si.",
+    "alt": "Composição de quatro painéis: um dendrograma cinza com rótulos inclinados em azul, roxo e laranja; curvas coloridas que sobem e descem, com uma curva cinza separada; um gráfico de losangos azuis sobre eixo de 2 a 14; e, embaixo, gráficos de curvas e dois discos de Europa coloridos.",
+    "credito": "Crédito: Yoffe e Lunine (2026), preprint no arXiv:2612.15726 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 12,
+    "legenda_original": "Figure 9. Spectral and spatial expression of the first spatial mode, u(1), in the ∼334°W sub-Jovian view, illustrating the spatial expression of the water-ice and continuum bands. Panels show (a) the 2 µm H2O band, (b) the 3 µm H2O band, (c) Continuum I, (d) the 3.1 µm Fresnel peak, and (e) Continuum II. The left panels show endmember spectra sampled at the positive and negative extrema of u(1); the right panels show the corresponding projected spaxel values of u(1), overlaid on the corresponding chaos or Bond-albedo field. The white and black contours enclose regions with a mean Bond albedo below 0.45 and ≈75% of the modeled trailing-hemisphere electron flux, respectively.",
+    "legenda_pt": "Vista subjoviana, a face de Europa voltada para Júpiter, centrada perto de 332 a 334 graus oeste. Cada linha é uma banda: gelo em 2 µm (a) e em 3 µm (b), contínuo I (c), pico de Fresnel (d) e contínuo II (e). À esquerda, os espectros dos pixels nos dois extremos do padrão dominante; à direita, o mapa desse padrão sobre o caos ou o albedo. As linhas branca e preta marcam o terreno de albedo abaixo de 0,45 e a região que recebe cerca de 75% do fluxo de elétrons.",
+    "alt": "Coluna de cinco linhas, cada uma com um gráfico de uma curva azul e uma vermelha à esquerda e um disco de Europa coberto por quadrados coloridos de rosa a azul-arroxeado à direita, com linhas branca e preta curvas, quadrados verdes e barra de cores.",
+    "credito": "Crédito: Yoffe e Lunine (2026), preprint no arXiv:2612.15726 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 14,
+    "legenda_original": "Figure 10. Relative CO2 absorption at (a) 2.7 and (b) 4.25 µm. Orange shading gives the maximum measured absorption in individual spaxels, projected onto Europa and overlaid on Bond albedo (gray) and the chm and chl chaos units (light and dark green, respectively). Labels give the maximum measured absorption within each localized region and its propagated uncertainty. The white and black contours enclose regions with a mean Bond albedo below 0.45 and ≈75% of the modeled trailing-hemisphere electron flux, respectively. Colored contours mark smoothed best-fit thermal-inertia levels for Galileo/Photopolarimeter-Radiometer (PPR) measurements (S. E. Howes et al. 2026).",
+    "legenda_pt": "Profundidade máxima da absorção de CO₂ em cada pixel, em laranja, nas quatro vistas: banda de 2,7 µm em cima e complexo de 4,25 µm embaixo, sobre o albedo (cinza) e os dois tipos de caos (verdes). Os rótulos dão os máximos locais: Powys, Tara e Annwn, com 15,3%, 17,4% e 14,4% em 2,7 µm e 27,9%, 26,4% e 30,1% em 4,25 µm. As linhas roxa, azul e azul-esverdeada são níveis de inércia térmica de cerca de 35, 40 e 45 J m⁻² K⁻¹ s⁻¹ᐟ², de um mapa ajustado às temperaturas medidas pela sonda Galileo; as linhas branca e preta marcam o terreno escuro e a área mais bombardeada.",
+    "alt": "Oito discos de Europa em duas fileiras, sobre fundo cinza com manchas verdes, cobertos por quadrados em tons de laranja, com rótulos de porcentagem, linhas curvas azul-esverdeadas, azuis e roxas, contornos branco e preto e três barras de cores à direita.",
+    "credito": "Crédito: Yoffe e Lunine (2026), preprint no arXiv:2612.15726 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 19,
+    "legenda_original": "Figure 11. PSG solar spectral irradiance at Europa's mean heliocentric distance, convolved with the effective NIRSpec line-spread functions derived from the leading-hemisphere observation. We adopt R = 4000 for G235H/F170LP and R = 3100 for G395H/F290LP. The dashed red line marks the transition between gratings, and the orange intervals denote the NRS1–NRS2 detector gaps.",
+    "legenda_pt": "Espectro do Sol que chega a Europa, calculado com o Planetary Spectrum Generator, da NASA, e suavizado para a mesma resolução dos espectros do Webb. Ele permite converter a luz medida em refletância: o espectro de Europa é dividido por este. O eixo vertical é a irradiância solar; o horizontal, o comprimento de onda de cerca de 1,7 a 4,5 µm. A linha vermelha tracejada marca a passagem de uma configuração do espectrógrafo para a outra; as faixas laranja, as lacunas entre os dois detectores.",
+    "alt": "Gráfico de uma curva preta que cai da esquerda para a direita, com muitos picos finos para baixo no início, interrompida por duas faixas verticais laranja e uma linha vermelha tracejada.",
+    "credito": "Crédito: Yoffe e Lunine (2026), preprint no arXiv:2612.15726 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 22,
+    "legenda_original": "Figure 12. Projection of the mottled-chaos material mask, chm, into the four NIRSpec viewing geometries used in this work. Panels (a)–(d) show the high-resolution binary mask projected onto Europa's visible disk (M[Πg(ĩ, j̃)]) for sub-observer longitudes of 94° W, 155° W, 254° W, and 334° W, respectively. Panels (e)–(h) show the corresponding projections convolved with a 3.5 µm PSF, Mg,b(ĩ, j̃). Panels (i)–(l) show these maps after averaging onto the native IFU grid. The resulting values, pg,b,k, represent the fractional chm contribution to each spaxel after PSF convolution and spaxel averaging.",
+    "legenda_pt": "Como um mapa geológico vira um dado comparável ao do Webb. Na fileira de cima, a máscara do caos mosqueado projetada no disco de Europa nas quatro vistas (94°, 155°, 254° e 334° oeste); no meio, a mesma máscara borrada pela resposta óptica do telescópio em 3,5 µm; embaixo, a média dentro de cada pixel do espectrógrafo. A escala verde vai de 0 a 1 e dá a fração de caos mosqueado em cada pixel, a grandeza usada nas comparações estatísticas.",
+    "alt": "Grade de doze quadros em três fileiras e quatro colunas, cada um com um disco cinza-claro cortado por linhas pontilhadas: manchas verdes nítidas no alto, borradas no meio e em quadradinhos embaixo, com barra de cores verde à direita.",
+    "credito": "Crédito: Yoffe e Lunine (2026), preprint no arXiv:2612.15726 · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 23,
+    "legenda_original": "Figure 13. Empirical photometric correction of the zeroth spatial mode for the ∼4.25 µm CO2 absorption complex in the leading-hemisphere geometry. Panels (a) and (b) show the observed u(0) map and the fitted geometry-dependent component, exp(P), respectively, normalized to unity. Panel (c) shows the residual multiplicative structure, exp[log u(0) − P], after masking limb spaxels not fully contained within the projected disk. Panel (d) shows the corresponding σ0 v(0) spectrum in I/F units, scaled consistently with the normalized maps. Panel (e) gives the fitted phase-angle, log µ0, and log µ coefficients with their 1σ uncertainties; the corresponding R2 is shown above.",
+    "legenda_pt": "Correção do brilho que depende só da geometria de iluminação, para o complexo de CO₂ em 4,25 µm na vista do lado anterior, centrada em 94° oeste. Em (a), o mapa observado do modo de ordem zero; em (b), o ajuste que depende dos ângulos de fase, incidência e emissão; em (c), o que sobra, concentrado sobre Tara e Powys. Em (d), o espectro correspondente, com o vale do CO₂; em (e), os coeficientes do ajuste, que explica 82% da variância do mapa.",
+    "alt": "Três quadros com discos pixelados em cores do azul ao vermelho, um gráfico de linha preta com um vale largo e um gráfico de três barras cinza com barras de erro, duas para cima e uma para baixo.",
+    "credito": "Crédito: Yoffe e Lunine (2026), preprint no arXiv:2612.15726 · CC BY 4.0"
+  }
+]

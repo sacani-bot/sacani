@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "EXOPLANETAS",
+    "EXOPLANETS",
+    "PROGRAMA GAPS",
+    "TELESCOPIO NAZIONALE GALILEO",
+    "HARPS-N",
+    "GIANO-B",
+    "CARMENES",
+    "INAF",
+    "ESO",
+    "ASTRONOMY & ASTROPHYSICS",
+    "ABUNDÂNCIAS QUÍMICAS",
+    "METALICIDADE ESTELAR",
+    "RAZÃO CARBONO-OXIGÊNIO",
+    "RAZÃO MAGNÉSIO-SILÍCIO",
+    "ESPECTROSCOPIA ESTELAR",
+    "JÚPITERES QUENTES",
+    "PLANETAS GIGANTES",
+    "ANÃS MARRONS",
+    "SÍNTESE DE POPULAÇÕES PLANETÁRIAS",
+    "ACREÇÃO DE SEIXOS",
+    "DISCO PROTOPLANETÁRIO",
+    "LINHA DE NEVE",
+    "FORMAÇÃO PLANETÁRIA",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "MISSÃO ARIEL",
+    "HD 209458 B",
+    "HD 189733 B",
+    "WASP-39 B",
+    "LA PALMA",
+    "ASTROQUÍMICA"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 A luz de 55 estrelas com planetas mostra que cada uma tem sua própria receita química, e que o Sol não serve de molde para simular todas elas.",
+    "manchete": "🚨 O SOL NÃO É MOLDE UNIVERSAL: 55 ESTRELAS COM PLANETAS TÊM QUÍMICA PRÓPRIA 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como 21 pesquisadores, quase todos do INAF, da Itália, usaram o espectrógrafo HARPS-N, do telescópio italiano TNG, para ler a química de 17 estrelas com planetas e juntá-las a outras 38.",
+      "🪨 Você vai ver por que todas as estrelas com carbono e oxigênio medidos apontam discos com sólidos dominados por silicatos e por que 63% das 54 com magnésio e silício medidos favorecem olivina e piroxênio.",
+      "🪐 O vídeo explica por que a aparente ligação com a massa dos planetas perde força quando a metalicidade entra na conta e o que simulações com a química de três estrelas reais dizem sobre gigantes e anãs marrons."
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#Astronomia",
+      "#Astroquímica",
+      "#ProgramaGAPS",
+      "#TNG",
+      "#FormaçãoPlanetária",
+      "#Estrelas",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Química das estrelas com planetas foge da 'receita' do Sol, diz estudo",
+    "alternativos": [
+      "Sol não serve de molde para simular planetas de outras estrelas",
+      "Cada estrela com planetas tem sua própria receita química, aponta estudo"
+    ],
+    "linha_fina": "Estudo do programa GAPS, aceito pela revista Astronomy & Astrophysics, mediu 17 estrelas no telescópio italiano TNG e, numa amostra homogênea de 55, achou proporções de carbono, oxigênio, magnésio e ferro variadas demais para simular cada sistema com a composição do Sol.",
+    "meta_descricao": "Química das estrelas: estudo com 55 estrelas que abrigam planetas mostra que as proporções do Sol não servem de molde para simular cada sistema.",
+    "slug": "quimica-das-estrelas-planetas-receita-do-sol-programa-gaps",
+    "palavra_chave": "química das estrelas",
+    "secundarias": [
+      "exoplanetas",
+      "programa GAPS",
+      "metalicidade",
+      "formação de planetas"
+    ],
+    "contagem_palavras": 820,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma estrela amarelo-alaranjada parecida com o Sol vista de perto no espaço, com um planeta gigante gasoso escuro passando diante dela e, ao lado, a luz da estrela aberta numa faixa horizontal de cores, do violeta ao vermelho, riscada por finas linhas escuras de absorção, sobre um fundo estrelado.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um disco protoplanetário de gás e poeira visto em ângulo em volta de uma estrela jovem e brilhante, com a região interna cheia de grãos rochosos esverdeados e acinzentados, como olivina e piroxênio, e a região externa, além da linha de neve, salpicada de grãos de gelo azulados.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, três discos protoplanetários lado a lado, cada um em volta de sua estrela, do mais denso e empoeirado, onde se formam um planeta gigante e uma anã marrom avermelhada e tênue, ao mais ralo, apenas com gigantes gasosos menores que Júpiter, sobre um fundo escuro.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

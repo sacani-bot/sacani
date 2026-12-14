@@ -691,6 +691,8 @@ def ficha_tecnica(m):
     aut = f.get("autores") or []
     if aut:
         nomes = aut[0] if len(aut) == 1 else (" e ".join(aut) if len(aut) == 2 else f"{aut[0]} e mais {len(aut) - 1}")
+        if f.get("autores_nota"):  # lista resumida (colaboração enorme): a nota diz quantos assinam
+            nomes = f"{aut[0]} {f['autores_nota']}"
         itens.append(("Autoria", esc(nomes)))
     itens.append(("Figuras", f'{len(m.figuras)} · {esc(f.get("licenca_curta") or f.get("licenca", ""))}'))
     return "<dl class=\"ficha\">" + "".join(f"<div><dt>{r}</dt><dd>{v}</dd></div>" for r, v in itens if v) + "</dl>"
@@ -1057,7 +1059,7 @@ def pauta_capa(ed, cfg, n):
         return (f'<p>Pauta do dia: as matérias publicadas pelo <a href="{esc(pauta_url)}">Astrobiology.com</a> em {data_extenso(ed[:10])}, '
                 'com os links enviados pelo editor do Space Today. Cada matéria foi escrita a partir da fonte original (artigo científico, '
                 'comunicado, notícia institucional ou relato de campo), citada ao pé da respectiva newsletter, com DOI ou identificador do arXiv quando há artigo.</p>')
-    return (f'<p>Pauta do dia: o resumo diário publicado pelo <a href="{esc(pauta_url)}">@astrobiology no X</a> em {data_extenso(ed[:10])}, '
+    return (f'<p>Pauta do dia: o resumo publicado pelo <a href="{esc(pauta_url)}">@astrobiology no X</a> em {data_extenso(ed[:10])}, '
             'com os links do <a href="https://astrobiology.com/">Astrobiology.com</a>. Cada matéria foi escrita a partir da fonte original (artigo científico, '
             'comunicado, notícia institucional ou relato de campo), citada ao pé da respectiva newsletter, com DOI ou identificador do arXiv quando há artigo.</p>') if pauta_url else ""
 

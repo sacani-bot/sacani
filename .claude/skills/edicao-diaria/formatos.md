@@ -114,6 +114,7 @@ A edição especial, criada por `tools/juntar.py`:
 |---|---|---|
 | `titulo_original` | validador: obrigatório | título na língua da fonte |
 | `autores` | validador: obrigatório, lista | nomes completos como na fonte; sem artigo, quem assina o texto |
+| `autores_nota` | opcional, texto | só quando `autores` é lista resumida (colaboração com centenas de nomes); a ficha da página mostra o primeiro nome seguido da nota, por exemplo "Gaia Collaboration e outros (453 nomes no registro do arXiv)" |
 | `instituicoes` | convenção | lista resumida das afiliações |
 | `veiculo` | validador: obrigatório | periódico ou site, com o estágio exatamente como consta |
 | `veiculo_curto` | montador (recomendado) | até 60 caracteres, para a ficha e a capa |

@@ -1,0 +1,57 @@
+{
+  "cartola": "EXOPLANETAS · TESS",
+  "titulo": "TESS indica que mini-Netunos encolhem nas anãs vermelhas menores e quase não variam em estrelas como o Sol",
+  "linha_fina": "Estudo aceito na MNRAS, com 673 candidatos, vê só indício provisório de planetas maiores nas estrelas F e cita a fotoevaporação entre as hipóteses",
+  "chamada_redes": "🪐 Estrela de maior massa, planeta maior? Com 673 candidatos do TESS, a regra aparece com clareza nas anãs vermelhas e só como indício nas estrelas F.\n☀️ No meio, onde fica o Sol, os mini-Netunos têm quase o mesmo tamanho. Estudo aceito na MNRAS.\n#Exoplanetas #Exoplanets #TESS #MiniNetunos",
+  "tags_blog": [
+    "EXOPLANETAS",
+    "TESS",
+    "MINI-NETUNOS",
+    "SUB-NETUNOS",
+    "ANÃS VERMELHAS",
+    "ANÃS M",
+    "ESTRELAS F",
+    "SEQUÊNCIA PRINCIPAL",
+    "MASSA ESTELAR",
+    "RAIO PLANETÁRIO",
+    "TEMPERATURA EFETIVA",
+    "NASA",
+    "TELESCÓPIO KEPLER",
+    "MISSÃO K2",
+    "OBJETOS DE INTERESSE DO TESS",
+    "MÉTODO DO TRÂNSITO",
+    "VALE DE RAIO",
+    "PENHASCO DE RAIO",
+    "FOTOEVAPORAÇÃO",
+    "COMPLETUDE",
+    "INJEÇÃO E RECUPERAÇÃO",
+    "RELAÇÃO MASSA-RAIO",
+    "FORMAÇÃO PLANETÁRIA",
+    "DISCOS PROTOPLANETÁRIOS",
+    "IMPERIAL COLLEGE LONDON",
+    "PONTIFICIA UNIVERSIDAD CATÓLICA DE CHILE",
+    "UNIVERSIDAD DE CHILE",
+    "MONTHLY NOTICES OF THE ROYAL ASTRONOMICAL SOCIETY",
+    "PLANETAS FORA DO SISTEMA SOLAR",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 6229,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "TESS Reveals the Scaling Between Planet Size and Stellar Mass at the Extremes of the Main Sequence (Yaptangco, Mulders e Parashivamurthy, arXiv:2612.13843v1, enviado em 8 de dezembro de 2026; aceito para publicação na Monthly Notices of the Royal Astronomical Society)",
+      "url": "https://arxiv.org/abs/2612.13843",
+      "papel": "fonte primária: artigo aceito, lido na íntegra em PDF; origem de todos os dados, citações e das 14 figuras, reproduzidas sob a licença CC BY 4.0"
+    },
+    {
+      "titulo": "Página do artigo no arXiv (DOI 10.48550/arXiv.2612.13843)",
+      "url": "https://doi.org/10.48550/arXiv.2612.13843",
+      "papel": "conferência da data de envio, do estágio de publicação (aceito na MNRAS) e da licença"
+    },
+    {
+      "titulo": "TESS Reveals the Scaling Between Planet Size and Stellar Mass at the Extremes of the Main Sequence (Astrobiology.com, 13 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/13/tess-reveals-the-scaling-between-planet-size-and-stellar-mass-at-the-extremes-of-the-main-sequence/",
+      "papel": "post que levou o estudo à edição; reproduz o resumo do artigo e um recorte de uma das figuras, que na matéria entra direto do PDF"
+    }
+  ]
+}

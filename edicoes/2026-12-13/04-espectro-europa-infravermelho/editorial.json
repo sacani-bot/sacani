@@ -1,0 +1,62 @@
+{
+  "cartola": "LUAS GELADAS · ESPECTROSCOPIA",
+  "titulo": "Sinal de CO₂ em Europa depende também da textura do gelo, sugere análise de dados do Webb",
+  "linha_fina": "Em Powys, uma banda do CO₂ segue um pouco mais o gelo de baixa inércia térmica, talvez poroso, que o caos, e sozinha não basta para apontar o oceano",
+  "chamada_redes": "🧊 O CO₂ que o Webb vê nas regiões de caos de Europa pode refletir a quantidade de gás e também a textura do gelo.\n🔭 Nova análise liga, de forma modesta, a absorção mais forte a gelo de baixa inércia térmica, talvez poroso e capaz de reter o gás.\n📄 Preprint, ainda sem revisão por pares conhecida.\n#Europa #JWST #Astrobiologia #Astrobiology",
+  "tags_blog": [
+    "EUROPA",
+    "LUA DE JÚPITER",
+    "JÚPITER",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NIRSPEC",
+    "DIÓXIDO DE CARBONO",
+    "GELO DE ÁGUA",
+    "TERRENO DE CAOS",
+    "TARA REGIO",
+    "POWYS REGIO",
+    "ANNWN REGIO",
+    "INÉRCIA TÉRMICA",
+    "REGOLITO",
+    "ADSORÇÃO",
+    "ALBEDO DE BOND",
+    "ESPECTROSCOPIA NO INFRAVERMELHO",
+    "ESPECTROSCOPIA DE CAMPO INTEGRAL",
+    "DECOMPOSIÇÃO EM VALORES SINGULARES",
+    "HEMISFÉRIO POSTERIOR",
+    "MAGNETOSFERA DE JÚPITER",
+    "RADIÓLISE",
+    "OCEANO SUBTERRÂNEO",
+    "ASTROBIOLOGIA",
+    "HABITABILIDADE",
+    "SONDA GALILEO",
+    "EUROPA CLIPPER",
+    "CALTECH",
+    "JET PROPULSION LABORATORY",
+    "SETI INSTITUTE"
+  ],
+  "estimativa_palavras": 6205,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Yoffe, G., & Lunine, J. I. (2026). Quantifying Geological and Environmental Associations in Europa’s Near-Infrared Spectrum. Preprint no arXiv, sem revista indicada. arXiv:2612.15726v1 [astro-ph.EP], enviado em 9 de dezembro de 2026. DOI do arXiv: 10.48550/arXiv.2612.15726",
+      "url": "https://arxiv.org/abs/2612.15726",
+      "papel": "texto integral (PDF de 31 páginas, versão 1 do arXiv) lido para a reportagem, com tabelas e apêndices, e origem das 13 figuras; registro do arXiv consultado para a data de envio, o estágio (preprint sem revista indicada) e a licença CC BY 4.0"
+    },
+    {
+      "titulo": "Astrobiology.com (13 de dezembro de 2026). Quantifying Geological and Environmental Associations in Europa’s Near-Infrared Spectrum",
+      "url": "https://astrobiology.com/2026/12/13/quantifying-geological-and-environmental-associations-in-europas-near-infrared-spectrum/",
+      "papel": "nota que levou o estudo à edição do dia; reproduz o resumo e o registro do arXiv"
+    },
+    {
+      "titulo": "Space Today (9 de dezembro de 2026). Mapa global do Webb liga o CO₂ de Europa ao terreno caótico e o mostra escasso no lado bombardeado por Júpiter",
+      "url": "https://claude.ai/artifact/ByMnXHrchWRQDTgNnbFRwc",
+      "papel": "reportagem anterior da newsletter sobre o estudo de Goldberg e colegas, consultada para manter coerentes os nomes das regiões de caos e a atribuição dos trabalhos de 2023"
+    },
+    {
+      "titulo": "Space Today (10 de dezembro de 2026). Europa Clipper vê a Terra no infravermelho e com uma câmera de estrelas ao ganhar impulso rumo a Júpiter",
+      "url": "https://claude.ai/artifact/FY4q8jxB6wpAN4tf193yE8",
+      "papel": "reportagem anterior da newsletter, consultada para a data de lançamento e a chegada prevista da Europa Clipper a Júpiter"
+    }
+  ]
+}

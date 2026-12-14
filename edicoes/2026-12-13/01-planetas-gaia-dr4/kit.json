@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "GAIA",
+    "GAIA DR4",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "ASTROMETRIA",
+    "EXOPLANETAS",
+    "EXOPLANETS",
+    "PDS 70",
+    "PDS 70 E",
+    "GAIA-14 B",
+    "KEPLER-1541 B",
+    "PLANETAS GIGANTES",
+    "ANÃS MARRONS",
+    "DESERTO DAS ANÃS MARRONS",
+    "ANÃ BRANCA",
+    "PLANETA CIRCUMBINÁRIO",
+    "METALICIDADE",
+    "SISTEMAS TRIPLOS",
+    "EFEITO VON ZEIPEL-LIDOV-KOZAI",
+    "BINÁRIAS GÊMEAS",
+    "FALSO POSITIVO",
+    "HARPS",
+    "VELOCIDADE RADIAL",
+    "DISCO PROTOPLANETÁRIO",
+    "NASA EXOPLANET ARCHIVE",
+    "ASTRONOMY & ASTROPHYSICS",
+    "UNIVERSIDADE DE GENEBRA",
+    "FORMAÇÃO DE PLANETAS",
+    "DIAGRAMA COR-MAGNITUDE",
+    "GAIA-ASOI"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Um satélite que nunca fotografou um planeta acaba de revelar um terceiro mundo gigante em volta da jovem estrela PDS 70, só pelo vaivém que ele provoca nela!",
+    "manchete": "🚨 GAIA DR4 GANHA OS PRIMEIROS PLANETAS CONFIRMADOS: UM TERCEIRO MUNDO EM PDS 70 E UM GIGANTE QUE GIRA EM TORNO DE DUAS ESTRELAS 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como o satélite Gaia, da ESA, achou PDS 70 e, planeta de cerca de nove massas de Júpiter, pelo leve vaivém de uma estrela jovem a 369 anos-luz, onde dois planetas já tinham sido fotografados.",
+      "🪐 Você vai ver Gaia-14 b, corpo de umas 20 massas de Júpiter que contorna um par de estrelas, e por que Kepler-1541 b virou falso positivo: os dados do Gaia favorecem uma anã branca.",
+      "⚠️ No fim, o vídeo explica a amostra de ouro com 553 gigantes novos, tão bons quanto confirmados para os autores porque binárias gêmeas estão essencialmente descartadas, mas ainda fora da lista de confirmados da NASA, e o deserto das anãs marrons. 🔭"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Gaia",
+      "#GaiaDR4",
+      "#Exoplanetas",
+      "#PDS70",
+      "#Astrometria",
+      "#ESA",
+      "#Astronomia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Gaia DR4 tem os dois primeiros planetas confirmados, um deles em PDS 70",
+    "alternativos": [
+      "Gaia DR4: “bamboleio” de PDS 70 revela terceiro planeta, diz estudo",
+      "Gaia DR4 revela planeta circumbinário e tira Kepler-1541 b da lista"
+    ],
+    "linha_fina": "Artigo aceito pela Astronomy & Astrophysics descreve PDS 70 e, de cerca de nove massas de Júpiter, e Gaia-14 b, que contorna duas estrelas, e favorece uma anã branca no lugar de Kepler-1541 b.",
+    "meta_descricao": "Gaia DR4: arquivo da NASA confirma um terceiro planeta em PDS 70 e um gigante que contorna duas estrelas, descritos em estudo aceito pela A&A.",
+    "slug": "gaia-dr4-primeiros-planetas-confirmados-pds-70-e-gaia-14-b",
+    "palavra_chave": "Gaia DR4",
+    "secundarias": [
+      "PDS 70",
+      "astrometria",
+      "anãs marrons",
+      "planeta circumbinário"
+    ],
+    "contagem_palavras": 820,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de uma estrela jovem alaranjada envolta por um disco largo de gás e poeira visto em ângulo, com uma lacuna escura onde brilham dois pequenos planetas em formação cercados de material e, bem mais perto da estrela, um terceiro planeta gigante e escuro, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma estrela amarela parecida com o Sol e uma pequena anã vermelha em órbita apertada uma da outra no centro da cena e, mais afastado, um planeta gigante gasoso de tons castanhos contornando o par, com as órbitas sugeridas por linhas finas quase no mesmo plano sobre um fundo estrelado, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, em primeiro plano uma anã marrom de brilho avermelhado tênue e faixas de nuvens escuras e, mais ao fundo, em outra órbita, um planeta gigante gasoso de tamanho parecido e cores mais frias, ambos ao redor de uma estrela alaranjada distante, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

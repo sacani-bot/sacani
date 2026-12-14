@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "EXOPLANETAS",
+    "TESS",
+    "MINI-NETUNOS",
+    "SUB-NETUNOS",
+    "ANÃS VERMELHAS",
+    "ANÃS M",
+    "ESTRELAS F",
+    "SEQUÊNCIA PRINCIPAL",
+    "MASSA ESTELAR",
+    "RAIO PLANETÁRIO",
+    "TEMPERATURA EFETIVA",
+    "NASA",
+    "TELESCÓPIO KEPLER",
+    "MISSÃO K2",
+    "OBJETOS DE INTERESSE DO TESS",
+    "MÉTODO DO TRÂNSITO",
+    "VALE DE RAIO",
+    "PENHASCO DE RAIO",
+    "FOTOEVAPORAÇÃO",
+    "COMPLETUDE",
+    "INJEÇÃO E RECUPERAÇÃO",
+    "RELAÇÃO MASSA-RAIO",
+    "FORMAÇÃO PLANETÁRIA",
+    "DISCOS PROTOPLANETÁRIOS",
+    "IMPERIAL COLLEGE LONDON",
+    "PONTIFICIA UNIVERSIDAD CATÓLICA DE CHILE",
+    "UNIVERSIDAD DE CHILE",
+    "MONTHLY NOTICES OF THE ROYAL ASTRONOMICAL SOCIETY",
+    "PLANETAS FORA DO SISTEMA SOLAR",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 Estrela de maior massa, planeta maior? O TESS mostra que a regra vale com clareza nas anãs vermelhas, mas quase desaparece justamente na faixa de estrelas onde está o Sol!",
+    "manchete": "🚨 MINI-NETUNOS ENCOLHEM NAS ANÃS VERMELHAS, MAS QUASE NÃO MUDAM EM ESTRELAS COMO O SOL 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como três astrônomos de instituições do Chile e do Reino Unido usaram 673 candidatos a planeta do satélite TESS, da NASA, para medir o tamanho típico dos mini-Netunos em estrelas de 3.000 a 7.000 kelvin.",
+      "🥚 Você vai ver o truque dos planetas falsos escondidos nos dados de 664 estrelas para medir o que a busca deixa escapar, e a queda firme de tamanho nas anãs vermelhas que resiste à correção. 📉",
+      "☀️ O vídeo explica o patamar entre 4.000 e 6.500 kelvin, onde fica o Sol, o indício ainda provisório de planetas maiores nas estrelas F e a fotoevaporação, uma das hipóteses levantadas pelos autores. 🪐"
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#MiniNetunos",
+      "#TESS",
+      "#NASA",
+      "#AnãsVermelhas",
+      "#Astronomia",
+      "#Astrobiologia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Mini-Netunos: tamanho acompanha a massa das anãs vermelhas, diz estudo",
+    "alternativos": [
+      "Mini-Netunos de estrelas como o Sol têm porte quase igual, diz estudo",
+      "'Escada' de mini-Netunos tem degrau firme nas anãs M e só indício nas F"
+    ],
+    "linha_fina": "Com 673 candidatos do satélite TESS, estudo vê queda firme de tamanho nas anãs vermelhas, porte quase constante em estrelas como o Sol e só um indício de alta nas estrelas F.",
+    "meta_descricao": "Mini-Netunos encolhem nas anãs vermelhas e mudam pouco em estrelas como o Sol; alta nas estrelas F é só indício, diz estudo com o TESS.",
+    "slug": "mini-netunos-tamanho-massa-anas-vermelhas-tess",
+    "palavra_chave": "mini-Netunos",
+    "secundarias": [
+      "TESS",
+      "anãs vermelhas",
+      "massa estelar",
+      "fotoevaporação"
+    ],
+    "contagem_palavras": 819,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de uma pequena estrela anã vermelha ao fundo e, em primeiro plano, um planeta azulado maior que a Terra, envolto numa atmosfera espessa e enevoada de hidrogênio, em órbita próxima da estrela, diante de um campo estrelado, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração de uma fila de estrelas sobre fundo escuro, da anã vermelha pequena à estrela branco-amarelada maior, passando por estrelas alaranjadas e amarelas, cada uma com um planeta azulado ao lado, sem texto nem pessoas. O menor planeta fica junto da anã vermelha e o maior junto da estrela branco-amarelada, com os planetas aumentando de tamanho da anã vermelha às primeiras estrelas alaranjadas, quase iguais das alaranjadas às amarelas e de novo um pouco maiores junto da estrela branco-amarelada.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção artística de uma estrela amarela intensa iluminando de perto um planeta azulado maior que a Terra, cuja atmosfera de hidrogênio escapa pelo lado oposto à estrela numa cauda tênue e brilhante, sobre fundo estrelado, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

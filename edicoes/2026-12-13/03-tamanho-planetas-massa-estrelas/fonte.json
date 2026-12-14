@@ -1,0 +1,27 @@
+{
+  "titulo_original": "TESS Reveals the Scaling Between Planet Size and Stellar Mass at the Extremes of the Main Sequence",
+  "autores": [
+    "Dana Clarice Yaptangco",
+    "Gijs D. Mulders",
+    "Harshitha M. Parashivamurthy"
+  ],
+  "instituicoes": [
+    "Departamento de Física, Imperial College London (Reino Unido) (Yaptangco)",
+    "Instituto de Astrofísica, Pontificia Universidad Católica de Chile (Santiago, Chile) (Yaptangco, Mulders)",
+    "Departamento de Astronomía, Universidad de Chile (Santiago, Chile) (Parashivamurthy)"
+  ],
+  "veiculo": "Monthly Notices of the Royal Astronomical Society (aceito), arXiv:2612.13843",
+  "veiculo_curto": "MNRAS (aceito) · arXiv",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.13843",
+  "arxiv": "2612.13843",
+  "url_principal": "https://doi.org/10.48550/arXiv.2612.13843",
+  "url_astrobiology": "https://astrobiology.com/2026/12/13/tess-reveals-the-scaling-between-planet-size-and-stellar-mass-at-the-extremes-of-the-main-sequence/",
+  "licenca": "CC BY 4.0 (versão do arXiv)",
+  "licenca_curta": "CC BY 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Yaptangco, D. C., Mulders, G. D., & Parashivamurthy, H. M. (2026). TESS Reveals the Scaling Between Planet Size and Stellar Mass at the Extremes of the Main Sequence. Monthly Notices of the Royal Astronomical Society (aceito para publicação). arXiv:2612.13843v1 [astro-ph.EP]. https://doi.org/10.48550/arXiv.2612.13843",
+  "n_paginas": 12,
+  "n_figuras": 14
+}
