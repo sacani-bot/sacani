@@ -32,7 +32,7 @@ O Gaia achou uma órbita de 8,4076 dias, mas de um companheiro com massa de estr
 
 [IMAGEM 3]
 
-Os dois confirmados saem de um catálogo enorme. O DR4 traz órbitas para 150.059 estrelas, a maioria a menos de 200 parsecs, uns 650 anos-luz, e o estudo separa uma amostra de ouro de 1.800 companheiros, com 566 planetas gigantes, 553 deles novos.
+Os dois confirmados saem da busca de planetas do DR4, com órbitas para 150.059 estrelas, a maioria a menos de 200 parsecs, uns 650 anos-luz, e o estudo separa uma amostra de ouro de 1.800 companheiros, com 566 planetas gigantes, 553 deles novos.
 
 A amostra revela o deserto das anãs marrons, corpos entre planetas e estrelas: uma escassez de companheiros entre umas 15 e 35 massas de Júpiter. Abaixo de 23,1 massas de Júpiter, os companheiros orbitam estrelas mais ricas em metais, elementos mais pesados que o hélio, provável sinal de outro modo de formação.
 

@@ -66,7 +66,7 @@
       "massa estelar",
       "fotoevaporação"
     ],
-    "contagem_palavras": 821,
+    "contagem_palavras": 819,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [
@@ -79,13 +79,13 @@
     {
       "n": 2,
       "posicao": "meio",
-      "cena": "Em formato 16:9, ilustração de uma fila de estrelas sobre fundo escuro, da anã vermelha pequena à estrela branco-amarelada maior, passando por estrelas alaranjadas e amarelas, cada uma com um planeta azulado ao lado, os planetas crescendo nas pontas da fila e quase do mesmo tamanho no meio, sem texto nem pessoas.",
+      "cena": "Em formato 16:9, ilustração de uma fila de estrelas sobre fundo escuro, da anã vermelha pequena à estrela branco-amarelada maior, passando por estrelas alaranjadas e amarelas, cada uma com um planeta azulado ao lado, sem texto nem pessoas. O menor planeta fica junto da anã vermelha e o maior junto da estrela branco-amarelada, com os planetas aumentando de tamanho da anã vermelha às primeiras estrelas alaranjadas, quase iguais das alaranjadas às amarelas e de novo um pouco maiores junto da estrela branco-amarelada.",
       "paragrafo": "antes do parágrafo 9"
     },
     {
       "n": 3,
       "posicao": "parte final",
-      "cena": "Em formato 16:9, concepção artística de uma estrela branco-amarelada intensa iluminando de perto um planeta azulado maior que a Terra, cuja atmosfera de hidrogênio escapa pelo lado oposto à estrela numa cauda tênue e brilhante, sobre fundo estrelado, sem pessoas e sem texto.",
+      "cena": "Em formato 16:9, concepção artística de uma estrela amarela intensa iluminando de perto um planeta azulado maior que a Terra, cuja atmosfera de hidrogênio escapa pelo lado oposto à estrela numa cauda tênue e brilhante, sobre fundo estrelado, sem pessoas e sem texto.",
       "paragrafo": "antes do parágrafo 14"
     }
   ]

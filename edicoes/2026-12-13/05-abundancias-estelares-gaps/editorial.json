@@ -1,52 +1,52 @@
 {
- "cartola": "EXOPLANETAS · ASTROQUÍMICA",
- "titulo": "Química de 55 estrelas com planetas mostra que o Sol não serve de molde para simular como esses mundos nascem",
- "linha_fina": "O programa GAPS mediu 17 estrelas no telescópio italiano TNG e, numa amostra de 55, achou proporções díspares de carbono, magnésio e ferro",
- "chamada_redes": "🔭 O programa italiano GAPS leu, com a mesma régua, a química de 55 estrelas que abrigam planetas.\n🪨 Onde carbono e oxigênio foram medidos, o oxigênio sempre supera o carbono, mas magnésio, silício e ferro variam muito.\n🪐 Para os autores, o Sol é um molde inadequado para simular cada sistema.\n#Exoplanetas #Exoplanets #Astroquímica #GAPS",
- "tags_blog": [
-  "EXOPLANETAS",
-  "EXOPLANETS",
-  "PROGRAMA GAPS",
-  "TELESCOPIO NAZIONALE GALILEO",
-  "HARPS-N",
-  "GIANO-B",
-  "CARMENES",
-  "INAF",
-  "ESO",
-  "ASTRONOMY & ASTROPHYSICS",
-  "ABUNDÂNCIAS QUÍMICAS",
-  "METALICIDADE ESTELAR",
-  "RAZÃO CARBONO-OXIGÊNIO",
-  "RAZÃO MAGNÉSIO-SILÍCIO",
-  "ESPECTROSCOPIA ESTELAR",
-  "JÚPITERES QUENTES",
-  "PLANETAS GIGANTES",
-  "ANÃS MARRONS",
-  "SÍNTESE DE POPULAÇÕES PLANETÁRIAS",
-  "ACREÇÃO DE SEIXOS",
-  "DISCO PROTOPLANETÁRIO",
-  "LINHA DE NEVE",
-  "FORMAÇÃO PLANETÁRIA",
-  "TELESCÓPIO ESPACIAL JAMES WEBB",
-  "MISSÃO ARIEL",
-  "HD 209458 B",
-  "HD 189733 B",
-  "WASP-39 B",
-  "LA PALMA",
-  "ASTROQUÍMICA"
- ],
- "estimativa_palavras": 6265,
- "nivel_tecnico": "Avançado",
- "fontes": [
-  {
-   "titulo": "The GAPS Programme at TNG - LXXXIV. Determining stellar abundance ratios as diagnostics of exoplanet characterisation (Baratella et al., arXiv:2612.15672v1 [astro-ph.SR], enviado em 9 de dezembro de 2026; aceito para publicação na Astronomy & Astrophysics)",
-   "url": "https://arxiv.org/abs/2612.15672",
-   "papel": "fonte primária: texto integral (PDF de 18 páginas) lido para a reportagem; origem de todos os dados do estudo, das citações traduzidas e das 14 figuras, reproduzidas para fins jornalísticos (a versão do arXiv tem a licença não exclusiva do arXiv, que não é Creative Commons)"
-  },
-  {
-   "titulo": "The GAPS Programme at TNG - LXXXIV. Determining stellar abundance ratios as diagnostics of exoplanet characterisation (Astrobiology.com, 13 de dezembro de 2026)",
-   "url": "https://astrobiology.com/2026/12/13/the-gaps-programme-at-tng-lxxxiv-determining-stellar-abundance-ratios-as-diagnostics-of-exoplanet-characterisation/",
-   "papel": "origem da matéria na edição do dia; o post reproduz o resumo do artigo e aponta para o arXiv"
-  }
- ]
+  "cartola": "EXOPLANETAS · ASTROQUÍMICA",
+  "titulo": "Química de 55 estrelas com planetas mostra que o Sol não serve de molde para simular como esses mundos nascem",
+  "linha_fina": "O programa GAPS mediu 17 estrelas no telescópio italiano TNG e, numa amostra de 55, achou proporções díspares de carbono, magnésio e ferro",
+  "chamada_redes": "🔭 O programa italiano GAPS leu, com a mesma régua, a química de 55 estrelas que abrigam planetas.\n🪨 Onde carbono e oxigênio foram medidos, o oxigênio sempre supera o carbono, mas magnésio, silício e ferro variam muito.\n🪐 Para os autores, o Sol é um molde inadequado para simular cada sistema.\n#Exoplanetas #Exoplanets #Astroquímica #GAPS",
+  "tags_blog": [
+    "EXOPLANETAS",
+    "EXOPLANETS",
+    "PROGRAMA GAPS",
+    "TELESCOPIO NAZIONALE GALILEO",
+    "HARPS-N",
+    "GIANO-B",
+    "CARMENES",
+    "INAF",
+    "ESO",
+    "ASTRONOMY & ASTROPHYSICS",
+    "ABUNDÂNCIAS QUÍMICAS",
+    "METALICIDADE ESTELAR",
+    "RAZÃO CARBONO-OXIGÊNIO",
+    "RAZÃO MAGNÉSIO-SILÍCIO",
+    "ESPECTROSCOPIA ESTELAR",
+    "JÚPITERES QUENTES",
+    "PLANETAS GIGANTES",
+    "ANÃS MARRONS",
+    "SÍNTESE DE POPULAÇÕES PLANETÁRIAS",
+    "ACREÇÃO DE SEIXOS",
+    "DISCO PROTOPLANETÁRIO",
+    "LINHA DE NEVE",
+    "FORMAÇÃO PLANETÁRIA",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "MISSÃO ARIEL",
+    "HD 209458 B",
+    "HD 189733 B",
+    "WASP-39 B",
+    "LA PALMA",
+    "ASTROQUÍMICA"
+  ],
+  "estimativa_palavras": 6287,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "The GAPS Programme at TNG - LXXXIV. Determining stellar abundance ratios as diagnostics of exoplanet characterisation (Baratella et al., arXiv:2612.15672v1 [astro-ph.SR], enviado em 9 de dezembro de 2026; aceito para publicação na Astronomy & Astrophysics)",
+      "url": "https://arxiv.org/abs/2612.15672",
+      "papel": "fonte primária: texto integral (PDF de 18 páginas) lido para a reportagem; origem de todos os dados do estudo, das citações traduzidas e das 14 figuras, reproduzidas para fins jornalísticos (a versão do arXiv tem a licença não exclusiva do arXiv, que não é Creative Commons)"
+    },
+    {
+      "titulo": "The GAPS Programme at TNG - LXXXIV. Determining stellar abundance ratios as diagnostics of exoplanet characterisation (Astrobiology.com, 13 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/13/the-gaps-programme-at-tng-lxxxiv-determining-stellar-abundance-ratios-as-diagnostics-of-exoplanet-characterisation/",
+      "papel": "origem da matéria na edição do dia; o post reproduz o resumo do artigo e aponta para o arXiv"
+    }
+  ]
 }

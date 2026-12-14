@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-Os mini-Netunos, ou sub-Netunos, planetas com 1,8 a 4 vezes o raio da Terra, encolhem conforme cai a massa das anãs vermelhas, estrelas pequenas e frias, mas quase não mudam de tamanho em estrelas como o Sol, segundo um novo estudo com 673 candidatos do TESS, satélite caçador de planetas da NASA.
+Os mini-Netunos, ou sub-Netunos, planetas com 1,8 a 4 vezes o raio da Terra, encolhem conforme cai a massa das anãs vermelhas, estrelas pequenas e frias, mas quase não mudam de tamanho em estrelas como o Sol, segundo um novo estudo com 673 candidatos do satélite TESS, da NASA.
 
 O resultado testa uma regra intuitiva: estrelas de maior massa nascem com discos de gás e poeira mais pesados e deveriam fazer planetas maiores. Gigantes gasosos são mesmo mais comuns em torno delas, mas, abaixo do porte de Netuno, a tendência é menos clara.
 
@@ -22,11 +22,11 @@ O tamanho típico de cada faixa de temperatura veio da mediana, o valor do meio 
 
 ## Uma escada com patamar
 
-Depois da subida vem o patamar: de 4.250 a 6.250 kelvin, a massa da estrela cresce 76%, e o raio mediano fica parado, de 2,70 para 2,67. A regra intuitiva existe, “mas ela só se torna aparente nas extremidades da sequência principal”, escreveram os autores no artigo.
+No patamar, de 4.250 a 6.250 kelvin, a massa estelar sobe de 0,68 para 1,20 massa solar, e o raio mediano fica parado, de 2,70 para 2,67. A regra intuitiva existe, “mas ela só se torna aparente nas extremidades da sequência principal”, escreveram os autores no artigo.
 
 Nas estrelas F, a escada parece voltar a subir. Feita a correção, as medianas ficam em 2,22, 2,50 e 2,80 raios terrestres nas faixas de 3.000 a 4.000, 4.000 a 6.500 e 6.500 a 7.000 kelvin, ou uns 14.100, 15.900 e 17.800 quilômetros.
 
-O planeta típico das estrelas F é 26% maior que o das anãs vermelhas, diferença de raio pouco maior que o diâmetro da Lua, embora a estrela tenha cinco vezes e meia mais massa.
+Pelas contas da reportagem, o planeta típico das estrelas F tem raio 26% maior que o das anãs vermelhas, diferença pouco maior que o diâmetro da Lua, embora a estrela tenha 5,5 vezes a massa.
 
 Para descartar o acaso, a equipe simulou 1.000 levantamentos fictícios para cada modelo sem estrutura, uma reta horizontal e uma inclinada. Só 7 e 2 deles, respectivamente, igualaram a vantagem que os dados reais dão aos modelos em degraus, o que torna robusta a queda nas anãs vermelhas.
 
@@ -40,7 +40,7 @@ O Sol, com 5.770 kelvin, fica dentro do patamar. Um mini-Netuno em órbita curta
 
 A ponta quente é o elo fraco, com só 18 planetas entre 6.500 e 7.000 kelvin: o aumento no tamanho dos planetas nas estrelas F “continua provisório e requer confirmação com dados adicionais”, escreveram os autores no artigo. A fotoevaporação é hipótese à espera de modelos que a testem.
 
-Mais planetas em estrelas F e modelos que juntem o nascimento dos planetas à erosão de suas atmosferas devem dizer se a escada volta mesmo a subir e por que o trecho onde está o Sol ficou plano.
+Mais planetas em estrelas F e modelos que juntem o nascimento dos planetas à erosão de suas atmosferas devem dizer se a escada volta mesmo a subir e se essa erosão explica o patamar onde está o Sol.
 
 O estudo foi aceito para publicação na revista Monthly Notices of the Royal Astronomical Society e está disponível no arXiv.
 

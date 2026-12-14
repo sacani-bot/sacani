@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-A química das estrelas que abrigam planetas varia tanto de uma para outra que a composição do Sol não serve de molde para simular como se formam os planetas de cada sistema, segundo um novo estudo que analisou 55 dessas estrelas com o mesmo método.
+A química das estrelas que abrigam planetas varia tanto de uma para outra que a composição do Sol não serve de molde para simular como se formam os planetas de cada sistema, segundo um novo estudo que reuniu 55 dessas estrelas, analisadas de forma homogênea.
 
 Isso importa porque a estrela guarda quase toda a massa do sistema, mais de 99,8% no caso do Sol, e seu espectro, a luz decomposta em cores, é o melhor registro da nuvem que formou os planetas. Muitos modelos de formação de planetas partem das proporções solares.
 
@@ -14,7 +14,7 @@ Assim a equipe mediu até nove elementos, do carbono ao níquel, em 17 estrelas 
 
 [IMAGEM 2]
 
-O primeiro dado é a razão C/O, os átomos de carbono por átomo de oxigênio. Medida em 41 das 55 estrelas, ficou sempre abaixo de 0,8, sinal de discos com sólidos dominados por silicatos, rochas como as da Terra. No extremo, em WASP-127, há mais de três átomos e meio de oxigênio por carbono.
+O primeiro dado é a razão C/O, os átomos de carbono por átomo de oxigênio. Medida em 41 das 55 estrelas, ficou sempre abaixo de 0,8, sinal de discos com sólidos dominados por silicatos, rochas como as da Terra. No extremo, WASP-127 fica em 0,28, quase 3,6 oxigênios por carbono, pelas contas da reportagem.
 
 A razão entre magnésio e silício, Mg/Si, indica quais minerais dominariam essa rocha. Em 63% das 54 estrelas em que foi medida, quase duas em cada três, ela passa de 1, sinal de mineralogia dominada por olivina e piroxênio, silicatos comuns no manto da Terra.
 
@@ -32,7 +32,7 @@ Descontada a metalicidade, a tendência do oxigênio em relação ao ferro deixo
 
 Nas simulações, a equipe usou a química real de três estrelas, HD 80606, rica em metais, HD 209458, de metalicidade solar, e WASP-127, pobre. No modelo, dezenas de milhares de embriões de planetas crescem capturando seixos, grãos de milímetros a centímetros, como bolas de neve morro abaixo.
 
-Quanto maior o estoque de sólidos, definido pela química e pelas massas da estrela e do disco, mais gigantes nascem, até perto de 23% dos embriões, quase um em cada quatro. Discos mais ricos geram mais planetas acima da massa de Júpiter e anãs marrons, objetos entre planeta e estrela, e os mais pobres, sobretudo gigantes abaixo dela.
+Quanto maior o estoque de sólidos, definido pela química e pelas massas da estrela e do disco, mais gigantes nascem, até perto de 23% dos embriões, pela leitura da reportagem num gráfico. Discos mais ricos geram mais planetas acima da massa de Júpiter e anãs marrons, objetos entre planeta e estrela, e os mais pobres, sobretudo gigantes abaixo dela.
 
 O recado mais firme é de método. Multiplicar as proporções do Sol pelo mesmo fator para imitar cada estrela apaga as diferenças entre elas, e composições escaladas a partir do Sol “não são uma aproximação adequada quando se modelam sistemas individuais”, escreveram os autores no artigo.
 

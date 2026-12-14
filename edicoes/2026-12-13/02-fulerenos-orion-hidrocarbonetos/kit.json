@@ -54,9 +54,9 @@
     "titulo": "Fulerenos em Órion: Webb vê 'bolas de futebol' de carbono, diz estudo",
     "alternativos": [
       "Webb acha fulerenos em Órion e pistas de que nascem da quebra de moléculas",
-      "Bolas de futebol de carbono em Órion podem vir de fuligem cósmica, aponta estudo"
+      "Bolas de futebol de carbono em Órion podem vir de 'fuligem', aponta estudo"
     ],
-    "linha_fina": "A molécula C₆₀ aparece em 5 de 14 regiões de um filamento de gás de Órion e falta na Barra de Órion, muito mais iluminada, o que sugere que ela se forma no local a partir de moléculas maiores.",
+    "linha_fina": "A molécula C₆₀ aparece em 5 de 14 regiões de um filamento de gás de Órion e não é detectada na Barra de Órion, muito mais iluminada, o que sugere que ela se forma no local a partir de moléculas maiores.",
     "meta_descricao": "Fulerenos: o James Webb achou a molécula C60 em 5 de 14 regiões de Órion, e os dados sugerem que ela se forma ali, da quebra de moléculas maiores.",
     "slug": "fulerenos-orion-webb-bolas-de-futebol-carbono",
     "palavra_chave": "fulerenos",
@@ -66,7 +66,7 @@
       "hidrocarbonetos aromáticos policíclicos",
       "Barra de Órion"
     ],
-    "contagem_palavras": 815,
+    "contagem_palavras": 821,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [
@@ -85,7 +85,7 @@
     {
       "n": 3,
       "posicao": "parte final",
-      "cena": "Em formato 16:9, vista ampla de uma parede de gás muito brilhante, vista de perfil e próxima de uma estrela branco-azulada intensa à esquerda, sem nenhuma gaiola de carbono, contrastando com nuvens de gás menos iluminadas à direita, mais longe da estrela, pontilhadas de pequenas gaiolas esféricas de carbono, fora de escala, que brilham em tom âmbar.",
+      "cena": "Em formato 16:9, vista ampla com uma estrela branco-azulada intensa no centro; à esquerda, bem perto dela, uma parede de gás muito brilhante vista de perfil, sem nenhuma gaiola de carbono; à direita, do lado oposto da estrela e mais longe dela, nuvens de gás menos iluminadas pontilhadas de pequenas gaiolas esféricas de carbono, fora de escala, que brilham em tom âmbar.",
       "paragrafo": "antes do parágrafo 16"
     }
   ]
