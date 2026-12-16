@@ -8,7 +8,7 @@ A busca mede a velocidade radial, o vaivém da estrela puxada pelo planeta, que 
 
 O espectrógrafo HPF, sigla em inglês de localizador de planetas na zona habitável, opera desde 2018 no Hobby-Eberly, telescópio de 10 metros do Observatório McDonald, no Texas. Ele registra a luz de 810 a 1.280 nanômetros, logo além do vermelho que o olho enxerga.
 
-O trabalho, enviado ao repositório arXiv em 10 de dezembro de 2026, é de Roan Arendtsz e Ryan C. Terrien, do Carleton College, em Minnesota, e mais dez coautores. Eles reuniram uns seis anos de dados de sete anãs vermelhas, 5.458 exposições em 540 noites, quase um ano e meio de noites seguidas.
+O trabalho, enviado ao repositório arXiv em 10 de dezembro de 2026, é de Roan Arendtsz e Ryan C. Terrien, do Carleton College, em Minnesota, e mais dez coautores. Pelas contas da reportagem, as sete anãs vermelhas do estudo somam, em uns seis anos, 5.458 exposições e 540 noites, contadas estrela a estrela.
 
 A grandeza medida é a largura equivalente, a de um retângulo totalmente escuro que roubaria tanta luz quanto a linha de absorção, marca de átomos da atmosfera estelar. Foram 18 linhas fortes, de titânio, ferro, magnésio, cálcio e potássio, pouco afetadas pelo ar da Terra.
 
@@ -24,13 +24,13 @@ A correção usa a própria estrela como referência. É como medir buracos na p
 
 Em séries de menos de uma hora, a dispersão caiu de até 3,2 vezes o ruído de fótons, a flutuação da luz contada partícula por partícula, como gotas de chuva num balde, para no máximo 1,5 vez. A maioria das linhas ficou entre 1,1 e 1,2 vez esse piso.
 
-Numa série de 2019 da estrela Lalande 21185, a linha do potássio parecia crescer uns 5% em menos de uma hora, como errar em quase um milímetro a medida de um objeto de dois centímetros. Corrigida, passou a oscilar uns dois décimos de milímetro nessa régua.
+Numa série de 2019 da estrela Lalande 21185, a linha do potássio parecia crescer uns 5% em menos de uma hora, pela leitura da reportagem no gráfico do artigo. Seria errar quase um milímetro numa régua de dois centímetros e, corrigida, uns dois décimos de milímetro.
 
 [IMAGEM 3]
 
 Na estrela de Barnard, cuja rotação leva 145 dias, o periodograma, gráfico que busca ritmos repetidos, exibia nos dados brutos um eco em 240 dias, criado pelas pausas anuais nas observações, mais alto que o pico verdadeiro. Com a correção, o pico de 145 dias dobrou de altura e passou a dominar.
 
-A estrela de Teegarden, a 12,5 anos-luz, tem planetas de massa parecida com a da Terra, um deles na zona habitável. Sem correção, os dados não mostravam nenhum sinal significativo; com ela, surge em 98 dias um pico que o ruído sozinho produziria em menos de 1% dos casos.
+A estrela de Teegarden, a 12,5 anos-luz, tem planetas de massa parecida com a da Terra, dois deles na zona habitável ou perto dela. Sem correção, os dados não mostravam nenhum sinal significativo; com ela, surge em 98 dias um pico que o ruído sozinho produziria em menos de 1% dos casos.
 
 Ross 128, a 11 anos-luz, tem um planeta com órbita de 9,9 dias e uma rotação antes medida só pelo brilho, em valores divididos em dois grupos. Os dados corrigidos apontam 128 dias. “A medida para Ross 128 é a primeira obtida com dados espectroscópicos”, escreveram os autores no artigo.
 

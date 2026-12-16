@@ -34,7 +34,7 @@ A candidata A ficou como caso sugestivo: rádio, centro do calor e posição do 
 
 H e J são ambíguas, com possíveis intrusos que não coincidem com o centro do calor. Em D, E, F e I, nenhum intruso óbvio apareceu, mas os autores suspeitam de núcleos ativos silenciosos em rádio: das 144 hot DOGs de um catálogo de 2015, só 12 têm rádio detectado.
 
-Nenhuma estrela foi confirmada como esfera de Dyson, e os suspeitos de B e C ainda precisam ter confirmada a origem fora da Via Láctea. A sétima versão do artigo corrigiu datas de observação, o que mudou as classificações de E e F, sem alterar as conclusões gerais.
+Nenhuma estrela foi confirmada como esfera de Dyson, e os suspeitos de B e C ainda precisam ter confirmada a origem fora da Via Láctea. A sétima versão no repositório arXiv corrigiu datas de observação, mudando as classificações de E e F, sem alterar as conclusões gerais.
 
 [IMAGEM 3]
 
