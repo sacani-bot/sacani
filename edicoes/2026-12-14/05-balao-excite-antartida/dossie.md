@@ -162,7 +162,7 @@ Dados complementares de outras páginas oficiais (com data; usar com atribuiçã
 
 ## 3. Citações possíveis (originais em inglês; página única do texto da NASA de 9/12/2026, também no Astrobiology.com)
 
-Regra da ficha: só as falas do texto de 2026 vão entre aspas, traduzidas fielmente, com atribuição do tipo "disse Nagler no texto divulgado pela NASA".
+Regra editorial: só as falas do texto de 2026 vão entre aspas, traduzidas fielmente, com atribuição do tipo "disse Nagler no texto divulgado pela NASA".
 
 1. Peter Nagler: "The EXCITE mission is designed to watch a planet the entire time it orbits its star." (p. 1, parágrafo 3)
 2. Peter Nagler: "The infrared data it collects can help us construct a three-dimensional picture of the world's temperature and atmosphere." (p. 1, parágrafo 3)

@@ -2,7 +2,7 @@
 
 A NASA, agência espacial dos Estados Unidos, concluiu na Antártida os preparativos do balão EXCITE, sigla em inglês de Telescópio Infravermelho do Clima de Exoplanetas, que espera tempo bom para subir a 40 quilômetros e estudar atmosferas de exoplanetas, os planetas de outras estrelas.
 
-Isso importa porque os alvos são júpiteres quentes, gigantes gasosos que dão a volta na estrela em poucos dias, e acompanhar uma órbita inteira mostra como calor e moléculas circulam na atmosfera deles. Os telescópios espaciais, muito disputados, reuniram só um punhado dessas medidas.
+Isso importa porque os alvos são júpiteres quentes, gigantes gasosos que dão a volta na estrela em poucos dias, e acompanhar uma órbita inteira pode mostrar como calor e moléculas circulam na atmosfera deles. Os telescópios espaciais, muito disputados, reuniram só um punhado dessas medidas.
 
 O anúncio saiu em 9 de dezembro de 2026 e foi republicado pelo Astrobiology.com no dia 14. O voo, de vários dias, partirá na campanha de balões de longa duração do verão austral 2026–2027, perto da Estação McMurdo, base operada pela Fundação Nacional de Ciência dos EUA.
 
@@ -24,15 +24,15 @@ Perto do Polo Sul, diz a NASA, as estrelas-alvo nunca se põem, e o EXCITE pode 
 
 [IMAGEM 2]
 
-Cheio de hélio, o balão deve levar o EXCITE a uns 132 mil pés, ou 40 quilômetros, acima de 99,5% da atmosfera, mais de quatro vezes a altitude típica de cruzeiro dos aviões. Ali, o telescópio capta faixas do infravermelho, luz invisível além do vermelho, que não chegam ao chão.
+Segundo a NASA, o balão de hélio deve levar o EXCITE a uns 40 quilômetros, acima de 99,5% da atmosfera, mais de quatro vezes a altitude típica de cruzeiro dos aviões. Ali, o telescópio pode captar faixas do infravermelho, luz invisível além do vermelho, que não chegam ao chão.
 
 No lançamento, o balão tem 261 metros de altura, mais que um prédio de 80 andares, e, inflado em altitude, chega a 140 metros de diâmetro, mais que o comprimento de um campo de futebol. Carga e equipamento de apoio pesam uns 1.500 quilos, como as maiores baleias-belugas.
 
 O espelho principal mede meio metro, contra 2,4 metros do Hubble e 6,5 do James Webb. O detector, peça sobressalente feita no padrão de voo para o NIRSpec, espectrógrafo de infravermelho próximo do Webb, fica num criostato, espécie de garrafa térmica que o resfria a uns −210 °C.
 
-O sensor capta comprimentos de onda de 1 a 4 mícrons, ou milésimos de milímetro. Uma base que gira em três eixos mantém a mira firme até um ângulo de 50 milissegundos de arco, como fixar o olhar numa moeda de 25 centavos de dólar a 104 quilômetros, compara a NASA.
+O sensor capta comprimentos de onda de 1 a 4 mícrons, ou milésimos de milímetro. Uma base que gira em três eixos deve manter a mira firme até um ângulo de 50 milissegundos de arco, como fixar o olhar numa moeda de 25 centavos de dólar a 104 quilômetros, compara a NASA.
 
-O EXCITE já voou uma vez, por pouco mais de 10 horas, de Fort Sumner, no Novo México, em 31 de agosto de 2024. Segundo o artigo técnico, falhas na orientação do telescópio impediram medir o espectro de uma estrela, e os dois anos seguintes foram de reparos.
+O EXCITE já fez um voo de teste, de pouco mais de 10 horas, de Fort Sumner, no Novo México, em 31 de agosto de 2024. Segundo o artigo técnico, falhas na orientação do telescópio impediram medir o espectro de uma estrela, e os dois anos seguintes foram de reparos.
 
 [IMAGEM 3]
 
