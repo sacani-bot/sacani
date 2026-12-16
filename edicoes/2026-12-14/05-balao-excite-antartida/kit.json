@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "EXCITE",
+    "EXOPLANET CLIMATE INFRARED TELESCOPE",
+    "NASA",
+    "BALÕES CIENTÍFICOS",
+    "BALÃO DE HÉLIO",
+    "ANTÁRTIDA",
+    "ESTAÇÃO MCMURDO",
+    "CAMPANHA DE BALÕES DE LONGA DURAÇÃO",
+    "COLUMBIA SCIENTIFIC BALLOON FACILITY",
+    "CENTRO DE VOO ESPACIAL GODDARD",
+    "EXOPLANETAS",
+    "JÚPITERES QUENTES",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "ESPECTROSCOPIA RESOLVIDA EM FASE",
+    "CURVAS DE FASE",
+    "ESPECTROSCOPIA INFRAVERMELHA",
+    "INFRAVERMELHO PRÓXIMO",
+    "ACOPLAMENTO DE MARÉ",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "NIRSPEC",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "TELESCÓPIO ESPACIAL SPITZER",
+    "WASP-43B",
+    "CRIOSTATO",
+    "DETECTOR H2RG",
+    "SUPERBIT",
+    "STARSPEC TECHNOLOGIES",
+    "UNIVERSIDADE BROWN",
+    "ESTRATOSFERA",
+    "FUNDAÇÃO NACIONAL DE CIÊNCIA DOS EUA"
+  ],
+  "meta_texto": {
+    "chamada": "🎈 Um telescópio pendurado num balão de hélio está pronto na Antártida para vigiar planetas de outras estrelas durante órbitas inteiras!",
+    "manchete": "🚨 BALÃO EXCITE, DA NASA, ESTÁ PRONTO NA ANTÁRTIDA PARA VIGIAR JÚPITERES QUENTES A 40 KM DE ALTURA 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra o EXCITE, telescópio infravermelho da NASA levado por balão, que passou na revisão de prontidão e espera tempo bom perto da Estação McMurdo para subir a 40 quilômetros.",
+      "🪐 Você vai entender como acompanhar a órbita inteira de um júpiter quente, gigante gasoso que mostra sempre a mesma face à estrela, pode mapear o calor e moléculas como água e metano.",
+      "🔭 O vídeo mostra ainda o detector sobressalente do Webb resfriado a −210 °C, a mira firme como olhar uma moeda a 104 km e por que o lançamento depende do tempo antártico. ❄️"
+    ],
+    "hashtags": [
+      "#EXCITE",
+      "#NASA",
+      "#Exoplanetas",
+      "#JúpiteresQuentes",
+      "#Antártida",
+      "#BalõesCientíficos",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Balão EXCITE, da NASA, está pronto na Antártida para estudar exoplanetas",
+    "alternativos": [
+      "Balão da NASA espera tempo bom na Antártida para vigiar júpiteres quentes",
+      "Balão da NASA leva peça reserva do Webb para estudar exoplanetas"
+    ],
+    "linha_fina": "Aprovado na revisão de prontidão, o EXCITE espera tempo bom perto da Estação McMurdo para subir a 40 quilômetros e acompanhar júpiteres quentes por órbitas inteiras.",
+    "meta_descricao": "Balão EXCITE, da NASA, está pronto na Antártida e espera tempo bom para subir a 40 km e estudar atmosferas de júpiteres quentes.",
+    "slug": "balao-excite-nasa-antartida-atmosferas-exoplanetas",
+    "palavra_chave": "balão EXCITE",
+    "secundarias": [
+      "atmosferas de exoplanetas",
+      "júpiteres quentes",
+      "Antártida",
+      "Estação McMurdo"
+    ],
+    "contagem_palavras": 826,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma gôndola branca e prateada com painéis solares abertos, presa à ponta do braço de um veículo de lançamento sobre a plataforma de gelo antártica, sob o Sol baixo do verão polar, com um enorme balão de hélio começando a ser inflado ao fundo e montanhas cobertas de neve no horizonte.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, o balão de hélio inflado, uma grande forma branca e translúcida, flutuando a 40 quilômetros de altitude sobre o continente antártico coberto de gelo, com o céu azul-escuro quase negro no alto, a curvatura da Terra no horizonte e a pequena gôndola do telescópio pendurada num longo cabo.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção artística de um júpiter quente com rotação travada, muito perto de sua estrela amarelo-alaranjada, com o hemisfério diurno incandescente em tons de laranja e vermelho, o hemisfério noturno escuro com brilho avermelhado tênue e faixas de nuvens arrastadas por ventos que levam calor de um lado ao outro.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

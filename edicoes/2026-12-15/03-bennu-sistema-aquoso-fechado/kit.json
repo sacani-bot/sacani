@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "BENNU",
+    "OSIRIS-REX",
+    "NASA",
+    "UNIVERSIDADE DO ARIZONA",
+    "ASTEROIDES",
+    "ASTEROIDE-MÃE",
+    "CONDRITOS CARBONÁCEOS",
+    "CONDRITOS CI",
+    "ALTERAÇÃO AQUOSA",
+    "SERPENTINIZAÇÃO",
+    "SERPENTINA",
+    "MAGNETITA",
+    "CARBONATOS",
+    "SISTEMA AQUOSO BIFÁSICO",
+    "FLUIDOS IMISCÍVEIS",
+    "MODELO TERMOQUÍMICO",
+    "POTENCIAL QUÍMICO",
+    "DIAGRAMA DE POURBAIX",
+    "TERRAS RARAS",
+    "FÓSFORO",
+    "SOPA PRIMORDIAL",
+    "ORIGEM DA VIDA",
+    "ASTROBIOLOGIA",
+    "ASTROQUÍMICA",
+    "MICROGRAVIDADE",
+    "ALUMÍNIO-26",
+    "THERMO-CALC",
+    "RYUGU",
+    "ARXIV",
+    "RETORNO DE AMOSTRAS"
+  ],
+  "meta_texto": {
+    "chamada": "☄️ E se as rochas do asteroide Bennu tivessem nascido de duas águas geladas que se recusavam a se misturar?",
+    "manchete": "🚨 DUAS ÁGUAS QUE NÃO SE MISTURAM PODEM EXPLICAR AS ROCHAS DO ASTEROIDE BENNU, PROPÕE MODELO 🚨",
+    "paragrafos": [
+      "🧪 O vídeo mostra como 20 pesquisadores liderados pela Universidade do Arizona usaram um modelo de computador para imaginar, no asteroide-mãe de Bennu, dois fluidos que não se misturavam, um rico e outro pobre em carbono.",
+      "🧊 Você vai ver por que a equipe propõe que essa água tenha agido entre −70 °C e −100 °C e como o fósforo, ingrediente do DNA, teria se concentrado num dos fluidos, longe das terras raras.",
+      "⚠️ O vídeo também mostra os limites: é um preprint ainda sem revisão por pares, a base das contas foi feita a 25 °C e o trabalho não traz medições novas das amostras da OSIRIS-REx."
+    ],
+    "hashtags": [
+      "#Bennu",
+      "#OSIRISREx",
+      "#Asteroides",
+      "#Astrobiologia",
+      "#Fósforo",
+      "#OrigemDaVida",
+      "#Astroquímica",
+      "#NASA",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Asteroide Bennu teria rochas moldadas por 'duas águas', aponta estudo",
+    "alternativos": [
+      "Rochas de Bennu podem ter nascido de dois fluidos imiscíveis, propõe modelo",
+      "Duas águas que não se misturam explicariam os grãos de Bennu, diz estudo"
+    ],
+    "linha_fina": "Preprint ainda sem revisão propõe que dois fluidos, um com mais carbono e outro com mais fósforo, explicariam os três tipos de grão trazidos pela OSIRIS-REx.",
+    "meta_descricao": "Asteroide Bennu: preprint propõe que dois fluidos que não se misturam, um com mais carbono e outro com mais fósforo, teriam moldado suas rochas.",
+    "slug": "asteroide-bennu-duas-aguas-fluidos-imisciveis-fosforo",
+    "palavra_chave": "asteroide Bennu",
+    "secundarias": [
+      "OSIRIS-REx",
+      "fluidos imiscíveis",
+      "serpentinização",
+      "fósforo"
+    ],
+    "contagem_palavras": 826,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, ilustração em corte do interior escuro e gelado de um asteroide primitivo rico em carbono, com rocha negra e veios de gelo entremeados por bolsões de dois líquidos lado a lado que não se misturam, um levemente acinzentado e outro rosado, sob luz fraca e fria.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, tubo de ensaio de vidro sobre uma bancada de laboratório, com duas camadas de líquido quase transparente separadas por uma fronteira nítida, iluminado de lado contra um fundo escuro, sem pessoas nem rótulos legíveis.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, vista ampliada, como ao microscópio, de três grãos escuros de rocha de asteroide sobre fundo neutro: um anguloso de arestas vivas, um arredondado e cheio de calombos e outro salpicado de manchas claras.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

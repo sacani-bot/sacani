@@ -1,0 +1,102 @@
+{
+  "cartola": "MARTE · EXOMARS",
+  "titulo": "Em Turim, equipe do rover Rosalind Franklin simula os primeiros dias de ciência em Marte",
+  "linha_fina": "Com o gêmeo de testes Amalia, 50 cientistas e engenheiros identificaram às cegas um solo marciano simulado, preparado na Terra",
+  "chamada_redes": "🔬 O rover europeu Rosalind Franklin ainda está na Terra, mas a equipe já ensaiou em Turim seus primeiros dias de ciência em Marte, previstos para 2030.\n🧪 Às cegas, os cientistas identificaram um solo marciano simulado num ensaio com o gêmeo de testes Amalia.\n#Marte #ExoMars #RosalindFranklin #Astrobiologia #Mars",
+  "tags_blog": [
+    "ROSALIND FRANKLIN",
+    "EXOMARS",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "MARTE",
+    "ROVER",
+    "AMALIA",
+    "SIMULAÇÃO DE MISSÃO",
+    "TURIM",
+    "ROCC",
+    "THALES ALENIA SPACE",
+    "ALTEC",
+    "MOMA",
+    "MICROMEGA",
+    "ESPECTRÔMETRO RAMAN",
+    "CLUPI",
+    "PANCAM",
+    "ENFYS",
+    "OXIA PLANUM",
+    "ASTROBIOLOGIA",
+    "MOLÉCULAS ORGÂNICAS",
+    "BIOASSINATURAS",
+    "VIDA EM MARTE",
+    "REGOLITO MARCIANO",
+    "VERMICULITA",
+    "HEMATITA",
+    "GIPSITA",
+    "PERFURAÇÃO PROFUNDA",
+    "PROTEÇÃO PLANETÁRIA",
+    "EXPLORAÇÃO DE MARTE"
+  ],
+  "estimativa_palavras": 5603,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Rosalind Franklin Rover: Astrobiology Molecular Detectives Fast-forward To 2030 (texto institucional da ESA, assinado por Luc Joudrier, Elliot Sefton-Nash, Gabriela Ligeza e Jorge Vago, republicado pelo Astrobiology.com em 14 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/14/rosalind-franklin-rover-astrobiology-molecular-detectives-fast-forward-to-2030/",
+      "papel": "texto integral lido para a reportagem, fonte de todas as falas citadas e origem das seis fotos"
+    },
+    {
+      "titulo": "ESA — ExoMars (página da missão)",
+      "url": "https://www.esa.int/missions/exomars",
+      "papel": "contexto do programa ExoMars, do orbitador TGO e do lançamento previsto para 2028"
+    },
+    {
+      "titulo": "ESA — ExoMars rover twin rehearses first drive (12 de outubro de 2026)",
+      "url": "https://www.esa.int/articles/what-we-do/explore-discover-space/mars/exomars-rover-twin-rehearses-first-drive",
+      "papel": "ensaio de saída da plataforma com o gêmeo Amalia, peso do rover, gravidade simulada e rampas"
+    },
+    {
+      "titulo": "ESA — ExoMars Rosalind Franklin rover will have a European landing platform (30 de março de 2025)",
+      "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/exomars-rosalind-franklin-rover-will-have-a-european-landing-platform",
+      "papel": "plataforma de pouso europeia, descida de seis minutos, velocidades de frenagem, construção do rover pela Airbus e adiamento de 2022"
+    },
+    {
+      "titulo": "ESA — FAQ: The ‘rebirth’ of ESA’s ExoMars Rosalind Franklin mission",
+      "url": "https://www.esa.int/articles/faq-the-rebirth-of-esa-s-exomars-rosalind-franklin-mission",
+      "papel": "histórico da suspensão em 2022, acordo com a NASA de 16 de maio de 2024, calendário do primeiro mês em Marte e papel do TGO como retransmissor"
+    },
+    {
+      "titulo": "ESA — European rover trains for Mars in the desert (9 de outubro de 2026)",
+      "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/mars/european-rover-trains-for-mars-in-the-desert",
+      "papel": "treino de campo no deserto de Tabernas, divisão industrial da missão e papel da Altec no ROCC"
+    },
+    {
+      "titulo": "ESA — Mars (página temática)",
+      "url": "https://www.esa.int/what-we-do/explore-discover-space/mars",
+      "papel": "datas de lançamento e chegada do TGO e composição da atmosfera marciana"
+    },
+    {
+      "titulo": "ESA — Rosalind Franklin rover mission (página da missão)",
+      "url": "https://www.esa.int/missions/about-us/directorates/human-and-robotic-exploration/mars/exomars/rosalind-franklin-rover",
+      "papel": "local, foguete e janelas de lançamento, número de países envolvidos e descrição de Oxia Planum"
+    },
+    {
+      "titulo": "ESA — vídeo Sample processing (3 de outubro de 2025)",
+      "url": "https://www.esa.int/media/sample-processing-en-368768",
+      "papel": "alcance da broca e coreografia pré-programada da Gaveta do Laboratório Analítico"
+    },
+    {
+      "titulo": "ESA — ExoMars laboratory passes Red Planet simulation (8 de maio de 2019)",
+      "url": "https://www.esa.int/articles/exomars-laboratory-passes-red-planet-simulation",
+      "papel": "funcionamento e fabricação da Gaveta do Laboratório Analítico, 31 fornos, instrumentos de bordo, temperaturas e inauguração do ROCC"
+    },
+    {
+      "titulo": "ESA — ExoMars rover twin begins Earth-based mission in ‘Mars Terrain Simulator’ (4 de junho de 2021)",
+      "url": "https://www.esa.int/articles/exomars-rover-twin-begins-earth-based-mission-in-mars-terrain-simulator",
+      "papel": "origem do gêmeo de testes (Ground Test Model) e motivo para buscar amostras no subsolo"
+    },
+    {
+      "titulo": "ESA — ExoMars rover testing moves ahead and deep down (14 de março de 2023)",
+      "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/exomars-rover-testing-moves-ahead-and-deep-down",
+      "papel": "funções da câmera de alta resolução da PanCam"
+    }
+  ]
+}

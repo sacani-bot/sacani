@@ -1,0 +1,172 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Fig. 1: Visual overview of the contents of Gaia DR4. The different coloured blocks represent the four data product levels. Level 1 (grey): image data, i.e. CCD pixel/sample values in various states of calibration. Level 2 (orange): time series or epoch data, processing results per CCD or per transit. Level 3 (green): source level data with summary results per celestial source. Level 4 (cyan): derived quantities per source that incorporate some level of astrophysical modelling and priors. The arrows show schematically the flow of input data to data product, starting always from the pixel level data. Flows between, for example, level 4 data products are not shown to keep the diagram clear. The red boxes top right show a number of specialised data products directly derived from the pixel data. Gaia DR4 also contains various auxiliary data products which are not visualised here. Acronyms in the figure: quasi-stellar object (QSO), astrophysical parameter (AP), celestial reference frame (CRF), and variability induced mover (VIM).",
+    "legenda_pt": "Mapa do conteúdo do quarto catálogo do Gaia, organizado em quatro níveis de dados. Em cinza, as imagens brutas dos detectores; em laranja, as séries temporais, com resultados de cada detector ou de cada passagem; em verde, os resumos por objeto celeste; em azul-claro, produtos que já usam modelos astrofísicos, como parâmetros estelares, estrelas duplas, variáveis, objetos do Sistema Solar e galáxias. As setas mostram o caminho dos dados a partir dos pixels. Os quadros vermelhos, à esquerda, são produtos especiais: campos densos, estrelas muito brilhantes e o entorno das fontes.",
+    "alt": "Diagrama de blocos coloridos ligados por setas cinza grossas: no alto, um bloco cinza, um laranja e um verde em sequência; à esquerda, três blocos vermelhos empilhados; embaixo, seis blocos azul-claro lado a lado, cada um com uma lista curta de itens em inglês.",
+    "credito": "Crédito: Gaia Collaboration, Brown et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.06191 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 4,
+    "legenda_original": "Fig. 2: Schematic illustration of the construction of the gaia_source table. On the left, the data product groups are shown from which gaia_source is derived (simplified view, data is extracted from the corresponding Gaia DR4 archive tables). On the right the gaia_source table is shown schematically with its different data product sections. The lines indicate the possible origins of a given field in gaia_source.",
+    "legenda_pt": "Como se monta a gaia_source, a tabela principal do catálogo. À esquerda, os grupos de dados de onde ela sai: astrometria de todas as fontes e das estrelas não simples, campos densos, entorno das fontes, fotometria, velocidades radiais, variabilidade, espectroscopia de sistemas múltiplos e parâmetros astrofísicos. À direita, as seções da tabela, da astrometria ao conteúdo extragaláctico. As linhas indicam de onde cada campo pode vir. No alto, o resumo: 2,8 bilhões de fontes sem filtro de um lado; 2 bilhões de fontes confiáveis, com os melhores parâmetros, do outro.",
+    "alt": "Esquema com nove etiquetas cinza arredondadas empilhadas à esquerda, ligadas por linhas coloridas, contínuas e tracejadas, a uma coluna de faixas coloridas à direita, encabeçada pelo nome gaia_source em fonte de computador; textos em inglês no alto de cada lado.",
+    "credito": "Crédito: Gaia Collaboration, Brown et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.06191 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Fig. 3: Sky distribution of sources in Gaia DR4. Top panel: the 2.8 billion sources listed in ASA. Bottom panel: the subset of two billion sources listed in gaia_source. The sky maps show the source counts at a sampling of approximately 47 square arcminutes (HEALPix level 9, Górski et al. 2005). The maps have been individually scaled using histogram equalization to maximise the contrast and illustrate that gaia_source is cleaned from spurious sources. The counts range from a few up to about 10⁵ sources per pixel. The maps show the sky in Hammer projection in Galactic coordinates, with (l, b) = (0°, 0°) at the centre and longitude increasing to the left.",
+    "legenda_pt": "O céu inteiro visto pelo quarto catálogo do Gaia, em coordenadas galácticas, com o centro da Via Láctea no meio e a longitude crescendo para a esquerda. Em cima, as 2,8 bilhões de fontes da lista completa; embaixo, os 2 bilhões que entraram na tabela principal. Cada pixel cobre cerca de 47 minutos de arco quadrados e reúne de poucas a cerca de 100 mil fontes. A faixa clara é o disco da Galáxia; as manchas abaixo, à direita, são as Nuvens de Magalhães. Os arcos deixados pela varredura do satélite ficam bem mais fracos no mapa limpo.",
+    "alt": "Dois mapas ovais do céu inteiro, um acima do outro, em tons que vão do azul-escuro ao amarelo; uma faixa horizontal amarela atravessa o meio de cada um, há duas manchas claras abaixo e à direita do centro, e o mapa de cima tem muitos arcos finos cruzando o oval.",
+    "credito": "Crédito: Gaia Collaboration, Brown et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.06191 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 5,
+    "legenda_original": "Fig. 4: Histograms of the distribution of sources in G or G∗. The grey histogram in the shows the distribution of G∗ for all sources in ASA, corresponding to the source list created by IDU. The other histograms are indicated in the legend. The horizontal axis shows G∗ for the ASA sources and G otherwise.",
+    "legenda_pt": "Quantas fontes há em cada faixa de brilho na banda G do Gaia, em escala logarítmica; números maiores indicam objetos mais fracos. O fundo cinza é a lista completa, de 2,8 bilhões de fontes. Em cima, a curva azul mostra as que entraram na tabela principal; a laranja e a verde tracejada, as que ficaram de fora, não espúrias e espúrias, concentradas no extremo mais fraco. Embaixo, a curva marrom é a tabela principal; a rosa e a oliva, fontes novas achadas no entorno de outras e em campos densos; o contorno vermelho, as estrelas muito brilhantes.",
+    "alt": "Dois gráficos de histogramas empilhados, com eixo vertical logarítmico de 1 a 100 milhões e eixo horizontal de magnitude de 0 a 24; em cada um, uma área cinza preenchida que sobe até um pico perto de 21, coberta por curvas em escada azul, laranja e verde tracejada no de cima, e marrom, rosa, oliva e vermelha no de baixo.",
+    "credito": "Crédito: Gaia Collaboration, Brown et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.06191 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 8,
+    "legenda_original": "Fig. 5: Parallax and proper motion uncertainties vs G as listed in gaia_source. Top panel: standard parallax uncertainties for the 1.4 billion sources for which the astrometry is not explicitly marked as unreliable. The two-dimensional histogram shows the number of sources in bins of 0.05 mag × 0.05 log(σϖ), with a logarithmic colour scale indicating the source counts. The middle and bottom panels show the median standard uncertainties (lines), along with the 10th and 90th percentile ranges (shades), for the parallaxes and proper motions. The magnitude range is restricted at the faint end to G = 21, beyond which the uncertainties are unreliable (see text). For the proper motions the value of the semi-major axis of the proper motion uncertainty ellipse, σpm,max (see Lindegren et al. 2016), is shown. Blue lines and shades indicate the Gaia DR4 uncertainties, while the orange colour indicates Gaia DR3. Uncertainties predicted before the launch of Gaia are indicated with the dot-dashed red lines.",
+    "legenda_pt": "Precisão das posições medidas pelo Gaia em função do brilho. No alto, a incerteza da paralaxe, a medida que dá a distância, para 1,4 bilhão de fontes; as cores indicam quantas fontes caem em cada casa. No meio e embaixo, a incerteza típica da paralaxe e do movimento próprio, com faixas que cobrem 80% das fontes: azul para o quarto catálogo, laranja para o terceiro. A linha vermelha de traço e ponto é a previsão feita antes do lançamento; nas estrelas mais brilhantes que a magnitude 12, o resultado quase a alcança.",
+    "alt": "Três painéis empilhados: em cima, uma nuvem de densidade em roxo, verde e amarelo com barra de cores à direita; nos dois de baixo, curvas azul e laranja em forma de U com faixas sombreadas das mesmas cores, e uma linha vermelha tracejada e pontilhada no trecho central.",
+    "credito": "Crédito: Gaia Collaboration, Brown et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.06191 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 9,
+    "legenda_original": "Fig. 6: On-board detections (grey dots) and sources listed in gaia_source (red squares) in the sky area centred on NGC 6543. The top panel shows a 5 arcminute radius area and the bottom panel zooms in on the nebula.",
+    "legenda_pt": "A nebulosa planetária do Olho de Gato, NGC 6543, vista pelos registros do Gaia. Os pontos cinza são todas as detecções feitas a bordo do satélite; os quadrados vermelhos, as fontes que entraram na tabela principal. Em cima, uma área de 5 minutos de arco de raio: a estrela brilhante BD+66 1065, à direita, gera muitas detecções espúrias, mas vira uma só fonte no catálogo; as duas vizinhas mais próximas dela são estrelas reais. Embaixo, a ampliação mostra as detecções desenhando os anéis da nebulosa, que na tabela principal se resumem a um número bem menor de fontes, ligadas a estruturas compactas e brilhantes.",
+    "alt": "Dois quadros de coordenadas celestes empilhados: em cima, um círculo cheio de pontinhos cinza e quadrados vermelhos espalhados, com um aglomerado vermelho no centro e uma estrela com raios à direita; embaixo, uma forma oval de anéis desenhados por pontos cinza, com quadrados vermelhos espalhados por toda a forma.",
+    "credito": "Crédito: Gaia Collaboration, Brown et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.06191 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 12,
+    "legenda_original": "Fig. 7: Photometric uncertainties vs. consolidated G as listed in gaia_source. Here only sources with Gc/GBP/GRP photometry not explicitly marked as unreliable are included in the statistics. Top panel: uncertainty in consolidated G. Middle panel: uncertainty in GBP. Bottom panel: uncertainty in GRP. Uncertainties above 0.2 mag are not shown as in those cases the simple conversion from flux to magnitude uncertainties no longer applies. The meaning of the lines and shaded areas is the same as in the bottom panels of Fig. 5.",
+    "legenda_pt": "Precisão do brilho medido pelo Gaia em três bandas, em milésimos de magnitude, conforme o brilho da fonte. Em cima, a banda G, larga; no meio, a azul (BP); embaixo, a vermelha (RP). Linhas azuis e faixas são o quarto catálogo; laranja, o terceiro. Na banda G, a incerteza cai pelo fator esperado, cerca de 1,4 vez, em quase toda a faixa de brilho. Em BP e RP, a mediana fica pior que a do terceiro catálogo nas estrelas brilhantes, efeito de uma falha na calibração das fontes que não serviram de referência para o ajuste do instrumento.",
+    "alt": "Três gráficos empilhados de incerteza em milésimos de magnitude, em escala logarítmica, contra magnitude de 2 a 21; em cada um, curvas azul e laranja com faixas sombreadas que descem das estrelas brilhantes até um mínimo perto de 12 e sobem fortemente nas mais fracas.",
+    "credito": "Crédito: Gaia Collaboration, Brown et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.06191 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 14,
+    "legenda_original": "Fig. 8: Radial velocity uncertainties vs. GRVS as listed in gaia_source. The value of GRVS was replaced by G^ext_RVS in cases where the GRVS magnitude was marked as invalid in ASR. The meaning of the lines and shades is the same as in the bottom panels of Fig. 5.",
+    "legenda_pt": "Precisão das velocidades radiais, a rapidez com que cada estrela se aproxima ou se afasta de nós, em quilômetros por segundo, conforme o brilho medido pelo espectrômetro do Gaia. A curva azul e sua faixa são o quarto catálogo; a laranja, o terceiro. Nas estrelas brilhantes, a incerteza fica entre 0,1 e 0,2 km/s; nas mais fracas, passa de 10 km/s. A curva azul vai até a magnitude 16, duas magnitudes mais fundo que a anterior, e fica abaixo da laranja em toda a faixa, com ganho de cerca de 1,4 vez ou mais nas fontes mais fracas que a magnitude 11.",
+    "alt": "Gráfico de incerteza da velocidade radial em quilômetros por segundo, em escala logarítmica, contra magnitude de 3 a 16; curvas azul e laranja com faixas sombreadas ficam quase planas pouco acima de 0,1 até a magnitude 7 e depois sobem; a laranja termina em 14 e a azul segue até 16.",
+    "credito": "Crédito: Gaia Collaboration, Brown et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.06191 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 15,
+    "legenda_original": "Fig. 9: Histograms of the magnitude distribution of non-single stars of various solution types. Figure adapted from Arenou et al. (2026a).",
+    "legenda_pt": "Distribuição de brilho das estrelas não simples, sistemas com uma ou mais companheiras, separadas pelo tipo de solução calculada. Cada curva é uma categoria: pares resolvidos, 23 milhões, que formam a curva cinza mais alta; binárias astrométricas com órbita; acelerações; binárias eclipsantes; binárias espectroscópicas; combinações dessas medidas; sistemas com mais de dois corpos; e órbitas alternativas, categoria que inclui os candidatos a exoplanetas e a companheiras subestelares. Eixo horizontal: magnitude G; vertical: contagem, em escala logarítmica. Adaptada pelos autores de Arenou e colegas (2026).",
+    "alt": "Gráfico com dez histogramas em escada sobrepostos, em linhas de cores e estilos diferentes, contínuas, tracejadas e pontilhadas, com eixo vertical logarítmico de 1 a mais de um milhão e eixo horizontal de magnitude de 2,5 a 20; a curva cinza é a mais alta e tem o pico na ponta direita.",
+    "credito": "Crédito: Gaia Collaboration, Brown et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.06191 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 18,
+    "legenda_original": "Fig. 10: Histograms of the magnitude distribution for sources from the qso_candidates and galaxy_candidates (dashed blue and orange lines, respectively). The full lines show the resulting distribution after selecting purer samples following the recipes given in Appendix C.",
+    "legenda_pt": "Distribuição de brilho dos candidatos a quasares, em azul, e a galáxias, em laranja. As linhas tracejadas são as tabelas completas, com cerca de 5,4 milhões e 8,1 milhões de fontes; as contínuas, as amostras mais limpas, de 2,9 milhões e 7,0 milhões, obtidas com consultas que os autores publicam no apêndice. Nas tabelas completas aparece uma cauda de fontes brilhantes, sinal de estrelas comuns que ainda contaminam as listas; nas amostras limpas essa cauda desaparece.",
+    "alt": "Gráfico com quatro histogramas em escada, eixo vertical logarítmico de 1 a 1 milhão e magnitude de 1 a 23 no eixo horizontal: duas curvas tracejadas, azul e laranja, começam nas magnitudes mais baixas e sobem até um pico perto de 21; duas contínuas das mesmas cores só começam entre 13 e 15.",
+    "credito": "Crédito: Gaia Collaboration, Brown et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.06191 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure B.1",
+    "pagina": 33,
+    "legenda_original": "Fig. B.1: ADQL query to create a histogram of G∗ for all sources in the all_source_astrometry table in Gaia DR4. The histogram bins are of size 0.1. The bin size is set by the select floor(10.0*(subquery.gstar))/10+0.05 as gstar_bin instruction which returns as gstar_bin the centres of the magnitude bins. For a different bin size s replace ‘10’ by 1/s and ‘0.05’ by s/2.",
+    "legenda_pt": "Consulta em ADQL, a linguagem de buscas do arquivo do Gaia, que monta o histograma de brilho de todas as 2,8 bilhões de fontes da lista completa. Para cada fonte, usa a magnitude G calibrada quando ela é confiável e, se não for, a magnitude bruta. Depois agrupa as fontes em faixas de 0,1 magnitude e conta quantas caem em cada uma. Trocando dois números da consulta, quem a usa muda a largura das faixas.",
+    "alt": "Bloco de código de computador em fonte monoespaçada sobre fundo branco, com onze linhas que começam por with subquery as; palavras-chave em magenta e textos entre aspas em roxo.",
+    "credito": "Crédito: Gaia Collaboration, Brown et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.06191 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure B.2",
+    "pagina": 33,
+    "legenda_original": "Fig. B.2: ADQL query to create a histogram of G∗ for all sources in the all_source_astrometry table that are not included in gaia_source and are considered spurious.",
+    "legenda_pt": "Consulta em ADQL, a linguagem de buscas do arquivo do Gaia, que monta o histograma de brilho só das fontes da lista completa que ficaram fora da tabela principal e foram consideradas espúrias, isto é, provavelmente detecções falsas. Para cada fonte, usa a magnitude G calibrada quando confiável e, se não, a bruta, e conta as fontes em faixas de 0,1 magnitude. O resultado mostra essas fontes concentradas no extremo mais fraco do levantamento.",
+    "alt": "Bloco de código de computador em fonte monoespaçada sobre fundo branco, com doze linhas que começam por with subquery as e incluem uma linha where; palavras-chave em magenta e textos entre aspas em roxo.",
+    "credito": "Crédito: Gaia Collaboration, Brown et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.06191 · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure B.3",
+    "pagina": 33,
+    "legenda_original": "Fig. B.3: ADQL query to create the histogram of G for new SEAPipe sources included in gaia_source.",
+    "legenda_pt": "Consulta em ADQL que conta, em faixas de 0,1 magnitude, as fontes novas achadas pelo SEAPipe, a rotina que vasculha o entorno de cada fonte em busca de vizinhas fracas, e que entraram na tabela principal. A busca fica só com as fontes que não correspondem a nenhuma já conhecida, descarta duplicatas e, por meio de uma subconsulta, exclui as que aparecem na tabela de correspondências do catálogo.",
+    "alt": "Bloco de código de computador em fonte monoespaçada sobre fundo branco, com onze linhas que começam por select cast e trazem uma subconsulta recuada no meio; palavras-chave em magenta e textos entre aspas em roxo.",
+    "credito": "Crédito: Gaia Collaboration, Brown et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.06191 · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure B.4",
+    "pagina": 33,
+    "legenda_original": "Fig. B.4: ADQL query to create the histogram of G for new SIF-CF sources included in gaia_source.",
+    "legenda_pt": "Consulta em ADQL que conta as fontes novas obtidas pelo processamento SIF-CF, feito com imagens completas do detector em campos estelares muito densos, e incluídas na tabela principal. Ela lê a tabela de fontes de campos densos, fica com as de magnitude G entre 0 e 25 que não correspondem a nenhuma fonte já conhecida e agrupa o resultado em faixas de 0,1 magnitude, da mais brilhante para a mais fraca.",
+    "alt": "Bloco de código de computador em fonte monoespaçada sobre fundo branco, com seis linhas que começam por select cast; palavras-chave em magenta e textos entre aspas em roxo.",
+    "credito": "Crédito: Gaia Collaboration, Brown et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.06191 · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure B.5",
+    "pagina": 34,
+    "legenda_original": "Fig. B.5: ADQL query to create a two dimensional histogram of the semi-major axis of the proper motion uncertainty ellipse vs. Gc for all sources in gaia_source with astrometry not explicitly marked as unreliable. This query illustrates and alternative way to store the histogram bin boundaries, here by an index indicating the lower bound of the 20 × 20 bins in magnitude and log10(uncertainty).",
+    "legenda_pt": "Consulta em ADQL que monta um histograma em duas dimensões: o brilho de cada fonte da tabela principal contra a incerteza do seu movimento próprio, o deslocamento aparente da estrela no céu ao longo dos anos. A incerteza usada é o semieixo maior da elipse de erro, calculado a partir dos erros nas duas direções e da correlação entre eles. As casas têm 0,05 magnitude por 0,05 no logaritmo da incerteza, e a consulta deixa de fora fontes com astrometria marcada como não confiável.",
+    "alt": "Bloco de código de computador em fonte monoespaçada sobre fundo branco, com cerca de dez linhas que começam por select cast e trazem uma longa fórmula com raízes quadradas e potências; palavras-chave em magenta e textos entre aspas em roxo.",
+    "credito": "Crédito: Gaia Collaboration, Brown et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.06191 · CC BY 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure C.1",
+    "pagina": 35,
+    "legenda_original": "Fig. C.1: ADQL query to create a purer sample of candidate QSOs.",
+    "legenda_pt": "Consulta em ADQL que separa uma amostra mais limpa de candidatos a quasares. Uma fonte fica se cumprir ao menos uma condição: fazer parte do referencial celeste do Gaia, construído com quasares; ter indicador de galáxia hospedeira diferente de 4; ser classificada como quasar pelo classificador de fontes; ter variabilidade típica de núcleo ativo de galáxia; ou ter medida a variabilidade fracionária na banda G. O filtro reduz a tabela de cerca de 5,4 milhões para 2.919.816 fontes.",
+    "alt": "Bloco de código de computador em fonte monoespaçada sobre fundo branco, com seis linhas que começam por select * from e listam cinco condições ligadas pela palavra or; palavras-chave em magenta e textos entre aspas em roxo.",
+    "credito": "Crédito: Gaia Collaboration, Brown et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.06191 · CC BY 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure C.2",
+    "pagina": 35,
+    "legenda_original": "Fig. C.2: ADQL query to create a purer sample of galaxies.",
+    "legenda_pt": "Consulta em ADQL que separa uma amostra mais limpa de candidatos a galáxias. Uma fonte fica se cumprir ao menos uma condição: ser classificada como galáxia pela análise de variabilidade; ter ligado o primeiro bit do indicador de seleção de fontes; ser classificada como galáxia pelo classificador de fontes; ou ter desvio para o vermelho estimado pelo classificador de galáxias não resolvidas. O filtro reduz a tabela de cerca de 8,1 milhões para 6.967.282 fontes.",
+    "alt": "Bloco de código de computador em fonte monoespaçada sobre fundo branco, com cinco linhas que começam por select * from e listam quatro condições ligadas pela palavra or; palavras-chave em magenta e textos entre aspas em roxo.",
+    "credito": "Crédito: Gaia Collaboration, Brown et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.06191 · CC BY 4.0"
+  }
+]

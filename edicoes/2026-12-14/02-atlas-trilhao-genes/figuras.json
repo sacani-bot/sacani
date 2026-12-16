@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem de abertura (sem rótulo)",
+    "pagina": 1,
+    "legenda_original": "No caption or alt text in the source (opening image of the Basecamp Research article).",
+    "legenda_pt": "Uma pessoa de luvas ergue as mãos até a rocha porosa e amarelada do teto de uma caverna, iluminada por uma lâmpada ao fundo, no que parece ser a coleta de uma amostra. É a imagem que abre o texto da Basecamp Research, segundo o qual um único esfregaço na parede de uma caverna pode conter DNA de organismos nunca estudados; a empresa não identifica o local nem a pessoa.",
+    "alt": "Pessoa de camisa clara de mangas compridas e luvas azuis estende as mãos até o teto de uma caverna de rocha amarelada e cheia de cavidades, com uma luz forte ao fundo.",
+    "credito": "Crédito: Basecamp Research (2026) · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 1,
+    "legenda_original": "Figure 1. Basecamp Research data in green and public databases in orange. The comparison makes the results of our global exploration visible, showing how our data extend the diversity recorded in existing databases.",
+    "legenda_pt": "Diagrama radial publicado pela Basecamp Research com o título \"Mapping biological diversity\" (mapeando a diversidade biológica): os pontos verdes representam os dados da empresa, e os laranja, os de todos os bancos de dados públicos. Segundo a empresa, a comparação mostra como seus dados ampliam a diversidade registrada nos bancos existentes; o texto não explica o que representam os ramos e os pontos nem como o diagrama foi calculado.",
+    "alt": "Diagrama em forma de estrela, com milhares de ramos cinza partindo de um centro comum e pontos verdes, muito mais numerosos, misturados a manchas de pontos laranja.",
+    "credito": "Crédito: Basecamp Research (2026) · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Diagrama sem número (texto alternativo)",
+    "pagina": 1,
+    "legenda_original": "Restyled protein annotation diagram",
+    "legenda_pt": "Esquema da anotação de proteínas segundo a Basecamp Research. Entram as proteínas previstas a partir do DNA das amostras de campo e os modelos de referência do Pfam para famílias e domínios de proteínas conhecidos; saem as famílias e os domínios reconhecidos em cada proteína, a posição deles na sequência e pontuações que medem a força de cada correspondência.",
+    "alt": "Dois quadros cinza lado a lado: à esquerda, a entrada, com sequências de proteínas e modelos do Pfam; à direita, a saída, com anotações biológicas de famílias, posições e pontuações.",
+    "credito": "Crédito: Basecamp Research (2026) · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 1,
+    "legenda_original": "Figure 2. Search speed relative to standard HMMER, using identical inputs and settings. The 84× improvement combines CPU optimisation and GPU acceleration.",
+    "legenda_pt": "Velocidade de busca de três versões do programa HMMER, com as mesmas proteínas, a mesma biblioteca de referência e as mesmas configurações. A versão padrão é a referência, com valor 1; a versão da NVIDIA otimizada para processador comum (CPU) chegou a 42 vezes, e a versão da NVIDIA para placa gráfica (GPU), a 84 vezes. Segundo a legenda original, esse ganho combina a otimização de CPU e a aceleração por GPU. Os números são da Basecamp Research, medidos num subconjunto de cerca de 1,5 milhão de proteínas, sem artigo revisado por pares.",
+    "alt": "Gráfico de barras horizontais com o título 84× faster search (busca 84 vezes mais rápida): HMMER padrão em 1×, versão da NVIDIA otimizada para CPU em 42× e versão da NVIDIA para GPU em 84×.",
+    "credito": "Crédito: Basecamp Research (2026) · direitos reservados, reprodução jornalística com crédito"
+  }
+]

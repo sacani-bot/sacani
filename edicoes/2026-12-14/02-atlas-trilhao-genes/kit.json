@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "BASECAMP RESEARCH",
+    "TRILLION GENE ATLAS",
+    "ATLAS DO TRILHÃO DE GENES",
+    "NVIDIA",
+    "HMMER",
+    "PFAM",
+    "GENÔMICA",
+    "METAGENÔMICA",
+    "BIOINFORMÁTICA",
+    "ANOTAÇÃO DE PROTEÍNAS",
+    "FAMÍLIAS DE PROTEÍNAS",
+    "MODELO OCULTO DE MARKOV",
+    "PROFILE HMM",
+    "GPU",
+    "NVIDIA H200",
+    "CUDA",
+    "EDEN",
+    "BASEDATA",
+    "MODELOS DE FUNDAÇÃO",
+    "INTELIGÊNCIA ARTIFICIAL",
+    "DNA",
+    "PROTEÍNAS",
+    "BIODIVERSIDADE",
+    "REPARTIÇÃO DE BENEFÍCIOS",
+    "PROTOCOLO DE NAGOYA",
+    "ASTROBIOLOGIA",
+    "ASTROBIOLOGY.COM",
+    "GENOMICS",
+    "MEDICAMENTOS DESENHADOS POR IA",
+    "SEQUENCIAMENTO DE DNA"
+  ],
+  "meta_texto": {
+    "chamada": "🧬 Uma empresa que coleta DNA em florestas tropicais, fontes termais e debaixo do gelo da Antártida diz ter acelerado em 84 vezes a busca que classifica as proteínas que encontra.",
+    "manchete": "🚨 ATLAS DO TRILHÃO DE GENES: EMPRESA DIZ TER DEIXADO 84 VEZES MAIS RÁPIDA A BUSCA QUE CLASSIFICA SUAS PROTEÍNAS 🚨",
+    "paragrafos": [
+      "🌍 O vídeo mostra como a Basecamp Research coleta DNA em florestas tropicais, fontes termais e debaixo do gelo da Antártida para montar um atlas que pretende reunir um trilhão de genes até o fim de 2027.",
+      "💻 Você vai ver o teste com três versões do programa HMMER: a versão da NVIDIA para placa gráfica foi 84 vezes mais rápida que a padrão e deu as mesmas respostas, segundo a empresa.",
+      "⚠️ O vídeo mostra também os limites do anúncio, com números sem revisão por pares e metas em aberto, e a visão do editor do Astrobiology.com, que liga o atlas ao estudo de eventual vida em outros mundos. 🔭"
+    ],
+    "hashtags": [
+      "#BasecampResearch",
+      "#NVIDIA",
+      "#Genômica",
+      "#Bioinformática",
+      "#Proteínas",
+      "#InteligênciaArtificial",
+      "#Astrobiologia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Basecamp Research diz acelerar em 84 vezes a classificação de proteínas",
+    "alternativos": [
+      "Com versões do HMMER otimizadas pela NVIDIA, empresa diz classificar proteínas 84 vezes mais rápido",
+      "Atlas do Trilhão de Genes: empresa diz acelerar em 84 vezes a busca por famílias de proteínas"
+    ],
+    "linha_fina": "Teste da própria empresa com versões do programa HMMER otimizadas pela NVIDIA deu as mesmas respostas em bem menos tempo, mas ainda não passou por revisão por pares.",
+    "meta_descricao": "Basecamp Research diz que versões do HMMER otimizadas pela NVIDIA tornaram 84 vezes mais rápida a busca que classifica as proteínas de seu atlas.",
+    "slug": "basecamp-research-nvidia-hmmer-busca-proteinas-84-vezes",
+    "palavra_chave": "Basecamp Research",
+    "secundarias": [
+      "NVIDIA",
+      "HMMER",
+      "anotação de proteínas",
+      "Atlas do Trilhão de Genes"
+    ],
+    "contagem_palavras": 833,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, a borda de uma fonte termal vulcânica ao amanhecer, com tapetes microbianos laranja e verdes em volta da água azulada e fumegante e, numa pedra em primeiro plano, um kit de coleta com tubos estéreis etiquetados e um cotonete, sem nenhuma pessoa em cena.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, o interior de um centro de dados com uma fileira de servidores abertos, cheios de placas aceleradoras com luzes verdes, e, flutuando entre eles como projeção translúcida, longas fileiras de letras de aminoácidos que se separam em grupos coloridos, sugerindo a classificação de proteínas em famílias, sem logotipos de marcas.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um mapa antigo de cartógrafo aberto sobre uma mesa de madeira, com as regiões já conhecidas desenhadas como estruturas de proteínas dobradas, em fitas e hélices, e a margem ainda em branco abrindo-se para um céu estrelado com um planeta distante, sem texto legível.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}

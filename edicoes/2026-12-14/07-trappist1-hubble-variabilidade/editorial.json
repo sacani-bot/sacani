@@ -1,0 +1,52 @@
+{
+  "cartola": "ATIVIDADE ESTELAR · TRAPPIST-1",
+  "titulo": "Arquivo do Hubble mostra que a estrela TRAPPIST-1 esmaeceu mais de 1% no infravermelho e voltou a clarear",
+  "linha_fina": "Um indicador de atividade magnética segue a oscilação, e os autores veem um possível sinal de ciclo que nove visitas não bastam para confirmar",
+  "chamada_redes": "🔭 No arquivo do Hubble, TRAPPIST-1 perde pelo menos 1,06% do brilho no infravermelho de 2016 a 2017 e volta a clarear em 2020.\n🪐 A oscilação supera a sombra de qualquer um dos sete planetas e complica a busca por atmosferas. Estudo ainda sem revisão por pares.\n#TRAPPIST1 #Hubble #AtividadeEstelar #Exoplanets #StellarActivity",
+  "tags_blog": [
+    "TRAPPIST-1",
+    "TRAPPIST-1 E",
+    "HUBBLE",
+    "WFC3",
+    "JAMES WEBB",
+    "JWST",
+    "NASA",
+    "EXOPLANETAS",
+    "EXOPLANETS",
+    "ATIVIDADE ESTELAR",
+    "STELLAR ACTIVITY",
+    "VARIABILIDADE ESTELAR",
+    "MANCHAS ESTELARES",
+    "FÁCULAS",
+    "ANÃ ULTRAFRIA",
+    "ANÃ VERMELHA",
+    "INFRAVERMELHO PRÓXIMO",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "CONTAMINAÇÃO ESTELAR",
+    "EFEITO DA FONTE DE LUZ DO TRÂNSITO",
+    "PASCHEN-BETA",
+    "CICLO DE ATIVIDADE",
+    "FULGURAÇÕES ESTELARES",
+    "CROMOSFERA",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "PLANETAS ROCHOSOS",
+    "ASTROBIOLOGIA",
+    "UNIVERSIDADE DO ARIZONA",
+    "MIT",
+    "ARXIV"
+  ],
+  "estimativa_palavras": 6085,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Unlocking HST's Stellar Treasure Trove: Long-term Near-infrared Spectral Variability of TRAPPIST-1 Suggests Evolving Stellar Activity (Amaro, Lin, Apai et al., arXiv:2612.17311, preprint sem revisão por pares)",
+      "url": "https://doi.org/10.48550/arXiv.2612.17311",
+      "papel": "fonte principal: texto integral (versão 1 do PDF) lido para a reportagem, dados, citações, estágio de publicação, licença CC BY 4.0 e origem das 11 figuras"
+    },
+    {
+      "titulo": "Unlocking HST's Stellar Treasure Trove: Long-term Near-infrared Spectral Variability of TRAPPIST-1 Suggests Evolving Stellar Activity (Astrobiology.com, 14 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/14/unlocking-hsts-stellar-treasure-trove-long-term-near-infrared-spectral-variability-of-trappist-1-suggests-evolving-stellar-activity/",
+      "papel": "postagem que motivou a matéria nesta edição; reproduz o resumo do artigo"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "cartola": "ASTROBIOLOGIA · ANTÁRTIDA",
+  "titulo": "Equipe de Dale Andersen desmonta o acampamento no lago Untersee e se prepara para deixar a Antártida",
+  "linha_fina": "Com o Starlink desligado, duas frases por satélite avisaram em 14 de dezembro que não restava barraca de pé; a travessia de 125 km ficou para o dia 15",
+  "chamada_redes": "⛺ Depois de quase seis semanas sobre o gelo do lago Untersee, na Antártida, a equipe de Dale Andersen desmontou o acampamento-base.\n📡 Com o Starlink desligado, a notícia veio por satélite em duas frases: “Tudo bem, e o acampamento está desmontado agora.”\n#Astrobiologia #Antártida #LagoUntersee #Astrobiology #Antarctica",
+  "tags_blog": [
+    "LAGO UNTERSEE",
+    "ANTÁRTIDA",
+    "ANTÁRTIDA ORIENTAL",
+    "TERRA DA RAINHA MAUD",
+    "ASTROBIOLOGIA",
+    "DALE ANDERSEN",
+    "INSTITUTO SETI",
+    "CENTRO CARL SAGAN",
+    "KEITH COWING",
+    "ASTROBIOLOGY.COM",
+    "RELATO DE CAMPO",
+    "EXPEDIÇÃO ANTÁRTICA",
+    "ACAMPAMENTO POLAR",
+    "PISTA DE GELO ULTIMA",
+    "ULTIMA ANTARCTIC LOGISTICS",
+    "NOVOLAZAREVSKAYA",
+    "OÁSIS DE SCHIRMACHER",
+    "TRAVESSIA POLAR",
+    "STARLINK",
+    "GARMIN MESSENGER",
+    "IRIDIUM",
+    "COMUNICAÇÃO POR SATÉLITE",
+    "GELO PERENE",
+    "ESTROMATÓLITOS",
+    "TAPETES MICROBIANOS",
+    "CIANOBACTÉRIAS",
+    "ANÁLOGOS PLANETÁRIOS",
+    "MARTE",
+    "ENCÉLADO",
+    "PROTOCOLO DE MADRI"
+  ],
+  "estimativa_palavras": 5563,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Astrobiologist Dale Andersen’s Antarctic Field Report: 14 December 2026: Base Camp Take Down (Astrobiology.com, relato de campo de Dale T. Andersen editado por Keith Cowing, 14 de dezembro de 2026; o endereço traz por engano “7-december-2026”)",
+      "url": "https://astrobiology.com/2026/12/14/astrobiologist-dale-andersens-antarctic-field-report-7-december-2026-base-camp-take-down/",
+      "papel": "fonte principal: texto integral lido para a reportagem (mensagens de Andersen e atualização de Cowing) e origem das seis imagens; não há artigo científico associado"
+    },
+    {
+      "titulo": "Astrobiologist Dale Andersen’s Antarctic Field Report: 15 December 2026: Traverse Back To Ultima Ice Runway Airbase Completed (Astrobiology.com, 15 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/15/astrobiologist-dale-andersens-antarctic-field-report-15-december-2026-traverse-back-to-ultima-ice-runway-airbase-completed/",
+      "papel": "relato seguinte, consultado pelo dossiê de apuração da edição: travessia de volta de 125 km em seis horas, chegada à base aérea e partida prevista para 18 de dezembro"
+    },
+    {
+      "titulo": "Astrobiologist Dale Andersen’s Antarctic Field Report: Preview: Fall 2026 Lake Untersee Field Season (Astrobiology.com, 16 de outubro de 2026)",
+      "url": "https://astrobiology.com/2026/10/16/astrobiologist-dale-andersens-antarctic-field-report-preview-fall-2026-lake-untersee-field-season/",
+      "papel": "texto integral lido: objetivos da temporada (testemunhos de sedimento, morenas, datação), equipe, coordenadas, trajetória de Andersen e Cowing"
+    },
+    {
+      "titulo": "Relatos de campo de Dale Andersen de 20, 25, 26, 28 e 29 de outubro e de 3, 5, 6, 7, 9, 10, 11, 14, 16, 26 e 28 de novembro de 2026, e nota Two Exploration Base Camps – On Two Worlds (24 de novembro de 2026), seção Dale Andersen’s Field Reports do Astrobiology.com",
+      "url": "https://astrobiology.com/category/dale-andersens-field-reports/",
+      "papel": "textos integrais lidos (cópias baixadas na apuração): viagem pela Cidade do Cabo, voo a Novo, preparação na base aérea, travessia de ida, montagem do acampamento, tempestades, furo de mergulho e comparação com a Apollo 17; a página da seção recusou acesso em 16 de dezembro"
+    },
+    {
+      "titulo": "Astrobiologist Dale Andersen’s Antarctic Field Report: 5 December 2026: Humans And Droids Dive Under The Ice At Lake Untersee (Astrobiology.com, 5 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/05/astrobiologist-dale-andersens-antarctic-field-report-5-december-2026-humans-and-droids-dive-under-the-ice-at-lake-untersee/",
+      "papel": "texto integral lido: primeiros mergulhos da temporada, em 4 e 5 de dezembro, e o robô submarino DeepTrekker"
+    },
+    {
+      "titulo": "Astrobiologist Dale Andersen’s Antarctic Field Report: 7 December 2026: Watching Roman Telescope Images Revealed - Live - In A Tent In Antarctica (Astrobiology.com, publicado em 8 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/08/astrobiologist-dale-andersens-antarctic-field-report-7-december-2026-watching-roman-telescope-images-revealed-live-in-a-tent-in-antarctica/",
+      "papel": "texto integral lido: imagens do telescópio Roman vistas pelo Starlink, Sol da meia-noite, microbialitos de até meio metro, rádio HF e equação de Drake"
+    },
+    {
+      "titulo": "Dale Andersen’s Astrobiology Antarctic Status Report: 19 February 2026: Return Overland Traverse From Lake Untersee (Astrobiology.com, 19 de fevereiro de 2026)",
+      "url": "https://astrobiology.com/2026/02/19/dale-andersens-astrobiology-antarctic-status-report-19-february-2026-return-overland-traverse-from-lake-untersee/",
+      "papel": "texto integral lido: desmontagem e volta da temporada anterior (5 h 45 min de travessia) e o servidor de internet de 1996"
+    },
+    {
+      "titulo": "A Most Unusual Lake (NASA Earth Observatory, 11 de março de 2026, corrigido em 9 de abril de 2026), também reproduzido pelo Astrobiology.com em 12 de março de 2026",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-most-unusual-lake/",
+      "papel": "contexto sobre o lago: gelo de 2 a 4 m, profundidade, química da água, temperatura média, tardígrados, cones de até 70 cm e bacia sul como análogo de Encélado"
+    },
+    {
+      "titulo": "Andersen, Sumner, Hawes, Webster-Brown e McKay (2011). Discovery of large conical stromatolites in Lake Untersee, Antarctica. Geobiology, 9(3), 280–293",
+      "url": "https://doi.org/10.1111/j.1472-4669.2011.00279.x",
+      "papel": "literatura de contexto, não citada pelo relato (registro conferido no PubMed): descrição dos estromatólitos cônicos do lago"
+    },
+    {
+      "titulo": "Space Today, reportagem de 5 de dezembro de 2026 sobre os mergulhos no lago Untersee, e dossiê correspondente",
+      "url": "",
+      "papel": "coerência de nomes e números do lago (dimensões, profundidade, altitude, coordenadas, origem do nome)"
+    },
+    {
+      "titulo": "Manual do aplicativo Garmin Messenger (Garmin)",
+      "url": "https://www8.garmin.com/manuals/webhelp/GUID-802DEF62-EBB2-463C-8C51-C58FB29F89E3/EN-US/GUID-BC0B9CB6-ED4B-4F23-93E8-4EAF4724F5E9.html",
+      "papel": "contexto, consultado pelo dossiê de apuração: funcionamento do aplicativo pela internet e pela rede de satélites Iridium"
+    },
+    {
+      "titulo": "Starlink, documentação de altitudes da constelação, e Space.com, chegada do Starlink à Antártida",
+      "url": "https://docs.space-safety.starlink.com/docs/space-safety-articles/constellation_altitudes",
+      "papel": "contexto, consultado pelo dossiê de apuração: altitude dos satélites e chegada do serviço à estação McMurdo em 2022"
+    }
+  ]
+}

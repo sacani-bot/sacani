@@ -1,0 +1,62 @@
+{
+  "cartola": "ASTROQUÍMICA · BENNU",
+  "titulo": "Duas águas que não se misturavam podem explicar os três tipos de rocha de Bennu, propõe modelo",
+  "linha_fina": "Preprint ainda sem revisão imagina dois líquidos abaixo de zero no asteroide-mãe e calcula como dividiriam fósforo e terras raras",
+  "chamada_redes": "☄️ As rochas de Bennu trazidas pela OSIRIS-REx vêm em três tipos. Um modelo propõe que nasceram de dois fluidos que não se misturavam, um com mais carbono, outro com mais fósforo.\n🧊 O preprint, ainda sem revisão, imagina essa água abaixo de zero, mas a base das contas foi feita a 25 °C.\n#Bennu #OSIRISREx #Astrobiologia #Astrobiology",
+  "tags_blog": [
+    "BENNU",
+    "OSIRIS-REX",
+    "NASA",
+    "UNIVERSIDADE DO ARIZONA",
+    "ASTEROIDES",
+    "ASTEROIDE-MÃE",
+    "CONDRITOS CARBONÁCEOS",
+    "CONDRITOS CI",
+    "ALTERAÇÃO AQUOSA",
+    "SERPENTINIZAÇÃO",
+    "SERPENTINA",
+    "MAGNETITA",
+    "CARBONATOS",
+    "SISTEMA AQUOSO BIFÁSICO",
+    "FLUIDOS IMISCÍVEIS",
+    "MODELO TERMOQUÍMICO",
+    "POTENCIAL QUÍMICO",
+    "DIAGRAMA DE POURBAIX",
+    "TERRAS RARAS",
+    "FÓSFORO",
+    "SOPA PRIMORDIAL",
+    "ORIGEM DA VIDA",
+    "ASTROBIOLOGIA",
+    "ASTROQUÍMICA",
+    "MICROGRAVIDADE",
+    "ALUMÍNIO-26",
+    "THERMO-CALC",
+    "RYUGU",
+    "ARXIV",
+    "RETORNO DE AMOSTRAS"
+  ],
+  "estimativa_palavras": 5964,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Evolution of Bennu from a closed aqueous-multiphase system: A thermochemical model of carbonaceous parent-asteroid chemistry (Manga et al., preprint arXiv:2612.18720v1 [astro-ph.EP], enviado em 11 de dezembro de 2026)",
+      "url": "https://arxiv.org/abs/2612.18720",
+      "papel": "fonte primária: preprint ainda sem revisão por pares, lido na íntegra com o material suplementar (23 páginas); origem dos dados, das citações traduzidas e das sete figuras"
+    },
+    {
+      "titulo": "Identificador permanente do preprint no arXiv (DOI 10.48550/arXiv.2612.18720)",
+      "url": "https://doi.org/10.48550/arXiv.2612.18720",
+      "papel": "DOI atribuído pelo arXiv ao preprint, usado na citação"
+    },
+    {
+      "titulo": "Evolution of Bennu From A Closed Aqueous-multiphase System: A Thermochemical Model Of Carbonaceous Parent-asteroid Chemistry (Astrobiology.com, 15 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/15/evolution-of-bennu-from-a-closed-aqueous-multiphase-system-a-thermochemical-model-of-carbonaceous-parent-asteroid-chemistry/",
+      "papel": "post que trouxe o estudo para a edição; reproduz o resumo, a lista de autores e os links do preprint"
+    },
+    {
+      "titulo": "Amostra de Bennu guarda trifosfato e fosfoésteres, compostos com as ligações de fósforo do ATP e do DNA (Space Today, edição de 12 de dezembro de 2026)",
+      "url": "",
+      "papel": "cobertura anterior do Space Today, usada para manter os mesmos dados da missão OSIRIS-REx (datas, massa trazida, idade de Bennu segundo a NASA) e para a comparação com os estudos de polifosfatos e fosfoésteres"
+    }
+  ]
+}

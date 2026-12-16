@@ -1,0 +1,57 @@
+{
+  "cartola": "ASTROQUÍMICA · TITÃ",
+  "titulo": "ALMA confirma metanimina na atmosfera de Titã, possível precursora da glicina e da adenina",
+  "linha_fina": "Três linhas de rádio revelam a primeira imina estável da lua de Saturno e indicam que os modelos exageram a produção da molécula por raios cósmicos",
+  "chamada_redes": "🪐 O ALMA confirmou na atmosfera de Titã, a maior lua de Saturno, a metanimina (CH₂NH), a primeira imina estável detectada por lá.\n🧪 A molécula pode levar à glicina e à adenina, mas blocos químicos não significam vida.\n#Titã #Astroquímica #ALMA #Titan #Astrobiology",
+  "tags_blog": [
+    "TITÃ",
+    "METANIMINA",
+    "ALMA",
+    "SATURNO",
+    "LUAS DE SATURNO",
+    "ATMOSFERA DE TITÃ",
+    "MOLÉCULAS PREBIÓTICAS",
+    "QUÍMICA PREBIÓTICA",
+    "ASTROBIOLOGIA",
+    "ASTROQUÍMICA",
+    "GLICINA",
+    "ADENINA",
+    "AMINOÁCIDOS",
+    "IMINAS",
+    "NITRILAS",
+    "CIANETO DE HIDROGÊNIO",
+    "RAIOS CÓSMICOS GALÁCTICOS",
+    "MESOSFERA",
+    "ESPECTROSCOPIA ROTACIONAL",
+    "RADIOASTRONOMIA",
+    "ONDAS MILIMÉTRICAS",
+    "CASSINI-HUYGENS",
+    "DRAGONFLY",
+    "NRAO",
+    "CALTECH",
+    "NASA GODDARD",
+    "THE ASTROPHYSICAL JOURNAL LETTERS",
+    "DESERTO DO ATACAMA",
+    "FOTOQUÍMICA",
+    "TOLINAS"
+  ],
+  "estimativa_palavras": 6238,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Detection of CH2NH on Titan (Thelen et al., arXiv:2611.19063, aceito na The Astrophysical Journal Letters)",
+      "url": "https://doi.org/10.48550/arXiv.2611.19063",
+      "papel": "fonte principal: texto integral lido para a reportagem, estágio de publicação e origem das seis figuras do artigo"
+    },
+    {
+      "titulo": "Stepping Stone to Amino Acids Discovered on Titan (NRAO, 14 de dezembro de 2026)",
+      "url": "https://public.nrao.edu/news/stepping-stone-to-amino-acids-discovered-on-titan/",
+      "papel": "falas de Alexander Thelen, contexto sobre o interior de Titã, definição de prebiótico, financiamento e ilustração de M. Weiss"
+    },
+    {
+      "titulo": "Prebiotic Molecule Methanimine Discovered On Titan (Astrobiology.com, 15 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/15/prebiotic-molecule-methanimine-discovered-on-titan/",
+      "papel": "postagem que motivou a matéria nesta edição; reproduz o comunicado da NRAO"
+    }
+  ]
+}

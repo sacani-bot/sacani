@@ -1,0 +1,192 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 4,
+    "legenda_original": "Figure 1. (a) Number of observations (blue) and spectra (orange) analyzed for each star. (b) Observation patterns for each star. Points indicate days on which spectra were taken.",
+    "legenda_pt": "Retrato do conjunto de dados. À esquerda, as barras azuis mostram quantas noites de observação (escala da esquerda) e as laranja, quantos espectros individuais (escala da direita) foram analisados para cada uma das sete anãs vermelhas; GJ 411 e GJ 699 dominam a amostra. À direita, cada ponto marca um dia em que a estrela foi observada, ao longo de uns seis anos, o que deixa à vista as temporadas anuais de observação e as lacunas entre elas.",
+    "alt": "Dois gráficos lado a lado: à esquerda, pares de barras azuis e laranja para sete estrelas; à direita, sete fileiras de pontos coloridos ao longo de um eixo de tempo, uma fileira por estrela.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2. Our selection of features for a GJ 699 spectrum taken on 2019 March 19. EW bounds are shown in green; overlapping features are shown in a wide box, with darker green indicating regions of overlap in the EW computation. All EW bounds are 1 Å centered at the feature.",
+    "legenda_pt": "As 18 linhas de absorção escolhidas para medir a largura equivalente, num espectro da estrela de Barnard (GJ 699) obtido em 19 de março de 2019. Cada quadro mostra o fluxo relativo em torno de uma linha, identificada pelo comprimento de onda em angstroms; o ponto vermelho marca o fundo da linha e a faixa verde, a janela de 1 Å em que a medida é feita. As duas linhas vizinhas perto de 8.677 Å dividem um quadro, e o verde mais escuro indica onde as janelas se sobrepõem.",
+    "alt": "Dezessete pequenos painéis em duas fileiras, cada um com uma curva preta que desce num vale; um ponto vermelho no fundo do vale e uma faixa vertical verde-clara em volta dele.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 6,
+    "legenda_original": "Figure 3. Ratio of observed EW variation with estimated telluric EW variation for all features and stars considered. Observed EW variation was quantified through its 3σ range, while telluric EW variation was quantified by its range. For a given star, we do not proceed with further analysis on those lines for which observed EW variation is <10x telluric EW variation, indicated by the red region.",
+    "legenda_pt": "O critério usado para descartar linhas contaminadas pela atmosfera terrestre. Para cada linha (posição no eixo horizontal) e cada estrela (símbolo), o eixo vertical, em escala logarítmica, diz quantas vezes a variação observada na largura equivalente supera a variação que as linhas da atmosfera, deslocadas pelo movimento da Terra, poderiam causar sozinhas. Combinações abaixo de dez vezes, na faixa avermelhada, foram rejeitadas; as que ficaram acima seguiram na análise.",
+    "alt": "Gráfico de dispersão com símbolos pretos (quadrados, círculos, losangos, triângulos, estrelas, xis e hexágonos) em três intervalos de comprimento de onda, com eixo vertical logarítmico e uma faixa rosada na parte de baixo.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 8,
+    "legenda_original": "Figure 4. (a) Example of ratio correction within echelle order index 4 for a 2022 February 28 GJ 699 spectrum, using a 2019 March 19 GJ 699 spectrum as reference. The second panel shows their spectral ratio in blue with the smoothed version in darker blue. The thickness of the smoothed ratio corresponds to its MC-generated uncertainty derived from pipeline-reported 1-dimensional pixel variances. The inverse of the smoothed ratio is applied to correct out the low-frequency spectral changes in the third panel. A ratio between the corrected spectrum and the reference spectrum is formed in the last panel. (b) Same as (a), but zoomed in on a 10 Å range within the center of the echelle order (indicated in red).",
+    "legenda_pt": "Como funciona a correção por razão espectral, num trecho do espectro da estrela de Barnard. No alto, um espectro de março de 2019 (preto, a referência) e outro de fevereiro de 2022 (azul) quase se sobrepõem. O segundo painel mostra a razão entre eles: ruidosa ponto a ponto, mas com uma ondulação suave, de até 0,7% para cima ou para baixo, que a curva alisada isola. Descontada essa ondulação, o espectro de 2022 corrigido (verde) coincide com o de referência, e a nova razão fica plana. À direita, a ampliação de 10 Å marcada pelo quadro vermelho.",
+    "alt": "Oito painéis em duas colunas: espectros sobrepostos em preto, azul e verde, alternados com painéis de razão de fluxo em que uma faixa clara e ruidosa envolve uma linha suave; um retângulo vermelho liga a coluna da esquerda à da direita.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 11,
+    "legenda_original": "Figure 5. Several examples of variation over ∼45 minutes in 12435.67 Å KI EW for GJ 411. The left side corresponds to spectra taken on 2019 June 7 while the right side corresponds to 2020 May 31. The top plots show the respective EW time series, both before (green) and after (purple) application of the ratio correction. The bottom plots show smoothed flux ratios with respect to the first spectrum taken in each example. The color of each spectrum indicates when it was taken relative to the first spectrum, specified by the color bars below. The location of the KI line in the spectrograph rest frame is indicated with a dashed line.",
+    "legenda_pt": "O problema na escala de minutos, para a linha do potássio em 12.435,67 Å na estrela GJ 411, em duas noites (7 de junho de 2019, à esquerda, e 31 de maio de 2020, à direita). Em cima, a largura equivalente sem correção (verde) deriva ao longo de séries de 45 minutos a quase uma hora, muito além das barras de erro, e a corrigida (lilás) fica estável. Embaixo, as razões de fluxo em relação ao primeiro espectro, coloridas pelo tempo decorrido, ondulam até cerca de 1,5% e se achatam após a correção. O tracejado marca a linha do potássio.",
+    "alt": "Quatro pares de painéis: em cima, pontos verdes espalhados e pontos lilás alinhados ao longo do tempo; embaixo, feixes de curvas onduladas coloridas do roxo ao amarelo e, ao lado, curvas quase planas; duas barras de cor na base.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 12,
+    "legenda_original": "Figure 6. A comparison between observed EW variation sEW and pipeline-generated EW uncertainty σEW at short time-scales both before (red) and after (blue) application of the ratio correction. For each telluric-free spectral line, the ratio sEW/σEW is formed on all observation days with ≥10 exposures, and the median value is reported. Five features in the 8670 − 8700 Å range are visually combined due to their physical proximity and similar values. The dotted green line denotes the threshold at which observed variation in corrected equivalent width values matches pipeline-expected uncertainty.",
+    "legenda_pt": "Quanto a dispersão medida excede o ruído esperado, linha a linha. O eixo vertical divide a variação observada da largura equivalente, em séries de cerca de uma hora (mediana das noites com dez exposições ou mais), pela incerteza prevista pelo programa de redução; o valor 1, na linha tracejada verde, significa que só resta o ruído fundamental. Em vermelho, antes da correção, há linhas acima de 3; em azul, depois dela, todas ficam perto de 1 e abaixo de 1,4. Os símbolos distinguem as quatro estrelas com muitas noites de pelo menos dez exposições: GJ 411, GJ 699, AD Leo e GJ 725 A.",
+    "alt": "Gráfico de dispersão em três intervalos de comprimento de onda, com círculos, quadrados, triângulos e losangos em tons de vermelho no alto e de azul perto de uma linha tracejada verde horizontal.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 12,
+    "legenda_original": "Figure 7. A summary of the effects of the ratio correction on precision. We compute observed EW variation sEW and pipeline-generated EW uncertainty σEW for telluric-free lines at short time-scales both before and after applying the ratio correction, and form the corrected σEW/sEW and corrected σEW / uncorrected σEW ratios. We compute the median of these ratios across all days of ≥10 exposures, and finally report the mean and 1-sigma spread across all telluric-free features for a given star. Datasets are separated into the optimal (purple) and flat-relative optimal (blue) eras. The dotted green line denotes the threshold at which observed variation in corrected equivalent width values matches pipeline-expected uncertainty.",
+    "legenda_pt": "O ganho de precisão estrela por estrela. No eixo horizontal, quanto da dispersão de curto prazo sobra depois da correção: valores entre 0,6 e 0,75 equivalem a cortes de 25% a 40%. No vertical, a comparação entre a dispersão corrigida e o ruído esperado; a linha tracejada verde, em 1, é o limite ideal. Roxo indica os dados processados até meados de 2022 e azul, os processados com o método adotado depois. As barras mostram a variação entre as linhas de cada estrela.",
+    "alt": "Gráfico com oito símbolos roxos e azul-claros (círculos, quadrados, triângulos e losangos), cada um com barras de erro horizontais e verticais, agrupados perto de uma linha tracejada verde horizontal.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 13,
+    "legenda_original": "Figure 8. EW time series for both GJ 699 (top) and Ross 128 (bottom). For each star, the left side uses the standard Alpha Bright flat in the de-blazing process, while the right side uses daily FCU flats. Within each flat method, uncorrected EW values are shown on top (green) while the ratio corrected time series is shown on bottom (purple). EW values are summed across all telluric-free features. Daily-binned daily points are plotted in black with unbinned colored circles behind.",
+    "legenda_pt": "Anos de medidas da soma das larguras equivalentes das linhas limpas, para a estrela de Barnard (acima) e para Ross 128 (abaixo). Em cada estrela, os painéis de cima trazem os dados brutos e os de baixo, os corrigidos; a coluna da esquerda usa a lâmpada de calibração padrão e a da direita, calibrações diárias com outra lâmpada. Nos brutos da estrela de Barnard, a primeira temporada aparece deslocada para baixo; com a correção, o salto some. Em Ross 128, a oscilação lenta, de anos, sobrevive à correção. Pontos pretos são médias diárias.",
+    "alt": "Oito painéis de séries temporais em quatro linhas e duas colunas, com nuvens de pontos rosados (brutos) e amarelo-esverdeados (corrigidos) e pontos pretos sobrepostos, sob os títulos GJ 699 e Ross 128.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 15,
+    "legenda_original": "Figure 9. Periodicity analysis for GJ 699. Summed EWs are fitted with the median hyper-parameters values in the GP posterior distribution on the left. The GLS periodogram is shown on the right. Uncorrected EWs are used on the top, and corrected EWs are used on the bottom. The 10%, 1%, and 0.1% FAP levels are plotted in orange. Plotted in green is the literature stellar rotation period, in lavender are the 1-year sampling aliases, and in gray are systematic yearly and lunar periods.",
+    "legenda_pt": "Em busca do período de rotação da estrela de Barnard (GJ 699). À esquerda, a soma das larguras equivalentes ao longo do tempo, com o ajuste de um processo gaussiano (linha preta) e os resíduos logo abaixo; em cima, os dados sem correção; embaixo, os corrigidos. À direita, os periodogramas: picos indicam periodicidades, e as linhas laranja marcam chances de falso alarme de 10%, 1% e 0,1%. Com a correção, o pico do período conhecido, 145 dias (verde), dobra de altura e supera seus ecos anuais (lilás).",
+    "alt": "À esquerda, quatro painéis de séries temporais com pontos rosados ou amarelos e uma curva preta; à direita, dois periodogramas com picos pretos, linhas horizontais laranja tracejadas e linhas verticais verde, lilás e cinza.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 15,
+    "legenda_original": "Figure 10. Same as in Figure 9, but for Teegarden’s star. The green line denotes a period of 98 days, in agreement with the literature values of the stellar rotation period.",
+    "legenda_pt": "A mesma análise para a estrela de Teegarden. Sem correção (em cima), o ajuste do processo gaussiano é praticamente uma reta, e o periodograma não tem nenhum pico acima do nível de 10% de falso alarme. Com os dados corrigidos (embaixo), surgem uma oscilação regular e um pico isolado em 98 dias (linha verde), com chance de falso alarme menor que 1% e coerente com os períodos de rotação já publicados para a estrela. As linhas cinza marcam períodos ligados ao ano e à Lua.",
+    "alt": "À esquerda, painéis de séries temporais, um com pontos rosados e linha preta reta, outro com pontos amarelos e curva preta ondulada; à direita, dois periodogramas com uma linha vertical verde e linhas horizontais laranja.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 17,
+    "legenda_original": "Figure 11. Same as in Figure 9, but for Ross 128. Plotted in green and blue are two literature clusters of rotation periods, and in gray are systematic yearly and lunar periods.",
+    "legenda_pt": "Ross 128, cuja rotação nunca tinha sido medida por espectroscopia. Sem correção, o periodograma (em cima, à direita) é dominado por picos longos, de centenas a mais de mil dias. Com a correção (embaixo), aparece um pico em 128 dias, perto do nível de 1% de falso alarme, mais próximo do grupo de períodos curtos da literatura (faixa verde) que do grupo longo (azul). O pico perto de 27 dias corresponde à Lua, e a série corrigida guarda uma variação de cerca de 4,5 anos.",
+    "alt": "À esquerda, quatro painéis de séries temporais com pontos rosados ou amarelos e uma curva preta; à direita, dois periodogramas com picos pretos, uma faixa vertical verde, uma linha azul, linhas cinza e linhas horizontais laranja.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 17,
+    "legenda_original": "Figure 12. Same as in Figure 9, but for GJ 1093. Plotted in green and blue are the two stellar rotation period candidates identified by Kaminski et al. 2025. The lavender line denotes the 1-year sampling alias of the shorter signal, and the grey lines denote systematic yearly and lunar periods.",
+    "legenda_pt": "GJ 1093, estrela com dois períodos de rotação candidatos na literatura: cerca de 102 dias (linha verde) e 119 dias (azul). Sem correção, o maior pico do periodograma fica em 4,34 dias, sem significância. Com a correção, surge um pico forte em 98 dias, com chance de falso alarme menor que 0,1%, junto ao candidato mais curto; o segundo pico é o eco anual dele (lilás), e nada aparece perto de 119 dias. À esquerda, as séries temporais com o ajuste do processo gaussiano.",
+    "alt": "À esquerda, quatro painéis de séries temporais com pontos rosados ou amarelos e uma curva preta, plana em cima e ondulada embaixo; à direita, dois periodogramas com linhas verticais verde, azul, lilás e cinza e linhas horizontais laranja.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 20,
+    "legenda_original": "Figure 13. (a) Smoothed flux ratios between 2019 and 2022. Spectra are de-blazed with the 2018 September 18 Alpha Bright flat and averaged across the observing season common to GJ 411 and GJ 699 (our stars with the highest cadence of observation) in each respective year before the ratio and smoothing process. Also shown is the intensity ratio of FCU flats performed in the same manner. Echelle order indices (comprising physical orders 75-48) with strong telluric contamination are grayed out. Color corresponds to a flux ratio value derived from the color bar. (b) Smoothed flux ratios between 2019 and 2022 de-blazed with FCU flats matched to the date of observation.",
+    "legenda_pt": "Mapas da deriva instrumental entre 2019 e 2022. Cada mapa representa o detector: na vertical, as ordens do espectro (comprimento de onda à direita); na horizontal, os pixels; a cor dá a razão de fluxo entre os dois anos, e o cinza cobre as ordens contaminadas pela atmosfera. Em (a), com a calibração padrão, GJ 411, GJ 699 e a lâmpada de calibração FCU repetem o mesmo padrão, de até cerca de 1%: sinal de origem instrumental. Em (b), com calibrações do mesmo dia, sobra estrutura menor.",
+    "alt": "Cinco mapas coloridos retangulares com faixas horizontais em tons de roxo, azul, verde e amarelo intercaladas com faixas cinza, três na coluna da esquerda e dois na da direita, cada coluna com sua barra de cor no topo.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 21,
+    "legenda_original": "Figure 14. Examples of spectral ratios formed across a single series of exposures for both GJ 411 (left) and GJ 699 (right), our stars with the highest cadence. For each example, the ratio is taken between the first and last exposure, which are taken ∼1 hour apart. Echelle order indices (comprising physical orders 75-48) with strong telluric contamination are grayed out.",
+    "legenda_pt": "A deriva também aparece na escala de uma hora. Os mapas comparam a primeira e a última exposição de uma série de cerca de uma hora para GJ 411, em 7 de novembro de 2022, e para a estrela de Barnard, em 28 de agosto de 2020: ordens do espectro na vertical, pixels do detector na horizontal, razão de fluxo em cores e ordens contaminadas pela atmosfera em cinza. Manchas que se repetem em ordens vizinhas sugerem origem no próprio detector.",
+    "alt": "Dois mapas coloridos lado a lado, com faixas horizontais em tons de roxo, azul, verde e amarelo separadas por faixas cinza largas, e uma barra de cor sob cada mapa.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 25,
+    "legenda_original": "Figure A1. Corner plots for GJ 699 (left) and Teegarden’s Star (right). Uncorrected data is used on top, and corrected data is used on bottom.",
+    "legenda_pt": "Gráficos de canto do ajuste por processo gaussiano para a estrela de Barnard (à esquerda) e a estrela de Teegarden (à direita), com dados sem correção em cima e corrigidos embaixo. Cada histograma mostra a distribuição provável de um parâmetro do modelo (amplitude, escala de tempo ligada à vida das regiões ativas, período, forma da oscilação, ruído extra e nível médio) e cada mapa de contornos, como dois parâmetros variam juntos. Para Teegarden, a correção transforma distribuições espalhadas em picos estreitos, exceto a da escala de tempo, que segue mal definida. O período fica em torno de 98,6 dias, com margem de uns 2 dias.",
+    "alt": "Quatro gráficos triangulares em grade, cada um com seis histogramas na diagonal e mapas de contorno em tons de cinza abaixo deles.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure A2",
+    "pagina": 26,
+    "legenda_original": "Figure A2. Corner plots for Ross 128 (left) and GJ 1093 (right). Uncorrected data is used on top, and corrected data is used on bottom.",
+    "legenda_pt": "Os mesmos gráficos de canto para Ross 128 (à esquerda) e GJ 1093 (à direita), sem correção em cima e com correção embaixo. Os histogramas dão a distribuição provável de cada parâmetro do modelo e os contornos, as correlações entre pares de parâmetros. Para GJ 1093, o período passa de cerca de 95 dias, com incerteza de uns 15 dias, para 98,5 dias, com margem de 1 a 3 dias; para Ross 128, a mudança é menor, de cerca de 129 para 130 dias.",
+    "alt": "Quatro gráficos triangulares em grade, cada um com seis histogramas na diagonal e mapas de contorno em tons de cinza abaixo deles.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure B1",
+    "pagina": 27,
+    "legenda_original": "Figure B1. Summed equivalent width time series (left) and GLS periodogram (right) for GJ 725 A. The literature rotation period is indicated in green, and systematic yearly and lunar periods are indicated in gray.",
+    "legenda_pt": "GJ 725 A, uma das estrelas em que a rotação não pôde ser confirmada. À esquerda, a soma das larguras equivalentes ao longo do tempo, sem correção (em cima) e com correção (embaixo); à direita, os periodogramas, com o período de rotação da literatura em verde, os níveis de falso alarme em laranja e os períodos ligados ao ano e à Lua em cinza. Há um pico em 112 dias nos dois casos, perto dos cerca de 103 dias publicados, mas, com só 27 noites de observação, ele não é conclusivo.",
+    "alt": "À esquerda, dois painéis com poucos pontos rosados ou amarelos espalhados no tempo; à direita, dois periodogramas com muitos picos pretos, uma linha vertical verde, linhas cinza e linhas horizontais laranja.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure B2",
+    "pagina": 27,
+    "legenda_original": "Figure B2. Same as in Figure B1, but for GJ 411. The blue line indicates another literature rotation period for GJ 411.",
+    "legenda_pt": "A mesma análise para GJ 411 (Lalande 21185), a estrela com mais exposições na amostra. Nenhum pico aparece no período de rotação publicado, de cerca de 56 dias (linha verde). Os periodogramas mostram um sinal de cerca de 470 dias (linha azul, outro valor da literatura), longo demais para ser rotação, pelos mecanismos conhecidos com que as estrelas perdem giro, e talvez ligado a um ciclo magnético, além de picos perto de 310 dias e, nos dados corrigidos, de cerca de 1.500 dias.",
+    "alt": "À esquerda, dois painéis com pontos rosados ou amarelos agrupados em temporadas; à direita, dois periodogramas com picos pretos, linhas verticais verde, azul e cinza e linhas horizontais laranja.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Figure B3",
+    "pagina": 28,
+    "legenda_original": "Figure B3. Same as in Figure B1 but for AD Leo.",
+    "legenda_pt": "AD Leonis, a única estrela de rotação rápida do grupo: gira em cerca de 2,24 dias (linha verde). Nem os dados brutos nem os corrigidos mostram pico nesse período. Estudos anteriores concluíram que vemos a estrela quase de frente para um dos polos, o que atenuaria o efeito das regiões ativas que entram e saem de vista. Aparece um pico perto de 124 dias, sem significância forte, e sinais longos ligados à duração total da série.",
+    "alt": "À esquerda, dois painéis com pontos rosados ou amarelos agrupados em temporadas; à direita, dois periodogramas com muitos picos pretos, uma linha vertical verde à esquerda, linhas cinza e linhas horizontais laranja.",
+    "credito": "Crédito: Arendtsz et al. (2026), arXiv:2612.17626 (preprint) · reprodução para fins jornalísticos"
+  }
+]

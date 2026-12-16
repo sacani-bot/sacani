@@ -1,0 +1,53 @@
+{
+  "titulo_original": "Archival Diagnostics for Potential Background Contaminants of Project Hephaistos Dyson Sphere Candidates",
+  "titulo_astrobiology": "Archival Diagnostics For Potential Background Contaminants Of Project Hephaistos Dyson Sphere Candidates",
+  "autores": [
+    "Tongtian Ren",
+    "Michael A. Garrett",
+    "Erik Zackrisson",
+    "Andreas J. Korn",
+    "Andrew P. V. Siemion",
+    "Jason T. Wright",
+    "Alexis Brandeker"
+  ],
+  "instituicoes": [
+    "Jodrell Bank Centre for Astrophysics, Universidade de Manchester, Reino Unido (Ren, primeiro autor; Garrett, Siemion)",
+    "Observatório de Leiden, Universidade de Leiden, Países Baixos (Garrett)",
+    "Astrofísica Observacional, Departamento de Física e Astronomia, Universidade de Uppsala, Suécia (Zackrisson, Korn)",
+    "Breakthrough Listen, Departamento de Física, Universidade de Oxford, Reino Unido (Siemion)",
+    "Berkeley SETI Research Center, Universidade da Califórnia em Berkeley, EUA (Siemion)",
+    "Instituto SETI, Mountain View, Califórnia, EUA (Siemion)",
+    "Instituto de Ciências Espaciais e Astronomia, Universidade de Malta, Malta (Garrett, Siemion)",
+    "Departamento de Astronomia e Astrofísica, Universidade Estadual da Pensilvânia, EUA (Wright)",
+    "Penn State Extraterrestrial Intelligence Center, Universidade Estadual da Pensilvânia, EUA (Wright)",
+    "Center for Exoplanets and Habitable Worlds, Universidade Estadual da Pensilvânia, EUA (Wright)",
+    "Departamento de Astronomia, Universidade de Estocolmo, Suécia (Brandeker)"
+  ],
+  "veiculo": "Monthly Notices of the Royal Astronomical Society, volume 554, número 1, artigo stag1558 (publicado em acesso aberto; versão lida: arXiv:2607.03619v7, de 30 de novembro de 2026)",
+  "veiculo_curto": "MNRAS (publicado) · arXiv v7",
+  "ano": 2026,
+  "volume_paginas": "554(1), stag1558",
+  "doi": "10.1093/mnras/stag1558",
+  "doi_arxiv": "10.48550/arXiv.2607.03619",
+  "arxiv": "2607.03619",
+  "url_principal": "https://doi.org/10.1093/mnras/stag1558",
+  "url_arxiv": "https://arxiv.org/abs/2607.03619",
+  "url_astrobiology": "https://astrobiology.com/2026/12/15/archival-diagnostics-for-potential-background-contaminants-of-project-hephaistos-dyson-sphere-candidates-2/",
+  "licenca": "Figuras da versão do arXiv, sob licença não exclusiva do arXiv: reprodução para fins jornalísticos, com crédito",
+  "licenca_curta": "licença não exclusiva do arXiv; reprodução para fins jornalísticos",
+  "licenca_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "citacao_completa": "Ren, T., Garrett, M. A., Zackrisson, E., Korn, A. J., Siemion, A. P. V., Wright, J. T., & Brandeker, A. (2026). Archival Diagnostics for Potential Background Contaminants of Project Hephaistos Dyson Sphere Candidates. Monthly Notices of the Royal Astronomical Society, 554(1), stag1558. DOI: 10.1093/mnras/stag1558. arXiv:2607.03619",
+  "n_paginas": 23,
+  "n_figuras": 16,
+  "n_figuras_detalhe": "14 figuras numeradas (Figure 1 a 14) e 2 figuras de apêndice (Figure A1 e A2); a página do arXiv informa 16 figuras e 13 tabelas",
+  "n_tabelas": 13,
+  "tipo_artigo": "artigo de pesquisa publicado (versão lida: arXiv v7, que corrige as épocas de observação dos candidatos A a F dadas nas versões anteriores)",
+  "datas": {
+    "arxiv_v1": "2026-07-03",
+    "arxiv_v7": "2026-11-30",
+    "astrobiology": "2026-12-15"
+  },
+  "categoria_arxiv": "astro-ph.SR (Solar and Stellar Astrophysics); astro-ph.GA (Astrophysics of Galaxies)",
+  "financiamento": "Agência Espacial Nacional Sueca (Brandeker); China Scholarship Council (Ren)",
+  "observacoes": "Volume e número da revista tirados do endereço do artigo no site da editora; a página da revista não foi aberta, e a data de publicação na revista e a licença da versão publicada não foram conferidas. O comentário da v7 no arXiv diz que ela corrige as épocas de observação dos candidatos A a F das versões anteriores, o que muda as classificações dos candidatos E e F, sem mudar as conclusões gerais; diz ainda que o trabalho foi apresentado no simpósio IAUS 404, Advancing the Search for Technosignatures, em março de 2026. O PDF tem 23 páginas, embora o cabeçalho do modelo diga 1–21."
+}

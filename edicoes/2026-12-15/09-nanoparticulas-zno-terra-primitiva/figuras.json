@@ -1,0 +1,182 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 5,
+    "legenda_original": "Fig. 1 | Gas bubbling and plasma discharge experimental setup.",
+    "legenda_pt": "O roteiro do cenário que imita raios. À esquerda, a preparação: sulfato de zinco e hidróxido de sódio formam hidróxido de zinco, com ou sem espirulina. A suspensão segue para dois frascos com borbulhamento de gás: num deles, uma agulha descarrega pulsos elétricos de alta tensão sobre o líquido; no outro, o controle fica sem plasma. Depois vêm a coleta das amostras, a lavagem com água e etanol na centrífuga e a secagem a 75 graus Celsius durante a noite.",
+    "alt": "Esquema ilustrado com um agitador magnético, dois frascos de vidro com tubos de gás, um deles com uma agulha soltando faíscas azuis, três tubos de ensaio, uma centrífuga e uma estufa, ligados por setas verdes.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 6,
+    "legenda_original": "Fig. 2 | Top: motivation and objective of this study: create and investigate plausible early-Earth conditions for nano-ZnO synthesis, following the inspiration of the Urey–Miller experiment (1952), and transitioning the historic learning to leverage advanced current chemical manufacturing techniques (plasma/air-gap electrochemistry and flow chemistry). Key tool for a successful transition is a kinetic exploration to enable the advanced manufacturing techniques to garner process intensification, as their essential benefit over traditional chemical manufacturing. Bottom: Selected plausible regional environmental conditions of the early-Earth eons and listing of relevant parameters known to be relevant for chemical synthesis of nano-ZnO.",
+    "legenda_pt": "A proposta do estudo num só quadro. No alto, um globo com céu de nitrogênio e gás carbônico, um raio atingindo a água e íons de zinco e hidroxila virando nanopartículas de óxido de zinco perto de filamentos de espirulina. As setas indicam as três frentes de trabalho: eletroquímica com plasma, exploração cinética e passagem da batelada ao fluxo contínuo. Embaixo, as condições ambientais que os autores consideram plausíveis para o Hadeano e para o início e o fim do Arqueano, com a condição de laboratório que a figura associa a cada período (os ensaios com plasma acabaram feitos todos em pH 10, a partir de cerca de 20 graus Celsius).",
+    "alt": "Ilustração de um globo azul-claro com nuvem, raio amarelo, bolhas e filamentos verdes na água, cercado por três setas azuis; abaixo, um quadro com ícones e listas de texto em colunas para três períodos geológicos.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 7,
+    "legenda_original": "Fig. 3 | ZnO nanoparticles synthesized under Hadean eon conditions. a XRD, b UV–Visible Spectroscopy, c FTIR, d hydrodynamic radius and zeta potential, e–h SEM and EDS of ZnO nanoparticles synthesized under plausible Hadean conditions. Sample nomenclature: L-ZnOp-m-ns, L-ZnOnp-m-ns, L-ZnOp-n-ns, L-ZnOnp-n-ns as indicated in the plots.",
+    "legenda_pt": "Os produtos das condições inspiradas no Hadeano, sem espirulina, com e sem plasma, sob nitrogênio puro ou sob mistura de nitrogênio e gás carbônico. Em a, os difratogramas de raios X, com faixas coloridas nos picos do óxido de zinco; em b, a absorção ultravioleta e visível; em c, o infravermelho; em d, o raio dos agregados, com polidispersão e potencial zeta anotados; de e a h, microscopia de varredura com a composição em zinco e oxigênio. O nitrogênio puro favoreceu mais o óxido cristalino.",
+    "alt": "Painel com oito partes: quatro curvas empilhadas de difração com faixas coloridas verticais, curvas de absorbância, espectros de infravermelho, um gráfico de quatro barras azuis e quatro imagens de microscópio em tons de cinza com tabelas azuis no canto.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 8,
+    "legenda_original": "Fig. 4 | Characterization of ZnO nanoparticles synthesized under plausible Hadean conditions. TEM of L-ZnOnp-n-ns, a particle morphology and size b EDS, c SAED, and d–f XPS of L-ZnOnp-n-ns.",
+    "legenda_pt": "Um olhar de perto sobre a amostra do Hadeano feita sob nitrogênio, sem plasma. Em a, o microscópio eletrônico de transmissão mostra flocos agregados (barra de 50 nanômetros); em b, o espectro de raios X mostra picos fortes de zinco e oxigênio, além de cobre e carbono da grade de suporte e um pouco de enxofre do sulfato; em c, anéis de difração de elétrons, sinal de muitos cristais pequenos. De d a f, a espectroscopia de fotoelétrons: o oxigênio aparece sobretudo em hidroxilas, e o parâmetro de Auger indica ambiente mais parecido com o do hidróxido de zinco.",
+    "alt": "Seis painéis: imagem em cinza de partículas escuras sobre fundo claro com barra de escala, espectro com picos verdes e vermelhos, padrão de anéis brilhantes sobre fundo preto cortado por uma faixa escura e três curvas com áreas preenchidas em laranja, amarelo e azul-claro.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 9,
+    "legenda_original": "Fig. 5 | Characterization of ZnO nanoparticles synthesized under Mid-Archean conditions. a XRD, b UV–Visible spectroscopy, c FTIR, d hydrodynamic radius and zeta potential, e, f SEM and EDS of ZnO nanoparticles synthesized under plausible Mid-Archean conditions. Sample nomenclature: L-ZnOp-m-s, L-ZnOnp-m-s as indicated in the plots.",
+    "legenda_pt": "Condições inspiradas no Arqueano médio, segundo o texto do artigo: mistura de nitrogênio e gás carbônico com espirulina, com e sem plasma. Em a, os difratogramas mostram só os picos do óxido de zinco hexagonal, sem hidróxido detectável; em b, a absorção ultravioleta; em c, o infravermelho, com bandas de matéria orgânica; em d, o plasma reduziu o raio dos agregados de cerca de 730 para cerca de 500 nanômetros; em e e f, grãos compactos com plasma e placas e flocos sem plasma.",
+    "alt": "Painel com seis partes: duas curvas de difração com picos estreitos e faixas coloridas, duas curvas de absorbância, dois espectros de infravermelho, gráfico com duas barras azuis e duas imagens de microscópio em cinza com tabelas azuis.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 10,
+    "legenda_original": "Fig. 6 | Characterization of ZnO nanoparticles synthesized under plausible Mid-Archean conditions. TEM of L-ZnOp-m-s, a particle morphology and size b EDS, c SAED.",
+    "legenda_pt": "A amostra do Arqueano médio tratada com plasma, vista no microscópio eletrônico de transmissão. Em a, os flocos de partículas agregadas, com barra de 50 nanômetros; em b, o espectro de raios X com picos fortes de zinco e oxigênio, além de cobre e carbono (o pico mais alto do gráfico), atribuídos à grade de suporte, e um pouco de enxofre; em c, a difração de elétrons forma vários anéis concêntricos, marca de material policristalino, e cada anel identificado corresponde a uma família de planos do óxido de zinco.",
+    "alt": "Três painéis: imagem em cinza de um aglomerado de partículas com barra de escala, espectro com picos verdes e vermelhos e padrão de anéis pontilhados brilhantes sobre fundo preto, com setas e rótulos à direita.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 11,
+    "legenda_original": "Fig. 7 | Characterization of ZnO nanoparticles synthesized under plausible Late Archean conditions. a XRD, b UV–Visible Spectroscopy, c FTIR, d Hydrodynamic radius and zeta-potential of the ZnO nanoparticle synthesized under plausible Late Archean conditions. SEM and EDS of ZnO nanoparticles synthesized under the same conditions. e L-ZnOp-n-s and f L-ZnOnp-n-s. Sample nomenclature: L-ZnOp-n-s, L-ZnOnp-n-s as indicated in the plots.",
+    "legenda_pt": "Condições inspiradas no Arqueano tardio: nitrogênio puro com espirulina, com e sem plasma. Em a, os difratogramas mostram óxido de zinco hexagonal quase puro nos dois casos; em b, o plasma reduziu a absorção e deslocou a feição ultravioleta de 374 para 369,5 nanômetros; em c, o infravermelho difere só entre 1.200 e 900 por centímetro; em d, o plasma reduziu os agregados de cerca de 675 para cerca de 450 nanômetros e estreitou a distribuição de tamanhos; em e e f, agregados porosos com plasma e compactos sem plasma.",
+    "alt": "Painel com seis partes: duas curvas de difração, vermelha e preta, duas curvas de absorbância, dois espectros de infravermelho, gráfico com duas barras azuis de alturas diferentes e duas imagens de microscópio em cinza com tabelas azuis.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 12,
+    "legenda_original": "Fig. 8 | Characterization of ZnO nanoparticles synthesized under plausible Late Archean conditions. TEM of L-ZnOnp-n-s, a particle morphology and size, b EDS, c SAED, and d–f XPS of L-ZnOnp-n-s.",
+    "legenda_pt": "A amostra do Arqueano tardio feita sem plasma, com espirulina, no microscópio eletrônico de transmissão e na espectroscopia de fotoelétrons. Em a, flocos agregados (barra de 50 nanômetros); em b, picos fortes de zinco e oxigênio; em c, anéis de difração de planos do óxido de zinco. De d a f, o oxigênio aparece em ambientes químicos variados, o parâmetro de Auger fica próximo dos valores típicos do óxido de zinco e cresce o carbono ligado a oxigênio, sinal dos compostos orgânicos da espirulina.",
+    "alt": "Seis painéis: imagem em cinza de um aglomerado de partículas, espectro com picos verdes e vermelhos, anéis pontilhados sobre fundo preto e três curvas com áreas preenchidas em laranja, amarelo e azul-claro.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 13,
+    "legenda_original": "Fig. 9 | Thermogravimetric analysis (TGA) of the ZnO nanoparticles synthesized under various plausible early-Earth conditions.",
+    "legenda_pt": "Como as partículas do cenário dos raios reagem ao aquecimento de 50 a cerca de 390 graus Celsius sob nitrogênio. Apesar do rótulo do eixo, as curvas mostram a massa que resta, em porcentagem da inicial. A amostra do Hadeano, sem espirulina, perde mais massa, sobretudo entre 200 e 300 graus, e termina perto de 85%; as duas amostras com espirulina, uma sob mistura de gases com plasma e outra sob nitrogênio sem plasma, ficam acima de 95%.",
+    "alt": "Gráfico de linhas com três curvas, preta, vermelha e azul, quase horizontais perto do topo; a preta desce em degrau até perto de 85.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 13,
+    "legenda_original": "Fig. 10 | FTIR spectroscopy assessing the reaction of Hadean and Late-Archean eon ZnO nanoparticles with TFAA.",
+    "legenda_pt": "Espectro no infravermelho das partículas do Hadeano e do Arqueano tardio depois da reação com anidrido trifluoroacético, um composto de flúor muito reativo. A curva do Hadeano, em preto, mostra uma banda larga de hidroxilas, à esquerda, e vales fundos de ligações carbono-oxigênio e carbono-flúor, sinais de ácido trifluoroacético e de trifluoroacetato de zinco; a do Arqueano tardio, em vermelho, é quase plana, com bandas fracas, compatíveis só com o sal de zinco.",
+    "alt": "Gráfico de transmitância em função do número de onda com duas curvas, preta e vermelha; a preta tem um vale largo à esquerda e vários vales profundos à direita, sobre faixas coloridas azul, vermelha e amarela.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 14,
+    "legenda_original": "Fig. 11 | XRD patterns of the as-prepared ZnO samples via the alkaline precipitation method at 24 °C. a Without spirulina (K-ZnO24-9-ns – K-ZnO24-12-ns), b with spirulina (K-ZnO24-9-s – K-ZnO24-12-s). c The estimated area percentage of K-ZnO24-ns and K-ZnO24-s conditions. The SEM images of d K-ZnO24-12-ns and e K-ZnO24-12-s.",
+    "legenda_pt": "O cenário sem plasma a 24 graus Celsius. Em a e b, difratogramas das amostras feitas em pH 9, 10, 11 e 12, sem e com espirulina; triângulos pretos marcam o hidróxido de zinco, e vermelhos, o óxido. Em c, a fração estimada de óxido de zinco: sem espirulina, sobe de zero em pH 9 para cerca de 76% em pH 12; com espirulina, fica baixa até pH 11 e salta para cerca de 78% em pH 12. Em d e e, microscopia das amostras de pH 12.",
+    "alt": "Painel com dois conjuntos de quatro curvas de difração empilhadas com linhas tracejadas pretas e vermelhas, um gráfico de linhas preta e vermelha subindo bruscamente à direita e duas imagens de microscópio em cinza.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 15,
+    "legenda_original": "Fig. 12 | The as-prepared ZnO samples via the alkaline precipitation method at 70 °C without spirulina (K-ZnO70-9-ns – K-ZnO70-12-ns) and with spirulina (K-ZnO70-9-s – K-ZnO70-12-s). a, b XRD patterns. c The estimated area percentage of ZnO NPs in various conditions. d The recorded pH curve during the precipitation of ZnO NPs. e, f Raman spectra, and g, h Absorbance spectra.",
+    "legenda_pt": "O mesmo cenário a 70 graus Celsius. Em a e b, difratogramas de pH 9 a 12, sem e com espirulina; em c, a fração de óxido de zinco, que sem espirulina sobe aos poucos até cerca de 100% em pH 12 e com espirulina já chega a 99% em pH 10; em d, o pH registrado durante a adição de soda, em três zonas; em e e f, espectros Raman, com os modos de vibração da estrutura hexagonal; em g e h, a absorção ultravioleta e visível.",
+    "alt": "Painel com oito partes: curvas de difração empilhadas, gráfico de linhas preta e vermelha, curva de pH em degraus dividida em três zonas, espectros Raman coloridos empilhados e curvas de absorbância coloridas.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 16,
+    "legenda_original": "Fig. 13 | The morphology investigation of ZnO NPs. a Growth habits of ZnO single crystal, b growth process of ZnO NPs from ground-shape nuclei at low-base pH level to elongated hexagonal tube shape at higher-base pH level, and c SEM image of synthesized ZnO NPs at various pH levels with (K-ZnO70-9-ns – K-ZnO70-12-ns) and without spirulina assistance (K-ZnO70-9-s – K-ZnO70-12-s). [Note: Miller–Bravais indices for a hexagonal lattice (hkil), where i = −(h + k)].",
+    "legenda_pt": "Como os cristais crescem. Em a, o desenho de um cristal hexagonal de óxido de zinco, com o plano do topo e as faces laterais; em b, um núcleo baixo sobre a placa de hidróxido se alonga num prisma à medida que o pH sobe, porque o crescimento é mais rápido ao longo do eixo vertical. Em c, microscopia das amostras a 70 graus em pH 9, 10, 11 e 12, sem espirulina (em cima) e com espirulina (embaixo); setas amarelas apontam hidróxido, e vermelhas, óxido de zinco.",
+    "alt": "Desenhos de prismas hexagonais com faces amarelas, verdes e roxas, uma seta verde e uma seta azul vertical; abaixo, oito imagens de microscópio em cinza em duas linhas, com setas amarelas e vermelhas.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 17,
+    "legenda_original": "Fig. 14 | Materials characterization of B-ZnO70-11-ns and F-ZnO70-11-ns. a XRD; b UV–Vis spectroscopy; c FTIR; d hydrodynamic radius and PDI of ZnO nanoparticles synthesized at 70 °C, pH=11, without spirulina and plasma. SEM of e B-ZnO70-11-ns; f F-ZnO70-11-ns. Sample nomenclature: B-ZnO70-11-ns, F-ZnO70-11-ns as indicated in the plots.",
+    "legenda_pt": "Batelada contra fluxo contínuo, sem espirulina, a 70 graus Celsius e pH 11. Em a, os difratogramas mostram óxido de zinco nos dois casos, com picos mais intensos na batelada; em b, a absorção ultravioleta, com máximo em 358 nanômetros no fluxo e em 379 na batelada; em c, o infravermelho; em d, os agregados feitos em fluxo têm cerca de metade do raio dos feitos em batelada; em e e f, plaquetas grosseiras na batelada e um aglomerado mais fino no fluxo.",
+    "alt": "Painel com seis partes: duas curvas de difração com faixas coloridas, duas curvas de absorbância, dois espectros de infravermelho, gráfico com uma barra azul alta e uma baixa e duas imagens de microscópio em cinza com tabelas azuis.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure 15",
+    "pagina": 18,
+    "legenda_original": "Fig. 15 | Characterization of ZnO nanoparticles synthesized in flow, without spirulina. TEM of F-ZnO70-11-ns, a particle morphology and size, b EDS, c SAED, and d–f XPS of F-ZnO70-11-ns.",
+    "legenda_pt": "As partículas feitas em fluxo, sem espirulina, no microscópio eletrônico de transmissão e na espectroscopia de fotoelétrons. Em a, flocos alongados agregados (barra de 50 nanômetros); em b, zinco e oxigênio dominantes; em c, anéis de difração de sete famílias de planos do óxido de zinco. De d a f, o oxigênio aparece sobretudo adsorvido e em hidroxilas, com pequena contribuição do oxigênio da rede cristalina, e o parâmetro de Auger é de 2.009,98 elétrons-volt.",
+    "alt": "Seis painéis: imagem em cinza de partículas alongadas agregadas, espectro com picos verdes e vermelhos, anéis pontilhados sobre fundo preto e três curvas com áreas preenchidas em laranja, amarelo e azul-claro.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure 16",
+    "pagina": 19,
+    "legenda_original": "Fig. 16 | Materials characterization of B-ZnO70-11-s and F-ZnO70-11-s. a XRD; b UV–Visible Spectroscopy; c FTIR; d hydrodynamic radius and EDS of ZnO nanoparticles synthesized at 70 °C, pH = 11, with spirulina powder and without plasma. SEM of ZnO nanoparticles synthesized at 70 °C, pH=11, with spirulina powder and without plasma: e B-ZnO70-11-s and f F-ZnO70-11-s. Sample nomenclature: B-ZnO70-11-s, F-ZnO70-11-s, as indicated in the plots.",
+    "legenda_pt": "Batelada contra fluxo, agora com espirulina, a 70 graus Celsius e pH 11. Em a, picos de óxido de zinco mais intensos no fluxo; em b, absorção ultravioleta mais forte no fluxo, com máximo anotado em 356,5 nanômetros, contra 357 na batelada; em c, o infravermelho mostra bandas da matéria orgânica da espirulina; em d, com espirulina os agregados do fluxo ficaram um pouco maiores que os da batelada; em e e f, microscopia de varredura dos dois produtos, com a composição em zinco e oxigênio.",
+    "alt": "Painel com seis partes: duas curvas de difração com faixas coloridas, uma curva de absorbância com pico e outra quase plana, dois espectros de infravermelho, gráfico com duas barras azuis e duas imagens de microscópio em cinza com tabelas azuis.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure 17",
+    "pagina": 20,
+    "legenda_original": "Fig. 17 | Characterization of ZnO nanoparticles synthesized in flow with spirulina. TEM of F-ZnO70-11-s, a particle morphology and size, b EDS, c SAED, and d–f XPS of F-ZnO70-11-s.",
+    "legenda_pt": "As partículas feitas em fluxo com espirulina. Em a, a microscopia eletrônica de transmissão mostra flocos e bastões agregados (barra de 50 nanômetros); em b, zinco e oxigênio dominantes; em c, anéis e pontos de difração de planos do óxido de zinco. De d a f, a espectroscopia de fotoelétrons: segundo os autores, a matéria orgânica da espirulina encobre o sinal do oxigênio da rede, mas o parâmetro de Auger mostra que ela não mudou de forma significativa o ambiente químico do zinco.",
+    "alt": "Seis painéis: imagem em cinza de partículas agregadas com bastões, espectro com picos verdes e vermelhos, padrão de pontos e arcos brilhantes sobre fundo preto e três curvas com áreas preenchidas em laranja, amarelo e azul-claro.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure 18",
+    "pagina": 21,
+    "legenda_original": "Fig. 18 | Thermogravimetric analysis (TGA) of the ZnO nanoparticles synthesized in flow.",
+    "legenda_pt": "Aquecimento das partículas feitas em fluxo contínuo, sem espirulina (preto) e com espirulina (vermelho), de 50 a cerca de 390 graus Celsius sob nitrogênio. O eixo vertical, apesar do rótulo, mostra a massa que resta. As duas curvas ficam quase horizontais: a amostra sem espirulina termina acima de 95% da massa inicial, e a com espirulina, que perde um pouco mais acima de 250 graus, fica perto de 93%.",
+    "alt": "Gráfico de linhas com duas curvas, preta e vermelha, quase horizontais perto do topo, a vermelha descendo levemente à direita.",
+    "credito": "Crédito: Mukherjee et al. (2026), Communications Chemistry · CC BY-NC-ND 4.0"
+  }
+]

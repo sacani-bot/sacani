@@ -1,0 +1,53 @@
+{
+  "titulo_original": "Formation of ZnO nanoparticles under plausible early-Earth environments",
+  "autores": [
+    "Sampurna Mukherjee",
+    "Chenkai Jiang",
+    "Duc-Binh Nguyen",
+    "Vinh-Phuc Ha",
+    "Gurleen Singh Sandhu",
+    "Rabin Duwal",
+    "Nguyen Van Duc Long",
+    "Nam-Trung Nguyen",
+    "Dusan Losic",
+    "Yi-Hsin Chien",
+    "Haihui Joy Jiang",
+    "Volker Hessel"
+  ],
+  "instituicoes": [
+    "School of Chemical Engineering, Adelaide University, Adelaide, Austrália (Mukherjee, Sandhu, Duwal, Long, Losic, Hessel)",
+    "ARC Centre of Excellence Plants for Space (P4S), Adelaide University, Adelaide, Austrália (Mukherjee, Duwal, Long, Hessel)",
+    "School of Chemistry, The University of Sydney, Sydney, Austrália (C. Jiang, H. J. Jiang)",
+    "Department of Materials Science and Engineering, Feng Chia University, Taichung, Taiwan (D.-B. Nguyen, Ha, Chien)",
+    "School of Engineering and Built Environment, Griffith University, Brisbane, Austrália (N.-T. Nguyen)",
+    "Queensland Quantum and Advanced Technologies Research Institute, Brisbane, Austrália (N.-T. Nguyen)"
+  ],
+  "veiculo": "Communications Chemistry (periódico do grupo Nature Portfolio; artigo revisado por pares e aceito, publicado em 10 de dezembro de 2026 como Article in Press, versão ainda não editada que será substituída pela versão final da revista; acesso aberto)",
+  "veiculo_curto": "Communications Chemistry (Article in Press, não editado)",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.1038/s42004-026-02280-4",
+  "arxiv": "",
+  "url_principal": "https://www.nature.com/articles/s42004-026-02280-4",
+  "url_astrobiology": "https://astrobiology.com/2026/12/15/formation-of-zno-nanoparticles-under-plausible-early-earth-environments/",
+  "licenca": "Creative Commons Atribuição-NãoComercial-SemDerivações 4.0 Internacional (CC BY-NC-ND 4.0): permite reproduzir com crédito, sem alterações e para uso não comercial",
+  "licenca_curta": "CC BY-NC-ND 4.0 (atribuição, uso não comercial, sem obras derivadas)",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "citacao_completa": "Mukherjee, S., Jiang, C., Nguyen, D.-B., Ha, V.-P., Sandhu, G. S., Duwal, R., Long, N. V. D., Nguyen, N.-T., Losic, D., Chien, Y.-H., Jiang, H. J. & Hessel, V. (2026). Formation of ZnO nanoparticles under plausible early-Earth environments. Communications Chemistry (Article in Press, versão não editada). https://doi.org/10.1038/s42004-026-02280-4",
+  "n_paginas": 23,
+  "n_figuras": 18,
+  "n_figuras_detalhe": "18 figuras numeradas (Fig. 1 a Fig. 18), uma por página entre as pp. 5 e 21 do PDF (as Figs. 9 e 10 dividem a p. 13); 2 tabelas no corpo (não entram como figura); sem resumo gráfico e sem figuras de apêndice no PDF principal",
+  "tipo_artigo": "Article (artigo de pesquisa revisado por pares; versão aceita publicada como Article in Press)",
+  "datas": {
+    "recebido": "2026-04-14",
+    "aceito": "2026-10-22",
+    "publicado": "2026-12-10"
+  },
+  "issn": "2399-3669",
+  "autores_correspondentes": [
+    "Volker Hessel"
+  ],
+  "material_suplementar": "Supplementary Information (PDF) e Supplementary Data (planilha) na página do artigo; não consultados",
+  "financiamento": "Australian Research Council: projeto Discovery DP220100261 (bolsa de doutorado de S. Mukherjee) e Centro de Excelência Plants for Space (CE230100015); Sydney Horizon Fellowship, Universidade de Sydney (H. J. Jiang); Ministério de Ciência e Tecnologia de Taiwan (NSTC 114-2113-M-035-002)",
+  "origem_das_figuras": "Figuras 1 a 18 recortadas do PDF Article in Press a 300 dpi, inteiras, cada uma no retângulo exato da imagem na página, sem separar painéis nem retocar"
+}

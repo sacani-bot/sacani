@@ -1,0 +1,57 @@
+{
+  "cartola": "EXOLUAS · ATMOSFERAS",
+  "titulo": "Modelos indicam que estrelas gigantes de Órion podem arrancar a atmosfera das possíveis luas de STORM 58",
+  "linha_fina": "Para terem o tamanho sugerido pelos trânsitos, as luas candidatas precisariam de ao menos 2 a 3 massas terrestres, segundo o estudo teórico",
+  "chamada_redes": "🌙 Se as possíveis luas do jovem planeta STORM 58, em Órion, existirem, o calor dele e o ultravioleta das estrelas gigantes vizinhas podem arrancar o ar das mais leves.\n💥 Uma eventual supernova mexeria no tempo e na química do ar dessas luas quase sem levar gás, calcula o estudo teórico.\n#Exoluas #Exomoons #NebulosaDeÓrion #Astronomia",
+  "tags_blog": [
+    "EXOLUAS",
+    "STORM 58",
+    "LUAS CANDIDATAS",
+    "NEBULOSA DE ÓRION",
+    "AGLOMERADO DA NEBULOSA DE ÓRION",
+    "AGLOMERADO DO TRAPÉZIO",
+    "THETA1 ORIONIS C",
+    "ESTRELAS OB",
+    "FOTOEVAPORAÇÃO",
+    "FOTOEVAPORAÇÃO EXTERNA",
+    "ULTRAVIOLETA EXTREMO",
+    "ESCAPE ATMOSFÉRICO",
+    "ATMOSFERAS PRIMORDIAIS",
+    "VENTO DE PARKER",
+    "PLANETAS ERRANTES",
+    "PLANETAS LIVRES",
+    "SUPERNOVA",
+    "SUPERNOVA DO TIPO IIP",
+    "PRESSÃO DINÂMICA",
+    "PROPLYDS",
+    "DISCOS PROTOPLANETÁRIOS",
+    "EFEITO ESTUFA DESCONTROLADO",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "GO 8155",
+    "JAMES G. ROGERS",
+    "UNIVERSIDADE DE CAMBRIDGE",
+    "THE ASTROPHYSICAL JOURNAL LETTERS",
+    "ASTROBIOLOGIA",
+    "MODELOS TEÓRICOS"
+  ],
+  "estimativa_palavras": 5882,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Rogers, J. G. et al. (2026). Storms are Brewing in Orion: Survival of Exomoon Atmospheres Exposed to External Photoevaporation and Supernovae in the Orion Nebula Cluster. arXiv:2612.13871v1 (DOI 10.48550/arXiv.2612.13871), depositado em 8 de dezembro de 2026; aceito em The Astrophysical Journal Letters",
+      "url": "https://arxiv.org/abs/2612.13871",
+      "papel": "fonte primária: registro do arXiv e texto integral da versão 1 lidos para a reportagem; origem dos dados, das citações traduzidas dos autores e das figuras fig01 a fig08 (CC BY 4.0)"
+    },
+    {
+      "titulo": "Storms are Brewing in Orion: Survival of Exomoon Atmospheres Exposed to External Photoevaporation and Supernovae in the Orion Nebula Cluster (Astrobiology.com, 14 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/14/storms-are-brewing-in-orion-survival-of-exomoon-atmospheres-exposed-to-external-photoevaporation-and-supernovae-in-the-orion-nebula-cluster/",
+      "papel": "divulgação que trouxe o artigo à edição; reproduz o resumo e a nota de aceitação"
+    },
+    {
+      "titulo": "Space Today, edições de 10 e 12 de dezembro de 2026 (levantamento do programa GO 8155 do Webb e estudo das luas candidatas de STORM 58)",
+      "url": "",
+      "papel": "cobertura anterior consultada para manter nomes e números coerentes, como a estrela de 0,15 massa solar vista em projeção perto de STORM 58 e as massas estimadas para as luas"
+    }
+  ]
+}
