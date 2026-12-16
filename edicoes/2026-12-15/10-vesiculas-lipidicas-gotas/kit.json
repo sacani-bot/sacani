@@ -33,7 +33,7 @@
   ],
   "meta_texto": {
     "chamada": "☕ O mesmo efeito que deixa a marca do café na mesa ajudou lipídios a montar bolhas de membrana dentro de uma gota, num laboratório na Alemanha.",
-    "manchete": "🚨 EM LABORATÓRIO, UMA GOTA QUE SECA E VOLTA A MOLHAR FAZ LIPÍDIOS FORMAREM VESÍCULAS GIGANTES 🚨",
+    "manchete": "🚨 EM LABORATÓRIO, UMA GOTA QUE SECA E É MOLHADA COM ÁGUA AÇUCARADA FAZ LIPÍDIOS FORMAREM VESÍCULAS GIGANTES 🚨",
     "paragrafos": [
       "🔬 O vídeo mostra como uma gota de lipídios em clorofórmio seca em segundos e deixa um anel que, segundo medidas de raios X feitas no síncrotron DESY, guarda bicamadas empilhadas, a estrutura básica das membranas das células.",
       "💧 Você vai ver o segundo ato: água com açúcar reidrata o anel, e uma corrente sutil, o fluxo de Marangoni, puxa dele tubos e vesículas gigantes, algumas maiores que um glóbulo vermelho do sangue.",
@@ -53,8 +53,8 @@
   "seo": {
     "titulo": "Vesículas lipídicas surgem em gota que seca e volta a molhar, diz estudo",
     "alternativos": [
-      "Efeito do anel de café ajuda lipídios a formar bolhas de membrana, aponta estudo",
-      "Água com açúcar faz lipídios de um filme seco formarem tubos e vesículas gigantes"
+      "Efeito do anel de café ajuda lipídios a formar vesículas, aponta estudo",
+      "Água com açúcar faz filme seco de lipídios gerar tubos e vesículas gigantes"
     ],
     "linha_fina": "Experimento de grupo do Max Planck, ainda sem revisão por pares, liga o efeito do anel de café e o fluxo de Marangoni à formação espontânea de bolhas de membrana, processo que os autores veem como possível modelo para o surgimento de protocélulas.",
     "meta_descricao": "Lipídios de gota que seca e é molhada com água açucarada formam tubos e vesículas gigantes; autores veem possível modelo de protocélula.",
@@ -73,7 +73,7 @@
     {
       "n": 1,
       "posicao": "abertura",
-      "cena": "Em formato 16:9, vista ao microscópio de fluorescência de um anel seco de lipídios brilhando em vermelho sobre vidro escuro, com filamentos luminosos finos brotando da borda rumo ao centro e pequenas bolhas esféricas de membrana flutuando no líquido, sem texto nem escalas.",
+      "cena": "Em formato 16:9, vista ao microscópio de fluorescência de um anel de lipídios já reidratado com água açucarada, brilhando em vermelho sobre vidro escuro, com filamentos luminosos finos brotando da borda rumo ao centro e pequenas bolhas esféricas de membrana flutuando no líquido, sem texto nem escalas.",
       "paragrafo": "antes do parágrafo 1"
     },
     {

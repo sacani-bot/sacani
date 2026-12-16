@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-Lipídios, as moléculas gordurosas das membranas celulares, formam sozinhos tubos e vesículas lipídicas gigantes, bolhas de membrana visíveis ao microscópio comum, num único ciclo em que uma gota seca e volta a ser molhada com água açucarada, segundo um novo estudo liderado pelo Instituto Max Planck, na Alemanha.
+Lipídios, as moléculas gordurosas das membranas celulares, formam sozinhos tubos e vesículas lipídicas gigantes, bolhas de membrana visíveis ao microscópio comum, num único ciclo em que uma gota seca e é molhada com água açucarada, segundo um novo estudo liderado pelo Instituto Max Planck de Dinâmica e Auto-Organização.
 
 Isso importa porque toda célula depende de uma membrana, e a formação das primeiras é um enigma da origem da vida. O mecanismo poderia servir como “um modelo útil para o surgimento de protocélulas”, escreveram os autores no artigo. Protocélulas seriam compartimentos primitivos, abrigo das primeiras moléculas capazes de se copiar.
 
@@ -16,13 +16,13 @@ No experimento, gotas de 0,2 a 1 microlitro, com lipídios dissolvidos em clorof
 
 Para ver o arranjo das moléculas, o grupo usou o PETRA III, anel de 2,3 quilômetros do DESY que gera raios X intensos. A técnica GISAXS mede como eles se espalham ao tocar a amostra de raspão, a 0,35 grau, inclinação de uma rampa que sobe 6 milímetros por metro.
 
-Um pico no sinal, já presente 18,2 segundos após a deposição, indicou camadas repetidas a cada 5,66 nanômetros, espessura típica de uma bicamada; um fio de cabelo de 0,07 milímetro é mais de 12 mil vezes mais grosso. Para o grupo, o anel de café empilha bicamadas.
+Um pico no sinal, já presente 18,2 segundos após a deposição, indicou camadas repetidas a cada 5,66 nanômetros, valor compatível com bicamadas empilhadas; um fio de cabelo de 0,07 milímetro é mais de 12 mil vezes mais grosso. Para o grupo, o anel de café empilha bicamadas.
 
 ## Uma corrente sutil puxa os tubos
 
 [IMAGEM 2]
 
-A reidratação usa água com sacarose, o açúcar de mesa, a 0,2 molar, cerca de 68 gramas por litro. Pingada sobre o filme seco, ela fez surgir brotos arredondados no centro e, perto da borda, figuras de mielina, tubos de bicamadas encaixadas como as camadas de um alho-poró.
+A reidratação usa água com sacarose, o açúcar de mesa, a 0,2 molar, 68 gramas por litro, pelas contas da reportagem. Pingada sobre o filme seco, ela fez surgir brotos arredondados no centro e, perto da borda, figuras de mielina, tubos de bicamadas encaixadas como camadas de alho-poró.
 
 O motor seria o fluxo de Marangoni, corrente que surge quando a tensão superficial, que faz a superfície do líquido agir como película elástica, varia de um ponto a outro. É ele que faz a pimenta fugir para a borda do prato quando um pingo de detergente toca a água.
 
@@ -32,7 +32,7 @@ Os controles apoiam a ideia. Com água pura, sem diferença de concentração, n
 
 [IMAGEM 3]
 
-Recolhidos após uma hora e fotografados três dias depois, os conjuntos incluíam vesículas de uma camada e de várias, estas como cebolas cortadas, com diâmetros de cerca de 0,5 a 12,5 micrômetros. As maiores superam um glóbulo vermelho do sangue, de 7 a 8 micrômetros.
+Recolhidos após uma hora e fotografados três dias depois, os conjuntos incluíam vesículas de uma camada e de várias, estas como cebolas, com diâmetros de 0,5 a 12,5 micrômetros, lidos no gráfico pela reportagem. As maiores superam um glóbulo vermelho, de 7 a 8 micrômetros.
 
 Os tubos presos ao filme são passageiros e somem quando a gota seca de vez. Controlando a evaporação, a técnica poderia ser “um método trivial para produzir vesículas”, escreveram os autores no artigo. Eles apontam usos na microfluídica de gotas, que manipula gotículas em chips.
 

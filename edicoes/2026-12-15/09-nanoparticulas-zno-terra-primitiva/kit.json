@@ -4,7 +4,7 @@
     "NANOPARTÍCULAS",
     "TERRA PRIMITIVA",
     "ORIGEM DA VIDA",
-    "QUÍMICA PRÉ-BIÓTICA",
+    "QUÍMICA PREBIÓTICA",
     "ASTROBIOLOGIA",
     "ASTROBIOLOGY",
     "ÉON HADEANO",
@@ -57,7 +57,7 @@
       "Raio de bancada pesa menos que pH e espirulina para formar óxido de zinco",
       "Inspirado em Miller-Urey, teste forma nanopartículas de óxido de zinco"
     ],
-    "linha_fina": "Experimento com raio de bancada, água alcalina e espirulina mostra que pH, calor e matéria orgânica pesaram mais que a descarga elétrica na formação dos cristais.",
+    "linha_fina": "Testes com e sem raio de bancada, em água alcalina e com ou sem espirulina, indicam que pH, calor e matéria orgânica pesaram mais que a descarga elétrica na formação dos cristais.",
     "meta_descricao": "Nanopartículas de óxido de zinco se formaram em condições simplificadas da Terra primitiva; pH, calor e espirulina pesaram mais que o raio de bancada.",
     "slug": "nanoparticulas-oxido-de-zinco-terra-primitiva-raio-espirulina",
     "palavra_chave": "nanopartículas de óxido de zinco",
@@ -67,7 +67,7 @@
       "espirulina",
       "experimento de Miller-Urey"
     ],
-    "contagem_palavras": 820,
+    "contagem_palavras": 814,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [
