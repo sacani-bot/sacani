@@ -202,6 +202,9 @@ Grau médio de confiança, formulações com ressalva no próprio texto:
 15. Título e chamada usam "estrelas gigantes". Ficaram como estão, porque o §5 explica o sentido. Se o editor preferir rigor também no título, a alternativa é "estrelas de grande massa".
 16. Contexto confirmado só por resumo de busca: extensão norte-sul do Brasil (4.394 km, ou 4.378 km pelo IBGE), ponto de ebulição da água a 10 bar (453 K) e pressão na superfície de Titã (1,5 bar). As páginas não foram abertas.
 17. Endereços: nenhum endereço novo foi tentado. A checagem usou o PDF, a página do registro no arXiv e a página do Astrobiology.com já baixados pela apuração, e a página do Astrobiology.com não foi reaberta.
+18. Numeração dos parágrafos: os §N das seções 1 a 6 são os da versão de 41 parágrafos conferida na checagem. A revisão de texto dividiu quatro parágrafos, e o texto final tem 45; a correspondência está na seção 7.
+19. A revisão de texto acrescentou glosas de termos técnicos e duas analogias que não estão na fonte (lista na seção 7). A auditoria as conferiu com conhecimento de referência, sem busca; nenhuma traz número novo.
+20. A postagem soma 846 palavras contando tudo o que vai ao blog (corpo, intertítulo, linha da revista e “Saiba mais”), a 4 do teto de 850. Qualquer acréscimo do editor pede corte equivalente.
 
 ## 5. Contas refeitas
 
@@ -283,3 +286,93 @@ Grau médio de confiança, formulações com ressalva no próprio texto:
 - fig08 (Figure 8, p. 13), distâncias a θ¹ Ori C. Conferem as distâncias de 500 a 8.000 UA, o fim das curvas de 500 e 1.000 UA antes de 2 milhões de anos e as frações finais de 4.000 e 8.000 UA. A curva de 2.000 UA foi corrigida (item 14). Marcador depois do §36, que anuncia o teste das cinco distâncias; o §37 o lê.
 - Créditos: as oito legendas trazem "Crédito: Rogers et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.13871 · CC BY 4.0", formato da ficha. As páginas e os rótulos originais conferem com o PDF.
 - Nenhuma legenda cita outra figura pelo número do artigo. A da fig05 fala em "mapa anterior" e a da fig06 não remete a outras.
+
+## 7. Rodadas finais
+
+Auditoria final feita em 16 de dezembro de 2026, depois da revisão de texto, contra o mesmo PDF do arXiv v1 e contra a ficha de apuração. Nesta seção, "§N" é o parágrafo da versão final, de 45 parágrafos.
+
+Numeração e contagens
+
+- Os números de parágrafo e as contagens das seções 1 a 6 são os da versão conferida na checagem: 41 parágrafos e 5.528 palavras.
+- Correspondência entre as versões (checagem → final):
+  - §1 a §13 → §1 a §13;
+  - §14 → §14 e §15;
+  - §15 a §21 → §16 a §22;
+  - §22 → §23 e §24;
+  - §23 a §33 → §25 a §35, menos a citação “O vapor que evapora…”, que fechava o §33 e passou a abrir o §36;
+  - §34 → §36 e §37;
+  - §35 a §37 → §38 a §40;
+  - §38 → §41 e §42;
+  - §39 a §41 → §43 a §45.
+
+O que a revisão de texto mudou
+
+- Cerca de 290 trechos alterados, em todos os parágrafos. O texto passou de 5.528 para 5.882 palavras e de 41 para 45 parágrafos.
+- Quatro parágrafos foram divididos, como na correspondência acima. Duas frases mudaram de lugar: a distância da Nebulosa de Órion passou a abrir o §6, e a temperatura das luas aos 20 milhões de anos (300 a 360 kelvins) foi para o fim do §34, depois da supernova.
+- Glosas novas de termos técnicos, fora da fonte: programa de observação geral (§4), coroa (§8), trilhas evolutivas e corpo negro (§15), raio de Hill, pontos de Lagrange e limite energético (§19), estrelas Wolf-Rayet e supernovas do tipo Ib ou Ic (§20), núcleos atômicos pesados (§21), recombinação do hidrogênio (§23), escala de altura (§26), 1 bar (§34), camada de mistura (§37), raio de meia massa e dispersão de velocidades (§39) e transferência radiativa (§44). Todas conferem com o conhecimento de referência (pendência 19).
+- Analogias novas: a cera derretida que o pavio puxa (§13) e a foto ampliada que não muda de forma (§25), para a expansão homóloga dos detritos.
+- O resto é troca de vocabulário e de ordem, sem dado novo: "sopra" virou "arranca", "sufocado" virou "estrangulado", "um pouco excêntrica" virou "levemente alongada", "cerca de" virou "uns" ou "aproximadamente".
+
+Conferência das frases reescritas contra a fonte
+
+- Foram relidos contra o PDF todos os trechos alterados que têm número, unidade, nome, data, citação, relação de causa ou grau de certeza. Conferem, entre outros:
+  - §2: simulação até 19,5 milhões de anos ("quase 20 milhões") e "nenhuma atmosfera dessas luas foi observada";
+  - §5: 33 e 11 massas solares (Figura 1, p. 3, e p. 4), estrela de 0,15 massa solar a umas 1.100 UA em projeção (matéria de 12 de dezembro);
+  - §10: ~500 K para órbita circular e albedo nulo (p. 2); o período de uns 3 dias segue como conta da reportagem;
+  - §14: o modelo é de "Rogers (2025)", autor único (p. 7);
+  - §19: "quenched below both analytic rates" (p. 5), traduzido por "estrangulado", e o teto de ~40% do limite energético nos corpos de ~5 massas terrestres (p. 5);
+  - §20: "Quando a explosão acontece" equivale ao cenário bem-sucedido do original, com raio ~10% maior e perda de ~10¹³ g/s (p. 9);
+  - §22: o "Por isso" tem respaldo: "We therefore treat the flash as a negligible heating source" vem logo depois da massa ablada (p. 6);
+  - §32: G0 ≈ 5 × 10⁶ (p. 12);
+  - §40: 8.000 UA para essa lua, 10⁴ UA e 10²⁸ fótons por cm² em geral (p. 14);
+  - §42: excentricidade de ~0,6 e periastro de 2 UA ou menos (p. 14).
+- As 12 citações seguem com o texto conferido na checagem. Mudou só o verbo de atribuição de “Por cerca de 100 dias…” (§24), agora "escreve o grupo", que confere com a p. 6.
+- Três trechos foram corrigidos:
+  1. §10.
+     - Estava: "fica na casa dos 500 kelvins, ou 227 graus Celsius".
+     - Ficou: "fica em uns 500 kelvins, ou 227 graus Celsius".
+     - Motivo: o artigo dá ~500 K (p. 2). "Na casa dos 500" (500 a 599) não combinava com a conversão exata para 227 °C.
+  2. §13.
+     - Estava: "ordem de grandeza que as simulações também mostram depois da fase inicial".
+     - Ficou: "ordem de grandeza que o gráfico das simulações também mostra depois da fase inicial".
+     - Motivo: volta a redação do item 16 da seção 2. A comparação vem da leitura do painel direito da Figura 2 (pendência 1), não de frase do artigo.
+  3. §26.
+     - Estava: "uma escala de altura abaixo da camada exposta, a descida em que a pressão do gás cai a pouco mais de um terço".
+     - Ficou: "uma escala de altura abaixo da camada exposta, a descida ao longo da qual a densidade do gás quase triplica".
+     - Motivo: a glosa invertia o sentido. Descendo, a pressão e a densidade sobem, e é por isso que o arrasto perde força ("since ρatm rises exponentially", Apêndice A, p. 18). Numa escala de altura, a densidade muda por um fator e, de 2,72.
+
+Auditoria da postagem e do kit
+
+- Conferidos contra a matéria e a fonte todos os números, nomes, datas e citações de post-blog.md, do kit e da chamada de editorial.json:
+  - 8,5 massas de Júpiter, umas 2.700 Terras (8,5 × 317,8 = 2.701);
+  - 1,2 milhão de km, três vezes a distância Terra-Lua (1.197.000 ÷ 384.400 = 3,1);
+  - 3.860 UA, 22 dias-luz, 500 K e 227 °C;
+  - até 10¹⁴ g/s e fronteira perto de 2 massas terrestres na órbita de 2 dias, no caso de referência (p. 11: "∼2.0M⊕");
+  - 5 milhões de anos de C1, clarão de 17 minutos, mais de 250 milhões de sóis, 3.100 km/s, 1% da velocidade da luz, uns seis anos e 1,5 milionésimo da pressão ao nível do mar;
+  - perda de no máximo 10⁻⁴, de 400 para 600 K, umas cinco vezes a luz do Sol na Terra, 15 a 30 metros de oceano (5 a 10 andares, a 3 metros por andar), núcleos de pelo menos 2 a 3 massas terrestres e fase de fervura de uns 100 mil anos.
+- As duas citações da postagem ("escreveram os autores no artigo") conferem com a p. 6 e a p. 13. A linha da revista e o "Saiba mais" seguem a ficha, e o link é o DOI do arXiv de fonte.json. A postagem não tem aspas retas. A palavra-chave "exoluas" e as quatro secundárias aparecem no corpo.
+- Corrigido:
+  1. post-blog.md, §10.
+     - Estava: "até 10¹⁴ gramas por segundo, ou 100 milhões de toneladas."
+     - Ficou: "até 10¹⁴ gramas, ou 100 milhões de toneladas, por segundo."
+     - Motivo: a conversão trocava uma taxa por uma massa.
+  2. kit.json, seo.titulo.
+     - Estava: "Exoluas de STORM 58 podem perder o ar entre 'duas fogueiras', diz estudo".
+     - Ficou: "Possíveis exoluas de STORM 58 perderiam o ar entre 'duas fogueiras'".
+     - Motivo: o título tratava como existentes luas que são candidatas, e o "diz estudo" pendurava no artigo uma metáfora da redação. As aspas simples retas da analogia ficaram, porque são a convenção do título SEO aceita pelo blog. Tem 67 caracteres, com a palavra-chave no começo.
+  3. kit.json, terceiro parágrafo do meta-texto.
+     - Estava: "por que elas precisariam de 2 a 3 massas terrestres".
+     - Ficou: "por que elas precisariam de ao menos 2 a 3 massas terrestres".
+     - Motivo: o artigo diz "≳ 2 − 3M⊕" (p. 13), um piso.
+  4. editorial.json, chamada para redes, segunda linha.
+     - Estava: "Uma eventual supernova mexeria no tempo e na química do ar dessas luas quase sem levar gás, calcula o estudo teórico."
+     - Ficou: "Uma eventual supernova quase não levaria gás dessas luas, calcula o estudo teórico, mas poderia mexer no tempo e na química do ar delas, especulam os autores."
+     - Motivo: a revisão desfez a suavização do item 20 da seção 2. O efeito no tempo e na química é especulação declarada ("We speculate", p. 1); só a perda de massa é calculada. A chamada tem 376 caracteres.
+  5. editorial.json, estimativa_palavras: 5882 → 5880, número do validador depois das correções do texto.
+- Metadados conferidos sem correção: tags_blog e tags_maiusculas idênticas, com 30 itens em maiúsculas e sem repetição; seo.contagem_palavras (822) e seo.contagem_paragrafos (18) iguais aos do validador; os marcadores de imagem do briefing nas posições declaradas (antes dos parágrafos 1, 11 e 16); veiculo_curto e licenca_curta presentes em fonte.json. As oito figuras levam no crédito autor, ano, veículo, estágio e licença, nenhuma legenda cita figura pelo número do artigo, e nenhum arquivo da pasta traz caminho de máquina ou anotação de trabalho.
+
+Alterado por último sem nova conferência
+
+- As oito alterações desta auditoria foram conferidas contra a fonte no momento em que foram feitas. Não houve rodada independente depois delas, e nada mais mudou.
+
+Estado final: reportagem com 5.880 palavras, 45 parágrafos e 8 figuras; corpo da postagem com 822 palavras e 18 parágrafos, 846 palavras contando tudo (corpo, intertítulo, linha da revista e "Saiba mais"); validadores fonte, figuras, materia, editorial, kit e post aprovados, sem erro nem aviso.

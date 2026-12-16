@@ -12,13 +12,13 @@ O vizinho incômodo é θ¹ Orionis C, par de estrelas com 33 e 11 vezes a massa
 
 Uma equipe de 16 astrônomos liderada por James G. Rogers, do Instituto de Astronomia da Universidade de Cambridge, no Reino Unido, fez as contas. O artigo, que fecha uma série de quatro sobre STORM 58, reúne ainda pesquisadores do Imperial College London e da Universidade de Michigan.
 
-O grupo seguiu num modelo teórico as atmosferas primordiais, o hidrogênio e o hélio capturados pelas luas ao nascer, por quase 20 milhões de anos. Cada lua fica entre duas fogueiras: a brasa do planeta jovem e o maçarico das estrelas, que queima só a camada externa.
+O grupo modelou as atmosferas primordiais, o hidrogênio e o hélio capturados pelas luas ao nascer, por quase 20 milhões de anos. Cada lua fica entre duas fogueiras: a brasa do planeta jovem e o maçarico das estrelas, que queima só a camada externa.
 
-O gás aquecido escapa num vento que passa da velocidade do som, como vapor de panela no fogo. Uma lua a 1,2 milhão de quilômetros, três vezes a distância Terra-Lua, dá a volta em uns 3 dias e chega a uns 500 kelvins, ou 227 graus Celsius.
+Aquecido pelo planeta, o gás escapa num vento que passa da velocidade do som, como vapor de panela no fogo. Uma lua a 1,2 milhão de quilômetros, três vezes a distância Terra-Lua, dá a volta em uns 3 dias e chega a uns 500 kelvins, ou 227 graus Celsius.
 
 As estrelas agem por fotoevaporação: sua luz ultravioleta cria na atmosfera uma fronteira entre gás eletricamente carregado e neutro, de onde parte um vento a uns 10 mil kelvins. Se essa fronteira fica abaixo do ponto em que o gás aquecido pelo planeta já escapa, as estrelas mandam.
 
-No começo, o calor do planeta arranca das luas mais leves até 10¹⁴ gramas por segundo, ou 100 milhões de toneladas. Nas maiores, as estrelas ditam o ritmo. Numa órbita de 2 dias, a fronteira entre perder e guardar o gás fica perto de 2 massas terrestres.
+No começo, o calor do planeta arranca das luas mais leves até 10¹⁴ gramas, ou 100 milhões de toneladas, por segundo. Nas maiores, as estrelas ditam o ritmo. Numa órbita de 2 dias, a fronteira entre perder e guardar o gás fica perto de 2 massas terrestres.
 
 ## Uma supernova no caminho
 
@@ -26,19 +26,19 @@ No começo, o calor do planeta arranca das luas mais leves até 10¹⁴ gramas p
 
 A virada é o fim de C1, a maior do par, que vive uns 5 milhões de anos, contra uns 10 bilhões do Sol. Ela pode colapsar sem explodir ou virar uma supernova do tipo IIP, que brilha estável por 100 dias, e o estudo testa ambos.
 
-Nesse caso, depois de um clarão de uns 17 minutos, o brilho equivale ao de mais de 250 milhões de sóis. “Por cerca de 100 dias, a supernova aquece a lua mais do que o próprio planeta dela”, escreveram os autores no artigo.
+Nesse caso, após um clarão de uns 17 minutos, o brilho equivale a mais de 250 milhões de sóis. “Por cerca de 100 dias, a supernova aquece a lua mais do que o próprio planeta dela”, escreveram os autores no artigo.
 
-Uns seis anos depois chegam os detritos, a 3.100 quilômetros por segundo, 1% da velocidade da luz. Eles empurram com no máximo 1,5 milionésimo da pressão do ar ao nível do mar e raspam só o topo, como um vendaval que arranca telhas e deixa a casa de pé.
+Uns seis anos depois chegam os detritos, a 3.100 quilômetros por segundo, 1% da velocidade da luz. Empurram com no máximo 1,5 milionésimo da pressão do ar ao nível do mar e raspam só o topo, como um vendaval que arranca telhas e deixa a casa de pé.
 
 A explosão levaria, no máximo, um décimo de milésimo do ar de uma lua com a massa da Terra. O que pode mudar, especulam os autores, é a química e o tempo meteorológico, já que por 100 dias a lua esquentaria de uns 400 para 600 kelvins.
 
-Numa lua hipotética com oceano e atmosfera fina, a luz desses 100 dias, cinco vezes a do Sol na Terra, criaria um efeito estufa descontrolado, com a água evaporando sem parar. Sumiriam de 15 a 30 metros de oceano, a altura de um prédio de 5 a 10 andares.
+Numa lua hipotética com oceano e atmosfera fina, a luz desses 100 dias, umas cinco vezes a que o Sol entrega à Terra, criaria um efeito estufa descontrolado, com a água evaporando sem parar. Sumiriam de 15 a 30 metros de oceano, a altura de um prédio de 5 a 10 andares.
 
 [IMAGEM 3]
 
 Se existirem, as luas “precisam de núcleos de pelo menos 2 a 3 massas terrestres” para aparecer com o tamanho visto nos trânsitos, escreveram os autores no artigo. Mais leves, encolheriam depressa demais, salvo se flagradas numa fase fugaz de uns 100 mil anos.
 
-Tudo sai de modelos: nenhuma atmosfera dessas luas foi observada, e as luas seguem sem confirmação. A distância de 3.860 unidades astronômicas é só projeção, e a real, provavelmente maior, reduziria a perda. A composição dos gases, decisiva para o resultado, é desconhecida.
+Tudo sai de modelos: nenhuma atmosfera dessas luas foi observada, e as luas seguem sem confirmação. A distância de 3.860 unidades astronômicas é só projeção, e a real, provavelmente maior, reduziria a perda. A composição dos gases, que pesa na perda, é desconhecida.
 
 Agora a palavra volta aos telescópios, que precisam confirmar se as luas de STORM 58 existem antes de se saber quem vence a disputa entre a brasa do planeta e a luz das estrelas vizinhas.
 

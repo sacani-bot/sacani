@@ -93,6 +93,8 @@ Confiança média:
 9. Contexto confirmado só por resumo de busca: detalhes de Lubin et al. 2021, valores de González Hernández et al. 2024 e o ciclo de cerca de 5 anos de Bustos et al. 2019 (só o resumo no arXiv; o texto completo não foi consultado).
 10. Endereços: nenhum endereço foi recusado nesta checagem; o artigo de Bustos et al. 2019 não foi lido na íntegra.
 11. Versão conferida: arXiv:2612.17626v1. Se sair uma versão 2 antes da publicação, os números de §3, §19, §21 a §23 e §28 a §44 devem ser reconferidos.
+12. (Rodadas finais) Linha da revista na postagem: ficou "O estudo foi enviado a uma revista da Sociedade Astronômica Americana e está disponível no arXiv, ainda sem revisão por pares." A ficha da edição propõe "O trabalho foi enviado…"; a postagem usa "O estudo", forma do modelo da postagem e exigida pelo validador. O conteúdo é o mesmo; se o editor preferir a redação da ficha, a troca é de uma palavra.
+13. (Rodadas finais) Contexto externo acrescentado pela revisão de texto, depois da checagem, e conferido na auditoria só pela redação, sem busca: a sigla GJ remete ao catálogo de estrelas próximas de Wilhelm Gliese e Hartmut Jahreiß (matéria e postagem); superterra como "planeta mais massivo que o nosso e bem menor que Netuno" (estrela de Barnard). Comparações da postagem que são da redação: "ritmo de caminhada lenta" para 1 m/s (3,6 km/h) e "quase um ano e meio de noites seguidas" para 540 noites (1,48 ano).
 
 ## 5. Contas refeitas
 
@@ -141,3 +143,36 @@ As 19 imagens foram abertas e comparadas com a legenda original e com o texto. C
 - fig17 (Figure B1, p. 27): correta. Marcador depois de §42, sobre GJ 725 A. Mantido.
 - fig18 (Figure B2, p. 27): corrigidas a descrição da estrela e a dos sinais longos (item 10). Marcador depois de §43. Mantido.
 - fig19 (Figure B3, p. 28): correta. Marcador depois de §44, sobre AD Leonis. Mantido.
+
+## 7. Rodadas finais
+
+Auditoria de fechamento feita em 16 de dezembro de 2026, com a mesma versão do preprint ao lado (arXiv:2612.17626v1).
+
+**Numeração.** Os números de parágrafo (§N) e as contagens das seções 1 a 6 são os da versão conferida na checagem (6.070 palavras, 47 parágrafos). A revisão de texto dividiu em dois o antigo §11, sobre a redução dos dados. Na versão final, os §1 a §10 mantêm o número, o antigo §11 virou §11 e §12, e do antigo §12 em diante cada parágrafo tem número uma unidade maior: o §31 da checagem (Teegarden) é hoje o §32, o §34 (ciclo de Ross 128) é o §35, o §43 (Lalande 21185) é o §44. Nesta seção, os números são os da versão final.
+
+**O que a revisão de texto mudou.** A revisão de estilo, posterior à checagem, mexeu em quase todos os parágrafos: dividiu frases longas, variou as atribuições ("registra o artigo", "lembra o artigo", "resumem os pesquisadores"), acrescentou meias frases de explicação (ruído de fótons, largura equivalente, redução dos dados, razão sinal-ruído, desvio-padrão, senoide, cromosfera, superterra, massa mínima, espectropolarímetro, período sideral da Lua, gráficos de canto, pupila do telescópio, kelvin, *echelle*) e passou a frase sobre a correção telúrica para o fim do §47. O texto foi de 6.070 para 6.359 palavras e de 47 para 48 parágrafos.
+
+**Conferência dessas frases contra a fonte.** Comparei, parágrafo por parágrafo, a cópia anterior à revisão com a versão final e conferi no PDF cada trecho alterado que tem número, unidade, nome, data, citação, relação de causa ou grau de certeza. Números, datas, nomes e os 15 trechos entre aspas seguem iguais aos conferidos. As conversões novas fecham: 12.435,67 Å = 1,24 milésimo de milímetro; Barnard a quase 6 anos-luz e AD Leonis a pouco mais de 16; vaivém do Sol causado pela Terra de quase 9 cm/s (8,9 cm/s). "Pouco abaixo do limiar de 5", para o 4,6 de GJ 1093 (§37), é exato (a fonte diz "at about the significant level", p. 16); "não há pico algum na altura de 119 dias" traduz "No power is observed near the 119 d signal" (p. 16); "mesmo com a razão sinal-ruído rebaixada a algo como 100" e "em torno de 25" conferem com o teste de ruído injetado (p. 13). Contexto externo novo da revisão, conferido pela redação sem busca: a sigla GJ (catálogo de Gliese e Jahreiß), a NASA como agência espacial americana, superterra, mês sideral de 27,3 dias, cromosfera e *échelle* como "escada" em francês (ver pendência 13). Duas frases tinham mudado de sentido e foram corrigidas:
+
+1. §31 (Teegarden). Estava: "um pico forte e isolado em 98 dias, com menos de 1% de chance de ser mero produto do ruído". Ficou: "um pico forte e isolado em 98 dias, com chance de falso alarme abaixo de 1%". Motivo: a probabilidade de falso alarme é a chance de o ruído sozinho produzir um pico assim, não a chance de o pico ser ruído; a fonte diz "signal with less than 1% FAP at 98 d" (p. 14), e a matéria já define o termo no §26.
+2. §21 (relaxação). Estava: "O efeito é bem documentado nos detectores infravermelhos da família HxRG." Ficou: "O efeito é conhecido por afetar os detectores infravermelhos da família HxRG." Motivo: grau de certeza; a fonte diz "known to afflict HxRG arrays", com uma única referência (p. 10).
+
+Ajuste de forma, sem mudança de palavra: as aspas duplas retas da matéria viraram curvas, e as simples de ‘contínuo’, dentro da citação do §46, viraram curvas.
+
+**Auditoria da postagem curta e do kit.** Conferi cada número, nome, data e citação de post-blog.md e de kit.json (título SEO, alternativos, linha fina, meta-descrição, chamada, manchete e parágrafos do meta-texto, briefing) contra a matéria e o PDF. As duas citações da postagem são traduções fiéis do resumo, com aspas curvas e atribuídas como "escreveram os autores no artigo"; o "Saiba mais" leva ao DOI de fonte.json; a palavra-chave "anãs vermelhas" e as quatro secundárias aparecem no texto; o briefing aponta as posições reais de [IMAGEM 1], [IMAGEM 2] e [IMAGEM 3] (antes dos parágrafos 1, 8 e 12); o estágio de publicação está certo em todos os campos. Correções:
+
+3. Postagem, parágrafo da estrela de Teegarden. Estava: "surge um pico em 98 dias, com menos de 1% de chance de ser obra do ruído". Ficou: "surge em 98 dias um pico que o ruído sozinho produziria em menos de 1% dos casos". Motivo: o mesmo do item 1.
+4. Postagem, parágrafo da velocidade radial. Estava: "balanços de cerca de um metro por segundo". Ficou: "balanços da ordem de um metro por segundo". Motivo: é ordem de grandeza (seção 3, confiança média; vale para as anãs M intermediárias e tardias).
+5. kit.json, seo.linha_fina. Estava: "Preprint ainda sem revisão por pares atribui…". Ficou: "Estudo ainda sem revisão por pares atribui…". Motivo: termo técnico sem explicação.
+6. kit.json, seo.meta_descricao. Estava: "Anãs vermelhas: preprint corrige derivas de 1% a 2% na força das linhas do espectrógrafo HPF e mede o giro lento de quatro estrelas vizinhas." Ficou: "Anãs vermelhas: estudo ainda sem revisão por pares corrige derivas de 1% a 2% do espectrógrafo HPF e mede o giro de quatro estrelas vizinhas." (141 caracteres). Motivo: termo sem explicação; o estágio fica explícito.
+7. kit.json, seo.alternativos[0]. Estava: "Espectrógrafo HPF oscilava de 1% a 2% na força das linhas de anãs vermelhas". Ficou: "Espectrógrafo HPF oscila 1% a 2% nas linhas de anãs vermelhas, diz estudo". Motivo: atribuição; a fonte encontra "indícios" da variação e "argumenta" que ela é instrumental (p. 1).
+8. kit.json, meta_texto.paragrafos[1]. Estava: "3,2 vezes o ruído de fótons". Ficou: "3,2 vezes o ruído inevitável da luz". Motivo: termo sem explicação.
+9. kit.json, meta_texto.paragrafos[2]. Estava: "a primeira medida espectroscópica de Ross 128". Ficou: "a primeira medida do giro de Ross 128 tirada do espectro, não do brilho". Motivo: termo sem explicação.
+
+Mantidos depois da conferência: o lide da postagem ("por conta própria… segundo um novo estudo", com os "indícios" no oitavo parágrafo), o fecho com "pode", a linha da revista com "O estudo" (pendência 12) e os demais campos do kit e de editorial.json.
+
+**Metadados.** 10. editorial.json, estimativa_palavras: de 6359 para 6356, número do validador depois dos itens 1 e 2. As contagens do kit (812 palavras, 17 parágrafos) não mudaram, porque as correções 3 e 4 mantêm o número de palavras. tags_blog e tags_maiusculas são idênticas, com 30 itens em maiúsculas; fonte.json traz veiculo_curto e licenca_curta publicáveis; as 19 figuras têm o crédito da ficha (autor, ano, arXiv, preprint, reprodução para fins jornalísticos); nenhuma legenda cita figura pelo número do artigo; nenhum arquivo da pasta tem caminho de máquina nem anotação de trabalho.
+
+**Alterado por último sem nova conferência:** nada. As correções desta rodada foram feitas com o PDF ao lado; depois delas só rodaram os validadores e a conferência de fechamento da edição.
+
+Estado final: reportagem com 6.356 palavras, 48 parágrafos e 19 figuras; corpo da postagem com 812 palavras em 17 parágrafos, 840 palavras contando tudo (corpo, intertítulo, linha da revista e "Saiba mais"); validadores fonte, figuras, matéria, editorial, kit e postagem APROVADOS, sem erros nem avisos.

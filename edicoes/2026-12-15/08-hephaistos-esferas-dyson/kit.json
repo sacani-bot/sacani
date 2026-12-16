@@ -1,0 +1,92 @@
+{
+ "tags_maiusculas": [
+  "ESFERA DE DYSON",
+  "DYSON SPHERE",
+  "PROJETO HEPHAISTOS",
+  "TECNOASSINATURAS",
+  "TECHNOSIGNATURES",
+  "SETI",
+  "FREEMAN DYSON",
+  "ANÃS M",
+  "ANÃS VERMELHAS",
+  "EXCESSO INFRAVERMELHO",
+  "WISE",
+  "ALLWISE",
+  "GAIA DR3",
+  "HOT DOGS",
+  "GALÁXIAS OBSCURECIDAS POR POEIRA",
+  "NÚCLEO GALÁCTICO ATIVO",
+  "BURACOS NEGROS SUPERMASSIVOS",
+  "RADIOASTRONOMIA",
+  "RACS",
+  "ASKAP",
+  "ÍNDICE ESPECTRAL",
+  "ASTROMETRIA",
+  "DESI LEGACY SURVEYS",
+  "VISTA",
+  "UKIRT",
+  "TELESCÓPIO JAMES WEBB",
+  "MIRI",
+  "MNRAS",
+  "VIDA EXTRATERRESTRE",
+  "ASTROBIOLOGIA"
+ ],
+ "meta_texto": {
+  "chamada": "🔭 E se o calor extra de algumas candidatas a esfera de Dyson viesse de galáxias escondidas bem atrás delas? 🌌",
+  "manchete": "🚨 DADOS DE ARQUIVO APONTAM GALÁXIAS ESCONDIDAS ATRÁS DE DUAS CANDIDATAS A ESFERA DE DYSON 🚨",
+  "paragrafos": [
+   "🎥 O vídeo mostra como dados públicos do Gaia, do WISE e de radiotelescópios foram usados para reexaminar nove anãs vermelhas do Projeto Hephaistos, apontadas como candidatas a esfera de Dyson. 🔭",
+   "🌌 Você vai ver por que, em duas delas, B e C, o calor extra deve vir de galáxias empoeiradas ao fundo, com buracos negros supermassivos, alinhadas por acaso com as estrelas. 🕳️",
+   "⚠️ E mais: A tem indício sugestivo, H e J são ambíguas e D, E, F e I seguem sem intruso à vista. Nenhuma foi confirmada como esfera de Dyson, e o Webb vai observar A, D e E. 🛰️"
+  ],
+  "hashtags": [
+   "#SpaceToday",
+   "#EsferaDeDyson",
+   "#DysonSphere",
+   "#Tecnoassinaturas",
+   "#SETI",
+   "#ProjetoHephaistos",
+   "#Astronomia",
+   "#Astrobiologia"
+  ]
+ },
+ "seo": {
+  "titulo": "Esfera de Dyson: calor de duas candidatas viria de galáxias, diz estudo",
+  "alternativos": [
+   "Esfera de Dyson: galáxias ao fundo podem explicar duas candidatas",
+   "Esfera de Dyson: a provável ‘fotobomba’ de galáxias em duas candidatas"
+  ],
+  "linha_fina": "Reanálise de nove anãs vermelhas do Projeto Hephaistos com dados públicos aponta prováveis galáxias empoeiradas atrás de duas delas, indício parecido em uma terceira e nenhum intruso à vista em outras quatro.",
+  "meta_descricao": "Dados de arquivo indicam que o calor de duas das nove candidatas a esfera de Dyson do Projeto Hephaistos deve vir de galáxias ao fundo.",
+  "slug": "esfera-de-dyson-candidatas-hephaistos-galaxias-de-fundo",
+  "palavra_chave": "esfera de Dyson",
+  "secundarias": [
+   "Projeto Hephaistos",
+   "tecnoassinaturas",
+   "anãs vermelhas",
+   "excesso infravermelho"
+  ],
+  "contagem_palavras": 826,
+  "contagem_paragrafos": 18
+ },
+ "briefing_imagens": [
+  {
+   "n": 1,
+   "posicao": "abertura",
+   "cena": "Em formato 16:9, concepção artística de uma pequena anã vermelha brilhante em primeiro plano, contra um fundo escuro e estrelado, com uma galáxia distante, minúscula, avermelhada e envolta em poeira, aparecendo quase na mesma direção logo atrás dela, num alinhamento casual entre objetos a distâncias muito diferentes.",
+   "paragrafo": "antes do parágrafo 1"
+  },
+  {
+   "n": 2,
+   "posicao": "meio",
+   "cena": "Em formato 16:9, ilustração em dois painéis lado a lado do mesmo trecho de céu no infravermelho: à esquerda, uma única mancha borrada e alaranjada, como a registrada por um telescópio de baixa resolução; à direita, a versão nítida, que separa uma estrela vermelha pontual de uma galáxia pequena e tênue, em forma de cauda, poucos segundos de arco ao lado.",
+   "paragrafo": "antes do parágrafo 11"
+  },
+  {
+   "n": 3,
+   "posicao": "parte final",
+   "cena": "Em formato 16:9, concepção artística do Telescópio Espacial James Webb no espaço, com o grande espelho dourado de segmentos hexagonais e o escudo solar em camadas, voltado para um ponto vermelho tênue num fundo estrelado, sem pessoas.",
+   "paragrafo": "antes do parágrafo 17"
+  }
+ ]
+}
