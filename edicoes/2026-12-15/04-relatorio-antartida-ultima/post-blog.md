@@ -6,11 +6,11 @@ A viagem encerra 40 dias de trabalho à beira de um lago coberto de gelo o ano i
 
 A notícia veio numa mensagem curta, publicada no mesmo dia pelo site Astrobiology.com, do editor Keith Cowing. “Fizemos o caminho de volta em 6 horas, o que é mais ou menos o normal para a travessia de 125 km”, escreveu Andersen no relato de campo.
 
-Andersen é pesquisador do Centro Carl Sagan do Instituto SETI, sigla em inglês para busca por inteligência extraterrestre, com sede na Califórnia. Esta é sua 30.ª expedição ao continente antártico, e a equipe acampada no lago, segundo legendas de novembro, somava seis pessoas.
+Andersen é pesquisador do Centro Carl Sagan do Instituto SETI, sigla em inglês para busca por inteligência extraterrestre, com sede na Califórnia. Esta é sua 30.ª expedição ao continente antártico, e uma legenda de novembro nomeia outras cinco pessoas no acampamento.
 
 O Untersee fica nas montanhas da Terra da Rainha Maud, no leste da Antártida, e sua capa de gelo, no furo de mergulho aberto em novembro, media 3 m. A profundidade chega a 169 m, e um prédio de 50 andares caberia de pé ali dentro.
 
-No fundo, tapetes de cianobactérias, micróbios que fazem fotossíntese, erguem cones em camadas de até meio metro, os estromatólitos, descobertos ali por Andersen e colegas em 2011. Estruturas parecidas, em rochas de cerca de 3,5 bilhões de anos da Austrália, estão entre as evidências de vida mais antigas da Terra.
+No fundo, tapetes de cianobactérias, micróbios que fazem fotossíntese, erguem cones em camadas de até meio metro, os estromatólitos, descritos por Andersen e colegas em 2011. Estruturas parecidas, em rochas de cerca de 3,5 bilhões de anos da Austrália, estão entre as evidências de vida mais antigas da Terra.
 
 Um dos obstáculos da volta foi a luz chapada, tradução do inglês flat light. Sob nuvens contínuas, a luz chega espalhada de todos os lados, rebatida entre a neve e as nuvens, e as sombras somem, levando junto a noção de subidas, descidas e degraus.
 

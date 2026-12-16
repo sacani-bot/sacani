@@ -25,7 +25,7 @@ Apuração complementar (páginas da NASA):
 - [B8] William Farrand (pesquisador sênior do Space Science Institute), "Curiosity Blog, Sols 5063-5069 Rocks and Chips", planejamento de sexta-feira, 6 de novembro de 2026; publicado em 11 de novembro de 2026. https://science.nasa.gov/blog/curiosity-blog-sols-5063-5069-rocks-and-chips/
 - [B9] Abigail Fraeman (vice-cientista do projeto, JPL/Caltech), "Curiosity Blog, Sols 5070-5076: The Return of the Polygons" (o título na página diz 5070-5076; o endereço diz 5072-5076), planejamento de sexta-feira, 13 de novembro de 2026; publicado em 17 de novembro de 2026. https://science.nasa.gov/blog/curiosity-blog-sols-5072-5076-the-return-of-the-polygons/
 - [B0] Abigail Fraeman (JPL/Caltech), "Curiosity Blog, Sols 4900-4907: Pasadena, We Have a Drill Sample!", planejamento de 22 de maio de 2026; publicado em 28 de maio de 2026. https://science.nasa.gov/blog/curiosity-blog-sols-4900-4907-pasadena-we-have-a-drill-sample/
-- [G] "Crystal Balls May Show the Future, but Gypsum Crystals Tell Us About the Past", blog do Curiosity, 8 de outubro de 2018 (assinatura da página: NASA Science Editorial Team; texto em primeira pessoa de integrante da equipe, sem nome). https://science.nasa.gov/blog/crystal-balls-may-show-the-future-but-gypsum-crystals-tell-us-about-the-past/
+- [G] "Crystal Balls May Show the Future, but Gypsum Crystals Tell Us About the Past", blog do Curiosity, 8 de outubro de 2018 (texto em primeira pessoa, assinado no fim por Abigail Fraeman, então geóloga planetária do JPL: "Written by Abigail Fraeman, Planetary Geologist at NASA's Jet Propulsion Laboratory"; o cabeçalho da página credita o NASA Science Editorial Team). https://science.nasa.gov/blog/crystal-balls-may-show-the-future-but-gypsum-crystals-tell-us-about-the-past/
 - [M] Página da missão Mars Science Laboratory: Curiosity Rover, NASA Science, lida em 16 de dezembro de 2026. https://science.nasa.gov/mission/msl-curiosity/
 - [I] Página dos instrumentos científicos do Curiosity, NASA Science, lida em 16 de dezembro de 2026. https://science.nasa.gov/mission/msl-curiosity/science-instruments/
 - [K] "Curiosity Reaches 1-Kilometer Elevation Gain", NASA Science, 26 de agosto de 2026. https://science.nasa.gov/mars/curiosity-reaches-1-kilometer-elevation-gain/
@@ -191,7 +191,7 @@ O jipe-robô Curiosity, da NASA, abriu em outubro de 2026 o seu 49º furo bem-su
 - Datas dos blogs: cada post traz a "Earth planning date" (data do planejamento) e uma data de publicação posterior (de dias a semanas). Na matéria, usar a data de planejamento para situar os fatos e, se for o caso, dizer que o texto saiu depois.
 - [M] exibe a imagem antiga "Curiosity’s 42 Drill Holes": não usar 42 como contagem atual.
 - O ano do relato de 4 de fevereiro na revista Astrobiology sobre as moléculas orgânicas não aparece em [M]: não confirmado.
-- O texto de [G] (2018) não traz o nome do autor; a página o atribui ao NASA Science Editorial Team.
+- O texto de [G] (2018) é assinado no fim do corpo por Abigail Fraeman, então geóloga planetária do JPL; só o cabeçalho da página o atribui ao NASA Science Editorial Team. Na matéria, atribuir a ela (corrigido na revisão final; ver o adendo no fim).
 - [A] é republicação: o Astrobiology.com não acrescenta informação própria; a imagem de destaque do post (Curiosity.jpg, 1280 × 716 pixels, texto alternativo "Nazca Drill Hole -- NASA larger image") parece ser recorte da PIA26809 (não conferido).
 
 ## 5. Mapa de contexto
@@ -264,3 +264,7 @@ Imagens vistas e não usadas:
 
 - Imagem de destaque de [A] ("Curiosity.jpg", 1280 × 716 pixels; texto alternativo "Nazca Drill Hole -- NASA larger image"), aparentemente recorte da PIA26809; não usada, porque a original está na fig01.
 - Imagens dos blogs (MAHLI de "Salar de Vacas" e de "Nazca" escovado, Mastcam do furo no sol 5050, Navcam do sol 5062, MAHLI de formas de cristal no sol 5067, Mastcam de polígonos no sol 5073) e as PIA26806 (Chiu Chiu), PIA26807 (Mishe Mokwa), PIA26729 (polígonos), PIA25629 (yardangs) e PIA16726 (John Klein): todas NASA/JPL-Caltech/MSSS (ou NASA/JPL-Caltech), candidatas de contexto; não incluídas por instrução da ficha (quatro imagens).
+
+## Adendo e errata da checagem
+
+- Lista de fontes ([G]) e seção 4 (alerta sobre [G]): o texto de 8 de outubro de 2018 é assinado no fim do corpo por Abigail Fraeman ("Written by Abigail Fraeman, Planetary Geologist at NASA's Jet Propulsion Laboratory"); só o cabeçalho da página mostra NASA Science Editorial Team. Estavam errados o alerta "não traz o nome do autor" e a descrição "texto em primeira pessoa de integrante da equipe, sem nome": a cópia curta da página terminava antes da assinatura, que aparece na cópia integral e no HTML. As duas linhas foram corrigidas no lugar na revisão final da edição; na matéria e em editorial.json, o texto de 2018 passou a ser atribuído a Fraeman, então geóloga planetária do Laboratório de Propulsão a Jato da NASA.

@@ -2,7 +2,7 @@
 
 O jipe-robô Curiosity, da NASA, fotografou de perto o 49º furo que abriu em Marte, um buraco de 16 milímetros de diâmetro num bloco de rocha apelidado de Nazca e forrado de formas de cristal, lascas e palitos do tamanho de grãos de arroz.
 
-As lascas importam pelo que sugerem. “Suas formas de cristal são o sinal mais recente de que o início da era mais seca de Marte foi inesperadamente úmido”, disse Ashwin Vasavada, cientista do projeto no Laboratório de Propulsão a Jato (JPL), da NASA.
+As lascas importam pelo que sugerem. “Suas formas de cristal são o sinal mais recente de que o início da era mais seca de Marte foi inesperadamente úmido”, disse Ashwin Vasavada, cientista do projeto no Laboratório de Propulsão a Jato (JPL), da NASA, em notícia do laboratório.
 
 A NASA divulgou a foto em 8 de dezembro de 2026 no Photojournal, seu acervo público de imagens, com o código PIA26809, e o Astrobiology.com a republicou em 15 de dezembro. É material institucional, sem artigo científico por trás.
 
@@ -38,7 +38,7 @@ Falta a química: os resultados do CheMin e do SAM sobre o pó de Nazca não for
 
 [IMAGEM 3]
 
-O jipe voltou à subida e deve chegar em até 18 meses aos yardangs, penhascos esculpidos pelo vento no alto do monte Sharp. Em 23 de dezembro, ele completa 5.112 sóis e passa o jipe Opportunity como a nave que mais tempo operou em outro planeta, segundo o JPL.
+O jipe voltou à subida e deve chegar em até 18 meses aos yardangs, penhascos esculpidos pelo vento no alto do monte Sharp. Em 23 de dezembro, ele completa 5.112 sóis e passa o jipe Opportunity como a nave que mais tempo operou na superfície de outro planeta, segundo o JPL.
 
 Enquanto os resultados de Nazca não vêm a público, o Curiosity segue encosta acima, atrás de outras rochas que ajudem a dizer por quanto tempo a água resistiu em Marte depois que o planeta começou a secar.
 
