@@ -12,7 +12,7 @@ A suspeita era a metanimina com um próton extra, sinal de umas 10 partes por mi
 
 A prova veio de 15 pesquisadores liderados por Alexander E. Thelen, do Instituto de Tecnologia da Califórnia e do Centro de Voo Espacial Goddard, da NASA. Com cientistas da França, do Reino Unido e da Polônia, o grupo inclui autores de modelos químicos de Titã.
 
-Para dar nome à molécula, a equipe trocou a balança por um leitor de código de barras. Moléculas polares, com carga elétrica desequilibrada, giram como piões e, ao mudar de rotação, emitem ondas milimétricas, vizinhas das de rádio, em frequências exatas, a assinatura de cada uma.
+Para dar nome à molécula, a equipe trocou a balança por um leitor de código de barras. Moléculas polares, com cargas distribuídas desigualmente, giram como piões e, ao mudar de rotação, emitem ondas milimétricas, vizinhas das de rádio, em frequências exatas, a assinatura de cada uma.
 
 O ALMA combina os sinais das antenas como se fossem um só telescópio, técnica chamada interferometria. O alvo pede nitidez: visto daqui, Titã mede de 0,8 a 1 segundo de arco, como uma moeda de um real vista de 5,6 a 7 quilômetros.
 
@@ -26,11 +26,11 @@ Sozinho, cada pico é modesto, de 3,3 a 5,8 vezes o ruído típico, e a física 
 
 A proporção de 0,1 a 1 parte por bilhão vale para a baixa mesosfera, camada intermediária da atmosfera, a partir de 400 quilômetros, perto da altitude da Estação Espacial Internacional. Uma parte por bilhão equivale a umas oito pessoas entre mais de 8,2 bilhões de humanos.
 
-Do solo até 1.200 quilômetros, a metanimina soma de 9 a 29 trilhões de moléculas por centímetro quadrado. Comprimida à pressão do nível do mar, ela formaria uma película de 3 a 11 milionésimos de milímetro, milhares de vezes mais fina que um fio de cabelo.
+Do solo até 1.200 quilômetros, a metanimina soma de 9 a 29 trilhões de moléculas por centímetro quadrado. Pelas contas da reportagem, comprimida ao nível do mar, ela formaria uma película de 3 a 11 milionésimos de milímetro, milhares de vezes mais fina que um cabelo.
 
 Alguns modelos previam um segundo foco na estratosfera, camada logo abaixo, onde raios cósmicos galácticos, partículas de altíssima energia vindas de fora do Sistema Solar, quebram o nitrogênio. Nesse caso, o pico medido seria largo, com asas abertas pelas colisões no ar denso, e ele é estreito.
 
-Com raios cósmicos, os modelos geram um sinal mais brilhante que o observado, e a formação por essa via “está superestimada nos modelos atuais”, escreveram os autores no artigo. Mais acima, os modelos sem esse efeito reproduzem os dados e confirmam a pista da Cassini.
+Com raios cósmicos, os modelos geram um sinal mais brilhante que o observado, e a formação por essa via “está superestimada nos modelos atuais”, escreveram os autores no artigo. Mais acima, os modelos sem esse efeito reproduzem os dados, que confirmam a pista da Cassini.
 
 Entre as estrelas, uma rota proposta para a glicina passa pela metanimina, e a quebra da molécula libera cianeto de hidrogênio, matéria-prima da adenina. A 600 quilômetros, a razão entre metanimina e cianeto em Titã, de 1 a 5 milésimos, lembra a de nuvens interestelares frias.
 

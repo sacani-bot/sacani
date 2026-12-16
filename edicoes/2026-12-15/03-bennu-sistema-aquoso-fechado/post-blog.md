@@ -18,19 +18,19 @@ A ideia se apoia num truque de laboratório. Como azeite e vinagre, duas soluç�
 
 No corpo-mãe, gelos de água e de gás carbônico (CO₂) teriam formado dois fluidos assim. O pobre em carbono leva 0,01 mol de CO₂ por quilo de água, e o rico, 3 mols (132 gramas), cerca de 20 vezes o gás de um litro de refrigerante.
 
-O cálculo impõe a cada elemento o mesmo potencial químico, a tendência de escapar de um líquido para outro, nos dois fluidos. Potencial igual não é quantidade igual, como em dois tanques ligados por baixo: a água chega ao mesmo nível, mas o largo guarda mais.
+O cálculo impõe aos demais elementos o mesmo potencial químico, a tendência de escapar de um líquido para outro, nos dois fluidos. Potencial igual não é quantidade igual, como em dois tanques ligados por baixo: a água chega ao mesmo nível, mas o largo guarda mais.
 
 As terras raras, família de 17 elementos quimicamente parecidos, se concentram, exceto o escândio, no fluido rico em carbono, e o fósforo, no pobre, o que explicaria a relação entre os dois medida antes nas amostras. O fluido rico daria origem aos grãos hummocky, e o pobre, aos angulares ou mosqueados.
 
 ## Água líquida abaixo de zero
 
-A equipe propõe que a alteração tenha ocorrido no frio, entre −70 °C e −100 °C, e cita como indício preliminar a matéria orgânica rica em nitrogênio, sensível ao calor. O recorde de frio do ar na Terra, medido na estação Vostok, na Antártida, é de −89,2 °C.
+A equipe propõe que a alteração tenha ocorrido no frio, até −70 °C a −100 °C, e cita como indício preliminar a matéria orgânica rica em nitrogênio, sensível ao calor. O recorde de frio do ar na Terra, medido na estação Vostok, na Antártida, é de −89,2 °C.
 
 Sais dissolvidos baixam em algumas dezenas de graus o ponto de congelamento da água, como sabe quem faz sorvete caseiro em gelo com sal. Com gravidade fraca, os dois líquidos poderiam formar uma rede entremeada, e não camadas, o que explicaria grãos diferentes misturados quase ao acaso.
 
 Os autores calcularam ainda os minerais que cada fluido deposita na serpentinização, reação da água com rochas ricas em ferro e magnésio que gera serpentina, magnetita e hidrogênio. Nela, o pH, medida de acidez, sobe de 8, como na água do mar, para 12, como na água sanitária.
 
-O Eh, potencial que mede a oferta de elétrons do meio, cai de −0,25 para −0,5 volt. A magnesita, carbonato de magnésio, só aparece no fluido rico, e a faixa entre pH 10,5 e 12 seria a mais propícia a formar carbono orgânico sem seres vivos.
+O Eh, que mede a oferta de elétrons do meio, cai de −0,25 para −0,5 volt. A magnesita, carbonato de magnésio, só aparece no fluido rico, e carbono orgânico provavelmente se formaria sem seres vivos entre pH 10,5 e 12, com Eh abaixo de −0,35 volt.
 
 [IMAGEM 3]
 
@@ -40,7 +40,7 @@ A base das contas foi calculada a 25 °C, porque o banco de dados usado não se 
 
 A proposta rema contra a corrente: a maioria das estimativas para a alteração aquosa de meteoritos ricos em carbono fica acima de 0 °C. O grupo cita sais raros de Bennu, descritos em 2025 e associados a temperaturas de 20 °C a 30 °C, mas pede cautela com esse número.
 
-Os próximos passos incluem pôr a amônia nas contas e medir em laboratório como esses líquidos se comportam abaixo de zero, enquanto novas análises, grão a grão, das amostras guardadas pela NASA podem dizer se as duas águas existiram mesmo.
+Os próximos passos incluem pôr a amônia nas contas e medir em laboratório o comportamento desses líquidos abaixo de zero, enquanto novas análises, grão a grão, das amostras da NASA podem testar a divisão prevista de fósforo e terras raras.
 
 O estudo foi divulgado no arXiv e ainda não passou por revisão por pares.
 

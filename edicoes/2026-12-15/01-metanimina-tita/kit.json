@@ -1,92 +1,92 @@
 {
- "tags_maiusculas": [
-  "TITÃ",
-  "METANIMINA",
-  "ALMA",
-  "SATURNO",
-  "LUAS DE SATURNO",
-  "ATMOSFERA DE TITÃ",
-  "MOLÉCULAS PREBIÓTICAS",
-  "QUÍMICA PREBIÓTICA",
-  "ASTROBIOLOGIA",
-  "ASTROQUÍMICA",
-  "GLICINA",
-  "ADENINA",
-  "AMINOÁCIDOS",
-  "IMINAS",
-  "NITRILAS",
-  "CIANETO DE HIDROGÊNIO",
-  "RAIOS CÓSMICOS GALÁCTICOS",
-  "MESOSFERA",
-  "ESPECTROSCOPIA ROTACIONAL",
-  "RADIOASTRONOMIA",
-  "ONDAS MILIMÉTRICAS",
-  "CASSINI-HUYGENS",
-  "DRAGONFLY",
-  "NRAO",
-  "CALTECH",
-  "NASA GODDARD",
-  "THE ASTROPHYSICAL JOURNAL LETTERS",
-  "DESERTO DO ATACAMA",
-  "FOTOQUÍMICA",
-  "TOLINAS"
- ],
- "meta_texto": {
-  "chamada": "🪐 Uma molécula que pode levar a aminoácidos foi confirmada na atmosfera de Titã, a maior lua de Saturno, por antenas no deserto do Atacama!",
-  "manchete": "🚨 ALMA CONFIRMA EM TITÃ UMA MOLÉCULA QUE PODE LEVAR À GLICINA E À ADENINA 🚨",
-  "paragrafos": [
-   "🎥 O vídeo mostra como o radiotelescópio ALMA, no deserto do Atacama, captou em três frequências de rádio a metanimina na atmosfera de Titã, a primeira imina estável já vista por lá. 📡",
-   "🧪 Você vai entender por que essa molécula, presente em 0,1 a 1 parte por bilhão, pode ser precursora da glicina e da adenina, e por que a sonda Cassini só conseguiu suspeitar dela. 🛰️",
-   "☄️ E mais: por que os modelos exageram a produção da molécula por raios cósmicos, por que blocos químicos não significam vida e o que a missão Dragonfly vai buscar nos anos 2030. 🚁"
+  "tags_maiusculas": [
+    "TITÃ",
+    "METANIMINA",
+    "ALMA",
+    "SATURNO",
+    "LUAS DE SATURNO",
+    "ATMOSFERA DE TITÃ",
+    "MOLÉCULAS PREBIÓTICAS",
+    "QUÍMICA PREBIÓTICA",
+    "ASTROBIOLOGIA",
+    "ASTROQUÍMICA",
+    "GLICINA",
+    "ADENINA",
+    "AMINOÁCIDOS",
+    "IMINAS",
+    "NITRILAS",
+    "CIANETO DE HIDROGÊNIO",
+    "RAIOS CÓSMICOS GALÁCTICOS",
+    "MESOSFERA",
+    "ESPECTROSCOPIA ROTACIONAL",
+    "RADIOASTRONOMIA",
+    "ONDAS MILIMÉTRICAS",
+    "CASSINI-HUYGENS",
+    "DRAGONFLY",
+    "NRAO",
+    "CALTECH",
+    "NASA GODDARD",
+    "THE ASTROPHYSICAL JOURNAL LETTERS",
+    "DESERTO DO ATACAMA",
+    "FOTOQUÍMICA",
+    "TOLINAS"
   ],
-  "hashtags": [
-   "#SpaceToday",
-   "#Titã",
-   "#Metanimina",
-   "#ALMA",
-   "#Saturno",
-   "#Astroquímica",
-   "#Astrobiologia",
-   "#Astronomia"
+  "meta_texto": {
+    "chamada": "🪐 Uma molécula que pode levar a aminoácidos foi confirmada na atmosfera de Titã, a maior lua de Saturno, por antenas no deserto do Atacama!",
+    "manchete": "🚨 ALMA CONFIRMA EM TITÃ UMA MOLÉCULA QUE PODE LEVAR À GLICINA E À ADENINA 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra como o radiotelescópio ALMA, no deserto do Atacama, captou em três frequências de rádio a metanimina na atmosfera de Titã, a primeira imina estável já vista por lá. 📡",
+      "🧪 Você vai entender por que essa molécula, presente em 0,1 a 1 parte por bilhão na baixa mesosfera, pode ser precursora da glicina e da adenina, e por que a sonda Cassini só conseguiu suspeitar dela. 🛰️",
+      "☄️ E mais: por que os modelos exageram a produção da molécula por raios cósmicos, por que blocos químicos não significam vida e o que a missão Dragonfly vai buscar nos anos 2030. 🚁"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Titã",
+      "#Metanimina",
+      "#ALMA",
+      "#Saturno",
+      "#Astroquímica",
+      "#Astrobiologia",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "Metanimina em Titã: ALMA acha 'degrau' rumo aos aminoácidos, diz estudo",
+    "alternativos": [
+      "Metanimina: ALMA detecta molécula prebiótica na atmosfera de Titã",
+      "Metanimina em Titã pode ser precursora da glicina e da adenina, diz estudo"
+    ],
+    "linha_fina": "Três linhas de rádio captadas no Chile revelam a primeira imina estável da maior lua de Saturno e indicam que os modelos exageram a produção da molécula por raios cósmicos.",
+    "meta_descricao": "O radiotelescópio ALMA detectou metanimina, possível precursora da glicina e da adenina, na atmosfera de Titã, em 0,1 a 1 parte por bilhão na mesosfera.",
+    "slug": "metanimina-tita-alma-molecula-prebiotica",
+    "palavra_chave": "metanimina",
+    "secundarias": [
+      "Titã",
+      "lua de Saturno",
+      "ALMA",
+      "molécula prebiótica"
+    ],
+    "contagem_palavras": 817,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, dezenas de antenas parabólicas brancas de um radiotelescópio espalhadas por um planalto desértico de altitude logo depois do pôr do sol, todas apontadas para o mesmo ponto do céu, onde Saturno aparece como um ponto amarelado entre as primeiras estrelas, com montanhas escuras ao fundo e sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração em corte da atmosfera de Titã, com a superfície escura e um lago de metano embaixo, camadas de névoa alaranjada que ficam mais tênues com a altura, uma fina camada azulada no topo, a luz ultravioleta do Sol chegando pelo alto e finas trilhas luminosas de raios cósmicos descendo até as camadas mais baixas, sem textos nem números.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma aeronave robótica de oito rotores, do tamanho de um carro, voando baixo sobre dunas escuras de Titã sob um céu alaranjado e enevoado, com luz fraca e difusa, sem sombras marcadas, e uma planície lisa ao fundo, sem Saturno visível através da névoa.",
+      "paragrafo": "antes do parágrafo 17"
+    }
   ]
- },
- "seo": {
-  "titulo": "Metanimina em Titã: ALMA acha 'degrau' rumo aos aminoácidos, diz estudo",
-  "alternativos": [
-   "Metanimina: ALMA detecta molécula prebiótica na atmosfera de Titã",
-   "Metanimina em Titã pode ser precursora da glicina e da adenina, diz estudo"
-  ],
-  "linha_fina": "Três linhas de rádio captadas no Chile revelam a primeira imina estável da maior lua de Saturno e indicam que os modelos exageram a produção da molécula por raios cósmicos.",
-  "meta_descricao": "O radiotelescópio ALMA detectou metanimina, possível precursora da glicina e da adenina, na atmosfera de Titã, em 0,1 a 1 parte por bilhão.",
-  "slug": "metanimina-tita-alma-molecula-prebiotica",
-  "palavra_chave": "metanimina",
-  "secundarias": [
-   "Titã",
-   "lua de Saturno",
-   "ALMA",
-   "molécula prebiótica"
-  ],
-  "contagem_palavras": 817,
-  "contagem_paragrafos": 18
- },
- "briefing_imagens": [
-  {
-   "n": 1,
-   "posicao": "abertura",
-   "cena": "Em formato 16:9, dezenas de antenas parabólicas brancas de um radiotelescópio espalhadas por um planalto desértico de altitude logo depois do pôr do sol, todas apontadas para o mesmo ponto do céu, onde Saturno aparece como um ponto amarelado entre as primeiras estrelas, com montanhas escuras ao fundo e sem pessoas.",
-   "paragrafo": "antes do parágrafo 1"
-  },
-  {
-   "n": 2,
-   "posicao": "meio",
-   "cena": "Em formato 16:9, ilustração em corte da atmosfera de Titã, com a superfície escura e um lago de metano embaixo, camadas de névoa alaranjada que ficam mais tênues com a altura, uma fina camada azulada no topo, a luz ultravioleta do Sol chegando pelo alto e finas trilhas luminosas de raios cósmicos descendo até as camadas mais baixas, sem textos nem números.",
-   "paragrafo": "antes do parágrafo 11"
-  },
-  {
-   "n": 3,
-   "posicao": "parte final",
-   "cena": "Em formato 16:9, uma aeronave robótica de oito rotores, do tamanho de um carro, voando baixo sobre dunas escuras de Titã sob um céu alaranjado e enevoado, com luz fraca e difusa, sem sombras marcadas, e uma planície lisa ao fundo, sem Saturno visível através da névoa.",
-   "paragrafo": "antes do parágrafo 17"
-  }
- ]
 }
