@@ -1,0 +1,162 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 5,
+    "legenda_original": "Figure 1. The Rapid ASKAP Continuum Survey (RACS) radio images of radio sources associated with candidates A (J1245-2652, top row) and B (J0356-4031, bottom row) are shown at three frequencies: 887.5 MHz (left), 1367.5 MHz (centre), and 1655.5 MHz (right), with each panel covering a field of view of 65′′ × 65′′. White ellipses show the PyBDSF source fits from the RACS catalogues, with thick solid lines indicating the fits at the frequency of the image, while thin dashed lines show fits from the other radio frequencies for comparison. Large blue crosses (×) mark radio source positions for the corresponding frequency, and small blue plus signs (+) indicate positions at other frequencies. The red stars represent the Gaia positions propagated to the corresponding RACS observation epochs using the measured proper motions.",
+    "legenda_pt": "Imagens de rádio do levantamento australiano RACS em torno das fontes associadas aos candidatos A (em cima) e B (embaixo), em 887,5, 1.367,5 e 1.655,5 megahertz, da esquerda para a direita; cada quadro cobre 65 por 65 segundos de arco, e as cores dão o fluxo. As elipses brancas são os ajustes da fonte, e os X azuis marcam sua posição; a estrela vermelha indica a anã M na data de cada observação. Nas frequências mais altas, de feixe mais fino, a fonte de B se afasta da estrela.",
+    "alt": "Seis mapas quadrados em cores que vão do roxo ao amarelo, em duas filas de três, cada um com uma mancha clara central cercada por elipses brancas, pequenos símbolos azuis e vermelhos, barra de cor ao lado e eixos de ascensão reta e declinação.",
+    "credito": "Crédito: Ren et al. (2026), Monthly Notices of the Royal Astronomical Society, arXiv:2607.03619 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 6,
+    "legenda_original": "Figure 2. Radio spectral energy distributions and spectral index fits for candidates A (J1245-2652, top panel) and B (J0356-4031, bottom panel). Dark blue squares represent RACS-low, RACS-mid, and RACS-high observations at 887.5, 1367.5, and 1655.5 MHz. Orange circles in the bottom panel show GLEAM-X wideband integrated fluxes across five frequency channels (87.5, 118.5, 154.5, 185.5, and 215.5 MHz). The red dashed lines show power-law fits to the data, with spectral indices (α) derived via weighted least-squares fitting in log-space.",
+    "legenda_pt": "Espectro de rádio das fontes ligadas aos candidatos A (em cima) e B (embaixo): densidade de fluxo, em milijanskys, contra a frequência, em megahertz, em escala logarítmica. Os quadrados azul-escuros são medidas do RACS; os círculos laranja, do GLEAM-X, em cinco canais entre 87,5 e 215,5 megahertz. A reta tracejada vermelha é o ajuste de uma lei de potência. Em B, apesar da dispersão dos pontos do GLEAM-X, o conjunto cai com a frequência (índice espectral de 0,63 ± 0,11), como é típico de núcleo galáctico ativo; em A, com três pontos, o índice de 0,40 ± 0,35 é bem menos preciso.",
+    "alt": "Dois gráficos empilhados de fluxo contra frequência, com pontos com barras de erro (quadrados azul-escuros e, no de baixo, círculos laranja), uma reta tracejada vermelha descendente em cada um e uma caixa com o valor de alfa no canto superior direito.",
+    "credito": "Crédito: Ren et al. (2026), Monthly Notices of the Royal Astronomical Society, arXiv:2607.03619 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 7,
+    "legenda_original": "Figure 3. ALLWISE infrared images of radio source candidates A and B across four bands. Each subplot has a field of view of 30′′ × 30′′, with a 5′′ scalebar provided for reference. Green contours show surface brightness at multiple σ levels above the background, where σ is the per-pixel background noise (RMS). Blue dashed ellipses and crosses mark the positions of the 1367.5 MHz radio sources, and the blue plus signs (+) mark the 1655.5 MHz radio sources. The red star and the underlying yellow star indicate the Gaia stellar positions corrected to the ALLWISE epoch and the RACS epoch (J2021), respectively. Green crosses (×) and plus signs (+) mark the infrared centroids. Candidate B’s W1 and W2 centroids are offset from the radio source, whereas its W3 and W4 centroids are consistent with the radio-source position, suggesting the presence of a background infrared source. Candidate A appears to exhibit a greater degree of positional blending than candidate B.",
+    "legenda_pt": "Imagens do telescópio espacial WISE (atlas AllWISE) dos candidatos A (quatro quadros da esquerda) e B (quatro da direita) nas bandas W1 e W2 (3,4 e 4,6 micrômetros) e W3 e W4 (12 e 22 micrômetros); cada quadro cobre 30 por 30 segundos de arco. Os contornos verdes medem o brilho acima do fundo, e as cruzes verdes marcam o centro da emissão. A estrela vermelha indica a posição da anã M; os símbolos azuis, as fontes de rádio. Em B, o centro da emissão em W3 e W4 se afasta da estrela e fica junto da fonte de rádio.",
+    "alt": "Oito quadros em tons de cinza, em dois blocos de quatro, cada um com uma mancha clara pixelada, contornos verdes, uma elipse tracejada azul, pequenas cruzes verdes e azuis, uma estrela vermelha e barra de cor lateral.",
+    "credito": "Crédito: Ren et al. (2026), Monthly Notices of the Royal Astronomical Society, arXiv:2607.03619 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 8,
+    "legenda_original": "Figure 4. ALLWISE infrared images of the radio-undetected candidates C, D, E, and F across four bands. Each subplot has a field of view of 30′′ × 30′′, with a 5′′ scalebar provided for reference. Green contours show surface brightness at multiple σ levels above the background, where σ is the per-pixel background noise (RMS), and the green crosses (×) and plus signs (+) mark the MIR centroids. The red star and the underlying yellow star indicate the Gaia stellar positions corrected to the ALLWISE epoch and the Gaia DR3 epoch (2016.0). For the four sources, candidate C appears to have positional offsets between different WISE bands similar to the pattern of candidate B, while the MIR centroids and star positions in candidates D, E, and F appear more blended.",
+    "legenda_pt": "Imagens do WISE (atlas AllWISE) dos candidatos C, D, E e F, sem fonte de rádio conhecida, em quatro blocos com as bandas W1 a W4; cada quadro cobre 30 por 30 segundos de arco. Contornos verdes mostram o brilho acima do fundo; cruzes verdes marcam o centro da emissão; as estrelas vermelha e amarela indicam a posição da anã M em 2010 e em 2016. Em C, o centro da emissão em W3 e W4 fica alguns segundos de arco ao norte da estrela; em D, E e F, a emissão se mistura com a estrela.",
+    "alt": "Dezesseis quadros em tons de cinza, em quatro blocos identificados pelas letras C, D, E e F, cada quadro com uma mancha clara, contornos verdes rotulados em sigmas, uma cruz verde, uma estrela vermelha e barra de cor.",
+    "credito": "Crédito: Ren et al. (2026), Monthly Notices of the Royal Astronomical Society, arXiv:2607.03619 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 9,
+    "legenda_original": "Figure 5. ALLWISE infrared images of candidate stars H, I, and J across four bands. Each subplot has a field of view of 36′′ × 36′′, with a 5′′ scalebar provided for reference. Green contours show surface brightness at multiple σ levels above the background, where σ is the per-pixel background noise (RMS), and the green crosses (×) and plus signs (+) mark the MIR centroids. The red star and the underlying yellow star indicate the Gaia stellar positions corrected to the ALLWISE epoch and the Gaia DR3 epoch (2016.0). Three candidates generally exhibit lower W3 and W4 SNRs compared to A–F. Among these, only the W4 emission for candidate H appears positionally aligned; all other W3 and W4 detections show apparent offsets, with the W3 flux for candidate I notably displaying an extended strip.",
+    "legenda_pt": "Imagens do WISE dos candidatos H, I e J, com uma linha por estrela e uma coluna por banda, de W1 a W4; cada quadro cobre 36 por 36 segundos de arco. Contornos verdes indicam o brilho acima do fundo; cruzes verdes, o centro da emissão; as estrelas vermelha e amarela, a posição da anã M em 2010 e em 2016. Nas bandas W3 e W4 o sinal é fraco. Só a emissão de H em W4 coincide com a estrela; nas demais, o centro se desloca, e em I a emissão em W3 forma uma faixa alongada.",
+    "alt": "Doze quadros em tons de cinza, em três linhas e quatro colunas, com manchas claras redondas nas duas primeiras colunas e formas irregulares e alongadas nas duas últimas, contornos verdes, cruzes verdes, estrelas vermelhas e barras de cor.",
+    "credito": "Crédito: Ren et al. (2026), Monthly Notices of the Royal Astronomical Society, arXiv:2607.03619 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 13,
+    "legenda_original": "Figure 6. Legacy DR10 g- and r-band images (upper panels), VHS J- and Ks-band images (middle panels), and UHS H- and K-band images (lower panels) for candidate G. Each panel shows a single red star marking the Gaia position propagated to that survey’s epoch (J2016 for Legacy, 2010 for VHS, 2005 for UHS), while the highlighted circles indicate the AGN core position detected by EVN (e-VLBI). In the Legacy g-band panels, red circles indicate sources with PSF profiles, while upward- and downward-pointing red triangles mark EXP sources, respectively. In the VHS and UHS panels, red circles indicate stellar objects, and green squares mark the galaxy-like objects. A compass marker in the bottom-right of the middle-left panel (VHS J) indicates orientation (N/E) for all subplots.",
+    "legenda_pt": "Teste do método com o candidato G, cuja contaminação já fora confirmada: imagens ópticas do Legacy Survey (bandas g e r, em cima) e no infravermelho próximo dos levantamentos VHS (J e Ks, no meio) e UHS (H e K, embaixo). A estrela vermelha marca a posição da anã M na época de cada levantamento; o círculo amarelo, a posição do núcleo galáctico ativo J2335-0004 medida pela rede europeia EVN com interferometria de base muito longa (VLBI). Os símbolos vermelhos classificam as fontes vizinhas. A galáxia de fundo, fraca, aparece marcada nos três levantamentos, a mais de 5 segundos de arco da estrela.",
+    "alt": "Seis quadros em tons de cinza, em três linhas de dois, cada um com uma estrela clara no centro, um círculo amarelo à esquerda rotulado J2335-0004, pequenos círculos, triângulos e quadrados vermelhos e uma barra de escala de 5 segundos de arco.",
+    "credito": "Crédito: Ren et al. (2026), Monthly Notices of the Royal Astronomical Society, arXiv:2607.03619 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 13,
+    "legenda_original": "Figure 7. VHS Ks-band (left panels) and Legacy g-band (right panels) images of candidates A and B. Red stars mark the propagated Gaia positions at the VHS imaging epochs (2015 for A and 2013 for B), while yellow stars show the propagated Gaia positions at the RACS observation epoch (2021). Green plus signs (+) and crosses (×) mark the W3 and W4 centroids, respectively. The corresponding green W3 (solid) and W4 (dashed) high-flux contours for candidates A and B are also shown, with all data measured in Section 3. The 1367.5 MHz radio source positions are indicated by blue crosses (×), with blue ellipses representing the 1367.5 MHz radio source size as determined by a pyBDSF fit. Blue plus signs (+) mark 1655.5 MHz radio-detected positions. In the VHS Ks-band panels, red circles indicate stellar objects from the VHS catalogue. In the Legacy g-band panels, red circles indicate sources with PSF profiles, while red triangles mark REX sources using upward triangles and EXP sources using downward triangles. North (N) and east (E) directions are indicated by the compass marker in the bottom-right corner of the upper-left panel and apply to all cutouts. While the WISE emissions, the position of the candidate stars, and the radio source position for candidate A are spatially blended, candidate B exhibits alignment between the radio and WISE emissions, both of which are separated from the position of the star.",
+    "legenda_pt": "Candidatos A (em cima) e B (embaixo) no infravermelho próximo (banda Ks do VHS, à esquerda) e no óptico (banda g do Legacy Survey, à direita). Estrelas vermelha e amarela marcam a posição da anã M; cruz e X verdes, o centro da emissão em W3 e W4, com seus contornos; símbolos e elipse azuis, as fontes de rádio. Em A, estrela, rádio e infravermelho se sobrepõem. Em B, rádio e infravermelho caem juntos cerca de 3 segundos de arco a leste da estrela, onde a imagem óptica mostra uma estrutura tênue.",
+    "alt": "Quatro quadros em tons de cinza granulados, em duas linhas, cada um com uma estrela clara, contornos verdes sólidos e tracejados, um círculo tracejado azul, pequenas cruzes verdes e azuis e marcadores vermelhos, além de uma rosa dos ventos e legendas.",
+    "credito": "Crédito: Ren et al. (2026), Monthly Notices of the Royal Astronomical Society, arXiv:2607.03619 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 14,
+    "legenda_original": "Figure 8. VHS Ks-band (left panels) and Legacy g-band (right panels) images of candidates E, F and H. Red stars mark the propagated Gaia positions at the VHS imaging epochs (2017 for E, 2016 for F, and 2012 for H), while yellow stars show the Gaia positions at the Gaia DR3 reference epoch (2016.0). Green plus signs (+) and crosses (×) mark the W3 and W4 centroids, respectively. The corresponding green W3 (solid) and W4 (dashed) high flux contours for candidates are also shown, with all data measured in Section 3. In the VHS panels, red circles show stellar objects from the VHS catalogue, and the red squares mark the galaxy-like objects. In the Legacy g-band panels, red circles indicate sources with PSF profiles, while red triangles mark REX sources using upward triangles and EXP sources using downward triangles. A compass in the upper-right panel (Legacy g-band) indicates the orientation for all subplots. Nearby companions are highlighted with red labels: VHS J040208.07−105434.4 in the Ks panel of candidate E; VHS J051346.73−251104.1 (Ks) and Legacy ID 8000189778005482 (g-band) for candidate F; and Legacy ID 10995408501213714 in the g-band panel of candidate H.",
+    "legenda_pt": "Candidatos E, F e H (uma linha cada) na banda Ks do VHS (à esquerda) e na banda g do Legacy Survey (à direita). A estrela vermelha indica a posição da anã M; a cruz e o X verdes, o centro da emissão nas bandas W3 e W4, com contornos sólidos e tracejados. Círculos, quadrados e triângulos vermelhos classificam as fontes vizinhas, e setas apontam as mais próximas. Em E e F, a emissão infravermelha coincide com a estrela; em H, o centro em W3 se afasta, e uma fonte fraca aparece a nordeste.",
+    "alt": "Seis quadros em tons de cinza, em três linhas de dois, cada um com uma estrela clara central, contornos verdes sólidos e tracejados, cruzes verdes e marcadores vermelhos e, em quatro deles, setas vermelhas com nomes de catálogo.",
+    "credito": "Crédito: Ren et al. (2026), Monthly Notices of the Royal Astronomical Society, arXiv:2607.03619 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 14,
+    "legenda_original": "Figure 9. VMC Y-, J-, and Ks-band (left panels) and Legacy DR10 i-, r-, and z-band (right panels) images of candidate C. Red stars mark the stellar position at the observation epochs of the VMC images, and the stellar positions at 2016.0 (the Gaia DR3 epoch) for the Legacy images. Green plus signs (+) and crosses (×) mark the W3 and W4 centroids, respectively. The corresponding green W3 (solid) and W4 (dashed) high-flux contours for candidates are also shown, with all data measured in Section 3. In the VMC panels, red circles denote stellar-like objects from the VMC catalogue, and the red squares mark the galaxy-like objects; in the Legacy panels, the red circles indicate sources best fit by PSF profiles. A compass in the middle-right panel (Legacy r-band) indicates the orientation for all subplots. VMC J045603.25-741010.66, highlighted by a red label, is visible north of the star, most significantly in the VMC Ks band.",
+    "legenda_pt": "Candidato C nas bandas Y, J e Ks do levantamento VMC (à esquerda) e nas bandas i, r e z do Legacy Survey (à direita). A estrela vermelha marca a posição da anã M; a cruz e o X verdes, o centro da emissão do WISE em W3 e W4, com seus contornos. Na banda Ks surge, ao norte da estrela, a fonte VMC J045603.25-741010.66, catalogada como provável galáxia: ela fica a 3,50 segundos de arco da estrela, mas a só 0,4 segundo de arco do centro da emissão em W3.",
+    "alt": "Seis quadros em tons de cinza, em três linhas de dois, com uma estrela clara na parte de baixo de cada quadro, contornos verdes sólidos e tracejados acima dela, cruzes verdes, quadrados e círculos vermelhos e uma seta vermelha com rótulo no quadro de baixo à esquerda.",
+    "credito": "Crédito: Ren et al. (2026), Monthly Notices of the Royal Astronomical Society, arXiv:2607.03619 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 15,
+    "legenda_original": "Figure 10. PSF residual images of candidate C in the VMC Ks band. The two central red dashed circles show the PSF FWHM and the 99% brightness profile of the star. The offset red dashed circle marks VMC J045603.25-741010.66, the companion source detected outside the PSF brightness profile. North (N) and east (E) are indicated by the compass in the bottom-right corner.",
+    "legenda_pt": "Imagem residual do candidato C na banda Ks do VMC, depois de subtraído o perfil de brilho da estrela. Os dois círculos tracejados centrais mostram a largura do perfil e a região que contém 99% do brilho da anã M; o círculo deslocado, acima, marca a fonte VMC J045603.25-741010.66. Ela continua visível depois da subtração, indício de que é um objeto separado, e não parte da luz da estrela.",
+    "alt": "Quadro em tons de cinza granulado com dois círculos tracejados vermelhos concêntricos no centro, outro círculo tracejado vermelho logo acima envolvendo um ponto claro, rosa dos ventos e barra de escala.",
+    "credito": "Crédito: Ren et al. (2026), Monthly Notices of the Royal Astronomical Society, arXiv:2607.03619 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 15,
+    "legenda_original": "Figure 11. Legacy DR10 images for candidates D and I. The upper panels show the r-band and z-band images for candidate D, and the lower panels show the g-band and r-band images for candidate I. Each panel spans ∼20′′×20′′ in RA and Dec. Red stars mark the Gaia positions at the Gaia DR3 epoch (2016.0). Green plus signs (+) and crosses (×) mark the W3 and W4 centroids, respectively. The corresponding green W3 (solid) and W4 (dashed) high flux contours for the candidates are also shown, with all data measured in Section 3. Red circles indicate sources with PSF profiles from the Legacy catalogue, red upward triangles mark REX sources, and red downward triangles mark EXP sources. North (N) and east (E) directions are indicated by the compass marker in the bottom-right corner of the upper-right panel and apply to all cutouts. One nearby companion, Legacy ID: 10995494344987809 for candidate D, is highlighted by annotation.",
+    "legenda_pt": "Imagens ópticas do Legacy Survey dos candidatos D (bandas r e z, em cima) e I (bandas g e r, embaixo); cada quadro cobre cerca de 20 por 20 segundos de arco. A estrela vermelha marca a posição da anã M em 2016; a cruz e o X verdes, os centros da emissão em W3 e W4, com contornos sólidos e tracejados. Símbolos vermelhos classificam as fontes do catálogo. Em D, uma galáxia tênue aparece na borda sudeste da estrela, mas a emissão infravermelha aponta para o norte; em I, não há companheira clara.",
+    "alt": "Quatro quadros em tons de cinza granulados, em duas linhas, cada um com uma estrela clara, contornos verdes sólidos e tracejados, cruzes verdes, triângulos e círculos vermelhos e, nos de cima, uma seta vermelha com um número de catálogo.",
+    "credito": "Crédito: Ren et al. (2026), Monthly Notices of the Royal Astronomical Society, arXiv:2607.03619 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 16,
+    "legenda_original": "Figure 12. UKIDSS Y-, J-, H-, and K-band images for candidates D and I, with each subplot displaying an 18′′ × 18′′ field of view. The upper panels display data for candidate D observed between August and October 2009, while the lower panels display data for candidate I observed between April 2007 and February 2008. Red stars mark the propagated Gaia positions at the precise observation epochs retrieved from the archive logs (annotated by year). Red circles indicate sources classified as stars within the companion survey catalogue. Green plus signs (+) and crosses (×) mark the W3 and W4 emission centroids, respectively. The corresponding green solid lines outline the W3 flux contours, and the green dashed lines outline the W4 contours. North (N) and east (E) directions are indicated by the compass marker in the bottom-right corner of the upper-right panel and apply to all cutouts.",
+    "legenda_pt": "Candidatos D (em cima) e I (embaixo) nas bandas Y, J, H e K do levantamento UKIDSS, no infravermelho próximo; cada quadro cobre 18 por 18 segundos de arco, com imagens de 2009 para D e de 2007 e 2008 para I. A estrela vermelha marca a posição da anã M na data de cada imagem; a cruz e o X verdes, os centros da emissão do WISE em W3 e W4, com contornos sólidos e tracejados. Nos dois campos, nenhuma fonte de fundo evidente aparece junto à emissão infravermelha.",
+    "alt": "Oito quadros em tons de cinza granulados, em duas linhas de quatro, cada um com uma estrela clara central, contornos verdes sólidos e tracejados, cruzes verdes, uma estrela vermelha com o ano e, na linha de baixo, um círculo vermelho à esquerda.",
+    "credito": "Crédito: Ren et al. (2026), Monthly Notices of the Royal Astronomical Society, arXiv:2607.03619 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 17,
+    "legenda_original": "Figure 13. Legacy DR10 g-, r-, i-, and z-band images (upper panels) and corresponding PSF-subtracted residual images (lower panels) for candidate star J, each displaying an 18′′ × 18′′ field of view. The upper panels show the original images, with standard WISE W3 emission centroids (green +) and W4 centroids (green ×) annotated. The solid green lines outline the W3 5σ flux contours, and the dashed green lines outline the W4 2.5σ contours. Red stars mark the Gaia stellar positions at epoch J2016.0. A nearby catalogued source (Legacy ID: 10995551421076405) is additionally highlighted by the red marker, label, and arrow in the upper panels. North (N) and east (E) directions are indicated by the compass marker in the bottom-right corner of the upper-right panel and apply to all cutouts. The lower panels display the residual images following subtraction of a fitted circular PSF model of candidate J. The two central red dashed circles show the PSF FWHM and the 99% brightness profile of candidate J, while the offset red dashed circle marks the position of the uncatalogued companion located ∼3′′ to the north-west. The companion is recovered as a significant residual in the g- and r-band images.",
+    "legenda_pt": "Candidato J nas bandas g, r, i e z do Legacy Survey (em cima) e as mesmas imagens depois de subtraído o perfil da estrela (embaixo); cada quadro cobre 18 por 18 segundos de arco. Cruz e X verdes marcam os centros da emissão em W3 e W4, com contornos de 5 e 2,5 sigmas, e uma seta vermelha aponta uma fonte catalogada, tipo galáxia. Nos resíduos, o círculo tracejado deslocado revela uma companheira não catalogada a cerca de 3 segundos de arco da estrela, nítida em g e r; a faixa escura em i vem da saturação.",
+    "alt": "Oito quadros em tons de cinza, em duas linhas de quatro; em cima, uma estrela clara com contornos verdes e uma seta vermelha com número de catálogo; embaixo, resíduos em preto e branco com círculos tracejados vermelhos, um deles deslocado para cima.",
+    "credito": "Crédito: Ren et al. (2026), Monthly Notices of the Royal Astronomical Society, arXiv:2607.03619 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 18,
+    "legenda_original": "Figure 14. UHS DR2 NIR data and corresponding PSF-subtracted residual images for candidate star J across the J, H, and K bands, each displaying an 18′′ × 18′′ field of view. The left panels show the original multi-band stacked images, with standard WISE W3 emission centroids (green +) and W4 centroids (green ×) mapped. The solid green lines outline the W3 3σ flux contours, while the dashed green lines outline the W4 2.5σ contours. Red stars mark the Gaia positions propagated via proper motions to the per-band observation epoch (annotated by year: 2013, 2022, 2019). North (N) and east (E) directions are indicated by the compass marker in the bottom-right corner of the upper-left panel and apply to all cutouts. The right panels display the residual images following subtraction of a fitted circular PSF model, revealing persistent, non-stellar near-infrared emission coincident with the pre-computed W4 centroid location, as highlighted by the red dashed circle.",
+    "legenda_pt": "Candidato J no infravermelho próximo, nas bandas J, H e K do levantamento UHS (à esquerda), e as imagens residuais depois de subtraído o perfil da estrela (à direita, com eixos em pixels); cada quadro cobre 18 por 18 segundos de arco. A estrela vermelha marca a posição da anã M em cada data (2013, 2022 e 2019); cruz e X verdes, os centros da emissão em W3 e W4. O círculo tracejado indica onde sobra emissão não estelar, mais clara na banda H, com significância de 3,9 sigmas.",
+    "alt": "Seis quadros em tons de cinza, em três linhas de dois; à esquerda, uma estrela clara com contornos verdes e um círculo tracejado vermelho acima dela; à direita, resíduos com eixos numerados de 0 a 80, uma estrela vermelha e o mesmo círculo tracejado.",
+    "credito": "Crédito: Ren et al. (2026), Monthly Notices of the Royal Astronomical Society, arXiv:2607.03619 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 22,
+    "legenda_original": "Figure A1. ALLWISE infrared images of the 15 control-sample stars for candidate star A. For each star, the four WISE bands are shown, each panel spanning a field of view of 30′′ × 30′′. Green contours show surface brightness at multiple σ levels above the background, where σ is the per-pixel background noise (RMS), and the green crosses (×) and plus signs (+) mark the MIR centroids. The red star indicates the propagated Gaia position at the ALLWISE epoch. The angular offset, Δ, between the propagated Gaia position and the measured centroid is labelled in each panel. Note that six control stars lacked significant W4 emission and were consequently excluded from the W4 centroid fitting.",
+    "legenda_pt": "As 15 estrelas de controle do candidato A: anãs M comuns, de brilho e sinal parecidos, examinadas com o mesmo método. Cada bloco traz o número da estrela no catálogo Gaia DR3 e quatro quadros do WISE (W1 e W2 em cima, W3 e W4 embaixo), de 30 por 30 segundos de arco. A estrela vermelha é a posição prevista; as cruzes verdes, o centro medido; o valor Δ, a distância entre eles. Seis delas, sem emissão significativa em W4, ficaram fora da medida nessa banda. Mesmo em estrelas comuns, os desvios em W3 e W4 chegam a vários segundos de arco.",
+    "alt": "Grade de quinze blocos de quatro pequenos quadros em tons de cinza, cada bloco com um número de catálogo no topo e quadros com manchas claras, contornos verdes, cruzes verdes, estrelas vermelhas e valores de delta em segundos de arco.",
+    "credito": "Crédito: Ren et al. (2026), Monthly Notices of the Royal Astronomical Society, arXiv:2607.03619 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure A2",
+    "pagina": 23,
+    "legenda_original": "Figure A2. Distributions of ALLWISE centroid-to-stellar-position offsets for the control-star samples of the candidates A, B, C, D, E, F, H, I and J, with one candidate per row and the four WISE bands across the columns. In each panel the grey histogram shows the number of control stars per offset bin, with bin widths of 0.1 ′′ for W1 and W2, 0.25 ′′ for W3, and 0.5 ′′ for W4. The solid purple curves display the maximum-likelihood Rayleigh distribution fitted to that control sample; the purple dashed lines mark its Rayleigh scale parameter σR, and the limegreen dashed lines show the median-based robust scale σmed. The light-red shaded band gives the measured offset of the corresponding candidate star, its half-width the 1σ centroid uncertainty, and the red dashed line marks the central value. The number of control stars with successful centroid fits is given in each panel as N = n/n_tot.",
+    "legenda_pt": "Desvios entre o centro da emissão e a posição da estrela nas amostras de controle, com uma linha por candidato (A a J, sem G) e uma coluna por banda (W1 a W4); o eixo horizontal é o desvio, em segundos de arco, e o vertical, o número de estrelas. A curva roxa é a distribuição de Rayleigh ajustada; as linhas tracejadas roxa e verde, as escalas típicas. A faixa rosada e a linha tracejada vermelha mostram o desvio do candidato e sua incerteza. Só o desvio de B em W2 destoa claramente do controle.",
+    "alt": "Grade de 36 histogramas cinzentos, em nove linhas e quatro colunas, cada um com uma curva roxa, linhas verticais tracejadas roxa, verde e vermelha, uma faixa rosada e uma caixa com o rótulo da letra, da banda e do número de estrelas.",
+    "credito": "Crédito: Ren et al. (2026), Monthly Notices of the Royal Astronomical Society, arXiv:2607.03619 · reprodução para fins jornalísticos"
+  }
+]

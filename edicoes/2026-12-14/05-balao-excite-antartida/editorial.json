@@ -1,0 +1,92 @@
+{
+  "cartola": "EXOPLANETAS · BALÕES CIENTÍFICOS",
+  "titulo": "Balão EXCITE, da NASA, está pronto na Antártida para vigiar júpiteres quentes por órbitas inteiras",
+  "linha_fina": "Aprovada para voar, a missão espera tempo bom para subir a 40 km com um detector sobressalente do Webb e mapear calor e moléculas desses mundos",
+  "chamada_redes": "🎈 Na Antártida, o balão EXCITE, da NASA, espera tempo bom para subir a 40 km com um telescópio infravermelho.\n🪐 A meta é vigiar júpiteres quentes durante órbitas inteiras e mapear o calor e as moléculas das suas atmosferas.\n#Exoplanetas #Exoplanets #NASA #Antártida #ScientificBalloons",
+  "tags_blog": [
+    "EXCITE",
+    "EXOPLANET CLIMATE INFRARED TELESCOPE",
+    "NASA",
+    "BALÕES CIENTÍFICOS",
+    "BALÃO DE HÉLIO",
+    "ANTÁRTIDA",
+    "ESTAÇÃO MCMURDO",
+    "CAMPANHA DE BALÕES DE LONGA DURAÇÃO",
+    "COLUMBIA SCIENTIFIC BALLOON FACILITY",
+    "CENTRO DE VOO ESPACIAL GODDARD",
+    "EXOPLANETAS",
+    "JÚPITERES QUENTES",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "ESPECTROSCOPIA RESOLVIDA EM FASE",
+    "CURVAS DE FASE",
+    "ESPECTROSCOPIA INFRAVERMELHA",
+    "INFRAVERMELHO PRÓXIMO",
+    "ACOPLAMENTO DE MARÉ",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "NIRSPEC",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "TELESCÓPIO ESPACIAL SPITZER",
+    "WASP-43B",
+    "CRIOSTATO",
+    "DETECTOR H2RG",
+    "SUPERBIT",
+    "STARSPEC TECHNOLOGIES",
+    "UNIVERSIDADE BROWN",
+    "ESTRATOSFERA",
+    "FUNDAÇÃO NACIONAL DE CIÊNCIA DOS EUA"
+  ],
+  "estimativa_palavras": 5731,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA’s EXCITE Balloon Mission Ready for Antarctic Flight (NASA, 9 de dezembro de 2026, atualizado em 11 de dezembro)",
+      "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/",
+      "papel": "fonte principal: texto integral lido para a reportagem, origem das falas de Peter Nagler, Tim Rehm, Javier Romualdez e Khing Klangboonkrong e das quatro figuras (fig01 a fig04) com suas legendas"
+    },
+    {
+      "titulo": "EXCITE Antarctica Balloon Mission Ready To Study Exoplanet Atmospheres (republicação no Astrobiology.com, 14 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/14/excite-antarctica-balloon-mission-ready-to-study-exoplanet-atmospheres/",
+      "papel": "republicação que motivou a matéria nesta edição; conferida com o original da NASA, do qual omitiu cinco parágrafos, sobre os planetas-alvo, a técnica de observação, a falta de tempo nos telescópios espaciais e a vantagem da observação perto do polo"
+    },
+    {
+      "titulo": "NASA Kicks Off 2026-2027 Antarctic Balloon Season (blog de balões científicos da NASA, 9 de dezembro de 2026)",
+      "url": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/09/nasa-kicks-off-2026-2027-antarctic-balloon-season/",
+      "papel": "apuração: aprovação na revisão de prontidão, início da campanha em 1º de novembro, teste de compatibilidade de 4 de dezembro e espera por tempo adequado"
+    },
+    {
+      "titulo": "NASA Scientific Balloons (blog, consultado em 16 de dezembro de 2026)",
+      "url": "https://www.nasa.gov/blogs/scientific-balloons/",
+      "papel": "apuração: nenhum lançamento do EXCITE registrado até a consulta; balanço da temporada antártica 2025–2026, com quatro voos"
+    },
+    {
+      "titulo": "NASA, Partners Prepare EXCITE for Antarctic Flight (NASA Scientific Visualization Studio, 15 de setembro de 2026)",
+      "url": "https://science.nasa.gov/svs/nasa-partners-prepare-excite-for-antarctic-flight/",
+      "papel": "apuração: preparação em Greenbelt e Palestine em junho e julho de 2026, envio à Antártida em agosto e possível duração do voo"
+    },
+    {
+      "titulo": "NASA’s EXCITE Mission Prepared for Scientific Balloon Flight (NASA, 22 de agosto de 2024)",
+      "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-mission-prepared-for-scientific-balloon-flight/",
+      "papel": "contexto: instituições construtoras, falas de 2024 de Kyle Helson e Lee Bernard (parafraseadas) e origem da foto do detector"
+    },
+    {
+      "titulo": "EXCITE 2024: Launch and Recovery (NASA Scientific Visualization Studio, 25 de novembro de 2024)",
+      "url": "https://science.nasa.gov/universe/excite-2024-launch-and-recovery-101/",
+      "papel": "contexto: voo de teste de 31 de agosto de 2024 em Fort Sumner, volume e espessura do balão, pouso e recuperação"
+    },
+    {
+      "titulo": "NASA Scientific Balloons Ready for Flights Over Antarctica (NASA, 27 de novembro de 2023)",
+      "url": "https://www.nasa.gov/missions/scientific-balloons/nasa-scientific-balloons-ready-for-flights-over-antarctica/",
+      "papel": "contexto: funcionamento dos balões de pressão zero nos voos de longa duração, numa temporada anterior"
+    },
+    {
+      "titulo": "EXCITE (EXoplanet Climate Infrared TElescope) (página da missão no site NASA Science)",
+      "url": "https://science.nasa.gov/mission/excite/",
+      "papel": "contexto: medida de moléculas em diferentes altitudes e possibilidade de voos sobre os dois polos"
+    },
+    {
+      "titulo": "Rehm et al., The EXoplanet Climate Infrared TElescope (EXCITE): A balloon-borne mission to measure spectroscopic phase curves of transiting hot Jupiters (arXiv:2602.04840, aceito na Review of Scientific Instruments)",
+      "url": "https://arxiv.org/abs/2602.04840",
+      "papel": "artigo técnico da equipe: dados do instrumento, resultados e falhas do voo de 2024, reformas e números de WASP-43b, WASP-103b e WASP-18b usados para conferir o comunicado"
+    }
+  ]
+}

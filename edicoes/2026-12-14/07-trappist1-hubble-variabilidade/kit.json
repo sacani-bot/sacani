@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "TRAPPIST-1",
+    "TRAPPIST-1 E",
+    "HUBBLE",
+    "WFC3",
+    "JAMES WEBB",
+    "JWST",
+    "NASA",
+    "EXOPLANETAS",
+    "EXOPLANETS",
+    "ATIVIDADE ESTELAR",
+    "STELLAR ACTIVITY",
+    "VARIABILIDADE ESTELAR",
+    "MANCHAS ESTELARES",
+    "FÁCULAS",
+    "ANÃ ULTRAFRIA",
+    "ANÃ VERMELHA",
+    "INFRAVERMELHO PRÓXIMO",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "CONTAMINAÇÃO ESTELAR",
+    "EFEITO DA FONTE DE LUZ DO TRÂNSITO",
+    "PASCHEN-BETA",
+    "CICLO DE ATIVIDADE",
+    "FULGURAÇÕES ESTELARES",
+    "CROMOSFERA",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "PLANETAS ROCHOSOS",
+    "ASTROBIOLOGIA",
+    "UNIVERSIDADE DO ARIZONA",
+    "MIT",
+    "ARXIV"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 A estrela dos sete planetas do tamanho da Terra não brilha sempre igual, e o arquivo do Hubble guardava o registro disso!",
+    "manchete": "🚨 ARQUIVO DO HUBBLE MOSTRA TRAPPIST-1 PERDENDO MAIS DE 1% DO BRILHO E VOLTANDO A CLAREAR 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como nove visitas do Hubble, feitas entre 2016 e 2020 para observar planetas, revelaram que a estrela TRAPPIST-1 perdeu pelo menos 1,06% do brilho no infravermelho e voltou a clarear.",
+      "🪐 Você vai ver por que essa oscilação, que pelas contas da reportagem supera a sombra de qualquer um dos sete planetas, atrapalha a busca por atmosferas com o Hubble e o James Webb.",
+      "⚠️ No fim, o vídeo explica a pista da linha Paschen-beta do hidrogênio, que acompanha o brilho e pode indicar um ciclo de atividade que os dados ainda não confirmam. Estudo sem revisão por pares. 🔭"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#TRAPPIST1",
+      "#Hubble",
+      "#Exoplanetas",
+      "#AtividadeEstelar",
+      "#JamesWebb",
+      "#Astronomia",
+      "#Astrobiologia"
+    ]
+  },
+  "seo": {
+    "titulo": "TRAPPIST-1 perdeu mais de 1% do brilho e voltou a clarear, diz estudo",
+    "alternativos": [
+      "TRAPPIST-1: a 'lâmpada' dos sete planetas oscila com os anos, diz estudo",
+      "TRAPPIST-1 no arquivo do Hubble: estrela esmaece e volta a clarear"
+    ],
+    "linha_fina": "Nove visitas do Hubble entre 2016 e 2020 mostram a estrela esmaecendo no infravermelho próximo, com um indicador de atividade magnética acompanhando a oscilação, mas um ciclo ainda não pode ser confirmado.",
+    "meta_descricao": "TRAPPIST-1 perdeu ao menos 1,06% do brilho no infravermelho e voltou a clarear em 2020, mostram dados de arquivo do Telescópio Espacial Hubble.",
+    "slug": "trappist-1-perde-brilho-infravermelho-arquivo-hubble",
+    "palavra_chave": "TRAPPIST-1",
+    "secundarias": [
+      "Telescópio Espacial Hubble",
+      "atividade estelar",
+      "espectro de transmissão",
+      "ciclo de atividade"
+    ],
+    "contagem_palavras": 828,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de uma pequena estrela vermelha e fria, vista de perto, com manchas escuras e regiões mais claras espalhadas pela superfície e a silhueta de um planeta rochoso cruzando o disco dela, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, duas versões lado a lado do mesmo disco de uma anã vermelha salpicado de manchas escuras e fáculas brilhantes, uma levemente mais clara e a outra levemente mais escura, para sugerir a mudança de brilho ao longo dos anos, sem textos.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um planeta rochoso temperado em primeiro plano, com uma fina faixa de atmosfera iluminada na borda, diante de sua estrela vermelha agitada, que solta uma pequena fulguração, e outros planetas pequenos ao fundo, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem de destaque",
+    "pagina": 1,
+    "legenda_original": "Ultima webcam showing current conditions at the Ultima Ice Runway, airbase",
+    "legenda_pt": "Quadro da webcam da Ultima Antarctic Logistics na base aérea da pista de gelo Ultima, na área identificada como “Parking zone” (zona de estacionamento), com o carimbo 15-12-2026 20:20:40, de fuso não informado. Sob céu encoberto e luz difusa, quase sem sombras, veem-se dois pequenos aviões vermelhos e brancos, contêineres, um módulo com o logotipo da empresa e uma barraca em domo azul. A imagem não mostra a equipe, mas dá ideia do tipo de luz, pobre em contraste, que Dale Andersen descreve na travessia de volta.",
+    "alt": "Quadro de webcam de uma planície de neve sob céu cinzento, com dois pequenos aviões vermelhos e brancos, contêineres coloridos, um módulo preto da Ultima Antarctic Logistics e uma barraca em domo azul.",
+    "credito": "Crédito: webcam da Ultima Antarctic Logistics (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Imagem no corpo do texto",
+    "pagina": 1,
+    "legenda_original": "Ultima webcam showing curent conditions.",
+    "legenda_pt": "Outro quadro da webcam da Ultima Antarctic Logistics, com a marca “RW camp” e o carimbo 15-12-2026 20:20:56, de fuso não informado. Em primeiro plano, um módulo vermelho com a porta marcada “A” e neve acumulada ao pé das paredes; à direita, um mastro com cabos; ao fundo, outras construções da base aérea, sob céu encoberto e horizonte esbranquiçado. O site o publicou com o relato de Andersen para mostrar as condições do tempo na pista no dia da chegada da equipe.",
+    "alt": "Quadro de webcam de um módulo vermelho com a porta marcada A sobre a neve, um mastro com cabos à direita e outras construções da base ao fundo, sob céu nublado.",
+    "credito": "Crédito: webcam da Ultima Antarctic Logistics (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  }
+]

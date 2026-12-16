@@ -1,0 +1,57 @@
+{
+  "cartola": "ASTROMETRIA · GAIA DR4",
+  "titulo": "Gaia DR4 traz 2,8 bilhões de fontes e, pela primeira vez, todas as medidas individuais por trás delas",
+  "linha_fina": "Artigo aceito pela Astronomy & Astrophysics descreve os 117 produtos do quarto catálogo da ESA e aponta onde estão as armadilhas",
+  "chamada_redes": "🛰️ O Gaia parou de observar em 2025, e o quarto catálogo da missão já descreve 2,8 bilhões de fontes medidas em 66 meses.\n📊 Pela primeira vez saem todas as séries temporais, e no pacote vêm uns 8 mil candidatos a planetas e 23 novos buracos negros adormecidos.\n#Gaia #GaiaDR4 #Astronomia #Astronomy #ESA",
+  "tags_blog": [
+    "GAIA",
+    "GAIA DR4",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "ASTROMETRIA",
+    "PARALAXE",
+    "MOVIMENTO PRÓPRIO",
+    "VELOCIDADE RADIAL",
+    "CATÁLOGO ESTELAR",
+    "SÉRIES TEMPORAIS",
+    "VIA LÁCTEA",
+    "EXOPLANETAS",
+    "BURACOS NEGROS ADORMECIDOS",
+    "ESTRELAS BINÁRIAS",
+    "ESTRELAS VARIÁVEIS",
+    "QUASARES",
+    "GALÁXIAS",
+    "LENTES GRAVITACIONAIS",
+    "ASTEROIDES",
+    "SISTEMA SOLAR",
+    "NUVENS DE MAGALHÃES",
+    "NEBULOSA DO OLHO DE GATO",
+    "PROXIMA CENTAURI",
+    "HIPPARCOS",
+    "ESPECTROSCOPIA",
+    "FOTOMETRIA",
+    "ADQL",
+    "DPAC",
+    "GAIA DR5",
+    "ASTRONOMY & ASTROPHYSICS"
+  ],
+  "estimativa_palavras": 6800,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Gaia Data Release 4. Content and Properties (Gaia Collaboration, Brown, Vallenari, Sahlmann et al., arXiv:2612.06191, aceito na Astronomy & Astrophysics)",
+      "url": "https://doi.org/10.48550/arXiv.2612.06191",
+      "papel": "fonte principal: texto integral lido para a reportagem, estágio de publicação, licença CC BY 4.0 e origem das 17 figuras"
+    },
+    {
+      "titulo": "Gaia Data Release 4. Content and Properties (Astrobiology.com, 14 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/14/gaia-data-release-4-content-and-properties/",
+      "papel": "postagem que motivou a matéria nesta edição; reproduz o resumo do artigo"
+    },
+    {
+      "titulo": "Nota do NASA Exoplanet Archive de 11 de dezembro de 2026 sobre os primeiros planetas confirmados do Gaia DR4",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/docs/exonews_archive.html#11Dec2026",
+      "papel": "contexto: os dois primeiros planetas do DR4 aceitos como confirmados, já registrados em reportagem anterior do Space Today"
+    }
+  ]
+}

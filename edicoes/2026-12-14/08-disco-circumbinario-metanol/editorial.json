@@ -1,0 +1,57 @@
+{
+  "cartola": "ASTROQUÍMICA · ALMA",
+  "titulo": "ALMA detecta metanol gasoso no disco de formação planetária que cerca a estrela dupla HD 34700A",
+  "linha_fina": "Sétima detecção da molécula num disco protoplanetário traz formaldeído a 95 kelvins, indício de gelo que evapora dos grãos de poeira",
+  "chamada_redes": "🔭 O ALMA achou metanol em forma de gás no disco que cerca HD 34700A, par de estrelas jovens nos arredores de Órion.\n🧊 No mesmo ponto, formaldeído a 95 K sugere gelo que evapora dos grãos de poeira, matéria-prima de uma química orgânica mais rica.\n#Astroquímica #ALMA #Metanol #Astrochemistry #ProtoplanetaryDisks",
+  "tags_blog": [
+    "METANOL",
+    "FORMALDEÍDO",
+    "ASTROQUÍMICA",
+    "ALMA",
+    "HD 34700A",
+    "DISCO PROTOPLANETÁRIO",
+    "DISCO CIRCUMBINÁRIO",
+    "DISCO DE TRANSIÇÃO",
+    "ESTRELA BINÁRIA",
+    "ESTRELAS DE HERBIG",
+    "MOLÉCULAS ORGÂNICAS COMPLEXAS",
+    "ASTROBIOLOGIA",
+    "FORMAÇÃO DE PLANETAS",
+    "GELO INTERESTELAR",
+    "SUBLIMAÇÃO",
+    "FOTODESSORÇÃO",
+    "DIAGRAMA ROTACIONAL",
+    "BANDA 6",
+    "ESO",
+    "OBSERVATÓRIO EUROPEU DO SUL",
+    "ASTRONOMY & ASTROPHYSICS",
+    "VÓRTICE ANTICICLÔNICO",
+    "ÓRION",
+    "TW HYA",
+    "IRS 48",
+    "GLICEROL",
+    "QUÍMICA PREBIÓTICA",
+    "RADIOASTRONOMIA",
+    "SPHERE",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 6110,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections (Stadler et al., arXiv:2612.17295, aceito para publicação na Astronomy & Astrophysics)",
+      "url": "https://doi.org/10.48550/arXiv.2612.17295",
+      "papel": "fonte principal: texto integral lido para a reportagem (10 páginas, apêndices incluídos), dados, citações, licença CC BY-NC-SA 4.0 e origem das oito figuras"
+    },
+    {
+      "titulo": "Registro do artigo no arXiv (arXiv:2612.17295v1)",
+      "url": "https://arxiv.org/abs/2612.17295",
+      "papel": "data de envio (10 de dezembro de 2026), comentário de aceitação pela Astronomy & Astrophysics em 8 de dezembro de 2026 e licença da versão"
+    },
+    {
+      "titulo": "The Circumbinary Disk of HD 34700A: III. Methanol and Formaldehyde Line Detections (Astrobiology.com, 14 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/14/the-circumbinary-disk-of-hd-34700a-iii-methanol-and-formaldehyde-line-detections/",
+      "papel": "post de origem da pauta, que reproduz o resumo do artigo"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "VESÍCULAS LIPÍDICAS",
+    "LIPÍDIOS",
+    "FOSFOLIPÍDIOS",
+    "BICAMADA LIPÍDICA",
+    "MEMBRANA CELULAR",
+    "PROTOCÉLULAS",
+    "ORIGEM DA VIDA",
+    "ASTROBIOLOGIA",
+    "ASTROBIOLOGY",
+    "EFEITO ANEL DE CAFÉ",
+    "FLUXO DE MARANGONI",
+    "EFEITO MARANGONI",
+    "FIGURAS DE MIELINA",
+    "GISAXS",
+    "RAIOS X",
+    "SÍNCROTRON",
+    "PETRA III",
+    "DESY",
+    "INSTITUTO MAX PLANCK",
+    "GÖTTINGEN",
+    "GOTA SÉSSIL",
+    "EVAPORAÇÃO",
+    "CICLOS DE SECAGEM E HIDRATAÇÃO",
+    "AUTO-ORGANIZAÇÃO",
+    "MICROFLUÍDICA",
+    "LIPOSSOMOS",
+    "INSTABILIDADE DE PEARLING",
+    "POPC",
+    "TERRA PRIMITIVA",
+    "ARXIV"
+  ],
+  "meta_texto": {
+    "chamada": "☕ O mesmo efeito que deixa a marca do café na mesa ajudou lipídios a montar bolhas de membrana dentro de uma gota, num laboratório na Alemanha.",
+    "manchete": "🚨 EM LABORATÓRIO, UMA GOTA QUE SECA E É MOLHADA COM ÁGUA AÇUCARADA FAZ LIPÍDIOS FORMAREM VESÍCULAS GIGANTES 🚨",
+    "paragrafos": [
+      "🔬 O vídeo mostra como uma gota de lipídios em clorofórmio seca em segundos e deixa um anel que, segundo medidas de raios X feitas no síncrotron DESY, guarda bicamadas empilhadas, a estrutura básica das membranas das células.",
+      "💧 Você vai ver o segundo ato: água com açúcar reidrata o anel, e uma corrente sutil, o fluxo de Marangoni, puxa dele tubos e vesículas gigantes, algumas maiores que um glóbulo vermelho do sangue.",
+      "⚠️ O vídeo mostra também os limites: é um preprint sem revisão por pares, feito com lipídios modernos de laboratório, e nenhuma protocélula foi construída; os autores só preveem que o mecanismo sirva de modelo. 🧫"
+    ],
+    "hashtags": [
+      "#OrigemDaVida",
+      "#Astrobiologia",
+      "#Lipídios",
+      "#Protocélulas",
+      "#FluxoDeMarangoni",
+      "#MaxPlanck",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Vesículas lipídicas surgem em gota que seca e volta a molhar, diz estudo",
+    "alternativos": [
+      "Efeito do anel de café ajuda lipídios a formar vesículas, aponta estudo",
+      "Água com açúcar faz filme seco de lipídios gerar tubos e vesículas gigantes"
+    ],
+    "linha_fina": "Experimento de grupo do Max Planck, ainda sem revisão por pares, liga o efeito do anel de café e o fluxo de Marangoni à formação espontânea de bolhas de membrana, processo que os autores veem como possível modelo para o surgimento de protocélulas.",
+    "meta_descricao": "Lipídios de gota que seca e é molhada com água açucarada formam tubos e vesículas gigantes; autores veem possível modelo de protocélula.",
+    "slug": "vesiculas-lipidicas-gota-seca-molha-anel-de-cafe-marangoni",
+    "palavra_chave": "vesículas lipídicas",
+    "secundarias": [
+      "origem da vida",
+      "protocélulas",
+      "fluxo de Marangoni",
+      "anel de café"
+    ],
+    "contagem_palavras": 824,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, vista ao microscópio de fluorescência de um anel de lipídios já reidratado com água açucarada, brilhando em vermelho sobre vidro escuro, com filamentos luminosos finos brotando da borda rumo ao centro e pequenas bolhas esféricas de membrana flutuando no líquido, sem texto nem escalas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração científica em corte de uma gota de água pousada sobre uma lâmina de vidro, com setas suaves de corrente circulando entre a borda e o centro e tubos translúcidos de membrana presos ao fundo, esticados e alinhados como algas numa correnteza lenta.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, close de vesículas gigantes de membrana vistas ao microscópio, esferas translúcidas de tamanhos variados, algumas com camadas concêntricas como cebolas cortadas e outras com bolhas menores dentro, flutuando num fundo escuro com brilho vermelho de fluorescência.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

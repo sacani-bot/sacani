@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "ROSALIND FRANKLIN",
+    "EXOMARS",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "MARTE",
+    "ROVER",
+    "AMALIA",
+    "SIMULAÇÃO DE MISSÃO",
+    "TURIM",
+    "ROCC",
+    "THALES ALENIA SPACE",
+    "ALTEC",
+    "MOMA",
+    "MICROMEGA",
+    "ESPECTRÔMETRO RAMAN",
+    "CLUPI",
+    "PANCAM",
+    "ENFYS",
+    "OXIA PLANUM",
+    "ASTROBIOLOGIA",
+    "MOLÉCULAS ORGÂNICAS",
+    "BIOASSINATURAS",
+    "VIDA EM MARTE",
+    "REGOLITO MARCIANO",
+    "VERMICULITA",
+    "HEMATITA",
+    "GIPSITA",
+    "PERFURAÇÃO PROFUNDA",
+    "PROTEÇÃO PLANETÁRIA",
+    "EXPLORAÇÃO DE MARTE"
+  ],
+  "meta_texto": {
+    "chamada": "🔬 O rover europeu Rosalind Franklin ainda nem saiu da Terra, mas a equipe dele já ensaiou em Turim, na Itália, os primeiros dias de ciência em Marte. 🔴",
+    "manchete": "🚨 SOLO MARCIANO SIMULADO, DESAFIO REAL: EQUIPE DO ROVER ROSALIND FRANKLIN ENSAIA NA TERRA OS PRIMEIROS DIAS DE CIÊNCIA EM MARTE 🚨",
+    "paragrafos": [
+      "🤖 O vídeo mostra o Mini-Sim#6, ensaio feito em novembro em Turim, em que 50 cientistas e engenheiros simularam, com o gêmeo de testes Amalia, a estreia do laboratório do rover Rosalind Franklin em Marte.",
+      "🧪 Você vai ver como a amostra vira pó e é repartida entre três instrumentos, e por que medir antes o fundo de moléculas orgânicas é essencial para não confundir contaminação com sinal de vida.",
+      "🕵️ O vídeo mostra ainda a prova às cegas: só os organizadores sabiam a receita do solo simulado, e a equipe chegou a material basáltico com hematita, gipsita e vermiculita. O pouso real está previsto para 2030. 🚀"
+    ],
+    "hashtags": [
+      "#RosalindFranklin",
+      "#ExoMars",
+      "#Marte",
+      "#ESA",
+      "#Astrobiologia",
+      "#Rover",
+      "#VidaEmMarte",
+      "#ExploraçãoEspacial",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Equipe do rover Rosalind Franklin ensaia na Terra a ciência em Marte",
+    "alternativos": [
+      "Simulação em Turim adianta o relógio do rover Rosalind Franklin para 2030",
+      "Equipe do rover Rosalind Franklin faz “prova às cegas” com solo simulado"
+    ],
+    "linha_fina": "Com o gêmeo de testes Amalia, 50 cientistas e engenheiros simularam em Turim a estreia do laboratório do rover europeu e identificaram às cegas um solo marciano simulado, preparado na Terra, antes de um pouso previsto para 2030.",
+    "meta_descricao": "Rover Rosalind Franklin: com o gêmeo Amalia, equipe ensaiou em Turim os primeiros dias de ciência em Marte e identificou às cegas um solo simulado.",
+    "slug": "rover-rosalind-franklin-simulacao-turim-amalia-laboratorio",
+    "palavra_chave": "rover Rosalind Franklin",
+    "secundarias": [
+      "ExoMars",
+      "Amalia",
+      "moléculas orgânicas",
+      "Oxia Planum"
+    ],
+    "contagem_palavras": 831,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um rover genérico de seis rodas, sem logotipos nem bandeiras, parado sobre o chão avermelhado e pedregoso de um galpão de testes iluminado por refletores, com um painel de paisagem marciana pintado na parede do fundo e telas de controle desfocadas em primeiro plano, sem pessoas na cena.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração em corte do interior do laboratório de um rover, com um pequeno recipiente de pó avermelhado iluminado por um feixe de luz infravermelha e por dois finos feixes de laser, alguns grãos realçados por pontinhos vermelhos e uma fileira de minúsculos fornos cilíndricos ao fundo.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção em corte do subsolo de Marte, com camadas de rocha avermelhada e faixas claras de argila, e uma broca fina descendo da superfície até perto de 2 metros de profundidade, sob um rover genérico de seis rodas, sem logotipos, ao entardecer de céu rosado.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}

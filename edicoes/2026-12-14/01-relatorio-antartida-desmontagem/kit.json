@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "LAGO UNTERSEE",
+    "ANTÁRTIDA",
+    "ANTÁRTIDA ORIENTAL",
+    "TERRA DA RAINHA MAUD",
+    "ASTROBIOLOGIA",
+    "DALE ANDERSEN",
+    "INSTITUTO SETI",
+    "CENTRO CARL SAGAN",
+    "KEITH COWING",
+    "ASTROBIOLOGY.COM",
+    "RELATO DE CAMPO",
+    "EXPEDIÇÃO ANTÁRTICA",
+    "ACAMPAMENTO POLAR",
+    "PISTA DE GELO ULTIMA",
+    "ULTIMA ANTARCTIC LOGISTICS",
+    "NOVOLAZAREVSKAYA",
+    "OÁSIS DE SCHIRMACHER",
+    "TRAVESSIA POLAR",
+    "STARLINK",
+    "GARMIN MESSENGER",
+    "IRIDIUM",
+    "COMUNICAÇÃO POR SATÉLITE",
+    "GELO PERENE",
+    "ESTROMATÓLITOS",
+    "TAPETES MICROBIANOS",
+    "CIANOBACTÉRIAS",
+    "ANÁLOGOS PLANETÁRIOS",
+    "MARTE",
+    "ENCÉLADO",
+    "PROTOCOLO DE MADRI"
+  ],
+  "meta_texto": {
+    "chamada": "⛺ Barracas no chão, Starlink desligado e duas frases por satélite: foi assim que terminou a temporada no lago Untersee, na Antártida! 🧊",
+    "manchete": "🚨 FIM DE TEMPORADA: CIENTISTAS DESMONTAM ACAMPAMENTO SOBRE UM LAGO CONGELADO DA ANTÁRTIDA 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra o fim da temporada no lago Untersee, na Antártida: a equipe do astrobiólogo Dale Andersen, do Instituto SETI, desmontou o acampamento-base mantido sobre o gelo desde 5 de novembro. ⛺",
+      "📡 Você vai ver por que a notícia chegou em duas frases por satélite: o Starlink, que dias antes trouxe as imagens do telescópio Roman, foi desligado, e sobrou o canal de mensagens curtas. 🛰️",
+      "🧊 E mais: o lago selado sob uns 3 metros de gelo, os tapetes de micróbios que erguem cones parecidos com fósseis de 3,5 bilhões de anos e o que ainda falta saber. 🔬"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Astrobiologia",
+      "#Antártida",
+      "#LagoUntersee",
+      "#DaleAndersen",
+      "#ExpediçãoAntártica",
+      "#Ciência",
+      "#Antarctica"
+    ]
+  },
+  "seo": {
+    "titulo": "Lago Untersee: equipe desmonta acampamento e prepara a volta para casa",
+    "alternativos": [
+      "Lago Untersee: na Antártida, uma 'mudança que leva o endereço junto'",
+      "Lago Untersee: equipe desmonta acampamento-base no fim da temporada"
+    ],
+    "linha_fina": "Com o Starlink desligado, duas frases por satélite confirmaram em 14 de dezembro que o acampamento estava no chão; a travessia de 125 km até a pista de gelo Ultima ficou para o dia seguinte.",
+    "meta_descricao": "Equipe de Dale Andersen desmontou o acampamento-base no lago Untersee, na Antártida, e avisou em 14 de dezembro que partiria rumo à pista Ultima.",
+    "slug": "lago-untersee-equipe-desmonta-acampamento-base-antartida",
+    "palavra_chave": "lago Untersee",
+    "secundarias": [
+      "acampamento-base",
+      "Antártida",
+      "Dale Andersen",
+      "astrobiologia"
+    ],
+    "contagem_palavras": 835,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, vista aérea oblíqua de um acampamento polar em desmontagem sobre a superfície branca e azulada de um lago congelado, com armações metálicas arqueadas de barracas já sem lona sobre plataformas de madeira, trenós carregados, tambores coloridos e um contêiner azul, entre montanhas de rocha escura riscadas de neve, sob o Sol baixo do verão antártico e com figuras pequenas e distantes em roupas de frio, sem rostos visíveis.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, close ao nível do chão de uma desmontagem sobre gelo azulado: placas de compensado empilhadas num trenó, uma lona dobrada, os arcos metálicos nus de uma barraca e uma parafusadeira sem fio sobre a madeira, com mãos enluvadas na borda do quadro, sem rostos, e montanhas nevadas desfocadas ao fundo.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma antena plana e retangular de internet por satélite, com um pouco de geada, apoiada num suporte baixo sobre o gelo de um lago antártico, ao lado de caixas de transporte fechadas e trenós carregados, com o acampamento quase todo desmontado e montanhas escuras ao fundo, sob o Sol baixo do verão polar e sem pessoas.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

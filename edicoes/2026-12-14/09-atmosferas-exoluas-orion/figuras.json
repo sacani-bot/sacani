@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "A schematic for the physical setup of our modelled system within the Orion Nebular Cluster (ONC). All objects are assumed to be 0.5 − 3 Myr old. We assume STORM 58 is a 8.5 Mjup planet which irradiates its moons with bolometric flux. STORM 58 lies 3860 AU away from θ¹ Ori C, which comprises of 2 stars: C1 and C2 with masses of 33 M⊙ and 11 M⊙, respectively. These generate significant extreme ultra-violet (EUV) flux which also externally irradiate the STORM 58 system.",
+    "legenda_pt": "Esquema, fora de escala, do cenário calculado no estudo. À esquerda, STORM 58, objeto de cerca de 8,5 massas de Júpiter, cercado por possíveis luas em órbitas pontilhadas. A seta vermelha indica o calor que o planeta jovem irradia sobre elas. À direita, as duas estrelas de θ¹ Orionis C, de 33 e 11 massas solares, a 3.860 unidades astronômicas em projeção, ou 0,06 ano-luz. A seta azul representa a radiação ultravioleta extrema que as duas lançam sobre o sistema.",
+    "alt": "Diagrama fora de escala: planeta laranja e vermelho à esquerda, com três órbitas pontilhadas e pequenas luas azuis; à direita, duas estrelas amarelas, ligadas ao planeta por uma linha tracejada e uma seta azul; uma seta vermelha vai do planeta a uma das luas.",
+    "credito": "Crédito: Rogers et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.13871 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 8,
+    "legenda_original": "Evolution of moons on a 5 day orbital periods around STORM 58 with various core masses ranging from 1.0−1.4 M⊕. We assume an initial time (current age) of the moons to be 0.5 Myr, with all initial transit radii set to 3 R⊕ and initial atmospheric mass fractions set to Matm/Mcore = 10⁻³. The transit radii, atmospheric mass fractions, and mass loss rates are shown in the left, central and right-hand panels, respectively. Lower mass moons begin with an escape phase driven by bolometric heating from STORM 58, then a phase driven by external EUV heating from θ¹ Ori C1, followed by θ¹ Ori C2. We assume θ¹ Ori C1’s main sequence phase ends at 5.5 Myr, at which point it collapses forming a black hole. We include two scenarios: successful and failed supernovae, however, these are visually indistinguishable. We terminate the evolution at the end of θ¹ Ori C2’s main sequence phase at 19.5 Myr.",
+    "legenda_pt": "Simulação de luas em órbita de cinco dias em torno de STORM 58, com núcleos de 1,0 a 1,4 massa terrestre (das linhas escuras às claras), todas começando com 3 raios terrestres e atmosfera de um milésimo da massa do núcleo. Os três painéis acompanham, até 20 milhões de anos, o raio aparente, a fração de massa da atmosfera e a taxa de perda de gás. As faixas cinzentas marcam o vento aquecido pelo planeta e a supernova. As duas luas mais leves ficam sem atmosfera, a de 1,2 guarda só uns 3% do gás, e as duas mais pesadas, de um quinto a quase metade.",
+    "alt": "Três gráficos lado a lado, com tempo em escala logarítmica e cinco curvas em tons de marrom a laranja claro que caem bruscamente no início; faixas verticais cinzentas hachuradas e um pico estreito à direita.",
+    "credito": "Crédito: Rogers et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.13871 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 9,
+    "legenda_original": "The mass loss rate of a moon orbiting STORM 58 during a successful supernova phase of θ¹ Ori C1. The moon has a core mass of 1.4 M⊕ with orbital period of 5 days, initial transit radius of 3 R⊕, and initial atmospheric mass fraction of 10⁻³ at 0.5 Myr. The supernova occurs at 5.5 Myr. For a Type IIP supernova, the initial mass loss phase is caused by bolometric heating from the luminosity plateau. Once the ejecta reaches the moon, ram stripping also induces a secondary mass loss phase.",
+    "legenda_pt": "Taxa de perda de gás de uma lua de 1,4 massa terrestre, em órbita de cinco dias, durante uma supernova bem-sucedida de θ¹ Orionis C1, com o tempo contado a partir da explosão. O primeiro degrau, de cerca de 100 dias, vem do calor do platô de luz de uma supernova do tipo IIP. Depois chegam os detritos da explosão, que arrancam gás por pressão dinâmica e produzem, uns seis anos após a explosão, o pico mais alto, perto de 10¹³ gramas por segundo, que se apaga em cerca de um século.",
+    "alt": "Gráfico de linha preta, em escala logarítmica, da taxa de perda de massa contra o tempo desde a supernova: um patamar plano, uma queda brusca e depois um pico triangular alto.",
+    "credito": "Crédito: Rogers et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.13871 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 10,
+    "legenda_original": "Stability of H/He-dominated atmospheres for moons orbiting STORM 58. All moons begin with an initial transit radius of 3 R⊕ and atmospheric mass fraction of 10⁻³ at 0.5 Myr. Atmospheres that are stripped in the bolometric regime, that is driven by STORM 58 itself, are marked with red etched regions. Moons that are stripped in the external EUV photoevaporation regime, driven by θ¹ Ori C, are shown in orange etched regions. Moons that retain their atmosphere are colour coded based on the total mass fraction lost. Atmospheres that are not gravitationally bound are shown in grey.",
+    "legenda_pt": "Mapa de sobrevivência das atmosferas de hidrogênio e hélio de luas de STORM 58, conforme a massa do núcleo, no eixo vertical, e o período orbital, no horizontal. Todas partem de 3 raios terrestres e atmosfera de um milésimo da massa. A hachura vermelha marca as luas despidas pelo calor do próprio planeta, e a laranja, as despidas pelo ultravioleta extremo de θ¹ Orionis C. Acima delas a atmosfera resiste, e a cor indica a porcentagem perdida. O canto cinza reúne atmosferas que nem estariam presas à lua.",
+    "alt": "Mapa em grade de massa do núcleo contra período orbital, com região inferior de hachuras vermelhas, faixa diagonal de hachuras laranja e parte superior em tons de laranja a preto, com barra de cor.",
+    "credito": "Crédito: Rogers et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.13871 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 11,
+    "legenda_original": "Extended stability analysis for moons orbiting STORM 58. All moons begin evolution at 0.5 Myr. Colours match that of Figure 4. Dotted regions represent initial conditions in which the transit radius would exist above the escape radius.",
+    "legenda_pt": "Versão ampliada do mapa anterior, em nove painéis. As colunas variam o raio inicial da lua entre 3, 6 e 9 raios terrestres, e as linhas, a fração inicial de atmosfera entre um décimo, um centésimo e um milésimo da massa, de cima para baixo. Cores e hachuras seguem a mesma convenção, e os pontos marcam condições iniciais em que a atmosfera passaria do raio de escape. Quanto mais inflada a lua começa, maior a faixa de massas e períodos em que ela perde a atmosfera.",
+    "alt": "Grade de nove mapas de massa do núcleo contra período orbital, com regiões de hachuras vermelhas e pontos azuis, faixas diagonais de hachuras laranja e topo laranja; barra de cor à direita.",
+    "credito": "Crédito: Rogers et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.13871 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 12,
+    "legenda_original": "The atmospheric mass fraction evolution of STORM 58 moons for various opacity ratios to incoming and outgoing bolometric radiation, γκ = κin/κout. This is shown for a 1.3 M⊕ core on a 5 day orbital period with initial atmospheric mass fraction of 10⁻³ and initial transit radius of 3 R⊕.",
+    "legenda_pt": "Evolução da fração de massa da atmosfera de uma lua de STORM 58 com núcleo de 1,3 massa terrestre, em órbita de cinco dias, para três valores da razão entre a opacidade do gás à luz que chega e à radiação que sai, chamada γκ: 0,3, 1 e 3. Com a razão maior, o gás absorve mais do que consegue irradiar, aquece e escapa mais depressa. No valor 3, a atmosfera desaparece antes da supernova, e nos outros dois sobrevive até 20 milhões de anos.",
+    "alt": "Gráfico de três curvas, em preto, marrom e laranja claro, da fração de massa da atmosfera contra o tempo; a laranja despenca e termina antes de uma faixa vertical cinzenta rotulada Supernova.",
+    "credito": "Crédito: Rogers et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.13871 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 12,
+    "legenda_original": "The evolution of equilibrium temperature for moons orbiting STORM 58 with an orbital period of 3 days. This is shown for a range of initial times from tstart = 0.5 − 3 Myr. The equilibrium temperature temporarily reaches values ≳ 600 K during the supernova phase of θ¹ Ori C1 at 5.5 Myr. H₂O may condense out of a thin, high mean molecular weight atmosphere between temperatures of ∼ 373 − 450 K for pressures of 1 − 10 bar.",
+    "legenda_pt": "Temperatura de equilíbrio de luas em órbita de três dias em torno de STORM 58, para seis idades iniciais do sistema, de 0,5 a 3 milhões de anos. À medida que o planeta esfria, as luas também esfriam, de cerca de 480 kelvins para algo entre 300 e 360 kelvins aos 20 milhões de anos. O pico perto de 5,5 milhões de anos é o calor da supernova de θ¹ Orionis C1. A faixa horizontal marca as temperaturas em que a água poderia condensar numa atmosfera fina e de peso molecular alto, sob pressões de 1 a 10 bar.",
+    "alt": "Gráfico de temperatura contra tempo com seis linhas descendentes em tons de marrom a laranja, um traço vertical que sobe a cerca de 640 kelvins e uma faixa horizontal hachurada cinzenta.",
+    "credito": "Crédito: Rogers et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.13871 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 13,
+    "legenda_original": "The atmospheric mass fraction evolution of STORM 58 moons at various assumed distances from θ¹ Ori C. This is shown for a 1.3 M⊕ core on a 5 day orbital period with initial atmospheric mass fraction of 10⁻³ and initial transit radius of 3 R⊕.",
+    "legenda_pt": "Evolução da fração de massa da atmosfera de uma lua de 1,3 massa terrestre, em órbita de cinco dias, supondo cinco distâncias até θ¹ Orionis C, de 500 a 8.000 unidades astronômicas. Quanto mais perto das estrelas gigantes, mais depressa o ultravioleta extremo leva o gás. A 500 e a 1.000 unidades astronômicas, a atmosfera some em menos de 2 milhões de anos, a 2.000 resiste até uns 9 milhões de anos, já depois da supernova, e a 4.000 e a 8.000 sobrevive.",
+    "alt": "Gráfico de cinco curvas, do marrom escuro ao laranja claro, da fração de massa da atmosfera contra o tempo; três despencam em sequência e duas seguem quase planas, cruzando a faixa rotulada Supernova.",
+    "credito": "Crédito: Rogers et al. (2026), The Astrophysical Journal Letters (aceito), arXiv:2612.13871 · CC BY 4.0"
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "cartola": "EXOPLANETAS · INSTRUMENTAÇÃO",
+  "titulo": "Correção de derivas do espectrógrafo HPF ajuda a medir a rotação lenta de quatro anãs vermelhas vizinhas",
+  "linha_fina": "Estudo ainda sem revisão por pares reduz oscilações de 1% a 2% em linhas do espectro e traz a primeira medida espectroscópica do giro de Ross 128",
+  "chamada_redes": "🔭 Um espectrógrafo feito para caçar planetas em anãs vermelhas oscilava mais de 1% nas linhas que vigiam a atividade das estrelas.\n🌀 Com a própria estrela como régua, a equipe corrigiu a deriva e mediu o giro de quatro vizinhas do Sol. Estudo ainda sem revisão por pares.\n#Exoplanetas #Exoplanets #AnãsVermelhas #StellarActivity",
+  "tags_blog": [
+    "EXOPLANETAS",
+    "ANÃS VERMELHAS",
+    "ANÃS M",
+    "HABITABLE-ZONE PLANET FINDER",
+    "HPF",
+    "TELESCÓPIO HOBBY-EBERLY",
+    "OBSERVATÓRIO MCDONALD",
+    "ESPECTROSCOPIA INFRAVERMELHA",
+    "VELOCIDADE RADIAL",
+    "ATIVIDADE ESTELAR",
+    "ROTAÇÃO ESTELAR",
+    "LARGURA EQUIVALENTE",
+    "ESTRELA DE BARNARD",
+    "ESTRELA DE TEEGARDEN",
+    "ROSS 128",
+    "GJ 1093",
+    "LALANDE 21185",
+    "AD LEONIS",
+    "GJ 725 A",
+    "ZONA HABITÁVEL",
+    "PERIODOGRAMA DE LOMB-SCARGLE",
+    "PROCESSO GAUSSIANO",
+    "LINHAS TELÚRICAS",
+    "DETECTORES INFRAVERMELHOS",
+    "CALIBRAÇÃO DE ESPECTRÓGRAFOS",
+    "CARLETON COLLEGE",
+    "ARXIV",
+    "ASTROBIOLOGIA",
+    "CAÇA A PLANETAS",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 6373,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Exploring the precision limits of activity tracer measurements in spectra from the Habitable Zone Planet Finder (Arendtsz, Terrien et al., arXiv:2612.17626v1, enviado em 10 de dezembro de 2026; submetido a revistas da Sociedade Astronômica Americana, sem revisão por pares)",
+      "url": "https://arxiv.org/abs/2612.17626",
+      "papel": "fonte primária: preprint lido na íntegra em PDF; origem de todos os dados, citações e das 19 figuras, reproduzidas para fins jornalísticos, com crédito, sob a licença não exclusiva do arXiv"
+    },
+    {
+      "titulo": "Página do artigo no arXiv (DOI 10.48550/arXiv.2612.17626)",
+      "url": "https://doi.org/10.48550/arXiv.2612.17626",
+      "papel": "conferência da data de envio, do estágio de publicação (submetido, ainda não aceito) e da licença"
+    },
+    {
+      "titulo": "Exploring The Precision Limits Of Activity Tracer Measurements In Spectra From The Habitable Zone Planet Finder (Astrobiology.com, 15 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/15/exploring-the-precision-limits-of-activity-tracer-measurements-in-spectra-from-the-habitable-zone-planet-finder/",
+      "papel": "post que levou o estudo à edição; reproduz o resumo do artigo"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 11,
+    "legenda_original": "Figure 1: Calculated partitioning of various elements between the C-poor and C-rich aqueous fluids within the hypothesized AMPS model. The concentration of all the depicted elements in both the C-poor and C-rich aqueous fluids are obtained for the equilibrium condition of equality in the chemical potential.",
+    "legenda_pt": "No alto, o esquema do modelo: os solutos entram com o mesmo potencial químico em dois fluidos aquosos que não se misturam, um pobre em carbono (0,01 mol de CO₂ por quilo de água, em vermelho) e outro rico (3 mols, em lilás). Embaixo, a concentração calculada de 17 elementos em cada fluido, dividida pela abundância solar (linha horizontal em 1). As terras raras, exceto o escândio, e também níquel, ferro, cálcio e magnésio se concentram no fluido rico em carbono; enxofre, fósforo, silício e alumínio, no pobre. O fósforo tem a maior separação.",
+    "alt": "Esquema com duas elipses lado a lado, vermelha e lilás, dentro de um retângulo, acima de um gráfico de linhas com quadrados lilás e círculos vermelhos sobre 17 símbolos de elementos químicos, eixo vertical de 0,5 a 1,5 e uma linha roxa horizontal em 1.",
+    "credito": "Crédito: Manga et al. (2026), arXiv:2612.18720 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 12,
+    "legenda_original": "Figure 2. Calculated Eh-pH space of major minerals of the Bennu samples (the shaded area) (a) C-rich aqueous fluid (b) C-poor aqueous fluid. Cal- calcite, Ser – serpentine, Mag- magnetite, Mgs – magnesite, Dol – dolomite, Pyr – pyrrhotite, Tro - troilite. The labels of the unshaded area are given in the supplementary information. In the shaded area, the minerals that are reported from the Bennu samples are depicted as labels. A complete list of phases of different regions within the shaded area are given in the supplementary information file. The colored lines within the shaded ‘serpentine+magnetite’ area depict the regions of stability of different mineral phases.",
+    "legenda_pt": "Mapas de potencial redox (Eh, em volts, no eixo vertical) contra pH (no horizontal) calculados para o fluido pobre em carbono (painel b, em cima) e para o rico em carbono (painel a, embaixo). A área cinza marca onde serpentina e magnetita se formam juntas, a assinatura da serpentinização; dentro dela, contornos coloridos delimitam onde surgem carbonatos (calcita, dolomita, magnesita), sulfetos de ferro e de níquel e fosfato de magnésio. A faixa vai de pH perto de 8, com Eh de −0,25 V, a pH perto de 12, com −0,5 V.",
+    "alt": "Dois gráficos empilhados, com eixo vertical de −0,25 a −0,50 volt e eixo horizontal de pH 7 a 13; em cada um, um grande triângulo cinza-escuro com contornos azuis, verdes, amarelos, rosa e pretos, linhas finas inclinadas e verticais, números e rótulos com abreviaturas de minerais.",
+    "credito": "Crédito: Manga et al. (2026), arXiv:2612.18720 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 13,
+    "legenda_original": "Figure 3. Calculated total inorganic carbon ([HCO3-2]+[ CO3-2]+[CO2]) and total inorganic orthophosphate ([HPO4-2]+[H2PO4-1]+[H3PO4]+[PO4-3]) in the aqueous fluids at different redox potentials. (a, b) total inorganic carbon in the C-rich and C-poor aqueous fluids. (c, d) total inorganic orthophosphate in the C-rich and C-poor aqueous fluids.",
+    "legenda_pt": "Quanto carbono inorgânico dissolvido (à esquerda) e quanto ortofosfato (à direita) cada fluido carrega, em fração molar, conforme o pH sobe de 8 a 12, para três valores de Eh: −0,35, −0,45 e −0,477 volt. Em cima, o fluido pobre em carbono; embaixo, o rico. Repare nas escalas: o fluido rico chega a cerca de 0,055 de carbono, umas 300 vezes mais que o pobre, que em compensação guarda mais fosfato. O carbono sobe em degraus conforme o pH aumenta, mais cedo no potencial mais redutor.",
+    "alt": "Quatro gráficos de linhas em grade de dois por dois, com eixo horizontal de pH 8 a 12 e curvas vermelha, verde e laranja que sobem em degraus e se estabilizam, cada uma apontada por uma seta com um valor de Eh.",
+    "credito": "Crédito: Manga et al. (2026), arXiv:2612.18720 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure S-1",
+    "pagina": 17,
+    "legenda_original": "Figure S-1: Aqueous two-phase system with H2O and CO2-ices primarily leading to the development of immiscible fluids with different proportions of dissolved elements. The relative abundance of different elements is chosen based on the solar gas composition. The water-to-rock ratio, which is an unknown, is varied in the study of equilibrium precipitation diagrams.",
+    "legenda_pt": "Esquema do material suplementar que resume a hipótese do trabalho: gelos de água e de gás carbônico dariam origem a dois fluidos aquosos que não se misturam, um com 0,01 mol de CO₂ por quilo de água (em cinza) e outro com 3 mols (em rosa). A seta representa o potencial químico dos solutos, com os elementos em proporções solares; a igualdade no alto expressa a condição de equilíbrio do modelo, em que cada elemento, exceto o carbono, tem o mesmo potencial químico nos dois fluidos. A razão entre água e rocha, desconhecida, foi variada nos cálculos, diz a legenda original.",
+    "alt": "Esquema com título em inglês, um retângulo preto contendo uma elipse cinza e outra rosa lado a lado, uma igualdade com a letra grega mi no alto e uma seta vazada que entra pela esquerda.",
+    "credito": "Crédito: Manga et al. (2026), arXiv:2612.18720 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure S-2",
+    "pagina": 19,
+    "legenda_original": "Figure S-2: Aqueous speciation of carbon as a function of pH predicted by using TCAQ3 database (1)",
+    "legenda_pt": "Do material suplementar, um teste do banco de dados termodinâmico usado no trabalho: a fração de cada forma de carbono dissolvido em água a 298 kelvin (cerca de 25 °C) conforme o pH vai de 0 a 14. Em meio ácido predominam o CO₂ dissolvido e o ácido carbônico; perto de pH 8, o bicarbonato (HCO₃⁻, em azul-claro); acima de pH 10, o carbonato (CO₃²⁻, em verde-escuro). Segundo os autores, as faixas concordam com dados publicados.",
+    "alt": "Gráfico de linhas com eixo horizontal de pH 0 a 14 e eixo vertical de fração até 0,035; curvas preta, marrom e verde-clara à esquerda, uma azul-clara em forma de sino no meio, uma verde-escura em degrau e uma rosa subindo no extremo direito; logotipo triangular no canto inferior esquerdo.",
+    "credito": "Crédito: Manga et al. (2026), arXiv:2612.18720 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure S-3",
+    "pagina": 19,
+    "legenda_original": "Figure S-3: Aqueous speciation of nickel as a function of pH predicted by using TCAQ3 database (1)",
+    "legenda_pt": "Segundo teste do banco de dados, também do material suplementar: as formas do níquel dissolvido em água a 298 kelvin (cerca de 25 °C) em função do pH. O íon Ni²⁺ (vermelho) domina até pH perto de 7; entre 7 e 11 aparece um agregado com quatro átomos de níquel (azul-escuro); em meio muito alcalino surgem hidróxidos de níquel, como o Ni(OH)₃⁻ (azul-claro). Os autores afirmam que as faixas concordam com a literatura.",
+    "alt": "Gráfico de linhas com eixo horizontal de pH 0 a 14 e eixo vertical de fração até cerca de 0,025; curva vermelha em platô alto que despenca perto de pH 7, curva azul em platô baixo no meio, picos marrom e azul-claro à direita e curvas verde-oliva e roxa subindo no fim; logotipo triangular no canto.",
+    "credito": "Crédito: Manga et al. (2026), arXiv:2612.18720 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure S-4",
+    "pagina": 20,
+    "legenda_original": "Figure S-4: Calculated Eh-pH space of major minerals of the Bennu samples (the shaded area). Cal- calcite, Ser – serpentine, Mag- magnetite, Mgs – magnesite, Sol – dolomite, Pyr – pyrrhotite, Tro - troilite. The labels of the unshaded and unshaded area are given below.",
+    "legenda_pt": "Versão completa, com todos os rótulos, dos mapas de Eh (potencial redox, em volts) contra pH, publicada no material suplementar, para o fluido pobre em carbono (b, em cima) e o rico (a, embaixo). A área cinza-clara é a da serpentinização; cada sub-região dentro dela leva um rótulo com os minerais relatados nas amostras de Bennu, como calcita, dolomita, magnesita, sulfetos de níquel e de ferro e fosfato de magnésio, e as variantes de um mesmo conjunto vêm numeradas, como (Cal+NiS+Pyr)-1 e -2. A lista completa de fases de cada sub-região e os conjuntos minerais dos números fora da área cinza estão no texto do suplemento.",
+    "alt": "Dois gráficos empilhados, com eixo vertical de −0,25 a −0,50 volt e eixo horizontal de pH 7 a 13; em cada um, um triângulo cinza-claro cortado por contornos coloridos e rótulos de minerais entre parênteses, cercado por linhas finas e números.",
+    "credito": "Crédito: Manga et al. (2026), arXiv:2612.18720 (preprint) · reprodução para fins jornalísticos"
+  }
+]

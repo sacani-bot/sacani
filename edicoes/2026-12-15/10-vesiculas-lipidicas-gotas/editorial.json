@@ -1,0 +1,82 @@
+{
+  "cartola": "ORIGEM DA VIDA · BIOFÍSICA",
+  "titulo": "Lipídios de uma gota que seca e é molhada com água açucarada formam sozinhos tubos e vesículas gigantes",
+  "linha_fina": "Preprint do Max Planck explica o fenômeno com o efeito do anel de café e uma corrente sutil na água; autores veem possível modelo de protocélula",
+  "chamada_redes": "☕ O efeito que deixa o anel de café na mesa também empilha lipídios em camadas de membrana, indicam raios X de um síncrotron alemão.\n💧 Molhado com água açucarada, o anel solta tubos e vesículas gigantes, mecanismo que os autores veem como possível modelo de protocélula.\n#OrigemDaVida #Astrobiologia #Lipídios #Astrobiology #OriginOfLife",
+  "tags_blog": [
+    "VESÍCULAS LIPÍDICAS",
+    "LIPÍDIOS",
+    "FOSFOLIPÍDIOS",
+    "BICAMADA LIPÍDICA",
+    "MEMBRANA CELULAR",
+    "PROTOCÉLULAS",
+    "ORIGEM DA VIDA",
+    "ASTROBIOLOGIA",
+    "ASTROBIOLOGY",
+    "EFEITO ANEL DE CAFÉ",
+    "FLUXO DE MARANGONI",
+    "EFEITO MARANGONI",
+    "FIGURAS DE MIELINA",
+    "GISAXS",
+    "RAIOS X",
+    "SÍNCROTRON",
+    "PETRA III",
+    "DESY",
+    "INSTITUTO MAX PLANCK",
+    "GÖTTINGEN",
+    "GOTA SÉSSIL",
+    "EVAPORAÇÃO",
+    "CICLOS DE SECAGEM E HIDRATAÇÃO",
+    "AUTO-ORGANIZAÇÃO",
+    "MICROFLUÍDICA",
+    "LIPOSSOMOS",
+    "INSTABILIDADE DE PEARLING",
+    "POPC",
+    "TERRA PRIMITIVA",
+    "ARXIV"
+  ],
+  "estimativa_palavras": 5845,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Spontaneous Lipid Vesicle Formation Inside a Droplet Through an Evaporation–Hydration Cycle (Jahangir, Zhai, Vaishnav B, Koyiloth Vayalil, Roth e Nasirimarekani; preprint arXiv:2612.13576, enviado em 8 de dezembro de 2026, sem revisão por pares)",
+      "url": "https://doi.org/10.48550/arXiv.2612.13576",
+      "papel": "fonte principal: texto integral (artigo e material suplementar no mesmo PDF) lido para a reportagem, com dados, citações, estágio de publicação, licença CC BY 4.0 e origem das 13 figuras"
+    },
+    {
+      "titulo": "Spontaneous Lipid Vesicle Formation Inside a Droplet Through an Evaporation-Hydration Cycle (Astrobiology.com, 15 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/15/spontaneous-lipid-vesicle-formation-inside-a-droplet-through-an-evaporation-hydration-cycle/",
+      "papel": "postagem que motivou a matéria nesta edição; reproduz o resumo do preprint"
+    },
+    {
+      "titulo": "Capillary flow as the cause of ring stains from dried liquid drops (Deegan, Bakajin, Dupont, Huber, Nagel e Witten, Nature, 1997)",
+      "url": "https://www.nature.com/articles/39827",
+      "papel": "contexto: autoria, instituição e ano do estudo que explicou o anel de café, citado pelo preprint"
+    },
+    {
+      "titulo": "Stability and growth of single myelin figures (Zou e Nagel, Physical Review Letters, 2006), resumo no PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16712041/",
+      "papel": "contexto: figuras de mielina crescem sob tensão e se retraem quando ela é retirada; afiliação dos autores"
+    },
+    {
+      "titulo": "Experimental models of primitive cellular compartments: encapsulation, growth, and division (Hanczyc, Fujikawa e Szostak, Science, 2003), resumo no PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14576428/",
+      "papel": "contexto histórico: argila montmorilonita acelera a formação de vesículas de ácidos graxos, que crescem e se dividem"
+    },
+    {
+      "titulo": "Role of amphiphilic compounds in the evolution of membrane structure on the early earth (Deamer, Origins of Life and Evolution of the Biosphere, 1986), resumo no PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3796965/",
+      "papel": "contexto histórico: compostos extraídos do meteorito Murchison formam estruturas parecidas com membranas"
+    },
+    {
+      "titulo": "The Hot Spring Hypothesis for an Origin of Life (Damer e Deamer, Astrobiology, 2020), resumo no PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31841362/",
+      "papel": "contexto: hipótese das poças de fontes termais em terra firme com ciclos de hidratação e desidratação"
+    },
+    {
+      "titulo": "Sustained wet-dry cycling on early Mars (Rapin et al., Nature, 2023), resumo no PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37558847/",
+      "papel": "contexto: cristas poligonais de lama rachada vistas pelo Curiosity na cratera Gale, sinal de ciclos de secar e molhar em Marte"
+    }
+  ]
+}

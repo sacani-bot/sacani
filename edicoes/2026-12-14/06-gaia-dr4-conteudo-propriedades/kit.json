@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "GAIA",
+    "GAIA DR4",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "ASTROMETRIA",
+    "PARALAXE",
+    "MOVIMENTO PRÓPRIO",
+    "VELOCIDADE RADIAL",
+    "CATÁLOGO ESTELAR",
+    "SÉRIES TEMPORAIS",
+    "VIA LÁCTEA",
+    "EXOPLANETAS",
+    "BURACOS NEGROS ADORMECIDOS",
+    "ESTRELAS BINÁRIAS",
+    "ESTRELAS VARIÁVEIS",
+    "QUASARES",
+    "GALÁXIAS",
+    "LENTES GRAVITACIONAIS",
+    "ASTEROIDES",
+    "SISTEMA SOLAR",
+    "NUVENS DE MAGALHÃES",
+    "NEBULOSA DO OLHO DE GATO",
+    "PROXIMA CENTAURI",
+    "HIPPARCOS",
+    "ESPECTROSCOPIA",
+    "FOTOMETRIA",
+    "ADQL",
+    "DPAC",
+    "GAIA DR5",
+    "ASTRONOMY & ASTROPHYSICS"
+  ],
+  "meta_texto": {
+    "chamada": "🛰️ O Gaia foi desligado em 2025, mas o quarto catálogo da missão acaba de chegar com 2,8 bilhões de pontos de luz e todas as medidas por trás de cada um!",
+    "manchete": "🚨 GAIA DR4 ABRE 2,8 BILHÕES DE FONTES, MAIS DE 8 MIL CANDIDATOS A PLANETAS E 23 NOVOS BURACOS NEGROS ADORMECIDOS 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como o satélite Gaia, da ESA, mediu em 66 meses as posições de 2,8 bilhões de fontes e os movimentos de 1,85 bilhão delas, e por que só 2 bilhões entraram na tabela principal, a dos dados mais confiáveis.",
+      "📊 Você vai ver o que muda com as séries temporais, liberadas pela primeira vez para todas as fontes, e os números do pacote: 250 milhões de velocidades radiais, 281 milhões de fontes variáveis e 33 milhões de entradas de estrelas com companheiras.",
+      "🪐 No fim, aparecem os mais de 8 mil candidatos a exoplanetas, os 23 novos buracos negros adormecidos, as limitações que a própria equipe admite e o DR5, que não deve sair antes do fim de 2030. ⚫"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Gaia",
+      "#GaiaDR4",
+      "#ESA",
+      "#Astronomia",
+      "#Astrometria",
+      "#Exoplanetas",
+      "#BuracosNegros",
+      "#ViaLáctea"
+    ]
+  },
+  "seo": {
+    "titulo": "Gaia DR4 publica os 'rascunhos' de 2,8 bilhões de fontes, diz estudo",
+    "alternativos": [
+      "Gaia DR4 tem mais de 8 mil candidatos a planetas e 23 buracos negros novos",
+      "Quarto catálogo do Gaia abre as séries temporais de 2,8 bilhões de fontes"
+    ],
+    "linha_fina": "Artigo aceito pela Astronomy & Astrophysics descreve os 117 produtos do quarto catálogo do Gaia e as limitações que a própria equipe admite.",
+    "meta_descricao": "Gaia DR4 reúne 2,8 bilhões de fontes, 250 milhões de velocidades radiais e, pela primeira vez, as séries temporais de todas as fontes.",
+    "slug": "gaia-dr4-2-8-bilhoes-de-fontes-series-temporais",
+    "palavra_chave": "Gaia DR4",
+    "secundarias": [
+      "astrometria",
+      "velocidade radial",
+      "exoplanetas",
+      "buracos negros adormecidos"
+    ],
+    "contagem_palavras": 821,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística do satélite Gaia, com o amplo escudo solar circular em forma de saia e o corpo central sobre ele, girando no espaço escuro diante de um céu denso de estrelas cortado pela faixa da Via Láctea, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma estrela amarela parecida com o Sol que descreve um pequeno círculo no céu, com o caminho marcado por uma trilha tênue de pontos luminosos, enquanto um planeta gigante gasoso a acompanha numa órbita larga sobre um fundo estrelado, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, visão tridimensional da Grande Nuvem de Magalhães, galáxia irregular com uma barra de estrelas fora do centro e um disco levemente deformado, flutuando no espaço escuro com a borda luminosa da Via Láctea ao fundo, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

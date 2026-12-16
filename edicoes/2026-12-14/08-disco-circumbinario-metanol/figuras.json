@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Fig. 1: Molecular line detections in the 218.0 GHz continuum spectral window. The middle panel shows the shifted-stacked spectrum; the detected molecular line transitions above 3σMAD = 2.7 mJy are indicated in colored text next to their peaks. The top and lower panels show the native (grey) and shifted-stacked (blue) spectra of each molecular line, with error bars showing the standard deviations within each spectral integrated bin. The colored shaded areas beneath the shifted spectra indicate the region integrated over to measure the line flux, with integrated fluxes indicated in the upper right corners in units of mJy km s−1.",
+    "legenda_pt": "No painel central está o espectro inteiro da janela de 218 GHz, corrigido do efeito da rotação do disco e somado. Cada pico rotulado que fura a linha de traço e ponto, de três vezes o ruído (2,7 mJy), é uma linha molecular, e são seis: três do formaldeído, uma do metanol, uma do DCN e uma do ¹³CN. Os quadros menores ampliam cada linha em escala de velocidade, com o espectro bruto em cinza e o corrigido em azul. A área colorida é a faixa somada para medir o fluxo, anotado no canto. A linha mais brilhante do formaldeído chega a 90,5 mJy km/s, e a do metanol, a 17,2.",
+    "alt": "Gráfico de espectro com uma linha azul ruidosa e seis picos rotulados em cores acima de uma linha horizontal de traço e ponto, cercado por seis pequenos histogramas, três em cima e três embaixo, com áreas sombreadas em azul, verde-oliva, laranja, rosa, lilás e verde-água.",
+    "credito": "Crédito: Stadler et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.17295 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 4,
+    "legenda_original": "Fig. 2: Moment maps of the brightest molecular lines. Integrated intensity (moment 0, top panel) and peak intensity (moment 8, bottom panel) maps for the formaldehyde and methanol line detections. The black contours are drawn at 3 σ (dashed) and [5,7,10,15,25] σ (solid) levels for each respective line. In all sub-figures, the beam sizes are plotted in the lower-left corner, along with a 100 au scale bar. The white dotted contours in the figures trace the continuum emission, as in Figure D.1 b).",
+    "legenda_pt": "O disco visto na luz de quatro linhas moleculares, três do formaldeído e, na coluna da direita, a do metanol. Em cima, a emissão somada ao longo de cada linha, em tons de verde, e embaixo, o brilho máximo, em tons de azul. O pontilhado branco desenha a poeira medida no contínuo, com seu crescente, e os contornos pretos marcam de 3 a 25 vezes o ruído. A elipse hachurada mostra o tamanho do feixe do ALMA, e a barra equivale a 100 unidades astronômicas. O metanol se concentra no crescente, um pouco deslocado do centro dele.",
+    "alt": "Grade de oito mapas quadrados em duas fileiras, a de cima em tons de verde e a de baixo em tons de azul e violeta, com manchas claras em forma de anel e crescente, contornos pretos, linhas pontilhadas brancas, uma pequena elipse hachurada e uma barra de escala em cada mapa; barras de cor à direita.",
+    "credito": "Crédito: Stadler et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.17295 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure B.1",
+    "pagina": 8,
+    "legenda_original": "Fig. B.1: Matched filter response for the 218.0 GHz continuum spectral window. Molecular lines with a filter response above 5σresp and corresponding integrated emission above 3σMAD (see Fig. 1) are indicated by colored text next to their peaks. No reasonable molecular line was identified corresponding to the ≈ 7σresp response peak at ν0 ≈ 217.416 GHz next to ¹³CN.",
+    "legenda_pt": "No segundo teste de detecção, em vez de procurar a linha na imagem, a equipe compara os dados brutos do interferômetro com um molde do padrão de rotação do disco. O eixo vertical mede a força da resposta em unidades de ruído, e a linha tracejada marca cinco vezes o ruído. As seis linhas rotuladas passam desse limiar e também do critério do espectro somado. O pico de cerca de sete vezes o ruído perto de 217,416 GHz, ao lado do ¹³CN, ficou sem molécula correspondente.",
+    "alt": "Gráfico de linha azul ruidosa, de resposta contra frequência entre cerca de 217,1 e 218,9 GHz, com uma linha tracejada horizontal na altura 5; seis picos que a ultrapassam estão rotulados em rosa, lilás, azul, verde-água, verde-oliva e laranja, e alguns picos menores sem rótulo também passam dela.",
+    "credito": "Crédito: Stadler et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.17295 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure B.2",
+    "pagina": 9,
+    "legenda_original": "Fig. B.2: Molecular line non-detections in the 232.6 GHz continuum spectral window. The upper panel shows the integrated (gray) and Keplerian-shifted and stacked (orchid) spectrum. The lower panel shows the matched filter response to the Keplerian mask. Two frequencies at ν0 = [232.3503, 232.8724] GHz have a filter response and shifted-stacked integrated emission just above 5σresp and 3σMAD = 2.3 mJy, respectively, highlighted by vertical dashed lines. However, no reasonable matching molecular lines were identified. The remaining two peaks above 5σresp in the filter response are monochromatic (one single frequency above threshold), and we attribute them to noise.",
+    "legenda_pt": "A outra janela do contínuo, centrada em 232,6 GHz, não revelou molécula alguma. Em cima, o espectro bruto (cinza) e o corrigido pela rotação do disco (violeta), com a linha de três vezes o ruído em 2,3 mJy; embaixo, a resposta do filtro casado, com o limiar de cinco vezes o ruído. As duas linhas verticais tracejadas marcam 232,3503 e 232,8724 GHz, frequências que passam raspando nos dois critérios sem que nenhuma molécula plausível corresponda a elas. Outros dois picos, cada um restrito a uma só frequência, foram atribuídos ao ruído.",
+    "alt": "Dois gráficos de espectro empilhados, com traço violeta denso e ruidoso; o de cima tem também um traço cinza; linhas horizontais tracejadas marcam limiares e duas linhas verticais tracejadas atravessam os dois painéis.",
+    "credito": "Crédito: Stadler et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.17295 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure C.1",
+    "pagina": 9,
+    "legenda_original": "Fig. C.1: Flux masks used for the rotational-diagram analysis. All three panels show the integrated-intensity map of the H₂CO J = 3₀,₃ − 2₀,₂ transition, with the [5, 7] σ blue and white contours of the methanol peak intensity overplotted, respectively. The bright regions indicate the masks used to extract the integrated fluxes for the different rotational-diagram analyses. From left to right, the integrated fluxes are measured over three emitting regions: an elliptical aperture with R = 1″.0 for the disk-averaged flux, and two azimuthal wedges, also extending to R = 1″.0, isolating the H₂CO (PA = [−70, 0] deg) and CH₃OH (PA = [−110, −70] deg) emission peaks.",
+    "legenda_pt": "As três regiões usadas para medir o formaldeído, desenhadas sobre o mapa de sua linha mais forte. À esquerda, uma abertura elíptica de um segundo de arco de raio cobre o disco inteiro e fornece a média; no centro, uma fatia isola o pico do formaldeído; à direita, uma fatia mais estreita cerca o pico do metanol. Nos três quadros, os contornos azul e branco marcam cinco e sete vezes o ruído no mapa de brilho máximo do metanol. As áreas claras são as máscaras; a barra de cor dá a intensidade integrada.",
+    "alt": "Três mapas quadrados lado a lado em tons de verde-azulado escuro com uma mancha clara; o primeiro tem um contorno preto quase circular, o segundo e o terceiro têm fatias em forma de cunha contornadas de preto; pequenos contornos azul e branco à direita do centro; barra de cor à direita.",
+    "credito": "Crédito: Stadler et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.17295 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure C.2",
+    "pagina": 9,
+    "legenda_original": "Fig. C.2: Rotational diagrams of H₂CO. For the disk-averaged region (left), H₂CO emission peak region (middle), and CH₃OH emission peak region (right). Data point colors match Fig. 1. Error bars include 10% flux calibration uncertainty. The purple line shows the best fit, while shaded areas indicate 1σ (68%) and 2σ (95%) confidence intervals. Best-fit parameters are listed at the top.",
+    "legenda_pt": "Diagramas rotacionais do formaldeído, a ferramenta que converte o brilho de várias linhas em temperatura e quantidade de moléculas. O eixo horizontal é a energia do nível de partida de cada linha, em kelvins; o vertical, a população desse nível dividida pelo número de estados que ele reúne, em escala logarítmica. Os três pontos coloridos são as três linhas, e quanto menos inclinada a reta violeta, mais quente o gás. As faixas sombreadas mostram as incertezas de 68% e 95%. Os valores no alto de cada painel dão cerca de 55 K no disco todo, 54 K no pico do formaldeído e 95 K no pico do metanol.",
+    "alt": "Três gráficos lado a lado com eixo vertical logarítmico, cada um com três pontos coloridos (azul, verde e laranja) com barras de erro, uma reta violeta descendente e faixas lilases que se alargam para a direita; valores numéricos escritos acima de cada gráfico.",
+    "credito": "Crédito: Stadler et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.17295 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure D.1",
+    "pagina": 10,
+    "legenda_original": "Fig. D.1: HD 34700A dust observations for reference. SPHERE scattered light from Columba et al. (2024) and ALMA continuum from Stadler et al. (2026) using the Rayleigh-Jeans approximation to compute the dust brightness temperature.",
+    "legenda_pt": "A poeira do disco vista de dois jeitos. À esquerda, a luz das estrelas espalhada pela poeira fina da superfície, no infravermelho próximo (1,6 micrômetro), registrada pelo instrumento SPHERE em imagem publicada por Columba e colegas em 2024, que mostra uma cavidade central, um anel elíptico e braços espirais. À direita, o brilho próprio dos grãos de poeira em 1,3 milímetro, medido pelo ALMA em artigo anterior da mesma equipe e convertido em temperatura de brilho, com o material acumulado num crescente.",
+    "alt": "Dois mapas quadrados lado a lado: à esquerda, um redemoinho em tons de vermelho, laranja e amarelo com um círculo cinza no centro; à direita, fundo roxo escuro com um anel tênue e uma mancha alongada laranja e amarela, cercados por contornos brancos tracejados; barras de cor no alto.",
+    "credito": "Crédito: Stadler et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.17295 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure D.2",
+    "pagina": 10,
+    "legenda_original": "Fig. D.2: Molecular line channel maps. Each row shows a different molecular line, as annotated at the top of the leftmost channel. The line-of-sight velocities and beam sizes are shown in the top-right and lower-left corners of each channel, respectively. Contours are drawn at [−3, 3, 5, 8, 12] × RMS for each molecular line (see values in column 7 of Table A.1) in teal (negative values) and magenta (positive values) solid lines. The gray dashed contours in every channel indicate the extent of the Keplerian mask used for CLEANing.",
+    "legenda_pt": "Mapas por canal de velocidade das seis linhas detectadas, uma por fileira: três do formaldeído, o metanol, o DCN e o ¹³CN. Cada quadro mostra só o gás que se move, na linha de visada, à velocidade indicada, de 0,90 a 9,30 km/s em passos de 1,4 km/s. Como o disco gira, a emissão muda de lugar de um quadro para o outro, acompanhando o contorno tracejado cinza da máscara de rotação usada na limpeza das imagens. Os contornos magenta marcam emissão positiva, e os verde-azulados, negativa.",
+    "alt": "Grade de seis fileiras por sete colunas de pequenos mapas em tons de azul escuro, com manchas claras que mudam de posição ao longo de cada fileira, contornos cinza tracejados, contornos finos magenta e verde-azulados, rótulos de velocidade e uma barra de cor à direita de cada fileira.",
+    "credito": "Crédito: Stadler et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.17295 · CC BY-NC-SA 4.0"
+  }
+]

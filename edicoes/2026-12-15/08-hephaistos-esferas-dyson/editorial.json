@@ -1,0 +1,57 @@
+{
+  "cartola": "ESFERAS DE DYSON",
+  "titulo": "Dados de arquivo apontam galáxias distantes por trás do calor de duas candidatas a esfera de Dyson",
+  "linha_fina": "Reanálise de nove anãs vermelhas do Projeto Hephaistos cruza rádio, imagens profundas e posições do Gaia; em quatro, nenhum intruso óbvio apareceu",
+  "chamada_redes": "🔭 Em 2024, anãs vermelhas que brilham demais no infravermelho ganharam o rótulo de “candidatas a esfera de Dyson”.\n🌌 Dados públicos de arquivo indicam que, em duas delas, o calor extra deve vir de galáxias empoeiradas ao fundo. Em outras quatro, nenhum intruso óbvio apareceu até agora.\n#EsferaDeDyson #DysonSphere #Tecnoassinaturas #SETI",
+  "tags_blog": [
+    "ESFERA DE DYSON",
+    "DYSON SPHERE",
+    "PROJETO HEPHAISTOS",
+    "TECNOASSINATURAS",
+    "TECHNOSIGNATURES",
+    "SETI",
+    "FREEMAN DYSON",
+    "ANÃS M",
+    "ANÃS VERMELHAS",
+    "EXCESSO INFRAVERMELHO",
+    "WISE",
+    "ALLWISE",
+    "GAIA DR3",
+    "HOT DOGS",
+    "GALÁXIAS OBSCURECIDAS POR POEIRA",
+    "NÚCLEO GALÁCTICO ATIVO",
+    "BURACOS NEGROS SUPERMASSIVOS",
+    "RADIOASTRONOMIA",
+    "RACS",
+    "ASKAP",
+    "ÍNDICE ESPECTRAL",
+    "ASTROMETRIA",
+    "DESI LEGACY SURVEYS",
+    "VISTA",
+    "UKIRT",
+    "TELESCÓPIO JAMES WEBB",
+    "MIRI",
+    "MNRAS",
+    "VIDA EXTRATERRESTRE",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 6493,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Tongtian Ren e colegas, Archival Diagnostics for Potential Background Contaminants of Project Hephaistos Dyson Sphere Candidates (arXiv:2607.03619v7, 30 de novembro de 2026; primeira versão em 3 de julho de 2026; publicado na Monthly Notices of the Royal Astronomical Society)",
+      "url": "https://arxiv.org/abs/2607.03619",
+      "papel": "fonte principal: texto integral (PDF da sétima versão) lido para a reportagem, origem dos dados, das citações e das 16 figuras (fig01 a fig16); a página do registro deu a data do primeiro envio, o comentário sobre a correção das épocas dos candidatos A a F e a apresentação no simpósio IAUS 404; as conversões e comparações marcadas como da reportagem foram calculadas a partir das tabelas do artigo"
+    },
+    {
+      "titulo": "Monthly Notices of the Royal Astronomical Society, volume 554, número 1, artigo stag1558 (DOI 10.1093/mnras/stag1558)",
+      "url": "https://doi.org/10.1093/mnras/stag1558",
+      "papel": "registro da publicação na revista, citado pelo DOI informado na página do arXiv; a página da revista não foi aberta pela reportagem, e a data de publicação não foi conferida"
+    },
+    {
+      "titulo": "Archival Diagnostics For Potential Background Contaminants Of Project Hephaistos Dyson Sphere Candidates (Astrobiology.com, 15 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/15/archival-diagnostics-for-potential-background-contaminants-of-project-hephaistos-dyson-sphere-candidates-2/",
+      "papel": "post que trouxe o estudo para esta edição; reproduz o resumo do artigo e aponta para a página da revista"
+    }
+  ]
+}

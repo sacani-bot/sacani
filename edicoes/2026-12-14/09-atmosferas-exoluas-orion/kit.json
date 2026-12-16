@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "EXOLUAS",
+    "STORM 58",
+    "LUAS CANDIDATAS",
+    "NEBULOSA DE ÓRION",
+    "AGLOMERADO DA NEBULOSA DE ÓRION",
+    "AGLOMERADO DO TRAPÉZIO",
+    "THETA1 ORIONIS C",
+    "ESTRELAS OB",
+    "FOTOEVAPORAÇÃO",
+    "FOTOEVAPORAÇÃO EXTERNA",
+    "ULTRAVIOLETA EXTREMO",
+    "ESCAPE ATMOSFÉRICO",
+    "ATMOSFERAS PRIMORDIAIS",
+    "VENTO DE PARKER",
+    "PLANETAS ERRANTES",
+    "PLANETAS LIVRES",
+    "SUPERNOVA",
+    "SUPERNOVA DO TIPO IIP",
+    "PRESSÃO DINÂMICA",
+    "PROPLYDS",
+    "DISCOS PROTOPLANETÁRIOS",
+    "EFEITO ESTUFA DESCONTROLADO",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "GO 8155",
+    "JAMES G. ROGERS",
+    "UNIVERSIDADE DE CAMBRIDGE",
+    "THE ASTROPHYSICAL JOURNAL LETTERS",
+    "ASTROBIOLOGIA",
+    "MODELOS TEÓRICOS"
+  ],
+  "meta_texto": {
+    "chamada": "🌙 Se as possíveis luas do jovem planeta STORM 58, em Órion, existirem, elas vivem entre duas fogueiras: o calor do próprio planeta e o ultravioleta de estrelas de grande massa vizinhas.",
+    "manchete": "🚨 ENTRE DUAS FOGUEIRAS: ESTRELAS DE ÓRION PODEM ARRANCAR O AR DAS POSSÍVEIS LUAS DE STORM 58 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra o cenário calculado por 16 astrônomos: STORM 58, planeta jovem de 8,5 massas de Júpiter na Nebulosa de Órion, e suas três luas candidatas, vizinhas de um par de estrelas de grande massa.",
+      "🔥 Você vai ver como, nos modelos, as luas mais leves perdem o ar para o calor do próprio planeta e as de massa intermediária, para o ultravioleta extremo de θ¹ Orionis C.",
+      "💥 O vídeo mostra ainda por que uma eventual supernova quase não levaria gás, mas poderia mexer no tempo meteorológico dessas luas, e por que elas precisariam de ao menos 2 a 3 massas terrestres para ter o tamanho indicado pelos trânsitos."
+    ],
+    "hashtags": [
+      "#Exoluas",
+      "#STORM58",
+      "#NebulosaDeÓrion",
+      "#Fotoevaporação",
+      "#Supernova",
+      "#JamesWebb",
+      "#Astrobiologia",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Possíveis exoluas leves de STORM 58 perderiam o ar entre 'duas fogueiras'",
+    "alternativos": [
+      "Estrelas de Órion podem arrancar o ar das possíveis luas de STORM 58",
+      "Supernova levaria pouco ar das possíveis luas de STORM 58, aponta estudo"
+    ],
+    "linha_fina": "Modelos indicam que o calor do planeta e o ultravioleta de estrelas vizinhas despem as luas candidatas mais leves, e que uma supernova levaria pouco ar, mas poderia mexer no tempo meteorológico.",
+    "meta_descricao": "Exoluas: modelos indicam que possíveis luas de STORM 58, em Órion, sem massa suficiente perderiam o ar para o planeta ou para estrelas vizinhas.",
+    "slug": "exoluas-storm-58-atmosferas-duas-fogueiras-orion",
+    "palavra_chave": "exoluas",
+    "secundarias": [
+      "STORM 58",
+      "Nebulosa de Órion",
+      "fotoevaporação",
+      "supernova"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de uma lua grande envolta numa atmosfera espessa e enevoada, com uma cauda tênue de gás soprada para o lado oposto a um ponto branco-azulado ofuscante de estrelas muito quentes, iluminada de um lado pelo brilho avermelhado de um planeta gigante jovem que ocupa parte do céu, tendo ao fundo as nuvens rosadas e azuladas da Nebulosa de Órion.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista ampla de um berçário de estrelas com nuvens de gás rosadas e azuladas iluminadas por um clarão branco intenso de supernova no lugar de uma estrela central muito brilhante, com, em primeiro plano à direita, a silhueta de um planeta gigante jovem de brilho avermelhado e duas luas pequenas iluminadas pela explosão distante.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, comparação lado a lado diante do disco avermelhado de um planeta gigante jovem, com uma lua pequena e rochosa, sem atmosfera, à esquerda, e uma lua maior à direita, envolta num envelope de gás azulado e inchado, várias vezes mais largo que o núcleo de rocha.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "METANOL",
+    "FORMALDEÍDO",
+    "ASTROQUÍMICA",
+    "ALMA",
+    "HD 34700A",
+    "DISCO PROTOPLANETÁRIO",
+    "DISCO CIRCUMBINÁRIO",
+    "DISCO DE TRANSIÇÃO",
+    "ESTRELA BINÁRIA",
+    "ESTRELAS DE HERBIG",
+    "MOLÉCULAS ORGÂNICAS COMPLEXAS",
+    "ASTROBIOLOGIA",
+    "FORMAÇÃO DE PLANETAS",
+    "GELO INTERESTELAR",
+    "SUBLIMAÇÃO",
+    "FOTODESSORÇÃO",
+    "DIAGRAMA ROTACIONAL",
+    "BANDA 6",
+    "ESO",
+    "OBSERVATÓRIO EUROPEU DO SUL",
+    "ASTRONOMY & ASTROPHYSICS",
+    "VÓRTICE ANTICICLÔNICO",
+    "ÓRION",
+    "TW HYA",
+    "IRS 48",
+    "GLICEROL",
+    "QUÍMICA PREBIÓTICA",
+    "RADIOASTRONOMIA",
+    "SPHERE",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 O ALMA flagrou metanol, o mais simples dos álcoois, em forma de gás no disco onde planetas se formam ao redor de uma estrela dupla jovem!",
+    "manchete": "🚨 ALMA ACHA METANOL EM GÁS NO DISCO DE UMA ESTRELA DUPLA JOVEM, SÓ A SÉTIMA VEZ EM DISCOS ONDE NASCEM PLANETAS 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como o radiotelescópio ALMA, no Chile, encontrou por acaso metanol e formaldeído em forma de gás no disco que cerca HD 34700A, um par de estrelas jovens nos arredores de Órion.",
+      "🌡️ Você vai ver como três linhas do formaldeído viraram um termômetro: no ponto onde o metanol brilha mais, o formaldeído está a cerca de 95 kelvins, indício de gelo que evaporou dos grãos de poeira.",
+      "🧊 No fim, o vídeo explica por que o metanol congelado pode alimentar uma química orgânica mais rica, o que pode ter aquecido o gelo e os limites de um estudo apoiado numa única linha de metanol."
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#ALMA",
+      "#Metanol",
+      "#Formaldeído",
+      "#Astroquímica",
+      "#DiscoProtoplanetário",
+      "#EstrelaDupla",
+      "#Astrobiologia",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "Metanol 'escapa do congelador' em disco de estrela dupla, aponta estudo",
+    "alternativos": [
+      "ALMA detecta metanol em gás no disco que cerca a estrela dupla HD 34700A",
+      "Formaldeído a 95 kelvins sugere gelo aquecido em disco de estrela dupla"
+    ],
+    "linha_fina": "Sétima detecção de metanol gasoso num disco protoplanetário vem com formaldeído a 95 kelvins, indício de gelo que evapora dos grãos de poeira com o calor.",
+    "meta_descricao": "Metanol em gás surge no disco da estrela dupla jovem HD 34700A, só a sétima vez num disco protoplanetário; formaldeído a 95 K sugere gelo aquecido.",
+    "slug": "metanol-disco-protoplanetario-estrela-dupla-hd-34700a-alma",
+    "palavra_chave": "metanol",
+    "secundarias": [
+      "disco protoplanetário",
+      "estrela dupla",
+      "formaldeído",
+      "ALMA"
+    ],
+    "contagem_palavras": 820,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um disco de gás e poeira visto em ângulo oblíquo em volta de duas estrelas jovens brancas quase coladas no centro, com uma cavidade escura ao redor delas, braços espirais tênues e um crescente brilhante de poeira de um lado do anel, sobre um fundo de nebulosa escura salpicada de estrelas, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a vista ampliada de um grão de poeira interestelar coberto por uma crosta de gelo azulado, com pequenas moléculas de metanol e formaldeído, representadas como esferas de carbono, oxigênio e hidrogênio, se desprendendo da superfície rumo ao gás em volta, sob a luz tênue de estrelas distantes, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um redemoinho de gás em forma de crescente dentro de um disco protoplanetário, visto de cima em ângulo, erguendo grãos de poeira do plano central escuro e frio para camadas superiores mais iluminadas, com o par de estrelas brilhando no centro do disco, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

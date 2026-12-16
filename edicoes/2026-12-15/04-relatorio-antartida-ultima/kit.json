@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "LAGO UNTERSEE",
+    "ANTÁRTIDA",
+    "ASTROBIOLOGIA",
+    "DALE ANDERSEN",
+    "INSTITUTO SETI",
+    "CENTRO CARL SAGAN",
+    "ULTIMA ICE RUNWAY",
+    "ULTIMA ANTARCTIC LOGISTICS",
+    "PISTA DE GELO",
+    "TRAVESSIA POLAR",
+    "TERRA DA RAINHA MAUD",
+    "OÁSIS DE SCHIRMACHER",
+    "NOVOLAZAREVSKAYA",
+    "ESTAÇÃO MAITRI",
+    "CIDADE DO CABO",
+    "ASTROBIOLOGY.COM",
+    "KEITH COWING",
+    "RELATO DE CAMPO",
+    "EXPEDIÇÃO ANTÁRTICA",
+    "LUZ CHAPADA",
+    "NEVASCA DE SOLO",
+    "VENTOS CATABÁTICOS",
+    "MOTOS DE NEVE",
+    "ESTROMATÓLITOS",
+    "CIANOBACTÉRIAS",
+    "TESTEMUNHOS DE SEDIMENTO",
+    "DATAÇÃO POR RADIOCARBONO",
+    "ANÁLOGOS PLANETÁRIOS",
+    "MARTE",
+    "LUAS GELADAS"
+  ],
+  "meta_texto": {
+    "chamada": "❄️ Seis horas sobre o gelo, com neve soprada e quase sem enxergar o relevo: foi assim a volta da equipe de Dale Andersen do lago Untersee! 🛷",
+    "manchete": "🚨 SOB NEVASCA DE SOLO E LUZ CHAPADA, CIENTISTAS CRUZAM 125 KM DE GELO NA ANTÁRTIDA 🚨",
+    "paragrafos": [
+      "🛷 O vídeo mostra a volta da equipe do astrobiólogo Dale Andersen, do Instituto SETI, que cruzou em 15 de dezembro os 125 km entre o lago Untersee e a pista de gelo Ultima em seis horas.",
+      "🌫️ Você vai entender a luz chapada, que apaga sombras e relevo, e a nevasca de solo, que faz a neve correr rente ao chão mesmo sem nevar. ❄️",
+      "📦 E vai ver o que vem agora: banho, comida, uma tempestade a caminho e equipamento guardado para o ano que vem, antes da partida para a Cidade do Cabo no dia 18. ✈️"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Antártida",
+      "#LagoUntersee",
+      "#Astrobiologia",
+      "#DaleAndersen",
+      "#ExpediçãoAntártica",
+      "#Ciência",
+      "#Antarctica"
+    ]
+  },
+  "seo": {
+    "titulo": "Lago Untersee: equipe cruza 125 km sob nevasca de solo até pista de gelo",
+    "alternativos": [
+      "Lago Untersee: seis horas num 'quarto todo branco' até a pista de gelo",
+      "Lago Untersee: equipe de Dale Andersen volta à base sob luz chapada"
+    ],
+    "linha_fina": "Sob neve soprada e luz chapada, a viagem de seis horas, normal para a rota, encerra 40 dias de trabalho no lago; o voo para a Cidade do Cabo está marcado para o dia 18.",
+    "meta_descricao": "Equipe de Dale Andersen cruzou em 6 horas os 125 km do lago Untersee à pista de gelo Ultima, na Antártida, sob neve soprada e luz chapada.",
+    "slug": "lago-untersee-equipe-cruza-125-km-ate-pista-de-gelo-ultima",
+    "palavra_chave": "lago Untersee",
+    "secundarias": [
+      "Antártida",
+      "Dale Andersen",
+      "pista de gelo Ultima",
+      "nevasca de solo"
+    ],
+    "contagem_palavras": 826,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma fila de motos de neve puxando trenós de carga cobertos por lonas atravessa uma planície branca e levemente ondulada sob céu inteiramente encoberto, com neve soprada correndo rente ao chão, horizonte quase invisível, luz difusa sem sombras e pilotos vistos de costas, de capacete e roupa polar, sem rostos à mostra.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma base aérea antártica genérica à beira de uma pista de gelo azulado, com módulos coloridos sobre esquis, contêineres marítimos, uma barraca em domo e um grande avião cargueiro quadrimotor parado ao longe, sem logotipos, sob céu cinzento e luz chapada que quase apaga as sombras e o horizonte, com neve soprada rente ao chão e nenhuma pessoa em destaque.",
+      "paragrafo": "antes do parágrafo 12"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, corte transversal ilustrado de um lago antártico entre montanhas escuras, com uma capa de gelo de cerca de 3 m no topo, água azul-escura embaixo e, no fundo, tapetes microbianos em camadas que formam cones de até meio metro, ao lado de um tubo de amostragem que retira do leito um cilindro de sedimento estratificado, sem pessoas.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

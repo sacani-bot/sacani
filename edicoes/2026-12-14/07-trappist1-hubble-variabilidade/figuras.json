@@ -1,0 +1,112 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 5,
+    "legenda_original": "Figure 1. Left: Example spectra with artificial wavelength shifts applied before flux calibration, which involves dividing by the G141 transmission curve, also shown. The biggest changes occur at the edges of the spectra, corresponding to the steep drop-offs in the transmission curve. Right: Mean percent flux change as a function of artificial wavelength shift. The average value across all epochs is shown as a black solid line, while the gray shaded region shows the minimum and maximum values. The blue, vertical dashed line represents the 27.1 Å wavelength shift applied to Epoch 1: 2016-05-04, determined through cross-correlation with the other epochs. According to the black line, this shift corresponds to a 0.65% flux change.",
+    "legenda_pt": "Teste de sensibilidade da calibração do Hubble. À esquerda, o espectro de TRAPPIST-1 entre 1,0 e 1,8 micrômetro refeito com deslocamentos artificiais de 0 a 1 pixel no comprimento de onda (cores do amarelo ao roxo), sobre a curva de transmissão do instrumento (tracejado preto); as bordas, onde a transmissão despenca, são as mais afetadas. À direita, a mudança média do fluxo conforme o tamanho do deslocamento; o desvio de 0,58 pixel corrigido na visita de maio de 2016 equivale a cerca de 0,65% no brilho medido.",
+    "alt": "Dois gráficos lado a lado. À esquerda, várias curvas de espectro sobrepostas em cores do roxo ao amarelo, com picos à esquerda e uma queda acentuada perto do centro, e uma curva preta tracejada em forma de platô. À direita, uma reta preta descendente envolta por uma faixa cinza, uma linha vertical azul tracejada e uma linha horizontal verde tracejada.",
+    "credito": "Crédito: Amaro et al. (2026), arXiv:2612.17311 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 7,
+    "legenda_original": "Figure 2. Spectra of TRAPPIST-1 after data reduction, ramp correction, and special wavelength calibration with propagated uncertainty added for 2016-05-04. All spectra for each epoch are shown, with an offset added between epochs for visual clarity. These spectra are available as Data behind the Figure.",
+    "legenda_pt": "Os nove espectros de TRAPPIST-1 obtidos pelo Hubble entre maio de 2016 e julho de 2020, já livres dos defeitos do detector e empilhados com um deslocamento vertical para facilitar a leitura. O eixo horizontal vai de 1,1 a 1,7 micrômetro, e cada curva corresponde a uma data. O desenho se repete quase idêntico de uma visita para outra, com a queda brusca perto de 1,35 micrômetro, onde começa uma banda forte de absorção da água. A curva de maio de 2016 tem barras de erro maiores porque carrega a incerteza da calibração extra que exigiu.",
+    "alt": "Nove curvas de espectro empilhadas verticalmente, em tons que vão do laranja-claro ao rosa, cada uma rotulada com uma data à direita; todas têm o mesmo formato, com ondulações à esquerda, uma queda brusca no meio e uma subida suave à direita.",
+    "credito": "Crédito: Amaro et al. (2026), arXiv:2612.17311 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 7,
+    "legenda_original": "Figure 3. Per-epoch variability compared to brightness, with brightness normalized to the median of 2016-05-04. Variability was measured as the standard deviation of light curves within an epoch, with baselines ranging between 4.8 and 9.6 hours, and translated to ppm. Average photon noise per epoch (dashed green line) is shown to highlight that the standard deviation per epoch departs from the expected photon noise. Relatively fainter epochs correspond to lower standard deviations, or scatter, and vice versa.",
+    "legenda_pt": "Quanto a estrela oscila dentro de cada visita do Hubble, em comparação com o brilho médio daquela visita. O eixo horizontal é o brilho normalizado pelo de maio de 2016 (valor 1); o vertical, o desvio padrão da curva de luz em partes por milhão, medido em janelas de 4,8 a 9,6 horas. Cada símbolo é uma data. Todas as visitas ficam acima do ruído de fótons esperado, de 128 ppm (linha verde tracejada), e as mais brilhantes tendem a oscilar mais, numa correlação moderada que não chega a ser estatisticamente significativa.",
+    "alt": "Gráfico de dispersão com nove símbolos pretos e brancos de formatos diferentes (círculo, triângulos, quadrado, cruz, xis, losango, pentágono), cada um com barra de erro vertical, e uma linha horizontal verde tracejada perto da base.",
+    "credito": "Crédito: Amaro et al. (2026), arXiv:2612.17311 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 8,
+    "legenda_original": "Figure 4. Top: TRAPPIST-1 stellar light curves, zoomed-in to be centered around each epoch of observation and normalized to the median brightness of the first epoch: 2016-05-04. Data taken during a planet’s transit have been excluded, but each transiting planet is labeled with an arrow pointing towards the approximate transit center. Bottom: Overall brightness evolution of TRAPPIST-1, where each HST epoch’s light curve has been averaged over brightness and time. Colors and symbols for each epoch correlate to the symbols shown in the bottom left of each top panel. Once again normalized to the average brightness of the first epoch, a 1.06% brightness change is apparent over the ∼1600 day baseline. This could be long-term variability with a lower limit of 1.06% or a poorly sampled higher frequency variability.",
+    "legenda_pt": "O brilho de TRAPPIST-1 nas nove visitas do Hubble. Em cima, uma janela para cada data, com o fluxo normalizado pelo de maio de 2016; os trechos de trânsito foram retirados, e as setas indicam onde passaram os planetas (letras de b a h). Embaixo, a média de cada visita ao longo de cerca de 1.600 dias: a estrela perde 1,06% do brilho entre a primeira visita e a mais fraca, de dezembro de 2017, e volta a subir em 2020. Os autores ressalvam que pode ser uma variação lenta ou uma variação mais rápida mal amostrada.",
+    "alt": "Dois painéis. Em cima, nove quadros lado a lado com pontos pretos agrupados em faixas horizontais a alturas diferentes, setas com letras e datas coloridas em caixas na base. Embaixo, um gráfico de dispersão com nove símbolos coloridos do laranja ao magenta, numerados de 1 a 9, e uma seta dupla vertical marcada com 1,06%.",
+    "credito": "Crédito: Amaro et al. (2026), arXiv:2612.17311 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 9,
+    "legenda_original": "Figure 5. Top: Comparison between the brightest (Epoch 1: 2016-05-04) and faintest (Epoch 6: 2017-12-10) epochs in the archival sample. Spectra shown here are the median representation of the epoch. Areas with steep slopes or possible instrumentation artifacts are grayed out, as their influence on the subsequent ratio in the bottom panel skews the results. Bottom: Ratio of brightest spectrum divided by faintest spectrum. A best-fit line is shown as the red dashed line, with uncertainty on the slope shown as the red shaded region. Surprisingly, despite the 1% relative brightness difference between the epochs, the ratio spectrum is nearly flat, suggesting little to no temperature difference between the epochs.",
+    "legenda_pt": "Em cima, os espectros da visita mais brilhante (maio de 2016, círculos laranja) e da mais fraca (dezembro de 2017, losangos rosa) quase se sobrepõem; as faixas no alto indicam onde absorvem água, monóxido e dióxido de carbono. Embaixo, a divisão de um pelo outro: os traços pretos se alinham numa faixa praticamente horizontal, pouco acima de 1, e a reta ajustada (vermelho tracejado) tem inclinação compatível com zero. Apesar da diferença de cerca de 1% no brilho, a cor da estrela quase não mudou. As faixas cinza ficaram fora da conta.",
+    "alt": "Dois gráficos empilhados. Em cima, duas séries de pontos, círculos laranja e losangos rosa, quase sobrepostas, com faixas horizontais azul, verde e vermelha marcadas com fórmulas químicas e duas faixas verticais cinza. Embaixo, dezenas de barras verticais pretas em torno de uma faixa horizontal rosada com uma linha tracejada vermelha.",
+    "credito": "Crédito: Amaro et al. (2026), arXiv:2612.17311 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 11,
+    "legenda_original": "Figure 6. Wavelength-dependent long-term variability of TRAPPIST-1 compared to physical and instrumental scenarios. Black points and error bars show the measured fractional flux variations between epochs. Top left: Comparison with molecular cross-sections, normalized for visual comparison, demonstrating that these opacity features alone do not reproduce the observed double-peaked structure. Top right: Predicted variability from PHOENIX NewEra models from variations in effective temperature, surface gravity, metallicity, and spot covering fraction. These models primarily produce variability at longer wavelengths and fail to match the observed morphology. Bottom left: Same as top right, but using the SPHINX spectral grid. While results differ slightly, the overall behavior remains inconsistent with the data. Bottom right: Predicted variability induced by wavelength shifts interacting with the spectral slope, showing enhanced sensitivity near 1.35 µm. While this mechanism can generate structured variability that is roughly symmetric across the bandpass, it does not fully reproduce the amplitude and shape of the observed spectrum. The 39-bin variability spectrum plotted in this figure is available as Data behind the Figure.",
+    "legenda_pt": "Variação do brilho entre as nove visitas por comprimento de onda (pontos pretos, em porcentagem), diante de quatro explicações. No alto à esquerda, a água e os óxidos de carbono (CO e CO₂) não reproduzem os dois picos, perto de 1,25 e 1,5 micrômetro. No alto à direita e embaixo à esquerda, os modelos estelares PHOENIX NewEra e SPHINX, com parâmetros alterados, variam mais no vermelho, sem o formato observado. Embaixo à direita, o efeito previsto de erros na calibração do comprimento de onda (cinza, escala à direita), máximo perto de 1,35 micrômetro e muito abaixo do observado nos picos.",
+    "alt": "Quatro gráficos em grade de dois por dois, todos com os mesmos pontos pretos com barras de erro formando duas elevações. No primeiro, áreas sombreadas azul-clara, roxa e rosa; no segundo e no terceiro, curvas coloridas contínuas, tracejadas e pontilhadas; no quarto, uma curva cinza com faixa cinza-clara e um pico perto do centro.",
+    "credito": "Crédito: Amaro et al. (2026), arXiv:2612.17311 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 15,
+    "legenda_original": "Figure 7. Example of the Paβ and pseudo-continuum measurements for the 2016-05-04 epoch. The blue, purple, and red shaded regions indicate the blue pseudo-continuum window (1.220–1.240 µm), the Paβ window (1.272–1.292 µm), and the red pseudo-continuum window (1.300–1.325 µm), respectively. The blue and red circles show the mean flux densities measured within the two pseudo-continuum windows, and the orange dashed line shows the linear interpolation between them. The purple star indicates FPaβ measured within the Paβ window, and the orange diamond marks the interpolated Fpseudo−cont at the Paβ wavelength of 1.282 µm, indicated by the vertical dashed line.",
+    "legenda_pt": "Como a equipe mediu a linha Paschen-beta do hidrogênio, usada como indicador de atividade magnética, no espectro de maio de 2016 (linha azul). A faixa roxa, de 1,272 a 1,292 micrômetro, contém a linha; as faixas azul e vermelha, uma de cada lado, servem de referência. A reta laranja tracejada liga as médias dessas duas janelas (círculos) e estima o nível de fundo. A estrela roxa é o fluxo medido na linha; o losango laranja, o fundo esperado no mesmo ponto, em 1,282 micrômetro. A razão entre os dois mede a força da linha.",
+    "alt": "Gráfico de uma linha azul ondulada sobre três faixas verticais sombreadas, azul, roxa e vermelha, com uma reta laranja tracejada que liga uma bolinha azul a uma bolinha vermelha, uma estrela roxa e um losango laranja no centro.",
+    "credito": "Crédito: Amaro et al. (2026), arXiv:2612.17311 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 16,
+    "legenda_original": "Figure 8. (a): FPaβ/Fpseudo−cont (blue circles; left axis) and the normalized WFC3/G141 broadband flux (red triangles; right axis; same as in Figure 4) as a function of calendar year, with elapsed time since the first epoch shown on the upper axis. The two quantities show broadly similar long-term behavior, decreasing toward the relatively faint epochs in 2017–2019 and increasing again in 2020. (b): Correlation between FPaβ/Fpseudo−cont and normalized WFC3/G141 broadband flux. The Spearman rank test gives ρ = 0.58 with p = 0.099, while the Pearson test gives r = 0.70 with p = 0.034. Although the Spearman correlation does not reach conventional statistical significance, both tests indicate a positive association between the relative Paβ strength and broadband brightness, suggesting a possible connection between the long-term brightness evolution and changes in the stellar activity level. The data plotted in both panels are available as Data behind the Figure.",
+    "legenda_pt": "Brilho total e força da linha Paschen-beta ao longo do tempo. À esquerda, os círculos azuis (eixo da esquerda) mostram a razão entre o fluxo na linha e o nível de fundo; os triângulos vermelhos (eixo da direita), o brilho normalizado da estrela, de 2016 a 2020. As duas grandezas caem rumo a 2017–2019 e voltam a subir em 2020. À direita, uma contra a outra: a associação é positiva (Pearson r = 0,70, p = 0,034; Spearman ρ = 0,58, p = 0,099), mas só o teste de Pearson atinge a significância convencional, e a amostra tem apenas nove pontos.",
+    "alt": "Dois gráficos. À esquerda, círculos azuis e triângulos vermelhos espalhados ao longo de um eixo de anos de 2016 a 2020, com dois eixos verticais, um azul e um vermelho. À direita, um gráfico de dispersão com nove círculos pretos vazados e uma caixa de texto com valores estatísticos.",
+    "credito": "Crédito: Amaro et al. (2026), arXiv:2612.17311 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 17,
+    "legenda_original": "Figure 9. Top: JWST active region (AR) spectra from V. Vasilyev et al. (2025) (colorful dashed lines) compared with HST difference spectra between Epochs 1–6 (black solid line and circles) and 1–4 (gray solid line and triangles). The JWST AR spectra are scaled by a factor of 10 for visual comparison. If the observed HST brightness variations arise from changing active region coverage, the difference spectra should qualitatively resemble the JWST AR spectra. Bottom: Average JWST AR spectrum (blue dashed line) fit to the HST difference spectra using a weighted least-squares scaling. The fitted amplitudes provide an estimate of the relative change in active region coverage for the HST difference spectra.",
+    "legenda_pt": "O que mudou no espectro do Hubble, comparado com espectros de regiões ativas medidos pelo Webb. Em cima, a diferença entre a visita mais brilhante e a mais fraca (preto) e entre a primeira e a quarta (cinza), ao lado dos espectros de quatro regiões ativas derivados de observações do Webb (tracejados coloridos). Embaixo, o espectro médio dessas regiões, multiplicado por 3 e por 10, aproxima-se das duas diferenças, sem casar com exatidão, o que sugere mudanças de cerca de 1% e 2% na área coberta por regiões ativas, estimativa que os autores chamam de ilustrativa.",
+    "alt": "Dois gráficos empilhados. Em cima, linhas tracejadas laranja, azul-clara, verde e rosa entrelaçadas com uma linha preta, uma cinza e pontos vazados com barras de erro. Embaixo, uma linha preta ondulada com picos, uma cinza mais baixa, uma pontilhada roxa, uma tracejada azul-clara e uma tracejada azul perto do zero com faixa sombreada.",
+    "credito": "Crédito: Amaro et al. (2026), arXiv:2612.17311 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 20,
+    "legenda_original": "Figure A1. For the 2016 May 4 epoch: Left: Observed light curves (open symbols) and best-fit ramp models (colored lines). Upward- and downward-pointing triangles distinguish the two scan directions used in round-trip scanning. Middle: Residuals of the out-of-transit data from the best-fit models. Right: Residual distributions and best-fit Gaussians. The standard deviation of each residual distribution is given for the corresponding wavelength bin. For the 2016 December 3 epoch and all subsequent epochs: These observations were obtained using single-direction scanning, so the light curves are shown with circles instead of the upward- and downward-pointing triangles used for the 2016 May 4 round-trip observations. The same marker convention is used for all subsequent epochs.",
+    "legenda_pt": "A correção do efeito rampa, defeito do detector infravermelho do Hubble, na visita de 4 de maio de 2016, em dez faixas de 1,10 a 1,64 micrômetro, uma por linha. À esquerda, o fluxo medido (triângulos, um para cada sentido da varredura) e o modelo ajustado (linhas coloridas), que reproduz a subida típica no início de cada órbita; o vale do terceiro bloco, cinza, é o trânsito dos planetas b e c, deixado fora do ajuste. No meio, o que sobra depois da correção; à direita, a distribuição dessas sobras, com o desvio padrão em ppm.",
+    "alt": "Grade de dez linhas por três colunas. À esquerda, triângulos com curvas coloridas que sobem rapidamente e se estabilizam, e um grupo de triângulos cinza que forma um vale. No meio, triângulos coloridos espalhados em torno de uma linha tracejada. À direita, histogramas cinza horizontais com curvas em forma de sino.",
+    "credito": "Crédito: Amaro et al. (2026), arXiv:2612.17311 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure B1",
+    "pagina": 21,
+    "legenda_original": "Figure B1. Wavelength dependence of the percent change in flux caused by artificial wavelength shifts ranging from 0.1 to 1.0 pixels. Left: Each line represents the average flux change across all epochs for a wavelength bin, while the shaded regions show the full range of values across all epochs. Lines are color coded by wavelength. The −0.58 pixel shift applied to Epoch 1 is shown as the black, vertical dashed line. Top right: Wavelength-dependent flux change resulting from the −0.58 pixel shift applied to Epoch 1. The values here were added as additional uncertainties to the wavelength-binned light curves of Epoch 1. As expected, the edges of the bandpass experience larger changes in flux, arising from the steep gradients seen in the G141 transmission curve. Bottom right: Legend for the colormap representing the wavebins.",
+    "legenda_pt": "O mesmo teste de deslocamento artificial do comprimento de onda, agora faixa por faixa. À esquerda, cada linha, do azul (1,11 micrômetro) ao vermelho (1,66 micrômetro), mostra quanto o fluxo muda à medida que o deslocamento cresce até 1 pixel; a linha vertical tracejada marca o desvio de 0,58 pixel da primeira visita. À direita, em cima, o efeito desse desvio em cada faixa: maior nas bordas, onde chega, em leitura aproximada, a cerca de 2% no extremo azul e a perto de 1% no vermelho, e menor no meio. Esses valores entraram como incerteza extra nos dados de maio de 2016.",
+    "alt": "Dois gráficos e uma legenda. À esquerda, dezenas de retas que partem de um mesmo ponto à direita e se abrem para a esquerda, em cores do azul ao vermelho, com faixas sombreadas e uma linha vertical tracejada cinza. À direita, em cima, pequenas barras coloridas ao longo do eixo horizontal, mais altas nas pontas; embaixo, uma legenda em quatro colunas.",
+    "credito": "Crédito: Amaro et al. (2026), arXiv:2612.17311 (preprint) · CC BY 4.0"
+  }
+]

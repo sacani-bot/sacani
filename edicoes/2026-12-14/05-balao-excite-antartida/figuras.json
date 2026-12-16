@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1 (imagem de destaque)",
+    "pagina": 1,
+    "legenda_original": "The EXCITE (EXoplanet Climate Infrared TElescope) scientific balloon mission was suspended outside its hangar as engineers from NASA’s Columbia Scientific Balloon Facility completed communications testing on Tuesday, Dec. 1, 2026, at the agency’s Long Duration Balloon Facility in Antarctica. The ADAPT (Antarctic Demonstrator for the Advanced Particle-astrophysics Telescope) mission, outside the furthest hangar, is also slated to fly during the 2026-2027 austral season.",
+    "legenda_pt": "A carga do EXCITE, com os painéis solares abertos, suspensa diante do hangar na instalação de balões de longa duração da NASA na Antártida, na terça-feira, 1º de dezembro de 2026, enquanto engenheiros da Columbia Scientific Balloon Facility concluíam os testes de comunicação. Em frente ao hangar mais distante está a carga da missão ADAPT, que, segundo a NASA, também deve voar na temporada austral 2026–2027.",
+    "alt": "Gôndola branca e prateada com painéis solares, pendurada por um guindaste diante de um grande hangar metálico sobre a neve, sob céu azul e sol forte; ao fundo, outro hangar com outra carga suspensa.",
+    "credito": "Crédito: NASA/Kyle Helson (2026) · domínio público, uso livre com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Infográfico (concepção artística)",
+    "pagina": 1,
+    "legenda_original": "This artist’s concept summarizes elements of the EXCITE mission.",
+    "legenda_pt": "Ilustração da NASA, em forma de infográfico, que resume a missão EXCITE. O balão de hélio, com 261 metros de altura no lançamento e 140 metros de diâmetro em voo, leva a carga e o equipamento de apoio, que somam cerca de 1.500 quilos, a uns 40 quilômetros de altitude, acima de 99,5% da atmosfera. O quadro mostra ainda que o EXCITE foi projetado para voar a partir de lugares perto dos polos, como a Estação McMurdo, onde ventos circulares limitam a deriva do balão, e que seus alvos são júpiteres quentes, observados ao longo de órbitas inteiras.",
+    "alt": "Infográfico em fundo azul com o título EXCITE: balão branco no alto, mapa da Antártida com a Estação McMurdo, desenho da gôndola com painéis solares sobre um planeta gigante listrado, comparação com um avião, o Monumento a Washington e uma baleia-beluga.",
+    "credito": "Crédito: NASA/Scott Wiessinger (2026) · domínio público, uso livre com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Foto 2",
+    "pagina": 1,
+    "legenda_original": "The EXCITE infrared detector, shown here, is a flight candidate from NASA’s James Webb Space Telescope’s Near InfraRed Spectrograph instrument. Engineers mounted it to a copper base ahead of installing into to the mission’s spectrometer assembly. The detector allows EXCITE to collect spectroscopic measurements from 1 to 4 microns — the near-infrared portion of the electromagnetic spectrum.",
+    "legenda_pt": "O detector infravermelho do EXCITE, montado sobre uma base de cobre antes de ser instalado no conjunto do espectrômetro da missão, em foto de arquivo feita em 2024 e já publicada pela NASA antes do voo de teste daquele ano. Segundo a NASA, é um candidato a voo do NIRSpec, o espectrógrafo de infravermelho próximo do telescópio espacial James Webb, e é ele que permite ao EXCITE fazer medições espectroscópicas entre 1 e 4 mícrons.",
+    "alt": "Mão com luva azul de laboratório ao lado de um pequeno sensor retangular de superfície roxo-azulada, preso num suporte metálico sobre uma base de cobre.",
+    "credito": "Crédito: NASA/Sophia Roberts (2024) · domínio público, uso livre com crédito"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Foto 3",
+    "pagina": 1,
+    "legenda_original": "The EXCITE payload hangs inside the Integration and Testing complex at NASA’s Goddard Space Flight Center in Greenbelt, Md., on June 11, 2026. The team, including Principal Investigator Peter Nagler, seen at lower right, prepared EXCITE for shipment to NASA’s Columbia Scientific Balloon Facility in Palestine, Texas.",
+    "legenda_pt": "A carga do EXCITE pendurada no complexo de integração e testes do Centro de Voo Espacial Goddard da NASA, em Greenbelt, Maryland, em 11 de junho de 2026, com os dois painéis solares abertos dos lados do telescópio. A equipe, que inclui o investigador principal Peter Nagler, visto no canto inferior direito, preparava o equipamento para o envio à Columbia Scientific Balloon Facility, em Palestine, no Texas.",
+    "alt": "Telescópio branco com dois grandes painéis solares abertos, suspenso por um guindaste num galpão industrial; à direita, um homem de colete amarelo e capacete branco trabalha sentado diante de um computador.",
+    "credito": "Crédito: NASA/Scott Wiessinger (2026) · domínio público, uso livre com crédito"
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "ÓXIDO DE ZINCO",
+    "NANOPARTÍCULAS",
+    "TERRA PRIMITIVA",
+    "ORIGEM DA VIDA",
+    "QUÍMICA PREBIÓTICA",
+    "ASTROBIOLOGIA",
+    "ASTROBIOLOGY",
+    "ÉON HADEANO",
+    "ÉON ARQUEANO",
+    "EXPERIMENTO DE MILLER-UREY",
+    "PLASMA",
+    "RAIOS",
+    "ESPIRULINA",
+    "CIANOBACTÉRIAS",
+    "HIPÓTESE DO MUNDO DE ZINCO",
+    "WURTZITA",
+    "HIDRÓXIDO DE ZINCO",
+    "ZINCATO",
+    "DIFRAÇÃO DE RAIOS X",
+    "ESPECTROSCOPIA DE FOTOELÉTRONS",
+    "MICROSCOPIA ELETRÔNICA",
+    "QUÍMICA DE FLUXO",
+    "MICROGRAVIDADE",
+    "ATMOSFERA PRIMITIVA",
+    "PH ALCALINO",
+    "COMMUNICATIONS CHEMISTRY",
+    "ADELAIDE UNIVERSITY",
+    "UNIVERSIDADE DE SYDNEY",
+    "UNIVERSIDADE FENG CHIA",
+    "PLANTS FOR SPACE"
+  ],
+  "meta_texto": {
+    "chamada": "🧪 Água alcalina, calor, espirulina e um raio em miniatura: a receita de laboratório que fez surgir nanopartículas de óxido de zinco numa Terra primitiva de bancada.",
+    "manchete": "🚨 NANOPARTÍCULAS DE ÓXIDO DE ZINCO SURGEM NUMA TERRA PRIMITIVA DE LABORATÓRIO, E O RAIO NÃO É O PROTAGONISTA 🚨",
+    "paragrafos": [
+      "⚡ O vídeo mostra como uma equipe da Austrália e de Taiwan disparou 5 mil pulsos elétricos por segundo sobre água alcalina com zinco, sob nitrogênio puro ou misturado a gás carbônico, imitando um raio de forma simplificada.",
+      "🌡️ Você vai ver que o raio de bancada não foi o protagonista: o gás, a alcalinidade, o calor de 70 graus e a espirulina decidiram quanto óxido de zinco se formava entre os cristais da amostra.",
+      "🌍 O vídeo também explica a ligação com o experimento de Miller-Urey, de 1952, e com a hipótese do mundo de zinco, e o que ainda falta testar sobre esses grãos e a origem da vida."
+    ],
+    "hashtags": [
+      "#Astrobiologia",
+      "#OrigemDaVida",
+      "#TerraPrimitiva",
+      "#ÓxidoDeZinco",
+      "#Nanotecnologia",
+      "#QuímicaPrebiótica",
+      "#MillerUrey",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Nanopartículas de óxido de zinco surgem em 'Terra primitiva' de bancada",
+    "alternativos": [
+      "Raio de bancada pesa menos que pH e espirulina para formar óxido de zinco",
+      "Inspirado em Miller-Urey, teste forma nanopartículas de óxido de zinco"
+    ],
+    "linha_fina": "Testes com e sem raio de bancada, em água alcalina e com ou sem espirulina, indicam que pH, calor e matéria orgânica pesaram mais que a descarga elétrica na formação dos cristais.",
+    "meta_descricao": "Nanopartículas de óxido de zinco se formaram em condições simplificadas da Terra primitiva; pH, calor e espirulina pesaram mais que o raio de bancada.",
+    "slug": "nanoparticulas-oxido-de-zinco-terra-primitiva-raio-espirulina",
+    "palavra_chave": "nanopartículas de óxido de zinco",
+    "secundarias": [
+      "Terra primitiva",
+      "origem da vida",
+      "espirulina",
+      "experimento de Miller-Urey"
+    ],
+    "contagem_palavras": 814,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma lagoa rasa e morna numa costa de rocha vulcânica escura da Terra primitiva, sem nenhuma planta em terra, sob um céu carregado de nuvens, com um raio caindo sobre a água ao longe e, em primeiro plano, a água levemente turva e esbranquiçada refletindo o clarão.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma bancada de laboratório com dois pequenos frascos de vidro cheios de uma suspensão branca e turva, tubos finos borbulhando gás no líquido e, sobre um dos frascos, uma agulha metálica soltando filamentos de plasma azul-violeta em direção à superfície, com fundo escuro e sem pessoas.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um tubo transparente e fino enrolado em espiral, por onde correm gotas leitosas de solução aquosa separadas por trechos de querosene levemente amarelado, como vagões de um trem, com um detalhe ampliado em círculo mostrando cristais hexagonais alongados de óxido de zinco agrupados.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

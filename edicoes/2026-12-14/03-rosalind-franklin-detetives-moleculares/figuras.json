@@ -1,0 +1,62 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1",
+    "pagina": 1,
+    "legenda_original": "Strategic planning sessions in the science operations room. Credits: ESA/Altec",
+    "legenda_pt": "Sessão de planejamento estratégico na sala de operações científicas do Centro de Controle de Operações do Rover (ROCC), em Turim, durante o ensaio Mini-Sim#6. No telão aparece a validação do plano para o sol 28 do cenário simulado, num treino em solo para os primeiros dias de ciência em Marte.",
+    "alt": "Cientistas e engenheiros sentados diante de laptops numa sala de controle, de frente para um telão com um fluxograma de planejamento.",
+    "credito": "Crédito: ESA/Altec (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Foto 2",
+    "pagina": 1,
+    "legenda_original": "Amalia the rover standing tall at ROCC. It did not need to move for the simulation, since all the action happened inside its laboratory. Credits: ESA/Altec",
+    "legenda_pt": "Amalia, o gêmeo de testes do rover Rosalind Franklin, no ROCC, em Turim, na Itália. O modelo não precisou sair do lugar durante o Mini-Sim#6, porque toda a ação do ensaio aconteceu dentro de seu laboratório de bordo.",
+    "alt": "Modelo de rover de seis rodas, com um compartimento escuro inclinado na parte da frente, parado sobre uma plataforma metálica num grande galpão de testes.",
+    "credito": "Crédito: ESA/Altec (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Foto 3",
+    "pagina": 1,
+    "legenda_original": "Delivery of samples from the tip of the drill to the rover’s analytical laboratory drawer. Credits: ESA",
+    "legenda_pt": "Entrega de amostra da ponta da broca para a Gaveta do Laboratório Analítico (ALD) do rover, em foto divulgada pela ESA com o relato do ensaio. É por essa passagem que o material coletado entra no laboratório de bordo, onde é triturado até virar pó e distribuído aos instrumentos.",
+    "alt": "Detalhe de um compartimento de fibra de carbono com uma abertura circular de lâminas metálicas e, logo abaixo, um mecanismo metálico alongado.",
+    "credito": "Crédito: ESA (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Foto 4",
+    "pagina": 1,
+    "legenda_original": "Simulated martian regolith sample especially prepared for the science runs. Credits: ESA",
+    "legenda_pt": "Amostra de regolito marciano simulado, preparada especialmente para as rodadas científicas do ensaio em Turim. Só os oficiais da simulação conheciam a composição real, e a equipe científica, sem acesso a ela, identificou como principais componentes material basáltico enriquecido em hematita e gipsita, com vermiculita.",
+    "alt": "Grãos avermelhados de solo simulado num pequeno recipiente escuro, preso a um suporte de metal polido.",
+    "credito": "Crédito: ESA (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Foto 5",
+    "pagina": 1,
+    "legenda_original": "MicrOmega image of the regolith sample in the refillable container. The red dots show the locations of the grains of interest identified by automatic onboard spectral analysis, and sent for further analysis to the other instruments within the Analytical Laboratory Drawer: RLS and MOMA LDMS. This image is a composite of three different infrared images, showing about 5mm in width. Credits: Courtesy of the MICR team.",
+    "legenda_pt": "Imagem do MicrOmega da amostra de regolito simulado no recipiente recarregável, composta de três registros em infravermelho e com cerca de 5 milímetros de largura. Os pontos vermelhos marcam grãos de interesse identificados pela análise espectral automática de bordo e enviados ao espectrômetro Raman (RLS) e ao espectrômetro de massa por dessorção a laser do MOMA.",
+    "alt": "Imagem infravermelha em tons de azul e verde de grãos minerais, com dois pontos vermelhos marcando alvos de análise.",
+    "credito": "Crédito: equipe do MicrOmega, via ESA (2026) · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Foto 6",
+    "pagina": 1,
+    "legenda_original": "Science and control teams in the Mars terrain simulator at the Rover Operations Control Centre in Turin, Italy. Credits: ESA/Altec",
+    "legenda_pt": "Equipes de ciência e de controle reunidas no simulador de terreno marciano do Centro de Controle de Operações do Rover, em Turim, na Itália. O galpão, com chão avermelhado, pedras espalhadas e painéis com paisagem marciana na parede lateral, é o palco em solo dos ensaios da missão.",
+    "alt": "Foto de grupo com dezenas de pessoas de pé sobre chão avermelhado com pedras, num galpão com o logotipo da Altec.",
+    "credito": "Crédito: ESA/Altec (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  }
+]

@@ -1,0 +1,137 @@
+{
+  "cartola": "GENÔMICA · BIOINFORMÁTICA",
+  "titulo": "Basecamp Research diz ter acelerado em 84 vezes a busca que classifica as proteínas de seu atlas de genes",
+  "linha_fina": "Versões do programa HMMER otimizadas pela NVIDIA deram as mesmas respostas em bem menos tempo, segundo números da empresa sem revisão por pares",
+  "chamada_redes": "🧬 Empresa que coleta DNA em cavernas e sob o gelo antártico diz ter acelerado em 84 vezes a busca que classifica suas proteínas.\n💻 Teste com versões do HMMER otimizadas pela NVIDIA, sem revisão por pares.\n🔭 O editor do Astrobiology.com vê ali um treino para a genômica de outros mundos.\n#Genômica #Bioinformática #Astrobiology #Metagenomics",
+  "tags_blog": [
+    "BASECAMP RESEARCH",
+    "TRILLION GENE ATLAS",
+    "ATLAS DO TRILHÃO DE GENES",
+    "NVIDIA",
+    "HMMER",
+    "PFAM",
+    "GENÔMICA",
+    "METAGENÔMICA",
+    "BIOINFORMÁTICA",
+    "ANOTAÇÃO DE PROTEÍNAS",
+    "FAMÍLIAS DE PROTEÍNAS",
+    "MODELO OCULTO DE MARKOV",
+    "PROFILE HMM",
+    "GPU",
+    "NVIDIA H200",
+    "CUDA",
+    "EDEN",
+    "BASEDATA",
+    "MODELOS DE FUNDAÇÃO",
+    "INTELIGÊNCIA ARTIFICIAL",
+    "DNA",
+    "PROTEÍNAS",
+    "BIODIVERSIDADE",
+    "REPARTIÇÃO DE BENEFÍCIOS",
+    "PROTOCOLO DE NAGOYA",
+    "ASTROBIOLOGIA",
+    "ASTROBIOLOGY.COM",
+    "GENOMICS",
+    "MEDICAMENTOS DESENHADOS POR IA",
+    "SEQUENCIAMENTO DE DNA"
+  ],
+  "estimativa_palavras": 5788,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Basecamp Research, \"Building the Trillion Gene Atlas with NVIDIA\" (texto institucional da empresa, sem autor assinado, 7 de dezembro de 2026)",
+      "url": "https://www.basecamp-research.com/news-research/basecamp-research-building-the-trillion-gene-atlas-with-nvidia",
+      "papel": "fonte principal: texto integral lido para a reportagem, números do teste do HMMER, metas do atlas, citações da empresa e origem das cinco figuras"
+    },
+    {
+      "titulo": "Astrobiology.com, \"Basecamp Research Is Building the Trillion Gene Atlas with NVIDIA\" (14 de dezembro de 2026), com nota do editor Keith Cowing",
+      "url": "https://astrobiology.com/2026/12/14/basecamp-research-is-building-the-trillion-gene-atlas-with-nvidia/",
+      "papel": "republicação de 14 de dezembro e nota do editor que liga o tema à astrobiologia, citada e atribuída na reportagem"
+    },
+    {
+      "titulo": "Basecamp Research, página \"Our Data\"",
+      "url": "https://www.basecamp-research.com/our-data",
+      "papel": "afirmações da empresa sobre a concentração dos dados públicos (68% de cinco espécies, 70% de dez países), royalties pagos a 21 países e números divergentes para o tamanho do BaseData"
+    },
+    {
+      "titulo": "Basecamp Research, página \"About\"",
+      "url": "https://www.basecamp-research.com/about",
+      "papel": "sede da empresa e número divergente para o tamanho do BaseData"
+    },
+    {
+      "titulo": "Basecamp Research, \"Basecamp Research raises $140M to advance AI-designed therapeutics\" (23 de setembro de 2026)",
+      "url": "https://www.basecamp-research.com/news-research/basecamp-research-raises-140m-to-advance-ai-designed-therapeutics",
+      "papel": "rodada de investimento de US$ 140 milhões, escritórios e laboratórios em Cambridge (Massachusetts) e foco inicial em terapia celular"
+    },
+    {
+      "titulo": "Basecamp Research, \"Biology's bitter lesson\" (23 de junho de 2026)",
+      "url": "https://www.basecamp-research.com/news-research/biologys-bitter-lesson",
+      "papel": "tamanho do primeiro modelo EDEN (28 bilhões de parâmetros) e admissão da empresa de que não sabe se um trilhão de genes bastará"
+    },
+    {
+      "titulo": "Basecamp Research, página \"News & Research\"",
+      "url": "https://www.basecamp-research.com/news-research",
+      "papel": "data de lançamento do atlas (18 de março de 2026) e título da reportagem do Endpoints News listada pela empresa (a reportagem não foi lida)"
+    },
+    {
+      "titulo": "Astrobiology.com, \"Planetary Bioinformatics: Breaking Through Biology's Data Wall On Earth\" (27 de junho de 2025)",
+      "url": "https://astrobiology.com/2025/06/27/planetary-bioinformatics-breaking-through-biologys-data-wall-on-earth/",
+      "papel": "tamanho do BaseData no fim de 2024 (9,8 bilhões de genes), segundo o resumo do preprint republicado, e nota anterior do editor"
+    },
+    {
+      "titulo": "Astrobiology.com, \"Planetary Genomics: Basecamp Research Launches The Trillion Gene Atlas\" (11 de junho de 2026)",
+      "url": "https://astrobiology.com/2026/06/11/planetary-genomics-basecamp-research-launches-the-trillion-gene-atlas/",
+      "papel": "nota do editor com a mesma abertura da nota de 14 de dezembro"
+    },
+    {
+      "titulo": "Astrobiology.com, página da etiqueta \"Basecamp Research\"",
+      "url": "https://astrobiology.com/tag/basecamp-research/",
+      "papel": "histórico de seis publicações sobre a empresa desde dezembro de 2023"
+    },
+    {
+      "titulo": "Handelsman J. e colegas, \"Molecular biological access to the chemistry of unknown soil microbes: a new frontier for natural products\", Chemistry & Biology 5(10):R245-9 (1998)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9818143/",
+      "papel": "contexto: proposta de clonar o metagenoma do solo (resumo lido no PubMed)"
+    },
+    {
+      "titulo": "Sonnhammer E. L., Eddy S. R. e Durbin R., \"Pfam: a comprehensive database of protein domain families based on seed alignments\", Proteins 28(3):405-20 (1997)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9223186/",
+      "papel": "contexto: criação do Pfam e primeira aplicação ao genoma de C. elegans (resumo lido no PubMed)"
+    },
+    {
+      "titulo": "Eddy S. R., \"Profile hidden Markov models\", Bioinformatics 14(9):755-63 (1998)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9918945/",
+      "papel": "contexto: princípio dos modelos ocultos de Markov de perfil (resumo lido no PubMed)"
+    },
+    {
+      "titulo": "Eddy S. R., \"Accelerated Profile HMM Searches\", PLoS Computational Biology 7(10):e1002195 (2011)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22039361/",
+      "papel": "contexto: filtro MSV e ganho de 100 a 1.000 vezes do HMMER3 sobre o HMMER2 (resumo lido no PubMed)"
+    },
+    {
+      "titulo": "Paysan-Lafosse T. e colegas, \"The Pfam protein families database: embracing AI/ML\", Nucleic Acids Research 53(D1):D523-D534 (2025)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39540428/",
+      "papel": "contexto: integração do Pfam ao InterPro, no EMBL-EBI, e famílias ainda por classificar (resumo lido no PubMed)"
+    },
+    {
+      "titulo": "Rajković A. e colegas, \"HMMER web server: 2026 update\", Nucleic Acids Research 54(W1):W272-W278 (2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42037125/",
+      "papel": "contexto: crescimento exponencial dos bancos de sequências e reforma da infraestrutura do servidor do HMMER (resumo lido no PubMed)"
+    },
+    {
+      "titulo": "Bommasani R. e colegas, \"On the Opportunities and Risks of Foundation Models\" (arXiv:2108.07258, 2021)",
+      "url": "https://arxiv.org/abs/2108.07258",
+      "papel": "contexto: origem, em Stanford, da expressão modelos de fundação"
+    },
+    {
+      "titulo": "Arndt W., \"Modifying HMMER3 to Run Efficiently on the Cori Supercomputer Using OpenMP Tasking\", IEEE IPDPSW 2018, pp. 239-246",
+      "url": "https://doi.org/10.1109/IPDPSW.2018.00048",
+      "papel": "referência [8] do texto da empresa; dados bibliográficos e vínculo do autor com o NERSC conferidos por busca na web (o artigo não foi lido)"
+    },
+    {
+      "titulo": "Busca na web (16 de dezembro de 2026): verbete Greater London, guia do usuário do HMMER 3.4, comunicado da NVIDIA sobre a H200 e páginas da Convenção sobre Diversidade Biológica (cbd.int)",
+      "url": "",
+      "papel": "contexto: área da Grande Londres (1.572 km²), lançamento do HMMER 3.4 em agosto de 2023 sob licença de código aberto, anúncio da H200 em novembro de 2023 e criação do Fundo Cali na COP16, em 2024"
+    }
+  ]
+}

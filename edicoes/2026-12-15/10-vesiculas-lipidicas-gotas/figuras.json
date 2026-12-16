@@ -1,0 +1,132 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1: Graphical demonstration of the experimental study for the spontaneous and unmediated formation of lipid vesicles by an evaporation-hydration cycle. a,b) Evaporation of the lipid-solvent sessile droplet on the substrate and presence of capillary flow towards the droplet’s contact line. c,d) Formation of the lipid film as a coffee ring and potential self-assembly into lipid bilayers. e,f) Hydration of the lipid film in the form of a sessile droplet on top of the lipid film, and potential formation of the giant lipid vesicles inside the droplet.",
+    "legenda_pt": "Ilustração da hipótese do estudo, não uma imagem real. À esquerda, uma gota de lipídios dissolvidos em solvente pousa sobre uma lâmina de vidro e, ao evaporar, um fluxo interno (setas vermelhas) arrasta as moléculas para a borda. No centro, a gota seca deixa um anel de lipídios, e o detalhe ampliado mostra a bicamada, com as cabeças voltadas para fora e as caudas para dentro. À direita, uma nova gota com soluto reidrata o anel, e vesículas gigantes surgem dentro dela.",
+    "alt": "Seis painéis ilustrados: uma gota rosa sobre uma lâmina de vidro, um anel rosa deixado na lâmina, um bloco de esferas cor de pêssego com hastes formando duas camadas, uma gota azul transparente sobre o anel e o corte de uma gota com círculos vermelhos pontilhados no interior.",
+    "credito": "Crédito: Jahangir et al. (2026), arXiv:2612.13576 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2: Dried lipid films as the result of evaporation of the lipid-solvent sessile droplets. a,b) Fluorescence microscopy images of dried lipid films on a polymer-brushed substrate at molar concentrations of 54.5 mM and 5.5 mM, respectively. c) Fluorescence microscopy images of dried lipid films, 5.5 mM, on a clean glass surface. d-f) 3D surface plots of the lipid film shown in panels a-c, representing an optical reconstruction of the pattern’s topology. g) Representative profilometer image of a dried lipid pattern on PLL-g-PEG-coated glass formed at a concentration of 5.5 mM (red arrows indicate the scanning direction). h) Height profile of the lipid deposition pattern on PLL-g-PEG-coated glass at 54.5 mM, showing elevated boundaries and a gradual decrease toward the center. i) Height profile corresponding to panel (g) (5.5 mM), showing a pronounced edge peak followed by periodic height oscillations toward the center.",
+    "legenda_pt": "O que sobra quando a gota de lipídios seca. No alto, imagens de fluorescência (lipídios em ciano): com 54,5 milimolar sobre vidro revestido pela escova polimérica PLL-g-PEG, uma borda larga e um aglomerado central; com 5,5 milimolar, vários anéis concêntricos; no vidro limpo, só o anel clássico (barra de 500 micrômetros). No meio, o relevo reconstruído em 3D. Embaixo, a imagem do perfilômetro e os perfis de altura da borda para o centro: até cerca de 10,5 micrômetros na amostra concentrada e um pico de borda de cerca de 6,3 micrômetros na diluída.",
+    "alt": "Painel com três imagens de fluorescência ciano de depósitos circulares (um disco de borda larga, um conjunto de anéis concêntricos e um anel irregular), três relevos 3D em roxo, laranja e branco, uma imagem em tons de cinza com uma seta vermelha e dois gráficos de linha ciano sobre fundo preto.",
+    "credito": "Crédito: Jahangir et al. (2026), arXiv:2612.13576 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 7,
+    "legenda_original": "Figure 3: in-situ GISAXS measurements of the evaporation lipid-solvent droplet. a) Scheme of the droplet deposition and scanning GISAXS method. The X-ray beam is indicated by the pink circle and the scan direction is from left to right. After deposition of the droplet, the solvent starts to evaporate. Subsequently, the X-ray beam approaches the droplet edge, probing of the late evaporation and structure formation stages with the X-ray beam. The vertical dashed line indicates the initial X-ray beam position. b) From left to right, the GISAXS pattern prior to droplet deposition, at the drying stage at t = 38.9 s and, the dried film at the same position. The qy,qz coordinate system is indicated together with a scale bar. The horizontal dashed line indicates the sample horizon and the red cross indicates the direct beam. Both specular and direct beam are shadowed by circular beam stops. SB denotes the position of the specular peak. The red rectangle indicates the region of interest for the vertical cut. c) P1 and P2 indicate characteristic peaks of the formed lipid film. Vertical cuts for the -15.6s until 72.6 s (t = 0 s denotes the droplet deposition, i.e. 7th GISAXS images or 7th curve from the bottom). The two characteristic peaks P1 and P2 are marked. Vertical cuts for the same positions are probed in the drying stage (left) and in the fully dried state (right). d) Intensity of peak P2 as a function of time obtained from a Lorentzian fit of the peak in panel c, during the residual solvent evaporation stage. The solid lines indicates intensity ∝ time growth law.",
+    "legenda_pt": "Raios X rasantes acompanham a secagem da gota. Em (a), o esquema: o feixe (círculo rosa) varre a lâmina da esquerda para a direita enquanto a gota é depositada e evapora. Em (b), padrões no detector antes da gota, durante a secagem e no filme seco, com a intensidade em cores numa escala logarítmica; setas marcam os picos P1 e P2. Em (c), cortes empilhados no tempo mostram P1, perto de 1,11 por nanômetro, e depois P2, perto de 1,45. Em (d), a intensidade de P2 cresce em proporção ao tempo.",
+    "alt": "Esquema em quatro etapas de uma gota azul sobre uma faixa amarela e um círculo rosa, três quadros azul-escuros de detector com uma faixa vertical brilhante e barras de cores, dois gráficos com dezenas de curvas azuis empilhadas e um gráfico log-log com pontos cinza sobre uma reta preta.",
+    "credito": "Crédito: Jahangir et al. (2026), arXiv:2612.13576 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 9,
+    "legenda_original": "Figure 4: Formation of lipid assemblies from the lipid film as the result of solutal Marangoni flow inside the hydration droplet. a) Schematics of the hydration droplet, highlighting the central area (*) and periphery (**) of the droplet. b, c) Fluorescence microscope images of tubule formation at the periphery of the lipid film, along with lipid buds in the central part of the hydration droplet. d) Growth of the lipid buds in size over time. e) Growth of the myelin figures (tubule shape) in length over time. f) Measurements of the surface area of tubules and the lipid buds growing over time. g) Schematic representation of capillary and solutal Marangoni flow inside the evaporating sessile droplet. h) Schematic representation of the mechanism of lipid tubule growth due to the presence of an inward Marangoni flow. i) Velocity values of the inward (Marangoni) and outward (capillary) flows inside the hydration droplet.",
+    "legenda_pt": "Como nascem tubos e brotos de lipídios na gota de reidratação. O esquema (a) marca com um asterisco o centro da gota e com dois a periferia. Nas imagens de fluorescência, filamentos, as figuras de mielina, brotam da borda do filme, e brotos arredondados aparecem no centro; uns e outros crescem em minutos, e o gráfico (f) acompanha suas áreas por 8 minutos. O desenho (g) ilustra a recirculação entre o fluxo capilar e o de Marangoni, e o (h), o fluxo de Marangoni, dirigido ao centro, puxando um tubo; o gráfico (i) traz velocidades de cerca de 0,1 micrômetro por segundo nos dois sentidos.",
+    "alt": "Painel com o desenho de uma gota azul em corte com setas, imagens de fluorescência ciano com filamentos finos e manchas arredondadas, um gráfico com duas curvas crescentes em azul e vermelho com faixas sombreadas, duas ilustrações 3D azuis e um gráfico de duas linhas oscilantes.",
+    "credito": "Crédito: Jahangir et al. (2026), arXiv:2612.13576 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 11,
+    "legenda_original": "Figure 5: Shear stress as the result of inward Marangoni flow inside the hydration droplet. a) Schematics of the droplet highlighting the inward flow and the resulting shear on the lipid film (τr). The red arrows represent shear forces as the result of Marangoni flow. b) The graph showing the scale of shear forces applied on the lipid film along the radius of the droplet (the rim of the droplet is situated at R = 1 mm), showing higher values close to the contact line of the droplet where the myelin figures were observed in the experiments.",
+    "legenda_pt": "Quanto a corrente interna esfrega o filme de lipídios. À esquerda, o modelo da gota como uma calota, com raio R, altura máxima h0, velocidade do fluxo para dentro Ui e tensão de cisalhamento τr sobre o fundo. À direita, a tensão calculada, em micropascals, ao longo do raio até a linha de contato, a 1 milímetro do centro: mínima no meio, em décimos de micropascal, onde ficam os brotos, e com subida abrupta junto à borda, onde surgem as figuras de mielina. Sacarose em azul, PEG a 1% em vermelho e água pura, tracejada, em zero.",
+    "alt": "À esquerda, ilustração 3D de meia calota azul com setas vermelhas e cotas R, r, h0 e h; à direita, gráfico com linhas azul e vermelha quase planas que sobem na vertical perto de 1,0 milímetro, uma linha verde tracejada em zero e uma linha pontilhada vertical.",
+    "credito": "Crédito: Jahangir et al. (2026), arXiv:2612.13576 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 12,
+    "legenda_original": "Figure 6: Reversal dynamics in the lipid tubules due to the drying out of the hydration droplet. a) Time-lapse images of the lipid tubule retracting as a result of the drying out of the hydration droplet. b) Graph showing the decrease in length of the lipid tubule and the increase in the surface area of the basal lipid bud. c) Wrinkling instability observed in the long lipid tubules during drying out. d) Extreme deformation of the lipid tubules shortly before complete drying.",
+    "legenda_pt": "Quando a gota de reidratação seca, o processo se inverte. Em (a), quatro instantâneos ao longo de 33 minutos mostram um tubo de lipídios encolhendo no sentido da seta amarela, enquanto um broto cresce em sua base (contorno pontilhado). O gráfico (b) registra a queda quase linear do comprimento do tubo, de cerca de 350 para 160 micrômetros (azul), e o aumento da área do broto (vermelho). Em (c) e (d), tubos longos se enrugam em ondas regulares e se deformam pouco antes da secagem completa.",
+    "alt": "Quatro imagens de fluorescência ciano de um filamento que encurta, com seta amarela tracejada e contornos amarelos pontilhados, um gráfico com uma reta azul descendente e uma vermelha ascendente que se cruzam e duas imagens de filamentos ondulados.",
+    "credito": "Crédito: Jahangir et al. (2026), arXiv:2612.13576 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 14,
+    "legenda_original": "Figure 7: Giant vesicle assemblies formed inside the hydrating sessile droplet obtained from a hydrated with 0.2M sucrose solution. a) Phase contrast microscopy image of a multi-lamellar lipid vesicle. b) Fluorescence microscopy images of a uni-lamellar lipid bud and a multi-lamellar lipid tubule inside the hydration droplet. c) Example of pearling instability inside the hydration droplet, as an instability form that occurs in lipid tubules experiencing strong shear forces. d) Examples of the collected lipid assemblies from the hydration droplet, showing a wide range of shapes. e) An example of a free-standing lipid tubule with pearling instability. f) Measurements of the size distribution of the collected vesicles. g) Confocal images of the lipid structures confirming similar structures seen in panel (d).",
+    "legenda_pt": "As estruturas formadas na gota de reidratação com sacarose 0,2 molar. Em (a), vesícula de várias camadas vista em contraste de fase; em (b), um broto de uma camada e um tubo de várias camadas em fluorescência; em (c) e (e), tubos estrangulados como colares de contas, a instabilidade de *pearling*. Em (d) e nas imagens confocais em vermelho (g), estruturas recolhidas da gota: vesículas gigantes de uma e de várias camadas e vesículas cheias de vesículas menores. O histograma (f), também das estruturas recolhidas, mostra diâmetros de cerca de 0,5 a 12,5 micrômetros, concentrados entre 1,5 e 7.",
+    "alt": "Mosaico de microscopia: um anel duplo em tons de cinza, um broto e um bastonete ciano sobre fundo preto, um tubo com contas em cinza, três círculos ciano de aspectos diferentes, uma fileira de contas ciano ligada a uma esfera, um histograma de barras azuis e três imagens confocais de círculos vermelhos.",
+    "credito": "Crédito: Jahangir et al. (2026), arXiv:2612.13576 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure S1",
+    "pagina": 25,
+    "legenda_original": "Figure S1: Surface topography and cross-sectional profile of the dried lipid deposit. a) Optical image of the dried droplet deposit, where the arrow indicates the radial line along which the height profile was measured. b) 3D surface topography map of the lipid deposition. c) Corresponding height profile along the radial trajectory in (a), showing the elevation and thickness distribution of the lipid deposit from the contact line toward the center.",
+    "legenda_pt": "Do material suplementar do artigo. O depósito seco da solução de lipídios de 5,5 milimolar sobre vidro limpo, sem revestimento. Em (a), a imagem óptica com a seta que marca a linha medida, da borda ao centro. Em (b), o mapa topográfico em falsas cores, do azul (baixo) ao laranja (alto). Em (c), o perfil de altura: um pico de quase 14 micrômetros junto à borda, que cai para um ou dois micrômetros a cerca de 200 micrômetros dela. É o anel de café clássico, sem os anéis múltiplos vistos no vidro revestido.",
+    "alt": "Imagem óptica de um depósito circular claro com borda escura e uma seta ciano do contorno ao centro, um mapa topográfico em faixas de laranja, amarelo, verde e azul e um gráfico de linha ciano sobre fundo preto com um pico à esquerda.",
+    "credito": "Crédito: Jahangir et al. (2026), arXiv:2612.13576 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure S2",
+    "pagina": 26,
+    "legenda_original": "Figure S2: Experimental setup for automated sessile droplet formation. a) Photograph of the custom sample holder with the dispensing tube positioned above the glass substrate. b) The syringe pump used for automated formation of the droplet. c) Assembled sample holder mounted on the GISAXS measurement platform. d) Remote real-time observation of the automated pipetting process via the in-chamber camera.",
+    "legenda_pt": "Do material suplementar do artigo. O aparato que depositava a gota automaticamente durante as medições com raios X no síncrotron. Em (a), o suporte feito sob medida, com o tubo dispensador posicionado sobre a lâmina de vidro, ao lado de uma régua em centímetros. Em (b), a bomba de seringa que empurra a solução de lipídios em clorofórmio. Em (c), o conjunto montado na plataforma do instrumento de GISAXS. Em (d), a imagem da câmera interna, que permitia acompanhar a gota a distância, sem entrar na cabine.",
+    "alt": "Quatro fotografias: um suporte metálico preto com tubo fino sobre uma placa de alumínio e uma régua, uma bomba de seringa preta com teclado e visor verde, o suporte montado entre cabos azuis e peças metálicas de um instrumento e a tela de um monitor mostrando o suporte.",
+    "credito": "Crédito: Jahangir et al. (2026), arXiv:2612.13576 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure S3",
+    "pagina": 27,
+    "legenda_original": "Figure S3: Hydration of lipid film in a microfluidic well. a) Schematic representation of the hydration of lipid film in the well. The well was covered to prevent evaporation. b) Evaporation of the hydration volume as a result of exposing the well. c) Microscopic images showing that no myelin figures are present in the case shown in panel a. d) Formation of myelin figures for the case shown in panel (b). e,f) Formation of myelin figures as the water interface progresses toward the walls. g,h) A schematic view of the receding liquid front showing the formation of the Marangoni flow as a flow directed toward the wall.",
+    "legenda_pt": "Do material suplementar do artigo. O filme de lipídios reidratado num poço de microfluídica. Em (a), o poço tampado, sem evaporação; em (c), após 48 minutos nessa condição, nenhum tubo aparece. Em (b), o poço destampado deixa o líquido evaporar; em (d) a (f), aos 63, 78 e 100 minutos, figuras de mielina brotam à medida que a frente de água recua em direção às paredes. Os desenhos (g, h) mostram o fluxo de Marangoni que surge nessa frente, voltado para a parede, ao lado do fluxo capilar.",
+    "alt": "Dois desenhos de um poço com paredes cinza e líquido azul sobre uma faixa amarela, quatro imagens de fluorescência ciano de anéis com filamentos, uma delas com moldura vermelha pontilhada, e dois esquemas de uma cunha de líquido azul com setas e uma alça vermelha.",
+    "credito": "Crédito: Jahangir et al. (2026), arXiv:2612.13576 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure S4",
+    "pagina": 28,
+    "legenda_original": "Figure S4: Flow fields inside the hydration droplet. The plots show the inward solutal Marangoni flow in blue, the outward capillary flow in red, and combined flow fields of inward and outward flows.",
+    "legenda_pt": "Do material suplementar do artigo. Trajetórias de microesferas fluorescentes usadas como traçadores dentro da gota de reidratação, num campo de cerca de 1,75 milímetro de lado (eixos em micrômetros). No alto, em azul, os trechos que se deslocam para o centro, atribuídos ao fluxo de Marangoni; no meio, em vermelho, os que seguem para a borda, o fluxo capilar; embaixo, os dois sobrepostos. Os dois movimentos aparecem por toda a gota; para os autores, os fluxos para dentro e para fora, de velocidades semelhantes, formam um vórtice de recirculação.",
+    "alt": "Três gráficos quadrados empilhados, com eixos de 0 a 1750 micrômetros, cheios de traços curtos radiais dentro de um contorno circular: o primeiro em azul, o segundo em vermelho e o terceiro com traços azuis e vermelhos misturados.",
+    "credito": "Crédito: Jahangir et al. (2026), arXiv:2612.13576 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure S5",
+    "pagina": 29,
+    "legenda_original": "Figure S5: Fluorescence microscopy images showing the hydration of a pure POPC lipid film (5.5 mM) with a 0.2 M sucrose solution. The middle panel displays an overview of the dried deposit proior to the hydration step. The left and right panels show magnified views (corresponding to the red dashed regions) highlighting the formation of myelin figures and buds from the periphery and central regions, respectively.",
+    "legenda_pt": "Do material suplementar do artigo. Controle feito só com o lipídio POPC, sem o DOPS de carga negativa: filme de 5,5 milimolar reidratado com sacarose 0,2 molar. No centro, o depósito seco antes da reidratação, com anéis concêntricos (barra de 200 micrômetros); os quadros tracejados indicam as regiões ampliadas. À esquerda, na periferia, figuras de mielina já brotam aos 4,2 minutos; à direita, na região central, aparecem brotos arredondados. É o mesmo padrão obtido com a mistura de lipídios.",
+    "alt": "Três imagens de fluorescência ciano: no centro, um depósito circular com muitos anéis concêntricos e dois quadrados vermelhos tracejados; à esquerda, faixas com filamentos finos; à direita, faixas curvas com pontos arredondados brilhantes.",
+    "credito": "Crédito: Jahangir et al. (2026), arXiv:2612.13576 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure S6",
+    "pagina": 30,
+    "legenda_original": "Figure S6: Hydration of the lipid film with pure water in the form of a sessile droplet. Microscopy images show that no myelin figures form on the lipid film. b) Schematic representation of the capillary flow in the pure water droplet flowing toward the contact line.",
+    "legenda_pt": "Do material suplementar do artigo. Controle com água pura, sem soluto, na gota de reidratação. Em (a), o filme de lipídios no início e após 40 minutos: nenhum tubo se forma (barra de 500 micrômetros). Em (b), o esquema da gota de água pura, em que só há o fluxo capilar, dirigido para a borda, enquanto a água evapora (setas amarelas). Para os autores, sem diferença de concentração não surge o fluxo de Marangoni que puxaria os lipídios.",
+    "alt": "Duas imagens de fluorescência ciano quase idênticas de um depósito arredondado, marcadas 0 min e 40 min, e um desenho de meia gota azul-clara sobre uma base, com setas amarelas para fora e setas azuis pontilhadas em direção às bordas.",
+    "credito": "Crédito: Jahangir et al. (2026), arXiv:2612.13576 (preprint) · CC BY 4.0"
+  }
+]
