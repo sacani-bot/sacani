@@ -36,7 +36,7 @@
     "manchete": "🚨 GAIA DR4 ABRE 2,8 BILHÕES DE FONTES, MAIS DE 8 MIL CANDIDATOS A PLANETAS E 23 NOVOS BURACOS NEGROS ADORMECIDOS 🚨",
     "paragrafos": [
       "🔭 O vídeo mostra como o satélite Gaia, da ESA, mediu posições e movimentos de 2,8 bilhões de fontes em 66 meses, e por que só 2 bilhões entraram na tabela principal, a dos dados mais confiáveis.",
-      "📊 Você vai ver o que muda com as séries temporais, liberadas pela primeira vez: 250 milhões de velocidades radiais, 281 milhões de fontes variáveis e 33 milhões de entradas de estrelas com companheiras.",
+      "📊 Você vai ver o que muda com as séries temporais, liberadas pela primeira vez para todas as fontes, e os números do pacote: 250 milhões de velocidades radiais, 281 milhões de fontes variáveis e 33 milhões de entradas de estrelas com companheiras.",
       "🪐 No fim, aparecem os mais de 8 mil candidatos a exoplanetas, os 23 novos buracos negros adormecidos, as limitações que a própria equipe admite e o DR5, que não sai antes do fim de 2030. ⚫"
     ],
     "hashtags": [
@@ -58,7 +58,7 @@
       "Quarto catálogo do Gaia abre as séries temporais de 2,8 bilhões de fontes"
     ],
     "linha_fina": "Artigo aceito pela Astronomy & Astrophysics descreve os 117 produtos do quarto catálogo do Gaia e as limitações que a própria equipe admite.",
-    "meta_descricao": "Gaia DR4 reúne 2,8 bilhões de fontes, 250 milhões de velocidades radiais e, pela primeira vez, as séries temporais de todas elas.",
+    "meta_descricao": "Gaia DR4 reúne 2,8 bilhões de fontes, 250 milhões de velocidades radiais e, pela primeira vez, as séries temporais de todas as fontes.",
     "slug": "gaia-dr4-2-8-bilhoes-de-fontes-series-temporais",
     "palavra_chave": "Gaia DR4",
     "secundarias": [
@@ -67,7 +67,7 @@
       "exoplanetas",
       "buracos negros adormecidos"
     ],
-    "contagem_palavras": 815,
+    "contagem_palavras": 819,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [

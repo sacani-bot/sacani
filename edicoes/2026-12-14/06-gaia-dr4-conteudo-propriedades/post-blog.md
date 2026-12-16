@@ -6,15 +6,15 @@ Isso importa porque o catálogo deixa de ser um livro pronto e passa a trazer os
 
 Lançado por um foguete Soyuz em 19 de dezembro de 2013, o Gaia trabalhou a 1,5 milhão de quilômetros da Terra, quase quatro vezes a distância até a Lua. Fez a última observação científica em 15 de janeiro de 2025 e foi desativado em 27 de março.
 
-O DR4 usa os primeiros 66 meses de observação, de julho de 2014 a janeiro de 2020, período da missão nominal, a planejada na origem. O catálogo anterior, o DR3, de 2022, tinha 34 meses de dados e pouco mais de 1,8 bilhão de fontes.
+O DR4 usa os primeiros 66 meses de observação, de julho de 2014 a janeiro de 2020, e é o catálogo da missão nominal, a planejada na origem. O catálogo anterior, o DR3, de 2022, tinha 34 meses de dados e pouco mais de 1,8 bilhão de fontes.
 
-O artigo que descreve o catálogo é assinado pela Colaboração Gaia, com 471 entradas de autoria e pesquisadores de 170 instituições em 27 países. O primeiro nome individual é o de Anthony Brown, do Observatório de Leiden, nos Países Baixos, e dois autores assinam pela Universidade de São Paulo.
+O artigo que descreve o catálogo é assinado pela Colaboração Gaia, com 471 entradas de autoria e 170 afiliações institucionais em 27 países. O primeiro nome individual é o de Anthony Brown, do Observatório de Leiden, nos Países Baixos, e dois autores assinam pela Universidade de São Paulo.
 
 A especialidade do Gaia é a astrometria, a medida de posições e movimentos dos astros. A paralaxe, o vaivém aparente de uma estrela enquanto a Terra contorna o Sol, lembra o salto do polegar esticado quando se fecha um olho e depois o outro, e revela a distância.
 
 Dobrar o tempo de observação deixa as paralaxes 1,4 vez mais precisas e os movimentos próprios, o deslocamento das estrelas pelo céu, quase 2,8 vezes. Os erros sistemáticos das paralaxes, desvios de calibração, ficaram em 7 a 8 microssegundos de arco em grandes escalas, meia moeda de 1 real vista da Lua.
 
-Pela primeira vez nada foi filtrado, e os 2 bilhões de fontes com astrometria e fotometria, a medida do brilho, mais confiáveis ganharam uma tabela principal. “Essas podem ser consideradas fontes robustas, reais”, escreveram os autores no artigo. Os outros 800 milhões incluem muitas possíveis detecções falsas.
+Pela primeira vez nada foi filtrado, e os 2 bilhões de fontes com astrometria e fotometria, a medida do brilho, mais confiáveis ficaram reunidos na tabela principal. “Essas podem ser consideradas fontes robustas, reais”, escreveram os autores no artigo. Os outros 800 milhões incluem muitas possíveis detecções falsas.
 
 As medidas de velocidade radial, a rapidez com que uma estrela se aproxima ou se afasta de nós, deram um salto. O DR4 traz 250 milhões delas, contra 33,8 milhões no DR3, e 85 milhões são consideradas confiáveis, duas vezes e meia o total anterior.
 
@@ -36,7 +36,7 @@ O DR4 lista ainda 5,37 milhões de candidatos a quasares, núcleos muito luminos
 
 Na Grande Nuvem de Magalhães, galáxia vizinha, a estrutura em três dimensões saiu direto das paralaxes. Proxima Centauri, a estrela mais próxima do Sol, teve a velocidade no céu medida com incerteza de 33 centímetros por segundo, mais devagar que alguém andando.
 
-A equipe admite limitações. O DR4 saiu sob um cronograma apertado, e “é provável que existam muitos problemas nos produtos de dados que não foram detectados antes da publicação”, escreveram os autores no artigo. As incertezas atribuídas a cada medida estão subestimadas em 3% a 30%.
+A equipe admite limitações. O DR4 saiu sob um cronograma apertado, e “é provável que existam muitos problemas nos produtos de dados que não foram detectados antes da publicação”, escreveram os autores no artigo. As incertezas atribuídas às medidas de astrometria estão subestimadas em 3% a 30%.
 
 O consórcio de processamento já usa os dez anos e meio de observações para gerar o DR5, último catálogo da missão, que deve pôr ao alcance planetas gigantes tão afastados de suas estrelas quanto Júpiter do Sol. Ele não sai antes do fim de 2030.
 
