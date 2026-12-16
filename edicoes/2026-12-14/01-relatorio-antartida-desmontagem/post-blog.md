@@ -6,7 +6,7 @@ Para a astrobiologia, ciência que estuda a vida no Universo, o desmanche encerr
 
 A notícia chegou em recados curtos publicados pelo Astrobiology.com, site do editor Keith Cowing. “A caminho de casa agora, então nos últimos dias estivemos fechando o acampamento”, escreveu Andersen, antes de avisar que desligaria o Starlink, internet por satélite da SpaceX, até chegar à base aérea.
 
-A confirmação veio por outro canal. Às 16h01 do dia 14, horário da Costa Leste americana, Cowing acrescentou um recado recebido pelo Garmin Messenger, aplicativo de mensagens por satélite: “Tudo bem, e o acampamento está desmontado agora. Travessia até a base aérea Ultima amanhã de manhã.”
+A confirmação veio por outro canal. Às 16h01 do dia 14, horário da Costa Leste americana, Cowing acrescentou um recado de Andersen pelo Garmin Messenger, aplicativo de mensagens por satélite: “Tudo bem, e o acampamento está desmontado agora. Travessia até a base aérea Ultima amanhã de manhã.”
 
 Andersen é astrobiólogo do Centro Carl Sagan do Instituto SETI, sigla em inglês de busca por inteligência extraterrestre. Lidera expedições a Untersee desde 2008, e esta é sua trigésima à Antártida. Cowing, ex-biólogo espacial da NASA, a agência espacial americana, publica os relatos do amigo desde 1996.
 
@@ -16,7 +16,7 @@ A profundidade chega a 169 m, e ali caberia de pé um prédio de 50 andares. Uma
 
 No fundo, tapetes de cianobactérias, micróbios que fazem fotossíntese, erguem cones de até cerca de meio metro, descritos por Andersen e colegas em 2011. Lembram os estromatólitos, estruturas em camadas feitas por micróbios, cujos fósseis australianos de uns 3,5 bilhões de anos estão entre os sinais de vida mais antigos.
 
-O acampamento ficou sobre o lago congelado, junto à margem, desde a chegada, após uma travessia de cinco horas e meia. Depois da primeira noite, Andersen chamou o lugar de casa pelas próximas seis semanas; até o aviso do dia 14, foram 39 dias.
+O acampamento ficou sobre o lago congelado, junto à margem, desde a chegada, após uma travessia de cinco horas e meia. Depois da primeira noite, Andersen chamou o lugar de casa pelas próximas seis semanas; até o aviso do dia 14, foram 39 dias, pelas contas da reportagem.
 
 Seis imagens de Andersen, que o site data de domingo, 13 de dezembro, acompanham o relato. Numa delas, alguém de casaco vermelho trabalha ajoelhado sobre placas de compensado, com uma parafusadeira amarela ao lado. Em outra, três pessoas trabalham na armação de uma barraca sem a lona.
 
@@ -36,7 +36,7 @@ Com as barracas, foi embora a internet rápida. O Starlink usa milhares de saté
 
 Restou o Garmin Messenger, que, ligado a um comunicador da mesma marca, pode trocar textos curtos pela rede de satélites Iridium. É a diferença entre uma videochamada e um bilhete dobrado, e o bilhete do dia 14 bastou para dizer o essencial.
 
-Segundo o relato seguinte, a travessia de 125 km até a pista, operada pela empresa Ultima Antarctic Logistics, levou seis horas no dia 15, média de uns 21 km/h, ritmo de ciclista amador. O voo para a Cidade do Cabo, na África do Sul, ficou para sexta-feira, 18.
+Segundo o relato seguinte, a travessia de 125 km até a pista, operada pela Ultima Antarctic Logistics, levou seis horas no dia 15, uns 21 km/h pelas contas da reportagem, ritmo de ciclista amador. O voo para a Cidade do Cabo, na África do Sul, ficou para sexta-feira, 18.
 
 O que a temporada rendeu em ciência ainda não se sabe. O plano de outubro era retirar do lago testemunhos de sedimento, cilindros de 2 a 3 m, para datação e análise geoquímica, e os relatos que lemos não dizem se foram coletados nem se o robô submarino desceu.
 

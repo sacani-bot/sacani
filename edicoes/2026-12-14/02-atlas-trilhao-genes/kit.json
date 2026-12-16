@@ -54,8 +54,8 @@
   "seo": {
     "titulo": "Basecamp Research diz acelerar em 84 vezes a classificação de proteínas",
     "alternativos": [
-      "Com versões do HMMER otimizadas pela NVIDIA, empresa diz classificar proteínas 84 vezes mais rápido",
-      "Atlas do Trilhão de Genes: empresa diz acelerar em 84 vezes a busca por famílias de proteínas"
+      "Basecamp diz classificar proteínas 84 vezes mais rápido com a NVIDIA",
+      "Atlas do Trilhão de Genes: empresa diz rodar o HMMER 84 vezes mais rápido"
     ],
     "linha_fina": "Teste da própria empresa com versões do programa HMMER otimizadas pela NVIDIA deu as mesmas respostas em bem menos tempo, mas ainda não passou por revisão por pares.",
     "meta_descricao": "Basecamp Research diz que versões do HMMER otimizadas pela NVIDIA tornaram 84 vezes mais rápida a busca que classifica as proteínas de seu atlas.",
@@ -67,7 +67,7 @@
       "anotação de proteínas",
       "Atlas do Trilhão de Genes"
     ],
-    "contagem_palavras": 833,
+    "contagem_palavras": 832,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [

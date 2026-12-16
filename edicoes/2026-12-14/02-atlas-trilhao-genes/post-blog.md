@@ -12,7 +12,7 @@ O acervo genético da empresa, o BaseData, tinha cerca de 10 bilhões de genes e
 
 O atlas é construído em colaboração com PacBio, Ultima Genomics, NVIDIA e Anthropic, segundo a Basecamp. A primeira fase mira 100 bilhões de sequências de proteína previstas até o fim de 2026, e a seguinte, 1 trilhão de genes até o fim de 2027.
 
-O alvo final é um quatrilhão de tokens de nucleotídeos, as unidades de DNA que um modelo de IA lê. Impresso em Times New Roman corpo 12, diz a empresa, o atlas encheria 400 bilhões de folhas A4, uma pilha de 15 folhas sobre cada metro quadrado da Grande Londres.
+O alvo final é um quatrilhão de tokens de nucleotídeos, as unidades de DNA que um modelo de IA lê. Impresso em Times New Roman corpo 12, diz a empresa, o atlas encheria 400 bilhões de folhas A4, o bastante para cobrir toda a Grande Londres com 15 camadas.
 
 Tudo começa na metagenômica, que sequencia todo o DNA de uma amostra, sem cultivar os organismos. Programas remontam os genomas a partir de fragmentos, como páginas rasgadas de livros misturados, e acham os quadros abertos de leitura, trechos que, traduzidos no computador, viram proteínas previstas.
 
@@ -34,12 +34,12 @@ A rapidez só vale se as respostas não mudarem, e a Basecamp afirma que as trê
 
 No teste de escala, com o conjunto inteiro de 150 milhões de proteínas, quatro placas H200 levaram 5,7 horas, contra uns 72 dias estimados para a versão padrão. Numa regra de três da empresa, 10 bilhões de quadros de leitura, o porte do BaseData, levariam 16 dias, contra 13 anos.
 
-O teste ainda não tem confirmação independente, mediu só a etapa de busca e usou versões da NVIDIA, parceira interessada no resultado. A empresa espera reduzir o processamento do atlas de mais de 20 anos para menos de dois, mas não diz se a meta de 2026 foi cumprida.
+O teste não tem confirmação independente, mediu só a busca e usou versões da NVIDIA, parceira interessada no resultado. Melhorando sequenciamento, montagem e anotação, a empresa espera reduzir o processamento do atlas de mais de 20 anos para menos de dois, sem dizer se cumpriu a meta de 2026.
 
 [IMAGEM 3]
 
 A ligação com a astrobiologia vem da nota do editor do Astrobiology.com, Keith Cowing, na republicação. Para ele, ampliar essa capacidade na genômica da Terra pode preparar para entender a de outros mundos. “Não precisamos saber apenas como funcionam as biotas alienígenas, mas também como evoluíram”, escreveu.
 
-O prazo da primeira fase termina com o ano, e o próximo balanço da Basecamp vai mostrar se a coleta em campo consegue acompanhar o ritmo da nova ferramenta de catalogação.
+O prazo da primeira fase termina com o ano, e o de 2027 dirá se o calendário de multiplicar os dados por dez a cada ano se sustenta fora do papel.
 
 Saiba mais: https://www.basecamp-research.com/news-research/basecamp-research-building-the-trillion-gene-atlas-with-nvidia

@@ -242,3 +242,7 @@ Imagens não usadas (e por quê):
 - Nenhuma das imagens usadas parece gerada por inteligência artificial: fig01 é fotografia; fig02 a fig04 são gráficos e esquemas com texto da empresa.
 
 Crédito de todas as imagens usadas: "Crédito: Basecamp Research (2026) · direitos reservados, reprodução jornalística com crédito".
+
+## Adendo e errata da checagem
+
+- Seção 8 (inventário visual), revisão final da edição: a tabela basecamp_fig2_hmmer_a.png ("PROTEIN ANNOTATION / HMMER IMPLEMENTATIONS"), listada acima entre as imagens não usadas, entrou na matéria como fig04, depois do parágrafo das três implementações. A Figura 2 (basecamp_fig2_hmmer_b.png), descrita acima como fig04, passou a fig05. Os ids da seção 8 são os da produção; os atuais estão em figuras.json e na seção 6 de verificacao.md.

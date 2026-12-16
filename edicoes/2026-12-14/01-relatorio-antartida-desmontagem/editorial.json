@@ -1,8 +1,8 @@
 {
   "cartola": "ASTROBIOLOGIA · ANTÁRTIDA",
   "titulo": "Equipe de Dale Andersen desmonta o acampamento no lago Untersee e se prepara para deixar a Antártida",
-  "linha_fina": "Com o Starlink desligado, duas frases por satélite avisaram em 14 de dezembro que não restava barraca de pé; a travessia de 125 km ficou para o dia 15",
-  "chamada_redes": "⛺ Depois de quase seis semanas sobre o gelo do lago Untersee, na Antártida, a equipe de Dale Andersen desmontou o acampamento-base.\n📡 Com o Starlink desligado, a notícia veio por satélite em duas frases: “Tudo bem, e o acampamento está desmontado agora.”\n#Astrobiologia #Antártida #LagoUntersee #Astrobiology #Antarctica",
+  "linha_fina": "Com o Starlink desligado, duas frases por satélite avisaram no dia 14 que o acampamento estava no chão; a travessia de 125 km ficou para o dia 15",
+  "chamada_redes": "⛺ Depois de quase seis semanas sobre o gelo do lago Untersee, na Antártida, a equipe de Dale Andersen desmontou o acampamento-base.\n📡 Com o Starlink desligado, a notícia veio por satélite: “Tudo bem, e o acampamento está desmontado agora.”\n#Astrobiologia #Antártida #LagoUntersee #Astrobiology #Antarctica",
   "tags_blog": [
     "LAGO UNTERSEE",
     "ANTÁRTIDA",
@@ -35,7 +35,7 @@
     "ENCÉLADO",
     "PROTOCOLO DE MADRI"
   ],
-  "estimativa_palavras": 5563,
+  "estimativa_palavras": 5564,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -84,8 +84,8 @@
       "papel": "literatura de contexto, não citada pelo relato (registro conferido no PubMed): descrição dos estromatólitos cônicos do lago"
     },
     {
-      "titulo": "Space Today, reportagem de 5 de dezembro de 2026 sobre os mergulhos no lago Untersee, e dossiê correspondente",
-      "url": "",
+      "titulo": "Space Today (5 de dezembro de 2026). Equipe de Dale Andersen mergulha sob o gelo do lago Untersee, na Antártida, após dias de vendaval",
+      "url": "https://claude.ai/artifact/CWB3EVrQgtR5TCFicFnnXZ",
       "papel": "coerência de nomes e números do lago (dimensões, profundidade, altitude, coordenadas, origem do nome)"
     },
     {
@@ -94,9 +94,14 @@
       "papel": "contexto, consultado pelo dossiê de apuração: funcionamento do aplicativo pela internet e pela rede de satélites Iridium"
     },
     {
-      "titulo": "Starlink, documentação de altitudes da constelação, e Space.com, chegada do Starlink à Antártida",
+      "titulo": "Starlink, documentação de altitudes da constelação",
       "url": "https://docs.space-safety.starlink.com/docs/space-safety-articles/constellation_altitudes",
-      "papel": "contexto, consultado pelo dossiê de apuração: altitude dos satélites e chegada do serviço à estação McMurdo em 2022"
+      "papel": "contexto, consultado pelo dossiê de apuração: altitude dos satélites"
+    },
+    {
+      "titulo": "SpaceX Starlink internet service begins in Antarctica (Space.com, 2022)",
+      "url": "https://www.space.com/spacex-starlink-internet-service-antarctica",
+      "papel": "contexto, consultado pelo dossiê de apuração: chegada do serviço à estação McMurdo em 2022, com satélites em órbita polar e enlaces a laser"
     }
   ]
 }

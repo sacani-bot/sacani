@@ -32,6 +32,16 @@
   {
     "id": "fig04",
     "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Tabela sem número (texto alternativo)",
+    "pagina": 1,
+    "legenda_original": "No caption in the source. Alt text: HMMER implementations comparison. hmmsearch: Stock HMMER 3.4; cpu_hpc_hmmsearch: NVIDIA’s CPU-optimised build, based on William Arndt’s OpenMP implementation at NERSC [8]; cu_hpc_hmmsearch: NVIDIA’s GPU build (CUDA)",
+    "legenda_pt": "Tabela publicada pela Basecamp Research com as três versões do programa HMMER comparadas no teste de velocidade, todas construídas a partir do mesmo código-fonte do HMMER 3.4. O hmmsearch é o HMMER padrão, sem modificações; o cpu_hpc_hmmsearch é a versão da NVIDIA otimizada para processador comum (CPU), baseada na implementação em OpenMP de William Arndt no NERSC. O cu_hpc_hmmsearch é a versão da NVIDIA para placa gráfica (GPU), escrita em CUDA, a plataforma da fabricante para programar suas placas.",
+    "alt": "Tabela com o título HMMER implementations (implementações do HMMER) e duas colunas, programa e descrição: hmmsearch, HMMER 3.4 padrão; cpu_hpc_hmmsearch, versão da NVIDIA otimizada para CPU, baseada na implementação em OpenMP de William Arndt no NERSC; cu_hpc_hmmsearch, versão da NVIDIA para GPU, em CUDA.",
+    "credito": "Crédito: Basecamp Research (2026) · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
     "rotulo_original": "Figure 2",
     "pagina": 1,
     "legenda_original": "Figure 2. Search speed relative to standard HMMER, using identical inputs and settings. The 84× improvement combines CPU optimisation and GPU acceleration.",

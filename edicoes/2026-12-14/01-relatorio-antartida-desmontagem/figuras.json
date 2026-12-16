@@ -1,62 +1,62 @@
 [
- {
-  "id": "fig01",
-  "arquivo": "imagens/fig01.png",
-  "rotulo_original": "Imagem de destaque",
-  "pagina": 1,
-  "legenda_original": "Lake Untersee Base disassembly -- Dale T. Andersen",
-  "legenda_pt": "Desmontagem do acampamento-base no lago Untersee. Sobre o gelo azulado, uma pessoa de casaco vermelho trabalha ajoelhada em placas de madeira estendidas no chão, com uma parafusadeira amarela ao lado, enquanto barracas, botijões de gás, um quadriciclo e um contêiner azul continuam no lugar. Segundo o Astrobiology.com, as fotos da desmontagem são de domingo, 13 de dezembro de 2026.",
-  "alt": "Acampamento sobre o gelo azulado de um lago, com barracas vermelhas e laranja, botijões de gás e um contêiner azul; em primeiro plano, uma pessoa de casaco vermelho ajoelhada sobre placas de madeira, e montanhas nevadas ao fundo.",
-  "credito": "Crédito: Dale T. Andersen (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
- },
- {
-  "id": "fig02",
-  "arquivo": "imagens/fig02.png",
-  "rotulo_original": "Foto 1 do corpo do post (sem legenda)",
-  "pagina": 1,
-  "legenda_original": "Photos by Dale Andersen from Base Camp takedown at Lake Untersee on Sunday 13 December 2026.",
-  "legenda_pt": "Três integrantes da equipe desmontam a armação de arcos metálicos de uma barraca, cuja cobertura está largada sobre a plataforma de madeira. Ao fundo, a encosta pedregosa da margem do lago Untersee; à direita, um tambor amarelo. Segundo o Astrobiology.com, as fotos da desmontagem são de domingo, 13 de dezembro de 2026.",
-  "alt": "Três pessoas de roupas de frio trabalham nos arcos metálicos de uma barraca sem cobertura, sobre uma plataforma de madeira no gelo, diante de uma encosta de pedras.",
-  "credito": "Crédito: Dale T. Andersen (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
- },
- {
-  "id": "fig03",
-  "arquivo": "imagens/fig03.png",
-  "rotulo_original": "Foto 2 do corpo do post (sem legenda)",
-  "pagina": 1,
-  "legenda_original": "Photos by Dale Andersen from Base Camp takedown at Lake Untersee on Sunday 13 December 2026.",
-  "legenda_pt": "Sob céu encoberto, duas pessoas trabalham na armação arqueada de uma barraca montada sobre plataforma de madeira, enquanto mais duas, agachadas adiante, lidam com um volume cinzento enrolado em cima de uma segunda plataforma. À direita, um trenó azul carregado de bolsas; em primeiro plano, uma caixa de madeira com tubos metálicos por cima. Segundo o Astrobiology.com, as fotos da desmontagem são de domingo, 13 de dezembro de 2026.",
-  "alt": "Lago congelado sob céu nublado, entre encostas escuras; uma armação metálica de barraca sobre plataforma de madeira com duas pessoas, outras duas agachadas adiante, um trenó azul com bolsas e uma caixa de madeira em primeiro plano.",
-  "credito": "Crédito: Dale T. Andersen (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
- },
- {
-  "id": "fig04",
-  "arquivo": "imagens/fig04.png",
-  "rotulo_original": "Foto 3 do corpo do post (sem legenda)",
-  "pagina": 1,
-  "legenda_original": "Photos by Dale Andersen from Base Camp takedown at Lake Untersee on Sunday 13 December 2026.",
-  "legenda_pt": "Dois veículos de esteiras com cabine fechada estão estacionados no gelo do lago, diante de um paredão de picos rochosos riscados de neve e em parte encobertos por nuvens. Atrás deles há tambores amarelos e vermelhos, caixas e caixotes de carga; à esquerda aparece a ponta de uma barraca vermelha. Segundo o Astrobiology.com, as fotos da desmontagem são de domingo, 13 de dezembro de 2026.",
-  "alt": "Dois veículos de esteiras com cabine, estacionados no gelo, com tambores e caixas atrás e montanhas rochosas e pontiagudas ao fundo.",
-  "credito": "Crédito: Dale T. Andersen (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
- },
- {
-  "id": "fig05",
-  "arquivo": "imagens/fig05.png",
-  "rotulo_original": "Captura de tela 1 do corpo do post (duas fotos lado a lado, sem legenda)",
-  "pagina": 1,
-  "legenda_original": "Photos by Dale Andersen from Base Camp takedown at Lake Untersee on Sunday 13 December 2026.",
-  "legenda_pt": "Captura de tela publicada pelo site, com duas fotos lado a lado. À esquerda, cinco pessoas em volta de uma grande lona vermelha estendida no gelo, quatro delas abaixadas para dobrá-la, perto de um trenó azul vazio e de outro trenó carregado de bolsas e caixas de ferramentas; à direita, quatro pessoas desmontam a armação arqueada de uma barraca sobre a plataforma de madeira, ao lado de uma moto de neve. Segundo o Astrobiology.com, as fotos da desmontagem são de domingo, 13 de dezembro de 2026.",
-  "alt": "Duas fotos lado a lado: pessoas dobrando uma lona vermelha no gelo, com trenós carregados em primeiro plano; e pessoas desmontando a armação metálica de uma barraca sobre uma plataforma de madeira.",
-  "credito": "Crédito: Dale T. Andersen (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
- },
- {
-  "id": "fig06",
-  "arquivo": "imagens/fig06.png",
-  "rotulo_original": "Captura de tela 2 do corpo do post (duas fotos lado a lado, sem legenda)",
-  "pagina": 1,
-  "legenda_original": "Photos by Dale Andersen from Base Camp takedown at Lake Untersee on Sunday 13 December 2026.",
-  "legenda_pt": "Captura de tela publicada pelo site, com duas fotos lado a lado. À esquerda, três pessoas sobre a plataforma de madeira de uma barraca reduzida aos arcos metálicos, junto a tambores e a uma barraca laranja de armação de tubos pretos; à direita, o acampamento visto da margem pedregosa, com barracas de pé e um contêiner azul, diante da frente de uma geleira. Segundo o Astrobiology.com, as fotos da desmontagem são de domingo, 13 de dezembro de 2026. A foto da direita, com o acampamento ainda inteiro, não traz data própria.",
-  "alt": "Duas fotos lado a lado: pessoas numa armação metálica de barraca sobre plataforma de madeira, ao lado de tambores e de uma barraca laranja; e o acampamento colorido visto de longe, na superfície branca do lago, com uma geleira ao fundo.",
-  "credito": "Crédito: Dale T. Andersen (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
- }
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem de destaque",
+    "pagina": 1,
+    "legenda_original": "Lake Untersee Base disassembly -- Dale T. Andersen",
+    "legenda_pt": "Desmontagem do acampamento-base no lago Untersee. Sobre o gelo azulado, uma pessoa de casaco vermelho trabalha ajoelhada em placas de madeira estendidas no chão, com uma parafusadeira amarela ao lado, enquanto barracas, botijões de gás, um quadriciclo e um contêiner azul continuam no lugar. Segundo o Astrobiology.com, as fotos da desmontagem são de domingo, 13 de dezembro de 2026.",
+    "alt": "Acampamento sobre o gelo azulado de um lago, com barracas vermelhas e laranja, botijões de gás e um contêiner azul; em primeiro plano, uma pessoa de casaco vermelho ajoelhada sobre placas de madeira, e montanhas nevadas ao fundo.",
+    "credito": "Crédito: Dale T. Andersen (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Foto 1 do corpo do post (sem legenda)",
+    "pagina": 1,
+    "legenda_original": "Photos by Dale Andersen from Base Camp takedown at Lake Untersee on Sunday 13 December 2026.",
+    "legenda_pt": "Três integrantes da equipe desmontam a armação de arcos metálicos de uma barraca, cuja cobertura está largada sobre a plataforma de madeira. Ao fundo, a encosta pedregosa da margem do lago Untersee; à direita, um tambor amarelo. Segundo o Astrobiology.com, as fotos da desmontagem são de domingo, 13 de dezembro de 2026.",
+    "alt": "Três pessoas de roupas de frio trabalham nos arcos metálicos de uma barraca sem cobertura, sobre uma plataforma de madeira no gelo, diante de uma encosta de pedras.",
+    "credito": "Crédito: Dale T. Andersen (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Foto 2 do corpo do post (sem legenda)",
+    "pagina": 1,
+    "legenda_original": "Photos by Dale Andersen from Base Camp takedown at Lake Untersee on Sunday 13 December 2026.",
+    "legenda_pt": "Sob céu encoberto, duas pessoas trabalham na armação arqueada de uma barraca montada sobre plataforma de madeira, enquanto mais duas, agachadas adiante, lidam com um volume cinzento enrolado em cima de uma segunda plataforma. À direita, um trenó azul carregado de bolsas; em primeiro plano, uma caixa de madeira com tubos metálicos por cima. Segundo o Astrobiology.com, as fotos da desmontagem são de domingo, 13 de dezembro de 2026.",
+    "alt": "Lago congelado sob céu nublado, entre encostas escuras; uma armação metálica de barraca sobre plataforma de madeira com duas pessoas, outras duas agachadas adiante, um trenó azul com bolsas e uma caixa de madeira em primeiro plano.",
+    "credito": "Crédito: Dale T. Andersen (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Foto 3 do corpo do post (sem legenda)",
+    "pagina": 1,
+    "legenda_original": "Photos by Dale Andersen from Base Camp takedown at Lake Untersee on Sunday 13 December 2026.",
+    "legenda_pt": "Dois veículos de esteiras com cabine fechada estão estacionados no gelo do lago, diante de um paredão de picos rochosos riscados de neve e em parte encobertos por nuvens. Atrás deles há tambores amarelos e vermelhos, caixas e caixotes de carga; à esquerda aparece a ponta de uma barraca vermelha. Segundo o Astrobiology.com, as fotos da desmontagem são de domingo, 13 de dezembro de 2026.",
+    "alt": "Dois veículos de esteiras com cabine, estacionados no gelo, com tambores e caixas atrás e montanhas rochosas e pontiagudas ao fundo.",
+    "credito": "Crédito: Dale T. Andersen (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Captura de tela 1 do corpo do post (duas fotos lado a lado, sem legenda)",
+    "pagina": 1,
+    "legenda_original": "Photos by Dale Andersen from Base Camp takedown at Lake Untersee on Sunday 13 December 2026.",
+    "legenda_pt": "Captura de tela publicada pelo site, com duas fotos lado a lado. À esquerda, cinco pessoas em volta de uma grande lona vermelha estendida no gelo, quatro delas abaixadas para dobrá-la, perto de um trenó azul vazio e de outro trenó carregado de bolsas e caixas de ferramentas. À direita, quatro pessoas desmontam a armação arqueada de uma barraca sobre a plataforma de madeira, ao lado de uma moto de neve. Segundo o Astrobiology.com, as fotos da desmontagem são de domingo, 13 de dezembro de 2026.",
+    "alt": "Duas fotos lado a lado: pessoas dobrando uma lona vermelha no gelo, com trenós carregados em primeiro plano; e pessoas desmontando a armação metálica de uma barraca sobre uma plataforma de madeira.",
+    "credito": "Crédito: Dale T. Andersen (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Captura de tela 2 do corpo do post (duas fotos lado a lado, sem legenda)",
+    "pagina": 1,
+    "legenda_original": "Photos by Dale Andersen from Base Camp takedown at Lake Untersee on Sunday 13 December 2026.",
+    "legenda_pt": "Captura de tela publicada pelo site, com duas fotos lado a lado. À esquerda, três pessoas sobre a plataforma de madeira de uma barraca reduzida aos arcos metálicos, junto a tambores e a uma barraca laranja de armação de tubos pretos. À direita, o acampamento visto da margem pedregosa, com barracas de pé e um contêiner azul, diante da frente de uma geleira. Segundo o Astrobiology.com, as fotos da desmontagem são de domingo, 13 de dezembro de 2026. A foto da direita, com barracas ainda de pé, não traz data própria.",
+    "alt": "Duas fotos lado a lado: pessoas numa armação metálica de barraca sobre plataforma de madeira, ao lado de tambores e de uma barraca laranja; e o acampamento colorido visto de longe, na superfície branca do lago, com uma geleira ao fundo.",
+    "credito": "Crédito: Dale T. Andersen (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  }
 ]

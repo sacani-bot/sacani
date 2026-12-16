@@ -2,7 +2,7 @@
   "cartola": "GENÔMICA · BIOINFORMÁTICA",
   "titulo": "Basecamp Research diz ter acelerado em 84 vezes a busca que classifica as proteínas de seu atlas de genes",
   "linha_fina": "Versões do programa HMMER otimizadas pela NVIDIA deram as mesmas respostas em bem menos tempo, segundo números da empresa sem revisão por pares",
-  "chamada_redes": "🧬 Empresa que coleta DNA em cavernas e sob o gelo antártico diz ter acelerado em 84 vezes a busca que classifica suas proteínas.\n💻 Teste com versões do HMMER feitas pela NVIDIA, sem revisão por pares.\n🔭 O editor do Astrobiology.com vê ali um treino para a genômica de outros mundos.\n#Genômica #Bioinformática #Astrobiology #Metagenomics",
+  "chamada_redes": "🧬 Empresa que coleta DNA em cavernas e sob o gelo antártico diz ter acelerado em 84 vezes a busca que classifica suas proteínas.\n💻 Teste com versões do HMMER otimizadas pela NVIDIA, sem revisão por pares.\n🔭 O editor do Astrobiology.com vê ali um treino para a genômica de outros mundos.\n#Genômica #Bioinformática #Astrobiology #Metagenomics",
   "tags_blog": [
     "BASECAMP RESEARCH",
     "TRILLION GENE ATLAS",
@@ -41,7 +41,7 @@
     {
       "titulo": "Basecamp Research, \"Building the Trillion Gene Atlas with NVIDIA\" (texto institucional da empresa, sem autor assinado, 7 de dezembro de 2026)",
       "url": "https://www.basecamp-research.com/news-research/basecamp-research-building-the-trillion-gene-atlas-with-nvidia",
-      "papel": "fonte principal: texto integral lido para a reportagem, números do teste do HMMER, metas do atlas, citações da empresa e origem das quatro figuras"
+      "papel": "fonte principal: texto integral lido para a reportagem, números do teste do HMMER, metas do atlas, citações da empresa e origem das cinco figuras"
     },
     {
       "titulo": "Astrobiology.com, \"Basecamp Research Is Building the Trillion Gene Atlas with NVIDIA\" (14 de dezembro de 2026), com nota do editor Keith Cowing",
