@@ -6,7 +6,7 @@ Isso pesa na busca por ar nesses mundos. Nos planetas temperados, estudos com o 
 
 TRAPPIST-1 fica a pouco mais de 40 anos-luz, na constelação de Aquário. É uma anã ultrafria, com 9% da massa do Sol e superfície a 2.566 kelvins, menos da metade da temperatura solar. A equipe do belga Michaël Gillon anunciou seus planetas em 2016 e 2017.
 
-Os sete passam diante da estrela, vistos daqui, e cada passagem, ou trânsito, tapa parte da luz. Pelas nossas contas, o planeta TRAPPIST-1 e encobre 0,5% do disco; a Terra diante do Sol, menos de 0,01%. Um planeta com ar barra mais luz nas cores que moléculas como a água absorvem.
+Os sete passam diante da estrela, vistos daqui, e cada passagem, ou trânsito, tapa parte da luz. Pelas contas da reportagem, o planeta TRAPPIST-1 e encobre 0,5% do disco; a Terra diante do Sol, nem 0,01%. Um planeta com ar barra mais luz nas cores que moléculas como a água absorvem.
 
 Medir essa sombra cor por cor dá o espectro de transmissão, a impressão digital química do ar. É como julgar um vitral pela lâmpada atrás dele: se a lâmpada muda de tom, culpa-se o vidro. Em TRAPPIST-1, manchas frias e fáculas quentes, regiões magnéticas da superfície, devem fazer a lâmpada mudar.
 
@@ -18,7 +18,7 @@ Todas as visitas usaram a Câmera de Campo Amplo 3 (WFC3) e um grisma que separa
 
 A visita mais brilhante foi a primeira, de 4 de maio de 2016, e a mais fraca, a de 10 de dezembro de 2017, 585 dias depois. Entre as duas, o brilho caiu 1,0681 ± 0,0242%, diferença 44 vezes maior que a incerteza da medida.
 
-A queda lembra uma lâmpada de 100 watts que passasse a brilhar como uma de 99. Parece pouco, mas é umas dez vezes a variação do Sol em seu ciclo de 11 anos e supera o dobro da sombra de TRAPPIST-1 e. Em julho de 2020, a estrela tinha recuperado parte do brilho.
+A queda lembra uma lâmpada de 100 watts que passasse a brilhar como uma de 99. Pelas contas da reportagem, é umas dez vezes a variação do Sol em seu ciclo de 11 anos e supera o dobro da sombra de TRAPPIST-1 e. Em julho de 2020, a estrela recuperara parte do brilho.
 
 ## Suspeitos e pistas
 
@@ -34,7 +34,7 @@ Cor por cor, a história se complica. Comparando as nove visitas, com máximos e
 
 O pico de 1,25 micrômetro tem um vizinho, a linha Paschen-beta (Paβ), luz do hidrogênio em 1,282 micrômetro que indica a atividade estelar na cromosfera, camada aquecida por processos magnéticos. A força dessa linha acompanhou o brilho, numa associação que só um de dois testes estatísticos considerou significativa.
 
-Essa semelhança “também pode ser um indício de um ciclo de atividade em TRAPPIST-1”, escreveram os autores no artigo. Outras anãs vermelhas têm ciclos de vários anos, em média perto de 7, e os 4,2 anos do Hubble cobririam só um pedaço.
+Essa semelhança “também pode ser um indício de um ciclo de atividade em TRAPPIST-1”, escreveram os autores no artigo, sem poder confirmá-lo com nove visitas. Ciclos relatados em várias anãs vermelhas duram em média perto de 7 anos; o Hubble cobriu 4,2.
 
 [IMAGEM 3]
 
