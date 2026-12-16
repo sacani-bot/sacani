@@ -1,0 +1,157 @@
+{
+  "cartola": "MARTE · CURIOSITY",
+  "titulo": "Curiosity abre seu 49º furo em Marte numa rocha forrada de formas de cristal do tamanho de grãos de arroz",
+  "linha_fina": "Imagem da NASA mostra o buraco de 16 milímetros, e para a equipe as lascas sugerem que a cratera Gale foi habitável por mais tempo",
+  "chamada_redes": "📸 A NASA divulgou a foto de perto do 49º furo do Curiosity em Marte, aberto numa rocha forrada de lascas do tamanho de grãos de arroz.\n🔬 Para a equipe, essas formas de cristal são o sinal mais recente de que o início da era mais seca de Marte ainda teve água.\n#Marte #Curiosity #Astrobiologia #Mars #Astrobiology",
+  "tags_blog": [
+    "CURIOSITY",
+    "MARTE",
+    "NASA",
+    "JPL",
+    "NAZCA",
+    "MAHLI",
+    "CRATERA GALE",
+    "MONTE SHARP",
+    "FORMAS DE CRISTAL",
+    "PERFURAÇÃO",
+    "CHEMIN",
+    "SAM",
+    "CHEMCAM",
+    "LIBS",
+    "APXS",
+    "DIFRAÇÃO DE RAIOS X",
+    "SULFATOS",
+    "GIPSITA",
+    "PSEUDOMORFOS",
+    "HABITABILIDADE",
+    "ÁGUA EM MARTE",
+    "ASTROBIOLOGIA",
+    "GEOLOGIA PLANETÁRIA",
+    "JIPE-ROBÔ",
+    "MARS SCIENCE LABORATORY",
+    "PHOTOJOURNAL",
+    "YARDANGS",
+    "SOL MARCIANO",
+    "MALIN SPACE SCIENCE SYSTEMS",
+    "PLANETA VERMELHO"
+  ],
+  "estimativa_palavras": 5883,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA/JPL-Caltech/MSSS. Curiosity’s Close-Up of the ‘Nazca’ Drill Hole (PIA26809). NASA Photojournal, 8 de dezembro de 2026",
+      "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/",
+      "papel": "texto de origem (imagem e legenda institucionais) lido na íntegra; origem das duas figuras do furo"
+    },
+    {
+      "titulo": "Astrobiology.com, 15 de dezembro de 2026: Curiosity's Close-Up of the 'Nazca' Drill Hole On Mars (publicação de Keith Cowing que reproduz a legenda da NASA)",
+      "url": "https://astrobiology.com/2026/12/15/curiositys-close-up-of-the-nazca-drill-hole-on-mars/",
+      "papel": "republicação que trouxe o tema à edição; conferida contra o original da NASA"
+    },
+    {
+      "titulo": "NASA/JPL-Caltech/MSSS. Curiosity’s Close-up of Crystal Forms on ‘Nazca’ (PIA26808). NASA Photojournal, 8 de dezembro de 2026",
+      "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/",
+      "papel": "imagem irmã: legenda lida na íntegra, origem das duas figuras do mosaico e fonte da divergência entre os sóis 5.065 e 5.067"
+    },
+    {
+      "titulo": "Jet Propulsion Laboratory. NASA’s Mars Rovers Close Out Year of Records, New Science (notícia 2026-092), 8 de dezembro de 2026",
+      "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+      "papel": "falas de Ashwin Vasavada, descrição e interpretação das lascas, recordes de altitude e de longevidade e próximos passos (yardangs)"
+    },
+    {
+      "titulo": "Lucy Lim (Goddard). Curiosity Blog, Sols 5016-5021: Fantastic Minerals and How to Detect Them (planejamento de 18 de setembro de 2026)",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5016-5021-fantastic-minerals-and-how-to-detect-them/",
+      "papel": "mudança de textura na região de Chiu Chiu, hipóteses de origem, medidas de Salar de Vacas e motivo da campanha de perfuração"
+    },
+    {
+      "titulo": "Lucy Thompson (University of New Brunswick). Curiosity Blog, Sols 5022-5028: Cashing in at Cache Creek (planejamento de 25 de setembro de 2026)",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5022-5028-cashing-in-at-cache-creek/",
+      "papel": "48º furo (Basque Lakes), quadrantes e nomes dos alvos, triagem de um alvo de perfuração, distância e ganho de altitude da missão"
+    },
+    {
+      "titulo": "Michelle Minitti (MAHLI). Curiosity Blog, Sols 5029-5035: Back in the Lab (planejamento de 1º de outubro de 2026)",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5029-5035-back-in-the-lab/",
+      "papel": "papel do CheMin e do SAM nas campanhas de perfuração e custo em energia"
+    },
+    {
+      "titulo": "Alex Innanen (York University). Curiosity Blog, Sols 5036-5042: Watching the Clouds Go By (planejamento de 9 de outubro de 2026)",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5036-5042-watching-the-clouds-go-by/",
+      "papel": "definição de rejeitos da perfuração, experimento adicional do SAM, ano marciano 39 e volta à região de Chiu Chiu"
+    },
+    {
+      "titulo": "Lucy Lim (Goddard). Curiosity Blog, Sols 5043-5049: Preparing to Drill at ‘Nazca’ (planejamento de 16 de outubro de 2026)",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5043-5049-preparing-to-drill-at-nazca/",
+      "papel": "escolha do bloco Nazca, hipótese das formas de cristal, pseudomorfos, QRM da MAHLI, perfil de profundidade da ChemCam e imagens de Fobos"
+    },
+    {
+      "titulo": "Susanne P. Schwenzer (Open University). Curiosity Blog, Sols 5050-5055: It’s Nazca, Our 49th Drill Hole (planejamento de 23 de outubro de 2026)",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5050-5055-its-nazca-our-49th-drill-hole/",
+      "papel": "testes de estabilidade e de pré-carga, perfuração do 49º furo, entrega ao CheMin e medidas nos rejeitos"
+    },
+    {
+      "titulo": "Remington Free (JPL). Curiosity Blog, Sols 5056-5062: Charging Back Up! (planejamento de 30 de outubro de 2026)",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5056-5062-charging-back-up/",
+      "papel": "entregas ao SAM e ao CheMin, limpeza da broca (RAGE), restrições de energia, teste de paralelismo e imagem do sol 5062 usada no cálculo das datas"
+    },
+    {
+      "titulo": "William Farrand (Space Science Institute). Curiosity Blog, Sols 5063-5069: Rocks and Chips (planejamento de 6 de novembro de 2026)",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5063-5069-rocks-and-chips/",
+      "papel": "fim da campanha de Nazca, observações noturnas da MAHLI, eclipse de Fobos e imagem datada de 7 de novembro, sol 5067"
+    },
+    {
+      "titulo": "Abigail Fraeman (JPL). Curiosity Blog, Sols 5070-5076: The Return of the Polygons (planejamento de 13 de novembro de 2026)",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5072-5076-the-return-of-the-polygons/",
+      "papel": "volta à subida, rumo à unidade dos yardangs, e novos polígonos"
+    },
+    {
+      "titulo": "Abigail Fraeman (JPL). Curiosity Blog, Sols 4900-4907: Pasadena, We Have a Drill Sample! (planejamento de 22 de maio de 2026)",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4900-4907-pasadena-we-have-a-drill-sample/",
+      "papel": "incidente do bloco Atacama, furo de Campo Marte, quantidade de amostra e profundidade habitual dos furos"
+    },
+    {
+      "titulo": "NASA Science Editorial Team. Crystal Balls May Show the Future, but Gypsum Crystals Tell Us About the Past (blog do Curiosity, 8 de outubro de 2018)",
+      "url": "https://science.nasa.gov/blog/crystal-balls-may-show-the-future-but-gypsum-crystals-tell-us-about-the-past/",
+      "papel": "antecedente dos cristais de Mojave e do artigo de Kah e colegas na Terra Nova"
+    },
+    {
+      "titulo": "NASA/JPL-Caltech/MSSS. Curiosity Views Crystal Forms at ‘Chiu Chiu’ (PIA26806), 8 de dezembro de 2026",
+      "url": "https://science.nasa.gov/photojournal/curiosity-views-crystal-forms-at-chiu-chiu/",
+      "papel": "data, tamanho e descrição do bloco Chiu Chiu"
+    },
+    {
+      "titulo": "NASA/JPL-Caltech/MSSS. Curiosity’s Panorama of ‘Mishe Mokwa’ Butte (PIA26807), 8 de dezembro de 2026",
+      "url": "https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte/",
+      "papel": "altura estimada da meseta Mishe Mokwa"
+    },
+    {
+      "titulo": "NASA/JPL-Caltech/MSSS. Curiosity’s First Sample Drilling (PIA16726), 9 de fevereiro de 2013",
+      "url": "https://science.nasa.gov/photojournal/curiositys-first-sample-drilling/",
+      "papel": "data e dimensões do primeiro furo, John Klein"
+    },
+    {
+      "titulo": "NASA/JPL-Caltech/MSSS. NASA’s Curiosity Discovers a Field of Martian Polygons (PIA26729), 29 de julho de 2026",
+      "url": "https://science.nasa.gov/photojournal/nasas-curiosity-discovers-a-field-of-martian-polygons/",
+      "papel": "campo de polígonos de junho de 2026 e hipóteses de formação"
+    },
+    {
+      "titulo": "NASA/JPL-Caltech/MSSS. NASA’s Curiosity Captures Dawn Breaking on Wind-Carved Cliffs (PIA25629), 7 de outubro de 2026",
+      "url": "https://science.nasa.gov/photojournal/nasas-curiosity-captures-dawn-breaking-on-wind-carved-cliffs/",
+      "papel": "camada dos yardangs e possível lacuna no registro climático do monte Sharp"
+    },
+    {
+      "titulo": "NASA Science. Curiosity Reaches 1-Kilometer Elevation Gain, 26 de agosto de 2026",
+      "url": "https://science.nasa.gov/mars/curiosity-reaches-1-kilometer-elevation-gain/",
+      "papel": "marca de 1 quilômetro de altitude e dados do monte Sharp"
+    },
+    {
+      "titulo": "NASA Science. Mars Science Laboratory: Curiosity Rover (página da missão)",
+      "url": "https://science.nasa.gov/mission/msl-curiosity/",
+      "papel": "datas de lançamento e pouso, dimensões, objetivo da missão e moléculas orgânicas de Cumberland"
+    },
+    {
+      "titulo": "NASA Science. Curiosity Rover: Science Instruments",
+      "url": "https://science.nasa.gov/mission/msl-curiosity/science-instruments/",
+      "papel": "especificações da MAHLI, do APXS, da ChemCam, do CheMin, do SAM e da Mastcam"
+    }
+  ]
+}

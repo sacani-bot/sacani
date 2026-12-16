@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "CURIOSITY",
+    "MARTE",
+    "NASA",
+    "JPL",
+    "NAZCA",
+    "MAHLI",
+    "CRATERA GALE",
+    "MONTE SHARP",
+    "FORMAS DE CRISTAL",
+    "PERFURAÇÃO",
+    "CHEMIN",
+    "SAM",
+    "CHEMCAM",
+    "LIBS",
+    "APXS",
+    "DIFRAÇÃO DE RAIOS X",
+    "SULFATOS",
+    "GIPSITA",
+    "PSEUDOMORFOS",
+    "HABITABILIDADE",
+    "ÁGUA EM MARTE",
+    "ASTROBIOLOGIA",
+    "GEOLOGIA PLANETÁRIA",
+    "JIPE-ROBÔ",
+    "MARS SCIENCE LABORATORY",
+    "PHOTOJOURNAL",
+    "YARDANGS",
+    "SOL MARCIANO",
+    "MALIN SPACE SCIENCE SYSTEMS",
+    "PLANETA VERMELHO"
+  ],
+  "meta_texto": {
+    "chamada": "🔍 Em volta de um furo menor que uma moeda, o Curiosity fotografou em Marte lascas do tamanho de grãos de arroz que a equipe da NASA vê como pista de água antiga.",
+    "manchete": "🚨 CURIOSITY ABRE O 49º FURO EM MARTE NUMA ROCHA FORRADA DE FORMAS DE CRISTAL DO TAMANHO DE GRÃOS DE ARROZ 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra a foto que a NASA divulgou em 8 de dezembro: o 49º furo do jipe Curiosity em Marte, um buraco de 16 milímetros no bloco Nazca, pouco menor que uma moeda de 10 centavos de dólar.",
+      "🔬 Em volta do furo, lascas e palitos do tamanho de grãos de arroz. Para a equipe, um mineral cresceu entre grãos de sedimento antes de tudo virar rocha, como acontece sob lagos secos na Terra.",
+      "💧 Para o cientista do projeto, Ashwin Vasavada, essas formas são sinal de que o início da era mais seca de Marte foi inesperadamente úmido. A análise química do pó ainda não foi divulgada."
+    ],
+    "hashtags": [
+      "#Marte",
+      "#Curiosity",
+      "#NASA",
+      "#Astrobiologia",
+      "#CrateraGale",
+      "#Mars",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Curiosity fotografa seu 49º furo em Marte, cercado de 'grãos de arroz'",
+    "alternativos": [
+      "Foto da NASA mostra de perto o 49º furo do Curiosity, no bloco Nazca",
+      "Lascas junto ao 49º furo do Curiosity sugerem água num Marte que secava"
+    ],
+    "linha_fina": "Foto da câmera MAHLI mostra o buraco de 16 milímetros no bloco Nazca, cercado de formas de cristal que a equipe vê como sinal de água no início da era mais seca de Marte.",
+    "meta_descricao": "Curiosity abriu o 49º furo em Marte, no bloco Nazca: a câmera MAHLI mostra o buraco de 16 mm entre formas de cristal do tamanho de grãos de arroz.",
+    "slug": "curiosity-49-furo-marte-nazca-formas-de-cristal",
+    "palavra_chave": "Curiosity",
+    "secundarias": [
+      "Marte",
+      "furo de Nazca",
+      "câmera MAHLI",
+      "formas de cristal"
+    ],
+    "contagem_palavras": 834,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, o braço robótico de um jipe de seis rodas, parecido com o Curiosity, mantém a broca apoiada num bloco de rocha bege coberto de pequenas lascas, numa encosta de camadas de sedimento sob o céu amarelado e empoeirado de Marte.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, corte ilustrado de uma camada de areia de antigas dunas marcianas, já soterrada, com água salgada entre os grãos e cristais em forma de lâmina e de agulha crescendo em volta deles, sob a superfície seca e alaranjada de Marte.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um jipe de seis rodas parecido com o Curiosity, pequeno no quadro, sobe a encosta de uma montanha de camadas deixando rastros na areia, rumo a uma faixa de penhascos esculpidos pelo vento, sob a luz baixa do fim de tarde marciano.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}

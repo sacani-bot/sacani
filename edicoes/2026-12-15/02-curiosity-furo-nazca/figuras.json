@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "PIA26809, “Curiosity’s Close-Up of the ‘Nazca’ Drill Hole” (imagem principal)",
+    "pagina": 1,
+    "legenda_original": "NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” was captured Nov. 7, 2026, the 5,065th Martian day, or sol, of the mission. The rock surface includes crystal forms about the size of rolled oats or grains of rice that are mostly made of ancient sediment. A small amount of crystal mineral within the sediment grew into the flakelike and sticklike textures seen here. This single close-up image was captured by the Mars Hand Lens Imager (MAHLI) camera on the end of Curiosity’s robotic arm. The color has been adjusted to match lighting conditions as the human eye would see them on Earth.",
+    "legenda_pt": "O 49º furo bem-sucedido do Curiosity em Marte, aberto no bloco de rocha apelidado de Nazca, numa imagem única da câmera MAHLI, instalada na ponta do braço robótico. Segundo a NASA, a foto é de 7 de novembro de 2026. Em volta do buraco circular fica um anel de pó claro, e a rocha ao redor é coberta de formas de cristal do tamanho de flocos de aveia ou de grãos de arroz, feitas sobretudo de sedimento antigo, com texturas de lasca e de palito. A cor foi ajustada para simular a iluminação da Terra.",
+    "alt": "Vista de cima de um furo circular escuro numa rocha marciana bege, cercado por um anel elevado de pó claro; a superfície em volta é coberta de pequenas lascas e palitos dispostos em faixas horizontais.",
+    "credito": "Crédito: NASA/JPL-Caltech/MSSS (2026) · uso livre com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "PIA26809, Figure A (a mesma imagem com barra de escala)",
+    "pagina": 1,
+    "legenda_original": "Figure A is the same image with a scale bar. The drill hole is 0.6 inches (16 millimeters) across, a little smaller than a U.S. dime.",
+    "legenda_pt": "A mesma foto do furo de Nazca, agora com barra de escala de cerca de 3 centímetros no canto inferior direito. O furo tem 16 milímetros de diâmetro, um pouco menos que uma moeda de 10 centavos de dólar, e, pela barra, as formas de cristal ao redor medem poucos milímetros cada uma.",
+    "alt": "A mesma vista do furo circular na rocha marciana coberta de lascas, com uma barra branca de escala marcada com aproximadamente 3 centímetros no canto inferior direito.",
+    "credito": "Crédito: NASA/JPL-Caltech/MSSS (2026) · uso livre com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "PIA26808, “Curiosity’s Close-up of Crystal Forms on ‘Nazca’” (imagem principal)",
+    "pagina": 1,
+    "legenda_original": "NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov. 7, 2026, the 5,067th Martian day, or sol, of the mission. These crystal forms are not like the sparkling gemstones one sees in a cave on Earth. About the size of rolled oats or grains of rice, they are mostly made of ancient sediment, around which crystalline minerals grew to form flakelike and sticklike shapes. The sides of Curiosity’s 49th successful drill hole can just barely be seen at the top and center of the image. This close-up is made up of 16 individual images captured by the Mars Hand Lens Imager (MAHLI) camera on the end of Curiosity’s robotic arm, then stitched together after being sent back to Earth. The color has been adjusted to match lighting conditions as the human eye would see them on Earth.",
+    "legenda_pt": "Mosaico de 16 imagens da câmera MAHLI com as formas de cristal salientes do bloco Nazca, fotografadas em 7 de novembro de 2026, segundo a NASA. Do tamanho de flocos de aveia ou de grãos de arroz, elas são sobretudo sedimento antigo em torno do qual minerais cristalinos cresceram em feitios de lasca e de palito, sem o brilho de pedras preciosas. As paredes do 49º furo mal aparecem no alto, ao centro. As bordas pretas e irregulares vêm da união das imagens, e a cor foi ajustada para simular a iluminação da Terra.",
+    "alt": "Mosaico de rocha marciana marrom em camadas, coberta de lascas em forma de disco, umas de pé e outras deitadas, com solo escuro entre elas, sobre fundo preto de bordas irregulares.",
+    "credito": "Crédito: NASA/JPL-Caltech/MSSS (2026) · uso livre com crédito"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "PIA26808, Figure A (a mesma imagem com barra de escala)",
+    "pagina": 1,
+    "legenda_original": "Figure A is the same image with a scale bar.",
+    "legenda_pt": "O mesmo mosaico das formas de cristal de Nazca, com barra de escala de cerca de 2 centímetros à direita, que dá a ordem de grandeza das lascas. Perto dela, a maioria parece medir alguns milímetros, bem menos que a barra. As lascas aparecem empilhadas em camadas, algumas de pé e outras deitadas, com solo escuro nos vãos.",
+    "alt": "O mesmo mosaico de lascas em forma de disco na rocha marciana, com uma barra branca de escala marcada com aproximadamente 2 centímetros à direita.",
+    "credito": "Crédito: NASA/JPL-Caltech/MSSS (2026) · uso livre com crédito"
+  }
+]
