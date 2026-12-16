@@ -218,6 +218,7 @@ Confirmado só pelos resumos de uma busca na web, sem leitura do texto integral:
 6. Contexto de confiança média (seção 3): confirmar, se possível, no texto integral de Johnson et al. (2008) e numa página institucional de H. J. Jiang.
 7. O material suplementar do artigo não foi baixado nem consultado.
 8. A checagem não teve endereço recusado pela rede nem usou endereço novo.
+9. Contexto externo acrescentado na revisão de texto, depois da checagem (§17 da versão final): os índices de Miller homenageiam o mineralogista britânico William Hallowes Miller, do século 19, e não o Stanley Miller de 1952. Não está no artigo; a auditoria final o conferiu por conhecimento de referência (Miller publicou a notação em 1839), com confiança alta, sem consulta a fonte externa.
 
 ## 5. Contas refeitas
 
@@ -268,3 +269,84 @@ Confirmado só pelos resumos de uma busca na web, sem leitura do texto integral:
   - nenhum abre ou fecha o texto;
   - a fig01, resumo gráfico do estudo, fica depois do §1. Uma tentativa de movê-la para mais adiante foi desfeita, porque quebraria a ordem das figuras.
 - Imagens: os arquivos fig01.png a fig18.png foram mantidos sem alteração.
+
+## 7. Rodadas finais
+
+Auditoria final feita em 16 de dezembro de 2026, com o PDF ao lado.
+
+### Numeração e contagens
+
+- Os números de parágrafo (§) e as contagens das seções 1 a 6 são os da versão conferida na checagem: 5.913 palavras e 45 parágrafos.
+- A revisão de texto veio depois e dividiu dois parágrafos, e a versão final tem 47:
+  - o §18 da checagem virou os §18 e §19 (o ultravioleta ganhou parágrafo próprio);
+  - o §30 da checagem virou os §31 e §32 (a pergunta do cenário K e o procedimento).
+- Para achar na versão final um parágrafo citado nas seções 2 a 4: do §19 ao §29 da checagem, some 1; do §31 em diante, some 2.
+
+### O que a revisão de texto mudou
+
+- O diff por parágrafo entre a cópia anterior à revisão e a versão final mostra retoques nos 45 parágrafos. A reportagem passou de 5.913 para 6.379 palavras.
+- As mudanças foram de estilo e de explicação para o leigo:
+  - frases longas partidas em duas ou três;
+  - atribuições variadas (“afirmam os autores”, “ressalvam os pesquisadores”, “conclui o artigo”, “justificam Mukherjee e colegas”, “registra o estudo”);
+  - glosas novas para pH, mol por litro, pressão parcial, cátodo, ordem de grandeza, fase, difratograma, tetraedro, região de impressão digital, número de onda, coloide, EDS, refluxo, rede cristalina, área superficial específica, amida, carbonila, precursor, controle hidrodinâmico e fluorescência;
+  - um contexto externo novo, a origem do nome dos índices de Miller (pendência 9).
+- Cada trecho alterado com número, unidade, nome, data, citação, relação de causa ou grau de certeza foi conferido contra o PDF. Números, unidades, nomes, datas e as 27 citações seguiram fiéis.
+- Quatro trechos tinham mudado de sentido e foram corrigidos (números de parágrafo da versão final):
+  1. §13, atribuição de uma conta.
+     - Estava: “Somar a carga de um só raio exigiria, nessa mesma conta, de 19 a 25 sessões completas.”
+     - Ficou: “Pela conta da reportagem, somar a carga de um só raio exigiria de 19 a 25 sessões completas.”
+     - Motivo: logo depois de uma citação dos autores, a frase revisada fazia a conta parecer deles. Ela é da reportagem (seção 5).
+  2. §20, agregados no espalhamento de luz.
+     - Estava: “Como uma nanopartícula tem no máximo 100 nanômetros, o que se mediu foram agregados, grãos grudados como flocos de neve que viram bola.”
+     - Ficou: “Bem acima dos 100 nanômetros que delimitam uma nanopartícula, esses valores indicam, segundo o artigo, agregados, e não partículas isoladas, com grãos grudados como flocos de neve que viram bola.”
+     - Motivo: a revisão transformou em dedução da reportagem uma conclusão do artigo (“aggregates rather than isolated primary ZnO nanoparticles”, p. 8). O tamanho acima de 100 nm, sozinho, não prova agregação.
+  3. §9, Arqueano tardio.
+     - Estava: “águas de 20 a 50 graus”.
+     - Ficou: “temperaturas de 20 a 50 graus”.
+     - Motivo: a figura-síntese (p. 6) anota só “20-50 C”, sem dizer que é a temperatura da água.
+  4. §16, ambiente de inspiração do Hadeano.
+     - Estava: “pH abaixo de 10 e água de 20 a 30 graus”.
+     - Ficou: “pH abaixo de 10 e temperaturas de 20 a 30 graus”.
+     - Motivo: o artigo fala de ambientes locais “at moderate temperatures (20–30 °C)” (p. 5), sem especificar a água.
+- Mudanças da revisão conferidas e mantidas, entre as que mexiam em sentido:
+  - “calculam os pesquisadores” para os 4% a 5% da carga de um raio: a conta é do artigo (p. 3);
+  - “O cátodo, o eletrodo negativo, é de tungstênio” (p. 3);
+  - “No balanço do grupo do Hadeano”: o parágrafo-síntese do artigo fecha a seção do Hadeano (p. 10);
+  - “a conversão foi bem mais longe” no lugar de “andou bem mais depressa”: melhora, porque o cenário K não mediu velocidade;
+  - “praticamente 100%” em pH 12 (“~100%”, p. 14);
+  - os valores da curva de pH atribuídos por inteiro à leitura do gráfico, coerente com a pendência 3;
+  - “depende tanto de escolher a forma quanto de maximizar a conversão” (“not only about maximizing conversion, but also about selectivity to morphology”, p. 19);
+  - a receita verde “que ainda exige soda”, em que a espirulina “influencia a formação das sementes de cristal” (p. 18);
+  - a atmosfera “neutra (nem rica em hidrogênio, nem em oxigênio)”, glosa correta do termo.
+- Depois da checagem, as legendas de fig02, fig04, fig08 e fig10 receberam retoques só de estilo (frase partida, “picos fortes de zinco e oxigênio”, “depois da reação”). O sentido não mudou, e os 18 créditos seguem iguais.
+
+### Auditoria da postagem e do kit
+
+- post-blog.md: números, nomes, datas e citações conferidos contra a matéria e o PDF. Entre eles, os 4% a 5% da carga, os 3,05 a 3,90 kJ, as frações de 77,7%, 63,8%, 28,4% e 31,5%, a série de 0% a 75,65%, os 12,77%, 29,81% e 99%, as 3,3 vezes, os 120 a 200 graus, os 12 autores, o 10 de dezembro e as duas citações. Duas correções:
+  1. Terceiro parágrafo.
+     - Estava: “O mineral mais lembrado é o sulfeto de zinco”.
+     - Ficou: “Um dos candidatos é o sulfeto de zinco”.
+     - Motivo: o artigo apresenta o ZnS como um candidato entre vários (“Among several other metals, ZnS nanocatalysts are hypothesized…”, p. 2). “Mais lembrado” não tem base.
+  2. Décimo sexto parágrafo.
+     - Estava: “Sem espirulina, os agregados saíram com cerca de metade do tamanho dos feitos no frasco.”
+     - Ficou: “Sem espirulina, os agregados saíram menores que os feitos no frasco.”
+     - Motivo: a “metade” vem dos raios de 1.230 e 615 nm lidos no gráfico pela reportagem (pendência 3). O artigo diz só que o fluxo deu raio hidrodinâmico menor (p. 19).
+- Na postagem, ficaram conferidos e sem mudança: aspas curvas; “escreveram os autores no artigo” duas vezes; a linha da revista e o “Saiba mais” iguais aos da ficha e ao DOI de fonte.json; a palavra-chave e as quatro secundárias presentes; termos técnicos explicados na primeira menção; estágio de publicação certo (versão aceita, ainda sem a edição final).
+- kit.json: uma correção, no segundo parágrafo do meta-texto.
+  - Estava: “o raio de bancada pesou pouco”.
+  - Ficou: “o raio de bancada não foi o protagonista”.
+  - Motivo: sob nitrogênio puro, o plasma elevou a fração de óxido de 63,8% para 77,7%. O artigo diz que o plasma “não aumentou universalmente” o ZnO, não que pesou pouco.
+- Título SEO, alternativos, linha fina, meta-descrição, manchete, chamada, hashtags e briefing foram conferidos sem outra mudança. As aspas simples retas do título SEO são a convenção do blog e ficaram. Os parágrafos indicados no briefing (1, 7 e 16) coincidem com a posição dos marcadores de imagem.
+- Metadados:
+  - tags_blog e tags_maiusculas idênticas, com 30 itens em maiúsculas e sem repetição;
+  - estimativa_palavras regravada de 6379 para 6387, e seo.contagem_palavras de 825 para 820 (contagem_paragrafos, 18, confere);
+  - veiculo_curto e licenca_curta presentes e publicáveis em fonte.json;
+  - os 18 créditos no formato da ficha, com autor, ano, revista e licença;
+  - nenhuma legenda cita figura pelo número do artigo;
+  - nenhum caminho de máquina nem anotação de trabalho nos arquivos da pasta.
+
+### Alterado por último sem nova conferência
+
+- Nada. As sete correções desta auditoria foram conferidas contra o PDF ao serem feitas, e as contagens foram refeitas pelo validador depois delas.
+
+Estado final: reportagem com 6.387 palavras, 47 parágrafos e 18 figuras; corpo da postagem com 820 palavras em 18 parágrafos, 836 contando tudo (corpo, intertítulo, linha da revista e “Saiba mais”); validar.py tudo com os seis validadores (fonte.json, figuras.json, materia.md, editorial.json, kit.json e post-blog.md) APROVADOS, sem erro nem aviso.
