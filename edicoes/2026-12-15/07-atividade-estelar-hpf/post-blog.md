@@ -4,7 +4,7 @@ O HPF, espectrógrafo que separa em cores a luz infravermelha para caçar planet
 
 Essas linhas servem de termômetro da atividade estelar, e manchas que giram com a estrela podem imitar um planeta. Para quem procura mundos rochosos na zona habitável, a faixa de órbitas onde a água poderia ser líquida, separar os dois sinais é obrigatório.
 
-A busca mede a velocidade radial, o vaivém da estrela puxada pelo planeta, que desloca as linhas como a sirene muda de tom ao passar. Na zona habitável de uma anã vermelha, um planeta como a Terra causa balanços de cerca de um metro por segundo, ritmo de caminhada lenta.
+A busca mede a velocidade radial, o vaivém da estrela puxada pelo planeta, que desloca as linhas como a sirene muda de tom ao passar. Na zona habitável de uma anã vermelha, um planeta como a Terra causa balanços da ordem de um metro por segundo, ritmo de caminhada lenta.
 
 O espectrógrafo HPF, sigla em inglês de localizador de planetas na zona habitável, opera desde 2018 no Hobby-Eberly, telescópio de 10 metros do Observatório McDonald, no Texas. Ele registra a luz de 810 a 1.280 nanômetros, logo além do vermelho que o olho enxerga.
 
@@ -30,7 +30,7 @@ Numa série de 2019 da estrela Lalande 21185, a linha do potássio parecia cresc
 
 Na estrela de Barnard, cuja rotação leva 145 dias, o periodograma, gráfico que busca ritmos repetidos, exibia nos dados brutos um eco em 240 dias, criado pelas pausas anuais nas observações, mais alto que o pico verdadeiro. Com a correção, o pico de 145 dias dobrou de altura e passou a dominar.
 
-A estrela de Teegarden, a 12,5 anos-luz, tem planetas de massa parecida com a da Terra, um deles na zona habitável. Sem correção, os dados não mostravam nenhum sinal significativo; com ela, surge um pico em 98 dias, com menos de 1% de chance de ser obra do ruído.
+A estrela de Teegarden, a 12,5 anos-luz, tem planetas de massa parecida com a da Terra, um deles na zona habitável. Sem correção, os dados não mostravam nenhum sinal significativo; com ela, surge em 98 dias um pico que o ruído sozinho produziria em menos de 1% dos casos.
 
 Ross 128, a 11 anos-luz, tem um planeta com órbita de 9,9 dias e uma rotação antes medida só pelo brilho, em valores divididos em dois grupos. Os dados corrigidos apontam 128 dias. “A medida para Ross 128 é a primeira obtida com dados espectroscópicos”, escreveram os autores no artigo.
 
