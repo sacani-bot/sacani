@@ -30,7 +30,7 @@ A organização escondeu o gabarito: “só os oficiais da simulação sabiam a 
 
 O cenário cobriu cinco sóis, como se chamam os dias marcianos, do sol 26 ao 30. De manhã, a equipe tática avaliava os dados do rover e preparava um plano; à tarde, Amalia executava os comandos enquanto os cientistas discutiam os resultados e os sóis seguintes.
 
-No ensaio, a análise automática de bordo, uma das funções autônomas da missão, usou os dados do MicrOmega para marcar os grãos mais promissores numa área de uns 5 milímetros de largura, mais ou menos o comprimento de um grão de arroz, e enviá-los ao RLS e ao MOMA.
+No ensaio, a análise automática de bordo, uma das funções autônomas da missão, marcou numa imagem do MicrOmega os grãos mais promissores e os enviou ao RLS e ao MOMA. A imagem cobria uns 5 milímetros de largura, mais ou menos o comprimento de um grão de arroz.
 
 Nem tudo saiu como previsto. A análise espectral revelou que nem todo o material tinha chegado aos fornos, e havia dúvidas sobre o tempo de trituração e a chegada dos dados. Quando o plano fechava no prazo, contou Joudrier, líder de operações, a pressão ia embora e a equipe aplaudia.
 

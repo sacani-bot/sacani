@@ -14,9 +14,9 @@ Um júpiter quente orbita a menos de um décimo da distância Terra-Sol, e mesmo
 
 O telescópio não vê o disco do planeta, misturado à estrela num só ponto de luz. Mas cada trecho da órbita mostra uma face diferente, e seguir o brilho numa volta inteira é como observar de longe um farol girando, cujos clarões revelam como a luz se espalha.
 
-A espectroscopia decompõe a luz em cores, como um prisma. Aplicada à órbita inteira, na chamada espectroscopia resolvida em fase, pode revelar água, metano e dióxido de carbono e como circulam, segundo a NASA. Como cada cor vem de uma profundidade diferente da atmosfera, dá para fatiá-la em andares.
+A espectroscopia decompõe a luz em cores, como um prisma. Aplicada à órbita inteira, na chamada espectroscopia resolvida em fase, pode revelar compostos como água, metano e dióxido de carbono, segundo a NASA. Como cada cor vem de uma profundidade diferente da atmosfera, dá para fatiá-la em andares.
 
-O exoplaneta WASP-43b dá a medida do gargalo. Segundo o artigo técnico da equipe, um estudo de 2014 consumiu umas 60 voltas do telescópio espacial Hubble em torno da Terra, quase quatro dias de uso, para registrar três órbitas desse planeta, cujo ano dura 19,5 horas.
+O exoplaneta WASP-43b mostra o gargalo. Segundo o artigo técnico da equipe, um estudo de 2014 consumiu umas 60 voltas do telescópio espacial Hubble em torno da Terra, quase quatro dias pelas contas da reportagem, para registrar três órbitas desse planeta, cujo ano dura 19,5 horas.
 
 Perto do Polo Sul, diz a NASA, as estrelas-alvo nunca se põem, e o EXCITE pode seguir uma órbita inteira sem pausa, numa fração desse tempo. No verão austral, ventos circulares mantêm o balão dando voltas sobre o continente por dias.
 
@@ -30,13 +30,13 @@ No lançamento, o balão tem 261 metros de altura, mais que um prédio de 80 and
 
 O espelho principal mede meio metro, contra 2,4 metros do Hubble e 6,5 do James Webb. O detector, peça sobressalente feita no padrão de voo para o NIRSpec, espectrógrafo de infravermelho próximo do Webb, fica num criostato, espécie de garrafa térmica que o resfria a uns −210 °C.
 
-O sensor capta comprimentos de onda de 1 a 4 mícrons, ou milésimos de milímetro. Uma base que gira em três eixos deve manter a mira firme até um ângulo de 50 milissegundos de arco, como fixar o olhar numa moeda de 25 centavos de dólar a 104 quilômetros, compara a NASA.
+Segundo a NASA, o sensor mede comprimentos de onda de 1 a 4 mícrons, ou milésimos de milímetro. Uma base que gira em três eixos deve manter a mira firme até um ângulo de 50 milissegundos de arco, como fixar o olhar numa moeda de 25 centavos de dólar a 104 quilômetros, compara a agência.
 
-O EXCITE já fez um voo de teste, de pouco mais de 10 horas, de Fort Sumner, no Novo México, em 31 de agosto de 2024. Segundo o artigo técnico, falhas na orientação do telescópio impediram medir o espectro de uma estrela, e os dois anos seguintes foram de reparos.
+O EXCITE fez um voo de teste, de pouco mais de 10 horas, de Fort Sumner, no Novo México, em 31 de agosto de 2024. Segundo o artigo técnico, falhas na orientação do telescópio impediram medir o espectro de uma estrela, mas o resto funcionou, e desde então a carga foi reformada.
 
 [IMAGEM 3]
 
-Segundo Tim Rehm, pós-doutorando no Goddard, há cerca de 20 planetas continuamente visíveis, e a seleção depende da data do lançamento, da duração e da altitude do voo. “Mas, no balonismo científico, estamos sempre à mercê do tempo, por isso precisamos ser flexíveis”, disse Rehm no texto divulgado pela NASA.
+Segundo Tim Rehm, pós-doutorando no Goddard, há cerca de 20 planetas continuamente visíveis, e a seleção depende de fatores como data de lançamento, duração e altitude do voo. “Mas, no balonismo científico, estamos sempre à mercê do tempo, por isso precisamos ser flexíveis”, disse Rehm no texto divulgado pela NASA.
 
 Nem a duração do voo está definida: o comunicado fala em vários dias, e uma página da NASA de setembro, em semanas. A equipe projeta que o EXCITE possa dobrar o número dessas medidas de órbita inteira, se o voo e o clima colaborarem.
 
