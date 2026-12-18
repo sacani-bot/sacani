@@ -1,0 +1,57 @@
+{
+  "cartola": "ANÃS MARRONS · ASTROMETRIA",
+  "titulo": "Hubble, Webb e Spitzer refinam a distância e a rota da anã marrom mais fria conhecida",
+  "linha_fina": "Estudo aceito na Astronomy & Astrophysics mostra que W0855−07 vem em nossa direção a 46,8 km/s e não encontra sinal de planeta ao seu redor",
+  "chamada_redes": "🔭 A anã marrom mais fria que se conhece, a 7,4 anos-luz de nós, foi rastreada por Hubble, Webb e Spitzer ao longo de mais de uma década.\n🌌 Ela vem na nossa direção a 46,8 km/s, não mostra sinal de planetas e chega ao ponto mais próximo do Sol daqui a uns 10.500 anos.\n#AnãMarrom #BrownDwarf #JWST #Astrometria",
+  "tags_blog": [
+    "ANÃS MARRONS",
+    "ANÃ MARROM MAIS FRIA",
+    "W0855−07",
+    "WISE J085510.83−071442.5",
+    "ANÃS Y",
+    "CLASSE ESPECTRAL Y",
+    "ASTROMETRIA",
+    "PARALAXE",
+    "MOVIMENTO PRÓPRIO",
+    "VELOCIDADE RADIAL",
+    "ACELERAÇÃO DE PERSPECTIVA",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "TELESCÓPIO ESPACIAL SPITZER",
+    "NIRCAM",
+    "NIRSPEC",
+    "WIDE FIELD CAMERA 3",
+    "GAIA DR3",
+    "WISE",
+    "PROJETO ARES",
+    "INAF",
+    "OBSERVATÓRIO ASTRONÔMICO DE PÁDUA",
+    "EXOPLANETAS",
+    "OBJETO DE MASSA PLANETÁRIA",
+    "ENCONTROS ESTELARES",
+    "DISCO ESPESSO",
+    "VIZINHOS DO SOL",
+    "ASTRONOMY & ASTROPHYSICS",
+    "ASTROBIOLOGIA",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 6124,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Astrometric Reconnaissance of Exoplanetary Systems (ARES). II. Multi-observatory astrometry and characterization of WISE J085510.83−071442.5 (Libralato, Bedin, Fontanive, Burgasser, Apai e Borsato, arXiv:2612.19267v1, enviado em 11 de dezembro de 2026; aceito para publicação na Astronomy & Astrophysics)",
+      "url": "https://arxiv.org/abs/2612.19267",
+      "papel": "fonte primária: texto integral lido em PDF; origem de todos os dados, citações e das 7 figuras, reproduzidas para fins jornalísticos, com crédito, sob a licença não exclusiva do arXiv"
+    },
+    {
+      "titulo": "Página do artigo no arXiv (DOI 10.48550/arXiv.2612.19267)",
+      "url": "https://doi.org/10.48550/arXiv.2612.19267",
+      "papel": "conferência da data de envio, do estágio de publicação (aceito na Astronomy & Astrophysics, ainda sem volume nem DOI da revista) e da licença"
+    },
+    {
+      "titulo": "Astrometric Reconnaissance of Exoplanetary Systems (ARES). II. Multi-observatory astrometry and characterization of WISE J085510.83−071442.5 (Astrobiology.com, 16 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/16/astrometric-reconnaissance-of-exoplanetary-systems-ares-ii-multi-observatory-astrometry-and-characterization-of-wise-j085510-83%e2%88%92071442-5/",
+      "papel": "post que levou o estudo à edição; reproduz o resumo do artigo"
+    }
+  ]
+}

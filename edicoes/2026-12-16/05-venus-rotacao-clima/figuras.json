@@ -1,0 +1,42 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "Fig. 1",
+  "pagina": 30,
+  "legenda_original": "Fig. 1 Coupled spin-climate evolution model. a) Tidal bulges created from the thermal tide (blue ellipse) and the gravitational tide (brown ellipse). Thermal inertia in the atmosphere creates a lag between the orientation of pressure bulge and the planet-star axis. Energy dissipation in the planet’s interior creates a lag between the solid body bulge and the planet-star axis. The gravity of the star provides opposing torques on each bulge. b) Atmospheric evolution of Venus. Planet begins in a steam atmosphere stage with high atmospheric opacity and a negligible thermal tide. In the habitable state, the thermal tide is strong, driven by strong day-night side circulation driven by surface heating. In the modern Venus atmospheric state, the thermal tide is weak due to high atmospheric opacity. c) Final spin states at the end of 4.6 Gyr integration.",
+  "legenda_pt": "Esquema do modelo que acopla clima e rotação. No alto, à esquerda, o Sol atua sobre dois bojos: o da atmosfera (elipse azul), criado pela maré térmica, que acelera o giro, e o do corpo sólido (elipse marrom), criado pela maré gravitacional, que o freia. Embaixo, a linha do tempo de Vênus: a atmosfera de vapor, com maré térmica desprezível; a fase habitável, com nuvens, circulação forte e maré intensa; e o Vênus atual, de maré fraca. No alto, à direita, os quatro destinos possíveis da rotação após 4,6 bilhões de anos: travado por maré, Vênus prógrado de 77 dias, Vênus atual de 243 dias e sem equilíbrio.",
+  "alt": "Diagrama ilustrado em três partes: no alto à esquerda, um Sol amarelo ao lado de uma elipse azul com outra elipse marrom dentro, pontos coloridos e setas curvas; no alto à direita, quatro esferas (cinza, azul-clara, laranja e verde) atravessadas por eixos de rotação; embaixo, um semicírculo dividido em três setores, cinza-escuro, azul com nuvens brancas e bege com nuvens alaranjadas, sobre um núcleo marrom e preto.",
+  "credito": "Crédito: Salazar & Wordsworth (2026), Nature Astronomy, versão do arXiv:2612.18527 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig02",
+  "arquivo": "imagens/fig02.png",
+  "rotulo_original": "Fig. 2",
+  "pagina": 31,
+  "legenda_original": "Fig. 2 Dependence of final spin state on initial spin state and duration of steam atmosphere state. The top panel shows solutions that began with obliquity less than 90° (prograde) and the bottom panel shows solutions that began with obliquity higher than 90° (retrograde). Red circled dots were never habitable due to their rapid initial rotation rate. Orange dots represent solutions that end in the same spin state observed on modern Venus, enlarged for emphasis.",
+  "legenda_pt": "Cada ponto é um Vênus simulado, posicionado pelo período de rotação inicial (eixo vertical, de 1 a 400 dias) e pela duração da fase de atmosfera de vapor (eixo horizontal, de 1 milhão a 4 bilhões de anos). Em cima, os planetas que nasceram girando no sentido direto; embaixo, os que nasceram em rotação retrógrada. A cor indica o destino: cinza, travado por maré; verde, sem equilíbrio; azul-claro, o Vênus prógrado de 77 dias; laranja, a rotação do Vênus real, com os pontos ampliados para dar destaque. Pontos de contorno vermelho nunca foram habitáveis.",
+  "alt": "Dois gráficos de dispersão empilhados com milhares de pontos cinza, verdes, azul-claros e laranja; eixo vertical logarítmico de 1 a 400 dias e eixo horizontal logarítmico de 10 elevado a 6 a alguns bilhões de anos; faixas densas de pontos verdes ocupam a borda dos períodos mais curtos de cada painel, com pontos laranja logo ao lado.",
+  "credito": "Crédito: Salazar & Wordsworth (2026), Nature Astronomy, versão do arXiv:2612.18527 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig03",
+  "arquivo": "imagens/fig03.png",
+  "rotulo_original": "Fig. 3",
+  "pagina": 32,
+  "legenda_original": "Fig. 3 Spin-out of habitable state via the atmospheric thermal tide. Top panel shows the evolution of spin (orange line) and obliquity (gray line) for one modern Venus planet. The red Runaway Greenhouse region is defined as the region where ASR > S^RG due to the rapid spin rate and weak cloud cover. The bottom plot shows the contribution to the net torque (black line) of the gravitational tide (brown line), the atmospheric thermal tide (blue line) and core-mantle friction (green line). In the habitable state, the atmosphere thermal tide dominates the net torque, pushing the planet into a rapidly rotating regime and terminating the habitable state.",
+  "legenda_pt": "A história de um único Vênus simulado que termina com a rotação do planeta real. Em cima, o período de rotação (laranja, escala da esquerda) e a inclinação do eixo (cinza, escala da direita) ao longo do tempo; a faixa rosa marca o giro rápido demais, que leva ao efeito estufa descontrolado. Embaixo, os torques: maré gravitacional (marrom), maré térmica (azul), atrito entre núcleo e manto (verde) e o total (preto). Na fase habitável, a maré térmica domina, acelera o giro e empurra o planeta para a faixa rosa.",
+  "alt": "Dois gráficos de linhas empilhados com eixo de tempo logarítmico: em cima, uma curva laranja e uma cinza, parte contínuas e parte tracejadas, sobre fundo parcialmente rosa, com setas pretas e anotações; embaixo, quatro curvas, marrom, azul, verde e uma preta grossa, com degraus bruscos.",
+  "credito": "Crédito: Salazar & Wordsworth (2026), Nature Astronomy, versão do arXiv:2612.18527 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig04",
+  "arquivo": "imagens/fig04.png",
+  "rotulo_original": "Fig. 4",
+  "pagina": 33,
+  "legenda_original": "Fig. 4 Short-lived habitable periods on Venus. a) Slow initial rotation prolongs habitable state by increasing spin-out timescale. The prediction from Equation (1) is shown with the dashed black line. For reference, the rotation rates of non-tidally evolved rocky bodies in the Solar System are indicated by vertical lines. b) More recent habitable states are very brief due to solar evolution. Habitable periods that may be recorded in the oldest tesserae are shorter than 50 million years. The black solid line is 1:1.",
+  "legenda_pt": "Em cima, a duração da fase habitável (eixo de 0 a 0,5 bilhão de anos) em função do período de rotação inicial; a linha tracejada é a previsão da fórmula analítica do estudo, e as linhas verticais marcam a rotação de Vesta, Ceres e Hígia, da Terra primitiva, da Terra atual e de Marte. Embaixo, a duração da fase habitável em função da época em que ela terminou, em bilhões de anos atrás; a faixa rosa indica as idades estimadas das tesselas venusianas, e a linha vermelha, o recapeamento global. Quanto mais recente a fase, mais curta: as que poderiam ter ficado registradas nas tesselas mais antigas duram menos de 50 milhões de anos. A reta preta marca a proporção de 1 para 1.",
+  "alt": "Dois gráficos de dispersão com pontos laranja: em cima, pontos que sobem em curva da esquerda para a direita junto a uma linha preta tracejada, com linhas verticais coloridas e rotuladas à esquerda e uma seta vermelha curva; embaixo, pontos concentrados à esquerda junto a uma reta preta inclinada, uma seta vermelha curva, uma faixa rosa e uma linha vermelha vertical à direita.",
+  "credito": "Crédito: Salazar & Wordsworth (2026), Nature Astronomy, versão do arXiv:2612.18527 · reprodução para fins jornalísticos"
+ }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. Visual overview of the ramses simulations used throughout this work. From top to bottom we show projected total hydrogen column density, gas temperature, and molecular hydrogen fraction spanning G0 = 0.2–3.2. All simulations share identical initial conditions and differ only in the strength of the incident FUV radiation field. Increasing G0 suppresses the formation of cold dense gas and shifts efficient H2 formation toward higher column densities.",
+    "legenda_pt": "Quatro versões da mesma caixa simulada de gás interestelar, com 200 parsecs de lado, iluminadas por radiação ultravioleta cada vez mais forte (G₀ de 0,2 a 3,2, da esquerda para a direita). Na linha de cima, a quantidade total de hidrogênio projetada; no meio, a temperatura média do gás ao longo de cada linha de visada, ponderada pela massa; embaixo, a fração do hidrogênio que está na forma molecular. Com mais ultravioleta, o gás frio encolhe, o gás quente toma conta da caixa e o hidrogênio molecular fica restrito aos filamentos mais densos.",
+    "alt": "Grade de doze mapas quadrados em quatro colunas e três linhas: na primeira, filamentos amarelos e verdes sobre fundo azul-escuro; na segunda, manchas amarelo-claras e roxas; na terceira, áreas vermelho-alaranjadas que dão lugar a fundo roxo-escuro nas colunas da direita; barras de cor à direita.",
+    "credito": "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 6,
+    "legenda_original": "Figure 2. Effective H2 formation rate (⟨Rn⟩eff) as a function of normalized total hydrogen column density (N21 ≡ NH/10²¹ cm⁻²) for the four incident radiation fields. The color scale indicates the number of sightlines in each column density bin. The circles show the max of the formation rate probability distribution function in each bin, with error bars indicating the dispersion of the rates within that bin. The cyan curve shows the one-parameter model; the green and yellow dashed lines shows its WNM-dominated and CNM-dominated asymptotic branches, respectively. The red vertical dashed lines mark the fitted transition column densities (Ntrans). The relation retains a similar overall form across the explored radiation fields, while Ntrans systematically shifts toward higher column densities as G0 increases.",
+    "legenda_pt": "A taxa efetiva de formação de hidrogênio molecular em função da quantidade de hidrogênio atravessada por cada linha de visada, nas quatro intensidades de ultravioleta simuladas. As cores contam quantas linhas de visada caem em cada ponto; os círculos marcam o valor mais frequente em cada faixa. A curva ciano é o modelo de um parâmetro, as linhas pontilhadas verde e amarela são seus ramos de gás quente e de gás frio, e a linha tracejada vertical marca a coluna de transição, que se desloca para a direita quando o ultravioleta aumenta.",
+    "alt": "Quatro painéis lado a lado com nuvens de pontos coloridas do roxo ao amarelo-claro, subindo da esquerda para a direita com um degrau íngreme; sobre elas, círculos brancos com barras de erro, uma linha ciano em degrau, duas linhas pontilhadas verde e amarela e uma linha vertical tracejada preta.",
+    "credito": "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 8,
+    "legenda_original": "Figure 3. CNM mass fraction and molecular fraction as functions of normalized total hydrogen column density. The increase in both quantities toward higher columns shows that the transition in the formation rate relation can be associated with a growing contribution from cold gas.",
+    "legenda_pt": "Duas medidas do gás frio em função da coluna total de hidrogênio, para as quatro intensidades de ultravioleta. Em cima, a fração da massa que está no meio neutro frio; embaixo, a fração do hidrogênio que é molecular; as cores contam as linhas de visada. A linha tracejada vertical marca a coluna de transição do modelo. As duas frações sobem nas colunas mais altas, e a parcela de linhas de visada sem nenhum gás frio cresce de 7% a 75% conforme o ultravioleta se intensifica.",
+    "alt": "Oito painéis em duas linhas de quatro, com distribuições em forma de cotovelo em tons de roxo, laranja e amarelo-claro, encostadas no topo à direita; uma linha vertical tracejada preta em cada painel e barras de cor à direita.",
+    "credito": "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 9,
+    "legenda_original": "Figure 4. Left: Probability that a sightline contains any cold neutral medium, (P(fCNM > 0)), as a function of total hydrogen column density for the four values of G0. The points mark the column density at which this probability reaches 0.5. Right: Fitted transition column density, Ntrans, as a function of G0, with the inverse-variance weighted power-law fit compared to the probability points from the left panel.",
+    "legenda_pt": "À esquerda, a probabilidade de uma linha de visada conter algum gás neutro frio, em função da coluna total de hidrogênio; cada curva colorida é uma intensidade de ultravioleta, e o losango marca onde a chance chega a 50%. À direita, a coluna de transição em função da intensidade do ultravioleta: os círculos pretos vêm do ajuste da taxa de formação, os losangos vêm da regra dos 50%, e a reta tracejada é a lei de potência ajustada, que sobe com expoente 0,89.",
+    "alt": "Dois gráficos lado a lado: à esquerda, quatro curvas em forma de S, azul-escura, azul-clara, laranja e vermelha, com losangos no meio da subida; à direita, losangos coloridos e círculos pretos com barras de erro ao longo de uma reta tracejada rosada, em escala logarítmica.",
+    "credito": "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 10,
+    "legenda_original": "Figure 5. Cold neutral medium (CNM) properties as a function of the incident radiation field (G0). From left to right, the panels show the CNM mass fraction (fM,CNM), CNM volume fraction (fV,CNM), characteristic structure length (LCNM), and CNM density (nCNM). Increasing G0 reduces the fraction of gas in the CNM while increasing the characteristic density of the CNM that remains, indicating that stronger radiation confines cold gas to a smaller fraction of the volume.",
+    "legenda_pt": "Quatro retratos do gás neutro frio nas simulações, em função da intensidade do ultravioleta, no eixo horizontal. De cima para baixo: a fração da massa que está no gás frio, a fração do volume ocupada por ele, o tamanho típico das estruturas frias e a densidade média desse gás; os pontos são medianas e as barras, a faixa interquartil. Com mais radiação, sobra menos gás frio, distribuído em estruturas menores e mais densas.",
+    "alt": "Coluna de quatro gráficos empilhados com pontos azul-escuro, azul-claro, laranja e vermelho e barras de erro verticais; nos dois de cima os pontos descem da esquerda para a direita, no de baixo sobem; uma linha cinza tracejada horizontal no terceiro.",
+    "credito": "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 11,
+    "legenda_original": "Figure 6. Left: Transition column density (Ntrans) as a function of turbulent forcing parameter (F) for G0 = 1, 256³ simulation suite. Middle: Ntrans as a function of cosmic-ray ionization rate (ζ/ζ⊙) for the G0 = 1, 128³ CRIR suite. Right: Ntrans as a function of the strength of the incident FUV field G0 for the 512³ suite. Solid curves show the fitted power law relations, with the fitted exponents and uncertainties indicated in the panels.",
+    "legenda_pt": "O que desloca a coluna de transição. À esquerda, o efeito da intensidade da turbulência; no meio, o da taxa de ionização por raios cósmicos; à direita, o da radiação ultravioleta. Os pontos são os valores medidos nas simulações e as retas tracejadas, as leis de potência ajustadas, com os expoentes no alto de cada painel: −0,09 ± 0,11 para a turbulência, 0,09 ± 0,03 para os raios cósmicos e 0,89 ± 0,09 para o ultravioleta. Segundo o artigo, as séries da turbulência e dos raios cósmicos usam grades de 256 e de 128 células por lado, e a da radiação, de 512. Só a radiação produz uma subida íngreme.",
+    "alt": "Três gráficos lado a lado em escala logarítmica com pontos e barras de erro: quadrados azuis sobre uma reta tracejada quase horizontal, losangos azul-claros sobre uma reta tracejada levemente inclinada e círculos vermelhos sobre uma reta tracejada íngreme.",
+    "credito": "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 12,
+    "legenda_original": "Figure 7. Comparison of the true and model-inferred H2 formation rate surface densities projected along the z-axis for the four incident radiation fields. The top row shows the true formation rate surface density (Σ̇F,true) calculated directly from the non-equilibrium chemical network. The middle row shows the rate (Σ̇F,model) inferred by applying the one-parameter model to the corresponding total hydrogen column density map. The bottom row shows the ratio Σ̇F,model/Σ̇F,true where unity indicates exact agreement, values below unity indicate underestimation, and values above indicate overestimation.",
+    "legenda_pt": "O modelo posto à prova contra a própria simulação, nas quatro intensidades de ultravioleta. Na linha de cima, a taxa de formação de hidrogênio molecular calculada diretamente pela química da simulação; no meio, a taxa prevista pelo modelo apenas a partir do mapa de hidrogênio total; embaixo, a razão entre as duas, em que branco indica acerto, vermelho indica superestimativa e azul, subestimativa. O padrão geral é reproduzido, mas há erros locais, sobretudo no campo mais intenso.",
+    "alt": "Grade de doze mapas quadrados em quatro colunas e três linhas: nas duas primeiras, filamentos amarelos sobre fundo azul-marinho; na terceira, manchas vermelhas, brancas e azuis entremeadas; barras de cor à direita.",
+    "credito": "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 13,
+    "legenda_original": "Figure 8. Comparison of predicted and true H2 formation rate surface densities for the radiation-dependent one-parameter model developed in this work (top row) and the single-radiation field calibration of S. Bialy et al. (2025) (bottom row). Each panel reports the logarithmic bias (b), the fraction of sightlines for which the inferred rates agree with the true rates to within a factor of two (f2), and the one-to-one line in cyan. The radiation-dependent model reduces systematic bias across the radiation fields relative to the single-field calibration, particularly at the lowest and highest G0.",
+    "legenda_pt": "Previsão contra valor verdadeiro da taxa de formação, linha de visada por linha de visada, nas quatro intensidades de ultravioleta. Em cima, o modelo novo, que depende da radiação; embaixo, a calibração anterior, feita para um único ambiente. A diagonal tracejada ciano é o acerto perfeito. Cada quadro informa o viés médio em escala logarítmica (b) e a fração de linhas de visada acertadas dentro de um fator 2 (f2). No campo mais forte, o modelo antigo erra muito mais: viés de +0,84, contra −0,20 do novo.",
+    "alt": "Oito painéis em duas linhas de quatro com nuvens de pontos alongadas em tons de roxo, laranja e amarelo-claro ao longo de uma diagonal tracejada ciano; caixas de texto no canto inferior direito de cada painel e barra de cor à direita.",
+    "credito": "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 14,
+    "legenda_original": "Figure 9. Native-resolution hydrogen column-density and H2 formation-rate maps across the Eos molecular cloud. From left to right: atomic hydrogen column density from GALFA-HI, total hydrogen column density derived from the Planck 545 GHz dust intensity, and the resulting H2 formation rate calculated using the radiation-dependent formation prescription with G0 = 0.69. The formation rate is evaluated at the native column-density resolution prior to smoothing to the effective FIMS/SPEAR resolution. The magenta contour delineates the adopted Eos cloud boundary, defined by the 10% contour of the FIMS/SPEAR fluorescent-to-continuum intensity ratio (B. Burkhart et al. 2025), while the black contours indicate the CO-bright MBM 40 region (T. M. Dame & P. Thaddeus 2022).",
+    "legenda_pt": "A nuvem Eos em três mapas do mesmo pedaço do céu, em coordenadas galácticas. À esquerda, o hidrogênio atômico medido pelo levantamento de rádio GALFA-HI; no centro, o hidrogênio total estimado pela emissão da poeira registrada pelo satélite Planck em 545 GHz; à direita, a taxa de formação de hidrogênio molecular calculada pelo modelo com G₀ = 0,69. O contorno magenta delimita Eos; os contornos pretos marcam emissão forte de monóxido de carbono, e o pequeno contorno dentro da nuvem, perto de 38 graus de longitude e 45 de latitude, é a região MBM 40.",
+    "alt": "Três mapas quadrados lado a lado: o primeiro em azul e branco, o segundo em roxo, bege e verde-claro, o terceiro em verde sobre fundo preto; todos com o mesmo contorno magenta recortado e pequenos contornos pretos, e barras de cor horizontais embaixo.",
+    "credito": "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 15,
+    "legenda_original": "Figure 10. H2 formation, destruction, and their ratio across Eos after matching the maps to the effective FIMS/SPEAR spatial resolution. From left to right: H2 formation rate, H2 destruction rate, and the formation-to-destruction ratio, Σ̇F/Σ̇D. The native-resolution formation map and total hydrogen column-density map are spatially smoothed using Gaussian kernels corresponding to the adaptive FIMS/SPEAR smoothing radii before calculating the destruction rate and rate ratio. The magenta contour outlines the adopted Eos cloud boundary (B. Burkhart et al. 2025), and the black contours indicate the CO-bright MBM 40 region (T. M. Dame & P. Thaddeus 2022).",
+    "legenda_pt": "Formação, destruição e o saldo entre as duas em Eos, depois que todos os mapas foram suavizados para a resolução grosseira do espectrógrafo ultravioleta FIMS/SPEAR. À esquerda, a taxa de formação de hidrogênio molecular; no centro, a taxa de destruição pela radiação, inferida da fluorescência; à direita, a razão entre formação e destruição, em escala logarítmica. Em toda a nuvem a razão fica bem abaixo de 1: a radiação desmonta moléculas mais depressa do que a poeira as fabrica.",
+    "alt": "Três mapas quadrados lado a lado, de aspecto pixelado: o primeiro do preto ao verde, o segundo em verde-escuro e marrom, o terceiro do vinho e laranja ao branco e azul-claro; todos com o mesmo contorno magenta e pequenos contornos pretos, e barras de cor horizontais embaixo.",
+    "credito": "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 19,
+    "legenda_original": "Figure 11. Effective H2 formation rate (⟨Rn⟩eff) as a function of normalized total hydrogen column density (N21) for the four incident radiation fields. The rows show the fully free model with independently fitted parameters, the three-parameter model with WNM parameters fixed, and the one-parameter model in which only Ntrans varies between radiation environments. The color scale indicates the number of sightlines per bin; fitted branch parameters and transition columns are annotated in each panel. Asterisks identify the fixed parameters. The comparison illustrates how progressively constraining the model retains overall formation rate behavior while reducing the number of free parameters required to describe the radiation-field dependence.",
+    "legenda_pt": "Três versões do modelo comparadas com a simulação, nas quatro intensidades de ultravioleta. Na linha de cima, os cinco parâmetros ficam livres; no meio, os do ramo de gás quente são fixados e sobram três; embaixo, só a coluna de transição muda de um ambiente para outro. As caixas trazem os valores ajustados, com as constantes em logaritmo, e os asteriscos indicam os fixos. As três versões acompanham os dados quase igualmente bem, o que justifica a escolha da mais simples.",
+    "alt": "Doze painéis em três linhas de quatro com nuvens de pontos em tons de roxo, laranja e amarelo-claro, círculos brancos com barras de erro, linhas ciano em degrau, linhas pontilhadas verde e amarela, linhas verticais tracejadas vermelhas e caixas de texto com números.",
+    "credito": "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 20,
+    "legenda_original": "Figure 12. Comparison of the five-parameter, three-parameter, and one-parameter H2 formation models as a function of incident radiation field (G0). From left to right the panels show the reduced chi-squared statistic (χ²ν), Bayesian information criterion (BIC), and root-mean-square residual scatter (RMS, in dex). These diagnostics quantity the trade-off between model complexity and goodness of fit. The one-parameter model provides a compact description of the formation rate relation while retaining accuracy comparable to the more flexible models across the explored radiation fields.",
+    "legenda_pt": "Quanto se perde ao simplificar o modelo. Para cada intensidade de ultravioleta, três medidas de qualidade das versões com cinco (azul), três (laranja) e um parâmetro (verde): o qui-quadrado reduzido, à esquerda; o critério de informação bayesiano, que penaliza parâmetros em excesso, no centro; e o resíduo quadrático médio, em escala logarítmica, à direita. A versão de um parâmetro tem o menor critério bayesiano em todos os casos e resíduos próximos aos das demais, exceto nos extremos.",
+    "alt": "Três gráficos de linhas lado a lado, cada um com três séries, círculos azuis, quadrados laranja e triângulos verdes ligados por segmentos, em quatro valores do eixo horizontal.",
+    "credito": "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 21,
+    "legenda_original": "Figure 13. Comparison of gas properties in the 128³, 256³, and 512³ ramses simulations for incident FUV radiation fields G0 = 0.2, 0.4, 1.0, and 3.2, arranged from left to right. The rows show the mass-weighted density distribution, the distribution of total hydrogen column density along sightlines, and the median molecular hydrogen fraction as a function of column density. Line colors distinguish the numerical resolution. The comparison assesses how the density structure, column-density distribution, and molecular fraction depend on spatial resolution.",
+    "legenda_pt": "Teste de resolução numérica: as mesmas simulações rodadas em grades de 128, 256 e 512 células por lado (verde, laranja e roxo), nas quatro intensidades de ultravioleta. Em cima, a distribuição da massa segundo a densidade do gás; no meio, a distribuição das colunas de hidrogênio nas linhas de visada; embaixo, a fração molecular mediana em função da coluna. As curvas quase se sobrepõem, e as diferenças aparecem sobretudo nas pontas das distribuições.",
+    "alt": "Doze gráficos em três linhas de quatro, cada um com três curvas em degraus ou com pontos, verde, laranja e roxa, quase sobrepostas; na linha de baixo, curvas que sobem bruscamente e linhas verticais tracejadas.",
+    "credito": "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 22,
+    "legenda_original": "Figure 14. Effective H2 formation rate (⟨Rn⟩eff) as function of normalized total hydrogen column density for the 128³, 256³, and 512³ ramses simulations. Each panel corresponds to one incident radiation field, G0 = 0.2, 0.4, 1.0, and 3.2. Points show the inferred modal formation rates in column-density bins, with error bars indicating the associated dispersion or uncertainty, solid curves show the fitted relations, and vertical dashed lines mark the inferred transition columns. The overall formation rate relation is similar across resolutions, although differences at low column densities indicate residual sensitivity to numerical resolution.",
+    "legenda_pt": "A relação entre taxa efetiva de formação e coluna de hidrogênio nas três resoluções numéricas (verde, laranja e roxo), para cada intensidade de ultravioleta. Os pontos são os valores mais frequentes em cada faixa de coluna, com barras de dispersão; as curvas são os ajustes, e as linhas verticais tracejadas, as colunas de transição. A forma em degrau se mantém nas três grades; as discrepâncias se concentram nas colunas mais baixas e no campo mais fraco.",
+    "alt": "Quatro painéis lado a lado com pontos verdes, laranja e roxos com barras de erro, subindo da esquerda para a direita com um degrau vertical; curvas contínuas das mesmas cores e linhas verticais tracejadas.",
+    "credito": "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure 15",
+    "pagina": 22,
+    "legenda_original": "Figure 15. Transition column density (Ntrans) as function of incident radiation field (G0) for the 128³, 256³, and 512³ ramses simulations. The upper panel shows the measured transition columns and their best-fitting power-law relations with fitted slopes and intercepts, with uncertainties indicated in the legend. The lower panel shows the difference (log10 Ntrans) relative to the 512³ simulations. The results test the numerical robustness of the inferred dependence of the transition column on the radiation field.",
+    "legenda_pt": "A coluna de transição contra a intensidade do ultravioleta, ambas em logaritmo, nas três resoluções numéricas. No painel de cima, os pontos medidos e as retas ajustadas, com as inclinações na legenda: 1,08, 0,83 e 0,89 para as grades de 128, 256 e 512 células por lado (o texto do artigo dá 0,89 e 0,82 para as duas grades mais grosseiras). No de baixo, a diferença de cada grade em relação à mais fina. Em todas, a coluna de transição cresce com a radiação, e as maiores diferenças ficam no campo mais fraco.",
+    "alt": "Dois gráficos empilhados: em cima, pontos verdes, laranja e roxos com barras de erro e três retas das mesmas cores subindo da esquerda para a direita; embaixo, pontos coloridos espalhados em torno de uma linha horizontal preta.",
+    "credito": "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure 16",
+    "pagina": 23,
+    "legenda_original": "Figure 16. Effective H2 formation rate (⟨Rn⟩eff) as a function of normalized total hydrogen column density for the additional turbulence simulations (top row) and cosmic-ray ionization simulations (bottom row). The top panels show turbulent forcing strengths F = 3×10³, 10⁴, and 3×10⁴ and the bottom panels show CRIR ζ/ζ⊙ = 0.1, 1, 10, and 100. The color scale indicates the number of sightlines per bin. The fitted transition column density is annotated in each panel, along with the fitted model, including its WNM- and CNM-dominated branches. The simulations preserve the broad form of the formation-rate relation, while changes in F and ζ are primarily reflected in shifts of Ntrans.",
+    "legenda_pt": "A mesma relação entre taxa de formação e coluna de hidrogênio, agora variando a turbulência, na linha de cima, com forçamentos de 3.000, 10.000 e 30.000 quiloparsecs por milhão de anos ao quadrado, e a ionização por raios cósmicos, na de baixo, de 0,1 a 100 vezes o valor de referência da vizinhança solar. A curva ciano é o modelo, as pontilhadas são os ramos de gás quente e frio, e a tracejada vermelha marca a coluna de transição, cujo valor aparece em cada quadro. A forma em degrau se mantém; o que muda é sobretudo a posição da transição.",
+    "alt": "Sete painéis, três na linha de cima e quatro na de baixo, com nuvens de pontos em tons de roxo, laranja e amarelo-claro, círculos brancos, linhas ciano em degrau, linhas pontilhadas verde e amarela e linhas verticais tracejadas vermelhas; legenda e barra de cor à direita.",
+    "credito": "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure 17",
+    "pagina": 24,
+    "legenda_original": "Figure 17. CNM properties measured in the additional ramses simulations as a function of turbulent forcing parameter F (top row) and cosmic-ray ionization rate relative to the adopted solar-neighborhood value ζ/ζ⊙ (bottom row). From left to right, the panels show the CNM mass fraction, CNM volume fraction, characteristic CNM structure length, and CNM density. The simulations use 256³ and 128³ grids for the turbulence and CRIR, respectively. The suites vary their indicated environmental parameter while holding the remaining simulation parameters fixed. These diagnostics illustrate how turbulence and cosmic-ray ionization modify the amount, scale, and density of cold gas, providing physical context for the corresponding shifts in Ntrans.",
+    "legenda_pt": "Propriedades do gás neutro frio nas simulações extras. A coluna da esquerda varia a turbulência, em relação ao valor de referência, e a da direita, a ionização por raios cósmicos, em relação ao valor adotado para a vizinhança solar. De cima para baixo: fração da massa no gás frio, fração do volume, tamanho típico das estruturas frias e densidade média; pontos são medianas e barras, a faixa interquartil. Mais raios cósmicos deixam menos gás frio, e mais denso; com mais turbulência, o quadro muda pouco.",
+    "alt": "Grade de oito gráficos em quatro linhas e duas colunas, com pontos azul-escuros à esquerda e azul-claros à direita, cada um com longas barras de erro verticais; uma linha cinza tracejada horizontal na terceira linha.",
+    "credito": "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0"
+  }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "Figure 1",
+  "pagina": 2,
+  "legenda_original": "Fig. 1. Multi-epoch color image of W0855–07. The red, blue, and green channels correspond to the Spitzer Ch2 (epoch 2015.08), Spitzer Ch1 (epoch 2016.55), and JWST NIRCam F444W (epoch 2023.32; smoothed with a Gaussian filter to match its PSF to that of Spitzer) images, respectively. Due to its high proper motion, W0855–07 appears at three distinct positions along its trajectory, highlighted by white circles. The white line passing through the circles represents the path of W0855–07 predicted by our best-fit astrometric model. The white contour around the field marks the footprint of the JWST observations.",
+  "legenda_pt": "Imagem em cores que sobrepõe três épocas de observação do mesmo pedaço de céu, com cerca de 2,5 minutos de arco de lado. O vermelho vem do canal 2 do Spitzer (2015), o azul, do canal 1 do mesmo telescópio (2016), e o verde, de uma imagem da câmera NIRCam do JWST (2023) suavizada para ficar com a nitidez das do Spitzer. Como a anã marrom corre depressa diante das estrelas de fundo, ela aparece em três lugares diferentes, marcados por círculos brancos. A linha branca é o caminho previsto pelo modelo astrométrico, e o contorno branco delimita a área coberta pelo JWST.",
+  "alt": "Campo estelar escuro com dezenas de pontos brancos e três círculos brancos alinhados sobre uma linha fina quase horizontal, contendo um ponto vermelho, um pequeno ponto azul e um ponto verde, com rótulos de datas e telescópios, setas de norte e leste e um contorno branco serrilhado em volta do campo.",
+  "credito": "Crédito: Libralato et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.19267 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig02",
+  "arquivo": "imagens/fig02.png",
+  "rotulo_original": "Figure 2",
+  "pagina": 4,
+  "legenda_original": "Fig. 2. Astrometric monitoring of W0855–07 in the (α cos δ, δ) sky plane. The main panel displays the observed trajectory from HST (semi-transparent black dots to highlight overlapping epochs), JWST (gold mirror-shaped markers), and Spitzer (green stars; Kirkpatrick et al. 2021). The solid gray line traces the expected linear motion (excluding annual parallax), while the colored line represents the full astrometric solution (without the vLOS fitted), color-coded chronologically from blue to red with increasing epoch. The side panels show the (O − C) fit residuals in α cos δ and δ relative to zero (dashed gray line), annotated with their standard deviation (σO−C) and maximum scatter (∆O−C). For visual clarity in the sky path and inset, observed coordinates are projected onto an Earth-geocentric frame; while, (O − C) residuals are evaluated directly against each spacecraft’s native model incorporating topocentric parallax.",
+  "legenda_pt": "Trajetória de W0855−07 no céu entre 2013 e 2024, em ascensão reta (corrigida pelo cosseno da declinação) e declinação, em graus. Círculos pretos são medidas do Hubble, hexágonos dourados, do JWST, e estrelas verdes, do Spitzer. A reta cinza mostra só o deslocamento em linha reta; a curva ondulada, que vai do azul ao vermelho com o passar dos anos, soma a ele o vaivém anual da paralaxe. Os painéis de baixo e da direita trazem os resíduos (observado menos calculado), com dispersão de cerca de 18 milissegundos de arco.",
+  "alt": "Gráfico com uma reta diagonal cinza e uma curva ondulada que muda de azul para vermelho, rótulos de anos de 2013 a 2024 ao longo dela, pontos pretos, hexágonos dourados e estrelas verdes sobre a curva, e dois painéis estreitos de resíduos, um abaixo e outro à direita.",
+  "credito": "Crédito: Libralato et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.19267 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig03",
+  "arquivo": "imagens/fig03.png",
+  "rotulo_original": "Figure 3",
+  "pagina": 6,
+  "legenda_original": "Fig. 3. Parallax ellipse projections without (left) and with (right) vLOS included in the model fit. The difference between the two models is larger close to the maximum parallax elongation.",
+  "legenda_pt": "Elipse de paralaxe de W0855−07: o laço anual que a anã marrom desenha no céu depois que se desconta o seu deslocamento em linha reta, reflexo da volta da Terra (e dos telescópios espaciais) em torno do Sol. Os eixos medem o afastamento, em milissegundos de arco, nas duas direções do céu; preto é Hubble, dourado é JWST e verde é Spitzer. À esquerda, o modelo sem velocidade radial; à direita, com ela. A diferença entre os dois modelos é maior perto das pontas da elipse, onde o deslocamento causado pela paralaxe é máximo.",
+  "alt": "Dois gráficos lado a lado, cada um com uma elipse inclinada traçada por finas linhas coloridas, estrelas verdes distribuídas ao longo dela, aglomerados de pontos pretos com barras de erro cinza nas duas pontas e alguns hexágonos dourados.",
+  "credito": "Crédito: Libralato et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.19267 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig04",
+  "arquivo": "imagens/fig04.png",
+  "rotulo_original": "Figure 4",
+  "pagina": 6,
+  "legenda_original": "Fig. 4. Position residuals along α cos δ and δ as a function of epoch without (left) and with (right) vLOS included in the model fit.",
+  "legenda_pt": "Resíduos das posições de W0855−07 ao longo do tempo, de 2013 a 2024: a diferença, em milissegundos de arco, entre cada medida e o modelo, em ascensão reta (em cima) e em declinação (embaixo). À esquerda, o ajuste sem velocidade radial; à direita, com ela. Estrelas verdes são do Spitzer, círculos pretos do Hubble e hexágonos dourados do JWST. Nos dois casos os pontos se espalham em torno do zero sem tendência visível, e a coluna densa de 2016 reúne as numerosas imagens do Hubble daquele ano.",
+  "alt": "Quatro painéis de dispersão, dois à esquerda e dois à direita, com os anos no eixo horizontal, uma linha tracejada cinza no zero, estrelas verdes, círculos pretos com barras de erro verticais, hexágonos dourados e uma faixa preta densa de pontos perto de 2016.",
+  "credito": "Crédito: Libralato et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.19267 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig05",
+  "arquivo": "imagens/fig05.png",
+  "rotulo_original": "Figure 5",
+  "pagina": 7,
+  "legenda_original": "Fig. 5. Mass versus period of the injected planet, color-coded by the recovery rate assuming a mass for W0855–07 of 3 MJup. The data are binned in a logarithmic grid spanning period and planet-mass spaces. The red line indicates the 90% recovery-rate threshold.",
+  "legenda_pt": "Mapa de sensibilidade da busca por companheiros invisíveis, supondo que W0855−07 tenha 3 massas de Júpiter. O eixo horizontal é o período orbital do planeta simulado, de 0,1 a 10 anos, e o vertical, a massa desse planeta em massas de Júpiter, ambos em escala logarítmica. As cores dão a fração dos planetas injetados que a análise recuperou, do roxo (0%) ao amarelo (100%). A linha vermelha marca 90% de recuperação: acima dela, pelo menos nove em cada dez planetas simulados foram encontrados; planetas com massa de Netuno ou da Terra ficam fora de alcance.",
+  "alt": "Mapa de calor em grade com cores do roxo ao amarelo, eixos logarítmicos, uma linha vermelha que desce da esquerda para a direita, linhas brancas tracejadas rotuladas Jupiter Mass e Neptun Mass, o rótulo Earth Mass embaixo e uma barra de cores à direita.",
+  "credito": "Crédito: Libralato et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.19267 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig06",
+  "arquivo": "imagens/fig06.png",
+  "rotulo_original": "Figure 6",
+  "pagina": 8,
+  "legenda_original": "Fig. 6. Kinematic integration of the spatial distance between W0855–07 and its closest neighbor stars (including the Sun) over a ±50 000-yr window. The solid curves denote the mean distance evolution, while the shaded gray regions represent the 1σ uncertainties propagated from the 6D phase-space errors of both W0855–07 and the respective Gaia DR3 stars. The red dotted line indicates the 1.0-pc kinematic threshold. The closest predicted short-term encounter is with the isolated white dwarf G 99-47 (Gaia source_ID 3320184202856435840) at ∼0.51 pc in ∼14 500 yr, but its unreliable large vLOS makes this possible encounter less significant. W0855–07 is also shown to be near its closest historical approach to the Sun (yellow star, ∼2.01 pc in ∼10 500 yr).",
+  "legenda_pt": "Distância entre W0855−07 e seus vizinhos mais próximos, de 50 mil anos atrás a 50 mil anos no futuro; o zero do eixo horizontal é hoje. Cada curva colorida mostra, com faixa de incerteza, a distância a uma estrela vizinha do catálogo Gaia DR3 ou, no caso da amarela mais grossa, ao Sol, e os círculos marcam a máxima aproximação; os pontos cinza são as demais estrelas da amostra. A linha pontilhada vermelha indica 1 parsec. O encontro mais próximo previsto é com a anã branca G 99-47, a uns 0,51 parsec daqui a cerca de 14.500 anos, mas a velocidade radial dessa estrela não é confiável. A estrela amarela marca o Sol: 2,01 parsecs em cerca de 10.500 anos.",
+  "alt": "Gráfico de linhas com curvas em forma de U em verde, laranja, azul, roxo, vermelho e amarelo, cada uma com um círculo colorido no ponto mais baixo, uma estrela amarela grande, pontos cinza espalhados no alto, uma linha vertical tracejada no zero, uma linha horizontal pontilhada vermelha em 1,0 e uma legenda no canto inferior esquerdo.",
+  "credito": "Crédito: Libralato et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.19267 · reprodução para fins jornalísticos"
+ },
+ {
+  "id": "fig07",
+  "arquivo": "imagens/fig07.png",
+  "rotulo_original": "Figure B.1",
+  "pagina": 10,
+  "legenda_original": "Fig. B.1. One- (histograms) and two-dimensional (marginalized) projections of the posterior-probability distributions of the five (left panels; Sect. 3.1) and six (right panels; Sect. 3.2) astrometric parameters of W0855–07. The dashed gray lines indicate the best-fit parameters. The marginalized posterior-probability distributions show 1, 2 and 3 σ contour in different shades of blue.",
+  "legenda_pt": "Diagramas triangulares do ajuste estatístico feito com cadeias de Markov. Cada histograma da diagonal mostra a distribuição de probabilidade de um parâmetro, e cada mancha azul abaixo dela, como dois parâmetros variam juntos, em tons que marcam 1, 2 e 3 desvios-padrão; manchas alongadas e inclinadas indicam parâmetros correlacionados. À esquerda, a solução de cinco parâmetros (posição, movimento próprio e paralaxe), mais as duas correções de alinhamento do Spitzer; à direita, a de seis, que acrescenta a velocidade radial. As linhas tracejadas cinza marcam os valores adotados.",
+  "alt": "Duas matrizes triangulares de pequenos painéis, a da esquerda com sete linhas e a da direita com oito, com histogramas azuis em forma de sino na diagonal e manchas elípticas em três tons de azul abaixo dela, cruzadas por linhas tracejadas cinza.",
+  "credito": "Crédito: Libralato et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.19267 · reprodução para fins jornalísticos"
+ }
+]

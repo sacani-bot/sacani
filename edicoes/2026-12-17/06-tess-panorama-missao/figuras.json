@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. Three eras of transiting planets. Each all-sky equatorial projection shows the locations of transiting planets confirmed during a particular time interval. Point color indicates the type of survey. Semitransparent symbols represent planets larger than Neptune. Symbol size conveys the TESS apparent magnitude of the host star. (Top) Early ground-based discoveries were dominated by large planets orbiting bright stars and were distributed across the sky. (Middle) The Kepler/K2 era provided an abundance of small planets within Kepler’s original field and a series of smaller concentrations within the ecliptic fields observed by K2, reflecting deep observations of limited sky areas around relatively faint stars. (Bottom) TESS planets are distributed across nearly the entire sky and include numerous small planets orbiting relatively bright stars, providing favorable targets for follow-up observations. The total numbers of planets in the three panels are 61, 2964, and 1776, respectively, of which 0, 43, and 283 are smaller than Neptune and orbit stars with T < 10. Of the 326 small planets orbiting bright stars, 259 (79%) were discovered by TESS and 51 (16%) by Kepler/K2. Figure adapted from Winn (2024).",
+    "legenda_pt": "Três mapas de todo o céu mostram onde estão os planetas em trânsito confirmados em cada época: 1999 a 2009, 2010 a 2018 e 2019 a 2026. A cor indica quem achou cada um (ciano para o TESS, amarelo para Kepler e K2, azul para telescópios em solo, verde para o CoRoT, rosa para os vistos primeiro por velocidade radial); círculos translúcidos são planetas maiores que Netuno, e os maiores marcam estrelas mais brilhantes. Os amarelos se amontoam em poucos campos; os cianos cobrem quase o céu inteiro.",
+    "alt": "Três mapas ovais do céu empilhados, cheios de círculos coloridos de tamanhos variados; no de baixo predominam círculos ciano espalhados por toda a elipse, e uma legenda na base explica cores e tamanhos.",
+    "credito": "Crédito: Ricker et al. (2026), arXiv:2612.19254 (preprint), figura adaptada de Winn (2024) · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 4,
+    "legenda_original": "Figure 2. The TESS spacecraft, showing two views of the four-camera instrument and spacecraft bus. Labeled components include the wide-field cameras, lens hoods, sun shade, star trackers, solar arrays, thrusters, and high-gain antenna.",
+    "legenda_pt": "Duas vistas do satélite TESS. À esquerda, de frente, aparecem as quatro câmeras de campo amplo, cada uma com seu para-luz, ladeadas pelos painéis solares abertos. À direita, por outro ângulo, estão os rastreadores de estrelas, que orientam a nave pela posição dos astros, o escudo contra a luz do Sol, os propulsores e a antena de alto ganho, que manda os dados para a Terra. O conjunto foi montado sobre a plataforma LEOStar-2/750, da antiga Orbital Sciences.",
+    "alt": "Ilustração de um satélite prateado visto de dois ângulos, com quatro câmeras quadradas dentro de um cone, painéis solares escuros nas laterais e setas vermelhas apontando para as peças nomeadas.",
+    "credito": "Crédito: Ricker et al. (2026), arXiv:2612.19254 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Figure 3. First-light image from TESS (acquired 2018 August 7), showing the 24° × 24° field of view of a single camera. The quadrant structure is due to the four separate CCDs. Some prominent astronomical objects are labeled.",
+    "legenda_pt": "A primeira luz do TESS, registrada em 7 de agosto de 2018 por uma só câmera, que cobre 24 por 24 graus do céu austral. A cruz preta é a fresta entre os quatro detectores CCD que formam o mosaico da câmera. A mancha clara no alto é a Grande Nuvem de Magalhães, galáxia satélite da Via Láctea, com a Nebulosa da Tarântula (NGC 2070); também estão marcadas as estrelas Alfa Reticuli, Alfa Mensae, Alfa Pictoris e a variável R Doradus.",
+    "alt": "Fotografia de céu estrelado dividida em quatro quadrantes por uma cruz preta, com uma galáxia esbranquiçada e difusa no alto e círculos brancos com nomes de estrelas.",
+    "credito": "Crédito: Ricker et al. (2026), arXiv:2612.19254 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 5,
+    "legenda_original": "Figure 4. Schematic of the original TESS observing strategy. Each sector corresponds to the combined 24° × 96° field of view of the four cameras. The spacecraft observed one sector for two orbits before stepping in ecliptic longitude. Overlap between sectors increases toward the ecliptic poles, producing continuous viewing zones with extended time coverage. More recent modifications to the observing strategy are described in Section 8. Figure adapted from Barclay et al. (2018).",
+    "legenda_pt": "Esquema da estratégia original de observação. Cada faixa colorida é um setor, o campo de 24 por 96 graus formado pelas quatro câmeras enfileiradas, da câmera 1, na ponta externa, à câmera 4, voltada para o polo da eclíptica. O satélite observa um setor durante duas órbitas, cerca de 27 dias, e depois gira para o seguinte. Como as faixas se cruzam no polo, ali as observações se acumulam e formam a zona de visão contínua, em amarelo, acompanhada por até um ano.",
+    "alt": "Desenho de três faixas curvas, bege, azul e rosa, que partem de um satélite e se cruzam embaixo, onde uma elipse amarela traz a inscrição continuous viewing zone; cada faixa é dividida em quatro trechos de câmeras.",
+    "credito": "Crédito: Ricker et al. (2026), arXiv:2612.19254 (preprint), figura adaptada de Barclay et al. (2018) · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 8,
+    "legenda_original": "Figure 5. TESS has greatly expanded the sample of nearby, small transiting planets. Left: Planet radius versus distance from the Solar System. Ground-based transit surveys (blue) discovered mainly giant planets. Kepler/K2 (yellow) revealed a large population of smaller planets, and TESS (cyan) is finding the nearest examples. TESS was responsible for discovering the transits of 405 (76%) of the 532 known transiting planets smaller than Neptune within 100 pc. Right: Planet radius versus mass for planets with both quantities measured to a precision of 20% or better. One of the highest-priority objectives of the original TESS mission was to measure the masses of at least 50 planets with Rp < 4 R⊕. As of December 2026, the TESS sample includes 164 planets meeting these size and measurement-precision criteria.",
+    "legenda_pt": "Planetas em trânsito conhecidos, coloridos pela origem da descoberta (ciano para o TESS, amarelo para Kepler e K2, azul para telescópios em solo). À esquerda, o raio em raios terrestres contra a distância em parsecs: os cianos dominam o canto dos planetas pequenos e próximos, e o TESS achou 405 dos 532 menores que Netuno a até 100 parsecs. À direita, raio contra massa, só para medidas com precisão de 20% ou melhor; os losangos cinza são planetas do Sistema Solar.",
+    "alt": "Dois gráficos de dispersão com escalas logarítmicas, cheios de círculos ciano, amarelos e azuis; à esquerda os pontos se espalham por raio e distância, à direita formam uma faixa diagonal de raio contra massa, com losangos cinza e uma caixa de legenda.",
+    "credito": "Crédito: Ricker et al. (2026), arXiv:2612.19254 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 9,
+    "legenda_original": "Figure 6. A gallery of TESS light curves illustrating the diversity of transiting planets and related phenomena. Each panel shows ten days of observations, with an independent time origin and flux normalization. (a) HD 189733 b, one of the earliest known hot Jupiters (Bouchy et al. 2005), exhibiting deep, regularly spaced transits. (b) KELT-9 b, an ultra-hot Jupiter orbiting a rapidly rotating star (Gaudi et al. 2017). The light curve displays the planet’s occultations by the star as well as an asymmetric transit profile, which has been used to constrain the stellar obliquity (Ahlers et al. 2020). (c) DS Tuc A b, a young 5.7 R⊕ planet orbiting a 45-Myr-old star (Newton et al. 2019). The transit is superimposed on rotational brightness variations due to starspots, along with occasional stellar flares. (d) β Pictoris, exhibiting rapid δ Scuti pulsations. The binned light curve (darker green) reveals an asymmetric dimming event attributed to a transiting exocomet (Zieba et al. 2019). (e) BD+05 4868 Ab, a disintegrating rocky planet. The transits have variable depths and asymmetric profiles, interpreted as extinction by dust escaping from the planet (Hon et al. 2025).",
+    "legenda_pt": "Cinco curvas de luz do TESS, de dez dias cada, com o brilho relativo da estrela no eixo vertical. De cima para baixo: os trânsitos fundos e regulares do Júpiter quente HD 189733 b; trânsitos e ocultações do Júpiter ultraquente KELT-9 b; o trânsito do jovem DS Tucanae A b sobre as ondulações causadas por manchas estelares; as pulsações rápidas de Beta Pictoris, com a queda suave de um exocometa; e os mergulhos assimétricos do planeta em desintegração BD+05 4868 A b.",
+    "alt": "Cinco gráficos empilhados de pontos coloridos, azul, vermelho, roxo, verde e marrom, com quedas estreitas, ondulações largas e oscilações rápidas ao longo de um eixo de tempo de 0 a 10 dias.",
+    "credito": "Crédito: Ricker et al. (2026), arXiv:2612.19254 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 14,
+    "legenda_original": "Figure 7. A gallery of TESS light curves illustrating the diversity of stellar variability. Each panel shows ten days of observations, with an independent time origin and flux normalization. (a) TIC 290061484, a compact triple system consisting of an eclipsing binary with a 1.79-day period and a third star orbiting every 24.5 days. The regularly spaced eclipses of the inner binary are interrupted by additional, unusually shaped eclipses involving the third star (Kostov et al. 2024). (b) TIC 168789840, a system of six stars arranged into three eclipsing binaries, with orbital periods of 1.31, 1.57, and 8.22 days. The superposition of their eclipses produces the complex light curve (Powell et al. 2021). (c) HD 74423, a close binary exhibiting ellipsoidal brightness variations that repeat twice per 1.58-day orbit. The rapid stellar pulsations are conspicuous during alternate cycles and nearly absent during the intervening cycles, suggesting that they are concentrated on one hemisphere of the tidally distorted star (Handler et al. 2020). (d) MACHO 80.7443.1718, a 32.8-day eccentric binary in the Large Magellanic Cloud. The dramatic brightness variation occurs near periastron, when tidal distortion of the stars is strongest, and is accompanied by tidally excited oscillations (Jayasinghe et al. 2021). (e) LP 12-502, a young, rapidly rotating star exhibiting complex periodic variations with multiple narrow dips per rotation cycle, attributed to material trapped in the stellar magnetic field. The sharp upward spikes are stellar flares (Bouma et al. 2024). Note the different vertical scales.",
+    "legenda_pt": "Cinco curvas de luz de estrelas variáveis, de dez dias cada e com escalas verticais diferentes. No alto, o sistema triplo TIC 290061484: eclipses regulares de um par de 1,79 dia, interrompidos por eclipses do terceiro astro. Depois, os eclipses sobrepostos de seis estrelas em três pares (TIC 168789840); HD 74423, deformada pela companheira e pulsando sobretudo de um lado; a binária excêntrica MACHO 80.7443.1718, que dispara de brilho na maior aproximação; e a jovem LP 12-502, com quedas estreitas e picos de erupções.",
+    "alt": "Cinco gráficos empilhados com linhas e pontos coloridos, azul, vermelho, roxo, verde e marrom: quedas periódicas, ondas regulares, uma grande elevação suave e picos estreitos, sobre um eixo de tempo de 0 a 10 dias.",
+    "credito": "Crédito: Ricker et al. (2026), arXiv:2612.19254 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 15,
+    "legenda_original": "Figure 8. An all-sky map of stellar masses obtained by combining TESS measurements of stellar oscillations with radii derived from Gaia parallaxes and photometric observations. The map is shown in Galactic coordinates, with color indicating the median mass of oscillating red giants in each spatial bin. Higher-mass stars, which are generally younger, are concentrated toward the Galactic plane, while lower-mass, older stars are more prevalent at high Galactic latitudes. The underlying survey identified more than 158,000 oscillating red giants, demonstrating the potential of TESS for studies of Galactic stellar populations. Reproduced from Figure 12 of Hon et al. (2021).",
+    "legenda_pt": "Mapa de todo o céu em coordenadas galácticas, com o plano da Via Láctea na linha horizontal do meio. Cada quadradinho traz a massa mediana das gigantes vermelhas que oscilam naquele trecho, obtida juntando as pulsações medidas pelo TESS aos raios calculados com as distâncias do Gaia; a escala de cores vai do azul-escuro, abaixo de 0,8 massa solar, ao vermelho-escuro, acima de 2. As estrelas mais pesadas, em geral mais jovens, se concentram junto ao plano; as mais leves e antigas, nas latitudes altas. As áreas brancas não têm medidas.",
+    "alt": "Mapa oval do céu coberto por pequenos quadrados coloridos, quase todos em tons de azul e verde, com uma grande cunha branca no centro, uma faixa mais esverdeada no meio e uma barra de cores do azul ao vermelho embaixo.",
+    "credito": "Crédito: Ricker et al. (2026), arXiv:2612.19254 (preprint), figura reproduzida de Hon et al. (2021) · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 18,
+    "legenda_original": "Figure 9. Early-time transient light curves observed by TESS. (Top) Light curve of the tidal disruption event ASASSN-19bt, illustrating TESS’s ability to capture the rise of a transient prior to its ground-based discovery (Holoien et al. 2019). The vertical dashed line marks the discovery epoch. (Bottom) A sample of early-time light curves for core-collapse and stripped-envelope supernovae observed by TESS (Vallely et al. 2021). The high cadence and continuous coverage reveal diversity in rise times and peak shapes, which encode information about progenitor structure and circumstellar material.",
+    "legenda_pt": "No alto, o brilho, em milijanskys, do evento de ruptura por maré ASASSN-19bt, uma estrela despedaçada por um buraco negro, ao longo de oito setores do TESS (cada cor é um setor); a linha tracejada marca a descoberta feita em solo, e a subida já aparece antes dela. Embaixo, o começo de quatro supernovas, três do tipo II e uma do tipo Ibn: pontos cinza são todas as medidas, pretos a mediana móvel de seis horas, vermelho o modelo ajustado.",
+    "alt": "Gráfico de pontos coloridos quase planos que sobem de repente depois de uma linha vertical tracejada; abaixo, quatro gráficos lado a lado com nuvens de pontos cinza e pretos e curvas vermelhas que sobem e se achatam.",
+    "credito": "Crédito: Ricker et al. (2026), arXiv:2612.19254 (preprint), com curvas de luz de Holoien et al. (2019) e Vallely et al. (2021) · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 18,
+    "legenda_original": "Figure 10. Light curve of the optical counterpart of gamma-ray burst GRB 230307A, which was associated with an infrared kilonova (Levan et al. 2024). The vertical dashed line marks the time of the gamma-ray trigger detected by Fermi. TESS captured a prompt optical flash coincident with the high-energy emission, followed by the rise and decline of the optical afterglow over the subsequent ∼12 hours. The broken y-axis allows the bright, short-lived flash and the lower-amplitude afterglow to fit in a single view.",
+    "legenda_pt": "O brilho registrado pelo TESS na posição da explosão de raios gama GRB 230307A, ao longo de cerca de dois dias. A linha pontilhada verde marca o alerta de raios gama do satélite Fermi. A estrela rosa, no alto, é o clarão óptico captado numa única imagem de 200 segundos, tão intenso que o eixo vertical precisou ser interrompido; depois vem o brilho residual, em pontos azuis, que sobe e se apaga em cerca de 12 horas.",
+    "alt": "Gráfico de pontos cinza com barras de erro e pontos azuis maiores, cortado por uma linha vertical pontilhada verde, com uma estrela rosa no alto, acima de um eixo vertical interrompido por traços diagonais.",
+    "credito": "Crédito: Ricker et al. (2026), arXiv:2612.19254 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 19,
+    "legenda_original": "Figure 11. Rotation periods of asteroids measured by TESS, compared with results from earlier surveys (reproduced from Figure 7 of Pál et al. 2020). The distributions are based on TESS light curves (black), the ground-based Asteroid Lightcurve Database (red), and Kepler/K2 (blue). The TESS sample includes numerous slowly rotating asteroids, particularly those with periods longer than about 10 hours, which are difficult to characterize from observations interrupted by the day–night cycle.",
+    "legenda_pt": "Quantos asteroides giram em cada ritmo. O eixo de baixo traz a frequência de rotação, em voltas por dia, e o de cima, os períodos correspondentes, de 2 a 480 horas; o vertical, em escala logarítmica, conta os objetos. Preto é a amostra do TESS; vermelho, o banco de curvas de luz feitas em solo; azul, o Kepler e o K2. Do lado das rotações lentas, acima de umas dez horas, a curva do TESS se mantém alta, enquanto a de solo cai bem mais depressa.",
+    "alt": "Três histogramas em degraus, preto, vermelho e azul, com barras de erro e linhas tracejadas inclinadas, em escala logarítmica, com marcas de horas no eixo de cima.",
+    "credito": "Crédito: Ricker et al. (2026), arXiv:2612.19254 (preprint), figura reproduzida de Pál et al. (2020) · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 20,
+    "legenda_original": "Figure 12. TESS observations of Comet 46P/Wirtanen during an outburst (Farnham et al. 2019). (Top) Sequence of images showing the evolution of the coma; the leftmost panel shows the pre-outburst morphology. (Middle) High-cadence light curve during the first ∼1.5 days. The initial rapid brightening was followed by a slower increase, consistent with an impulsive release of material and subsequent expansion of the dusty coma. (Bottom) Longer-term photometric evolution over several weeks, showing a gradual decline as the ejecta disperse. The continuous TESS coverage resolves both the short-timescale onset and the long-timescale decay of the event.",
+    "legenda_pt": "O surto do cometa 46P/Wirtanen em setembro de 2018, visto pelo TESS. No alto, imagens em sequência, a primeira antes do surto, mostram a cabeleira de gás e poeira (a coma) crescer entre os dias 26 e 27. No meio, o primeiro dia e meio: uma subida brusca seguida de outra mais lenta, até cerca de meia magnitude a mais de brilho (valores negativos indicam mais brilho). Embaixo, cerca de três semanas de acompanhamento: o pico e o declínio lento que veio depois.",
+    "alt": "Faixa de seis pequenas imagens em preto e branco de um cometa que se expande; abaixo, dois gráficos de pontos vermelhos, um com subida em degrau e outro com pico rápido seguido de queda gradual.",
+    "credito": "Crédito: Ricker et al. (2026), arXiv:2612.19254 (preprint), com observações analisadas por Farnham et al. (2019) · CC BY 4.0"
+  }
+]

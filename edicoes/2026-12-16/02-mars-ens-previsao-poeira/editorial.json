@@ -1,0 +1,52 @@
+{
+  "cartola": "MARTE · METEOROLOGIA",
+  "titulo": "Rede neural leve prevê o tempo em Marte, mas só antecipa tempestades globais que viu no treino",
+  "linha_fina": "Preprint apresenta o Mars-ENS, que gera 50 previsões em três segundos e erra menos que referências simples em 95% das comparações",
+  "chamada_redes": "🌪️ Uma rede neural de 20 milhões de parâmetros prevê o tempo e a poeira em Marte até 10 dias marcianos à frente, com 50 versões em 3 segundos.\n🔴 Mas só antecipou o crescimento de tempestades globais que já tinha visto no treino. Estudo ainda sem revisão por pares.\n#Marte #TempestadeDePoeira #InteligênciaArtificial #Mars #AI",
+  "tags_blog": [
+    "MARTE",
+    "MARS-ENS",
+    "TEMPESTADES DE POEIRA",
+    "TEMPESTADE GLOBAL DE POEIRA",
+    "METEOROLOGIA MARCIANA",
+    "PREVISÃO DO TEMPO",
+    "PREVISÃO POR CONJUNTO",
+    "INTELIGÊNCIA ARTIFICIAL",
+    "APRENDIZADO DE MÁQUINA",
+    "REDES NEURAIS",
+    "TRANSFORMER",
+    "OPENMARS",
+    "REANÁLISE",
+    "PROFUNDIDADE ÓPTICA",
+    "ATMOSFERA DE MARTE",
+    "OPPORTUNITY",
+    "CURIOSITY",
+    "INSIGHT",
+    "MARS RECONNAISSANCE ORBITER",
+    "MARS GLOBAL SURVEYOR",
+    "CRPS",
+    "CURVA ROC",
+    "AUTOENCODER ESPARSO",
+    "DROPOUT",
+    "SFNO",
+    "U-NET",
+    "KOREA NATIONAL OPEN UNIVERSITY",
+    "ARXIV",
+    "CIÊNCIA PLANETÁRIA",
+    "EXPLORAÇÃO DE MARTE"
+  ],
+  "estimativa_palavras": 6160,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Mars-ENS: a lightweight ensemble model for probabilistic weather and dust forecasts on Mars (Cheon, arXiv:2612.20405, preprint)",
+      "url": "https://doi.org/10.48550/arXiv.2612.20405",
+      "papel": "fonte principal: texto integral (PDF) lido para a reportagem, estágio de publicação, licença CC BY 4.0 e origem das 11 figuras"
+    },
+    {
+      "titulo": "Mars-ENS: A Lightweight Ensemble Model For Probabilistic Weather And Dust Forecasts On Mars (Astrobiology.com, 16 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/16/mars-ens-a-lightweight-ensemble-model-for-probabilistic-weather-and-dust-forecasts-on-mars/",
+      "papel": "postagem que motivou a matéria nesta edição; reproduz o resumo e a primeira figura do artigo"
+    }
+  ]
+}

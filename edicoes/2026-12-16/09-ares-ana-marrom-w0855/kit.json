@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "ANÃS MARRONS",
+    "ANÃ MARROM MAIS FRIA",
+    "W0855−07",
+    "WISE J085510.83−071442.5",
+    "ANÃS Y",
+    "CLASSE ESPECTRAL Y",
+    "ASTROMETRIA",
+    "PARALAXE",
+    "MOVIMENTO PRÓPRIO",
+    "VELOCIDADE RADIAL",
+    "ACELERAÇÃO DE PERSPECTIVA",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "TELESCÓPIO ESPACIAL SPITZER",
+    "NIRCAM",
+    "NIRSPEC",
+    "WIDE FIELD CAMERA 3",
+    "GAIA DR3",
+    "WISE",
+    "PROJETO ARES",
+    "INAF",
+    "OBSERVATÓRIO ASTRONÔMICO DE PÁDUA",
+    "EXOPLANETAS",
+    "OBJETO DE MASSA PLANETÁRIA",
+    "ENCONTROS ESTELARES",
+    "DISCO ESPESSO",
+    "VIZINHOS DO SOL",
+    "ASTRONOMY & ASTROPHYSICS",
+    "ASTROBIOLOGIA",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🥶 A anã marrom mais fria que se conhece vem na nossa direção a 46,8 km/s, mas pode ficar tranquilo: ela vai passar bem longe do Sol! 🔭",
+    "manchete": "🚨 A ANÃ MARROM MAIS FRIA QUE SE CONHECE VEM NA NOSSA DIREÇÃO, E NÃO HÁ SINAL DE PLANETAS AO REDOR DELA 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como uma equipe liderada por Mattia Libralato, do Observatório Astronômico de Pádua, juntou medidas do Hubble, do Webb e do Spitzer, de 2013 a 2024, para rastrear W0855−07, a 7,4 anos-luz do Sol.",
+      "🥶 Você vai ver por que essa anã, entre −8 °C e +12 °C, é tão valiosa e como a equipe estimou a velocidade dela só com posições e, combinando espectros do Webb, chegou a 46,8 km/s. 🚀",
+      "🪐 O vídeo também mostra a busca por planetas, que não achou sinal de nenhum, e a viagem da anã 50 mil anos para trás e para a frente, sem nenhuma estrela passando a menos de 1,6 ano-luz dela. ✨"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#AnãMarrom",
+      "#W0855",
+      "#JamesWebb",
+      "#Hubble",
+      "#Spitzer",
+      "#Astrometria",
+      "#Exoplanetas",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "Anã marrom mais fria conhecida se aproxima a 46,8 km/s, diz estudo",
+    "alternativos": [
+      "Anã marrom mais fria tem rota medida por Hubble, Webb e Spitzer",
+      "Anã marrom W0855−07: Hubble, Webb e Spitzer não acham sinal de planetas"
+    ],
+    "linha_fina": "Estudo aceito na Astronomy & Astrophysics combina Hubble, Webb e Spitzer para medir a distância, a rota e a velocidade de W0855−07 e não encontra sinal de planetas ao redor dela.",
+    "meta_descricao": "Anã marrom mais fria conhecida, a 7,4 anos-luz, vem em nossa direção a 46,8 km/s, sem sinal de planetas, diz estudo com Hubble, Webb e Spitzer.",
+    "slug": "ana-marrom-mais-fria-w0855-velocidade-planetas",
+    "palavra_chave": "anã marrom",
+    "secundarias": [
+      "W0855−07",
+      "James Webb",
+      "astrometria",
+      "velocidade radial"
+    ],
+    "contagem_palavras": 822,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma anã marrom muito fria vista de perto no espaço, um globo escuro com faixas de nuvens em tons acastanhados e arroxeados, quase sem brilho próprio, recortado contra a faixa luminosa da Via Láctea, com o Sol reduzido a uma estrela amarelada brilhante ao longe, sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, o telescópio espacial James Webb no espaço profundo, com o espelho dourado de segmentos hexagonais e o grande escudo solar em camadas prateadas e lilases, apontado para um ponto avermelhado muito tênue entre as estrelas, com o Sol fora do quadro, atrás do escudo, sem textos.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a anã marrom escura e fria em primeiro plano, à direita, atravessando um campo de estrelas, e ao longe, à esquerda, um ponto branco-azulado muito brilhante que representa uma anã branca, separado dela por uma grande distância, com a faixa da Via Láctea ao fundo, sem textos.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

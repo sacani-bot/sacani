@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "VÊNUS",
+    "HABITABILIDADE",
+    "HABITABILIDADE PLANETÁRIA",
+    "ASTROBIOLOGIA",
+    "MARÉ TÉRMICA ATMOSFÉRICA",
+    "MARÉ GRAVITACIONAL",
+    "ROTAÇÃO DE VÊNUS",
+    "ROTAÇÃO RETRÓGRADA",
+    "EFEITO ESTUFA DESCONTROLADO",
+    "COBERTURA DE NUVENS",
+    "ALBEDO",
+    "ATMOSFERA DE VÊNUS",
+    "OCEANOS EM VÊNUS",
+    "ÁGUA LÍQUIDA",
+    "IMPACTO GIGANTE",
+    "FORMAÇÃO PLANETÁRIA",
+    "EVOLUÇÃO DO SOL",
+    "TESSELAS",
+    "RECAPEAMENTO VULCÂNICO",
+    "SIMULAÇÕES DE MONTE CARLO",
+    "MODELOS CLIMÁTICOS",
+    "UNIVERSIDADE HARVARD",
+    "MIT",
+    "NATURE ASTRONOMY",
+    "DAVINCI",
+    "VERITAS",
+    "ENVISION",
+    "EXOPLANETAS",
+    "ESTRELAS K",
+    "SISTEMA SOLAR"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 Se Vênus já teve oceanos, a própria atmosfera teria acelerado o giro do planeta e encurtado esse passado ameno, indica um novo modelo!",
+    "manchete": "🚨 SE VÊNUS TEVE OCEANOS, A FASE AMENA DUROU NO MÁXIMO 300 MILHÕES DE ANOS, INDICA MODELO 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra como a maré térmica, o empurrão de giro que nasce do aquecimento do ar, aceleraria a rotação de um Vênus com oceanos até desfazer o escudo de nuvens. 🌀",
+      "📊 Você vai ver as 50.000 simulações de Harvard que limitam a fase habitável a uns 300 milhões de anos, contra até 4 bilhões nos estudos anteriores, e por que as fases recentes seriam ainda mais curtas. ☀️",
+      "☄️ E mais: por que a rotação atual sugere um impacto gigante na formação, o que isso indica para as missões DAVINCI, VERITAS e EnVision e por que estrelas K seriam alvos melhores. 🔭"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Vênus",
+      "#Venus",
+      "#Astrobiologia",
+      "#Habitabilidade",
+      "#CiênciaPlanetária",
+      "#NatureAstronomy",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "Vênus habitável, se existiu, durou até 300 milhões de anos, indica modelo",
+    "alternativos": [
+      "Maré da atmosfera teria encurtado um eventual passado habitável de Vênus",
+      "Rotação de Vênus sugere impacto gigante e eventual fase amena breve, aponta estudo"
+    ],
+    "linha_fina": "Modelo de Harvard indica que a maré térmica aceleraria o giro do planeta até desfazer as nuvens protetoras, e a rotação atual sugere um impacto gigante na formação.",
+    "meta_descricao": "Modelo indica que, se Vênus teve oceanos, a fase habitável durou no máximo 300 milhões de anos, até a maré da atmosfera acelerar o giro do planeta.",
+    "slug": "venus-habitavel-300-milhoes-de-anos-mare-termica",
+    "palavra_chave": "Vênus habitável",
+    "secundarias": [
+      "maré térmica",
+      "rotação de Vênus",
+      "efeito estufa descontrolado",
+      "impacto gigante"
+    ],
+    "contagem_palavras": 830,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, Vênus jovem visto do espaço, com oceanos azul-escuros e um grande escudo de nuvens brancas concentrado no hemisfério voltado para um Sol distante e amarelado, o lado noturno escuro e uma fina faixa de atmosfera azulada no contorno do planeta, sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração esquemática de um Vênus com oceanos visto do espaço, com uma região de ar quente e brilhante levemente deslocada do ponto em que o Sol fica a pino, o Sol à esquerda e setas curvas em volta do planeta indicando o giro se acelerando, sem textos nem números.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a superfície do Vênus atual sob um céu alaranjado e encoberto, com planícies de lava escura em primeiro plano e, ao fundo, um planalto elevado cortado por sulcos e fraturas que se cruzam, enquanto uma pequena sonda esférica desce de paraquedas entre as nuvens, sem pessoas.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

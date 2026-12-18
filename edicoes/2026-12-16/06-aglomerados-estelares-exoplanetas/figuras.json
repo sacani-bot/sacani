@@ -1,0 +1,202 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 5,
+    "legenda_original": "Fig. 1: Astrophysical parameters of exoplanet host stars. Cumulative distributions of (left to right) the logarithms of stellar surface gravity, mass, effective temperature, luminosity, bulk metallicity, and distance for our low (blue) and high (magenta) phase-space density host stars before (top row) and after (bottom row) we control for differences between the two subsamples.",
+    "legenda_pt": "Seis propriedades das estrelas que abrigam exoplanetas, em curvas cumulativas: gravidade superficial, massa, temperatura efetiva, luminosidade, metalicidade e distância. Azul indica estrelas em regiões de baixa densidade no espaço de fases (o “campo”); magenta, estrelas em sobredensidades. Na fileira de cima, antes dos controles, massa, temperatura, luminosidade e metalicidade diferem entre os grupos. Na de baixo, depois do pareamento, as curvas praticamente coincidem nos seis parâmetros, com 237 estrelas em cada grupo.",
+    "alt": "Doze pequenos gráficos em duas fileiras de seis, cada um com duas curvas em escada, uma azul e uma magenta, subindo de 0 a 1; na fileira de baixo as curvas quase se sobrepõem.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Fig. 2: Hertzsprung-Russell (HR) diagrams for exoplanet host stars in low (left column) and high (right column) stellar phase-space environments, both before (top row) and after (bottom row) we control for differences in the stellar APs of the two subsamples. The colour bar represents log g and numbers in the top left of each subplot denote the number of stars in the subsample with both luminosity and effective temperature available.",
+    "legenda_pt": "Diagramas de Hertzsprung-Russell das estrelas hospedeiras: luminosidade, em unidades solares e escala logarítmica, contra temperatura efetiva, com o eixo de temperatura crescendo para a esquerda, como manda a tradição. A cor indica a gravidade superficial: roxo-escuro para anãs compactas da sequência principal, laranja e amarelo para gigantes. À esquerda, estrelas do campo; à direita, das sobredensidades. Em cima, as amostras originais (400 e 1.689 estrelas); embaixo, as amostras equilibradas, com 237 estrelas cada, que ocupam regiões parecidas do diagrama.",
+    "alt": "Quatro painéis de dispersão em grade dois por dois; pontos coloridos de roxo a amarelo formam uma faixa diagonal descendente e um braço que sobe; à direita, uma barra de cores vertical.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Fig. 3: The relationship between stellar peculiar velocity (vpec) and relative phase-space density (ρ̃M) for exoplanet host stars (left panel), and their vpec distributions (right panel), before we apply multi-variate bin matching. Light and dark grey shaded regions denote vpec typical of thin and thick disk stars, respectively (Bensby et al. 2014).",
+    "legenda_pt": "À esquerda, cada ponto é uma estrela hospedeira: no eixo horizontal, o logaritmo da velocidade peculiar, em km/s; no vertical, o logaritmo da densidade relativa no espaço de fases. Azul marca as de baixa densidade, amarelo as ambíguas e magenta as de alta densidade. À direita, histogramas da velocidade de cada grupo. As faixas cinza-claro e cinza-escuro indicam velocidades típicas dos discos fino e espesso da Via Láctea. Antes de qualquer controle, as estrelas das sobredensidades andam mais devagar, como as do disco fino; as do campo, mais depressa.",
+    "alt": "Dois painéis: à esquerda, nuvem de pontos magenta, amarelos e azuis que desce para a direita sobre fundo cinza; à direita, histogramas sobrepostos, o magenta à esquerda e o azul à direita.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 8,
+    "legenda_original": "Fig. 4: An example of the a null energy distance distribution (in planetary radius) and distributions of the properties of exoplanets in low (dark blue) and high (dark red) stellar phase-space density environments. (a) The blue line denotes the energy distance between the final low and high phase-space density (PSD) subsamples’ logarithmic planetary radius (log rp) distributions. The green histogram represents the energy distances between their null distributions (εnull). (b-f) The light blue and light magenta regions are the 95% confidence bounds obtained by perturbing the data. The numbers of planets in low (Nlow) and high (Nhigh) phase-space density are shown in dark blue and red, respectively, in the bottom-right corner of each subplot. We report the observed p-value (pobs), the p-value for the perturbed dataset (ppert), and the standardised energy distance between the distributions (εsdev). Grey shaded regions separate rocky (rp < 3 R⊕, mp < 10 M⊕), Neptune-like (3.2 < rp < 8 R⊕, 10 < mp < 50 M⊕), and gas giant (rp > 9 R⊕, mp > 90 M⊕) planets, while dashed lines separate hot (P < 10 days, ap < 0.08 au), warm (10 < P < 50 days, 0.08 < ap < 0.7 au), and cold (P > 50 days, ap > 0.7 au) planets.",
+    "legenda_pt": "Painel a: teste estatístico com o raio dos planetas. O histograma verde mostra as “distâncias de energia” obtidas quando os grupos são embaralhados ao acaso; a linha azul, o valor real, bem à direita, sinal de diferença. Painéis b a f: curvas cumulativas de raio, massa, período orbital, semieixo maior e excentricidade dos planetas da amostra equilibrada, em azul-escuro (campo) e vermelho-escuro (sobredensidades), com faixas de confiança de 95%. Só o raio difere (p = 0,004), e pouco: os planetas das sobredensidades são cerca de 1,1 vez maiores.",
+    "alt": "Seis painéis em grade dois por três: um histograma verde com uma linha vertical azul à direita e cinco gráficos de curvas cumulativas, azul-escuras e vermelho-escuras, quase sobrepostas, exceto no primeiro, em que se afastam.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 9,
+    "legenda_original": "Fig. 5: Distribution of radii and orbital periods for planets in our main sample of low (blue) and high (magenta) phase-space density environments, and the original sample (grey). Dashed lines delineate HJs (top-left) and the hot Neptune desert (centre-left; as defined by Castro-González et al. 2024).",
+    "legenda_pt": "Raio, em raios terrestres, contra período orbital, em dias, ambos em escala logarítmica. Pontos cinza são todos os planetas da amostra original; azuis e magenta, os planetas da amostra equilibrada em torno de estrelas do campo (228) e de sobredensidades (243). As linhas tracejadas delimitam os Júpiteres quentes, no alto à esquerda, e o “deserto de Netunos quentes”, região quase vazia de planetas médios muito próximos da estrela. Terra, Vênus, Marte, Júpiter e Saturno aparecem como referência. As duas populações se espalham do mesmo jeito.",
+    "alt": "Gráfico de dispersão com milhares de pontos cinza, azuis e magenta concentrados em duas manchas, uma grande embaixo e uma menor no alto à esquerda, com linhas tracejadas pretas e cinco pontos pretos rotulados com nomes de planetas do Sistema Solar.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 10,
+    "legenda_original": "Fig. 6: Distributions of planetary log rp (a), log mp (b), and e (c) for planets with those parameters available, and of planetary log rp in our single-star sample (d). In each case, the low (blue) and high (magenta) phase-space density subsamples were drawn via multi-variate bin matching, and we performed energy distance tests between the low and high phase-space density distributions of the planetary chosen parameter.",
+    "legenda_pt": "Testes refeitos com subamostras montadas sob medida. Painéis a, b e c: curvas cumulativas de raio, massa e excentricidade, usando só os planetas que têm aquela medida e equilibrando de novo as estrelas hospedeiras. Painel d: raio dos planetas em sistemas de estrela única. Azul indica o campo; magenta, as sobredensidades. Com o controle refinado, a diferença de raio some (p = 0,821) e a de massa não aparece; a excentricidade sugere órbitas um pouco mais circulares nas sobredensidades; nos sistemas de estrela única, o raio volta a diferir (p = 0,002).",
+    "alt": "Quatro gráficos lado a lado com pares de curvas cumulativas, azul-escuras e vermelho-escuras, envoltas em faixas claras; nos dois primeiros, as curvas quase coincidem; no último, elas se separam no meio.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure D.1",
+    "pagina": 21,
+    "legenda_original": "Fig. D.1: Hertzsprung-Russell diagrams combining luminosity and effective temperature estimates from the NEA and the GDR3 GSP-Phot pipeline, colour coded by log g from the NEA (left-hand column) and GDR3 GSP-Phot (right-hand column).",
+    "legenda_pt": "Teste de coerência entre catálogos: quatro diagramas de Hertzsprung-Russell montados combinando luminosidade e temperatura do NASA Exoplanet Archive e do Gaia DR3. A cor indica a gravidade superficial, segundo o arquivo da NASA na coluna da esquerda e segundo o Gaia na da direita. Em todos, a maioria das estrelas cai na sequência principal, a faixa diagonal; nos dois painéis com luminosidade do arquivo da NASA, as gigantes formam o braço que sobe para luminosidades altas, quase ausente nos painéis com luminosidade do Gaia. O número de estrelas de cada combinação, de 2.064 a 4.072, aparece no canto de cada painel.",
+    "alt": "Quatro painéis de dispersão em grade dois por dois, com pontos roxos formando uma faixa diagonal descendente e, em dois deles, um braço de pontos laranja e amarelos subindo; barra de cores à direita.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure D.2",
+    "pagina": 21,
+    "legenda_original": "Fig. D.2: Comparison between host star luminosities as estimated by the GDR3 FLAME pipeline and the NEA. The y-axis gives the difference between the luminosity estimates.",
+    "legenda_pt": "Comparação das luminosidades das estrelas hospedeiras estimadas pelo NASA Exoplanet Archive e pela rotina FLAME do Gaia DR3, para 2.065 estrelas. O eixo horizontal traz a luminosidade do arquivo da NASA, em unidades solares; o vertical, a diferença entre as duas estimativas, com barras de erro. A linha cinza contínua marca a diferença média (0,037) e as tracejadas, um desvio padrão (1,464). A maioria das estrelas se amontoa perto de zero; poucas, mais luminosas, divergem bastante.",
+    "alt": "Gráfico de dispersão com cruzes azuis de barras de erro concentradas no canto esquerdo perto de zero e algumas cruzes grandes espalhadas à direita; linhas cinza horizontais contínua e tracejadas.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure D.3",
+    "pagina": 22,
+    "legenda_original": "Fig. D.3: The peculiar velocity distributions of the low (blue) and high (pink) phase-space density exoplanet host stars in our main subsamples, each containing 237 stars. Typical peculiar velocity ranges for thin and thick Galactic disk stars (Bensby et al. 2014) are highlighted in light and dark grey, respectively.",
+    "legenda_pt": "Histogramas da velocidade peculiar, em escala logarítmica, das estrelas hospedeiras da amostra equilibrada: 237 do campo (azul) e 237 de sobredensidades (rosa). A faixa cinza-clara indica velocidades típicas do disco fino da Via Láctea, população mais jovem; a cinza-escura, do disco espesso, mais antiga. Mesmo depois de igualar temperatura, metalicidade e distância, as estrelas das sobredensidades continuam mais lentas e as do campo se concentram nas velocidades altas: os dois grupos seguem pertencendo a populações cinemáticas diferentes.",
+    "alt": "Histograma com barras rosa à esquerda e barras azuis mais altas à direita, sobre fundo cinza-claro que escurece na extremidade direita, com os rótulos Thin Disk e Thick Disk.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure D.4",
+    "pagina": 22,
+    "legenda_original": "Fig. D.4: Age distributions of host stars in the main low (blue) and high (magenta) phase-space density subsamples. Ages are taken from the NEA. Left panel: host star age histograms with the number of stars with NEA ages available in each subsample indicated in the top right-hand corner. Right panel: age cumulative distributions, with the results of the energy distance tests in the top left-hand corner.",
+    "legenda_pt": "Idades das estrelas hospedeiras da amostra equilibrada, segundo o NASA Exoplanet Archive: 190 estrelas do campo (azul-escuro) e 187 de sobredensidades (vermelho-escuro). À esquerda, histogramas em bilhões de anos; à direita, curvas cumulativas, com faixas que refletem as incertezas. As estrelas das sobredensidades tendem a ser mais jovens: a curva vermelha sobe antes. O teste indica diferença significativa (p < 0,001), mas de tamanho modesto (distância de energia padronizada de 0,193); as medianas, segundo o artigo, são de 3,6 bilhões de anos nas sobredensidades e 4,9 bilhões no campo.",
+    "alt": "Dois painéis: à esquerda, histogramas em degraus vermelho-escuro e azul-escuro com muitas linhas finas claras; à direita, duas curvas cumulativas com faixas, a vermelha à esquerda da azul.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure D.5",
+    "pagina": 23,
+    "legenda_original": "Fig. D.5: Comparison of exoplanet host star radial velocity estimates from different sources of literature. The y-axis represents the offset in vr between two catalogues. The mean offsets (µ), and µ ± 1σ are denoted by solid and dashed grey lines, respectively. The purple data point with error bars represents the mean uncertainty (centre-right).",
+    "legenda_pt": "Comparação das velocidades radiais, isto é, ao longo da linha de visada, das estrelas hospedeiras em catálogos diferentes, tendo o Gaia DR3 como referência: NASA Exoplanet Archive (1.565 estrelas), California Kepler Survey (717) e APOGEE (516). O eixo horizontal traz a velocidade do Gaia; o vertical, a diferença entre catálogos, em km/s. As linhas cinza contínuas marcam a diferença média, perto de zero nos três casos; as tracejadas, um desvio padrão. O ponto roxo mostra a incerteza média.",
+    "alt": "Três gráficos de dispersão lado a lado com nuvens de cruzes azuis centradas em zero, linhas horizontais cinza e um pequeno traço roxo à direita.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure D.6",
+    "pagina": 23,
+    "legenda_original": "Fig. D.6: Comparison of host star distance estimates from the NEA, GDR3, and Bailer-Jones et al. (2021, B.Jones+2021). The y-axis represents the difference in distance between two catalogues. Distances included during our selection procedure are indicated in blue, while distances that were not included (i.e. estimates above 1000 pc or with too great errors) are in black. The mean offsets (µ), µ ± 1σ, and mean errors pertain to the full, unfiltered dataset.",
+    "legenda_pt": "Comparação das distâncias às estrelas hospedeiras em três pares de fontes: NASA Exoplanet Archive contra Gaia DR3, o catálogo de Bailer-Jones e colegas (2021) contra o Gaia DR3 e o arquivo da NASA contra Bailer-Jones. O eixo vertical mostra a diferença, em parsecs. Pontos azuis são distâncias aproveitadas; pretos, descartadas por estarem além de 1.000 parsecs ou terem erros grandes demais. Até cerca de 1.000 parsecs as fontes concordam bem; além desse limite, a dispersão dispara, o que justificou o corte.",
+    "alt": "Três gráficos de dispersão lado a lado: pontos azuis numa faixa estreita perto de zero à esquerda de 1000 e cruzes pretas espalhadas para cima e para baixo à direita.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure D.7",
+    "pagina": 23,
+    "legenda_original": "Fig. D.7: Comparisons between exoplanet host star effective temperatures reported by the NEA, GDR3 GSP-Phot, CKS DR2 (CKSII), and APOGEE. The y-axes represent the differences between Teff estimates by different catalogues. We imposed a Teff cut-off of 10000 K.",
+    "legenda_pt": "Comparação das temperaturas efetivas das estrelas hospedeiras em três pares de catálogos: NASA Exoplanet Archive contra Gaia DR3, o arquivo da NASA contra APOGEE e a segunda divulgação do California Kepler Survey contra o Gaia. O eixo vertical traz a diferença, em kelvins. As diferenças médias ficam entre 88 e 110 K, com dispersões de 116 a 216 K; o traço roxo indica a incerteza média. Estrelas acima de 10.000 K foram excluídas da análise.",
+    "alt": "Três gráficos de dispersão lado a lado com aglomerados de barras de erro azuis verticais entre 4000 e 6500 K, linhas horizontais cinza e um traço roxo à direita.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure D.8",
+    "pagina": 24,
+    "legenda_original": "Fig. D.8: Comparisons between exoplanet host star log g estimates from APOGEE, the GDR3 GSP-Phot pipeline, and the NEA. The y-axis represents the difference between estimates by two catalogues.",
+    "legenda_pt": "Comparação da gravidade superficial (log g, em dex) das estrelas hospedeiras entre NASA Exoplanet Archive, APOGEE e Gaia DR3. O eixo vertical mostra a diferença entre dois catálogos. As diferenças médias são pequenas, de 0,007 a 0,067 dex, e a menor dispersão (0,130 dex) aparece entre APOGEE e Gaia, razão pela qual esses dois foram priorizados. A maior parte das estrelas se concentra entre log g 4 e 5, valores típicos da sequência principal.",
+    "alt": "Três gráficos de dispersão lado a lado com aglomerados densos de barras de erro azuis perto de 4 a 5 no eixo horizontal, linhas cinza horizontais e um traço roxo à esquerda.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure D.9",
+    "pagina": 24,
+    "legenda_original": "Fig. D.9: Comparisons between host star bulk metallicities [M/H] estimated by the GDR3 GSP-Phot and GSP-Spec pipelines (each calibrated as recommended by Andrae (2023) and Recio-Blanco et al. (2023), respectively), the NEA, and APOGEE. The y-axis represents the difference between [M/H] estimates from two catalogues.",
+    "legenda_pt": "Comparação da metalicidade das estrelas hospedeiras, [M/H] em dex, tendo o APOGEE como referência: NASA Exoplanet Archive (78 estrelas) e duas rotinas do Gaia DR3, uma fotométrica (624) e uma espectroscópica (161). O eixo vertical traz a diferença entre catálogos. A rotina fotométrica do Gaia superestima de forma sistemática a metalicidade em relação ao APOGEE (média de 0,085 dex, com dispersão grande e barras de erro pequenas), o que levou a equipe a dar prioridade ao APOGEE.",
+    "alt": "Três gráficos de dispersão lado a lado: poucos pontos com barras azuis no primeiro, uma nuvem larga de pontos azuis no segundo e cruzes azuis maiores no terceiro, com linhas horizontais cinza.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure D.10",
+    "pagina": 24,
+    "legenda_original": "Fig. D.10: Comparisons between host star mass estimates provided by CKS DR2 (CKSII), GDR3’s FLAME pipeline, and the NEA. The y-axis represents the difference between mass estimates from two stellar catalogues.",
+    "legenda_pt": "Comparação das massas das estrelas hospedeiras, em massas solares, entre NASA Exoplanet Archive, rotina FLAME do Gaia DR3 e a segunda divulgação do California Kepler Survey. O eixo vertical mostra a diferença entre dois catálogos. As diferenças médias ficam entre −0,024 e 0,037 massa solar, com dispersões de 0,080 a 0,112. A concordância é boa, mas o espalhamento cresce com a massa, reflexo de que a massa de uma estrela é estimada de forma indireta, por modelos de evolução estelar.",
+    "alt": "Três gráficos de dispersão lado a lado com nuvens de cruzes azuis entre 0,5 e 1,5 no eixo horizontal, centradas em zero, com linhas horizontais cinza e uma cruz roxa à direita.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure D.11",
+    "pagina": 25,
+    "legenda_original": "Fig. D.11: Comparison between exoplanet host star age, τ, estimates from the NEA, the GDR3 FLAME pipeline, and CKS DR2 (CKSII). The y-axis represents the difference between age estimates from two catalogues.",
+    "legenda_pt": "Comparação das idades das estrelas hospedeiras, em bilhões de anos, entre NASA Exoplanet Archive, rotina FLAME do Gaia DR3 e a segunda divulgação do California Kepler Survey, para 1.341, 880 e 529 estrelas. O eixo vertical traz a diferença entre catálogos. Barras de erro enormes e diferenças que passam de 10 bilhões de anos mostram por que a equipe não conseguiu usar a idade como controle: os catálogos discordam demais.",
+    "alt": "Três gráficos de dispersão lado a lado tomados por um emaranhado denso de barras de erro azuis horizontais e verticais, espalhadas por vários bilhões de anos.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure D.12",
+    "pagina": 25,
+    "legenda_original": "Fig. D.12: Same as Fig. 4 b-f, but before we controlled for differences in the APs of host stars in low and high phase-space density.",
+    "legenda_pt": "Curvas cumulativas de raio, massa, período orbital, semieixo maior e excentricidade dos planetas antes de equilibrar as propriedades das estrelas hospedeiras, com 183 a 2.146 planetas por grupo, conforme o parâmetro. Azul-escuro indica o campo; vermelho-escuro, as sobredensidades. Sem os controles, raio e massa diferem de forma marcada (p < 0,001), com planetas maiores e mais massivos nas sobredensidades; período e semieixo maior diferem por margem estreita e com efeito mínimo; a excentricidade, não. É o retrato bruto, antes de corrigir as diferenças entre as estrelas.",
+    "alt": "Cinco gráficos lado a lado com pares de curvas cumulativas azul-escuras e vermelho-escuras; nos dois primeiros, as curvas se separam bastante; nos três últimos, quase coincidem.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Figure D.13",
+    "pagina": 25,
+    "legenda_original": "Fig. D.13: Results of KS (blue) and AD (magenta) tests for similarity between low and high phase-space density planet properties for all 98 iterations of multi-variate bin matching that yielded subsamples with statistically indistinguishable stellar APs. Uncertainties in planet parameter measurement are not accounted for in our KS and AD tests.",
+    "legenda_pt": "Distribuição dos valores-p dos testes de Kolmogorov-Smirnov (azul) e de Anderson-Darling (magenta) nas 98 versões sorteadas da amostra equilibrada, para raio, massa, período, semieixo maior e excentricidade. Cada curva mostra a proporção de versões com valor-p abaixo de cada valor; a linha tracejada preta marca o limiar convencional de 0,05. No raio, boa parte das versões aponta diferença; nos demais parâmetros, a maioria não aponta, sinal de que a amostra principal usada no estudo não é um caso fora da curva.",
+    "alt": "Cinco gráficos lado a lado, cada um com duas curvas em escada, uma azul e uma magenta, subindo da esquerda para a direita, e linhas verticais tracejadas perto da origem.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig20",
+    "arquivo": "imagens/fig20.png",
+    "rotulo_original": "Figure D.14",
+    "pagina": 26,
+    "legenda_original": "Fig. D.14: Spatial (a, d), kinematic (b, e), and relative phase-space density (c, f) distributions of stars within 40 pc of two exoplanet host stars. Spatial and velocity coordinates are relative to the Sun. Each star in the spatial and kinematic plots (a-d) is colour-coded by the logarithm of relative stellar phase-space density, with yellow being high and dark purple being low relative phase-space density. The top row shows the example for host star 11 Com (low phase-space density), and the bottom row for HAT-P-57 (high phase-space density). In histograms c and f, shaded bars represent the relative phase-space densities of stars within 40 pc of the host star with 6D GDR3 astrometry available. The dashed curves represent the components of the two-component Gaussian fit, while the solid curve is the total fit. Solid black vertical lines denote host star phase-space density, also marked across the colour bar as white lines. The probabilities that the host stars lie in the low and high phase-space density groups, plow and phigh, are provided in the top left corners.",
+    "legenda_pt": "Como se mede o agrupamento, em dois exemplos: a estrela 11 Com, em cima, dada como de baixa densidade, e HAT-P-57, embaixo, apresentada pelos autores como de alta densidade. À esquerda, a posição das vizinhas num raio de 40 parsecs; no meio, suas velocidades. A cor indica a densidade relativa no espaço de fases, de roxo-escuro (baixa) a amarelo (alta), e a estrela rosa é a hospedeira. À direita, histogramas das densidades das vizinhas, ajustados por duas curvas gaussianas; a linha vertical marca a hospedeira.",
+    "alt": "Seis painéis em duas fileiras: discos de pontos laranja e roxos com uma estrela rosa no centro, nuvens de pontos com uma estrela rosa, histogramas rosados com curvas pretas e uma linha vertical, e uma barra de cores à direita.",
+    "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
+  }
+]

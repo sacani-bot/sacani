@@ -1,0 +1,67 @@
+{
+  "cartola": "EXOPLANETAS · OSIRIS-APEX",
+  "titulo": "Sonda da NASA olha a Terra como se fosse um exoplaneta e capta o reflexo do Sol nos oceanos",
+  "linha_fina": "Espectros e imagens da antiga OSIRIS-REx, feitos a milhões de quilômetros, servem de gabarito para reconhecer mares em outros mundos",
+  "chamada_redes": "🌍 A sonda que trouxe pedaços de Bennu virou os instrumentos para casa e viu a Terra como um exoplaneta, um crescente a milhões de km.\n✨ No infravermelho, o crescente brilhou mais, em parte pelo reflexo do Sol no mar, possível pista de água líquida em outros mundos.\n#Exoplanetas #OSIRISAPEX #Astrobiologia #Exoplanets",
+  "tags_blog": [
+    "OSIRIS-APEX",
+    "OSIRIS-REX",
+    "NASA",
+    "EXOPLANETAS",
+    "TERRA COMO EXOPLANETA",
+    "HABITABILIDADE",
+    "ÁGUA LÍQUIDA",
+    "OCEANOS",
+    "REFLEXO ESPECULAR",
+    "GLINT OCEÂNICO",
+    "ÂNGULO DE FASE",
+    "CURVA DE FASE",
+    "ESPECTROSCOPIA",
+    "OVIRS",
+    "POLYCAM",
+    "MAPCAM",
+    "HABITABLE WORLDS OBSERVATORY",
+    "PÁLIDO PONTO AZUL",
+    "APOPHIS",
+    "BENNU",
+    "ASSISTÊNCIA GRAVITACIONAL",
+    "CENTRO GODDARD",
+    "UNIVERSIDADE DO ARIZONA",
+    "BIOASSINATURAS",
+    "LUZ CINÉREA",
+    "HENYEY-GREENSTEIN",
+    "ALBEDO",
+    "REVISTA NATURE",
+    "ASTROBIOLOGIA",
+    "VIDA EXTRATERRESTRE"
+  ],
+  "estimativa_palavras": 5483,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Spectral observations of Earth as a habitable exoplanet analogue (Simon et al., Nature, publicado on-line em 16 de dezembro de 2026, DOI 10.1038/s41586-026-11395-6)",
+      "url": "https://doi.org/10.1038/s41586-026-11395-6",
+      "papel": "fonte primária: artigo revisado por pares, em acesso aberto (CC BY 4.0), lido na íntegra (8 páginas, com Methods e figuras de dados estendidos); origem dos dados, das citações traduzidas e das seis figuras"
+    },
+    {
+      "titulo": "Página do artigo na Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11395-6",
+      "papel": "conferência da data de publicação on-line, da licença e das informações de revisão por pares"
+    },
+    {
+      "titulo": "Habitable World Search By OSIRIS-APEX (Repurposed OSIRIS-ReX) (Astrobiology.com, 17 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/17/habitable-world-search-by-osiris-apex-repurposed-osiris-rex/",
+      "papel": "post que trouxe o estudo para a edição; republica o comunicado da Universidade do Arizona, com nota do editor, e é a origem das falas de Amy Simon, Tyler Robinson e Dani Mendoza DellaGiustina, das informações sobre Mathilde Westermann e dos 10 milhões de milhas"
+    },
+    {
+      "titulo": "Distant View of Earth's Shining Oceans Aids NASA Habitable World Hunt (NASA Science, 16 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+      "papel": "texto da NASA sobre o estudo: falas de Amy Simon, Laura Mayorga e Tyler Robinson atribuídas a ele, novas assistências gravitacionais em 2027 e 2029 e divisão de tarefas na missão"
+    },
+    {
+      "titulo": "Space Today, edições de 12 e 15 de dezembro de 2026 (matérias sobre as amostras de Bennu)",
+      "url": "",
+      "papel": "cobertura anterior do Space Today, usada para manter os mesmos dados da OSIRIS-REx (lançamento, coleta e chegada da cápsula com pouco mais de 120 gramas)"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "titulo_original": "An End-to-End Framework for Architecture Trades for the LIFE Space Mission",
+  "autores": [
+    "Philipp A. Huber",
+    "Felix A. Dannert",
+    "Romain Laugier",
+    "Jonah T. Hansen",
+    "Adrian M. Glauser",
+    "Sascha P. Quanz",
+    "LIFE Collaboration"
+  ],
+  "instituicoes": [
+    "ETH Zurich, Instituto de Física de Partículas e Astrofísica, Zurique, Suíça (Huber, Dannert, Hansen, Glauser, Quanz)",
+    "Centro Nacional de Competência em Pesquisa PlanetS (NCCR PlanetS), Suíça (Huber, Dannert, Hansen, Glauser, Quanz)",
+    "Instituto de Astronomia da KU Leuven, Leuven, Bélgica (Laugier)",
+    "ETH Zurich, Departamento de Ciências da Terra, Zurique, Suíça (Quanz)"
+  ],
+  "veiculo": "Publications of the Astronomical Society of the Pacific (PASP), volume 138, artigo 114502 (2026); versão dos autores no arXiv (arXiv:2612.25120v1 [astro-ph.EP], enviada em 15 de dezembro de 2026)",
+  "veiculo_curto": "Publications of the Astronomical Society of the Pacific",
+  "ano": 2026,
+  "volume_paginas": "138, 114502",
+  "doi": "10.1088/1538-3873/aeb4ea",
+  "doi_arxiv": "10.48550/arXiv.2612.25120",
+  "arxiv": "2612.25120",
+  "url_principal": "https://doi.org/10.1088/1538-3873/aeb4ea",
+  "url_astrobiology": "https://astrobiology.com/2026/12/17/an-end-to-end-framework-for-architecture-trades-for-the-life-space-mission/",
+  "licenca": "Versão do arXiv distribuída sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0); figuras reproduzidas com crédito aos autores",
+  "licenca_curta": "CC BY 4.0 (versão do arXiv)",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Huber, P. A., Dannert, F. A., Laugier, R., Hansen, J. T., Glauser, A. M., Quanz, S. P., & LIFE Collaboration (2026). An End-to-End Framework for Architecture Trades for the LIFE Space Mission. Publications of the Astronomical Society of the Pacific, 138, 114502. https://doi.org/10.1088/1538-3873/aeb4ea (arXiv:2612.25120)",
+  "n_paginas": 16,
+  "n_figuras": 9
+}

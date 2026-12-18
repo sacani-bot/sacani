@@ -1,0 +1,57 @@
+{
+  "cartola": "EXOPLANETAS · SUBNETUNOS",
+  "titulo": "Magma altera a atmosfera dos subnetunos, mas a marca de onde nasceram resiste, indica modelo",
+  "linha_fina": "Estudo aceito na Astronomy & Astrophysics simula 481 subnetunos e aponta o metano como pista do lugar do disco onde cada um nasceu",
+  "chamada_redes": "🪐 Subnetunos são a classe mais comum de exoplanetas conhecidos em órbitas curtas, e o James Webb já lê suas atmosferas.\n🌋 Simulações indicam que o magma cede oxigênio ao envelope de gás e muda sua química, mas a marca do lugar onde cada um nasceu continua legível.\n#Subnetunos #Exoplanetas #JWST #SubNeptunes #Exoplanets",
+  "tags_blog": [
+    "SUBNETUNOS",
+    "EXOPLANETAS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "FORMAÇÃO PLANETÁRIA",
+    "DISCO PROTOPLANETÁRIO",
+    "RAZÃO CARBONO-OXIGÊNIO",
+    "METALICIDADE",
+    "LINHA DE GELO",
+    "LINHA DA FULIGEM",
+    "FULIGEM",
+    "CARBONO AMORFO",
+    "OCEANO DE MAGMA",
+    "EQUILÍBRIO QUÍMICO",
+    "APRISIONAMENTO DE VOLÁTEIS",
+    "PLANETESIMAIS",
+    "MODELO DE BERNA",
+    "ANÃ VERMELHA",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "K2-18 B",
+    "TOI-270 D",
+    "GJ 9827 D",
+    "GJ 3470 B",
+    "LHS 1140 B",
+    "METANO",
+    "VAPOR D'ÁGUA",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "UNIVERSIDADE DE BERNA",
+    "ETH ZURIQUE",
+    "ASTROQUÍMICA"
+  ],
+  "estimativa_palavras": 6545,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Polman, J., Burn, R., Bower, D. J., Sossi, P. A., & Mordasini, C. From protoplanetary disks to the elemental diversity of planets – II. An interplay of formation location, disk composition, and chemical interior-atmosphere equilibration shaping sub-Neptune compositions. Astronomy & Astrophysics (aceito para publicação), arXiv:2612.20569, 13 de dezembro de 2026",
+      "url": "https://arxiv.org/abs/2612.20569",
+      "papel": "artigo científico de origem, lido na íntegra; fonte de todos os dados, citações e das 20 figuras (CC BY 4.0, DOI do arXiv 10.48550/arXiv.2612.20569)"
+    },
+    {
+      "titulo": "Astrobiology.com, 16 de dezembro de 2026: From Protoplanetary Disks To the Elemental Diversity Of Planets - II (publicação que reproduz o resumo do artigo)",
+      "url": "https://astrobiology.com/2026/12/16/from-protoplanetary-disks-to-the-elemental-diversity-of-planets-ii-an-interplay-of-formation-location-disk-composition-and-chemical-interior-atmosphere-equilibration-shaping-sub-neptune-composit/",
+      "papel": "publicação do dia 16 que reproduz o resumo do artigo e trouxe o tema à edição"
+    },
+    {
+      "titulo": "Burn, R., Henning, T., Klahr, H., & Morbidelli, A. From protoplanetary disks to the elemental diversity of planets I. The imprint of amorphous carbon release on disk compositional evolution. arXiv:2612.22639 (preprint, em avaliação na Astronomy & Astrophysics)",
+      "url": "https://arxiv.org/abs/2612.22639",
+      "papel": "primeiro artigo da série, citado como contexto: modelo de disco e caminho do carbono refratário"
+    }
+  ]
+}

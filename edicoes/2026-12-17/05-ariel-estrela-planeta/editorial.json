@@ -1,0 +1,67 @@
+{
+  "cartola": "EXOPLANETAS · MISSÃO ARIEL",
+  "titulo": "Telescópio europeu Ariel terá de conhecer bem as estrelas para ler a atmosfera de centenas de exoplanetas",
+  "linha_fina": "Em revisão para um simpósio da União Astronômica Internacional, Nicolas Cowan, da McGill, detalha o plano da missão, prevista para voar no fim de 2031",
+  "chamada_redes": "🔭 A Ariel, telescópio da ESA com lançamento previsto para o fim de 2031, vai medir a atmosfera de centenas de planetas gigantes.\n⭐ Numa revisão para um simpósio da União Astronômica Internacional, Nicolas Cowan explica por que manchas, clarões e a rotação das estrelas podem falsear esses sinais.\n#Ariel #Exoplanetas #Exoplanets #ESA",
+  "tags_blog": [
+    "MISSÃO ARIEL",
+    "ARIEL",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "EXOPLANETAS",
+    "EXOPLANETS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "ESPECTROSCOPIA DE EMISSÃO",
+    "ECLIPSE SECUNDÁRIO",
+    "CURVA DE FASE",
+    "MÉTODO DO TRÂNSITO",
+    "JÚPITERES QUENTES",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "TESS",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "TELESCÓPIO ESPACIAL SPITZER",
+    "MANCHAS ESTELARES",
+    "FÁCULAS",
+    "EFEITO DA FONTE DE LUZ DO TRÂNSITO",
+    "ESCURECIMENTO DE LIMBO",
+    "ERUPÇÕES ESTELARES",
+    "TRAPPIST-1",
+    "EXOCLOCK",
+    "UNIVERSIDADE MCGILL",
+    "UNIÃO ASTRONÔMICA INTERNACIONAL",
+    "NASA",
+    "ASTROBIOLOGIA",
+    "ESPECTROSCOPIA INFRAVERMELHA"
+  ],
+  "estimativa_palavras": 6019,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Ariel: the Star–Planet Connection (Nicolas B. Cowan, Universidade McGill; revisão convidada para os anais do Simpósio 408 da IAU, “Unravelling the joint lives of Stars and Exoplanets”; preprint arXiv:2612.19346v1, enviado em 11 de dezembro de 2026)",
+      "url": "https://doi.org/10.48550/arXiv.2612.19346",
+      "papel": "fonte primária: texto integral (PDF da versão 1, com referências) lido para a reportagem; origem dos dados, das citações traduzidas e da única figura, reproduzida sob a licença CC BY 4.0"
+    },
+    {
+      "titulo": "Página do texto no arXiv (arXiv:2612.19346)",
+      "url": "https://arxiv.org/abs/2612.19346",
+      "papel": "registro da data de envio, do campo de comentários (revisão convidada para o Simpósio 408 da IAU, 7 páginas com uma figura e duas de referências) e da licença"
+    },
+    {
+      "titulo": "Ariel: The Star-Planet Connection (Astrobiology.com, 17 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/17/ariel-the-star-planet-connection/",
+      "papel": "post que levou o texto à edição; reproduz o resumo e a legenda da figura"
+    },
+    {
+      "titulo": "Ariel moves from blueprint to reality (ESA, 12 de novembro de 2020)",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Ariel_moves_from_blueprint_to_reality",
+      "papel": "contexto: adoção da missão, pergunta do programa Cosmic Vision, apresentação como primeira missão dedicada à química e à estrutura térmica de exoplanetas, foco em planetas mornos e quentes de atmosferas bem misturadas, cerca de mil atmosferas, precisão de 10 a 100 partes por milhão e citação de Theresa Lüftinger"
+    },
+    {
+      "titulo": "Ariel factsheet (ESA, 22 de julho de 2022)",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Ariel_factsheet",
+      "papel": "contexto: espelho primário elíptico de 1,1 por 0,7 metro, canais fotométricos do módulo de guiagem fina (FGS), espectrômetro AIRS, órbita em torno do ponto L2 a 1,5 milhão de quilômetros, cobertura do céu a cada três meses, cerca de mil exoplanetas e a antiga previsão de lançamento em 2029"
+    }
+  ]
+}

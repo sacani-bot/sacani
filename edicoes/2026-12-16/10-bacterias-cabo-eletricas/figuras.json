@@ -1,0 +1,52 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Fig. 1",
+    "pagina": 14,
+    "legenda_original": "Fig. 1. The electron dynamics in cable bacteria. (A) TEM image of the extracted sheaths containing the nanofiber network of cable bacteria. (B) Low-energy EELS spectra of the nanofiber network at different pump power of the ultrafast NIR-laser pulse. (C-E), and (F-H) are the area under the curve (A), the full-half width maximum (EFWHM) and the max of the peak energy, of the π-electron excitations peak at 3.6 eV and bulk plasmon-like peak at 23.1 eV change as a function of the pump laser power, respectively.",
+    "legenda_pt": "No alto, à esquerda, a rede de nanofibras extraída das bactérias-cabo vista ao microscópio eletrônico de transmissão (barra de escala de 2 micrômetros); à direita, espectros de perda de energia dos elétrons para potências do laser de 0 a 50 miliwatts, com picos em 3,6 eV (elétrons π) e 23,1 eV (oscilação coletiva semelhante a um plasmon). Embaixo, área, largura e posição de cada pico conforme a potência: a área do primeiro sobe cerca de 50%, e a do segundo cai para perto de 80% do valor inicial.",
+    "alt": "Painel com oito partes: uma micrografia em tons de cinza de uma malha de filamentos escuros com furos claros, um gráfico com seis curvas coloridas empilhadas, cada uma com dois picos, e seis gráficos de pontos ligados por linhas, pretos à esquerda e vermelhos à direita, em função da potência do laser.",
+    "credito": "Crédito: Zhao, Sennary et al. (2025), preprint arXiv:2510.02105, publicado depois no The Journal of Physical Chemistry B · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Fig. 2",
+    "pagina": 15,
+    "legenda_original": "Fig. 2. Imaging the chemical structure change of cable bacteria nanofiber network in real space. (A, B and C) Elemental mapping and corresponding K-Edge EELS spectra of the carbon, nitrogen and oxygen atoms, respectively, at different pump laser power (from 0-50 mW).",
+    "legenda_pt": "Mapas químicos da rede de nanofibras, desenhados em perspectiva, para seis potências crescentes do laser, de 0 a 50 miliwatts, da esquerda para a direita. Cada fileira mostra um elemento — carbono em vermelho, nitrogênio em amarelo, oxigênio em ciano — e, acima de cada mapa, o espectro de perda de energia na borda K daquele elemento. Com mais luz, o sinal do carbono se intensifica e os de nitrogênio e oxigênio enfraquecem até quase sumir, enquanto o desenho da malha continua reconhecível nos mapas de carbono. Barras de escala de 2 micrômetros.",
+    "alt": "Grade de dezoito pequenos mapas em perspectiva, em três fileiras (vermelha, amarela e ciano) e seis colunas, cada um com um espectro preenchido acima; uma seta no topo aponta da esquerda para a direita.",
+    "credito": "Crédito: Zhao, Sennary et al. (2025), preprint arXiv:2510.02105, publicado depois no The Journal of Physical Chemistry B · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Fig. 3",
+    "pagina": 16,
+    "legenda_original": "Fig. 3. Sub-micrometer tracing of the chemical structure change in cable bacteria nanofiber network in real space. (A-C) Number of electrons counts change of the carbon, nitrogen, and oxygen EELS peaks at different laser powers, respectively. (D,G), (E,H), and (F,I) tracing the intensity of the carbon, nitrogen and oxygen change at six different regions of interest (ROI) of the cable bacteria sample.",
+    "legenda_pt": "Contabilidade das mudanças químicas. Na fileira de cima, o total de elétrons espalhados atribuído a carbono, nitrogênio e oxigênio conforme a potência do laser, de 0 a 50 miliwatts, em unidades arbitrárias (multiplicadas por mil): o carbono fica estável até 20 miliwatts e depois sobe, enquanto nitrogênio e oxigênio caem. No meio, mapas dos três elementos com seis regiões numeradas, duas na membrana (1 e 3) e quatro no centro dos filamentos; embaixo, como o sinal de cada região muda com a potência. Barras de escala de 2 micrômetros.",
+    "alt": "Nove painéis em três colunas: no alto, três gráficos de linha (vermelho subindo, laranja e ciano descendo); no meio, três mapas em vermelho, amarelo e ciano com retângulos brancos numerados de 1 a 6; embaixo, três gráficos com seis linhas coloridas cada.",
+    "credito": "Crédito: Zhao, Sennary et al. (2025), preprint arXiv:2510.02105, publicado depois no The Journal of Physical Chemistry B · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Fig. 4",
+    "pagina": 17,
+    "legenda_original": "Fig. 4. EELS spectra of the main chemical elements in extracted sheaths containing the nanofiber network of cable bacteria. (A) EELS spectra of the carbon atoms at different pump laser powers. These spectra show three distinct peaks C1, C2 and C3, attributed to π*, σ*, SP³ hybridized peaks, respectively. The C1 peak becomes more pronounced at higher power, while C3 exhibits a blueshift of up to 3 eV as the power increases (shown by the dashed gray lines). (B) EELS spectra of nitrogen atoms, which has two π* and σ* peaks. Both peaks vanish at higher laser power. (C) EELS spectra of oxygen atoms show the σ* (C—O) peak, which fades and becomes redshifted at higher laser pump powers.",
+    "legenda_pt": "Espectros de perda de energia nas bordas K do carbono (vermelho, de 280 a 400 eV), do nitrogênio (laranja, de 395 a 425 eV) e do oxigênio (verde, de 530 a 620 eV), com a potência do laser subindo de 0 a 50 miliwatts de cima para baixo. O carbono exibe três picos, ligados a ligações π, a ligações σ e a átomos com hibridização sp³; o primeiro e o terceiro se acentuam com mais luz. Os picos do nitrogênio e o do oxigênio, associado à ligação carbono-oxigênio, encolhem até quase sumir. Tracejados marcam as posições dos picos.",
+    "alt": "Três colunas de seis gráficos empilhados cada, com curvas vermelhas, laranja e verdes; linhas verticais tracejadas cinza atravessam as colunas, e rótulos indicam potências de 0 a 50 mW em cada gráfico.",
+    "credito": "Crédito: Zhao, Sennary et al. (2025), preprint arXiv:2510.02105, publicado depois no The Journal of Physical Chemistry B · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Fig. 5",
+    "pagina": 18,
+    "legenda_original": "Fig. 5. Ultrafast electron dynamics in the cable bacteria conductive network. (A and B) The integration of the total number of electrons A of the π-electron (at 3.6 eV) and bulk plasmon-like (at 23.1 eV) peaks are shown in black and red points, respectively. The error bars represent the standard deviation of 5 scans. Biexponential fits of both dynamic curves are shown in black and red lines.",
+    "legenda_pt": "A resposta ultrarrápida da rede condutora a pulsos de laser de 30 miliwatts, sondada por pulsos de elétrons em diferentes atrasos (eixo horizontal, em picossegundos). Em cima, a área do pico de 3,6 eV, dos elétrons π (pontos pretos); embaixo, a do pico de 23,1 eV, semelhante a um plasmon (pontos vermelhos). Os dois sinais caem cerca de 8% a 10% em um ou dois picossegundos e voltam a subir, estabilizando perto de 97% do valor inicial. Barras de erro: desvio-padrão de cinco varreduras; curvas: ajustes biexponenciais.",
+    "alt": "Dois gráficos empilhados com o mesmo eixo horizontal de -5 a 25 picossegundos: em cima, quadrados pretos com barras de erro e uma curva preta que desce e volta a subir, com duas linhas tracejadas verticais e a marca de 1,9 ps; embaixo, círculos vermelhos e uma curva vermelha de forma parecida.",
+    "credito": "Crédito: Zhao, Sennary et al. (2025), preprint arXiv:2510.02105, publicado depois no The Journal of Physical Chemistry B · CC BY 4.0"
+  }
+]

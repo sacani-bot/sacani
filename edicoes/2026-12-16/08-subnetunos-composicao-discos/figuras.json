@@ -1,0 +1,202 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Fig. 1. Schematic overview showing the different parts of our model and the works the various parts of the model are based on.",
+    "legenda_pt": "Esquema do modelo usado no estudo, lido de cima para baixo: a composição inicial do disco (abundâncias solares e frações de gelo medidas em regiões de formação estelar), a evolução química do gás, das pedrinhas e dos planetesimais, o nascimento dos planetesimais, a evolução do disco com o crescimento do planeta no modelo de Berna, a queda dos planetesimais no envelope e, no fim, o equilíbrio químico entre núcleo metálico, manto e envelope. As caixas da direita indicam os trabalhos em que cada etapa se apoia.",
+    "alt": "Fluxograma com seis caixas empilhadas e ligadas por setas verticais à esquerda, cada uma ligada por setas horizontais a caixas de texto com referências à direita.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 7,
+    "legenda_original": "Fig. 2. Total mass (left) and envelope mass fraction (right) plotted against the C/Oenv ratio for planets formed with our nominal disk composition. The colour indicates the initial orbital distance of the protoplanet. The boxes indicate the groups of planets N1 and N2. Group N1 consists of planets that formed inside the water iceline, with low envelope mass fractions of 5 · 10−3 to 1.5 · 10−2 and C/Oenv ratios of 0.7 to 1.5. Group N2 consists of planets that formed outside of the water iceline, with envelope mass fractions of 5 · 10−3 to 5 · 10−1 and C/Oenv ratios of 0.02 to 0.2. The crosses indicate the planets shown in Fig. 3.",
+    "legenda_pt": "Subnetunos simulados no disco sem fuligem. Cada ponto é um planeta; o eixo vertical traz a razão carbono/oxigênio (C/O) do envelope, contra a massa total (esquerda, em massas terrestres) e contra a fração da massa que está no envelope (direita). A cor indica onde o embrião começou a crescer. Surgem dois grupos: N1, nascido dentro da linha de gelo da água, com envelope de cerca de 1% da massa e C/O de 0,7 a 1,5; e N2, nascido fora dela, com C/O abaixo de 0,2. Os xis marcam os planetas detalhados a seguir.",
+    "alt": "Dois gráficos de dispersão lado a lado com pontos coloridos do preto ao laranja, uma barra de cores à direita, um retângulo vinho no alto e um retângulo laranja embaixo no painel direito.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 8,
+    "legenda_original": "Fig. 3. Ratio of C/Oenv and envelope mass of two forming planets as well as the C/O ratio of the gas and planetesimal ice in the disk. The C/O ratios belong to the y-axis on the left, and the envelope masses belong to the y-axis on the right. The upper and lower panels show the planets indicated by the upper and lower cross in Fig. 2, respectively. For clarity, the planet data from before the planets reach an envelope mass larger than 10−3 M⊕ has been removed. The planet in the upper (lower) panel forms inside (outside) the water iceline, resulting in a lower (higher) envelope mass and high (low) C/O, as the composition is dominated by accreted gas (solid ices from planetesimals dissolved in the envelope).",
+    "legenda_pt": "Dois planetas em formação: o de cima nasce dentro da linha de gelo da água, o de baixo fora dela. Linhas pretas e cinzentas dão a razão C/O do gás (cheias) e do gelo dos planetesimais (tracejadas) ao longo do disco, no início, após 0,5 milhão e após 2 milhões de anos. Em verde, a C/O do envelope do planeta; em roxo, a massa do envelope (eixo direito), ao longo da distância orbital do planeta. O de dentro fica com pouco envelope e C/O alta, herdada do gás; o de fora, com envelope maior e C/O baixa, herdada do gelo.",
+    "alt": "Dois painéis empilhados com eixo horizontal logarítmico de distância orbital, curvas em degrau pretas e cinzentas, cheias e tracejadas, uma curva verde e uma roxa, e eixos verticais nos dois lados.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 9,
+    "legenda_original": "Fig. 4. Same as Fig. 2 but for the soot-bearing disk composition. Note that in contrast to Figure 2, the y-axis is now logarithmic and goes to clearly higher values. In the soot-bearing disks, three composition groups emerged. Group S1 consists of planets that form within the sootline, with envelope mass fractions of 3 · 10−3 to 10−2 and C/Oenv ratios of 1 to 1.7. Group S2 consists of planets that form between the sootline and water iceline, with envelope mass fractions of 10−2 to 6 · 10−2 and C/Oenv ratios of 3.5 to 7. Group S3 consists of planets that form outside of the water iceline, with envelope mass fractions of 4 · 10−2 to 7 · 10−1 and C/Oenv ratios of 0.85 to 1.5.",
+    "legenda_pt": "O mesmo tipo de gráfico, agora para o disco com fuligem, o carbono orgânico sólido que, no modelo, pode evaporar e chegar ao envelope. O eixo vertical, da razão C/O do envelope, é logarítmico e chega a 10. Surgem três grupos: S1, formado dentro da linha da fuligem, com C/O de 1 a 1,7; S2, entre a linha da fuligem e a linha de gelo da água, rico em fuligem, com C/O de 3,5 a 7; e S3, fora da linha de gelo, com envelopes grandes e C/O de 0,85 a 1,5.",
+    "alt": "Dois gráficos de dispersão lado a lado, com eixo vertical logarítmico, pontos coloridos do preto ao laranja, barra de cores à direita e três retângulos verdes de tons diferentes no painel direito.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 9,
+    "legenda_original": "Fig. 5. Ratios of C/Senv and N/Oenv relative to solar for both the nominal (red) and soot-bearing (green) disk compositions after the formation stage. The two colour bars give the initial orbital distance of the planets. The symbols indicate the groups of planets defined in Table 3.",
+    "legenda_pt": "Razões carbono/enxofre (C/S, eixo vertical) e nitrogênio/oxigênio (N/O, eixo horizontal) dos envelopes logo após a formação, ambas em relação ao Sol e em escala logarítmica. Vermelho: disco nominal; verde: disco com fuligem; o tom indica a distância inicial do embrião. Losangos, triângulos, estrelas, xis e triângulos invertidos marcam os grupos N1, N2, S1, S2 e S3; círculos são planetas fora dos grupos. Todos têm C/S acima do solar, e S2 e S3 se agrupam perto do C/S da própria fuligem.",
+    "alt": "Gráfico de dispersão em escala logarítmica nos dois eixos, com símbolos vermelhos e verdes de várias formas, legenda no alto e duas barras de cores à direita.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 9,
+    "legenda_original": "Fig. 6. Metallicity in the envelope (prior to chemical equilibration) for planets formed with our nominal (red), H2S-rich (blue), and soot-bearing (green) disk composition after the formation stage. Group N1 is difficult to see since it has a very low metallicity and an envelope mass fraction of ∼ 10−2, which causes it to largely be hidden behind group S1.",
+    "legenda_pt": "Metalicidade do envelope, isto é, a fração da massa do envelope que não é hidrogênio nem hélio, logo após a formação e antes do equilíbrio químico, contra a fração de massa do envelope. Vermelho: disco nominal; azul: disco rico em H₂S; verde: disco com fuligem. Com envelopes de cerca de 1% da massa, a metalicidade fica perto de zero (o grupo N1 se esconde atrás de S1); com envelopes maiores ela sobe, e os grupos S2 e S3, que capturaram fuligem, alcançam os valores mais altos.",
+    "alt": "Gráfico de dispersão com eixo horizontal logarítmico, pontos vermelhos, azuis e verdes de várias formas e legenda no canto superior esquerdo.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 10,
+    "legenda_original": "Fig. 7. Ratio of C/O versus metallicity in the envelope after the formation stage for both the nominal (red) and soot-bearing (green) disk compositions. As in Fig. 6, the group N1 is difficult to see since it has a very low metallicity and a C/Oenv ratio of ∼ 1, which causes it to largely be hidden behind group S1.",
+    "legenda_pt": "Mapa que combina a razão C/O (eixo horizontal, logarítmico) e a metalicidade do envelope (eixo vertical) logo após a formação, para o disco nominal (vermelho) e o disco com fuligem (verde). Contornos coloridos delimitam os cinco grupos: N2 à esquerda, com C/O baixa e metalicidade variada; N1 e S1 rentes ao eixo horizontal, perto de C/O igual a 1; S3 com C/O perto de 1 e metalicidade alta; S2 à direita, com C/O entre 3 e 7. Nesse plano, os grupos de cada disco aparecem separados; N1 e S1, de discos diferentes, se sobrepõem.",
+    "alt": "Gráfico de dispersão com eixo horizontal logarítmico, símbolos vermelhos e verdes, contornos pontilhados e cheios de cores diferentes com rótulos de texto e legenda no canto superior esquerdo.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 10,
+    "legenda_original": "Fig. 8. Ratios of C/Oenv, N/Oenv, and C/Senv relative to solar for planets formed with both the nominal (red) and soot (green) disk composition after the formation stage (so prior to equilibration) with entrapment included. The elemental ratios for the case without entrapment are shown in grey and light grey for the nominal and soot disks, respectively.",
+    "legenda_pt": "Efeito do aprisionamento de moléculas voláteis dentro do gelo sobre as razões C/O, N/O e C/S dos envelopes logo após a formação, em três painéis empilhados contra a fração de massa do envelope. Pontos vermelhos (disco nominal) e verdes (disco com fuligem) incluem o aprisionamento; os cinzentos e cinza-claros repetem os casos sem ele. A C/O muda pouco; o N/O sobe, sobretudo no disco nominal, porque o nitrogênio molecular preso no gelo de água chega ao planeta junto com a água.",
+    "alt": "Três gráficos de dispersão empilhados com eixos logarítmicos, símbolos vermelhos e verdes sobrepostos a símbolos cinzentos e cinza-claros, e legenda no painel de baixo.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 11,
+    "legenda_original": "Fig. 9. Ratio of C/Oenv after equilibration relative to the C/Oenv ratio after formation for both the nominal (red) and soot-bearing (green) disk compositions.",
+    "legenda_pt": "Quanto o equilíbrio químico entre interior e envelope altera a razão C/O: o eixo vertical traz a C/O depois do equilíbrio dividida pela C/O de antes, em escala logarítmica, e a linha horizontal marca 1, sem mudança. No eixo horizontal, a fração de massa do envelope. Vermelho: disco nominal; verde: disco com fuligem; o tom indica a distância inicial. No grupo N1, de envelope pequeno, a C/O cai para poucos milésimos do valor inicial; os planetas de envelope grande mudam menos, e os do grupo S3, como parte dos do S2, chegam a subir.",
+    "alt": "Gráfico de dispersão com os dois eixos logarítmicos, linha horizontal preta em 1, símbolos em tons de vermelho e verde, legenda embaixo à direita e duas barras de cores.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 11,
+    "legenda_original": "Fig. 10. Same as Fig. 6, but for the envelope mass fraction and envelope metallicity after chemical equilibration for planets formed with the nominal (red), H2S-rich (blue), and soot-bearing disk compositions (red).",
+    "legenda_pt": "Metalicidade do envelope depois do equilíbrio químico, contra a fração de massa do envelope, para os discos nominal (vermelho), rico em H₂S (azul) e com fuligem (verde). Em relação ao quadro logo após a formação, a dispersão encolhe: os planetas de envelope pequeno ganham metalicidade, porque oxigênio do manto passa para o envelope e parte do hidrogênio se dissolve no magma. O grupo S1 fica em torno de 0,25, e os maiores valores aparecem com envelopes de alguns por cento da massa do planeta.",
+    "alt": "Gráfico de dispersão com eixo horizontal logarítmico, pontos vermelhos, azuis e verdes de várias formas formando um arco, e legenda no canto superior direito.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 12,
+    "legenda_original": "Fig. 11. Ratio of C/O versus metallicity in the envelope after equilibration for both the nominal (red) and soot-bearing (green) disk compositions. The five groups of formation location are indicated in the plot. While equilibration significantly modifies the composition of sub-Neptunes relative to post-formation, at least for some groups, the imprint of formation (i.e. the formation location relative to icelines) still remains visible and distinguishable in the two-dimensional C/O - metallicity plane.",
+    "legenda_pt": "O mesmo mapa de razão C/O contra metalicidade, agora depois do equilíbrio químico, para os discos nominal (vermelho) e com fuligem (verde). N1 foi empurrado para C/O de poucos milésimos e metalicidade perto de 0,6; S1 desceu para C/O de alguns centésimos, com metalicidade em torno de 0,25; N2, S2 e S3 mudaram menos. A seta cinzenta mostra para onde S2 iria se o disco tivesse menos fuligem. Mesmo depois do equilíbrio, os grupos continuam distinguíveis.",
+    "alt": "Gráfico de dispersão com eixo horizontal logarítmico, símbolos vermelhos e verdes, contornos coloridos com rótulos, uma seta cinzenta vazada apontando para a esquerda e legenda no canto superior esquerdo.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 13,
+    "legenda_original": "Fig. 12. Fraction of oxygen in the interior and envelope after formation (left) and the partitioning of oxygen between the core, mantle, and envelope after chemical equilibration for the groups of sub-Neptunes indicated in Figs. 2 and 4.",
+    "legenda_pt": "Onde fica o oxigênio de cada grupo, em fração do total e escala logarítmica. À esquerda, logo após a formação: interior (azul) e envelope (verde); em N1 e S1, o envelope guarda só de uns 0,004% a 0,01% do oxigênio. À direita, depois do equilíbrio químico: núcleo metálico (laranja), manto (vermelho) e envelope (verde). O manto passa a reter a maior parte do oxigênio, e a parcela do envelope de N1 sobe para cerca de 1% do total.",
+    "alt": "Dois gráficos de barras lado a lado com eixo vertical logarítmico; à esquerda barras azuis e verdes, à direita barras laranja, vermelhas e verdes, para cinco grupos rotulados na vertical.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 13,
+    "legenda_original": "Fig. 13. Change in C/Oenv ratio and envelope metallicity of the groups of sub-Neptunes indicated in Figs. 2 and 4 caused by chemical equilibration. The starting points of the arrows indicate representative values resulting from formation prior to equilibration, while the end point indicates the values after it. If equilibration is only partial, planets would be found along the arrows. It should be noted that there is significant spread in the actual values for most groups. (Fig. 7 and 11).",
+    "legenda_pt": "Resumo do deslocamento de cada grupo no plano razão C/O (horizontal, logarítmico) contra metalicidade (vertical) causado pelo equilíbrio químico. Cada seta parte do valor típico logo após a formação e termina no valor depois do equilíbrio; se o equilíbrio for só parcial, os planetas ficariam em algum ponto do caminho. N1 e S1 fazem as viagens mais longas, rumo a C/O menor e metalicidade maior; N2 sobe na metalicidade, com pequena queda da C/O; S2 sobe um pouco na metalicidade, e S3 vai para C/O maior, com leve queda da metalicidade.",
+    "alt": "Gráfico com eixo horizontal logarítmico e cinco setas coloridas, duas cheias e três tracejadas, cada uma com um rótulo de grupo, e legenda no canto superior direito.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 14,
+    "legenda_original": "Fig. 14. Envelope abundance of the most important volatile elements after formation (top) and after equilibration (bottom) for the groups of sub-Neptunes indicated in Figs. 2 and 4.",
+    "legenda_pt": "Abundância dos principais elementos voláteis (hidrogênio, carbono, nitrogênio, oxigênio e enxofre) nos envelopes, em relação ao Sol e em escala logarítmica, para os cinco grupos: logo após a formação (em cima) e depois do equilíbrio químico (embaixo). Linhas cheias são os grupos do disco nominal; tracejadas, os do disco com fuligem. O hidrogênio fica perto do valor solar em todos; o oxigênio dispara em N1 e S1 e sobe em N2, enquanto S2 e S3 seguem ricos em carbono.",
+    "alt": "Dois painéis empilhados com eixo vertical logarítmico e cinco linhas quebradas, duas cheias e três tracejadas, ligando os pontos H, C, N, O e S no eixo horizontal.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure 15",
+    "pagina": 15,
+    "legenda_original": "Fig. 15. Volume mixing ratio of H2O and CH4 at equilibrium including condensation for both the nominal (red) and soot-bearing (green) disk compositions at 1 mbar and 300 K based on the envelope elemental abundances after chemical equilibration. The H2O and CH4 abundances observed in sub-Neptunes atmospheres from transmission spectroscopy with JWST are also shown for comparison. While equilibration blurs the impact of the formation location (given by the five groups) for H2O, it remains for methane.",
+    "legenda_pt": "Frações de vapor d'água (em cima) e de metano (embaixo) previstas para a atmosfera de cada planeta simulado, calculadas a 1 milibar e 300 kelvins depois do equilíbrio químico e com condensação, contra a massa total do planeta. Vermelho: disco nominal; verde: disco com fuligem. Os símbolos pretos são medições do JWST em seis subnetunos, com barras de erro ou setas de limite: GJ 9827 d, TOI-270 d, LHS 1140 b, TOI-732 c, K2-18 b e GJ 3470 b. A água quase não separa os grupos; o metano separa N1 de N2 e destaca S1 no disco com fuligem.",
+    "alt": "Dois gráficos de dispersão empilhados com eixo vertical logarítmico, símbolos vermelhos e verdes de várias formas, símbolos pretos com barras verticais e setas, e duas legendas.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure 16",
+    "pagina": 16,
+    "legenda_original": "Fig. 16. Overview of the C/O ratio and metallicity Z within the disk and the gaseous envelope of the formed planets before and after chemical equilibration. The results are shown for the nominal (two left columns) and the soot-bearing (three right columns) disk compositions. The two and three columns respectively correspond to different formation locations in the disk relative to the water iceline and the sootline.",
+    "legenda_pt": "Quadro-resumo do estudo. As duas colunas da esquerda tratam do disco nominal (grupos N1 e N2); as três da direita, do disco com fuligem (S1, S2 e S3). Descendo, cada coluna mostra a razão C/O do gelo e do gás do disco onde o planeta nasceu, depois a C/O, a metalicidade (Z) e a fração de envelope logo após a formação e, por último, a C/O e a metalicidade depois do equilíbrio químico entre interior e envelope.",
+    "alt": "Diagrama de caixas e setas com duas caixas no topo que se ramificam em cinco colunas, cada uma com quatro caixas de texto empilhadas, e rótulos de linha à esquerda.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure B.1",
+    "pagina": 20,
+    "legenda_original": "Fig. B.1. C/Senv and N/Oenv ratio as a function of the C/Oenv ratio for both the nominal (red) and soot-bearing (green) disk compositions after the formation stage.",
+    "legenda_pt": "Gráfico de apêndice: razões carbono/enxofre (painel de cima) e nitrogênio/oxigênio (painel de baixo) dos envelopes, em relação ao Sol, em função da razão C/O logo após a formação, para os discos nominal (tons de vermelho) e com fuligem (tons de verde); o tom indica a distância inicial do embrião. Os autores ressaltam que o gráfico não traz informação nova: ele apenas reúne as duas razões ao lado da C/O, a mais usada nas observações de atmosferas.",
+    "alt": "Dois gráficos de dispersão empilhados, com eixos logarítmicos, símbolos em tons de vermelho e verde, legenda no alto e barra de cores dupla à direita.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure B.2",
+    "pagina": 21,
+    "legenda_original": "Fig. B.2. C/Oenv, C/Senv, and N/Oenv ratios after chemical equilibration for both the nominal (red) and soot-bearing (green) disk compositions.",
+    "legenda_pt": "Gráfico de apêndice: razões C/O, N/O e C/S dos envelopes depois do equilíbrio químico, em três painéis contra a fração de massa do envelope, para os discos nominal (vermelho) e com fuligem (verde). Serve de comparação direta com o gráfico equivalente de antes do equilíbrio: a C/O do grupo N1 cai para poucos milésimos, o N/O dos planetas do disco nominal despenca porque o envelope ganha oxigênio, e o C/S quase não muda.",
+    "alt": "Três gráficos de dispersão empilhados com eixos logarítmicos, símbolos vermelhos e verdes de várias formas e legenda no painel de baixo.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Figure C.1",
+    "pagina": 21,
+    "legenda_original": "Fig. C.1. Mass fractions of elements in the core after equilibration for the groups of planets. The total mass fraction indicates the average core mass fraction of the planets in the groups.",
+    "legenda_pt": "Gráfico de apêndice: composição do núcleo depois do equilíbrio químico, em barras empilhadas por grupo; a altura total é a fração média da massa do planeta que está no núcleo, perto de 0,5. Azul: ferro; laranja: silício; verde: enxofre; vermelho: oxigênio; roxo: carbono; marrom: outros. Nos grupos do disco nominal, perto de metade do núcleo é carbono, vindo do carbono amorfo que o modelo trata como refratário; nos grupos do disco com fuligem, domina o ferro.",
+    "alt": "Gráfico de barras empilhadas com cinco colunas, cada uma dividida em faixas azul, laranja, verde, vermelha, roxa e marrom, e legenda no canto inferior direito.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  },
+  {
+    "id": "fig20",
+    "arquivo": "imagens/fig20.png",
+    "rotulo_original": "Figure C.2",
+    "pagina": 22,
+    "legenda_original": "Fig. C.2. Gas pressures in the envelope for different species in the envelope for both the nominal (red) and soot-bearing (green) disk compositions. Due to their lower envelope masses and similar oxygen fugacity, planets in groups S1 and S2 mostly overlap. Planets in group N1 and S1 cluster together at similar oxygen fugacities and gas pressures.",
+    "legenda_pt": "Gráfico de apêndice: pressões de hidrogênio, hélio, vapor d'água, monóxido de carbono, dióxido de carbono e metano no envelope, em bar, depois do equilíbrio químico, contra a fugacidade de oxigênio, uma medida de quão oxidante é o ambiente, dada em relação ao tampão ferro-wustita. Vermelho: disco nominal; verde: disco com fuligem. Os planetas do disco com fuligem têm pressões bem maiores de gases de carbono, e os grupos N1 e S1 se aglomeram em condições parecidas.",
+    "alt": "Seis gráficos de dispersão em três linhas e duas colunas, com símbolos vermelhos e verdes de várias formas e legenda no painel superior direito.",
+    "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
+  }
+]

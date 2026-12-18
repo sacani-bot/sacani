@@ -1,0 +1,23 @@
+{
+  "titulo_original": "Mars-ENS: a lightweight ensemble model for probabilistic weather and dust forecasts on Mars",
+  "autores": [
+    "Minjong Cheon"
+  ],
+  "instituicoes": [
+    "Departamento de Ciência da Computação, Korea National Open University (Seul, Coreia do Sul)"
+  ],
+  "veiculo": "preprint no arXiv (arXiv:2612.20405v1 [cs.LG], com áreas cruzadas astro-ph.EP e physics.ao-ph, enviado em 13 de dezembro de 2026); o campo de comentários do arXiv diz apenas \"22 pages, 11 figures, 1 table\", sem referência de revista — ainda sem revisão por pares",
+  "veiculo_curto": "arXiv (preprint, sem revisão por pares)",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.20405",
+  "arxiv": "2612.20405",
+  "url_principal": "https://arxiv.org/abs/2612.20405",
+  "url_astrobiology": "https://astrobiology.com/2026/12/16/mars-ens-a-lightweight-ensemble-model-for-probabilistic-weather-and-dust-forecasts-on-mars/",
+  "licenca": "Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), licença da versão do arXiv",
+  "licenca_curta": "CC BY 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Cheon, M. (2026). Mars-ENS: a lightweight ensemble model for probabilistic weather and dust forecasts on Mars. Preprint no arXiv, arXiv:2612.20405v1 [cs.LG]. https://doi.org/10.48550/arXiv.2612.20405",
+  "n_paginas": 22,
+  "n_figuras": 11
+}

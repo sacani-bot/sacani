@@ -1,0 +1,57 @@
+{
+  "cartola": "POEIRA CÓSMICA · JWST",
+  "titulo": "Webb indica que 30% da poeira de carbono da estrela dupla WR 140 sobrevive à viagem para longe do par",
+  "linha_fina": "Grãos de poucos nanômetros escapam da luz que despedaça os maiores e podem semear o espaço entre as estrelas, sugere preprint",
+  "chamada_redes": "🌀 A estrela dupla WR 140 fabrica uma concha de fuligem de carbono a cada 7,93 anos.\n🔭 Com imagens do Webb, um preprint estima que cerca de 30% dessa poeira sobrevive até 50 mil unidades astronômicas, e que os grãos nanométricos resistem à luz do par.\n#WR140 #JamesWebb #PoeiraCósmica #CosmicDust #Astroquímica",
+  "tags_blog": [
+    "WR 140",
+    "ESTRELAS WOLF-RAYET",
+    "BINÁRIAS WOLF-RAYET",
+    "ESTRELAS DO TIPO O",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "MIRI",
+    "ESPECTRÔMETRO MRS",
+    "POEIRA CÓSMICA",
+    "POEIRA DE CARBONO",
+    "NANOPOEIRA",
+    "GRÃOS DE POEIRA",
+    "AQUECIMENTO ESTOCÁSTICO",
+    "TEMPERATURA DE COR",
+    "VENTOS EM COLISÃO",
+    "PERIASTRO",
+    "CONCHAS DE POEIRA",
+    "MEIO INTERESTELAR",
+    "DUSTEM",
+    "DISTRIBUIÇÃO ESPECTRAL DE ENERGIA",
+    "DESAGREGAÇÃO POR TORQUE RADIATIVO",
+    "HIDROCARBONETOS POLICÍCLICOS AROMÁTICOS",
+    "ASTROQUÍMICA",
+    "CONSTELAÇÃO DO CISNE",
+    "UNIVERSIDADE DE DENVER",
+    "IPAC",
+    "ARXIV",
+    "UNIVERSO PRIMITIVO",
+    "ASTROBIOLOGIA",
+    "ASTRONOMIA INFRAVERMELHA"
+  ],
+  "estimativa_palavras": 5627,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Survival of Small Carbonaceous Dust Created by WR 140 (Lieb, Lau, Hoffman e mais 25 coautores; arXiv:2612.23269v1, enviado em 14 de dezembro de 2026)",
+      "url": "https://arxiv.org/abs/2612.23269",
+      "papel": "fonte primária: texto integral do PDF da versão v1 (versão dos autores) e página de resumo do arXiv, lidos para a reportagem; origem de todos os dados, citações e das 12 figuras, reproduzidas para fins jornalísticos (licença não exclusiva de distribuição do arXiv, sem licença aberta); a lista de referências do artigo serviu para conferir os trabalhos anteriores citados no texto"
+    },
+    {
+      "titulo": "Survival Of Small Carbonaceous Dust Created By WR 140 (Astrobiology.com, 17 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/17/survival-of-small-carbonaceous-dust-created-by-wr-140/",
+      "papel": "pauta da edição; o post reproduz o resumo do arXiv e foi lido a partir de cópia já salva, sem nova consulta ao site"
+    },
+    {
+      "titulo": "DOI 10.3847/1538-4357/aeca4c, do The Astrophysical Journal, indicado no registro do arXiv",
+      "url": "https://doi.org/10.3847/1538-4357/aeca4c",
+      "papel": "conferência do estágio de publicação feita na apuração da edição: em 18 de dezembro de 2026 o DOI ainda não estava ativo, por isso a reportagem não trata o trabalho como publicado nem como aceito"
+    }
+  ]
+}

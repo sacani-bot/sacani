@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "NUVEM MOLECULAR EOS",
+    "HIDROGÊNIO MOLECULAR",
+    "NUVENS MOLECULARES",
+    "MEIO INTERESTELAR",
+    "ASTROQUÍMICA",
+    "FOTODISSOCIAÇÃO",
+    "ULTRAVIOLETA DISTANTE",
+    "FLUORESCÊNCIA DO H2",
+    "GÁS ESCURO EM CO",
+    "MBM 40",
+    "BOLHA LOCAL",
+    "MEIO NEUTRO FRIO",
+    "MEIO NEUTRO QUENTE",
+    "POEIRA INTERESTELAR",
+    "FORMAÇÃO DE ESTRELAS",
+    "SIMULAÇÕES RAMSES",
+    "MAGNETO-HIDRODINÂMICA",
+    "DENSIDADE DE COLUNA",
+    "RAIOS CÓSMICOS",
+    "TURBULÊNCIA INTERESTELAR",
+    "FIMS SPEAR",
+    "STSAT-1",
+    "GALFA-HI",
+    "RADIOTELESCÓPIO DE ARECIBO",
+    "SATÉLITE PLANCK",
+    "VIA LÁCTEA",
+    "UNIVERSIDADE RUTGERS",
+    "INSTITUTO FLATIRON",
+    "TECHNION",
+    "THE ASTROPHYSICAL JOURNAL"
+  ],
+  "meta_texto": {
+    "chamada": "☁️ Uma nuvem de gás vizinha do Sistema Solar está perdendo suas moléculas de hidrogênio muito mais depressa do que consegue fabricá-las!",
+    "manchete": "🚨 NUVEM EOS PERDE HIDROGÊNIO MOLECULAR 20 VEZES MAIS RÁPIDO DO QUE O FORMA 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra a nuvem Eos, a poucas centenas de anos-luz, quase invisível aos radiotelescópios e revelada por um brilho tênue do hidrogênio molecular no ultravioleta distante. 🔭",
+      "🧪 Você vai ver como simulações de computador ensinaram a estimar onde a poeira fabrica moléculas e por que a luz ultravioleta muda essa receita, criando um degrau ligado ao gás frio. 💻",
+      "⏳ E o balanço: a radiação desfaz umas 20 vezes mais H₂ do que se forma, e, nesse ritmo, a reserva da nuvem duraria uns 6 milhões de anos. Estudo ainda sem revisão por pares. 📄"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#NuvemEos",
+      "#HidrogênioMolecular",
+      "#MeioInterestelar",
+      "#Astroquímica",
+      "#FormaçãoDeEstrelas",
+      "#Astronomia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Hidrogênio molecular: nuvem Eos é 'banheira de ralo aberto', diz estudo",
+    "alternativos": [
+      "Hidrogênio molecular de Eos acabaria em 6 milhões de anos, aponta estudo",
+      "Nuvem Eos perde hidrogênio molecular 20 vezes mais rápido do que o forma"
+    ],
+    "linha_fina": "Receita calibrada em simulações e aplicada a mapas do céu indica que, no ritmo atual, a nuvem vizinha esgotaria seu gás molecular em uns 6 milhões de anos.",
+    "meta_descricao": "Preprint estima que a nuvem Eos perde hidrogênio molecular 20 vezes mais rápido do que o forma e esgotaria esse gás em uns 6 milhões de anos.",
+    "slug": "hidrogenio-molecular-nuvem-eos-formacao-destruicao",
+    "palavra_chave": "hidrogênio molecular",
+    "secundarias": [
+      "nuvem Eos",
+      "nuvem molecular",
+      "fotodissociação",
+      "meio interestelar"
+    ],
+    "contagem_palavras": 819,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma nuvem difusa e escura de gás e poeira, em tons de cinza-azulado, estendida sobre um campo de estrelas bem acima da faixa da Via Láctea, com um brilho violeta muito tênue nas bordas sugerindo a luz ultravioleta, sem textos nem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, visualização científica de um cubo transparente de gás interestelar, atravessado por filamentos densos de gás frio em azul e por amplas regiões de gás quente em laranja, iluminado de todos os lados por uma luz ultravioleta violeta, sem textos nem números.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, vista aproximada de grãos de poeira interestelar irregulares e porosos, com pequenas esferas brilhantes de hidrogênio se unindo em pares na superfície, enquanto feixes de luz ultravioleta vindos da lateral desfazem algumas moléculas no gás ao redor, sem textos nem pessoas.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

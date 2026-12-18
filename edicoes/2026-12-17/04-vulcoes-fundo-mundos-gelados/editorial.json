@@ -1,0 +1,57 @@
+{
+  "cartola": "PLANETOLOGIA · LUAS GELADAS",
+  "titulo": "Altura de vulcões no fundo de oceanos sob o gelo é registro ambíguo da atividade interna, indica modelo",
+  "linha_fina": "Em Europa, um pico de 100 metros pode guardar de 4,37 a 49,7 km³ de lava, e o magma corre o risco de congelar no caminho, aponta preprint",
+  "chamada_redes": "🌋 Vulcões no fundo do oceano de Europa podem ter a mesma altura com volumes de lava até 11 vezes diferentes, indica modelo.\n🧊 Preprint de Cambridge e Manchester aponta que a pressão da água e o magma que congela no caminho comandam o crescimento.\n#Europa #VulcanismoSubmarino #LuasGeladas #OceanWorlds #Astrobiology",
+  "tags_blog": [
+    "EUROPA",
+    "ENCÉLADO",
+    "TRITÃO",
+    "LUAS GELADAS",
+    "OCEANOS SUBTERRÂNEOS",
+    "VULCANISMO SUBMARINO",
+    "VULCÕES",
+    "BASALTO",
+    "LAVA EM ALMOFADA",
+    "FUNDO OCEÂNICO",
+    "ASTROBIOLOGIA",
+    "HABITABILIDADE",
+    "FONTES HIDROTERMAIS",
+    "CIÊNCIAS PLANETÁRIAS",
+    "GEOFÍSICA",
+    "MODELAGEM NUMÉRICA",
+    "AXIAL SEAMOUNT",
+    "DORSAL DE JUAN DE FUCA",
+    "EUROPA CLIPPER",
+    "JUICE",
+    "NASA",
+    "ESA",
+    "JÚPITER",
+    "SATURNO",
+    "NETUNO",
+    "UNIVERSIDADE DE CAMBRIDGE",
+    "UNIVERSIDADE DE MANCHESTER",
+    "ARXIV",
+    "GRAVIMETRIA",
+    "MAGMA"
+  ],
+  "estimativa_palavras": 6208,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "How icy-world seafloor volcanoes take shape over geological time (Hestaphin, arXiv:2612.20594v1, preprint sem revisão por pares)",
+      "url": "https://doi.org/10.48550/arXiv.2612.20594",
+      "papel": "fonte principal: texto integral e material suplementar lidos para a reportagem, estágio de publicação e origem das 18 figuras"
+    },
+    {
+      "titulo": "Registro do arXiv 2612.20594",
+      "url": "https://arxiv.org/abs/2612.20594",
+      "papel": "data de envio, categoria, licença e ausência de revista ou de aceitação para publicação"
+    },
+    {
+      "titulo": "How Icy-world Seafloor Volcanoes Take Shape Over Geological Time (Astrobiology.com, 17 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/17/how-icy-world-seafloor-volcanoes-take-shape-over-geological-time/",
+      "papel": "postagem que motivou a matéria nesta edição; reproduz o resumo do preprint"
+    }
+  ]
+}

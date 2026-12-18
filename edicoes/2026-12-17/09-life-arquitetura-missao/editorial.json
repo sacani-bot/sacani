@@ -1,0 +1,57 @@
+{
+ "cartola": "EXOPLANETAS · LIFE",
+ "titulo": "Formato da frota muda quantos planetas como a Terra a missão LIFE acharia, indica simulação",
+ "linha_fina": "Arranjo em pipa detectaria cerca de 73 planetas temperados em dois anos no melhor cenário, mas a ordem dos desenhos muda com o catálogo de estrelas",
+ "chamada_redes": "🔭 X, pipa ou pentágono? Estudo da ETH Zurich e da KU Leuven simula formatos para a frota de telescópios da missão LIFE, que buscaria vida perto do Sol.\n🌍 No melhor cenário, em dois anos, a pipa detectaria cerca de 73 planetas temperados de porte terrestre; o X, 66; o pentágono, 57.\n#LIFE #Exoplanetas #Exoplanets #Astrobiologia",
+ "tags_blog": [
+  "LIFE",
+  "LARGE INTERFEROMETER FOR EXOPLANETS",
+  "INTERFEROMETRIA",
+  "INTERFEROMETRIA DE ANULAÇÃO",
+  "NULLING",
+  "INFRAVERMELHO MÉDIO",
+  "VOO EM FORMAÇÃO",
+  "EXOPLANETAS",
+  "PLANETAS TERRESTRES",
+  "ZONA HABITÁVEL",
+  "HABITABILIDADE",
+  "BIOASSINATURAS",
+  "ASTROBIOLOGIA",
+  "VIDA FORA DA TERRA",
+  "KERNEL NULLING",
+  "NULIFICADOR DE BRACEWELL",
+  "DBW-X",
+  "K4-KITE",
+  "K5-PENTAGON",
+  "PHRINGE",
+  "LIFESIM",
+  "ETH ZURICH",
+  "KU LEUVEN",
+  "NCCR PLANETS",
+  "HABITABLE WORLDS OBSERVATORY",
+  "TELESCÓPIOS ESPACIAIS",
+  "SIMULAÇÕES ASTRONÔMICAS",
+  "RUÍDO CORRELACIONADO",
+  "PUBLICATIONS OF THE ASTRONOMICAL SOCIETY OF THE PACIFIC",
+  "GÊMEA DA TERRA"
+ ],
+ "estimativa_palavras": 6054,
+ "nivel_tecnico": "Avançado",
+ "fontes": [
+  {
+   "titulo": "An End-to-End Framework for Architecture Trades for the LIFE Space Mission (Huber, Dannert, Laugier, Hansen, Glauser, Quanz e LIFE Collaboration, arXiv:2612.25120v1, versão dos autores do artigo publicado na Publications of the Astronomical Society of the Pacific)",
+   "url": "https://arxiv.org/abs/2612.25120",
+   "papel": "texto integral lido para a reportagem (PDF da versão dos autores, de 15 de dezembro de 2026, licença CC BY 4.0) e origem das nove figuras, dos dados, das citações traduzidas e dos dados de autoria e de publicação"
+  },
+  {
+   "titulo": "Publications of the Astronomical Society of the Pacific, volume 138, artigo 114502 (2026), DOI 10.1088/1538-3873/aeb4ea",
+   "url": "https://doi.org/10.1088/1538-3873/aeb4ea",
+   "papel": "referência da versão publicada na revista, informada pela página do arXiv; a versão diagramada da revista não foi lida"
+  },
+  {
+   "titulo": "An End-to-End Framework for Architecture Trades for the LIFE Space Mission (Astrobiology.com, 17 de dezembro de 2026)",
+   "url": "https://astrobiology.com/2026/12/17/an-end-to-end-framework-for-architecture-trades-for-the-life-space-mission/",
+   "papel": "postagem que motivou a matéria nesta edição; reproduz o resumo do artigo e os dados da página do arXiv"
+  }
+ ]
+}

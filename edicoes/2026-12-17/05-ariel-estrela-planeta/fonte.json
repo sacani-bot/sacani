@@ -1,0 +1,28 @@
+{
+  "titulo_original": "Ariel: the Star–Planet Connection",
+  "titulo_astrobiology": "Ariel: The Star-Planet Connection",
+  "autores": [
+    "Nicolas B. Cowan"
+  ],
+  "instituicoes": [
+    "Departamento de Física, Universidade McGill (Montreal, Quebec, Canadá)",
+    "Departamento de Ciências da Terra e Planetárias, Universidade McGill (Montreal, Quebec, Canadá)"
+  ],
+  "veiculo": "Anais do Simpósio 408 da União Astronômica Internacional, “Unravelling the joint lives of Stars and Exoplanets” (Proceedings IAU Symposium No. 408, 2026; editores G. Buldgen, A. Vidotto e A. Miglio): revisão convidada, baseada numa palestra (segundo o registro do arXiv: “Invited review for IAU Symposium 408”); versão lida: preprint arXiv:2612.19346v1 [astro-ph.IM], enviado em 11 de dezembro de 2026, ainda sem DOI dos anais",
+  "veiculo_curto": "Anais do Simpósio 408 da IAU · arXiv (preprint)",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.19346",
+  "arxiv": "2612.19346",
+  "data_arxiv": "2026-12-11",
+  "data_astrobiology": "2026-12-17",
+  "url_principal": "https://arxiv.org/abs/2612.19346",
+  "url_astrobiology": "https://astrobiology.com/2026/12/17/ariel-the-star-planet-connection/",
+  "licenca": "Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), licença da versão do arXiv",
+  "licenca_curta": "CC BY 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Cowan, N. B. (2026). Ariel: the Star–Planet Connection. Revisão convidada para os anais do Simpósio 408 da IAU, Unravelling the joint lives of Stars and Exoplanets (preprint). arXiv:2612.19346. https://doi.org/10.48550/arXiv.2612.19346",
+  "n_paginas": 7,
+  "n_figuras": 1,
+  "observacoes": "Texto de revisão de anais de simpósio, baseado numa palestra convidada sobre a missão Ariel da ESA; não apresenta resultados de pesquisa novos. Autor único. Cowan é co-investigador principal canadense da Ariel e membro da Equipe Científica da Ariel da ESA, e declara que as opiniões do texto são pessoais e não refletem as do Consórcio da Missão Ariel, da Agência Espacial Canadense nem da ESA. Contexto complementar sobre a missão (órbita em L2, meta de cerca de mil exoplanetas, espelho elíptico de 1,1 por 0,7 metro) em páginas da ESA: notícia de 12 de novembro de 2020 (https://www.esa.int/Science_Exploration/Space_Science/Ariel_moves_from_blueprint_to_reality) e ficha de 22 de julho de 2022 (https://www.esa.int/Science_Exploration/Space_Science/Ariel_factsheet), que ainda davam 2029 como ano de lançamento."
+}

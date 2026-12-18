@@ -1,0 +1,57 @@
+{
+  "cartola": "MICROBIOLOGIA · BIOFÍSICA",
+  "titulo": "Microscópio ultrarrápido mostra como a luz altera os fios elétricos das bactérias-cabo",
+  "linha_fina": "Em fibras extraídas de micróbios da lama, pulsos de laser mudaram a química e fizeram a condutividade estimada cair 10% em 2 picossegundos",
+  "chamada_redes": "⚡ Na lama de estuários vivem bactérias que conduzem eletricidade por centímetros, do sulfeto ao oxigênio.\n🔬 Com um microscópio eletrônico ultrarrápido, pesquisadores do Arizona e da USC viram pulsos de laser mudarem a química e a condução dessas fibras em picossegundos.\n#BactériasCabo #Bioeletrônica #CableBacteria #Astrobiology",
+  "tags_blog": [
+    "BACTÉRIAS-CABO",
+    "CABLE BACTERIA",
+    "BIOELETRÔNICA",
+    "MICROSCOPIA ELETRÔNICA ULTRARRÁPIDA",
+    "ATTOMICROSCOPIA",
+    "ESPECTROSCOPIA DE PERDA DE ENERGIA DE ELÉTRONS",
+    "EELS",
+    "ELÉTRONS PI",
+    "PLASMON",
+    "CONDUTIVIDADE ELÉTRICA",
+    "NANOFIBRAS CONDUTORAS",
+    "ACOPLAMENTO ELÉTRON-FÔNON",
+    "PICOSSEGUNDO",
+    "FEMTOSSEGUNDO",
+    "LASER INFRAVERMELHO",
+    "UNIVERSIDADE DO ARIZONA",
+    "UNIVERSIDADE DO SUL DA CALIFÓRNIA",
+    "MOHAMMED HASSAN",
+    "MOHAMED EL-NAGGAR",
+    "THE JOURNAL OF PHYSICAL CHEMISTRY B",
+    "ARXIV",
+    "SEDIMENTO MARINHO",
+    "METABOLISMO ELÉTRICO",
+    "TRANSPORTE DE ELÉTRONS",
+    "NÍQUEL",
+    "MICROBIOLOGIA",
+    "BIOFÍSICA",
+    "ASTROBIOLOGIA",
+    "ELETRÔNICA ORGÂNICA",
+    "CHAVEAMENTO ULTRARRÁPIDO"
+  ],
+  "estimativa_palavras": 5552,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Zhao, Sennary et al., \"Imaging and controlling electron motion and chemical structural dynamics of biological system in real time and space\", preprint arXiv:2510.02105v1 (2 de outubro de 2025), CC BY 4.0",
+      "url": "https://arxiv.org/abs/2510.02105",
+      "papel": "texto integral lido para a reportagem (versão preliminar, sem revisão por pares), dados, citações dos autores e origem das cinco figuras"
+    },
+    {
+      "titulo": "\"Imaging of Ultrafast Electronic and Chemical Dynamics in Biological Systems\", The Journal of Physical Chemistry B (versão publicada)",
+      "url": "https://doi.org/10.1021/acs.jpcb.6c07114",
+      "papel": "identificador e título da versão publicada, usados para informar o estágio de publicação; o texto da revista não foi consultado (a página da editora pede verificação antirrobô)"
+    },
+    {
+      "titulo": "\"Could Electric Bacteria Explain The Secrets Of Life?\", comunicado da Universidade do Arizona republicado pelo Astrobiology.com (16 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/16/could-electric-bacteria-explain-the-secrets-of-life/",
+      "papel": "origem do tema, falas de Mohammed Hassan e informações do comunicado (aplicações esperadas, cargo de Hassan), conferidas com o artigo"
+    }
+  ]
+}

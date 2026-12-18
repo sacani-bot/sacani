@@ -1,0 +1,45 @@
+{
+  "titulo_original": "Imaging and controlling electron motion and chemical structural dynamics of biological system in real time and space",
+  "titulo_versao_publicada": "Imaging of Ultrafast Electronic and Chemical Dynamics in Biological Systems",
+  "titulo_astrobiology": "Could Electric Bacteria Explain The Secrets Of Life?",
+  "autores": [
+    "Ligong Zhao",
+    "Mohamed Sennary",
+    "Dina Hussein",
+    "Anaísa Coelho",
+    "Tingting Yang",
+    "Mohamed Y. El-Naggar",
+    "Mohammed Th. Hassan"
+  ],
+  "autores_detalhe": "Ligong Zhao e Mohamed Sennary contribuíram igualmente (nota da versão do arXiv). Autor correspondente: Mohammed Th. Hassan. Lista de autores da versão do arXiv; a da versão publicada na revista não foi consultada.",
+  "instituicoes": [
+    "Departamento de Física, Universidade do Arizona, Tucson, Estados Unidos (Zhao, Sennary, Hussein, Hassan)",
+    "Centro de Ciência e Tecnologia de Attossegundos, Instituto de Óptica e Mecânica de Precisão de Xi'an, Academia Chinesa de Ciências, Xi'an, China (Zhao)",
+    "Departamento de Física e Astronomia, Universidade do Sul da Califórnia, Los Angeles, Estados Unidos (Coelho, Yang, El-Naggar)",
+    "Departamentos de Química e de Ciências Biológicas, Universidade do Sul da Califórnia, Los Angeles, Estados Unidos (El-Naggar)"
+  ],
+  "veiculo": "The Journal of Physical Chemistry B (publicado, segundo o comunicado da Universidade do Arizona e o registro do DOI); a reportagem se baseia na versão preliminar dos autores no arXiv (arXiv:2510.02105v1 [physics.chem-ph], enviada em 2 de outubro de 2025, sem revisão por pares), com outro título; a versão publicada na revista não foi consultada",
+  "veiculo_curto": "J. Phys. Chem. B (texto lido: preprint no arXiv)",
+  "ano": 2025,
+  "volume_paginas": "",
+  "doi": "10.1021/acs.jpcb.6c07114",
+  "doi_arxiv": "10.48550/arXiv.2510.02105",
+  "arxiv": "2510.02105",
+  "url_principal": "https://doi.org/10.1021/acs.jpcb.6c07114",
+  "url_arxiv": "https://arxiv.org/abs/2510.02105",
+  "url_astrobiology": "https://astrobiology.com/2026/12/16/could-electric-bacteria-explain-the-secrets-of-life/",
+  "licenca": "Versão do arXiv distribuída sob a licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0); figuras reproduzidas dessa versão com crédito aos autores",
+  "licenca_curta": "CC BY 4.0 (versão do arXiv)",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Zhao, L., Sennary, M., Hussein, D., Coelho, A., Yang, T., El-Naggar, M. Y., & Hassan, M. Th. (2025). Imaging and controlling electron motion and chemical structural dynamics of biological system in real time and space. Preprint arXiv:2510.02105 [physics.chem-ph], https://doi.org/10.48550/arXiv.2510.02105. Publicado depois, como \"Imaging of Ultrafast Electronic and Chemical Dynamics in Biological Systems\", no The Journal of Physical Chemistry B, https://doi.org/10.1021/acs.jpcb.6c07114",
+  "datas": {
+    "arxiv_v1": "2025-10-02",
+    "doi_revista_registrado": "2026-12-04",
+    "publicacao_na_revista": "não confirmada",
+    "post_astrobiology": "2026-12-16"
+  },
+  "financiamento": "Fundação Gordon e Betty Moore (bolsa GBMF 7938 a M. Hassan; bolsa 10148 ao grupo de El-Naggar) e Fundação W. M. Keck (prêmio de Ciência e Engenharia a M. Hassan; prêmio 8626 ao grupo de El-Naggar)",
+  "observacoes": "Os autores ligaram o registro do arXiv ao DOI da revista (campo de DOI relacionado). O título publicado é outro, e texto, números e figuras podem ter mudado na versão da revista, que não foi lida (a página da editora pede verificação antirrobô). Pauta: comunicado da Universidade do Arizona republicado pelo Astrobiology.com.",
+  "n_paginas": 18,
+  "n_figuras": 5
+}

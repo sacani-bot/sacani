@@ -1,0 +1,22 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem 1 (November 19)",
+    "pagina": 1,
+    "legenda_original": "November 19. Much of the water in a V-shaped lake appears bright red. Linear structures divide the northern parts of the lake into segments that appear dark blue, pink, or bright green. NASA Earth Observatory / Lauren Dauphin",
+    "legenda_pt": "O lago Magadi, no sul do Quênia, em 19 de novembro de 2026, registrado pelo instrumento OLI do satélite Landsat 8 durante a estação curta de chuvas. Boa parte da água, no lago em forma de V encaixado entre as falhas do Vale do Rift, está vermelho-viva, cor que, segundo o Earth Observatory, da NASA, indica a salinidade certa para a proliferação de micro-organismos halófilos. No norte, estruturas lineares dividem o lago em segmentos azul-escuros, rosados e verde-vivos.",
+    "alt": "Imagem de satélite de um vale riscado por faixas paralelas em tons de marrom e ocre, com um lago estreito em forma de V no centro: a maior parte da água é vermelho-viva e a parte norte se divide em segmentos escuros, rosados e verdes; nuvens brancas e suas sombras aparecem sobretudo a leste, e uma faixa preta ocupa o canto superior esquerdo.",
+    "credito": "Crédito: NASA Earth Observatory/Lauren Dauphin, com dados Landsat do USGS (2026) · domínio público"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Imagem 2 (December 13)",
+    "pagina": 1,
+    "legenda_original": "December 13. Portions of the lakebed of a V-shaped lake appear light pink to white, while segments along the edges are shades of green. NASA Earth Observatory / Lauren Dauphin",
+    "legenda_pt": "A mesma região em 13 de dezembro de 2026, agora vista pelo OLI-2 do Landsat 9: mais seco, o lago Magadi expõe trechos do leito de sal em tons de rosa-claro a branco, enquanto segmentos ao longo das margens aparecem esverdeados. Segundo o texto da NASA, essa crosta tem até 40 metros de espessura e é formada sobretudo de trona, sal que pode ser refinado em carbonato de sódio, a barrilha.",
+    "alt": "A mesma cena de satélite, quase sem nuvens: o lago em forma de V aparece em rosa-salmão e branco, com trechos escuros e verdes nas margens, cercado pelo terreno marrom e ocre cortado por faixas paralelas.",
+    "credito": "Crédito: NASA Earth Observatory/Lauren Dauphin, com dados Landsat do USGS (2026) · domínio público"
+  }
+]

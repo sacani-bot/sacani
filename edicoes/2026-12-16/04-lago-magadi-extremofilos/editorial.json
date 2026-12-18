@@ -1,0 +1,117 @@
+{
+  "cartola": "EXTREMÓFILOS · LANDSAT",
+  "titulo": "Landsat registra o lago Magadi, no Quênia, trocar o vermelho de micróbios do sal pelo rosa e branco da trona",
+  "linha_fina": "Texto da NASA liga o tom vivo à salinidade ideal para halófilos e apresenta flamingos e o “peixe mais quente da Terra”",
+  "chamada_redes": "🛰️ Em 24 dias, os satélites Landsat 8 e 9 viram o lago Magadi, no Quênia, trocar o vermelho-vivo por rosa e branco.\n🦠 Segundo a NASA, o vermelho indica a salinidade certa para micróbios halófilos; com menos água, surge a crosta de trona.\n#Astrobiologia #Extremófilos #Landsat #Extremophiles",
+  "tags_blog": [
+    "LAGO MAGADI",
+    "QUÊNIA",
+    "EXTREMÓFILOS",
+    "HALÓFILOS",
+    "ASTROBIOLOGIA",
+    "LAGO HIPERSALINO",
+    "LAGO DE SODA",
+    "TRONA",
+    "BARRILHA",
+    "CARBONATO DE SÓDIO",
+    "VALE DO RIFT",
+    "RIFT DA ÁFRICA ORIENTAL",
+    "LANDSAT 8",
+    "LANDSAT 9",
+    "OPERATIONAL LAND IMAGER",
+    "NASA EARTH OBSERVATORY",
+    "USGS",
+    "IMAGEM DE SATÉLITE",
+    "SENSORIAMENTO REMOTO",
+    "ARQUEIAS",
+    "CIANOBACTÉRIAS",
+    "CAROTENOIDES",
+    "FLAMINGO-PEQUENO",
+    "TILÁPIA-DE-MAGADI",
+    "ALCOLAPIA GRAHAMI",
+    "PEIXE MAIS QUENTE DA TERRA",
+    "EVAPORITOS",
+    "ANÁLOGOS TERRESTRES",
+    "ENCÉLADO",
+    "BENNU"
+  ],
+  "estimativa_palavras": 5664,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Many Shades of Lake Magadi (NASA Earth Observatory, Imagem do Dia de 15 de dezembro de 2026; texto de Lindsey Doermann, imagens de Lauren Dauphin)",
+      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "papel": "fonte principal: texto integral lido para a reportagem, lista de referências e origem das duas imagens do Landsat"
+    },
+    {
+      "titulo": "Extremophile Environments: Hypersaline Lake Magadi (Astrobiology.com, 16 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/16/extremophile-environments-hypersaline-lake-magadi/",
+      "papel": "postagem que motivou a matéria nesta edição; republica o texto da NASA, com a categoria e as etiquetas do site"
+    },
+    {
+      "titulo": "December 2026 Satellite Puzzler (NASA Earth Observatory, 8 de dezembro de 2026, atualizada em 15 de dezembro)",
+      "url": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+      "papel": "regras do desafio mensal e resposta publicada em 15 de dezembro"
+    },
+    {
+      "titulo": "Mammalian metabolic rates in the hottest fish on earth (Wood et al., Scientific Reports 6, 26990, 2016)",
+      "url": "https://www.nature.com/articles/srep26990",
+      "papel": "artigo ao qual o texto da NASA remete; dados de ambiente, temperatura crítica, metabolismo e excreção de ureia da tilápia-de-magadi; agradecimentos que citam a Tata Chemicals Magadi"
+    },
+    {
+      "titulo": "Landsat 8 (página da missão, NASA Science)",
+      "url": "https://science.nasa.gov/mission/landsat-8/",
+      "papel": "lançamento, órbita, divisão de tarefas entre NASA e USGS e política de dados abertos"
+    },
+    {
+      "titulo": "Landsat 9 (página da missão, NASA Science)",
+      "url": "https://science.nasa.gov/mission/landsat-9/",
+      "papel": "lançamento, fabricante, órbita, revisita de 8 dias em dupla e diferenças do OLI-2"
+    },
+    {
+      "titulo": "Operational Land Imager (OLI) (página do instrumento, NASA Science)",
+      "url": "https://science.nasa.gov/mission/landsat/oli/",
+      "papel": "bandas, resolução, faixa imageada, desenho push-broom e quantização de 12 e 14 bits"
+    },
+    {
+      "titulo": "The Allure of Searles Lake Salts (NASA Earth Observatory, 3 de fevereiro de 2025)",
+      "url": "https://science.nasa.gov/earth/earth-observatory/the-allure-of-searles-lake-salts-153874/",
+      "papel": "contexto sobre lagos de soda, evaporitos e a trona encontrada nas amostras do asteroide Bennu"
+    },
+    {
+      "titulo": "A Network of Dried Lakes (NASA Earth Observatory, 4 de fevereiro de 2025)",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-network-of-dried-lakes-153877/",
+      "papel": "referência do texto do Magadi; definição de evaporito, falas de Tim McCoy e Alfonso Davila e exemplo de cor natural e falsa cor"
+    },
+    {
+      "titulo": "Jez like Mars (NASA Earth Observatory, 30 de julho de 2020)",
+      "url": "https://science.nasa.gov/earth/earth-observatory/jez-like-mars-147041/",
+      "papel": "contexto sobre o lago Salda como análogo da cratera Jezero e fala de Brad Garczynski"
+    },
+    {
+      "titulo": "A carbonate-rich lake solution to the phosphate problem of the origin of life (Toner e Catling, PNAS 117, 883–888, 2020)",
+      "url": "https://doi.org/10.1073/pnas.1916109117",
+      "papel": "resumo lido no PubMed para o contexto sobre fosfato em lagos ricos em carbonato"
+    },
+    {
+      "titulo": "Detection of phosphates originating from Enceladus's ocean (Postberg et al., Nature 618, 489–493, 2023)",
+      "url": "https://doi.org/10.1038/s41586-023-05987-9",
+      "papel": "resumo lido no PubMed para o contexto sobre o oceano alcalino e rico em carbonato de Encélado"
+    },
+    {
+      "titulo": "PubMed, busca por \"Lake Magadi haloalkaliphilic\"",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Lake+Magadi+haloalkaliphilic",
+      "papel": "títulos de trabalhos sobre arqueias, bactérias e fungos haloalcalifílicos do lago"
+    },
+    {
+      "titulo": "NASA Images and Media Usage Guidelines",
+      "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "papel": "condições de uso das imagens da NASA (domínio público, com crédito)"
+    },
+    {
+      "titulo": "Kenya Orders Tata Chemicals Out of Magadi Soda Ash Operation (allAfrica, setembro de 2026) e outras reportagens da imprensa do Quênia e da Índia sobre a suspensão da Tata Chemicals Magadi (julho a outubro de 2026)",
+      "url": "https://allafrica.com/stories/202609080012.html",
+      "papel": "contexto sobre a disputa entre o governo do Quênia e a empresa que explora a trona; conferido por títulos e resumos de busca, sem abrir as páginas"
+    }
+  ]
+}

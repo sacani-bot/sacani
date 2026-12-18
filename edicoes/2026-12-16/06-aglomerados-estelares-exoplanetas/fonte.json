@@ -1,0 +1,33 @@
+{
+  "titulo_original": "Little evidence that stellar position-velocity clustering affects exoplanet properties or demographics",
+  "autores": [
+    "S. E. Royle",
+    "M. Motylinski",
+    "E. Sedaghati",
+    "Gijs D. Mulders",
+    "R. P. Schiavon",
+    "S. Kamann"
+  ],
+  "instituicoes": [
+    "Observatório Europeu do Sul (ESO), Santiago, Chile (Royle, Sedaghati)",
+    "Instituto de Pesquisa em Astrofísica, Universidade John Moores de Liverpool, Reino Unido (Royle, Schiavon, Kamann)",
+    "Departamento de Ciências da Terra, do Oceano e Ecológicas, Universidade de Liverpool, Reino Unido (Motylinski)",
+    "Instituto de Astrofísica, Pontifícia Universidade Católica do Chile, Santiago, Chile (Mulders)"
+  ],
+  "veiculo": "preprint no arXiv (arXiv:2612.21199v1 [astro-ph.EP], com classificação cruzada em astro-ph.GA, astro-ph.SR e stat.ME, enviado em 13 de dezembro de 2026); o campo Comments do arXiv diz “26 pages, 20 figures. Submitted to A&A (under review)”: submetido à revista Astronomy & Astrophysics, em avaliação, ainda sem revisão por pares concluída",
+  "veiculo_curto": "arXiv (preprint submetido à A&A, sem revisão por pares)",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.21199",
+  "arxiv": "2612.21199",
+  "url_principal": "https://arxiv.org/abs/2612.21199",
+  "url_astrobiology": "https://astrobiology.com/2026/12/16/little-evidence-that-stellar-position-velocity-clustering-affects-exoplanet-properties-or-demographics/",
+  "titulo_astrobiology": "Little Evidence That Stellar Position-velocity Clustering Affects Exoplanet Properties Or Demographics",
+  "licenca": "Versão do arXiv sob licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0): reprodução das figuras permitida com crédito aos autores.",
+  "licenca_curta": "CC BY 4.0 (versão do arXiv)",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Royle, S. E., Motylinski, M., Sedaghati, E., Mulders, G. D., Schiavon, R. P., & Kamann, S. (2026). Little evidence that stellar position-velocity clustering affects exoplanet properties or demographics. Preprint no arXiv, submetido à Astronomy & Astrophysics, arXiv:2612.21199v1 [astro-ph.EP]. https://doi.org/10.48550/arXiv.2612.21199",
+  "n_paginas": 26,
+  "n_figuras": 20,
+  "n_figuras_detalhe": "20 figuras no artigo (Fig. 1 a Fig. 6 e, no Apêndice D, Fig. D.1 a Fig. D.14), todas reproduzidas; as seis tabelas não entram"
+}

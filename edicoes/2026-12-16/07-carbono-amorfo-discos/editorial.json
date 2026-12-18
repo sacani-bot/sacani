@@ -1,0 +1,52 @@
+{
+  "cartola": "ASTROQUÍMICA · DISCOS PROTOPLANETÁRIOS",
+  "titulo": "Simulações sugerem que um disco jovem e quente pode ter tirado o carbono que falta às rochas do Sistema Solar",
+  "linha_fina": "Preprint testa a erosão do carbono amorfo pelo gás e conclui que, sem muita matéria caindo no disco, ela fica restrita à vizinhança da estrela",
+  "chamada_redes": "☄️ A Terra e os meteoritos rochosos têm bem menos carbono que a poeira entre as estrelas. Para onde ele foi?\n🔥 Simulações sugerem que o gás quente de um disco jovem, alimentado por muita matéria caindo, pode ter roído essa fuligem cósmica.\n#Astroquímica #FormaçãoPlanetária #JWST #Astrobiology #PlanetFormation",
+  "tags_blog": [
+    "CARBONO AMORFO",
+    "DISCOS PROTOPLANETÁRIOS",
+    "FORMAÇÃO PLANETÁRIA",
+    "ASTROQUÍMICA",
+    "CHEMISPUTTERING",
+    "RAZÃO CARBONO-OXIGÊNIO",
+    "CONDRITOS ENSTATÍTICOS",
+    "CONDRITOS",
+    "METEORITOS",
+    "METEORITO MURCHISON",
+    "SISTEMA SOLAR PRIMITIVO",
+    "LINHA DE FULIGEM",
+    "LINHA DE GELO",
+    "ACETILENO",
+    "MONÓXIDO DE CARBONO",
+    "HIDROCARBONETOS",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "ANÃS M",
+    "QUEDA DE MATÉRIA",
+    "DERIVA DE SEIXOS",
+    "MODELO DE BERNA",
+    "FOTOEVAPORAÇÃO",
+    "PLANETAS DE CARBONO",
+    "SUBNETUNOS",
+    "COMETAS",
+    "POEIRA CÓSMICA",
+    "ASTROBIOLOGIA",
+    "ASTRONOMY & ASTROPHYSICS",
+    "INSTITUTO MAX PLANCK DE ASTRONOMIA",
+    "OBSERVATÓRIO DA CÔTE D'AZUR"
+  ],
+  "estimativa_palavras": 6050,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "From protoplanetary disks to the elemental diversity of planets I. The imprint of amorphous carbon release on disk compositional evolution (Burn, Henning, Klahr e Morbidelli, arXiv:2612.22639, em avaliação na Astronomy & Astrophysics)",
+      "url": "https://doi.org/10.48550/arXiv.2612.22639",
+      "papel": "fonte principal: texto integral lido para a reportagem, estágio de publicação e origem das 14 figuras do artigo"
+    },
+    {
+      "titulo": "From Protoplanetary Disks To the Elemental Diversity Of Planets I. The Imprint Of Amorphous Carbon Release On Disk Compositional Evolution (Astrobiology.com, 16 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/16/from-protoplanetary-disks-to-the-elemental-diversity-of-planets-i-the-imprint-of-amorphous-carbon-release-on-disk-compositional-evolution/",
+      "papel": "postagem que motivou a matéria nesta edição; reproduz o resumo do artigo"
+    }
+  ]
+}
