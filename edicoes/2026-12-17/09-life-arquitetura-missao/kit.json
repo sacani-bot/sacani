@@ -56,7 +56,7 @@
       "Pipa, X ou pentágono: simulação testa formatos da frota da missão LIFE",
       "Missão LIFE: forma da frota muda quantos planetas ela veria, diz estudo"
     ],
-    "linha_fina": "Estudo da ETH Zurich e da KU Leuven compara três formatos de frota para a missão, e a ordem entre eles muda com o ruído do instrumento e o catálogo de estrelas.",
+    "linha_fina": "Estudo da ETH Zurich e da KU Leuven compara três formatos de frota para a missão; o pentágono sofre mais com o ruído do instrumento, e outro catálogo de estrelas muda a ordem entre eles.",
     "meta_descricao": "Em simulação da missão LIFE, a frota em pipa detectaria uns 73 planetas temperados em dois anos no melhor cenário; o X, 66; o pentágono, 57.",
     "slug": "missao-life-formato-frota-planetas-terrestres-temperados",
     "palavra_chave": "missão LIFE",
@@ -66,7 +66,7 @@
       "zona habitável",
       "voo em formação"
     ],
-    "contagem_palavras": 821,
+    "contagem_palavras": 823,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [

@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "LAGO MAGADI",
+    "QUÊNIA",
+    "EXTREMÓFILOS",
+    "HALÓFILOS",
+    "ASTROBIOLOGIA",
+    "LAGO HIPERSALINO",
+    "LAGO DE SODA",
+    "TRONA",
+    "BARRILHA",
+    "CARBONATO DE SÓDIO",
+    "VALE DO RIFT",
+    "RIFT DA ÁFRICA ORIENTAL",
+    "LANDSAT 8",
+    "LANDSAT 9",
+    "OPERATIONAL LAND IMAGER",
+    "NASA EARTH OBSERVATORY",
+    "USGS",
+    "IMAGEM DE SATÉLITE",
+    "SENSORIAMENTO REMOTO",
+    "ARQUEIAS",
+    "CIANOBACTÉRIAS",
+    "CAROTENOIDES",
+    "FLAMINGO-PEQUENO",
+    "TILÁPIA-DE-MAGADI",
+    "ALCOLAPIA GRAHAMI",
+    "PEIXE MAIS QUENTE DA TERRA",
+    "EVAPORITOS",
+    "ANÁLOGOS TERRESTRES",
+    "ENCÉLADO",
+    "BENNU"
+  ],
+  "meta_texto": {
+    "chamada": "🛰️ Visto do espaço, um lago do Quênia parece enfeite de fim de ano: vermelho-vivo num mês, rosa e branco no outro.",
+    "manchete": "🚨 LAGO MAGADI, NO QUÊNIA, TROCA O VERMELHO DOS MICRÓBIOS DO SAL PELO BRANCO DA TRONA EM 24 DIAS 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra duas imagens dos satélites Landsat 8 e 9, de 19 de novembro e 13 de dezembro de 2026, em que o lago Magadi, no Quênia, passa do vermelho-vivo ao rosa-claro e branco.",
+      "🦠 Segundo a NASA, o vermelho indica água na salinidade certa para micro-organismos halófilos, muitos deles produtores de pigmentos rosa, laranja ou vermelhos. Com o lago mais seco, aparece a crosta de trona, de até 40 metros. 🧂",
+      "🦩 O vídeo apresenta ainda os flamingos-pequenos que comem cianobactérias no lago e a tilápia-de-magadi, chamada de “peixe mais quente da Terra”, que vive em fontes termais alcalinas acima de 40 °C. 🐟"
+    ],
+    "hashtags": [
+      "#LagoMagadi",
+      "#Quênia",
+      "#Extremófilos",
+      "#Halófilos",
+      "#Astrobiologia",
+      "#Landsat",
+      "#NASA",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Lago Magadi troca o vermelho dos micróbios do sal pelo branco da trona",
+    "alternativos": [
+      "Satélites Landsat veem o lago Magadi, no Quênia, mudar de cor em 24 dias",
+      "Lago Magadi ganha cores de 'enfeite de fim de ano' vistas do espaço"
+    ],
+    "linha_fina": "Imagens dos satélites Landsat 8 e 9 divulgadas pela NASA mostram o lago queniano vermelho-vivo, cor ligada à salinidade certa para halófilos, e depois mais seco, com o leito de sal à mostra.",
+    "meta_descricao": "Lago Magadi, no Quênia, foi do vermelho ao rosa e branco em 24 dias em imagens do Landsat; a NASA liga o vermelho à salinidade certa para halófilos.",
+    "slug": "lago-magadi-quenia-extremofilos-halofilos-landsat",
+    "palavra_chave": "lago Magadi",
+    "secundarias": [
+      "micro-organismos halófilos",
+      "extremófilos",
+      "Landsat",
+      "trona"
+    ],
+    "contagem_palavras": 828,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, vista aérea oblíqua, a baixa altitude, de um lago raso e salgado no fundo de um vale africano ladeado por escarpas, com a água vermelho-viva entremeada de crostas brancas de sal e lagoas esverdeadas nas margens, sob céu limpo de meio-dia.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração científica em escala microscópica de micro-organismos halófilos em forma de bastonete e de esfera, em tons de rosa, laranja e vermelho, suspensos numa salmoura entre cristais translúcidos de sal.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, margem de uma fonte termal alcalina num lago salgado do Quênia, com pequenos peixes acinzentados em água rasa e levemente fumegante sobre leito claro e, ao fundo, um bando de flamingos-pequenos rosados se alimentando sob sol forte.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

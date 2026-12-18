@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "ANSMET",
+    "METEORITOS",
+    "ANTÁRTIDA",
+    "CORDILHEIRA DOMINION",
+    "DOMINION RANGE",
+    "GELEIRA BEARDMORE",
+    "MONTANHAS TRANSANTÁRTICAS",
+    "GELO AZUL",
+    "CAMPO DE GELO",
+    "BUSCA DE METEORITOS",
+    "CONDRITOS ORDINÁRIOS",
+    "ASTEROIDES",
+    "TIPO PETROLÓGICO",
+    "CROSTA DE FUSÃO",
+    "METEORITOS MARCIANOS",
+    "ALH 84001",
+    "MIL 03346",
+    "BILL CASSIDY",
+    "RALPH HARVEY",
+    "JOHN SCHUTT",
+    "NANCY CHABOT",
+    "CASE WESTERN RESERVE UNIVERSITY",
+    "NASA",
+    "CENTRO ESPACIAL JOHNSON",
+    "SMITHSONIAN",
+    "ESTAÇÃO MCMURDO",
+    "TWIN OTTER",
+    "DEFESA PLANETÁRIA",
+    "ASTROBIOLOGIA",
+    "CIÊNCIA PLANETÁRIA"
+  ],
+  "meta_texto": {
+    "chamada": "📓 Em 1986, um caçador de meteoritos sublinhou no diário que uma mancha de gelo azul na Antártida deveria ser muito produtiva, e 40 anos depois uma nova equipe vai lá conferir!",
+    "manchete": "🚨 40 ANOS NA FILA: CAÇADORES DE METEORITOS MIRAM O GELO AZUL DA CORDILHEIRA DOMINION, NA ANTÁRTIDA 🚨",
+    "paragrafos": [
+      "🧊 O vídeo mostra por que a Antártida concentra meteoritos: o gelo carrega as pedras até as montanhas, o vento desgasta o gelo azul e as rochas que caíram do céu ficam expostas na superfície. ☄️",
+      "📓 Você vai ver a página do diário de Bill Cassidy de 2 de janeiro de 1986, os quatro meteoritos recolhidos naquele dia e os 51 achados em só três dias de 2003-2004 no mesmo campo de gelo. 🔍",
+      "✈️ O vídeo também conta como anda a temporada 2026-27: até 18 de dezembro, a busca não tinha começado, cinco integrantes da equipe esperavam em McMurdo e dois aviões Twin Otter decolaram com o montanhista e carga para preparar a pista. ❄️"
+    ],
+    "hashtags": [
+      "#Meteoritos",
+      "#Antártida",
+      "#ANSMET",
+      "#GeloAzul",
+      "#Meteorites",
+      "#Antarctica",
+      "#CiênciaPlanetária",
+      "#Astrobiologia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Meteoritos na Antártida: ANSMET mira gelo azul que espera há 40 anos",
+    "alternativos": [
+      "Busca de meteoritos na Antártida mira gelo da cordilheira Dominion",
+      "Diário de 1986 apostou numa 'mancha muito produtiva'; ANSMET vai conferir"
+    ],
+    "linha_fina": "Prévia publicada no blog do ANSMET diz que a temporada 2026-27 será no campo de gelo principal da cordilheira Dominion, que rendeu 55 meteoritos em duas visitas, sem arriscar quantos virão.",
+    "meta_descricao": "Meteoritos na Antártida: o ANSMET dedica a temporada 2026-27 ao gelo azul da cordilheira Dominion, que rendeu 55 meteoritos em duas visitas.",
+    "slug": "meteoritos-antartida-ansmet-cordilheira-dominion-gelo-azul",
+    "palavra_chave": "meteoritos na Antártida",
+    "secundarias": [
+      "ANSMET",
+      "cordilheira Dominion",
+      "gelo azul",
+      "condritos ordinários"
+    ],
+    "contagem_palavras": 829,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, ao nível do chão, uma planície de gelo azul ondulado e polido pelo vento se estende até uma cordilheira de rocha escura no horizonte, sob céu limpo e sol baixo do verão antártico, com algumas pedras pequenas e escuras espalhadas sobre o gelo, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, close de um pequeno meteorito, do tamanho de uma noz, coberto por uma crosta de fusão preta, fosca e levemente rachada, pousado sobre gelo azul com neve soprada rente à superfície e nuvens carregadas sobre montanhas escuras ao fundo, sem pessoas.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um bimotor turboélice vermelho e branco equipado com esquis, parado numa pista de neve compactada ao pé de montanhas escuras, com caixas de carga, tambores de combustível e uma moto de neve ao lado, sob céu claro do verão antártico, sem pessoas.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

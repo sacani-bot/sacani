@@ -6,7 +6,7 @@ O texto saiu em 14 de dezembro de 2026 e foi republicado no dia 16 pelo Astrobio
 
 O ICM, um dos centros do Conselho Superior de Investigações Científicas da Espanha (CSIC), chama o oceano de “o território menos explorado do planeta”. Posto na profundidade média do oceano, de uns 3.700 metros, o Pico da Neblina, ponto mais alto do Brasil, ficaria 700 metros submerso.
 
-Só cerca de 2% do fundo do mar foram mapeados em alta resolução. Segundo estudos da revista Science Advances citados pelo ICM, a observação direta da zona abissal, entre 2.000 e 6.000 metros, mal chega a 0,001%, pouco mais que uma folha A4 num campo de futebol.
+Só cerca de 2% do fundo do mar, diz o ICM, foram mapeados em alta resolução. Segundo estudos da revista Science Advances citados pelo instituto, a observação direta da zona abissal, entre 2.000 e 6.000 metros, mal chega a 0,001%, pouco mais que uma folha A4 num campo de futebol.
 
 Quando holofotes de robôs rompem a escuridão, revelam a neve marinha, chuva lenta de restos de plâncton, escamas de peixe, muco e detritos que formam flocos e levam semanas ou meses para assentar. É a principal comida dos animais das planícies abissais, vastas extensões de lama.
 
@@ -20,7 +20,7 @@ No choque com a água do fundo, quase congelante, os minerais dissolvidos no jat
 
 Segundo o ICM, a vida nas fontes dispensa a fotossíntese, que funciona como um painel solar. O motor é a quimiossíntese, uma espécie de pilha: bactérias e arqueias, micróbios entre os mais antigos da Terra, tiram energia de compostos tóxicos como o sulfeto de hidrogênio.
 
-O ICM cita o verme tubular gigante Riftia pachyptila, sem boca nem tubo digestivo, nutrido por bactérias que abriga. O camarão cego Rimicaris exoculata percebe o calor com um órgão nas costas, e o caramujo de pé escamoso, Chrysomallon squamiferum, blinda a concha com sulfetos de ferro.
+O ICM cita o verme tubular gigante Riftia pachyptila, sem boca nem tubo digestivo, nutrido por bactérias que abriga. O camarão cego Rimicaris exoculata, diz o texto, percebe o calor com um órgão nas costas, e o caramujo de pé escamoso, Chrysomallon squamiferum, blinda a concha com sulfetos de ferro.
 
 ## O chão vivo que a mineração cobiça
 

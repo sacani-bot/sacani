@@ -16,7 +16,7 @@ A maior parte do calor sobe pelo manto, a camada entre a crosta e o núcleo, por
 
 [IMAGEM 2]
 
-A maioria dos sistemas hidrotermais cai em duas categorias. Numa, a água desce às vezes a mais de 7 quilômetros e volta aquecida, pois a temperatura sobe com a profundidade. Na outra, circula perto de magma raso, como o que fica a 3,5 quilômetros sob a caldeira, a enorme depressão vulcânica de Yellowstone.
+A maioria dos sistemas hidrotermais cai em duas categorias. Numa, a água desce às vezes a mais de 7 quilômetros e volta aquecida, pois a temperatura sobe com a profundidade. Na outra, circula perto de magma raso, como o que a coluna situa a 3,5 quilômetros sob a caldeira, a enorme depressão vulcânica de Yellowstone.
 
 Existe ainda uma terceira categoria, menos reconhecida: os sistemas radiogênicos, aquecidos pelo decaimento de elementos radioativos na própria crosta. Se o magma raso age como uma fogueira, intensa e passageira, a rocha radioativa lembra uma brasa sob as cinzas, de calor modesto, mas acesa por um tempo enorme.
 
@@ -34,7 +34,7 @@ Sistemas radiogênicos duram tanto porque urânio e tório decaem devagar. Na Au
 
 [IMAGEM 3]
 
-Por reunirem água, nutrientes e calor por tanto tempo, sistemas assim viraram alvos da astrobiologia em Marte, escreve o geólogo. Um artigo de 2021 na Nature Communications, indicado pela coluna, aponta como candidata a bacia marciana de Eridania, que teria abrigado um mar coberto de gelo há uns 4 bilhões de anos.
+Por reunirem água, nutrientes e calor por tanto tempo, sistemas assim viraram alvos da astrobiologia em Marte, escreve o geólogo. Um artigo de 2021 na revista Nature Communications, indicado pela coluna, aponta como candidata a bacia marciana de Eridania, que teria abrigado um mar coberto de gelo há uns 4 bilhões de anos.
 
 Muita coisa segue em aberto. A coluna não traz temperaturas, profundidades nem concentrações típicas desses sistemas, nem diz que parte do calor de Boise vem do batólito. Eridania é só uma candidata, apontada por mapas químicos e modelos, e nenhuma vida foi achada em Marte.
 
