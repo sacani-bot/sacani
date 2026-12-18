@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "LIFE",
+    "LARGE INTERFEROMETER FOR EXOPLANETS",
+    "INTERFEROMETRIA",
+    "INTERFEROMETRIA DE ANULAÇÃO",
+    "NULLING",
+    "INFRAVERMELHO MÉDIO",
+    "VOO EM FORMAÇÃO",
+    "EXOPLANETAS",
+    "PLANETAS TERRESTRES",
+    "ZONA HABITÁVEL",
+    "HABITABILIDADE",
+    "BIOASSINATURAS",
+    "ASTROBIOLOGIA",
+    "VIDA FORA DA TERRA",
+    "KERNEL NULLING",
+    "NULIFICADOR DE BRACEWELL",
+    "DBW-X",
+    "K4-KITE",
+    "K5-PENTAGON",
+    "PHRINGE",
+    "LIFESIM",
+    "ETH ZURICH",
+    "KU LEUVEN",
+    "NCCR PLANETS",
+    "HABITABLE WORLDS OBSERVATORY",
+    "TELESCÓPIOS ESPACIAIS",
+    "SIMULAÇÕES ASTRONÔMICAS",
+    "RUÍDO CORRELACIONADO",
+    "PUBLICATIONS OF THE ASTRONOMICAL SOCIETY OF THE PACIFIC",
+    "GÊMEA DA TERRA"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Quatro naves em X, quatro em pipa ou cinco em pentágono: qual formato acharia mais planetas do porte da Terra?",
+    "manchete": "🚨 X, PIPA OU PENTÁGONO: O FORMATO DA FROTA MUDA QUANTOS PLANETAS COMO A TERRA A MISSÃO LIFE ACHARIA, INDICA SIMULAÇÃO 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra como a LIFE, proposta europeia de frota de telescópios em voo em formação, apagaria a luz de estrelas próximas no infravermelho médio para enxergar o calor de planetas rochosos. 🌍",
+      "📊 Você vai ver o placar da simulação: em dois anos, no melhor cenário, a frota em pipa detectaria uns 73 planetas temperados do porte da Terra, contra 66 do X e 57 do pentágono. 🪁",
+      "⚠️ E mais: por que o pentágono é o mais afetado pelo ruído do instrumento, como outro catálogo de estrelas vira o placar e por que o resultado ainda não define o desenho da LIFE. 🔭"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#MissãoLIFE",
+      "#Exoplanetas",
+      "#Astrobiologia",
+      "#Interferometria",
+      "#ZonaHabitável",
+      "#VidaForaDaTerra",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "Missão LIFE: frota em 'pipa' veria mais mundos como a Terra, diz estudo",
+    "alternativos": [
+      "Pipa, X ou pentágono: simulação testa formatos da frota da missão LIFE",
+      "Missão LIFE: forma da frota muda quantos planetas ela veria, diz estudo"
+    ],
+    "linha_fina": "Estudo da ETH Zurich e da KU Leuven compara três formatos de frota para a missão; o pentágono sofre mais com o ruído do instrumento, e outro catálogo de estrelas muda a ordem entre eles.",
+    "meta_descricao": "Em simulação da missão LIFE, a frota em pipa detectaria uns 73 planetas temperados em dois anos no melhor cenário; o X, 66; o pentágono, 57.",
+    "slug": "missao-life-formato-frota-planetas-terrestres-temperados",
+    "palavra_chave": "missão LIFE",
+    "secundarias": [
+      "interferômetro de anulação",
+      "planetas terrestres temperados",
+      "zona habitável",
+      "voo em formação"
+    ],
+    "contagem_palavras": 823,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, quatro naves espaciais com grandes espelhos circulares voando em formação no espaço profundo, dispostas nos cantos de uma pipa simétrica e ligadas por finos feixes de luz estilizados a uma nave combinadora no meio, com uma estrela amarelada brilhante ao fundo, sem textos nem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, três frotas de naves-espelho vistas de cima, lado a lado diante de um campo de estrelas, uma com quatro naves em X, outra com quatro em forma de pipa e a terceira com cinco nos vértices de um pentágono, cada uma com uma nave combinadora menor no meio, sem textos nem números.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um planeta rochoso do tamanho da Terra, com oceanos escuros, nuvens finas e continentes ocres, em órbita de uma estrela amarelo-alaranjada parecida com o Sol, visto do espaço, com o brilho tênue de um disco de poeira ao fundo, sem textos nem pessoas.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

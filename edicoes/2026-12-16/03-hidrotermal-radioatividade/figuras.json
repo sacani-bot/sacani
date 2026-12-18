@@ -1,0 +1,22 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem 1 da coluna (sem número na fonte)",
+    "pagina": 1,
+    "legenda_original": "Cutaway views showing the internal structure of the Earth. Left: To scale drawing shows that Earth's crust is very thin. Right: Not to scale, more detail of three main layers (crust, mantle, core).",
+    "legenda_pt": "A estrutura interna da Terra em dois cortes. À esquerda, em escala, a crosta é uma película fina sobre o manto e o núcleo. À direita, fora de escala, aparecem a litosfera, a astenosfera, o manto, o núcleo externo líquido, a partir de 2.900 km de profundidade, e o núcleo interno sólido, que começa a 5.100 km e vai até o centro, a 6.378 km. É dessas camadas que sai o calor interno do planeta, que vem, em partes mais ou menos iguais, da formação da Terra e do decaimento radioativo.",
+    "alt": "Diagrama em corte da Terra: à esquerda, um semicírculo em escala com crosta fina, manto alaranjado e núcleo cinza; à direita, uma fatia ampliada com as camadas coloridas e as profundidades de 2.900, 5.100 e 6.378 km.",
+    "credito": "Crédito: USGS (2026) · domínio público"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Imagem 2 da coluna (sem número na fonte)",
+    "pagina": 1,
+    "legenda_original": "Volcanic rocks of Idaho, based on the Geologic Map of Idaho.",
+    "legenda_pt": "Mapa das rochas vulcânicas de Idaho, baseado no Mapa Geológico de Idaho. Em azul, as rochas do Batólito de Idaho, corpo granítico formado por magma que esfriou no subsolo, sem erupção, e que fornece calor radiogênico a muitos sistemas hidrotermais da região. Em vermelho, as do ponto quente de Yellowstone, no sul do estado; em verde, as rochas vulcânicas de Challis; em laranja, os basaltos do rio Columbia.",
+    "alt": "Mapa do estado de Idaho com manchas coloridas: azul na grande área central e no norte, vermelho numa faixa larga no sul, verde no centro-leste e laranja no oeste, com legenda, escala de 0 a 100 milhas e rosa dos ventos.",
+    "credito": "Crédito: USGS (2026), com base no Mapa Geológico de Idaho · domínio público"
+  }
+]

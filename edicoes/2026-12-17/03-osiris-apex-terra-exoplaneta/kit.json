@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "OSIRIS-APEX",
+    "OSIRIS-REX",
+    "NASA",
+    "EXOPLANETAS",
+    "TERRA COMO EXOPLANETA",
+    "HABITABILIDADE",
+    "ÁGUA LÍQUIDA",
+    "OCEANOS",
+    "REFLEXO ESPECULAR",
+    "GLINT OCEÂNICO",
+    "ÂNGULO DE FASE",
+    "CURVA DE FASE",
+    "ESPECTROSCOPIA",
+    "OVIRS",
+    "POLYCAM",
+    "MAPCAM",
+    "HABITABLE WORLDS OBSERVATORY",
+    "PÁLIDO PONTO AZUL",
+    "APOPHIS",
+    "BENNU",
+    "ASSISTÊNCIA GRAVITACIONAL",
+    "CENTRO GODDARD",
+    "UNIVERSIDADE DO ARIZONA",
+    "BIOASSINATURAS",
+    "LUZ CINÉREA",
+    "HENYEY-GREENSTEIN",
+    "ALBEDO",
+    "REVISTA NATURE",
+    "ASTROBIOLOGIA",
+    "VIDA EXTRATERRESTRE"
+  ],
+  "meta_texto": {
+    "chamada": "🌍 Uma sonda da NASA virou os instrumentos para casa e viu a Terra do jeito que um astrônomo de outra estrela a veria!",
+    "manchete": "🚨 SONDA DA NASA OLHA A TERRA COMO SE FOSSE UM EXOPLANETA E FLAGRA O SOL BRILHANDO NOS OCEANOS 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como a OSIRIS-APEX, a antiga OSIRIS-REx, observou a Terra em 2025, a milhões de quilômetros, como um crescente que no começo ocupava só 3,6% do campo do espectrômetro.",
+      "🌊 Você vai ver por que o crescente da Terra ficou relativamente mais brilhante no infravermelho, em parte pelo reflexo do Sol nos oceanos, que as câmeras da nave flagraram perto da borda.",
+      "🔭 O vídeo também mostra os limites do estudo e como esses dados ajudam a calibrar modelos para o Habitable Worlds Observatory, telescópio que a NASA estuda para procurar planetas habitáveis."
+    ],
+    "hashtags": [
+      "#OSIRISAPEX",
+      "#OSIRISREx",
+      "#Exoplanetas",
+      "#Terra",
+      "#Astrobiologia",
+      "#NASA",
+      "#HabitableWorldsObservatory",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "OSIRIS-APEX vê a Terra como exoplaneta e capta brilho do mar, diz estudo",
+    "alternativos": [
+      "Sonda que trouxe amostras de Bennu observa a Terra como um mundo distante",
+      "Crescente da Terra visto pela OSIRIS-APEX vira gabarito na busca de oceanos"
+    ],
+    "linha_fina": "Espectros e imagens da antiga OSIRIS-REx, feitos a milhões de quilômetros, servem de gabarito para reconhecer oceanos em planetas de outras estrelas.",
+    "meta_descricao": "A sonda OSIRIS-APEX, da NASA, viu a Terra como um exoplaneta e flagrou o reflexo do Sol nos oceanos, sinal que pode revelar mares em outros mundos.",
+    "slug": "osiris-apex-terra-exoplaneta-reflexo-sol-oceanos",
+    "palavra_chave": "OSIRIS-APEX",
+    "secundarias": [
+      "Terra como exoplaneta",
+      "reflexo do Sol nos oceanos",
+      "Habitable Worlds Observatory",
+      "exoplanetas habitáveis"
+    ],
+    "contagem_palavras": 826,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, vista do espaço profundo de uma Terra em crescente, com menos da metade do disco iluminada, nuvens brancas sobre um oceano azul-escuro e, perto da borda iluminada, um brilho difuso de centro claro onde o Sol se reflete no mar, contra um céu negro, com a silhueta desfocada de uma sonda espacial genérica com painéis solares em primeiro plano.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração do que enxerga um espectrômetro pontual: um círculo de borda suave sobre o céu negro, com uma pequena Terra em crescente ocupando uma fração mínima do seu centro, e ao lado a luz desse círculo se abrindo num leque de cores do violeta ao vermelho escuro, sem textos nem números.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção artística de um planeta rochoso em crescente na órbita de uma estrela parecida com o Sol, com nuvens, oceanos escuros e um ponto de luz estelar refletida no mar perto da borda iluminada, visto de longe contra o espaço negro, sem textos.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

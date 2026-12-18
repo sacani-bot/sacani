@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "WR 140",
+    "ESTRELAS WOLF-RAYET",
+    "BINÁRIAS WOLF-RAYET",
+    "ESTRELAS DO TIPO O",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "MIRI",
+    "ESPECTRÔMETRO MRS",
+    "POEIRA CÓSMICA",
+    "POEIRA DE CARBONO",
+    "NANOPOEIRA",
+    "GRÃOS DE POEIRA",
+    "AQUECIMENTO ESTOCÁSTICO",
+    "TEMPERATURA DE COR",
+    "VENTOS EM COLISÃO",
+    "PERIASTRO",
+    "CONCHAS DE POEIRA",
+    "MEIO INTERESTELAR",
+    "DUSTEM",
+    "DISTRIBUIÇÃO ESPECTRAL DE ENERGIA",
+    "DESAGREGAÇÃO POR TORQUE RADIATIVO",
+    "HIDROCARBONETOS POLICÍCLICOS AROMÁTICOS",
+    "ASTROQUÍMICA",
+    "CONSTELAÇÃO DO CISNE",
+    "UNIVERSIDADE DE DENVER",
+    "IPAC",
+    "ARXIV",
+    "UNIVERSO PRIMITIVO",
+    "ASTROBIOLOGIA",
+    "ASTRONOMIA INFRAVERMELHA"
+  ],
+  "meta_texto": {
+    "chamada": "🌀 Uma estrela dupla no Cisne fabrica uma concha de fuligem a cada 7,93 anos, e o Webb acompanhou o destino dessa poeira.",
+    "manchete": "🚨 CERCA DE 30% DA POEIRA DE CARBONO DA ESTRELA WR 140 SOBREVIVE À VIAGEM PARA LONGE DO PAR, INDICA ESTUDO COM O WEBB 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra as conchas de poeira que o Telescópio Espacial James Webb fotografou em volta de WR 140, estrela dupla a uns 5.350 anos-luz, e explica por que uma nova concha nasce a cada 7,93 anos.",
+      "🌡️ O vídeo mostra como a equipe mediu a temperatura da poeira com o instrumento MIRI e por que ela cai devagar demais com a distância, indício de grãos de poucos nanômetros aquecidos aos solavancos.",
+      "⚖️ O vídeo mostra a conta dos modelos: cerca de 30% da poeira formada a cada órbita sobrevive até pelo menos 50 mil unidades astronômicas, parte dos grãos maiores provavelmente se quebra girando e os miúdos podem semear o espaço."
+    ],
+    "hashtags": [
+      "#WR140",
+      "#JamesWebb",
+      "#PoeiraCósmica",
+      "#EstrelasWolfRayet",
+      "#Astroquímica",
+      "#Astrobiologia",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Poeira de carbono da estrela WR 140: cerca de 30% sobrevive, diz estudo",
+    "alternativos": [
+      "Nanopoeira de WR 140 escapa da luz que quebra grãos maiores, indica estudo",
+      "Estrela dupla WR 140 pode semear o espaço com nanopoeira, sugere preprint"
+    ],
+    "linha_fina": "Preprint com imagens do Webb e modelos indica que grãos de poucos nanômetros escapam da luz que despedaça parte dos maiores e podem semear o espaço entre as estrelas.",
+    "meta_descricao": "Poeira de carbono da estrela dupla WR 140: Webb e modelos indicam que cerca de 30% sobrevive até pelo menos 50 mil vezes a distância Terra-Sol.",
+    "slug": "poeira-de-carbono-estrela-wr-140-webb-sobrevivencia",
+    "palavra_chave": "poeira de carbono",
+    "secundarias": [
+      "WR 140",
+      "Telescópio Espacial James Webb",
+      "nanopoeira",
+      "estrela Wolf-Rayet"
+    ],
+    "contagem_palavras": 824,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, duas estrelas branco-azuladas muito brilhantes e próximas uma da outra no centro de conchas de poeira alaranjada, aninhadas e quase concêntricas, que se abrem em arcos até as bordas do quadro contra um fundo escuro salpicado de estrelas distantes, em ilustração inspirada no infravermelho que não reproduz a imagem real do Webb.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, close de grãos irregulares de poeira de carbono flutuando no espaço escuro, os maiores com um brilho laranja morno e uniforme e um grão minúsculo cintilando num lampejo branco-azulado ao absorver luz ultravioleta vinda de um par de estrelas ao fundo.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um grão de poeira de carbono irregular girando muito depressa, com rastros de movimento, que se parte em fragmentos minúsculos sob a luz intensa de um par de estrelas ao fundo, enquanto os fragmentos seguem rumo a uma nuvem difusa de gás interestelar.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

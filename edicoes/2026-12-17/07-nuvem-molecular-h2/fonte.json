@@ -1,0 +1,35 @@
+{
+  "titulo_original": "The Molecular Cloud Lifecycle. III. Mapping H2 Formation Rates in Different Environments",
+  "titulo_astrobiology": "The Molecular Cloud Lifecycle. III. Mapping H2 Formation Rates in Different Environments",
+  "autores": [
+    "Madisen Johnson",
+    "Blakesley Burkhart",
+    "Uri Malamud",
+    "Shmuel Bialy",
+    "Benjamin Godard",
+    "Thavisha Dharmawardena"
+  ],
+  "instituicoes": [
+    "Departamento de Física e Astronomia, Universidade Rutgers (Piscataway, Nova Jersey, EUA) (Johnson, Burkhart)",
+    "Centro de Astrofísica Computacional, Instituto Flatiron (Nova York, EUA) (Burkhart, Dharmawardena)",
+    "Technion – Instituto de Tecnologia de Israel (Haifa, Israel) (Malamud, Bialy)",
+    "Observatório de Paris, Universidade PSL, Sorbonne Universidade, LERMA (Paris, França) (Godard)",
+    "Laboratório de Física da Escola Normal Superior, ENS, Universidade PSL, CNRS, Sorbonne Universidade, Universidade de Paris (Paris, França) (Godard)",
+    "Universidade Monash (Clayton, Victoria, Austrália) (Dharmawardena)",
+    "Centro de Cosmologia e Física de Partículas, Universidade de Nova York (EUA) (Dharmawardena)"
+  ],
+  "veiculo": "preprint no arXiv (arXiv:2612.19255v1 [astro-ph.GA], enviado em 11 de dezembro de 2026), submetido à revista The Astrophysical Journal segundo o campo Comments do registro do arXiv (“Submitted to ApJ 12/9/2026”, ou seja, 9 de dezembro de 2026); ainda sem revisão por pares",
+  "veiculo_curto": "arXiv (preprint submetido ao ApJ, sem revisão por pares)",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.19255",
+  "arxiv": "2612.19255",
+  "url_principal": "https://arxiv.org/abs/2612.19255",
+  "url_astrobiology": "https://astrobiology.com/2026/12/17/the-molecular-cloud-lifecycle-iii-mapping-h2-formation-rates-in-different-environments/",
+  "licenca": "Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), licença da versão publicada no arXiv; figuras reproduzidas com crédito aos autores",
+  "licenca_curta": "CC BY 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Johnson, M., Burkhart, B., Malamud, U., Bialy, S., Godard, B., & Dharmawardena, T. (2026). The Molecular Cloud Lifecycle. III. Mapping H2 Formation Rates in Different Environments. Preprint no arXiv, submetido ao The Astrophysical Journal (sem revisão por pares). arXiv:2612.19255. https://doi.org/10.48550/arXiv.2612.19255",
+  "n_paginas": 27,
+  "n_figuras": 17
+}

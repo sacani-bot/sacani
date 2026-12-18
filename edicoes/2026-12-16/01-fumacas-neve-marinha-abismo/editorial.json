@@ -1,0 +1,92 @@
+{
+  "cartola": "MAR PROFUNDO · EXTREMÓFILOS",
+  "titulo": "A vida sob a neve marinha e ao redor das fumarolas negras, no fundo do mar que a mineração cobiça",
+  "linha_fina": "Instituto espanhol lembra que só 0,001% do fundo do mar profundo foi visto e defende mais pesquisa para embasar as decisões sobre a mineração",
+  "chamada_redes": "🌊 Abaixo de 3.000 metros cai uma neve que nunca para, e chaminés soltam fumaça negra a mais de 400 °C.\n🦐 Nas fontes hidrotermais vivem vermes sem boca, camarões cegos e caramujos de concha reforçada com sulfeto de ferro, sobre metais cobiçados pela mineração.\n#MarProfundo #FontesHidrotermais #Astrobiologia #DeepSea #Astrobiology",
+  "tags_blog": [
+    "MAR PROFUNDO",
+    "OCEANO PROFUNDO",
+    "NEVE MARINHA",
+    "FONTES HIDROTERMAIS",
+    "FUMAROLAS NEGRAS",
+    "FUMAROLAS BRANCAS",
+    "DORSAL MESO-OCEÂNICA",
+    "PLANÍCIE ABISSAL",
+    "ZONA ABISSAL",
+    "QUIMIOSSÍNTESE",
+    "EXTREMÓFILOS",
+    "ASTROBIOLOGIA",
+    "RIFTIA PACHYPTILA",
+    "RIMICARIS EXOCULATA",
+    "CHRYSOMALLON SQUAMIFERUM",
+    "NÓDULOS POLIMETÁLICOS",
+    "SULFETOS POLIMETÁLICOS",
+    "TERRAS-RARAS",
+    "MINERAÇÃO EM ÁGUAS PROFUNDAS",
+    "ZONA CLARION-CLIPPERTON",
+    "INSTITUT DE CIÈNCIES DEL MAR",
+    "CSIC",
+    "NATIONAL OCEANOGRAPHY CENTRE",
+    "CURRENT BIOLOGY",
+    "SCIENCE ADVANCES",
+    "COP31",
+    "PRINCÍPIO DA PRECAUÇÃO",
+    "ENCÉLADO",
+    "EUROPA CLIPPER",
+    "ORIGEM DA VIDA"
+  ],
+  "estimativa_palavras": 5801,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Black and white smoke plumes beneath a perpetual snowfall hundreds of meters deep (Institut de Ciències del Mar, ICM-CSIC, seção In Depth, 14 de dezembro de 2026)",
+      "url": "https://www.icm.csic.es/en/news/black-and-white-smoke-plumes-beneath-perpetual-snowfall-hundreds-meters-deep",
+      "papel": "fonte principal: texto integral lido para a reportagem, origem da foto e das referências aos artigos da Science Advances (Bell et al., 2025) e da Current Biology (Van Audenhaege et al., 2026)"
+    },
+    {
+      "titulo": "Chimeneas de humo blanco y negro bajo una nevada perpetua a cientos de metros de profundidad (ICM-CSIC, versão em espanhol, 14 de dezembro de 2026)",
+      "url": "https://www.icm.csic.es/es/noticia/chimeneas-de-humo-blanco-y-negro-bajo-una-nevada-perpetua-cientos-de-metros-de-profundidad",
+      "papel": "conferência de números e traduções do texto principal (definição de zona abissal, corpo mole dos pepinos-do-mar, nódulos levantados pela fauna)"
+    },
+    {
+      "titulo": "Black And White Smoke Plumes Beneath A Perpetual Snowfall Hundreds Of Meters Deep (Astrobiology.com, 16 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/16/black-and-white-smoke-plumes-beneath-a-perpetual-snowfall-hundreds-of-meters-deep/",
+      "papel": "republicação que motivou a matéria nesta edição; categorias do post e arquivo da foto em recorte maior"
+    },
+    {
+      "titulo": "New study reveals long-term impacts of deep-sea mining (ICM-CSIC, 2 de abril de 2025)",
+      "url": "https://www.icm.csic.es/en/news/new-study-reveals-long-term-impacts-deep-sea-mining",
+      "papel": "contexto sobre a Zona Clarion-Clipperton, a ISA, o tamanho dos nódulos, a fauna que só vive sobre nódulos, o relato de Daniel Jones sobre os trilhos de 1979 e o resumo dos resultados nos trilhos (abundância e diversidade menores)"
+    },
+    {
+      "titulo": "Long-term impact and biological recovery in a deep-sea mining track (Jones et al., Nature 642, 112–118, 2025)",
+      "url": "https://www.nature.com/articles/s41586-025-08921-3",
+      "papel": "teste de mineração da OMCO em 1979, expedição de 2023, taxas de sedimentação citadas, temperatura junto ao fundo, tamanho médio dos nódulos, xenofióforos e fauna séssil nos trilhos, escala prevista da mineração comercial e coautores em comum com o artigo da Current Biology"
+    },
+    {
+      "titulo": "AbyScapes launches a pioneering project to discover the hidden biodiversity of abyssal landscapes (ICM-CSIC, 20 de janeiro de 2026)",
+      "url": "https://www.icm.csic.es/en/news/abyscapes-launches-pioneering-project-discover-hidden-biodiversity-abyssal-landscapes",
+      "papel": "projeto AbyScapes, uso dos metais dos nódulos e definição das paisagens abissais (3.000 a 6.000 metros, mais de metade da superfície da Terra)"
+    },
+    {
+      "titulo": "A novel eye in 'eyeless' shrimp from hydrothermal vents of the Mid-Atlantic Ridge (Van Dover et al., Nature 337, 458–460, 1989)",
+      "url": "https://www.nature.com/articles/337458a0",
+      "papel": "descrição original do órgão dorsal de Rimicaris exoculata, temperatura e profundidade das chaminés onde o camarão vive"
+    },
+    {
+      "titulo": "NASA Missions Provide New Insights into 'Ocean Worlds' in Our Solar System (NASA, 13 de abril de 2017)",
+      "url": "https://www.nasa.gov/news-release/nasa-missions-provide-new-insights-into-ocean-worlds-in-our-solar-system/",
+      "papel": "contexto astrobiológico: hidrogênio e atividade hidrotermal em Encélado, metanogênese e plumas de Europa vistas pelo Hubble"
+    },
+    {
+      "titulo": "Detection of phosphates originating from Enceladus's ocean (Postberg et al., Nature 618, 489–493, 2023)",
+      "url": "https://www.nature.com/articles/s41586-023-05987-9",
+      "papel": "contexto astrobiológico: fosfatos no oceano de Encélado"
+    },
+    {
+      "titulo": "Europa Clipper (NASA, página da missão)",
+      "url": "https://science.nasa.gov/mission/europa-clipper/",
+      "papel": "contexto astrobiológico: lançamento, sobrevoo da Terra, chegada a Júpiter e volume do oceano de Europa"
+    }
+  ]
+}

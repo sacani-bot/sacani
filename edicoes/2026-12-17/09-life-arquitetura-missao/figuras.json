@@ -1,0 +1,92 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. Overview of the architectures compared in this work. Top Panels: Physical positions of the collector spacecraft (black dots). The DBW nuller is shown in a 1:6 baseline ratio X-configuration, the K4 nuller in a symmetrical kite configuration, and the K5 nuller in a regular pentagon configuration. The gray cross corresponds to the center of rotation of the array, and the violet dotted lines to the nulling baselines (here, bn = 15 m for all). Center Panels: Illustration of the kernel maps (instrument response) at λ ≈ 8.3 µm projected onto the sky. The DBW nuller has one kernel output, the K4 nuller has three, and the K5 nuller has two. Bottom Panels: Effective response maps assuming a blackbody reference spectrum with T = 254 K projected onto the sky. The black dashed circle indicates the separation of maximum effective response.",
+    "legenda_pt": "As três arquiteturas comparadas, uma por coluna: o nulificador de Bracewell duplo em X (DBW-X), o nulificador de kernel de quatro entradas em pipa (K4-Kite) e o de cinco entradas em pentágono (K5-Pentagon). No alto, os pontos pretos são as naves coletoras, a cruz cinza é o centro de rotação e as linhas violeta, as linhas de base de anulação (15 metros em todas). No meio, a resposta de cada saída de kernel no céu a 8,3 micrômetros, em rosa (negativa) e azul (positiva). Embaixo, a resposta efetiva somada; o círculo tracejado marca onde ela é máxima.",
+    "alt": "Grade de painéis em três colunas: no alto, quadrados com pontos pretos dispostos em X, em pipa e em pentágono; no meio, mapas quadrados com padrões de manchas rosa e azuis; embaixo, mapas roxos com centro branco e um círculo preto tracejado; duas barras de cor no rodapé.",
+    "credito": "Crédito: Huber et al. (2026), Publications of the Astronomical Society of the Pacific, arXiv:2612.25120 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2. Top: Effective response with baselines optimized for an angular separation of 100 mas and a reference blackbody spectrum with T = 254 K. Bottom: Radius limits for a four-hour observation of a solar analog at 10 pc, assuming an exozodi level of 3 z and a planet blackbody spectrum with T = 254 K. Perturbation levels of δArms = 1 ‰, δprms = 1 nm, and δθrms = 1 mrad have been assumed.",
+    "legenda_pt": "Em cima, a resposta efetiva, uma medida do sinal total que o instrumento recolhe de um planeta, em função da separação angular da estrela, com as linhas de base ajustadas para o máximo a 100 milissegundos de arco (linha cinza tracejada). Esse máximo corresponde à distância aparente entre a Terra e o Sol vistos de 10 parsecs. Embaixo, o menor raio de planeta detectável, em raios terrestres, em quatro horas de observação de uma estrela como o Sol a 10 parsecs, com poeira exozodiacal três vezes mais abundante que a do Sistema Solar e perturbações instrumentais no nível de referência. O DBW-X (azul) recolhe mais sinal, mas o K4-Kite (rosa) alcança planetas menores.",
+    "alt": "Dois gráficos de linhas empilhados, com curvas azul, rosa e preta em função da separação angular de 0 a 400, cortados por uma linha vertical cinza tracejada em 100; o de cima tem picos, o de baixo tem vales.",
+    "credito": "Crédito: Huber et al. (2026), Publications of the Astronomical Society of the Pacific, arXiv:2612.25120 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 6,
+    "legenda_original": "Figure 3. Unwhitened model and noise counts per kernel in photoelectrons for an Earth twin with a blackbody spectrum with T = 254 K around a solar analog at 10 pc. An integration time of 20 h and perturbation levels of δA = 1 ‰, δp = 1 nm, and δθ = 1 mrad are assumed. Note that the wavelength bins are not linearly spaced across the vertical axes.",
+    "legenda_pt": "Simulação de 20 horas de observação de uma gêmea da Terra (corpo negro a 254 kelvins) em torno de uma estrela como o Sol a 10 parsecs, antes do branqueamento dos dados. À esquerda, o sinal esperado do planeta em cada saída de kernel; à direita, o ruído, ambos em fotoelétrons. O eixo horizontal é o tempo; o vertical, o comprimento de onda em cada kernel, em faixas que não têm espaçamento linear (as marcas vão de 4,8 a 14,3 micrômetros). As marcas numeradas da barra de cor do ruído chegam a ±4.000, contra ±200 na do sinal, e as estrias verticais mostram erros que andam juntos entre comprimentos de onda.",
+    "alt": "Seis painéis em tons de cinza, em três linhas e duas colunas: à esquerda, padrões de arcos e de manchas suaves; à direita, texturas de estrias verticais finas; duas barras de cor em cinza embaixo.",
+    "credito": "Crédito: Huber et al. (2026), Publications of the Astronomical Society of the Pacific, arXiv:2612.25120 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 7,
+    "legenda_original": "Figure 4. Covariance along kernels and wavelength bins for the three architectures. For an architecture featuring more than one kernel, the covariance is a block matrix with the covariance between the kernels in the off-diagonal blocks. The color scale follows a symmetric logarithmic scaling, with linear scaling between ±10^4.",
+    "legenda_pt": "Matrizes de covariância do ruído das três arquiteturas: cada pixel indica quanto o erro em um comprimento de onda, numa saída de kernel, varia junto com o erro em outro. Azul é covariância positiva e rosa, negativa, numa escala logarítmica simétrica. Se o ruído fosse independente, só a diagonal teria cor. As grandes áreas azuis, nos blocos ao longo da diagonal, revelam correlações fortes entre comprimentos de onda; no K4-Kite e no K5-Pentagon, os blocos fora da diagonal, em rosa e azul-claro, mostram correlações também entre kernels diferentes. É essa estrutura que o branqueamento dos dados procura neutralizar.",
+    "alt": "Três matrizes quadradas em azul e rosa, a primeira contínua e as outras duas divididas em blocos, com as diagonais destacadas, e uma barra de cor embaixo de cada uma.",
+    "credito": "Crédito: Huber et al. (2026), Publications of the Astronomical Society of the Pacific, arXiv:2612.25120 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 9,
+    "legenda_original": "Figure 5. The number of detected temperate terrestrial planets in the HZ per architecture versus mission time and instrumental perturbation levels. The perturbation levels range from (δArms, δprms, δθrms) = (0 ‰, 0 nm, 0 mrad), i.e., P = 0, to (10 ‰, 10 nm, 10 mrad), i.e., P = 10. The light red dashed lines correspond to the second-order polynomial fits described in Equation (12). The results have been interpolated for this illustration.",
+    "legenda_pt": "Número previsto de planetas terrestres temperados detectados na zona habitável por arquitetura, conforme o tempo de missão (eixo vertical, de 0,25 a 2,5 anos) e o fator de escala das perturbações instrumentais (eixo horizontal, de 0, sem perturbação, a 10). As cores vão do preto, pouco mais de dez planetas, ao branco esverdeado, mais de 80; as curvas brancas ligam contagens iguais e as tracejadas vermelhas reproduzem o ajuste polinomial dos autores; os valores foram interpolados para a ilustração. O K4-Kite chega mais longe, e o K5-Pentagon perde mais planetas quando as perturbações crescem.",
+    "alt": "Três mapas de cores lado a lado, do preto embaixo ao roxo e ao branco esverdeado no alto, cortados por curvas brancas rotuladas de 20 a 80 e por linhas vermelhas tracejadas, com uma barra de cor à direita.",
+    "credito": "Crédito: Huber et al. (2026), Publications of the Astronomical Society of the Pacific, arXiv:2612.25120 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 10,
+    "legenda_original": "Figure 6. The demographics of all detected planets for a mission time of 1 yr. Perturbation levels are (δArms, δprms, δθrms) = (1 ‰, 1 nm, 1 mrad), i.e. P = 1 (left column), and (δArms, δprms, δθrms) = (10 ‰, 10 nm, 10 mrad), i.e., P = 10 (right column). The dashed lines in the one-dimensional histograms show the median and the shaded areas the 16th-84th percentile range.",
+    "legenda_pt": "Perfil dos planetas que cada arquitetura detectaria em um ano de missão, com perturbações baixas (coluna da esquerda, P = 1) e altas (direita, P = 10). Cada painel central cruza a temperatura efetiva do planeta, de 150 a 350 kelvins, com o raio, de 0,5 a 2,5 raios terrestres, e os números dão a quantidade de planetas detectados em cada célula. Os histogramas laterais resumem cada eixo, com a mediana tracejada e a faixa sombreada entre os percentis 16 e 84. Com perturbação alta, todas perdem planetas, e o K5-Pentagon perde mais.",
+    "alt": "Seis conjuntos de gráficos em roxo, em três linhas e duas colunas; cada um tem um mapa de calor com números nas células, um histograma em cima e outro à direita, com linhas tracejadas e faixas sombreadas.",
+    "credito": "Crédito: Huber et al. (2026), Publications of the Astronomical Society of the Pacific, arXiv:2612.25120 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 11,
+    "legenda_original": "Figure 7. Comparison of the number of detected temperate terrestrial planets in the HZ within 20 pc around FGK stars only. All numbers have been calculated with the framework presented in this work and assumed a mission time of 1 yr and no instrument perturbations. The left three bars are based on the catalog used in this work, while the right bars are based on the catalog used by J. T. Hansen & M. J. Ireland (2022).",
+    "legenda_pt": "Quantos planetas terrestres temperados na zona habitável cada arquitetura detectaria até 20 parsecs, só em torno de estrelas dos tipos F, G e K, em um ano de missão e sem perturbações instrumentais, sempre com a ferramenta deste estudo. As três barras lisas usam o catálogo de estrelas e planetas adotado aqui; as hachuradas, o catálogo de um trabalho de 2022 de Hansen e Ireland. Com o catálogo atual, o K4-Kite lidera e o K5-Pentagon fica atrás; com o antigo, o K5-Pentagon passa à frente com folga.",
+    "alt": "Gráfico de barras com dois grupos de três: à esquerda, barras lisas azul, rosa e preta; à direita, barras hachuradas azul-claro, rosa-claro e cinza, a cinza mais alta de todas.",
+    "credito": "Crédito: Huber et al. (2026), Publications of the Astronomical Society of the Pacific, arXiv:2612.25120 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 11,
+    "legenda_original": "Figure 8. The null as a function of perturbation levels for all architectures and kernels, increasing from (δArms, δprms, δθrms) = (1 ‰, 1 nm, 1 mrad), i.e., P = 1, to (10 ‰, 10 nm, 10 mrad), i.e., P = 10. Shown along the x-axis is the cross section of the modulation efficiency at 4.1 µm as defined in Equation (1), illustrating the central region of the instrument response with high star suppression. The white line corresponds to the 10^−3 contour. The values have been interpolated for this illustration.",
+    "legenda_pt": "Comportamento da faixa central de anulação, onde a luz da estrela é apagada, à medida que as perturbações crescem. Cada painel é uma saída de kernel (k = 1, 2 ou 3) de uma arquitetura; o eixo horizontal é a distância ao centro, em milissegundos de arco, e o vertical, o fator de perturbação P, de 1 a 10. As cores dão a resposta do instrumento a 4,1 micrômetros: quanto mais claro, mais forte a supressão da estrela. A linha branca marca o nível de um milésimo. No primeiro kernel do K5-Pentagon, a faixa clara se estreita depressa.",
+    "alt": "Seis painéis retangulares em roxo e preto, cada um com uma faixa vertical clara no centro delimitada por linhas brancas, dispostos em três colunas de alturas diferentes, e uma barra de cor logarítmica embaixo.",
+    "credito": "Crédito: Huber et al. (2026), Publications of the Astronomical Society of the Pacific, arXiv:2612.25120 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 15,
+    "legenda_original": "Figure 9. Radius limits for the DBW-X (top), K4-Kite (middle), and K5-Pentagon (bottom) across different combinations of perturbation levels within the ranges δArms ∈ [0, 10]‰, δprms ∈ [0, 10]nm, δθrms ∈ [0, 10]mrad. The first column keeps the polarization perturbation constant, the second the piston perturbation and the third the amplitude perturbation, respectively. The radius limits are calculated for an Earth twin around a Sun twin at 10 pc for a separation of 100 mas. Black lines indicate contours of constant radius limit levels, while the orange cross marks the reference perturbation combination adopted for the yield estimates, corresponding to P = 1.",
+    "legenda_pt": "Menor raio de planeta detectável, em raios terrestres, para uma gêmea da Terra ao redor de uma gêmea do Sol a 10 parsecs, quando as perturbações de amplitude (em partes por mil), de pistão (em nanômetros) e de polarização (em miliradianos) variam duas a duas, com a terceira fixa. De cima para baixo: DBW-X, K4-Kite e K5-Pentagon. Cores mais escuras indicam limites piores; as curvas pretas ligam combinações de mesmo raio, e o X laranja marca o ponto de referência usado nas estimativas. As três reagem de modo parecido aos três tipos de erro.",
+    "alt": "Grade de nove mapas de cores em três linhas e três colunas, em tons que vão do branco esverdeado ao roxo e ao preto, com curvas pretas rotuladas, um X laranja perto do canto inferior esquerdo de cada mapa e três barras de cor à direita.",
+    "credito": "Crédito: Huber et al. (2026), Publications of the Astronomical Society of the Pacific, arXiv:2612.25120 · CC BY 4.0"
+  }
+]

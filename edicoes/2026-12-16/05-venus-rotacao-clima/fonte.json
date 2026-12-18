@@ -1,0 +1,41 @@
+{
+  "titulo_original": "No recent long-lived habitable states on Venus due to spin-climate interaction",
+  "titulo_astrobiology": "No Recent Long-lived Habitable States On Venus Due To Spin-climate Interaction",
+  "autores": [
+    "Andrea M. Salazar",
+    "Robin Wordsworth"
+  ],
+  "instituicoes": [
+    "Departamento de Ciências da Terra e Planetárias, Universidade Harvard, Cambridge, Massachusetts, EUA (Salazar, Wordsworth)",
+    "Escola de Engenharia e Ciências Aplicadas, Universidade Harvard, Cambridge, Massachusetts, EUA (Wordsworth)",
+    "Departamento de Ciências da Terra, Atmosféricas e Planetárias, Instituto de Tecnologia de Massachusetts (MIT), Cambridge, EUA (endereço atual de Salazar)"
+  ],
+  "veiculo": "Nature Astronomy (publicado on-line em 7 de dezembro de 2026; versão lida: arXiv:2612.18527v1, depositada pelos autores em 11 de dezembro de 2026)",
+  "veiculo_curto": "Nature Astronomy (publicado) · versão do arXiv",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.1038/s41550-026-03020-3",
+  "doi_arxiv": "10.48550/arXiv.2612.18527",
+  "arxiv": "2612.18527",
+  "url_principal": "https://doi.org/10.1038/s41550-026-03020-3",
+  "url_arxiv": "https://arxiv.org/abs/2612.18527",
+  "url_astrobiology": "https://astrobiology.com/2026/12/16/no-recent-long-lived-habitable-states-on-venus-due-to-spin-climate-interaction/",
+  "licenca": "Figuras da versão do arXiv, sob licença não exclusiva de distribuição do arXiv (sem Creative Commons): reprodução para fins jornalísticos, com crédito. A versão da Nature Astronomy é de acesso pago, com licença exclusiva para a Springer Nature",
+  "licenca_curta": "licença não exclusiva do arXiv; reprodução para fins jornalísticos",
+  "licenca_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "citacao_completa": "Salazar, A. M., & Wordsworth, R. (2026). No recent long-lived habitable states on Venus due to spin-climate interaction. Nature Astronomy. DOI: 10.1038/s41550-026-03020-3. arXiv:2612.18527",
+  "n_paginas": 33,
+  "n_figuras": 4,
+  "n_figuras_detalhe": "4 figuras numeradas (Fig. 1 a 4), todas no fim do PDF (páginas 30 a 33); o texto cita ainda as Supplementary Figures 1 e 2, a Supplementary Table 1 e as Equações S14 e S19, que estão no material suplementar e não fazem parte do PDF",
+  "n_tabelas": 1,
+  "tipo_artigo": "artigo de pesquisa publicado (modelo numérico acoplado de maré térmica atmosférica e evolução da rotação; não é observação nova)",
+  "datas": {
+    "nature_astronomy": "2026-12-07",
+    "arxiv_v1": "2026-12-11",
+    "astrobiology": "2026-12-16"
+  },
+  "categoria_arxiv": "astro-ph.EP (Earth and Planetary Astrophysics)",
+  "financiamento": "Fundação Nacional de Ciência dos EUA (NSF), bolsa 2303486 do programa P4CLIMATE da Diretoria de Geociências (Salazar); Leverhulme Centre for Life in the Universe, bolsa G119167, LBAG/312 (Wordsworth)",
+  "dados_e_codigo": "Saídas das simulações no Zenodo (DOI 10.5281/zenodo.22646405); código do modelo no repositório público andreamsalazar/Venus_SCEM no GitHub",
+  "observacoes": "A reportagem se baseia na versão que os autores depositaram no arXiv depois da publicação; a versão da revista não foi lida, e volume e páginas da Nature Astronomy não constam do registro do arXiv. O material suplementar (tabela de testes de sensibilidade, figuras suplementares e dedução da Equação 1) não estava disponível."
+}

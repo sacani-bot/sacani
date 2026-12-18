@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "EXOPLANETAS",
+    "JÚPITERES QUENTES",
+    "ESPAÇO DE FASES",
+    "DENSIDADE NO ESPAÇO DE FASES",
+    "AGLOMERADOS ESTELARES",
+    "VIZINHANÇA ESTELAR",
+    "GAIA",
+    "GAIA DR3",
+    "ESA",
+    "NASA EXOPLANET ARCHIVE",
+    "APOGEE",
+    "CALIFORNIA KEPLER SURVEY",
+    "SIMBAD",
+    "KEPLER",
+    "TESS",
+    "SUPERWASP",
+    "HATNET",
+    "METALICIDADE",
+    "TEMPERATURA EFETIVA",
+    "VIÉS DE SELEÇÃO",
+    "DEMOGRAFIA DE EXOPLANETAS",
+    "DISCO FINO",
+    "DISCO ESPESSO",
+    "VIA LÁCTEA",
+    "CINEMÁTICA ESTELAR",
+    "ESTATÍSTICA DE ENERGIA",
+    "OBSERVATÓRIO EUROPEU DO SUL",
+    "UNIVERSIDADE JOHN MOORES DE LIVERPOOL",
+    "ASTRONOMY & ASTROPHYSICS",
+    "ARXIV"
+  ],
+  "meta_texto": {
+    "chamada": "🌌 Estrelas que viajam em grupo pela Via Láctea teriam planetas diferentes? Um estudo com 3.176 estrelas foi atrás da resposta!",
+    "manchete": "🚨 VIAJAR EM GRUPO PELA GALÁXIA QUASE NÃO MUDA OS PLANETAS DE UMA ESTRELA, APONTA ESTUDO 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como uma equipe do Observatório Europeu do Sul (ESO) e de universidades do Reino Unido e do Chile mediu o agrupamento em posição e velocidade ao redor de 3.176 estrelas com exoplanetas, com dados do satélite Gaia, da ESA.",
+      "🪐 Você vai ver por que a diferença nos Júpiteres quentes, de 8,3% dos planetas nas regiões de vizinhança rala contra 17,3% nas agrupadas, encolhe ou some quando se comparam estrelas parecidas em temperatura, metalicidade e distância.",
+      "⚠️ No fim, o vídeo explica os limites: a idade das estrelas não foi igualada e efeitos menores que uns 10% escapariam ao método. O estudo é um preprint, ainda sem revisão por pares concluída. 🌌"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Exoplanetas",
+      "#JúpiteresQuentes",
+      "#Gaia",
+      "#ViaLáctea",
+      "#Astronomia",
+      "#Astrofísica",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Exoplanetas pouco dependem da 'vizinhança' estelar, aponta estudo",
+    "alternativos": [
+      "Júpiteres quentes: excesso em estrelas agrupadas encolhe, diz estudo",
+      "Estrelas que viajam em grupo não têm planetas tão diferentes, diz estudo"
+    ],
+    "linha_fina": "Preprint com 3.176 estrelas indica que, quando se comparam hospedeiras parecidas em temperatura, metalicidade e distância, o excesso de Júpiteres quentes nas regiões agrupadas encolhe ou desaparece.",
+    "meta_descricao": "Comparando astros parecidos, estudo com 3.176 estrelas com planetas vê sumir quase toda a ligação entre agrupamento estelar e propriedades de exoplanetas.",
+    "slug": "exoplanetas-vizinhanca-estelar-jupiteres-quentes",
+    "palavra_chave": "exoplanetas",
+    "secundarias": [
+      "Júpiteres quentes",
+      "espaço de fases",
+      "metalicidade",
+      "viés de seleção"
+    ],
+    "contagem_palavras": 822,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de um grupo de estrelas jovens, azuladas e amareladas, viajando juntas pelo disco da Via Láctea, com nuvens de gás e poeira ao fundo e uma estrela solitária mais afastada, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, concepção artística de um Júpiter quente, um gigante gasoso com o lado voltado para a estrela incandescente, em órbita muito próxima de uma estrela parecida com o Sol, com estrelas vizinhas brilhando ao fundo, sem textos.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, vista artística do disco da Via Láctea visto de cima, com braços espirais, aglomerados de estrelas brilhantes e estrelas dispersas entre eles, sugerindo como as famílias estelares se espalham pela Galáxia, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

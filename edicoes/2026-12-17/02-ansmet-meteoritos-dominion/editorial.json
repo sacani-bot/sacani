@@ -1,0 +1,92 @@
+{
+  "cartola": "METEORÍTICA · ANTÁRTIDA",
+  "titulo": "Busca americana de meteoritos volta à Antártida com um alvo que espera há 40 anos",
+  "linha_fina": "Após duas temporadas sem ir a campo, o ANSMET mira um campo de gelo da cordilheira Dominion que já rendeu 55 meteoritos, e evita prever quantos virão",
+  "chamada_redes": "📓 Em 1986, Bill Cassidy sublinhou no diário: “esta mancha deve ser muito produtiva”.\n🧊 Quarenta anos depois, o ANSMET dedica a temporada àquele gelo azul da cordilheira Dominion, na Antártida.\n☄️ Em 18/12, o montanhista voou para preparar a pista. Os outros esperavam em McMurdo.\n#Meteoritos #Antártida #ANSMET #Meteorites #Antarctica",
+  "tags_blog": [
+    "ANSMET",
+    "METEORITOS",
+    "ANTÁRTIDA",
+    "CORDILHEIRA DOMINION",
+    "DOMINION RANGE",
+    "GELEIRA BEARDMORE",
+    "MONTANHAS TRANSANTÁRTICAS",
+    "GELO AZUL",
+    "CAMPO DE GELO",
+    "BUSCA DE METEORITOS",
+    "CONDRITOS ORDINÁRIOS",
+    "ASTEROIDES",
+    "TIPO PETROLÓGICO",
+    "CROSTA DE FUSÃO",
+    "METEORITOS MARCIANOS",
+    "ALH 84001",
+    "MIL 03346",
+    "BILL CASSIDY",
+    "RALPH HARVEY",
+    "JOHN SCHUTT",
+    "NANCY CHABOT",
+    "CASE WESTERN RESERVE UNIVERSITY",
+    "NASA",
+    "CENTRO ESPACIAL JOHNSON",
+    "SMITHSONIAN",
+    "ESTAÇÃO MCMURDO",
+    "TWIN OTTER",
+    "DEFESA PLANETÁRIA",
+    "ASTROBIOLOGIA",
+    "CIÊNCIA PLANETÁRIA"
+  ],
+  "estimativa_palavras": 5684,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Preview of the 2026-27 ANSMET field season at Dominion Range Main Icefield (blog do ANSMET, Case Western Reserve University, 3 de dezembro de 2026, assinado “Ralph”)",
+      "url": "https://caslabs.case.edu/ansmet/2026/12/03/preview-of-the-2026-27-ansmet-field-season-at-dominion-range-main-icefield/",
+      "papel": "fonte principal: texto integral lido para a reportagem, origem das falas de Ralph Harvey, dos dados de 1985-86, 2003-2004 e do plano da temporada, e das quatro fotos (fig01 a fig04) com suas legendas"
+    },
+    {
+      "titulo": "Preview Of The 2026-27 ANSMET (Antarctic Search for Meteorite) Field Season At Dominion Range Main Icefield (Astrobiology.com, 17 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/17/preview-of-the-2026-27-ansmet-antarctic-search-for-meteorite-field-season-at-dominion-range-main-icefield/",
+      "papel": "republicação do post que pautou a matéria na edição; lida para conferir o texto e a data de 17 de dezembro (cópia salva antes da produção)"
+    },
+    {
+      "titulo": "FAQs (ANSMET, The Antarctic Search for Meteorites)",
+      "url": "https://caslabs.case.edu/ansmet/faqs/",
+      "papel": "dados do programa: amostras recolhidas até o fim de 2022, pesquisadores principais e montanhistas, financiamento pela NASA (YORPD), curadoria no Centro Espacial Johnson e no Smithsonian, método de busca e mecanismo de concentração de meteoritos no gelo; identifica Ralph P. Harvey, sobrenome que o post não traz"
+    },
+    {
+      "titulo": "A step in the right direction (blog do ANSMET, 24 de março de 2025, Ralph)",
+      "url": "https://caslabs.case.edu/ansmet/2025/03/24/a-step-in-the-right-direction/",
+      "papel": "depósito deixado em DOM Main no fim de 2023-24, motivos das temporadas perdidas, pedido formal de apoio, cenário do campo de gelo e hipótese de Harvey sobre o acúmulo de meteoritos"
+    },
+    {
+      "titulo": "Progress toward a field season in 2026-2027 and other assorted developments (blog do ANSMET, 20 de maio de 2026, Ralph)",
+      "url": "https://caslabs.case.edu/ansmet/2026/05/20/progress-toward-a-field-season-in-2026-2027-and-other-assorted-developments/",
+      "papel": "confirmação da NSF para 2026-27, equipe de seis pessoas, distância de cerca de 50 km entre DOM Main e Davis-Ward, 50 anos do ANSMET e palestra Barringer"
+    },
+    {
+      "titulo": "Recovering forward (blog do ANSMET, 12 de fevereiro de 2024, Ralph)",
+      "url": "https://caslabs.case.edu/ansmet/2024/02/12/recovering-forward/",
+      "papel": "tamanho da equipe da temporada 2023-24 (oito integrantes)"
+    },
+    {
+      "titulo": "Posts da temporada 2026-27 no blog do ANSMET: Next in line (3/12), ANSMET catches the southbound red-eye to McMurdo (8/12), Prep for shakedown and exploring underwater life (9/12), After the shakedown (13/12), Update from McMurdo 15 Dec (15/12), Updates from Jani for 17 Dec (17/12) e Twin Otters (plural) are flying! (18/12)",
+      "url": "https://caslabs.case.edu/ansmet/",
+      "papel": "andamento da temporada até 18 de dezembro de 2026: equipe, viagem a McMurdo, treinamentos, espera pelo tempo, voos de Twin Otter com Forrest McCarthy e Travis e mudança do plano de avião; origem da fala de Jani Radebaugh e das notas de Harvey"
+    },
+    {
+      "titulo": "ANSMET-adjacent musings for the 14th of December, 2026 (blog do ANSMET, 14 de dezembro de 2026, Ralph)",
+      "url": "https://caslabs.case.edu/ansmet/2026/12/14/ansmet-adjacent-musings-for-the-14th-of-december-2026/",
+      "papel": "comentário de Harvey sobre o artigo de Trigo-Rodríguez e colegas (na leitura dele, liga o cometa 3I/ATLAS a um xenólito do LAP 02342) e o apelo para voltar a LaPaz"
+    },
+    {
+      "titulo": "Space Today (11 de dezembro de 2026). Luz do cometa interestelar 3I/ATLAS lembra a de meteoritos primitivos, ricos em carbono e metal",
+      "url": "",
+      "papel": "contexto: matéria anterior da newsletter sobre o mesmo artigo, conferida para a menção à coleção antártica do ANSMET e ao LAP 02342"
+    },
+    {
+      "titulo": "Confirmações de contexto por busca na web feitas pela apuração da edição em 18 de dezembro de 2026 (verbetes e páginas institucionais sobre ALH 84001, MIL 03346, Bill Cassidy, Nancy Chabot, geleira Beardmore, cordilheira Dominion, Montanhas Transantárticas, áreas de gelo azul e a expedição japonesa de 1969 às Montanhas Yamato)",
+      "url": "",
+      "papel": "contexto para o leitor leigo: anúncio de 1996 sobre o ALH 84001, identificação provável do meteorito marciano da Miller Range, biografia de Cassidy, geografia da região e fração da Antártida coberta por gelo azul"
+    }
+  ]
+}

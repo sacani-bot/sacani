@@ -1,0 +1,35 @@
+{
+  "titulo_original": "Astrometric Reconnaissance of Exoplanetary Systems (ARES). II. Multi-observatory astrometry and characterization of WISE J085510.83−071442.5",
+  "autores": [
+    "M. Libralato",
+    "L. R. Bedin",
+    "C. Fontanive",
+    "A. J. Burgasser",
+    "D. Apai",
+    "L. Borsato"
+  ],
+  "instituicoes": [
+    "INAF – Osservatorio Astronomico di Padova, Pádua, Itália",
+    "Instituto de Astronomia, Escola de Física e Astronomia, Universidade de Edimburgo, Reino Unido",
+    "Instituto Trottier de Pesquisa sobre Exoplanetas, Departamento de Física, Universidade de Montreal, Canadá",
+    "Departamento de Astronomia e Astrofísica, Universidade da Califórnia em San Diego, La Jolla, Estados Unidos",
+    "Observatório Steward, Universidade do Arizona, Tucson, Estados Unidos",
+    "Laboratório Lunar e Planetário, Universidade do Arizona, Tucson, Estados Unidos",
+    "Equipe Alien Earths, NASA ICAR/NExSS, Estados Unidos"
+  ],
+  "veiculo": "Astronomy & Astrophysics (aceito para publicação, segundo o registro do arXiv, campo Comments: “Accepted for publication in A&A”; cabeçalho do manuscrito: recebido em 2 de novembro de 2026, aceito em 11 de dezembro de 2026; ainda sem volume, páginas nem DOI da revista; versão disponível: arXiv:2612.19267v1 [astro-ph.EP], enviada em 11 de dezembro de 2026)",
+  "veiculo_curto": "Astronomy & Astrophysics (aceito) · arXiv",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "",
+  "doi_arxiv": "10.48550/arXiv.2612.19267",
+  "arxiv": "2612.19267",
+  "url_principal": "https://arxiv.org/abs/2612.19267",
+  "url_astrobiology": "https://astrobiology.com/2026/12/16/astrometric-reconnaissance-of-exoplanetary-systems-ares-ii-multi-observatory-astrometry-and-characterization-of-wise-j085510-83%e2%88%92071442-5/",
+  "licenca": "Licença não exclusiva de distribuição do arXiv 1.0, direitos reservados aos autores (não é licença aberta nem Creative Commons); figuras reproduzidas para fins jornalísticos",
+  "licenca_curta": "licença não exclusiva do arXiv; direitos reservados aos autores",
+  "licenca_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "citacao_completa": "Libralato, M., Bedin, L. R., Fontanive, C., Burgasser, A. J., Apai, D., & Borsato, L. (2026). Astrometric Reconnaissance of Exoplanetary Systems (ARES). II. Multi-observatory astrometry and characterization of WISE J085510.83−071442.5. Astronomy & Astrophysics (aceito para publicação). arXiv:2612.19267. https://doi.org/10.48550/arXiv.2612.19267",
+  "n_paginas": 14,
+  "n_figuras": 7
+}

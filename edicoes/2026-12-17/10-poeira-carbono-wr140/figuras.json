@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Figure 1. Setting the Scene. a: False-color RGB image of WR 140, using the MIRI F770W, F1500W, and F2100W filters with the three major directions C1, C0, and E indicated with black arrows. Adapted from Lau et al. (2022). b: MIRI+MRS field of view in Channel 2 in the Medium subchannel at 8.67 µm, with custom apertures (overlaid in white) consisting of annular segments with outer radii of 2.86′′ and 5.88′′ for Shells 1 and 2, respectively. c: MRS spectra of Shells 1 and 2, extracted from the apertures shown in panel b. The gray line indicates 8.67 µm, which corresponds to the wavelength slice shown in panel b.",
+    "legenda_pt": "Três vistas do mesmo sistema. À esquerda, imagem em cores falsas do MIRI, do JWST, que combina os filtros de 7,7, 15 e 21 micrômetros, com setas para as três direções estudadas (C1, C0 e E) e as aberturas em arco ao longo de C1. Esse painel foi adaptado de um trabalho de Lau e colegas publicado em 2022. No centro, o campo do espectrômetro MRS em 8,67 micrômetros, com as aberturas das conchas 1 e 2. À direita, os espectros normalizados dessas duas conchas; o eixo está em micrômetros, embora o rótulo original indique ångströms.",
+    "alt": "Três painéis lado a lado: à esquerda, imagem colorida de anéis concêntricos alaranjados em volta de um símbolo de estrela rosa, com setas pretas e uma faixa de arcos brancos; no centro, mapa em vermelho e amarelo com um círculo e linhas brancas; à direita, dois espectros, um azul e outro vermelho, com picos estreitos.",
+    "credito": "Crédito: Lieb et al. (2026), arXiv:2612.23269 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 4,
+    "legenda_original": "Figure 2. Dust Color Temperature Maps. Color temperatures of the dust in WR 140, calculated for each pixel element of the Cycle 2 MIRI images from the ratio of the modified Planck function at 7.7 µm/21 µm (left), 15 µm/21 µm (center), and 7.7 µm/15 µm (right). Figure 9 in Appendix A shows the equivalent maps for the Cycle 1 data.",
+    "legenda_pt": "Mapas de temperatura de cor da poeira de WR 140, calculados pixel a pixel nas imagens do MIRI de setembro de 2023 (Ciclo 2) a partir da razão de brilho entre dois filtros: 7,7 e 21 micrômetros à esquerda, 15 e 21 no centro e 7,7 e 15 à direita. A escala vai de 100 K, em vermelho-escuro, a cerca de 250 K, em azul, e os contornos pretos acompanham as conchas. As cores variam de forma gradual do centro para a borda, sinal de que a poeira esfria devagar com a distância.",
+    "alt": "Três mapas quadrados lado a lado, em tons de vermelho, laranja, amarelo e azul, mostrando arcos concêntricos de poeira contornados por linhas pretas, com uma barra de cores vertical à direita graduada de 100 a 240.",
+    "credito": "Crédito: Lieb et al. (2026), arXiv:2612.23269 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Figure 3. Radial Dust Color Temperature Profiles. Median of 30 radial dust color temperature profiles (black lines) for Cycle 2 at 7.7 µm/15 µm (left), 15 µm/21 µm (center), and 7.7 µm/21 µm (right) through the major dust structures defined in Figure 1: C1 (top), C0 (middle), and E (bottom). Red and blue solid curves represent power-law fits to the temperature of the shells (minima) and inter-shells (maxima), respectively. The red and blue labels indicate the power-law indices for the red and blue curves, respectively. Gray curves illustrate a power-law index of −0.38, which is the expected falloff for dust in thermal equilibrium with the radiation field. Gray vertical lines in C1 (top) panels indicate the flux profile maxima which occur with a median separation of 2.67′′ (4380 au at our assumed distance of 1.64 kpc; Lau et al. 2022). Figure 10 in Appendix A is the equivalent figure for the Cycle 1 data.",
+    "legenda_pt": "Variação da temperatura da poeira com a distância ao par de estrelas, nas imagens de 2023. Cada painel traz a mediana de 30 perfis radiais (linha preta) para uma direção (C1, C0 e E, de cima para baixo) e um par de filtros (colunas). As curvas vermelha e azul ajustam leis de potência às conchas e aos intervalos entre elas, com expoentes entre −0,06 e −0,20; a curva cinza mostra a queda esperada para grãos em equilíbrio com a radiação, de expoente −0,38, bem mais íngreme. Nos painéis de C1, as linhas verticais cinza marcam os picos de brilho das conchas.",
+    "alt": "Grade de nove gráficos de linhas, em três linhas e três colunas, com temperatura no eixo vertical e distância no horizontal; uma linha preta ondulada desce suavemente, acompanhada de curvas vermelha e azul quase planas e de uma curva cinza que cai rápido.",
+    "credito": "Crédito: Lieb et al. (2026), arXiv:2612.23269 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 6,
+    "legenda_original": "Figure 4. Radial Flux Profiles. Median of 30 radial flux profiles for Cycle 2 through C1 (left), C0 (center), and E (right) at the three imaged wavelengths, 7.7 µm (blue), 15 µm (green), and 21 µm (red). The red, green, and blue labels indicate the power-law indices for the red, green, and blue fits, respectively. The 15 µm and 21 µm profiles have been multiplied by arbitrary scale factors of 100 and 3000, respectively, for clear visualization. Dashed and dash-dotted lines represent power-law fits to the shells (flux maxima) and inter-shells (flux minima), respectively. Figure 11 in Appendix A is the equivalent figure for the Cycle 1 data.",
+    "legenda_pt": "Brilho da poeira em função da distância a WR 140 nas imagens de 2023, nas direções C1, C0 e E. Azul, verde e vermelho correspondem a 7,7, 15 e 21 micrômetros; as curvas verde e vermelha foram multiplicadas por 100 e por 3.000 apenas para não se sobreporem, e os dois eixos são logarítmicos. As retas tracejadas e traço-ponto ajustam leis de potência aos picos das conchas e aos vales entre elas; os expoentes anotados, de −1,91 a −3,39, mostram que o brilho cai em ritmos diferentes conforme o comprimento de onda e a direção.",
+    "alt": "Três gráficos lado a lado em escala logarítmica, cada um com três curvas onduladas, vermelha, verde e azul, que descem da esquerda para a direita, acompanhadas de retas tracejadas e números coloridos no canto inferior esquerdo.",
+    "credito": "Crédito: Lieb et al. (2026), arXiv:2612.23269 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 7,
+    "legenda_original": "Figure 5. Substructure Dust Color Temperature Differences. Left: Positions of the apertures used to calculate the dust color temperature ratios (§ 3.1.2) in the shells (red circles), clumps (purple squares), and inter-shells (orange triangles) . Right: Dust color temperature ratios of the clumps (purple squares) and inter-shell regions (orange triangles) to the shells measured on the 7.7 µm/15 µm map in the C1 direction.",
+    "legenda_pt": "À esquerda, recorte da imagem na direção C1, das conchas 4 a 8, com as aberturas usadas nas medições: círculos vermelhos sobre as conchas, quadrados roxos sobre aglomerados de poeira e triângulos laranja nos intervalos entre conchas. À direita, a temperatura de cada tipo de região dividida pela da concha correspondente, no mapa de 7,7 por 15 micrômetros. Pela leitura aproximada do gráfico, os intervalos saem de 2% a 9% mais quentes que as conchas, e os aglomerados ficam a cerca de 2% delas ou menos, diferença que os autores não consideram significativa.",
+    "alt": "À esquerda, imagem em roxo, laranja e amarelo com faixas escuras diagonais rotuladas de Shell 4 a Shell 8, sobre a qual há círculos vermelhos, quadrados roxos e triângulos laranja; à direita, gráfico com triângulos laranja acima de uma linha tracejada vermelha e quadrados roxos logo abaixo dela, com barras de erro.",
+    "credito": "Crédito: Lieb et al. (2026), arXiv:2612.23269 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 9,
+    "legenda_original": "Figure 6. SED Fitting with DustEM. Best-fit nanodust grain (orange dashed line) and larger grain (purple dotted–dashed line) DustEM SED models fitted to the extinction-corrected MIRI+MRS flux densities of the circumstellar dust Shell 1 (top left, blue) and Shell 2 (top right, red) and the MIRI Imager 3-band SED dust Shells 3, 4, 5, and 6 in the C1 direction (green dots).",
+    "legenda_pt": "Ajustes do modelo DustEM à distribuição de energia da poeira nas seis primeiras conchas da direção C1. No alto, os espectros completos do MRS das conchas 1, em azul, a 2.670 unidades astronômicas, e 2, em vermelho, a 7.090; abaixo, as conchas 3 a 6, com só três medidas (pontos verdes), uma por filtro do MIRI. A curva laranja tracejada é a emissão da nanopoeira, a roxa traço-ponto, a dos grãos maiores, e a preta, a soma. Cada painel informa a distância e o tamanho típico ajustado das duas populações, em ångströms.",
+    "alt": "Seis gráficos em duas colunas, com fluxo em escala logarítmica contra comprimento de onda; em cada um, uma curva preta em arco, uma curva laranja tracejada e uma roxa traço-ponto; nos dois de cima há um espectro azul e outro vermelho, nos de baixo três pontos verdes.",
+    "credito": "Crédito: Lieb et al. (2026), arXiv:2612.23269 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 10,
+    "legenda_original": "Figure 7. Dust Masses and Mass Ratios over Distance. Left: Dust mass obtained from the DustEM SED fits to the MIRI+MRS data of Shell 1 (blue diamond) and Shell 2 (red diamond) in the C1 direction and to the MIRI+Imager data of all the shells in the C0 (pink triangles), C1 (green diamonds), and E (yellow squares) directions; see § 3.2.1. Right: Ratio of the dust mass of the very small grains to that of the small grains in Shell 1 and Shell 2 in the C1 direction and in all the shells in the C0, C1, and E directions, with the same point styles as in the left panel.",
+    "legenda_pt": "À esquerda, a massa de poeira estimada em cada concha, em massas solares, contra a distância a WR 140. Losangos azul e vermelho marcam as conchas 1 e 2, medidas com o espectrômetro; losangos verdes, triângulos rosa e quadrados amarelos, as conchas vistas nas imagens das direções C1, C0 e E. A massa cai da concha 1 para a 2 e depois fica estável, dentro das barras de erro. À direita, a razão entre a massa de nanopoeira e a de grãos maiores: perto de 0,2 em C1 e E e de 0,05 em C0.",
+    "alt": "Dois gráficos de dispersão lado a lado, com distância no eixo horizontal; pontos em forma de losango azul, vermelho e verde, triângulos rosa e quadrados amarelos com barras de erro verticais; à esquerda os pontos descem a partir de um losango azul isolado no alto, à direita formam uma faixa quase horizontal.",
+    "credito": "Crédito: Lieb et al. (2026), arXiv:2612.23269 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 12,
+    "legenda_original": "Figure 8. RATD. The critical size (adisr) for radiative torque disruption of dust around WR 140 as a function of distance from the central binary based on the analytical RATD expressions from Lau et al. (2023) and Hoang et al. (2019). Grains larger than adisr will be disrupted by the RATD mechanism. The grain size centroids a0 of the nanodust and larger grain components fitted to the Shell 1 and Shell 1 dust features are overlaid as orange-dotted–dashed and purple-dashed lines, respectively. The shaded regions represent the uncertainties on these values. The separation distances from the central binary to Shell 1 and Shell 2 are also overlaid on the plot.",
+    "legenda_pt": "Até onde a luz das estrelas consegue despedaçar os grãos. A linha preta marca o tamanho crítico acima do qual a radiação faz o grão girar até se romper (desagregação por torque radiativo), em função da distância ao par central, com eixos logarítmicos. A linha tracejada roxa indica o tamanho típico dos grãos maiores, perto de 700 ångströms, e a laranja, o da nanopoeira, perto de 30, sempre abaixo da linha, a salvo; as faixas sombreadas em volta delas são as incertezas. As linhas verticais indicam onde a poeira se forma e as posições das conchas 1 e 2.",
+    "alt": "Gráfico em escala logarítmica com uma reta preta inclinada que separa uma região cinza, acima, de uma branca, abaixo; uma faixa roxa horizontal larga no alto e uma faixa laranja mais estreita embaixo, cada uma com uma linha tracejada; três linhas verticais, uma cinza contínua e duas tracejadas, com setas e rótulos.",
+    "credito": "Crédito: Lieb et al. (2026), arXiv:2612.23269 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 14,
+    "legenda_original": "Figure 9. Dust Color Temperature Maps (Cycle 1). As in Figure 2, dust color temperatures of the dust in WR 140, calculated for each pixel element of the Cycle 1 MIRI images from the ratio of the modified Planck function at 7.7 µm/21 µm (left), 15 µm/21 µm (center), and 7.7 µm/15 µm (right).",
+    "legenda_pt": "Os mesmos mapas de temperatura de cor da poeira mostrados antes para 2023, agora calculados com as imagens do MIRI de julho de 2022 (Ciclo 1). À esquerda, a razão de 7,7 por 21 micrômetros; no centro, a de 15 por 21; à direita, a de 7,7 por 15, todas na mesma escala de 100 a 250 K, com contornos pretos sobre as conchas. Segundo os autores, as tendências de temperatura encontradas nessas imagens são equivalentes às das imagens de 2023, feitas pouco mais de um ano depois.",
+    "alt": "Três mapas lado a lado em vermelho, laranja, amarelo e azul, com arcos concêntricos de poeira contornados em preto e uma barra de cores vertical à direita, de 100 a 240; o mapa da direita tem faixas retas azuladas que cruzam a imagem.",
+    "credito": "Crédito: Lieb et al. (2026), arXiv:2612.23269 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 14,
+    "legenda_original": "Figure 10. Dust Color Temperature Profiles (Cycle 1). As in Figure 3, median of 30 radial dust color temperature profiles (black lines) for Cycle 1 at 7.7 µm/15 µm (left), 15 µm/21 µm (center), and 7.7 µm/21 µm (right) through the major dust structures defined in Figure 1: C1 (top), C0 (middle), and E (bottom). Red and blue solid curves represent power-law fits to the temperature of the shells (minima) and inter-shells (maxima), respectively. The red and blue labels indicate the power-law index for the red and blue curves, respectively. Gray curves illustrate a power law index of −0.38, which is the expected falloff for dust in thermal equilibrium with the radiation field. Gray vertical lines in C1 (top) panels indicate the flux profile maxima which occur with a median separation of 2.67′′ (4380 au at our assumed distance of 1.64 kpc; Lau et al. 2022).",
+    "legenda_pt": "Perfis radiais da temperatura de cor da poeira nas imagens de julho de 2022 (Ciclo 1), no mesmo formato dos perfis de 2023 mostrados antes. As linhas pretas são medianas de 30 perfis nas direções C1, C0 e E (de cima para baixo) e em três pares de filtros (colunas). As curvas vermelha e azul ajustam leis de potência às conchas e aos intervalos, com expoentes entre −0,06 e −0,22, enquanto a curva cinza indica a queda de expoente −0,38 esperada para grãos em equilíbrio com a radiação.",
+    "alt": "Grade de nove gráficos de linhas com temperatura contra distância; em cada um, uma linha preta ondulada, curvas vermelha e azul quase planas com expoentes anotados em vermelho e azul, e uma curva cinza que cai rapidamente.",
+    "credito": "Crédito: Lieb et al. (2026), arXiv:2612.23269 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 15,
+    "legenda_original": "Figure 11. Flux Profiles (Cycle 1). As in Figure 4, median of 30 radial flux profiles for Cycle 2 through C1 (left), C0 (middle), and E (right) at the three imaged wavelengths, 7.7 µm (blue), 15 µm (green), and 21 µm (red). The red, green, and blue labels indicate the power-law indices for the red, green, and blue fits, respectively. The 15 µm and 21 µm profiles have been multiplied by arbitrary scale factors of 100 and 3000, respectively, for clear visualization. Dashed and dash-dotted lines represent power-law fits to the shells (flux maxima) and inter-shells (flux minima), respectively.",
+    "legenda_pt": "Gráfico apresentado no apêndice do preprint como a versão de julho de 2022 (Ciclo 1) dos perfis de brilho contra distância mostrados antes para 2023. Atenção: a figura é idêntica à de 2023, com as mesmas curvas e os mesmos expoentes, de −1,91 a −3,39, e a própria legenda original fala em Ciclo 2, o que indica provável troca de arquivo na montagem do preprint. Azul, verde e vermelho correspondem a 7,7, 15 e 21 micrômetros, e as retas ajustam leis de potência às conchas e aos intervalos.",
+    "alt": "Três gráficos lado a lado em escala logarítmica, cada um com três curvas onduladas, vermelha, verde e azul, que descem da esquerda para a direita, acompanhadas de retas tracejadas e números coloridos no canto inferior esquerdo.",
+    "credito": "Crédito: Lieb et al. (2026), arXiv:2612.23269 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 16,
+    "legenda_original": "Figure 12. Continued from Figure 6. Best-fit nanodust grain (orange dashed line) and larger grain (purple dotted–dashed line) DustEM SED models fitted to the extinction-corrected MIRI+MRS flux densities of the MIRI Imager 3-band SED dust Shells 7 through 16 in the C1 direction (green dots).",
+    "legenda_pt": "Continuação dos ajustes do modelo DustEM, agora para as conchas 7 a 16 da direção C1, de 28.960 a 68.850 unidades astronômicas do par central. Os pontos verdes são as medidas nos três filtros do MIRI; a curva laranja tracejada representa a nanopoeira, a roxa traço-ponto, os grãos maiores, e a preta, a soma das duas. Os valores anotados nos painéis mostram o tamanho típico ajustado da nanopoeira diminuindo de 32 para 13 ångströms nas conchas mais distantes.",
+    "alt": "Dez gráficos em duas colunas e cinco linhas, com fluxo em escala logarítmica contra comprimento de onda; em cada um, três pontos verdes sobre uma curva preta, uma curva laranja tracejada e uma curva roxa traço-ponto que sobe para a direita.",
+    "credito": "Crédito: Lieb et al. (2026), arXiv:2612.23269 (preprint) · reprodução para fins jornalísticos"
+  }
+]

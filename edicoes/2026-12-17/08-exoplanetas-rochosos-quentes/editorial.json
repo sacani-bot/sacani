@@ -1,0 +1,57 @@
+{
+  "cartola": "EXOPLANETAS · GEOLOGIA",
+  "titulo": "Para o Webb, planetas rochosos quentes parecem rocha nua, e revisão aposta no basalto como crosta comum",
+  "linha_fina": "Treze pesquisadores cruzam os primeiros dados do telescópio com a geologia das crostas e propõem testes para a próxima década",
+  "chamada_redes": "🔭 O James Webb mira planetas rochosos quentes de anãs vermelhas e na maioria vê sinais de rocha nua.\n🌋 Revisão de 13 cientistas cruza os dados com a geologia e aposta em crostas de basalto, como na Terra.\n🪨 Granito em larga escala exigiria água que esses mundos talvez nunca tenham tido.\n#Exoplanetas #JamesWebb #Geologia #Exoplanets #JWST",
+  "tags_blog": [
+    "EXOPLANETAS",
+    "PLANETAS ROCHOSOS",
+    "TELESCÓPIO JAMES WEBB",
+    "JWST",
+    "MIRI",
+    "ANÃS M",
+    "ANÃS VERMELHAS",
+    "COSTA CÓSMICA",
+    "BASALTO",
+    "GRANITO",
+    "CROSTA PLANETÁRIA",
+    "GEOLOGIA PLANETÁRIA",
+    "INTEMPERISMO ESPACIAL",
+    "ECLIPSE SECUNDÁRIO",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "CURVA DE FASE",
+    "LHS 3844 B",
+    "LHS 1478 B",
+    "TRAPPIST-1 C",
+    "LHS 475 B",
+    "55 CANCRI E",
+    "EXOSFERA",
+    "OCEANO DE MAGMA",
+    "ATMOSFERA SECUNDÁRIA",
+    "FUSÃO PARCIAL",
+    "MERCÚRIO",
+    "VÊNUS",
+    "ASTROBIOLOGIA",
+    "SPACE SCIENCE REVIEWS",
+    "ETH ZURICH"
+  ],
+  "estimativa_palavras": 6558,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Lustig-Yaeger, J., Guimond, C. M. et al. (2026). The Geoscience and Observables of Hot Rocky Exoplanets. Space Science Reviews 222, 89",
+      "url": "https://doi.org/10.1007/s11214-026-01345-z",
+      "papel": "fonte principal: texto integral (PDF) lido para a reportagem, estágio de publicação (revisão aceita e publicada), licença CC BY 4.0 e origem das 9 figuras (as figuras 1, 2, 7 e 9 trazem material de terceiros reproduzido com permissão)"
+    },
+    {
+      "titulo": "arXiv:2612.23114: The Geoscience and Observables of Hot Rocky Exoplanets",
+      "url": "https://arxiv.org/abs/2612.23114",
+      "papel": "registro do depósito no arXiv (14 de dezembro de 2026) e identificador da versão em acesso aberto"
+    },
+    {
+      "titulo": "Astrobiology.com: The Geoscience and Observables of Hot Rocky Exoplanets (17 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/17/the-geoscience-and-observables-of-hot-rocky-exoplanets/",
+      "papel": "postagem que motivou a matéria nesta edição; reproduz o resumo"
+    }
+  ]
+}

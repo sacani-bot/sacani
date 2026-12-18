@@ -1,0 +1,92 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 4,
+    "legenda_original": "MIRI eclipse spectroscopy and photometry have proven to be powerful probes of the surfaces and atmospheres of warm to hot rocky worlds. Left: The MIRI LRS emission spectrum of LHS 3844b suggests that the planet does not possess an atmosphere owing to the relatively featureless nature of the spectrum and the amplitude of the rise towards longer wavelengths, which is characteristic of an airless planet with a hot dayside. Figure from Zieba et al. (2026), reproduced with permission from Springer Nature. Right: The 15 µm MIRI emission photometry data point of LHS 1478b is low and suggests that this planet may possess a CO2-bearing atmosphere. Figure from August et al. (2025), reproduced with permission. We note that while both sub-panels have the same units, since these are different planets, the observed data points cannot be compared directly",
+    "legenda_pt": "Dois resultados do instrumento MIRI, do telescópio James Webb, lado a lado. À esquerda, o espectro do lado diurno de LHS 3844 b, em partes por milhão do brilho da estrela, em função do comprimento de onda. Os pontos do Webb (vermelhos) seguem um corpo negro de 1.000 K e os modelos de basalto e de rocha ultramáfica, e se afastam do granito (curva verde). À direita, o único ponto de LHS 1478 b, em 15 micrômetros, fica abaixo das curvas de rocha nua escura, o que deixa aberta a hipótese de ar com CO₂. Só uma rocha nua muito clara, que refletisse 57% da luz, passaria perto dele. Os painéis não se comparam diretamente.",
+    "alt": "Dois gráficos lado a lado: à esquerda, curvas coloridas que sobem com o comprimento de onda e pontos vermelhos com barras de erro; à direita, várias curvas coloridas de modelos, um ponto preto com barra de erro em 15 micrômetros e, ao lado, uma coluna com pontos coloridos sobre faixa cinza.",
+    "credito": "Crédito: Lustig-Yaeger et al. (2026), Space Science Reviews, com material de Zieba et al. (2026) e August et al. (2025) reproduzido com permissão (fora da licença CC BY do artigo) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Tentative trends in rocky exoplanet dayside brightness temperature. Brightness temperatures are presented in terms of the ratio (ℛ) of the dayside brightness temperature derived from observations (Td,der) relative to the theoretical maximum disk-integrated dayside temperature for a zero-albedo, zero-heat redistribution dark bare rock (Td,dbr), as a function of planet irradiation temperature (Tirr). Although statistically tenuous with current data, both the hottest (rightmost) and coolest planets (leftmost) exhibit dayside temperatures that are below the theoretical maximum, potentially suggesting the onset of rock vapor atmospheres and more-traditional secondary atmospheres (e.g., CO2-bearing), respectively. Figure reproduced with permission from Monaghan et al. (2026), copyright by the author(s)",
+    "legenda_pt": "Cada ponto é um exoplaneta rochoso já observado. O eixo vertical mostra quanto a temperatura medida do lado diurno se aproxima do máximo teórico de uma rocha nua e escura, sem atmosfera (valor 1); o horizontal, a temperatura de irradiação, que cresce com a luz recebida da estrela. As cores indicam o instrumento. A maioria fica perto de 1, como se espera de mundos sem ar; os mais frios, à esquerda, e os mais quentes, à direita, ficam abaixo, numa tendência ainda incerta. Dados reanalisados por Monaghan e colegas (2026).",
+    "alt": "Gráfico de dispersão com pontos coloridos e barras de erro pretas, cada um rotulado com o nome de um planeta, sobre linhas tracejadas horizontais cinza, duas linhas verticais tracejadas e duas retas de ajuste, uma azul e uma laranja.",
+    "credito": "Crédito: Lustig-Yaeger et al. (2026), Space Science Reviews, com material de Monaghan et al. (2026) reproduzido com permissão (fora da licença CC BY do artigo) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 10,
+    "legenda_original": "Variability of crust compositions corresponding to the partial melting of a given mantle composition (green squares) to fixed melt fractions of 30% (hollow black triangles) and 10% (filled black triangles). Green lines link like starting compositions from the mantle to different partial melt compositions. Melting calculations are from Guimond et al. (2024), performed using pMELTS at 1 GPa. Each green square corresponds to a mantle bulk oxide composition determined from the elemental abundances of a planet-hosting star in the Hypatia Catalog (Hinkel et al. 2014), assuming an Earth-like molar ratio of Fe in the mantle with respect to Fe in the bulk planet. Points closer to the top vertex are more felsic in composition, whilst points closer to the right vertex are more mafic",
+    "legenda_pt": "Diagrama triangular de composição química: cada vértice representa um grupo de óxidos (sílica no topo, magnésio e ferro à direita, cálcio e alumínio à esquerda). Os quadrados verdes são mantos calculados a partir da química de estrelas com planetas do Catálogo Hypatia; os triângulos mostram as crostas que nasceriam da fusão de 30% (vazados) e de 10% (cheios) desses mantos, ligados por linhas verdes. As crostas se deslocam para a esquerda e se agrupam, sinal de que a fusão estreita a variedade química. Cálculos de Guimond e colegas (2024), com o programa pMELTS a 1 GPa.",
+    "alt": "Diagrama ternário com grade triangular, uma nuvem de quadrados verdes perto do lado direito, triângulos cinza-escuros concentrados à esquerda e linhas verdes pontilhadas ligando os dois grupos.",
+    "credito": "Crédito: Lustig-Yaeger et al. (2026), Space Science Reviews, DOI 10.1007/s11214-026-01345-z · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 11,
+    "legenda_original": "Petrology of exoplanet crust compositions after partially melting mantle compositions to a fixed melt fraction of 30%, according to the total alkali-silica system used to classify extrusive igneous rocks (where total alkali content is approximated by Na2O content for simplicity). Each circular marker represents the mantle bulk oxide composition corresponding to a planet-hosting star in the Hypatia Catalog (Hinkel et al. 2014). Colours show the mantle Mg/Si ratio. For comparison, the red square marks a representative composition of the Martian southern highlands (McSween et al. 2003), and the blue diamond marks the mean composition of Earth’s normal mid-ocean ridge basalt (N-MORB; Gale et al. 2013). Melting calculations are from Guimond et al. (2024), performed using pMELTS at 1 GPa. A histogram of SiO2 content is projected along the top axis — compositions become more felsic moving rightwards along this axis. Decreasing the melt fraction would shift the compositions to higher total alkali content and slightly higher SiO2 content",
+    "legenda_pt": "Classificação das rochas vulcânicas pelo teor de sílica (eixo horizontal) e de sódio (eixo vertical), em porcentagem de massa, com os campos do basalto ao riolito. Cada círculo é a crosta calculada para o manto de uma estrela com planetas, fundido a 30%; a cor indica a razão magnésio/silício do manto. O histograma do topo tem pico perto de 55% de sílica, o que indica crostas entre o basalto e o andesito, próximas do planalto sul de Marte (quadrado vermelho) e mais ricas em sílica que o basalto das dorsais oceânicas da Terra (losango). Cálculos de Guimond e colegas (2024).",
+    "alt": "Diagrama com campos poligonais rotulados em caixas bege, centenas de pequenos círculos em tons de verde, preto e rosa concentrados no centro, um quadrado vermelho, um losango azul-turquesa, barra de cor à direita e histograma cinza no topo.",
+    "credito": "Crédito: Lustig-Yaeger et al. (2026), Space Science Reviews, DOI 10.1007/s11214-026-01345-z · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 15,
+    "legenda_original": "Examples of observations of transiting rocky exoplanets – from transits (purple), eclipses (orange), and phase curves (blue) – and how they are used to investigate possible atmospheres. Included are brief comments on the pros and cons of each technique. Lightcurves generated with batman (Kreidberg 2015); transmission and emission models generated with platon (Zhang et al. 2019, 2025)",
+    "legenda_pt": "Esquema das três maneiras de estudar um planeta rochoso que cruza a frente da sua estrela. No centro, a curva de luz mostra que o brilho cai mais no trânsito (roxo), quando o planeta encobre parte do disco estelar, e cai menos no eclipse (laranja), quando ele passa por trás da estrela e a luz do seu lado diurno some. A curva de fase (azul) acompanha a órbita inteira. Cada quadro traz exemplos de observação e os prós e contras da técnica, com espectros de modelo no trânsito e no eclipse. Curvas geradas com os programas batman e PLATON.",
+    "alt": "Diagrama com uma estrela vermelha com manchas, a órbita de um planeta e uma curva de brilho com degraus, cercado por três quadros coloridos, roxo, laranja e azul, com gráficos de dados e listas de prós e contras em inglês.",
+    "credito": "Crédito: Lustig-Yaeger et al. (2026), Space Science Reviews, DOI 10.1007/s11214-026-01345-z · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 16,
+    "legenda_original": "The cosmic shoreline separates Solar System bodies that have atmospheres from those that do not, but remains an open question and hypothesis for the M-dwarf rocky exoplanet population. Rocky exoplanets are shown as points colored by stellar mass as a function of their cumulative stellar XUV irradiation and escape velocity (data from Pass et al. 2025). Solar System planets are shown for reference, with Mars resting on the shoreline",
+    "legenda_pt": "A costa cósmica em gráfico. O eixo horizontal mostra a velocidade de escape de cada corpo, e o vertical, a radiação ultravioleta extrema e de raios X acumulada ao longo da vida da estrela, em relação à que a Terra recebeu, ambos em escala logarítmica. A faixa azul é a linha que, no Sistema Solar, separa corpos com atmosfera (abaixo) e sem atmosfera (acima); Marte fica sobre ela. Os pontos são exoplanetas rochosos de anãs M, coloridos pela massa da estrela. Dados de Pass e colegas (2025); linha de Zahnle e Catling (2017).",
+    "alt": "Gráfico de dispersão com uma faixa diagonal azul, círculos brancos rotulados com nomes de corpos do Sistema Solar embaixo, à esquerda, e dezenas de círculos coloridos, do azul-escuro ao amarelo, no alto, à direita, com barra de cor.",
+    "credito": "Crédito: Lustig-Yaeger et al. (2026), Space Science Reviews, DOI 10.1007/s11214-026-01345-z · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 18,
+    "legenda_original": "Left: A grid of forward models by Zieba et al. (2023b) to determine which atmospheres were allowed or ruled out by the measured thermal emission of TRAPPIST-1 c at 15 µm with JWST/MIRI. The models are CO2–O2 mixtures at different surface pressures. Higher numbers in the grid, and darker shades of purple, correspond a higher level of confidence with which the data can rule out that model. Figure adapted from Zieba et al. (2023b); reproduced with permission. Right: We highlight the areas of the grid that correspond to the three atmosphere-bearing rocky planets in the Solar System. Zieba et al. (2023b) confidently rule out a Venus-like atmosphere (orange annotations) on TRAPPIST-1 c, but an Earth-like (blue annotations) one is allowed. A Martian-like atmosphere (red annotations) has such low surface pressure that it is not represented on the grid, and can not be addressed by the data. Even with high-quality data from JWST, many rocky planet atmosphere scenarios cannot be addressed",
+    "legenda_pt": "À esquerda, a grade de modelos usada por Zieba e colegas (2023) para testar atmosferas em TRAPPIST-1 c com a medida do Webb em 15 micrômetros. Cada casa combina uma pressão na superfície (linhas, de 0,01 a 100 bar) com uma proporção de CO₂ misturado a oxigênio (colunas), e o número diz com quantos sigmas os dados descartam o caso. À direita, Vênus, Terra e Marte com suas atmosferas. O caso venusiano (laranja) fica excluído, o terrestre (azul) continua possível e o marciano (vermelho), rarefeito demais, nem cabe na grade.",
+    "alt": "À esquerda, tabela colorida em tons de roxo com números em cada casa e contornos laranja, azul e vermelho; à direita, fotografias de Vênus, da Terra e de Marte em molduras das mesmas cores, com textos sobre composição, temperatura e pressão.",
+    "credito": "Crédito: Lustig-Yaeger et al. (2026), Space Science Reviews, com material de Zieba et al. (2023) reproduzido com permissão (fora da licença CC BY do artigo) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 20,
+    "legenda_original": "Venus and Mars exemplify atmospheres that are difficult to detect using transmission spectroscopy. LHS 475 b is an Earth-radius, rocky planet transiting an M3 dwarf (Lustig-Yaeger et al. 2023; Ment et al. 2024) shown here with theoretical transmission spectra assuming a clear Venus-like atmosphere (blue), cloudy Venus-like atmosphere (orange), and a thin Mars-like atmosphere (red). All three models are high mean molecular weight (MMW; 43 amu) compact atmospheres that share the 4.3 µm CO2 band, which varies in strength between ∼5 − 10 ppm depending on the pressure level of the cloud deck (cloudy Venus-like) or solid surface (Mars-like). Detecting these atmospheres is challenging in transit because the atmosphere has a small scale height and a relatively small mass of atmosphere extends above the cloud/surface. Thus, CO2 atmospheres produce small absorption features that fall below JWST’s precision for typical observing campaigns (e.g., Lustig-Yaeger et al. 2023)",
+    "legenda_pt": "Espectros de transmissão simulados para LHS 475 b, planeta do tamanho da Terra que transita diante de uma anã M. O eixo vertical mostra quanto a atmosfera aumentaria a profundidade do trânsito, em partes por milhão, e o horizontal, o comprimento de onda, de uns 2,7 a 5,6 micrômetros. As curvas representam uma atmosfera como a de Vênus sem nuvens (azul), a mesma com nuvens (laranja) e uma fina, como a de Marte (vermelho). Todas têm o pico do CO₂ em 4,3 micrômetros, mas o sinal, de 5 a 10 partes por milhão, fica abaixo da precisão típica do Webb.",
+    "alt": "Gráfico de linhas com três curvas, azul, laranja e vermelha, que sobem juntas num pico estreito no meio do gráfico; a azul oscila bastante, enquanto a laranja e a vermelha correm quase planas nas laterais.",
+    "credito": "Crédito: Lustig-Yaeger et al. (2026), Space Science Reviews, DOI 10.1007/s11214-026-01345-z · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 22,
+    "legenda_original": "Simulated sodium exospheres for Mercury (left) and the hot rocky exoplanet analogue 61 Vir b (right), a ∼5 M⊕ planet orbiting a G3V star at 0.05 AU. Surface release driven by solar wind sputtering, micrometeorite impacts, and desorption processes produces extended neutral envelopes. Owing to its stronger gravity and higher stellar irradiation, the modeled exosphere of 61 Vir b is denser and more compact near the planet while forming a longer, more confined tail than Mercury’s. These examples illustrate how exosphere morphology may vary with planetary gravity and star–planet separation for hot rocky exoplanets. Adapted from Yoneda et al. (2017) (their Figs. 3 and 5; ©AAS), reproduced with permission",
+    "legenda_pt": "Simulações do brilho do sódio em torno de dois corpos: Mercúrio, à esquerda, e 61 Vir b, à direita, planeta de cerca de 5 massas terrestres a 0,05 unidade astronômica de uma estrela parecida com o Sol. Os eixos dão a distância em raios do planeta, e as cores, o brilho em escala logarítmica (as escalas dos dois painéis diferem). Os átomos arrancados da superfície pelo vento estelar, por micrometeoritos e pela luz formam uma nuvem difusa em Mercúrio e uma cauda longa e estreita em 61 Vir b. Simulações de Yoneda e colegas (2017).",
+    "alt": "Dois mapas de cor sobre fundo escuro: à esquerda, um crescente alaranjado no centro cercado por pontos roxos espalhados; à direita, um semicírculo amarelo-alaranjado de onde parte uma faixa roxa horizontal para a direita; cada mapa tem barra de cor.",
+    "credito": "Crédito: Lustig-Yaeger et al. (2026), Space Science Reviews, com material de Yoneda et al. (2017, The Astronomical Journal, © AAS) reproduzido com permissão (fora da licença CC BY do artigo) · reprodução para fins jornalísticos"
+  }
+]

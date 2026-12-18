@@ -1,0 +1,12 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. Science workflow for the Ariel mission, including Target Characterization, Survey Design, and Data Utilization. Work packages can be delineated, but they are interconnected and often feed back on other tasks. Consortium-wide coordination is therefore key to maximizing the scientific return on the Ariel mission.",
+    "legenda_pt": "O caminho da ciência da Ariel, da lista de candidatos às tendências que valem para populações inteiras de planetas. Em lilás, a preparação dos alvos: verificar e confirmar candidatos, atualizar os horários previstos dos trânsitos e caracterizar as estrelas. Em azul, o desenho dos levantamentos, a teoria e os padrões a medir, como a relação entre a massa e a metalicidade (o teor de elementos mais pesados que hidrogênio e hélio). Em verde, o uso dos dados, da redução à modelagem hierárquica, que ajusta ao mesmo tempo cada planeta e a população. As setas cheias marcam a sequência; as tracejadas, as idas e vindas entre tarefas. A observação da própria Ariel, em laranja, fica no meio da cadeia.",
+    "alt": "Diagrama de fluxo com dezesseis quadros ligados por setas cheias e tracejadas: um quadro lilás no alto à esquerda, três azuis à direita, três verdes embaixo, um laranja com o texto Ariel Observations e oito brancos, todos com títulos e listas de tarefas em inglês.",
+    "credito": "Crédito: Cowan (2026), anais do Simpósio 408 da IAU, arXiv:2612.19346 · CC BY 4.0"
+  }
+]

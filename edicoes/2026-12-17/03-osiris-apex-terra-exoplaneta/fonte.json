@@ -1,0 +1,52 @@
+{
+  "titulo_original": "Spectral observations of Earth as a habitable exoplanet analogue",
+  "titulo_astrobiology": "Habitable World Search By OSIRIS-APEX (Repurposed OSIRIS-ReX)",
+  "autores": [
+    "A. A. Simon",
+    "T. D. Robinson",
+    "L. C. Mayorga",
+    "R. Garcia",
+    "D. N. DellaGiustina",
+    "D. R. Golish",
+    "S. D. Guzewich",
+    "H. H. Kaplan",
+    "M. C. Nolan",
+    "A. T. Polit",
+    "M. M. Westermann"
+  ],
+  "instituicoes": [
+    "Divisão de Ciência e Exploração Planetária, Centro de Voo Espacial Goddard da NASA (Greenbelt, Maryland, EUA) (Simon, Guzewich, Kaplan)",
+    "Laboratório Lunar e Planetário, Universidade do Arizona (Tucson, Arizona, EUA) (Robinson, Garcia, DellaGiustina, Golish, Nolan, Polit, Westermann)",
+    "Laboratório de Física Aplicada, Universidade Johns Hopkins (Laurel, Maryland, EUA) (Mayorga)"
+  ],
+  "veiculo": "Nature (publicado on-line em 16 de dezembro de 2026, em acesso aberto)",
+  "veiculo_curto": "Nature",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.1038/s41586-026-11395-6",
+  "arxiv": "",
+  "url_principal": "https://www.nature.com/articles/s41586-026-11395-6",
+  "url_astrobiology": "https://astrobiology.com/2026/12/17/habitable-world-search-by-osiris-apex-repurposed-osiris-rex/",
+  "licenca": "Acesso aberto sob licença Creative Commons Atribuição 4.0 Internacional (CC BY 4.0); obra do governo dos EUA, sem proteção de direito autoral nos EUA (pode haver proteção em outros países)",
+  "licenca_curta": "CC BY 4.0",
+  "licenca_url": "http://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Simon, A. A., Robinson, T. D., Mayorga, L. C., Garcia, R., DellaGiustina, D. N., Golish, D. R., Guzewich, S. D., Kaplan, H. H., Nolan, M. C., Polit, A. T. & Westermann, M. M. (2026). Spectral observations of Earth as a habitable exoplanet analogue. Nature (publicado on-line em 16 de dezembro de 2026). https://doi.org/10.1038/s41586-026-11395-6",
+  "n_paginas": 8,
+  "n_figuras": 6,
+  "n_figuras_detalhe": "4 figuras numeradas (Fig. 1 a 4) e 2 figuras de dados estendidos (Extended Data Fig. 1 e 2); a página on-line não tem outras figuras de dados estendidos",
+  "n_tabelas": 0,
+  "tipo_artigo": "artigo de pesquisa (observação: espectros e imagens da Terra obtidos pela sonda OSIRIS-APEX em ângulos de fase altos, em 2025)",
+  "datas": {
+    "recebido": "2026-05-27",
+    "aceito": "2026-11-04",
+    "nature": "2026-12-16",
+    "astrobiology": "2026-12-17"
+  },
+  "financiamento": "Programa New Frontiers da NASA (contrato NNM10AA11C) para as operações da OSIRIS-APEX; campanha Earth as Exoplanet Observation financiada pela Divisão de Astrofísica da Diretoria de Missões Científicas da NASA; GSFC Sellers Exoplanet Environments Collaboration",
+  "dados_e_codigo": "Dados OCAMS e OVIRS usados no artigo no Zenodo (DOI 10.5281/zenodo.20400716); todos os dados da passagem de 2025 serão entregues ao Planetary Data System em outubro de 2027; nenhum código próprio",
+  "fontes_complementares": [
+    "Comunicado da Universidade do Arizona, republicado pelo Astrobiology.com em 17 de dezembro de 2026",
+    "NASA Science, \"Distant View of Earth's Shining Oceans Aids NASA Habitable World Hunt\", 16 de dezembro de 2026 (https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/)"
+  ],
+  "observacoes": "O PDF do artigo identifica os autores só pelas iniciais. A sonda é chamada de APEX no artigo; é a OSIRIS-APEX, missão estendida da OSIRIS-REx."
+}

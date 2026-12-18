@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "SISTEMAS HIDROTERMAIS",
+    "CALOR RADIOGÊNICO",
+    "DECAIMENTO RADIOATIVO",
+    "RADIOATIVIDADE NATURAL",
+    "URÂNIO",
+    "TÓRIO",
+    "RÁDIO",
+    "POTÁSSIO-40",
+    "GRANITO",
+    "CROSTA CONTINENTAL",
+    "BATÓLITO DE IDAHO",
+    "SISTEMA GEOTÉRMICO DE BOISE",
+    "AQUECIMENTO DISTRITAL",
+    "ENERGIA GEOTÉRMICA",
+    "YELLOWSTONE",
+    "OBSERVATÓRIO VULCANOLÓGICO DE YELLOWSTONE",
+    "USGS",
+    "CALOR INTERNO DA TERRA",
+    "CALOR PRIMORDIAL",
+    "IDADE DA TERRA",
+    "LORD KELVIN",
+    "CONVECÇÃO DO MANTO",
+    "PONTO QUENTE DE YELLOWSTONE",
+    "MT. GEE–MT. PAINTER",
+    "GEONEUTRINOS",
+    "ERIDANIA",
+    "MARS ODYSSEY",
+    "HABITABILIDADE EM MARTE",
+    "ASTROBIOLOGIA",
+    "GEOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "♨️ Em Boise, nos Estados Unidos, prédios se aquecem há mais de um século com água esquentada pela radioatividade natural do granito! ☢️",
+    "manchete": "🚨 NEM TODA FONTE QUENTE PRECISA DE MAGMA: A RADIOATIVIDADE DO GRANITO AQUECE CASAS EM IDAHO HÁ MAIS DE UM SÉCULO 🚨",
+    "paragrafos": [
+      "🌍 O vídeo mostra de onde vem o calor interno da Terra: perto de metade sobrou da formação do planeta, e a outra metade sai do decaimento de urânio, tório e outros elementos radioativos. ☢️",
+      "♨️ Você vai ver os três tipos de sistema hidrotermal descritos pelo geólogo Stanley Mordensky, do USGS, e como o granito do Batólito de Idaho aquece a água usada em Boise há mais de um século. 🏘️",
+      "🔴 O vídeo explica ainda por que esses sistemas podem durar centenas de milhões de anos, como o Mount Gee–Mount Painter, na Austrália, e por que viraram alvos da astrobiologia em Marte. 🔭"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Geologia",
+      "#Astrobiologia",
+      "#Radioatividade",
+      "#Yellowstone",
+      "#EnergiaGeotérmica",
+      "#Marte",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Sistemas hidrotermais: radioatividade do granito aquece casas em Idaho",
+    "alternativos": [
+      "Calor do granito radioativo mantém sistemas hidrotermais ativos por eras",
+      "Por que a radioatividade do granito interessa à astrobiologia em Marte"
+    ],
+    "linha_fina": "Coluna do USGS explica como urânio e tório aquecem a água que esquenta prédios em Boise e por que sistemas assim interessam à astrobiologia em Marte.",
+    "meta_descricao": "Sistemas hidrotermais aquecidos pela radioatividade do granito esquentam prédios em Boise, nos EUA, e podem durar centenas de milhões de anos.",
+    "slug": "sistemas-hidrotermais-radioatividade-granito-idaho",
+    "palavra_chave": "sistemas hidrotermais",
+    "secundarias": [
+      "calor radiogênico",
+      "radioatividade",
+      "Batólito de Idaho",
+      "astrobiologia"
+    ],
+    "contagem_palavras": 828,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, corte geológico ilustrado de uma pequena cidade no inverno, com neve nos telhados e vapor saindo de um poço numa encosta, mostrando sob a superfície uma grande massa de granito claro salpicada de pequenos pontos alaranjados estilizados que indicam o calor gerado dentro da rocha, enquanto setas de água azul descem por fraturas, esquentam junto ao granito e sobem em tons de laranja até tubos que chegam aos prédios, sem pessoas identificáveis.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração em corte da crosta terrestre dividida em três painéis lado a lado, sem textos escritos: à esquerda, água descendo por uma falha a mais de 7 quilômetros de profundidade e voltando aquecida; ao centro, um corpo de magma alaranjado a poucos quilômetros sob uma caldeira com gêiseres na superfície; à direita, um maciço de granito claro, sem magma, aquecendo água que circula em fraturas rasas e brota numa fonte termal.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção artística de Marte há cerca de 4 bilhões de anos, com um mar coberto de gelo numa grande bacia das terras altas do sul sob céu enevoado e, num corte do subsolo abaixo da bacia, água morna circulando por fraturas de uma crosta rica em tório e potássio, aquecida pelo decaimento radioativo, sem nenhum ser vivo representado.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

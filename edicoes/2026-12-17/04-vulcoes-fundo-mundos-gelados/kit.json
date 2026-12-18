@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "EUROPA",
+    "ENCÉLADO",
+    "TRITÃO",
+    "LUAS GELADAS",
+    "OCEANOS SUBTERRÂNEOS",
+    "VULCANISMO SUBMARINO",
+    "VULCÕES",
+    "BASALTO",
+    "LAVA EM ALMOFADA",
+    "FUNDO OCEÂNICO",
+    "ASTROBIOLOGIA",
+    "HABITABILIDADE",
+    "FONTES HIDROTERMAIS",
+    "CIÊNCIAS PLANETÁRIAS",
+    "GEOFÍSICA",
+    "MODELAGEM NUMÉRICA",
+    "AXIAL SEAMOUNT",
+    "DORSAL DE JUAN DE FUCA",
+    "EUROPA CLIPPER",
+    "JUICE",
+    "NASA",
+    "ESA",
+    "JÚPITER",
+    "SATURNO",
+    "NETUNO",
+    "UNIVERSIDADE DE CAMBRIDGE",
+    "UNIVERSIDADE DE MANCHESTER",
+    "ARXIV",
+    "GRAVIMETRIA",
+    "MAGMA"
+  ],
+  "meta_texto": {
+    "chamada": "🌋 E se um vulcão no fundo do oceano de Europa, caso exista, contasse uma história diferente da que a altura dele sugere?",
+    "manchete": "🚨 VULCÕES SOB O GELO DE EUROPA PODEM ENGANAR: MESMA ALTURA, ATÉ 11 VEZES MAIS LAVA, INDICA MODELO 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra como um modelo de computador reconstrói o crescimento de vulcões de basalto no fundo dos oceanos escondidos sob o gelo de Europa, de Encélado e de um Tritão com oceano hipotético. 🌊",
+      "🧊 Você vai entender por que a pressão enorme do oceano de Europa endurece a pele da lava em menos de três minutos e por que a gravidade fraca deixa as pilhas subirem mais de 90 metros. ⛰️",
+      "🔥 E mais: por que o magma tende a congelar no caminho, por que um pico de 100 metros pode guardar de 4,37 a 49,7 km³ de lava e por que isso importa para a leitura dos dados da sonda Europa Clipper. 🛰️"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Europa",
+      "#VulcanismoSubmarino",
+      "#LuasGeladas",
+      "#OceanosSubterrâneos",
+      "#Encélado",
+      "#Astrobiologia",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "Vulcões submarinos em luas geladas: altura é 'régua ambígua', diz estudo",
+    "alternativos": [
+      "Vulcões submarinos sob o gelo: magma pode congelar na subida, aponta modelo",
+      "Vulcões submarinos de Europa: pico igual pode esconder 11 vezes mais lava"
+    ],
+    "linha_fina": "Preprint de modelagem indica que a pressão do oceano decide como a lava se acomoda no fundo de Europa, que o magma tende a congelar no caminho e que um pico de 100 metros pode esconder de 4,37 a 49,7 km³ de lava.",
+    "meta_descricao": "Modelo indica que a altura de vulcões submarinos sob o gelo da lua Europa é registro ambíguo: um pico de 100 m pode guardar de 4,37 a 49,7 km³.",
+    "slug": "vulcoes-submarinos-luas-geladas-europa-altura-ambigua",
+    "palavra_chave": "vulcões submarinos",
+    "secundarias": [
+      "lua Europa",
+      "oceano subterrâneo",
+      "lava em almofada",
+      "Europa Clipper"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, o fundo escuro de um oceano sob uma lua gelada, sem luz do Sol, com um monte de basalto negro formado por lavas em almofada arredondadas e uma fissura no topo brilhando em laranja, onde a lava nova ganha casca escura ao tocar a água e ilumina de leve a água ao redor.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista bem de perto de uma almofada de lava recém-formada no fundo do mar, com a casca vítrea escura rachada deixando ver o interior incandescente alaranjado e uma fina camada de água aquecida tremulando junto à superfície, contra água escura e sem pessoas nem equipamentos.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, corte transversal ilustrado do fundo do oceano de uma lua gelada, com dois vulcões da mesma altura acima do leito, um estreito e compacto sobre rocha rígida e outro largo com a base afundada numa camada de rocha que se curva para baixo, e o oceano escuro e a crosta de gelo no alto.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

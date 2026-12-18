@@ -1,0 +1,62 @@
+{
+  "cartola": "MISSÕES ESPACIAIS · TESS",
+  "titulo": "Em oito anos, o TESS reuniu 8.175 candidatos a planeta e levou suas imagens muito além dos exoplanetas",
+  "linha_fina": "Em preprint ainda sem revisão por pares, a equipe soma 1.028 planetas confirmados e resultados sobre estrelas pulsantes, supernovas e cometas",
+  "chamada_redes": "🛰️ Oito anos de TESS: 8.175 candidatos a planeta, 1.028 já confirmados e quase todo o céu observado.\n🌟 O balanço da equipe, em preprint submetido à PASP, mostra que as mesmas imagens flagraram estrelas pulsantes, supernovas, asteroides e cometas.\n#TESS #Exoplanetas #Exoplanets #NASA",
+  "tags_blog": [
+    "TESS",
+    "NASA",
+    "EXOPLANETAS",
+    "MÉTODO DO TRÂNSITO",
+    "OBJETOS DE INTERESSE DO TESS",
+    "PLANETAS CONFIRMADOS",
+    "SUB-NETUNOS",
+    "SUPER-TERRAS",
+    "DESERTO DE NETUNOS QUENTES",
+    "ZONA HABITÁVEL",
+    "ANÃS M",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "TELESCÓPIO KEPLER",
+    "MISSÃO K2",
+    "VELOCIDADE RADIAL",
+    "ASTEROSSISMOLOGIA",
+    "GIGANTES VERMELHAS",
+    "ESTRELAS VARIÁVEIS",
+    "BINÁRIAS ECLIPSANTES",
+    "SUPERNOVAS",
+    "EXPLOSÕES DE RAIOS GAMA",
+    "EVENTOS DE RUPTURA POR MARÉ",
+    "NÚCLEOS ATIVOS DE GALÁXIAS",
+    "ASTEROIDES",
+    "COMETAS",
+    "3I/ATLAS",
+    "MIT",
+    "PUBLICATIONS OF THE ASTRONOMICAL SOCIETY OF THE PACIFIC",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 7591,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "TESS Mission Update. I. Science Overview (Ricker, Winn e outros 17 autores, com a equipe da missão TESS; arXiv:2612.19254v1, enviado em 11 de dezembro de 2026; preprint submetido a uma edição temática da Publications of the Astronomical Society of the Pacific, sem revisão por pares)",
+      "url": "https://arxiv.org/abs/2612.19254",
+      "papel": "fonte primária: artigo de revisão lido na íntegra em PDF; origem de todos os dados, citações e das 12 figuras, reproduzidas sob a licença CC BY 4.0"
+    },
+    {
+      "titulo": "Página do artigo no arXiv (DOI 10.48550/arXiv.2612.19254)",
+      "url": "https://doi.org/10.48550/arXiv.2612.19254",
+      "papel": "conferência da data de envio, do estágio de publicação (preprint submetido à PASP) e da licença"
+    },
+    {
+      "titulo": "TESS Mission Update. I. Science Overview (Astrobiology.com, 17 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/17/tess-mission-update-i-science-overview/",
+      "papel": "post que levou o estudo à edição; reproduz o resumo do artigo e duas de suas figuras, que na matéria entram direto do PDF"
+    },
+    {
+      "titulo": "TESS (Transiting Exoplanet Survey Satellite), página da missão na NASA",
+      "url": "https://science.nasa.gov/mission/tess/",
+      "papel": "conferência da data de lançamento e da situação atual da missão (missão estendida)"
+    }
+  ]
+}

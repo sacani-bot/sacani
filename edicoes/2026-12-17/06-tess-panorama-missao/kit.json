@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "TESS",
+    "NASA",
+    "EXOPLANETAS",
+    "MÉTODO DO TRÂNSITO",
+    "OBJETOS DE INTERESSE DO TESS",
+    "PLANETAS CONFIRMADOS",
+    "SUB-NETUNOS",
+    "SUPER-TERRAS",
+    "DESERTO DE NETUNOS QUENTES",
+    "ZONA HABITÁVEL",
+    "ANÃS M",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "TELESCÓPIO KEPLER",
+    "MISSÃO K2",
+    "VELOCIDADE RADIAL",
+    "ASTEROSSISMOLOGIA",
+    "GIGANTES VERMELHAS",
+    "ESTRELAS VARIÁVEIS",
+    "BINÁRIAS ECLIPSANTES",
+    "SUPERNOVAS",
+    "EXPLOSÕES DE RAIOS GAMA",
+    "EVENTOS DE RUPTURA POR MARÉ",
+    "NÚCLEOS ATIVOS DE GALÁXIAS",
+    "ASTEROIDES",
+    "COMETAS",
+    "3I/ATLAS",
+    "MIT",
+    "PUBLICATIONS OF THE ASTRONOMICAL SOCIETY OF THE PACIFIC",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🛰️ O caçador de planetas da NASA completou oito anos no espaço, e o balanço vai muito além dos exoplanetas!",
+    "manchete": "🚨 OITO ANOS DE TESS: 8.175 CANDIDATOS A PLANETA E 1.028 MUNDOS CONFIRMADOS 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra o balanço de oito anos do satélite TESS, da NASA: 8.175 candidatos a planeta, 1.028 já confirmados e perto de 98% do céu observado até o fim de 2026. 🔭",
+      "🪐 Você vai ver como o método do trânsito flagra planetas, por que o TESS mira estrelas brilhantes e próximas e quais mundos do tamanho da Terra ele achou na zona habitável. 🌍",
+      "💥 E mais: estrelas que vibram, supernovas flagradas desde o começo e o cometa interestelar 3I/ATLAS nas imagens. O balanço está num preprint, ainda sem revisão por pares. 📄"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#TESS",
+      "#NASA",
+      "#Exoplanetas",
+      "#MétodoDoTrânsito",
+      "#ZonaHabitável",
+      "#Asterossismologia",
+      "#Astronomia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Satélite TESS soma 8.175 candidatos a planeta em oito anos, diz estudo",
+    "alternativos": [
+      "Satélite TESS já tem 1.028 planetas confirmados em oito anos, diz estudo",
+      "Satélite TESS, a 'câmera de segurança' do céu, vai além dos exoplanetas"
+    ],
+    "linha_fina": "Artigo de revisão da equipe da missão, ainda em preprint, faz o balanço de oito anos do satélite da NASA, de planetas do tamanho da Terra a estrelas que vibram, supernovas e um cometa interestelar.",
+    "meta_descricao": "Satélite TESS, da NASA, reúne 8.175 candidatos a planeta, 1.028 já confirmados, e viu quase todo o céu, aponta revisão em preprint.",
+    "slug": "satelite-tess-nasa-candidatos-a-planeta-balanco-oito-anos",
+    "palavra_chave": "satélite TESS",
+    "secundarias": [
+      "exoplanetas",
+      "candidatos a planeta",
+      "método do trânsito",
+      "asterossismologia"
+    ],
+    "contagem_palavras": 820,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística do satélite TESS em órbita alta, com suas quatro câmeras de campo amplo voltadas para um céu denso de estrelas e os painéis solares abertos, tendo a Terra como um crescente azul ao fundo e a Lua pequena e distante, sem textos nem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma anã vermelha pequena e alaranjada à esquerda, com um planeta rochoso do tamanho da Terra passando diante de seu disco como uma silhueta escura, e um segundo planeta, mais afastado, com oceanos e nuvens tênues, sugerindo a zona habitável, sem textos nem pessoas.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um campo de estrelas dividido por uma fina cruz escura, como no mosaico de detectores de uma câmera astronômica, atravessado pelo rastro difuso de um cometa de cauda tênue e pela trilha de pontinhos de um asteroide em movimento, sem textos nem pessoas.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "cartola": "GEOLOGIA · ASTROBIOLOGIA",
+  "titulo": "Radioatividade do granito aquece fontes termais por centenas de milhões de anos, explica geólogo do USGS",
+  "linha_fina": "Coluna do observatório de Yellowstone mostra como urânio e tório aquecem prédios em Boise e por que sistemas assim são alvos da astrobiologia em Marte",
+  "chamada_redes": "♨️ Em Boise, nos EUA, prédios são aquecidos há mais de um século por água que esquenta no granito rico em urânio e tório, graças à radioatividade natural.\n⏳ Sistemas assim podem durar centenas de milhões de anos e, por isso, viraram alvos da astrobiologia em Marte 🔴\n#Geologia #Astrobiologia #Radioatividade #Geothermal #Mars",
+  "tags_blog": [
+    "SISTEMAS HIDROTERMAIS",
+    "CALOR RADIOGÊNICO",
+    "DECAIMENTO RADIOATIVO",
+    "RADIOATIVIDADE NATURAL",
+    "URÂNIO",
+    "TÓRIO",
+    "RÁDIO",
+    "POTÁSSIO-40",
+    "GRANITO",
+    "CROSTA CONTINENTAL",
+    "BATÓLITO DE IDAHO",
+    "SISTEMA GEOTÉRMICO DE BOISE",
+    "AQUECIMENTO DISTRITAL",
+    "ENERGIA GEOTÉRMICA",
+    "YELLOWSTONE",
+    "OBSERVATÓRIO VULCANOLÓGICO DE YELLOWSTONE",
+    "USGS",
+    "CALOR INTERNO DA TERRA",
+    "CALOR PRIMORDIAL",
+    "IDADE DA TERRA",
+    "LORD KELVIN",
+    "CONVECÇÃO DO MANTO",
+    "PONTO QUENTE DE YELLOWSTONE",
+    "MT. GEE–MT. PAINTER",
+    "GEONEUTRINOS",
+    "ERIDANIA",
+    "MARS ODYSSEY",
+    "HABITABILIDADE EM MARTE",
+    "ASTROBIOLOGIA",
+    "GEOLOGIA"
+  ],
+  "estimativa_palavras": 5880,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Hydrothermal systems heated by…radioactivity? (Stanley Mordensky, coluna Yellowstone Caldera Chronicles, Observatório Vulcanológico de Yellowstone, USGS, 14 de dezembro de 2026)",
+      "url": "https://www.usgs.gov/observatories/yvo/news/hydrothermal-systems-heated-byradioactivity",
+      "papel": "texto de origem, lido na íntegra; fonte dos dados centrais da reportagem, das frases citadas e das duas figuras (fig01 e fig02), de domínio público"
+    },
+    {
+      "titulo": "Are Hydrothermal Systems Heated By Radioactivity? (Astrobiology.com, 16 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/16/are-hydrothermal-systems-heated-by-radioactivity/",
+      "papel": "pauta da edição; republica a coluna do USGS, conferida contra o original"
+    },
+    {
+      "titulo": "Using radioactive radium to better understand Yellowstone’s hydrothermal system (Andrew Miller e Ken Sims, Universidade de Wyoming, Yellowstone Caldera Chronicles, USGS, 27 de maio de 2024)",
+      "url": "https://www.usgs.gov/observatories/yvo/news/using-radioactive-radium-better-understand-yellowstones-hydrothermal-system",
+      "papel": "contexto sobre o rádio em Yellowstone: Curie, Schlundt, Sturchio, meias-vidas dos isótopos do rádio e tempos de subida dos fluidos"
+    },
+    {
+      "titulo": "A beginner's guide to dating (rocks) (Mark Stelten, Yellowstone Caldera Chronicles, USGS, 8 de abril de 2024)",
+      "url": "https://www.usgs.gov/observatories/yvo/news/a-beginners-guide-dating-rocks",
+      "papel": "explicação da datação radiométrica e dos métodos do potássio-argônio e da série do urânio"
+    },
+    {
+      "titulo": "The source of Yellowstone's heat (Yellowstone Caldera Chronicles, USGS, 16 de abril de 2018)",
+      "url": "https://www.usgs.gov/observatories/yvo/news/source-yellowstones-heat",
+      "papel": "definição de ponto quente, idade da caldeira de Yellowstone, velocidade da placa norte-americana e pluma do manto"
+    },
+    {
+      "titulo": "An Electromagnetic View of How Magma is Stored beneath Yellowstone (Ninfa Bennington, Yellowstone Caldera Chronicles, USGS, 13 de janeiro de 2025)",
+      "url": "https://www.usgs.gov/observatories/yvo/news/electromagnetic-view-how-magma-stored-beneath-yellowstone",
+      "papel": "magnetotelúrica e reservatórios de magma sob a caldeira de Yellowstone"
+    },
+    {
+      "titulo": "EarthWord: Batholith (USGS, Office of Communications, 7 de setembro de 2015)",
+      "url": "https://www.usgs.gov/news/earthword-batholith",
+      "papel": "definição e etimologia de batólito"
+    },
+    {
+      "titulo": "Just how long has the Yellowstone Hotspot been around? (Michael Poland e Vic Camp, Yellowstone Caldera Chronicles, USGS, 31 de janeiro de 2021)",
+      "url": "https://www.usgs.gov/observatories/yvo/news/just-how-long-has-yellowstone-hotspot-been-around",
+      "papel": "idade do ponto quente de Yellowstone: sistema de McDermitt, terreno Siletzia e os cerca de 50 milhões de anos citados pela coluna"
+    },
+    {
+      "titulo": "Amagmatic hydrothermal systems on Mars from radiogenic heat (Ojha, Karunatillake, Karimi e Buffo, Nature Communications 12, 1754, 2021)",
+      "url": "https://doi.org/10.1038/s41467-021-21762-8",
+      "papel": "artigo linkado pela coluna na frase sobre Marte, lido na íntegra; dados do sistema Mt. Gee–Mt. Painter, de Eridania, da radiólise e da Terra primitiva"
+    },
+    {
+      "titulo": "Partial radiogenic heat model for Earth revealed by geoneutrino measurements (KamLAND Collaboration, Nature Geoscience 4, 647–651, 2011)",
+      "url": "https://doi.org/10.1038/ngeo1205",
+      "papel": "resumo lido; confirmação independente de que o decaimento radioativo responde por cerca de metade do calor interno da Terra"
+    },
+    {
+      "titulo": "Yellowstone Volcano Observatory (página do observatório no site do USGS, consultada em 18 de dezembro de 2026)",
+      "url": "https://www.usgs.gov/observatories/yvo",
+      "papel": "composição e atribuições do observatório que publica a coluna"
+    },
+    {
+      "titulo": "NASA’s 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science (NASA Science, blog do Programa de Exploração de Marte, 8 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
+      "papel": "encerramento da missão da sonda Mars Odyssey, cujo espectrômetro de raios gama forneceu os mapas usados no artigo sobre Eridania"
+    },
+    {
+      "titulo": "Constraints on hydrothermal heat flux through the oceanic lithosphere from global heat flow (Carol A. Stein e Seth Stein, Journal of Geophysical Research 99(B2), 3081–3095, 1994)",
+      "url": "https://doi.org/10.1029/93JB02222",
+      "papel": "resumo conferido por busca; estimativa de cerca de 11 terawatts retirados pela circulação hidrotermal na crosta oceânica, usada na ressalva sobre o 1% citado pela coluna"
+    },
+    {
+      "titulo": "John Perry's neglected critique of Kelvin's age for the Earth: A missed opportunity in geodynamics (Philip England, Peter Molnar e Frank Richter, GSA Today 17(1), 4–9, 2007)",
+      "url": "https://doi.org/10.1130/GSAT01701A.1",
+      "papel": "contexto histórico conferido por busca: a crítica de John Perry, em 1895, ao cálculo de Kelvin, por desconsiderar o transporte de calor por convecção"
+    }
+  ]
+}

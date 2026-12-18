@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "MISSÃO ARIEL",
+    "ARIEL",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "EXOPLANETAS",
+    "EXOPLANETS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "ESPECTROSCOPIA DE EMISSÃO",
+    "ECLIPSE SECUNDÁRIO",
+    "CURVA DE FASE",
+    "MÉTODO DO TRÂNSITO",
+    "JÚPITERES QUENTES",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "TESS",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "TELESCÓPIO ESPACIAL SPITZER",
+    "MANCHAS ESTELARES",
+    "FÁCULAS",
+    "EFEITO DA FONTE DE LUZ DO TRÂNSITO",
+    "ESCURECIMENTO DE LIMBO",
+    "ERUPÇÕES ESTELARES",
+    "TRAPPIST-1",
+    "EXOCLOCK",
+    "UNIVERSIDADE MCGILL",
+    "UNIÃO ASTRONÔMICA INTERNACIONAL",
+    "NASA",
+    "ASTROBIOLOGIA",
+    "ESPECTROSCOPIA INFRAVERMELHA"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Para ler a atmosfera de outros mundos, o telescópio europeu Ariel vai ter de entender primeiro as estrelas que eles orbitam.",
+    "manchete": "🚨 ANTES DE LER OS PLANETAS, A MISSÃO ARIEL TERÁ DE DECIFRAR AS ESTRELAS 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra a Ariel, telescópio da Agência Espacial Europeia com lançamento previsto para o fim de 2031, que vai ler a atmosfera de centenas de planetas gigantes em luz de 0,5 a 7,8 micrômetros.",
+      "⭐ Você vai ver por que quase toda a luz captada vem das estrelas e como manchas, regiões brilhantes, erupções e rotação podem imitar ou esconder a assinatura de uma atmosfera.",
+      "📚 O vídeo explica a revisão de Nicolas Cowan, da Universidade McGill, para um simpósio da União Astronômica Internacional: sem dados novos, ela detalha o plano preliminar de quatro anos e o desafio de analisar tantos espectros."
+    ],
+    "hashtags": [
+      "#Ariel",
+      "#ESA",
+      "#Exoplanetas",
+      "#Exoplanets",
+      "#Astronomia",
+      "#Estrelas",
+      "#Astrobiologia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Missão Ariel: estrelas serão 'régua e ruído' na leitura de exoplanetas",
+    "alternativos": [
+      "Manchas e clarões das estrelas são desafio para a missão Ariel, da ESA",
+      "Missão Ariel terá de entender as estrelas para ler atmosferas de planetas"
+    ],
+    "linha_fina": "Revisão de Nicolas Cowan, da Universidade McGill, para os anais de um simpósio da União Astronômica Internacional explica por que o telescópio europeu, com lançamento previsto para o fim de 2031, depende da astrofísica estelar.",
+    "meta_descricao": "Missão Ariel, da ESA, vai ler a atmosfera de centenas de planetas gigantes, mas terá de descontar manchas, clarões e a rotação das estrelas.",
+    "slug": "missao-ariel-estrelas-atmosferas-exoplanetas",
+    "palavra_chave": "missão Ariel",
+    "secundarias": [
+      "exoplanetas",
+      "Agência Espacial Europeia",
+      "manchas estelares",
+      "espectroscopia de transmissão"
+    ],
+    "contagem_palavras": 816,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um pequeno telescópio espacial de espelho elíptico, protegido por painéis térmicos em forma de V, flutua no espaço escuro e aponta para uma estrela alaranjada distante, diante da qual passa a silhueta de um planeta gigante.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um planeta gigante gasoso em silhueta diante de uma estrela brilhante, com a fina borda da atmosfera iluminada por trás e a luz que a atravessa abrindo-se, ao lado, numa faixa de cores riscada por linhas escuras de absorção.",
+      "paragrafo": "antes do parágrafo 6"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a superfície de uma estrela anã vermelha vista de perto, salpicada de manchas escuras e de fáculas brilhantes, com uma erupção luminosa saltando de uma das bordas e um pequeno planeta escuro cruzando o disco à frente.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

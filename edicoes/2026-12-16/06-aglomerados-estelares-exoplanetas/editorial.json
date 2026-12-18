@@ -1,0 +1,57 @@
+{
+  "cartola": "EXOPLANETAS · DEMOGRAFIA",
+  "titulo": "Estudo com 3.176 estrelas encontra pouca evidência de que viajar em grupo afete os exoplanetas",
+  "linha_fina": "Preprint indica que o excesso de Júpiteres quentes nas regiões agrupadas encolhe ou some quando se comparam estrelas parecidas",
+  "chamada_redes": "🌌 Estrelas que viajam em grupo teriam planetas diferentes? Um estudo com 3.176 hospedeiras de exoplanetas encontra pouca evidência disso.\n🔭 Quando se comparam estrelas parecidas em temperatura, metalicidade e distância, o excesso de Júpiteres quentes perde força ou desaparece.\n#Exoplanetas #Exoplanets #Gaia #Astronomia",
+  "tags_blog": [
+    "EXOPLANETAS",
+    "JÚPITERES QUENTES",
+    "ESPAÇO DE FASES",
+    "DENSIDADE NO ESPAÇO DE FASES",
+    "AGLOMERADOS ESTELARES",
+    "VIZINHANÇA ESTELAR",
+    "GAIA",
+    "GAIA DR3",
+    "ESA",
+    "NASA EXOPLANET ARCHIVE",
+    "APOGEE",
+    "CALIFORNIA KEPLER SURVEY",
+    "SIMBAD",
+    "KEPLER",
+    "TESS",
+    "SUPERWASP",
+    "HATNET",
+    "METALICIDADE",
+    "TEMPERATURA EFETIVA",
+    "VIÉS DE SELEÇÃO",
+    "DEMOGRAFIA DE EXOPLANETAS",
+    "DISCO FINO",
+    "DISCO ESPESSO",
+    "VIA LÁCTEA",
+    "CINEMÁTICA ESTELAR",
+    "ESTATÍSTICA DE ENERGIA",
+    "OBSERVATÓRIO EUROPEU DO SUL",
+    "UNIVERSIDADE JOHN MOORES DE LIVERPOOL",
+    "ASTRONOMY & ASTROPHYSICS",
+    "ARXIV"
+  ],
+  "estimativa_palavras": 6136,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Little evidence that stellar position-velocity clustering affects exoplanet properties or demographics (S. E. Royle, M. Motylinski, E. Sedaghati, G. D. Mulders, R. P. Schiavon e S. Kamann, arXiv:2612.21199, preprint submetido à Astronomy & Astrophysics)",
+      "url": "https://doi.org/10.48550/arXiv.2612.21199",
+      "papel": "fonte principal: texto integral lido para a reportagem, dados, citações e origem das 20 figuras"
+    },
+    {
+      "titulo": "Página do resumo no arXiv (arXiv:2612.21199)",
+      "url": "https://arxiv.org/abs/2612.21199",
+      "papel": "data de envio (13 de dezembro de 2026), estágio de publicação (submetido à A&A, em avaliação) e licença CC BY 4.0"
+    },
+    {
+      "titulo": "Little Evidence That Stellar Position-velocity Clustering Affects Exoplanet Properties Or Demographics (Astrobiology.com, 16 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/16/little-evidence-that-stellar-position-velocity-clustering-affects-exoplanet-properties-or-demographics/",
+      "papel": "postagem que motivou a matéria nesta edição; reproduz o resumo do artigo"
+    }
+  ]
+}

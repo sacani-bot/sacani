@@ -1,0 +1,57 @@
+{
+  "cartola": "ASTROQUÍMICA · MEIO INTERESTELAR",
+  "titulo": "Nuvem Eos perde hidrogênio molecular 20 vezes mais depressa do que consegue formá-lo",
+  "linha_fina": "Receita calibrada em simulações e aplicada a mapas do céu indica que, no ritmo atual, a nuvem esgota seu gás molecular em uns 6 milhões de anos",
+  "chamada_redes": "☁️ A nuvem Eos, vizinha do Sol, perde hidrogênio molecular umas 20 vezes mais depressa do que o forma.\n🧪 Simulações mostram como o ultravioleta muda onde a poeira fabrica moléculas. No ritmo atual, o H₂ de Eos dura uns 6 milhões de anos.\n📄 Preprint sem revisão por pares.\n#NuvemEos #Astroquímica #MeioInterestelar #Astrochemistry #ISM",
+  "tags_blog": [
+    "NUVEM MOLECULAR EOS",
+    "HIDROGÊNIO MOLECULAR",
+    "NUVENS MOLECULARES",
+    "MEIO INTERESTELAR",
+    "ASTROQUÍMICA",
+    "FOTODISSOCIAÇÃO",
+    "ULTRAVIOLETA DISTANTE",
+    "FLUORESCÊNCIA DO H2",
+    "GÁS ESCURO EM CO",
+    "MBM 40",
+    "BOLHA LOCAL",
+    "MEIO NEUTRO FRIO",
+    "MEIO NEUTRO QUENTE",
+    "POEIRA INTERESTELAR",
+    "FORMAÇÃO DE ESTRELAS",
+    "SIMULAÇÕES RAMSES",
+    "MAGNETO-HIDRODINÂMICA",
+    "DENSIDADE DE COLUNA",
+    "RAIOS CÓSMICOS",
+    "TURBULÊNCIA INTERESTELAR",
+    "FIMS SPEAR",
+    "STSAT-1",
+    "GALFA-HI",
+    "RADIOTELESCÓPIO DE ARECIBO",
+    "SATÉLITE PLANCK",
+    "VIA LÁCTEA",
+    "UNIVERSIDADE RUTGERS",
+    "INSTITUTO FLATIRON",
+    "TECHNION",
+    "THE ASTROPHYSICAL JOURNAL"
+  ],
+  "estimativa_palavras": 6454,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "The Molecular Cloud Lifecycle. III. Mapping H2 Formation Rates in Different Environments (Johnson et al., arXiv:2612.19255, preprint submetido ao The Astrophysical Journal)",
+      "url": "https://doi.org/10.48550/arXiv.2612.19255",
+      "papel": "fonte principal: texto integral lido para a reportagem, estágio de publicação e origem das 17 figuras do artigo"
+    },
+    {
+      "titulo": "Registro do preprint no arXiv (arXiv:2612.19255v1, 11 de dezembro de 2026)",
+      "url": "https://arxiv.org/abs/2612.19255",
+      "papel": "data de envio, nota de submissão ao The Astrophysical Journal e licença CC BY 4.0"
+    },
+    {
+      "titulo": "The Molecular Cloud Lifecycle. III. Mapping H2 Formation Rates in Different Environments (Astrobiology.com, 17 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/17/the-molecular-cloud-lifecycle-iii-mapping-h2-formation-rates-in-different-environments/",
+      "papel": "postagem que motivou a matéria nesta edição; reproduz o resumo do artigo"
+    }
+  ]
+}

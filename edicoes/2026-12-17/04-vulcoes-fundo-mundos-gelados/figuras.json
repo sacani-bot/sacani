@@ -1,0 +1,182 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Figure 1: Common-state transfer in the actual source-connected calculation. Planetary fields specify both source and receiver, the route transports actual magma/enthalpy, and the increase in net relief feeds back into receiving head on the shared clock.",
+    "legenda_pt": "O esquema do modelo acoplado. Uma coluna planetária de massa fechada, com gravidade, densidade, temperatura da rocha ao longo do tempo, pressão absoluta e temperatura do oceano, alimenta quatro etapas em sequência. São a fonte finita de magma no interior rochoso, o caminho que cristaliza durante a subida, o leito do oceano, onde a lava troca calor com a água, e o edifício vulcânico em crescimento. A seta vermelha mostra a retroalimentação: a altura já construída e as perdas no conduto elevam a pressão exigida pela erupção seguinte, num relógio comum.",
+    "alt": "Diagrama de blocos: uma caixa larga azul-clara no topo, com setas descendo para quatro caixas coloridas lado a lado, ligadas por setas horizontais, e uma seta vermelha que volta da última caixa para a segunda.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 7,
+    "legenda_original": "Figure 2: Gravity–absolute-pressure–supply regime diagram for newly exposed lava. The panels share a_u = 0.5 m, T_in = 1500 K, T_w = 275 K, natural convection, 1 mm hot-film thickness and the same material strength and pressure-dependent phase interval. The rate is per inflation unit. Coherent: conservative competent-shell and connected-core gates are satisfied. Closure uncertain: sensible-heat and latent-heat bounds do not select a unique state. Thin-layer eligible: the possible coherent-formation gate fails and the open-flow geometry and Reynolds screens are satisfied. Planet markers use reference bed pressures and gravities; Triton is conditional on liquid contact. The dotted vertical line is the pure-water critical pressure, not a prescribed morphological transition.",
+    "legenda_pt": "Mapas de regime que cruzam a gravidade no leito (eixo vertical) com a pressão absoluta do oceano (eixo horizontal), para quatro vazões por unidade de lava, crescentes de a até d. Verde-azulado indica unidades coerentes, que inflam por dentro e sustentam carga; amarelo, resultado incerto; cinza-azulado, apenas camadas finas e móveis. Com 0,0001 m³ por segundo, Europa (quadrado) e Tritão (losango) ficam na zona coerente, enquanto Terra (círculo) e Encélado (triângulo) ficam na de camadas finas. A linha pontilhada marca a pressão crítica da água pura.",
+    "alt": "Quatro mapas retangulares em grade dois por dois, divididos em faixas verde-azulada, amarela e cinza-azulada, com um círculo cinza, um quadrado azul, um losango verde e um triângulo laranja marcando pontos em cada mapa.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 8,
+    "legenda_original": "Figure 3: Robustness and physical origin of the higher-pressure coherent emplacement window. (a–c) Film-thickness sensitivity at matched g = 1.44 m s⁻², T_w = 275 K and q_u = 10⁻⁴ m³ s⁻¹, comparing conservative shell/core classes (colors) and independent full-enthalpy finite-volume formation results (circles and crosses). Green bars identify sampled intervals of the four-pressure mechanism split. (d) Independently calculated surface temperatures with natural transfer and 1 mm film, using the full absolute-pressure-dependent 170 K crystallization interval and a common 1500 K inlet; colored markers give the first sampled formation age. The wall-normal grid and time and heat-balance checks are in SI S3.",
+    "legenda_pt": "O teste de robustez da divisão entre mecanismos. Em cima, cada linha corresponde a uma pressão de referência (Terra, Encélado, Europa, Tritão), e o eixo horizontal é a espessura de uma película quente de água junto à lava, em milímetros, sob três modos de troca de calor. As barras verdes marcam onde as pressões altas formam unidades coerentes e as baixas, camadas finas. Embaixo, a superfície da lava esfria abaixo da linha de competência, perto de 1.023 K, muito antes em Europa e Tritão do que na Terra e em Encélado.",
+    "alt": "Três faixas horizontais coloridas em verde-azulado, amarelo e cinza com círculos e cruzes sobre elas, e abaixo um gráfico de quatro curvas descendentes, duas altas e duas baixas, cortadas por uma linha horizontal tracejada e uma vertical pontilhada.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 10,
+    "legenda_original": "Figure 4: Event-conditioned internal-feed comparison at Axial H3. (a) Measured 2013 terrain, mapped fissures (magenta) and lava outline (black). (b) Measured repeat-bathymetric elevation change. (c) Both-fissure forward deposit from the 7.5 m model with 75 s time cap, evaluated on the native 30 m observation support and the center-endpoint registration convention. (d) Predicted minus measured elevation change. Panels (b,c) share the same scale and spatial extent; the residual scale is centered on zero. Gray denotes absent comparison support. Source data: Chadwick 2014; Kelley and Philip 2020; Clague et al. 2018; derived contributions CC BY-NC-SA 3.0 US.",
+    "legenda_pt": "O teste terrestre do modelo no monte de lava H3, formado na erupção de 2015 do Axial Seamount, vulcão submarino da dorsal de Juan de Fuca, no Pacífico. Em (a), o relevo medido em 2013, com as fissuras eruptivas em magenta e o contorno do derrame em preto; em (b), a variação de altura medida por batimetria repetida; em (c), o depósito previsto com alimentação interna pelas duas fissuras. Em (d), previsão menos medida, em azul onde o modelo fica abaixo do observado e em vermelho onde o supera.",
+    "alt": "Quatro mapas quadrados em pixels: o primeiro em verde, amarelo e azul, os outros em tons de branco, vermelho e azul, todos com um contorno preto irregular e dois traços magenta diagonais no centro.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos; batimetria de Chadwick (2014), Kelley e Philip (2020) e Clague et al. (2018), via Marine Geoscience Data System · contribuições derivadas sob CC BY-NC-SA 3.0 US"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 13,
+    "legenda_original": "Figure 5: Growth histories from recurrent delivery to geological-time accumulation. (a) Source-coupled net relief at centralized outlets over 0.1 Myr. (b) Individual supported established-feeder histories; color gives rocky-body radius. (c) Three sequential emplacement histories at 720 rings (solid) and established-feeder replays at the same ages (dashed); circles mark supported final states and crosses mark foundation/domain stops. Panels (b,c) are conditional generic small-body scenarios with sustained warm feeders, not continuations of the actual-column histories in (a). (d) Archived upper route-wall temperature and minimum route liquid fraction in the paired hot Europa 100 km paid and sealed Gaussian-receiver runs. Points are recorded pre-pulse, post-dormancy or blocked-pulse states on the 5 kyr opportunity clock; the paid case includes 40 yr preparation before each renewed pulse. The first prepared pulse is shared; subsequent sealed pulses are blocked. No interpolation of cooling or reheating between saved states is implied.",
+    "legenda_pt": "Em (a), o pico em Europa e em Tritão sobe em degraus, um por erupção a cada 5 mil anos, até cerca de 30 m em 100 mil anos. Em (b), histórias hipotéticas em pequenos corpos rochosos genéricos com alimentação quente mantida; a cor indica o raio do corpo. Em (c), três dessas histórias, filtradas por formação, pressão e trânsito, chegam a 100 m e a quase 900 m. Em (d), a parede do conduto em Europa passa de 1.500 K só quando reaquecida antes de cada pulso e volta a perto de 280 K na dormência.",
+    "alt": "Quatro gráficos: degraus ascendentes em azul e verde; um feixe de linhas retas coloridas em leque com barra de cor; três retas que partem da origem com inclinações diferentes; e duas fileiras horizontais de pontos, uma alta e outra baixa.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 14,
+    "legenda_original": "Figure 6: Non-unique volcanic relief under icy oceans. (a,b) Modeled 0.1 Myr source-connected Europa maps, both retaining 5 × 10⁶ m³, central and aligned outlets. (c) Retained volume implied by a 100 m net peak for supported 0.28942 Myr fixed-placement and foundation endmembers; diamonds mark independently rerun forward mapped load histories. (d) Sections of the compact/stiff and broader/relaxed Europa extremes after rerunning the full time/volume progression. (e) Gross deposit thickness (solid) and downward compensation (dashed) along the same sections, with colors as in (d). The retained material, geometry and age are known within these controlled comparisons.",
+    "legenda_pt": "A altura não revela quanto material existe. Em (a) e (b), mapas de Europa com os mesmos 5 milhões de m³ de lava após 100 mil anos: com as bocas no centro, o pico chega a 32,16 m; com bocas alinhadas, a 6,46 m. Em (c), o volume exigido por um pico de 100 m vai de pouco mais de 4 km³ a cerca de 50 km³ em Europa e a cerca de 45 km³ em Encélado. Em (d), os dois perfis extremos de Europa, ambos com 100 m; em (e), a espessura bruta do depósito (linha cheia) e o afundamento da base (tracejada).",
+    "alt": "Dois mapas roxos com uma mancha amarela central num e cinco manchas azuladas em fila no outro; um gráfico de pontos em duas faixas horizontais, laranja e azul; e dois gráficos de perfis em forma de sino, um azul estreito e um laranja largo.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure S1",
+    "pagina": 24,
+    "legenda_original": "Figure S1: LOCAL-G: prescribed 46 h gravity, rheology and independent cooling controls. The supported anchor comparisons use common late checkpoints; terminated cases retain their prefix markers. Normalized peak and solid fraction resolve the relative yield and cooling scales.",
+    "legenda_pt": "Do material suplementar do estudo. Testes com lava móvel alimentada por 46 horas sob gravidades diferentes. Em (a), o pico do derrame 90 dias depois aumenta à medida que a gravidade diminui (eixo horizontal em escala logarítmica), para várias escolhas de viscosidade, tensão de escoamento e resfriamento; em (b), o raio que contém 90% do material encolhe no mesmo sentido. Os painéis de baixo comparam escalas de avanço, de alimentação e de congelamento, com cores para a altura normalizada e para a gravidade; cruzes marcam simulações interrompidas por limites de validade.",
+    "alt": "Quatro gráficos: curvas coloridas descendentes à direita; retas coloridas ascendentes; uma nuvem de pontos coloridos com cruzes cinza e uma linha vertical pontilhada; e pontos coloridos concentrados numa faixa horizontal no alto.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure S2",
+    "pagina": 28,
+    "legenda_original": "Figure S2: RECEIVER-P (actual): rate and effective heat-transfer regime maps at actual Earth, Europa, Enceladus and conditional Triton pressures. Unit radius 0.5 m, open spreading span 50 m. The coherent branch requires shell capacity and remaining liquid core. Vertical lines indicate separately calculated natural-convection effective coefficients.",
+    "legenda_pt": "Do material suplementar do estudo. Mapas de regime nas pressões reais do leito no caso terrestre (18,2 MPa), em Europa (177,9 MPa), em Encélado (6,3 MPa) e num Tritão com oceano em contato com a rocha, hipótese tratada como condicional (280,5 MPa). O eixo horizontal é a eficiência da troca de calor do lado da água; o vertical, a vazão de cada unidade de lava. Verde indica unidades coerentes; amarelo, resultado incerto; azul, camada aberta fina. As linhas verticais marcam o coeficiente por convecção natural sem película (cheia) e com películas de 1 mm (tracejada) e de 10 mm (pontilhada).",
+    "alt": "Quatro mapas retangulares com fundo azul e degraus verdes e amarelos subindo da esquerda para a direita, cortados por três linhas verticais pretas, uma cheia, uma tracejada e uma pontilhada.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure S3",
+    "pagina": 30,
+    "legenda_original": "Figure S3: Four-pressure mechanism split over varying magma inlet and representative hot-fluid temperatures. Each interval spans the sampled contiguous film widths satisfying the higher-pressure coherent and lower-pressure thin-layer criteria at fixed gravity, unit radius and 10⁻⁴ m³ s⁻¹ feed. Small horizontal offsets distinguish the three magma temperatures; the intervals are deterministic sampled boundaries, not error bars.",
+    "legenda_pt": "Do material suplementar do estudo. Intervalos de espessura da película quente, em milímetros, nos quais as duas pressões altas formam unidades coerentes e as duas baixas formam camadas finas. Foram testadas cinco temperaturas do fluido aquecido, de 700 a 1.100 K, e três temperaturas de entrada do magma: 1.475 K (azul), 1.500 K (verde) e 1.550 K (laranja). Os três painéis correspondem a convecção natural, fluxo forçado de 0,1 m/s e renovação da água a cada 10 s. Todas as combinações têm intervalo finito; as barras são limites amostrados, não barras de erro.",
+    "alt": "Três gráficos lado a lado com barras verticais em azul, verde e laranja agrupadas em cinco posições, que ficam mais curtas da esquerda para a direita.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure S4",
+    "pagina": 32,
+    "legenda_original": "Figure S4: RECEIVER-P (actual), original full-phase and water-heat outputs. (a,b) Independently resolved 170 K interval, 384 normal cells, depths at 300 s after liquidus-initial cooling, with the actual-column water state. (c) Prescribed bed arrival, zero film, 5 kyr event spacing, 20 opportunities, both mixed-water volumes. Open triangles indicate cold-water domain stop, with equivalent stored-energy temperature rather than an extrapolated liquid temperature. Colors identify the same planetary columns.",
+    "legenda_pt": "Do material suplementar do estudo. Em (a) e (b), a espessura já solidificada e a espessura competente, capaz de sustentar carga, da casca de lava 300 segundos após o contato com a água, com películas de 0, 1 e 10 mm, nas quatro colunas planetárias. Com 1 mm de película, Terra e Encélado ficam sem casca competente, enquanto Europa e Tritão têm entre 7 e 9 mm. Em (c), a temperatura equivalente da água que recebe o calor de 20 erupções, para dois volumes de água e três tempos de renovação; os triângulos indicam saída do domínio de água fria.",
+    "alt": "Três gráficos de linhas: retas descendentes coloridas nos dois primeiros, algumas caindo a zero; no terceiro, linhas tracejadas altas com triângulos e linhas cheias baixas quase horizontais, separadas por uma linha pontilhada.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure S5",
+    "pagina": 32,
+    "legenda_original": "Figure S5: Supplementary thermal and mechanical checks. (a) Independent original water-pressure/film comparison at fixed gravity, temperature, rate and radius using the solidus core and seven age samples; Fig. 2 uses the stricter connected-core and 32-age criteria. (b) Counterfactual maximum intact-shell tension at 1 cm skin, imposed fixed surface temperature (D), finite Biot and Maxwell relaxation times of 48/4800 s. The separate stress calculation distinguishes early competence from intact-shell tensile support.",
+    "legenda_pt": "Do material suplementar do estudo. Em (a), a eficiência da troca de calor entre lava e água em função da pressão absoluta, sem película (quadrados) e com películas de 1 mm (círculos) e de 10 mm (triângulos). A cor indica a classe de formação, e a linha vertical pontilhada marca a pressão crítica da água pura. Em (b), a tração máxima numa casca intacta de 1 cm de espessura submetida à contração térmica, em vários cenários de relaxação; as linhas horizontais marcam resistências de 8,5 e 3 MPa, superadas na maior parte dos casos.",
+    "alt": "À esquerda, três linhas de pontos coloridos que sobem levemente da esquerda para a direita, com uma linha vertical pontilhada; à direita, colunas de pontos azul-acinzentados e avermelhados acima de duas linhas horizontais.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure S6",
+    "pagina": 41,
+    "legenda_original": "Figure S6: Independent spherical, conditional fixed-source morphologies. Same retained 50 km³ at the same age for the supported profiles, with peak–volume evolution driven by the same source schedule under varying placement and compensation.",
+    "legenda_pt": "Do material suplementar do estudo. Uma mesma fonte hipotética num pequeno corpo rochoso genérico, com a mesma história de entrega em todas as curvas. Em (a), perfis do relevo líquido ao longo da distância em arco quando os mesmos 50 km³ de lava retida atingem a mesma idade, com variações no número e na escala das bocas, na largura de injeção e na espessura elástica da base, ou com a base rígida. Em (b), o pico em função do volume retido; a linha pontilhada marca 50 km³, onde os picos vão de cerca de 67 m a mais de 270 m.",
+    "alt": "Dois gráficos: à esquerda, várias curvas coloridas, cheias, tracejadas e pontilhadas, que descem da esquerda para a direita, e uma curva laranja baixa com um pico; à direita, retas coloridas íngremes e uma curva laranja menos inclinada.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure S7",
+    "pagina": 42,
+    "legenda_original": "Figure S7: Cross-scale net-peak histories through the supported checkpoints at 720 rings, with two inlet heads, two unit sizes and two internal-wall temperatures. The established-feeder replay supplies the same proposed spatial increments before local admission filtering. The corresponding retained volumes and widths are in Table S16.",
+    "legenda_pt": "Do material suplementar do estudo. O pico do relevo ao longo do tempo para três fontes hipotéticas em pequenos corpos rochosos, com a reprodução sem filtro ao lado das histórias filtradas por formação, pressão e trânsito. As combinações são entrada de 2 MPa com unidades de 2 m e parede a 1.400 K, entrada de 10 MPa com unidades de 0,5 m e 1.400 K e, por fim, 2 MPa com unidades de 0,5 m e parede a 1.390 K. Nesta última, a da linha pontilhada, nada se acumula. As cruzes marcam paradas por limite da fundação ou do domínio.",
+    "alt": "Três gráficos lado a lado, cada um com linhas sobrepostas que sobem em diagonal a partir da origem e uma linha pontilhada horizontal junto ao zero terminada num ponto.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure S8",
+    "pagina": 47,
+    "legenda_original": "Figure S8: Internal-transport mechanism and source hypothesis comparison at H3. Fixed-line and pressure-selected connected routes use the same measured terrain and event proxies; panels retain the full radius/wall-temperature family. MGDS source and derived attribution as in Fig. 4.",
+    "legenda_pt": "Do material suplementar do estudo. Mais testes no monte H3 do Axial Seamount. Em (a), o depósito quando a lava é posta diretamente ao longo das fissuras; em (b) e (c), com alimentação interna a partir das duas fissuras ou só da fissura norte. Em (d) e (e), a menor sobreposição entre as áreas prevista e medida para cada combinação de raio das almofadas e temperatura da parede interna; verde indica as que passam em todos os critérios. Em (f), erros máximos de altura e de volume, com linhas tracejadas em 20%.",
+    "alt": "Seis painéis: três mapas em branco e vermelho com contorno preto e traços magenta; duas grades de células rosadas e verdes com números decimais; e um gráfico de pontos azul-esverdeados e lilases com duas linhas tracejadas.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos; batimetria de Chadwick (2014), Kelley e Philip (2020) e Clague et al. (2018), via Marine Geoscience Data System · contribuições derivadas sob CC BY-NC-SA 3.0 US"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure S9",
+    "pagina": 47,
+    "legenda_original": "Figure S9: Joint qualification sensitivity to relative-error and footprint-IoU tolerances. Physical, leakage and numerical checks are held fixed; all source hypotheses and parameter families contribute.",
+    "legenda_pt": "Do material suplementar do estudo. Quantas das 30 famílias de parâmetros testadas no monte H3 passam no teste conjunto, conforme a tolerância. Em (a), o número de famílias aprovadas para cada erro máximo admitido em altura, volume e diâmetro (eixo vertical) e para cada sobreposição mínima de área (eixo horizontal); o quadro vermelho marca o critério adotado, de 20% e 0,60, que aprova 7 famílias. Em (b), cada família é um ponto de erro de volume contra sobreposição, em azul para as duas fissuras e em laranja para a fissura norte.",
+    "alt": "À esquerda, uma tabela colorida em tons de azul com números inteiros e um retângulo vermelho em destaque; à direita, um gráfico de pontos azuis e laranja com linhas pontilhadas vertical e horizontal.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure S10",
+    "pagina": 48,
+    "legenda_original": "Figure S10: Locked H3-family transfer to F007/F009 spatial regions of the same eruption complex. The observed composite-region relief and predicted routed deposits use the separately measured prebed and mapped source geometry. MGDS attribution and license as in Fig. 4.",
+    "legenda_pt": "Do material suplementar do estudo. O modelo ajustado no monte H3 foi aplicado, sem novo ajuste, a duas outras regiões da mesma erupção do Axial Seamount, F007 (em cima) e F009 (embaixo). A primeira coluna mostra o relevo medido; a segunda, o depósito previsto ao longo das fissuras mapeadas, em rosa; a terceira, a diferença entre previsão e medida, em azul onde o modelo fica abaixo do observado. A concordância é bem menor do que no próprio H3.",
+    "alt": "Seis mapas inclinados em faixa diagonal: quatro em roxo com manchas verdes e amarelas e traços cor-de-rosa, e dois em branco com manchas azuis e vermelhas, todos com contornos pretos irregulares.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos; batimetria de Chadwick (2014), Kelley e Philip (2020) e Clague et al. (2018), via Marine Geoscience Data System · contribuições derivadas sob CC BY-NC-SA 3.0 US"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure S11",
+    "pagina": 50,
+    "legenda_original": "Figure S11: Independent local aggregate spatial refinement at broad and narrow physical source radii, and cold-water contact/solidification sensitivity at matched bulk temperature.",
+    "legenda_pt": "Do material suplementar do estudo. Verificações numéricas. Em (a) e (b), a altura do pico e a inclinação média em 100 m conforme a malha de cálculo fica mais fina, de 60 m a 3,75 m, para fontes de 100 m e de 20 m de raio. Na fonte larga, a altura estabiliza logo e a inclinação converge mais devagar. Em (c), a temperatura de contato entre lava e água em função da pressão, acima da temperatura de competência (tracejada); em (d), uma razão de resfriamento que cresce de 0,311 a 0,325 com a pressão.",
+    "alt": "Quatro gráficos de linhas com pontos: duas curvas em verde e roxo em cada um dos dois de cima; uma linha azul quase plana acima de uma tracejada laranja; e uma reta verde ascendente, com linhas verticais pontilhadas nos dois de baixo.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure S12",
+    "pagina": 52,
+    "legenda_original": "Figure S12: Common-age, constant-volume source-width refinement. Height and width ordering is compared at identical source supply; slopes retain their specified fixed physical distance.",
+    "legenda_pt": "Do material suplementar do estudo. Teste de resolução com uma fonte hipotética aos 100 mil anos e os mesmos 17,3465 km³ de lava retida, para três larguras de injeção: 0,9 km (azul), 1,8 km (vermelho) e 3,6 km (verde). O eixo horizontal é o número de anéis radiais da malha (180, 360 e 720). A altura do pico (a) e a largura do relevo (b) quase não mudam e mantêm a mesma ordem; a inclinação média em 2 km (c) da injeção mais estreita é a única que varia bastante com a malha.",
+    "alt": "Três gráficos lado a lado com três linhas horizontais de pontos em azul, vermelho e verde; no terceiro, a linha azul sobe no último ponto.",
+    "credito": "Crédito: Hestaphin (2026), arXiv:2612.20594 (preprint) · reprodução para fins jornalísticos"
+  }
+]
