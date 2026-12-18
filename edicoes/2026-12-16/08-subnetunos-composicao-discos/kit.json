@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "SUBNETUNOS",
+    "EXOPLANETAS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "FORMAÇÃO PLANETÁRIA",
+    "DISCO PROTOPLANETÁRIO",
+    "RAZÃO CARBONO-OXIGÊNIO",
+    "METALICIDADE",
+    "LINHA DE GELO",
+    "LINHA DA FULIGEM",
+    "FULIGEM",
+    "CARBONO AMORFO",
+    "OCEANO DE MAGMA",
+    "EQUILÍBRIO QUÍMICO",
+    "APRISIONAMENTO DE VOLÁTEIS",
+    "PLANETESIMAIS",
+    "MODELO DE BERNA",
+    "ANÃ VERMELHA",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "K2-18 B",
+    "TOI-270 D",
+    "GJ 9827 D",
+    "GJ 3470 B",
+    "LHS 1140 B",
+    "METANO",
+    "VAPOR D'ÁGUA",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "UNIVERSIDADE DE BERNA",
+    "ETH ZURIQUE",
+    "ASTROQUÍMICA"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 Eles são os exoplanetas mais comuns em órbitas curtas, não existem no Sistema Solar e podem esconder um oceano de magma que reescreve a própria atmosfera!",
+    "manchete": "🚨 SIMULAÇÃO INDICA QUE O MAGMA RASURA, MAS NÃO APAGA, A ORIGEM DOS SUBNETUNOS 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra como cinco pesquisadores da Suíça e da França simularam 960 vezes o nascimento de um planeta em volta de uma anã vermelha e obtiveram 481 subnetunos, maiores que a Terra e menores que Netuno. 🌍",
+      "🧊 Você vai entender como a linha de gelo da água e a linha da fuligem do disco marcam a razão entre carbono e oxigênio, e como o magma cede oxigênio ao gás depois. 🌋",
+      "🔭 E mais: por que o metano pode ser a pista mais prática para o James Webb descobrir onde cada subnetuno nasceu, e quais limites o modelo ainda tem. 🧪"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Subnetunos",
+      "#Exoplanetas",
+      "#JamesWebb",
+      "#FormaçãoPlanetária",
+      "#OceanoDeMagma",
+      "#Astroquímica",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "Subnetunos: magma rasura a 'certidão de nascimento' química, diz estudo",
+    "alternativos": [
+      "Subnetunos: oceano de magma muda a atmosfera, mas a marca de origem resiste",
+      "Subnetunos: metano pode revelar onde cada um nasceu, aponta simulação"
+    ],
+    "linha_fina": "Modelo de pesquisadores da Suíça e da França simula 481 subnetunos e indica que o metano da atmosfera ainda pode revelar em que região do disco cada um se formou.",
+    "meta_descricao": "Simulação de 481 subnetunos indica que o oceano de magma altera a atmosfera, mas a marca do lugar de nascimento persiste, sobretudo no metano.",
+    "slug": "subnetunos-oceano-de-magma-atmosfera-origem",
+    "palavra_chave": "subnetunos",
+    "secundarias": [
+      "oceano de magma",
+      "James Webb",
+      "razão C/O",
+      "linha de gelo"
+    ],
+    "contagem_palavras": 818,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um planeta um pouco maior que a Terra, envolto numa atmosfera espessa, azulada e enevoada, em órbita apertada de uma pequena estrela vermelha, com um corte em cunha na lateral que revela, sob o gás, um oceano de rocha derretida em laranja incandescente e, no centro, um núcleo metálico escuro, sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração em corte da fronteira entre o oceano de magma alaranjado de um subnetuno e o envelope de hidrogênio logo acima, com bolhas de gás afundando no líquido incandescente e plumas de vapor subindo para uma atmosfera azulada e densa, em tons quentes embaixo e frios em cima, sem textos nem números.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um telescópio espacial com espelho dourado de segmentos hexagonais sobre um grande escudo solar prateado em camadas, no espaço escuro, apontado para uma estrela vermelha distante diante da qual passa a silhueta de um pequeno planeta com a borda da atmosfera iluminada por um fino anel de luz, sem textos.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

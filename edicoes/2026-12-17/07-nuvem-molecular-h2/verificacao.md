@@ -124,6 +124,10 @@ Confiança média:
 8. Legenda fig09: a identificação do contorno de MBM 40 pela posição é leitura do mapa, apoiada nas coordenadas catalogadas da nuvem.
 9. Endereços: por instrução da coordenação, nenhuma página do astrobiology.com foi aberta (foi usado o texto do post salvo antes). A checagem não tentou abrir outros endereços; o DOI não foi testado.
 10. Versão conferida: arXiv:2612.19255v1, PDF de 27 páginas e registro do arXiv de 11/12/2026, 19:00:03 UTC.
+11. Numeração dos parágrafos: as seções 1 a 6 usam a numeração da versão conferida na checagem (47 parágrafos); a revisão de texto desmembrou trechos, e a versão final tem 50. A correspondência está na seção 7.
+12. Postagem curta no limite: 849 palavras contando tudo o que vai para o blog (teto de 850). Qualquer acréscimo no corpo, no intertítulo ou na linha da revista exige corte equivalente.
+13. Linha da revista da postagem curta: a ficha pede "O trabalho foi submetido…", mas o validador só reconhece a linha da revista que começa por "O estudo foi/está/será"; ficou "O estudo foi submetido à revista The Astrophysical Journal e está disponível no arXiv, ainda sem revisão por pares.", com o mesmo sentido.
+14. Alterações feitas na auditoria final (seção 7, itens 1 a 7) foram conferidas contra a fonte só nessa rodada, sem nova checagem independente.
 
 ## 5. Contas refeitas
 
@@ -179,3 +183,59 @@ Confiança média:
 - fig16 (p. 23): legenda suavizada e com unidade; na imagem, as linhas de transição são vermelhas tracejadas, como diz a legenda. Marcador depois do §26 (turbulência e valores de transição, que aparecem nos quadros). Posição aceitável; o §27 também se refere a ela.
 - fig17 (p. 24): legenda confere; a coluna da esquerda é a turbulência e a da direita os raios cósmicos, como diz a legenda em português (a original fala em linhas de cima e de baixo). Acrescentada a frase sobre a turbulência. Marcador depois do §27. Posição certa.
 - Créditos: todos no formato da ficha, "Crédito: Johnson et al. (2026), arXiv:2612.19255 (preprint) · CC BY 4.0". Nenhuma legenda cita figura pelo número do artigo, e o texto da matéria também não.
+
+## 7. Rodadas finais
+
+Auditoria final feita em 18 de dezembro de 2026, depois da revisão de texto, contra o mesmo PDF do preprint arXiv:2612.19255v1 e as versões finais de materia.md, post-blog.md, kit.json, editorial.json, fonte.json e figuras.json.
+
+### Numeração
+
+Os números de parágrafo (§) e as contagens das seções 1 a 6 são os da versão conferida na checagem (6.131 palavras, 47 parágrafos). A revisão de texto acrescentou explicações e desmembrou trechos, e a versão final tem 6.454 palavras em 50 parágrafos. Correspondência: §1 a §7 iguais; o §8 conferido virou §8 e §9; os §9 a §36 conferidos são agora §10 a §37; os §37 a §39 conferidos (FIMS/SPEAR; GALFA-HI e Planck; LightCube e papéis dos mapas de coluna) foram redistribuídos nos §38 a §42; os §40 a §47 conferidos são agora §43 a §50. Nesta seção, os § são os da versão final.
+
+### O que a revisão de texto mudou e resultado da conferência
+
+Comparação parágrafo a parágrafo entre a versão conferida e a final. A revisão mexeu em quase todos os parágrafos, com quatro tipos de mudança:
+- verbos de atribuição trocados ("escrevem os autores" por "prossegue o artigo", "conclui o artigo", "afirma o artigo", "reconhece a equipe", "advertem os pesquisadores", "pondera o estudo") e "cerca de" trocado por "uns", "algo como", "aproximadamente" ou "perto de";
+- frases reordenadas (§1, §16, §28, §37, §42) e parágrafos desmembrados (§8–9, §38–42);
+- explicações curtas acrescentadas para o leitor leigo: dipolo elétrico (§4), fóton (§5), elétron-volt (§8), linha de visada e "contar fótons de fluorescência equivale a contar moléculas desfeitas" (§9), resfriamento e raios cósmicos (§14), escala logarítmica (§17), regime transônico (§27), fator 2 (§31), resolução finita (§34), normalizações (§35), minuto de arco e contínuo ultravioleta (§39), notação HI e linha de 21 centímetros (§40), preprint (§41), relação sinal-ruído (§43), nuvens de alta latitude (§47), metalicidade e retroalimentação (§49);
+- uma frase nova sobre o significado dos expoentes (§26).
+
+Todos os trechos alterados que têm número, unidade, nome, data, citação, relação de causa ou grau de certeza foram conferidos com o PDF:
+- massa de Eos "estimada em 5.500 vezes a do Sol" (§1) e "3.400 massas solares de H₂ estimadas" (§5): o artigo dá ~5,5 × 10³ e 3,4 × 10³ massas solares (p. 12); "estimada" preserva o grau de certeza que "cerca de" dava;
+- WNM "com temperatura na casa dos 10 mil kelvins" (§12): o artigo dá aproximadamente 10⁴ K (p. 4);
+- Bialy e colegas, 2025, "na revista The Astrophysical Journal" (§10): ApJ 982 na lista de referências;
+- "direções em que mais gás se acumula" (§15) traduz "higher column densities" da legenda da figura de abertura (p. 3);
+- frase nova do §26: interpretação da reportagem a partir dos expoentes publicados (10^0,89 ≈ 7,8; 10^0,09 ≈ 1,2; 10^−0,09 ≈ 0,8); correta, e o fator de dez cabe nas faixas simuladas (turbulência de 3.000 a 30.000, ionização de 0,1 a 100, G₀ de 0,2 a 3,2);
+- "a coluna de transição cai apenas de 4,13 × 10²⁰ para 2,68 × 10²⁰" (§27): Tabela 3, p. 23; com mais turbulência a coluna diminui;
+- LightCube "descrita num artigo de 2026 ainda em versão preliminar (preprint)" (§41): Bish e colegas, 2026, arXiv:2608.27389, na lista de referências;
+- "as taxas variam suavemente, sem contrastes fortes" (§44): "the rates vary relatively smoothly across the cloud" (p. 16); a frase retirada ("o desequilíbrio aparece em toda parte") continua coberta pela citação seguinte;
+- "quase em equilíbrio entre gravidade e pressão interna, segundo o critério de Jeans" (§46): "quasi-Jeans-supported nature of the cloud" (p. 16); leitura aceitável;
+- STARFORGE, "diferentes mecanismos de retroalimentação" e "condições iniciais das nuvens" (§49): "different feedback mechanisms and cloud initial conditions" (p. 18); missão Eos de Hamden e colegas, 2022 (§48, p. 17);
+- §49: saiu "contexto da reportagem", mas a frase "O estudo não trata de vida" mantém a ligação com a astrobiologia atribuída à reportagem.
+
+Nenhum número, citação ou atribuição mudou de sentido. Duas imprecisões trazidas pela revisão foram corrigidas:
+
+1. §9. Estava: "linha de visada, o trajeto reto que vai do observador até o fundo da nuvem". Ficou: "o trajeto reto que parte do observador e atravessa a nuvem". Motivo: a fluorescência é somada ao longo de toda a linha de visada, que atravessa a nuvem inteira (p. 5).
+2. §47. Estava: "cujo raio de suavização ali chega a 8 graus, aproximadamente". Ficou: "é de aproximadamente 8 graus". Motivo: o artigo dá "approximately 8°" (p. 16); "chega a" sugeria um valor máximo.
+
+### Auditoria da postagem curta e do kit
+
+Conferidos com a matéria e a fonte todos os números, nomes, datas e citações de post-blog.md e kit.json (título SEO, alternativos, linha fina, meta-descrição, chamada, manchete, parágrafos do meta-texto e briefing): razão de perto de 1 para 20 (0,0153 e 0,304; 0,0502), 6 milhões de anos (5,99), 30 e 598 massas solares por milhão de anos, 200 e 10 massas terrestres por ano, 310 a 420 anos-luz, 3.400 e 20 a 40 massas solares, salto de 40 vezes, 16 e mais de 20 vezes, expoente 0,89, 50%, 40%, 71% e 21%, G₀ = 0,69, 7 graus e 14 luas cheias, Nature Astronomy em 2025, autores e instituições. As duas citações da postagem são traduções fiéis (p. 3 e p. 16), com aspas curvas e atribuídas como "escreveram os autores no artigo"; o estágio (submetido, sem revisão por pares) está certo; o "Saiba mais" é o DOI de fonte.json; a palavra-chave e as quatro secundárias aparecem no texto; título, alternativos, meta-descrição e manchete não prometem mais que a fonte (o "6 milhões de anos" vem no condicional ou com "no ritmo atual"). Correções:
+
+3. post-blog.md, parágrafo 3. Estava: "Tem 5.500 vezes a massa do Sol". Ficou: "Tem umas 5.500 massas solares". Motivo: a massa é estimativa (~5,5 × 10³, p. 12).
+4. post-blog.md, parágrafo 11. Estava: "quando as linhas cruzam gás frio e denso, uma lei de potência quebrada". Ficou: "o que os astrônomos chamam de lei de potência quebrada". Motivo: termo técnico sem explicação; a frase passa a apresentar o comportamento descrito (cresce em proporção e salta) como o sentido do termo.
+5. kit.json, meta-texto, parágrafo 1. Estava: "quase invisível aos radiotelescópios". Ficou: "quase invisível aos radiotelescópios que buscam monóxido de carbono". Motivo: o hidrogênio atômico de Eos é visto em rádio (GALFA-HI, Arecibo); só o gás molecular escapa ao CO.
+6. kit.json, meta-texto, parágrafo 2. Estava: "criando um degrau ligado ao gás frio". Ficou: "deslocando um degrau ligado ao gás frio". Motivo: o degrau existe em todos os ambientes simulados; o ultravioleta muda a posição dele (p. 6).
+7. Metadados. editorial.json, estimativa_palavras: 6455 → 6454; kit.json, seo.contagem_palavras: 819 → 822 (seo.contagem_paragrafos continua 18), os números do validador depois das correções.
+
+Mantida a linha da revista "O estudo foi submetido…", no lugar do "O trabalho foi submetido…" da ficha (pendência 13).
+
+### Metadados
+
+tags_blog (editorial.json) e tags_maiusculas (kit.json) idênticas, 30 itens em maiúsculas; estimativa_palavras e seo.contagem_palavras/contagem_paragrafos iguais aos números do validador; veiculo_curto e licenca_curta presentes e publicáveis em fonte.json; os 17 créditos no formato da ficha, com autores, ano, estágio (preprint no arXiv) e licença; nenhuma legenda cita figura pelo número do artigo; nenhum caminho de máquina nem anotação de trabalho nos arquivos da pasta, inclusive nos metadados das imagens.
+
+### Alterado por último, sem nova conferência
+
+As sete correções desta seção (itens 1 a 7) foram feitas e conferidas contra a fonte só nesta auditoria, sem outra checagem independente depois delas.
+
+Estado final: reportagem com 6.454 palavras, 50 parágrafos e 17 figuras; postagem curta com 822 palavras e 18 parágrafos no corpo, 849 palavras contando tudo (corpo, intertítulo, linha da revista e "Saiba mais"; teto de 850); validadores: fonte APROVADO, figuras APROVADO, materia APROVADO, editorial APROVADO, kit APROVADO, post APROVADO (0 erro e 0 aviso em cada um).

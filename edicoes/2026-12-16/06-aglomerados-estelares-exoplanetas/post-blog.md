@@ -2,7 +2,7 @@
 
 Estrelas que viajam pela Via Láctea em grupo, cercadas de vizinhas que se movem no mesmo passo, quase não diferem das solitárias nos planetas que abrigam quando se comparam astros parecidos, segundo um novo estudo que examinou 3.176 estrelas com exoplanetas, mundos de fora do Sistema Solar.
 
-A conclusão relativiza uma ideia de 2020, quando um estudo na revista Nature ligou o agrupamento estelar a órbitas mais curtas e menos alongadas e a um excesso de Júpiteres quentes, gigantes gasosos que giram rente às estrelas. Pelo novo trabalho, boa parte dessa ligação provavelmente vinha de diferenças entre as estrelas.
+A conclusão relativiza uma ideia de 2020, quando um estudo na revista Nature ligou o agrupamento estelar a órbitas mais curtas e menos alongadas e a um excesso de Júpiteres quentes, gigantes gasosos que giram rente às estrelas. Pelo novo trabalho, boa parte dessa ligação provavelmente refletia diferenças entre as estrelas comparadas.
 
 A maioria das estrelas nasce em grupo e percorre a Galáxia lado a lado, como uma família em caravana, até que puxões gravitacionais desfaçam o grupo. Pela hipótese de 2020, encontros próximos em regiões cheias poderiam truncar os discos onde nascem planetas ou desarranjar órbitas de gigantes.
 

@@ -101,6 +101,8 @@ Confiança média:
 16. Referência de Motylinski (2021): na lista do artigo é uma tese (consta como "PhD thesis, Liverpool John Moores University, masters Thesis", p. 14); a matéria diz "um trabalho de Motylinski de 2021".
 17. Endereços: por instrução da produção, nenhuma página do astrobiology.com foi aberta (a postagem estava em arquivo). As páginas da ESA sobre o DR4 também não foram abertas. Nenhum endereço foi recusado.
 18. Fig. D.1: o rótulo da coluna da direita na imagem diz "FLAME log g", mas a legenda original diz GSP-Phot. A legenda em português diz só "segundo o Gaia".
+19. Linha da revista da postagem curta (acrescentada nas rodadas finais): a ficha da matéria pede "O trabalho foi submetido à revista Astronomy & Astrophysics e está disponível no arXiv, ainda sem revisão por pares.", mas o validador só reconhece a linha da revista quando ela começa por "O estudo foi", "O estudo está" ou "O estudo será". A postagem usa "O estudo foi submetido [...]", com o resto igual ao da ficha. Se a linha passar a começar por "O trabalho", ela conta como parágrafo do corpo e o validador acusa a falta da linha da revista.
+20. Margem da postagem curta (acrescentada nas rodadas finais): são 848 palavras contando tudo (corpo, intertítulo, linha da revista e "Saiba mais"), 2 abaixo do teto de 850. Qualquer acréscimo pede um corte do mesmo tamanho.
 
 ## 5. Contas refeitas
 
@@ -155,3 +157,51 @@ As 20 imagens foram abertas e comparadas com a legenda original e com a legenda 
 - fig18 (Fig. D.12): correta (183 a 2.146 planetas por grupo; p < 0,001 em raio e massa). Entre o §20 e o §21, que trata dos planetas antes dos controles.
 - fig19 (Fig. D.13): correta (descreve a curva como proporção de rodadas abaixo de cada valor-p, coerente com a imagem). Entre o §31 e o §32 (as 98 rodadas).
 - fig20 (Fig. D.14): correta e cautelosa sobre HAT-P-57 (ver pendência 4). Antes do §9, que apresenta 11 Com e HAT-P-57.
+
+## 7. Rodadas finais
+
+Auditoria final feita em 18 de dezembro de 2026, depois da revisão de texto e da produção da postagem curta e do kit, contra o texto integral do preprint.
+
+### Numeração e contagens
+
+Os números de parágrafo (§N) e as contagens das seções 1 a 6 são os da versão conferida na checagem (5.798 palavras em 46 parágrafos). A revisão de texto dividiu dois parágrafos, e a versão final tem 48: os §1 a §36 mantêm o número; o §37 da checagem virou o §37 e o começo do §38 (sistemas de estrela única); o §38 virou o fim do §38 e o §39 (definição de Júpiter quente de 2020); o §39 virou os §40 e §41 (vieses do estudo de 2020 e teste deixa-um-de-fora); os §40 a §46 são agora os §42 a §48. Pela numeração final, por exemplo, a correção 8 da lista de erros está no §41, as de completude 4 e 5 nos §39 e §40, a de completude 6 e a suavização 5 no §43, e o contexto externo atribuído na seção 3 aos §37, §40 e §42 está nos §38, §42 e §44. As posições das figuras na seção 6 continuam valendo.
+
+### O que a revisão de texto mudou e o resultado da conferência
+
+A comparação, parágrafo a parágrafo e palavra a palavra, da cópia guardada antes da revisão com a versão final mostra mudanças de estilo em todos os parágrafos (ordem das frases, verbos, pontuação, "pipeline" trocado por "rotina", "a equipe" e "os autores" alternados com "os pesquisadores" e "Royle e colegas"), a divisão de dois parágrafos e 335 palavras a mais (de 5.798 para 6.133), quase todas em explicações para o leigo: o que são histograma, curva cumulativa, espectro, DR3, semieixo maior, velocidade radial, completeza e viés de seleção; o que é a cinemática galáctica; o disco fino como "a camada achatada e relativamente jovem onde está o Sol"; os elementos alfa "(como oxigênio, magnésio e silício)"; e a analogia da gangorra para as oscilações de von Zeipel-Kozai-Lidov. Nenhum número, unidade, data ou trecho entre aspas mudou: a contagem automática de números e de citações das duas versões só difere no §33, onde "13,9% equivale a cerca de 1,6 vez 8,7%" virou "a fração das sobredensidades é perto de 1,6 vez a do campo" (mesma conta). Nenhum nome de pessoa ou instituição foi trocado.
+
+Cada frase reescrita com número, nome, data, citação, relação de causa ou grau de certeza foi conferida contra o artigo. Todas conferem, menos uma, que foi corrigida:
+
+1. §2. A checagem deixou "Teriam também um excesso de Júpiteres quentes", atribuído ao estudo de 2020; a revisão escreveu "Neles havia também um excesso", que vira afirmação da reportagem sobre os ambientes densos em geral. Ficou: "Segundo esse trabalho, neles havia também um excesso [...]" (p. 1: "reported that systems in over-dense phase-space environments host [...] an excess of hot Jupiters").
+
+Conferidas e mantidas, entre outras: §16, temperatura "medida com mais precisão que a massa" ("linked with stellar mass, but better constrained", p. 6); §20, "pouco mais que o dobro" (17,3 ÷ 8,3 = 2,08); §23, "há menos de 1 bilhão de anos" passou a qualificar só as passagens de galáxias satélites, como no artigo ("recent (sub-Gyr) satellite galaxy passages", p. 1); §35, buscas que "deixam escapar poucos planetas de órbita curta" ("good completeness at short periods", p. 10); §37, marés que arredondam as órbitas ("enhanced tidal circularisation", p. 11); §40, "a maior fatia" no lugar de "sobretudo" para os 26,7% do HIRES e os 34,8% do Kepler, mais fiel ("dominated", p. 19); §41, os placares do teste deixa-um-de-fora iguais aos da Tabela B.1 (p. 22); §42, a relação entre metalicidade e distância de nascimento ao centro da Galáxia ("stellar Galactic birth radius", p. 2); §43, "impor simples limites mínimos e máximos [...] pode não bastar" ("applying lower and upper thresholds on AP ranges alone [...] may not be sufficient", p. 21); §44, "em tese" ("it is theorised", p. 12); §47, agradecimentos e apoio do ISSI (p. 14). Os acréscimos de contexto da revisão (o Sol no disco fino; oxigênio, magnésio e silício como elementos alfa) são fatos consolidados, de confiança alta.
+
+Também na matéria, fora das frases mexidas pela revisão: §11, "paralaxe pelo menos dez vezes maior que o erro" passou a "paralaxe mais de dez vezes maior que o erro" (o critério é ϖ/σϖ > 10, p. 3).
+
+Em figuras.json, a revisão (depois da checagem) só mudou a redação: "pipeline" por "rotina" (fig08, fig15, fig16, fig17), "da reamostragem" por "do pareamento" (fig01), "com força" por "de forma marcada" (fig18), "feitas" por "montadas" (fig06) e a pontuação dos textos alternativos de fig02 e fig06. Nenhum número nem sentido mudou. Créditos no formato da ficha, com autor, ano, estágio e licença; nenhuma legenda em português cita figura pelo número do artigo.
+
+### Auditoria da postagem curta e do kit
+
+A postagem e o kit foram escritos depois da checagem. Cada número, nome, data e citação foi conferido contra a matéria e o artigo: 3.176 hospedeiras; 401, 1.722 e 1.020; 8,3% e 17,3%; 1.000 sorteios e 98 versões; 237 hospedeiras por grupo; raios cerca de 1,1 vez maiores; 8,7% e 13,9%; 170 hospedeiras e 12,9% e 12,4%; SuperWASP (22,3%), HATNet (10,6%) e TESS (19,1%) entre os Júpiteres quentes; 3,60 e 4,90 bilhões de anos; sensibilidade de uns 10%; 40 parsecs, uns 130 anos-luz. A citação "elimina a maior parte dos vieses de seleção da amostra" é fiel ao resumo ("eliminates most sample selection biases"). Estágio certo (submetido, sem revisão por pares; nada diz "aceito"), "Saiba mais" igual ao DOI do arXiv de fonte.json, aspas curvas, tags_blog e tags_maiusculas idênticas (30, em maiúsculas), palavra-chave e as quatro secundárias presentes no texto, briefing com posições iguais às reais (antes dos parágrafos 1, 11 e 16). veiculo_curto e licenca_curta de fonte.json estão presentes e publicáveis.
+
+Corrigido na postagem:
+
+1. Parágrafo 2. Estava: "Pelo novo trabalho, boa parte dessa ligação vinha das próprias estrelas." Ficou: "Pelo novo trabalho, boa parte dessa ligação provavelmente refletia diferenças entre as estrelas comparadas." Motivo: os autores "postulam" que o sinal "provavelmente" vinha de vieses (p. 12), e parte deles é de distância e de busca, não das estrelas em si.
+2. Parágrafo 7. Estava: "e pela base SIMBAD". Ficou: "e pela base de dados SIMBAD". Motivo: sigla sem explicação.
+3. Parágrafo 9. Estava: "Estrelas ricas em metais formam mais planetas gigantes". Ficou: "Estrelas ricas em metais têm mais planetas gigantes". Motivo: é correlação ("giant planet occurrence scales with host star metallicity", p. 4), como na matéria.
+4. Parágrafo 17. Estava: "A própria régua tem pontos cegos". Ficou: "A própria régua pode ter pontos cegos". Motivo: "It is also possible that our phase-space density metric itself is an inaccurate representation" (p. 12).
+5. Parágrafo 18. Estava: "como a velocidade das estrelas e sua altura acima do plano da Galáxia". Ficou: "como a velocidade das estrelas e sua posição na Galáxia". Motivo: as "more direct metrics" das conclusões são "peculiar velocities, and Galactocentric coordinates" (p. 13); a altura acima do plano aparece só entre os indicadores usados por outros estudos (p. 12).
+
+Corrigido no kit:
+
+6. meta_texto, parágrafo 1. Estava: "uma equipe do ESO [...] usando o Gaia DR3". Ficou: "uma equipe do Observatório Europeu do Sul (ESO) [...] com dados do satélite Gaia, da ESA". Motivo: siglas sem explicação.
+7. meta_texto, parágrafo 2. Estava: "de 8,3% no campo contra 17,3% nas regiões agrupadas". Ficou: "de 8,3% nas regiões de vizinhança rala contra 17,3% nas agrupadas". Motivo: "campo" é jargão sem explicação no meta-texto.
+8. seo.meta_descricao. Estava: "Ao comparar estrelas parecidas, estudo com 3.176 hospedeiras vê sumir [...]". Ficou: "Comparando astros parecidos, estudo com 3.176 estrelas com planetas vê sumir [...]". Motivo: jargão "hospedeiras"; 154 caracteres, dentro do limite de 155.
+
+Conferidos e mantidos: título SEO ("pouco dependem", coerente com "effects due to phase-space density of the order ∼10% or greater are unlikely", p. 12), títulos alternativos, linha fina, manchete, chamada e cenas do briefing. Linha da revista: ver pendência 19.
+
+### Alterado por último
+
+Nada ficou sem conferência. As últimas mudanças de conteúdo foram as desta rodada, todas conferidas contra o artigo; depois delas só se regravaram as contagens (estimativa_palavras de 6.133 para 6.136 em editorial.json; seo.contagem_palavras de 819 para 822 em kit.json) e se rodaram os validadores.
+
+Estado final: reportagem com 6.136 palavras, 48 parágrafos e 20 figuras; postagem curta com 822 palavras em 18 parágrafos no corpo e 848 contando tudo (corpo, intertítulo, linha da revista e "Saiba mais"); validar.py tudo com os seis validadores (fonte, figuras, materia, editorial, kit e post) APROVADOS, 0 erro e 0 aviso.

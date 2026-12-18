@@ -35,7 +35,7 @@
     "chamada": "🌪️ Uma inteligência artificial prevê o tempo em Marte em poucos segundos, mas tropeçou justamente na tempestade de poeira que nunca tinha visto.",
     "manchete": "🚨 IA PREVÊ O TEMPO EM MARTE, MAS SÓ ANTECIPA AS TEMPESTADES GLOBAIS DE POEIRA QUE JÁ CONHECIA 🚨",
     "paragrafos": [
-      "🛰️ O vídeo mostra o Mars-ENS, uma rede neural leve, de 20 milhões de parâmetros, que gera em uns três segundos 50 versões da previsão do tempo e da poeira em Marte para até 10 sóis. 🔴",
+      "🛰️ O vídeo mostra o Mars-ENS, uma rede neural leve, de 20 milhões de parâmetros, que gera em uns três segundos 50 versões da previsão do tempo e da poeira em Marte para até 10 sóis, os dias marcianos. 🔴",
       "📊 Você vai ver como o modelo errou menos que referências simples em 95% das combinações de variável e prazo e apontou onde a poeira tendia a aumentar nos anos de teste. 🌪️",
       "⚠️ E o ponto central: na tempestade global de 2018, que ficou fora do treino, a rede manteve a poeira quase parada. O estudo é um preprint, ainda sem revisão por pares. 🧪"
     ],
@@ -51,9 +51,9 @@
     ]
   },
   "seo": {
-    "titulo": "Previsão do tempo em Marte: IA tropeça em tempestade inédita, diz estudo",
+    "titulo": "Previsão do tempo em Marte: IA tropeça em tempestade que nunca viu",
     "alternativos": [
-      "Previsão do tempo em Marte: IA erra menos, mas 'decora' tempestades",
+      "Previsão do tempo em Marte: IA bate referências, mas 'decora' tempestades",
       "Previsão do tempo em Marte: rede neural gera 50 cenários em segundos"
     ],
     "linha_fina": "Preprint apresenta o Mars-ENS, rede neural que gera 50 previsões do tempo marciano em segundos, mas não previu o crescimento da tempestade global de 2018.",

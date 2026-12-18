@@ -4,7 +4,7 @@ A nuvem Eos, uma nuvem molecular de gás frio a poucas centenas de anos-luz, per
 
 Isso importa porque o H₂ é a molécula mais abundante do universo e a matéria-prima das nuvens onde nascem estrelas. O saldo entre fabricação e perda decide se uma nuvem cresce ou se desfaz, e nenhum dos dois ritmos aparece pronto num telescópio.
 
-Eos, nome da deusa grega da aurora, foi anunciada em 2025 por Blakesley Burkhart e colegas na revista Nature Astronomy. Tem 5.500 vezes a massa do Sol e fica entre 310 e 420 anos-luz, na borda da Bolha Local, cavidade de gás quente que envolve o Sistema Solar.
+Eos, nome da deusa grega da aurora, foi anunciada em 2025 por Blakesley Burkhart e colegas na revista Nature Astronomy. Tem umas 5.500 massas solares e fica entre 310 e 420 anos-luz, na borda da Bolha Local, cavidade de gás quente que envolve o Sistema Solar.
 
 O H₂ quase não emite luz no frio dessas nuvens, e os astrônomos o rastreiam pelo monóxido de carbono (CO), que brilha em rádio. Em Eos, o CO revela só 20 a 40 das 3.400 massas solares de H₂, quase todas num pequeno núcleo chamado MBM 40.
 
@@ -24,7 +24,7 @@ Somando o gás ao longo de linhas de visada, como faz um telescópio, obtém-se 
 
 [IMAGEM 2]
 
-A eficiência da torneira cresce em proporção à coluna, mas salta umas 40 vezes quando as linhas cruzam gás frio e denso, uma lei de potência quebrada. Mais ultravioleta empurra esse degrau: com 16 vezes mais luz, a coluna do degrau fica mais de 20 vezes maior.
+A eficiência da torneira cresce em proporção à coluna, mas salta umas 40 vezes quando as linhas cruzam gás frio e denso, o que os astrônomos chamam de lei de potência quebrada. Mais ultravioleta empurra esse degrau: com 16 vezes mais luz, a coluna do degrau fica mais de 20 vezes maior.
 
 O degrau fica perto da coluna em que uma linha de visada tem 50% de chance de cruzar gás frio, e sua posição acompanha G₀ elevado a 0,89, quase em proporção à luz. Turbulência e raios cósmicos, partículas de altíssima energia, quase não o movem.
 
