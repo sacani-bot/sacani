@@ -2,7 +2,7 @@
 
 Pulsos de laser ultracurtos mudaram a química dos fios condutores das bactérias-cabo, micróbios da lama capazes de levar eletricidade por centímetros, segundo um novo estudo, e fizeram a condução estimada desses fios cair quase 10% em menos de 2 trilionésimos de segundo.
 
-Esses micróbios movem cargas por distâncias antes consideradas impossíveis para materiais biológicos, e ninguém sabe ao certo como. Até onde sabem os autores, o estudo é o primeiro a registrar em imagens a dinâmica de elétrons e de mudanças químicas induzidas pela luz num sistema biológico.
+Esses micróbios movem cargas com rapidez e alcance antes impensáveis em materiais biológicos, e ninguém sabe ainda como. Até onde sabem os autores, o estudo é o primeiro a registrar em imagens a dinâmica de elétrons e de mudanças químicas induzidas pela luz num sistema biológico.
 
 As bactérias-cabo foram identificadas em 2012, num artigo da revista Nature assinado em primeiro lugar por Christian Pfeffer, da Universidade de Aarhus, na Dinamarca. Elas explicaram correntes elétricas que pesquisadores da mesma universidade haviam detectado em 2010 no sedimento marinho.
 
@@ -24,7 +24,7 @@ Do laser desligado a 50 miliwatts, os espectros mostraram dois picos. O de 3,6 e
 
 [IMAGEM 2]
 
-Sob o laser, o pico dos elétrons π ganhou cerca de 50% em área e se alargou de 3,9 para 5,1 eV. Tratando as fibras como fios comuns, os autores estimaram que a condutividade subiria cerca de 15%, uma conta indireta, sem medida de corrente.
+Sob o laser, o pico dos elétrons π ganhou, no gráfico, cerca de 50% em área e se alargou de 3,9 para 5,1 eV. Tratando as fibras como fios, os autores estimaram que a condutividade subiria cerca de 15%, conta indireta, sem medida de corrente.
 
 Os mapas químicos mostraram o resto: com mais luz, os sinais de nitrogênio e oxigênio quase desapareceram, sem mudança visível na forma da amostra. Ligações do carbono com esses átomos se romperiam, numa “modificação irreversível controlada em nível molecular, sem dano estrutural aparente”, escreveram os autores no artigo.
 
@@ -34,7 +34,7 @@ No segundo experimento, a 30 miliwatts, pulsos de elétrons sondaram a amostra e
 
 A explicação dos autores está nos fônons, pacotes de vibração dos átomos que levam som e calor nos sólidos. O pulso sacode a estrutura, e os elétrons, espalhados pela rede que treme, perdem mobilidade, como alguém tentando correr num piso que balança.
 
-Daí a frase mais ousada do estudo: a condutividade das fibras “pode ser modulada em tempo real”, com 10% de contraste, em 2 picossegundos ou menos, escreveram os autores no artigo. É um ritmo de 0,5 terahertz, meio trilhão de ciclos por segundo, cem vezes o relógio de um processador doméstico de 5 gigahertz.
+Daí a frase mais ousada: a condutividade das fibras “pode ser modulada em tempo real”, com 10% de contraste, em 2 picossegundos ou menos, escreveram os autores no artigo. O grupo fala em 0,5 terahertz, meio trilhão de ciclos por segundo pelas contas da reportagem, mas a recuperação completa pode levar dezenas ou centenas de picossegundos.
 
 Em comunicado da Universidade do Arizona, Hassan imagina materiais orgânicos baseados nessas bactérias no lugar do fio de cobre em implantes. A universidade fala ainda em bioeletrônica biodegradável e controlada por luz e em computação quântica com DNA, aplicações que o estudo não testou.
 

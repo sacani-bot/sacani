@@ -2,7 +2,7 @@
 
 O satélite TESS, da NASA, que procura planetas pela pequena queda de brilho que causam ao passar diante de suas estrelas, já reuniu 8.175 candidatos a planeta, 1.028 deles confirmados, e terá observado perto de 98% do céu até o fim de 2026, segundo um novo estudo.
 
-O balanço importa porque a missão foi desenhada para achar exoplanetas, os planetas de outras estrelas, em estrelas brilhantes e próximas, as mais fáceis de estudar depois com outros telescópios. Um em cada oito candidatos já virou planeta reconhecido.
+O balanço importa porque a missão foi desenhada para achar exoplanetas, os planetas de outras estrelas, em estrelas brilhantes e próximas, as mais fáceis de estudar depois com outros telescópios. Pelas contas da reportagem, um em cada oito candidatos já foi confirmado.
 
 TESS é a sigla, em inglês, de Satélite de Levantamento de Exoplanetas em Trânsito. Lançado da Flórida num foguete Falcon 9 em 18 de abril de 2018, ele dá uma volta na Terra a cada 13,7 dias, numa órbita alongada que chega perto da distância da Lua.
 
@@ -36,7 +36,7 @@ Gravadas sem escolha de alvos, as imagens de quadro inteiro, com todo o campo da
 
 Objetos do Sistema Solar também aparecem, e até um visitante de fora dele. O cometa interestelar 3I/ATLAS cruzou o campo semanas antes de ser descoberto, e o candidato a planeta anão 2026 ED₁₃₈, achado em outubro de 2026, estava em cinco setores, quatro deles anteriores à descoberta.
 
-A equipe atribui o alcance da missão a três escolhas: estrelas brilhantes, cobertura de quase todo o céu e imagens gravadas sem seleção prévia de alvos. O acesso público aos dados “permitiu investigações científicas muito além das previstas no projeto da missão”, escreveram os autores no artigo.
+A equipe atribui o alcance da missão a três escolhas: estrelas brilhantes, cobertura de quase todo o céu e imagens gravadas sem seleção de alvos. Dados públicos e software da comunidade “permitiram investigações científicas muito além das previstas no projeto da missão”, escreveram os autores no artigo.
 
 Há ressalvas. O trabalho é um preprint, versão anterior à revisão por pares, as contagens podem mudar e parte dos candidatos ainda pode se revelar alarme falso. Setores de uns 27 dias também reduzem a sensibilidade a planetas de órbita longa e a fenômenos lentos.
 

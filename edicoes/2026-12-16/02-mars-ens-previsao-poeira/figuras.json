@@ -1,112 +1,112 @@
 [
- {
-  "id": "fig01",
-  "arquivo": "imagens/fig01.png",
-  "rotulo_original": "Figure 1",
-  "pagina": 3,
-  "legenda_original": "Figure 1: Overview of Mars-ENS. a, One forecast step. The states at t − 1/4 sol and t (109 channels each; the maps are reanalysis fields at Ls = 225° of Mars year 35) enter two convolutional stems, one for the winds and surface pressure and one for temperature, surface temperature, CO2 ice and dust; the insolation and the topography are added as forcing. Six attention blocks act on the dynamics tokens, six further blocks on all tokens, and a convolutional head returns the change over a quarter sol. For the surface set (surface temperature, air temperature on the 11 lowest levels and surface pressure) the network predicts the departure from the climatological change. The step is repeated 40 times to reach 10 sols, and 50 members with independent dropout masks give the ensemble mean, the spread and event probabilities (right: dust optical depth at a lead time of 5 sols). b, Surface temperature at one equatorial grid point over four sols (black), its training-year climatology (gray) and the departure that the network predicts (vermilion). c, Dust optical depth of the reanalysis averaged between 60° S and 60° N (six-sol running median) with the training, validation and test years; triangles mark the three global dust storms.",
-  "legenda_pt": "Como o Mars-ENS funciona. No alto, um passo de previsão: a atmosfera em dois instantes entra por duas vias (ventos e pressão; temperatura, gelo de CO2 e poeira), atravessa doze blocos de atenção e sai como a mudança para o quarto de sol seguinte. Repetido 40 vezes, o passo chega a 10 sóis, e 50 membros geram média, dispersão e probabilidades. Embaixo, à esquerda, a temperatura do solo oscila mais de 80 K por sol, mas o desvio que a rede aprende (laranja) é pequeno. À direita, a poeira da reanálise, com os períodos de treino, validação e teste e as três tempestades globais (triângulos).",
-  "alt": "Diagrama com mapas coloridos empilhados à esquerda, blocos azuis, verdes e laranja no centro e mapas de saída à direita; embaixo, um gráfico de linha preta oscilante com linha laranja quase plana e um gráfico de linha preta com picos marcados por triângulos.",
-  "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
- },
- {
-  "id": "fig02",
-  "arquivo": "imagens/fig02.png",
-  "rotulo_original": "Figure 2",
-  "pagina": 5,
-  "legenda_original": "Figure 2: Forecast error of Mars-ENS in the test years. Latitude-weighted RMSE against lead time for 1,062 forecasts started every 1.25 sols in MY34–35. a, Surface pressure. b, Surface temperature. c, Dust optical depth. d,e, Temperature and zonal wind on the lowest level. f–h, Temperature, zonal wind and meridional wind at σ = 0.56. i,j, Temperature and zonal wind at σ = 0.009. The Mars-ENS ensemble mean uses 50 members; the single forecast is the same architecture after one-step training.",
-  "legenda_pt": "Erro das previsões nos dois anos de teste, para dez variáveis: pressão e temperatura do solo, poeira, e temperatura e ventos perto do chão, à meia altura e no alto. Cada painel mostra a raiz do erro quadrático médio em função da antecedência, de 0 a 10 sóis. A linha laranja grossa, média do conjunto do Mars-ENS, fica abaixo das referências simples e das redes SFNO e U-Net em quase todos os painéis; no da poeira, que inclui a temporada da tempestade de 2018, as curvas aparecem quase coladas, exceto a da climatologia, bem mais alta. A linha azul escura, uma previsão única, se afasta com o tempo.",
-  "alt": "Dez pequenos gráficos de linhas em duas fileiras, cada um com eixo horizontal de 0 a 10; uma linha laranja grossa fica em geral por baixo de linhas azuis, verdes, cinza, amarelas e de uma linha rosa em zigue-zague.",
-  "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
- },
- {
-  "id": "fig03",
-  "arquivo": "imagens/fig03.png",
-  "rotulo_original": "Figure 3",
-  "pagina": 6,
-  "legenda_original": "Figure 3: Probabilistic skill of Mars-ENS in the test years. As Fig. 2, for the fair CRPS. For the deterministic forecasts the CRPS is the mean absolute error. The dashed gray line is the climatological ensemble, whose members are the analyses of the nine training years at the same season and time of day.",
-  "legenda_pt": "O mesmo teste da figura anterior, agora medido pelo CRPS, nota da previsão probabilística que premia acertar o valor e também medir bem a própria incerteza; quanto menor, melhor. Para previsões únicas, a nota equivale ao erro absoluto médio. A linha laranja grossa, o conjunto de 50 membros do Mars-ENS, fica abaixo das demais em quase todas as variáveis e antecedências, inclusive do conjunto climatológico tracejado, montado com os nove anos de treino na mesma estação e hora do dia.",
-  "alt": "Dez pequenos gráficos de linhas em duas fileiras, com eixo horizontal de 0 a 10; a linha laranja grossa fica quase sempre no ponto mais baixo, abaixo de linhas azuis, verdes, amarelas, rosa e de uma linha cinza tracejada.",
-  "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
- },
- {
-  "id": "fig04",
-  "arquivo": "imagens/fig04.png",
-  "rotulo_original": "Figure 4",
-  "pagina": 7,
-  "legenda_original": "Figure 4: Example forecast at a lead time of five sols. Departures from the training-year climatology for a forecast started at Ls = 18.8° of MY34. a–c, Surface pressure in the reanalysis, the Mars-ENS ensemble mean and the SFNO. d–f, Temperature at σ = 0.56. g–i, Meridional wind at σ = 0.56. Thin contours show the topography. The pattern correlation with the reanalysis is given below each forecast.",
-  "legenda_pt": "Exemplo de previsão cinco sóis à frente, iniciada no começo da primavera do hemisfério norte no ano marciano 34. Os mapas mostram desvios em relação à média dos anos de treino: na primeira fileira, a pressão do solo; na segunda, a temperatura à meia altura; na terceira, o vento norte-sul à meia altura. Vermelho indica valor acima do normal; azul, abaixo. À esquerda está a reanálise, no centro o Mars-ENS e à direita a rede SFNO; o número sob cada mapa, a correlação de padrão, é maior no Mars-ENS do que na SFNO.",
-  "alt": "Nove mapas ovais de Marte em três fileiras e três colunas, coloridos em tons de azul e vermelho, com contornos finos do relevo e uma barra de cores sob cada fileira.",
-  "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
- },
- {
-  "id": "fig05",
-  "arquivo": "imagens/fig05.png",
-  "rotulo_original": "Figure 5",
-  "pagina": 7,
-  "legenda_original": "Figure 5: Forecasts at the InSight landing site. a,b, RMSE of surface pressure and of the zonal wind on the lowest level against the reanalysis at the grid box of the lander, for the 1,062 test forecasts. TCN and TiDE are point time-series models retrained on the same training years. c, RMSE of surface pressure against the pressure measured by the lander; the black line is the reanalysis itself at the valid times of the forecasts.",
-  "legenda_pt": "Teste num único ponto, a célula da grade onde pousou a sonda InSight. Nos dois primeiros painéis, o erro do Mars-ENS (laranja) contra a reanálise, para a pressão e o vento perto do chão, fica abaixo do de dois modelos de séries temporais (TCN e TiDE), da SFNO e da melhor referência simples. No terceiro, a comparação é com a pressão medida pela própria sonda: o Mars-ENS se mantém no nível de erro da reanálise (linha preta), perto de 17 pascals, até 10 sóis, enquanto os demais pioram.",
-  "alt": "Três gráficos de linhas lado a lado com eixo horizontal de 0 a 10; nos dois primeiros, uma linha laranja grossa fica abaixo de linhas verde, rosa, amarela e cinza; no terceiro, linhas com pontos, e a laranja acompanha uma linha preta enquanto as outras sobem.",
-  "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
- },
- {
-  "id": "fig06",
-  "arquivo": "imagens/fig06.png",
-  "rotulo_original": "Figure 6",
-  "pagina": 8,
-  "legenda_original": "Figure 6: Contribution of the design choices in the validation year. RMSE against lead time for 527 forecasts of 16 members in MY33. a–d, Definition of the training target at the stage of rollouts to 2 sols: the plain change over a quarter sol, the departure from the climatological change for all channels, and the departure for the surface set only (Mars-ENS). e–g, Training stages of Mars-ENS added one at a time, from light to dark. h, Ratio of ensemble spread to the error of the ensemble mean, averaged over the ten headline variables.",
-  "legenda_pt": "Estudo de ablação no ano marciano 33, o de validação: o que cada escolha de projeto acrescenta. Em cima, três formas de definir o alvo do treino; prever o desvio em relação à mudança climatológica só no grupo de variáveis de superfície (laranja, a versão final) reduz bastante o erro da temperatura do solo e limita a perda no vento à meia altura. Embaixo, as etapas de treino entram uma a uma, do tom claro ao escuro, e o erro a 10 sóis cai a cada etapa; o último painel mostra a razão entre dispersão e erro, perto de 0,8 a partir das etapas de rodadas.",
-  "alt": "Oito gráficos de linhas em duas fileiras com eixo horizontal de 0 a 10; em cima, linhas laranja, verde, azul e cinza; embaixo, linhas em tons de laranja do claro ao marrom escuro e uma linha cinza.",
-  "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
- },
- {
-  "id": "fig07",
-  "arquivo": "imagens/fig07.png",
-  "rotulo_original": "Figure 7",
-  "pagina": 9,
-  "legenda_original": "Figure 7: Probabilistic forecasts of dust growth in the test years. a–c, Brier skill score against the event frequency for an increase of the dust optical depth of at least 0.1, 0.2 and 0.5 between the start and the lead time. d–f, Area under the ROC curve for the same events. The gray line is an ensemble of the increments observed in the nine training years over the same interval of the season.",
-  "legenda_pt": "Quanto o conjunto acerta sobre onde a poeira vai aumentar, nos anos de teste. As colunas tratam de aumentos da profundidade óptica de pelo menos 0,1, 0,2 e 0,5. Em cima, o índice de habilidade de Brier, positivo quando a previsão supera o simples conhecimento da frequência do evento; embaixo, a área sob a curva ROC, em que 0,5 equivale a um palpite às cegas e 1 a um acerto perfeito. O Mars-ENS (laranja) fica entre 0,74 e 0,85 de área, bem acima da referência sazonal (cinza).",
-  "alt": "Seis gráficos em duas fileiras com eixo horizontal de 1 a 10; em todos, uma linha laranja com pontos fica bem acima de uma linha cinza fina, e linhas pretas horizontais marcam 0 em cima e 0,5 embaixo.",
-  "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
- },
- {
-  "id": "fig08",
-  "arquivo": "imagens/fig08.png",
-  "rotulo_original": "Figure 8",
-  "pagina": 10,
-  "legenda_original": "Figure 8: Response of the atmosphere to the 2018 global dust storm. a–c, Surface temperature departure from the training-year climatology five sols after a start at Ls = 188° of MY34 in the reanalysis, in the Mars-ENS forecast with the dust column prescribed from the reanalysis, and in the free Mars-ENS forecast. d–f, The same for the temperature at σ = 0.56. g–j, RMSE over the 23 forecasts started at Ls = 183–200° for the temperature at σ = 0.56 and σ = 0.009 and the zonal wind at the same levels.",
-  "legenda_pt": "Resposta da atmosfera à tempestade global de 2018. Nos mapas, desvios de temperatura cinco sóis após um início durante o crescimento da tempestade: em cima, no solo; no meio, à meia altura. A reanálise, à esquerda, mostra o solo esfriando de dia sob a poeira e o ar aquecendo; o Mars-ENS reproduz isso quando recebe a poeira da reanálise (centro), mas não na previsão livre (direita). Embaixo, o erro das 23 previsões iniciadas na fase de crescimento: com a poeira dada (linha cheia), ele fica abaixo da previsão livre (tracejada), da SFNO e da melhor referência.",
-  "alt": "Seis mapas ovais de Marte em duas fileiras, em azul e vermelho, com uma grande mancha azul escura nos dois primeiros da fileira de cima e o terceiro quase sem cor; embaixo, quatro gráficos de linhas com linha laranja cheia, laranja tracejada, verde e cinza.",
-  "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
- },
- {
-  "id": "fig09",
-  "arquivo": "imagens/fig09.png",
-  "rotulo_original": "Figure 9",
-  "pagina": 11,
-  "legenda_original": "Figure 9: Global dust storms inside and outside the training years. Dust optical depth averaged between 60° S and 60° N for forecasts started during the growth of the storms of MY25 and MY28 (training years; a–e) and MY34 (test year; f–h). The blue line accumulates the one-step forecasts made from the reanalysis itself.",
-  "legenda_pt": "Tempestades globais dentro e fora do treino. Cada painel mostra a profundidade óptica média entre 60° S e 60° N ao longo de 10 sóis, a partir de inícios durante o crescimento das tempestades. Nos anos marcianos 25 e 28, que a rede viu no treino, a média do conjunto (laranja) acompanha a reanálise (preto). No ano 34, o da tempestade de 2018, ela fica perto do valor inicial ou cai enquanto a poeira real dispara. A linha azul, que soma as mudanças previstas passo a passo a partir da própria reanálise, desce e chega a valores abaixo de zero, sem sentido físico por ser uma soma de variações.",
-  "alt": "Oito gráficos de linhas em duas fileiras com eixo horizontal de 0 a 10; nos cinco primeiros, linhas preta, laranja e azul sobem juntas; nos três últimos, a preta sobe, a laranja fica quase plana e a azul desce.",
-  "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
- },
- {
-  "id": "fig10",
-  "arquivo": "imagens/fig10.png",
-  "rotulo_original": "Figure 10",
-  "pagina": 12,
-  "legenda_original": "Figure 10: Leave-one-storm-out experiments. Dust optical depth averaged between 60° S and 60° N for forecasts started during the growth of the storms of MY25 (a–d) and MY28 (e–h). Vermilion, Mars-ENS, whose training years include both storms; blue, the same training sequence without the year of the storm shown. Thin lines are ensemble members.",
-  "legenda_pt": "O teste decisivo: retreinar o modelo sem o ano de uma tempestade. Cada painel mostra a profundidade óptica média entre 60° S e 60° N a partir de quatro inícios na tempestade do ano marciano 25 (em cima) e do ano 28 (embaixo). O Mars-ENS completo (laranja) acompanha a reanálise (preto); a mesma receita de treino sem aquele ano (azul) não prevê o crescimento e mantém a poeira estável ou em queda. As linhas finas são os membros de cada conjunto.",
-  "alt": "Oito gráficos de linhas em duas fileiras com eixo horizontal de 0 a 10; em cada um, linhas preta e laranja sobem juntas, cercadas de linhas laranja finas, enquanto uma linha azul grossa, cercada de linhas azuis finas, fica plana ou desce.",
-  "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
- },
- {
-  "id": "fig11",
-  "arquivo": "imagens/fig11.png",
-  "rotulo_original": "Figure 11",
-  "pagina": 14,
-  "legenda_original": "Figure 11: Internal features that carry the forecast of storm growth. a, Share of the forecast 10-sol growth of the area-mean dust optical depth (eight starts in the MY25 and MY28 storms) that is removed when the features with the largest contribution are switched off; open symbols show ten random features (five draws) and ten features matched in mean activation (three draws). b,c, Forecasts from one start in each training storm with features switched off; thin gray lines, ten random features off. d, Mean activation of the ten features by Mars year in the seasons of the MY25 and MY28 storms, scaled by the maximum of each row; MY34 is a test year, and triangles mark the global dust storms. e, Change of the validation-year RMSE, averaged over all channels, with the first one, three and ten features switched off; the dashed line marks 1%. f, Optical depth 10 sols after three starts in the 2018 storm in the reanalysis, in Mars-ENS and with the damping feature switched off; gray bars give the value at the start.",
-  "legenda_pt": "Dentro da rede: um *autoencoder* esparso decompõe a atividade interna em 2.048 características. Em a, desligar as dez mais influentes apaga o crescimento previsto nas tempestades de treino, o que dez sorteadas não fazem. Em b e c, previsões com características desligadas. Em d, quando as dez ficam ativas, ano a ano; algumas só acendem no ano 28. Em e, o custo de desligá-las fora das tempestades. Em f, na tempestade de 2018, desligar uma única característica amortecedora faz a previsão iniciada mais tarde alcançar a reanálise.",
-  "alt": "Seis painéis: um gráfico de linha laranja crescente com quadrados azuis e círculos cinza perto de zero; dois gráficos de linhas preta, laranja e azuis; dois mapas de calor em tons de azul; um gráfico de três linhas azuis com pontos; e um gráfico de pontos pretos, laranja e losangos azuis escuros.",
-  "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
- }
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1: Overview of Mars-ENS. a, One forecast step. The states at t − 1/4 sol and t (109 channels each; the maps are reanalysis fields at Ls = 225° of Mars year 35) enter two convolutional stems, one for the winds and surface pressure and one for temperature, surface temperature, CO2 ice and dust; the insolation and the topography are added as forcing. Six attention blocks act on the dynamics tokens, six further blocks on all tokens, and a convolutional head returns the change over a quarter sol. For the surface set (surface temperature, air temperature on the 11 lowest levels and surface pressure) the network predicts the departure from the climatological change. The step is repeated 40 times to reach 10 sols, and 50 members with independent dropout masks give the ensemble mean, the spread and event probabilities (right: dust optical depth at a lead time of 5 sols). b, Surface temperature at one equatorial grid point over four sols (black), its training-year climatology (gray) and the departure that the network predicts (vermilion). c, Dust optical depth of the reanalysis averaged between 60° S and 60° N (six-sol running median) with the training, validation and test years; triangles mark the three global dust storms.",
+    "legenda_pt": "Como o Mars-ENS funciona. No alto, um passo de previsão: a atmosfera em dois instantes entra por duas vias (ventos e pressão; temperatura, gelo de CO₂ e poeira), atravessa doze blocos de atenção e sai como a mudança para o quarto de sol seguinte. Repetido 40 vezes, o passo chega a 10 sóis, e 50 membros geram média, dispersão e probabilidades. Embaixo, à esquerda, a temperatura do solo oscila mais de 80 K por sol, mas o desvio que a rede aprende (laranja) é pequeno. À direita, a poeira da reanálise, com os períodos de treino, validação e teste e as três tempestades globais (triângulos).",
+    "alt": "Diagrama com mapas coloridos empilhados à esquerda, blocos azuis, verdes e laranja no centro e mapas de saída à direita; embaixo, um gráfico de linha preta oscilante com linha laranja quase plana e um gráfico de linha preta com picos marcados por triângulos.",
+    "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2: Forecast error of Mars-ENS in the test years. Latitude-weighted RMSE against lead time for 1,062 forecasts started every 1.25 sols in MY34–35. a, Surface pressure. b, Surface temperature. c, Dust optical depth. d,e, Temperature and zonal wind on the lowest level. f–h, Temperature, zonal wind and meridional wind at σ = 0.56. i,j, Temperature and zonal wind at σ = 0.009. The Mars-ENS ensemble mean uses 50 members; the single forecast is the same architecture after one-step training.",
+    "legenda_pt": "Erro das previsões nos dois anos de teste, para dez variáveis: pressão e temperatura do solo, poeira, e temperatura e ventos perto do chão, à meia altura e no alto. Cada painel mostra a raiz do erro quadrático médio em função da antecedência, de 0 a 10 sóis. A linha laranja grossa, média do conjunto do Mars-ENS, fica abaixo das referências simples e das redes SFNO e U-Net em quase todos os painéis; no da poeira, que inclui a temporada da tempestade de 2018, as curvas aparecem quase coladas, exceto a da climatologia, bem mais alta. A linha azul escura, uma previsão única, se afasta com o tempo.",
+    "alt": "Dez pequenos gráficos de linhas em duas fileiras, cada um com eixo horizontal de 0 a 10; uma linha laranja grossa fica em geral por baixo de linhas azuis, verdes, cinza, amarelas e de uma linha rosa em zigue-zague.",
+    "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 6,
+    "legenda_original": "Figure 3: Probabilistic skill of Mars-ENS in the test years. As Fig. 2, for the fair CRPS. For the deterministic forecasts the CRPS is the mean absolute error. The dashed gray line is the climatological ensemble, whose members are the analyses of the nine training years at the same season and time of day.",
+    "legenda_pt": "O mesmo teste da figura anterior, agora medido pelo CRPS, nota da previsão probabilística que premia acertar o valor e também medir bem a própria incerteza; quanto menor, melhor. Para previsões únicas, a nota equivale ao erro absoluto médio. A linha laranja grossa, o conjunto de 50 membros do Mars-ENS, fica abaixo das demais em quase todas as variáveis e antecedências, inclusive do conjunto climatológico tracejado, montado com os nove anos de treino na mesma estação e hora do dia.",
+    "alt": "Dez pequenos gráficos de linhas em duas fileiras, com eixo horizontal de 0 a 10; a linha laranja grossa fica quase sempre no ponto mais baixo, abaixo de linhas azuis, verdes, amarelas, rosa e de uma linha cinza tracejada.",
+    "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 7,
+    "legenda_original": "Figure 4: Example forecast at a lead time of five sols. Departures from the training-year climatology for a forecast started at Ls = 18.8° of MY34. a–c, Surface pressure in the reanalysis, the Mars-ENS ensemble mean and the SFNO. d–f, Temperature at σ = 0.56. g–i, Meridional wind at σ = 0.56. Thin contours show the topography. The pattern correlation with the reanalysis is given below each forecast.",
+    "legenda_pt": "Exemplo de previsão cinco sóis à frente, iniciada no começo da primavera do hemisfério norte no ano marciano 34. Os mapas mostram desvios em relação à média dos anos de treino: na primeira fileira, a pressão do solo; na segunda, a temperatura à meia altura; na terceira, o vento norte-sul à meia altura. Vermelho indica valor acima do normal; azul, abaixo. À esquerda está a reanálise, no centro o Mars-ENS e à direita a rede SFNO; o número sob cada mapa, a correlação de padrão, é maior no Mars-ENS do que na SFNO.",
+    "alt": "Nove mapas ovais de Marte em três fileiras e três colunas, coloridos em tons de azul e vermelho, com contornos finos do relevo e uma barra de cores sob cada fileira.",
+    "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 7,
+    "legenda_original": "Figure 5: Forecasts at the InSight landing site. a,b, RMSE of surface pressure and of the zonal wind on the lowest level against the reanalysis at the grid box of the lander, for the 1,062 test forecasts. TCN and TiDE are point time-series models retrained on the same training years. c, RMSE of surface pressure against the pressure measured by the lander; the black line is the reanalysis itself at the valid times of the forecasts.",
+    "legenda_pt": "Teste num único ponto, a célula da grade onde pousou a sonda InSight. Nos dois primeiros painéis, o erro do Mars-ENS (laranja) contra a reanálise, para a pressão e o vento perto do chão, fica abaixo do de dois modelos de séries temporais (TCN e TiDE) e da SFNO. A melhor referência simples (cinza) só erra menos na pressão, aos 9 e 10 sóis. No terceiro, a comparação é com a pressão medida pela própria sonda: o Mars-ENS se mantém no nível de erro da reanálise (linha preta), perto de 17 pascals, até 10 sóis, enquanto os demais pioram.",
+    "alt": "Três gráficos de linhas lado a lado com eixo horizontal de 0 a 10. Nos dois primeiros, uma linha laranja grossa fica abaixo de linhas verde, rosa e amarela e, quase sempre, de uma cinza em zigue-zague, que no primeiro gráfico termina um pouco abaixo dela. No terceiro, linhas com pontos, e a laranja acompanha uma linha preta enquanto as outras sobem.",
+    "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 8,
+    "legenda_original": "Figure 6: Contribution of the design choices in the validation year. RMSE against lead time for 527 forecasts of 16 members in MY33. a–d, Definition of the training target at the stage of rollouts to 2 sols: the plain change over a quarter sol, the departure from the climatological change for all channels, and the departure for the surface set only (Mars-ENS). e–g, Training stages of Mars-ENS added one at a time, from light to dark. h, Ratio of ensemble spread to the error of the ensemble mean, averaged over the ten headline variables.",
+    "legenda_pt": "Estudo de ablação no ano marciano 33, o de validação: o que cada escolha de projeto acrescenta. Em cima, três formas de definir o alvo do treino; prever o desvio em relação à mudança climatológica só no grupo de variáveis de superfície (laranja, a versão final) reduz bastante o erro da temperatura do solo e limita a perda no vento à meia altura. Embaixo, as etapas de treino entram uma a uma, do tom claro ao escuro, e o erro a 10 sóis cai a cada etapa; o último painel mostra a razão entre dispersão e erro, perto de 0,8 a partir das etapas de rodadas.",
+    "alt": "Oito gráficos de linhas em duas fileiras com eixo horizontal de 0 a 10; em cima, linhas laranja, verde, azul e cinza; embaixo, linhas em tons de laranja do claro ao marrom escuro e uma linha cinza.",
+    "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 9,
+    "legenda_original": "Figure 7: Probabilistic forecasts of dust growth in the test years. a–c, Brier skill score against the event frequency for an increase of the dust optical depth of at least 0.1, 0.2 and 0.5 between the start and the lead time. d–f, Area under the ROC curve for the same events. The gray line is an ensemble of the increments observed in the nine training years over the same interval of the season.",
+    "legenda_pt": "Quanto o conjunto acerta sobre onde a poeira vai aumentar, nos anos de teste. As colunas tratam de aumentos da profundidade óptica de pelo menos 0,1, 0,2 e 0,5. Em cima, o índice de habilidade de Brier, positivo quando a previsão supera o simples conhecimento da frequência do evento; embaixo, a área sob a curva ROC, em que 0,5 equivale a um palpite às cegas e 1 a um acerto perfeito. O Mars-ENS (laranja) fica entre 0,74 e 0,85 de área, bem acima da referência sazonal (cinza).",
+    "alt": "Seis gráficos em duas fileiras com eixo horizontal de 1 a 10; em todos, uma linha laranja com pontos fica bem acima de uma linha cinza fina, e linhas pretas horizontais marcam 0 em cima e 0,5 embaixo.",
+    "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 10,
+    "legenda_original": "Figure 8: Response of the atmosphere to the 2018 global dust storm. a–c, Surface temperature departure from the training-year climatology five sols after a start at Ls = 188° of MY34 in the reanalysis, in the Mars-ENS forecast with the dust column prescribed from the reanalysis, and in the free Mars-ENS forecast. d–f, The same for the temperature at σ = 0.56. g–j, RMSE over the 23 forecasts started at Ls = 183–200° for the temperature at σ = 0.56 and σ = 0.009 and the zonal wind at the same levels.",
+    "legenda_pt": "Resposta da atmosfera à tempestade global de 2018. Nos mapas, desvios de temperatura cinco sóis após um início durante o crescimento da tempestade: em cima, no solo; no meio, à meia altura. A reanálise, à esquerda, mostra o solo esfriando de dia sob a poeira e o ar aquecendo; o Mars-ENS reproduz isso quando recebe a poeira da reanálise (centro), mas não na previsão livre (direita). Embaixo, o erro das 23 previsões iniciadas na fase de crescimento: com a poeira dada (linha cheia), ele fica abaixo da previsão livre (tracejada), da SFNO e da melhor referência.",
+    "alt": "Seis mapas ovais de Marte em duas fileiras, em azul e vermelho, com uma grande mancha azul escura nos dois primeiros da fileira de cima e o terceiro quase sem cor; embaixo, quatro gráficos de linhas com linha laranja cheia, laranja tracejada, verde e cinza.",
+    "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 11,
+    "legenda_original": "Figure 9: Global dust storms inside and outside the training years. Dust optical depth averaged between 60° S and 60° N for forecasts started during the growth of the storms of MY25 and MY28 (training years; a–e) and MY34 (test year; f–h). The blue line accumulates the one-step forecasts made from the reanalysis itself.",
+    "legenda_pt": "Tempestades globais dentro e fora do treino. Cada painel mostra a profundidade óptica média entre 60° S e 60° N ao longo de 10 sóis, a partir de inícios durante o crescimento das tempestades. Nos anos marcianos 25 e 28, que a rede viu no treino, a média do conjunto (laranja) acompanha a reanálise (preto). No ano 34, o da tempestade de 2018, ela fica perto do valor inicial ou cai enquanto a poeira real dispara. A linha azul, que soma as mudanças previstas passo a passo a partir da própria reanálise, desce e chega a valores abaixo de zero, sem sentido físico por ser uma soma de variações.",
+    "alt": "Oito gráficos de linhas em duas fileiras com eixo horizontal de 0 a 10; nos cinco primeiros, linhas preta, laranja e azul sobem juntas; nos três últimos, a preta sobe, a laranja fica quase plana nos dois primeiros e desce no último, e a azul desce até abaixo de zero.",
+    "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 12,
+    "legenda_original": "Figure 10: Leave-one-storm-out experiments. Dust optical depth averaged between 60° S and 60° N for forecasts started during the growth of the storms of MY25 (a–d) and MY28 (e–h). Vermilion, Mars-ENS, whose training years include both storms; blue, the same training sequence without the year of the storm shown. Thin lines are ensemble members.",
+    "legenda_pt": "O teste decisivo: retreinar o modelo sem o ano de uma tempestade. Cada painel mostra a profundidade óptica média entre 60° S e 60° N a partir de quatro inícios na tempestade do ano marciano 25 (em cima) e do ano 28 (embaixo). O Mars-ENS completo (laranja) acompanha a reanálise (preto); a mesma receita de treino sem aquele ano (azul) não prevê o crescimento e mantém a poeira estável ou em queda. As linhas finas são os membros de cada conjunto.",
+    "alt": "Oito gráficos de linhas em duas fileiras com eixo horizontal de 0 a 10; em cada um, linhas preta e laranja sobem juntas, cercadas de linhas laranja finas, enquanto uma linha azul grossa, cercada de linhas azuis finas, fica plana ou desce.",
+    "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 14,
+    "legenda_original": "Figure 11: Internal features that carry the forecast of storm growth. a, Share of the forecast 10-sol growth of the area-mean dust optical depth (eight starts in the MY25 and MY28 storms) that is removed when the features with the largest contribution are switched off; open symbols show ten random features (five draws) and ten features matched in mean activation (three draws). b,c, Forecasts from one start in each training storm with features switched off; thin gray lines, ten random features off. d, Mean activation of the ten features by Mars year in the seasons of the MY25 and MY28 storms, scaled by the maximum of each row; MY34 is a test year, and triangles mark the global dust storms. e, Change of the validation-year RMSE, averaged over all channels, with the first one, three and ten features switched off; the dashed line marks 1%. f, Optical depth 10 sols after three starts in the 2018 storm in the reanalysis, in Mars-ENS and with the damping feature switched off; gray bars give the value at the start.",
+    "legenda_pt": "Dentro da rede: um *autoencoder* esparso decompõe a atividade interna em 2.048 características. Em a, desligar as dez mais influentes apaga o crescimento previsto nas tempestades de treino, o que dez sorteadas não fazem. Em b e c, previsões com características desligadas. Em d, quando as dez ficam ativas, ano a ano; algumas só acendem no ano 28. Em e, o custo de desligá-las fora das tempestades. Em f, na tempestade de 2018, desligar uma única característica amortecedora faz a previsão iniciada mais tarde alcançar a reanálise.",
+    "alt": "Seis painéis. Um gráfico de linha laranja crescente com quadrados azuis e círculos cinza perto de zero; dois gráficos de linhas preta, laranja e azuis; dois mapas de calor em tons de azul; um gráfico de três linhas azuis com pontos; e um gráfico de pontos pretos, laranja e losangos azuis escuros.",
+    "credito": "Crédito: Cheon (2026), arXiv:2612.20405 (preprint) · CC BY 4.0"
+  }
 ]

@@ -6,7 +6,7 @@ A escolha pesa porque meteoritos são amostras de asteroides, da Lua e de Marte 
 
 O plano aparece numa prévia publicada em 3 de dezembro de 2026 no blog do ANSMET, ligado à Case Western Reserve University, nos Estados Unidos. O post, assinado por Ralph Harvey, que comandou o programa de 1996 a 2023, foi republicado pelo site Astrobiology.com em 17 de dezembro.
 
-O alvo, chamado DOM Main, é uma extensa mancha de gelo azul, gelo antigo e compacto exposto pelo vento. Fica nas cabeceiras da geleira Beardmore, nas Montanhas Transantárticas, a uns 520 quilômetros do Polo Sul, pouco mais que de São Paulo a Belo Horizonte.
+O alvo, DOM Main, é uma extensa mancha de gelo azul antigo, exposto pelo vento, nas cabeceiras da geleira Beardmore, nas Montanhas Transantárticas. Pelas contas da reportagem, fica a uns 520 quilômetros do Polo Sul, pouco mais que de São Paulo a Belo Horizonte.
 
 A Antártida concentra meteoritos porque o gelo funciona como uma esteira lenta, que leva as pedras caídas até barreiras como montanhas. Ali, o vento desgasta o gelo, na chamada ablação, e as rochas ficam, como o sal numa salina quando a água evapora.
 

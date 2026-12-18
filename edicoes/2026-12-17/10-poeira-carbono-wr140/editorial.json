@@ -35,7 +35,7 @@
     "ASTROBIOLOGIA",
     "ASTRONOMIA INFRAVERMELHA"
   ],
-  "estimativa_palavras": 6099,
+  "estimativa_palavras": 6105,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -49,8 +49,7 @@
       "papel": "pauta da edição; o post reproduz o resumo do arXiv e foi lido a partir de cópia já salva, sem nova consulta ao site"
     },
     {
-      "titulo": "DOI 10.3847/1538-4357/aeca4c, do The Astrophysical Journal, indicado no registro do arXiv",
-      "url": "https://doi.org/10.3847/1538-4357/aeca4c",
+      "titulo": "DOI 10.3847/1538-4357/aeca4c, do The Astrophysical Journal, indicado no registro do arXiv e ainda não ativo em 18 de dezembro de 2026",
       "papel": "conferência do estágio de publicação feita na apuração da edição: em 18 de dezembro de 2026 o DOI ainda não estava ativo, por isso a reportagem não trata o trabalho como publicado nem como aceito"
     }
   ]

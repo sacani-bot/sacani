@@ -16,7 +16,7 @@ O método aproveita o trânsito, a passagem do planeta na frente da estrela, qua
 
 Meia órbita depois, no eclipse secundário, o planeta some atrás da estrela, e a queda no brilho revela a luz dele. Acompanhar a órbita inteira, como nas fases da Lua, dá a curva de fase, que compara o lado do dia com o da noite.
 
-Observar um trânsito ou eclipse típico leva 6 horas, e uma curva de fase, de 1 a 3 dias, por maior que seja o espelho. Como o satélite caçador de planetas TESS, da NASA, já revelou milhares de planetas em trânsito, nenhum telescópio sozinho dá conta de todos.
+Observar um trânsito ou eclipse típico leva 6 horas, e uma curva de fase, de 1 a 3 dias, por maior que seja o espelho. Como o satélite caçador de planetas TESS, da NASA, já reuniu milhares de candidatos a planeta, nenhum telescópio sozinho dá conta de todos.
 
 O Telescópio Espacial James Webb, com 40 vezes a área coletora da Ariel, fica com os mundos menores e mais frios. A Ariel fará um recenseamento, com as mesmas perguntas a centenas de planetas grandes, como os Júpiteres quentes, gigantes que dão a volta na estrela em poucos dias.
 
@@ -32,11 +32,11 @@ Cowan trata a astrofísica estelar como parâmetro de incômodo, que não intere
 
 As manchas estelares, mais frias e escuras, e as fáculas, mais quentes e brilhantes, criam outro problema. Mesmo fora do caminho do planeta, elas alteram a cor média do disco e imprimem no espectro assinaturas falsas, o chamado efeito da fonte de luz do trânsito.
 
-Há ainda as erupções, liberações súbitas de energia magnética comuns em anãs vermelhas como TRAPPIST-1, a cerca de 40 anos-luz. Segundo Cowan, além de atrapalhar as medidas, esses clarões podem mudar a química atmosférica dos planetas, ponto que interessa à astrobiologia.
+Há ainda as erupções, liberações súbitas de energia magnética comuns em anãs vermelhas, estrelas pequenas e frias, como TRAPPIST-1. Segundo Cowan, além de atrapalhar as medidas, esses clarões podem mudar a química atmosférica dos planetas, ponto que interessa à astrobiologia.
 
 A rotação da estrela, que leva manchas para dentro e para fora de vista, pesa nas curvas de fase, que duram dias. Monitorar a estrela ao mesmo tempo ajuda, e “a Ariel fornecerá fotometria óptica simultânea em todas as observações”, escreveu Cowan no artigo.
 
-A relação também vale ao contrário: a missão vai reunir dados uniformes de centenas de estrelas. Com cerca de quatro ocultações, passagens na frente ou atrás da estrela, ou uma curva de fase por dia, Cowan cita aprendizado de máquina e inteligência artificial como saídas para o volume.
+A relação também vale ao contrário: a missão vai reunir dados uniformes de centenas de estrelas. Com cerca de quatro ocultações, em que um astro encobre o outro, ou uma curva de fase por dia, Cowan cita aprendizado de máquina e inteligência artificial como saídas para o volume.
 
 Há limites: é uma revisão baseada numa palestra, sem dados novos, com opiniões que Cowan declara pessoais, não do consórcio da missão, da agência canadense ou da ESA. O cronograma é um esboço, os alvos seguem em definição e páginas da ESA de 2020 e 2022 previam lançamento em 2029.
 

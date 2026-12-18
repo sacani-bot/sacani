@@ -4,7 +4,7 @@ A anã marrom mais fria que se conhece, W0855−07, corpo pequeno demais para ac
 
 Isso importa porque W0855−07, a 7,4 anos-luz, é o quarto sistema mais próximo do Sol e tem massa de planeta gigante. Para quem estuda corpos menores que estrelas, ela é “uma referência crucial para as atmosferas subestelares e exoplanetárias”, escreveram os autores no artigo.
 
-Kevin Luhman, da Universidade Estadual da Pensilvânia, achou a anã em 2014, em imagens do WISE, telescópio da NASA que mapeou o céu no infravermelho, porque ela mudava de lugar depressa. Só Alfa Centauri, a Estrela de Barnard e o par Luhman 16 ficam mais perto.
+Kevin Luhman, da Universidade Estadual da Pensilvânia, anunciou em 2014 a descoberta da anã, que mudava de lugar depressa nas imagens do WISE, telescópio da NASA que mapeou o céu no infravermelho. Só Alfa Centauri, a Estrela de Barnard e o par Luhman 16 ficam mais perto.
 
 Anãs marrons nascem como as estrelas, do colapso de uma nuvem de gás, mas não têm massa para sustentar a fusão do hidrogênio. Esfriam devagar, como brasa tirada da fogueira, e as mais frias formam a classe Y, abaixo de uns 500 kelvins, perto de 230 °C.
 
@@ -16,7 +16,7 @@ O primeiro autor é Mattia Libralato, do Observatório Astronômico de Pádua, n
 
 O método é a astrometria, o ofício de medir posições de astros com máxima exatidão. A equipe juntou medidas do Hubble, do Webb e do Spitzer feitas entre 2013 e 2024; no Hubble a anã mal aparece, mas no Webb surge brilhante e bem medida.
 
-O movimento próprio, o deslocamento da anã no céu, chega a 8,15 segundos de arco por ano, e o segundo de arco é a 3.600ª parte de um grau. Nesse ritmo, ela cruza a largura da Lua cheia em pouco mais de dois séculos.
+Pelas contas da reportagem, o movimento próprio, o deslocamento da anã no céu, chega a 8,15 segundos de arco por ano, cada um a 3.600ª parte de um grau. Nesse ritmo, ela cruza a largura da Lua cheia em pouco mais de dois séculos.
 
 A distância vem da paralaxe: o polegar estendido parece pular contra o fundo quando alternamos os olhos, e a Terra, ao contornar o Sol, faz o papel dos olhos. A paralaxe da anã, 439,9 milésimos de segundo de arco, equivale a uma moeda de 1 centímetro vista a 4,7 quilômetros.
 
@@ -40,7 +40,7 @@ Nenhum sinal apareceu. Se W0855−07 tiver 3 massas de Júpiter, a busca recuper
 
 Há limites claros. Sozinha, a estimativa geométrica da velocidade mal se distingue de zero, e mundos menores escapam: “planetas abaixo do porte de gigante parecem fora do alcance dos nossos dados”, escreveram os autores no artigo, que chamam essa busca simulada de experimento simples.
 
-Os pesquisadores apontam o Webb, que já superou o Hubble nesse tipo de medida, como o caminho para levar a busca a planetas menores, e a próxima rodada pode dizer se a anã mais fria que se conhece viaja mesmo sozinha.
+Os pesquisadores apontam o Webb, que já superou o Hubble nesse tipo de medida, como o caminho para levar a busca a planetas menores em torno da anã mais fria que se conhece.
 
 O estudo foi aceito para publicação na revista Astronomy & Astrophysics e está disponível no arXiv.
 

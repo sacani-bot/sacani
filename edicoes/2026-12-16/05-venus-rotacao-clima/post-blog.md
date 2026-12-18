@@ -26,7 +26,7 @@ Para medir o efeito, a dupla rodou 50.000 simulações pelo método de Monte Car
 
 Se o giro estiver lento quando o vapor se condensa, surge o estado habitável, com nuvens densas e maré térmica forte. Só que essa maré acelera a rotação até desfazer as nuvens e soltar o efeito estufa descontrolado, como quem serra o galho em que está sentado.
 
-Nas simulações que terminam com a rotação real, a fase habitável dura em média 130 milhões de anos, e a mais longa, 290 milhões, que o artigo arredonda para 300 milhões. Num calendário de um ano com toda a história do Sistema Solar, esse teto ocuparia menos de 24 dias.
+Nas simulações que terminam com a rotação real, a fase habitável dura em média 130 milhões de anos, e a mais longa, 290 milhões (300, no resumo). Pelas contas da reportagem, se a idade do Sistema Solar fosse um ano, esse teto duraria menos de 24 dias.
 
 Para chegar perto do teto, Vênus teria de começar girando devagar. O Sol ganha brilho com o tempo, e o período de rotação mínimo para sustentar as nuvens sobe de 16 dias, no início, para mais de 200 dias hoje, o que encurta as fases habitáveis mais recentes.
 
@@ -36,7 +36,7 @@ Os períodos habitáveis que poderiam ter ficado registrados nas tesselas, possi
 
 O giro atual guarda pistas do nascimento de Vênus: nenhum Vênus virtual nascido com período abaixo de 4 dias chegou a ele, e corpos rochosos poupados de marés fortes, como Vesta e Marte, giram em 5 a 25 horas. Para a dupla, isso sugere que um impacto gigante ou marés bem mais eficazes frearam Vênus no início.
 
-Pelo modelo, o mecanismo vale para outros mundos. Planetas como Vênus em torno de estrelas parecidas com o Sol “dificilmente serão observados num estado habitável”, escreveram os autores no artigo, e teriam mais chance de um clima ameno duradouro em torno das estrelas K, as anãs laranja, menores e mais frias que o Sol.
+Pelo modelo, o mecanismo vale para outros mundos. Planetas como Vênus “dificilmente serão observados num estado habitável” em torno de estrelas parecidas com o Sol, escreveram os autores no artigo, e teriam mais chance de um clima ameno duradouro em torno das estrelas K, as anãs laranja, menores e mais frias que o Sol.
 
 O resultado vem de um modelo, não de observações novas. Ele fixa a órbita de Vênus, simplifica a troca para a atmosfera atual e não considera que a radiação intensa do Sol jovem pode ter arrancado as atmosferas amenas, por isso os autores tratam seus números como teto otimista.
 

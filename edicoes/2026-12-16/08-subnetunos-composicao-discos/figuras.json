@@ -5,7 +5,7 @@
     "rotulo_original": "Figure 1",
     "pagina": 2,
     "legenda_original": "Fig. 1. Schematic overview showing the different parts of our model and the works the various parts of the model are based on.",
-    "legenda_pt": "Esquema do modelo usado no estudo, lido de cima para baixo: a composição inicial do disco (abundâncias solares e frações de gelo medidas em regiões de formação estelar), a evolução química do gás, das pedrinhas e dos planetesimais, o nascimento dos planetesimais, a evolução do disco com o crescimento do planeta no modelo de Berna, a queda dos planetesimais no envelope e, no fim, o equilíbrio químico entre núcleo metálico, manto e envelope. As caixas da direita indicam os trabalhos em que cada etapa se apoia.",
+    "legenda_pt": "Esquema do modelo usado no estudo, lido de cima para baixo: a composição inicial do disco (abundâncias solares e frações de gelo medidas em regiões de formação estelar), a evolução química do gás, das pedrinhas e dos planetesimais e o nascimento dos planetesimais. Seguem-se a evolução do disco com o crescimento do planeta no modelo de Berna, a queda dos planetesimais no envelope e, no fim, o equilíbrio químico entre núcleo metálico, manto e envelope. As caixas da direita indicam os trabalhos em que cada etapa se apoia.",
     "alt": "Fluxograma com seis caixas empilhadas e ligadas por setas verticais à esquerda, cada uma ligada por setas horizontais a caixas de texto com referências à direita.",
     "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
   },
@@ -35,7 +35,7 @@
     "rotulo_original": "Figure 4",
     "pagina": 9,
     "legenda_original": "Fig. 4. Same as Fig. 2 but for the soot-bearing disk composition. Note that in contrast to Figure 2, the y-axis is now logarithmic and goes to clearly higher values. In the soot-bearing disks, three composition groups emerged. Group S1 consists of planets that form within the sootline, with envelope mass fractions of 3 · 10−3 to 10−2 and C/Oenv ratios of 1 to 1.7. Group S2 consists of planets that form between the sootline and water iceline, with envelope mass fractions of 10−2 to 6 · 10−2 and C/Oenv ratios of 3.5 to 7. Group S3 consists of planets that form outside of the water iceline, with envelope mass fractions of 4 · 10−2 to 7 · 10−1 and C/Oenv ratios of 0.85 to 1.5.",
-    "legenda_pt": "O mesmo tipo de gráfico, agora para o disco com fuligem, o carbono orgânico sólido que, no modelo, pode evaporar e chegar ao envelope. O eixo vertical, da razão C/O do envelope, é logarítmico e chega a 10. Surgem três grupos: S1, formado dentro da linha da fuligem, com C/O de 1 a 1,7; S2, entre a linha da fuligem e a linha de gelo da água, rico em fuligem, com C/O de 3,5 a 7; e S3, fora da linha de gelo, com envelopes grandes e C/O de 0,85 a 1,5.",
+    "legenda_pt": "Os mesmos dois gráficos de dispersão do disco sem fuligem, agora para o disco com fuligem, o carbono orgânico sólido que, no modelo, pode evaporar e chegar ao envelope. O eixo vertical, da razão C/O do envelope, é logarítmico e chega a 10. Surgem três grupos: S1, formado dentro da linha da fuligem, com C/O de 1 a 1,7; S2, entre a linha da fuligem e a linha de gelo da água, rico em fuligem, com C/O de 3,5 a 7. O terceiro, S3, formado fora da linha de gelo, tem envelopes grandes e C/O de 0,85 a 1,5.",
     "alt": "Dois gráficos de dispersão lado a lado, com eixo vertical logarítmico, pontos coloridos do preto ao laranja, barra de cores à direita e três retângulos verdes de tons diferentes no painel direito.",
     "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
   },
@@ -65,7 +65,7 @@
     "rotulo_original": "Figure 7",
     "pagina": 10,
     "legenda_original": "Fig. 7. Ratio of C/O versus metallicity in the envelope after the formation stage for both the nominal (red) and soot-bearing (green) disk compositions. As in Fig. 6, the group N1 is difficult to see since it has a very low metallicity and a C/Oenv ratio of ∼ 1, which causes it to largely be hidden behind group S1.",
-    "legenda_pt": "Mapa que combina a razão C/O (eixo horizontal, logarítmico) e a metalicidade do envelope (eixo vertical) logo após a formação, para o disco nominal (vermelho) e o disco com fuligem (verde). Contornos coloridos delimitam os cinco grupos: N2 à esquerda, com C/O baixa e metalicidade variada; N1 e S1 rentes ao eixo horizontal, perto de C/O igual a 1; S3 com C/O perto de 1 e metalicidade alta; S2 à direita, com C/O entre 3 e 7. Nesse plano, os grupos de cada disco aparecem separados; N1 e S1, de discos diferentes, se sobrepõem.",
+    "legenda_pt": "Mapa que combina a razão C/O (eixo horizontal, logarítmico) e a metalicidade do envelope (eixo vertical) logo após a formação, para o disco nominal (vermelho) e o disco com fuligem (verde). Contornos coloridos delimitam os cinco grupos: N2 à esquerda, com C/O baixa e metalicidade variada; N1 e S1 rentes ao eixo horizontal, perto de C/O igual a 1; S3 com C/O perto de 1 e metalicidade alta; S2 à direita, com C/O entre 3,5 e 7. Nesse plano, os grupos de cada disco aparecem separados; N1 e S1, de discos diferentes, se sobrepõem.",
     "alt": "Gráfico de dispersão com eixo horizontal logarítmico, símbolos vermelhos e verdes, contornos pontilhados e cheios de cores diferentes com rótulos de texto e legenda no canto superior esquerdo.",
     "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
   },
@@ -165,7 +165,7 @@
     "rotulo_original": "Figure B.1",
     "pagina": 20,
     "legenda_original": "Fig. B.1. C/Senv and N/Oenv ratio as a function of the C/Oenv ratio for both the nominal (red) and soot-bearing (green) disk compositions after the formation stage.",
-    "legenda_pt": "Gráfico de apêndice: razões carbono/enxofre (painel de cima) e nitrogênio/oxigênio (painel de baixo) dos envelopes, em relação ao Sol, em função da razão C/O logo após a formação, para os discos nominal (tons de vermelho) e com fuligem (tons de verde); o tom indica a distância inicial do embrião. Os autores ressaltam que o gráfico não traz informação nova: ele apenas reúne as duas razões ao lado da C/O, a mais usada nas observações de atmosferas.",
+    "legenda_pt": "Gráfico de apêndice: razões carbono/enxofre (painel de cima) e nitrogênio/oxigênio (painel de baixo) dos envelopes, em relação ao Sol, em função da razão C/O logo após a formação, para os discos nominal (tons de vermelho) e com fuligem (tons de verde); o tom indica a distância inicial do embrião. Os autores ressaltam que o gráfico não traz informação nova: ele apenas reúne as duas razões ao lado da C/O, ainda um dos parâmetros mais importantes nas observações de atmosferas de exoplanetas.",
     "alt": "Dois gráficos de dispersão empilhados, com eixos logarítmicos, símbolos em tons de vermelho e verde, legenda no alto e barra de cores dupla à direita.",
     "credito": "Crédito: Polman et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.20569 · CC BY 4.0"
   },

@@ -38,6 +38,6 @@ Por reunirem água, nutrientes e calor por tanto tempo, sistemas assim viraram a
 
 Muita coisa segue em aberto. A coluna não traz temperaturas, profundidades nem concentrações típicas desses sistemas, nem diz que parte do calor de Boise vem do batólito. Eridania é só uma candidata, apontada por mapas químicos e modelos, e nenhuma vida foi achada em Marte.
 
-Até que alguém consiga examinar de perto o subsolo antigo de Marte, o granito de Idaho segue trabalhando em silêncio, átomo a átomo, sob as ruas de uma cidade que se aquece sem fumaça nem chama.
+Até que alguém consiga examinar de perto o subsolo antigo de Marte, o granito de Idaho segue trabalhando em silêncio, átomo a átomo, e aquece prédios de Boise sem fumaça nem chama.
 
 Saiba mais: https://www.usgs.gov/observatories/yvo/news/hydrothermal-systems-heated-byradioactivity

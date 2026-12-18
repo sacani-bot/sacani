@@ -2,7 +2,7 @@
   "cartola": "EXOPLANETAS · OSIRIS-APEX",
   "titulo": "Sonda da NASA olha a Terra como se fosse um exoplaneta e capta o reflexo do Sol nos oceanos",
   "linha_fina": "Espectros e imagens da antiga OSIRIS-REx, feitos a milhões de quilômetros, servem de gabarito para reconhecer mares em outros mundos",
-  "chamada_redes": "🌍 A sonda que trouxe pedaços de Bennu virou os instrumentos para casa e viu a Terra como um exoplaneta, um crescente a milhões de km.\n✨ No infravermelho, o crescente ficou relativamente mais brilhante, em parte pelo reflexo do Sol no mar, pista que pode denunciar água líquida em outros mundos.\n#Exoplanetas #OSIRISAPEX #Astrobiologia #Exoplanets",
+  "chamada_redes": "🌍 A sonda que trouxe pedaços de Bennu virou os instrumentos para casa e viu a Terra como um exoplaneta, um crescente a milhões de km.\n✨ No infravermelho, o crescente ficou relativamente mais brilhante, em parte pelo reflexo do Sol no mar, pista que pode denunciar mares em outros mundos.\n#Exoplanetas #OSIRISAPEX #Astrobiologia #Exoplanets",
   "tags_blog": [
     "OSIRIS-APEX",
     "OSIRIS-REX",
@@ -35,7 +35,7 @@
     "ASTROBIOLOGIA",
     "VIDA EXTRATERRESTRE"
   ],
-  "estimativa_palavras": 6247,
+  "estimativa_palavras": 6253,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -57,6 +57,11 @@
       "titulo": "Distant View of Earth's Shining Oceans Aids NASA Habitable World Hunt (NASA Science, 16 de dezembro de 2026)",
       "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
       "papel": "texto da NASA sobre o estudo: falas de Amy Simon, Laura Mayorga e Tyler Robinson atribuídas a ele, novas assistências gravitacionais em 2027 e 2029 e divisão de tarefas na missão"
+    },
+    {
+      "titulo": "Apophis (NASA Science, página do asteroide)",
+      "url": "https://science.nasa.gov/solar-system/asteroids/apophis/",
+      "papel": "contexto: data (13 de abril de 2029) e distância (cerca de 32 mil quilômetros da superfície) da passagem de Apophis pela Terra"
     },
     {
       "titulo": "Space Today, edições de 12 e 15 de dezembro de 2026 (matérias sobre as amostras de Bennu)",

@@ -1,7 +1,7 @@
 {
   "cartola": "MARTE · METEOROLOGIA",
   "titulo": "Rede neural leve prevê o tempo em Marte, mas só antecipa tempestades globais que viu no treino",
-  "linha_fina": "Preprint apresenta o Mars-ENS, que gera 50 previsões em três segundos e erra menos que referências simples em 95% das comparações",
+  "linha_fina": "Preprint apresenta o Mars-ENS, que gera 50 previsões em três segundos e erra menos que referências simples em 95% das combinações de variável e prazo",
   "chamada_redes": "🌪️ Uma rede neural de 20 milhões de parâmetros prevê o tempo e a poeira em Marte até 10 dias marcianos à frente, com 50 versões em 3 segundos.\n🔴 Mas só antecipou o crescimento de tempestades globais que já tinha visto no treino. Estudo ainda sem revisão por pares.\n#Marte #TempestadeDePoeira #InteligênciaArtificial #Mars #AI",
   "tags_blog": [
     "MARTE",
@@ -35,7 +35,7 @@
     "CIÊNCIA PLANETÁRIA",
     "EXPLORAÇÃO DE MARTE"
   ],
-  "estimativa_palavras": 6178,
+  "estimativa_palavras": 6183,
   "nivel_tecnico": "Avançado",
   "fontes": [
     {

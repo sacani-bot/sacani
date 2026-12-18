@@ -24,7 +24,7 @@ O desenho de referência, o DBW-X, sigla em inglês de nulificador de Bracewell 
 
 [IMAGEM 2]
 
-As contagens de 73, 66 e 57 valem para dois anos de busca com perturbação mínima no instrumento. Com perturbações dez vezes acima do nível de referência, a pipa cairia para uns 54 planetas e o X, para 50, enquanto o pentágono perderia 35% dos seus, ficando com 37.
+As contagens de 73, 66 e 57 valem para dois anos de busca com perturbação mínima no instrumento. Com perturbações dez vezes acima do nível de referência, a pipa cairia para uns 54, o X, para 50, e o pentágono, para 37, queda de 35% pelas contas da reportagem.
 
 Um estudo de 2021 liderado por Quanz argumentou que 30 desses planetas são necessários para descartar, com 5 sigma, o rigor exigido para descobertas, que metade ou mais dos mundos assim seja habitável, e 50 baixam esse limite para 30%. No pior cenário, o pentágono fica bem abaixo de 50.
 
@@ -32,7 +32,7 @@ O pentágono sofre mais com o ruído. Com pouca perturbação, ele tem a região
 
 [IMAGEM 3]
 
-Mas, com o catálogo de estrelas de um estudo de 2022, o pentágono passou à frente, com perto de 70 planetas em um ano, contra uns 48 da pipa e 44 do X, como um carro que perde no asfalto e vence na terra.
+Mas, com o catálogo de estrelas de um estudo de 2022, o pentágono liderou, com uns 70 planetas num ano, contra 48 da pipa e 44 do X, lidos num gráfico pela reportagem, como um carro que perde no asfalto e vence na terra.
 
 O K4-Kite é “a arquitetura de melhor desempenho dentro das premissas examinadas aqui”, escreveram os autores no artigo, sem apontá-lo como o desenho preferido para a LIFE em geral. O que se supõe sobre estrelas e planetas pesa de forma diferente em cada desenho.
 

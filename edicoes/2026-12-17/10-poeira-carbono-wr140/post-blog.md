@@ -10,7 +10,7 @@ Um dos astros é uma estrela Wolf-Rayet do tipo carbono, muito massiva e em fase
 
 As duas giram uma em torno da outra a cada 7,93 anos, numa órbita bem achatada. Perto do periastro, o ponto de maior aproximação, o choque dos ventos comprime o gás, que esfria até o carbono condensar em grãos, como a fuligem de uma vela.
 
-Cada surto gera uma concha que se afasta a uns 2.600 quilômetros por segundo, o bastante para ir da Terra à Lua em menos de dois minutos e meio. Como os anéis de uma árvore, cada uma marca uma volta do par.
+Cada surto gera uma concha que se afasta a uns 2.600 quilômetros por segundo e, pelas contas da reportagem, iria da Terra à Lua em menos de dois minutos e meio. Como anéis de árvore, cada uma marca uma volta do par.
 
 Os 28 autores, de instituições de oito países, são liderados por Emma P. Lieb, da Universidade de Denver. Ryan M. Lau, do IPAC, centro de dados astronômicos do Instituto de Tecnologia da Califórnia, é o segundo autor. O artigo chegou ao arXiv, repositório de manuscritos, em 14 de dezembro de 2026.
 
@@ -20,7 +20,7 @@ A poeira passa de 200 kelvins, ou 73 graus Celsius negativos, a menos de 5 mil u
 
 [IMAGEM 2]
 
-A uma distância dez vezes maior, um grão em equilíbrio a 200 kelvins cairia para uns 80. Com o expoente medido, ficaria perto de 140. Grãos apenas em equilíbrio com a luz não dariam quedas tão suaves.
+Pelas contas da reportagem, dez vezes mais longe, um grão em equilíbrio a 200 kelvins cairia para uns 80; com o expoente medido, ficaria perto de 140. Grãos apenas em equilíbrio térmico não dariam quedas tão suaves.
 
 ## A luz que despedaça e poupa
 
@@ -28,7 +28,7 @@ O padrão sugere aquecimento estocástico, regido pelo acaso. Um grão grande é
 
 Para pesar a poeira, o grupo usou o DustEM, programa que calcula a luz de grãos aquecidos, e analisou a distribuição espectral de energia, gráfico da energia emitida em cada comprimento de onda. É como separar por instrumentos o som de uma orquestra.
 
-O modelo separa a nanopoeira, com raio de até 0,001 micrômetro, dos grãos pequenos, de até 0,1 micrômetro, na verdade os maiores. Na direção mais rica em conchas, cada uma guarda, na região medida, em média 1,52 bilionésimo da massa solar, perto de 4% da massa da Lua.
+O modelo separa a nanopoeira, com raio de até 0,001 micrômetro, dos grãos de até 0,1 micrômetro. Na direção mais rica em conchas, cada uma depois da primeira guarda, na região medida, em média 1,52 bilionésimo da massa solar, uns 4% da massa lunar, pelas contas da reportagem.
 
 Entre a concha 1, a 2.670 unidades astronômicas, e a 2, a 7.090, a massa cai quase 50%, e o desgaste termina quase todo nas primeiras 10 mil. “A taxa de sobrevivência da poeira é da ordem de 30%”, escreveram os autores no artigo, comparando as conchas externas à primeira.
 

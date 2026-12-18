@@ -1,52 +1,52 @@
 {
- "cartola": "PLANETOLOGIA · VÊNUS",
- "titulo": "Se Vênus já foi habitável, a fase durou no máximo 300 milhões de anos, indica modelo de Harvard",
- "linha_fina": "A maré da própria atmosfera aceleraria o giro até desfazer as nuvens protetoras, e a rotação de hoje sugere um impacto gigante na formação",
- "chamada_redes": "🪐 Modelo de Harvard na Nature Astronomy reduz a no máximo uns 300 milhões de anos um eventual passado habitável de Vênus.\n🌀 A maré da atmosfera amena aceleraria o giro do planeta e desfaria o escudo de nuvens.\n🔭 Gêmeos de Vênus em estrelas como o Sol dificilmente serão vistos habitáveis.\n#Vênus #Venus #Astrobiologia #Astrobiology",
- "tags_blog": [
-  "VÊNUS",
-  "HABITABILIDADE",
-  "HABITABILIDADE PLANETÁRIA",
-  "ASTROBIOLOGIA",
-  "MARÉ TÉRMICA ATMOSFÉRICA",
-  "MARÉ GRAVITACIONAL",
-  "ROTAÇÃO DE VÊNUS",
-  "ROTAÇÃO RETRÓGRADA",
-  "EFEITO ESTUFA DESCONTROLADO",
-  "COBERTURA DE NUVENS",
-  "ALBEDO",
-  "ATMOSFERA DE VÊNUS",
-  "OCEANOS EM VÊNUS",
-  "ÁGUA LÍQUIDA",
-  "IMPACTO GIGANTE",
-  "FORMAÇÃO PLANETÁRIA",
-  "EVOLUÇÃO DO SOL",
-  "TESSELAS",
-  "RECAPEAMENTO VULCÂNICO",
-  "SIMULAÇÕES DE MONTE CARLO",
-  "MODELOS CLIMÁTICOS",
-  "UNIVERSIDADE HARVARD",
-  "MIT",
-  "NATURE ASTRONOMY",
-  "DAVINCI",
-  "VERITAS",
-  "ENVISION",
-  "EXOPLANETAS",
-  "ESTRELAS K",
-  "SISTEMA SOLAR"
- ],
- "estimativa_palavras": 6181,
- "nivel_tecnico": "Avançado",
- "fontes": [
-  {
-   "titulo": "No recent long-lived habitable states on Venus due to spin-climate interaction (Salazar e Wordsworth, arXiv:2612.18527v1, versão depositada pelos autores do artigo publicado na Nature Astronomy)",
-   "url": "https://arxiv.org/abs/2612.18527",
-   "papel": "texto integral lido para a reportagem, origem das quatro figuras e dos dados de publicação (Nature Astronomy, publicado on-line em 7 de dezembro de 2026, DOI 10.1038/s41550-026-03020-3); a versão da revista não foi lida"
-  },
-  {
-   "titulo": "No Recent Long-lived Habitable States On Venus Due To Spin-climate Interaction (Astrobiology.com, 16 de dezembro de 2026)",
-   "url": "https://astrobiology.com/2026/12/16/no-recent-long-lived-habitable-states-on-venus-due-to-spin-climate-interaction/",
-   "papel": "postagem que motivou a matéria nesta edição; reproduz o resumo do artigo e a legenda da figura do modelo acoplado"
-  }
- ]
+  "cartola": "PLANETOLOGIA · VÊNUS",
+  "titulo": "Se Vênus já foi habitável, a fase durou no máximo 300 milhões de anos, indica modelo de Harvard",
+  "linha_fina": "A maré da própria atmosfera aceleraria o giro até desfazer as nuvens protetoras, e a rotação de hoje sugere um impacto gigante na formação",
+  "chamada_redes": "🪐 Modelo de Harvard na Nature Astronomy reduz a no máximo uns 300 milhões de anos um eventual passado habitável de Vênus.\n🌀 A maré da atmosfera amena aceleraria o giro do planeta e desfaria o escudo de nuvens.\n🔭 Gêmeos de Vênus em estrelas como o Sol dificilmente serão vistos habitáveis.\n#Vênus #Venus #Astrobiologia #Astrobiology",
+  "tags_blog": [
+    "VÊNUS",
+    "HABITABILIDADE",
+    "HABITABILIDADE PLANETÁRIA",
+    "ASTROBIOLOGIA",
+    "MARÉ TÉRMICA ATMOSFÉRICA",
+    "MARÉ GRAVITACIONAL",
+    "ROTAÇÃO DE VÊNUS",
+    "ROTAÇÃO RETRÓGRADA",
+    "EFEITO ESTUFA DESCONTROLADO",
+    "COBERTURA DE NUVENS",
+    "ALBEDO",
+    "ATMOSFERA DE VÊNUS",
+    "OCEANOS EM VÊNUS",
+    "ÁGUA LÍQUIDA",
+    "IMPACTO GIGANTE",
+    "FORMAÇÃO PLANETÁRIA",
+    "EVOLUÇÃO DO SOL",
+    "TESSELAS",
+    "RECAPEAMENTO VULCÂNICO",
+    "SIMULAÇÕES DE MONTE CARLO",
+    "MODELOS CLIMÁTICOS",
+    "UNIVERSIDADE HARVARD",
+    "MIT",
+    "NATURE ASTRONOMY",
+    "DAVINCI",
+    "VERITAS",
+    "ENVISION",
+    "EXOPLANETAS",
+    "ESTRELAS K",
+    "SISTEMA SOLAR"
+  ],
+  "estimativa_palavras": 6185,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "No recent long-lived habitable states on Venus due to spin-climate interaction (Salazar e Wordsworth, arXiv:2612.18527v1, versão depositada pelos autores do artigo publicado na Nature Astronomy)",
+      "url": "https://arxiv.org/abs/2612.18527",
+      "papel": "texto integral lido para a reportagem, origem das quatro figuras e dos dados de publicação (Nature Astronomy, publicado on-line em 7 de dezembro de 2026, DOI 10.1038/s41550-026-03020-3); a versão da revista não foi lida"
+    },
+    {
+      "titulo": "No Recent Long-lived Habitable States On Venus Due To Spin-climate Interaction (Astrobiology.com, 16 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/16/no-recent-long-lived-habitable-states-on-venus-due-to-spin-climate-interaction/",
+      "papel": "postagem que motivou a matéria nesta edição; reproduz o resumo do artigo e a legenda da figura do modelo acoplado"
+    }
+  ]
 }

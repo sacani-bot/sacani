@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-Em 24 dias, o lago Magadi, no Quênia, trocou o vermelho-vivo de uma água na salinidade certa para micro-organismos halófilos, os amantes do sal, pelo rosa-claro e branco de um leito de sal exposto, como mostram imagens dos satélites de observação Landsat 8 e 9 divulgadas pela NASA.
+Em 24 dias, o lago Magadi, no Quênia, trocou o vermelho-vivo que, segundo a NASA, indicava água na salinidade certa para micro-organismos halófilos, os amantes do sal, pelo rosa-claro e branco de um leito de sal exposto, como mostram imagens dos satélites de observação Landsat 8 e 9.
 
 A cena importa porque mostra, do espaço, como a cor de um lago habitado por micróbios muda com água e sal. Na astrobiologia, o estudo da vida no Universo, lagos salgados como esse podem servir de comparação com antigos lagos de Marte e salmouras de outros mundos.
 
@@ -12,7 +12,7 @@ Segundo o texto, o lago é hipersalino, mais salgado que o oceano, repousa sobre
 
 As cenas vêm do OLI, sigla em inglês de imageador terrestre operacional, que registra a luz refletida pelo solo em nove faixas, visíveis e infravermelhas. Sem espelho oscilante, ele usa fileiras com mais de 7.000 detectores por faixa e varre o terreno como uma vassoura larga empurrada pelo chão.
 
-Cada pixel cobre um quadrado de 30 metros de lado, cerca de um oitavo de um campo de futebol. Juntos, os satélites passam pelo mesmo ponto a cada 8 dias, como ônibus da mesma linha, e as imagens do Magadi estão separadas por três desses ciclos.
+Em oito faixas, cada pixel cobre 30 por 30 metros, cerca de um oitavo de um campo de futebol. Juntos, os satélites passam pelo mesmo ponto a cada 8 dias, como ônibus da mesma linha, e, pelas contas da reportagem, as imagens distam três desses ciclos.
 
 Na cena de 19 de novembro, feita pelo Landsat 8 na estação curta de chuvas do Quênia, de outubro a dezembro, boa parte da água do lago em forma de V aparece vermelho-viva. No norte, estruturas lineares dividem o lago em segmentos azul-escuros, rosados e verdes.
 
@@ -24,7 +24,7 @@ Muitas espécies halófilas produzem compostos pigmentados rosa, laranja ou verm
 
 ## Quando a água recua, o sal aparece
 
-Em 13 de dezembro, o Landsat 9, com o OLI-2, versão aprimorada do instrumento, viu um lago mais seco, com mais do leito de sal à mostra. Os trechos expostos vão do rosa-claro ao branco, as margens estão esverdeadas e o vermelho sumiu da maior parte do lago.
+Em 13 de dezembro, o Landsat 9, com o OLI-2, versão aprimorada do instrumento, viu um lago mais seco, com mais leito de sal à mostra. Os trechos expostos vão do rosa-claro ao branco, há segmentos esverdeados nas margens e o vermelho sumiu da maior parte do lago.
 
 Segundo a NASA, essa crosta tem até 40 metros de espessura, a altura de um prédio de uns 13 andares, e é feita sobretudo de trona. É um sal que, refinado, vira carbonato de sódio, a barrilha, matéria-prima do vidro e de detergentes.
 
@@ -36,7 +36,7 @@ Na água vive um único vertebrado, a tilápia-de-magadi (Alcolapia grahami), ch
 
 [IMAGEM 3]
 
-Um artigo de 2016 na revista Scientific Reports, a que a NASA remete, mostrou que peixes de um riacho termal só perdem o equilíbrio a 45,6 °C, recorde entre os peixes, segundo os autores. A 41 °C, consomem oxigênio no ritmo de um camundongo-pigmeu, mamífero de 6 gramas.
+Um artigo de 2016 na revista Scientific Reports, a que a NASA remete, mostrou que peixes de um riacho termal só perdem o equilíbrio a 45,6 °C, recorde entre os peixes, segundo os autores. A 41 °C, grama por grama, gastam oxigênio como um camundongo-pigmeu de 6 gramas.
 
 O texto da NASA não identifica quais micro-organismos produzem o vermelho, os rosas e os verdes, nem informa a salinidade, a alcalinidade ou a temperatura da água nas duas datas. Ligar cada tom a uma comunidade exigiria cruzar coletas no lago com as passagens dos satélites.
 

@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-O gás quente em volta de uma estrela recém-nascida só arranca da poeira o carbono amorfo, uma fuligem cósmica que resiste ao calor, até cerca de 2 unidades astronômicas (au, a distância média Terra-Sol) da estrela se muita matéria despencar sobre o disco, segundo um novo estudo feito com simulações.
+O gás quente em volta de uma estrela recém-nascida só arranca da poeira o carbono amorfo, um sólido que resiste ao calor, até cerca de 2 unidades astronômicas (au, a distância média Terra-Sol) da estrela se muita matéria despencar sobre o disco, segundo um novo estudo feito com simulações.
 
 Isso importa porque a Terra e os meteoritos rochosos têm muito menos carbono que a poeira entre as estrelas, onde cerca de metade do elemento está presa em sólidos. Em relação ao silício, o carbono terrestre aparece empobrecido por um fator de 150 a 85 mil.
 
@@ -40,7 +40,7 @@ Se as hipóteses valerem, nem todo disco jovem limpou o carbono até a linha de 
 
 O próprio grupo aponta fragilidades. O cenário de queda maciça não está totalmente desenvolvido, as medidas de laboratório da erosão por hidrogênio em baixas temperaturas são escassas, e a temperatura do disco não reage à composição. Os autores não reivindicam uma reprodução quantitativa do Sistema Solar.
 
-A série já tem um segundo artigo aceito, sobre os subnetunos, planetas entre a Terra e Netuno em tamanho, e os próximos capítulos vão acoplar o modelo à formação de planetas.
+A série mira prever a composição de exoplanetas; o segundo artigo, já aceito, acopla o modelo de disco à formação de planetas para estudar subnetunos, entre a Terra e Netuno em tamanho.
 
 O estudo está em avaliação na revista Astronomy & Astrophysics e disponível no arXiv, ainda sem revisão por pares concluída.
 

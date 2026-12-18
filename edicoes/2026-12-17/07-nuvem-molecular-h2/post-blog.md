@@ -6,7 +6,7 @@ Isso importa porque o H₂ é a molécula mais abundante do universo e a matéri
 
 Eos, nome da deusa grega da aurora, foi anunciada em 2025 por Blakesley Burkhart e colegas na revista Nature Astronomy. Tem umas 5.500 massas solares e fica entre 310 e 420 anos-luz, na borda da Bolha Local, cavidade de gás quente que envolve o Sistema Solar.
 
-O H₂ quase não emite luz no frio dessas nuvens, e os astrônomos o rastreiam pelo monóxido de carbono (CO), que brilha em rádio. Em Eos, o CO revela só 20 a 40 das 3.400 massas solares de H₂, quase todas num pequeno núcleo chamado MBM 40.
+O H₂ quase não emite luz no frio dessas nuvens, e os astrônomos o rastreiam pelo monóxido de carbono (CO), que brilha em rádio. Das 3.400 massas solares de H₂ de Eos, o CO revela só 20 a 40, quase todas num pequeno núcleo chamado MBM 40.
 
 O trabalho é o terceiro de uma série sobre o ciclo de vida das nuvens moleculares. Assinam Madisen Johnson e Burkhart, da Universidade Rutgers (EUA), Uri Malamud e Shmuel Bialy, do Technion (Israel), Benjamin Godard, do Observatório de Paris, e Thavisha Dharmawardena, da Universidade Monash (Austrália).
 
@@ -16,7 +16,7 @@ Na maioria das vezes, a molécula atingida devolve a energia num brilho, e, como
 
 A torneira é estimada por uma receita calibrada em simulações, e a versão anterior vinha de um só ambiente. A equipe simulou no programa RAMSES quatro cubos de gás turbulento de 200 parsecs (650 anos-luz) de lado, com química fora do equilíbrio, sem supor formação e destruição compensadas.
 
-Entre eles, só muda o G₀, a intensidade do ultravioleta, de 0,2 a 3,2 vezes um campo de referência. O meio interestelar tende a se separar em meio neutro quente, a uns 10 mil kelvins, e meio neutro frio, umas cem vezes mais denso, que encolhe sob mais luz.
+Entre eles, só muda o G₀, a intensidade do ultravioleta, de 0,2 a 3,2 vezes um campo de referência. O hidrogênio neutro tende a se separar em meio neutro quente, a uns 10 mil kelvins, e meio neutro frio, umas cem vezes mais denso, que encolhe sob mais luz.
 
 Somando o gás ao longo de linhas de visada, como faz um telescópio, obtém-se a densidade de coluna, o hidrogênio empilhado em cada direção. “Uma única lei de potência não descreve adequadamente toda a faixa de densidades de coluna”, escreveram os autores no artigo.
 
@@ -24,7 +24,7 @@ Somando o gás ao longo de linhas de visada, como faz um telescópio, obtém-se 
 
 [IMAGEM 2]
 
-A eficiência da torneira cresce em proporção à coluna, mas salta umas 40 vezes quando as linhas cruzam gás frio e denso, o que os astrônomos chamam de lei de potência quebrada. Mais ultravioleta empurra esse degrau: com 16 vezes mais luz, a coluna do degrau fica mais de 20 vezes maior.
+A eficiência da torneira cresce em proporção à coluna, mas salta umas 40 vezes, pelas contas da reportagem, quando as linhas cruzam gás frio e denso, o que os astrônomos chamam de lei de potência quebrada. Mais ultravioleta empurra esse degrau para colunas maiores, porque o gás frio fica mais escasso.
 
 O degrau fica perto da coluna em que uma linha de visada tem 50% de chance de cruzar gás frio, e sua posição acompanha G₀ elevado a 0,89, quase em proporção à luz. Turbulência e raios cósmicos, partículas de altíssima energia, quase não o movem.
 
@@ -36,7 +36,7 @@ Na nuvem, a formação média é de 0,0153 massa solar por parsec quadrado por m
 
 [IMAGEM 3]
 
-Somadas na área da nuvem, as taxas dão 30 massas solares fabricadas e 598 destruídas por milhão de anos, como perder umas 200 massas da Terra por ano e ganhar 10. Com 3.400 massas solares de H₂, a reserva acabaria em uns 6 milhões de anos.
+Somadas na área da nuvem, as taxas dão 30 massas solares fabricadas e 598 destruídas por milhão de anos, ou 10 e 200 massas terrestres por ano, pelas contas da reportagem. Com 3.400 massas solares de H₂, a reserva acabaria em uns 6 milhões de anos.
 
 Há ressalvas. O mapa de destruição mistura o sinal num raio de uns 7 graus, o de 14 luas cheias enfileiradas, e não separa o núcleo MBM 40, onde a formação se intensifica. E esse prazo depende da área adotada na soma.
 

@@ -28,7 +28,7 @@
     "VAPOR D'ÁGUA",
     "ESPECTROSCOPIA DE TRANSMISSÃO",
     "UNIVERSIDADE DE BERNA",
-    "ETH ZURIQUE",
+    "ETH ZURICH",
     "ASTROQUÍMICA"
   ],
   "meta_texto": {
@@ -66,7 +66,7 @@
       "razão C/O",
       "linha de gelo"
     ],
-    "contagem_palavras": 824,
+    "contagem_palavras": 825,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [
@@ -79,7 +79,7 @@
     {
       "n": 2,
       "posicao": "meio",
-      "cena": "Em formato 16:9, ilustração em corte da fronteira entre o oceano de magma alaranjado de um subnetuno e o envelope de hidrogênio logo acima, com bolhas de gás afundando no líquido incandescente e plumas de vapor subindo para uma atmosfera azulada e densa, em tons quentes embaixo e frios em cima, sem textos nem números.",
+      "cena": "Em formato 16:9, ilustração em corte da fronteira entre o oceano de magma alaranjado de um subnetuno e o envelope de hidrogênio logo acima, com parte desse hidrogênio se dissolvendo na superfície do líquido incandescente e plumas de vapor subindo para uma atmosfera azulada e densa, em tons quentes embaixo e frios em cima, sem textos nem números.",
       "paragrafo": "antes do parágrafo 10"
     },
     {

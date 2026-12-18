@@ -1,142 +1,142 @@
 [
- {
-  "id": "fig01",
-  "arquivo": "imagens/fig01.png",
-  "rotulo_original": "Figure 1",
-  "pagina": 7,
-  "legenda_original": "Fig. 1. Comparison of chemical yields to experimental data and for different chemisputtering reactions. To account for the linear scaling with abundances by number (last term in Eq. 22), estimates relative to H₂ were calculated at typical midplane pressures for Solar elemental abundances using equilibrium chemistry with FastChem (Kitzmann et al. 2024), resulting in roughly constant n_H₂O/n_H₂ ∼ 1 × 10⁻⁴ and strongly T-dependent n_OH/n_H₂ and n_H/n_H₂. Rates for reactions with H and H₂O are from Lenzuni et al. (1995), with H₂ from a fit (Eq. 21) to the experimental data shown in Borderies et al. (2025), and with OH by assuming a yield of 0.2 (Finocchi et al. 1997, and references within).",
-  "legenda_pt": "Eficiência com que o gás arranca carbono da poeira, conforme a temperatura. O eixo da esquerda dá o rendimento por molécula de hidrogênio; o da direita, o tempo aproximado para remover o carbono a 1 unidade astronômica. Os pontos pretos são medidas de laboratório com hidrogênio molecular, ajustadas pela linha verde; a curva laranja é a reação com vapor d'água, a vermelha, com hidroxila, e a azul tracejada, com hidrogênio atômico. A faixa cinza soma todas as reações, e a linha preta fina é o total usado no modelo. Pela leitura da reportagem, perto de 1.250 K a limpeza leva cerca de um ano; abaixo de 700 K, da ordem de um milhão de anos ou mais.",
-  "alt": "Gráfico em escala logarítmica com curvas coloridas que sobem da esquerda para a direita em função da temperatura; uma faixa cinza grossa e uma linha preta fina acompanham as curvas mais altas, pontos pretos ligados por tracejado seguem a curva verde, e uma curva azul tracejada forma uma corcova entre 700 e 1.400 K.",
-  "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
- },
- {
-  "id": "fig02",
-  "arquivo": "imagens/fig02.png",
-  "rotulo_original": "Figure 2",
-  "pagina": 9,
-  "legenda_original": "Fig. 2. Evolution of surface densities under different physical assumptions: (left) nominal case without infall but with chemisputtering reactions and α = 10⁻³, (middle) without chemisputtering reactions, and (right) increased fragmentation velocity v_frag = 10 m/s leading to faster radial drift of solids.",
-  "legenda_pt": "Massa por área de cada ingrediente do disco em função da distância à estrela, aos 100 mil, 1 milhão e 2,5 milhões de anos (de cima para baixo). As colunas comparam o caso de referência, um disco sem as reações que arrancam carbono e um com deriva rápida dos grãos. Azul é água, laranja acetileno, verde monóxido de carbono, roxo metano, marrom carbono amorfo e vermelho o total; traço contínuo é gás, tracejado é sólido. Sem as reações, o carbono amorfo sólido chega até a borda interna; com elas, desaparece por dentro de alguns décimos de unidade astronômica.",
-  "alt": "Grade de nove gráficos em três colunas e três linhas, cada um com linhas coloridas contínuas e tracejadas que descem da esquerda para a direita em eixos logarítmicos de densidade e distância; uma linha vermelha contínua fica acima de todas e cai abruptamente perto de 100 a 200 unidades astronômicas.",
-  "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
- },
- {
-  "id": "fig03",
-  "arquivo": "imagens/fig03.png",
-  "rotulo_original": "Figure 3",
-  "pagina": 9,
-  "legenda_original": "Fig. 3. Radial profile of the C/O number ratio (top) for the fast radial drift scenario with corresponding gas speciation (bottom). The C/O ratio shows typical patterns at the condensation lines with an increase at the CH₄ line due to enhanced values from sublimation. We note that the late stage solids are associated to a low overall abundance (see Fig. 2). The lower panel shows the gas phase carbon fraction of each carbon carrier. Transparent lines correspond to the early stage after 100 kyr, opaque lines to the CO dominated phase after 2.5 Myr.",
-  "legenda_pt": "Cenário de deriva rápida dos grãos. No alto, a razão entre átomos de carbono e de oxigênio (C/O) ao longo do disco, no gás (contínuo) e nos sólidos (tracejado), aos 100 mil anos (cinza) e aos 2,5 milhões de anos (preto); a linha pontilhada marca a razão da estrela. Embaixo, que fração do carbono gasoso está em cada molécula. No início, o acetileno leva quase 90% do carbono do gás interno; no fim, domina o monóxido de carbono, com o metano em segundo, e o C/O do gás interno fica perto de 1,4.",
-  "alt": "Dois gráficos empilhados com eixo horizontal de distância em escala logarítmica: em cima, linhas pretas e cinza, contínuas e tracejadas, com patamares e saltos entre 0 e 2,5 e uma linha azul pontilhada horizontal; embaixo, curvas coloridas, umas opacas e outras transparentes, entre 0 e 1.",
-  "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
- },
- {
-  "id": "fig04",
-  "arquivo": "imagens/fig04.png",
-  "rotulo_original": "Figure 4",
-  "pagina": 10,
-  "legenda_original": "Fig. 4. Evolution of surface densities with infall of material: (left) nominal infall case which has the same total mass as the nominal simulation and α = 10⁻³, (middle) as nominal infall but with faster solid drift (v_frag = 10 m/s), and (right) increased infall rate with Ṁ₀ = 5 × 10⁻⁶ M⊙/yr.",
-  "legenda_pt": "Massa por área de gás e de sólidos, agora com matéria caindo sobre o disco interno num ritmo que decai em cerca de 100 mil anos. À esquerda, a queda de referência, com a massa total do caso sem queda; no centro, a mesma queda com deriva rápida dos grãos; à direita, a queda maciça, de 5 milionésimos de massa solar por ano no início. Azul é água, laranja acetileno, verde monóxido de carbono, roxo metano, marrom carbono amorfo e vermelho o total; tracejado é sólido. Aos 100 mil anos, o carbono amorfo sólido fica reduzido a traços até 1 a 3 unidades astronômicas.",
-  "alt": "Grade de nove gráficos em três colunas e três linhas, com linhas coloridas contínuas e tracejadas em eixos logarítmicos de densidade e distância; nos painéis de cima, a linha vermelha contínua passa de 10 mil e as curvas coloridas ficam mais altas que nos painéis de baixo.",
-  "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
- },
- {
-  "id": "fig05",
-  "arquivo": "imagens/fig05.png",
-  "rotulo_original": "Figure 5",
-  "pagina": 10,
-  "legenda_original": "Fig. 5. Accretion rate evolution of the different Solar-mass (top) and low-mass star (bottom) scenarios. Due to our set-up, the lifetime of the disk is not homogeneous. Mass accretion onto the star is in the early stage enhanced in infall scenarios and overall decreased due the lower viscosity in the low-alpha cases.",
-  "legenda_pt": "Quanto gás a estrela engole por ano (taxa de acreção, em massas solares por ano) ao longo do tempo, de 10 mil a 10 milhões de anos. Em cima, cenários para uma estrela como o Sol: referência, baixa viscosidade, queda de matéria e queda maciça; os símbolos marcam quando a água e depois o acetileno são acretados. Embaixo, cenários para uma estrela de 0,1 massa solar. A queda de matéria eleva a acreção no início, a baixa viscosidade a reduz, e as quedas verticais marcam a dispersão do disco pela fotoevaporação.",
-  "alt": "Dois gráficos empilhados em escala logarítmica, com curvas coloridas que descem devagar da esquerda para a direita e despencam na vertical no fim; no gráfico de cima, círculos, estrelas e triângulos coloridos marcam pontos sobre as curvas.",
-  "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
- },
- {
-  "id": "fig06",
-  "arquivo": "imagens/fig06.png",
-  "rotulo_original": "Figure 6",
-  "pagina": 11,
-  "legenda_original": "Fig. 6. C/O as a function of gas accretion rate in warm regions of the disk for different Solar-type (top) or 0.1 M⊙ (bottom) models. The gas phase C/O value is extracted at 300 to 1000 K (shaded region) with the solid line drawn at 600 K. For comparison the estimate of C/O>1 and likely below 4 found by Colmenares et al. (2024) around the Solar mass star DoAr 30 is shown. The higher limit to the accretion rate for DoAr 30 is from Cieza et al. (2010) while a lower value is also chosen due to the non detection of accretion tracers by Testi et al. (2022).",
-  "legenda_pt": "Razão carbono/oxigênio do gás na região quente do disco, entre 300 e 1.000 kelvin, a faixa que o JWST observa, em função da taxa de acreção. Como a acreção cai à medida que o disco envelhece, o tempo corre da esquerda para a direita. Em cima, estrela como o Sol; embaixo, estrela de 0,1 massa solar. As faixas claras cobrem o intervalo de temperatura, e a linha marca 600 K. O retângulo cinza é a estimativa observacional para um disco de massa solar. Os modelos ficam quase sempre abaixo de 1 ou pouco acima, com picos breves.",
-  "alt": "Dois gráficos em escala logarítmica com eixo horizontal de taxa de acreção decrescente; várias curvas coloridas com faixas sombreadas claras oscilam em torno de 1, com quedas e picos estreitos; no de cima há um retângulo cinza à direita e marcadores em círculo, estrela e triângulo sobre as curvas.",
-  "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
- },
- {
-  "id": "fig07",
-  "arquivo": "imagens/fig07.png",
-  "rotulo_original": "Figure 7",
-  "pagina": 12,
-  "legenda_original": "Fig. 7. Temperature at carbon lines for the investigated chemisputtering mechanism. The carbon line is here measured as the point where the bulk carbon mass fraction f_C (Eq. (23)) of the modeled dust and pebbles falls below the level indicated in the bottom right legend. In contrast to icelines, the chemisputtering process leads to a more gradual depletion as a function of temperatures. Radial drift timescales are comparable for a large temperature range leading to an increased required temperature for depletion in the case of efficient radial drift. At intermediate temperatures (∼800 K), the chemisputtering with H₂O can dominate the removal while the first depletion is achieved via H₂ sputtering at lower temperatures.",
-  "legenda_pt": "Temperatura do disco no ponto em que a poeira perde quase todo o seu carbono, ao longo do tempo. Cada cor é um cenário: referência, deriva rápida dos grãos, baixa viscosidade e sem a reação com água. O traço indica o carbono que resta: pontilhado, 0,01%; contínuo, 0,1%; tracejado, 1% da massa dos refratários. Ao contrário das linhas de gelo, não há uma temperatura única: a limpeza acontece entre cerca de 400 e 1.000 kelvin, conforme o cenário e a época.",
-  "alt": "Gráfico de temperatura contra tempo em escala logarítmica, com grupos de três linhas (pontilhada, contínua e tracejada) em azul, laranja, verde e roxo, separadas por faixas sombreadas; o grupo verde desce até perto de 400 e sobe de forma abrupta perto de 1 milhão.",
-  "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
- },
- {
-  "id": "fig08",
-  "arquivo": "imagens/fig08.png",
-  "rotulo_original": "Figure 8",
-  "pagina": 13,
-  "legenda_original": "Fig. 8. Comparison of locations of carbon depletion as a function of time of different scenarios around Solar mass disks. The depletion levels of f_C reaching 0.001 and 0.004 motivated by Enstatite chondrites are used as lower and upper limit of the shaded regions with a line drawn at the locations where f_C = 0.002 is found. For reference, the estimated age and distance of the formation of Enstatite chondrite parent bodies is indicated as grey shaded box with circular hatches (Morbidelli et al. 2012; Zhu et al. 2020). The simulation which additionally adds atomic hydrogen sputtering reactions in the photosphere (pink), assumes, optimistically, no self-shielding of hydrogen and is discussed in Sect. 4.1.",
-  "legenda_pt": "Distância até a qual a poeira fica tão pobre em carbono quanto os condritos enstatíticos, ao longo do tempo, em discos de estrelas como o Sol. Cada linha marca onde o carbono cai a 0,2% dos refratários; a faixa em volta vai de 0,1% a 0,4%. A caixa cinza indica onde e quando se formaram os corpos de origem desses meteoritos. Sem queda de matéria, a limpeza não passa de cerca de 0,6 unidade astronômica; com a queda maciça (marrom), chega a cerca de 2,5. A curva rosa acrescenta reações com hidrogênio atômico na fotosfera, a camada do disco exposta à radiação, e supõe, de forma otimista, que não há autoblindagem.",
-  "alt": "Gráfico de distância contra tempo em escalas logarítmicas, com curvas coloridas e faixas sombreadas: algumas sobem até um pico e depois descem, outras descem devagar perto da base; uma curva rosa sobe aos poucos e despenca no fim, e há um retângulo cinza claro à direita, entre 1,5 e 2.",
-  "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
- },
- {
-  "id": "fig09",
-  "arquivo": "imagens/fig09.png",
-  "rotulo_original": "Figure C.1",
-  "pagina": 19,
-  "legenda_original": "Fig. C.1. Comparison of the cometary and ISM approach to calculating desorption rates for water. For the cometary approach (Hertz, Eq. C.14), I use saturation pressures of (Fray & Schmitt 2009; Marboeuf et al. 2014). For the ISM approach, Eq. (C.19), the binding energy (4820 K) and number of sites (1.5 × 10¹⁵ cm⁻²) are taken from Hasegawa et al. (1992); Walsh et al. (2010). We assumed a pure water layer and no recondensation respectively vapor pressure.",
-  "legenda_pt": "Teste de método: duas maneiras de calcular quantas moléculas de água escapam por segundo de cada centímetro quadrado de gelo, conforme a temperatura. A linha contínua usa a fórmula da física de cometas, baseada na pressão de vapor medida em laboratório; a tracejada, a abordagem dos estudos do meio interestelar, baseada na energia que prende a molécula ao grão. O eixo da direita converte a taxa no tempo para um seixo evaporar. As duas concordam perto de 150 kelvin e se afastam por ordens de grandeza acima e abaixo.",
-  "alt": "Gráfico com uma linha azul contínua e uma tracejada que sobem rapidamente da esquerda para a direita e se cruzam perto de 150 no eixo de temperatura; eixo vertical logarítmico à esquerda e outro eixo logarítmico à direita.",
-  "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
- },
- {
-  "id": "fig10",
-  "arquivo": "imagens/fig10.png",
-  "rotulo_original": "Figure C.2",
-  "pagina": 20,
-  "legenda_original": "Fig. C.2. Comparison of the cometary and ISM approach to calculating desorption rates for different species. Binding energies are from Walsh et al. (2010) and saturation pressures from Fray & Schmitt (2009). As in Fig. C.1, pure layers are assumed and number of sites is equal for all molecules. For CO, we further show the formula used by Owen (2020).",
-  "legenda_pt": "O mesmo teste de método da figura anterior, agora para três gelos: monóxido de carbono (laranja), dióxido de carbono (verde) e água (azul). Linhas contínuas seguem a fórmula de cometas, baseada na pressão de vapor; tracejadas, a abordagem do meio interestelar; a laranja em traço e ponto, outra fórmula publicada para o monóxido de carbono. Cada gelo evapora numa faixa própria de temperatura: o monóxido de carbono entre 20 e 50 kelvin, o dióxido de carbono entre 60 e 110 e a água acima de 110.",
-  "alt": "Gráfico com eixo de temperatura em escala logarítmica e três grupos de linhas que sobem quase na vertical: laranja à esquerda, verde no meio e azul à direita, cada grupo com uma linha contínua e outra tracejada, e uma laranja adicional em traço e ponto.",
-  "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
- },
- {
-  "id": "fig11",
-  "arquivo": "imagens/fig11.png",
-  "rotulo_original": "Figure F.1",
-  "pagina": 23,
-  "legenda_original": "Fig. F.1. Mass reservoir and conservation test for CO. In the top panel, the different reservoirs are shown; in blue the sum of the other contributions. The bottom panel shows the difference in total mass compared and relative to the initial value. For CO, the iceline is distant which leads to the biggest early reservoir being the CO gas. However, the solid mass increases as the disk cools with condensation occurring in the outer disk, prominently after the stellar evolution track of Baraffe et al. (2015) leads to a decrease of the stellar luminosity after 500 kyr.",
-  "legenda_pt": "Teste de conservação de massa para o monóxido de carbono, num disco sem as reações com carbono e sem queda de matéria. Em cima, onde está a massa, em massas terrestres: gás no disco (vermelho), gás acretado pela estrela (laranja), gás levado por ventos (verde), gelo em poeira e seixos (cinza) e sólidos arrastados nos ventos (rosa); a linha azul soma tudo e deveria ficar constante. Embaixo, o desvio acumulado, que não chega a 1%. A partir de 500 mil anos, a estrela perde brilho e parte do gás congela.",
-  "alt": "Dois gráficos empilhados com tempo em escala logarítmica: em cima, uma linha azul quase horizontal no alto, uma vermelha que cai em degraus, uma verde e uma laranja que sobem em curva S, uma cinza com uma corcova e uma rosa baixa; embaixo, uma linha azul que sobe suavemente e se estabiliza.",
-  "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
- },
- {
-  "id": "fig12",
-  "arquivo": "imagens/fig12.png",
-  "rotulo_original": "Figure F.2",
-  "pagina": 23,
-  "legenda_original": "Fig. F.2. As Fig. F.1 but for water with an iceline located in the inner disk implying a larger solid reservoir which however also depletes on a shorter solid drift timescales instead of viscous gas accretion timescales.",
-  "legenda_pt": "O mesmo teste de conservação de massa, agora para a água, cuja linha de gelo fica no disco interno. Quase toda a água começa congelada em poeira e seixos (cinza), que derivam para a estrela e são acretados (laranja) em poucos milhões de anos; o gás no disco (vermelho) e os sólidos arrastados nos ventos (rosa) carregam pouco. A soma (azul) cresce alguns por cento, efeito que os autores atribuem ao ponto, perto da borda interna, em que a acreção de gás é medida.",
-  "alt": "Dois gráficos empilhados com tempo em escala logarítmica: em cima, uma linha cinza que desce do alto até zero, uma laranja que sobe em curva S até perto de 100, uma azul quase horizontal no topo e linhas baixas vermelha e rosa; embaixo, uma linha azul que sobe e se estabiliza.",
-  "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
- },
- {
-  "id": "fig13",
-  "arquivo": "imagens/fig13.png",
-  "rotulo_original": "Figure F.3",
-  "pagina": 24,
-  "legenda_original": "Fig. F.3. As Fig. F.1 but for the refractory iron where no sublimation is included. For refractory species, solid accretion onto the star is measured at the 20th cell, which has an influence on whether mass conservation is found to be precise (see text).",
-  "legenda_pt": "O mesmo teste de conservação de massa para o ferro, elemento refratário que não evapora no modelo. O ferro em poeira e seixos (cinza) é quase todo acretado pela estrela (marrom) em poucos milhões de anos, e uma parte menor é arrastada nos ventos (rosa). A soma (azul) perde pouco mais de 1% no fim; os autores atribuem a imprecisão ao tratamento das células mais internas do modelo, já que a acreção de sólidos é medida na vigésima célula.",
-  "alt": "Dois gráficos empilhados com tempo em escala logarítmica: em cima, uma linha azul quase horizontal no topo, uma cinza que desce em curva até zero, uma marrom que sobe em curva S e uma rosa baixa; embaixo, uma linha azul que desce suavemente abaixo de zero e se estabiliza.",
-  "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
- },
- {
-  "id": "fig14",
-  "arquivo": "imagens/fig14.png",
-  "rotulo_original": "Figure G.1",
-  "pagina": 24,
-  "legenda_original": "Fig. G.1. Surface density of water using different numerical approaches. The most physical case uses no a limit to the evaporation and condensation rates but a physically motivated limit to the maximum diffusion flux (Eq. F.1). For the chosen parameters of α = 1 × 10⁻³ and v_frag = 1 m s⁻¹, the flux limiter is relevant and reduces the outward gas diffusion and thus the gas surface density of all species. In the initial phase, when a first wave of released water vapor propagates inward from the iceline, a slightly smoother peak emerges if the maximum sublimation rate is limited (to 0.05 Ω_K). More iceline smoothing results if the pebble flux can at maximum be released over a gas scale height H (red line).",
-  "legenda_pt": "Teste numérico na linha de gelo da água, entre 2 e 5 unidades astronômicas, aos 10 mil (em cima) e aos 30 mil anos (embaixo). Linhas tracejadas são vapor; contínuas, gelo. Em azul, o caso mais físico, com um limite à velocidade com que a turbulência espalha o vapor; em laranja, sem esse limite, o vapor vaza para fora da linha de gelo e forma gelo demais logo além dela; verde e vermelho mostram duas maneiras de suavizar a evaporação, e a vermelha é a mais suave.",
-  "alt": "Dois gráficos empilhados de densidade contra distância, com linhas tracejadas que descem da esquerda e caem a zero perto de 3, e linhas contínuas que sobem a partir de 3 e se estabilizam perto de 0,6; uma linha laranja contínua forma um pico pouco depois de 3, e uma vermelha contínua sobe de forma gradual desde a esquerda.",
-  "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
- }
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 7,
+    "legenda_original": "Fig. 1. Comparison of chemical yields to experimental data and for different chemisputtering reactions. To account for the linear scaling with abundances by number (last term in Eq. 22), estimates relative to H₂ were calculated at typical midplane pressures for Solar elemental abundances using equilibrium chemistry with FastChem (Kitzmann et al. 2024), resulting in roughly constant n_H₂O/n_H₂ ∼ 1 × 10⁻⁴ and strongly T-dependent n_OH/n_H₂ and n_H/n_H₂. Rates for reactions with H and H₂O are from Lenzuni et al. (1995), with H₂ from a fit (Eq. 21) to the experimental data shown in Borderies et al. (2025), and with OH by assuming a yield of 0.2 (Finocchi et al. 1997, and references within).",
+    "legenda_pt": "Eficiência com que o gás arranca carbono da poeira, conforme a temperatura. O eixo da esquerda dá o rendimento por molécula de hidrogênio; o da direita, o tempo aproximado para remover o carbono a 1 unidade astronômica. Os pontos pretos são medidas de laboratório com hidrogênio molecular, ajustadas pela linha verde; a curva laranja é a reação com vapor d'água, a vermelha, com hidroxila, e a azul tracejada, com hidrogênio atômico. A faixa cinza soma todas as reações, e a linha preta fina é o total usado no modelo. Pela leitura da reportagem, perto de 1.250 K a limpeza leva cerca de um ano; abaixo de 700 K, da ordem de um milhão de anos ou mais.",
+    "alt": "Gráfico em escala logarítmica com curvas coloridas que sobem da esquerda para a direita em função da temperatura; uma faixa cinza grossa e uma linha preta fina acompanham as curvas mais altas, pontos pretos ligados por tracejado seguem a curva verde, e uma curva azul tracejada forma uma corcova entre 700 e 1.400 K.",
+    "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 9,
+    "legenda_original": "Fig. 2. Evolution of surface densities under different physical assumptions: (left) nominal case without infall but with chemisputtering reactions and α = 10⁻³, (middle) without chemisputtering reactions, and (right) increased fragmentation velocity v_frag = 10 m/s leading to faster radial drift of solids.",
+    "legenda_pt": "Massa por área de cada ingrediente do disco em função da distância à estrela, aos 100 mil, 1 milhão e 2,5 milhões de anos (de cima para baixo). As colunas comparam o caso de referência, um disco sem as reações que arrancam carbono e um com deriva rápida dos grãos. Azul é água, laranja acetileno, verde monóxido de carbono, roxo metano, marrom carbono amorfo e vermelho o total; traço contínuo é gás, tracejado é sólido. Sem as reações, o carbono amorfo sólido chega até a borda interna; com elas, desaparece por dentro de alguns décimos de unidade astronômica.",
+    "alt": "Grade de nove gráficos em três colunas e três linhas, cada um com linhas coloridas contínuas e tracejadas que descem da esquerda para a direita em eixos logarítmicos de densidade e distância; uma linha vermelha contínua fica acima de todas e cai abruptamente perto de 100 a 200 unidades astronômicas.",
+    "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 9,
+    "legenda_original": "Fig. 3. Radial profile of the C/O number ratio (top) for the fast radial drift scenario with corresponding gas speciation (bottom). The C/O ratio shows typical patterns at the condensation lines with an increase at the CH₄ line due to enhanced values from sublimation. We note that the late stage solids are associated to a low overall abundance (see Fig. 2). The lower panel shows the gas phase carbon fraction of each carbon carrier. Transparent lines correspond to the early stage after 100 kyr, opaque lines to the CO dominated phase after 2.5 Myr.",
+    "legenda_pt": "Cenário de deriva rápida dos grãos. No alto, a razão entre átomos de carbono e de oxigênio (C/O) ao longo do disco, no gás (contínuo) e nos sólidos (tracejado), aos 100 mil anos (cinza) e aos 2,5 milhões de anos (preto); a linha pontilhada marca a razão da estrela. Embaixo, que fração do carbono gasoso está em cada molécula. No início, o acetileno leva quase 90% do carbono do gás interno; no fim, domina o monóxido de carbono, com o metano em segundo, e o C/O do gás interno fica perto de 1,4.",
+    "alt": "Dois gráficos empilhados com eixo horizontal de distância em escala logarítmica: em cima, linhas pretas e cinza, contínuas e tracejadas, com patamares e saltos entre 0 e 2,5 e uma linha azul pontilhada horizontal; embaixo, curvas coloridas, umas opacas e outras transparentes, entre 0 e 1.",
+    "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 10,
+    "legenda_original": "Fig. 4. Evolution of surface densities with infall of material: (left) nominal infall case which has the same total mass as the nominal simulation and α = 10⁻³, (middle) as nominal infall but with faster solid drift (v_frag = 10 m/s), and (right) increased infall rate with Ṁ₀ = 5 × 10⁻⁶ M⊙/yr.",
+    "legenda_pt": "Massa por área de gás e de sólidos, agora com matéria caindo sobre o disco interno num ritmo que decai em cerca de 100 mil anos. À esquerda, a queda de referência, com a massa total do caso sem queda; no centro, a mesma queda com deriva rápida dos grãos; à direita, a queda maciça, de 5 milionésimos de massa solar por ano no início. Azul é água, laranja acetileno, verde monóxido de carbono, roxo metano, marrom carbono amorfo, vermelho o total; tracejado, sólido. Pela leitura da reportagem, aos 100 mil anos restam traços de carbono amorfo sólido até cerca de 1 a 3 unidades astronômicas.",
+    "alt": "Grade de nove gráficos em três colunas e três linhas, com linhas coloridas contínuas e tracejadas em eixos logarítmicos de densidade e distância; nos painéis de cima, a linha vermelha contínua passa de 10 mil e as curvas coloridas ficam mais altas que nos painéis de baixo.",
+    "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 10,
+    "legenda_original": "Fig. 5. Accretion rate evolution of the different Solar-mass (top) and low-mass star (bottom) scenarios. Due to our set-up, the lifetime of the disk is not homogeneous. Mass accretion onto the star is in the early stage enhanced in infall scenarios and overall decreased due the lower viscosity in the low-alpha cases.",
+    "legenda_pt": "Quanto gás a estrela engole por ano (taxa de acreção, em massas solares por ano) ao longo do tempo, de 10 mil a 10 milhões de anos. Em cima, cenários para uma estrela como o Sol: referência, baixa viscosidade, queda de matéria e queda maciça; os símbolos marcam quando a água e depois o acetileno são acretados. Embaixo, cenários para uma estrela de 0,1 massa solar. A queda de matéria eleva a acreção no início, a baixa viscosidade a reduz, e as quedas verticais marcam a dispersão do disco pela fotoevaporação.",
+    "alt": "Dois gráficos empilhados em escala logarítmica, com curvas coloridas que descem devagar da esquerda para a direita e despencam na vertical no fim; no gráfico de cima, círculos, estrelas e triângulos coloridos marcam pontos sobre as curvas.",
+    "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 11,
+    "legenda_original": "Fig. 6. C/O as a function of gas accretion rate in warm regions of the disk for different Solar-type (top) or 0.1 M⊙ (bottom) models. The gas phase C/O value is extracted at 300 to 1000 K (shaded region) with the solid line drawn at 600 K. For comparison the estimate of C/O>1 and likely below 4 found by Colmenares et al. (2024) around the Solar mass star DoAr 30 is shown. The higher limit to the accretion rate for DoAr 30 is from Cieza et al. (2010) while a lower value is also chosen due to the non detection of accretion tracers by Testi et al. (2022).",
+    "legenda_pt": "Razão carbono/oxigênio do gás na região quente do disco, entre 300 e 1.000 kelvin, a faixa que o JWST observa, em função da taxa de acreção. Como a acreção cai à medida que o disco envelhece, o tempo corre da esquerda para a direita. Em cima, estrela como o Sol; embaixo, estrela de 0,1 massa solar. As faixas claras cobrem o intervalo de temperatura, e a linha marca 600 K. O retângulo cinza é a estimativa observacional para um disco de massa solar. Os modelos ficam quase sempre abaixo de 1 ou pouco acima, com picos breves.",
+    "alt": "Dois gráficos em escala logarítmica com eixo horizontal de taxa de acreção decrescente; várias curvas coloridas com faixas sombreadas claras oscilam em torno de 1, com quedas e picos estreitos; no de cima há um retângulo cinza à direita e marcadores em círculo, estrela e triângulo sobre as curvas.",
+    "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 12,
+    "legenda_original": "Fig. 7. Temperature at carbon lines for the investigated chemisputtering mechanism. The carbon line is here measured as the point where the bulk carbon mass fraction f_C (Eq. (23)) of the modeled dust and pebbles falls below the level indicated in the bottom right legend. In contrast to icelines, the chemisputtering process leads to a more gradual depletion as a function of temperatures. Radial drift timescales are comparable for a large temperature range leading to an increased required temperature for depletion in the case of efficient radial drift. At intermediate temperatures (∼800 K), the chemisputtering with H₂O can dominate the removal while the first depletion is achieved via H₂ sputtering at lower temperatures.",
+    "legenda_pt": "Temperatura do disco no ponto em que a poeira perde quase todo o seu carbono, ao longo do tempo. Cada cor é um cenário: referência, deriva rápida dos grãos, baixa viscosidade e sem a reação com água. O traço indica o carbono que resta: pontilhado, 0,01%; contínuo, 0,1%; tracejado, 1% da massa dos refratários. Ao contrário das linhas de gelo, não há uma temperatura única: a limpeza acontece entre cerca de 400 e 1.000 kelvin, conforme o cenário e a época.",
+    "alt": "Gráfico de temperatura contra tempo em escala logarítmica, com grupos de três linhas (pontilhada, contínua e tracejada) em azul, laranja, verde e roxo, separadas por faixas sombreadas; o grupo verde desce até perto de 400 e sobe de forma abrupta perto de 1 milhão.",
+    "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 13,
+    "legenda_original": "Fig. 8. Comparison of locations of carbon depletion as a function of time of different scenarios around Solar mass disks. The depletion levels of f_C reaching 0.001 and 0.004 motivated by Enstatite chondrites are used as lower and upper limit of the shaded regions with a line drawn at the locations where f_C = 0.002 is found. For reference, the estimated age and distance of the formation of Enstatite chondrite parent bodies is indicated as grey shaded box with circular hatches (Morbidelli et al. 2012; Zhu et al. 2020). The simulation which additionally adds atomic hydrogen sputtering reactions in the photosphere (pink), assumes, optimistically, no self-shielding of hydrogen and is discussed in Sect. 4.1.",
+    "legenda_pt": "Distância até a qual a poeira fica tão pobre em carbono quanto os condritos enstatíticos, ao longo do tempo, em discos de estrelas como o Sol. Cada linha marca onde o carbono cai a 0,2% dos refratários; a faixa em volta vai de 0,1% a 0,4%. A caixa cinza indica onde e quando se formaram os corpos de origem desses meteoritos. Sem queda de matéria, a limpeza não passa de cerca de 0,6 unidade astronômica; com a queda maciça (marrom), chega a cerca de 2,5. A curva rosa acrescenta reações com hidrogênio atômico na fotosfera, a camada do disco exposta à radiação, e supõe, de forma otimista, que não há autoblindagem.",
+    "alt": "Gráfico de distância contra tempo em escalas logarítmicas, com curvas coloridas e faixas sombreadas: algumas sobem até um pico e depois descem, outras descem devagar perto da base; uma curva rosa sobe aos poucos e despenca no fim, e há um retângulo cinza claro à direita, entre 1,5 e 2.",
+    "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure C.1",
+    "pagina": 19,
+    "legenda_original": "Fig. C.1. Comparison of the cometary and ISM approach to calculating desorption rates for water. For the cometary approach (Hertz, Eq. C.14), I use saturation pressures of (Fray & Schmitt 2009; Marboeuf et al. 2014). For the ISM approach, Eq. (C.19), the binding energy (4820 K) and number of sites (1.5 × 10¹⁵ cm⁻²) are taken from Hasegawa et al. (1992); Walsh et al. (2010). We assumed a pure water layer and no recondensation respectively vapor pressure.",
+    "legenda_pt": "Teste de método: duas maneiras de calcular quantas moléculas de água escapam por segundo de cada centímetro quadrado de gelo, conforme a temperatura. A linha contínua usa a fórmula da física de cometas, baseada na pressão de vapor medida em laboratório; a tracejada, a abordagem dos estudos do meio interestelar, baseada na energia que prende a molécula ao grão. O eixo da direita converte a taxa no tempo para um seixo evaporar. As duas concordam perto de 150 kelvin e se afastam por ordens de grandeza acima e abaixo.",
+    "alt": "Gráfico com uma linha azul contínua e uma tracejada que sobem rapidamente da esquerda para a direita e se cruzam perto de 150 no eixo de temperatura; eixo vertical logarítmico à esquerda e outro eixo logarítmico à direita.",
+    "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure C.2",
+    "pagina": 20,
+    "legenda_original": "Fig. C.2. Comparison of the cometary and ISM approach to calculating desorption rates for different species. Binding energies are from Walsh et al. (2010) and saturation pressures from Fray & Schmitt (2009). As in Fig. C.1, pure layers are assumed and number of sites is equal for all molecules. For CO, we further show the formula used by Owen (2020).",
+    "legenda_pt": "O mesmo teste de método da figura anterior, agora para três gelos: monóxido de carbono (laranja), dióxido de carbono (verde) e água (azul). Linhas contínuas seguem a fórmula de cometas, baseada na pressão de vapor; tracejadas, a abordagem do meio interestelar; a laranja em traço e ponto, outra fórmula publicada para o monóxido de carbono. Pela leitura da reportagem, cada gelo evapora numa faixa própria de temperatura: o monóxido de carbono mais ou menos entre 20 e 50 kelvin, o dióxido de carbono entre 60 e pouco mais de 100 e a água acima de 110.",
+    "alt": "Gráfico com eixo de temperatura em escala logarítmica e três grupos de linhas que sobem quase na vertical: laranja à esquerda, verde no meio e azul à direita, cada grupo com uma linha contínua e outra tracejada, e uma laranja adicional em traço e ponto.",
+    "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure F.1",
+    "pagina": 23,
+    "legenda_original": "Fig. F.1. Mass reservoir and conservation test for CO. In the top panel, the different reservoirs are shown; in blue the sum of the other contributions. The bottom panel shows the difference in total mass compared and relative to the initial value. For CO, the iceline is distant which leads to the biggest early reservoir being the CO gas. However, the solid mass increases as the disk cools with condensation occurring in the outer disk, prominently after the stellar evolution track of Baraffe et al. (2015) leads to a decrease of the stellar luminosity after 500 kyr.",
+    "legenda_pt": "Teste de conservação de massa para o monóxido de carbono, num disco sem as reações com carbono e sem queda de matéria. Em cima, onde está a massa, em massas terrestres: gás no disco (vermelho), gás acretado pela estrela (laranja), gás levado por ventos (verde), gelo em poeira e seixos (cinza) e sólidos arrastados nos ventos (rosa); a linha azul soma tudo e deveria ficar constante. Embaixo, o desvio acumulado, que não chega a 1%. A partir de 500 mil anos, a estrela perde brilho e parte do gás congela.",
+    "alt": "Dois gráficos empilhados com tempo em escala logarítmica: em cima, uma linha azul quase horizontal no alto, uma vermelha que cai em degraus, uma verde e uma laranja que sobem em curva S, uma cinza com uma corcova e uma rosa baixa; embaixo, uma linha azul que sobe suavemente e se estabiliza.",
+    "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure F.2",
+    "pagina": 23,
+    "legenda_original": "Fig. F.2. As Fig. F.1 but for water with an iceline located in the inner disk implying a larger solid reservoir which however also depletes on a shorter solid drift timescales instead of viscous gas accretion timescales.",
+    "legenda_pt": "O mesmo teste de conservação de massa, agora para a água, cuja linha de gelo fica no disco interno. Quase toda a água começa congelada em poeira e seixos (cinza), que derivam para dentro; a água sublima na linha de gelo e é acretada pela estrela como gás (laranja) em poucos milhões de anos; o gás no disco (vermelho) e os sólidos arrastados nos ventos (rosa) carregam pouco. A soma (azul) cresce alguns por cento, efeito que os autores atribuem ao ponto, perto da borda interna, em que a acreção de gás é medida.",
+    "alt": "Dois gráficos empilhados com tempo em escala logarítmica: em cima, uma linha cinza que desce do alto até zero, uma laranja que sobe em curva S até perto de 100, uma azul quase horizontal no topo e linhas baixas vermelha e rosa; embaixo, uma linha azul que sobe e se estabiliza.",
+    "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure F.3",
+    "pagina": 24,
+    "legenda_original": "Fig. F.3. As Fig. F.1 but for the refractory iron where no sublimation is included. For refractory species, solid accretion onto the star is measured at the 20th cell, which has an influence on whether mass conservation is found to be precise (see text).",
+    "legenda_pt": "O mesmo teste de conservação de massa para o ferro, elemento refratário que não evapora no modelo. O ferro em poeira e seixos (cinza) é quase todo acretado pela estrela (marrom) em poucos milhões de anos, e uma parte menor é arrastada nos ventos (rosa). A soma (azul) perde pouco mais de 1% no fim; os autores atribuem a imprecisão ao tratamento das células mais internas do modelo, já que a acreção de sólidos é medida na vigésima célula.",
+    "alt": "Dois gráficos empilhados com tempo em escala logarítmica: em cima, uma linha azul quase horizontal no topo, uma cinza que desce em curva até zero, uma marrom que sobe em curva S e uma rosa baixa; embaixo, uma linha azul que desce suavemente abaixo de zero e se estabiliza.",
+    "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure G.1",
+    "pagina": 24,
+    "legenda_original": "Fig. G.1. Surface density of water using different numerical approaches. The most physical case uses no a limit to the evaporation and condensation rates but a physically motivated limit to the maximum diffusion flux (Eq. F.1). For the chosen parameters of α = 1 × 10⁻³ and v_frag = 1 m s⁻¹, the flux limiter is relevant and reduces the outward gas diffusion and thus the gas surface density of all species. In the initial phase, when a first wave of released water vapor propagates inward from the iceline, a slightly smoother peak emerges if the maximum sublimation rate is limited (to 0.05 Ω_K). More iceline smoothing results if the pebble flux can at maximum be released over a gas scale height H (red line).",
+    "legenda_pt": "Teste numérico na linha de gelo da água, entre 2 e 5 unidades astronômicas, aos 10 mil (em cima) e aos 30 mil anos (embaixo). Linhas tracejadas são vapor; contínuas, gelo. Em azul, o caso mais físico, com um limite à velocidade com que a turbulência espalha o vapor; em laranja, sem esse limite, o vapor vaza para fora da linha de gelo e forma gelo demais logo além dela. Verde e vermelho mostram duas maneiras de suavizar a evaporação, e a vermelha é a mais suave.",
+    "alt": "Dois gráficos empilhados de densidade contra distância, com linhas tracejadas que descem da esquerda e caem a zero perto de 3, e linhas contínuas que sobem a partir de 3 e se estabilizam perto de 0,6; uma linha laranja contínua forma um pico pouco depois de 3, e uma vermelha contínua sobe de forma gradual desde a esquerda.",
+    "credito": "Crédito: Burn et al. (2026), arXiv:2612.22639 (preprint) · reprodução para fins jornalísticos"
+  }
 ]

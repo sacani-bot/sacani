@@ -6,7 +6,7 @@ Isso importa porque o Telescópio Espacial James Webb (JWST), da NASA e das agê
 
 Os subnetunos formam a classe mais frequente entre os exoplanetas conhecidos em órbitas curtas, segundo dados do telescópio espacial Kepler, da NASA, e o Sistema Solar não tem nenhum. No estudo, a categoria vai de 2 a 15 massas terrestres; Netuno tem cerca de 17.
 
-São cinco pesquisadores, liderados por Jesse Polman, da Universidade de Berna, na Suíça, com colegas do Instituto Federal de Tecnologia de Zurique e do Observatório da Côte d’Azur, na França. O artigo, segundo de uma série, saiu no repositório arXiv em 13 de dezembro.
+São cinco pesquisadores, liderados por Jesse Polman, da Universidade de Berna, na Suíça, com colegas do Instituto Federal de Tecnologia de Zurique e do Observatório da Côte d’Azur, na França. O artigo, segundo de uma série, foi enviado ao repositório arXiv em 13 de dezembro.
 
 A ferramenta clássica para ler a origem é a razão C/O, que diz quantos átomos de carbono há para cada um de oxigênio. No disco, cada molécula tem sua linha de gelo, a distância a partir da qual ela congela, como a linha de neve numa montanha.
 

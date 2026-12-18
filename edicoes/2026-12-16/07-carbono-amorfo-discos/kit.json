@@ -11,7 +11,7 @@
     "METEORITOS",
     "METEORITO MURCHISON",
     "SISTEMA SOLAR PRIMITIVO",
-    "LINHA DE FULIGEM",
+    "LINHA DA FULIGEM",
     "LINHA DE GELO",
     "ACETILENO",
     "MONÓXIDO DE CARBONO",
@@ -35,7 +35,7 @@
     "chamada": "☄️ A Terra e os meteoritos rochosos guardam muito menos carbono que a poeira entre as estrelas, e simulações novas procuram o culpado na infância quente do Sistema Solar.",
     "manchete": "🚨 ONDE FOI PARAR O CARBONO DAS ROCHAS DO SISTEMA SOLAR? SIMULAÇÕES SUGEREM UM DISCO JOVEM EM BRASA 🚨",
     "paragrafos": [
-      "🔥 O vídeo mostra como quatro pesquisadores simularam discos protoplanetários para testar se o gás quente em volta de uma estrela jovem consegue arrancar dos grãos de poeira o carbono amorfo, uma fuligem cósmica teimosa.",
+      "🔥 O vídeo mostra como quatro pesquisadores simularam discos protoplanetários para testar se o gás quente em volta de uma estrela jovem consegue arrancar dos grãos de poeira o carbono amorfo, um sólido que resiste ao calor.",
       "🪨 Sem uma chuva de matéria caindo sobre o disco, a erosão química só limpa o carbono até alguns décimos de unidade astronômica da estrela, perto demais para explicar os meteoritos pobres no elemento.",
       "🔭 Com queda maciça de matéria, a limpeza chega a 2 unidades astronômicas e a razão carbono/oxigênio do gás sobe até 1,5, mas valores bem maiores, sugeridos pelo James Webb em anãs M, seguem difíceis."
     ],
@@ -57,7 +57,7 @@
       "Simulações ligam meteoritos pobres em carbono a um disco jovem quente",
       "Queda de matéria em disco jovem pode explicar condritos pobres em carbono"
     ],
-    "linha_fina": "Preprint em avaliação simula a erosão química do carbono amorfo e conclui que, sem muita matéria caindo sobre o disco jovem, a limpeza fica a poucos décimos de unidade astronômica da estrela.",
+    "linha_fina": "Preprint em avaliação simula a erosão química do carbono amorfo e conclui que, sem matéria caindo sobre o disco jovem, a limpeza fica a poucos décimos de unidade astronômica da estrela.",
     "meta_descricao": "Carbono amorfo: simulações sugerem que só um disco jovem aquecido por queda de matéria limpa a poeira até 2 au da estrela, como pedem os meteoritos.",
     "slug": "carbono-amorfo-discos-protoplanetarios-queda-de-materia-condritos",
     "palavra_chave": "carbono amorfo",

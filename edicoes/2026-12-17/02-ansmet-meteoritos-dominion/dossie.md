@@ -15,7 +15,7 @@ Páginas de apoio lidas (todas no blog do ANSMET, salvo indicação):
 - B. "ANSMET catches the southbound red-eye to McMurdo", 8 de dezembro de 2026, assinado "Eric": https://caslabs.case.edu/ansmet/2026/12/08/ansmet-catches-the-southbound-red-eye-to-mcmurdo/
 - C. "Prep for shakedown and exploring underwater life", 9 de dezembro de 2026, "Eric": https://caslabs.case.edu/ansmet/2026/12/09/prep-for-shakedown-and-exploring-underwater-life/
 - D. "After the shakedown", 13 de dezembro de 2026, "Patrick": https://caslabs.case.edu/ansmet/2026/12/13/after-the-shakedown/
-- E. "ANSMET-adjacent musings for the 14th of December 2026", 14 de dezembro de 2026, "Ralph": https://caslabs.case.edu/ansmet/2026/12/14/ansmet-adjacent-musings-for-the-14th-of-december-2026/
+- E. "ANSMET-adjacent musings for the 14th of December, 2026", 14 de dezembro de 2026, "Ralph": https://caslabs.case.edu/ansmet/2026/12/14/ansmet-adjacent-musings-for-the-14th-of-december-2026/
 - F. "Update from McMurdo 15 Dec", 15 de dezembro de 2026, "Eric": https://caslabs.case.edu/ansmet/2026/12/15/update-from-mcmurdo-15-dec/
 - G. "Updates from Jani for 17 Dec", 17 de dezembro de 2026, "Jani": https://caslabs.case.edu/ansmet/2026/12/17/updates-from-jani-for-17-dec/
 - H. "Twin Otters (plural) are flying!", 18 de dezembro de 2026, "Eric", com notas de "RPH": https://caslabs.case.edu/ansmet/2026/12/18/twin-otters-plural-are-flying/

@@ -18,7 +18,7 @@ O OVIRS, espectrômetro da nave, decompõe a luz em cores do visível ao infrave
 
 No início, a Terra ocupava só 3,6% do círculo que o OVIRS enxerga, com 0,23° de diâmetro, menos da metade do tamanho aparente da Lua cheia. É como medir uma lâmpada com um tubo largo de papelão num quarto escuro: sabendo que fração do tubo ela ocupa, a equipe recuperou o brilho real.
 
-Mesmo de tão longe, o espectro saiu limpo. A 95° de fase, aparecem os vales estreitos de ozônio, oxigênio, vapor d’água, gás carbônico, metano e óxido nitroso, como impressões digitais dos gases. Acima de uns 2.800 nanômetros, a curva sobe com o calor emitido pela própria Terra.
+Mesmo de tão longe, o espectro saiu limpo. A 95° de fase, aparecem a absorção larga do ozônio e os vales estreitos de oxigênio, vapor d’água, gás carbônico, metano e óxido nitroso. Acima de uns 2.800 nanômetros, a curva sobe com o calor emitido pela própria Terra.
 
 ## O que o crescente revelou
 

@@ -12,9 +12,9 @@ A régua do estudo é a densidade no espaço de fases, que combina posição e v
 
 Só carros que dividem faixa e ritmo continuam juntos, proximidade que a régua capta. Para cada estrela, os pesquisadores reuniram as vizinhas num raio de 40 parsecs, uns 130 anos-luz, com posições e velocidades medidas pelo satélite Gaia, da Agência Espacial Europeia (ESA).
 
-Os planetas vieram do NASA Exoplanet Archive, catálogo de exoplanetas confirmados. Os dados das estrelas saíram do Gaia DR3, terceiro catálogo do satélite, completado pelos levantamentos APOGEE, que observa no infravermelho, e California Kepler Survey, que estudou alvos do telescópio Kepler, e pela base de dados SIMBAD.
+Os planetas vieram do NASA Exoplanet Archive, catálogo de exoplanetas confirmados. Os dados das estrelas saíram dele, do Gaia DR3, terceiro catálogo do satélite, dos levantamentos APOGEE, que observa no infravermelho, e California Kepler Survey, que estudou alvos do telescópio Kepler, e da base de dados SIMBAD.
 
-O cálculo pôs 401 estrelas no “campo”, de vizinhança rala, 1.722 em sobredensidades, onde muitas se acumulam em posição e movimento, e 1.020 como ambíguas. Sem ajustes, os Júpiteres quentes eram 8,3% dos planetas do campo e 17,3% dos das sobredensidades, pouco mais que o dobro.
+O cálculo pôs 401 estrelas no “campo”, de vizinhança rala, 1.722 em sobredensidades, onde muitas se acumulam em posição e movimento, e 1.020 como ambíguas. Sem ajustes, os Júpiteres quentes eram 8,3% dos planetas do campo e 17,3% nas sobredensidades, o dobro, pelas contas da reportagem.
 
 Só que as estrelas das sobredensidades também tinham mais massa e maior metalicidade, a riqueza em elementos mais pesados que hidrogênio e hélio, que os astrônomos chamam de metais. Estrelas ricas em metais têm mais planetas gigantes, como uma despensa farta facilita um bolo grande.
 
@@ -36,7 +36,7 @@ Os maiores caçadores de Júpiteres quentes foram o SuperWASP (22,3%) e o HATNet
 
 [IMAGEM 3]
 
-A idade, principal ressalva, não foi igualada: as hospedeiras agrupadas se movem como as do disco fino, camada mais jovem da Galáxia, e têm idade mediana estimada em 3,60 bilhões de anos, contra 4,90 bilhões no campo. Efeitos menores que uns 10% escapariam ao método.
+A idade, principal ressalva, não foi igualada: as hospedeiras agrupadas, quase 90% com movimento típico do disco fino, camada mais jovem da Galáxia, têm idade mediana estimada em 3,60 bilhões de anos, contra 4,90 bilhões no campo. Efeitos menores que uns 10% escapariam ao método.
 
 O resultado concorda com um trabalho de 2025 que igualou idade, massa e metalicidade e também não achou excesso de Júpiteres quentes. A própria régua pode ter pontos cegos, porque comprime informação de seis dimensões em três categorias, como quem resume um filme em bom, médio ou ruim.
 

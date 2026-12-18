@@ -55,7 +55,7 @@
     "rotulo_original": "Figure 6",
     "pagina": 10,
     "legenda_original": "Fig. 6: Distributions of planetary log rp (a), log mp (b), and e (c) for planets with those parameters available, and of planetary log rp in our single-star sample (d). In each case, the low (blue) and high (magenta) phase-space density subsamples were drawn via multi-variate bin matching, and we performed energy distance tests between the low and high phase-space density distributions of the planetary chosen parameter.",
-    "legenda_pt": "Testes refeitos com subamostras montadas sob medida. Painéis a, b e c: curvas cumulativas de raio, massa e excentricidade, usando só os planetas que têm aquela medida e equilibrando de novo as estrelas hospedeiras. Painel d: raio dos planetas em sistemas de estrela única. Azul indica o campo; magenta, as sobredensidades. Com o controle refinado, a diferença de raio some (p = 0,821) e a de massa não aparece; a excentricidade sugere órbitas um pouco mais circulares nas sobredensidades; nos sistemas de estrela única, o raio volta a diferir (p = 0,002).",
+    "legenda_pt": "Testes refeitos com subamostras montadas sob medida. Painéis a, b e c: curvas cumulativas de raio, massa e excentricidade, usando só os planetas que têm aquela medida e equilibrando de novo as estrelas hospedeiras. Painel d: raio dos planetas em sistemas de estrela única. Azul-escuro indica o campo; vermelho-escuro, as sobredensidades. Com o controle refinado, a diferença de raio some (p = 0,821) e a de massa não aparece; a excentricidade sugere órbitas um pouco mais circulares nas sobredensidades; nos sistemas de estrela única, o raio volta a diferir (p = 0,002).",
     "alt": "Quatro gráficos lado a lado com pares de curvas cumulativas, azul-escuras e vermelho-escuras, envoltas em faixas claras; nos dois primeiros, as curvas quase coincidem; no último, elas se separam no meio.",
     "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
   },
@@ -145,7 +145,7 @@
     "rotulo_original": "Figure D.9",
     "pagina": 24,
     "legenda_original": "Fig. D.9: Comparisons between host star bulk metallicities [M/H] estimated by the GDR3 GSP-Phot and GSP-Spec pipelines (each calibrated as recommended by Andrae (2023) and Recio-Blanco et al. (2023), respectively), the NEA, and APOGEE. The y-axis represents the difference between [M/H] estimates from two catalogues.",
-    "legenda_pt": "Comparação da metalicidade das estrelas hospedeiras, [M/H] em dex, tendo o APOGEE como referência: NASA Exoplanet Archive (78 estrelas) e duas rotinas do Gaia DR3, uma fotométrica (624) e uma espectroscópica (161). O eixo vertical traz a diferença entre catálogos. A rotina fotométrica do Gaia superestima de forma sistemática a metalicidade em relação ao APOGEE (média de 0,085 dex, com dispersão grande e barras de erro pequenas), o que levou a equipe a dar prioridade ao APOGEE.",
+    "legenda_pt": "Comparação da metalicidade das estrelas hospedeiras, [M/H] em dex, tendo o APOGEE como referência: NASA Exoplanet Archive (78 estrelas) e duas rotinas do Gaia DR3, uma fotométrica (624) e uma espectroscópica (161). O eixo vertical traz a diferença entre catálogos. A rotina fotométrica do Gaia superestima de forma sistemática a metalicidade em relação ao APOGEE (média de 0,085 dex, com dispersão grande e barras de erro pequenas) e ficou em último lugar na ordem de preferência. A equipe deu prioridade ao APOGEE pela homogeneidade, pela precisão e pela boa concordância com os catálogos maiores.",
     "alt": "Três gráficos de dispersão lado a lado: poucos pontos com barras azuis no primeiro, uma nuvem larga de pontos azuis no segundo e cruzes azuis maiores no terceiro, com linhas horizontais cinza.",
     "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
   },
@@ -165,7 +165,7 @@
     "rotulo_original": "Figure D.11",
     "pagina": 25,
     "legenda_original": "Fig. D.11: Comparison between exoplanet host star age, τ, estimates from the NEA, the GDR3 FLAME pipeline, and CKS DR2 (CKSII). The y-axis represents the difference between age estimates from two catalogues.",
-    "legenda_pt": "Comparação das idades das estrelas hospedeiras, em bilhões de anos, entre NASA Exoplanet Archive, rotina FLAME do Gaia DR3 e a segunda divulgação do California Kepler Survey, para 1.341, 880 e 529 estrelas. O eixo vertical traz a diferença entre catálogos. Barras de erro enormes e diferenças que passam de 10 bilhões de anos mostram por que a equipe não conseguiu usar a idade como controle: os catálogos discordam demais.",
+    "legenda_pt": "Comparação das idades das estrelas hospedeiras, em bilhões de anos, entre NASA Exoplanet Archive, rotina FLAME do Gaia DR3 e a segunda divulgação do California Kepler Survey, para 1.341, 880 e 529 estrelas. O eixo vertical traz a diferença entre catálogos. Barras de erro enormes e diferenças que passam de 10 bilhões de anos ilustram um dos dois motivos de a equipe ter deixado a idade fora dos controles: os catálogos discordam demais.",
     "alt": "Três gráficos de dispersão lado a lado tomados por um emaranhado denso de barras de erro azuis horizontais e verticais, espalhadas por vários bilhões de anos.",
     "credito": "Crédito: Royle et al. (2026), arXiv:2612.21199 (preprint) · CC BY 4.0"
   },

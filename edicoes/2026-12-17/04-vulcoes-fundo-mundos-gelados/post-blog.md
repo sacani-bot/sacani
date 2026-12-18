@@ -4,7 +4,7 @@ Um vulcão de 100 metros de altura no fundo do oceano escondido sob o gelo da lu
 
 Isso pesa porque o encontro de rocha quente com água é peça central na discussão sobre vida nesses oceanos. Se um dia aparecerem montanhas no fundo de Europa, a altura sozinha não dirá quanto magma chegou ao oceano nem se o interior segue ativo.
 
-Europa, lua de Júpiter com 3.122 quilômetros de diâmetro, ganhou fama de mundo com oceano subterrâneo graças à sonda Galileo, da NASA, que orbitou o planeta de 1995 a 2003. A Cassini viu jatos de vapor em Encélado, lua de Saturno, a partir de 2005.
+Europa, lua de Júpiter com 3.122 quilômetros de diâmetro, ganhou fama de mundo com oceano subterrâneo graças à sonda Galileo, da NASA, que orbitou o planeta de 1995 a 2003. A sonda Cassini viu jatos de vapor em Encélado, lua de Saturno, em 2005.
 
 O trabalho trata do andar de baixo, onde a água toca a rocha, e não dos criovulcões, que expelem água e gelo pela crosta congelada. O foco é o basalto, rocha rica em silicatos que sobe fundida do interior, como nas cordilheiras submarinas da Terra.
 
@@ -12,7 +12,7 @@ A autoria é única, de Nahiz Hestaphin, do Departamento Yusuf Hamied de Químic
 
 A simulação funciona como uma linha de produção de quatro estações: a fonte de magma, o caminho que pode congelar, o leito onde a lava encontra a água e o vulcão que cresce. Cada metro construído aumenta a pressão que a próxima erupção precisa vencer.
 
-A pressão no leito de Europa, de 177,9 megapascais (MPa), contra 18,2 na Terra, equivale ao peso de mais de 17 quilômetros de mar terrestre; cada MPa vale quase dez atmosferas. Tritão, lua de Netuno tratada como caso “condicional”, válido se houver água líquida sobre a rocha, chega a 280,5.
+A pressão no leito de Europa, 177,9 megapascais (MPa), contra 18,2 no caso terrestre, equivale ao peso de mais de 17 quilômetros de mar terrestre; cada MPa vale quase dez atmosferas. Tritão, lua de Netuno tratada como caso “condicional”, válido se houver água líquida sobre a rocha, chega a 280,5.
 
 [IMAGEM 2]
 
@@ -24,13 +24,13 @@ Europa e Encélado, ambos de gravidade baixa, caem em lados opostos da divisão,
 
 ## Fácil de empilhar, difícil de alimentar
 
-A gravidade baixa ajuda depois, porque dentro d’água a lava pesa umas sete vezes menos em Europa que na Terra. O modelo limita a 0,5 MPa a pressão que empurra lava nova para dentro da pilha, como uma bomba que só ergue água até certa altura.
+A gravidade baixa ajuda, porque, pelas contas da reportagem, a lava submersa pesa umas sete vezes menos em Europa que na Terra. O modelo limita a 0,5 MPa a pressão que empurra lava nova pilha adentro, como uma bomba que só ergue água até certa altura.
 
 Em 100 mil anos e vinte erupções, sem película quente, os três satélites aceitam 5 milhões de metros cúbicos, o volume de 2 mil piscinas olímpicas, e erguem pilhas de 91,7 metros, um prédio de 30 andares. Nas condições da Terra, entram só 467 mil, e a pilha para em 26,1 metros.
 
 O problema está embaixo do leito. Em rocha fria, o magma congela no caminho, e nenhuma fenda testada cumpre todos os critérios de pressão, calor, estoque e tempo; nas versões quentes de Europa e Tritão, cada erupção exige reaquecer a rota.
 
-A pressão recuperada no reservatório “não dá novo acesso térmico de graça”, escreveu Hestaphin no artigo. Em Europa, entregar 5 milhões de metros cúbicos gasta, só no preparo do caminho, o calor de 14,39 a 27,39 quilômetros cúbicos de magma, de 2.900 a 5.500 vezes o que chega.
+A pressão recuperada “não dá novo acesso térmico de graça”, escreveu Hestaphin no artigo. Em Europa, entregar 5 milhões de metros cúbicos gasta, no preparo do caminho, o calor de 14,39 a 27,39 quilômetros cúbicos de magma, 2.900 a 5.500 vezes o que chega, pelas contas da reportagem.
 
 [IMAGEM 3]
 
