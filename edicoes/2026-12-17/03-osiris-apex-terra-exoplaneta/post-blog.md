@@ -2,7 +2,7 @@
 
 A sonda OSIRIS-APEX, da NASA, a agência espacial americana, observou a Terra como se ela fosse um exoplaneta, um planeta de outra estrela, a distâncias entre cerca de 3 milhões e 17 milhões de quilômetros, e flagrou no crescente iluminado o reflexo do Sol nos oceanos, segundo um novo estudo.
 
-Isso importa porque futuros telescópios, como o Habitable Worlds Observatory, ou Observatório de Mundos Habitáveis, conceito da NASA, vão buscar exoplanetas habitáveis vendo cada um como um ponto de luz. O brilho de uma estrela espelhado num oceano “pode servir como indicador detectável de líquidos na superfície”, escreveram os autores no artigo.
+Isso importa porque futuros telescópios, como o Habitable Worlds Observatory, ou Observatório de Mundos Habitáveis, conceito da NASA, devem buscar exoplanetas habitáveis vendo cada um como um ponto de luz. O brilho de uma estrela espelhado num oceano “pode servir como indicador detectável de líquidos na superfície”, escreveram os autores no artigo.
 
 Como OSIRIS-REx, a nave tocou o asteroide Bennu em 2020 e mandou à Terra uma cápsula que pousou em Utah em 24 de setembro de 2023, com pouco mais de 120 gramas de amostras. Rebatizada de OSIRIS-APEX, a exploradora de Apophis, ela segue agora para esse outro asteroide.
 
@@ -22,7 +22,7 @@ Mesmo de tão longe, o espectro saiu limpo. A 95° de fase, aparecem os vales es
 
 ## O que o crescente revelou
 
-Na luz visível, o brilho caiu com o afinamento do crescente de acordo com modelos de espalhamento atmosférico. Em fase alta, a Terra brilha mais do que uma bola de papel fosco do mesmo tamanho, por espalhar mais luz para a frente, efeito atribuído a nuvens, reflexos no mar e aerossóis, partículas suspensas no ar.
+Na luz visível, o brilho caiu com o afinamento do crescente de acordo com modelos de espalhamento atmosférico. A queda foi mais lenta que a de uma bola de papel fosco, porque a Terra espalha mais luz para a frente, efeito atribuído a nuvens, reflexos no mar e aerossóis, partículas suspensas no ar.
 
 Separada por cor, a luz contou outra história: nos comprimentos de onda curtos, a Terra escureceu conforme o crescente afinava, mas acima de 1.500 nanômetros, no infravermelho, o brilho se manteve ou cresceu. A 115°, com o oeste do Pacífico voltado para a sonda, o ganho apareceu de 1.500 a 1.700 e de 2.000 a 2.400 nanômetros.
 
@@ -30,7 +30,7 @@ A física é a de uma janela de vidro, que vista bem de lado vira espelho. A ág
 
 Para conferir, entraram as câmeras. Às 14h28 de 18 de setembro, pelo horário de Brasília, a PolyCam, de alta resolução e em preto e branco, fotografou o crescente a 115° e registrou junto à borda um brilho difuso de centro claro, produzido por reflexões no oceano.
 
-Três minutos depois, a MapCam, câmera com filtros de cor, viu o clarão 12% mais brilhante em 850 nanômetros do que em 700, contra 8% das nuvens vizinhas. Cruzando a cena com dados meteorológicos, a equipe concluiu que mar e nuvens podem contribuir para o sinal do espectrômetro.
+Três minutos depois, a MapCam, câmera com filtros de cor, viu o clarão 12% mais brilhante em 850 nanômetros do que em 700, contra 8% das nuvens vizinhas. Dados meteorológicos ajudaram a descartar nuvem alta ou gelo, e a equipe concluiu que mar e nuvens podem contribuir para o sinal do espectrômetro.
 
 O ganho no infravermelho é “altamente sugestivo de reflexo no oceano”, escreveram os autores no artigo, mas o resumo o atribui ao brilho do mar só em parte. A 115°, o círculo do OVIRS não cobria o disco inteiro e, por incerteza na mira, podia estar deslocado do ponto brilhante.
 
