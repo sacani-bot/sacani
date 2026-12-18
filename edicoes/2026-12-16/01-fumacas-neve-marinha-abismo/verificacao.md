@@ -126,3 +126,7 @@ Auditoria final feita em 18 de dezembro de 2026, depois da revisão de texto, co
 - Alterado por último sem nova conferência independente: as três correções da reportagem e as duas da postagem descritas acima, conferidas contra a fonte por esta auditoria no momento da troca, e as contagens regravadas em editorial.json e kit.json. Nada mais mudou depois disso.
 
 Estado final: reportagem com 5.799 palavras, 46 parágrafos e 1 figura; corpo da postagem com 835 palavras e 18 parágrafos, 845 palavras contando tudo (corpo, intertítulo e "Saiba mais"; sem linha da revista, por não haver artigo); validadores fonte, figuras, materia, editorial, kit e post aprovados, com 0 erro e 0 aviso.
+
+Revisão final da edição: o crédito da fig01 em figuras.json passou a trazer o ano da publicação pelo ICM-CSIC ("via Institut de Ciències del Mar (ICM-CSIC, 2026)"), como sugeria a pendência 17, para atender ao formato conferido no fechamento; o ano é o da divulgação pelo instituto, não o da foto, cuja data segue desconhecida.
+
+Estado final: reportagem com 5.799 palavras, 46 parágrafos e 1 figura; corpo da postagem com 835 palavras e 18 parágrafos, 845 palavras contando tudo (corpo, intertítulo e "Saiba mais"; sem linha da revista, por não haver artigo); validadores fonte, figuras, materia, editorial, kit e post aprovados, com 0 erro e 0 aviso.
