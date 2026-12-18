@@ -2,7 +2,7 @@
 
 Em 24 dias, o lago Magadi, no Quênia, trocou o vermelho-vivo de uma água na salinidade certa para micro-organismos halófilos, os amantes do sal, pelo rosa-claro e branco de um leito de sal exposto, como mostram imagens dos satélites de observação Landsat 8 e 9 divulgadas pela NASA.
 
-A cena importa porque mostra, do espaço, como seres microscópicos respondem à água e ao sal. Lagos salgados como o Magadi servem à astrobiologia, o estudo da vida no Universo, de comparação para antigos lagos de Marte e salmouras de outros mundos.
+A cena importa porque mostra, do espaço, como a cor de um lago habitado por micróbios muda com água e sal. Na astrobiologia, o estudo da vida no Universo, lagos salgados como esse podem servir de comparação com antigos lagos de Marte e salmouras de outros mundos.
 
 “O lago Magadi, no Quênia, faz exibições coloridas que podem parecer mais coisa de decoração de fim de ano do que produtos do mundo natural”, escreve Lindsey Doermann no NASA Earth Observatory, vitrine de imagens de satélite da agência. O texto, de 15 de dezembro, traz imagens de Lauren Dauphin.
 
@@ -20,7 +20,7 @@ Na cena de 19 de novembro, feita pelo Landsat 8 na estação curta de chuvas do 
 
 “A cor vermelho-viva indica que a água está na salinidade certa para a proliferação de micro-organismos halófilos, ou amantes do sal”, escreve Doermann. Os halófilos são extremófilos, seres que vivem em condições capazes de matar a maior parte da vida conhecida, e precisam de sal para viver.
 
-Muitas espécies halófilas produzem compostos pigmentados rosa, laranja ou vermelhos, e suas populações podem crescer o bastante para tingir vastas extensões de água, explica o texto. Em lagoas alimentadas por fontes nas margens, condições diferentes podem sustentar outras misturas de micróbios, responsáveis pelas cores contrastantes.
+Muitas espécies halófilas produzem compostos pigmentados rosa, laranja ou vermelhos, e suas populações podem crescer o bastante para tingir vastas extensões de água, explica o texto. Em algumas lagoas alimentadas por fontes nas margens, condições diferentes podem sustentar outras misturas de micróbios, talvez responsáveis pelas cores contrastantes.
 
 ## Quando a água recua, o sal aparece
 

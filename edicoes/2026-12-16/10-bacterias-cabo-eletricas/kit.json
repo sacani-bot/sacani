@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "BACTÉRIAS-CABO",
+    "CABLE BACTERIA",
+    "BIOELETRÔNICA",
+    "MICROSCOPIA ELETRÔNICA ULTRARRÁPIDA",
+    "ATTOMICROSCOPIA",
+    "ESPECTROSCOPIA DE PERDA DE ENERGIA DE ELÉTRONS",
+    "EELS",
+    "ELÉTRONS PI",
+    "PLASMON",
+    "CONDUTIVIDADE ELÉTRICA",
+    "NANOFIBRAS CONDUTORAS",
+    "ACOPLAMENTO ELÉTRON-FÔNON",
+    "PICOSSEGUNDO",
+    "FEMTOSSEGUNDO",
+    "LASER INFRAVERMELHO",
+    "UNIVERSIDADE DO ARIZONA",
+    "UNIVERSIDADE DO SUL DA CALIFÓRNIA",
+    "MOHAMMED HASSAN",
+    "MOHAMED EL-NAGGAR",
+    "THE JOURNAL OF PHYSICAL CHEMISTRY B",
+    "ARXIV",
+    "SEDIMENTO MARINHO",
+    "METABOLISMO ELÉTRICO",
+    "TRANSPORTE DE ELÉTRONS",
+    "NÍQUEL",
+    "MICROBIOLOGIA",
+    "BIOFÍSICA",
+    "ASTROBIOLOGIA",
+    "ELETRÔNICA ORGÂNICA",
+    "CHAVEAMENTO ULTRARRÁPIDO"
+  ],
+  "meta_texto": {
+    "chamada": "⚡ Na lama de estuários e lagos vivem bactérias que funcionam como cabos elétricos, levando elétrons por centímetros!",
+    "manchete": "🚨 MICROSCÓPIO ULTRARRÁPIDO REGISTRA PULSOS DE LASER MUDANDO A QUÍMICA DOS FIOS DAS BACTÉRIAS-CABO 🚨",
+    "paragrafos": [
+      "🦠 O vídeo mostra as bactérias-cabo, filamentos de milhares de células que levam elétrons do sulfeto do fundo da lama até o oxigênio da superfície, por distâncias antes consideradas impossíveis para materiais biológicos. ⚡",
+      "🔬 Você vai ver como pesquisadores da Universidade do Arizona e da Universidade do Sul da Califórnia usaram um microscópio eletrônico ultrarrápido para acompanhar pulsos de laser apagando quase todo o sinal de nitrogênio e oxigênio das fibras condutoras.",
+      "⏱️ O vídeo explica a queda de cerca de 10% na condução estimada em menos de 2 picossegundos e os limites do estudo: fibras secas, no vácuo, e nenhum dispositivo construído. 🧪"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#BactériasCabo",
+      "#Bioeletrônica",
+      "#Microbiologia",
+      "#Biofísica",
+      "#Astrobiologia",
+      "#Física",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Bactérias-cabo: pulsos de laser mudam a química de seus fios, diz estudo",
+    "alternativos": [
+      "Microscópio ultrarrápido registra laser mudando os fios de bactérias-cabo",
+      "Bactérias elétricas: laser altera em picossegundos seus fios condutores"
+    ],
+    "linha_fina": "Em fibras extraídas de micróbios da lama, pulsos de laser apagaram quase todo o sinal de nitrogênio e oxigênio e derrubaram a condução estimada em cerca de 10% em menos de 2 picossegundos.",
+    "meta_descricao": "Microscópio eletrônico ultrarrápido mostra pulsos de laser mudando a química dos fios das bactérias-cabo, micróbios que levam eletricidade pela lama.",
+    "slug": "bacterias-cabo-laser-quimica-fios-condutores",
+    "palavra_chave": "bactérias-cabo",
+    "secundarias": [
+      "microscopia eletrônica ultrarrápida",
+      "nanofibras condutoras",
+      "espectroscopia de perda de energia de elétrons",
+      "bioeletrônica"
+    ],
+    "contagem_palavras": 819,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, corte transversal ilustrado da lama de um estuário sob água rasa, com uma faixa superior clara e oxigenada e camadas inferiores escuras ricas em sulfeto, atravessadas na vertical por filamentos finíssimos e translúcidos de bactérias-cabo, feitos de células enfileiradas, com discretos pontos de luz subindo ao longo deles do fundo escuro até a faixa clara para indicar o caminho dos elétrons, sem textos escritos nem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, interior estilizado da câmara de vácuo de um microscópio eletrônico, em que um pulso curto de laser infravermelho, representado como um traço vermelho-escuro, e um pacote de elétrons, representado como um feixe azulado que desce pela coluna do aparelho, se encontram sobre uma pequena grade metálica dourada coberta por uma película finíssima com fragmentos de fibras escuras, sem textos escritos nem pessoas.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, ilustração conceitual em close de um trecho do envelope de uma bactéria-cabo, com fibras condutoras paralelas correndo sob a membrana externa, pequenos pontos metálicos ao longo delas sugerindo os cofatores de níquel e ondulações suaves atravessando as fibras para representar as vibrações dos átomos que atrapalham o caminho dos elétrons, sem textos escritos.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

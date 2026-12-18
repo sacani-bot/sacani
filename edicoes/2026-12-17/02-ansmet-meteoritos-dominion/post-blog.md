@@ -28,7 +28,7 @@ Quatro meteoritos não bastaram para pôr DOM Main no topo da fila. O sítio foi
 
 A ajuda veio de Marte. Depois do anúncio, em 1996, de supostos sinais de vida no meteorito marciano ALH 84001, achado pelo próprio ANSMET, a NASA deu ao programa verba para retomar os reconhecimentos, com imagens de satélite e aviões Twin Otter, bimotores que pousam com esquis.
 
-DOM Main foi revisitado em 2003-2004. O montanhista John Schutt, responsável pela segurança de campo, e três colegas recolheram 51 meteoritos em três dias, média de 17 por dia. Na mesma temporada, a cordilheira Miller rendeu o primeiro meteorito marciano novo em muito tempo.
+DOM Main foi revisitado em 2003-2004. O montanhista John Schutt, responsável pela segurança de campo, e três colegas recolheram 51 meteoritos em três dias, média de 17 por dia. Na mesma temporada, a cordilheira Miller rendeu o primeiro meteorito marciano “novo” em muito tempo.
 
 O esforço mostrou, segundo Harvey, que DOM Main era um ótimo alvo, mas Miller e os campos Davis-Ward passaram na frente. Em 2023-24, última temporada do ANSMET em campo, a busca em Davis-Ward terminou, e o programa deixou em DOM Main um depósito de combustível e suprimentos.
 
@@ -36,7 +36,7 @@ Segundo a prévia, o montanhista Forrest McCarthy e um colega iriam antes recupe
 
 [IMAGEM 3]
 
-Até 18 de dezembro, segundo o blog, Jani Radebaugh, Patrick Shober, Melanie Gomez, Eric Parker e Jim Karner esperavam bom tempo na base americana de McMurdo. Naquele dia, dois Twin Otter decolaram rumo à cordilheira com carga e com Forrest e Travis, do centro de equipamentos de campo, encarregados da pista.
+Até 18 de dezembro, segundo o blog, Jani Radebaugh, Patrick Shober, Melanie Gomez, Eric Parker e Jim Karner esperavam a vez de voar na base americana de McMurdo. Naquele dia, dois Twin Otter decolaram rumo à cordilheira com carga e com Forrest e Travis, do centro de equipamentos de campo, encarregados da pista.
 
 Até ali, nenhuma busca tinha começado, e ninguém sabe quando os outros chegarão ao gelo, o que depende do tempo e da pista, nem quantos meteoritos vão achar. “Não sou de fazer previsões sobre quantos meteoritos eles vão recolher nesta temporada”, escreveu Harvey no blog do ANSMET.
 

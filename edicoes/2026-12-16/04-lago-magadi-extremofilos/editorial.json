@@ -35,7 +35,7 @@
     "ENCÉLADO",
     "BENNU"
   ],
-  "estimativa_palavras": 5917,
+  "estimativa_palavras": 5915,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -99,7 +99,7 @@
       "papel": "resumo lido no PubMed para o contexto sobre o oceano alcalino e rico em carbonato de Encélado"
     },
     {
-      "titulo": "PubMed, busca por \"Lake Magadi haloalkaliphilic\"",
+      "titulo": "PubMed, busca por “Lake Magadi haloalkaliphilic”",
       "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Lake+Magadi+haloalkaliphilic",
       "papel": "títulos de trabalhos sobre arqueias, bactérias e fungos haloalcalifílicos do lago"
     },

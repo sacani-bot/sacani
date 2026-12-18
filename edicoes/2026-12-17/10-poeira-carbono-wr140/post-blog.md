@@ -12,7 +12,7 @@ As duas giram uma em torno da outra a cada 7,93 anos, numa órbita bem achatada.
 
 Cada surto gera uma concha que se afasta a uns 2.600 quilômetros por segundo, o bastante para ir da Terra à Lua em menos de dois minutos e meio. Como os anéis de uma árvore, cada uma marca uma volta do par.
 
-O trabalho tem 28 autores de oito países, liderados por Emma P. Lieb, da Universidade de Denver. Ryan M. Lau, do IPAC, centro de dados astronômicos do Instituto de Tecnologia da Califórnia, é o segundo autor. O artigo chegou ao arXiv, repositório de manuscritos, em 14 de dezembro de 2026.
+Os 28 autores, de instituições de oito países, são liderados por Emma P. Lieb, da Universidade de Denver. Ryan M. Lau, do IPAC, centro de dados astronômicos do Instituto de Tecnologia da Califórnia, é o segundo autor. O artigo chegou ao arXiv, repositório de manuscritos, em 14 de dezembro de 2026.
 
 Com imagens do MIRI de 2022 e 2023, em faixas de 7,7, 15 e 21 micrômetros (milésimos de milímetro), a equipe mediu a temperatura de cor. Um ferreiro avalia o calor do ferro pelo tom do brilho; os astrônomos comparam o brilho de um ponto em duas faixas.
 
@@ -20,11 +20,11 @@ A poeira passa de 200 kelvins, ou 73 graus Celsius negativos, a menos de 5 mil u
 
 [IMAGEM 2]
 
-A uma distância dez vezes maior, um grão em equilíbrio a 200 kelvins cairia para uns 80. Pela tendência medida, ficaria perto de 140. Grãos apenas em equilíbrio com a luz não dariam quedas tão suaves.
+A uma distância dez vezes maior, um grão em equilíbrio a 200 kelvins cairia para uns 80. Com o expoente medido, ficaria perto de 140. Grãos apenas em equilíbrio com a luz não dariam quedas tão suaves.
 
 ## A luz que despedaça e poupa
 
-A explicação é o aquecimento estocástico, regido pelo acaso. Um grão grande é como uma panela em fogo baixo, morna e mais fria longe da chama. Um grão de um nanômetro lembra uma gota atingida por uma faísca: esquenta num lampejo a cada partícula de luz ultravioleta e logo esfria.
+O padrão sugere aquecimento estocástico, regido pelo acaso. Um grão grande é como uma panela em fogo baixo, morna e mais fria longe da chama. Um grão de um nanômetro lembra uma gota atingida por uma faísca: esquenta num lampejo a cada partícula de luz ultravioleta e logo esfria.
 
 Para pesar a poeira, o grupo usou o DustEM, programa que calcula a luz de grãos aquecidos, e analisou a distribuição espectral de energia, gráfico da energia emitida em cada comprimento de onda. É como separar por instrumentos o som de uma orquestra.
 

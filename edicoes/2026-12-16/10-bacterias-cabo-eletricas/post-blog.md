@@ -2,23 +2,23 @@
 
 Pulsos de laser ultracurtos mudaram a química dos fios condutores das bactérias-cabo, micróbios da lama capazes de levar eletricidade por centímetros, segundo um novo estudo, e fizeram a condução estimada desses fios cair quase 10% em menos de 2 trilionésimos de segundo.
 
-Esses micróbios movem cargas por distâncias antes consideradas impossíveis para materiais biológicos, e ninguém sabe ao certo como. Até onde sabem os autores, é a primeira vez que se registra em imagens a dinâmica de elétrons e de mudanças químicas induzidas pela luz num sistema biológico.
+Esses micróbios movem cargas por distâncias antes consideradas impossíveis para materiais biológicos, e ninguém sabe ao certo como. Até onde sabem os autores, o estudo é o primeiro a registrar em imagens a dinâmica de elétrons e de mudanças químicas induzidas pela luz num sistema biológico.
 
 As bactérias-cabo foram identificadas em 2012, num artigo da revista Nature assinado em primeiro lugar por Christian Pfeffer, da Universidade de Aarhus, na Dinamarca. Elas explicaram correntes elétricas que pesquisadores da mesma universidade haviam detectado em 2010 no sedimento marinho.
 
 Em sedimentos do mar e de lagos, filamentos de milhares de células levam elétrons do sulfeto do fundo ao oxigênio da superfície. Se cada célula, de uns 3 milésimos de milímetro, fosse uma pessoa de 1,70 metro, 1 centímetro de filamento seria uma fila de quase 6 quilômetros.
 
-Por dentro, o cabo tem fios: evidências sugerem que os elétrons correm por uma rede de nanofibras condutoras no envelope celular, que levariam cofatores de níquel, peças não proteicas presas às proteínas. Entender esse transporte interessa à astrobiologia, que estuda como a vida tira energia do ambiente.
+Por dentro, o cabo tem fios: evidências sugerem que os elétrons correm por uma rede de nanofibras condutoras sob a membrana externa, que levariam cofatores de níquel, peças não proteicas presas às proteínas. Entender esse transporte interessa à astrobiologia, que estuda como a vida tira energia do ambiente.
 
 Mohammed Hassan, da Universidade do Arizona, e Mohamed Y. El-Naggar, da Universidade do Sul da Califórnia, conceberam e dirigiram o trabalho. Ligong Zhao e Mohamed Sennary dividem a primeira autoria; Zhao também é do Instituto de Óptica e Mecânica de Precisão de Xi’an, na China.
 
 As amostras vieram da lama de Upper Newport Bay, estuário no sul da Califórnia. Os filamentos cultivados foram pescados à mão e tratados com detergente, que dissolve as células e deixa só os envoltórios com a rede de fibras, medidos secos e no vácuo.
 
-A equipe usou microscopia eletrônica ultrarrápida: um pulso de laser infravermelho de cerca de 20 femtossegundos, ou 20 milionésimos de bilionésimo de segundo, perturba a amostra, e um pulso de elétrons a examina logo depois. Variando o atraso, monta-se um filme quadro a quadro.
+A equipe usou microscopia eletrônica ultrarrápida: um pulso de laser infravermelho de cerca de 20 femtossegundos, ou 20 milionésimos de bilionésimo de segundo, perturba a amostra, e um pulso de elétrons a examina após um atraso. Variando esse atraso, monta-se um filme quadro a quadro.
 
-As medidas usaram espectroscopia de perda de energia de elétrons (EELS, na sigla em inglês). Como num pedágio de preço fixo, a energia que cada elétron perde na amostra revela o que ele encontrou, em elétrons-volt (eV), unidade em que a luz visível vai de 1,6 a 3,3.
+As medidas usaram espectroscopia de perda de energia de elétrons (EELS, na sigla em inglês). Como num pedágio de preço fixo, a energia que cada elétron perde na amostra revela o que ele encontrou, em elétrons-volt (eV), unidade em que a luz visível fica entre 1,6 e 3,3.
 
-Do laser desligado a 50 miliwatts, os espectros mostraram dois picos: em 3,6 eV, o dos elétrons π, das ligações duplas, que costumam carregar a corrente em condutores orgânicos; em 23,1 eV, o de uma oscilação coletiva dos elétrons parecida com um plasmon, como a ola de um estádio.
+Do laser desligado a 50 miliwatts, os espectros mostraram dois picos. O de 3,6 eV vem dos elétrons π, das ligações duplas, que costumam carregar a corrente em condutores orgânicos; o de 23,1 eV, de uma oscilação coletiva dos elétrons parecida com um plasmon, como a ola de um estádio.
 
 ## A luz reescreve os fios
 
