@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "MAR PROFUNDO",
+    "OCEANO PROFUNDO",
+    "NEVE MARINHA",
+    "FONTES HIDROTERMAIS",
+    "FUMAROLAS NEGRAS",
+    "FUMAROLAS BRANCAS",
+    "DORSAL MESO-OCEÂNICA",
+    "PLANÍCIE ABISSAL",
+    "ZONA ABISSAL",
+    "QUIMIOSSÍNTESE",
+    "EXTREMÓFILOS",
+    "ASTROBIOLOGIA",
+    "RIFTIA PACHYPTILA",
+    "RIMICARIS EXOCULATA",
+    "CHRYSOMALLON SQUAMIFERUM",
+    "NÓDULOS POLIMETÁLICOS",
+    "SULFETOS POLIMETÁLICOS",
+    "TERRAS-RARAS",
+    "MINERAÇÃO EM ÁGUAS PROFUNDAS",
+    "ZONA CLARION-CLIPPERTON",
+    "INSTITUT DE CIÈNCIES DEL MAR",
+    "CSIC",
+    "NATIONAL OCEANOGRAPHY CENTRE",
+    "CURRENT BIOLOGY",
+    "SCIENCE ADVANCES",
+    "COP31",
+    "PRINCÍPIO DA PRECAUÇÃO",
+    "ENCÉLADO",
+    "EUROPA CLIPPER",
+    "ORIGEM DA VIDA"
+  ],
+  "meta_texto": {
+    "chamada": "🌊 Abaixo de 3.000 metros, cai uma neve que nunca para, e chaminés de rocha soltam fumaça negra no escuro absoluto do fundo do mar!",
+    "manchete": "🚨 NEVE QUE NUNCA PARA E ÁGUA A MAIS DE 400 °C: A VIDA ESCONDIDA NO FUNDO DO MAR QUE A MINERAÇÃO COBIÇA 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra o fundo do mar abaixo de 3.000 metros, onde a neve marinha, feita de restos de plâncton, escamas e muco, leva semanas ou meses para chegar ao chão e alimenta as planícies abissais. ❄️",
+      "🌋 Você vai ver as fontes hidrotermais, que devolvem água a mais de 400 °C e soltam fumaça negra ou branca, e os animais que vivem ali sem luz do Sol, como vermes sem boca e camarões cegos. 🦐",
+      "⛏️ O vídeo explica por que os nódulos polimetálicos cobiçados pela mineração continuam à vista, quais riscos o instituto espanhol ICM-CSIC aponta e o que essas fontes têm a ver com Europa e Encélado. 🔭"
+    ],
+    "hashtags": [
+      "#MarProfundo",
+      "#NeveMarinha",
+      "#FontesHidrotermais",
+      "#Extremófilos",
+      "#MineraçãoEmÁguasProfundas",
+      "#Astrobiologia",
+      "#Oceanografia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Mar profundo: a vida sob 'neve' eterna, no chão que a mineração cobiça",
+    "alternativos": [
+      "Neve marinha e fontes hidrotermais: o fundo do mar cobiçado pela mineração",
+      "Fumaça negra e neve sem fim: a vida no fundo do mar que atrai a mineração"
+    ],
+    "linha_fina": "Texto do Institut de Ciències del Mar, de Barcelona, descreve a vida sob a neve marinha e ao redor das fumaças das fontes hidrotermais e defende mais pesquisa para embasar as decisões sobre a mineração em águas profundas.",
+    "meta_descricao": "Mar profundo: instituto espanhol descreve a neve marinha, as fontes hidrotermais e os nódulos cobiçados pela mineração e defende mais pesquisa.",
+    "slug": "mar-profundo-neve-marinha-fontes-hidrotermais-mineracao",
+    "palavra_chave": "mar profundo",
+    "secundarias": [
+      "neve marinha",
+      "fontes hidrotermais",
+      "nódulos polimetálicos",
+      "mineração em águas profundas"
+    ],
+    "contagem_palavras": 829,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma planície abissal no escuro absoluto, iluminada pelo facho de holofotes vindo de fora do quadro, com flocos pálidos de neve marinha descendo devagar sobre a lama fina, nódulos escuros do tamanho de batatas meio expostos e um pepino-do-mar translúcido em primeiro plano.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, duas chaminés minerais numa dorsal meso-oceânica, uma alta soltando uma pluma negra e espessa e outra mais baixa soltando uma pluma esbranquiçada, com tufos de vermes tubulares brancos de penacho vermelho e alguns caranguejos claros na base, sob luz artificial lateral.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um campo de nódulos polimetálicos visto de perto, com um pepino-do-mar avançando sobre a lama e deixando um rastro, um pequeno caramujo junto a uma pedra, uma esponja branca presa no alto de um nódulo e, ao fundo, uma câmera de time-lapse montada num tripé metálico, sem pessoas.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

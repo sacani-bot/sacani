@@ -12,7 +12,7 @@ O trabalho é de modelagem, sem observação nova. A equipe simulou discos proto
 
 O mecanismo testado se chama chemisputtering, algo como pulverização química. Cada molécula de hidrogênio ou de vapor d’água que bate num grão tem uma pequena chance de arrancar um átomo de carbono, e incontáveis choques desgastam a poeira como a água corrente arredonda uma pedra.
 
-A temperatura manda em tudo. Pelas curvas do artigo, limpar o carbono a 1 au leva da ordem de um ano a 1.250 kelvin, mas um milhão de anos ou mais abaixo de 700 kelvin, tempo comparável à vida de um disco.
+A temperatura manda em tudo. Pelas curvas do artigo, limpar o carbono a 1 au leva da ordem de um ano a 1.250 kelvin, mas da ordem de um milhão de anos ou mais abaixo de 700 kelvin, tempo comparável à vida de um disco.
 
 Os pesquisadores escolheram de propósito o cenário mais difícil. Todo o carbono refratário, o que resiste ao calor, entra como carbono amorfo, sólido sem ordem cristalina cuja destruição só pelo calor exige cerca de 1.200 kelvin, quase 930 graus Celsius.
 
@@ -24,7 +24,7 @@ Faltava testar a infância da estrela. Enquanto ela é muito jovem, o envoltóri
 
 [IMAGEM 2]
 
-No cenário de queda maciça, a taxa inicial sobe para 5 × 10⁻⁶ massa solar por ano, mais de uma Terra e meia. O disco esquenta a ponto de a erosão química funcionar até 2 au, e a razão entre carbono e oxigênio (C/O) do gás interno sobe até 1,5.
+No cenário de queda maciça, a taxa inicial sobe para 5 × 10⁻⁶ massa solar por ano, mais de uma Terra e meia por ano. O disco esquenta a ponto de a erosão química funcionar até 2 au, e a razão entre carbono e oxigênio (C/O) do gás interno sobe até 1,5.
 
 No Sol, a C/O fica em torno de 0,6. Quando o carbono supera o oxigênio, surgem hidrocarbonetos como os que o Telescópio Espacial James Webb (JWST) vê com frequência em discos jovens. Nas fases finais, porém, o monóxido de carbono costuma dominar e trazer a razão de volta para perto de 1.
 
