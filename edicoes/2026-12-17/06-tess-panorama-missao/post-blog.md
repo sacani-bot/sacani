@@ -10,13 +10,13 @@ O artigo revisa centenas de trabalhos, sem anunciar descoberta própria. Assinam
 
 No método do trânsito, o planeta que cruza o disco da estrela apaga uma fração mínima da luz. Júpiter diante do Sol tiraria perto de 1% do brilho, e a Terra, só 84 partes por milhão, como uma lâmpada queimada num estádio com 12 mil delas.
 
-A queda de brilho revela o tamanho do planeta, mas não a massa. Para isso entra a velocidade radial, que mede o bamboleio da estrela puxada pelo planeta e funciona melhor em estrelas brilhantes. Um programa voluntário, com centenas de participantes, faz esse acompanhamento em solo.
+A queda de brilho revela o tamanho do planeta, mas não a massa. Para isso entra a velocidade radial, que mede o bamboleio da estrela puxada pelo planeta e funciona melhor em estrelas brilhantes. Um programa voluntário, com centenas de participantes, coordena esse e outros acompanhamentos.
 
 O satélite carrega quatro câmeras de 10,5 centímetros de abertura, o porte de uma luneta de amador. Juntas, elas enquadram uma faixa de 24 por 96 graus, perto de 5,5% do céu de cada vez, área onde caberiam quase 11 mil luas cheias.
 
 Se o Kepler, telescópio anterior da NASA, passou quase quatro anos vigiando um único campo, o TESS lembra uma câmera de segurança que filma o bairro inteiro, um quarteirão por vez. Cada setor do céu fica sob observação por uns 27 dias.
 
-A meta obrigatória era achar e pesar ao menos 50 planetas menores que 4 raios terrestres, pouco mais que o raio de Netuno. Em dezembro de 2026, 164 planetas do TESS nessa faixa tinham massa e raio medidos com precisão de 20% ou melhor, mais que o triplo da meta.
+Uma das metas obrigatórias era achar e pesar ao menos 50 planetas menores que 4 raios terrestres, pouco mais que o raio de Netuno. Em dezembro de 2026, 164 planetas do TESS nessa faixa tinham massa e raio medidos com precisão de 20% ou melhor, mais que o triplo da meta.
 
 Dos 532 planetas em trânsito menores que Netuno conhecidos a até 326 anos-luz, 405, ou 76%, tiveram os trânsitos descobertos pelo satélite. A fatia é a mesma entre os planetas desse porte observados ou agendados pelo Telescópio Espacial James Webb.
 

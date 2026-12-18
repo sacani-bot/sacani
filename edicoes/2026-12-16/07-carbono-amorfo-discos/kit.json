@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "CARBONO AMORFO",
+    "DISCOS PROTOPLANETÁRIOS",
+    "FORMAÇÃO PLANETÁRIA",
+    "ASTROQUÍMICA",
+    "CHEMISPUTTERING",
+    "RAZÃO CARBONO-OXIGÊNIO",
+    "CONDRITOS ENSTATÍTICOS",
+    "CONDRITOS",
+    "METEORITOS",
+    "METEORITO MURCHISON",
+    "SISTEMA SOLAR PRIMITIVO",
+    "LINHA DE FULIGEM",
+    "LINHA DE GELO",
+    "ACETILENO",
+    "MONÓXIDO DE CARBONO",
+    "HIDROCARBONETOS",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "ANÃS M",
+    "QUEDA DE MATÉRIA",
+    "DERIVA DE SEIXOS",
+    "MODELO DE BERNA",
+    "FOTOEVAPORAÇÃO",
+    "PLANETAS DE CARBONO",
+    "SUBNETUNOS",
+    "COMETAS",
+    "POEIRA CÓSMICA",
+    "ASTROBIOLOGIA",
+    "ASTRONOMY & ASTROPHYSICS",
+    "INSTITUTO MAX PLANCK DE ASTRONOMIA",
+    "OBSERVATÓRIO DA CÔTE D'AZUR"
+  ],
+  "meta_texto": {
+    "chamada": "☄️ A Terra e os meteoritos rochosos guardam muito menos carbono que a poeira entre as estrelas, e simulações novas procuram o culpado na infância quente do Sistema Solar.",
+    "manchete": "🚨 ONDE FOI PARAR O CARBONO DAS ROCHAS DO SISTEMA SOLAR? SIMULAÇÕES SUGEREM UM DISCO JOVEM EM BRASA 🚨",
+    "paragrafos": [
+      "🔥 O vídeo mostra como quatro pesquisadores simularam discos protoplanetários para testar se o gás quente em volta de uma estrela jovem consegue arrancar dos grãos de poeira o carbono amorfo, uma fuligem cósmica teimosa.",
+      "🪨 Sem uma chuva de matéria caindo sobre o disco, a erosão química só limpa o carbono até alguns décimos de unidade astronômica da estrela, perto demais para explicar os meteoritos pobres no elemento.",
+      "🔭 Com queda maciça de matéria, a limpeza chega a 2 unidades astronômicas e a razão carbono/oxigênio do gás sobe até 1,5, mas valores bem maiores, sugeridos pelo James Webb em anãs M, seguem difíceis."
+    ],
+    "hashtags": [
+      "#CarbonoAmorfo",
+      "#DiscosProtoplanetários",
+      "#FormaçãoPlanetária",
+      "#Astroquímica",
+      "#Meteoritos",
+      "#JWST",
+      "#SistemaSolar",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Carbono amorfo só sai da poeira até 2 au em disco 'em brasa', diz estudo",
+    "alternativos": [
+      "Simulações ligam meteoritos pobres em carbono a um disco jovem quente",
+      "Queda de matéria em disco jovem pode explicar condritos pobres em carbono"
+    ],
+    "linha_fina": "Preprint em avaliação simula a erosão química do carbono amorfo e conclui que, sem muita matéria caindo sobre o disco jovem, a limpeza fica a poucos décimos de unidade astronômica da estrela.",
+    "meta_descricao": "Carbono amorfo: simulações sugerem que só um disco jovem aquecido por queda de matéria limpa a poeira até 2 au da estrela, como pedem os meteoritos.",
+    "slug": "carbono-amorfo-discos-protoplanetarios-queda-de-materia-condritos",
+    "palavra_chave": "carbono amorfo",
+    "secundarias": [
+      "discos protoplanetários",
+      "condritos enstatíticos",
+      "Telescópio Espacial James Webb",
+      "formação de planetas"
+    ],
+    "contagem_palavras": 814,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma estrela recém-nascida envolta por um disco protoplanetário de gás e poeira visto em ângulo oblíquo, com a região interna brilhando em laranja incandescente e grãos escuros de poeira rica em carbono se desfazendo em filetes de gás perto da estrela.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, o envoltório difuso da nuvem natal despejando correntes de gás e poeira sobre a parte interna de um disco jovem, que se ilumina e esquenta onde a matéria cai, com a estrela central parcialmente encoberta pelo material.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um enxame de planetesimais rochosos e escuros, ricos em carbono e sem gelo, orbitando dentro de um disco empoeirado, com a linha de gelo da água marcada ao fundo por um anel de grãos esbranquiçados e brilhantes.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

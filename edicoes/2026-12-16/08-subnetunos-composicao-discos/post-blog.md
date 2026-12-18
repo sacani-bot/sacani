@@ -6,7 +6,7 @@ Isso importa porque o Telescópio Espacial James Webb (JWST), da NASA e das agê
 
 Os subnetunos formam a classe mais frequente entre os exoplanetas conhecidos em órbitas curtas, segundo dados do telescópio espacial Kepler, da NASA, e o Sistema Solar não tem nenhum. No estudo, a categoria vai de 2 a 15 massas terrestres; Netuno tem cerca de 17.
 
-São cinco pesquisadores, liderados por Jesse Polman, da Universidade de Berna, na Suíça, com colegas do Instituto Federal de Tecnologia de Zurique e do Observatório da Côte d’Azur, na França. O artigo, segundo de uma série, saiu no arXiv em 13 de dezembro.
+São cinco pesquisadores, liderados por Jesse Polman, da Universidade de Berna, na Suíça, com colegas do Instituto Federal de Tecnologia de Zurique e do Observatório da Côte d’Azur, na França. O artigo, segundo de uma série, saiu no repositório arXiv em 13 de dezembro.
 
 A ferramenta clássica para ler a origem é a razão C/O, que diz quantos átomos de carbono há para cada um de oxigênio. No disco, cada molécula tem sua linha de gelo, a distância a partir da qual ela congela, como a linha de neve numa montanha.
 
@@ -32,7 +32,7 @@ No disco sem fuligem, os nascidos fora da linha de gelo resistem melhor, porque 
 
 A ordem chega a se inverter, e os de dentro ficam, quase sempre, com C/O menor que os de fora. Mesmo assim, cruzando C/O e metalicidade, os grupos de cada disco seguem separáveis na maioria dos casos, e “a marca da formação ainda permanece”, escreveram os autores no artigo.
 
-A pista mais prática é o metano. No disco sem fuligem, o vapor d’água previsto fica perto de uma molécula em cinco, seja qual for a origem, e o metano, pelo gráfico do artigo, vai de uma em mil, nos de dentro, a uma em cem, nos de fora.
+A pista mais prática é o metano. No disco sem fuligem, o vapor d’água previsto fica perto de uma molécula em cinco, sobretudo nos de mais massa, seja qual for a origem, e o metano, pelo gráfico do artigo, vai de uma em mil, nos de dentro, a uma em cem, nos de fora.
 
 [IMAGEM 3]
 
