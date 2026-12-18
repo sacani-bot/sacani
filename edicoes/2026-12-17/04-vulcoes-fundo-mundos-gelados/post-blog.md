@@ -12,13 +12,13 @@ A autoria é única, de Nahiz Hestaphin, do Departamento Yusuf Hamied de Químic
 
 A simulação funciona como uma linha de produção de quatro estações: a fonte de magma, o caminho que pode congelar, o leito onde a lava encontra a água e o vulcão que cresce. Cada metro construído aumenta a pressão que a próxima erupção precisa vencer.
 
-No leito de Europa, a pressão é de 177,9 megapascais (MPa), unidade que vale quase dez atmosferas, o peso de mais de 17 quilômetros de mar terrestre, contra 18,2 MPa na Terra. Tritão, lua de Netuno tratada como caso “condicional”, válido se houver água líquida sobre a rocha, chega a 280,5.
+A pressão no leito de Europa, de 177,9 megapascais (MPa), contra 18,2 na Terra, equivale ao peso de mais de 17 quilômetros de mar terrestre; cada MPa vale quase dez atmosferas. Tritão, lua de Netuno tratada como caso “condicional”, válido se houver água líquida sobre a rocha, chega a 280,5.
 
 [IMAGEM 2]
 
-Na Terra, a lava que sai sob a água ganha casca vítrea e infla por dentro como um balão, formando a lava em almofada. Sob pressão alta, a película de água quente junto à lava conduz melhor o calor, e a lava de Europa esfria umas 3,4 vezes mais depressa que na Terra.
+Na Terra, a lava que sai sob a água ganha casca vítrea e infla por dentro como um balão, formando a lava em almofada. Sob pressão alta, a película de água quente junto à lava conduz melhor o calor, e, com 1 milímetro dela, a troca de calor em Europa supera o triplo da terrestre.
 
-Em 164 segundos, a superfície da lava em Europa cai para 828 kelvins, ou 555 °C, e vira casca firme; na pressão da Terra, seguiria a 1.248 kelvins. Com gravidade e vazão iguais, Europa e Tritão formam unidades que crescem por dentro e aguentam carga, e a Terra e Encélado, só camadas finas.
+Em 164 segundos, a superfície da lava em Europa cai para 828 kelvins, ou 555 °C, e vira casca firme; na pressão da Terra, seguiria a 1.248 kelvins. Com gravidade e vazão iguais, Europa e Tritão podem formar unidades que crescem por dentro e aguentam carga, e a Terra e Encélado, só camadas finas.
 
 Europa e Encélado, ambos de gravidade baixa, caem em lados opostos da divisão, sinal de que “a gravidade baixa, sozinha, não pode determinar a morfologia vulcânica”, a forma dos vulcões, escreveu Hestaphin no artigo.
 
@@ -26,11 +26,11 @@ Europa e Encélado, ambos de gravidade baixa, caem em lados opostos da divisão,
 
 A gravidade baixa ajuda depois, porque dentro d’água a lava pesa umas sete vezes menos em Europa que na Terra. O modelo limita a 0,5 MPa a pressão que empurra lava nova para dentro da pilha, como uma bomba que só ergue água até certa altura.
 
-Em 100 mil anos e vinte erupções, os três satélites aceitam 5 milhões de metros cúbicos, o volume de 2 mil piscinas olímpicas, e erguem pilhas de 91,7 metros, um prédio de 30 andares. Nas condições da Terra, entram só 467 mil, e a pilha para em 26,1 metros.
+Em 100 mil anos e vinte erupções, sem película quente, os três satélites aceitam 5 milhões de metros cúbicos, o volume de 2 mil piscinas olímpicas, e erguem pilhas de 91,7 metros, um prédio de 30 andares. Nas condições da Terra, entram só 467 mil, e a pilha para em 26,1 metros.
 
 O problema está embaixo do leito. Em rocha fria, o magma congela no caminho, e nenhuma fenda testada cumpre todos os critérios de pressão, calor, estoque e tempo; nas versões quentes de Europa e Tritão, cada erupção exige reaquecer a rota.
 
-A pressão recuperada no reservatório “não dá novo acesso térmico de graça”, escreveu Hestaphin no artigo. Em Europa, entregar 5 milhões de metros cúbicos gasta, só no preparo do caminho, o calor de 14,39 a 27,39 quilômetros cúbicos de magma, de 2.900 a 5.500 vezes o volume que chega.
+A pressão recuperada no reservatório “não dá novo acesso térmico de graça”, escreveu Hestaphin no artigo. Em Europa, entregar 5 milhões de metros cúbicos gasta, só no preparo do caminho, o calor de 14,39 a 27,39 quilômetros cúbicos de magma, de 2.900 a 5.500 vezes o que chega.
 
 [IMAGEM 3]
 
@@ -38,9 +38,9 @@ A altura também engana. Na mesma idade, um pico de 100 metros em Europa pode se
 
 O relevo antigo pode persistir depois que a fonte se apaga, e um monte grande não prova atividade atual. A Europa Clipper, sonda da NASA, deve chegar a Júpiter em abril de 2030 e medir a gravidade da lua, sensível à massa escondida, não só à altura.
 
-O trabalho é feito só de modelos, nenhuma sonda viu o fundo desses oceanos e a película de água nunca foi medida ali. A simulação reproduziu um monte do Axial Seamount, vulcão submarino ativo no Pacífico, mas o mesmo ajuste falhou em outras duas áreas da mesma erupção.
+O trabalho é feito só de modelos, nenhuma sonda viu o fundo desses oceanos e a película nunca foi medida ali. A simulação reproduziu o essencial de um monte do Axial Seamount, vulcão submarino ativo no Pacífico, mas o mesmo ajuste falhou em outras duas áreas da mesma erupção.
 
-Se a Europa Clipper conseguir enxergar o relevo do fundo de Europa, a pergunta sobre cada montanha escondida deixará de ser quão alta ela é e passará a ser quanta história cabe nela.
+Se a Europa Clipper conseguir detectar o relevo do fundo de Europa, a pergunta sobre cada montanha escondida deixará de ser quão alta ela é e passará a ser quanta história cabe nela.
 
 O estudo foi divulgado no arXiv e ainda não passou por revisão por pares.
 
