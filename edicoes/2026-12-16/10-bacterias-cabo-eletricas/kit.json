@@ -37,7 +37,7 @@
     "paragrafos": [
       "🦠 O vídeo mostra as bactérias-cabo, filamentos de milhares de células que levam elétrons do sulfeto do fundo da lama até o oxigênio da superfície, por distâncias antes consideradas impossíveis para materiais biológicos. ⚡",
       "🔬 Você vai ver como pesquisadores da Universidade do Arizona e da Universidade do Sul da Califórnia usaram um microscópio eletrônico ultrarrápido para acompanhar pulsos de laser apagando quase todo o sinal de nitrogênio e oxigênio das fibras condutoras.",
-      "⏱️ O vídeo explica a queda de cerca de 10% na condução estimada em menos de 2 picossegundos e os limites do estudo: fibras secas, no vácuo, e nenhum dispositivo construído. 🧪"
+      "⏱️ O vídeo explica a queda de cerca de 10% na condução estimada em menos de 2 trilionésimos de segundo e os limites do estudo: fibras secas, no vácuo, e nenhum dispositivo construído. 🧪"
     ],
     "hashtags": [
       "#SpaceToday",
@@ -54,9 +54,9 @@
     "titulo": "Bactérias-cabo: pulsos de laser mudam a química de seus fios, diz estudo",
     "alternativos": [
       "Microscópio ultrarrápido registra laser mudando os fios de bactérias-cabo",
-      "Bactérias elétricas: laser altera em picossegundos seus fios condutores"
+      "Bactérias elétricas: laser mexe em picossegundos com os elétrons dos fios"
     ],
-    "linha_fina": "Em fibras extraídas de micróbios da lama, pulsos de laser apagaram quase todo o sinal de nitrogênio e oxigênio e derrubaram a condução estimada em cerca de 10% em menos de 2 picossegundos.",
+    "linha_fina": "Em fibras extraídas de micróbios da lama, pulsos de laser apagaram quase todo o sinal de nitrogênio e oxigênio e derrubaram a condução estimada em cerca de 10% em menos de 2 trilionésimos de segundo.",
     "meta_descricao": "Microscópio eletrônico ultrarrápido mostra pulsos de laser mudando a química dos fios das bactérias-cabo, micróbios que levam eletricidade pela lama.",
     "slug": "bacterias-cabo-laser-quimica-fios-condutores",
     "palavra_chave": "bactérias-cabo",
@@ -66,7 +66,7 @@
       "espectroscopia de perda de energia de elétrons",
       "bioeletrônica"
     ],
-    "contagem_palavras": 819,
+    "contagem_palavras": 821,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [

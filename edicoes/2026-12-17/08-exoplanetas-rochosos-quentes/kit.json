@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "EXOPLANETAS",
+    "PLANETAS ROCHOSOS",
+    "TELESCÓPIO JAMES WEBB",
+    "JWST",
+    "MIRI",
+    "ANÃS M",
+    "ANÃS VERMELHAS",
+    "COSTA CÓSMICA",
+    "BASALTO",
+    "GRANITO",
+    "CROSTA PLANETÁRIA",
+    "GEOLOGIA PLANETÁRIA",
+    "INTEMPERISMO ESPACIAL",
+    "ECLIPSE SECUNDÁRIO",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "CURVA DE FASE",
+    "LHS 3844 B",
+    "LHS 1478 B",
+    "TRAPPIST-1 C",
+    "LHS 475 B",
+    "55 CANCRI E",
+    "EXOSFERA",
+    "OCEANO DE MAGMA",
+    "ATMOSFERA SECUNDÁRIA",
+    "FUSÃO PARCIAL",
+    "MERCÚRIO",
+    "VÊNUS",
+    "ASTROBIOLOGIA",
+    "SPACE SCIENCE REVIEWS",
+    "ETH ZURICH"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 O James Webb já mirou vários planetas rochosos quentes de anãs vermelhas, e na maioria deles viu o que parece rocha nua!",
+    "manchete": "🚨 PLANETAS ROCHOSOS QUENTES PARECEM ROCHA NUA PARA O JAMES WEBB, E CIENTISTAS APOSTAM EM CROSTAS DE BASALTO COMO NA TERRA 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra como o James Webb mede o calor de planetas rochosos muito próximos de anãs vermelhas, num sinal de centenas de partes por milhão, e por que a maioria parece não ter atmosfera. 🌑",
+      "🌋 Você vai ver LHS 3844 b, com lado diurno a uns 1.000 kelvins e luz parecida com a de um basalto havaiano, e TRAPPIST-1 c, onde uma atmosfera como a de Vênus foi descartada. 🪐",
+      "🪨 O vídeo explica por que 13 cientistas apostam em crostas de basalto, por que o granito exigiria água e como o Webb vai testar a costa cósmica, a fronteira entre mundos com e sem ar. 🔭"
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#JamesWebb",
+      "#JWST",
+      "#Geologia",
+      "#CostaCósmica",
+      "#Astrobiologia",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Exoplanetas rochosos quentes devem ter crosta de basalto, aponta estudo",
+    "alternativos": [
+      "Exoplanetas rochosos quentes parecem rocha nua para o Webb, diz estudo",
+      "Crostas de basalto devem ser comuns em exoplanetas rochosos, diz estudo"
+    ],
+    "linha_fina": "Revisão de 13 cientistas cruza os primeiros dados do telescópio James Webb com a geologia das crostas e lista o que testar na próxima década.",
+    "meta_descricao": "Exoplanetas rochosos quentes parecem rocha nua ao Webb, e revisão de 13 cientistas aposta em crostas de basalto, como as do fundo do mar.",
+    "slug": "exoplanetas-rochosos-quentes-rocha-nua-crosta-basalto-webb",
+    "palavra_chave": "exoplanetas rochosos",
+    "secundarias": [
+      "telescópio James Webb",
+      "anãs vermelhas",
+      "costa cósmica",
+      "crostas de basalto"
+    ],
+    "contagem_palavras": 823,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um planeta rochoso escuro e sem atmosfera visível em primeiro plano, com o hemisfério voltado para uma pequena estrela anã vermelha brilhando em tom alaranjado e o lado noturno mergulhado na sombra, a superfície coberta de planícies de lava solidificada, contra um céu negro estrelado.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a paisagem vista do chão de um exoplaneta sem ar, com uma planície de basalto escuro, fraturada e coberta de poeira fina, sob um céu negro sem nuvens e com uma estrela anã vermelha grande e imóvel perto do horizonte, lançando luz alaranjada rasante sobre as rochas.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a vista do espaço de um planeta rochoso do tamanho da Terra muito perto de uma estrela anã vermelha ativa, com um tênue halo de gás sendo arrancado do lado iluminado em filamentos que se afastam enquanto a estrela solta uma erupção brilhante, sugerindo a fronteira entre mundos que guardam e que perdem a atmosfera.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}
