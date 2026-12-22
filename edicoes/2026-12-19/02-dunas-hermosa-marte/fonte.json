@@ -1,0 +1,32 @@
+{
+  "titulo_original": "Hermosa",
+  "titulo_astrobiology": "The Hermosa Dunes On Mars",
+  "titulo_observacao": "Polar Scarp Dunes Dubbed Hermosa",
+  "autores": [
+    "Equipe da HiRISE (Universidade do Arizona)"
+  ],
+  "instituicoes": [
+    "University of Arizona",
+    "NASA Jet Propulsion Laboratory (JPL)/Caltech"
+  ],
+  "veiculo": "HiRISE Picture of the Day, 18 de dezembro de 2026 (legenda de imagem da equipe da câmera HiRISE, Universidade do Arizona, sonda Mars Reconnaissance Orbiter, NASA), republicada pelo Astrobiology.com",
+  "veiculo_curto": "HiRISE/UArizona · imagem do dia",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "",
+  "arxiv": "",
+  "observacao_hirise": "ESP_077533_2650",
+  "data_original": "2026-12-18",
+  "data_astrobiology": "2026-12-19",
+  "data_imagem": "2023-02-09",
+  "url_principal": "https://hirise.lpl.arizona.edu/hipod/ESP_077533_2650",
+  "url_observacao": "https://hirise.lpl.arizona.edu/ESP_077533_2650",
+  "url_astrobiology": "https://astrobiology.com/2026/12/19/the-hermosa-dunes-on-mars/",
+  "licenca": "Imagens da HiRISE: domínio público (política de uso da HiRISE), crédito NASA/JPL-Caltech/University of Arizona; imagens de contexto do NASA Photojournal: uso livre com crédito; texto: legenda institucional da equipe da HiRISE",
+  "licenca_curta": "Imagens: domínio público (HiRISE) e uso livre com crédito (NASA)",
+  "licenca_url": "https://hirise.lpl.arizona.edu/ESP_077533_2650",
+  "citacao_completa": "Equipe da HiRISE, Universidade do Arizona (2026). Hermosa. HiRISE Picture of the Day, 18 de dezembro de 2026 (observação ESP_077533_2650, de 9 de fevereiro de 2023, câmera HiRISE da sonda Mars Reconnaissance Orbiter, NASA); republicada pelo Astrobiology.com em 19 de dezembro de 2026 como “The Hermosa Dunes On Mars”. https://hirise.lpl.arizona.edu/hipod/ESP_077533_2650",
+  "n_paginas": 1,
+  "n_figuras": 4,
+  "observacoes": "Legenda institucional de duas frases, sem assinatura (a voz é a da equipe da HiRISE, na primeira pessoa do plural), sem artigo científico e sem revisão por pares; não traz resultado nem descoberta. O Astrobiology.com reproduziu as duas frases palavra por palavra, com o rótulo “[NASA]” e outro título; o post é assinado por Keith Cowing, editor do site, que não é autor do texto. A foto é de 9 de fevereiro de 2023; virou imagem do dia da HiRISE em 18 de dezembro de 2026 e foi republicada pelo Astrobiology.com em 19 de dezembro de 2026. As duas primeiras figuras são as duas imagens do HiPOD (a primeira em cor realçada, a segunda em preto e branco); a imagem de destaque do Astrobiology.com é uma versão mais larga e cortada da primeira e não entra. As figuras 3 e 4 são imagens de contexto da HiRISE publicadas pela NASA (Photojournal PIA10245, de 2008, e PIA26517, de 2024), de outros lugares e outras datas."
+}
