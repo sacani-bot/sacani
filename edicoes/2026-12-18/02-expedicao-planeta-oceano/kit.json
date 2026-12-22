@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "MAR PROFUNDO",
+    "DEEP SEA",
+    "OCEANOGRAFIA",
+    "OCEANOGRAPHY",
+    "CIENTISTA-CHEFE",
+    "CHIEF SCIENTIST",
+    "EXPEDIÇÕES OCEANOGRÁFICAS",
+    "LIDERANÇA CIENTÍFICA",
+    "COBRA",
+    "MASTER CLASS COBRA",
+    "THE OCEANOGRAPHY SOCIETY",
+    "NSF",
+    "SCHMIDT OCEAN INSTITUTE",
+    "WOODS HOLE OCEANOGRAPHIC INSTITUTION",
+    "JULIE HUBER",
+    "RANDI ROTJAN",
+    "NAVIOS DE PESQUISA",
+    "ROV",
+    "SUBMERSÍVEIS",
+    "ALVIN",
+    "AUV",
+    "TELEPRESENÇA",
+    "MAPEAMENTO DO FUNDO DO MAR",
+    "SONAR MULTIFEIXE",
+    "CTD",
+    "FONTES HIDROTERMAIS",
+    "DIREITO DO MAR",
+    "CIÊNCIA DE PARAQUEDAS",
+    "ASTROBIOLOGIA",
+    "PLANETA OCEANO"
+  ],
+  "meta_texto": {
+    "chamada": "🌊 Menos de 0,001% do fundo do mar profundo já foi observado diretamente, e pouquíssimos cientistas que chefiam expedições até lá receberam treinamento formal para isso!",
+    "manchete": "🚨 DO PEDIDO DE VERBA AO CHOCOLATE DAS 3H DA MANHÃ: MANUAL GRATUITO ENSINA A CHEFIAR EXPEDIÇÕES AO MAR PROFUNDO 🚨",
+    "paragrafos": [
+      "🧭 O vídeo mostra o manual gratuito do programa COBRA, publicado em dezembro de 2026, que ensina pesquisadores a chefiar expedições ao mar profundo, as águas com mais de 200 metros de profundidade. 🌊",
+      "🚢 Você vai ver o que faz um cientista-chefe, por que o comandante tem a palavra final a bordo, como trabalham robôs e submersíveis e por que o preparo começa até 36 meses antes da partida. 🤖",
+      "🍫 O vídeo também mostra o lado humano das expedições, do estoque secreto de chocolate para o turno das 3h da manhã aos copos de isopor que voltam encolhidos pela pressão do fundo do mar. 🥤"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#MarProfundo",
+      "#DeepSea",
+      "#Oceanografia",
+      "#COBRA",
+      "#CientistaChefe",
+      "#FundoDoMar",
+      "#Astrobiologia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Mar profundo: manual gratuito ensina cientistas a chefiar expedições",
+    "alternativos": [
+      "Expedições ao mar profundo ganham manual gratuito para cientistas-chefes",
+      "Mar profundo: guia do programa COBRA ensina a liderar uma 'vila flutuante'"
+    ],
+    "linha_fina": "Guia de acesso aberto do programa COBRA, publicado como suplemento da revista Oceanography, reúne lições de quem chefia expedições, do cronograma de anos ao moral da equipe às 3h da manhã.",
+    "meta_descricao": "Mar profundo: manual gratuito do programa COBRA ensina cientistas a chefiar expedições, do pedido de verba e das licenças ao moral da equipe a bordo.",
+    "slug": "mar-profundo-manual-cobra-cientista-chefe-expedicoes",
+    "palavra_chave": "mar profundo",
+    "secundarias": [
+      "cientista-chefe",
+      "programa COBRA",
+      "fundo do mar",
+      "telepresença"
+    ],
+    "contagem_palavras": 830,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um navio de pesquisa oceanográfica em alto-mar ao amanhecer, visto de lado, com um pórtico em forma de A na popa baixando por cabo um robô submarino branco e amarelo até a superfície de um mar azul-escuro levemente agitado, sem pessoas identificáveis no convés.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um robô submarino operado remotamente, preso a um cabo que sobe para a escuridão, ilumina com holofotes uma fonte hidrotermal que solta fluido escuro como fumaça, enquanto um braço mecânico crava um tubo amostrador no sedimento claro ao redor, a milhares de metros de profundidade.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a sala de controle de um navio de pesquisa na penumbra, com uma parede de monitores que transmitem ao vivo, do fundo do mar profundo, a imagem de um polvo translúcido iluminado por holofotes, e duas silhuetas vistas de costas, sem rostos visíveis, diante dos painéis.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

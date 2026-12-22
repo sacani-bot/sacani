@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "PROTEÇÃO PLANETÁRIA",
+    "PLANETARY PROTECTION",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "CALCULADORA DE PROBABILIDADE",
+    "AVALIAÇÃO PROBABILÍSTICA DE RISCO",
+    "ANÁLISE DE RISCO",
+    "CONTAMINAÇÃO BIOLÓGICA",
+    "MICRÓBIOS NO ESPAÇO",
+    "CARGA BIOLÓGICA",
+    "ESTERILIZAÇÃO DE NAVES",
+    "SALAS LIMPAS",
+    "RETORNO DE AMOSTRAS DE MARTE",
+    "MARS SAMPLE RETURN",
+    "COSPAR",
+    "TRATADO DO ESPAÇO EXTERIOR",
+    "FUNDAÇÃO EUROPEIA DA CIÊNCIA",
+    "ESCRITÓRIO DE SEGURANÇA INDEPENDENTE",
+    "SILVIO SINIBALDI",
+    "MARK SEPHTON",
+    "MATTEO BOTTAI",
+    "IMPERIAL COLLEGE LONDON",
+    "INSTITUTO KAROLINSKA",
+    "EXOMARS",
+    "EUROPA CLIPPER",
+    "PERSEVERANCE",
+    "LUAS GELADAS",
+    "METAGENÔMICA",
+    "ASTROBIOLOGIA",
+    "BUSCA POR VIDA EM MARTE"
+  ],
+  "meta_texto": {
+    "chamada": "🦠 A ESA lançou na web uma calculadora para montar, elo por elo, a conta do risco de uma sonda espalhar micróbios da Terra pelo Sistema Solar ou trazer contaminação para cá!",
+    "manchete": "🚨 ESA LANÇA CALCULADORA ON-LINE PARA ESTIMAR O RISCO DE CONTAMINAR OUTROS MUNDOS E A PRÓPRIA TERRA 🚨",
+    "paragrafos": [
+      "🧮 O vídeo mostra a nova calculadora de proteção planetária da ESA, que deixa o usuário montar cadeias de contaminação, dar uma probabilidade e uma incerteza a cada etapa e ver quanto cada uma pesa no risco total. 🔗",
+      "🔥 Você vai ver por que a limpeza da nave, com dias de forno a 125 °C, deixou de ser a única pergunta da proteção planetária e como a ESA estuda calcular o risco porta por porta. 🚪",
+      "🔴 O vídeo mostra a ligação com Marte: a ferramenta se apoia num estudo sobre trazer amostras para a Terra, e o manual da ESA tolera no máximo 1 chance em 1 milhão de uma partícula não esterilizada escapar. 🧪"
+    ],
+    "hashtags": [
+      "#ProteçãoPlanetária",
+      "#ESA",
+      "#Astrobiologia",
+      "#PlanetaryProtection",
+      "#Marte",
+      "#AmostrasDeMarte",
+      "#LuasGeladas",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Proteção planetária: ESA lança calculadora de risco de contaminação",
+    "alternativos": [
+      "Calculadora da ESA monta, elo por elo, o risco de contaminação planetária",
+      "ESA põe na web ferramenta para calcular risco de contaminação entre mundos"
+    ],
+    "linha_fina": "Apoiada num estudo sobre trazer amostras de Marte, a ferramenta deixa o usuário montar cadeias de contaminação e ver quanto cada incerteza pesa no risco total.",
+    "meta_descricao": "Proteção planetária: ESA lança calculadora on-line para montar cadeias de contaminação e ver quanto cada incerteza pesa no risco total.",
+    "slug": "protecao-planetaria-esa-calculadora-risco-contaminacao",
+    "palavra_chave": "proteção planetária",
+    "secundarias": [
+      "calculadora de probabilidade",
+      "avaliação probabilística de risco",
+      "amostras de Marte",
+      "Agência Espacial Europeia"
+    ],
+    "contagem_palavras": 837,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma sonda espacial com mantas térmicas douradas e painéis prateados repousa sobre um suporte numa sala limpa de paredes brancas, sob luz fria, com filtros de ar no teto e, em primeiro plano, uma bancada com placas de cultura e tubos de amostras lacrados, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, corte transversal de uma lua gelada como Europa, com a superfície branca riscada de fraturas avermelhadas no alto, uma crosta espessa de gelo azulado no meio e, embaixo, um oceano escuro de água líquida, com Júpiter grande e listrado no céu negro ao fundo, sem pessoas.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, ao nível do solo de uma cratera marciana, alguns tubos metálicos de amostras lacrados repousam espaçados sobre o chão avermelhado e pedregoso, sob céu cor de caramelo ao entardecer, com colinas suaves ao fundo e nenhum veículo ou pessoa à vista.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

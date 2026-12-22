@@ -1,0 +1,92 @@
+{
+  "cartola": "OCEANOGRAFIA · MAR PROFUNDO",
+  "titulo": "Manual gratuito ensina cientistas a chefiar expedições ao mar profundo, o lugar menos explorado da Terra",
+  "linha_fina": "Guia do programa COBRA reúne lições de quem chefia viagens de pesquisa, do pedido de tempo de navio ao moral da equipe às 3h da manhã",
+  "chamada_redes": "🌊 Menos de 0,001% do fundo do mar profundo já foi visto diretamente.\n🧭 Um manual aberto do programa COBRA ensina pesquisadores a chefiar expedições até lá, do dinheiro às licenças e ao moral da equipe.\n🍫 Inclui até a dica do estoque secreto de chocolate para o turno das 3h.\n#MarProfundo #Oceanografia #DeepSea #Astrobiologia",
+  "tags_blog": [
+    "MAR PROFUNDO",
+    "DEEP SEA",
+    "OCEANOGRAFIA",
+    "OCEANOGRAPHY",
+    "CIENTISTA-CHEFE",
+    "CHIEF SCIENTIST",
+    "EXPEDIÇÕES OCEANOGRÁFICAS",
+    "LIDERANÇA CIENTÍFICA",
+    "COBRA",
+    "MASTER CLASS COBRA",
+    "THE OCEANOGRAPHY SOCIETY",
+    "NSF",
+    "SCHMIDT OCEAN INSTITUTE",
+    "WOODS HOLE OCEANOGRAPHIC INSTITUTION",
+    "JULIE HUBER",
+    "RANDI ROTJAN",
+    "NAVIOS DE PESQUISA",
+    "ROV",
+    "SUBMERSÍVEIS",
+    "ALVIN",
+    "AUV",
+    "TELEPRESENÇA",
+    "MAPEAMENTO DO FUNDO DO MAR",
+    "SONAR MULTIFEIXE",
+    "CTD",
+    "FONTES HIDROTERMAIS",
+    "DIREITO DO MAR",
+    "CIÊNCIA DE PARAQUEDAS",
+    "ASTROBIOLOGIA",
+    "PLANETA OCEANO"
+  ],
+  "estimativa_palavras": 6231,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Operationalizing Deep-Sea Expedition Leadership: A COBRA Manual for Aspiring Chief Scientists (Rotjan et al., Oceanography 39, suplemento 1, The Oceanography Society, dezembro de 2026, PDF)",
+      "url": "https://tos.org/oceanography/assets/docs/COBRA-chief-scientist-manual.pdf",
+      "papel": "fonte principal: manual lido na íntegra; origem dos dados, das citações traduzidas, do cronograma, das listas de navios e veículos e das 14 imagens da matéria"
+    },
+    {
+      "titulo": "Oceanography, Volume 39, Supplement 1 (The Oceanography Society, página do suplemento)",
+      "url": "https://tos.org/oceanography/issue/volume-39-supplement-1",
+      "papel": "data e formato da publicação, acesso aberto e prazo de 1º de abril de 2027 para correções que podem entrar numa atualização do manual"
+    },
+    {
+      "titulo": "Registro do DOI 10.5670/oceanog.2026.s1 (doi.org)",
+      "url": "https://doi.org/10.5670/oceanog.2026.s1",
+      "papel": "conferência do identificador do manual e do endereço para onde ele leva"
+    },
+    {
+      "titulo": "How To Conduct An Ocean Planet Expedition (Astrobiology.com, 18 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/18/how-to-conduct-an-ocean-planet-expedition/",
+      "papel": "republicação que pautou a matéria: trecho da postagem de Julie Huber no LinkedIn, com os agradecimentos citados, e as rubricas do site; lida em cópia salva antes da produção; suas imagens não foram usadas"
+    },
+    {
+      "titulo": "COBRA Master Class: Providing deep-sea expedition leadership training to accelerate early career advancement (Rotjan et al., Frontiers in Marine Science 10:1223197, 6 de outubro de 2023)",
+      "url": "https://doi.org/10.3389/fmars.2023.1223197",
+      "papel": "apoio, lido na íntegra: custo diário do tempo de navio, aprendizado no próprio trabalho, definição do COBRA, seleção e programa da primeira turma, alcance do site do curso, fração do oceano profundo mapeada com sonar multifeixe e afiliação de Fabiana S. Paula"
+    },
+    {
+      "titulo": "Waite, J.H. et al. (2017). Cassini finds molecular hydrogen in the Enceladus plume: Evidence for hydrothermal processes. Science, 356, 155–159",
+      "url": "https://doi.org/10.1126/science.aai8703",
+      "papel": "contexto: data do sobrevoo de 28 de outubro de 2015, data da publicação e ressalvas sobre outras origens do hidrogênio, conferidas em resumos devolvidos por busca na web (jpl.nasa.gov, science.nasa.gov); texto integral não lido"
+    },
+    {
+      "titulo": "Europa Clipper (NASA, página da missão)",
+      "url": "https://science.nasa.gov/mission/europa-clipper/",
+      "papel": "contexto: lançamento em 14 de outubro de 2024, chegada a Júpiter em abril de 2030 e objetivo de avaliar a habitabilidade de Europa, conferidos em resumos devolvidos por busca na web"
+    },
+    {
+      "titulo": "Descoberta das fontes hidrotermais da Fenda de Galápagos em mergulhos do Alvin, em fevereiro de 1977 (Woods Hole Oceanographic Institution e NOAA Ocean Exploration)",
+      "url": "",
+      "papel": "contexto: data e local da descoberta, conferidos em resumos devolvidos por busca na web (whoi.edu, oceanexplorer.noaa.gov); páginas não abertas"
+    },
+    {
+      "titulo": "Convenção das Nações Unidas sobre o Direito do Mar (Organização das Nações Unidas)",
+      "url": "",
+      "papel": "contexto: abertura à assinatura em 10 de dezembro de 1982, em Montego Bay, conferida em resumos devolvidos por busca na web (un.org); o manual traz o ano de 1983, e a matéria usa 1982"
+    },
+    {
+      "titulo": "Bell, K.L.C. et al. (2025). How little we've seen: A visual coverage estimate of the deep seafloor. Science Advances 11, eadp8602",
+      "url": "https://doi.org/10.1126/sciadv.adp8602",
+      "papel": "checagem: referência que o manual cita para o número de 0,001%; a estimativa do estudo (de 0,0006% a 0,001%, até 3.823 km² vistos desde 1958) foi conferida em resumos devolvidos por busca na web; texto integral não lido"
+    }
+  ]
+}
