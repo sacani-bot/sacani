@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "CHEOPS",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "ESA",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "NASA",
+    "TESS",
+    "EXOPLANETAS",
+    "MINI-NETUNOS",
+    "TOI-1130 B",
+    "TOI-1130",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "FOTOMETRIA",
+    "MÉTODO DO TRÂNSITO",
+    "NIRISS",
+    "NIRSPEC",
+    "VIA RÁPIDA",
+    "OBSERVADORES CONVIDADOS",
+    "TEMPO DE TELESCÓPIO",
+    "STSCI",
+    "JÚPITER QUENTE",
+    "LINHA DO GELO",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "VAPOR D'ÁGUA",
+    "DIÓXIDO DE CARBONO",
+    "DIÓXIDO DE ENXOFRE",
+    "UNIVERSIDADE DE BERNA",
+    "ASTRONOMIA",
+    "ULTRAVIOLETA",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🛰️ Um telescópio com espelho do tamanho de uma pizza pode trabalhar lado a lado com o Hubble e o Webb, e as equipes dos dois gigantes têm um atalho para pedir isso!",
+    "manchete": "🚨 DOIS GIGANTES E UM NANICO: EQUIPES DO HUBBLE E DO WEBB TÊM ATALHO PARA PEDIR TEMPO DO SATÉLITE CHEOPS 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra a via rápida que a ESA divulgou às equipes do Hubble e do Webb: pedidos de até 25 órbitas do satélite CHEOPS, umas 41 horas, sem passar pelo comitê que distribui o tempo.",
+      "🔭 Você vai entender por que uma medida de brilho em luz visível, feita no mesmo instante, ajuda a ler atmosferas de exoplanetas, com o exemplo do mini-Netuno TOI-1130 b, em cuja atmosfera foram detectados vapor d’água, dióxido de carbono e dióxido de enxofre. 🪐",
+      "⚠️ O vídeo também mostra as letras miúdas: a fatia de até 10% do tempo dos observadores convidados, a divergência entre o anúncio e as regras e o aviso de que tempo concedido não garante observação."
+    ],
+    "hashtags": [
+      "#CHEOPS",
+      "#ESA",
+      "#Hubble",
+      "#JWST",
+      "#TelescópioJamesWebb",
+      "#Exoplanetas",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Satélite CHEOPS: ESA oferece 'atalho' às equipes do Hubble e do Webb",
+    "alternativos": [
+      "Via rápida do CHEOPS dispensa comitê para equipes do Hubble e do Webb",
+      "Equipes do Hubble e do Webb têm via rápida para pedir tempo do CHEOPS"
+    ],
+    "linha_fina": "Anúncio da ESA leva às equipes dos dois telescópios uma regra prevista desde julho, com pedidos de até 25 órbitas sem passar pelo comitê, mas sem garantia de que as observações aconteçam.",
+    "meta_descricao": "Satélite CHEOPS: equipes do Hubble e do Webb podem pedir observações simultâneas por uma via rápida que dispensa o comitê de avaliação do satélite.",
+    "slug": "satelite-cheops-via-rapida-hubble-webb",
+    "palavra_chave": "satélite CHEOPS",
+    "secundarias": [
+      "via rápida",
+      "Telescópio Espacial James Webb",
+      "tempo de observação",
+      "exoplanetas"
+    ],
+    "contagem_palavras": 830,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um pequeno satélite científico, de corpo compacto com painéis solares e a abertura circular de um telescópio voltada para o espaço profundo, em órbita baixa sobre a linha que separa o dia e a noite na Terra, com o horizonte curvo e azulado embaixo, o Sol rasante atrás do satélite e um campo de estrelas acima, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um planeta pouco menor que Netuno, em silhueta, cruzando o disco de uma estrela anã alaranjada, com um anel fino e tênue de atmosfera iluminado por trás pela luz estelar e, mais longe da estrela, um planeta gigante gasoso visto em fase parcial, tudo observado de longe no espaço escuro, sem pessoas.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, composição em duas metades: à esquerda, a Terra vista do espaço com um pequeno satélite em órbita baixa; à direita, muito ao longe no espaço escuro, um grande telescópio de espelho dourado feito de segmentos hexagonais sobre um escudo solar em camadas; linhas de visada finas dos dois convergem para a mesma estrela alaranjada no alto, sem pessoas.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}
