@@ -1,0 +1,47 @@
+{
+  "titulo_original": "Photochemistry of singly levitated benzene ice crystals and implications to Titan's atmospheric hydrocarbon cycle",
+  "titulo_astrobiology": "Icy Clouds Reveal How Complex Organic Molecules Form In Titan's Atmosphere",
+  "autores": [
+    "Souvick Biswas",
+    "Koushik Mondal",
+    "Jia Wang",
+    "Dababrata Paul",
+    "Ralf I. Kaiser"
+  ],
+  "autor_correspondente": "Ralf I. Kaiser",
+  "instituicoes": [
+    "Department of Chemistry, University of Hawai'i at Manoa, Honolulu, HI 96822, EUA (os cinco autores)",
+    "Endereço atual de Souvick Biswas: School of Chemistry, Indian Institute of Science Education and Research Thiruvananthapuram (IISER TVM), Kerala, Índia",
+    "Endereço atual de Jia Wang: College of Engineering Physics, Shenzhen Technology University, Shenzhen, China"
+  ],
+  "veiculo": "Science Advances (publicado em 18 de dezembro de 2026, com revisão por pares, em acesso aberto; versão lida: a da revista, no PubMed Central, PMC13885342)",
+  "veiculo_curto": "Science Advances",
+  "ano": 2026,
+  "volume_paginas": "12(51), eaec6421",
+  "doi": "10.1126/sciadv.aec6421",
+  "arxiv": "",
+  "pmcid": "PMC13885342",
+  "pmid": "43210859",
+  "url_principal": "https://doi.org/10.1126/sciadv.aec6421",
+  "url_astrobiology": "https://astrobiology.com/2026/12/21/icy-clouds-reveal-how-complex-organic-molecules-form-in-titans-atmosphere/",
+  "url_comunicado": "https://www.hawaii.edu/news/2026/12/18/titan-icy-clouds/",
+  "comunicado": "UH News (Universidade do Havaí), \"Saturn's moon Titan: Icy clouds reveal how complex organic molecules form\", 18 de dezembro de 2026; texto reproduzido pelo Astrobiology.com em 21 de dezembro de 2026",
+  "licenca": "CC BY-NC 4.0 (Creative Commons Atribuição-NãoComercial 4.0): figuras reproduzidas inteiras, com crédito, para uso não comercial",
+  "licenca_curta": "CC BY-NC 4.0 (Atribuição-NãoComercial)",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "citacao_completa": "Biswas, S.; Mondal, K.; Wang, J.; Paul, D.; Kaiser, R. I. (2026). Photochemistry of singly levitated benzene ice crystals and implications to Titan's atmospheric hydrocarbon cycle. Science Advances, 12(51), eaec6421. DOI: 10.1126/sciadv.aec6421",
+  "n_paginas": 9,
+  "n_figuras": 5,
+  "n_figuras_detalhe": "5 figuras numeradas (Fig. 1 a Fig. 5); 1 tabela (Tabela 1) não reproduzida como imagem; material suplementar (Figs. S1 a S10, Tabelas S1 e S2, filme S1) não reproduzido",
+  "tipo_artigo": "Research Article, seção Planetary Science (versão final publicada pela revista)",
+  "datas": {
+    "recebido": "2025-09-26",
+    "aceito": "2026-11-16",
+    "publicado": "2026-12-18"
+  },
+  "fasciculo": "volume 12, número 51",
+  "material_suplementar": "PDF com Figs. S1 a S10, Tabelas S1 e S2, legendas do filme S1 e dos dados S1; filme S1 e dados S1 em arquivos à parte",
+  "origem_do_pdf": "PubMed Central (PMC13885342, versão 1), repositório de acesso aberto; figuras a partir dos arquivos originais da revista depositados no PMC",
+  "financiamento": "NASA, processo 80NSSC22K0976 (para R. I. Kaiser)",
+  "conflito_de_interesses": "os autores declaram não ter conflitos de interesses"
+}

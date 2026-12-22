@@ -1,0 +1,77 @@
+{
+  "cartola": "ASTROBIOLOGIA · QUÍMICA PREBIÓTICA",
+  "titulo": "Auroras e gelo podem ter se revezado para concentrar a química prebiótica na Terra primitiva, propõe estudo",
+  "linha_fina": "Num modelo simples, pesquisador da Universidade de Kyoto estima ganhos grandes, mas condicionais, e lista quatro testes que podem derrubar a ideia",
+  "chamada_redes": "🌌 Na Terra primitiva, o campo magnético pode ter reunido nas auroras a fabricação de compostos orgânicos.\n🧊 Depois, em outro lugar, o gelo os concentraria e conservaria, propõe um estudo.\n🧪 É hipótese, com quatro testes capazes de derrubá-la.\n#OrigemDaVida #Astrobiologia #QuímicaPrebiótica #OriginOfLife #Astrobiology",
+  "tags_blog": [
+    "QUÍMICA PREBIÓTICA",
+    "ORIGEM DA VIDA",
+    "ASTROBIOLOGIA",
+    "TERRA PRIMITIVA",
+    "AURORAS",
+    "CAMPO MAGNÉTICO DA TERRA",
+    "MAGNETOSFERA",
+    "GEODÍNAMO",
+    "PALEOMAGNETISMO",
+    "PARTÍCULAS ENERGÉTICAS",
+    "SOL JOVEM",
+    "QUÍMICA DE RADIAÇÃO",
+    "PRECURSORES DE AMINOÁCIDOS",
+    "CONGELAMENTO E DEGELO",
+    "CONCENTRAÇÃO POR CONGELAMENTO",
+    "GELO EUTÉTICO",
+    "MUNDO DE RNA",
+    "RIBOZIMA",
+    "PROTOCÉLULAS",
+    "HADEANO",
+    "ZIRCÕES",
+    "LAST CHANCE LAKE",
+    "HABITABILIDADE",
+    "MODELO NUMÉRICO",
+    "ENCÉLADO",
+    "TITÃ",
+    "EUROPA",
+    "SHINYA KATO",
+    "UNIVERSIDADE DE KYOTO",
+    "THE SCIENCE OF NATURE"
+  ],
+  "estimativa_palavras": 5770,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Kato, S. (2026). Geomagnetic Focusing and Freeze–Thaw Cycling as Coupled Stages for Prebiotic Chemistry on Early Earth. The Science of Nature, 114(1), 6, publicado on-line em 17 de dezembro de 2026 (PDF final da editora, obtido no PubMed Central)",
+      "url": "https://doi.org/10.1007/s00114-026-02205-0",
+      "papel": "fonte principal: texto integral lido para a reportagem, origem da hipótese, das equações e dos parâmetros do modelo, das citações traduzidas, das ressalvas, dos quatro testes propostos e das duas figuras (fig01, ilustração de Haru Sakai usada com permissão; fig02, CC BY 4.0)"
+    },
+    {
+      "titulo": "Versão do mesmo artigo no PubMed Central (PMC13881916), com o XML JATS da editora",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13881916/",
+      "papel": "conferência das equações, das datas de publicação, da licença e do texto alternativo das figuras, cujos valores aproximados coincidem com a leitura do gráfico feita pela reportagem"
+    },
+    {
+      "titulo": "Registro do artigo no PubMed (PMID 43203346)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203346/",
+      "papel": "confirma o registro da revista nos catálogos como Naturwissenschaften (mesmos ISSN de The Science of Nature)"
+    },
+    {
+      "titulo": "Geomagnetic Focusing and Freeze-Thaw Cycling as Coupled Stages for Prebiotic Chemistry on Early Earth (Astrobiology.com, 21 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/21/geomagnetic-focusing-and-freeze-thaw-cycling-as-coupled-stages-for-prebiotic-chemistry-on-early-earth/",
+      "papel": "post que pautou a matéria na edição, em cópia salva pela coordenação (o site não foi aberto nesta produção); reproduz o resumo e a Fig. 2 e credita a revista pelo nome de catálogo, Naturwissenschaften"
+    },
+    {
+      "titulo": "Kato, S. (2026). Auroral belts as magnetically localized reactors for prebiotic chemistry on early Earth. BioSystems, 269, 105936 (publicado on-line em 4 de setembro de 2026; resumo no PubMed, PMID 42697468)",
+      "url": "https://doi.org/10.1016/j.biosystems.2026.105936",
+      "papel": "artigo anterior do mesmo autor; o resumo foi lido para descrever a hipótese do foco geomagnético e a menção, já presente nele, à concentração por congelamento e degelo"
+    },
+    {
+      "titulo": "Refação do modelo reduzido pela reportagem, com as equações e os parâmetros publicados no artigo",
+      "url": "",
+      "papel": "origem dos números marcados no texto como contas da reportagem: perda diária com meias-vidas de 120 e 1.200 dias, médias dos anos 20 a 30 (cerca de 65 e 1.300 vezes), picos (cerca de 109 e 2.180), mínimos (cerca de 2,2 e 44) e cantos do mapa de sensibilidade (cerca de 5 e 19 mil vezes); o artigo não informa esses valores"
+    },
+    {
+      "titulo": "Conhecimento geral consolidado, usado só para explicar o contexto ao leitor (conferido na checagem de fatos, quando houve dúvida, por busca na web)",
+      "url": "",
+      "papel": "explicações para o leitor leigo: experimento de Miller e Urey (1953), escala de tempo geológico da Comissão Internacional de Estratigrafia (Hadeano e Paleoarqueano), Sol jovem, auroras e inclinação do dipolo magnético, NOx e ozônio no inverno polar, ponto eutético da água com sal, ribozimas (Nobel de Química de 1989) e hipótese do mundo de RNA (esboçada no fim dos anos 1960 e batizada por Walter Gilbert em 1986), zircões de Jack Hills (até cerca de 4,4 bilhões de anos; os analisados por Tarduno e colegas em 2015, até cerca de 4,2 bilhões), sondas Cassini e Europa Clipper (lançada em 14 de outubro de 2024)"
+    }
+  ]
+}

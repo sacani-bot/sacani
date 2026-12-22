@@ -1,0 +1,22 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Fig. 1",
+    "pagina": 3,
+    "legenda_original": "Conceptual model of geomagnetically focused prebiotic chemistry in ice-associated environments on the early Earth. Energetic particles guided by Earth’s magnetic field preferentially precipitate into localized auroral regions, where atmospheric radiation chemistry produces reactive species and chemical precursors. Longer-lived products may subsequently be transported and deposited into polar surface environments, where, if seasonal or persistent ice was present, freeze–thaw cycling could promote their concentration, preservation, and further chemical processing. Illustration © Haru Sakai. Used with permission.",
+    "legenda_pt": "Ilustração artística que resume a hipótese do artigo, sem retratar um lugar real nem representar dados. Guiadas pelo campo magnético da Terra, partículas de alta energia (prótons, elétrons e partículas alfa) se precipitam de preferência nas regiões de aurora, onde a química de radiação na alta atmosfera produz espécies reativas e precursores químicos. No quadro à esquerda, nitrogênio e gás carbônico se rompem e se recombinam em moléculas orgânicas. Os produtos mais duráveis poderiam descer, através das nuvens, até ambientes polares de superfície, como a fronteira entre gelo e água. Ali, se houvesse gelo sazonal ou persistente, ciclos de congelamento e degelo favoreceriam sua concentração, preservação e transformação química.",
+    "alt": "Ilustração em tons de azul-escuro. Traços amarelos descem do alto, e uma cortina de aurora verde e lilás ocupa o centro e a direita. Um quadro à esquerda mostra moléculas coloridas formadas a partir de N2 e CO2. Mais abaixo há uma nuvem branca e, no pé da imagem, placas de gelo sobre o mar e rochas escuras.",
+    "credito": "Crédito: ilustração de Haru Sakai, em Kato (2026), The Science of Nature · © Haru Sakai, usada no artigo com permissão; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Fig. 2",
+    "pagina": 5,
+    "legenda_original": "Reduced numerical model of coupled spatial focusing and freeze-induced concentration. a, Simulated effective concentration of a representative radiation-generated precursor under four scenarios: uniform production, spatial focusing, freeze–thaw cycling, and their combination. Concentrations are normalized to the long-term mean of the uniform, unfrozen reference. b, Sensitivity of the long-term mean enhancement to the spatial-focusing factor and freeze-concentration factor. The open circle indicates the illustrative baseline (focusing factor = 20; freeze-concentration factor ≈ 33).",
+    "legenda_pt": "Resultados do modelo numérico simplificado do artigo. À esquerda, a concentração efetiva de um precursor representativo ao longo de 30 anos, em escala logarítmica e dividida pela média de longo prazo do cenário uniforme e sem congelamento: azul, produção uniforme; laranja, só o foco auroral (20 vezes); verde, só os ciclos de congelamento e degelo; vermelho, os dois juntos, com picos acima de 2 mil. À direita, a sensibilidade da média de longo prazo ao fator de foco (eixo horizontal) e ao fator de concentração pelo gelo (eixo vertical), com eixos e cores em escala logarítmica; o círculo marca a referência ilustrativa (foco 20 e concentração de cerca de 33 vezes).",
+    "alt": "Dois gráficos lado a lado. À esquerda, quatro linhas coloridas ao longo de 30 anos num eixo vertical logarítmico: a azul e a laranja retas, a verde e a vermelha em dentes de serra. À direita, um quadrado com gradiente do roxo, no canto inferior esquerdo, ao amarelo, no superior direito, com um pequeno círculo preto e uma barra de cores ao lado.",
+    "credito": "Crédito: Kato (2026), The Science of Nature · CC BY 4.0"
+  }
+]

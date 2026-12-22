@@ -1,0 +1,57 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Fig. 1",
+    "pagina": 2,
+    "legenda_original": "Fig. 1. Schematic of benzene icy clouds influencing Titan’s atmosphere and cryogenically cooled low-temperature simulation chamber with the acoustic levitation device. (A) Photochemical reaction channels of benzene ice crystals in Titan’s upper stratosphere contributing to the overall hydrocarbon budget while enriching the PAHs that accumulate on the surface. (B) The acoustic levitator simulation chamber is equipped with complementary spectroscopy and camera probes. CCD, charge-coupled device; IR, infrared.",
+    "legenda_pt": "Esquema em dois painéis. No alto, um corte da atmosfera de Titã, do solo até a termosfera, com as fronteiras entre camadas desenhadas em 45, 310 e 650 km. Ultravioleta extremo e raios cósmicos quebram o metano lá em cima, a cadeia de reações chega ao benzeno, que condensa em gelo na camada espessa de névoa, e a luz ultravioleta transforma esse gelo em hidrocarbonetos de cadeia curta e em HPAs (hidrocarbonetos policíclicos aromáticos). Embaixo, o desenho da câmara de simulação, com o levitador no centro, os lasers, o espectrômetro de infravermelho e as câmeras.",
+    "alt": "Ilustração vertical em faixas de cor, do azul-escuro no topo ao laranja e ao azul perto de um solo escuro, com modelos moleculares de bolas e varetas ligados por setas; abaixo, diagrama técnico em linhas de uma câmara circular cercada de caixas rotuladas e de feixes vermelho, verde, amarelo e roxo.",
+    "credito": "Crédito: Biswas et al. (2026), Science Advances, doi:10.1126/sciadv.aec6421 · CC BY-NC 4.0",
+    "fonte_imagem": "arquivo original da revista (sciadv.aec6421-f1), depositado no PubMed Central, convertido para PNG sem alterações"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Fig. 2",
+    "pagina": 3,
+    "legenda_original": "Fig. 2. Visual and spectroscopic characterizations of the levitating benzene droplet freezing process. (A) Representative snapshots at different temperatures and (B) deconvoluted Raman spectra for benzene—liquid droplets (lower trace) and ice particles (upper trace).",
+    "legenda_pt": "Congelamento de uma gota de benzeno que flutua no levitador. No alto, seis quadros da câmera mostram a gota, de cerca de 1,2 por 0,9 milímetro e uns 0,7 microlitro, que fica opaca enquanto a temperatura cai de 293,1 K (perto de 20 °C) para 262,1 K (cerca de −11 °C). Embaixo, os espectros Raman do líquido (traço inferior) e do gelo (superior), com as vibrações do benzeno numeradas de ν1 a ν12. No sólido, os picos ficam mais finos e alguns mudam de posição, sinal do arranjo cristalino.",
+    "alt": "Seis fotos em grade de uma gota oval e brilhante sobre fundo verde-escuro, que vai ficando esbranquiçada; abaixo, dois gráficos empilhados de espectros com picos finos coloridos, rotulados com a letra grega ni.",
+    "credito": "Crédito: Biswas et al. (2026), Science Advances, doi:10.1126/sciadv.aec6421 · CC BY-NC 4.0",
+    "fonte_imagem": "arquivo original da revista (sciadv.aec6421-f2), depositado no PubMed Central, convertido para PNG sem alterações"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Fig. 3",
+    "pagina": 3,
+    "legenda_original": "Fig. 3. Photochemistry of singly levitated benzene ice crystal probed via Raman spectroscopy. (A) Time-dependent Raman spectra during the UV photolysis of the levitated benzene ice particle, where the asterisked bands are the distinguishable new features. (B) Deconvolution of the subtracted Raman spectrum depicting additional hidden peaks originated due to the UV photolysis.",
+    "legenda_pt": "O cristal de benzeno sob luz ultravioleta de 255 nanômetros, visto pela espectroscopia Raman. No painel de cima, os espectros aparecem empilhados em perspectiva, do início da irradiação (na base da pilha) até 2.200 segundos (no topo), e os asteriscos marcam bandas que não existiam no começo. No painel de baixo, a diferença entre o espectro final e o inicial foi decomposta em 17 picos numerados (verde), atribuídos sobretudo à bifenila e ao naftaleno, e os quadros menores ampliam as regiões mais congestionadas.",
+    "alt": "Gráfico em perspectiva com uma dúzia de espectros coloridos empilhados, do roxo ao vermelho; abaixo, gráfico com uma linha preta e picos verdes numerados de 1 a 17, com dois quadros ampliados.",
+    "credito": "Crédito: Biswas et al. (2026), Science Advances, doi:10.1126/sciadv.aec6421 · CC BY-NC 4.0",
+    "fonte_imagem": "arquivo original da revista (sciadv.aec6421-f3), depositado no PubMed Central, convertido para PNG sem alterações"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Fig. 4",
+    "pagina": 5,
+    "legenda_original": "Fig. 4. Temporal profiles of the new peaks upon UV photolysis of singly levitated benzene ice crystal. Evolution of the products—(A) biphenyl and (B) naphthalene along with unique bands of (C) benzene during UV irradiation. The error bars represent 2σ-uncertainty during peak area evaluation from the deconvoluted spectral traces.",
+    "legenda_pt": "Variação, ao longo da irradiação, das áreas de picos Raman escolhidos, cada uma dividida pelo seu valor máximo. Os picos da bifenila (no alto) e do naftaleno (no meio) ficam perto de zero no começo, sobem com força sobretudo entre 800 e 1.200 segundos (um pico do naftaleno compartilhado com outra molécula começa a subir antes) e depois se estabilizam ou recuam, alguns para perto de 70% do máximo. Os picos exclusivos do benzeno (embaixo) declinam devagar e depois mais depressa, queda que os autores associam ao crescimento acelerado dos produtos. As barras de erro indicam incerteza de dois sigmas.",
+    "alt": "Três gráficos de linha empilhados, com símbolos coloridos e barras de erro e o tempo de irradiação no eixo horizontal; nos dois de cima as curvas sobem em degrau, no de baixo descem aos poucos.",
+    "credito": "Crédito: Biswas et al. (2026), Science Advances, doi:10.1126/sciadv.aec6421 · CC BY-NC 4.0",
+    "fonte_imagem": "arquivo original da revista (sciadv.aec6421-f4), depositado no PubMed Central, convertido para PNG sem alterações"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Fig. 5",
+    "pagina": 6,
+    "legenda_original": "Fig. 5. Characterization of the gas phase products. (A) FTIR spectra for the gas phase products before (0 s, blue trace) and after (2200 s, red trace) the UV photolysis of the levitated benzene ice particle. The spectral traces are magnified to decipher new peaks (asterisked) at the bottom. (B) Subtracted spectral trace differentiating between initial and final (scaled) traces during UV photolysis (black trace). Reference spectra of acetylene (C₂H₂) and vinylacetylene (C₄H₄) are presented in the bottom for comparison to identify products. The light gray shaded areas represent spectral features of benzene. The broad spectral segment in 3020 to 2800 cm⁻¹ is deconvoluted to reveal distinct peaks arising from the UV photolysis. The assignments of the peaks are compiled in table S2.",
+    "legenda_pt": "Espectros de infravermelho do gás em volta do cristal. À esquerda, o espectro de antes (azul) e o de depois de 2.200 segundos de irradiação (vermelho), cada um com uma versão ampliada quatro vezes; na do espectro final, asteriscos marcam as bandas novas. À direita, no alto, a diferença entre os dois espectros (preto), com bandas identificadas por letras e um detalhe da faixa de 3.000 a 2.800 cm⁻¹. Abaixo dela, os espectros de referência do acetileno (vermelho) e do vinilacetileno (azul) coincidem com as faixas sombreadas. As faixas cinza marcam bandas do próprio benzeno.",
+    "alt": "Dois painéis lado a lado: à esquerda, espectros azul e vermelho com picos finos e quadros ampliados; à direita, três traços empilhados, preto, vermelho e azul, cortados por faixas verticais rosa, azul-claro e cinza, com rótulos em letras.",
+    "credito": "Crédito: Biswas et al. (2026), Science Advances, doi:10.1126/sciadv.aec6421 · CC BY-NC 4.0",
+    "fonte_imagem": "arquivo original da revista (sciadv.aec6421-f5), depositado no PubMed Central, convertido para PNG sem alterações"
+  }
+]
