@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "L 98-59 B",
+    "L 98-59",
+    "EXOPLANETAS",
+    "SUBTERRA",
+    "PLANETAS ROCHOSOS",
+    "AQUECIMENTO DE MARÉ",
+    "DISSIPAÇÃO DE MARÉ",
+    "VULCANISMO",
+    "EXCENTRICIDADE ORBITAL",
+    "ANÃ VERMELHA",
+    "DIÓXIDO DE ENXOFRE",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NIRSPEC",
+    "TESS",
+    "ESPRESSO",
+    "IO",
+    "LUAS DE JÚPITER",
+    "DINÂMICA ORBITAL",
+    "TEORIA SECULAR DE LAPLACE-LAGRANGE",
+    "DÉFICIT DE MOMENTO ANGULAR",
+    "RESSONÂNCIA ORBITAL",
+    "VELOCIDADE RADIAL",
+    "VARIAÇÃO DO TEMPO DE TRÂNSITO",
+    "OCEANO DE MAGMA",
+    "REOLOGIA",
+    "ARXIV",
+    "THE ASTROPHYSICAL JOURNAL LETTERS",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🌋 Mundo velho, fogo novo? Se L 98-59 b tiver vulcões tão vigorosos quanto se estima, o calor de maré que os alimenta teria começado há pouco, indica um cálculo.",
+    "manchete": "🚨 SE L 98-59 B TIVER VULCÕES TÃO VIGOROSOS QUANTO OS ESTIMADOS, O CALOR DE MARÉ QUE OS ALIMENTA É JOVEM, APONTA CÁLCULO 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra L 98-59 b, planeta rochoso pouco menor que a Terra a uns 35 anos-luz, que dá uma volta na estrela em 2,25 dias e é candidato a mundo vulcânico aquecido pela maré, como Io.",
+      "🧮 Um cálculo com 5.000 configurações orbitais indica que o calor estimado esgotaria a reserva de excentricidade do planeta em 100 a 130 milhões de anos, em mediana, num sistema de 4,94 bilhões de anos.",
+      "🔭 A saída proposta por Qunfeng Jiang: dissipação de maré dezenas de vezes mais fraca por quase toda a história e reforçada há pouco. É um preprint, sem revisão por pares, e a atmosfera do planeta dará o teste."
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#L9859b",
+      "#AquecimentoDeMaré",
+      "#JamesWebb",
+      "#Io",
+      "#Astronomia",
+      "#Astrobiologia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "L 98-59 b: se tiver vulcões intensos, calor de maré é jovem, diz estudo",
+    "alternativos": [
+      "Calor intenso estimado para L 98-59 b não teria durado bilhões de anos",
+      "Subterra L 98-59 b: calor de maré estimado teria de ser recente, diz estudo"
+    ],
+    "linha_fina": "Em preprint, Qunfeng Jiang calcula que, no ritmo estimado, a maré esgotaria a reserva orbital do planeta em 100 a 130 milhões de anos, em mediana, num sistema de 4,94 bilhões de anos.",
+    "meta_descricao": "Preprint indica que o calor de maré estimado para L 98-59 b esgotaria a reserva orbital do planeta em 100 a 130 milhões de anos, em mediana.",
+    "slug": "l-98-59-b-calor-de-mare-fogo-novo-mundo-velho",
+    "palavra_chave": "L 98-59 b",
+    "secundarias": [
+      "aquecimento de maré",
+      "dissipação de maré",
+      "anã vermelha",
+      "Telescópio Espacial James Webb"
+    ],
+    "contagem_palavras": 822,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um planeta rochoso pequeno, escuro e acinzentado, com rachaduras de brilho alaranjado e uma névoa tênue e amarelada junto ao horizonte, visto de perto diante de uma grande estrela anã vermelha que domina o céu, com dois planetas vizinhos como pontinhos de luz ao fundo.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista de cima de cinco órbitas compactas em torno de uma anã vermelha, desenhadas como finas linhas luminosas sobre fundo escuro, com a órbita mais interna levemente alongada e o pequeno planeta nela um pouco ovalado pela maré, no estilo de um diagrama científico ilustrado.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, corte do interior de um planeta rochoso pequeno, com crosta fina, um manto espesso atravessado por faixas parcialmente derretidas em tons de laranja e vermelho e um núcleo metálico cinzento, tendo ao fundo, desfocada, a luz avermelhada de uma anã vermelha.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "cartola": "EXOPLANETAS · CHEOPS",
+  "titulo": "ESA oferece às equipes do Hubble e do Webb uma via rápida para pedir tempo do satélite CHEOPS",
+  "linha_fina": "Pedidos de até 25 órbitas pulam o comitê de avaliação, e a vitrine da agência é o mini-Netuno TOI-1130 b, observado pelo CHEOPS junto com o Webb",
+  "chamada_redes": "🛰️ Equipes do Hubble e do Webb podem pedir observações simultâneas do pequeno satélite CHEOPS, da ESA, por uma via rápida.\n🔭 Pedidos de até 25 órbitas pulam o comitê de avaliação, mas a execução não é garantida.\n🪐 Na vitrine, o mini-Netuno TOI-1130 b, com água, CO₂ e SO₂ na atmosfera.\n#CHEOPS #ESA #Exoplanetas #Exoplanets #JWST",
+  "tags_blog": [
+    "CHEOPS",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "ESA",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "NASA",
+    "TESS",
+    "EXOPLANETAS",
+    "MINI-NETUNOS",
+    "TOI-1130 B",
+    "TOI-1130",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "FOTOMETRIA",
+    "MÉTODO DO TRÂNSITO",
+    "NIRISS",
+    "NIRSPEC",
+    "VIA RÁPIDA",
+    "OBSERVADORES CONVIDADOS",
+    "TEMPO DE TELESCÓPIO",
+    "STSCI",
+    "JÚPITER QUENTE",
+    "LINHA DO GELO",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "VAPOR D'ÁGUA",
+    "DIÓXIDO DE CARBONO",
+    "DIÓXIDO DE ENXOFRE",
+    "UNIVERSIDADE DE BERNA",
+    "ASTRONOMIA",
+    "ULTRAVIOLETA",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 5873,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Hubble and Webb Fast-Track Proposals for CHEOPS Guest Observer Time (anúncio da ESA assinado por Chris Evans e Bruno Merín Martin, republicado pelo Astrobiology.com em 18 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/18/hubble-and-webb-fast-track-proposals-for-cheops-guest-observer-time/",
+      "papel": "texto de origem da matéria: o anúncio da via rápida, as citações da ESA e a imagem do espectro de TOI-1130 b (figura 1, adaptada de Barat et al.)"
+    },
+    {
+      "titulo": "CHEOPS Running Call, página da chamada contínua no portal Cosmos da ESA (atualizada em 20 de novembro de 2026)",
+      "url": "https://www.cosmos.esa.int/web/cheops-guest-observers-programme/cheops-running-call",
+      "papel": "conferência do nome oficial da via rápida, do aviso de que a concessão de tempo não garante a execução, do calendário e da lista de alvos reservados"
+    },
+    {
+      "titulo": "CHEOPS-EST-SCI-TN-018, versão 1.0: regras e procedimentos da chamada contínua do programa de observadores convidados (8 de julho de 2026)",
+      "url": "https://www.cosmos.esa.int/documents/1416855/24611348/CHEOPS-EST-SCI-TN-018_v1.0_Policies_and_Procedures_Running_Call.pdf",
+      "papel": "documento de regras: limites de 25 e 50 órbitas, fatia de até 10% do tempo, reservas de órbitas, descrição de meia página, checagem de viabilidade, prazos e direitos sobre os dados"
+    },
+    {
+      "titulo": "ESA-SCI-DIR-AO-025: carta-convite da chamada contínua do programa de observadores convidados do CHEOPS (Madri, 8 de junho de 2026)",
+      "url": "https://www.cosmos.esa.int/documents/1416855/24611348/ESA-SCI-DIR-AO-025_Call_CHEOPS_GO_Prog_Running_Call.pdf",
+      "papel": "conferência da revisão por pares duplamente anônima pelo comitê de alocação de tempo"
+    },
+    {
+      "titulo": "Observing with CHEOPS, página do programa de observadores convidados no portal Cosmos da ESA",
+      "url": "https://www.cosmos.esa.int/web/cheops-guest-observers-programme/",
+      "papel": "histórico das chamadas e das fatias de tempo dos observadores convidados"
+    },
+    {
+      "titulo": "CHEOPS, página da missão no site da ESA",
+      "url": "https://www.esa.int/missions/about-us/directorates/science/cheops/cheops",
+      "papel": "dados do satélite (lançamento, órbita, 1,5 metro, 280 quilos, 1,2 gigabit de dados por dia) e resultados da missão destacados pela agência (HD 110067, WASP-76b, LHS 1903 e outros)"
+    },
+    {
+      "titulo": "What is Cheops?, Launch and orbit, Science operations e How to characterise an exoplanet (páginas da ESA de 2019)",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/cheops/what-is-cheops",
+      "papel": "conferência do lançamento, da órbita, do instrumento, das metas de precisão e da divisão original do tempo; as demais páginas ficam no mesmo endereço, terminadas em launch-and-orbit, science-operations e how-to-characterise-an-exoplanet"
+    },
+    {
+      "titulo": "Cheops, ESA's first exoplanet mission (ilustração da ESA/ATG medialab, 2019)",
+      "url": "https://www.esa.int/media/cheops-esa-s-first-exoplanet-mission",
+      "papel": "origem da figura 3, impressão artística reproduzida sob a ESA Standard Licence, com crédito"
+    },
+    {
+      "titulo": "JWST unveils a high mean molecular weight atmosphere for mini-Neptune TOI-1130b: Evidence for formation beyond the water ice line (Barat e outros 24 autores; arXiv:2605.02036, publicado na The Astrophysical Journal Letters, DOI 10.3847/2041-8213/ae5f8b)",
+      "url": "https://arxiv.org/abs/2605.02036",
+      "papel": "trabalho citado pela ESA como exemplo: dados de TOI-1130 b, citação do resumo e origem da figura 2, reproduzida sob a licença CC BY 4.0"
+    },
+    {
+      "titulo": "The CHEOPS mission (Benz e colegas, Experimental Astronomy, 51, 109, 2021; arXiv:2009.11633)",
+      "url": "https://arxiv.org/abs/2009.11633",
+      "papel": "período orbital de 98,725 minutos usado nas contas de horas de observação"
+    },
+    {
+      "titulo": "James Webb Space Telescope, página da missão na NASA",
+      "url": "https://science.nasa.gov/mission/webb/",
+      "papel": "conferência da data de lançamento e da órbita do Webb"
+    },
+    {
+      "titulo": "Hubble Space Telescope, página da missão na NASA",
+      "url": "https://science.nasa.gov/mission/hubble/",
+      "papel": "conferência da data de lançamento do Hubble"
+    }
+  ]
+}

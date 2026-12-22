@@ -1,0 +1,132 @@
+{
+  "cartola": "MARTE · HIRISE",
+  "titulo": "Câmera HiRISE fotografa há anos as dunas Hermosa, que recobrem uma escarpa perto do polo norte de Marte",
+  "linha_fina": "Foto de 2023, escolhida como imagem do dia em dezembro, mostra areia escura sobre uma encosta em camadas a 85° de latitude norte",
+  "chamada_redes": "🔴 Perto do polo norte de Marte, dunas escuras recobrem uma escarpa em camadas. Foram apelidadas de Hermosa, “bonita” em espanhol.\n📸 A câmera HiRISE, da sonda MRO, da NASA, fotografou o lugar pelo menos quatro vezes de 2019 a 2025, e a equipe quer investigar as mudanças de estação e de ano.\n#Marte #Mars #HiRISE #MRO #NASA",
+  "tags_blog": [
+    "MARTE",
+    "DUNAS HERMOSA",
+    "HIRISE",
+    "MARS RECONNAISSANCE ORBITER",
+    "MRO",
+    "NASA",
+    "UNIVERSIDADE DO ARIZONA",
+    "JPL",
+    "POLO NORTE DE MARTE",
+    "ESCARPA POLAR",
+    "DUNAS DE MARTE",
+    "DEPÓSITOS POLARES EM CAMADAS",
+    "GELO SECO",
+    "DIÓXIDO DE CARBONO",
+    "GEADA EM MARTE",
+    "ESTAÇÕES EM MARTE",
+    "LONGITUDE SOLAR",
+    "PRIMAVERA MARCIANA",
+    "PROCESSOS EÓLICOS",
+    "AVALANCHES EM MARTE",
+    "IMAGEM DO DIA",
+    "HIPOD",
+    "FOTOGRAFIA ORBITAL",
+    "PAR ESTÉREO",
+    "ASTROBIOLOGIA",
+    "GEOLOGIA PLANETÁRIA",
+    "ASTROGEOLOGIA",
+    "ÁGUA EM MARTE",
+    "CLIMA DE MARTE",
+    "EXPLORAÇÃO DE MARTE"
+  ],
+  "estimativa_palavras": 5529,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Hermosa (HiRISE Picture of the Day, equipe da HiRISE, Universidade do Arizona, 18 de dezembro de 2026)",
+      "url": "https://hirise.lpl.arizona.edu/hipod/ESP_077533_2650",
+      "papel": "texto de origem lido na íntegra (as duas frases da legenda e a nota técnica) e origem das duas imagens do dia (fig01 e fig02)"
+    },
+    {
+      "titulo": "Polar Scarp Dunes Dubbed Hermosa, observação ESP_077533_2650 (HiRISE, Universidade do Arizona)",
+      "url": "https://hirise.lpl.arizona.edu/ESP_077533_2650",
+      "papel": "dados técnicos da observação de 9 de fevereiro de 2023 (coordenadas, altitude, horário, ângulos, longitude solar, escala, binning, produtos e tamanhos dos arquivos), política de uso e créditos"
+    },
+    {
+      "titulo": "The Hermosa Dunes On Mars (Astrobiology.com, 19 de dezembro de 2026, post assinado por Keith Cowing)",
+      "url": "https://astrobiology.com/2026/12/19/the-hermosa-dunes-on-mars/",
+      "papel": "republicação da legenda que deu origem à matéria; conferência do texto republicado e da etiqueta usada"
+    },
+    {
+      "titulo": "Dunes Dubbed Hermosa, observação ESP_062327_2650 (HiRISE, 13 de novembro de 2019)",
+      "url": "https://hirise.lpl.arizona.edu/ESP_062327_2650",
+      "papel": "primeira visita da série consultada: tema científico, par estéreo, escala, altitude, Sol e longitude solar"
+    },
+    {
+      "titulo": "Polar Scarp Dunes Dubbed Hermosa, observação ESP_080935_2650 (HiRISE, 1º de novembro de 2023)",
+      "url": "https://hirise.lpl.arizona.edu/ESP_080935_2650",
+      "papel": "terceira visita da série: escala, altitude, Sol e longitude solar"
+    },
+    {
+      "titulo": "Polar Scarp Dunes Dubbed Hermosa, observação ESP_088675_2650 (HiRISE, 26 de junho de 2025)",
+      "url": "https://hirise.lpl.arizona.edu/ESP_088675_2650",
+      "papel": "quarta visita da série: escala, altitude, Sol e longitude solar"
+    },
+    {
+      "titulo": "Mars Reconnaissance Orbiter, página da missão (NASA Science)",
+      "url": "https://science.nasa.gov/mission/mars-reconnaissance-orbiter/",
+      "papel": "lançamento, chegada a Marte, massa, aerofrenagem, objetivo da missão, comparação ônibus escolar e mesa de jantar, papel de retransmissão"
+    },
+    {
+      "titulo": "Mars Reconnaissance Orbiter, instrumentos científicos (NASA Science)",
+      "url": "https://science.nasa.gov/mission/mars-reconnaissance-orbiter/science-instruments/",
+      "papel": "especificações da HiRISE: massa, potência, dimensões, dados, filtros de cor, tamanho do pixel e das faixas, distância focal"
+    },
+    {
+      "titulo": "One of NASA’s Key Cameras Orbiting Mars Takes 100,000th Image (NASA/JPL, 16 de dezembro de 2025)",
+      "url": "https://www.nasa.gov/missions/mars-reconnaissance-orbiter/one-of-nasas-key-cameras-orbiting-mars-takes-100000th-image/",
+      "papel": "100.000ª imagem, programa HiWish, falas de Leslie Tamppari e Shane Byrne, instituições envolvidas"
+    },
+    {
+      "titulo": "Caught in Action: Avalanches on North Polar Scarps (NASA Photojournal PIA10245, 3 de março de 2008)",
+      "url": "https://science.nasa.gov/photojournal/caught-in-action-avalanches-on-north-polar-scarps/",
+      "papel": "avalanches de 2008 em outra escarpa polar, descrição da escarpa, razões para repetir as fotos; origem da fig03"
+    },
+    {
+      "titulo": "Monitoring of Polar Avalanche Region (NASA Photojournal PIA12880, 3 de março de 2010)",
+      "url": "https://science.nasa.gov/photojournal/monitoring-of-polar-avalanche-region/",
+      "papel": "nova imagem da região das avalanches um ano marciano depois"
+    },
+    {
+      "titulo": "Layers Exposed at Polar Canyon (NASA Photojournal PIA09097, 13 de dezembro de 2006)",
+      "url": "https://science.nasa.gov/photojournal/layers-exposed-at-polar-canyon/",
+      "papel": "composição dos depósitos em camadas do polo norte e registro do clima"
+    },
+    {
+      "titulo": "MRO’s HiRISE Views Frosty Martian Dunes (NASA Photojournal PIA26517, 20 de dezembro de 2024)",
+      "url": "https://science.nasa.gov/photojournal/mros-hirise-views-frosty-martian-dunes/",
+      "papel": "migração de dunas e geada que trava a areia no inverno; origem da fig04"
+    },
+    {
+      "titulo": "Dark Sand Cascades on Mars (Astronomy Picture of the Day, 29 de junho de 2025)",
+      "url": "https://science.nasa.gov/image-article/apod-2025-june-29-dark-sand-cascades-on-mars/",
+      "papel": "exemplo de processo sazonal em dunas perto do polo norte (imagem de abril de 2008)"
+    },
+    {
+      "titulo": "Abalos Undae (NASA Photojournal PIA20606, 11 de maio de 2016, câmera THEMIS da Mars Odyssey)",
+      "url": "https://science.nasa.gov/photojournal/abalos-undae-2/",
+      "papel": "exemplo de campo de dunas polar com nome oficial"
+    },
+    {
+      "titulo": "Mars: Facts (NASA Science)",
+      "url": "https://science.nasa.gov/mars/facts/",
+      "papel": "raio, duração do dia e do ano, inclinação do eixo, duração das estações, atmosfera, temperaturas e água em Marte"
+    },
+    {
+      "titulo": "A Post-Pathfinder Evaluation of Areocentric Solar Coordinates with Improved Timing Recipes for Mars Seasonal/Diurnal Climate Studies (Michael Allison e Megan McEwen, 2000, cópia no NASA Technical Reports Server)",
+      "url": "https://ntrs.nasa.gov/api/citations/20000097895/downloads/20000097895.pdf",
+      "papel": "definição da longitude solar e dos marcos das estações marcianas"
+    },
+    {
+      "titulo": "BAE Systems completes acquisition of Ball Aerospace (BAE Systems)",
+      "url": "https://www.baesystems.com/en/article/bae-systems-completes-acquisition-of-ball-aerospace",
+      "papel": "compra da Ball Aerospace, construtora da HiRISE, pela BAE Systems em 2024 (conferida por resultado de busca; a legenda PIA26517, de dezembro de 2024, já atribui a câmera à BAE Systems)"
+    }
+  ]
+}

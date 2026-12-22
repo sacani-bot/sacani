@@ -1,0 +1,222 @@
+{
+  "cartola": "ASTROBIOLOGIA · NASA NIAC",
+  "titulo": "NASA leva onze ideias à segunda fase, de uma sombra estelar para ver exo-Terras a robôs saltadores em Encélado",
+  "linha_fina": "Cada uma das onze recebe até US$ 750 mil em dois anos, e o Astrobiology.com destacou oito, de amostras das nuvens de Vênus à hibernação em órbita",
+  "chamada_redes": "🐿️ Um esquilo hibernando numa câmara de alumínio ilustra um estudo que quer saber se o torpor funciona em órbita.\n🔭 É um dos onze conceitos que a NASA levou à Fase II do NIAC, com uma sombra de 100 m para ver exo-Terras e robôs saltadores para Encélado. Nenhum é missão aprovada.\n#NASA #Astrobiologia #NIAC #Astrobiology #SpaceExploration",
+  "tags_blog": [
+    "NIAC",
+    "NASA",
+    "ASTROBIOLOGIA",
+    "CONCEITOS AVANÇADOS",
+    "SOMBRA ESTELAR",
+    "STARSHADE",
+    "EXOPLANETAS",
+    "JOHN MATHER",
+    "INTERFEROMETRIA",
+    "LUA",
+    "PROGRAMA ARTEMIS",
+    "MITOCÔNDRIAS",
+    "RADIAÇÃO ESPACIAL",
+    "MARTE",
+    "AVIÃO MARCIANO",
+    "VÊNUS",
+    "NUVENS DE VÊNUS",
+    "RETORNO DE AMOSTRAS",
+    "ELETRÓLISE",
+    "VELA SOLAR",
+    "DETECÇÃO DE VIDA",
+    "AGNOSTIC LIFE FINDER",
+    "HIBERNAÇÃO",
+    "TORPOR",
+    "BIOLOGIA ESPACIAL",
+    "ENCÉLADO",
+    "ROBÔS SALTADORES",
+    "ESTALEIRO ORBITAL",
+    "SOLDAGEM NO ESPAÇO",
+    "THINKORBITAL"
+  ],
+  "estimativa_palavras": 6525,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA Announces New Awards for 11 Innovative Aerospace Concepts (NASA, 18 de dezembro de 2026, Loura Hall)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "papel": "fonte principal: comunicado lido na íntegra, origem da lista dos onze projetos da Fase II, dos valores e prazos da fase, da fase final e da fala de John Cavolowsky; a montagem da fig01 vem dele"
+    },
+    {
+      "titulo": "New NIAC Awards With A Heavy Focus on Astrobiology and Exploration (Astrobiology.com, 21 de dezembro de 2026, Keith Cowing)",
+      "url": "https://astrobiology.com/2026/12/21/new-niac-awards-with-a-heavy-focus-on-astrobiology-and-exploration/",
+      "papel": "republicação que pautou a matéria na edição: título próprio, nota do editor e os oito projetos realçados; lida a partir da cópia salva antes da produção"
+    },
+    {
+      "titulo": "A Lunar Long-Baseline Optical Imaging Interferometer: Artemis-enabled Stellar Imager (AeSI), Fase II, Kenneth Carpenter (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/a-lunar-long-baseline-optical-imaging-interferometer-artemis-enabled-stellar-imager-aesi/",
+      "papel": "resumo do projeto: tempos de coerência, desenho de referência com 15 elementos, planos da Fase II e a fig02"
+    },
+    {
+      "titulo": "Hybrid Observatory for Earthlike Exoplanets (HOEE), Fase II, John Mather (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
+      "papel": "resumo do projeto: sombra de 100 metros a 170 mil quilômetros, ELT e GMT, exo-Terra a 16 anos-luz, menção ao artigo na Nature Astronomy e perguntas da Fase II; números da ilustração (99 metros, 175 mil quilômetros)"
+    },
+    {
+      "titulo": "MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance, Robert Hinshaw (NASA)",
+      "url": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/",
+      "papel": "resumo do projeto: dano mitocondrial pela radiação, terapia dirigida por anticorpos, resultados alegados da Fase I, planos da Fase II e a fig03"
+    },
+    {
+      "titulo": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE), Fase II, Ge-Cheng Zha (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+      "papel": "resumo do projeto: dimensões, alcance de mais de 40 mil quilômetros, asa de 21%, níveis de maturidade, quatro investigações científicas e a fig04"
+    },
+    {
+      "titulo": "Exploring Venus with Electrolysis (EVE), Fase II, Michael Hecht (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/",
+      "papel": "resumo do projeto: reposição do gás do balão por eletrólise de óxido sólido, tolerância ao SO₂, parceria com o TOBIAS, meta no levantamento decenal e o ambiente de “mangas de camisa”"
+    },
+    {
+      "titulo": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology, Fase II, Christopher Carr (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+      "papel": "resumo do projeto: química das nuvens, frases citadas da equipe, testes desde a Fase I, alvos da Fase II e a fig05"
+    },
+    {
+      "titulo": "The Ribbon: Structure Free Sail for Solar Polar Observation, Fase II, Gyula Greschik (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+      "papel": "resumo do projeto: vela de fita difrativa, missão polar, ganhos ópticos possíveis e a fig06"
+    },
+    {
+      "titulo": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice, Fase II, Jan Spacek (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+      "papel": "resumo do projeto: teoria polieletrolítica do gene, concentração de 3 litros a cerca de 1 mililitro, níveis de maturidade, parceiros, missão representativa e a fig07"
+    },
+    {
+      "titulo": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-Use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans (STASH), Fase II, Ryan Sprenger (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+      "papel": "resumo do projeto: definição de torpor, RESPYRS a 5 °C, SABL, perguntas da Fase II, RIDGE, a frase citada da equipe e a fig08"
+    },
+    {
+      "titulo": "LEAP: Legged Exploration Across the Plume, Fase II, Justin Yim (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+      "papel": "resumo do projeto: resultados da Fase I, interface com o Enceladus Orbilander, planos da Fase II, a frase citada da equipe e a fig11"
+    },
+    {
+      "titulo": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond Launch Vehicle Constraints, Fase II, Dakota Labine (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
+      "papel": "resumo do projeto: conclusões alegadas da Fase I (20% a 40%, 500 toneladas, 30%), veículo da classe de 2.000 toneladas, soldagem por feixe de elétrons e a fig12"
+    },
+    {
+      "titulo": "Lunar Long-Baseline Optical Imaging Interferometer, Fase I de 2024, Kenneth Carpenter (NASA)",
+      "url": "https://www.nasa.gov/general/lunar_long_baseline_optical_imaging_interferometer/",
+      "papel": "ano da Fase I do AeSI"
+    },
+    {
+      "titulo": "Mars Aerial and Ground Global Intelligent Explorer, Fase I de 2024, Ge-Cheng Zha (NASA)",
+      "url": "https://www.nasa.gov/general/mars-aerial-and-ground-global-intelligent-explorer/",
+      "papel": "alcance anual de 16.048 quilômetros na proposta original"
+    },
+    {
+      "titulo": "Studying Torpor in Animals for Space-health in Humans, Fase I de 2024, Ryan Sprenger (NASA)",
+      "url": "https://www.nasa.gov/general/studying-torpor-in-animals-for-space-health-in-humans/",
+      "papel": "meta de 4 °C na Fase I e as duas fotos reais do RESPYRS (fig09 e fig10), com legendas e créditos"
+    },
+    {
+      "titulo": "Inflatable Starshade for Earthlike Exoplanets, Fase I de 2025, John Mather (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/inflatable-starshade-for-earthlike-exoplanets/",
+      "papel": "segunda Fase I de Mather: sombra inflável de 35 a 100 metros, meta de 1.700 quilos e a observação de que sombras estelares nunca voaram"
+    },
+    {
+      "titulo": "MitoMars: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance, Fase I de 2025, Robert Hinshaw (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/mitomars-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/",
+      "papel": "ideia original de isolar e guardar mitocôndrias de cada astronauta antes da exposição, para transplantá-las durante a viagem"
+    },
+    {
+      "titulo": "Exploring Venus with Electrolysis (EVE), Fase I de 2025, Michael Hecht (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/exploring-venus-with-electrolysis-eve/",
+      "papel": "Hecht ainda no MIT e travessia noturna de cerca de 50 horas"
+    },
+    {
+      "titulo": "The Ribbon: Structure Free Sail for Solar Polar Observation, Fase I de 2025, Gyula Greschik (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation/",
+      "papel": "mecanismo da fita: cancelamento das forças perpendiculares, empuxo ao longo da tira, estabilidade e armazenamento"
+    },
+    {
+      "titulo": "LEAP: Legged Exploration Across the Plume, Fase I de 2025, Justin Yim (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/leap-legged-exploration-across-the-plume/",
+      "papel": "saltos estimados de 90 metros na vertical ou 170 metros na horizontal em Encélado"
+    },
+    {
+      "titulo": "Construction Assembly Destination, Fase I de 2025, Frank Tybor, ThinkOrbital (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/construction-assembly-destination/",
+      "papel": "nome e responsável da Fase I da ThinkOrbital e a alegação da empresa sobre a soldagem robótica de maio de 2024"
+    },
+    {
+      "titulo": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology, Fase I de 2022, Sara Seager (NASA)",
+      "url": "https://www.nasa.gov/science-research/planetary-science/planetary-environments-atmospheres/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology/",
+      "papel": "responsável da Fase I, massa de até 1 grama e faixa de altitude do balão"
+    },
+    {
+      "titulo": "Add-on to Large-Scale Water Mining Operations on Mars to Screen for Introduced and Alien Life, Fase I de 2024, Steven Benner (NASA)",
+      "url": "https://www.nasa.gov/general/large-scale-water-mining-operations-on-mars/",
+      "papel": "Fase I da mesma fundação que já propunha um sistema chamado ALF"
+    },
+    {
+      "titulo": "NIAC 2026 Selections (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/niac-2026-selections/",
+      "papel": "lista oficial das seleções de 2026, com instituições e cidades"
+    },
+    {
+      "titulo": "NIAC 2025 Selections (NASA)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-2025-selections/",
+      "papel": "tamanho da turma da Fase II de 2025, contado pela reportagem"
+    },
+    {
+      "titulo": "NIAC 2024 Selections (NASA)",
+      "url": "https://www.nasa.gov/general/niac-2024-selections/",
+      "papel": "tamanho das turmas de 2024 e a Fase III daquele ano, contados pela reportagem"
+    },
+    {
+      "titulo": "NIAC 2023 Phase I and Phase II Selections (NASA)",
+      "url": "https://www.nasa.gov/general/niac-2023-phase-i-and-phase-ii-selections/",
+      "papel": "tamanho da turma da Fase II de 2023, contado pela reportagem"
+    },
+    {
+      "titulo": "NIAC 2022 Phase I, Phase II, and Phase III Selections (NASA)",
+      "url": "https://www.nasa.gov/general/niac-2022-phase-i-and-phase-ii-selections/",
+      "papel": "turmas de 2022, a Fase III de Amber Dubill e a Fase I do HOEE"
+    },
+    {
+      "titulo": "NASA Awards 2026 Innovative Technology Concepts (NASA, 29 de julho de 2026)",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-2026-innovative-technology-concepts/",
+      "papel": "18 prêmios da Fase I de 2026, US$ 3,2 milhões, a frase sobre missões oficiais e a descrição do NIAC como incubadora"
+    },
+    {
+      "titulo": "NASA Awards 2025 Innovative Technology Concept Studies (NASA, 10 de janeiro de 2025)",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-2025-innovative-technology-concept-studies/",
+      "papel": "responsável citado para o estudo da ThinkOrbital em 2025"
+    },
+    {
+      "titulo": "About NIAC (NASA)",
+      "url": "https://www.nasa.gov/about-niac/",
+      "papel": "funcionamento das fases do programa"
+    },
+    {
+      "titulo": "Research and Technology Mission Directorate (NASA)",
+      "url": "https://www.nasa.gov/directorates/rtmd/",
+      "papel": "diretoria a que está ligada a divisão que financia o NIAC"
+    },
+    {
+      "titulo": "Artigo da equipe do HOEE na Nature Astronomy (março de 2026), página do artigo",
+      "url": "https://www.nature.com/articles/s41550-026-02787-9",
+      "papel": "tipo do artigo (Perspective), número de autores, data e resumo das simulações; só a página pública foi lida, o texto é pago"
+    },
+    {
+      "titulo": "Rizzo e Spacek, Enhancing Mars Life Explorer (MLE) with True Agnostic Life Detection Capabilities (arXiv:2507.16866, white paper, 2025)",
+      "url": "https://arxiv.org/abs/2507.16866",
+      "papel": "contexto sobre o ALF e o Mars Life Explorer; documento não revisado por pares"
+    },
+    {
+      "titulo": "Temby e Spacek, 21st-Century Astrobiology Missions Should Seek These High-Confidence Biosignatures (arXiv:2508.02746, white paper, 2025)",
+      "url": "https://arxiv.org/abs/2508.02746",
+      "papel": "contexto sobre a busca agnóstica por polímeros genéticos; documento não revisado por pares"
+    }
+  ]
+}

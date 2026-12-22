@@ -1,0 +1,147 @@
+{
+  "cartola": "MISSÃO JUICE · RADIAÇÃO",
+  "titulo": "ESA avalia retirar os dois sobrevoos de Europa da sonda Juice por causa da radiação de Júpiter",
+  "linha_fina": "Alerta sobre transistores, testes no centro técnico da ESA e um modelo atualizado de radiação motivam a revisão; decisão esperada no início de 2027",
+  "chamada_redes": "🛰️ A ESA avalia tirar os dois sobrevoos de Europa da rota da Juice para reduzir a radiação sobre a sonda.\n⚡ Pesam um alerta sobre transistores, testes no centro técnico da ESA e um modelo de radiação atualizado.\n📅 Decisão esperada no início de 2027. Equipes também recomendam sobrevoar a lua Kallichore.\n#Juice #ESA #Júpiter #Astrobiology",
+  "tags_blog": [
+    "JUICE",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "JUPITER ICY MOONS EXPLORER",
+    "JÚPITER",
+    "EUROPA",
+    "GANIMEDES",
+    "CALISTO",
+    "KALLICHORE",
+    "LUAS GELADAS",
+    "MUNDOS OCEÂNICOS",
+    "RADIAÇÃO",
+    "CINTURÕES DE RADIAÇÃO",
+    "MAGNETOSFERA DE JÚPITER",
+    "TRANSISTOR MOSFET",
+    "DOSE IONIZANTE TOTAL",
+    "ELETRÔNICA RESISTENTE À RADIAÇÃO",
+    "ESTEC",
+    "PORTAL COSMOS",
+    "TRAJETÓRIA DA SONDA",
+    "SOBREVOO",
+    "ASSISTÊNCIA GRAVITACIONAL",
+    "EUROPA CLIPPER",
+    "NASA",
+    "MODELO JOSE",
+    "LUA IRREGULAR",
+    "OCULTAÇÃO ESTELAR",
+    "ASTROBIOLOGIA",
+    "PROTEÇÃO PLANETÁRIA",
+    "EXPLORAÇÃO ESPACIAL"
+  ],
+  "estimativa_palavras": 5851,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "ESA (3 de dezembro de 2026). JUICE tour planning update - 3 December 2026. Aviso institucional no portal científico da missão Juice (COSMOS)",
+      "url": "https://www.cosmos.esa.int/web/juice",
+      "papel": "texto de origem, lido na íntegra; base da reportagem e das citações traduzidas do aviso"
+    },
+    {
+      "titulo": "Astrobiology.com (21 de dezembro de 2026). Possible Issues With JUICE Hardware Issues With Radiation In Jovian Space",
+      "url": "https://astrobiology.com/2026/12/21/possible-issues-with-juice-hardware-issues-with-radiation-in-jovian-space/",
+      "papel": "republicação que levou a notícia à edição do dia; texto conferido com o original da ESA"
+    },
+    {
+      "titulo": "ESA (18 de janeiro de 2023). Juice flyby of Ganymede (artist’s impression)",
+      "url": "https://www.esa.int/media/juice-flyby-of-ganymede-artist-s-impression",
+      "papel": "arquivo original, descrição e crédito da ilustração que acompanha a matéria"
+    },
+    {
+      "titulo": "ESA, portal COSMOS. Trajectory Profile - JUICE (trajetória a3, planejamento Crema 5.2; página editada em maio de 2025)",
+      "url": "https://www.cosmos.esa.int/web/juice/trajectory-profile",
+      "papel": "datas, distâncias e velocidades dos dois sobrevoos de Europa, prioridades científicas dessa fase, giro em Júpiter e órbita em Ganimedes"
+    },
+    {
+      "titulo": "ESA, portal COSMOS. Mission Calendar - JUICE (página editada em abril de 2025)",
+      "url": "https://www.cosmos.esa.int/web/juice/mission-calendar",
+      "papel": "conferência da data de lançamento e da chegada prevista a Júpiter"
+    },
+    {
+      "titulo": "ESA (28 de setembro de 2026). Successful Earth flyby improves Juice’s course to Jupiter",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/juice/successful-earth-flyby-improves-juice-s-course-to-jupiter",
+      "papel": "sobrevoo da Terra de 2026, fala de Angela Dietz e menção ao planejamento dos sobrevoos de Europa"
+    },
+    {
+      "titulo": "ESA. Juice, página da missão",
+      "url": "https://www.esa.int/missions/about-us/directorates/science/juice",
+      "papel": "cronologia dos sobrevoos do cruzeiro e chegada a Júpiter em julho de 2031"
+    },
+    {
+      "titulo": "ESA. Juice factsheet",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/juice/juice-factsheet",
+      "papel": "dados gerais da missão, conferência de lançamento e parceiros"
+    },
+    {
+      "titulo": "ESA. Juice: Frequently Asked Questions (data na página: 14 de dezembro de 2022)",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/juice/frequently-asked-questions",
+      "papel": "por que Ganimedes em vez de Europa, proteção planetária, radar, colaboração com a Europa Clipper, primeiro sobrevoo em 2032 e programa Voyage 2050"
+    },
+    {
+      "titulo": "ESA (28 de março de 2023). Juice spacecraft specs",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/juice/juice-spacecraft-specs",
+      "papel": "massa, propelente, painéis solares, potência e instrumentos da sonda"
+    },
+    {
+      "titulo": "ESA (20 de março de 2023). The science: Juice’s key objectives at Jupiter",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/juice/the-science-juice-s-key-objectives-at-jupiter",
+      "papel": "objetivos da missão e descrições de Calisto e Europa"
+    },
+    {
+      "titulo": "ESA (4 de abril de 2023). How Juice was made ready for Jupiter",
+      "url": "https://www.esa.int/articles/how-juice-was-made-ready-for-jupiter",
+      "papel": "um terço da dose nos sobrevoos de Europa (versão de 4 de abril), cofres revestidos de chumbo, tamanho da sonda e tempo de sinal; falas de Christian Erd"
+    },
+    {
+      "titulo": "ESA (5 de abril de 2023). Spotlight on Ganymede, Juice’s primary target",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/juice/spotlight-on-ganymede-juice-s-primary-target",
+      "papel": "características de Ganimedes, 12 sobrevoos e primeira sonda a orbitar uma lua que não a nossa"
+    },
+    {
+      "titulo": "ESA (6 de abril de 2023). Jupiter’s radiation belts – and how to survive them",
+      "url": "https://www.esa.int/articles/jupiter-s-radiation-belts-and-how-to-survive-them",
+      "papel": "magnetosfera e cinturões de Júpiter, modelo JOSE, efeitos da radiação na eletrônica, blindagem, testes e falas de 2023"
+    },
+    {
+      "titulo": "ESA (14 de abril de 2023). ESA’s Juice lifts off on quest to discover secrets of Jupiter’s icy moons",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/juice/esa-s-juice-lifts-off-on-quest-to-discover-secrets-of-jupiter-s-icy-moons",
+      "papel": "lançamento, último Ariane 5 de missão científica da ESA e parceiros da missão"
+    },
+    {
+      "titulo": "NASA, blog da Europa Clipper (31 de maio de 2024). NASA Examines Electrical Switches on Europa Clipper Spacecraft",
+      "url": "https://science.nasa.gov/blogs/europa-clipper/2024/05/31/nasa-examines-electrical-switches-on-europa-clipper-spacecraft/",
+      "papel": "precedente da Europa Clipper: transistores de 100 a 300 krad sob avaliação; definição de rad"
+    },
+    {
+      "titulo": "NASA, blog da Europa Clipper (11 de julho de 2024). NASA Continues Assessing Electrical Switches on Europa Clipper",
+      "url": "https://science.nasa.gov/blogs/europa-clipper/2024/07/11/nasa-continues-assessing-electrical-switches-on-europa-clipper/",
+      "papel": "alerta à indústria de junho de 2024 e lacuna na qualificação de lotes de transistores"
+    },
+    {
+      "titulo": "NASA, blog da Europa Clipper (28 de agosto de 2024). NASA’s Europa Clipper Mission Moving Toward October Launch Date",
+      "url": "https://science.nasa.gov/blogs/europa-clipper/2024/08/28/nasas-europa-clipper-mission-moving-toward-october-launch-date/",
+      "papel": "conclusão da NASA de que os transistores podem sustentar a missão de base"
+    },
+    {
+      "titulo": "NASA, boletim de lições aprendidas: Preventing Radiation-Induced MOSFET Failures Through Threshold Voltage Margin Analysis (endereço e data de publicação no site da NASA não confirmados)",
+      "url": "",
+      "papel": "mecanismo de falha dos MOSFETs por radiação, falhas com 20 krad no caso da Europa Clipper e recomendação às missões"
+    },
+    {
+      "titulo": "Rizos, J. L. et al. (2026). Kilometre-scale Jovian moon characterized for a potential JUICE flyby. Nature Astronomy, publicado em 24 de julho de 2026 (versão arXiv:2607.28357v1 lida na íntegra)",
+      "url": "https://doi.org/10.1038/s41550-026-02929-z",
+      "papel": "contexto sobre Kallichore e o possível sobrevoo; nenhuma figura usada"
+    },
+    {
+      "titulo": "NASA Science. Kallichore",
+      "url": "https://science.nasa.gov/jupiter/jupiter-moons/kallichore/",
+      "papel": "descoberta, nome, período orbital e grupo de Carme"
+    }
+  ]
+}

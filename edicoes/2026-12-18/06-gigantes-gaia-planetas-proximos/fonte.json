@@ -1,0 +1,40 @@
+{
+  "titulo_original": "Close-in planets are more common around stars with Gaia DR4 giant planets",
+  "titulo_astrobiology": "Close-in Planets Are More Common Around Stars With Gaia DR4 Giant Planets",
+  "autores": [
+    "Kaiming Cui",
+    "David J. Armstrong",
+    "Andreas Hadjigeorghiou",
+    "Marina Lafarga"
+  ],
+  "instituicoes": [
+    "Department of Physics, University of Warwick, Coventry, Reino Unido (os quatro autores)",
+    "Centre for Exoplanets and Habitability, University of Warwick, Coventry, Reino Unido (os quatro autores)"
+  ],
+  "veiculo": "preprint no arXiv (astro-ph.EP), submetido à seção de cartas da Monthly Notices of the Royal Astronomical Society (MNRAS Letters), ainda sem revisão por pares; versão lida: arXiv:2612.27197v1, enviada em 16 de dezembro de 2026",
+  "veiculo_curto": "arXiv (submetido à MNRAS Letters, sem revisão por pares)",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "",
+  "doi_arxiv": "10.48550/arXiv.2612.27197",
+  "arxiv": "2612.27197",
+  "url_principal": "https://arxiv.org/abs/2612.27197",
+  "url_astrobiology": "https://astrobiology.com/2026/12/18/close-in-planets-are-more-common-around-stars-with-gaia-dr4-giant-planets/",
+  "licenca": "Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), licença da versão depositada no arXiv",
+  "licenca_curta": "CC BY 4.0 (versão do arXiv)",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Cui, K., Armstrong, D. J., Hadjigeorghiou, A., & Lafarga, M. (2026). Close-in planets are more common around stars with Gaia DR4 giant planets. Preprint no arXiv (astro-ph.EP), submetido à MNRAS Letters, sem revisão por pares. arXiv:2612.27197. DOI: 10.48550/arXiv.2612.27197",
+  "n_paginas": 6,
+  "n_figuras": 3,
+  "n_figuras_detalhe": "3 figuras numeradas (Figure 1 a 3), sem figuras de apêndice; 2 tabelas",
+  "tipo_artigo": "carta (letter) de pesquisa, preprint submetido, ainda sem revisão por pares; análise estatística de catálogos do TESS e do Gaia DR4",
+  "datas": {
+    "arxiv_v1": "2026-12-16",
+    "cabecalho_pdf": "Preprint 17 December 2026",
+    "astrobiology": "2026-12-18"
+  },
+  "categoria_arxiv": "astro-ph.EP (Earth and Planetary Astrophysics)",
+  "comentarios_arxiv": "6 pages, 3 figures. Submitted to MNRAS Letter",
+  "financiamento": "UKRI (concessões ST/X001121/1 e EP/X027562/1); dados das missões TESS (NASA) e Gaia (ESA, processados pelo consórcio DPAC)",
+  "observacoes": "O PDF usa o modelo da MNRAS com os campos em branco (\"MNRAS 000, 1–6 (2026)\"; \"Accepted XXX. Received YYY; in original form ZZZ\"): isso não indica aceite. Não há DOI de revista nem volume. A seção de disponibilidade de dados ainda traz só o texto-modelo da revista."
+}

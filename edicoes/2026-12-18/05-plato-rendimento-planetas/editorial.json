@@ -1,0 +1,77 @@
+{
+  "cartola": "EXOPLANETAS · PLATO",
+  "titulo": "Sonda PLATO detectaria de 19 mil a 72 mil planetas, perto de cem pequenos em zonas habitáveis, prevê simulação",
+  "linha_fina": "Estudo aceito pela Astronomy & Astrophysics compara três roteiros de observação, que empatam, na margem estatística, nos pequenos planetas temperados",
+  "chamada_redes": "🔭 A sonda europeia PLATO deve ser lançada em 2027, mas uma equipe italiana já simulou o que ela acharia a partir do primeiro campo a vigiar.\n🪐 Conforme o roteiro, de 19 mil a 72 mil planetas e perto de cem pequenos em zonas habitáveis, os do tamanho da Terra sobretudo em anãs vermelhas.\n#PLATO #Exoplanetas #Exoplanets #ESA #ZonaHabitável",
+  "tags_blog": [
+    "PLATO",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "EXOPLANETAS",
+    "MÉTODO DE TRÂNSITO",
+    "ZONA HABITÁVEL",
+    "SUPER-TERRAS",
+    "PLANETAS DO TAMANHO DA TERRA",
+    "SUB-TERRAS",
+    "ANÃS VERMELHAS",
+    "ANÃS M",
+    "LOPS2",
+    "GAIA DR3",
+    "CATÁLOGO DE ENTRADA DO PLATO",
+    "MODELO DE BERNA",
+    "NGPPS",
+    "SÍNTESE DE POPULAÇÕES PLANETÁRIAS",
+    "RAZÃO SINAL-RUÍDO",
+    "ESTRATÉGIA DE OBSERVAÇÃO",
+    "RENDIMENTO DE DETECÇÕES",
+    "KEPLER",
+    "TESS",
+    "JAMES WEBB",
+    "ARIEL",
+    "VELOCIDADE RADIAL",
+    "FALSOS POSITIVOS",
+    "FOTOMETRIA ESPACIAL",
+    "ASTRONOMY & ASTROPHYSICS",
+    "INAF",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 6090,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Albanese, M. G.; Ienco, R. M.; Covone, G. et al. (2026). Forecasting the total and habitable zone exoplanet yield for the PLATO mission. Aceito para publicação na Astronomy & Astrophysics; versão disponível arXiv:2612.25319v1 [astro-ph.EP], DOI 10.48550/arXiv.2612.25319",
+      "url": "https://arxiv.org/abs/2612.25319",
+      "papel": "fonte principal: texto integral (PDF de 17 páginas, com 9 figuras e 4 tabelas) lido para a reportagem e origem das 9 figuras; registro conferido para autoria, data de envio (15 de dezembro de 2026), estágio (aceito pela A&A, ainda sem volume, página nem DOI da revista; a data do aceite, 14 de dezembro de 2026, está só no PDF) e licença"
+    },
+    {
+      "titulo": "Licença não exclusiva de distribuição do arXiv 1.0",
+      "url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+      "papel": "licença da versão do arXiv (não é Creative Commons); as figuras são reproduzidas para fins jornalísticos, com crédito aos autores"
+    },
+    {
+      "titulo": "ESA. Plato factsheet",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/plato-factsheet",
+      "papel": "dados da missão atribuídos à ESA: seleção como M3 em 2014, Ariane 6, órbita em torno de L2, mais de 200 mil estrelas, imagens a cada 25 segundos, OHB e consórcio liderado pelo DLR, conclusão da construção em outubro de 2025, Ariel prevista para 2029"
+    },
+    {
+      "titulo": "Eschen, Y. N. E.; Kunimoto, M.; Cabrera, J. et al. Assessing PLATO's Discovery Potential across Different Observing Strategies. arXiv:2610.13686",
+      "url": "https://arxiv.org/abs/2610.13686",
+      "papel": "registro atual conferido para o estágio do estudo relacionado (aceito para publicação na MNRAS, segundo a versão mais recente) e para a conclusão do resumo"
+    },
+    {
+      "titulo": "Cowan, N. B. (2026). Ariel: the Star–Planet Connection. Preprint arXiv:2612.19346v1",
+      "url": "https://arxiv.org/abs/2612.19346",
+      "papel": "contexto: lançamento da Ariel previsto para 2031 (resumo e p. 2), conferido no texto integral e registrado na reportagem ao lado do 2029 da ficha da ESA"
+    },
+    {
+      "titulo": "Shen, Z.; Edwards, B. (2026). Assessing Eclipse Occurrence and Timing Uncertainties for Ariel’s Mission Candidate Sample: A Multi-Instrument Confirmation Strategy. Preprint arXiv:2612.26444v1",
+      "url": "https://arxiv.org/abs/2612.26444",
+      "papel": "contexto: lançamento da Ariel previsto para 2031 (resumo), conferido no texto integral e registrado na reportagem ao lado do 2029 da ficha da ESA"
+    },
+    {
+      "titulo": "Astrobiology.com (18 de dezembro de 2026). Forecasting The Total and Habitable Zone Exoplanet Yield for the PLATO Mission",
+      "url": "https://astrobiology.com/2026/12/18/forecasting-the-total-and-habitable-zone-exoplanet-yield-for-the-plato-mission/",
+      "papel": "post que originou a pauta; reproduz o resumo, a lista de autores e o campo de comentários do arXiv; a imagem do post não foi usada"
+    }
+  ]
+}

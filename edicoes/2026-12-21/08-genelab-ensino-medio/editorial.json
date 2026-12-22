@@ -1,0 +1,172 @@
+{
+  "cartola": "BIOLOGIA ESPACIAL · EDUCAÇÃO",
+  "titulo": "Curso gratuito da NASA vai ensinar até 1.000 secundaristas dos EUA a analisar dados de biologia espacial",
+  "linha_fina": "Inscrições para o GeneLab for High Schools abrem em 21 de janeiro e valem só para cidadãos americanos e residentes permanentes matriculados no país",
+  "chamada_redes": "🧬 A NASA abre em 21/1 as inscrições do GeneLab for High Schools 2027, curso gratuito e on-line de biologia espacial para até 1.000 secundaristas.\n🐭 Eles vão analisar dados de RNA de experimentos no espaço.\n🇺🇸 Só cidadãos americanos e residentes permanentes em escolas dos EUA.\n#BiologiaEspacial #NASA #GeneLab #SpaceBiology #Bioinformatics",
+  "tags_blog": [
+    "GENELAB",
+    "GENELAB FOR HIGH SCHOOLS",
+    "GL4HS",
+    "NASA",
+    "CENTRO DE PESQUISA AMES",
+    "BIOLOGIA ESPACIAL",
+    "BIOINFORMÁTICA",
+    "BIOLOGIA COMPUTACIONAL",
+    "TRANSCRIPTÔMICA",
+    "ÔMICAS",
+    "RNA-SEQ",
+    "SEQUENCIAMENTO DE RNA",
+    "SEQUENCIAMENTO DE CÉLULA ÚNICA",
+    "EXPRESSÃO GÊNICA",
+    "OSDR",
+    "OPEN SCIENCE DATA REPOSITORY",
+    "CIÊNCIA ABERTA",
+    "DADOS ABERTOS",
+    "MICROGRAVIDADE",
+    "RADIAÇÃO ESPACIAL",
+    "ESTAÇÃO ESPACIAL INTERNACIONAL",
+    "RODENT RESEARCH 6",
+    "CAPSTONE",
+    "ASGSR",
+    "ENSINO MÉDIO",
+    "CURSO GRATUITO DA NASA",
+    "EDUCAÇÃO CIENTÍFICA",
+    "GL4U",
+    "SPACE BIOLOGY",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 5832,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "GeneLab for High Schools (GL4HS), página institucional do programa (NASA, Centro de Pesquisa Ames, Divisão de Biociências Espaciais; atualizada em 1º de dezembro de 2026)",
+      "url": "https://www.nasa.gov/ames/genelab-for-high-schools/",
+      "papel": "fonte principal: texto integral lido para a reportagem; calendário, requisitos, histórico escolar, conteúdo, desenho do curso, Capstone, competição de propostas e perguntas frequentes da edição de 2027"
+    },
+    {
+      "titulo": "GeneLab For High Schools (Astrobiology.com, 21 de dezembro de 2026, postagem assinada por Keith Cowing, marcada [NASA])",
+      "url": "https://astrobiology.com/2026/12/21/genelab-for-high-schools/",
+      "papel": "reprodução parcial, palavra por palavra, da página da NASA que pautou a matéria na edição; lida em cópia salva antes da produção para conferir o texto e a data"
+    },
+    {
+      "titulo": "GL4HS Students Shine as Co-Authors in Two Nature Publications (NASA, 11 de outubro de 2024)",
+      "url": "https://www.nasa.gov/gl4hs-students-nature-publications/",
+      "papel": "lançamento do programa em 2017 no Ames; coautoria de ex-alunos em dois artigos do pacote SOMA (npj Biofilms and Microbiomes e Communications Medicine), conjunto OSD-379, ácidos biliares e frase da NASA sobre pesquisa autêntica"
+    },
+    {
+      "titulo": "Become one of NASA's Next Generation of Scientists (NASA Science, 26 de fevereiro de 2021)",
+      "url": "https://science.nasa.gov/science-research/biological-physical-sciences/become-one-of-nasa-s-next-generation-of-scientists/",
+      "papel": "falas de Sigrid Reinsch, Elizabeth Blaber e Samrawit Gebre com os cargos da época; fundação do programa por Blaber; formato presencial original; turma de 2020 e nomes das equipes; patrocínio da BPS"
+    },
+    {
+      "titulo": "GeneLab for High Schools Program Turns Out Next Gen Scientists (NASA, texto de 2020)",
+      "url": "https://www.nasa.gov/osdr-latest-news-genelab-for-high-schools-program-turns-out-next-gen-scientists/",
+      "papel": "primeira edição virtual (20 de junho a 17 de julho de 2020), 15 alunos de cinco estados, tecidos da Rodent Research 6, manual de bioinformática, Galaxy e etapas da análise"
+    },
+    {
+      "titulo": "GL4HS 2021 – Another Successful Year! (NASA, texto de 2021)",
+      "url": "https://www.nasa.gov/osdr-latest-news-gl4hs-2021-another-successful-year/",
+      "papel": "edição de 2021: 15 alunos, 14 escolas, seis estados e um aluno dos Países Baixos; conjuntos de dados; troca de microarranjos por RNA-seq em 2020; encontro com James Pawelczyk"
+    },
+    {
+      "titulo": "GL4HS 2022 – Reaching More Students (NASA, texto de 2022)",
+      "url": "https://www.nasa.gov/osdr-latest-news-gl4hs-2022-reaching-more-students/",
+      "papel": "edição de 2022: 15 alunos de 15 escolas em seis estados, três professores, conjuntos de dados, encontro com Megan McArthur e equipe vencedora com o pôster anunciado para o encontro da ASGSR"
+    },
+    {
+      "titulo": "Another Successful Year for the GL4HS Summer Training Program! (NASA, texto de 2023)",
+      "url": "https://www.nasa.gov/osdr-latest-news-another-successful-year-for-the-gl4hs-summer-training-program/",
+      "papel": "edição de 2023: 27 alunos de 15 escolas em dez estados, dois professores, palestras diárias, GeneLab como parte do OSDR e conjuntos analisados"
+    },
+    {
+      "titulo": "Applications Open for the GL4HS 2024 Summer Internship Program! (NASA, 2024)",
+      "url": "https://www.nasa.gov/osdr-latest-news-applications-open-for-the-gl4hs-2024-summer-internship-program/",
+      "papel": "formato intensivo de 2024: 1º a 26 de julho, das 8h às 15h (horário do Pacífico), 15 vagas"
+    },
+    {
+      "titulo": "GL4HS 2025 Applications Opening Soon (NASA, 10 de janeiro de 2025)",
+      "url": "https://www.nasa.gov/gl4hs-2025-applications-opening-soon/",
+      "papel": "anúncio do programa de 2025, ainda descrito como intensivo, com dados públicos do OSDR"
+    },
+    {
+      "titulo": "GeneLab for High Schools (NASA STEM, recursos educacionais)",
+      "url": "https://www.nasa.gov/stem-content/genelab-for-high-schools/",
+      "papel": "descrição antiga do programa: treinamento intensivo de quatro semanas para rising juniors and seniors e lista de sete itens de conteúdo"
+    },
+    {
+      "titulo": "GeneLab for High Schools Application Instructions (NASA Ames)",
+      "url": "https://www.nasa.gov/ames/space-biosciences/genelab-for-high-schools-application-instructions/",
+      "papel": "média mínima de 3,0 numa escala até 4,0"
+    },
+    {
+      "titulo": "Ames Science Stars of the Month – August 2026 (NASA, 4 de agosto de 2026)",
+      "url": "https://www.nasa.gov/general/ames-science-stars-of-the-month-august-2026/",
+      "papel": "confirmação do programa de verão de 2026 e da violação de segurança da plataforma de ensino do GL4HS superada por Jennifer Claudio"
+    },
+    {
+      "titulo": "Space Biosciences Education (NASA Ames)",
+      "url": "https://www.nasa.gov/ames/space-biosciences/space-biosciences-education/",
+      "papel": "lista de programas educacionais da Divisão de Biociências Espaciais e localização do Ames no Vale do Silício"
+    },
+    {
+      "titulo": "Rodent Research-6 (SpaceX-13) (NASA Ames)",
+      "url": "https://www.nasa.gov/ames/space-biosciences/rodent-research-6-spacex-13/",
+      "papel": "missão de 2017 com 40 camundongos na cápsula Dragon para testar o formoterol contra a perda muscular"
+    },
+    {
+      "titulo": "About OSDR (NASA Science, atualizada em 23 de outubro de 2026)",
+      "url": "https://science.nasa.gov/biological-physical/data/osdr/",
+      "papel": "definição do GeneLab e do OSDR, expansão de 2021 com o ALSDA, organismos, efeitos do voo espacial, objetivo ligado a missões à Lua e a Marte e aplicações na Terra"
+    },
+    {
+      "titulo": "A One-Stop Spot for Space Data: NASA's Open Science Repository (NASA Science, atualizada em 15 de outubro de 2026)",
+      "url": "https://science.nasa.gov/biological-physical/a-one-stop-spot-for-space-data-nasas-open-science-repository/",
+      "papel": "fala de Sylvain Costes, dados da Inspiration4 e achado de 2020 sobre as mitocôndrias"
+    },
+    {
+      "titulo": "OSDR Frequently Asked Questions (NASA Science)",
+      "url": "https://science.nasa.gov/reference/osdr-faq/",
+      "papel": "gestão no Ames, financiamento da BPS, identificadores OSD e acesso aberto aos dados, com exceção das sequências de astronautas"
+    },
+    {
+      "titulo": "Bulk RNA Sequencing (RNA-seq) (NASA Science, OSDR)",
+      "url": "https://science.nasa.gov/biological-physical/data/osdr/bulk-rna-sequencing-rna-seq/",
+      "papel": "explicação do RNA-seq bulk, remoção do RNA ribossômico, limites da técnica, fluxo de consenso e origem do diagrama fig05"
+    },
+    {
+      "titulo": "Single Cell RNA Sequencing (scRNA-Seq) (NASA Science, OSDR)",
+      "url": "https://science.nasa.gov/biological-physical/data/osdr/single-cell-rna-sequencing-scrna-seq/",
+      "papel": "comparação da vitamina com a salada de frutas, códigos de barras por célula, fluxo ainda em automação e origem do diagrama fig06"
+    },
+    {
+      "titulo": "Citizen Scientists Use NASA Open Science Data to Research Life in Space (NASA Science, 2 de abril de 2025)",
+      "url": "https://science.nasa.gov/get-involved/citizen-science/citizen-scientists-use-nasa-open-science-data-to-research-life-in-space/",
+      "papel": "grupos de análise (AWGs): nove grupos, mais de 20 projetos, mais de 500 estudos; definição de ômicas; origem da foto fig07"
+    },
+    {
+      "titulo": "GeneLab for Colleges and Universities Training Resources (NASA Science, atualizada em 15 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/biological-physical/stories/education-opportunities/gl4u-training-resources/",
+      "papel": "programa GL4U: curso sob demanda e sessões de 2027"
+    },
+    {
+      "titulo": "Open Science Training (NASA Science, atualizada em 3 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/open-science/training/",
+      "papel": "cursos Open Science Essentials (cerca de 2 horas) e Open Science 101 (5 módulos, cerca de 12 horas), abertos ao público"
+    },
+    {
+      "titulo": "Fotos de arquivo “GeneLab for High Schools” (NASA Ames, junho de 2017; páginas de imagem de 23 de outubro de 2017)",
+      "url": "https://www.nasa.gov/image-article/genelab-high-schools-36/",
+      "papel": "origem das fotos fig01 a fig04 (as outras páginas: /image-article/genelab-high-schools/, /genelab-high-schools-29/ e /genelab-high-schools-17/); data, descrição e fotógrafo lidos nos metadados dos arquivos"
+    },
+    {
+      "titulo": "Osabutey et al. (2026). Single-cell transcriptomic profiling reveals sex-specific microglial responses to simulated galactic cosmic radiation without broad inflammatory activation. Scientific Reports 16, 37532",
+      "url": "https://doi.org/10.1038/s41598-026-77661-9",
+      "papel": "exemplo de sequenciamento de RNA de célula única; números tomados da apuração da matéria sobre a lista SPACELINE nº 1.230 (edição de 19 de dezembro de 2026)"
+    },
+    {
+      "titulo": "Confirmações de contexto feitas pela apuração da edição (busca na web)",
+      "url": "",
+      "papel": "data de lançamento da missão SpaceX-13, que levou a Rodent Research 6 (15 de dezembro de 2017)"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Fig. 1",
+    "pagina": 1,
+    "legenda_original": "Fig. 1 Left and right hippocampal volumes in astronauts preflight and postflight.",
+    "legenda_pt": "Volume do hipocampo esquerdo (painel da esquerda) e do direito (painel da direita) de 15 astronautas antes (azul) e depois (vermelho) de missões de seis ou doze meses na Estação Espacial Internacional; cada ponto é um astronauta, e as linhas cinzentas ligam as duas medidas da mesma pessoa. Só no lado esquerdo houve queda significativa, de uns 2% em média, no estudo de Kuldavletova e colegas na npj Microgravity.",
+    "alt": "Dois gráficos de caixas lado a lado, hipocampo esquerdo e hipocampo direito, com volumes entre cerca de 3.500 e 4.600 milímetros cúbicos; caixas azuis antes do voo e vermelhas depois, com pontos individuais ligados por linhas cinzentas.",
+    "credito": "Crédito: Kuldavletova et al. (2026), npj Microgravity, DOI 10.1038/s41526-026-00655-4 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Fig. 6",
+    "pagina": 1,
+    "legenda_original": "Fig. 6 Example of the hippocampal segmentation with the Freesurfer’s hippocampal toolbox in different views.",
+    "legenda_pt": "Exemplo de como o programa FreeSurfer delimita o hipocampo (em azul) numa ressonância magnética, em vistas de lado, de frente e de cima. Foi com essa segmentação automática, conferida à mão, que Kuldavletova e colegas mediram o volume da estrutura nos astronautas e nos pacientes com perda vestibular.",
+    "alt": "Três cortes de ressonância magnética do cérebro em tons de cinza, de perfil, de frente e de cima, com o hipocampo pintado de azul em cada um.",
+    "credito": "Crédito: Kuldavletova et al. (2026), npj Microgravity, DOI 10.1038/s41526-026-00655-4 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Fig. 1",
+    "pagina": 1,
+    "legenda_original": "Fig. 1 Experimental design and behavioral assessment following GCRsim exposure. (a) Six-month-old C57BL/6J male (n = 15) and female (n = 20) mice were exposed to 100 cGy 5-ion GCRsim at BNL, followed by behavioral testing (open field, novel object recognition, contextual fear conditioning) at 48–51 days post-irradiation. Tissue was collected on Day 53 for scRNA-seq and immunohistochemistry. (b) Hippocampus and overlying cortex were dissected (n = 12; 6 males and 6 females; 3 irradiated and 3 sham each), and microglia were isolated via FACS using antibody-derived tags. Single-cell libraries were generated using droplet microfluidics and sequenced for transcriptomic clustering. (c) Open Field Test field preference did not differ by treatment (two-way ANOVA, treatment p = 0.4136; sex p = 0.8115; interaction p = 0.6631; n = 35). (d) Novel Object Recognition discrimination index showed no recognition memory nor treatment effect (treatment p = 0.7440; sex p = 0.0852; interaction p = 0.4340; n = 35). (e) Contextual Fear Conditioning showed the expected strong effect of phase (three-way repeated-measures ANOVA, phase p < 0.0001) with no effect of treatment (p = 0.7705), sex (p = 0.9419), or their interactions (n = 35). Bars show means ± SEM. Full statistical analysis tables are provided in Supplementary Table S1.",
+    "legenda_pt": "Desenho do experimento com camundongos, e não com astronautas, do estudo de Osabutey e colegas na Scientific Reports: os animais receberam radiação cósmica simulada no Laboratório Nacional de Brookhaven, fizeram testes de comportamento entre 48 e 51 dias depois e tiveram a micróglia separada e sequenciada célula a célula no dia 53. Os gráficos de baixo mostram que os testes não acusaram diferença entre irradiados (vermelho) e controles (azul).",
+    "alt": "Esquema com uma linha do tempo do dia 0 ao dia 53, um camundongo marrom ao lado do símbolo de radiação, o caminho do cérebro inteiro até a separação das células por citometria e, abaixo, três gráficos de pontos azuis e vermelhos de testes de comportamento, dois deles com a marca “ns”, de diferença não significativa.",
+    "credito": "Crédito: Osabutey et al. (2026), Scientific Reports, DOI 10.1038/s41598-026-77661-9 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Fig. 6",
+    "pagina": 1,
+    "legenda_original": "Fig. 6 Glucocorticoid module induction and cell-type-specific FKBP5 protein validation in microglia after GCR exposure. (a) Per-animal pseudobulk normalized gene expression (two-way ANOVA, sex × treatment; n = 3 mice per group) for glucocorticoid pathway transcripts in Sham (blue) versus GCRsim (red) microglia. The glucocorticoid-receptor target gene Fkbp5 (treatment main effect F(1,8) = 18.90, p = 0.0025; male post-hoc p = 0.0160, female p = 0.0581). Bars show per-group marginal means (± SEM) annotated with pairwise p values. (b) Representative 4-channel confocal micrographs of immunofluorescence staining in the cortex (Merged, Hoechst [blue, nuclei], Iba1 [red, microglia], FKBP5 [green, protein]; white arrowheads indicate colocalization of Iba1 and FKBP5; scale bar = 8 µm). (c–f) Quantification of FKBP5 immunoreactivity colocalized within Iba1⁺ microglia in the dentate gyrus (c,d) and overlying cortex (e,f) (confocal microscopy; blinded automated colocalization in Imaris 11.0.1; n = 6 mice per group, 24 mice total). The FKBP5-positive fraction of microglial (Iba1⁺) objects is significantly increased after GCRsim in both the dentate gyrus (d, treatment main effect F(1,20) = 7.231, p = 0.0141; male post-hoc p = 0.0388) and cortex (f, treatment main effect F(1,20) = 6.208, p = 0.0216; female post-hoc p = 0.0417). Total 3D Iba1⁺ microglial volume (µm3) is unchanged in the dentate gyrus (c, F(1,20) = 0.5917, p = 0.4508) , whereas the cortex exhibits a significant Sex × Treatment interaction (e, F(1,20) = 7.131, p = 0.0147; sex main effect F(1,20) = 19.85, p = 0.0002) driven by a small selective female increase (p = 0.0367). Bars show per-group means (Sham versus GCRsim) overlayed with individual animal values. Full ANOVA with Šídák post hoc analysis tables, standard errors, and 95% confidence intervals are provided in Supplementary Tables S5 and S8.",
+    "legenda_pt": "Principal achado do estudo de Osabutey e colegas com camundongos: a atividade do gene Fkbp5, ligado aos hormônios do estresse, subiu na micróglia depois da radiação cósmica simulada, e a imunofluorescência mostrou uma fração maior de células de micróglia (vermelho) com a proteína FKBP5 (verde). Os gráficos de baixo trazem o volume da micróglia e a fração de micróglia positiva para FKBP5 no giro denteado do hipocampo e no córtex; no córtex das fêmeas, o asterisco marca um aumento pequeno e significativo do volume, embora o resumo do artigo diga que o volume não mudou.",
+    "alt": "Gráficos de barras com pontos azuis (controles) e vermelhos (irradiados) e quatro micrografias de fluorescência de uma célula de micróglia ramificada em vermelho, com pontos verdes da proteína e núcleos azuis, sobre fundo preto.",
+    "credito": "Crédito: Osabutey et al. (2026), Scientific Reports, DOI 10.1038/s41598-026-77661-9 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Fig. 1",
+    "pagina": 1,
+    "legenda_original": "Fig. 1 Integrated workflow for microbial monitoring in the ILMAH analog habitat. Overview of the experimental design and analytical workflow used to assess microbial load, viability, and community composition in the Integrated Lunar-Mars Analog Habitat (ILMAH). Surface samples were collected from multiple habitat modules, concentrated, and processed for ATP assays, cultivation, digital PCR (dPCR), amplicon sequencing, and shotgun metagenomics, including PMA-based discrimination of viable cells. The workflow integrates quantitative, culture-dependent, and culture-independent approaches to resolve viable microbial populations and community structure across space and time",
+    "legenda_pt": "O hábitat análogo ILMAH, da Universidade de Dakota do Norte, visto de cima num gramado (não é uma base na Lua), com os oito locais de coleta numerados, ao lado do roteiro de análise do estudo de Boles e colegas na Microbiome: coleta nas superfícies, medida de ATP, cultivo, PCR digital com o corante PMA para separar micróbios vivos de mortos e sequenciamento de DNA.",
+    "alt": "Foto aérea de tubos brancos e prateados interligados sobre a grama, com números de 1 a 8, cercada por quadros coloridos com desenhos de lenços de coleta, aparelhos de laboratório, bactérias e sequenciadores ligados por setas.",
+    "credito": "Crédito: Boles et al. (2026), Microbiome, DOI 10.1186/s40168-026-02516-4 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Fig. 2",
+    "pagina": 1,
+    "legenda_original": "Fig. 2 Spatiotemporal trends in microbial load across ILMAH modules. Microbial load measured across ILMAH locations over a 21-day occupancy period (day 0, 5, 10, 15, and 20). Panels show ATP relative luminescent units (RLU), bacterial and fungal colony-forming units (CFU), and absolute bacterial and fungal abundance quantified by dPCR (log scale). Data illustrate location-specific and temporal variability in total biomass, cultivable populations, and molecularly detected microbial loads",
+    "legenda_pt": "Carga de micróbios nos oito locais do hábitat ILMAH ao longo dos 21 dias de ocupação, em escala logarítmica, medida por ATP, por culturas e por PCR digital de bactérias e de fungos, segundo Boles e colegas. Nos quatro locais de cima, de muito trânsito, a linha das bactérias vivas fica alta o tempo todo; nos quatro de baixo, ela despenca no meio da missão.",
+    "alt": "Oito pequenos gráficos de linhas, um por local do hábitat, com o eixo vertical de 10 elevado a 3 até 10 elevado a 10 e o eixo horizontal com os dias 0, 5, 10, 15 e 20; em cada painel, barras brancas e pontilhadas das culturas de bactérias e de fungos e três linhas, a vermelha do ATP e as azuis da PCR digital de bactérias e de fungos.",
+    "credito": "Crédito: Boles et al. (2026), Microbiome, DOI 10.1186/s40168-026-02516-4 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "FIGURE 1",
+    "pagina": 1,
+    "legenda_original": "FIGURE 1 Schematic drawing of the eOSTEO hardware showing the arrangements of the bioreactors containing the OB-EC co-cultures and of the syringes filled with culture medium, PBS and RNAlater required for cell maintenance, washing, and fixation, respectively. A photo of one of the bioreactors is shown in the lower right corner.",
+    "legenda_pt": "Esquema do equipamento eOSTEO usado por Maric e colegas: seringas com meio de cultura, solução salina e o fixador RNAlater alimentam, por válvulas automáticas, os biorreatores com as coculturas de células ósseas e de vasos sanguíneos de camundongo, que passaram 14 dias em microgravidade dentro da cápsula Dragon acoplada à Estação Espacial Internacional. No canto, a foto de um dos biorreatores.",
+    "alt": "Diagrama com cinco seringas rotuladas à esquerda, válvulas, três biorreatores e bolsas de descarte ligados por tubos pretos, verdes, azuis e vermelhos; no canto inferior direito, foto de um biorreator cilíndrico de plástico.",
+    "credito": "Crédito: Maric et al. (2026), Frontiers in Bioengineering and Biotechnology, DOI 10.3389/fbioe.2026.1840712 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Fig 1",
+    "pagina": 1,
+    "legenda_original": "Fig 1 Placard locations on the ISS: a, Toilet (Node 3); b Galley (top – Galley 3, middle – Galley 2, Bottom – Galley 1) (Node 1); and c Exercise area (left) (Node 3) & Hygiene area (right) (Permanent Multipurpose Module).",
+    "legenda_pt": "Onde ficaram, dentro da Estação Espacial Internacional, as placas com amostras de materiais revestidos e não revestidos com o polímero antimicrobiano, no estudo de Armstrong e colegas na PLOS One: no compartimento do vaso sanitário, na cozinha, com três placas empilhadas, e nas áreas de exercícios e de higiene. Só a placa de cima da cozinha teve bactérias suficientes para medir o efeito do revestimento.",
+    "alt": "Três fotos do interior apertado da estação espacial, com paredes cheias de equipamentos, cabos e sacolas; em cada uma, placas retangulares com fileiras de quadradinhos claros e escuros estão presas à parede.",
+    "credito": "Crédito: Armstrong et al. (2026), PLOS One, DOI 10.1371/journal.pone.0341534 · CC BY 4.0"
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "MARTE",
+    "DUNAS HERMOSA",
+    "HIRISE",
+    "MARS RECONNAISSANCE ORBITER",
+    "MRO",
+    "NASA",
+    "UNIVERSIDADE DO ARIZONA",
+    "JPL",
+    "POLO NORTE DE MARTE",
+    "ESCARPA POLAR",
+    "DUNAS DE MARTE",
+    "DEPÓSITOS POLARES EM CAMADAS",
+    "GELO SECO",
+    "DIÓXIDO DE CARBONO",
+    "GEADA EM MARTE",
+    "ESTAÇÕES EM MARTE",
+    "LONGITUDE SOLAR",
+    "PRIMAVERA MARCIANA",
+    "PROCESSOS EÓLICOS",
+    "AVALANCHES EM MARTE",
+    "IMAGEM DO DIA",
+    "HIPOD",
+    "FOTOGRAFIA ORBITAL",
+    "PAR ESTÉREO",
+    "ASTROBIOLOGIA",
+    "GEOLOGIA PLANETÁRIA",
+    "ASTROGEOLOGIA",
+    "ÁGUA EM MARTE",
+    "CLIMA DE MARTE",
+    "EXPLORAÇÃO DE MARTE"
+  ],
+  "meta_texto": {
+    "chamada": "🔴 Perto do polo norte de Marte, dunas escuras recobrem um paredão em camadas, e o apelido delas é Hermosa, “bonita” em espanhol.",
+    "manchete": "🚨 DUNAS ESCURAS APELIDADAS DE HERMOSA, “BONITA” EM ESPANHOL, RECOBREM UM PAREDÃO PERTO DO POLO NORTE DE MARTE 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra as duas fotos que a equipe da câmera HiRISE, da sonda MRO, da NASA, publicou como imagem do dia em 18 de dezembro: areia escura sobre uma escarpa íngreme a 85 graus de latitude norte.",
+      "📸 A foto é de 9 de fevereiro de 2023, começo da primavera no norte de Marte, com o Sol a só 14 graus do horizonte. A cor é realçada, não a que o olho veria.",
+      "🔁 A câmera fotografou o lugar pelo menos quatro vezes de 2019 a 2025, e a equipe quer investigar mudanças de estação e de ano. As páginas da câmera não trazem comparação entre as imagens."
+    ],
+    "hashtags": [
+      "#Marte",
+      "#Mars",
+      "#HiRISE",
+      "#MRO",
+      "#NASA",
+      "#DunasHermosa",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Dunas Hermosa: areia escura recobre escarpa perto do polo norte de Marte",
+    "alternativos": [
+      "Câmera HiRISE volta há anos às dunas Hermosa, perto do polo norte de Marte",
+      "Imagem do dia da HiRISE mostra dunas escuras sobre escarpa polar de Marte"
+    ],
+    "linha_fina": "Foto de 2023, escolhida como imagem do dia em dezembro de 2026, mostra areia escura sobre uma encosta em camadas a 85 graus de latitude norte, em Marte.",
+    "meta_descricao": "Dunas Hermosa: a câmera HiRISE, da sonda MRO, mostra areia escura sobre uma escarpa perto do polo norte de Marte, lugar que fotografa há anos.",
+    "slug": "dunas-hermosa-escarpa-polar-polo-norte-marte-hirise",
+    "palavra_chave": "dunas Hermosa",
+    "secundarias": [
+      "câmera HiRISE",
+      "polo norte de Marte",
+      "Mars Reconnaissance Orbiter",
+      "escarpa polar"
+    ],
+    "contagem_palavras": 832,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, vista aérea oblíqua de uma escarpa íngreme em camadas claras e rosadas perto do polo norte de Marte, com faixas de areia escura descendo pela encosta até uma faixa escura na base, sob um Sol baixo que projeta sombras longas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma sonda com dois grandes painéis solares e uma antena parabólica, parecida com a Mars Reconnaissance Orbiter, passa sobre a região polar norte de Marte, com a calota clara de gelo e campos de dunas escuras lá embaixo.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, três vistas lado a lado da mesma encosta polar marciana com faixas de areia escura, iguais no relevo e diferentes na luz, com o Sol em alturas distintas acima do horizonte, sugerindo fotos repetidas do mesmo lugar em estações diferentes.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

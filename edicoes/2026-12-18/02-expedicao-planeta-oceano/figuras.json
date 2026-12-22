@@ -1,0 +1,142 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Capa (\"On the cover\")",
+    "pagina": 1,
+    "legenda_original": "ON THE COVER. White coral and sea stars imaged by ROV SuBastian in the Pacific Islands Heritage Marine National Monument. Photo credit: Schmidt Ocean Institute",
+    "legenda_pt": "Capa do manual do programa COBRA, publicado em dezembro de 2026 como suplemento da revista Oceanography. A foto, feita pelo veículo operado remotamente SuBastian, mostra um coral branco e estrelas-do-mar num monumento nacional marinho no Pacífico. É o tipo de cena que as expedições descritas no guia vão buscar no fundo do mar.",
+    "alt": "Capa do manual com o título em inglês sobre fundo negro e, embaixo, um coral branco ramificado coberto de estrelas-do-mar avermelhadas.",
+    "credito": "Crédito: capa do manual, The Oceanography Society (2026); foto: Schmidt Ocean Institute · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 1.1",
+    "pagina": 7,
+    "legenda_original": "FIGURE 1.1. An example of life on a seamount in the equatorial Pacific. Photo credit: Schmidt Ocean Institute",
+    "legenda_pt": "Vida num monte submarino do Pacífico equatorial, em foto do manual, com animais de formas e cores muito diferentes no mesmo enquadramento. O manual usa a imagem ao lembrar que a tecnologia para fotografar o fundo do mar e seus habitantes só surgiu em meados do século 20.",
+    "alt": "Detalhe de um ramo rosado coberto de pólipos, ao lado de longos braços amarelos e plumosos, um pequeno animal alaranjado de patas compridas e esferas com espinhos finos, sobre fundo escuro.",
+    "credito": "Crédito: Schmidt Ocean Institute, em Rotjan et al. (2026), Oceanography 39 (suplemento 1), doi:10.5670/oceanog.2026.s1 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 2.1",
+    "pagina": 14,
+    "legenda_original": "FIGURE 2.1. Examples of >6,000 m depth-rated underwater vehicles: (a) HOV Alvin, (b) ROV Victor6000, (c) AUV Autosub5. Image credits: (a) WHOI, (b) Ifremer; French National Institute for Ocean Science and Technology, and (c) National Oceanography Centre",
+    "legenda_pt": "Três veículos aptos a trabalhar a mais de 6.000 metros de profundidade: (a) o submersível tripulado Alvin; (b) o veículo operado remotamente Victor6000, do Ifremer; (c) o veículo autônomo Autosub5. Representam três das famílias de máquinas que o manual apresenta a quem vai chefiar uma expedição, a tripulada, a presa ao navio por cabo e a autônoma.",
+    "alt": "Três fotos: um submersível branco com torre laranja na água azul; um robô amarelo de armação metálica pendurado num guindaste; um veículo amarelo em forma de torpedo suspenso sobre o mar.",
+    "credito": "Crédito: (a) WHOI, (b) Ifremer, (c) National Oceanography Centre, em Rotjan et al. (2026), Oceanography 39 (suplemento 1), doi:10.5670/oceanog.2026.s1 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 2.3",
+    "pagina": 16,
+    "legenda_original": "FIGURE 2.3. (a) ROV manipulator arm sampling near a vent. (b) ROV push core. (c) A suction sampler can be grabbed with the ROV arm to suck up organisms stored in a set of independent containers fitted under the ROV. Photo credits: Schmidt Ocean Institute",
+    "legenda_pt": "Três maneiras de coletar amostras com um robô submarino: (a) o braço mecânico trabalhando junto a uma fonte hidrotermal; (b) um tubo testemunhador cravado no sedimento para retirar uma coluna de lama intacta; (c) a mangueira de um amostrador de sucção, manejada pelo braço do robô, que aspira organismos para recipientes independentes instalados sob o veículo.",
+    "alt": "Três fotos do fundo do mar: um braço robótico perto de uma chaminé que solta fumaça; uma garra segurando um tubo transparente cheio de sedimento, com a ponta enterrada no leito, junto a dois cilindros pretos numerados 1 e 2; uma mangueira encostada numa rocha alaranjada coberta de pequenos animais.",
+    "credito": "Crédito: Schmidt Ocean Institute, em Rotjan et al. (2026), Oceanography 39 (suplemento 1), doi:10.5670/oceanog.2026.s1 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 2.6",
+    "pagina": 18,
+    "legenda_original": "FIGURE 2.6. A winch deploying a CTD profiler. The CTD's metal frame typically holds a rosette of about a dozen Niskin bottles that can be closed remotely and independently to sample water at different depths. The CTD can be deployed when the ship is stationary to understand water parameters at one location or be towed by the ship while collecting multiple vertical profiles over thousands of kilometers to map water properties. A CTD can be equipped with other sensors to measure other oceanographic variables in situ (e.g., dissolved oxygen). Photo credit: Schmidt Ocean Institute",
+    "legenda_pt": "Um guincho lança ao mar um perfilador CTD, instrumento que mede condutividade (ligada à salinidade), temperatura e profundidade. A armação metálica carrega uma roseta de cerca de uma dúzia de garrafas Niskin, que podem ser fechadas a distância, uma a uma, para recolher água em profundidades diferentes.",
+    "alt": "Armação metálica circular com cerca de uma dúzia de cilindros cinzentos verticais, suspensa por um cabo ao lado de um guindaste, contra o céu azul e a superestrutura do navio.",
+    "credito": "Crédito: Schmidt Ocean Institute, em Rotjan et al. (2026), Oceanography 39 (suplemento 1), doi:10.5670/oceanog.2026.s1 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Box 2.2 (ilustração)",
+    "pagina": 20,
+    "legenda_original": "Multibeam echosounder. Image credit: NOS/NCCOS/CCMA under the terms of CC-BY-2.0",
+    "legenda_pt": "Ilustração de um ecobatímetro multifeixe. O navio emite um leque de feixes sonoros que varre uma faixa larga do fundo, e o tempo de ida e volta do som em cada feixe vira um mapa de profundidades, aqui pintado em cores. É a técnica que produz os mapas do relevo submarino usados no planejamento das expedições.",
+    "alt": "Ilustração de um navio na superfície emitindo um leque de linhas vermelhas até o fundo do mar, onde aparece uma faixa mapeada em cores do azul ao vermelho.",
+    "credito": "Crédito: NOS/NCCOS/CCMA, em Rotjan et al. (2026), Oceanography 39 (suplemento 1), doi:10.5670/oceanog.2026.s1 · CC BY 2.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Table 4.1",
+    "pagina": 35,
+    "legenda_original": "TABLE 4.1. Overview and timeline for the critical scientific planning tasks for the chief scientist to achieve and adequately prepare for a deep-sea expedition. This table should be expanded to accommodate your particular needs and expectations.",
+    "legenda_pt": "Cronograma proposto pelo manual para as tarefas do cientista-chefe antes de uma expedição em mar profundo (tabela original, em inglês). Começa de 18 a 36 meses antes da partida, com a consulta sobre o navio e a proposta de financiamento, passa pelos pedidos de autorização diplomática, 12 meses antes, e termina de 1 a 2 meses antes, com a lista final de pessoal e de leitos. Os autores pedem que cada equipe amplie a tabela conforme suas necessidades.",
+    "alt": "Tabela em inglês com duas colunas, tempo antes da expedição e tarefa, em linhas que vão de 18 a 36 meses até 1 a 2 meses antes da partida.",
+    "credito": "Crédito: Rotjan et al. (2026), Oceanography 39 (suplemento 1), doi:10.5670/oceanog.2026.s1 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 5.4",
+    "pagina": 40,
+    "legenda_original": "FIGURE 5.4. Control room for an ROV dive. Photo credits: Schmidt Ocean Institute",
+    "legenda_pt": "A sala de controle durante um mergulho de robô submarino, em duas fotos, com telas que mostram imagens do fundo do mar, mapas e dados e uma equipe sentada diante de uma parede de monitores. Segundo o manual, a comunicação em tempo real nessa sala, entre cientistas e tripulação, é importante durante o mergulho.",
+    "alt": "À esquerda, a silhueta de uma pessoa diante de telas com imagens de um animal alaranjado de tentáculos e de mapas coloridos; à direita, uma sala com várias pessoas sentadas diante de uma parede de monitores.",
+    "credito": "Crédito: Schmidt Ocean Institute, em Rotjan et al. (2026), Oceanography 39 (suplemento 1), doi:10.5670/oceanog.2026.s1 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 7.2",
+    "pagina": 55,
+    "legenda_original": "FIGURE 7.2. (a) When writing proposals, it's important to search for existing bathymetric data to help understand what is already known about the region. (b) A bathymetric map of a seamount. Image credits: Schmidt Ocean Institute",
+    "legenda_pt": "(a) Consulta a dados batimétricos (mapas de profundidade) já existentes, passo que o manual recomenda desde a redação da proposta, para saber o que já se conhece da região; (b) mapa batimétrico de um monte submarino, com o relevo em cores.",
+    "alt": "À esquerda, uma mão apontando para um monitor com mapas coloridos do fundo do mar; à direita, a imagem em relevo de uma montanha submarina pintada em faixas de cores, do roxo na base ao vermelho no topo.",
+    "credito": "Crédito: Schmidt Ocean Institute, em Rotjan et al. (2026), Oceanography 39 (suplemento 1), doi:10.5670/oceanog.2026.s1 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 8.1",
+    "pagina": 60,
+    "legenda_original": "FIGURE 8.1. A framework describing the levels of integrated teams ranging from minimal to full collaboration, often achieved in stages through the years leading up to an expedition, during an expedition, and post-expedition. Teams move from the top panel to the bottom at various stages of the expedition, and become different types of teams (coordinated, co-located, integrated) as they move through the process.",
+    "legenda_pt": "Diagrama dos autores (em inglês) sobre os níveis de integração das equipes de uma expedição. Vai das equipes coordenadas, que se comunicam a distância na fase da proposta, às colocalizadas, que dividem logística e turnos a bordo, e daí às integradas, com visão compartilhada depois da viagem. Segundo o manual, esses estágios se sucedem ao longo dos anos de preparação, da expedição e do trabalho posterior.",
+    "alt": "Diagrama em inglês com três colunas ligadas por setas, equipes coordenadas (antes da expedição), colocalizadas (no mar) e integradas (depois da expedição), cada uma com dois quadros de características.",
+    "credito": "Crédito: Rotjan et al. (2026), Oceanography 39 (suplemento 1), doi:10.5670/oceanog.2026.s1 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 8.2",
+    "pagina": 63,
+    "legenda_original": "FIGURE 8.2. (a) Morale boosts and team spirit are an important part of every expedition. Photo credit: Schmidt Ocean Institute (b) A classic deep-sea expedition tradition involves decorating styrofoam cups and \"shrinking\" them at depth. This doubles as a great team-building activity and generates unique mementos from the expedition. Photo credit: Beth Orcutt",
+    "legenda_pt": "(a) Espírito de equipe, com um grupo que estende as mãos em volta de um polvo pintado no chão; (b) copos de isopor decorados e depois “encolhidos” pela pressão do fundo do mar, tradição clássica das expedições em mar profundo que, segundo o manual, também ajuda a unir a equipe e rende lembranças únicas da viagem.",
+    "alt": "À esquerda, mãos de várias pessoas em roda apontando para um polvo roxo pintado no chão do convés, ao lado de uma placa com “#OCTO ODYSSEY”; à direita, nove copos de isopor pequenos, deformados e decorados com desenhos coloridos.",
+    "credito": "Crédito: (a) Schmidt Ocean Institute, (b) Beth Orcutt, em Rotjan et al. (2026), Oceanography 39 (suplemento 1), doi:10.5670/oceanog.2026.s1 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 9.2",
+    "pagina": 69,
+    "legenda_original": "FIGURE 9.2. The basics of telepresence. Image courtesy of NOAA Ocean Exploration",
+    "legenda_pt": "O esquema básico da telepresença, numa ilustração com rótulos em inglês. O navio troca vídeo e dados com um satélite geossíncrono por uma antena do tipo VSAT, e o satélite os liga a estações em terra, de onde equipes acompanham em tempo real o trabalho dos veículos no fundo do mar.",
+    "alt": "Ilustração de um navio com uma antena em cúpula ligado por setas a um satélite e deste a um prédio em terra, com fotos de pessoas diante de telas e dois veículos iluminados no fundo do mar.",
+    "credito": "Crédito: NOAA Ocean Exploration (cortesia), em Rotjan et al. (2026), Oceanography 39 (suplemento 1), doi:10.5670/oceanog.2026.s1 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Foto de página inteira (página 77)",
+    "pagina": 81,
+    "legenda_original": "Black smokers imaged on the Mid-Atlantic Ridge by ROV SuBastian. Photo credit: Schmidt Ocean Institute",
+    "legenda_pt": "Fumarolas negras na Dorsal Mesoatlântica, fotografadas pelo robô submarino SuBastian. Das chaminés minerais sobe uma nuvem escura, e pequenos animais brancos se fixam nas paredes em volta. Fontes hidrotermais como esta estão entre os ambientes que o programa COBRA estuda, segundo um artigo de 2023 da equipe.",
+    "alt": "Chaminés de rocha alaranjada e escura no fundo do mar soltando uma densa nuvem preta, com pequenos animais brancos em forma de flor presos nas paredes.",
+    "credito": "Crédito: Schmidt Ocean Institute, em Rotjan et al. (2026), Oceanography 39 (suplemento 1), doi:10.5670/oceanog.2026.s1 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Contracapa (página 78)",
+    "pagina": 82,
+    "legenda_original": "This image of a glass octopus was recorded in the high seas during an expedition to the Phoenix Islands archipelago (FK210605), with author Rotjan as the chief scientist onboard R/V Falkor. Photo credit: Schmidt Ocean Institute",
+    "legenda_pt": "Um polvo-de-vidro registrado em alto-mar durante uma expedição ao arquipélago das Ilhas Fênix (FK210605), que teve Randi Rotjan, primeira autora do manual, como cientista-chefe a bordo do navio de pesquisa Falkor. O corpo quase transparente deixa ver órgãos internos.",
+    "alt": "Polvo transparente de braços abertos sobre fundo negro, com o interior do corpo visível e pequenos pontos amarelos na membrana entre os braços.",
+    "credito": "Crédito: Schmidt Ocean Institute, em Rotjan et al. (2026), Oceanography 39 (suplemento 1), doi:10.5670/oceanog.2026.s1 · reprodução para fins jornalísticos"
+  }
+]

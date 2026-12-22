@@ -1,0 +1,62 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem principal do texto (Navcam direita, sol 5102)",
+    "pagina": 1,
+    "legenda_original": "NASA’s Mars rover Curiosity acquired this image of its robotic arm in action, investigating one of the light-toned flaky bedrock blocks. Curiosity captured the image using its Right Navigation Camera on Dec. 13, 2026 (Sol 5102, or Martian day 5,102 of the Mars Science Laboratory mission) at 14:23:41 UTC.",
+    "legenda_pt": "O braço robótico do Curiosity em ação sobre um dos blocos de rocha clara e lascada da camada que o jipe atravessou nos sóis 5.097 a 5.103, em imagem da câmera de navegação direita de 13 de dezembro de 2026, o sol 5.102 da missão. Em volta do bloco há areia marcada por ondulações, outros blocos claros de superfície parecida e fragmentos soltos. A NASA não informa qual dos alvos da semana estava em exame.",
+    "alt": "Foto em preto e branco do braço robótico de um jipe marciano, com a torre de instrumentos na ponta, estendido sobre um bloco claro de superfície áspera e lascada, cercado de areia ondulada e de outros blocos semelhantes.",
+    "credito": "Crédito: NASA/JPL-Caltech (2026) · uso livre com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "PIA04244 (ilustração artística; imagem do topo do texto da NASA de 8 de dezembro de 2026 sobre o fim da Mars Odyssey)",
+    "pagina": 1,
+    "legenda_original": "An artist’s concept of NASA’s Mars Odyssey spacecraft.",
+    "legenda_pt": "Ilustração artística de arquivo da sonda 2001 Mars Odyssey em órbita de Marte, a mesma que abre o texto de 8 de dezembro de 2026 em que a NASA anunciou o fim da missão. Na ponta da longa haste treliçada fica o sensor do espectrômetro de raios gama, parte de um conjunto que incluía dois detectores de nêutrons e mapeou o hidrogênio do primeiro metro do solo. A sonda chegou a Marte em outubro de 2001 e recebeu o comando de fim de missão em 7 de dezembro de 2026.",
+    "alt": "Ilustração de uma sonda espacial de corpo dourado, com painéis solares escuros, uma antena parabólica prateada e uma longa haste treliçada com um sensor na ponta, sobre a borda curva de Marte contra o céu negro e estrelado.",
+    "credito": "Crédito: NASA/JPL-Caltech, ilustração PIA04244, via NASA Science (2026) · imagem da NASA, uso livre com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "PIA03800, “Global Map of Epithermal Neutrons” (NASA Photojournal)",
+    "pagina": 1,
+    "legenda_original": "Observations by NASA's 2001 Mars Odyssey spacecraft show a global view of Mars in intermediate-energy, or epithermal, neutrons. Soil enriched by hydrogen is indicated by the deep blue colors on the map, which show a low intensity of epithermal neutrons. Progressively smaller amounts of hydrogen are shown in the colors light blue, green, yellow and red. The deep blue areas in the polar regions are believed to contain up to 50 percent water ice in the upper one meter (three feet) of the soil. Hydrogen in the far north is hidden at this time beneath a layer of carbon dioxide frost (dry ice). Light blue regions near the equator contain slightly enhanced near-surface hydrogen, which is most likely chemically or physically bound because water ice is not stable near the equator. The view shown here is a map of measurements made during the first three months of mapping using the neutron spectrometer instrument, part of the gamma ray spectrometer instrument suite. The central meridian in this projection is zero degrees longitude. Topographic features are superimposed on the map for geographic reference. NASA's Jet Propulsion Laboratory manages the 2001 Mars Odyssey mission for NASA's Office of Space Science, Washington, D.C. Investigators at Arizona State University in Tempe, the University of Arizona in Tucson, and NASA's Johnson Space Center, Houston, operate the science instruments. The gamma-ray spectrometer was provided by the University of Arizona in collaboration with the Russian Aviation and Space Agency, which provided the high-energy neutron detector, and the Los Alamos National Laboratories, New Mexico, which provided the neutron spectrometer. Lockheed Martin Astronautics, Denver, is the prime contractor for the project, and developed and built the orbiter. Mission operations are conducted jointly from Lockheed Martin and from JPL, a division of the California Institute of Technology in Pasadena.",
+    "legenda_pt": "Marte inteiro visto pelos nêutrons de energia intermediária (epitérmicos) que o espectrômetro de nêutrons da Odyssey contou nos três primeiros meses de mapeamento, num mapa publicado em 28 de maio de 2002. O azul-escuro marca onde escapam poucos nêutrons desse tipo, sinal de solo rico em hidrogênio: nas regiões polares, a NASA estimou até 50% de gelo de água no primeiro metro do solo. Azul-claro, verde, amarelo e vermelho indicam cada vez menos hidrogênio, e o relevo foi sobreposto só como referência geográfica.",
+    "alt": "Mapa de Marte em projeção oval, colorido do azul-escuro ao vermelho sobre o relevo sombreado: faixas azuis nas altas latitudes do norte e do sul, manchas amarelas e vermelhas em latitudes baixas e médias, e vulcões, crateras e cânions visíveis em relevo.",
+    "credito": "Crédito: NASA/JPL/University of Arizona/Los Alamos National Laboratories (2002) · imagem da NASA, uso livre com crédito"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Imagem principal do texto de Amelie Roberts, “Curiosity Blog, Sols 5077-5083: Investigating the Layers” (Mastcam, sol 5077)",
+    "pagina": 1,
+    "legenda_original": "NASA’s Mars rover Curiosity acquired this image using its Mast Camera (Mastcam), showing an example of the beautiful sedimentary layering in the Tolhuaca butte. This layering extends for hundreds of meters across the planned traverse ahead. Curiosity captured the image on Nov. 17, 2026 — Sol 5077, or Martian day 5,077 of the Mars Science Laboratory mission — at 18:33:31 UTC.",
+    "legenda_pt": "Camadas sedimentares do morro Tolhuaca fotografadas pela Mastcam em 17 de novembro de 2026, sol 5.077, numa imagem bruta em tons de cinza, como a NASA a publicou. A foto ilustra o texto de Amelie Roberts citado por Lucy Lim ao descrever a subida por Valle Grande. Segundo a legenda da NASA, essas camadas se estendem por centenas de metros ao longo do caminho planejado do jipe.",
+    "alt": "Foto em tons de cinza de um paredão rochoso formado por muitas camadas finas e quase horizontais, acima de uma faixa de areia e de um afloramento também em camadas no primeiro plano, sob o céu claro.",
+    "credito": "Crédito: NASA/JPL-Caltech/MSSS (2026) · uso livre com crédito"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "PIA26807, “Curiosity’s Panorama of ‘Mishe Mokwa’ Butte” (NASA Photojournal)",
+    "pagina": 1,
+    "legenda_original": "NASA’s Curiosity Mars rover captured this view of a butte nicknamed “Mishe Mokwa” on May 29, 2025, the 4,554th Martian day, or sol, of the mission. The butte is estimated to be 650 feet (200 meters) tall. On the far right-hand side of the panorama is a separate butte nicknamed “Cordillera” separated by the broad valley, “Valle Grande,” through which Curiosity is traveling. For this panorama, Curiosity used its Mastcam to snap 29 individual images, which were stitched together after being sent back to Earth. The color has been adjusted to match lighting conditions as the human eye would see them on Earth.",
+    "legenda_pt": "Panorama do morro Mishe Mokwa, com cerca de 200 metros de altura, montado com 29 imagens da Mastcam feitas em 29 de maio de 2025 (sol 4.554) e divulgado pela NASA em 8 de dezembro de 2026. Na ponta direita aparece o morro Cordillera, separado do Mishe Mokwa pelo vale largo apelidado de Valle Grande, por onde o Curiosity sobe. As bordas pretas vêm da união das imagens, e a cor foi ajustada para simular a iluminação da Terra.",
+    "alt": "Panorama largo de uma paisagem marciana bege e rosada: um morro em camadas no centro, um vale amplo à direita com outra elevação recortada ao fundo e céu azul-acinzentado, com bordas pretas em degraus em cima e embaixo.",
+    "credito": "Crédito: NASA/JPL-Caltech/MSSS (2026), PIA26807 · uso livre com crédito"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Imagem principal do texto de Alex Innanen, “Curiosity Blog, Sols 5036-5042: Watching the Clouds Go By” (Navcam direita, sol 5037)",
+    "pagina": 1,
+    "legenda_original": "NASA’s Mars rover Curiosity acquired this image, a frame from one of this week’s zenith movies, looking directly overhead shortly before sunset on Oct. 7, 2026 — Sol 5037, or Martian day 5,037 of the Mars Science Laboratory mission — at 19:44:19 UTC. Curiosity used its Right Navigation Camera, and you can see the high, wispy clouds that are characteristic of the sky above Gale Crater at this time of year.",
+    "legenda_pt": "Nuvens altas e finas sobre a cratera Gale em quadro de um filme feito pela câmera de navegação direita, apontada para o zênite, pouco antes do pôr do sol de 7 de outubro de 2026, sol 5.037. A imagem ilustra o texto em que a equipe registrou a volta da temporada de nuvens de crepúsculo, que, segundo Lucy Lim, ainda durava na semana dos sóis 5.097 a 5.103.",
+    "alt": "Foto em tons de cinza do céu visto de baixo para cima, claro no alto à direita e escurecendo para os cantos, com fiapos brancos e finos de nuvens.",
+    "credito": "Crédito: NASA/JPL-Caltech (2026) · uso livre com crédito"
+  }
+]

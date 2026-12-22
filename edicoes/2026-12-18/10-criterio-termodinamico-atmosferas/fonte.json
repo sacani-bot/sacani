@@ -1,0 +1,25 @@
+{
+  "titulo_original": "A Unified Thermodynamic Criterion for Super-Earth and Mini-Neptune Atmospheric Retention",
+  "autores": [
+    "Niraj K. Inamdar"
+  ],
+  "instituicoes": [
+    "Sem afiliação institucional indicada no artigo (autor único; o PDF traz apenas um contato)"
+  ],
+  "veiculo": "arXiv (preprint, sem revisão por pares) [astro-ph.EP], versão v2 de 17 de dezembro de 2026 (v1 de 14 de dezembro de 2026)",
+  "veiculo_curto": "arXiv · preprint",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.22729",
+  "arxiv": "2612.22729",
+  "url_principal": "https://arxiv.org/abs/2612.22729",
+  "url_astrobiology": "https://astrobiology.com/2026/12/18/a-unified-thermodynamic-criterion-for-super-earth-and-mini-neptune-atmospheric-retention/",
+  "titulo_astrobiology": "A Unified Thermodynamic Criterion for Super-Earth and Mini-Neptune Atmospheric Retention",
+  "licenca": "CC BY 4.0",
+  "licenca_curta": "CC BY 4.0",
+  "licenca_url": "http://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Inamdar, N. K. (2026). A Unified Thermodynamic Criterion for Super-Earth and Mini-Neptune Atmospheric Retention. Preprint no arXiv (sem revisão por pares), arXiv:2612.22729v2 [astro-ph.EP]. https://doi.org/10.48550/arXiv.2612.22729",
+  "n_paginas": 17,
+  "n_figuras": 11,
+  "observacoes": "Versão lida: arXiv:2612.22729v2 [astro-ph.EP] (categoria secundária physics.geo-ph), de 17 de dezembro de 2026, com 17 páginas, 11 figuras, 3 tabelas e 1 algoritmo; a v1, de 14 de dezembro de 2026, tinha 16 páginas e não trazia o Apêndice A nem a Tabela 3. Campo Comments da v2: “17 pages, 11 figures. Added appendix and several other comments in text for clarification. Reformatted arXiv abstract for LaTeX”. Campo Comments da v1, reproduzido pelo Astrobiology.com: “Submitted for community feedback” (enviado para comentários da comunidade, não a uma revista). Não há revista de destino, DOI de periódico nem aceite. Estudo teórico (modelo analítico e integração numérica), de autor único. O resumo da v1, copiado pelo post, diz “more than 99%”; o resumo da v2 e o corpo do texto dizem “more than 99.9%”."
+}

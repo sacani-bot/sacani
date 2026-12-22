@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "GENELAB",
+    "GENELAB FOR HIGH SCHOOLS",
+    "GL4HS",
+    "NASA",
+    "CENTRO DE PESQUISA AMES",
+    "BIOLOGIA ESPACIAL",
+    "BIOINFORMÁTICA",
+    "BIOLOGIA COMPUTACIONAL",
+    "TRANSCRIPTÔMICA",
+    "ÔMICAS",
+    "RNA-SEQ",
+    "SEQUENCIAMENTO DE RNA",
+    "SEQUENCIAMENTO DE CÉLULA ÚNICA",
+    "EXPRESSÃO GÊNICA",
+    "OSDR",
+    "OPEN SCIENCE DATA REPOSITORY",
+    "CIÊNCIA ABERTA",
+    "DADOS ABERTOS",
+    "MICROGRAVIDADE",
+    "RADIAÇÃO ESPACIAL",
+    "ESTAÇÃO ESPACIAL INTERNACIONAL",
+    "RODENT RESEARCH 6",
+    "CAPSTONE",
+    "ASGSR",
+    "ENSINO MÉDIO",
+    "CURSO GRATUITO DA NASA",
+    "EDUCAÇÃO CIENTÍFICA",
+    "GL4U",
+    "SPACE BIOLOGY",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🧬 A NASA vai ensinar até 1.000 alunos do ensino médio americano a ler, em dados de experimentos feitos em órbita, o que o voo espacial muda na atividade dos genes!",
+    "manchete": "🚨 NASA ABRE EM JANEIRO AS INSCRIÇÕES DE CURSO GRATUITO DE BIOLOGIA ESPACIAL PARA ATÉ 1.000 ALUNOS DO ENSINO MÉDIO DOS EUA 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra como o GeneLab for High Schools, curso on-line e gratuito do Centro de Pesquisa Ames da NASA, vai ensinar secundaristas a analisar dados de RNA de experimentos feitos no espaço. 🧬",
+      "📅 Você vai ver o calendário: inscrições de 21 de janeiro a 14 de fevereiro, curso de 1º de março a 25 de julho de 2027 e um projeto final opcional, o Capstone, para até 40 equipes. 🔬",
+      "🇺🇸 O vídeo deixa claro quem pode se inscrever, só alunos de escolas dos EUA com cidadania americana ou residência permanente no país, e mostra como as turmas saltaram de 15 a 27 alunos para até 1.000 vagas. 🌍"
+    ],
+    "hashtags": [
+      "#GeneLab",
+      "#NASA",
+      "#BiologiaEspacial",
+      "#SpaceBiology",
+      "#Bioinformática",
+      "#CiênciaAberta",
+      "#EnsinoMédio",
+      "#Astrobiologia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "GeneLab for High Schools: curso gratuito da NASA tem 1.000 vagas nos EUA",
+    "alternativos": [
+      "GeneLab for High Schools: dados de órbita viram 'sala de aula' nos EUA",
+      "Biologia espacial: NASA abre curso gratuito para até 1.000 alunos dos EUA"
+    ],
+    "linha_fina": "As inscrições vão de 21 de janeiro a 14 de fevereiro de 2027 e valem só para cidadãos americanos e residentes permanentes matriculados em escolas de ensino médio dos Estados Unidos.",
+    "meta_descricao": "GeneLab for High Schools: curso gratuito da NASA vai ensinar biologia espacial a até 1.000 alunos de escolas dos EUA; inscrições abrem em 21/1.",
+    "slug": "genelab-for-high-schools-curso-gratuito-nasa-biologia-espacial",
+    "palavra_chave": "GeneLab for High Schools",
+    "secundarias": [
+      "biologia espacial",
+      "bioinformática",
+      "Open Science Data Repository",
+      "curso gratuito da NASA"
+    ],
+    "contagem_palavras": 830,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma escrivaninha de estudante à noite, vista de lado, com um notebook aberto exibindo um mapa de calor colorido de expressão gênica, um caderno de biologia e uma luminária acesa, e, pela janela, a Estação Espacial Internacional cruzando o céu estrelado como um ponto brilhante, sem pessoas nem textos legíveis.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, camundongos brancos de laboratório vistos pela janela transparente de um hábitat de pesquisa fechado, preso à parede de um módulo da Estação Espacial Internacional, com cabos, alças e painéis ao redor e a Terra azul visível por uma escotilha ao fundo, sem astronautas nem textos.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um centro de dados com corredores de servidores pretos e luzes azuis e verdes e, em primeiro plano, um monitor com um mapa de calor de expressão gênica e faixas coloridas que representam leituras de sequenciamento de RNA, sem pessoas nem textos legíveis.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ESFERA DE DYSON",
+    "DYSON SPHERE",
+    "ENXAME DE DYSON",
+    "TECNOASSINATURAS",
+    "PROJETO HEPHAISTOS",
+    "CANDIDATA D",
+    "SETI",
+    "FREEMAN DYSON",
+    "RADIOGALÁXIA",
+    "NÚCLEO GALÁCTICO ATIVO",
+    "VLA",
+    "VERY LARGE ARRAY",
+    "RADIOASTRONOMIA",
+    "INTERFEROMETRIA",
+    "NRAO",
+    "TELESCÓPIO JAMES WEBB",
+    "MIRI",
+    "WISE",
+    "GAIA DR3",
+    "ANÃS VERMELHAS",
+    "HOT DOGS",
+    "GALÁXIAS OBSCURECIDAS POR POEIRA",
+    "EMISSÃO SÍNCROTRON",
+    "ÍNDICE ESPECTRAL",
+    "ESPALHAMENTO COMPTON INVERSO",
+    "DESVIO PARA O VERMELHO",
+    "INFRAVERMELHO MÉDIO",
+    "UNAM",
+    "REVISTA MEXICANA DE ASTRONOMÍA Y ASTROFÍSICA",
+    "VIDA EXTRATERRESTRE"
+  ],
+  "meta_texto": {
+    "chamada": "📡 Uma fonte de rádio surgiu ao lado de uma candidata a esfera de Dyson, mas, segundo o estudo, a explicação é natural: uma galáxia muito distante! 🌌",
+    "manchete": "🚨 FONTE DE RÁDIO AO LADO DA CANDIDATA D A ESFERA DE DYSON VEM DE UMA GALÁXIA DISTANTE, DIZ ESTUDO 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra como Luis F. Rodríguez, da UNAM, no México, analisou dados de arquivo do radiotelescópio VLA e achou uma fonte de rádio fraca a 0,78 segundo de arco da candidata D. 📡",
+      "🌌 Você vai ver por que, segundo o autor, ela tem cara de radiogaláxia: fica quase sobre a galáxia distante que o Webb achou atrás da estrela e tem potência compatível com a de núcleos galácticos ativos. 🔭",
+      "⚠️ A própria estrela não emite rádio detectável. Para Rodríguez, das sete candidatas originais do Projeto Hephaistos, só a F continua viável, e nenhuma foi confirmada como esfera de Dyson. 🛰️"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#EsferaDeDyson",
+      "#DysonSphere",
+      "#Tecnoassinaturas",
+      "#SETI",
+      "#ProjetoHephaistos",
+      "#Radioastronomia",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "Esfera de Dyson: rádio perto da candidata D vem de galáxia, diz estudo",
+    "alternativos": [
+      "Esfera de Dyson: das sete candidatas originais, só F resiste, diz estudo",
+      "Esfera de Dyson: dados do VLA ligam candidata D a uma radiogaláxia"
+    ],
+    "linha_fina": "Análise de dados de arquivo do VLA acha rádio fraco deslocado da anã vermelha e quase sobre a galáxia vista pelo Webb, e o autor conclui que, das sete candidatas originais, só F segue viável.",
+    "meta_descricao": "Dados de arquivo do VLA indicam que o rádio ao lado da candidata D a esfera de Dyson vem de uma galáxia distante; a estrela segue calada.",
+    "slug": "esfera-de-dyson-candidata-d-radio-galaxia-distante",
+    "palavra_chave": "esfera de Dyson",
+    "secundarias": [
+      "candidata D",
+      "radiogaláxia",
+      "Projeto Hephaistos",
+      "tecnoassinaturas"
+    ],
+    "contagem_palavras": 818,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de uma pequena anã vermelha em primeiro plano contra um céu estrelado, com uma galáxia distante e empoeirada quase na mesma linha de visada logo atrás dela, cujo núcleo compacto brilha em tons azulados de rádio, em cores falsas, um pouco deslocado para o lado da estrela.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração científica de uma radiogaláxia vista de perto: um núcleo galáctico ativo, com um disco de poeira aquecida em volta de um buraco negro supermassivo, lança um jato estreito de plasma de um lado só, com a emissão de rádio em cores falsas e o disco tênue da galáxia ao fundo.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção artística de várias antenas parabólicas brancas de um radiotelescópio, enfileiradas sobre trilhos num deserto plano cercado de montanhas, apontadas para um céu noturno estrelado em que se destaca um tênue ponto avermelhado, sem pessoas.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}

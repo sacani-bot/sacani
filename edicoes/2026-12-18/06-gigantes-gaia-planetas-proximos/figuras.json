@@ -1,0 +1,32 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 4,
+    "legenda_original": "Figure 1. Parameter space explored in this work. Left part: occurrence rate density map (d2N/(d ln P d ln Rp) per 100 stars) for the TESS-SPOC FGK main-sequence stars from Paper I. Right part: the selected Gaia DR4 sample of outer giant planets around the same stars. The period axis is broken between the two panels, which have separate vertical axes. For illustration only, the mass axis is scaled so that 0.01 and 50 MJ align with 2 and 20 R⊕, respectively. The thin black lines link inner TESS planet candidates and their corresponding outer companions in the same systems.",
+    "legenda_pt": "À esquerda, um mapa mostra a taxa de ocorrência medida com o TESS, isto é, quantos planetas de órbita curta há, em média, a cada 100 estrelas parecidas com o Sol, por período (0,5 a 16 dias) e por raio (2 a 20 vezes o da Terra), em cores que vão do roxo (raro) ao amarelo (comum). À direita, depois de uma quebra no eixo do período, estão os candidatos a gigante do Gaia DR4, dispostos por período e por massa, em massas de Júpiter (eixo alinhado ao de raio só para ilustração), e coloridos pela probabilidade de serem planetas, de azul (baixa) a vermelho (alta). Linhas ligam os 12 candidatos internos aos gigantes, circulados, dos 11 sistemas que têm os dois tipos de planeta.",
+    "alt": "Dois painéis lado a lado: à esquerda, grade de quadrados do roxo ao amarelo com doze pontos pretos e barras de erro; à direita, nuvem de pontos azuis, brancos e vermelhos, alguns circulados, ligados por linhas cinzentas aos pontos da esquerda.",
+    "credito": "Crédito: Cui et al. (2026), preprint (submetido à MNRAS Letters), arXiv:2612.27197 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2. Upper panel: posterior of f for each radius bin. Lower panel: our f for 2–20 and 2–4 R⊕ (red), compared with published values (from top to bottom: Zhu & Wu 2018; Bryan et al. 2019; Rosenthal et al. 2022; Bonomo et al. 2023; Bryan & Lee 2024; Gajendran et al. 2024; Zhu 2024; Van Zandt et al. 2025; Bryan & Lee 2025; Bonomo et al. 2025; Lefèvre-Forján & Mulders 2025; Chen et al. 2026; Liu et al. 2026; Ruggieri et al. 2026; Rochon et al. 2026; Lammers et al. 2026); labels mark subsamples. Points show medians and bars 68 per cent intervals. Where a study gives the conditional and field rates separately, we draw each from a split normal distribution with its quoted uncertainties and take the percentiles of their ratio. Dashed lines mark f = 1.",
+    "legenda_pt": "No alto, as curvas mostram a probabilidade dos valores do fator de aumento f, que diz quantas vezes os planetas de órbita curta são mais comuns em estrelas com gigante do Gaia, em cada faixa de raio: preto, 2 a 20 raios terrestres; azul, 2 a 4; laranja, 4 a 8; verde, 8 a 20. Embaixo, o resultado deste estudo, em vermelho, aparece ao lado de valores de 16 trabalhos anteriores (alguns calculados pelos autores a partir das taxas publicadas), com pontos nas medianas e barras nos intervalos de 68%. A linha tracejada marca f = 1, e a maioria dos pontos fica à direita dela.",
+    "alt": "Dois painéis empilhados: no alto, quatro curvas assimétricas em preto, azul, laranja e verde e uma linha vertical tracejada; embaixo, lista de estudos com pontos pretos e barras horizontais, e dois pontos vermelhos no fim.",
+    "credito": "Crédito: Cui et al. (2026), preprint (submetido à MNRAS Letters), arXiv:2612.27197 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Figure 3. Posterior results of our robustness tests of f. The median and 68 per cent interval are shown for 2–20 R⊕ (black) and 2–4 R⊕ (blue), for the fiducial analysis and each variant described in Section 5.1.",
+    "legenda_pt": "Cada linha mostra o fator de aumento f calculado de um jeito: no topo, a análise principal; abaixo, seis variantes com mudanças na amostra, como limitar os gigantes a 13 massas de Júpiter, aceitar só os candidatos mais confiáveis do Gaia ou só os do TESS com confiabilidade acima de 0,99. Os pontos marcam as medianas, e as barras, os intervalos de 68%, em preto para planetas de 2 a 20 raios terrestres e em azul para os de 2 a 4. Todas as barras ficam à direita da linha tracejada de f = 1, uma delas por muito pouco.",
+    "alt": "Gráfico com sete linhas rotuladas, cada uma com um ponto preto e um azul sobre barras horizontais, e uma linha vertical tracejada perto da esquerda de um eixo de 0 a 10.",
+    "credito": "Crédito: Cui et al. (2026), preprint (submetido à MNRAS Letters), arXiv:2612.27197 · CC BY 4.0"
+  }
+]

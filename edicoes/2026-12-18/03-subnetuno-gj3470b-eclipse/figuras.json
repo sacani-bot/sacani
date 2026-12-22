@@ -1,0 +1,132 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 5,
+    "legenda_original": "The white light curves for NRS1 (top) and NRS2 (bottom) for all three reductions, binned with 10 points per bin. The differences between reductions are smaller than both the individual error bars as well as the variability in the light curve. There is no clear eclipse signal in any of the three reductions.",
+    "legenda_pt": "O brilho total do sistema GJ 3470 durante as pouco mais de quatro horas e meia de observação do James Webb, em 4 de novembro de 2023, no detector NRS1 (em cima, de cerca de 2,9 a 3,7 µm) e no NRS2 (embaixo, de cerca de 3,9 a 5,1 µm). O eixo vertical é o fluxo normalizado; o horizontal, o tempo. As três cores são as três reduções independentes dos dados, com pontos agrupados de dez em dez. As curvas quase se sobrepõem, e nenhuma mostra a queda de brilho que o eclipse do planeta produziria.",
+    "alt": "Dois gráficos empilhados de fluxo contra o tempo, cada um com três linhas sobrepostas em azul, verde e laranja, com pequenas barras de erro; a de cima desce suavemente da esquerda para a direita, a de baixo oscila em torno de um valor constante.",
+    "credito": "Crédito: Flagg et al. (2026), The Astronomical Journal (aceito), arXiv:2612.25669 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 6,
+    "legenda_original": "Light curves for each of the wavelength bins for the Eureka! reduction. The darker color is the binned version of each light curve.",
+    "legenda_pt": "A observação do Webb dividida em dez faixas de cor do infravermelho, cada uma com 0,2 µm de largura, de 3,0 µm (embaixo) a 5,0 µm (em cima), na redução feita com o programa Eureka!. Cada faixa foi deslocada na vertical para não encobrir as outras; o eixo horizontal é o tempo. Os pontos claros são as medidas individuais, e os escuros, as médias de grupos de pontos. Em nenhuma das dez faixas aparece o degrau de queda e de retorno do brilho que marcaria o eclipse.",
+    "alt": "Dez faixas horizontais de pontos coloridos empilhadas de baixo para cima, do roxo ao vermelho, cada uma rotulada com um comprimento de onda de 3,0 a 5,0 micrômetros; todas são quase planas, com leve inclinação nas de baixo.",
+    "credito": "Crédito: Flagg et al. (2026), The Astronomical Journal (aceito), arXiv:2612.25669 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 6,
+    "legenda_original": "The timing of our observations, along with the distribution of ingress start times and egress end times from our 5,000,000 draws for our Monte Carlo simulation.",
+    "legenda_pt": "Por que a equipe acredita que o Webb olhava na hora certa. O eixo horizontal é o tempo em fração de dia, contado a partir do início de 4 de novembro de 2023 na escala de datas do artigo; o vertical conta casos. As linhas verde-escura e vermelho-escura marcam o começo e o fim da observação; as azul-claras, o eclipse previsto para órbita circular. Os histogramas verde e rosa mostram onde caíram o início e o fim do eclipse em 5 milhões de sorteios das órbitas excêntricas possíveis: todos dentro da janela.",
+    "alt": "Gráfico de barras com dois picos estreitos, um verde e outro rosa, entre linhas verticais: uma verde-escura à esquerda, uma vermelho-escura à direita e duas azul-claras no meio.",
+    "credito": "Crédito: Flagg et al. (2026), The Astronomical Journal (aceito), arXiv:2612.25669 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 7,
+    "legenda_original": "The fraction of the eclipse observed with our JWST observations assuming the transit mid-point and period from the TESS data. If there is a circular or near-circular orbit, we observed the entirety of the eclipse. If the eccentricity and angle of periastron are exactly that from the RV analysis (marked by the red square), we also observed the entire eclipse.",
+    "legenda_pt": "Mapa de quanto do eclipse caberia na janela do Webb para cada combinação de excentricidade da órbita (eixo vertical, de 0 a 0,2) e argumento do periastro (horizontal, de 0 a 360 graus), usando os horários de trânsito medidos pelo TESS. Amarelo indica o eclipse inteiro observado; roxo-escuro, o eclipse perdido. Órbitas circulares ou quase circulares ficam todas no amarelo. O quadradinho vermelho marca a órbita das velocidades radiais (excentricidade 0,125 e −83,4 graus, o mesmo que cerca de 277 graus), dentro da faixa amarela, perto de sua borda.",
+    "alt": "Mapa colorido com fundo roxo-escuro e uma grande região amarela em forma de dois arcos que sobem como colunas, com faixas de verde e azul nas bordas; um pequeno quadrado vermelho aparece perto da borda direita de uma das colunas.",
+    "credito": "Crédito: Flagg et al. (2026), The Astronomical Journal (aceito), arXiv:2612.25669 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 8,
+    "legenda_original": "The emission spectra generated for all three pipelines for both sets of fixed orbital parameters with e=0.125 on top and e=0 on the bottom. Both spectra appear featureless.",
+    "legenda_pt": "O espectro de emissão do lado diurno de GJ 3470 b medido pelo Webb: em cada faixa de comprimento de onda (eixo horizontal), a razão entre o brilho do planeta e o da estrela, em partes por milhão (eixo vertical). Em cima, os ajustes supõem a órbita excêntrica (excentricidade 0,125); embaixo, a circular. Azul, verde e laranja são as três reduções independentes. Os valores oscilam em torno de zero (linha tracejada), com incertezas de dezenas de partes por milhão e sem nenhuma feição espectral: o sinal do planeta não aparece.",
+    "alt": "Dois gráficos empilhados com cruzes coloridas em azul, verde e laranja, formadas por barras horizontais e verticais, espalhadas acima e abaixo de uma linha tracejada cinza no zero.",
+    "credito": "Crédito: Flagg et al. (2026), The Astronomical Journal (aceito), arXiv:2612.25669 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 8,
+    "legenda_original": "The emission spectra generated for the Eureka! pipeline with e=0.125 in comparison to the data from Spitzer. The data from JWST is consistent with our updated reduction of the Spitzer data with POET.",
+    "legenda_pt": "O Webb diante do Spitzer, em partes por milhão do brilho da estrela. As cruzes azuis são o espectro do Webb (redução Eureka!, órbita excêntrica). As barras largas cobrem as bandas de 3,6 e 4,5 µm do Spitzer: em rosa, o valor de 3,6 µm de Benneke e colegas (2019); em vinho, a reanálise deste trabalho, 53 ± 55 ppm em 3,6 µm. Em 4,5 µm, a barra vinho fica perto de 3 ppm, o valor de 2019, embora o texto do artigo dê 14 ± 31 ppm à reanálise. Os valores novos ficam perto de zero, como os do Webb.",
+    "alt": "Gráfico com cruzes azuis pequenas perto de uma linha tracejada no zero, uma barra horizontal larga rosa no alto, à esquerda, e duas barras largas vinho com barras de erro verticais, uma mais alta à esquerda e outra rente ao zero à direita.",
+    "credito": "Crédito: Flagg et al. (2026), The Astronomical Journal (aceito), arXiv:2612.25669 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 9,
+    "legenda_original": "Blackbody curves of different temperatures in comparison with our upper limit emission spectrum. We find that all of our data is consistent with blackbodies <600 K.",
+    "legenda_pt": "Os triângulos pretos são os limites superiores (com cerca de 95% de confiança, o chamado 2σ) para o brilho do planeta em cada faixa do Webb, em partes por milhão do brilho da estrela. As curvas mostram quanto um planeta que irradiasse como corpo negro a 500, 600, 700 ou 800 K emitiria em cada comprimento de onda. As mais quentes ultrapassam vários dos limites; segundo os autores, todos os dados são compatíveis com corpos negros abaixo de 600 K, o teto adotado para o lado diurno.",
+    "alt": "Gráfico com quatro curvas que sobem da esquerda para a direita, em vermelho-escuro, vermelho, laranja e amarelo, e dez triângulos pretos apontando para baixo espalhados entre elas.",
+    "credito": "Crédito: Flagg et al. (2026), The Astronomical Journal (aceito), arXiv:2612.25669 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 9,
+    "legenda_original": "Brightness temperatures upper limits, plotted with parametric functions representing the brightness temperature as a function of wavelength given a blackbody temperature and an albedo.",
+    "legenda_pt": "Limites superiores de 2σ para a temperatura de brilho do lado diurno em cada faixa do Webb (triângulos vermelhos), isto é, a temperatura que um corpo negro precisaria ter para emitir o brilho medido naquela cor. Os limites são mais altos nas faixas mais curtas. As curvas vêm de um modelo simples que soma a emissão de um corpo negro de 400, 500 ou 600 K à luz da estrela refletida, controlada pelo albedo geométrico (Ag). Segundo os autores, corpos negros de até 600 K, com albedos geométricos de 0 a 0,9, são compatíveis com os dados.",
+    "alt": "Gráfico de temperatura contra comprimento de onda com dez triângulos vermelhos apontando para baixo, uma linha azul horizontal em 600 kelvins e várias curvas pontilhadas e tracejadas em rosa, verde-água e azul que descem da esquerda para a direita.",
+    "credito": "Crédito: Flagg et al. (2026), The Astronomical Journal (aceito), arXiv:2612.25669 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 11,
+    "legenda_original": "Planet-to-star flux ratio spectrum of GJ 3470 b (black circles) compared to SCARLET self-consistent atmospheric models for atmospheric metallicites of 1 and 100 times solar, cloud top pressures of 100 bar (red), 10 mbar (green), and 0.1 mbar (blue), and Bond albedos of 0 and 0.5. High-altitude clouds that are opaque at the wavelengths covered by NIRSpec G395H, and/or an elevated Bond albedo, are needed to reproduce the lack of observed spectral features and the non-detection of an eclipse. The measured Spitzer eclipse depths measured with POET (orange squares) are shown for comparison.",
+    "legenda_pt": "Os dados do Webb (círculos pretos) e do Spitzer reanalisado (quadrados laranja) diante de doze atmosferas simuladas com o código SCARLET. Cada painel combina uma metalicidade, de 1 ou 100 vezes a do Sol, com um albedo de Bond, 0 em cima e 0,5 embaixo; as cores indicam o topo das nuvens: sem nuvens (vermelho), a 10 milibares (verde) ou a 0,1 milibar (azul). Nos modelos sem nuvens e pouco refletores, a emissão prevista fica bem acima da medida; nuvens altas, albedo alto ou ambos reproduzem a falta de sinal.",
+    "alt": "Quatro gráficos em grade dois por dois, cada um com curvas vermelha, verde e azul, círculos pretos com barras de erro e quadrados laranja com barras largas; nos dois gráficos de cima a curva vermelha é a que sobe mais alto.",
+    "credito": "Crédito: Flagg et al. (2026), The Astronomical Journal (aceito), arXiv:2612.25669 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 15,
+    "legenda_original": "Differences in the derived mid-transit times between the circular orbit and the eccentric orbit. The mean difference between the two cases is 0.70 seconds and the median transit error is ∼69 seconds. Therefore, the timing between the two cases are consistent wit each other.",
+    "legenda_pt": "Diferença, em segundos, entre o horário central de cada trânsito medido pelo TESS supondo órbita excêntrica (excentricidade 0,125) e supondo órbita circular, em função do número do trânsito, a chamada época. Os pontos da esquerda são trânsitos de 2021, e os da direita, de 2023. As diferenças ficam perto de zero, em média 0,70 segundo, muito menores que as barras de erro, de cerca de 69 segundos: a hipótese sobre a forma da órbita quase não muda os horários medidos.",
+    "alt": "Gráfico de pontos azuis com longas barras de erro verticais, agrupados em dois blocos, um à esquerda e outro à direita, todos sobre uma linha tracejada horizontal no zero.",
+    "credito": "Crédito: Flagg et al. (2026), The Astronomical Journal (aceito), arXiv:2612.25669 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure A2",
+    "pagina": 17,
+    "legenda_original": "O-C Plot for the GJ 3470 b TESS mid-transit times.",
+    "legenda_pt": "Diagrama O−C (observado menos calculado) dos trânsitos de GJ 3470 b registrados pelo TESS, na solução de órbita circular: para cada trânsito, quanto o horário medido se adiantou ou se atrasou, em minutos, em relação ao previsto pela efeméride. Os pontos da esquerda são de 2021, e os da direita, de 2023. Os desvios se espalham em torno de zero, quase todos dentro de dois minutos, e os autores os consideram compatíveis com os erros de medida: não há sinal de variação nos horários dos trânsitos.",
+    "alt": "Gráfico de pontos azuis com barras de erro verticais em dois grupos, à esquerda e à direita, espalhados acima e abaixo de uma linha tracejada horizontal no zero.",
+    "credito": "Crédito: Flagg et al. (2026), The Astronomical Journal (aceito), arXiv:2612.25669 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure A3",
+    "pagina": 17,
+    "legenda_original": "Lomb-Scargle periodogram of the GJ 3470 b O-C plot. The standard False-Alarm Probabilities (FAP) of 1%, 5%, and 10% are shown. No signal is found above the FAP values. Therefore, we find no evidence of periodicity in the O-C plot.",
+    "legenda_pt": "Periodograma de Lomb-Scargle dos adiantamentos e atrasos dos trânsitos de GJ 3470 b: uma busca por repetições periódicas nesses desvios. O eixo horizontal é a frequência, em ciclos por trânsito, e o vertical, a força de cada período possível. As linhas azuis horizontais marcam os níveis de probabilidade de alarme falso de 10%, 5% e 1%. A curva laranja fica bem abaixo das três em toda a faixa: nenhuma periodicidade se destaca do ruído, o que reforça a ausência de variações nos horários dos trânsitos.",
+    "alt": "Gráfico com uma curva laranja em zigue-zague perto da base, que oscila mais à direita, e três linhas azuis horizontais, pontilhada, tracejada e de traço e ponto, no alto.",
+    "credito": "Crédito: Flagg et al. (2026), The Astronomical Journal (aceito), arXiv:2612.25669 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure B4",
+    "pagina": 18,
+    "legenda_original": "Eclipse depths from each individual Spitzer observation (blue) overlaid on the 1σ confidence region from the joint fit (gray). There is significant scatter in the 3.6 µm eclipse depths, highlighting the correlated noise at this wavelength. As noted in the text, the individual eclipses have low signal and inconsistent timings; these eclipse depths should be treated with caution and the joint fit should be treated as the true measurement.",
+    "legenda_pt": "Profundidade medida em cada um dos 20 eclipses observados pelo Spitzer, dez em 3,6 µm (em cima) e dez em 4,5 µm (embaixo), em partes por milhão do brilho da estrela (pontos azuis), sobre a faixa cinza de 1σ do ajuste conjunto. Em 3,6 µm os valores isolados se espalham de cerca de 100 a mais de 800 ppm, indício de ruído correlacionado nesse comprimento de onda. Como cada eclipse isolado tem sinal fraco e horário mal definido, os autores recomendam tomar o ajuste conjunto como a medida verdadeira.",
+    "alt": "Dois gráficos empilhados com dez pontos azuis e barras de erro verticais cada um, sobre uma faixa cinza horizontal perto do zero; no de cima os pontos variam muito de altura, no de baixo ficam mais baixos e próximos entre si.",
+    "credito": "Crédito: Flagg et al. (2026), The Astronomical Journal (aceito), arXiv:2612.25669 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  }
+]

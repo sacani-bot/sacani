@@ -1,0 +1,87 @@
+{
+  "cartola": "EXOPLANETAS · GAIA E TESS",
+  "titulo": "Planetas de órbita curta são cerca de três vezes mais comuns em estrelas com gigantes vistos pelo Gaia",
+  "linha_fina": "Estudo de Warwick, ainda sem revisão por pares, cruza dados do TESS e do Gaia DR4 e favorece a formação conjunta em discos ricos em sólidos",
+  "chamada_redes": "🪐 Planetas de órbita curta achados pelo TESS são cerca de três vezes mais comuns em estrelas com candidatos a super-Júpiter vistos pelo Gaia.\n🔭 O estudo da Universidade de Warwick, ainda sem revisão por pares, cruzou dados dos dois satélites em 2,1 milhões de estrelas parecidas com o Sol.\n#Exoplanetas #Exoplanets #Gaia #TESS",
+  "tags_blog": [
+    "EXOPLANETAS",
+    "GAIA",
+    "GAIA DR4",
+    "TESS",
+    "ESA",
+    "NASA",
+    "UNIVERSIDADE DE WARWICK",
+    "ASTROMETRIA",
+    "MÉTODO DO TRÂNSITO",
+    "VELOCIDADE RADIAL",
+    "SUBNETUNOS",
+    "SUPER-TERRAS",
+    "SUPER-JÚPITERES",
+    "JÚPITERES QUENTES",
+    "JÚPITERES FRIOS",
+    "PLANETAS GIGANTES",
+    "FORMAÇÃO PLANETÁRIA",
+    "ARQUITETURA DE SISTEMAS PLANETÁRIOS",
+    "DISCO PROTOPLANETÁRIO",
+    "LINHA DE NEVE",
+    "METALICIDADE",
+    "ANÃS MARRONS",
+    "DESERTO DAS ANÃS MARRONS",
+    "RUWE",
+    "RAVEN",
+    "TAXA DE OCORRÊNCIA DE PLANETAS",
+    "ESTATÍSTICA BAYESIANA",
+    "MNRAS LETTERS",
+    "ARXIV",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 6025,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Close-in planets are more common around stars with Gaia DR4 giant planets (Kaiming Cui, David J. Armstrong, Andreas Hadjigeorghiou e Marina Lafarga, Universidade de Warwick; arXiv:2612.27197v1, enviado em 16 de dezembro de 2026; preprint submetido à MNRAS Letters, sem revisão por pares)",
+      "url": "https://arxiv.org/abs/2612.27197",
+      "papel": "fonte primária: texto integral lido em PDF (versão v1, 6 páginas), origem de todos os dados, citações e das 3 figuras, reproduzidas sob a licença CC BY 4.0"
+    },
+    {
+      "titulo": "Página do artigo no arXiv (DOI 10.48550/arXiv.2612.27197)",
+      "url": "https://doi.org/10.48550/arXiv.2612.27197",
+      "papel": "conferência da data e da hora de envio, do estágio de publicação (submetido à MNRAS Letters), da categoria e da licença"
+    },
+    {
+      "titulo": "Close-in Planets Are More Common Around Stars With Gaia DR4 Giant Planets (Astrobiology.com, 18 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/18/close-in-planets-are-more-common-around-stars-with-gaia-dr4-giant-planets/",
+      "papel": "post que levou o estudo à edição; reproduz o resumo e a página do arXiv"
+    },
+    {
+      "titulo": "An Excess of Gaia Giant Planets in Systems of Small Inner Planets (Caleb Lammers, Juan I. Espinoza-Retamal e Joshua N. Winn; arXiv:2612.15481, enviado em 9 de dezembro de 2026; preprint submetido à ApJL)",
+      "url": "https://arxiv.org/abs/2612.15481",
+      "papel": "página do arXiv lida para os números, a data de envio e o estágio do estudo independente citado pelos autores"
+    },
+    {
+      "titulo": "Gaia Data Release 4: The Exoplanet Candidate Catalogue (Colaboração Gaia, A. Sozzetti e outros; arXiv:2612.15775, enviado em 9 de dezembro de 2026)",
+      "url": "https://arxiv.org/abs/2612.15775",
+      "papel": "página do arXiv lida para o tamanho do catálogo de candidatos do DR4 (cerca de 8.200 candidatos astrométricos, uns 3.600 abaixo de 13 massas de Júpiter)"
+    },
+    {
+      "titulo": "Space Today (13 de dezembro de 2026). Terceiro planeta de PDS 70 e um gigante que orbita duas estrelas abrem a lista de confirmados do Gaia DR4",
+      "url": "https://claude.ai/artifact/EZd4AGVfy9HZBvJb93FVoC",
+      "papel": "reportagem anterior da newsletter, consultada para a data de divulgação do DR4 (2 de dezembro de 2026) e o fim das observações do Gaia"
+    },
+    {
+      "titulo": "Space Today (14 de dezembro de 2026). Gaia DR4 traz 2,8 bilhões de fontes e, pela primeira vez, todas as medidas individuais por trás delas",
+      "url": "https://claude.ai/artifact/5WLdYv9MhVugh9d5CUnfj2",
+      "papel": "reportagem anterior da newsletter, consultada para manter coerentes os dados do lançamento do Gaia, os 66 meses do DR4 e a previsão do DR5"
+    },
+    {
+      "titulo": "Gaia Data Release scenario (ESA, páginas da missão Gaia)",
+      "url": "https://www.cosmos.esa.int/web/gaia/release",
+      "papel": "conferência da data de divulgação do DR4 (2 de dezembro de 2026, 66 meses de dados) e da previsão do DR5 (10,5 anos de dados, não antes do fim de 2030)"
+    },
+    {
+      "titulo": "Gaia end of observations (ESA)",
+      "url": "https://www.cosmos.esa.int/web/gaia/end-of-observations",
+      "papel": "conferência do fim das observações científicas do Gaia, em 15 de janeiro de 2025"
+    }
+  ]
+}

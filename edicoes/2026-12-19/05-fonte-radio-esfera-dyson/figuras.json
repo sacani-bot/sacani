@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. VLA contour 4.42 GHz image of the Candidate D region. Contours are -4, -3, 3, 4, 6, 8, and 10 times 12 μJy beam−1, the rms noise in this region of the image. The synthesized beam (2.″01 × 1.″27; +82°) is shown in the bottom left corner. The cross marks the VLA centroid of the radio source, the circle the mid-IR JWST position and the star the optical Gaia DR3 position of Candidate D, precessed as described in the text.",
+    "legenda_pt": "Mapa de rádio do VLA a 4,42 gigahertz em torno da candidata D, com ascensão reta no eixo horizontal e declinação no vertical. As curvas cheias são contornos de brilho, de 3 a 10 vezes o ruído de 12 microjanskys por feixe, e a tracejada marca um valor negativo, efeito do próprio ruído. A cruz é o centro da fonte de rádio; o círculo, a galáxia vista pelo Webb; o símbolo de estrela, a posição da anã M levada à data das observações. A elipse no canto é o feixe sintetizado do VLA, que define a resolução. A fonte não coincide com a estrela e fica mais perto da galáxia.",
+    "alt": "Gráfico em preto e branco com eixos de ascensão reta e declinação: cinco curvas fechadas concêntricas no centro, uma cruz no meio delas, um pequeno círculo à esquerda da cruz, um símbolo de estrela logo abaixo, uma pequena curva tracejada à esquerda, outra curva pequena à direita e uma elipse dentro de um retângulo no canto inferior esquerdo.",
+    "credito": "Crédito: Rodríguez (2026), Revista Mexicana de Astronomía y Astrofísica (aceito), arXiv:2612.25796 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Figure 2. VLA contour 4.42 GHz image of the Candidate G region. Contours are -4, -3, 3, 6, 15, 30, 50, 80, 120, 160, 200, 300, 400 and 500 times 35 μJy beam−1, the rms noise in the vicinity of the radio source. The synthesized beam (1.″83 × 1.″38; +81°) is shown in the bottom left corner. The cross marks the VLA centroid of the radio source and the star the optical Gaia DR3 position of Candidate G, precessed as described in the text.",
+    "legenda_pt": "O mesmo tipo de mapa do VLA a 4,42 gigahertz, agora em torno da candidata G. Os contornos concêntricos vão de 3 a 500 vezes o ruído local de 35 microjanskys por feixe, sinal de que a radiogaláxia VLASS J233532.86−000424.9 é muito mais brilhante que a fonte de D. A cruz marca o centro da radiogaláxia; o símbolo de estrela, à direita, é a posição da anã M levada à data das observações, uns 5 segundos de arco a oeste. A elipse no canto é o feixe sintetizado do VLA.",
+    "alt": "Gráfico em preto e branco com eixos de ascensão reta e declinação: cerca de uma dúzia de curvas ovais concêntricas no centro, com uma cruz no meio, um símbolo de estrela isolado à direita, uma curva tracejada e uma pequena curva no alto à esquerda e uma elipse dentro de um retângulo no canto inferior esquerdo.",
+    "credito": "Crédito: Rodríguez (2026), Revista Mexicana de Astronomía y Astrofísica (aceito), arXiv:2612.25796 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 4,
+    "legenda_original": "Figure 3. Angular size of the major axis of VLASS J233532.86−000424.9 as a function of frequency. The dashed line is the least-squares fit described in the text.",
+    "legenda_pt": "Tamanho angular do eixo maior da radiogaláxia VLASS J233532.86−000424.9, em milissegundos de arco, em função da frequência, ambos em escala logarítmica. Cada ponto, com sua barra de erro, vem de uma janela espectral do VLA entre cerca de 2,4 e 6,5 gigahertz; a linha tracejada é o ajuste de uma lei de potência. A fonte parece encolher à medida que a frequência sobe. Para o autor, a explicação mais provável é que os lóbulos, que pesam mais nas frequências baixas, cedam espaço ao núcleo compacto.",
+    "alt": "Gráfico de dispersão com 28 pontos pretos e barras de erro verticais, em dois grupos, que descem da esquerda para a direita ao longo de uma linha reta tracejada; o eixo horizontal é o logaritmo da frequência e o vertical, o logaritmo do tamanho angular.",
+    "credito": "Crédito: Rodríguez (2026), Revista Mexicana de Astronomía y Astrofísica (aceito), arXiv:2612.25796 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 4,
+    "legenda_original": "Figure 4. Flux density of VLASS J233532.86−000424.9 as a function of frequency. The dashed line is the least-squares fit to the broken power law described in the text.",
+    "legenda_pt": "Densidade de fluxo da mesma radiogaláxia, em milijanskys, em função da frequência, os dois eixos em escala logarítmica. Os pontos vêm das janelas espectrais do VLA, e o brilho cai de uns 27 para uns 19 milijanskys, pela leitura aproximada do gráfico. A linha tracejada é uma lei de potência quebrada, quase plana nas frequências baixas e mais inclinada acima da frequência de quebra, perto de 3,5 gigahertz. Para o autor, a curvatura sugere perda de energia cinética dos elétrons mais energéticos, possivelmente por espalhamento Compton inverso.",
+    "alt": "Gráfico com 28 pontos pretos e pequenas barras de erro, em dois grupos, que descem da esquerda para a direita ao longo de uma linha tracejada levemente curvada para baixo; o eixo horizontal é o logaritmo da frequência e o vertical, o logaritmo da densidade de fluxo.",
+    "credito": "Crédito: Rodríguez (2026), Revista Mexicana de Astronomía y Astrofísica (aceito), arXiv:2612.25796 · CC BY 4.0"
+  }
+]

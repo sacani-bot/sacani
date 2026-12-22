@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "KEPLER-12B",
+    "JÚPITER QUENTE",
+    "EXOPLANETAS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NIRSPEC",
+    "MIRI",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "NUVENS DE EXOPLANETAS",
+    "MICROFÍSICA DE NUVENS",
+    "NUVENS MINERAIS",
+    "SILICATOS",
+    "FORSTERITA",
+    "ÓXIDO DE ALUMÍNIO",
+    "CORÍNDON",
+    "DIÓXIDO DE TITÂNIO",
+    "LIMBO DA MANHÃ",
+    "LIMBO DA TARDE",
+    "ACOPLAMENTO DE MARÉ",
+    "CORRENTE DE JATO",
+    "MODELO DE CIRCULAÇÃO GERAL",
+    "CARMA",
+    "PICASO",
+    "METALICIDADE",
+    "MISSÃO KEPLER",
+    "NASA",
+    "SPACE TELESCOPE SCIENCE INSTITUTE",
+    "UNIVERSIDADE DE MICHIGAN",
+    "THE ASTROPHYSICAL JOURNAL"
+  ],
+  "meta_texto": {
+    "chamada": "🌅 Num planeta gigante a uns 2.900 anos-luz, o amanhecer é nublado e o entardecer é limpo, e o vento pode ser o motivo!",
+    "manchete": "🚨 AMANHECER NUBLADO, ENTARDECER LIMPO: SIMULAÇÕES RECRIAM O CÉU DIVIDIDO DE KEPLER-12B, MAS UM MINERAL NÃO FECHA A CONTA 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra como o James Webb flagrou o júpiter quente Kepler-12b com a borda do amanhecer abafada por nuvens e a do entardecer limpa, com 650 °C de diferença entre elas. 🪐",
+      "💨 Você vai ver como simulações com um jato equatorial de até 4,5 km/s levam ar quente do lado diurno até o entardecer e apagam ali as nuvens de silicato. ☁️",
+      "💎 O vídeo explica por que os modelos só se aproximam dos dados quando os autores retiram à mão, do cálculo do espectro, o óxido de alumínio, o mineral do rubi, e que hipóteses podem explicar o sumiço dele. 🔭"
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#JamesWebb",
+      "#JWST",
+      "#Kepler12b",
+      "#JúpiterQuente",
+      "#NuvensMinerais",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Kepler-12b: modelos só recriam o céu 'dividido' sem o mineral do rubi",
+    "alternativos": [
+      "Sem óxido de alumínio, simulações recriam o céu dividido de Kepler-12b",
+      "Jato equatorial ajuda a limpar o entardecer de Kepler-12b em simulações"
+    ],
+    "linha_fina": "Modelos de nuvens minerais reproduzem a manhã nublada e a tarde limpa que o James Webb registrou no júpiter quente, mas só depois que os autores tiram à mão o óxido de alumínio do cálculo do espectro.",
+    "meta_descricao": "Kepler-12b: simulações recriam o amanhecer nublado e o entardecer limpo vistos pelo Webb, mas só sem o óxido de alumínio, o mineral do rubi.",
+    "slug": "kepler-12b-nuvens-minerais-amanhecer-entardecer-james-webb",
+    "palavra_chave": "Kepler-12b",
+    "secundarias": [
+      "James Webb",
+      "júpiter quente",
+      "óxido de alumínio",
+      "nuvens de silicato"
+    ],
+    "contagem_palavras": 822,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um gigante gasoso alaranjado e inflado passando diante de uma estrela amarela parecida com o Sol, visto em contraluz, com o anel fino de atmosfera aceso na borda do planeta, turvo e acinzentado por nuvens de grãos minerais de um lado e nítido e transparente do outro, contra um céu negro estrelado, sem textos nem rótulos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, close da borda de um gigante gasoso quente recortado contra a luz da estrela, com uma névoa fina e esbranquiçada de grãos minerais microscópicos cobrindo toda a alta atmosfera, como um véu de poeira de rocha por cima das nuvens mais densas abaixo, sem textos nem rótulos.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, ilustração em escala microscópica de grãos minerais em suspensão na alta atmosfera de um planeta gigante, alguns esverdeados e translúcidos, outros claros e brilhando, aquecidos pela luz intensa da estrela até se desfazerem em vapor, com o planeta e a estrela desfocados ao fundo, sem textos nem rótulos.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

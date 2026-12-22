@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem principal do comunicado",
+    "pagina": 1,
+    "legenda_original": "A collage of artist concepts highlighting the novel approaches proposed by the 2026 NIAC Phase II awardees for possible future missions. NASA, from left: Gyula Greschik, Dakota Labine, Ge-Cheng Zha, Kenneth Carpenter, Robert Hinshaw, John Mather, Christopher Carr",
+    "legenda_pt": "Montagem da NASA com ilustrações de sete dos onze conceitos selecionados para a Fase II do NIAC em 2026. Da esquerda para a direita: a vela solar em forma de fita, o estaleiro orbital ThinkPlatform, o avião marciano MAGGIE, o interferômetro lunar AeSI, a terapia MitoMars, o observatório híbrido HOEE, com a sombra estelar entre uma estrela e a Terra, e o retorno de amostras das nuvens de Vênus. São concepções artísticas de estudos financiados, não de missões aprovadas.",
+    "alt": "Faixa horizontal dividida em painéis diagonais: uma fita brilhante diante do Sol, uma nave com esfera branca sobre a Terra, um avião de asa longa sobre dunas de Marte, telescópios sobre rodas na Lua, astronautas e uma seringa, uma estrela tapada por um disco com a Terra embaixo e um foguete subindo.",
+    "credito": "Crédito: NASA; ilustrações de Gyula Greschik, Dakota Labine, Ge-Cheng Zha, Kenneth Carpenter, Robert Hinshaw, John Mather e Christopher Carr (2026) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Ilustração do AeSI",
+    "pagina": 1,
+    "legenda_original": "Artist illustration depicting a futuristic concept of a Lunar Long-Baseline Optical Imaging Interferometer: Artemis-enabled Stellar Imager (AeSI)",
+    "legenda_pt": "Concepção artística do Artemis-enabled Stellar Imager (AeSI), o interferômetro óptico proposto para a superfície da Lua: vários telescópios sobre plataformas com rodas, espalhados pelo solo lunar, apontam para o mesmo ponto do céu, e linhas claras no chão sugerem as ligações entre as unidades. Pela proposta, a luz captada pelos espelhos separados seria combinada para produzir imagens com nitidez muito maior que a de cada telescópio sozinho.",
+    "alt": "Telescópios montados sobre veículos de rodas espalhados pela superfície cinzenta da Lua, com feixes azulados apontando para o céu negro e colinas ao fundo.",
+    "credito": "Crédito: Kenneth Carpenter/NASA NIAC (2026) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Ilustração do MitoMars",
+    "pagina": 1,
+    "legenda_original": "Artist illustration depicting a futuristic concept of MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance",
+    "legenda_pt": "Esquema artístico do MitoMars. Ainda na Terra, um astronauta tem sangue coletado, e uma mitocôndria aparece num quadro. No espaço, um astronauta atingido por radiação mostra pontos vermelhos de dano no corpo, e uma seringa leva mitocôndrias até o astronauta recuperado, com a Lua e Marte ao fundo. A ilustração resume a ideia de levar mitocôndrias saudáveis a células danificadas pela radiação.",
+    "alt": "Ilustração em estilo de diagrama com três astronautas: um na Terra com tubo de coleta de sangue, outro com manchas vermelhas e símbolo de radiação, e um terceiro recebendo uma injeção, com uma mitocôndria desenhada num quadro e a Lua e Marte ao fundo.",
+    "credito": "Crédito: Robert Hinshaw/NASA NIAC (2026) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Ilustração do MAGGIE",
+    "pagina": 1,
+    "legenda_original": "Artist illustration depicting a futuristic concept of Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+    "legenda_pt": "Duas concepções artísticas do MAGGIE, avião elétrico movido a energia solar e capaz de decolar e pousar na vertical, que a equipe projeta com 14 metros de envergadura e 153 quilos. À esquerda, ele sobrevoa dunas e outros terrenos de Marte. À direita, voa diante de um paredão rochoso, com hélices ao longo da asa, e um detalhe mostra uma simulação do escoamento do ar em torno do perfil da asa, colorida pelo número de Mach.",
+    "alt": "Dois painéis: à esquerda, avião de asa longa e estreita, coberta de células solares, visto de cima sobre dunas alaranjadas; à direita, o mesmo avião com várias hélices voando junto a um penhasco marciano, com um quadro de simulação colorida do fluxo de ar.",
+    "credito": "Crédito: Ge-Cheng Zha/NASA NIAC (2026) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Ilustração do retorno de amostras de Vênus",
+    "pagina": 1,
+    "legenda_original": "Artist illustration depicting a futuristic concept of Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+    "legenda_pt": "Concepção artística do retorno de amostras da atmosfera e das nuvens de Vênus: um balão sustenta uma gôndola com um pequeno foguete, enquanto outro foguete sobe pela névoa amarelada rumo a uma nave em órbita, no alto da imagem. Os rótulos no canto mostram os três coletores do conceito, de partículas sólidas, de líquido e de gás.",
+    "alt": "Balão grande no alto, cabo descendo até uma gôndola com foguete, outro foguete subindo com chama alaranjada através de nuvens amareladas, um satélite no canto superior e três pequenos quadros rotulados Solid Sampler, Liquid Sampler e Gas Sampler.",
+    "credito": "Crédito: Christopher Carr/NASA NIAC (2026) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Ilustração da vela de fita",
+    "pagina": 1,
+    "legenda_original": "Artist illustration depicting a futuristic concept of the Ribbon: Structure Free Sail for Solar Polar Observation",
+    "legenda_pt": "Esquema da vela de fita (The Ribbon). A luz do Sol, representada por ondas e setas amarelas, incide sobre uma faixa fina, inclinada e coberta de ranhuras, que a desvia. Pequenas setas roxas ao longo da fita parecem indicar o empuxo, que, segundo a equipe, corre no sentido do comprimento. É um desenho conceitual da vela sem estrutura rígida, e não uma foto de equipamento.",
+    "alt": "Desenho sobre fundo preto: uma fita azul-clara estriada, inclinada, recebe ondas e setas amarelas vindas do Sol, no canto inferior esquerdo; setas amarelas saem para a direita e setas roxas correm ao longo da fita.",
+    "credito": "Crédito: Gyula Greschik/NASA NIAC (2026) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Ilustração do ALF",
+    "pagina": 1,
+    "legenda_original": "Artist illustration depicting a futuristic concept of Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+    "legenda_pt": "Fluxograma do Agnostic Life Finder (ALF) sobre uma paisagem marciana com um módulo de pouso. A amostra de água com sedimentos e biomoléculas passa por dessalinização, por um sonicador, que agita a amostra com ultrassom, e pela pilha de eletrodiálise do instrumento, que separa poliânions e policátions. As duas frações seguem para dosagem, hidrólise ou marcação e eletroforese capilar. Os resíduos líquidos podem ser descartados ou aproveitados como recurso local.",
+    "alt": "Diagrama de caixas e setas intitulado Agnostic Life Finder (ALF): From melted ice to data stream, sobre ilustração de terreno marciano com um módulo de pouso ao fundo e o subsolo em corte, em camadas; caixas para amostra, dessalinização, sonicador, pilha, poliânions, policátions e eletroforese capilar.",
+    "credito": "Crédito: Jan Spacek/NASA NIAC (2026) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Ilustração do STASH",
+    "pagina": 1,
+    "legenda_original": "Artist illustration depicting a futuristic concept of a revolutionary approach to interplanetary space travel: A multi-use physiologic suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+    "legenda_pt": "Desenho técnico em perspectiva que ilustra o projeto STASH na página da Fase II: peças cilíndricas e caixas sobre uma base, com componentes numerados de 1 a 7. A página da NASA não explica a numeração nem identifica cada peça.",
+    "alt": "Desenho técnico em tons de cinza de um conjunto com dois cilindros, caixas e uma placa de base, com círculos numerados de 1 a 7 apontando para as peças.",
+    "credito": "Crédito: Ryan Sprenger/NASA NIAC (2026) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Foto do STASH, Fase I (esquilo em hibernação)",
+    "pagina": 1,
+    "legenda_original": "Infrared photograph of a hibernating ground squirrel through an open side cap of the RESPYRS unit. The animal is in the characteristic curled, fetal position with the nose (left) tucked just behind the tail. Visible is the animals’ eye (closed) and ear (both just to the right of the tail). Seen on the top left is the designed viewing window, and on the far side of the chamber, the air circulation holes.",
+    "legenda_pt": "Foto real, em infravermelho, de um esquilo-terrestre que hiberna dentro da câmara do RESPYRS, tirada pela tampa lateral aberta. A imagem foi feita em laboratório na Terra, durante a fase anterior do projeto STASH, e não no espaço. O animal está enrolado na posição fetal típica, com o focinho encostado à cauda. No alto, à esquerda, aparece a janela de observação e, no fundo da câmara, os furos de circulação de ar.",
+    "alt": "Foto em preto e branco do interior de uma câmara metálica cilíndrica, com um pequeno animal peludo enrolado como uma bola no fundo e uma placa perfurada atrás dele.",
+    "credito": "Crédito: Ashley Hermans e Ryan Sprenger/NASA NIAC (página da Fase I do STASH, de 2024; foto sem data) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Foto do STASH, Fase I (RESPYRS e SABL)",
+    "pagina": 1,
+    "legenda_original": "RESPYRS (smaller, aluminum unit) integrating with SABL (larger unit) demonstrating a successful physical and mechanical interface between the two units.",
+    "legenda_pt": "Foto real do RESPYRS, a unidade menor, de alumínio, encaixado no SABL, a unidade maior, um laboratório biológico automatizado que, segundo a equipe, já existe na Estação Espacial Internacional. A imagem registra um teste em laboratório na Terra, da fase anterior do projeto STASH, que demonstrou o encaixe físico e mecânico entre as duas unidades.",
+    "alt": "Equipamento de laboratório: uma caixa maior com painel de conectores rotulados recebe, numa gaveta aberta, uma unidade menor de alumínio com placas eletrônicas e tubos.",
+    "credito": "Crédito: Ryan Sprenger/NASA NIAC (página da Fase I do STASH, de 2024; foto sem data) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Ilustração do LEAP",
+    "pagina": 1,
+    "legenda_original": "Artist illustration depicting a futuristic concept of LEAP: Legged Exploration Across the Plume",
+    "legenda_pt": "Concepção artística do LEAP, em que robôs saltadores descrevem arcos sobre a superfície gelada de Encélado, com faixas coloridas projetadas sobre o gelo, enquanto um jato de vapor e gelo sobe ao fundo e Saturno aparece no horizonte. Os pesquisadores querem usar grupos desses pequenos robôs para colher material dos jatos que vêm do oceano interno da lua.",
+    "alt": "Paisagem gelada e azulada com um jato branco subindo ao fundo, um robô com duas rodas e uma perna em pleno salto, trajetórias em arco verdes e azuis, cones coloridos sobre o gelo e Saturno alaranjado à direita.",
+    "credito": "Crédito: Justin Yim/NASA NIAC (2026) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Ilustração do ThinkPlatform",
+    "pagina": 1,
+    "legenda_original": "Artist illustration depicting a futuristic concept of ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond Launch Vehicle Constraints",
+    "legenda_pt": "Concepção artística que acompanha a página do ThinkPlatform, o estaleiro orbital autônomo proposto pela ThinkOrbital: uma nave com uma grande estrutura esférica branca e painéis solares sobre a curvatura da Terra. Pela proposta, robôs construiriam, soldariam e reparariam em órbita naves grandes demais para serem lançadas inteiras.",
+    "alt": "Nave espacial com uma esfera branca, um módulo cilíndrico e quatro painéis solares, flutuando acima da curvatura azul da Terra.",
+    "credito": "Crédito: Dakota Labine/NASA NIAC (2026) · reprodução para fins jornalísticos"
+  }
+]

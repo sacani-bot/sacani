@@ -1,0 +1,72 @@
+{
+  "cartola": "EXOPLANETAS · MISSÃO ARIEL",
+  "titulo": "Margem de erro de horas na previsão de eclipses ameaça a agenda de centenas de alvos da Ariel",
+  "linha_fina": "Shen e Edwards estimam que 154 de 256 alvos de prioridade alta poderiam ser conferidos antes do lançamento, a maioria só pela Pandora, da NASA",
+  "chamada_redes": "🔭 Em 510 alvos da missão Ariel, a margem de erro do horário previsto passa da duração do próprio eclipse.\n🛰️ Pelo modelo de Shen e Edwards, 154 dos 256 casos prioritários poderiam ser conferidos antes de 2031, a maioria só pela Pandora.\n#Ariel #Exoplanetas #Exoplanets #ESA",
+  "tags_blog": [
+    "MISSÃO ARIEL",
+    "ARIEL",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "EXOPLANETAS",
+    "EXOPLANETS",
+    "ECLIPSE SECUNDÁRIO",
+    "OCULTAÇÃO PLANETÁRIA",
+    "ESPECTROSCOPIA DE EMISSÃO",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "JÚPITERES QUENTES",
+    "EXCENTRICIDADE ORBITAL",
+    "PARÂMETRO DE IMPACTO",
+    "EFEMÉRIDES",
+    "VELOCIDADE RADIAL",
+    "ESTATÍSTICA BAYESIANA",
+    "MCMC",
+    "TESS",
+    "CHEOPS",
+    "PLATO",
+    "MISSÃO PANDORA",
+    "NASA",
+    "LOPS2",
+    "KELT-14B",
+    "RELAÇÃO SINAL-RUÍDO",
+    "MÉTODO DO TRÂNSITO",
+    "UNIVERSIDADE DE LEIDEN",
+    "UNIVERSITY COLLEGE LONDON",
+    "SRON",
+    "RAS TECHNIQUES AND INSTRUMENTS"
+  ],
+  "estimativa_palavras": 6260,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Assessing Eclipse Occurrence and Timing Uncertainties for Ariel’s Mission Candidate Sample: A Multi-Instrument Confirmation Strategy (Zoutong Shen, Observatório de Leiden; Billy Edwards, University College London e SRON; aceito na RAS Techniques and Instruments segundo o registro do arXiv; preprint arXiv:2612.26444v1, enviado em 16 de dezembro de 2026)",
+      "url": "https://doi.org/10.48550/arXiv.2612.26444",
+      "papel": "fonte primária: texto integral (PDF da versão 1, com apêndices e referências) lido para a reportagem; origem dos dados, das citações traduzidas e das 11 figuras, reproduzidas sob a licença CC BY 4.0"
+    },
+    {
+      "titulo": "Página do texto no arXiv (arXiv:2612.26444)",
+      "url": "https://arxiv.org/abs/2612.26444",
+      "papel": "registro da data de envio, do aceite na RAS Techniques and Instruments (campo de comentários) e da licença"
+    },
+    {
+      "titulo": "Assessing Eclipse Occurrence and Timing Uncertainties for Ariel's Mission Candidate Sample: A Multi-Instrument Confirmation Strategy (Astrobiology.com, 21 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/21/assessing-eclipse-occurrence-and-timing-uncertainties-for-ariels-mission-candidate-sample-a-multi-instrument-confirmation-strategy/",
+      "papel": "post que levou o artigo à edição; reproduz o resumo"
+    },
+    {
+      "titulo": "NASA’s Pandora Satellite Acquires Signal (NASA, blog Small Satellite Missions, 12 de janeiro de 2026)",
+      "url": "https://www.nasa.gov/blogs/smallsatellites/2026/01/12/nasas-pandora-satellite-acquires-signal/",
+      "papel": "contexto: data e local do lançamento da Pandora, foguete Falcon 9 e plano de observação (pelo menos 20 planetas conhecidos, cada sistema 10 vezes por 24 horas)"
+    },
+    {
+      "titulo": "PLATO (ESA, página da missão)",
+      "url": "https://www.esa.int/missions/about-us/directorates/science/plato",
+      "papel": "contexto: lançamento previsto para abril de 2027, que difere do mês dado no artigo (março)"
+    },
+    {
+      "titulo": "Ariel factsheet (ESA, 22 de julho de 2022)",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/ariel-factsheet",
+      "papel": "contexto: órbita em torno do ponto L2, a 1,5 milhão de quilômetros da Terra, meta de cerca de mil exoplanetas e data de lançamento então prevista (2029), anterior à que o artigo usa (2031)"
+    }
+  ]
+}

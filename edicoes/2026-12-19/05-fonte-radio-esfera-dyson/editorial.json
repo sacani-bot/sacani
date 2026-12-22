@@ -1,0 +1,77 @@
+{
+  "cartola": "TECNOASSINATURAS · RADIOASTRONOMIA",
+  "titulo": "Fonte de rádio ao lado da candidata D a esfera de Dyson tem as marcas de uma galáxia distante",
+  "linha_fina": "Dados de arquivo do VLA não detectam rádio na própria estrela, e o autor conclui que, das sete candidatas originais, só a F continua viável",
+  "chamada_redes": "📡 Uma fonte de rádio fraca surgiu ao lado da candidata D a esfera de Dyson. Para o autor, ela vem de uma galáxia distante, e a estrela não emite rádio detectável.\n🔭 Com dados do VLA e outros estudos, Luis F. Rodríguez (UNAM) conclui que, das sete candidatas originais, só F segue viável.\n#EsferaDeDyson #Tecnoassinaturas #DysonSphere #SETI",
+  "tags_blog": [
+    "ESFERA DE DYSON",
+    "DYSON SPHERE",
+    "ENXAME DE DYSON",
+    "TECNOASSINATURAS",
+    "PROJETO HEPHAISTOS",
+    "CANDIDATA D",
+    "SETI",
+    "FREEMAN DYSON",
+    "RADIOGALÁXIA",
+    "NÚCLEO GALÁCTICO ATIVO",
+    "VLA",
+    "VERY LARGE ARRAY",
+    "RADIOASTRONOMIA",
+    "INTERFEROMETRIA",
+    "NRAO",
+    "TELESCÓPIO JAMES WEBB",
+    "MIRI",
+    "WISE",
+    "GAIA DR3",
+    "ANÃS VERMELHAS",
+    "HOT DOGS",
+    "GALÁXIAS OBSCURECIDAS POR POEIRA",
+    "EMISSÃO SÍNCROTRON",
+    "ÍNDICE ESPECTRAL",
+    "ESPALHAMENTO COMPTON INVERSO",
+    "DESVIO PARA O VERMELHO",
+    "INFRAVERMELHO MÉDIO",
+    "UNAM",
+    "REVISTA MEXICANA DE ASTRONOMÍA Y ASTROFÍSICA",
+    "VIDA EXTRATERRESTRE"
+  ],
+  "estimativa_palavras": 5951,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Luis F. Rodríguez, A Radio Source Near Dyson Sphere Candidate D (arXiv:2612.25796v1, 16 de dezembro de 2026; aceito para publicação na Revista Mexicana de Astronomía y Astrofísica)",
+      "url": "https://arxiv.org/abs/2612.25796",
+      "papel": "fonte principal: texto integral (PDF da versão v1, já no modelo da revista) lido para a reportagem, origem dos dados, das citações e das quatro figuras (fig01 a fig04); a página do registro deu a data de envio, a licença CC BY 4.0 e a nota de aceitação; as conversões e comparações marcadas como da reportagem foram calculadas a partir dos números do artigo"
+    },
+    {
+      "titulo": "A Radio Source Near Dyson Sphere Candidate D (Astrobiology.com, 19 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/19/a-radio-source-near-dyson-sphere-candidate-d/",
+      "papel": "post que trouxe o estudo para esta edição; reproduz o resumo do artigo e aponta para o arXiv"
+    },
+    {
+      "titulo": "Erik Zackrisson e colegas, Project Hephaistos – IV. James Webb Space Telescope Observations of Two Dyson Sphere Candidates (arXiv:2607.09460v1, 10 de julho de 2026; preprint)",
+      "url": "https://arxiv.org/abs/2607.09460",
+      "papel": "texto integral lido para contextualizar: observações do JWST/MIRI das candidatas D e E (programa GO 7199), desvios para o vermelho e natureza das galáxias de fundo, frações de luz da anã, temperaturas das hot DOGs e raridade de rádio em anãs M"
+    },
+    {
+      "titulo": "Tongtian Ren, Michael A. Garrett e Andrew P. V. Siemion, Research Notes of the AAS 8, 145 (2024), arXiv:2405.14921",
+      "url": "https://doi.org/10.3847/2515-5172/ad5017",
+      "papel": "resumo consultado na página do arXiv: fontes de rádio deslocadas de A, B e G e densidade de hot DOGs no céu"
+    },
+    {
+      "titulo": "Andreas J. Korn e colegas, Project Hephaistos – III (arXiv:2607.25701v1, 28 de julho de 2026; preprint)",
+      "url": "https://arxiv.org/abs/2607.25701",
+      "papel": "resumo consultado na página do arXiv: as sete candidatas originais e três objetos de propriedades semelhantes (H, I e J)"
+    },
+    {
+      "titulo": "Tongtian Ren e colegas, Monthly Notices of the Royal Astronomical Society (2026), DOI 10.1093/mnras/stag1558",
+      "url": "https://doi.org/10.1093/mnras/stag1558",
+      "papel": "classificação de contaminação das candidatas, paralaxes e movimentos próprios de D e G e ausência de rádio de D em levantamentos de arquivo, consultados no dossiê e na matéria do Space Today de 15 de dezembro de 2026, que leram o texto integral"
+    },
+    {
+      "titulo": "Very Large Array, página pública do National Radio Astronomy Observatory (NRAO)",
+      "url": "https://public.nrao.edu/telescopes/vla/",
+      "papel": "dados do VLA: localização, número e tamanho das antenas, formato em Y, trilhos e extensão dos braços, peso das antenas e comparação do brilho das ondas de rádio cósmicas"
+    }
+  ]
+}

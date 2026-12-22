@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "TITÃ",
+    "SATURNO",
+    "LUAS DE SATURNO",
+    "ATMOSFERA DE TITÃ",
+    "NUVENS DE TITÃ",
+    "BENZENO",
+    "GELO DE BENZENO",
+    "NAFTALENO",
+    "BIFENILA",
+    "ACETILENO",
+    "VINILACETILENO",
+    "HIDROCARBONETOS POLICÍCLICOS AROMÁTICOS",
+    "HPAS",
+    "RADICAL FENILA",
+    "FOTOQUÍMICA",
+    "ASTROQUÍMICA",
+    "QUÍMICA PREBIÓTICA",
+    "LEVITAÇÃO ACÚSTICA",
+    "ESPECTROSCOPIA RAMAN",
+    "ESPECTROSCOPIA INFRAVERMELHA",
+    "ESTRATOSFERA",
+    "CASSINI-HUYGENS",
+    "CIRS",
+    "DRAGONFLY",
+    "NASA",
+    "UNIVERSIDADE DO HAVAÍ",
+    "RALF I. KAISER",
+    "SCIENCE ADVANCES",
+    "SIMULAÇÃO DE LABORATÓRIO",
+    "LUZ ULTRAVIOLETA"
+  ],
+  "meta_texto": {
+    "chamada": "🧊 Um cristal de gelo suspenso por ultrassom e iluminado com luz ultravioleta fabricou naftaleno, a substância da naftalina, num laboratório do Havaí!",
+    "manchete": "🚨 EXPERIMENTO SUGERE QUE AS NUVENS GELADAS DE TITÃ PODEM FABRICAR NAFTALENO, A SUBSTÂNCIA DA NAFTALINA 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra como químicos da Universidade do Havaí em Mānoa fizeram flutuar uma gota de benzeno com ultrassom, congelaram o grão, mantido a −11 °C, e o iluminaram com luz ultravioleta por quase 37 minutos. 🔬",
+      "🧪 Você vai ver o que surgiu: naftaleno e bifenila dentro do gelo, moléculas ainda não detectadas em Titã, e acetileno e vinilacetileno escapando para o gás em volta. 💨",
+      "🪐 E mais: as nuvens de gelo de benzeno que a sonda Cassini viu sobre o polo sul de Titã, por que ninguém observou essa química por lá e o que a Dragonfly pode trazer. 🚁"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Titã",
+      "#Saturno",
+      "#Astroquímica",
+      "#Benzeno",
+      "#Naftaleno",
+      "#Cassini",
+      "#Dragonfly",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "Gelo de benzeno forma 'naftalina' em teste inspirado em Titã, diz estudo",
+    "alternativos": [
+      "Nuvens de Titã podem fazer naftaleno, sugere teste com gelo levitado",
+      "Cristal de benzeno suspenso por ultrassom forma naftaleno sob ultravioleta"
+    ],
+    "linha_fina": "Experimento da Universidade do Havaí em Mānoa sugere que as nuvens geladas da maior lua de Saturno podem produzir moléculas maiores, química que ainda precisa ser observada lá.",
+    "meta_descricao": "Gelo de benzeno sob luz ultravioleta formou naftaleno em laboratório, pista para uma química que ainda precisa ser vista nas nuvens de Titã.",
+    "slug": "gelo-benzeno-naftaleno-nuvens-tita",
+    "palavra_chave": "gelo de benzeno",
+    "secundarias": [
+      "Titã",
+      "naftaleno",
+      "nuvens de Titã",
+      "lua de Saturno"
+    ],
+    "contagem_palavras": 828,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, interior escuro de uma câmara de laboratório de aço inoxidável, com um grão esbranquiçado de gelo, do tamanho de uma cabeça de alfinete, flutuando entre um disco metálico que emite ultrassom e uma placa côncava, atravessado por um feixe fino de laser verde e por um brilho violeta tênue que representa a luz ultravioleta, com janelas de quartzo ao fundo, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração em close de um cristal de gelo translúcido sobre fundo escuro, com modelos moleculares de bolas e varetas se formando no interior, um de naftaleno (dois hexágonos de carbono que dividem um lado) e um de bifenila (dois hexágonos unidos por uma única ligação), e pequenas moléculas lineares de acetileno escapando da superfície como vapor, sem textos.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, vista do espaço do polo sul de Titã no fim do inverno local, com a lua envolta em névoa alaranjada, uma nuvem alta e tênue de cristais de gelo sobre o polo, a borda da lua começando a receber a luz do Sol e Saturno com seus anéis, pequeno, ao fundo, sem textos.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

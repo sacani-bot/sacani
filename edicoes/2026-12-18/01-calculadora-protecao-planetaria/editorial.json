@@ -1,0 +1,117 @@
+{
+  "cartola": "PROTEÇÃO PLANETÁRIA · ESA",
+  "titulo": "ESA lança calculadora on-line para estimar, elo por elo, o risco de contaminar outros mundos e a Terra",
+  "linha_fina": "Apoiada num estudo sobre trazer amostras de Marte, a ferramenta deixa à vista as suposições e as incertezas de cada etapa do cálculo",
+  "chamada_redes": "🦠 Qual a chance de um micróbio da Terra chegar vivo ao oceano de Europa, ou de uma partícula de Marte escapar aqui?\n🧮 A ESA lançou na web uma calculadora que decompõe esse risco elo por elo, com as incertezas à vista.\n🔬 Ela se apoia num estudo sobre trazer amostras de Marte.\n#ProteçãoPlanetária #ESA #Astrobiologia #PlanetaryProtection",
+  "tags_blog": [
+    "PROTEÇÃO PLANETÁRIA",
+    "PLANETARY PROTECTION",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "CALCULADORA DE PROBABILIDADE",
+    "AVALIAÇÃO PROBABILÍSTICA DE RISCO",
+    "ANÁLISE DE RISCO",
+    "CONTAMINAÇÃO BIOLÓGICA",
+    "MICRÓBIOS NO ESPAÇO",
+    "CARGA BIOLÓGICA",
+    "ESTERILIZAÇÃO DE NAVES",
+    "SALAS LIMPAS",
+    "RETORNO DE AMOSTRAS DE MARTE",
+    "MARS SAMPLE RETURN",
+    "COSPAR",
+    "TRATADO DO ESPAÇO EXTERIOR",
+    "FUNDAÇÃO EUROPEIA DA CIÊNCIA",
+    "ESCRITÓRIO DE SEGURANÇA INDEPENDENTE",
+    "SILVIO SINIBALDI",
+    "MARK SEPHTON",
+    "MATTEO BOTTAI",
+    "IMPERIAL COLLEGE LONDON",
+    "INSTITUTO KAROLINSKA",
+    "EXOMARS",
+    "EUROPA CLIPPER",
+    "PERSEVERANCE",
+    "LUAS GELADAS",
+    "METAGENÔMICA",
+    "ASTROBIOLOGIA",
+    "BUSCA POR VIDA EM MARTE"
+  ],
+  "estimativa_palavras": 5661,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "A new risk probability calculator for planetary protection (ESA, site da Diretoria de Tecnologia, Engenharia e Qualidade, notícia institucional sem assinatura, 17 de dezembro de 2026)",
+      "url": "https://technology.esa.int/news/a-new-risk-probability-calculator-for-planetary-protection",
+      "papel": "fonte principal: texto integral lido para a reportagem, inclusive o parágrafo sobre o funcionamento da calculadora que só existe no original; origem das falas de William J. Sephton, Matteo Bottai, Mark A. Sephton, Silvio Sinibaldi e Paloma Villar, dos cargos, do endereço da ferramenta e do contato"
+    },
+    {
+      "titulo": "A New Risk Probability Calculator For Planetary Protection (Astrobiology.com, 18 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/18/a-new-risk-probability-calculator-for-planetary-protection/",
+      "papel": "republicação que pautou a matéria na edição; lida para conferir o texto, a data e as diferenças em relação ao original (cópia salva antes da produção); suas imagens não foram usadas"
+    },
+    {
+      "titulo": "Planetary Protection (ESA, site da Diretoria de Tecnologia, Engenharia e Qualidade, página sem data, consultada em 22 de dezembro de 2026)",
+      "url": "https://technology.esa.int/page/planetary-protection",
+      "papel": "definição da disciplina, artigo IX do Tratado do Espaço Exterior, política ESA/C/(2007)112, categorias do COSPAR, painel do COSPAR, números da ExoMars Trace Gas Orbiter, limpeza do rover Rosalind Franklin, planos da estratégia Terrae Novae e posição da ESA sobre a passagem para uma abordagem baseada em risco"
+    },
+    {
+      "titulo": "Independent Safety office (ESA, site da Diretoria de Tecnologia, Engenharia e Qualidade)",
+      "url": "https://technology.esa.int/page/independent-safety",
+      "papel": "posição do Escritório de Segurança Independente (TEC-QI) na estrutura da ESA e áreas pelas quais responde"
+    },
+    {
+      "titulo": "ESA Planetary Protection Handbook available (ESA, site da Diretoria de Tecnologia, Engenharia e Qualidade, 10 de julho de 2026)",
+      "url": "https://technology.esa.int/news/esa-planetary-protection-handbook-available",
+      "papel": "anúncio do primeiro manual de proteção planetária da ESA e falas de Silvio Sinibaldi e Paloma Villar de julho de 2026"
+    },
+    {
+      "titulo": "ESA Planetary Protection Requirements Compliance Verification Handbook, ESSB-HB-U-006, edição 1, revisão 0 (ESA, 1º de julho de 2026, preparado por Silvio Sinibaldi e pelo grupo de trabalho de proteção planetária da ESA)",
+      "url": "https://technology.esa.int/upload/media/ESSB-HB-U-006-Issue-1--1-July-2026-.pdf",
+      "papel": "contexto técnico: exigências para Marte e mundos gelados, exemplo de cadeia de eventos do anexo A.2, árvore de sobrevoos da JUICE, alerta contra estimativas ‘só por segurança’, papel do julgamento de especialistas e da estatística bayesiana, estudos ESF-ESSC de 2012 e 2025, exigência de 1 em 1 milhão para partículas de 10 nanômetros, avaliação de risco do ERO e revisão das hipóteses sobre a água de Europa"
+    },
+    {
+      "titulo": "Planetary protection (ESA, 10 de março de 2016)",
+      "url": "https://www.esa.int/articles/planetary-protection-2",
+      "papel": "probabilidades de impacto da ExoMars Trace Gas Orbiter e esterilização e testes do módulo Schiaparelli"
+    },
+    {
+      "titulo": "Planetary protection: preventing microbes hitchhiking to space (ESA, 29 de janeiro de 2014)",
+      "url": "https://www.esa.int/articles/planetary-protection-preventing-microbes-hitchhiking-to-space",
+      "papel": "métodos de coleta e análise da carga biológica, falas de Gerhard Kminek (redução de cerca de 10.000 vezes e regras de meio século), número de coletas do Mars Science Laboratory e a bactéria Tersicoccus phoenicis"
+    },
+    {
+      "titulo": "Sterilisation for planetary protection (ESA, galeria de imagens, 2 de abril de 2020)",
+      "url": "https://www.esa.int/media/sterilisation-for-planetary-protection",
+      "papel": "origem e legenda da fig02 (paraquedas da ExoMars esterilizado a 125 °C) e dados da sala limpa ISO 1"
+    },
+    {
+      "titulo": "A European dream team for Mars (ESA, 30 de julho de 2020) e imagem Mark Sephton (ESA, 30 de julho de 2020)",
+      "url": "https://www.esa.int/articles/a-european-dream-team-for-mars",
+      "papel": "participação de Mark A. Sephton na equipe científica da Mars 2020 e sua fala de 2020"
+    },
+    {
+      "titulo": "NASA’s Planetary Protection Team Conducts Vital Research for Deep Space Missions (NASA, 22 de fevereiro de 2024, por Celine Smith)",
+      "url": "https://www.nasa.gov/centers-and-facilities/marshall/nasas-planetary-protection-team-conducts-vital-research-for-deep-space-missions/",
+      "papel": "definição de carga biológica e fala de Chelsi Cassilly; biblioteca de micróbios de salas limpas do Centro Marshall e testes de sobrevivência que a equipe tem interesse em fazer"
+    },
+    {
+      "titulo": "PIA26441: Preparing for Planetary Protection Analysis (NASA Photojournal, 9 de setembro de 2024)",
+      "url": "https://science.nasa.gov/photojournal/preparing-for-planetary-protection-analysis/",
+      "papel": "origem e legenda da fig01 e cena de abertura (amostras da Europa Clipper em 20 de março de 2024)"
+    },
+    {
+      "titulo": "PIA26643: The 33 Sample Tubes Collected by Perseverance (NASA Photojournal, 24 de julho de 2025)",
+      "url": "https://science.nasa.gov/photojournal/the-33-sample-tubes-collected-by-perseverance/",
+      "papel": "origem e legenda da fig03 e contagem das amostras do rover Perseverance até 24 de julho de 2025"
+    },
+    {
+      "titulo": "Cataldo, G.; Grello, K. F.; Braverman, A.; Gage, P. J. Reliability Analyses and Risk Assessments for Restricted Planetary Sample Return Missions. Reliability Engineering and System Safety, 269, maio de 2026 (registro 20250011576 do NASA Technical Reports Server)",
+      "url": "https://doi.org/10.1016/j.ress.2025.112085",
+      "papel": "contexto: meta de 0,999999 de probabilidade de contenção das amostras marcianas; só o resumo foi lido; sem relação direta com a calculadora"
+    },
+    {
+      "titulo": "Confirmações de contexto por busca na web feitas pela apuração da edição em 22 de dezembro de 2026 (UCLA Garrick Institute e RePEc sobre Kaplan e Garrick, 1981; páginas históricas da NRC e da American Nuclear Society sobre o WASH-1400; UNOOSA sobre as datas do Tratado do Espaço Exterior; National Academies e COSPAR sobre a fundação do comitê em 1958; páginas da NASA sobre o lançamento e a chegada da Europa Clipper)",
+      "url": "",
+      "papel": "contexto histórico e datas para o leitor leigo: a tríade de risco de 1981, o marco nuclear de 1975, o tratado de 1966-1967, o COSPAR e a Europa Clipper"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "cartola": "ASTROQUÍMICA · TITÃ",
+  "titulo": "Gelo de benzeno sob luz ultravioleta forma naftaleno em experimento inspirado nas nuvens de Titã",
+  "linha_fina": "Cristais levitados por ultrassom também formaram bifenila e liberaram acetileno, química que ainda precisa ser observada na lua de Saturno",
+  "chamada_redes": "🧊 Num laboratório de Honolulu, um cristal de benzeno suspenso por ultrassom recebeu luz ultravioleta e produziu naftaleno e bifenila.\n🪐 O experimento sugere que as nuvens geladas de Titã podem fabricar moléculas maiores, mas ninguém viu isso acontecer na lua de Saturno.\n#Titã #Astroquímica #Titan #Astrochemistry #Saturno",
+  "tags_blog": [
+    "TITÃ",
+    "SATURNO",
+    "LUAS DE SATURNO",
+    "ATMOSFERA DE TITÃ",
+    "NUVENS DE TITÃ",
+    "BENZENO",
+    "GELO DE BENZENO",
+    "NAFTALENO",
+    "BIFENILA",
+    "ACETILENO",
+    "VINILACETILENO",
+    "HIDROCARBONETOS POLICÍCLICOS AROMÁTICOS",
+    "HPAS",
+    "RADICAL FENILA",
+    "FOTOQUÍMICA",
+    "ASTROQUÍMICA",
+    "QUÍMICA PREBIÓTICA",
+    "LEVITAÇÃO ACÚSTICA",
+    "ESPECTROSCOPIA RAMAN",
+    "ESPECTROSCOPIA INFRAVERMELHA",
+    "ESTRATOSFERA",
+    "CASSINI-HUYGENS",
+    "CIRS",
+    "DRAGONFLY",
+    "NASA",
+    "UNIVERSIDADE DO HAVAÍ",
+    "RALF I. KAISER",
+    "SCIENCE ADVANCES",
+    "SIMULAÇÃO DE LABORATÓRIO",
+    "LUZ ULTRAVIOLETA"
+  ],
+  "estimativa_palavras": 5942,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Photochemistry of singly levitated benzene ice crystals and implications to Titan's atmospheric hydrocarbon cycle (Biswas, Mondal, Wang, Paul e Kaiser, Science Advances 12, eaec6421, 18 de dezembro de 2026)",
+      "url": "https://doi.org/10.1126/sciadv.aec6421",
+      "papel": "fonte principal: texto integral lido para a reportagem, dados, citações e origem das cinco figuras"
+    },
+    {
+      "titulo": "Versão da revista depositada no PubMed Central (PMC13885342), com o material suplementar (Figs. S1 a S10, Tabelas S1 e S2)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13885342/",
+      "papel": "cópia de acesso aberto lida pela reportagem; material suplementar usado para a perda de massa do cristal"
+    },
+    {
+      "titulo": "Saturn's moon Titan: Icy clouds reveal how complex organic molecules form (UH News, Universidade do Havaí, 18 de dezembro de 2026)",
+      "url": "https://www.hawaii.edu/news/2026/12/18/titan-icy-clouds/",
+      "papel": "comunicado da universidade: falas de Ralf I. Kaiser e Souvick Biswas e afirmações conferidas com o artigo"
+    },
+    {
+      "titulo": "Icy Clouds Reveal How Complex Organic Molecules Form In Titan's Atmosphere (Astrobiology.com, 21 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/21/icy-clouds-reveal-how-complex-organic-molecules-form-in-titans-atmosphere/",
+      "papel": "postagem que motivou a matéria nesta edição; reproduz o comunicado da universidade"
+    },
+    {
+      "titulo": "Titan: Facts (NASA Science)",
+      "url": "https://science.nasa.gov/saturn/moons/titan/facts/",
+      "papel": "dados gerais de Titã: tamanho, distância ao Sol, órbita e rotação, estações, temperatura da superfície e brilho do Sol"
+    },
+    {
+      "titulo": "Simulating atmospheric freezing of single aqueous droplets to ice in a cryogenically cooled ultrasonic levitator (Biswas, Paul, Mondal e Kaiser, PNAS 122, e2425543122, 3 de fevereiro de 2025)",
+      "url": "https://doi.org/10.1073/pnas.2425543122",
+      "papel": "contexto sobre a estreia do levitador criogênico do grupo, com gotas de água"
+    },
+    {
+      "titulo": "NASA's Dragonfly Gears Up to Probe Titan, Element by Element (NASA Science, 18 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "papel": "datas de lançamento e chegada da Dragonfly, conforme a apuração da matéria sobre a Dragonfly nesta mesma edição"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "titulo_original": "Five new planets from revisiting the Keck/HIRES archives",
+  "autores": [
+    "Avraham Binnenfeld"
+  ],
+  "instituicoes": [
+    "Laboratório de Astrofísica, Instituto de Física, Escola Politécnica Federal de Lausanne (EPFL), Observatório de Sauverny, Versoix, Suíça"
+  ],
+  "veiculo": "Astronomy & Astrophysics (aceito para publicação, segundo o registro do arXiv; ainda sem volume, páginas nem DOI da revista); versão lida: arXiv:2612.26186v1 [astro-ph.EP], enviada em 16 de dezembro de 2026",
+  "veiculo_curto": "Astronomy & Astrophysics (aceito) · arXiv",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "",
+  "doi_arxiv": "10.48550/arXiv.2612.26186",
+  "arxiv": "2612.26186",
+  "url_principal": "https://doi.org/10.48550/arXiv.2612.26186",
+  "url_arxiv": "https://arxiv.org/abs/2612.26186",
+  "url_astrobiology": "https://astrobiology.com/2026/12/19/five-new-planets-from-revisiting-the-keck-hires-archives/",
+  "titulo_astrobiology": "Five New Planets From Revisiting The Keck/HIRES Archives",
+  "licenca": "Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), licença da versão depositada no arXiv",
+  "licenca_curta": "CC BY 4.0 (versão do arXiv)",
+  "licenca_url": "http://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Binnenfeld, A. (2026). Five new planets from revisiting the Keck/HIRES archives. Astronomy & Astrophysics, aceito para publicação (manuscrito aa62826-26; ainda sem volume e páginas). arXiv:2612.26186 [astro-ph.EP]. DOI: 10.48550/arXiv.2612.26186",
+  "n_paginas": 12,
+  "n_figuras": 12,
+  "n_figuras_detalhe": "10 figuras numeradas (Fig. 1 a Fig. 10) e 2 figuras do apêndice (Fig. A.1 e Fig. A.2); o artigo traz ainda 4 tabelas, que não entram como figuras",
+  "n_tabelas": 4,
+  "tipo_artigo": "artigo de pesquisa de autor único, revisado por pares e aceito pela Astronomy & Astrophysics; análise de dados de arquivo, sem observações novas",
+  "datas": {
+    "recebido": "2026-08-31",
+    "aceito": "2026-12-15",
+    "arxiv_v1": "2026-12-16"
+  },
+  "manuscrito": "aa62826-26",
+  "categoria_arxiv": "astro-ph.EP (Earth and Planetary Astrophysics)",
+  "comentario_arxiv": "Accepted for publication in Astronomy & Astrophysics. 12 pages, 12 figures, 4 tables",
+  "material_suplementar": "nenhum",
+  "origem_do_pdf": "arXiv, versão v1",
+  "financiamento": "o artigo não declara financiamento próprio do autor; os agradecimentos citam o apoio às infraestruturas usadas (Observatório W. M. Keck, missão TESS, missão Gaia e consórcio DPAC, NASA Exoplanet Archive)",
+  "software": [
+    "NumPy",
+    "SciPy",
+    "SPARTA",
+    "dynesty",
+    "RVSearch",
+    "emcee"
+  ]
+}

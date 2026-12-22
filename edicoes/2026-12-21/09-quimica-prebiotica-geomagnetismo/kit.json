@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "QUÍMICA PREBIÓTICA",
+    "ORIGEM DA VIDA",
+    "ASTROBIOLOGIA",
+    "TERRA PRIMITIVA",
+    "AURORAS",
+    "CAMPO MAGNÉTICO DA TERRA",
+    "MAGNETOSFERA",
+    "GEODÍNAMO",
+    "PALEOMAGNETISMO",
+    "PARTÍCULAS ENERGÉTICAS",
+    "SOL JOVEM",
+    "QUÍMICA DE RADIAÇÃO",
+    "PRECURSORES DE AMINOÁCIDOS",
+    "CONGELAMENTO E DEGELO",
+    "CONCENTRAÇÃO POR CONGELAMENTO",
+    "GELO EUTÉTICO",
+    "MUNDO DE RNA",
+    "RIBOZIMA",
+    "PROTOCÉLULAS",
+    "HADEANO",
+    "ZIRCÕES",
+    "LAST CHANCE LAKE",
+    "HABITABILIDADE",
+    "MODELO NUMÉRICO",
+    "ENCÉLADO",
+    "TITÃ",
+    "EUROPA",
+    "SHINYA KATO",
+    "UNIVERSIDADE DE KYOTO",
+    "THE SCIENCE OF NATURE"
+  ],
+  "meta_texto": {
+    "chamada": "🌌 E se as auroras da Terra primitiva tivessem ajudado a preparar a química que antecedeu a vida?",
+    "manchete": "🚨 FÁBRICA NAS AURORAS, ARMAZÉM NO GELO: ESTUDO PROPÕE UMA ROTA PARA A QUÍMICA QUE ANTECEDEU A VIDA 🚨",
+    "paragrafos": [
+      "🧲 O vídeo mostra como o campo magnético da Terra primitiva teria canalizado partículas do Sol jovem para as regiões de aurora, onde a química de radiação quebraria nitrogênio e gás carbônico e formaria compostos orgânicos.",
+      "🧊 Você vai ver a segunda etapa da hipótese de Shinya Kato: o gelo concentraria esses compostos, e num modelo simplificado os picos passam de 2 mil vezes a concentração de um cenário sem foco nem gelo.",
+      "⚠️ O vídeo também mostra os limites: é uma hipótese, sem experimento nem observação novos, falta evidência direta de gelo polar no Hadeano, o primeiro éon da Terra, e o autor propõe quatro testes capazes de derrubar a ideia. 🔬"
+    ],
+    "hashtags": [
+      "#OrigemDaVida",
+      "#Astrobiologia",
+      "#QuímicaPrebiótica",
+      "#TerraPrimitiva",
+      "#Auroras",
+      "#CampoMagnético",
+      "#RNA",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Química prebiótica pode ter tido 'fábrica' no céu e 'armazém' no gelo",
+    "alternativos": [
+      "Auroras e gelo podem ter agido em dupla na química prebiótica, diz estudo",
+      "Gelo pode ter concentrado compostos feitos nas auroras, aponta estudo"
+    ],
+    "linha_fina": "Num modelo simplificado, pesquisador da Universidade de Kyoto estima como o foco magnético das partículas do Sol e os ciclos de congelamento e degelo multiplicariam a concentração de compostos na Terra primitiva e propõe quatro testes capazes de derrubar a ideia.",
+    "meta_descricao": "Química prebiótica: estudo propõe que auroras da Terra primitiva fabricariam compostos e o gelo os concentraria, com ganho grande, mas condicional.",
+    "slug": "quimica-prebiotica-auroras-gelo-terra-primitiva",
+    "palavra_chave": "química prebiótica",
+    "secundarias": [
+      "origem da vida",
+      "Terra primitiva",
+      "auroras",
+      "congelamento e degelo"
+    ],
+    "contagem_palavras": 831,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, noite de inverno numa região de alta latitude da Terra primitiva, com cortinas de aurora verdes e lilases sobre um lago raso que começa a congelar pelas bordas, cercado de rochas vulcânicas escuras e sem vegetação, sem pessoas nem construções.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração científica em close de gelo de lago visto ao microscópio, com cristais translúcidos azulados separados por veios estreitos de salmoura líquida em que pequenas moléculas coloridas se aglomeram, sem texto nem escalas.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a Terra primitiva vista do espaço, com oceanos escuros, poucos continentes, uma fina cobertura de gelo sazonal perto de um polo e um anel de aurora verde ligeiramente deslocado em relação a ele, com o Sol jovem brilhando ao fundo.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 4,
+    "legenda_original": "Figure 1. Mass–period distribution of the 808 Ariel MCS targets. Dashed lines indicate the 5 × 4 bin boundaries used to fit the Rayleigh-Exponential (RE) eccentricity priors, separating planets by composition (mass) and tidal regime (period). Inset labels give the number of targets per bin; only planets with a non-zero catalogued eccentricity enter the fit (Npop, Table B1), so bins with Npop < 4 use the global fallback.",
+    "legenda_pt": "Os 808 planetas da lista de candidatos da Ariel, por massa (eixo vertical, em massas terrestres) e período orbital (eixo horizontal, em dias), ambos em escala logarítmica. As linhas tracejadas dividem o gráfico em 20 caixas, cinco faixas de massa por quatro de período, e o rótulo de cada uma indica quantos alvos caem nela. A maior concentração, 355 planetas, fica entre 100 e 1.000 massas terrestres e 1 a 10 dias, a caixa dos Júpiteres quentes. Cada caixa ganhou sua própria distribuição de excentricidades, exceto as que têm menos de quatro planetas com excentricidade catalogada acima de zero, que usam valores globais.",
+    "alt": "Gráfico de dispersão com centenas de pontos azuis em dois tons, em eixos logarítmicos de período orbital e massa planetária, dividido por linhas tracejadas em 20 caixas, cada uma com um rótulo do tipo N=355.",
+    "credito": "Crédito: Shen e Edwards (2026), RAS Techniques and Instruments (aceito), arXiv:2612.26444 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 4,
+    "legenda_original": "Figure 2. Comparison of eccentricity prior models for hot Jupiter planets. The Kipping (2013) universal Beta distribution (black dashed line, α = 0.867, β = 3.03) is shown alongside the Rayleigh-Exponential (RE) mixture model (blue solid line) calibrated for a representative mass-period bin (Jupiters 100–1000 M⊕, Hot 1–10 days). The RE model accounts for both tidal circularization (exponential component) and dynamical excitation (Rayleigh component), providing a more physically motivated prior for eclipse probability calculations.",
+    "legenda_pt": "Duas maneiras de descrever, antes de qualquer medida, quão alongadas costumam ser as órbitas dos Júpiteres quentes. A curva preta tracejada é a distribuição Beta proposta por Kipping em 2013, receita única para todos os planetas, que decai devagar. A curva azul é o modelo Rayleigh-exponencial ajustado só aos planetas de 100 a 1.000 massas terrestres e 1 a 10 dias de período, com pico estreito pouco acima de 0,03 e cauda curta. Esse modelo soma o efeito das marés, que arredondam as órbitas, ao dos encontros entre planetas, que as alongam. No eixo horizontal, a excentricidade, e no vertical, a densidade de probabilidade.",
+    "alt": "Gráfico de densidade de probabilidade contra excentricidade, de 0 a 1: uma curva azul com pico agudo perto de 13 em excentricidade baixa e uma curva preta tracejada que começa perto de 5 e decai suavemente.",
+    "credito": "Crédito: Shen e Edwards (2026), RAS Techniques and Instruments (aceito), arXiv:2612.26444 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 6,
+    "legenda_original": "Figure 3. Eclipse geometry formalism and regime classification. Top row: Schematic illustrations of the three eclipse regimes showing the planet’s position (blue circle, radius Rp = kR★) relative to the stellar disk (gold circle, radius R★) at superior conjunction. The impact parameter bocc determines the regime: true eclipse (|bocc| < 1 − k), grazing eclipse (1 − k ≤ |bocc| ≤ 1 + k), or no eclipse (|bocc| > 1 + k). Planet trajectory (blue arrow) shows orbital motion perpendicular to line of sight. Bottom row: Posterior distributions of |bocc| for representative targets from each category, showing the probability density derived from MCMC sampling. Colored shaded regions indicate regime boundaries; vertical dashed lines mark 1 − k (green) and 1 + k (red). Inset probabilities show the posterior fraction in each regime.",
+    "legenda_pt": "Os três destinos possíveis de um planeta que passa por trás da estrela. No alto, o disco amarelo é a estrela e a bolinha azul, o planeta, e o parâmetro de impacto mede, em raios estelares, a distância aparente entre os centros, projetada no céu. Com 0,45, o planeta some por inteiro (eclipse completo), com 1,00 raspa a borda (rasante) e com 1,32 passa por fora (sem eclipse). Embaixo, as distribuições calculadas para três planetas reais, com as faixas de cada regime em cores, dão ao K2-232b probabilidade de 1,00 de eclipse completo, ao BD-14 3065b 97% de chance de eclipse rasante e ao TOI-4914b probabilidade de 1,00 de não haver eclipse.",
+    "alt": "Painel com seis quadros: em cima, três esquemas de um círculo amarelo grande com um pequeno círculo azul em alturas diferentes e setas horizontais; embaixo, três curvas azuis de densidade sobre faixas de fundo verde, bege e rosa, com linhas tracejadas verticais verde e vermelha.",
+    "credito": "Crédito: Shen e Edwards (2026), RAS Techniques and Instruments (aceito), arXiv:2612.26444 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 7,
+    "legenda_original": "Figure 4. Combined instrument response curves (throughput × quantum efficiency) for the four instruments used in this study. TESS (dark blue), CHEOPS (green), and PLATO (light blue) operate at visible wavelengths with overlapping bandpasses, while Pandora NIRDA (orange) extends into the near-infrared. The PLATO curve is from Jannsen et al. (2024); see Table 2 for all response curve sources.",
+    "legenda_pt": "Quanto da luz que chega a cada instrumento vira sinal, comprimento de onda a comprimento de onda. O eixo vertical combina a transmissão da óptica e a eficiência do detector (o título desse eixo aparece cortado também no artigo original), e o horizontal vai de 300 a 1.700 nanômetros. TESS (azul-escuro), CHEOPS (verde) e PLATO (azul-claro) trabalham na luz visível e no começo do infravermelho, com faixas sobrepostas. O canal infravermelho da Pandora (laranja) vai de 0,8 a 1,6 micrômetro, região em que o brilho térmico de um Júpiter quente pesa mais diante da luz da estrela.",
+    "alt": "Gráfico de linhas com quatro curvas de eficiência entre 0 e 1 em função do comprimento de onda, de 400 a 1.700 nanômetros: verde, azul-clara e azul-escura à esquerda, sobrepostas, e uma laranja mais irregular à direita.",
+    "credito": "Crédito: Shen e Edwards (2026), RAS Techniques and Instruments (aceito), arXiv:2612.26444 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 8,
+    "legenda_original": "Figure 5. Illustrative photometric noise comparison for the four instruments, shown as noise (ppm) in 1 hour of integration versus stellar V magnitude. The TESS curve is the ticgen polynomial (Barclay 2017), shown for reference; our actual TESS analysis uses empirical per-target CDPP from the SPOC pipeline (Section 3.5.7). CHEOPS and PLATO curves are digitized from Cabrera et al. (2021) for a G0V star; PLATO is shown only within its digitized range (V = 6–14), for reference; our actual PLATO analysis uses per-target noise from tPIC2.2 (Section 3.5.10). Pandora operates in the near-infrared (J-band); its noise is computed from our NIRDA model (Section 3.5.9) using each host star’s J magnitude and mapped to the V-magnitude axis using catalog photometry, enabling direct comparison with the visible-band instruments. The solid Pandora curve includes no systematic noise floor and is therefore optimistic for V ≲ 8; the dashed curve adds a 10 ppm hr1/2 floor in quadrature (see Section 3.5.9).",
+    "legenda_pt": "O ruído de cada instrumento numa hora de observação, em partes por milhão (eixo vertical, logarítmico), conforme o brilho da estrela (eixo horizontal, magnitude V, em que números maiores indicam estrelas mais fracas). Quanto mais baixa a curva, menor o eclipse que o instrumento enxerga. O TESS (azul-escuro, por uma fórmula aproximada, só como referência) é o mais ruidoso, e CHEOPS (verde) e PLATO (azul-claro) descem a dezenas de ppm. A curva laranja contínua é o modelo da Pandora, calculado na banda J e convertido para a escala V, sem piso de ruído sistemático e, por isso, otimista para as estrelas mais brilhantes. A tracejada soma um piso de 10 ppm.",
+    "alt": "Gráfico de linhas em escala logarítmica do ruído fotométrico contra a magnitude estelar, de 6 a 16: curvas azul-escura, verde, azul-clara e laranja contínua, uma laranja tracejada e uma faixa laranja-clara em volta da curva laranja.",
+    "credito": "Crédito: Shen e Edwards (2026), RAS Techniques and Instruments (aceito), arXiv:2612.26444 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 11,
+    "legenda_original": "Figure 6. Propagation of orbital parameter uncertainties to eclipse timing for the 691 high-confidence eclipsers (Ptrue > 0.9). Panel A: Combined eclipse timing uncertainty (σT, upper plus lower error bars, in hours) versus posterior orbital eccentricity. Timing uncertainty scales with eccentricity through the non-linear dependence of the mid-eclipse offset on e cos ω, spanning from a few minutes for near-circular orbits to several hundred hours for eccentric, poorly constrained systems. The vertical concentrations (most prominently at e ≈ 0.05) are targets with a catalogued circular orbit and no eccentricity uncertainty, whose posterior equals the RE prior of their mass–period bin (Section 3.2.5). Panel B: Cumulative distribution function (CDF) of σT. The median timing uncertainty is 4.97 h, exceeding the median eclipse duration of 3.09 h (green dashed line); 510 of the 691 high-confidence eclipsers (73.8%) have σT larger than their own eclipse duration and are therefore flagged as timing-ambiguous.",
+    "legenda_pt": "Quanto pode errar a previsão do horário do eclipse nos 691 planetas que quase certamente o têm. À esquerda, cada ponto é um planeta, com a incerteza do horário em horas (eixo vertical) contra a excentricidade da órbita (horizontal), em escalas logarítmicas. As colunas verticais perto de 0,05 são planetas catalogados com órbita circular, que herdaram a distribuição da sua faixa. À direita, a fração acumulada mostra que a mediana da incerteza, 4,97 horas (linha laranja), passa da duração mediana dos eclipses, 3,09 horas (linha verde).",
+    "alt": "Dois gráficos lado a lado: à esquerda, nuvem de pontos azuis em eixos logarítmicos, com duas colunas verticais densas; à direita, curva preta em forma de S, cruzada por duas linhas tracejadas verticais, uma verde e uma laranja.",
+    "credito": "Crédito: Shen e Edwards (2026), RAS Techniques and Instruments (aceito), arXiv:2612.26444 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 14,
+    "legenda_original": "Figure 7. Sky distribution of the 808 Ariel MCS targets in equatorial coordinates (Mollweide projection, astronomical convention with RA increasing leftward), color-coded by eclipse confirmation status. Light-grey points (N = 431) are non-ambiguous or low-priority targets; green points (N = 121) mark targets with eclipses already observed; red squares (N = 102) mark unconfirmable high-priority ambiguous targets for which no instrument in our analysis can reach a 5σ detection. Blue diamonds and stars in increasing saturation indicate ambiguous targets confirmable by 1, 2, or 3+ instruments (N = 126, 23, 5; single-hue ramp). The shaded grey footprint marks the PLATO LOPS2 field of view, with darker shades indicating zones covered by more cameras (6/12/18/24).",
+    "legenda_pt": "O céu inteiro numa projeção oval, com os 808 alvos da Ariel marcados conforme a situação do eclipse. Cinza-claro: 431 alvos sem ambiguidade ou de prioridade baixa. Verde: 121 com eclipse já observado. Quadrados vermelhos: 102 alvos ambíguos de prioridade alta que nenhum dos quatro instrumentos conseguiria confirmar. Losangos e estrelas azuis, mais escuros conforme o número de instrumentos: 126, 23 e 5 alvos confirmáveis por um, por dois e por três ou mais instrumentos. A mancha cinza no sul é o campo LOPS2 do PLATO, mais escura onde mais câmeras se sobrepõem.",
+    "alt": "Mapa do céu em projeção oval com grade de coordenadas, centenas de pequenos pontos cinza, pontos verdes, quadrados vermelhos, losangos azuis claros e escuros, poucas estrelas azuis e uma mancha cinza em tons sobrepostos na parte de baixo, à esquerda.",
+    "credito": "Crédito: Shen e Edwards (2026), RAS Techniques and Instruments (aceito), arXiv:2612.26444 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 15,
+    "legenda_original": "Figure 8. Eclipse detectability distributions for the 256 high-priority unconfirmed ambiguous targets (Nint ≤ 10) across four instruments, using the Tday (dayside-redistribution) temperature model. (a) TESS total SNR across all observed sectors. (b) CHEOPS number of eclipses required for 5σ detection. (c) PLATO 2-year stare SNR using the per-target noise from tPIC2.2, restricted to targets in the LOPS2 field of view. (d) Pandora number of eclipses required for 5σ detection. Red dashed lines indicate feasibility thresholds (SNR = 5 for survey instruments; Nobs = 20 for single-target instruments).",
+    "legenda_pt": "O que cada instrumento conseguiria com os 256 alvos ambíguos de prioridade alta ainda sem eclipse publicado, no cenário otimista de calor concentrado no lado diurno. Em (a), a relação sinal-ruído somada de todos os setores do TESS, e em (c), a de dois anos do PLATO, só no campo LOPS2. Nesses dois, conta o que passa da linha vermelha, em 5. Em (b) e (d), o número de eclipses que CHEOPS e Pandora precisariam observar, e conta o que fica em 20 ou menos. Os alvos confirmáveis previstos são 4 no TESS, 20 no CHEOPS, 10 no PLATO (o rótulo do painel indica 10 de 20 no campo) e 154 na Pandora.",
+    "alt": "Quatro histogramas em grade de dois por dois, em azul-escuro, verde, azul-claro e laranja, cada um com uma linha vertical vermelha tracejada e um rótulo no canto superior direito, como (d) Pandora: 154 feasible.",
+    "credito": "Crédito: Shen e Edwards (2026), RAS Techniques and Instruments (aceito), arXiv:2612.26444 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 21,
+    "legenda_original": "Figure A1. Comparison of Beta and RE eccentricity models against RV-derived input values across 808 planets, showing the RE model achieves substantially better agreement (mean absolute deviation 0.046 vs. 0.111) and stronger correlation (0.958 vs. 0.627) with the catalogued RV values.",
+    "legenda_pt": "O teste dos dois modelos de excentricidade contra os valores medidos por velocidade radial. Nos dois primeiros quadros, cada ponto compara a excentricidade estimada (vertical) com a de catálogo (horizontal). Quanto mais perto da diagonal tracejada, melhor, e as colunas sobre o zero são planetas catalogados com órbita circular. O modelo Rayleigh-exponencial (azul) erra em média 0,046, e a distribuição Beta (vermelho), 0,111. O terceiro quadro mostra os desvios. Os autores ressalvam que o modelo foi calibrado no mesmo catálogo usado no teste.",
+    "alt": "Três gráficos lado a lado: dois de dispersão, com pontos azuis ou vermelhos ao longo de uma diagonal tracejada e colunas de pontos sobre o eixo vertical, e um histograma com barras azuis e vermelhas e linhas pontilhadas verticais.",
+    "credito": "Crédito: Shen e Edwards (2026), RAS Techniques and Instruments (aceito), arXiv:2612.26444 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure A2",
+    "pagina": 21,
+    "legenda_original": "Figure A2. Sensitivity of the ambiguous target count to the choice of probability threshold. The x-axis shows the lower threshold in Equation 10 with an upper threshold of 1 − x.",
+    "legenda_pt": "Quantos alvos são classificados como geometricamente ambíguos conforme o limiar escolhido. O eixo horizontal é o limite inferior da probabilidade de o eclipse ser rasante ou não acontecer (o superior é 1 menos esse valor), e o vertical, o número de alvos ambíguos. Com o limiar adotado no estudo, 0,10, que corresponde à faixa de 10% a 90%, são 104 alvos. A contagem cai de uns 145, com 0,05, para pouco menos de 50, com 0,25 (valores lidos no gráfico).",
+    "alt": "Gráfico de linha com cinco pontos azuis ligados, descendo da esquerda para a direita, com o eixo horizontal de 0,05 a 0,25 e o vertical de 60 a 140.",
+    "credito": "Crédito: Shen e Edwards (2026), RAS Techniques and Instruments (aceito), arXiv:2612.26444 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure A3",
+    "pagina": 21,
+    "legenda_original": "Figure A3. Equilibrium temperature versus planet radius for high-priority ambiguous targets (Nint ≤ 10) that remain unconfirmed. Green circles denote targets confirmable by at least one instrument; red squares denote unconfirmable targets for which no current facility can achieve a 5σ eclipse detection. Marker size scales with Ariel tier (largest = Tier 3). Grey points show non-ambiguous high-priority targets for reference. Dotted lines mark Teq = 1500 K and Rp = 10 R⊕. The unconfirmable population is concentrated at cooler temperatures and smaller radii, where thermal emission is weaker and eclipse depths fall below current detection thresholds.",
+    "legenda_pt": "Onde estão os alvos de prioridade alta que nenhum dos quatro instrumentos avaliados consegue confirmar. O eixo horizontal é a temperatura de equilíbrio do planeta, em kelvins, e o vertical, o raio, em raios terrestres, em escala logarítmica. Círculos verdes: os 154 confirmáveis por ao menos um instrumento. Quadrados vermelhos: os 102 inconfirmáveis. O marcador cresce com o nível da Ariel (maior no nível 3), e os pontos cinza são alvos de prioridade alta sem ambiguidade. As linhas pontilhadas marcam 1.500 K e 10 raios terrestres. Segundo os autores, os inconfirmáveis se concentram entre os planetas mais frios e menores.",
+    "alt": "Gráfico de dispersão com círculos verdes concentrados à direita e no alto, quadrados vermelhos à esquerda, de tamanhos variados, alguns pontos cinza-claros e duas linhas pontilhadas que se cruzam em 1.500 no eixo horizontal e 10 no vertical.",
+    "credito": "Crédito: Shen e Edwards (2026), RAS Techniques and Instruments (aceito), arXiv:2612.26444 · CC BY 4.0"
+  }
+]

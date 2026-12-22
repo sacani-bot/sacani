@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ESTROMATÓLITOS",
+    "MICROBIALITOS",
+    "LAGO ASHENGE",
+    "ETIÓPIA",
+    "TIGRÉ",
+    "ASTROBIOLOGIA",
+    "BIOASSINATURAS",
+    "CIANOBACTÉRIAS",
+    "CALCITA MAGNESIANA",
+    "ESTEVENSITA",
+    "SILICATO DE MAGNÉSIO",
+    "LAGOS ALCALINOS",
+    "RIFTE AFRICANO",
+    "BASALTO",
+    "MICROFÓSSEIS",
+    "ALGAENANO",
+    "QUEROGÊNIO",
+    "RESSONÂNCIA MAGNÉTICA NUCLEAR",
+    "ESPECTROSCOPIA RAMAN",
+    "INFRAVERMELHO",
+    "MICROSCOPIA ELETRÔNICA",
+    "ANÁLOGOS PLANETÁRIOS",
+    "MARTE",
+    "CRATERA JEZERO",
+    "PERSEVERANCE",
+    "MARS SAMPLE RETURN",
+    "UNIVERSIDADE DE BOLONHA",
+    "UNIVERSIDADE DE MEKELLE",
+    "REVISTA ASTROBIOLOGY",
+    "VIDA EM MARTE"
+  ],
+  "meta_texto": {
+    "chamada": "🦠 Num lago alcalino da Etiópia, rochas erguidas por micróbios guardam filamentos de cianobactérias ainda de pé, e o segredo dessa preservação pode ajudar a escolher rochas em Marte! 🔴",
+    "manchete": "🚨 MINERAIS DE MAGNÉSIO GUARDAM VESTÍGIOS DE MICRÓBIOS EM ROCHAS DE UM LAGO DA ETIÓPIA, PISTA PARA MARTE 🚨",
+    "paragrafos": [
+      "🏔️ O vídeo mostra o lago Ashenge, a 2.440 metros de altitude no norte da Etiópia, onde domos de rocha de até 3,5 metros de diâmetro foram erguidos, camada por camada, por comunidades de micróbios.",
+      "🔬 Ao microscópio, uma equipe internacional achou filamentos de cianobactérias ainda de pé, alguns preenchidos por uma argila de magnésio, e análises químicas revelaram restos orgânicos parecidos com o algaenano, um polímero que resiste à degradação. 🧪",
+      "🔴 Você também vai entender por que os autores defendem que minerais com magnésio orientem a coleta de amostras em Marte e o que aconteceu com o plano de trazer rochas marcianas à Terra. 🚀"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Astrobiologia",
+      "#Estromatólitos",
+      "#Etiópia",
+      "#Cianobactérias",
+      "#Bioassinaturas",
+      "#Marte",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Estromatólitos etíopes guardam restos microbianos em 'cofre' de magnésio",
+    "alternativos": [
+      "Minerais de magnésio preservam vestígios de micróbios em lago da Etiópia",
+      "Estromatólitos do lago Ashenge dão pista de que rochas examinar em Marte"
+    ],
+    "linha_fina": "Filamentos de cianobactérias resistiram em calcita magnesiana e numa argila de magnésio, e os autores defendem que esse critério oriente a coleta de amostras em Marte.",
+    "meta_descricao": "Estromatólitos do lago Ashenge, na Etiópia, guardam filamentos de cianobactérias graças a minerais de magnésio, pista para escolher rochas em Marte.",
+    "slug": "estromatolitos-lago-ashenge-etiopia-magnesio-bioassinaturas-marte",
+    "palavra_chave": "estromatólitos",
+    "secundarias": [
+      "lago Ashenge",
+      "bioassinaturas",
+      "cianobactérias",
+      "Marte"
+    ],
+    "contagem_palavras": 829,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, margem de um lago de águas azul-esverdeadas num planalto seco do norte da Etiópia, com domos arredondados de rocha cinzenta, de até alguns metros, enfileirados em degraus de antigas linhas de praia cobertos de capim e assentados sobre blocos escuros de basalto, com montanhas ao fundo, céu limpo e nenhuma pessoa.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração científica de um corte fino de estromatólito visto ao microscópio, com lâminas onduladas de calcita em tons de marrom e cinza atravessadas na vertical por filamentos tubulares finos, alinhados como estacas de uma cerca, alguns vazios e outros preenchidos por um material amarelo-acastanhado translúcido.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção artística da margem de um antigo lago seco dentro de uma cratera de Marte, com rochas claras em camadas ricas em carbonato, um jipe-robô de seis rodas perfurando uma delas para guardar a amostra num tubo e, ao fundo, a borda da cratera sob o céu alaranjado e empoeirado.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

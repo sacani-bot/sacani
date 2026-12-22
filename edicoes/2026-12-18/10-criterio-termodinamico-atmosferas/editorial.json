@@ -1,0 +1,82 @@
+{
+  "cartola": "EXOPLANETAS · ATMOSFERAS",
+  "titulo": "Modelo teórico usa um só número para prever se super-Terras e mini-Netunos guardam a atmosfera",
+  "linha_fina": "Preprint do físico Niraj K. Inamdar une os limites de energia e de tempo e chega perto da inclinação observada do vale de raios",
+  "chamada_redes": "🪐 Por que alguns planetas pequenos guardam o gás e outros viram rocha quase nua?\n🔥 Um modelo teórico propõe que um saldo entre calor e gravidade decide o destino da atmosfera nos primeiros 20 milhões de anos.\n📄 Preprint no arXiv, ainda sem revisão por pares.\n#Exoplanetas #SuperTerra #MiniNetuno #Exoplanets #Astrophysics",
+  "tags_blog": [
+    "EXOPLANETAS",
+    "SUPER-TERRAS",
+    "MINI-NETUNOS",
+    "SUBNETUNOS",
+    "VALE DE RAIOS",
+    "ATMOSFERAS PLANETÁRIAS",
+    "PERDA DE ATMOSFERA",
+    "NÚMERO DE BERNOULLI",
+    "TERMODINÂMICA",
+    "DISCO PROTOPLANETÁRIO",
+    "HIDROGÊNIO E HÉLIO",
+    "VENTO DE PARKER",
+    "RAIO DE BONDI",
+    "RAIO DE HILL",
+    "PERDA DE MASSA MOVIDA PELO NÚCLEO",
+    "CORE-POWERED MASS LOSS",
+    "FOTOEVAPORAÇÃO",
+    "BOIL-OFF",
+    "FORMAÇÃO PLANETÁRIA",
+    "EVOLUÇÃO PLANETÁRIA",
+    "TELESCÓPIO KEPLER",
+    "NASA",
+    "ARXIV",
+    "PREPRINT",
+    "NIRAJ K. INAMDAR",
+    "ASTROFÍSICA",
+    "CIÊNCIA PLANETÁRIA",
+    "PLANETAS ROCHOSOS",
+    "MODELO TEÓRICO",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 6648,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Inamdar, N. K. (2026). A Unified Thermodynamic Criterion for Super-Earth and Mini-Neptune Atmospheric Retention. Preprint no arXiv (sem revisão por pares), arXiv:2612.22729v2 [astro-ph.EP]",
+      "url": "https://arxiv.org/abs/2612.22729",
+      "papel": "fonte principal: texto integral da versão 2 (17 de dezembro de 2026) lido para a reportagem, origem dos dados, das citações e das 11 figuras (CC BY 4.0); registro do arXiv consultado para datas das versões, campo de comentários e licença"
+    },
+    {
+      "titulo": "Astrobiology.com: A Unified Thermodynamic Criterion for Super-Earth and Mini-Neptune Atmospheric Retention (18 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/18/a-unified-thermodynamic-criterion-for-super-earth-and-mini-neptune-atmospheric-retention/",
+      "papel": "postagem que motivou a matéria nesta edição; reproduz o resumo e o campo de comentários da versão 1"
+    },
+    {
+      "titulo": "Fulton, B. J. et al. (2017). The California-Kepler Survey. III. A Gap in the Radius Distribution of Small Planets. arXiv:1703.10375",
+      "url": "https://arxiv.org/abs/1703.10375",
+      "papel": "contexto: resumo consultado para a descrição do vale de raios (2.025 planetas do Kepler, déficit entre 1,5 e 2 raios terrestres)"
+    },
+    {
+      "titulo": "Van Eylen, V. et al. (2018). An asteroseismic view of the radius valley: stripped cores, not born rocky. arXiv:1710.05398",
+      "url": "https://arxiv.org/abs/1710.05398",
+      "papel": "contexto: resumo consultado para a amostra (117 planetas, asterossismologia, incerteza mediana de 3,3%), a inclinação medida e a leitura do sinal negativo"
+    },
+    {
+      "titulo": "Petigura, E. A. et al. (2017). The California-Kepler Survey. I. High Resolution Spectroscopy of 1305 Stars Hosting Kepler Transiting Planets. arXiv:1703.10400",
+      "url": "https://arxiv.org/abs/1703.10400",
+      "papel": "contexto: resumo consultado na checagem para confirmar que o levantamento California-Kepler Survey obteve os espectros das estrelas com o espectrógrafo HIRES do Observatório W. M. Keck"
+    },
+    {
+      "titulo": "Owen, J. E. & Wu, Y. (2013). Kepler planets: a tale of evaporation. arXiv:1303.3899",
+      "url": "https://arxiv.org/abs/1303.3899",
+      "papel": "contexto: resumo consultado na checagem para a origem da explicação por fotoevaporação (raios X e ultravioleta extremo da estrela)"
+    },
+    {
+      "titulo": "Lopez, E. & Fortney, J. (2013). The Role of Core Mass in Controlling Evaporation: the Kepler Radius Distribution and the Kepler-36 Density Dichotomy. arXiv:1305.0269",
+      "url": "https://arxiv.org/abs/1305.0269",
+      "papel": "contexto: resumo consultado na checagem para a origem da explicação por fotoevaporação, desenvolvida em paralelo em 2013"
+    },
+    {
+      "titulo": "NASA Science: Parker Solar Probe",
+      "url": "https://science.nasa.gov/mission/parker-solar-probe/",
+      "papel": "contexto: Eugene N. Parker e a teoria do vento solar, que dá nome ao vento do tipo Parker"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "GJ 3470 B",
+    "SUBNETUNOS",
+    "EXOPLANETAS",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NIRSPEC",
+    "ECLIPSE SECUNDÁRIO",
+    "ESPECTRO DE EMISSÃO",
+    "LADO DIURNO",
+    "TEMPERATURA DE EQUILÍBRIO",
+    "TEMPERATURA DE BRILHO",
+    "CORPO NEGRO",
+    "ALBEDO DE BOND",
+    "ALBEDO GEOMÉTRICO",
+    "AEROSSÓIS",
+    "NUVENS EM EXOPLANETAS",
+    "NÉVOAS ATMOSFÉRICAS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "ANÃ VERMELHA",
+    "TESS",
+    "TELESCÓPIO ESPACIAL SPITZER",
+    "IRAC",
+    "GJ 1214 B",
+    "GJ 436 B",
+    "METALICIDADE",
+    "SIMULAÇÃO DE MONTE CARLO",
+    "UNIVERSIDADE ESTADUAL DA PENSILVÂNIA",
+    "UNIVERSIDADE CORNELL",
+    "UNIVERSIDADE DE MONTREAL",
+    "THE ASTRONOMICAL JOURNAL"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 O James Webb esperou um planeta sumir atrás da estrela para medir o calor dele, e o eclipse não apareceu!",
+    "manchete": "🚨 JAMES WEBB NÃO VÊ O ECLIPSE DO SUBNETUNO GJ 3470 B, E O LADO DIURNO DO PLANETA PARECE MAIS FRIO QUE O PREVISTO 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra como o James Webb passou 4 horas e 37 minutos de olho no subnetuno GJ 3470 b, a uns 96 anos-luz, à espera do eclipse que revelaria o calor do lado diurno. 🌡️",
+      "📉 Você vai ver por que a falta do eclipse virou uma medida: um teto de 600 kelvins, cerca de 327 °C, abaixo dos 696,5 K calculados para um planeta naquela órbita. 🪐",
+      "☁️ O vídeo explica como nuvens altas ou um albedo elevado podem esfriar o lado diurno e por que GJ 3470 b lembra GJ 1214 b e GJ 436 b, outros subnetunos de anãs vermelhas. 🔴"
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#JamesWebb",
+      "#JWST",
+      "#Subnetunos",
+      "#GJ3470b",
+      "#AnãsVermelhas",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Subnetuno GJ 3470 b parece ter lado diurno 'frio', aponta estudo",
+    "alternativos": [
+      "Sem eclipse no Webb, subnetuno GJ 3470 b ganha teto de 600 K, diz estudo",
+      "Subnetuno GJ 3470 b seria o terceiro de lado diurno frio, diz estudo"
+    ],
+    "linha_fina": "Sem eclipse nos dados do Webb, equipe põe teto de 600 K no calor do hemisfério iluminado e aponta nuvens altas ou albedo elevado como saídas possíveis.",
+    "meta_descricao": "Subnetuno GJ 3470 b: o James Webb não viu o eclipse do planeta, e o teto de 600 K sugere lado diurno frio, talvez por nuvens altas ou albedo elevado.",
+    "slug": "subnetuno-gj-3470-b-lado-diurno-frio-james-webb",
+    "palavra_chave": "subnetuno GJ 3470 b",
+    "secundarias": [
+      "James Webb",
+      "eclipse secundário",
+      "lado diurno",
+      "anãs vermelhas"
+    ],
+    "contagem_palavras": 817,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um planeta gasoso azulado, de porte parecido com o de Netuno, envolto por um véu claro de nuvens altas, prestes a passar por trás de uma pequena estrela anã vermelha de brilho alaranjado, contra um céu negro estrelado, sem textos nem rótulos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um corte ilustrativo da atmosfera de um subnetuno morno, com uma camada de nuvens claras e altas no topo refletindo a luz avermelhada de uma estrela próxima e camadas mais quentes e escuras escondidas abaixo, sem textos nem rótulos.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, três planetas de porte intermediário entre a Terra e Netuno, cobertos por névoas claras, lado a lado numa composição artística, cada um iluminado pela sua própria pequena estrela anã vermelha, contra um fundo estrelado e sem textos nem rótulos.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

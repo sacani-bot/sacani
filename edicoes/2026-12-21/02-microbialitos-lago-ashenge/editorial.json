@@ -1,0 +1,72 @@
+{
+  "cartola": "ASTROBIOLOGIA · ANÁLOGOS DE MARTE",
+  "titulo": "Estromatólitos de um lago alcalino da Etiópia indicam como minerais de magnésio guardam vestígios de micróbios",
+  "linha_fina": "No lago Ashenge, filamentos de cianobactérias e restos orgânicos resistiram em calcita magnesiana e argila, pista para escolher rochas em Marte",
+  "chamada_redes": "🔬 No lago Ashenge, na Etiópia, estromatólitos guardam filamentos de cianobactérias ainda de pé, preservados por calcita magnesiana e argila de magnésio.\n🪐 Para os autores, essas fases minerais deveriam orientar a escolha de amostras em Marte.\n#Astrobiologia #Estromatólitos #Etiópia #Mars #Biosignatures",
+  "tags_blog": [
+    "ESTROMATÓLITOS",
+    "MICROBIALITOS",
+    "LAGO ASHENGE",
+    "ETIÓPIA",
+    "TIGRÉ",
+    "ASTROBIOLOGIA",
+    "BIOASSINATURAS",
+    "CIANOBACTÉRIAS",
+    "CALCITA MAGNESIANA",
+    "ESTEVENSITA",
+    "SILICATO DE MAGNÉSIO",
+    "LAGOS ALCALINOS",
+    "RIFTE AFRICANO",
+    "BASALTO",
+    "MICROFÓSSEIS",
+    "ALGAENANO",
+    "QUEROGÊNIO",
+    "RESSONÂNCIA MAGNÉTICA NUCLEAR",
+    "ESPECTROSCOPIA RAMAN",
+    "INFRAVERMELHO",
+    "MICROSCOPIA ELETRÔNICA",
+    "ANÁLOGOS PLANETÁRIOS",
+    "MARTE",
+    "CRATERA JEZERO",
+    "PERSEVERANCE",
+    "MARS SAMPLE RETURN",
+    "UNIVERSIDADE DE BOLONHA",
+    "UNIVERSIDADE DE MEKELLE",
+    "REVISTA ASTROBIOLOGY",
+    "VIDA EM MARTE"
+  ],
+  "estimativa_palavras": 6059,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Cardoso Dorneles et al. (2026), Stromatolites from Lake Ashenge, Ethiopia: Controls on Biosignature Preservation in Extreme Alkaline Environments, Astrobiology 26(1):10-29",
+      "url": "https://doi.org/10.1177/15311074251413230",
+      "papel": "Artigo publicado: identidade, datas, volume e páginas; o texto integral da versão publicada não foi lido (a página da editora não abriu)"
+    },
+    {
+      "titulo": "Registro do artigo no PubMed (PMID 41572780)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41572780/",
+      "papel": "Resumo publicado, ordem dos seis autores e afiliações; base das conclusões centrais, da ligação com Marte e da recomendação sobre o Mars Sample Return"
+    },
+    {
+      "titulo": "Cardoso Dorneles (2025), Biosignatures from extreme environments as targets for astrobiological exploration, tese de doutorado, Universidade de Bolonha",
+      "url": "https://doi.org/10.48676/unibo/amsdottorato/11811",
+      "papel": "Versão submetida do manuscrito (capítulo II), lida na íntegra: métodos, números, citações e as 15 figuras; capítulos I e V: laboratórios, preparo das amostras para RMN e relação com Marte e Jezero"
+    },
+    {
+      "titulo": "Registro do artigo no repositório institucional da Universidade de Bolonha",
+      "url": "https://cris.unibo.it/handle/11585/1062915",
+      "papel": "Conferência do título publicado e dos metadados do artigo"
+    },
+    {
+      "titulo": "Mars Sample Return - NASA Science (página atualizada em 2 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/mission/mars-sample-return/",
+      "papel": "Situação da campanha Mars Sample Return (cancelada no orçamento federal americano de 2026), lago antigo de Jezero e depósito de amostras do Perseverance"
+    },
+    {
+      "titulo": "Fossilised Pioneer Microbialite Communities on Basaltic Substrates at Lake Ashenge (Tigray, Ethiopia): A Model for Ecosystems in Noachian-Hesperian Martian Lakes? (Astrobiology.com, 21 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/21/fossilised-pioneer-microbialite-communities-on-basaltic-substrates-at-lake-ashenge-tigray-ethiopia-a-model-for-ecosystems-in-noachian-hesperian-martian-lakes/",
+      "papel": "Republicação do resumo que motivou a reportagem; data e título diferente do artigo"
+    }
+  ]
+}

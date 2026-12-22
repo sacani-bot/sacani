@@ -1,0 +1,22 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem de destaque",
+    "pagina": 1,
+    "legenda_original": "Webcam view of the hut where Dale and his team are staying during the storm. -- Ultima Logistics",
+    "legenda_pt": "Quadro de webcam da Ultima Antarctic Logistics marcado “RW camp”, com o carimbo 19-12-2026 22:11:02, de fuso não informado, no mesmo dia do relato. Um módulo vermelho mal se distingue no branco da neve soprada, que já se amontoa junto às paredes. Um poste com cabos e, à direita, um mastro com rolos de cabo completam a cena, sem horizonte visível. O Astrobiology.com publicou o quadro com a legenda “vista da webcam da cabana onde Dale e sua equipe estão alojados durante a tempestade”, creditada à Ultima Logistics, sem dizer se o módulo vermelho é essa cabana.",
+    "alt": "Quadro de webcam quase todo branco, com um módulo vermelho apagado pela neve soprada, montes de neve junto às paredes, um poste com cabos e, à direita, um mastro com rolos de cabo.",
+    "credito": "Crédito: webcam da Ultima Antarctic Logistics (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Imagem no corpo do texto",
+    "pagina": 1,
+    "legenda_original": "Webcam view of the Ultima Airbase Strip.",
+    "legenda_pt": "Quadro de webcam da Ultima Antarctic Logistics na área marcada “Parking zone” (zona de estacionamento), com o carimbo 19-12-2026 22:10:46, de fuso não informado. A neve soprada quase apaga um pequeno avião vermelho e branco à esquerda, dois contêineres, um laranja e um azul, e, à direita, o módulo escuro com o logotipo da empresa e uma barraca em domo; chão e céu se confundem. O Astrobiology.com publicou o quadro como vista da pista da base aérea Ultima, já sob a primeira das duas tempestades que Dale Andersen descreve no relato.",
+    "alt": "Quadro de webcam em branco quase total, com um pequeno avião vermelho e branco à esquerda, dois contêineres coloridos, um módulo escuro da Ultima Antarctic Logistics e uma barraca em domo à direita, e uma antena no primeiro plano.",
+    "credito": "Crédito: webcam da Ultima Antarctic Logistics (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  }
+]

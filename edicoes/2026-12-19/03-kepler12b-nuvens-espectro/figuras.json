@@ -1,0 +1,142 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 6,
+    "legenda_original": "Figure 1. Pressure–longitude temperature structure inputs to the CARMA simulations for each metallicity with the equatorial averaging described in text applied. The morning (blue) and evening (red) limbs are marked with vertical lines. The GCM included pressures down to 100 bar, but the domain was truncated to 3 bar (about 1 dex below the cloud base) for the CARMA models. Note that the 0.3 Z⊙ solar structure is interpolated from the other two cases and does not come directly from the GCM. The solid and dashed contours represent the intersection of the temperature structure and the Mg2SiO4[s] and Al2O3[s] condensation curves from J. Weglarz et al., in preparation, respectively. The condensation curves are themselves metallicity-dependent, generated from a grid of models using a free energy minimization scheme with FastChem 4 (D. Kitzmann et al. 2026).",
+    "legenda_pt": "Mapas de temperatura da faixa equatorial de Kepler-12b que alimentam as simulações de nuvens, para um décimo, três décimos e uma vez a metalicidade solar (o caso do meio é uma média dos outros dois). O eixo horizontal é a longitude, com o ponto voltado para a estrela em zero; o vertical é a pressão, que cai para cima. As cores vão de 500 K a 2.300 K. Tracejados azuis e vermelhos marcam os limbos da manhã e da tarde; o contorno preto contínuo e o tracejado indicam, respectivamente, os limites de condensação do silicato Mg₂SiO₄ e do Al₂O₃.",
+    "alt": "Três mapas coloridos empilhados, em tons que vão do marrom-escuro ao amarelo-claro, com eixo horizontal de longitude de −180 a 180 graus e eixo vertical de pressão em escala logarítmica. Cada mapa tem duas linhas verticais tracejadas azuis perto de −90 e duas vermelhas perto de +90, um contorno preto contínuo em forma de U à esquerda e um contorno preto tracejado horizontal na parte de baixo. À direita, uma barra de cores de 500 a 2.300 kelvin.",
+    "credito": "Crédito: Kennedy et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.25445 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 7,
+    "legenda_original": "Figure 2. Left: Pressure-temperature profiles for the evening (solid) and morning (dashed) limbs from the GCMs, along with the retrieved 1 mbar evening and morning temperatures of H26 (vertical lines, with 1-σ confidence intervals shaded) and condensation curves for the dominant species in our analysis at 0.1 and 1.0 Z⊙ (dash-dot and dotted lines). Right: Evening-morning temperature contrast, with positive values denoting a hotter evening limb. While the modeled and retrieved morning limb temperatures are comparable at 1 mbar, the evening temperatures are significantly hotter in the retrieval, driving the difference in the limb temperature contrast.",
+    "legenda_pt": "À esquerda, a temperatura em função da pressão nos limbos da tarde (linhas contínuas) e da manhã (tracejadas), segundo o modelo de circulação, para as três metalicidades (laranja, verde e vermelho). As faixas cinza marcam as temperaturas a 1 milibar que Holmberg e colegas extraíram dos dados do Webb: cerca de 900 K de manhã e 1.546 K à tarde. As linhas pontilhadas e de traço e ponto são curvas de condensação dos minerais das nuvens. À direita, a diferença entre os limbos: perto de 1 milibar, o modelo dá de 350 a 450 K, abaixo dos 650 K inferidos das observações.",
+    "alt": "Dois gráficos lado a lado com pressão em escala logarítmica no eixo vertical. À esquerda, curvas contínuas e tracejadas em laranja, verde e vermelho descem da esquerda para a direita com a temperatura de 500 a 2.000 kelvin, cruzadas por curvas pontilhadas azuis e marrons e por duas faixas verticais cinza com linhas pretas no centro. À direita, três curvas coloridas que se afastam de zero e chegam perto de 450 kelvin, ao lado de uma faixa cinza vertical em torno de 650. Legenda no alto.",
+    "credito": "Crédito: Kennedy et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.25445 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 9,
+    "legenda_original": "Figure 3. Condensed mass densities for the cloud species with the most impact on the transmission spectrum (Mg2SiO4[s] and Al2O3[s]) for the end cases of our model grid. The purple line is the intersection of the condensation curve and the temperature structure. The hatched region is where the atmosphere is hotter than the condensation curve, and would be cloud-free in local equilibrium. Both cloud species are abundant on the morning limb (blue dashed line), regardless of mixing or metallicity assumptions. Vertical mixing controls the vertical extent of the cloud deck, without significantly modifying the horizontal distribution. Mg2SiO4[s] clouds disappear from the evening limb (red dashed line) at the lowest modeled metallicity, while some amount of Al2O3[s] remains in the atmosphere at all longitudes, regardless of assumed mixing or metallicity.",
+    "legenda_pt": "Quantidade de nuvem (massa condensada por volume, em escala logarítmica) ao longo do equador de Kepler-12b nos quatro casos extremos da grade: um décimo da metalicidade solar (à esquerda) e metalicidade solar (à direita), com mistura vertical fraca (em cima) e forte (embaixo). Em cada par, o primeiro painel mostra o silicato Mg₂SiO₄ e o segundo, o óxido de alumínio Al₂O₃. A área hachurada é quente demais para haver nuvem em equilíbrio. No caso pobre em metais, o silicato some do limbo da tarde (tracejado vermelho); o Al₂O₃ ocupa todas as longitudes.",
+    "alt": "Grade de oito mapas coloridos em quatro pares, separados por uma cruz preta grossa. Em cada par, o mapa da esquerda tem manchas em tons de cinza e azul e o da direita, faixas horizontais em tons de bege, laranja e azul-escuro. Todos têm linhas tracejadas verticais azuis e vermelhas, um contorno roxo e listras diagonais cinza. Abaixo, duas barras de cores, uma azul e outra do bege ao azul-marinho.",
+    "credito": "Crédito: Kennedy et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.25445 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 10,
+    "legenda_original": "Figure 4. As in Figure 3, but with median particle radii in all locations where the condensed mass mixing ratio is within 12 dex of the maximum for each respective species. Mg2SiO4[s] particles are ∼30-100 nm in the transmission-probed region (P < 3 mbar) in the low-metallicity models. At solar metallicity, particles are significantly smaller, especially for Mg2SiO4[s] (0.3-10 nm). Al2O3[s] particles are horizontally homogenized, and comparatively larger at a given pressure. Mixing strength plays a role as well, producing larger particles when increased for Al2O3[s] and low-Z Mg2SiO4[s] clouds, but has more complex impacts for solar-Z Mg2SiO4[s].",
+    "legenda_pt": "Mesma disposição dos mapas de massa de nuvens, agora com o raio mediano das partículas, em escala logarítmica que vai de 0,1 nanômetro a 10 micrômetros; a barra de cores de cima vale para o Al₂O₃ e a de baixo, para o Mg₂SiO₄. Com um décimo da metalicidade solar, os grãos de silicato na região sondada pelo trânsito ficam por volta de 30 a 100 nanômetros; com metalicidade solar, encolhem para 0,3 a 10 nanômetros. Os grãos de Al₂O₃ são parecidos em todas as longitudes e, numa mesma pressão, maiores que os de silicato.",
+    "alt": "Grade de oito mapas coloridos em quatro pares, separados por uma cruz preta grossa, com eixo horizontal de longitude e eixo vertical de pressão. Os mapas da esquerda de cada par têm manchas em tons de azul e cinza; os da direita, faixas horizontais em azul-acinzentado com manchas alaranjadas. Linhas tracejadas verticais azuis e vermelhas, contorno roxo e listras diagonais cinza aparecem em todos. Embaixo, duas barras de cores sobrepostas com valores de −4 a 1.",
+    "credito": "Crédito: Kennedy et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.25445 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 12,
+    "legenda_original": "Figure 5. Model spectra from each of the 2-D-CARMA runs, with opacity from all cloud species included, compared to the full-disk, evening limb, and morning limb spectra from H26 binned to R=20. The 0.1 Z⊙ clear spectrum (gray line) is included to indicate the amplitude of molecular features in the cloud-free baseline, which are qualitatively consistent at all metallicities. While the evening limb data are basically consistent with our clear model, the morning limb clearly requires clouds. All cloudy models that include Al2O3[s] (colored lines) have significantly smaller spectral features than the data, however, pointing to an overabundance of predicted clouds on the evening limb. Models of different metallicities exhibit differing degrees of this problem, but none compare favorably with the data.",
+    "legenda_pt": "Espectros de transmissão previstos pelos nove modelos com todas as nuvens incluídas, diante dos dados do Webb, média das duas visitas (pontos com barras de erro): no alto, o planeta inteiro; no meio, o limbo da tarde; embaixo, o da manhã. O eixo horizontal é o comprimento de onda, de 0,6 a 5,4 micrômetros; o vertical, a fração da luz da estrela bloqueada pelo planeta. A cor indica a metalicidade, e o tipo de traço, a mistura vertical; a linha cinza tracejada é um modelo sem nuvens. Todas as curvas nubladas saem achatadas demais, sobretudo no limbo da tarde.",
+    "alt": "Três gráficos empilhados com o mesmo eixo horizontal de comprimento de onda, de 0,6 a 5 micrômetros. No de cima, pontos pretos; no do meio, pontos vermelhos; no de baixo, pontos azuis, todos com barras de erro. Sobre eles, várias curvas azuis, laranja e verdes, contínuas, tracejadas e pontilhadas, quase planas, e uma curva cinza tracejada com ondulações largas. Legenda no canto superior esquerdo.",
+    "credito": "Crédito: Kennedy et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.25445 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 13,
+    "legenda_original": "Figure 6. The same as Figure 5, but with opacity from Al2O3[s] excluded. With clouds now dominated by asymmetric Mg2SiO4[s] opacity, some models can roughly reproduce the full-disk feature amplitude, the deep features of the evening limb, and the strong muting of the morning limb. This is particularly true of the 0.1 Z⊙ cases, matching the best-fit metallicity of H26. We note that in all cases the morning limb (and therefore the full-disk spectrum) is still too muted. Despite being essentially clear (compare blue and gray lines), the evening limb spectra also slightly underestimate feature amplitudes in our best-matching models.",
+    "legenda_pt": "Os mesmos nove modelos da comparação anterior, agora com a opacidade do Al₂O₃ retirada à mão pelos autores. Sem ela, os modelos com um décimo da metalicidade solar (azul) acompanham as ondulações dos dados no planeta inteiro e no limbo da tarde, onde quase coincidem com o modelo sem nuvens (cinza tracejado), e continuam achatando o limbo da manhã, como pedem os dados. Os modelos mais ricos em metais (laranja e verde) seguem planos demais à tarde. Mesmo os melhores ainda abafam demais a manhã e, à tarde, subestimam um pouco a altura das feições.",
+    "alt": "Três gráficos empilhados com o mesmo eixo horizontal de comprimento de onda, de 0,6 a 5 micrômetros, com pontos pretos, vermelhos e azuis com barras de erro. No gráfico de cima e no do meio, curvas azuis onduladas seguem os pontos, enquanto curvas laranja e verdes ficam quase planas; uma curva cinza tracejada acompanha as azuis. No de baixo, todas as curvas coloridas são quase planas e a cinza tracejada é ondulada.",
+    "credito": "Crédito: Kennedy et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.25445 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 14,
+    "legenda_original": "Figure 7. χ²ν values for each model spectrum presented in Figure 6 (without Al2O3[s] opacity) evaluated against the full-disk (black), evening (red), and morning (blue) spectra binned to R=20. The background color is scaled by the full-disk χ²ν. Our 0.1 Z⊙ models can all explain the data roughly equally well, while all other models are strongly disfavored due to a too-cloudy evening limb.",
+    "legenda_pt": "Placar estatístico dos nove modelos sem Al₂O₃. Cada quadrado combina uma metalicidade (eixo vertical, em múltiplos da solar) e uma mistura vertical (eixo horizontal, em múltiplos do perfil de referência). Os números são o qui-quadrado reduzido, medida de desajuste em que valores perto de 1 indicam bom acordo: preto para o planeta inteiro, vermelho para o limbo da tarde e azul para o da manhã. A cor de fundo segue o valor do planeta inteiro. A fileira de um décimo da metalicidade solar, em amarelo, fica entre 5,3 e 5,5, contra 37 a 51 nas demais.",
+    "alt": "Tabela colorida de três por três quadrados, com eixo vertical de metalicidade (0,1, 0,3 e 1,0) e eixo horizontal de mistura vertical (0,1, 0,3 e 1,0). Cada quadrado traz três números empilhados, em preto, vermelho e azul. A fileira de baixo tem fundo amarelo-claro; as duas de cima, fundo verde-azulado. À direita, uma barra de cores do amarelo ao verde-escuro, de cerca de 5 a 50.",
+    "credito": "Crédito: Kennedy et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.25445 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 15,
+    "legenda_original": "Figure 8. Comparison of limb cloud mass profiles from our 1-D and 2-D models for Al2O3[s] and Mg2SiO4[s] for the end cases of our model grid. Relative to 2-D, 1-D models uniformly under-predict Al2O3[s] abundance in the upper atmosphere. Mg2SiO4[s] has more complex differences (see text), but 1-D models predict its presence at all evening limbs, while 2-D predict it to be absent in the low-metallicity evening limbs.",
+    "legenda_pt": "Perfis verticais da massa de nuvem nos limbos, comparando o modelo bidimensional, em que a coluna de ar viaja com o jato (linhas contínuas), ao unidimensional, de coluna parada (tracejadas). Azul é a manhã; vermelho, a tarde. O eixo horizontal é a massa condensada por volume, em escala logarítmica; o vertical, a pressão. Os quatro blocos combinam metalicidade baixa e solar com mistura fraca e forte, cada um com um painel para o silicato e outro para o Al₂O₃. Nos casos pobres em metais, o silicato praticamente some do limbo da tarde no modelo 2-D, mas não no 1-D, que também prevê menos Al₂O₃ no alto que o 2-D.",
+    "alt": "Oito gráficos de linhas em quatro pares, cada um com eixo vertical de pressão em escala logarítmica e eixo horizontal de densidade de −19 a −9. Linhas azuis e vermelhas, contínuas e tracejadas, formam figuras em forma de cunha ou de bico voltado para a direita. No alto, uma caixa de legenda com Morning em azul, Evening em vermelho, 2-D contínuo e 1-D tracejado.",
+    "credito": "Crédito: Kennedy et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.25445 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 20,
+    "legenda_original": "Figure 9. Heating rates computed using our correlated-k scheme computed for the “Test 2” setup of D. S. Amundsen et al. (2014), compared to the same test performed using two other codes (D. S. Amundsen et al. 2014; E. K. H. Lee et al. 2021). All three agree well for this test case.",
+    "legenda_pt": "Teste de validação do novo cálculo de transferência de radiação, o método “correlated-k”, implantado pela primeira vez no modelo de circulação RM-GCM. O gráfico mostra a taxa de aquecimento (valores negativos indicam resfriamento) em função da pressão num caso de teste publicado em 2014, baseado num perfil do lado noturno do júpiter quente HD 209458 b. A curva verde, deste trabalho, acompanha as obtidas por dois códigos independentes (preta e azul), inclusive no forte pico de resfriamento entre 0,1 e 10 bar.",
+    "alt": "Gráfico de linhas com taxa de aquecimento de −4 a 2 no eixo horizontal e pressão em escala logarítmica no eixo vertical. Três curvas, preta, azul e verde, descem retas pelo zero, fazem um zigue-zague com uma queda funda para a esquerda na parte inferior e voltam ao zero. Legenda no canto superior esquerdo.",
+    "credito": "Crédito: Kennedy et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.25445 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 20,
+    "legenda_original": "Figure 10. Comparison between global and limb-mean P-T profiles (where limbs are averaged within 10° of the limb itself) for our solar-metallicity model and the closest model from the grid of A. Roth et al. (2024). The deep atmosphere differs due to different assumed Tint (100 vs. 590 K), but otherwise the two models agree well.",
+    "legenda_pt": "Segunda checagem do modelo de circulação: perfis de temperatura de Kepler-12b com metalicidade solar (laranja) comparados ao modelo mais parecido de uma grade publicada em 2024 por Roth e colegas (azul), que simula um planeta um pouco diferente. À esquerda, a média do planeta inteiro; à direita, os limbos da manhã (tracejado) e da tarde (contínuo). Na parte alta da atmosfera as curvas quase se sobrepõem; nas camadas profundas divergem porque os modelos supõem temperaturas internas diferentes, de 100 K no de Roth e colegas e de 590 K no deste estudo.",
+    "alt": "Dois gráficos de linhas lado a lado, com pressão em escala logarítmica no eixo vertical e temperatura de 1.000 a 4.000 kelvin no horizontal. Em cada um, curvas azuis e laranja descem juntas da parte de cima e se separam embaixo: a laranja segue para a direita até mais de 4.000 kelvin e a azul fica perto de 2.000. No da direita, há também curvas tracejadas. Legendas nos cantos superiores direitos.",
+    "credito": "Crédito: Kennedy et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.25445 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 21,
+    "legenda_original": "Figure 11. Number densities of Mg2SiO4[s] and Al2O3[s] for the end cases of our model grid. Note that unlike Figures 3 and 4, the two species have different colorbar ranges, due to Al2O3[s] particles being systematically larger (and therefore less abundant for comparable mass) than Mg2SiO4[s] particles. Here, we choose to give each species 10 dex of dynamic range from their respective maxima (rounded up to the nearest power of ten) in their color bars.",
+    "legenda_pt": "Mesma disposição dos mapas de massa e de tamanho dos grãos, agora com o número de partículas por centímetro cúbico, em escala logarítmica. Cada mineral tem a própria faixa de cores, porque os grãos de Al₂O₃ são maiores e, por isso, menos numerosos para a mesma massa. Metalicidade mais alta multiplica as partículas, e a mistura forte leva mais delas para a alta atmosfera. No limbo da tarde do caso pobre em metais, a contagem de grãos de silicato cai ainda mais que a massa.",
+    "alt": "Grade de oito mapas coloridos em quatro pares, separados por uma cruz preta grossa, com eixo horizontal de longitude e eixo vertical de pressão. Em cada par, o mapa da esquerda tem manchas em tons de cinza e azul e o da direita, faixas horizontais do bege ao laranja e ao azul-escuro. Linhas tracejadas verticais azuis e vermelhas, contorno roxo e listras diagonais cinza aparecem em todos. Embaixo, duas barras de cores.",
+    "credito": "Crédito: Kennedy et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.25445 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 22,
+    "legenda_original": "Figure 12. Evening limb spectra produced from CARMApy models with our lowest mixing and metallicity assuming different contact angles (θ) for the nucleation of Al2O3[s] on TiO2[s]. The fiducial models use µ = cos θ = 0.72, which sets a rough upper bound on the nucleation efficiency. To remove Al2O3[s] from the evening limb spectrum, µ would need to be more than a factor of two lower.",
+    "legenda_pt": "Teste da física de formação do Al₂O₃ no modelo mais pobre em metais e de mistura mais fraca. À esquerda, o espectro do limbo da tarde para diferentes valores de µ, o cosseno do ângulo de contato, que regula a facilidade com que o Al₂O₃ nasce sobre sementes de TiO₂; o valor padrão é 0,72 (azul). A curva preta é o planeta sem nuvens. À direita, a concentração de partículas de Al₂O₃ em cada pressão. Segundo os autores, para o Al₂O₃ sumir do espectro da tarde, µ teria de ficar mais de duas vezes abaixo do padrão; no gráfico, as curvas de 0,18 e 0,09 são as que mais se aproximam do caso limpo.",
+    "alt": "Dois gráficos lado a lado. À esquerda, cinco espectros sobrepostos, em preto, azul, laranja, verde e vermelho, com picos estreitos e ondulações largas, e com a curva azul mais alta e achatada na parte esquerda. À direita, curvas nas mesmas cores, com pressão em escala logarítmica no eixo vertical, que formam bicos voltados para a direita.",
+    "credito": "Crédito: Kennedy et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.25445 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 22,
+    "legenda_original": "Figure 13. Evening limb spectra produced from CARMA models with different deep abundances of Al, illustrating the competing effects of cloud-ingredient abundance and cloud-base pressure. Relative to the fiducial model (blue), the model with less Al produces a stronger Al2O3[s] signature in the spectra due to a higher cloud base. Increasing the Al abundance moves the cloud base deeper, but has a negligible impact on the upper-atmosphere cloud abundance.",
+    "legenda_pt": "Teste da quantidade de alumínio no mesmo modelo pobre em metais e de mistura fraca. À esquerda, o espectro do limbo da tarde sem nuvens (preto) e com um décimo (laranja), uma vez (azul) e dez vezes (verde) o alumínio padrão; a curva azul fica escondida sob a verde. À direita, a concentração de partículas de Al₂O₃ em cada pressão. Ao contrário do que se esperaria, menos alumínio produz mais nuvem no alto, porque a base da nuvem sobe; mais alumínio afunda a base sem mudar a parte observada.",
+    "alt": "Dois gráficos lado a lado. À esquerda, três espectros visíveis, em preto, verde e laranja, com picos estreitos e ondulações largas; a curva laranja é a mais alta e achatada e a preta, a mais funda. À direita, curvas laranja, azul e verde com pressão em escala logarítmica no eixo vertical, que formam bicos voltados para a direita em alturas diferentes.",
+    "credito": "Crédito: Kennedy et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.25445 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 23,
+    "legenda_original": "Figure 14. Clear (black) and cloudy (colored) spectra from our 0.1 Z⊙ models with Al2O3[s] excluded, extended to 15 µm. While the low-metallicity models with different Kzz values are not differentiable with NIRspec/PRISM given their similar shapes and the uncertainty in the reference pressure, they do produce distinct Mg2SiO4[s] features at 10 µm.",
+    "legenda_pt": "Previsão para o infravermelho médio: espectros dos três modelos com um décimo da metalicidade solar e sem Al₂O₃, estendidos até 15 micrômetros, para o planeta inteiro (no alto), o limbo da tarde (no meio) e o da manhã (embaixo). As cores indicam a força da mistura vertical; o tracejado preto é o planeta sem nuvens. À tarde, as curvas praticamente coincidem com o caso limpo. De manhã, perto de 10 micrômetros, faixa que o instrumento MIRI, do Webb, observa, surge uma saliência do silicato cuja forma muda com a mistura.",
+    "alt": "Três gráficos empilhados com eixo horizontal de comprimento de onda de 0,5 a 20 micrômetros em escala logarítmica. Em cada um, curvas azul, laranja e verde e uma curva preta tracejada; no de cima e no de baixo, as coloridas ficam acima da preta e são mais planas; no do meio, todas se sobrepõem. No de baixo, a curva verde tem uma pequena elevação perto de 10. Legenda à direita.",
+    "credito": "Crédito: Kennedy et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.25445 · CC BY-NC-ND 4.0"
+  }
+]

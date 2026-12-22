@@ -1,0 +1,122 @@
+{
+  "cartola": "TITÃ · DRAGONFLY",
+  "titulo": "Dragonfly recebe o espectrômetro que vai medir os elementos químicos do solo de Titã",
+  "linha_fina": "Resfriado pelo ar gelado da lua, a menos 179 °C, e com fonte própria de nêutrons, o instrumento parte em 2028 e chega no fim de 2034",
+  "chamada_redes": "🚁 A Dragonfly, aeronave da NASA que voará em Titã, recebeu o DraGNS, espectrômetro que vai contar os elementos químicos do solo.\n❄️ O detector será resfriado pelo ar de Titã, a menos 179 °C, e a nave levará a própria fonte de nêutrons.\n🚀 Lançamento em julho de 2028 e chegada no fim de 2034.\n#Titã #Titan #Dragonfly #NASA #Astrobiologia",
+  "tags_blog": [
+    "DRAGONFLY",
+    "DRAGNS",
+    "TITÃ",
+    "SATURNO",
+    "LUAS DE SATURNO",
+    "NASA",
+    "JOHNS HOPKINS APL",
+    "LABORATÓRIO NACIONAL LAWRENCE LIVERMORE",
+    "ESPECTRÔMETRO DE RAIOS GAMA",
+    "ESPECTRÔMETRO DE NÊUTRONS",
+    "RAIOS GAMA",
+    "NÊUTRONS",
+    "GERMÂNIO DE ALTA PUREZA",
+    "CRIORRESFRIADOR",
+    "AMERÍCIO-BERÍLIO",
+    "FONTE DE NÊUTRONS FIRE",
+    "COMPOSIÇÃO ELEMENTAR",
+    "QUÍMICA PREBIÓTICA",
+    "ASTROBIOLOGIA",
+    "PROGRAMA NEW FRONTIERS",
+    "AERONAVE DE ROTORES",
+    "CRATERA SELK",
+    "CASSINI-HUYGENS",
+    "MEGANE",
+    "MISSÃO MMX",
+    "MISSÃO PSYCHE",
+    "MESSENGER",
+    "MMRTG",
+    "ELIZABETH TURTLE",
+    "EXPLORAÇÃO DE TITÃ"
+  ],
+  "estimativa_palavras": 5540,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element (NASA Science, comunicado conjunto da NASA e do Johns Hopkins APL, 18 de dezembro de 2026, atualizado em 21 de dezembro)",
+      "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "papel": "texto de origem lido na íntegra: instalação e integração do DraGNS, posição dos sensores, fonte FIRE, linhagem do instrumento, datas da missão, falas de Jack Wilson, David Lawrence e Morgan Burks, legenda da animação e origem das fotos (fig01 e fig02)"
+    },
+    {
+      "titulo": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element (versão do Johns Hopkins APL, assinada por Jeremy Rehm, 18 de dezembro de 2026)",
+      "url": "https://www.jhuapl.edu/news/news-releases/261218-dragonfly-dragns-delivered",
+      "papel": "versão do APL do mesmo comunicado, conferida para a data de publicação, a assinatura e as diferenças de texto em relação à da NASA"
+    },
+    {
+      "titulo": "Dragonfly's Gamma-ray Spectrometer Installed (Astrobiology.com, 21 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/21/dragonflys-gamma-ray-spectrometer-installed/",
+      "papel": "republicação da versão do APL lida na íntegra; origem do esquema da aeronave (fig03) e de sua legenda"
+    },
+    {
+      "titulo": "DraGNS: Measuring Titan’s Surface Composition (página do instrumento no site do Johns Hopkins APL)",
+      "url": "https://www.jhuapl.edu/destinations/instruments/dragns",
+      "papel": "elementos que o DraGNS deve quantificar, componentes do instrumento, papel das medidas de reconhecimento e mesma imagem e legenda do esquema da aeronave (fig03)"
+    },
+    {
+      "titulo": "Dragonfly Rotorcraft and Instruments (NASA, página publicada em 26 de agosto de 2025 e atualizada em 19 de outubro de 2026)",
+      "url": "https://science.nasa.gov/mission/dragonfly/spacecraft-and-instruments/",
+      "papel": "especificações da aeronave, MMRTG e bateria, cinco instrumentos e responsáveis, roteiro de 20 a 30 locais, entrada, descida e pouso, painéis do corpo e prova de encaixe do deque superior em 3 de abril de 2026"
+    },
+    {
+      "titulo": "NASA’s Titan-Bound Dragonfly Rotorcraft Gets Its Eyes (NASA, 24 de novembro de 2026)",
+      "url": "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/",
+      "papel": "sequência de chegada dos instrumentos, integração da DragonCam, câmeras de navegação, invólucro isolante das câmeras e instrumentos ainda por entregar"
+    },
+    {
+      "titulo": "Flight Engineers Give NASA’s Dragonfly Lift (NASA, 9 de janeiro de 2026)",
+      "url": "https://www.nasa.gov/missions/dragonfly/flight-engineers-give-nasas-dragonfly-lift/",
+      "papel": "fabricação dos rotores, campanhas no Túnel Dinâmico Transônico de Langley e previsão da fase de integração e testes da aeronave completa"
+    },
+    {
+      "titulo": "NASA’s Dragonfly Mission Begins Rotorcraft Integration, Testing Stage (blog da missão Dragonfly, NASA, 10 de março de 2026)",
+      "url": "https://science.nasa.gov/blogs/dragonfly/2026/03/10/nasas-dragonfly-mission-begins-rotorcraft-integration-testing-stage/",
+      "papel": "início efetivo da integração e dos testes da aeronave no APL, previsão de testes de sistema na Lockheed Martin no início de 2027 e lançamento num foguete Falcon Heavy, da SpaceX"
+    },
+    {
+      "titulo": "NASA’s Dragonfly Mission Sets Sights on Titan’s Mysteries (NASA, 22 de maio de 2025)",
+      "url": "https://science.nasa.gov/solar-system/nasas-dragonfly-mission-sets-sights-on-titans-mysteries/",
+      "papel": "moléculas orgânicas reveladas pela Cassini-Huygens, dunas orgânicas, cratera Selk, objetivos da missão segundo Elizabeth Turtle e avaliação de Sarah Hörst sobre o tempo disponível para a química"
+    },
+    {
+      "titulo": "NASA’s Dragonfly Rotorcraft Mission to Saturn’s Moon Titan Confirmed (NASA, 16 de abril de 2024)",
+      "url": "https://science.nasa.gov/missions/dragonfly/nasas-dragonfly-rotorcraft-mission-to-saturns-moon-titan-confirmed/",
+      "papel": "confirmação da missão, custo, atraso e suas causas, lançador pesado, voo como um grande drone e lista de parceiros"
+    },
+    {
+      "titulo": "NASA Delivers Science Instrument to JAXA’s Martian Moons Mission (NASA, 15 de março de 2024)",
+      "url": "https://science.nasa.gov/directorates/smd/planetary-science-division/nasa-delivers-science-instrument-to-jaxas-martian-moons-mission/",
+      "papel": "MEGANE: nome, entrega à JAXA, seis anos de desenvolvimento, investigador principal e objetivo em Fobos"
+    },
+    {
+      "titulo": "NASA to Help Unlock Mysteries of Mars’ Moons in Upcoming Mission (NASA, 15 de outubro de 2026, atualizado em 20 de outubro)",
+      "url": "https://science.nasa.gov/directorates/smd/planetary-science-division/nasa-to-help-unlock-mysteries-of-mars-moons-in-upcoming-mission/",
+      "papel": "data marcada para o lançamento da MMX e calendário de chegada a Marte, coleta e retorno da amostra de Fobos"
+    },
+    {
+      "titulo": "The Psyche Spacecraft and Science Instruments (blog da missão Psyche, NASA, 13 de outubro de 2023)",
+      "url": "https://science.nasa.gov/blogs/psyche/2023/10/13/the-psyche-spacecraft-and-science-instruments/",
+      "papel": "princípio da espectrometria de raios gama e nêutrons estimulada por raios cósmicos e dados do lançamento da Psyche"
+    },
+    {
+      "titulo": "Gemini Plus Enables Next-Generation Planetary Composition Measurements (NASA, 8 de julho de 2019, atualizado em 14 de agosto de 2024)",
+      "url": "https://science.nasa.gov/science-research/science-enabling-technology/technology-highlights/gemini-plus-enables-next-generation-planetary-composition-measurements/",
+      "papel": "detector de germânio de alta pureza GeMini Plus, do APL e do LLNL, resfriamento por criorresfriador e missões herdeiras da tecnologia"
+    },
+    {
+      "titulo": "Mercury Surface, Space Environment, Geochemistry, and Ranging (MESSENGER) (página de recursos 3D da NASA)",
+      "url": "https://science.nasa.gov/3d-resources/mercury-surface-space-environment-geochemistry-and-ranging-messenger/",
+      "papel": "datas de lançamento e de fim da MESSENGER e sobrevoos da Terra, de Vênus e de Mercúrio"
+    },
+    {
+      "titulo": "NASA Images and Media Usage Guidelines (NASA)",
+      "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "papel": "condições de uso jornalístico das fotos da NASA e do APL"
+    }
+  ]
+}

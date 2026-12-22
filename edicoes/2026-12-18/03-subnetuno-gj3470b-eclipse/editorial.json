@@ -1,0 +1,72 @@
+{
+  "cartola": "EXOPLANETAS · JAMES WEBB",
+  "titulo": "James Webb não detecta o eclipse de GJ 3470 b, e o lado diurno do subnetuno parece mais frio que o previsto",
+  "linha_fina": "Teto de 600 K para o calor do planeta reforça a suspeita de nuvens altas ou névoas comuns a subnetunos mornos, como GJ 1214 b e GJ 436 b",
+  "chamada_redes": "🔭 O James Webb esperou o subnetuno GJ 3470 b passar por trás da estrela, e o eclipse não apareceu.\n🌡️ O silêncio põe um teto de 600 K no lado diurno, abaixo do previsto, como já se viu em GJ 1214 b e GJ 436 b.\n☁️ Nuvens altas ou um albedo elevado podem explicar.\n#Exoplanetas #JamesWebb #Subnetunos #Exoplanets #JWST",
+  "tags_blog": [
+    "GJ 3470 B",
+    "SUBNETUNOS",
+    "EXOPLANETAS",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NIRSPEC",
+    "ECLIPSE SECUNDÁRIO",
+    "ESPECTRO DE EMISSÃO",
+    "LADO DIURNO",
+    "TEMPERATURA DE EQUILÍBRIO",
+    "TEMPERATURA DE BRILHO",
+    "CORPO NEGRO",
+    "ALBEDO DE BOND",
+    "ALBEDO GEOMÉTRICO",
+    "AEROSSÓIS",
+    "NUVENS EM EXOPLANETAS",
+    "NÉVOAS ATMOSFÉRICAS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "ANÃ VERMELHA",
+    "TESS",
+    "TELESCÓPIO ESPACIAL SPITZER",
+    "IRAC",
+    "GJ 1214 B",
+    "GJ 436 B",
+    "METALICIDADE",
+    "SIMULAÇÃO DE MONTE CARLO",
+    "UNIVERSIDADE ESTADUAL DA PENSILVÂNIA",
+    "UNIVERSIDADE CORNELL",
+    "UNIVERSIDADE DE MONTREAL",
+    "THE ASTRONOMICAL JOURNAL"
+  ],
+  "estimativa_palavras": 6222,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Flagg, L., Turner, J. D., Jayawardhana, R., Boehm, V. A., Challener, R., Coulombe, L.-P., Fu, G., Lafrenière, D., Lewis, N., Albert, L., Dang, L., Johnstone, D., Kaltenegger, L., Lowry, G., Pelletier, S., Piaulet-Ghorayeb, C., Radica, M., & Splinter, J. Support for sub-Neptune Cool Dayside Temperatures: The Null Detection of an Eclipse of GJ 3470b with JWST. The Astronomical Journal (aceito para publicação, segundo o registro do arXiv), arXiv:2612.25669 [astro-ph.EP], versão v1 de 16 de dezembro de 2026",
+      "url": "https://arxiv.org/abs/2612.25669",
+      "papel": "texto integral lido para a reportagem e origem das 13 figuras (licença não exclusiva do arXiv; reprodução para fins jornalísticos); fonte de todos os dados, citações e resultados do estudo; DOI do arXiv 10.48550/arXiv.2612.25669"
+    },
+    {
+      "titulo": "Astrobiology.com, 18 de dezembro de 2026: Support for Sub-Neptune Cool Dayside Temperatures: The Null Detection of an Eclipse of GJ 3470b with JWST (publicação que reproduz o resumo do artigo)",
+      "url": "https://astrobiology.com/2026/12/18/support-for-sub-neptune-cool-dayside-temperatures-the-null-detection-of-an-eclipse-of-gj-3470b-with-jwst/",
+      "papel": "publicação do dia 18 que reproduz o resumo e o registro do arXiv e trouxe o tema à edição"
+    },
+    {
+      "titulo": "NASA Exoplanet Archive (NASA/Caltech-IPAC): parâmetros de GJ 3470 b, solução padrão (Awiphan et al. 2016) e demais soluções publicadas, consulta de 22 de dezembro de 2026",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/",
+      "papel": "distância do sistema, raio e massa do planeta e faixa de valores de outros trabalhos, que não constam do artigo"
+    },
+    {
+      "titulo": "NASA Science: Spitzer Space Telescope (página da missão)",
+      "url": "https://science.nasa.gov/mission/spitzer/",
+      "papel": "datas de lançamento e de encerramento do Telescópio Espacial Spitzer"
+    },
+    {
+      "titulo": "NASA Science: James Webb Space Telescope (página da missão)",
+      "url": "https://science.nasa.gov/mission/webb/",
+      "papel": "data de lançamento do Telescópio Espacial James Webb"
+    },
+    {
+      "titulo": "NASA Science: TESS, Transiting Exoplanet Survey Satellite (página da missão)",
+      "url": "https://science.nasa.gov/mission/tess/",
+      "papel": "data de lançamento do satélite TESS"
+    }
+  ]
+}

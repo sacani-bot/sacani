@@ -1,0 +1,32 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1 (imagem principal do comunicado)",
+    "pagina": 1,
+    "legenda_original": "In a cleanroom at the Johns Hopkins Applied Physics Laboratory (APL) in Laurel, Maryland, Emory Toomey and Seth Harvey install the gamma-ray spectrometer component of the Dragonfly Gamma Ray and Neutron Spectrometer (DraGNS) instrument suite on Nov. 20, 2026. NASA/Johns Hopkins APL/Ed Whitman",
+    "legenda_pt": "Em 20 de novembro de 2026, numa sala limpa do Laboratório de Física Aplicada da Universidade Johns Hopkins (APL), em Laurel, Maryland, Emory Toomey e Seth Harvey instalam o componente de raios gama do DraGNS, o conjunto de espectrômetros de raios gama e de nêutrons da Dragonfly. Segundo o comunicado, o espectrômetro de raios gama fica preso a um dos esquis de pouso da aeronave e vai examinar o chão de Titã a cada parada.",
+    "alt": "Duas pessoas de macacão branco, touca e máscara, numa sala limpa, encaixam uma peça cilíndrica dourada numa estrutura metálica comprida, cercadas de cabos e de mantas térmicas prateadas; ao fundo, outra pessoa acompanha.",
+    "credito": "Crédito: NASA/Johns Hopkins APL/Ed Whitman (2026) · uso livre com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Foto 2",
+    "pagina": 1,
+    "legenda_original": "In a cleanroom at APL, Hunter McNamara, Anthony Fanelli and Seth Harvey adjust the gamma-ray spectrometer component of the Dragonfly Gamma Ray and Neutron Spectrometer (DraGNS) instrument suite on Nov. 20, 2026. NASA/Johns Hopkins APL/Ed Whitman",
+    "legenda_pt": "Em 20 de novembro de 2026, mesmo dia da foto da instalação, Hunter McNamara, Anthony Fanelli e Seth Harvey ajustam o componente de raios gama do DraGNS numa sala limpa do APL. A peça dourada aparece montada sobre uma base metálica, sob um suporte cinza em arco, ligada por cabos ao resto da estrutura.",
+    "alt": "Três pessoas de macacão branco numa sala limpa; a mais próxima ajusta uma peça cilíndrica dourada montada sobre uma base metálica, junto a um suporte cinza em forma de arco, enquanto as outras acompanham.",
+    "credito": "Crédito: NASA/Johns Hopkins APL/Ed Whitman (2026) · uso livre com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Esquema da Dragonfly (imagem do corpo do post do Astrobiology.com)",
+    "pagina": 1,
+    "legenda_original": "A transparent schematic of the Dragonfly spacecraft, with the location of the Dragonfly gamma-ray and neutron spectrometers marked in purple.",
+    "legenda_pt": "Esquema em transparência da Dragonfly, com a localização dos espectrômetros de raios gama e de nêutrons do DraGNS marcada em roxo. Segundo a NASA e o APL, o instrumento reúne os dois espectrômetros, uma unidade de processamento de dados e a fonte de nêutrons FIRE; o de raios gama fica preso a um dos esquis de pouso, e o de nêutrons, no interior da aeronave.",
+    "alt": "Desenho em transparência, em tons de cinza, da aeronave Dragonfly, com rotores, antena em forma de disco e esquis de pouso; aparecem em roxo duas peças num dos esquis, um cilindro e uma peça em forma de cunha, e dois blocos no corpo da nave.",
+    "credito": "Crédito: NASA/Johns Hopkins APL (2026), via Astrobiology.com · reprodução jornalística com crédito"
+  }
+]
