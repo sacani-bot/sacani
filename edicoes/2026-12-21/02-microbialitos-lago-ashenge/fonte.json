@@ -11,7 +11,7 @@
     "Primoz Šket",
     "Barbara Cavalazzi"
   ],
-  "autores_nota": "Seis autores da versão publicada, na ordem e na grafia do PubMed (o registro da Universidade de Bolonha grafa “Cardoso Dorneles, V. A.” e “Šket, P.”). A versão submetida, lida pela reportagem, lista sete autores: “Dorneles, V.A.C., Hickman-Lewis, K., Haileselassie, T.H., Hagos, M., Šket, P., Balotti, L. & Cavalazzi, B.”; L. Balotti não consta da versão publicada.",
+  "autores_detalhe": "Seis autores da versão publicada, na ordem e na grafia do PubMed (o registro da Universidade de Bolonha grafa “Cardoso Dorneles, V. A.” e “Šket, P.”). A versão submetida, lida pela reportagem, lista sete autores: “Dorneles, V.A.C., Hickman-Lewis, K., Haileselassie, T.H., Hagos, M., Šket, P., Balotti, L. & Cavalazzi, B.”; L. Balotti não consta da versão publicada.",
   "instituicoes": [
     "Departamento de Ciências Biológicas, Geológicas e Ambientais, Universidade de Bolonha, Itália (Cardoso Dorneles, Hickman-Lewis, Cavalazzi)",
     "Escola de Ciências Naturais, Birkbeck, Universidade de Londres, e Departamento de Ciência da Terra e Engenharia, Imperial College London, Reino Unido (Hickman-Lewis)",
@@ -57,5 +57,5 @@
   "material_suplementar": "A versão submetida remete a um “Supplementary Material 1” com mais dados de RMN; não está entre os arquivos disponíveis",
   "conflito_de_interesses": "Segundo o PubMed: “No competing financial interests exist.”",
   "papeis_autores": "Registro da Universidade de Bolonha: Cardoso Dorneles, redação do rascunho original; Cavalazzi, concepção",
-  "origem_das_figuras": "Figuras 1 a 15 da versão submetida (capítulo II da tese, CC BY-NC-ND 4.0): recortes das páginas 2, 5, 6, 8 a 11 e 13 a 19 do PDF a 300 dpi, cada figura inteira, sem separar painéis nem retocar. A figura 1 traz base do Google Earth Pro (imagem Landsat/Copernicus) e dados de elevação do USGS Earth Explorer; o painel A da figura 2 é imagem do Google Earth. As imagens do post do Astrobiology.com não foram usadas."
+  "origem_das_figuras": "Figuras 1 a 15 da versão submetida (capítulo II da tese, CC BY-NC-ND 4.0): recortes das páginas 2, 5, 6, 8 a 11 e 13 a 19 do PDF a 300 dpi, cada figura inteira, sem separar painéis nem retocar. A figura 1 traz base do Google Earth Pro (imagem Landsat/Copernicus) e dados de elevação do USGS Earth Explorer; o painel A da figura 2 é imagem do Google Earth. A figura 13 reproduz, adaptados, os espectros de comparação da cianobactéria Synechococcus, de Mackay e Norton (1987), e do algaenano, de Nguyen et al. (2003), segundo a legenda original. As imagens do post do Astrobiology.com não foram usadas."
 }

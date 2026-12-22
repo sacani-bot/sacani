@@ -16,7 +16,7 @@ Tudo aconteceu numa câmara de aço de uns 15 litros, cheia de nitrogênio e res
 
 Quem a segurava era o som, na chamada levitação acústica. Um disco vibrava 58 mil vezes por segundo, quase o triplo do som mais agudo que ouvimos, criando uma onda estacionária, como numa corda de violão, com trechos que oscilam e pontos parados, perto dos quais a gota ficava presa.
 
-Então um laser disparou luz ultravioleta de 255 nanômetros, que o benzeno absorve, 30 vezes por segundo. Técnicas de espectroscopia, que identificam moléculas pela luz, acompanharam o sólido e o gás, porque cada ligação química vibra numa frequência própria, como cada sino de um carrilhão tem sua nota.
+Um laser disparou luz ultravioleta de 255 nanômetros, milionésimos de milímetro, que o benzeno absorve, 30 vezes por segundo. A espectroscopia, que identifica moléculas pela luz, acompanhou o sólido e o gás, porque cada ligação vibra numa frequência própria, como cada sino de um carrilhão tem sua nota.
 
 ## O que surgiu dentro do gelo
 
@@ -30,7 +30,7 @@ No gás, nos primeiros 200 segundos, apareceram acetileno, o gás dos maçaricos
 
 Os autores propõem que a luz arranca um hidrogênio do benzeno e cria o radical fenila, com um elétron sem par, como uma peça de montar com um encaixe livre. Dois fenilas formam bifenila; um fenila e um vinilacetileno, vindo da quebra do anel, reagem sem barreira de energia, mesmo no frio, e dão naftaleno.
 
-Na alta estratosfera de Titã, o Sol entrega uns 100 trilhões de fótons, as partículas de luz, por centímetro quadrado a cada segundo, umas 8.200 vezes menos que o laser. Pelas contas dos autores, o mesmo efeito levaria uns 210 dias terrestres, ou 13 dias de Titã, cada um com quase 16 dias terrestres.
+Na alta estratosfera de Titã, o Sol entrega uns 100 trilhões de fótons, partículas de luz, por centímetro quadrado por segundo, umas 8.200 vezes menos que o laser, pelas contas da reportagem. Para os autores, o mesmo efeito levaria uns 210 dias terrestres, ou 13 dias de Titã, de quase 16 dias terrestres cada.
 
 As moléculas pequenas voltariam ao ar, e as maiores, mais estáveis diante da luz, poderiam descer até o solo. Os cristais das nuvens estariam “fornecendo moléculas orgânicas complexas que podem acabar se acumulando” na superfície de Titã, disse Kaiser no comunicado da universidade. Complexas, aqui, quer dizer hidrocarbonetos de dois anéis, não moléculas biológicas.
 

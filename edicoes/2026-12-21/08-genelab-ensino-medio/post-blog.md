@@ -2,7 +2,7 @@
 
 A NASA abre em 21 de janeiro as inscrições do GeneLab for High Schools 2027, curso on-line e gratuito em que até 1.000 alunos do ensino médio dos Estados Unidos vão aprender a ler, em dados de experimentos em órbita, o que o voo espacial muda na atividade dos genes.
 
-A mudança é de escala. De 2020 a 2023, cada turma reuniu de 15 a 27 alunos num curso intensivo de quatro semanas; desde 2025, o teto de 1.000 vagas põe a bioinformática, a análise de dados biológicos por computador, ao alcance de uma turma 37 vezes maior que a de 2023.
+A mudança é de escala. De 2020 a 2023, cada turma reuniu de 15 a 27 alunos em quatro semanas intensivas. Desde 2025, o teto de 1.000 vagas põe a bioinformática, a análise de dados biológicos por computador, ao alcance de 37 vezes a turma de 2023, pelas contas da reportagem.
 
 Antes que o leitor brasileiro se anime, um aviso. Só podem se inscrever cidadãos americanos e residentes permanentes, os portadores do green card, matriculados em escolas de ensino médio nos Estados Unidos; quem mora e estuda no Brasil não pode participar.
 

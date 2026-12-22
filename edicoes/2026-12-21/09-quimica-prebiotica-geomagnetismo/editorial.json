@@ -35,7 +35,7 @@
     "UNIVERSIDADE DE KYOTO",
     "THE SCIENCE OF NATURE"
   ],
-  "estimativa_palavras": 5770,
+  "estimativa_palavras": 5773,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "titulo": "Versão do mesmo artigo no PubMed Central (PMC13881916), com o XML JATS da editora",
-      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13881916/",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13881916/",
       "papel": "conferência das equações, das datas de publicação, da licença e do texto alternativo das figuras, cujos valores aproximados coincidem com a leitura do gráfico feita pela reportagem"
     },
     {

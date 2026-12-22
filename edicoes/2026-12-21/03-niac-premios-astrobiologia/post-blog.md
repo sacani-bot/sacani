@@ -10,7 +10,7 @@ Segundo o comunicado, os onze já passaram pela Fase I, que mostrou a viabilidad
 
 Quem paga é a Divisão de Pesquisa Avançada e Tecnologia da NASA. “Descobertas de ruptura exigem ideias de ruptura”, disse John Cavolowsky, diretor do Escritório do Programa de Inovação dessa divisão, no comunicado da NASA.
 
-Kenneth Carpenter, do Centro de Voos Espaciais Goddard, da NASA, propõe montar na Lua um interferômetro, rede de telescópios que somam sua luz como vozes de um coro afinado. Sem ar para desafinar o conjunto, ele faria imagens muito detalhadas de estrelas e buracos negros, diz o comunicado.
+Kenneth Carpenter, do Centro de Voo Espacial Goddard, da NASA, propõe montar na Lua um interferômetro, rede de telescópios que somam sua luz como vozes de um coro afinado. Sem ar, o coro desafina menos, e o comunicado fala em imagens muito detalhadas de estrelas e buracos negros.
 
 John Mather, Nobel de Física de 2006, do Goddard, quer procurar água e oxigênio, possíveis sinais de vida, em planetas como a Terra. Mas uma estrela como o Sol brilha uns dez bilhões de vezes mais que eles em luz visível, como um farol ao lado de um vaga-lume.
 
@@ -32,9 +32,9 @@ Jan Spacek, da Foundation for Applied Molecular Evolution, propõe um detector d
 
 [IMAGEM 3]
 
-Em Encélado, jatos lançam ao espaço material de um oceano sob o gelo. Justin Yim, da Universidade de Illinois em Urbana-Champaign, quer pequenos robôs que saltem até os jatos para colher amostras, em pulos estimados em até 90 metros de altura, impulso que na Terra daria cerca de 1 metro.
+Em Encélado, jatos lançam ao espaço material de um oceano sob o gelo. Justin Yim, da Universidade de Illinois em Urbana-Champaign, quer pequenos robôs que saltem até os jatos para colher amostras, em pulos verticais estimados em até 90 metros, equivalentes a 1 metro na Terra, pela conta da reportagem.
 
-O MitoMars, de Robert Hinshaw, do Centro de Pesquisas Ames, da NASA, quer tratar danos da radiação com mitocôndrias, as usinas de energia das células. Guiadas por anticorpos como por um CEP molecular, mitocôndrias saudáveis chegariam às células feridas e agiriam depois da exposição, ao contrário dos antioxidantes.
+O MitoMars, de Robert Hinshaw, do Centro de Pesquisa Ames, da NASA, quer tratar danos da radiação com mitocôndrias, as usinas de energia das células. Guiadas por anticorpos como por um CEP molecular, mitocôndrias saudáveis chegariam às células feridas e agiriam depois da exposição, ao contrário dos antioxidantes.
 
 Ryan Sprenger, da Fauna Bio, quer saber se a hibernação funciona em órbita e se o torpor, estado de atividade física e metabólica reduzida, protege contra coágulos e perda de osso e músculo. O primeiro passo é uma câmara para a Estação Espacial Internacional que esfria até 5 °C.
 

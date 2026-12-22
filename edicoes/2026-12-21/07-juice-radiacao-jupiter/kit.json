@@ -57,8 +57,8 @@
       "ESA avalia tirar Europa da rota da Juice para proteger a sonda da radiação",
       "Radiação de Júpiter pode tirar os sobrevoos de Europa do roteiro da Juice"
     ],
-    "linha_fina": "Um alerta de 2024 sobre transistores, testes no centro técnico da ESA e um modelo novo da radiação de Júpiter levaram a ESA a reavaliar a rota da sonda, com decisão esperada para o início de 2027.",
-    "meta_descricao": "Sonda Juice: a ESA avalia retirar os dois sobrevoos de Europa para poupar a nave da radiação de Júpiter; decisão esperada para o início de 2027.",
+    "linha_fina": "Um alerta de 2024 sobre transistores, testes no centro técnico da ESA e um modelo atualizado da radiação de Júpiter levaram a ESA a reavaliar a rota da sonda, com decisão esperada para o início de 2027.",
+    "meta_descricao": "Sonda Juice: a ESA avalia retirar os dois sobrevoos de Europa para reduzir a radiação sobre a nave em Júpiter; decisão esperada para o início de 2027.",
     "slug": "sonda-juice-pode-perder-sobrevoos-de-europa-radiacao-de-jupiter",
     "palavra_chave": "sonda Juice",
     "secundarias": [
@@ -67,7 +67,7 @@
       "transistores MOSFET",
       "Ganimedes"
     ],
-    "contagem_palavras": 830,
+    "contagem_palavras": 825,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [

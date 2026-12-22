@@ -1,7 +1,7 @@
 {
   "cartola": "ASTROBIOLOGIA · NASA NIAC",
   "titulo": "NASA leva onze ideias à segunda fase, de uma sombra estelar para ver exo-Terras a robôs saltadores em Encélado",
-  "linha_fina": "Cada estudo do NIAC recebe até US$ 750 mil em dois anos, e o Astrobiology.com destacou oito, de amostras das nuvens de Vênus à hibernação em órbita",
+  "linha_fina": "Cada uma das onze recebe até US$ 750 mil em dois anos, e o Astrobiology.com destacou oito, de amostras das nuvens de Vênus à hibernação em órbita",
   "chamada_redes": "🐿️ Um esquilo hibernando numa câmara de alumínio ilustra um estudo que quer saber se o torpor funciona em órbita.\n🔭 É um dos onze conceitos que a NASA levou à Fase II do NIAC, com uma sombra de 100 m para ver exo-Terras e robôs saltadores para Encélado. Nenhum é missão aprovada.\n#NASA #Astrobiologia #NIAC #Astrobiology #SpaceExploration",
   "tags_blog": [
     "NIAC",
@@ -141,7 +141,7 @@
     {
       "titulo": "LEAP: Legged Exploration Across the Plume, Fase I de 2025, Justin Yim (NASA)",
       "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/leap-legged-exploration-across-the-plume/",
-      "papel": "saltos estimados de 90 metros na vertical e 170 metros na horizontal em Encélado"
+      "papel": "saltos estimados de 90 metros na vertical ou 170 metros na horizontal em Encélado"
     },
     {
       "titulo": "Construction Assembly Destination, Fase I de 2025, Frank Tybor, ThinkOrbital (NASA)",
@@ -214,7 +214,7 @@
       "papel": "contexto sobre o ALF e o Mars Life Explorer; documento não revisado por pares"
     },
     {
-      "titulo": "Temby, Spacek e outros, 21st-Century Astrobiology Missions Should Seek These High-Confidence Biosignatures (arXiv:2508.02746, white paper, 2025)",
+      "titulo": "Temby e Spacek, 21st-Century Astrobiology Missions Should Seek These High-Confidence Biosignatures (arXiv:2508.02746, white paper, 2025)",
       "url": "https://arxiv.org/abs/2508.02746",
       "papel": "contexto sobre a busca agnóstica por polímeros genéticos; documento não revisado por pares"
     }

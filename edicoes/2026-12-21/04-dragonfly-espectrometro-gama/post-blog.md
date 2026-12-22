@@ -20,7 +20,7 @@ O método lembra reconhecer sinos no escuro pela nota. Atingido por um nêutron,
 
 Essa contagem dá a composição elementar, a lista dos elementos, como carbono, hidrogênio, oxigênio e nitrogênio, sem dizer como os átomos se ligam. É como contar as letras de um livro sem ler as palavras. As moléculas ficam com o espectrômetro de massa DraMS, que analisará o material colhido pela broca DrACO.
 
-O DraGNS, parceria do APL com o Laboratório Nacional Lawrence Livermore (LLNL), descende de sensores do APL usados nas sondas MESSENGER e Psyche. Segundo Jack Wilson, cientista do instrumento no APL, ele poderá medir a que profundidade há gelo de água sob o solo e comparar cada local com os anteriores.
+O DraGNS, parceria do APL com o Laboratório Nacional Lawrence Livermore (LLNL), descende de sensores do APL das sondas MESSENGER, a Mercúrio, e Psyche, a um asteroide. Segundo Jack Wilson, cientista do instrumento, ele poderá medir a profundidade do gelo de água sob o solo e comparar cada local aos anteriores.
 
 ## Nêutrons levados da Terra
 
@@ -34,7 +34,7 @@ O sensor de raios gama tem eletrônica feita sob medida para os cerca de menos 1
 
 [IMAGEM 3]
 
-Esse frio joga a favor. Os detectores de germânio de alta pureza alcançam ótima resolução, a capacidade de separar notas muito próximas, em temperaturas extremamente baixas, que a maioria dos instrumentos de raios gama só atingia com um criorresfriador, uma geladeira mecânica que gasta energia.
+Esse frio joga a favor. Os detectores de germânio de alta pureza alcançam ótima resolução, a capacidade de separar notas muito próximas, em temperaturas extremamente baixas, que vários instrumentos de raios gama anteriores só atingiam com um criorresfriador, uma geladeira mecânica que gasta energia.
 
 “Titã é frio o bastante para que o DraGNS seja resfriado simplesmente por convecção”, disse Morgan Burks, físico nuclear do LLNL, no comunicado. Convecção é a troca de calor pelo ar em movimento, como na garrafa deixada na janela no inverno. Sem a máquina, o instrumento ficou menor e mais leve e gasta menos energia.
 

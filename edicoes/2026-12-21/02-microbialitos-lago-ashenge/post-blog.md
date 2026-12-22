@@ -4,7 +4,7 @@ Estromatólitos, rochas em camadas construídas por micróbios, de um lago alcal
 
 Isso importa para a busca de vida antiga em Marte, que já teve lagos. Saber que minerais guardam bioassinaturas, sinais cuja origem exige um ser vivo, ajuda a escolher que rochas examinar por lá.
 
-O artigo saiu on-line em 13 de janeiro de 2026 na revista Astrobiology, e o site Astrobiology.com reproduziu o resumo em 21 de dezembro, quase um ano depois. Os números aqui vêm da versão submetida à revista, incluída na tese de doutorado do primeiro autor; a publicada pode ter mudanças.
+O artigo saiu on-line em 13 de janeiro de 2026 na revista Astrobiology, e o site Astrobiology.com reproduziu o resumo em 21 de dezembro, quase um ano depois. Os dados aqui vêm da versão submetida à revista, incluída na tese de doutorado do primeiro autor; a publicada pode ter mudanças.
 
 Victor Amir Cardoso Dorneles, o primeiro autor, Keyron Hickman-Lewis e Barbara Cavalazzi são da Universidade de Bolonha, na Itália. Assinam também Tsegazeabe Hadush Haileselasie e Miruts Hagos, da Universidade de Mekelle, na Etiópia, e Primoz Šket, do Centro Esloveno de Ressonância Magnética Nuclear.
 
@@ -30,7 +30,7 @@ Segundo o resumo publicado, bainhas, os tubos que envolvem os filamentos, ricas 
 
 O sinal mais forte da RMN é de carbono alifático, o das cadeias de carbono e hidrogênio. Para a equipe, ele aponta para estruturas parecidas com o algaenano, polímero da parede celular de algas e cianobactérias que lembra a parafina de vela e resiste à degradação.
 
-O infravermelho achou mais dessas cadeias nos filamentos. Para os autores, a proporção entre grupos químicos das pontas e do meio delas sugere cadeias longas e retas, compatíveis com uma comunidade dominada por bactérias; as arqueias, outro grupo de micróbios, têm membranas de cadeias ramificadas.
+O infravermelho achou mais dessas cadeias nos filamentos. Na versão submetida, a proporção entre grupos químicos das pontas e do meio delas sugere cadeias longas e retas, compatíveis com uma comunidade dominada por bactérias; as arqueias, outro grupo de micróbios, têm membranas de cadeias ramificadas.
 
 [IMAGEM 3]
 
@@ -38,7 +38,7 @@ Os achados fazem do Ashenge “um análogo planetário de campo relevante para s
 
 Esses resultados “deveriam orientar a coleta de amostras e as análises geológicas em Marte”, escreveram os autores no artigo, citando a Mars Sample Return, plano de trazer à Terra as rochas que o jipe-robô Perseverance recolhe desde 2021 na cratera Jezero. Segundo a NASA, o projeto foi cancelado no orçamento federal americano de 2026.
 
-O trabalho tem limites. Os estromatólitos não foram datados, as análises químicas usaram poucas amostras, e a versão submetida não traz análise genética, de modo que as cianobactérias foram reconhecidas pela forma e pela química; o próprio resumo fala em estruturas semelhantes a microfósseis.
+O trabalho tem limites. Na versão submetida, os estromatólitos não foram datados, as análises químicas usaram poucas amostras e não há análise genética, de modo que as cianobactérias foram reconhecidas pela forma e pela química; o próprio resumo fala em estruturas semelhantes a microfósseis.
 
 Se uma nova missão voltar a planejar a viagem de rochas marcianas à Terra, a lição dos domos cinzentos do Ashenge pode ajudar a escolher quais tubos merecem a carona.
 

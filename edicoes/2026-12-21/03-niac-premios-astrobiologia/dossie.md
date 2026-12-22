@@ -64,7 +64,7 @@ Artigo citado pela equipe do HOEE:
 
 32. "Add-on to Large-Scale Water Mining Operations on Mars to Screen for Introduced and Alien Life", Steven Benner, Foundation For Applied Molecular Evolution, Fase I de 2024, NASA, 4/1/2024 — https://www.nasa.gov/general/large-scale-water-mining-operations-on-mars/ (HTTP 200). Resolve em boa parte a dúvida da ficha sobre a origem do ALF (ver 4.3).
 33. arXiv:2507.16866, Gabriella Rizzo e Jan Spacek, "Enhancing Mars Life Explorer (MLE) with True Agnostic Life Detection Capabilities", white paper para o grupo SFL-SAG do MEPAG, 22/7/2025 (não revisado por pares) — https://arxiv.org/abs/2507.16866 (resumo e PDF).
-34. arXiv:2508.02746, Christopher Temby, Jan Spacek e outros, "21st-Century Astrobiology Missions Should Seek These High-Confidence Biosignatures", white paper para o SFL-SAG, 2/8/2025 (não revisado por pares) — https://arxiv.org/abs/2508.02746 (resumo e PDF).
+34. arXiv:2508.02746, Christopher Temby e Jan Spacek, "21st-Century Astrobiology Missions Should Seek These High-Confidence Biosignatures", white paper para o SFL-SAG, 2/8/2025 (não revisado por pares) — https://arxiv.org/abs/2508.02746 (resumo e PDF).
 
 Total de páginas complementares lidas: 33 (30 da NASA, 1 da Nature Astronomy, 2 do arXiv), além da fonte principal e do post do Astrobiology.com.
 
@@ -370,7 +370,7 @@ j) Nome da vela: comunicado "Structure Free Sail for Solar Polar Observation"; p
 
 - A ficha registrava: Fase I do ALF não localizada; uma Fase I de 2024 de Steven Benner (FfAME) "pode ser a origem: NÃO confirmado".
 - Nesta etapa foi baixada a página da NASA dessa Fase I (https://www.nasa.gov/general/large-scale-water-mining-operations-on-mars/, 4/1/2024). Ela diz textualmente: "This NIAC project will provide an 'agnostic life finding' (ALF) system capable of extracting genetic polymers (DNA or alien) from these large ISRU water samples." e "ALF is agnostic because it exploits what synthetic biology taught us about the limited kinds of Darwinian genetic molecules."
-- O white paper arXiv:2507.16866 (Rizzo e Spacek, julho de 2025, sem revisão por pares) afirma: "ALF advanced to TRL 4 under NASA's NIAC Phase I program", citando essa mesma página da NASA de 2024 como referência [11]. O arXiv:2508.02746 (Temby, Spacek e outros, agosto de 2025) diz: "The ALF instrument is currently TRL-4, following support from NASA's NIAC program".
+- O white paper arXiv:2507.16866 (Rizzo e Spacek, julho de 2025, sem revisão por pares) afirma: "ALF advanced to TRL 4 under NASA's NIAC Phase I program", citando essa mesma página da NASA de 2024 como referência [11]. O arXiv:2508.02746 (Temby e Spacek, agosto de 2025) diz: "The ALF instrument is currently TRL-4, following support from NASA's NIAC program".
 - Conclusão para a redação: a Fase I do ALF é a de 2024, chamada "Add-on to Large-Scale Water Mining Operations on Mars to Screen for Introduced and Alien Life", com Steven Benner como responsável; a página dessa Fase I já descrevia o sistema ALF, e a própria equipe (white papers de 2025) atribui o TRL 4 ao apoio do NIAC. A página da Fase II não cita o título da Fase I nem o nome de Benner. Formulação segura: "o ALF nasceu de um estudo de Fase I de 2024, liderado por Steven Benner, da mesma fundação, que já propunha o sistema". Não explicar a troca de responsável. A ficha pedia não afirmar; a redação decide se usa com essa atribuição.
 - Atenção: os white papers do arXiv falam em "TRL-8 before 2030" e "TRL 6" (ambições da equipe): não usar como fato.
 

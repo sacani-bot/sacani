@@ -1,93 +1,93 @@
 {
- "tags_maiusculas": [
-  "DRAGONFLY",
-  "DRAGNS",
-  "TITÃ",
-  "SATURNO",
-  "LUAS DE SATURNO",
-  "NASA",
-  "JOHNS HOPKINS APL",
-  "LABORATÓRIO NACIONAL LAWRENCE LIVERMORE",
-  "ESPECTRÔMETRO DE RAIOS GAMA",
-  "ESPECTRÔMETRO DE NÊUTRONS",
-  "RAIOS GAMA",
-  "NÊUTRONS",
-  "GERMÂNIO DE ALTA PUREZA",
-  "CRIORRESFRIADOR",
-  "AMERÍCIO-BERÍLIO",
-  "FONTE DE NÊUTRONS FIRE",
-  "COMPOSIÇÃO ELEMENTAR",
-  "QUÍMICA PREBIÓTICA",
-  "ASTROBIOLOGIA",
-  "PROGRAMA NEW FRONTIERS",
-  "AERONAVE DE ROTORES",
-  "CRATERA SELK",
-  "CASSINI-HUYGENS",
-  "MEGANE",
-  "MISSÃO MMX",
-  "MISSÃO PSYCHE",
-  "MESSENGER",
-  "MMRTG",
-  "ELIZABETH TURTLE",
-  "EXPLORAÇÃO DE TITÃ"
- ],
- "meta_texto": {
-  "chamada": "🚁 Uma peça dourada instalada numa sala limpa de Maryland vai viajar até Titã, a maior lua de Saturno, para medir de que é feito o chão desse mundo gelado.",
-  "manchete": "🚨 A DRAGONFLY, DA NASA, RECEBE O INSTRUMENTO QUE VAI PERGUNTAR AO SOLO DE TITÃ DE QUE ELE É FEITO 🚨",
-  "paragrafos": [
-   "🛠️ O vídeo mostra a instalação do DraGNS, espectrômetro de raios gama e nêutrons da Dragonfly, aeronave robótica de oito rotores da NASA, numa sala limpa do APL, em Maryland, em novembro de 2026.",
-   "❄️ Você vai ver como o detector de germânio, preso a um esqui de pouso do lado de fora, será resfriado pelo próprio ar de Titã, a menos 179 °C, sem geladeira mecânica.",
-   "☢️ O vídeo explica também o FIRE, fonte de nêutrons de amerício-berílio que vai fazer o papel dos raios cósmicos barrados pela atmosfera de Titã, e o calendário: lançamento em julho de 2028 e chegada no fim de 2034."
+  "tags_maiusculas": [
+    "DRAGONFLY",
+    "DRAGNS",
+    "TITÃ",
+    "SATURNO",
+    "LUAS DE SATURNO",
+    "NASA",
+    "JOHNS HOPKINS APL",
+    "LABORATÓRIO NACIONAL LAWRENCE LIVERMORE",
+    "ESPECTRÔMETRO DE RAIOS GAMA",
+    "ESPECTRÔMETRO DE NÊUTRONS",
+    "RAIOS GAMA",
+    "NÊUTRONS",
+    "GERMÂNIO DE ALTA PUREZA",
+    "CRIORRESFRIADOR",
+    "AMERÍCIO-BERÍLIO",
+    "FONTE DE NÊUTRONS FIRE",
+    "COMPOSIÇÃO ELEMENTAR",
+    "QUÍMICA PREBIÓTICA",
+    "ASTROBIOLOGIA",
+    "PROGRAMA NEW FRONTIERS",
+    "AERONAVE DE ROTORES",
+    "CRATERA SELK",
+    "CASSINI-HUYGENS",
+    "MEGANE",
+    "MISSÃO MMX",
+    "MISSÃO PSYCHE",
+    "MESSENGER",
+    "MMRTG",
+    "ELIZABETH TURTLE",
+    "EXPLORAÇÃO DE TITÃ"
   ],
-  "hashtags": [
-   "#Dragonfly",
-   "#Titã",
-   "#NASA",
-   "#Saturno",
-   "#DraGNS",
-   "#RaiosGama",
-   "#Astrobiologia",
-   "#ExploraçãoEspacial",
-   "#SpaceToday"
+  "meta_texto": {
+    "chamada": "🚁 Uma peça dourada instalada numa sala limpa de Maryland vai viajar até Titã, a maior lua de Saturno, para medir de que é feito o chão desse mundo gelado.",
+    "manchete": "🚨 A DRAGONFLY, DA NASA, RECEBE O INSTRUMENTO QUE VAI PERGUNTAR AO SOLO DE TITÃ DE QUE ELE É FEITO 🚨",
+    "paragrafos": [
+      "🛠️ O vídeo mostra a instalação do DraGNS, espectrômetro de raios gama e nêutrons da Dragonfly, aeronave robótica de oito rotores da NASA, numa sala limpa do APL, em Maryland, em novembro de 2026.",
+      "❄️ Você vai ver como o detector de germânio, preso a um esqui de pouso do lado de fora, será resfriado pelo próprio ar de Titã, a menos 179 °C, sem geladeira mecânica.",
+      "☢️ O vídeo explica também o FIRE, fonte de nêutrons de amerício-berílio que vai fazer o papel dos raios cósmicos barrados pela atmosfera de Titã, e o calendário: lançamento em julho de 2028 e chegada no fim de 2034."
+    ],
+    "hashtags": [
+      "#Dragonfly",
+      "#Titã",
+      "#NASA",
+      "#Saturno",
+      "#DraGNS",
+      "#RaiosGama",
+      "#Astrobiologia",
+      "#ExploraçãoEspacial",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Dragonfly recebe espectrômetro para medir os elementos do solo de Titã",
+    "alternativos": [
+      "Espectrômetro da Dragonfly será resfriado pelo próprio ar gelado de Titã",
+      "Nave da NASA para Titã ganha sensor que vai 'contar' os elementos do solo"
+    ],
+    "linha_fina": "Instalado no fim de novembro no laboratório que monta a aeronave da NASA, o DraGNS será resfriado pelo ar de Titã, a menos 179 °C, e terá fonte própria de nêutrons.",
+    "meta_descricao": "A Dragonfly, aeronave da NASA que vai voar em Titã, recebeu o DraGNS, espectrômetro que será resfriado pelo ar da lua e medirá os elementos do solo.",
+    "slug": "dragonfly-dragns-espectrometro-raios-gama-tita",
+    "palavra_chave": "Dragonfly",
+    "secundarias": [
+      "Titã",
+      "DraGNS",
+      "espectrômetro de raios gama",
+      "lua de Saturno"
+    ],
+    "contagem_palavras": 839,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, a aeronave robótica Dragonfly, de corpo largo e baixo, com oito rotores montados em pares e dois esquis de pouso, paira a poucos metros de um campo de dunas escuras de material orgânico em Titã, sob um céu alaranjado de névoa espessa e luz fraca e difusa, sem pessoas na cena.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração didática em corte do solo de Titã logo abaixo de um esqui de pouso com um cilindro dourado preso a ele, com pequenos pontos representando nêutrons que penetram uma camada de sedimentos escuros sobre gelo de água e linhas finas de cores diferentes, uma para cada elemento químico, subindo do chão em direção ao cilindro.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, close de um esqui de pouso metálico pousado num chão de gelo de água e sedimentos escuros em Titã, com um cilindro dourado preso a ele e uma névoa alaranjada fria passando em volta, sugerindo o ar gelado que resfria o detector, sem pessoas na cena.",
+      "paragrafo": "antes do parágrafo 15"
+    }
   ]
- },
- "seo": {
-  "titulo": "Dragonfly recebe espectrômetro para medir os elementos do solo de Titã",
-  "alternativos": [
-   "Espectrômetro da Dragonfly será resfriado pelo próprio ar gelado de Titã",
-   "Nave da NASA para Titã ganha sensor que vai 'contar' os elementos do solo"
-  ],
-  "linha_fina": "Instalado no fim de novembro no laboratório que monta a aeronave da NASA, o DraGNS será resfriado pelo ar de Titã, a menos 179 °C, e terá fonte própria de nêutrons.",
-  "meta_descricao": "A Dragonfly, aeronave da NASA que vai voar em Titã, recebeu o DraGNS, espectrômetro que será resfriado pelo ar da lua e medirá os elementos do solo.",
-  "slug": "dragonfly-dragns-espectrometro-raios-gama-tita",
-  "palavra_chave": "Dragonfly",
-  "secundarias": [
-   "Titã",
-   "DraGNS",
-   "espectrômetro de raios gama",
-   "lua de Saturno"
-  ],
-  "contagem_palavras": 840,
-  "contagem_paragrafos": 18
- },
- "briefing_imagens": [
-  {
-   "n": 1,
-   "posicao": "abertura",
-   "cena": "Em formato 16:9, a aeronave robótica Dragonfly, de corpo largo e baixo, com oito rotores montados em pares e dois esquis de pouso, paira a poucos metros de um campo de dunas escuras de material orgânico em Titã, sob um céu alaranjado de névoa espessa e luz fraca e difusa, sem pessoas na cena.",
-   "paragrafo": "antes do parágrafo 1"
-  },
-  {
-   "n": 2,
-   "posicao": "meio",
-   "cena": "Em formato 16:9, ilustração didática em corte do solo de Titã logo abaixo de um esqui de pouso com um cilindro dourado preso a ele, com pequenos pontos representando nêutrons que penetram uma camada de sedimentos escuros sobre gelo de água e linhas finas de cores diferentes, uma para cada elemento químico, subindo do chão em direção ao cilindro.",
-   "paragrafo": "antes do parágrafo 8"
-  },
-  {
-   "n": 3,
-   "posicao": "parte final",
-   "cena": "Em formato 16:9, close de um esqui de pouso metálico pousado num chão de gelo de água e sedimentos escuros em Titã, com um cilindro dourado preso a ele e uma névoa alaranjada fria passando em volta, sugerindo o ar gelado que resfria o detector, sem pessoas na cena.",
-   "paragrafo": "antes do parágrafo 15"
-  }
- ]
 }

@@ -30,7 +30,7 @@ Em textos de abril de 2023, a ESA calculava que as duas passagens por Europa som
 
 Em outubro de 2034, pela tabela da trajetória, a Juice deve entrar em órbita de Ganimedes, a maior lua do Sistema Solar, e será a primeira sonda a orbitar uma lua que não a nossa, até cair nela em 2035.
 
-Um boletim da NASA sobre a Europa Clipper, sonda americana dedicada a Europa, explica o risco para os transistores MOSFET. A radiação deixa cargas presas no isolante, e a peça passa a ligar com cada vez menos tensão até, no caso extremo, não desligar mais, como um interruptor de mola cedida.
+Um boletim da NASA sobre a Europa Clipper, sonda americana dedicada a Europa, explica o risco para os transistores MOSFET. Com a radiação, a peça passa a ligar com cada vez menos tensão até, no caso extremo, não desligar mais, como um interruptor de mola cedida.
 
 No caso americano, havia peças especificadas para 100 mil rad, unidade de dose de radiação, falhando com 20 mil, um quinto disso. Em agosto de 2024, a NASA disse que a análise sugeria que os transistores podiam sustentar a missão prevista. O alerta à indústria que ela citou também é de junho de 2024.
 

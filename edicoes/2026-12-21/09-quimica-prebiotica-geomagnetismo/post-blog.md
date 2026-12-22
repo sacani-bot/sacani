@@ -4,7 +4,7 @@ Na Terra primitiva, o campo magnético pode ter reunido nas auroras a fabricaç�
 
 Isso importa porque a química prebiótica, que teria levado à origem da vida, esbarra na diluição. Moléculas recém-formadas podem se espalhar ou se degradar antes de reagir umas com as outras, como uma pitada de sal jogada no mar, que continua lá, mas já não tempera nada.
 
-Um marco da área veio em 1953, quando Stanley Miller obteve aminoácidos, os blocos das proteínas, com faíscas elétricas em metano, amônia, hidrogênio e vapor d’água. Mas a atmosfera primitiva teria sido dominada por nitrogênio e gás carbônico, mistura em que as faíscas rendem muito menos.
+Um marco da área veio em 1953, quando Stanley Miller relatou ter obtido aminoácidos, os blocos das proteínas, com faíscas elétricas em metano, amônia, hidrogênio e vapor d’água. Mas a atmosfera primitiva seria dominada por nitrogênio e gás carbônico, mistura em que as faíscas rendem muito menos.
 
 A proposta é de Shinya Kato, do Instituto de Ciência Integrada de Radiação e Nuclear da Universidade de Kyoto, no Japão, autor único do artigo, publicado em 17 de dezembro de 2026. O trabalho é teórico, sem experimento nem observação novos, e usa um modelo próprio.
 

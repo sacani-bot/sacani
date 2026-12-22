@@ -36,7 +36,7 @@ A maior aposta é a Pandora, pequeno satélite da NASA lançado em 11 de janeiro
 
 A conta é teórica. A lista oficial da Pandora, de 376 alvos, mira o efeito de manchas estelares no sinal das atmosferas e inclui só 18 dos 338 alvos da Ariel que ela detectaria, ou 5,3%. Não se sabe se a equipe aceitará pedidos de fora numa missão estendida.
 
-Sobram 102 alvos, 39,8% dos 256, fora do alcance dos quatro, em geral mais frios e menores, com eclipse raso demais. São “um risco irredutível de agendamento para a Ariel”, escreveram os autores no artigo. Eles sugerem refinar as órbitas medindo com espectrógrafos em solo o vaivém das estrelas puxadas pelos planetas.
+Sobram 102 alvos, 39,8% dos 256, fora do alcance dos quatro, em geral mais frios e menores, com eclipse raso demais. Com os meios atuais, são “um risco irredutível de agendamento”, escreveram os autores no artigo. Eles sugerem refinar as órbitas medindo em solo o vaivém das estrelas puxadas pelos planetas.
 
 As confirmações previstas usam o cenário mais quente para o lado diurno, que a dupla chama de otimista, e a receita de excentricidade foi calibrada no mesmo catálogo em que foi testada. Os 2.046 candidatos a planeta do TESS na lista ficaram de fora.
 

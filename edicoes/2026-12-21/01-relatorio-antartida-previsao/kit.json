@@ -36,7 +36,7 @@
     "manchete": "🚨 ENTRE DUAS NEVASCAS NA ANTÁRTIDA, EQUIPE DE ASTROBIÓLOGO ESPERA TEMPESTADE AINDA MAIS FORTE 🚨",
     "paragrafos": [
       "❄️ O vídeo mostra a trégua de 21 de dezembro na pista de gelo Ultima, na Antártida, quando a visibilidade passou de 5 a 10 metros para 30 metros ou mais, segundo o astrobiólogo Dale Andersen.",
-      "🌀 Você vai entender os dois cartões de previsão publicados com o relato, que davam à tempestade 2 pressão central de 949 hectopascais (quanto menor, mais forte) e rajadas de até 138 km/h para a terça. 🌬️",
+      "🌀 Você vai entender os dois cartões de previsão publicados com o relato. Para a terça, ambos previam rajadas de até 138 km/h, e o mapa dava à tempestade 2 pressão central de 949 hectopascais (quanto menor, mais forte). 🌬️",
       "✈️ E vai ver por que a equipe, que encerrou a temporada no lago Untersee, deve passar o Natal na pista, com 27 de dezembro como primeira data realista de voo na previsão. 🎄"
     ],
     "hashtags": [
@@ -53,10 +53,10 @@
   "seo": {
     "titulo": "Tempestade na Antártida: equipe espera rajadas previstas de até 138 km/h",
     "alternativos": [
-      "Pista de gelo Ultima: trégua curta antes de tempestade ainda mais forte",
+      "Pista de gelo Ultima: na trégua, previsão de tempestade ainda mais forte",
       "Tempestade na Antártida: primeira data realista de voo seria dia 27"
     ],
-    "linha_fina": "Cartões de previsão publicados com o relato de Dale Andersen indicavam rajadas de até 138 km/h na terça e a primeira data realista de voo só em 27 de dezembro.",
+    "linha_fina": "Cartões de previsão publicados com o relato de Dale Andersen indicavam rajadas de até 138 km/h na terça, e o de atualização só via voo realista em 27 de dezembro.",
     "meta_descricao": "Na trégua entre duas tempestades na Antártida, equipe de Dale Andersen esperava um vendaval maior, com rajadas previstas de até 138 km/h.",
     "slug": "tempestade-na-antartida-dale-andersen-tregua-rajadas-de-138-km-h",
     "palavra_chave": "tempestade na Antártida",
@@ -73,19 +73,19 @@
     {
       "n": 1,
       "posicao": "abertura",
-      "cena": "Em formato 16:9, uma base aérea antártica genérica à beira de uma pista de gelo, com módulos de alojamento coloridos e contêineres meio soterrados por montes de neve que o vento acumulou junto às paredes, neve soprada correndo rente ao chão, céu cinzento e uniforme e horizonte apenas visível ao longe, sem pessoas e sem logotipos.",
+      "cena": "Em formato 16:9, uma base aérea antártica genérica à beira de uma pista de gelo, com módulos de alojamento coloridos e contêineres meio soterrados por montes de neve que o vento acumulou junto às paredes. Neve soprada corre rente ao chão sob céu cinzento e uniforme e horizonte apenas visível ao longe, sem pessoas e sem logotipos.",
       "paragrafo": "antes do parágrafo 1"
     },
     {
       "n": 2,
       "posicao": "meio",
-      "cena": "Em formato 16:9, vista do espaço de um ciclone extratropical sobre o oceano Austral, com nuvens em espiral girando no sentido horário ao norte da costa da Antártida Oriental, uma segunda espiral menor e mais desfeita a oeste, junto ao litoral, faixas de gelo marinho na borda do continente branco, sem textos nem logotipos.",
+      "cena": "Em formato 16:9, vista do espaço de um ciclone extratropical sobre o oceano Austral, com nuvens em espiral girando no sentido horário ao norte da costa da Antártida Oriental, uma segunda espiral menor e mais desfeita a oeste, junto ao litoral. Faixas de gelo marinho na borda do continente branco, sem textos nem logotipos.",
       "paragrafo": "antes do parágrafo 9"
     },
     {
       "n": 3,
       "posicao": "parte final",
-      "cena": "Em formato 16:9, depois da tempestade, um trator de neve genérico nivela uma pista de gelo coberta de montes de neve recém-acumulados, com um avião cargueiro quadrimotor sem logotipos parado ao longe, nuvens baixas se abrindo e o Sol baixo sobre o horizonte, sem pessoas identificáveis.",
+      "cena": "Em formato 16:9, depois da tempestade, um trator de neve genérico nivela uma pista de gelo coberta de montes de neve recém-acumulados, com bandeiras de sinalização ao longo da pista ainda vazia, sem aviões nem logotipos, nuvens baixas se abrindo e o Sol baixo sobre o horizonte, sem pessoas identificáveis.",
       "paragrafo": "antes do parágrafo 16"
     }
   ]

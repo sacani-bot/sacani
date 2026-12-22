@@ -374,7 +374,7 @@ Falas do comunicado (atribuir ao comunicado da Universidade do Havaí em Mānoa,
 
 Analogias (fiéis à física e à química):
 1. Levitação acústica como uma corda de violão vibrando: há pontos da corda que ficam parados enquanto o resto oscila; na onda sonora estacionária dentro do levitador também há "pontos quietos" de pressão, e a pressão da própria onda segura a gota logo abaixo de um deles, contra a gravidade. Ninguém ouve nada: 58 kHz está bem acima do limite da audição humana.
-2. O laser como um filme acelerado: em 37 minutos, o laser entregou ao cristal a mesma quantidade de fótons que o Sol levaria cerca de 210 dias terrestres (13 dias de Titã) para entregar na alta estratosfera de Titã — uma aceleração de ~8.200 vezes, segundo a conta dos próprios autores.
+2. O laser como um filme acelerado: em 37 minutos, o laser entregou ao cristal a mesma quantidade de fótons que o Sol levaria cerca de 210 dias terrestres (13 dias de Titã) para entregar na alta estratosfera de Titã — uma aceleração de ~8.200 vezes, pela conta da reportagem (ver o item CONTA DA REDAÇÃO acima).
 3. Raman como a nota de um sino: cada ligação química vibra numa frequência própria, como cada sino de um carrilhão tem a sua nota; a luz do laser "bate" nas moléculas e volta com a assinatura dessas notas, permitindo reconhecer bifenila e naftaleno dentro do cristal sem tocá-lo.
 4. O radical fenila como uma peça de Lego com um encaixe livre: o benzeno perde um hidrogênio, fica com um "encaixe" aberto e se prende à primeira peça compatível — outro fenila (formando bifenila) ou um vinilacetileno (formando um segundo anel, o naftaleno).
 5. A névoa como protetor solar natural ("ozônio prebiótico", expressão do artigo): ela absorve o ultravioleta que destruiria moléculas mais abaixo.
