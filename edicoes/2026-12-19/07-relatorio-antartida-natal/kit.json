@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ANTÁRTIDA",
+    "DALE ANDERSEN",
+    "BASE AÉREA ULTIMA",
+    "ULTIMA ANTARCTIC LOGISTICS",
+    "LAGO UNTERSEE",
+    "RIO ATMOSFÉRICO",
+    "ATMOSPHERIC RIVER",
+    "NEVASCA",
+    "BRANCO TOTAL",
+    "WHITEOUT",
+    "TEMPESTADE",
+    "BAIXA PRESSÃO",
+    "CICLONE EXTRATROPICAL",
+    "OCEANO AUSTRAL",
+    "ANTÁRTIDA ORIENTAL",
+    "TERRA DA RAINHA MAUD",
+    "OÁSIS DE SCHIRMACHER",
+    "NOVOLAZAREVSKAYA",
+    "ESTAÇÃO TROLL",
+    "CIDADE DO CABO",
+    "PISTA DE GELO",
+    "PREVISÃO DO TEMPO",
+    "NATAL NA ANTÁRTIDA",
+    "INSTITUTO SETI",
+    "ASTROBIOLOGIA",
+    "ASTROBIOLOGY.COM",
+    "KEITH COWING",
+    "RELATO DE CAMPO",
+    "ESCALA BEAUFORT",
+    "MUDANÇAS CLIMÁTICAS"
+  ],
+  "meta_texto": {
+    "chamada": "🎄 Sem voo para casa: a primeira de duas tempestades chegou, e a equipe de Dale Andersen vai passar o Natal na Antártida! ❄️",
+    "manchete": "🚨 NATAL NO GELO: DUAS TEMPESTADES PRENDEM CIENTISTAS NA ANTÁRTIDA 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra como a equipe do astrobiólogo Dale Andersen, do Instituto SETI, encerrou a temporada no lago Untersee e ficou sem o voo para a Cidade do Cabo, marcado para 18 de dezembro. ✈️",
+      "🌬️ Você vai entender a previsão de 19/12: rajadas de até 129 km/h, 35 a 70 cm de neve nova e o que parecia ser um rio atmosférico, faixa de ar úmido com mais de 2.000 km. ❄️",
+      "🏠 E vai ver como o grupo se protege: motos de neve guardadas, alojamentos com rádio e a espera por um avião que só pousará depois que as duas tempestades passarem. 🎄"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Antártida",
+      "#NatalNaAntártida",
+      "#RioAtmosférico",
+      "#DaleAndersen",
+      "#Astrobiologia",
+      "#LagoUntersee",
+      "#Antarctica"
+    ]
+  },
+  "seo": {
+    "titulo": "Natal na Antártida: duas tempestades prendem equipe de Dale Andersen",
+    "alternativos": [
+      "Natal na Antártida: previsão indicava rajadas de até 129 km/h na pista",
+      "Natal na Antártida: nevasca deixa equipe de Dale Andersen sem voo"
+    ],
+    "linha_fina": "Sem avião até as duas tempestades passarem, a equipe ficará na base aérea Ultima, e a previsão de 19 de dezembro indicava rajadas de até 129 km/h e até 70 cm de neve nova.",
+    "meta_descricao": "Natal na Antártida: duas tempestades deixam a equipe de Dale Andersen sem voo; previsão de 19/12 indicava rajadas de até 129 km/h.",
+    "slug": "natal-na-antartida-tempestades-prendem-equipe-de-dale-andersen",
+    "palavra_chave": "Natal na Antártida",
+    "secundarias": [
+      "Dale Andersen",
+      "rio atmosférico",
+      "base aérea Ultima",
+      "lago Untersee"
+    ],
+    "contagem_palavras": 829,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, o interior simples e aquecido de um alojamento polar, com beliches, um rádio portátil sobre a mesa e uma janela pequena com bordas cobertas de gelo, através da qual se vê uma nevasca em branco total, sem horizonte, com a silhueta apagada de um módulo pré-fabricado, sem pessoas e sem logotipos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista de satélite estilizada do Oceano Austral e da costa gelada da Antártida Oriental, com um ciclone de nuvens girando no sentido horário sobre o mar e uma faixa longa e estreita de nuvens e vapor d’água que vem de latitudes mais quentes e chega à costa, sem textos nem logotipos.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, contêineres e um módulo pré-fabricado de uma base polar genérica depois de uma nevasca, com montes de neve esculpidos pelo vento acumulados atrás deles, bem mais altos que a camada de neve em campo aberto, sob céu cinzento e luz difusa, sem pessoas, sem aviões e sem logotipos.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

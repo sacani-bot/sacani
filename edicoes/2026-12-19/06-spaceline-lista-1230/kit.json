@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "SPACELINE",
+    "NASA",
+    "MEDICINA ESPACIAL",
+    "SPACE MEDICINE",
+    "BIOLOGIA ESPACIAL",
+    "SPACE BIOLOGY",
+    "ESTAÇÃO ESPACIAL INTERNACIONAL",
+    "ASTRONAUTAS",
+    "HIPOCAMPO",
+    "SISTEMA VESTIBULAR",
+    "VESTIBULOPATIA BILATERAL",
+    "RESSONÂNCIA MAGNÉTICA",
+    "MICROGRAVIDADE",
+    "RADIAÇÃO CÓSMICA GALÁCTICA",
+    "MICRÓGLIA",
+    "FKBP5",
+    "LABORATÓRIO NACIONAL DE BROOKHAVEN",
+    "ILMAH",
+    "HÁBITAT ANÁLOGO",
+    "MICROBIOMA",
+    "PROTEÇÃO PLANETÁRIA",
+    "RESISTÊNCIA A ANTIMICROBIANOS",
+    "REVESTIMENTO ANTIMICROBIANO",
+    "PERDA ÓSSEA",
+    "MICRORNA",
+    "MEDICAMENTOS NO ESPAÇO",
+    "ONDAS GRAVITACIONAIS",
+    "RELÓGIOS ÓPTICOS",
+    "LISA",
+    "MISSÃO A MARTE"
+  ],
+  "meta_texto": {
+    "chamada": "🧠 O que meses na Estação Espacial Internacional fazem com o cérebro de um astronauta? O estudo que abre a lista semanal da NASA traz uma pista! 🚀",
+    "manchete": "🚨 O HIPOCAMPO ESQUERDO DE 15 ASTRONAUTAS ENCOLHEU EM MÉDIA 2% APÓS MESES EM ÓRBITA, E O DADO ABRE A LISTA SEMANAL DA NASA 🚨",
+    "paragrafos": [
+      "🧠 O vídeo mostra o estudo que abre a lista SPACELINE nº 1.230: ressonâncias de 15 astronautas, antes e depois de seis ou doze meses na Estação Espacial Internacional, apontam perda média de 2% no hipocampo esquerdo. 🛰️",
+      "☢️ Você vai ver camundongos expostos em terra à radiação cósmica galáctica simulada, sem a inflamação clássica no cérebro, e os micróbios vivos de um hábitat de ensaio em Dakota do Norte, concentrados nos locais de mais trânsito. 🦠",
+      "💊 E ainda: remédios que passaram 8 horas perto do vácuo e, em sua maioria, mantiveram o princípio ativo, e o que essa lista de 25 artigos ainda não responde sobre viagens longas. 🚀"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#MedicinaEspacial",
+      "#NASA",
+      "#Astronautas",
+      "#Hipocampo",
+      "#BiologiaEspacial",
+      "#EstaçãoEspacialInternacional",
+      "#RadiaçãoCósmica",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Hipocampo de astronautas perde em média 2% à esquerda e abre lista da NASA",
+    "alternativos": [
+      "Do hipocampo ao quase-vácuo: os 25 artigos da lista semanal da NASA",
+      "Medicina espacial: hipocampo, radiação e micróbios na lista da NASA"
+    ],
+    "linha_fina": "A lista SPACELINE nº 1.230, compilada para a NASA, reúne 25 artigos, de astronautas da estação a camundongos irradiados em terra, remédios perto do vácuo e micróbios de um hábitat de ensaio.",
+    "meta_descricao": "Hipocampo de astronautas perde em média 2% do lado esquerdo após meses na estação; o dado abre a lista SPACELINE da NASA, com 25 artigos recentes.",
+    "slug": "hipocampo-astronautas-lista-spaceline-nasa",
+    "palavra_chave": "hipocampo de astronautas",
+    "secundarias": [
+      "lista SPACELINE",
+      "medicina espacial",
+      "Estação Espacial Internacional",
+      "radiação cósmica galáctica"
+    ],
+    "contagem_palavras": 834,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um astronauta de costas, sem rosto visível, flutua num módulo da Estação Espacial Internacional diante de uma janela com a Terra azul ao fundo, ao lado de um modelo translúcido do cérebro que destaca em azul o hipocampo esquerdo, estrutura curva com forma de cavalo-marinho.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a sala de feixe de um acelerador de partículas, com um tubo metálico apontado para uma pequena caixa ventilada de acrílico com camundongos brancos de laboratório e finas trilhas luminosas representando íons pesados que atravessam a caixa, sem pessoas na cena.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, o interior estreito e bem iluminado de um hábitat de ensaio de paredes brancas, com uma pequena cozinha de bordo e um corredor tubular ao fundo, mãos com luvas azuis passando um lenço estéril numa bancada e placas de cultura com colônias coloridas de micróbios em primeiro plano.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

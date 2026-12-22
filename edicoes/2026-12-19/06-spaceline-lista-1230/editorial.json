@@ -1,0 +1,142 @@
+{
+  "cartola": "BIOLOGIA ESPACIAL · SPACELINE",
+  "titulo": "Lista semanal da NASA reúne 25 pesquisas sobre o que o espaço faz com cérebros, células e micróbios",
+  "linha_fina": "Perda média de 2% no hipocampo esquerdo de astronautas, micróglia sob radiação simulada e micróbios vivos num hábitat de ensaio abrem a lista nº 1.230",
+  "chamada_redes": "🧠 O hipocampo esquerdo de 15 astronautas encolheu, em média, 2% depois de meses na Estação Espacial Internacional.\n📚 O dado abre a lista SPACELINE nº 1.230, da NASA, com 25 pesquisas recentes sobre radiação, micróbios, ossos e remédios no espaço.\n#MedicinaEspacial #SpaceMedicine #NASA #Astronautas",
+  "tags_blog": [
+    "SPACELINE",
+    "NASA",
+    "MEDICINA ESPACIAL",
+    "SPACE MEDICINE",
+    "BIOLOGIA ESPACIAL",
+    "SPACE BIOLOGY",
+    "ESTAÇÃO ESPACIAL INTERNACIONAL",
+    "ASTRONAUTAS",
+    "HIPOCAMPO",
+    "SISTEMA VESTIBULAR",
+    "VESTIBULOPATIA BILATERAL",
+    "RESSONÂNCIA MAGNÉTICA",
+    "MICROGRAVIDADE",
+    "RADIAÇÃO CÓSMICA GALÁCTICA",
+    "MICRÓGLIA",
+    "FKBP5",
+    "LABORATÓRIO NACIONAL DE BROOKHAVEN",
+    "ILMAH",
+    "HÁBITAT ANÁLOGO",
+    "MICROBIOMA",
+    "PROTEÇÃO PLANETÁRIA",
+    "RESISTÊNCIA A ANTIMICROBIANOS",
+    "REVESTIMENTO ANTIMICROBIANO",
+    "PERDA ÓSSEA",
+    "MICRORNA",
+    "MEDICAMENTOS NO ESPAÇO",
+    "ONDAS GRAVITACIONAIS",
+    "RELÓGIOS ÓPTICOS",
+    "LISA",
+    "MISSÃO A MARTE"
+  ],
+  "estimativa_palavras": 6174,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA Spaceline Current Awareness List #1,230 18 December 2026 (Space Life Science Research Results) (Astrobiology.com, Keith Cowing, 18 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/18/nasa-spaceline-current-awareness-list-1230-18-december-2026-space-life-science-research-results/",
+      "papel": "compilação que motivou a matéria: reprodução integral da lista nº 1.230, com os 25 itens, os blocos, as datas, os financiamentos, as notas e o aviso sobre as próximas listas"
+    },
+    {
+      "titulo": "SPACELINE Current Awareness Lists (NASA Task Book)",
+      "url": "https://taskbook.nasa.gov/tbp/spaceline.cfm",
+      "papel": "definição oficial do serviço, divisão em blocos, coleção desde 2003 e entrada das ciências físicas em 2026"
+    },
+    {
+      "titulo": "Hippocampal volume changes in astronauts and bilateral vestibulopathy patients (Kuldavletova, Kola et al., npj Microgravity, 4 de setembro de 2026)",
+      "url": "https://doi.org/10.1038/s41526-026-00655-4",
+      "papel": "texto integral lido (PubMed Central): dados de astronautas e pacientes, citações, limitações e origem das figuras fig01 e fig02"
+    },
+    {
+      "titulo": "Single-cell transcriptomic profiling reveals sex-specific microglial responses to simulated galactic cosmic radiation without broad inflammatory activation (Osabutey et al., Scientific Reports, 20 de novembro de 2026)",
+      "url": "https://doi.org/10.1038/s41598-026-77661-9",
+      "papel": "texto integral lido (PubMed Central): dose, métodos, genes, FKBP5, citações, divergência entre resumo e resultados e origem das figuras fig03 e fig04"
+    },
+    {
+      "titulo": "Viable microbial ecology and functional potential of the Integrated Lunar-Mars Analog Habitat revealed by multi-omics analyses (Boles et al., Microbiome, 28 de setembro de 2026)",
+      "url": "https://doi.org/10.1186/s40168-026-02516-4",
+      "papel": "texto integral lido (PubMed Central): hábitat, coletas, cargas microbianas, isolados, genes de resistência, citações e origem das figuras fig05 e fig06"
+    },
+    {
+      "titulo": "From airlocks to austere operations: Medication packaging integrity and active pharmaceutical ingredient stability after near-vacuum exposure (Brawley et al., Wilderness & Environmental Medicine, 13 de dezembro de 2026)",
+      "url": "https://doi.org/10.1177/10806032261513149",
+      "papel": "só o resumo lido (PubMed 43181031): fases do teste, resultados, conclusão citada e divergência entre 19 e 18 medicamentos"
+    },
+    {
+      "titulo": "Gravitational-wave astronomy with a space-based optical clock network (Ganapathy, Singh, Singamsetty e Kolkowitz, Physical Review D, 9 de dezembro de 2026)",
+      "url": "https://arxiv.org/abs/2606.01516",
+      "papel": "versão 2 do arXiv lida (a página da revista, DOI 10.1103/xr78-l2zs, não foi lida): proposta, geometria simulada, citações e ressalvas"
+    },
+    {
+      "titulo": "Microgravity-induced mRNA and miRNA deregulation in 3D murine osteoblast-endothelial co-cultures onboard the International Space Station (Maric et al., Frontiers in Bioengineering and Biotechnology, 1º de dezembro de 2026)",
+      "url": "https://doi.org/10.3389/fbioe.2026.1840712",
+      "papel": "texto integral lido (PubMed Central): montagem do experimento, voo na CRS-14, mRNAs e microRNAs alterados, citações e origem da figura fig07"
+    },
+    {
+      "titulo": "A next generation space antimicrobial: Assessing microbial activity and reduction across the International Space Station (Armstrong et al., PLOS One, 9 de dezembro de 2026)",
+      "url": "https://doi.org/10.1371/journal.pone.0341534",
+      "papel": "texto integral lido (PubMed Central): voos do revestimento, placas, redução de 1,39 log₁₀, gêneros encontrados, citações e origem da figura fig08"
+    },
+    {
+      "titulo": "Lost in space: Sperm navigation in microgravity (Rogers, Communications Biology, 14 de dezembro de 2026)",
+      "url": "https://doi.org/10.1038/s42003-026-11622-w",
+      "papel": "destaque editorial lido: comentário e citações sobre o trabalho de Lyons et al."
+    },
+    {
+      "titulo": "Simulated microgravity alters sperm navigation, fertilization and embryo development in mammals (Lyons et al., Communications Biology, 26 de março de 2026)",
+      "url": "https://doi.org/10.1038/s42003-026-09734-4",
+      "papel": "resumo lido (PubMed): clinostato 3D e espécies estudadas"
+    },
+    {
+      "titulo": "A cardiovascular-ocular model for investigating hemodynamic alterations in spaceflight associated neuro-ocular syndrome (Sportelli et al., npj Microgravity, 9 de dezembro de 2026)",
+      "url": "https://doi.org/10.1038/s41526-026-00672-3",
+      "papel": "resumo da página da revista lido: conclusão citada sobre a SANS"
+    },
+    {
+      "titulo": "Directional asymmetries in hand velocity profiles of multijoint reaches can be explained by a combination of gravitational effects and nonconstant transformations between joint and hand velocities (Vandergooten et al., eNeuro)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154846/",
+      "papel": "resumo lido (PubMed): movimentos de braço de 11 astronautas em imponderabilidade"
+    },
+    {
+      "titulo": "Simulated microgravity and hypergravity affect the function of mechanically gated channels in rat cardiomyocytes through NO-dependent pathways (Kamkina et al., International Journal of Molecular Sciences, 6 de dezembro de 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176502/",
+      "papel": "resumo lido (PubMed): canais sensíveis ao estiramento após suspensão e sob 4 g"
+    },
+    {
+      "titulo": "Hindlimb unloading induces mitochondrial Ca2+ overload and mPTP opening in atrophied rat soleus muscle: Single-myofiber evidence (Cao et al., Cells, 5 de dezembro de 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176653/",
+      "papel": "resumo lido (PubMed): perda de massa do sóleo em 14 dias"
+    },
+    {
+      "titulo": "Ferroptosis inhibitor liproxstatin-1 alleviates neutron radiation damage through DNA damage repair (Fang et al., Radiation Research, 16 de setembro de 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172955/",
+      "papel": "resumo lido (PubMed): proteção contra nêutrons em camundongos"
+    },
+    {
+      "titulo": "Sex-specific responses of human hematopoietic progenitors to neutron irradiation (Tavakol et al., Radiation Research, 6 de novembro de 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166889/",
+      "papel": "resumo lido (PubMed): resposta de células do sangue a 0,5 Gy de nêutrons conforme o sexo do doador"
+    },
+    {
+      "titulo": "Human cancer risk from space radiation beyond low Earth orbit: Mechanisms, evidence, and countermeasures for deep space exploration (Salman et al., Journal of Applied Physiology, 15 de dezembro de 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192097/",
+      "papel": "resumo lido (PubMed): revisão de escopo com 39 trabalhos de 1.326 registros"
+    },
+    {
+      "titulo": "Ultraviolet radiation as a potentially important environmental factor for sustainable human habitation beyond Earth (Slominski, Slominski e Holick, Photochemistry and Photobiology, 11 de dezembro de 2026)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177728/",
+      "papel": "resumo lido (PubMed): vitamina D, suplemento oral e citação sobre a consequência clínica"
+    },
+    {
+      "titulo": "Outros itens da lista nº 1.230 (Paździora et al., Food Chemistry; Gonzalez Viejo et al., Food Research International; Berardini et al., Methods in Molecular Biology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153868/",
+      "papel": "resumos lidos no PubMed (43153868, 43193072 e 43179403): menção aos textos sobre brotos, laticínios e cicatrização; os itens de Wostyn, Akhter, Tulyananda, Lin e Plattard e Pasco foram citados só pelo título dado na lista"
+    }
+  ]
+}
