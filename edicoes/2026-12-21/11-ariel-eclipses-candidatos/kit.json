@@ -1,0 +1,93 @@
+{
+ "tags_maiusculas": [
+  "MISSÃO ARIEL",
+  "ARIEL",
+  "ESA",
+  "AGÊNCIA ESPACIAL EUROPEIA",
+  "EXOPLANETAS",
+  "EXOPLANETS",
+  "ECLIPSE SECUNDÁRIO",
+  "OCULTAÇÃO PLANETÁRIA",
+  "ESPECTROSCOPIA DE EMISSÃO",
+  "ATMOSFERAS DE EXOPLANETAS",
+  "JÚPITERES QUENTES",
+  "EXCENTRICIDADE ORBITAL",
+  "PARÂMETRO DE IMPACTO",
+  "EFEMÉRIDES",
+  "VELOCIDADE RADIAL",
+  "ESTATÍSTICA BAYESIANA",
+  "MCMC",
+  "TESS",
+  "CHEOPS",
+  "PLATO",
+  "MISSÃO PANDORA",
+  "NASA",
+  "LOPS2",
+  "KELT-14B",
+  "RELAÇÃO SINAL-RUÍDO",
+  "MÉTODO DO TRÂNSITO",
+  "UNIVERSIDADE DE LEIDEN",
+  "UNIVERSITY COLLEGE LONDON",
+  "SRON",
+  "RAS TECHNIQUES AND INSTRUMENTS"
+ ],
+ "meta_texto": {
+  "chamada": "🔭 Um telescópio europeu vai marcar hora com centenas de planetas distantes, e em muitos casos a previsão pode errar por mais tempo do que dura o próprio encontro.",
+  "manchete": "🚨 MISSÃO ARIEL: EM 510 PLANETAS, A MARGEM DE ERRO NA HORA DO ECLIPSE DURA MAIS QUE O PRÓPRIO ECLIPSE 🚨",
+  "paragrafos": [
+   "🛰️ O vídeo mostra como Zoutong Shen e Billy Edwards calcularam, para os 808 planetas-alvo da missão Ariel, da ESA, a chance de cada eclipse acontecer e a margem de erro da hora prevista.",
+   "⏰ Você vai ver por que, em 510 desses planetas, a incerteza do horário passa da duração do próprio eclipse e por que, em outros 104, nem a passagem por trás da estrela é garantida.",
+   "🔭 O vídeo explica também quem poderia conferir esses casos antes de 2031: pelo modelo, a pequena Pandora, da NASA, alcançaria 154 dos 256 alvos prioritários, e 102 ficam fora do alcance dos quatro telescópios avaliados."
+  ],
+  "hashtags": [
+   "#MissãoAriel",
+   "#Ariel",
+   "#Exoplanetas",
+   "#ESA",
+   "#NASA",
+   "#Pandora",
+   "#EclipseSecundário",
+   "#Astronomia",
+   "#SpaceToday"
+  ]
+ },
+ "seo": {
+  "titulo": "Missão Ariel tem hora incerta para eclipses de 510 planetas, diz estudo",
+  "alternativos": [
+   "Pandora, da NASA, poderia conferir 154 alvos prioritários da missão Ariel",
+   "Eclipses de 104 alvos da missão Ariel não são garantidos, aponta estudo"
+  ],
+  "linha_fina": "Modelo de Shen e Edwards indica que 154 dos 256 alvos de prioridade alta poderiam ser conferidos antes do lançamento, a maioria só pela Pandora, da NASA.",
+  "meta_descricao": "Missão Ariel: em 510 alvos, a margem de erro na hora do eclipse supera a duração dele, e em outros 104 nem o eclipse é garantido, diz estudo.",
+  "slug": "missao-ariel-eclipses-hora-incerta-pandora",
+  "palavra_chave": "missão Ariel",
+  "secundarias": [
+   "eclipse secundário",
+   "exoplanetas",
+   "Pandora",
+   "Agência Espacial Europeia"
+  ],
+  "contagem_palavras": 820,
+  "contagem_paragrafos": 18
+ },
+ "briefing_imagens": [
+  {
+   "n": 1,
+   "posicao": "abertura",
+   "cena": "Em formato 16:9, um telescópio espacial compacto, com placas de proteção térmica em forma de lâminas e o tubo voltado para o fundo estrelado, observa ao longe uma estrela amarela com um planeta gigante avermelhado e brilhante quase encostado à borda dela, prestes a sumir por trás do disco, sem pessoas na cena.",
+   "paragrafo": "antes do parágrafo 1"
+  },
+  {
+   "n": 2,
+   "posicao": "meio",
+   "cena": "Em formato 16:9, ilustração didática vista de cima de uma órbita alongada em torno de uma estrela, com o planeta repetido em várias posições, mais espaçadas no trecho perto da estrela e mais juntas no trecho distante, e um arco luminoso difuso marcando a faixa de horários possíveis do eclipse, sem textos nem pessoas.",
+   "paragrafo": "antes do parágrafo 9"
+  },
+  {
+   "n": 3,
+   "posicao": "parte final",
+   "cena": "Em formato 16:9, um pequeno satélite com painéis solares e um telescópio compacto em órbita baixa da Terra, com a curvatura do planeta iluminada embaixo e o céu negro acima, apontado para uma estrela distante, sem logotipos nem pessoas na cena.",
+   "paragrafo": "antes do parágrafo 14"
+  }
+ ]
+}

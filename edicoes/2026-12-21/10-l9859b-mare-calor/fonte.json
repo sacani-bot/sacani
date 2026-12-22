@@ -1,0 +1,31 @@
+{
+  "titulo_original": "Old World, New Fire: A Late Rise in L 98-59 b's Tidal Dissipation",
+  "titulo_astrobiology": "Old World, New Fire: A Late Rise in L 98-59 b's Tidal Dissipation",
+  "autores": [
+    "Qunfeng Jiang"
+  ],
+  "instituicoes": [
+    "Pesquisador independente, Xangai, China (Jiang)"
+  ],
+  "veiculo": "arXiv (preprint; submetido à The Astrophysical Journal Letters)",
+  "veiculo_curto": "arXiv · submetido à ApJL",
+  "ano": 2026,
+  "data_original": "2026-11-29",
+  "data_astrobiology": "2026-12-21",
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2611.39320",
+  "arxiv": "2611.39320",
+  "url_principal": "https://arxiv.org/abs/2611.39320",
+  "url_astrobiology": "https://astrobiology.com/2026/12/21/old-world-new-fire-a-late-rise-in-l-98-59-bs-tidal-dissipation/",
+  "licenca": "CC BY 4.0 (Creative Commons Atribuição 4.0)",
+  "licenca_curta": "CC BY 4.0 (Creative Commons Atribuição 4.0)",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Jiang, Q. (2026). Old World, New Fire: A Late Rise in L 98-59 b's Tidal Dissipation. arXiv (preprint; submetido à The Astrophysical Journal Letters). arXiv:2611.39320. https://doi.org/10.48550/arXiv.2611.39320",
+  "n_paginas": 11,
+  "n_figuras": 4,
+  "tipo_artigo": "artigo teórico de dinâmica orbital e marés, com dados já publicados (sem observação nova); autor único",
+  "estagio": "preprint v1 no arXiv, submetido à The Astrophysical Journal Letters, sem revisão por pares concluída",
+  "datas": "Enviado ao arXiv em 29 de novembro de 2026 (v1); post do Astrobiology.com em 21 de dezembro de 2026",
+  "dados_codigo": "Código de análise e dados resumidos no Zenodo: https://doi.org/10.5281/zenodo.24502731",
+  "observacoes": "Área do arXiv: astro-ph.EP. O artigo tem 4 figuras e 1 tabela. Os fluxos de calor de 52 e 65 W/m² analisados vêm de trabalhos anteriores (Nicholls et al. 2025; Bello-Arufe et al. 2025), e as amostras orbitais, de Cadieux et al. 2025."
+}

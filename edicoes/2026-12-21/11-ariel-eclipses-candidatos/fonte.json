@@ -1,0 +1,31 @@
+{
+  "titulo_original": "Assessing Eclipse Occurrence and Timing Uncertainties for Ariel’s Mission Candidate Sample: A Multi-Instrument Confirmation Strategy",
+  "titulo_astrobiology": "Assessing Eclipse Occurrence and Timing Uncertainties for Ariel's Mission Candidate Sample: A Multi-Instrument Confirmation Strategy",
+  "autores": [
+    "Zoutong Shen",
+    "Billy Edwards"
+  ],
+  "instituicoes": [
+    "Observatório de Leiden, Universidade de Leiden (Países Baixos)",
+    "University College London (Londres, Reino Unido)",
+    "SRON, Instituto Holandês de Pesquisa Espacial (Space Research Organisation Netherlands, Leiden, Países Baixos)"
+  ],
+  "veiculo": "RAS Techniques and Instruments (RASTI), aceito para publicação segundo o registro do arXiv; versão lida: preprint arXiv:2612.26444v1 [astro-ph.EP], enviado em 16 de dezembro de 2026, ainda sem DOI da revista",
+  "veiculo_curto": "RAS Techniques and Instruments (aceito) · arXiv",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.26444",
+  "doi_arxiv": "10.48550/arXiv.2612.26444",
+  "arxiv": "2612.26444",
+  "data_arxiv": "2026-12-16",
+  "data_astrobiology": "2026-12-21",
+  "url_principal": "https://arxiv.org/abs/2612.26444",
+  "url_astrobiology": "https://astrobiology.com/2026/12/21/assessing-eclipse-occurrence-and-timing-uncertainties-for-ariels-mission-candidate-sample-a-multi-instrument-confirmation-strategy/",
+  "licenca": "Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), licença da versão do arXiv",
+  "licenca_curta": "CC BY 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Shen, Z., & Edwards, B. (2026). Assessing Eclipse Occurrence and Timing Uncertainties for Ariel’s Mission Candidate Sample: A Multi-Instrument Confirmation Strategy. RAS Techniques and Instruments (aceito para publicação; preprint arXiv:2612.26444v1 [astro-ph.EP]). https://doi.org/10.48550/arXiv.2612.26444",
+  "n_paginas": 26,
+  "n_figuras": 11,
+  "observacoes": "Estudo estatístico e de modelagem, sem observação nova feita pelos autores, exceto o empilhamento de curvas de luz de arquivo do TESS para quatro alvos. Dois autores. Aceito na RAS Techniques and Instruments, revista da Real Sociedade Astronômica (RAS) do Reino Unido, segundo o campo Comments do arXiv (26 páginas, 11 figuras, 9 tabelas); o PDF ainda traz os campos da revista sem preencher (RASTI 000, 1–26; Accepted XXX). A versão diagramada pela revista não foi vista. Catálogo com as probabilidades dos 808 alvos como material suplementar e código em github.com/zoutongshen/ariel-eclipse-tool, segundo o PDF (não conferidos)."
+}

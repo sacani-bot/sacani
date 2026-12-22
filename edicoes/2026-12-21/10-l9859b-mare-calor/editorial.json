@@ -1,0 +1,72 @@
+{
+  "cartola": "EXOPLANETAS · AQUECIMENTO DE MARÉ",
+  "titulo": "Se L 98-59 b for mesmo vulcânico, seu forte aquecimento por maré deve ser recente, sugere cálculo",
+  "linha_fina": "Em preprint, Qunfeng Jiang calcula que a reserva orbital que alimenta o calor estimado se esgotaria em 100 a 130 milhões de anos, em mediana",
+  "chamada_redes": "🌋 L 98-59 b, subterra a uns 35 anos-luz, pode ter vulcões alimentados pela maré da estrela.\n⏳ Um cálculo com 5.000 configurações orbitais indica que esse calor só se sustenta, em mediana, por 100 a 130 milhões de anos, num sistema de 4,94 bilhões.\n🔭 Se for real, é um fogo jovem num mundo velho.\n#Exoplanetas #Exoplanets #JamesWebb #AquecimentoDeMaré",
+  "tags_blog": [
+    "L 98-59 B",
+    "L 98-59",
+    "EXOPLANETAS",
+    "SUBTERRA",
+    "PLANETAS ROCHOSOS",
+    "AQUECIMENTO DE MARÉ",
+    "DISSIPAÇÃO DE MARÉ",
+    "VULCANISMO",
+    "EXCENTRICIDADE ORBITAL",
+    "ANÃ VERMELHA",
+    "DIÓXIDO DE ENXOFRE",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NIRSPEC",
+    "TESS",
+    "ESPRESSO",
+    "IO",
+    "LUAS DE JÚPITER",
+    "DINÂMICA ORBITAL",
+    "TEORIA SECULAR DE LAPLACE-LAGRANGE",
+    "DÉFICIT DE MOMENTO ANGULAR",
+    "RESSONÂNCIA ORBITAL",
+    "VELOCIDADE RADIAL",
+    "VARIAÇÃO DO TEMPO DE TRÂNSITO",
+    "OCEANO DE MAGMA",
+    "REOLOGIA",
+    "ARXIV",
+    "THE ASTROPHYSICAL JOURNAL LETTERS",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 6039,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Old World, New Fire: A Late Rise in L 98-59 b’s Tidal Dissipation (Qunfeng Jiang, arXiv:2611.39320v1, enviado em 29 de novembro de 2026; preprint submetido à The Astrophysical Journal Letters)",
+      "url": "https://arxiv.org/abs/2611.39320",
+      "papel": "fonte primária: texto integral lido para a reportagem, origem de todos os dados do estudo, das citações e das quatro figuras (fig01 a fig04), sob licença CC BY 4.0; DOI do arXiv 10.48550/arXiv.2611.39320"
+    },
+    {
+      "titulo": "Old World, New Fire: A Late Rise in L 98-59 b’s Tidal Dissipation (Astrobiology.com, 21 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/21/old-world-new-fire-a-late-rise-in-l-98-59-bs-tidal-dissipation/",
+      "papel": "post de origem da edição; reproduz o resumo e o registro do arXiv"
+    },
+    {
+      "titulo": "Detailed Architecture of the L 98-59 System and Confirmation of a Fifth Planet in the Habitable Zone (Cadieux et al., The Astronomical Journal 170, 154, 2025; arXiv:2507.09343)",
+      "url": "https://arxiv.org/abs/2507.09343",
+      "papel": "resumo consultado: descoberta pelo TESS em 2019, confirmação de e com o ESPRESSO em 2021 e de f na zona habitável, raios e massas, TTVs de c e d e previsão de aquecimento de b comparável ao de Io"
+    },
+    {
+      "titulo": "Evidence for a volcanic atmosphere on the sub-Earth L98-59b (Bello-Arufe et al., The Astrophysical Journal Letters 980, L26, 2025; arXiv:2501.18680)",
+      "url": "https://arxiv.org/abs/2501.18680",
+      "papel": "resumo consultado: quatro trânsitos com o NIRSpec G395H do JWST, ajuste adequado sem atmosfera, preferência de 3,6σ por uma atmosfera de SO₂ e requisito de oito vezes o aquecimento de Io por unidade de massa"
+    },
+    {
+      "titulo": "Self-limited tidal heating and prolonged magma oceans in the L 98-59 system (Nicholls et al., Monthly Notices of the Royal Astronomical Society 541, 2566, 2025; arXiv:2505.03604)",
+      "url": "https://arxiv.org/abs/2505.03604",
+      "papel": "resumo consultado: realimentação radiação-maré-reologia e aquecimento até duas ordens de grandeza menor que estimativas anteriores; o valor de 52 W/m² vem da leitura que Jiang faz desse trabalho"
+    },
+    {
+      "titulo": "NASA Exoplanet Archive, tabela de parâmetros compostos do sistema L 98-59",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/",
+      "papel": "distância (10,62 parsecs), temperatura (3.415 K) e massa (0,29 massa solar) da estrela e temperatura de equilíbrio de L 98-59 b (620 K)"
+    }
+  ]
+}

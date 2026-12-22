@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 5,
+    "legenda_original": "Figure 1. Two views of the finite eccentricity reservoir. (a) Fraction of the joint orbital posterior whose present dissipation efficiency can be propagated backward for at least the plotted time. Colors set the present secularly averaged heat flux; solid and dashed curves adopt elim = 0.1 and 0.2. The system age lies at the right edge. (b) Fraction compatible with a constant dissipation efficiency for the full 4.94 Gyr as a function of present heat flux. The high-flux atmospheric and interior estimates lie beyond the displayed posterior support. Numerical summaries appear in Table 1.",
+    "legenda_pt": "O relógio de maré de L 98-59 b calculado para 5.000 configurações orbitais compatíveis com as medidas. À esquerda, a fração delas que ainda sustenta o aquecimento atual conforme se recua no tempo (eixo em milhões de anos, em escala logarítmica): azul para 52 W/m², laranja para 65 W/m², traço cheio e tracejado para os limites de excentricidade 0,1 e 0,2. Todas as curvas chegam a zero muito antes da linha cinza da idade do sistema. À direita, a fração compatível com dissipação constante por 4,94 bilhões de anos cai à metade perto de 1,4 W/m² (traço cheio) e de 2,3 W/m² (tracejado), as medianas do fluxo crítico, longe das linhas verticais de 52 e 65 W/m².",
+    "alt": "Dois gráficos de linhas lado a lado com eixo horizontal logarítmico. À esquerda, curvas azuis e laranja, cheias e tracejadas, descem de 1 a 0 em forma de S, com uma linha vertical cinza na borda direita. À direita, duas curvas roxas, uma cheia e outra tracejada, descem de 1 a 0, com uma linha horizontal cinza em 0,5 e duas linhas verticais finas, azul e laranja, perto da borda direita.",
+    "credito": "Crédito: Jiang (2026), preprint (submetido à The Astrophysical Journal Letters), arXiv:2611.39320 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 6,
+    "legenda_original": "Figure 2. Minimum early Q′b required for 50% of the complete orbital posterior to survive for 4.94 Gyr. Panels show the 52 and 65 W m−2 present heat-flux cases; solid and dashed curves use the two early eccentricity limits. The lower horizontal axis gives the duration of the recent strong-dissipation state and the upper axis gives the preceding weak-dissipation interval. Larger Q′early means weaker early dissipation. A curve ends when the recent interval alone has consumed the median orbital budget.",
+    "legenda_pt": "Quão fraca precisa ter sido a dissipação de maré antiga para que metade das soluções orbitais chegue aos 4,94 bilhões de anos, em função da duração da fase recente de aquecimento forte (eixo inferior, em milhões de anos; o superior mostra a duração da fase antiga, em bilhões de anos). O eixo vertical, logarítmico, dá o Q′ antigo mínimo: valor maior significa dissipação mais fraca. Azul para 52 W/m², laranja para 65 W/m²; traço cheio e tracejado para os limites de excentricidade 0,1 e 0,2. As curvas disparam quando a fase recente sozinha esgota o orçamento mediano.",
+    "alt": "Dois painéis lado a lado com eixo vertical logarítmico e eixos horizontais embaixo e em cima. Em cada um, uma curva cheia e uma tracejada sobem devagar e depois disparam quase na vertical; as do painel esquerdo são azuis e as do direito, laranja.",
+    "credito": "Crédito: Jiang (2026), preprint (submetido à The Astrophysical Journal Letters), arXiv:2611.39320 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 8,
+    "legenda_original": "Figure 3. Illustrative two-stage histories. Dissipation rises smoothly from 70 to 30 Myr ago (solid) or steps up 50 Myr ago (dashed). Both curves give a present-equivalent dissipation time of ∫ D dt = 131 Myr. The inset shows the final 200 Myr.",
+    "legenda_pt": "Duas histórias ilustrativas da dissipação de maré de L 98-59 b, medida em relação à de hoje (1 é a dissipação atual), ao longo dos 4,94 bilhões de anos do sistema. Por quase toda a história, as duas curvas ficam rentes ao zero, em cerca de 1,6% do valor atual, e só sobem no fim. O quadro interno amplia os últimos 200 milhões de anos: em cinza tracejado, um degrau há 50 milhões de anos; em roxo, uma subida suave entre 70 e 30 milhões de anos atrás, na faixa lilás. As duas consomem o mesmo orçamento orbital, equivalente a 131 milhões de anos de dissipação no ritmo atual.",
+    "alt": "Gráfico de linhas com eixo horizontal de 0 a 4,94 e vertical de 0 a 1: uma curva roxa e uma tracejada cinza ficam rentes ao zero e sobem de repente na borda direita. Um quadro inserido amplia o trecho final, com o degrau cinza tracejado e a subida suave roxa sobre uma faixa lilás.",
+    "credito": "Crédito: Jiang (2026), preprint (submetido à The Astrophysical Journal Letters), arXiv:2611.39320 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 10,
+    "legenda_original": "Figure A1. Representative classifications from the forced c–d 2:1 experiment. Columns show an exterior resonantly perturbed passage, a trajectory initialized inside the resonant island that later escapes, and an uncertain separatrix-grazing passage. Top panels project the smoothed N-body paths into the canonical (X, Y) plane; black curves are the instantaneous separatrices, open circles mark the first saved state, and crosses mark the final state. Bottom panels show the normalized separatrix margin versus time, with positive values inside the island. The first example remains exterior even though the 2:1 terms measurably alter its eccentricity vector and period-ratio drift. The second begins locked before migration and therefore supplies no capture event. The third enters only briefly and fails the duration or angular-path criterion.",
+    "legenda_pt": "Três exemplos do teste numérico em que os planetas c e d atravessam a vizinhança da ressonância 2:1, na qual c completa duas voltas para cada volta de d. No alto, as trajetórias num plano abstrato de fase, com as separatrizes (curvas pretas) que delimitam a ilha ressonante; o círculo aberto marca o início e o xis, o fim. Embaixo, a margem em relação à separatriz ao longo do tempo, em anos, positiva dentro da ilha. Da esquerda para a direita: passagem por fora, mas perturbada; sistema que começa preso e escapa; caso incerto, que roça a fronteira.",
+    "alt": "Grade de seis painéis em duas linhas e três colunas. No alto, manchas preenchidas em azul, laranja e roxo cercadas por curvas pretas fechadas e entrelaçadas, com um pequeno círculo aberto e um xis. Embaixo, séries temporais irregulares nas mesmas cores, oscilando em torno de uma linha horizontal preta no zero.",
+    "credito": "Crédito: Jiang (2026), preprint (submetido à The Astrophysical Journal Letters), arXiv:2611.39320 · CC BY 4.0"
+  }
+]
