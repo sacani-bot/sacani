@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "EXOPLANETAS",
+    "PLANETAS GIGANTES",
+    "VELOCIDADE RADIAL",
+    "EFEITO DOPPLER",
+    "OBSERVATÓRIO KECK",
+    "TELESCÓPIO KECK I",
+    "HIRES",
+    "ESPECTRÓGRAFO ECHELLE",
+    "MAUNAKEA",
+    "HAVAÍ",
+    "EPFL",
+    "AVRAHAM BINNENFELD",
+    "ASTRONOMY & ASTROPHYSICS",
+    "ARQUIVOS ASTRONÔMICOS",
+    "HD 85488 B",
+    "HD 165109 B",
+    "HD 223869 B",
+    "HD 61995 B",
+    "HD 25311 B",
+    "HD 31423",
+    "GAIA DR4",
+    "ASTROMETRIA",
+    "TESS",
+    "NASA EXOPLANET ARCHIVE",
+    "MASSA MÍNIMA",
+    "PERIODOGRAMA",
+    "ESTRELAS GIGANTES",
+    "ANÃ ALARANJADA",
+    "CALIFORNIA LEGACY SURVEY",
+    "DESCOBERTA DE PLANETAS"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Cinco planetas gigantes estavam à espera em medidas antigas do telescópio Keck, no Havaí, e ninguém precisou apontar o telescópio de novo para achá-los.",
+    "manchete": "🚨 CINCO PLANETAS GIGANTES SAEM DE DADOS ANTIGOS DO TELESCÓPIO KECK, SEM NENHUMA OBSERVAÇÃO NOVA 🚨",
+    "paragrafos": [
+      "🪐 O vídeo mostra como Avraham Binnenfeld, da EPFL, na Suíça, reanalisou medidas antigas do espectrógrafo HIRES, do telescópio Keck, e identificou cinco planetas gigantes com massas mínimas de 0,91 a 2,05 vezes a de Júpiter.",
+      "🌟 O vídeo mostra o método da velocidade radial: cada planeta faz sua estrela balançar, a velocidades de 19 a 44 metros por segundo nos cinco sistemas, e o efeito Doppler denuncia esse vaivém nas linhas do espectro.",
+      "⭐ O vídeo mostra o planeta mais próximo, HD 85488 b, a uns 67 anos-luz, e a estrela HD 31423, que não ganhou planeta, e sim um companheiro de 0,226 massa solar, provavelmente outra estrela."
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#PlanetasGigantes",
+      "#TelescópioKeck",
+      "#VelocidadeRadial",
+      "#Astronomia",
+      "#Astrofísica",
+      "#Gaia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Cinco planetas gigantes surgem em dados antigos do Keck, diz estudo",
+    "alternativos": [
+      "Arquivo do telescópio Keck guardava cinco planetas gigantes, aponta estudo",
+      "Releitura de dados do espectrógrafo HIRES revela cinco planetas gigantes"
+    ],
+    "linha_fina": "Sem observação nova, pesquisador da EPFL reanalisou medidas de 103 estrelas guardadas em catálogos públicos e achou órbitas de 337 a 939 dias.",
+    "meta_descricao": "Planetas gigantes com massa mínima de 0,91 a 2,05 vezes a de Júpiter surgem da releitura de dados antigos do espectrógrafo HIRES, do Keck.",
+    "slug": "planetas-gigantes-dados-antigos-telescopio-keck-hires",
+    "palavra_chave": "planetas gigantes",
+    "secundarias": [
+      "telescópio Keck",
+      "velocidade radial",
+      "exoplanetas",
+      "espectrógrafo HIRES"
+    ],
+    "contagem_palavras": 820,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, as cúpulas brancas de dois grandes telescópios no topo de uma montanha vulcânica árida, acima de um mar de nuvens, sob um céu noturno com a Via Láctea, com colunas de números e faixas de espectro translúcidas sobrepostas ao céu, sem pessoas, em ilustração que não copia fotografias reais.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um planeta gigante gasoso com faixas de nuvens bege e castanhas em primeiro plano, iluminado de lado por uma estrela anã alaranjada, menor e mais fria que o Sol, contra um céu escuro salpicado de estrelas, em ilustração que não reproduz nenhuma imagem real.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, vista de cima de um sistema planetário com uma estrela branco-amarelada no centro e a órbita bem alongada de um planeta gigante desenhada como uma elipse luminosa, enquanto um ponto avermelhado e tênue, muito distante, aparece na borda do quadro como possível companheiro externo, sobre fundo escuro estrelado.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

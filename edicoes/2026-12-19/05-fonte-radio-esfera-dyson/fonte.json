@@ -1,0 +1,31 @@
+{
+  "titulo_original": "A Radio Source Near Dyson Sphere Candidate D",
+  "titulo_astrobiology": "A Radio Source Near Dyson Sphere Candidate D",
+  "autores": [
+    "Luis F. Rodríguez"
+  ],
+  "instituicoes": [
+    "Instituto de Radioastronomía y Astrofísica (IRyA), Universidade Nacional Autônoma do México (UNAM), Morelia, Michoacán, México"
+  ],
+  "veiculo": "Revista Mexicana de Astronomía y Astrofísica (aceito para publicação; versão lida: arXiv:2612.25796v1, de 16 de dezembro de 2026)",
+  "veiculo_curto": "RMxAA (aceito) · arXiv",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "",
+  "doi_arxiv": "10.48550/arXiv.2612.25796",
+  "arxiv": "2612.25796",
+  "url_principal": "https://arxiv.org/abs/2612.25796",
+  "url_astrobiology": "https://astrobiology.com/2026/12/19/a-radio-source-near-dyson-sphere-candidate-d/",
+  "licenca": "CC BY 4.0 (versão do arXiv)",
+  "licenca_curta": "CC BY 4.0 (versão do arXiv)",
+  "licenca_url": "http://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Rodríguez, L. F. (2026). A Radio Source Near Dyson Sphere Candidate D. Revista Mexicana de Astronomía y Astrofísica (aceito para publicação). arXiv:2612.25796 [astro-ph.SR]. https://doi.org/10.48550/arXiv.2612.25796",
+  "n_paginas": 5,
+  "n_figuras": 4,
+  "n_tabelas": 3,
+  "categoria_arxiv": "astro-ph.SR (Solar and Stellar Astrophysics)",
+  "tipo_artigo": "artigo de pesquisa de autor único (análise de observações de rádio de arquivo do VLA, feitas em julho de 2024)",
+  "datas": "Recebido pela revista em 16 de abril de 2026 e aceito em 17 de dezembro de 2026, segundo o PDF; enviado ao arXiv em 16 de dezembro de 2026 (versão v1, já com a nota “to appear in Revista Mexicana de Astronomia y Astrofisica”); post do Astrobiology.com em 19 de dezembro de 2026",
+  "financiamento": "Projeto CBF-2025-I-2471 da SECIHTI, México",
+  "observacoes": "Versão usada: v1 do arXiv, já no modelo da revista (5 páginas, numeradas 30 a 34 no rodapé). O cabeçalho do PDF traz volume e páginas de modelo, ainda sem endereço definitivo; volume, páginas e DOI da revista não confirmados. O resumo foi publicado também em espanhol. Autor correspondente: Luis F. Rodríguez."
+}

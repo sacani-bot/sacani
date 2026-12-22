@@ -1,0 +1,62 @@
+{
+ "cartola": "EXOPLANETAS · VELOCIDADE RADIAL",
+ "titulo": "Cinco planetas gigantes surgem da releitura de dados antigos do telescópio Keck",
+ "linha_fina": "Sem observação nova, pesquisador da EPFL vasculhou medidas de 103 estrelas no arquivo do HIRES, em estudo aceito pela Astronomy & Astrophysics",
+ "chamada_redes": "🔭 Cinco planetas gigantes saíram de medidas antigas do espectrógrafo HIRES, do telescópio Keck, no Havaí, sem nenhuma observação nova.\n🪐 Ao reanalisar dados de 103 estrelas, Avraham Binnenfeld (EPFL) achou órbitas de 337 a 939 dias e massas mínimas de 0,91 a 2,05 vezes a de Júpiter.\n#Exoplanetas #Exoplanets #Keck #Astronomia",
+ "tags_blog": [
+  "EXOPLANETAS",
+  "PLANETAS GIGANTES",
+  "VELOCIDADE RADIAL",
+  "EFEITO DOPPLER",
+  "OBSERVATÓRIO KECK",
+  "TELESCÓPIO KECK I",
+  "HIRES",
+  "ESPECTRÓGRAFO ECHELLE",
+  "MAUNAKEA",
+  "HAVAÍ",
+  "EPFL",
+  "AVRAHAM BINNENFELD",
+  "ASTRONOMY & ASTROPHYSICS",
+  "ARQUIVOS ASTRONÔMICOS",
+  "HD 85488 B",
+  "HD 165109 B",
+  "HD 223869 B",
+  "HD 61995 B",
+  "HD 25311 B",
+  "HD 31423",
+  "GAIA DR4",
+  "ASTROMETRIA",
+  "TESS",
+  "NASA EXOPLANET ARCHIVE",
+  "MASSA MÍNIMA",
+  "PERIODOGRAMA",
+  "ESTRELAS GIGANTES",
+  "ANÃ ALARANJADA",
+  "CALIFORNIA LEGACY SURVEY",
+  "DESCOBERTA DE PLANETAS"
+ ],
+ "estimativa_palavras": 6354,
+ "nivel_tecnico": "Avançado",
+ "fontes": [
+  {
+   "titulo": "Five new planets from revisiting the Keck/HIRES archives (Avraham Binnenfeld, autor único; aceito para publicação na Astronomy & Astrophysics; arXiv:2612.26186v1, enviado em 16 de dezembro de 2026)",
+   "url": "https://arxiv.org/abs/2612.26186",
+   "papel": "texto integral lido em PDF para a reportagem; origem de todos os dados, citações e das 12 figuras, reproduzidas sob a licença CC BY 4.0"
+  },
+  {
+   "titulo": "Registro do artigo no arXiv (DOI 10.48550/arXiv.2612.26186)",
+   "url": "https://doi.org/10.48550/arXiv.2612.26186",
+   "papel": "conferência da data de envio, do estágio de publicação (aceito pela Astronomy & Astrophysics, ainda sem volume, páginas nem DOI da revista) e da licença"
+  },
+  {
+   "titulo": "Five New Planets From Revisiting The Keck/HIRES Archives (Astrobiology.com, 19 de dezembro de 2026)",
+   "url": "https://astrobiology.com/2026/12/19/five-new-planets-from-revisiting-the-keck-hires-archives/",
+   "papel": "post que levou o estudo à edição; reproduz o resumo do artigo e os links do arXiv"
+  },
+  {
+   "titulo": "NASA Exoplanet Archive, tabela de planetas confirmados (consulta em 22 de dezembro de 2026)",
+   "url": "https://exoplanetarchive.ipac.caltech.edu/",
+   "papel": "conferência de que, até 22 de dezembro de 2026, nenhum dos cinco planetas constava como confirmado"
+  }
+ ]
+}
