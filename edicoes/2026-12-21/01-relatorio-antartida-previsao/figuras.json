@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem de destaque",
+    "pagina": 1,
+    "legenda_original": "Weather conditions at Ultima Logistics on 21 December 2026",
+    "legenda_pt": "Quadro da webcam da Ultima Antarctic Logistics com a marca “RW camp” e o carimbo 21-12-2026 14:51:05, de fuso não informado, na trégua entre as duas tempestades. Contêineres vermelhos com janelas, um deles com a porta marcada “A”, aparecem meio soterrados pela neve que o vento acumulou junto às paredes. A neve ainda corre rente ao chão, mas o horizonte e as construções ao fundo voltaram a aparecer, ao contrário do que se via na véspera.",
+    "alt": "Quadro de webcam com contêineres vermelhos de janelas brancas meio soterrados pela neve, cabos esticados e um mastro com fios à direita, sob céu cinzento, com construções escuras ao longe.",
+    "credito": "Crédito: webcam da Ultima Antarctic Logistics (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Cartão “Storm Tracker” (no corpo do post, sem número)",
+    "pagina": 1,
+    "legenda_original": "[No caption or alt text in the post. Card heading:] STORM TRACKER: ULTIMA ANTARCTIC ICE RUNWAY AT NOVO. Queen Maud Land, Antarctica | Issued Monday 21 December 2026, 0830 UTC | All times UTC. [Card footer:] Forecast, not observation. Storm positions: AMPS 24 km model, run of 1200 UTC 20 December 2026 (forecastantarctica.com). The likely-position area widens by about 60 km per day of lead time, an estimate based on how far the forecast track moved between successive model runs; it is not an official product. Runway winds: multi-model forecast checked against Novolazarevskaya station reports.",
+    "legenda_pt": "Mapa de previsão publicado com o relato e emitido às 8h30 UTC de 21 de dezembro. A estrela amarela marca a pista de gelo Ultima, os anéis tracejados ficam a 250, 500 e 1.000 km dela, e cada ponto colorido é a posição prevista do centro de uma tempestade a cada 12 horas, com a pressão central ao lado (quanto menor o número, mais forte a tempestade). A tempestade 1, em azul, aparece em enfraquecimento a oeste, junto à costa, enquanto a tempestade 2, em vermelho, deveria se aprofundar até 949 hPa na terça e passar a cerca de 590 km da pista na quarta, às 15h UTC. A mancha pontilhada é a área provável do centro, que se alarga com o prazo. O rodapé avisa que é previsão, não observação, e traz a ressalva de que “não é um produto oficial”.",
+    "alt": "Mapa do oceano Austral ao norte da Terra da Rainha Maud com a pista marcada por uma estrela amarela, anéis de distância tracejados, a trajetória azul da tempestade 1 junto à costa a oeste, a trajetória vermelha prevista da tempestade 2 descendo para o sul a leste da pista e três quadros coloridos de previsão embaixo.",
+    "credito": "Crédito: cartão de previsão publicado no relato de campo de Dale T. Andersen (2026), via Astrobiology.com · autoria não informada; direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Cartão “Antarctic Storm Update” (no corpo do post, sem número)",
+    "pagina": 1,
+    "legenda_original": "[No caption or alt text in the post. Card heading:] ANTARCTIC STORM UPDATE. Ultima Ice Runway at Novo, Queen Maud Land | Monday 21 December 2026, 0800 UTC. [Card footer:] Forecast, not observation. Sources: Novolazarevskaya and Maitri station reports, Ultima airbase cameras, AMPS, and six global models (ECMWF, GFS, ICON, GEM, UKMO, ARPEGE) corrected with the runway wind record. Prepared 0810 UTC 21 December 2026.",
+    "legenda_pt": "Cartão de atualização publicado com o relato e datado, no cabeçalho, de 21 de dezembro, 8h UTC. Para aquele momento, dava vento de leste de 49 km/h, neve soprada e −4 °C; para a segunda, a trégua, com 35 a 51 km/h; para a terça, o pico da tempestade 2, com 84 a 100 km/h, rajadas de até 138 km/h, neve forte e branco total. O gráfico mostra o vento sustentado (azul) e as rajadas (laranja) previstos até o fim da quarta, com faixas de incerteza. Os quadros de baixo preveem até 5 cm de neve nova na segunda, 12 a 25 cm na terça e 4 a 10 cm na quarta, melhora em 26 e 27 de dezembro e o dia 27 como primeira data realista de voo (o dia 28, a mais confiável). Tudo é previsão, não observação, como avisa o próprio cartão.",
+    "alt": "Cartão com três quadros de vento no topo, um gráfico de linhas do vento sustentado em azul e das rajadas em laranja de segunda a quarta, com faixas sombreadas, e quadros sobre neve nova e próximos passos embaixo.",
+    "credito": "Crédito: cartão de previsão publicado no relato de campo de Dale T. Andersen (2026), via Astrobiology.com · autoria não informada; direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Imagem no corpo do texto",
+    "pagina": 1,
+    "legenda_original": "Weather conditions at Ultima Logistics on 20 December 2026 [alt text and attachment description in the post: “Weather conditions at Ultima Logistics on 21 December 2026”]",
+    "legenda_pt": "Quadro da mesma webcam, com a marca “RW camp” e o carimbo 20-12-2026 12:21:03, de fuso não informado, durante a primeira tempestade. A imagem é um cinza quase uniforme, em que só se distinguem cabos e um mastro à direita, e as construções que aparecem no quadro de 21 de dezembro sumiram na nevasca. Foi nesse dia que Dale Andersen escreveu que a equipe parecia ter “sumido da vista da câmera”.",
+    "alt": "Quadro de webcam quase todo cinza, sem horizonte nem construções visíveis, com dois cabos escuros e um mastro com fios à direita.",
+    "credito": "Crédito: webcam da Ultima Antarctic Logistics (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  }
+]

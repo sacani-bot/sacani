@@ -1,0 +1,97 @@
+{
+  "cartola": "ANTÁRTIDA · METEOROLOGIA",
+  "titulo": "Na trégua entre duas tempestades, equipe de Dale Andersen aguarda na Antártida um vendaval ainda mais forte",
+  "linha_fina": "Cartões de previsão publicados com o relato indicavam rajadas de até 138 km/h na terça e a primeira data realista de voo só em 27 de dezembro",
+  "chamada_redes": "❄️ No domingo, a nevasca tirou a equipe de Dale Andersen da vista da webcam da pista de gelo Ultima, na Antártida. Na segunda, veio uma trégua curta.\n🌪️ Cartões de previsão publicados com o relato indicavam rajadas de até 138 km/h na terça e primeiro voo realista em 27/12.\n#Antártida #PrevisãoDoTempo #Astrobiologia #Antarctica #Blizzard",
+  "tags_blog": [
+    "DALE ANDERSEN",
+    "ANTÁRTIDA",
+    "PISTA DE GELO ULTIMA",
+    "ULTIMA ANTARCTIC LOGISTICS",
+    "LAGO UNTERSEE",
+    "ASTROBIOLOGIA",
+    "INSTITUTO SETI",
+    "CENTRO CARL SAGAN",
+    "ASTROBIOLOGY.COM",
+    "KEITH COWING",
+    "RELATO DE CAMPO",
+    "TERRA DA RAINHA MAUD",
+    "OÁSIS DE SCHIRMACHER",
+    "NOVOLAZAREVSKAYA",
+    "ESTAÇÃO MAITRI",
+    "CIDADE DO CABO",
+    "PREVISÃO DO TEMPO",
+    "NEVASCA",
+    "WHITEOUT",
+    "BAIXA PRESSÃO",
+    "CICLONE EXTRATROPICAL",
+    "OCEANO AUSTRAL",
+    "HECTOPASCAL",
+    "RAJADAS DE VENTO",
+    "AMPS",
+    "MODELOS NUMÉRICOS",
+    "SOLSTÍCIO DE DEZEMBRO",
+    "RIO ATMOSFÉRICO",
+    "ESTROMATÓLITOS",
+    "ANÁLOGOS DE MARTE"
+  ],
+  "estimativa_palavras": 5553,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Dale T. Andersen (2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 21 December 2026: Weather Report And Forecast From Antarctica. Astrobiology.com (relato de campo editado por Keith Cowing), 21 de dezembro de 2026",
+      "url": "https://astrobiology.com/2026/12/21/astrobiologist-dale-andersens-antarctic-field-report-21-december-2026-weather-report-and-forecast-from-antarctica/",
+      "papel": "texto integral lido para a reportagem (mensagens de Andersen de 20 e 21 de dezembro, legendas e metadados de publicação) e origem das quatro imagens: dois quadros da webcam da Ultima Antarctic Logistics e dois cartões de previsão de autoria não informada, transcritos por inteiro; não há artigo científico associado"
+    },
+    {
+      "titulo": "Astrobiology.com (19 de dezembro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 19 December 2026: Christmas Weather in Antarctica",
+      "url": "https://astrobiology.com/2026/12/19/astrobiologist-dale-andersens-antarctic-field-report-19-december-2026-christmas-weather-in-antarctica/",
+      "papel": "relato anterior lido na íntegra: voo adiado e Natal na pista, previsão de 19 de dezembro (vento, neve, temperatura, baixa de cerca de 948 hPa, rio atmosférico), Weatherport, rádios, registros das estações Novolazarevskaya e Troll"
+    },
+    {
+      "titulo": "Astrobiology.com (16 de outubro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: Preview: Fall 2026 Lake Untersee Field Season",
+      "url": "https://astrobiology.com/2026/10/16/astrobiologist-dale-andersens-antarctic-field-report-preview-fall-2026-lake-untersee-field-season/",
+      "papel": "prévia da temporada, lida na íntegra: coordenadas da base e do lago, operadora da base, estações vizinhas, aproximação pelo oeste contra os ventos de leste, objetivos científicos (testemunhos de sedimento, efeito reservatório, datação no Japão), descrição do lago por Andersen, comparação com o programa Artemis e histórico de Cowing e Andersen"
+    },
+    {
+      "titulo": "Astrobiology.com (15 de dezembro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 15 December 2026: Traverse Back To Ultima Ice Runway Airbase Completed",
+      "url": "https://astrobiology.com/2026/12/15/astrobiologist-dale-andersens-antarctic-field-report-15-december-2026-traverse-back-to-ultima-ice-runway-airbase-completed/",
+      "papel": "travessia de 125 km em seis horas, sob neve soprada e luz chapada, e partida prevista para o dia 18"
+    },
+    {
+      "titulo": "Astrobiology.com (14 de dezembro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 14 December 2026: Base Camp Take Down",
+      "url": "https://astrobiology.com/2026/12/14/astrobiologist-dale-andersens-antarctic-field-report-7-december-2026-base-camp-take-down/",
+      "papel": "desmontagem do acampamento no lago"
+    },
+    {
+      "titulo": "Astrobiology.com (8 de dezembro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 7 December 2026: Watching Roman Telescope Images Revealed - Live - In A Tent In Antarctica",
+      "url": "https://astrobiology.com/2026/12/08/astrobiologist-dale-andersens-antarctic-field-report-7-december-2026-watching-roman-telescope-images-revealed-live-in-a-tent-in-antarctica/",
+      "papel": "Sol que não se põe no verão austral e argumento de Andersen sobre estruturas cônicas em antigos lagos de Marte"
+    },
+    {
+      "titulo": "Astrobiology.com (5 de dezembro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 5 December 2026: Humans And Droids Dive Under The Ice At Lake Untersee",
+      "url": "https://astrobiology.com/2026/12/05/astrobiologist-dale-andersens-antarctic-field-report-5-december-2026-humans-and-droids-dive-under-the-ice-at-lake-untersee/",
+      "papel": "Andersen como mergulhador sob o gelo do lago nesta temporada"
+    },
+    {
+      "titulo": "Astrobiology.com (12 de março de 2026). Antarctica’s Untersee - A Most Unusual Lake (texto do NASA Earth Observatory republicado)",
+      "url": "https://astrobiology.com/2026/03/12/antarcticas-untersee-a-most-unusual-lake/",
+      "papel": "características do lago (tamanho, química, temperatura, profundidade, estromatólitos descritos em 2011) e uso como análogo de Europa, Encélado e Marte"
+    },
+    {
+      "titulo": "Herman, A.; Wenta, M.; Cheng, S. (2021). Sizes and Shapes of Sea Ice Floes Broken by Waves–A Case Study From the East Antarctic Coast. Frontiers in Earth Science 9:655977. DOI 10.3389/feart.2021.655977 (CC BY 4.0)",
+      "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.655977/full",
+      "papel": "usado só pela descrição do sistema de previsão AMPS (instituições e resolução citada no artigo)"
+    },
+    {
+      "titulo": "Space Today (15 de dezembro de 2026). Sob nevasca de solo, equipe de Dale Andersen cruza 125 km do lago Untersee até a pista de gelo Ultima",
+      "url": "https://claude.ai/artifact/Wz9Z1WTZZ1RJ1ZTEaukqST",
+      "papel": "reportagem anterior da newsletter e sua apuração, consultadas para manter coerentes nomes, números e cronologia; registram o relato de Andersen de 25 de outubro de 2026 (pista sob neve depois de uma tempestade), não relido nesta produção"
+    },
+    {
+      "titulo": "Space Today (5 de dezembro de 2026). Equipe de Dale Andersen mergulha sob o gelo do lago Untersee, na Antártida, após dias de vendaval",
+      "url": "https://claude.ai/artifact/CWB3EVrQgtR5TCFicFnnXZ",
+      "papel": "edição anterior da newsletter, cuja apuração registra os boletins de 11, 15, 16 e 28 de novembro de 2026 (tempestade na base com noite calma no lago, barraca arrancada pelo vento de sul, ventos no lago com ar calmo na base), citados na reportagem sem terem sido relidos nesta produção"
+    }
+  ]
+}

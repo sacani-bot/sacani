@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "NIAC",
+    "NASA",
+    "ASTROBIOLOGIA",
+    "CONCEITOS AVANÇADOS",
+    "SOMBRA ESTELAR",
+    "STARSHADE",
+    "EXOPLANETAS",
+    "JOHN MATHER",
+    "INTERFEROMETRIA",
+    "LUA",
+    "PROGRAMA ARTEMIS",
+    "MITOCÔNDRIAS",
+    "RADIAÇÃO ESPACIAL",
+    "MARTE",
+    "AVIÃO MARCIANO",
+    "VÊNUS",
+    "NUVENS DE VÊNUS",
+    "RETORNO DE AMOSTRAS",
+    "ELETRÓLISE",
+    "VELA SOLAR",
+    "DETECÇÃO DE VIDA",
+    "AGNOSTIC LIFE FINDER",
+    "HIBERNAÇÃO",
+    "TORPOR",
+    "BIOLOGIA ESPACIAL",
+    "ENCÉLADO",
+    "ROBÔS SALTADORES",
+    "ESTALEIRO ORBITAL",
+    "SOLDAGEM NO ESPAÇO",
+    "THINKORBITAL"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Uma tela de 100 metros para esconder estrelas, robôs saltadores em Encélado e animais hibernando em órbita: a NASA vai bancar o estudo dessas ideias!",
+    "manchete": "🚨 NASA BANCA ONZE IDEIAS OUSADAS: DE UMA SOMBRA GIGANTE PARA CAÇAR OUTRAS TERRAS A ROBÔS SALTADORES EM ENCÉLADO 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra os onze estudos que a NASA levou à segunda fase do NIAC, com até US$ 750 mil cada em dois anos, e os oito que o site Astrobiology.com destacou pela ligação com a astrobiologia e a biologia espacial.",
+      "🔭 Você vai ver como uma sombra estelar de 100 metros, a 170 mil km da Terra, ajudaria telescópios gigantes no Chile a enxergar planetas como o nosso, e como seria um interferômetro na Lua. 🌕",
+      "🧬 O vídeo mostra ainda o detector de vida para o gelo de Marte, amostras das nuvens de Vênus, robôs saltadores em Encélado e a hibernação em órbita, estudos que ainda não são missões. 🚀"
+    ],
+    "hashtags": [
+      "#NASA",
+      "#NIAC",
+      "#Astrobiologia",
+      "#Exoplanetas",
+      "#Vênus",
+      "#Marte",
+      "#Encélado",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "NIAC: NASA banca onze ideias, de sombra estelar a robôs para Encélado",
+    "alternativos": [
+      "NIAC da NASA leva 11 conceitos à segunda fase, de Vênus a Encélado",
+      "Programa NIAC: da hibernação em órbita a um detector de vida para Marte"
+    ],
+    "linha_fina": "Cada um dos onze estudos recebe até US$ 750 mil em dois anos para amadurecer ideias que ainda não são missões, de uma sombra de 100 metros para ver exo-Terras a um detector de vida para Marte.",
+    "meta_descricao": "NIAC: a NASA levou onze conceitos à Fase II, com até US$ 750 mil cada, de uma sombra estelar para ver exo-Terras a robôs saltadores em Encélado.",
+    "slug": "niac-nasa-fase-2-sombra-estelar-encelado-astrobiologia",
+    "palavra_chave": "NIAC",
+    "secundarias": [
+      "sombra estelar",
+      "astrobiologia",
+      "Encélado",
+      "hibernação"
+    ],
+    "contagem_palavras": 834,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma enorme sombra estelar em forma de flor, com pétalas finas e pontiagudas e superfície escura, flutuando no espaço negro diante de uma estrela brilhante parcialmente encoberta pela borda, com a Terra em fase crescente ao fundo, iluminada de lado pelo Sol, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um balão de pesquisa prateado flutuando entre camadas de nuvens amarelo-pálidas de Vênus, a cerca de 55 quilômetros de altitude, com um pequeno coletor cilíndrico de aerossóis pendurado embaixo e o Sol difuso e esbranquiçado atrás da névoa, sem pessoas.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, pequenos robôs saltadores de uma só perna descrevendo arcos altos sobre a planície branca e fraturada perto do polo sul de Encélado, com jatos de vapor e grãos de gelo subindo de fendas ao fundo e Saturno baixo no horizonte, com os anéis vistos de perfil como uma linha fina, sem pessoas.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}
