@@ -1,0 +1,72 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto da NASA n200_group_1 (página “GeneLab for High Schools”, 23 de outubro de 2017)",
+    "pagina": 1,
+    "legenda_original": "Page caption: “GeneLab for High Schools”. Image description (file metadata): “GeneLab for High School students in front of NASA Ames Administration Building N-200”.",
+    "legenda_pt": "Foto de arquivo de 27 de junho de 2017, ano em que, segundo a NASA, o programa começou, ainda em formato presencial: estudantes do GeneLab for High Schools, de camisetas cinza iguais, diante do prédio administrativo N-200 do Centro de Pesquisa Ames da NASA, na Califórnia. A edição de 2027 é toda on-line.",
+    "alt": "Grupo de adolescentes de camisetas cinza iguais, em duas fileiras sobre um gramado com folhas secas, diante de um prédio de concreto de três andares com a inscrição Ames Research Center.",
+    "credito": "Crédito: NASA Ames/Dominic Hart (2017) · uso livre com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Foto da NASA acd17-0111-031 (página “GeneLab for High Schools”, 23 de outubro de 2017)",
+    "pagina": 1,
+    "legenda_original": "GeneLab for High Schools",
+    "legenda_pt": "Foto de arquivo de 29 de junho de 2017, no Ames, quando o programa ainda era presencial: um estudante segura uma pinça e olha por um microscópio estereoscópico (lupa binocular); há outras pessoas ao redor e, ao fundo, um painel com o logotipo da NASA. Em 2027, o curso é a distância e centrado na análise de dados.",
+    "alt": "Adolescente de óculos e moletom escuro, com uma pinça na mão, olha pelas oculares de um microscópio estereoscópico branco; atrás, há outras pessoas e um painel com o logotipo da NASA.",
+    "credito": "Crédito: NASA Ames/Don Richey (2017) · uso livre com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Foto da NASA acd17-0111-001 (página “GeneLab for High Schools”, 23 de outubro de 2017)",
+    "pagina": 1,
+    "legenda_original": "Page caption: “GeneLab for High Schools”. Image description (file metadata): “Meet and Greet mixer where students network with NASA scientists.”",
+    "legenda_pt": "Foto de arquivo de 23 de junho de 2017, do período presencial no Ames: segundo a descrição do arquivo, um encontro de confraternização em que os estudantes do programa conversam com cientistas da NASA. Com copos e cadernos na mão, eles se reúnem em rodas numa sala decorada com balões.",
+    "alt": "Jovens de pé, em roda, numa sala com balões e mesas ao fundo, seguram copos vermelhos e cadernos enquanto conversam.",
+    "credito": "Crédito: NASA Ames/Don Richey (2017) · uso livre com crédito"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Foto da NASA acd17-0111-020 (página “GeneLab for High Schools”, 23 de outubro de 2017)",
+    "pagina": 1,
+    "legenda_original": "GeneLab for High Schools",
+    "legenda_pt": "Foto de arquivo de 29 de junho de 2017, também do período em que o programa era presencial no Ames: três estudantes em volta de um microscópio estereoscópico; sobre a mesa, potes plásticos com água e uma pipeta.",
+    "alt": "Três adolescentes inclinados junto a um microscópio estereoscópico branco, uma delas olhando pela ocular; sobre a mesa escura há potes plásticos transparentes com água e uma pipeta.",
+    "credito": "Crédito: NASA Ames/Don Richey (2017) · uso livre com crédito"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Diagrama do fluxo de RNA-seq do GeneLab (página “Bulk RNA Sequencing (RNA-seq)” do OSDR, NASA Science)",
+    "pagina": 1,
+    "legenda_original": "No caption on the page. Alt text: “Image of the RNA Sequencign workflow” [sic]. Panel titles in the image: “Analysis Staging”, “RNAseq Consensus Pipeline”, “V&V Pipeline”.",
+    "legenda_pt": "Diagrama do GeneLab, em estilo de mapa de metrô, com o caminho dos dados de sequenciamento de RNA “bulk” no Open Science Data Repository (OSDR), o repositório de dados abertos da NASA. As leituras brutas (arquivos fastq) passam por controle de qualidade (FastQC), têm as pontas aparadas (Trim Galore), são alinhadas a um genoma de referência (STAR para eucariontes, linha azul; Bowtie 2 para procariontes, linha vermelha) e contadas gene a gene (RSEM ou FeatureCounts), até a análise de expressão gênica diferencial com o DESeq2, que compara condições como voo espacial e controle em solo. A faixa amarela (V&V, verificação e validação) confere cada etapa.",
+    "alt": "Diagrama em estilo de mapa de metrô, com linhas azul, vermelha e laranja ligando etapas rotuladas, de START, à esquerda, até Differential gene expression DESeq2, à direita, em três áreas coloridas: Analysis Staging, RNAseq Consensus Pipeline e V&V Pipeline.",
+    "credito": "Crédito: NASA GeneLab/Open Science Data Repository (2025) · uso livre com crédito"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Diagrama do processamento de RNA de célula única (página “Single Cell RNA Sequencing (scRNA-Seq)” do OSDR, NASA Science)",
+    "pagina": 1,
+    "legenda_original": "No caption on the page. Alt text: “Image of the single cell RNA sequencing processing pipeline”. Title in the image: “Single Cell RNA Sequencing Data Processing Overview”.",
+    "legenda_pt": "Visão geral do processamento de dados de sequenciamento de RNA de célula única no GeneLab. As leituras brutas passam por controle de qualidade (FastQC e MultiQC), são alinhadas com o STARsolo a um índice do genoma criado pelo STAR e viram uma matriz de expressão, com a contagem de cada gene em cada célula. A análise seguinte aparece no último quadro como “Coming Soon” (em breve).",
+    "alt": "Fluxograma de caixas coloridas ligadas por setas azuis: Raw Reads, Create STAR Genome Index, Align Reads (STARsolo), Expression matrix com quatro saídas (Gene, GeneFull, SJ, Velocyto) e Used for Downstream Analysis (Coming Soon); embaixo, duas caixas de controle de qualidade.",
+    "credito": "Crédito: NASA GeneLab/Open Science Data Repository (2025) · uso livre com crédito"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Foto da página “Citizen Scientists Use NASA Open Science Data to Research Life in Space” (NASA Science, 2 de abril de 2025)",
+    "pagina": 1,
+    "legenda_original": "2023 Workshop of Analysis Working Group members, Washington, D.C., November 14, 2023. Now, you are invited to join their quest to understand how life can thrive in deep space! Want to learn more first? Join our live virtual event April 17 at 3pm Eastern Time to hear an overview of the OSDR AWG’s operations. Photo: NASA OSDR Team",
+    "legenda_pt": "Membros dos grupos de análise (AWGs) do Open Science Data Repository (OSDR), abertos a voluntários, reunidos numa oficina em Washington, em 14 de novembro de 2023. A foto não mostra o GL4HS: ilustra a comunidade que reanalisa o mesmo repositório de dados abertos de biologia espacial que os alunos usam no curso.",
+    "alt": "Grande grupo de pessoas com crachás posa num salão com lustres de cristal e mesas redondas; ao fundo, uma tela projeta o título 2023 Open Science Analysis Working Group Workshop, com o logotipo da NASA.",
+    "credito": "Crédito: NASA OSDR Team (2023) · uso livre com crédito"
+  }
+]
