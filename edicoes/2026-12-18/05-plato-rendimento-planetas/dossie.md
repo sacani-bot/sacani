@@ -268,7 +268,7 @@ Seção 5.4, Limitações metodológicas e ressalvas físicas (pp. 11–12): ver
 - Módulo de carga (26 câmeras de luz visível) e módulo de serviço (escudo solar, propulsão, comunicação, controle térmico e de atitude, dados).
 - Lançamento por um Ariane 6 para órbita em torno do ponto de Lagrange L2 do sistema Sol-Terra, a 1,5 milhão de km da Terra, na direção oposta ao Sol.
 - Vida útil: quatro anos, com possíveis extensões até 8,5 anos.
-- Legado: CoRoT (CNES/ESA), Kepler, K2 e TESS (NASA), Cheops (ESA). Alvos para o James Webb (NASA/ESA/CSA) e observatórios em solo; complemento de Gaia (ESA) e do futuro Roman (NASA). Será seguido pela Ariel, da ESA, com lançamento previsto para 2029.
+- Legado: CoRoT (CNES/ESA), Kepler, K2 e TESS (NASA), Cheops (ESA). Alvos para o James Webb (NASA/ESA/CSA) e observatórios em solo; complemento de Gaia (ESA) e do futuro Roman (NASA). Será seguido pela Ariel, da ESA, com lançamento previsto para 2029 segundo a ficha da ESA (preprints de dezembro de 2026 sobre a Ariel, de Cowan, arXiv:2612.19346, e de Shen e Edwards, arXiv:2612.26444, dão 2031; a reportagem registra as duas datas).
 - Parceria: liderança da ESA; OHB System AG (Alemanha) como contratante principal; construída com Thales Alenia Space (França e Reino Unido) e Beyond Gravity (Suíça). Carga científica (câmeras e unidades eletrônicas) feita em colaboração entre a ESA e o Consórcio da Missão Plato, liderado pelo DLR (Centro Aeroespacial Alemão).
 - Números: mais de 200.000 estrelas observadas; imagens a cada 25 segundos (2,5 segundos nas duas câmeras rápidas), por pelo menos dois anos por estrela; imagens de 81,4 megapixels por câmera, o que resulta em imagens de dois bilhões de pixels para a sonda inteira ("the most ever for a space mission", diz a ESA).
 - Grafia: a ESA escreve "Plato"; o artigo e o Space Today, "PLATO".
@@ -381,7 +381,7 @@ Implicações e próximos passos apontados pela fonte:
 - Incerteza de Poisson. FONTE: √N. CONTEXTO: flutuação natural de contagens de eventos raros e independentes; para 100, cerca de 10; por isso 102 ± 10 e 85,2 ± 9,2 não se distinguem estatisticamente.
 - Terceira lei de Kepler e lei de Stefan-Boltzmann. FONTE: usadas para converter semieixo em período e calcular a luminosidade. CONTEXTO: Kepler relaciona o quadrado do período ao cubo da distância (para uma dada massa estelar); Stefan-Boltzmann diz que a luminosidade cresce com o quadrado do raio e a quarta potência da temperatura.
 - Classes de planetas por raio. FONTE: Tabela 1. CONTEXTO: os nomes (Júpiteres, Netunos, super-Terras, Terras, sub-Terras) são só rótulos de tamanho; "Terras" = planetas do tamanho da Terra (0,75 a 1,25 raio terrestre), não "gêmeos da Terra". O raio da Terra é de cerca de 6.371 km.
-- James Webb e Ariel. FONTE: citados como caminhos para caracterizar atmosferas no infravermelho. CONTEXTO/ESA: a Ariel, da ESA, tem lançamento previsto para 2029 e vai estudar atmosferas de cerca de mil exoplanetas (número de ordem de grandeza da missão; não consta dos arquivos desta pauta: não confirmado aqui).
+- James Webb e Ariel. FONTE: citados como caminhos para caracterizar atmosferas no infravermelho. CONTEXTO/ESA: a Ariel, da ESA, tem lançamento previsto para 2029 (na ficha da ESA; 2031 nos preprints de Cowan, arXiv:2612.19346, e de Shen e Edwards, arXiv:2612.26444, de dezembro de 2026) e vai estudar atmosferas de cerca de mil exoplanetas (número de ordem de grandeza da missão; não consta dos arquivos desta pauta: não confirmado aqui).
 
 ---
 

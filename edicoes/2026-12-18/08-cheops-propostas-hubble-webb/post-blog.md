@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-Pesquisadores com programas selecionados por concurso e em andamento nos telescópios espaciais Hubble e Webb podem pedir observações simultâneas do satélite CHEOPS, sigla em inglês de Satélite de Caracterização de Exoplanetas, da Agência Espacial Europeia (ESA), por uma via rápida que dispensa o comitê que distribui o tempo de observação do satélite.
+Pesquisadores com programas ativos, selecionados por concurso, nos telescópios espaciais Hubble e Webb podem pedir observações simultâneas do satélite CHEOPS, sigla em inglês de Satélite de Caracterização de Exoplanetas, da Agência Espacial Europeia (ESA), por uma via rápida que dispensa o comitê que distribui o tempo de observação do satélite.
 
 A combinação junta dois gigantes e um nanico. O espelho do Telescópio Espacial James Webb tem 6,5 metros, e o do Hubble, 2,4; o do CHEOPS mede uns 30 centímetros, como uma pizza média, mas seu registro simultâneo do brilho da estrela pode ajudar a ler atmosferas de outros mundos.
 

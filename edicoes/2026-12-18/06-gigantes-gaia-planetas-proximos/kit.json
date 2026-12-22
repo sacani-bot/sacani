@@ -10,8 +10,8 @@
     "ASTROMETRIA",
     "MÉTODO DO TRÂNSITO",
     "VELOCIDADE RADIAL",
-    "SUB-NETUNOS",
-    "SUPERTERRAS",
+    "SUBNETUNOS",
+    "SUPER-TERRAS",
     "SUPER-JÚPITERES",
     "JÚPITERES QUENTES",
     "JÚPITERES FRIOS",
@@ -64,7 +64,7 @@
     "secundarias": [
       "Gaia DR4",
       "TESS",
-      "sub-Netunos",
+      "subnetunos",
       "super-Júpiteres"
     ],
     "contagem_palavras": 818,
@@ -74,7 +74,7 @@
     {
       "n": 1,
       "posicao": "abertura",
-      "cena": "Em formato 16:9, concepção artística de um sistema planetário visto de fora, com uma estrela amarela parecida com o Sol no centro, um pequeno sub-Netuno azulado em órbita bem próxima passando diante do disco estelar e, ao longe, um super-Júpiter avermelhado de faixas escuras, sobre um fundo de estrelas.",
+      "cena": "Em formato 16:9, concepção artística de um sistema planetário visto de fora, com uma estrela amarela parecida com o Sol no centro, um pequeno subnetuno azulado em órbita bem próxima passando diante do disco estelar e, ao longe, um super-Júpiter avermelhado de faixas escuras, sobre um fundo de estrelas.",
       "paragrafo": "antes do parágrafo 1"
     },
     {

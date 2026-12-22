@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-O Telescópio Espacial James Webb vigiou o subnetuno GJ 3470 b, da classe de planetas entre a Terra e Netuno, quando ele devia sumir atrás da estrela, e não viu o eclipse, o que põe um teto de 600 kelvins (327 °C) no calor do lado diurno, o hemisfério iluminado, segundo um novo estudo.
+O Telescópio Espacial James Webb esperou o subnetuno GJ 3470 b, da classe de planetas entre a Terra e Netuno, sumir atrás da estrela e não viu o eclipse, o que põe um teto de 600 kelvins (327 °C) no lado diurno, o hemisfério iluminado, segundo um novo estudo.
 
 O teto fica abaixo dos 696,5 K (423 °C) calculados pelos autores para a temperatura de equilíbrio, a que teria um planeta que absorvesse toda a luz e espalhasse o calor por igual. GJ 3470 b seria o terceiro subnetuno com lado diurno frio, sinal de um possível padrão.
 

@@ -4,7 +4,7 @@ Onze pesquisadores ligados ao programa COBRA, financiado pela Fundação Naciona
 
 Isso importa porque o posto raramente se aprende em sala de aula. “Pouquíssimos cientistas-chefes recebem treinamento formal para a função”, escrevem os autores no manual. O cientista-chefe é o pesquisador que responde pela ciência a bordo, em viagens que costumam durar de semanas a meses.
 
-Um artigo de 2023 da equipe do COBRA conta que muitos líderes aprenderam no próprio trabalho, com erros caros, num ofício em que cada dia de navio custa de 10 mil a mais de 100 mil dólares. No topo da faixa, são mais de 4 mil dólares por hora.
+Um artigo de 2023 da equipe do COBRA relata que muitos líderes aprenderam no próprio trabalho, com erros caros, e que cada dia de navio custa de 10 mil a mais de 100 mil dólares. No topo, pelas contas da reportagem, são mais de 4 mil dólares por hora.
 
 O guia saiu como suplemento da revista Oceanography, da sociedade científica The Oceanography Society. A primeira autora é Randi Rotjan, da Universidade Tufts e da Blue Nature Alliance, e COBRA é a sigla em inglês de acelerador de pesquisa da biosfera da crosta oceânica.
 
@@ -12,9 +12,9 @@ Julie Huber, cientista sênior da Instituição Oceanográfica de Woods Hole (WH
 
 O manual se apoia na experiência da Master Class do COBRA, curso de liderança de expedições para pesquisadores em início de carreira, cujas cinco turmas, de 2022 a 2026, aparecem nos agradecimentos. Na primeira estava Fabiana Paula, que em 2023 assinava pela Universidade de São Paulo (USP).
 
-Segundo o manual, 92,7% do oceano é profundo, o equivalente a 66% da superfície do planeta, e a humanidade observou diretamente menos de 0,001% do fundo do mar profundo. Pelas nossas contas, esse teto dá uns 3.350 km², pouco mais que o dobro do município de São Paulo.
+Segundo o manual, 92,7% do oceano é profundo, o equivalente a 66% da superfície do planeta, e a humanidade observou diretamente menos de 0,001% do fundo do mar profundo. Pelas contas da reportagem, esse teto dá uns 3.350 km², pouco mais que o dobro do município de São Paulo.
 
-O guia lembra ainda que os mapas da superfície de Marte são mais completos e têm resolução maior que os do fundo do mar. As barreiras, segundo o texto, são a opacidade da superfície do oceano, o frio e a alta pressão.
+O guia lembra ainda que os mapas da superfície de Marte são mais completos e têm resolução maior que os do fundo do mar. As principais barreiras, segundo o texto, são a opacidade da superfície oceânica, o frio e a alta pressão.
 
 [IMAGEM 2]
 

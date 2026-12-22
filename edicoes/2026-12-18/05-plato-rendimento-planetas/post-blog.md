@@ -4,7 +4,7 @@ A missão PLATO, da ESA, a Agência Espacial Europeia, detectaria de 19 mil a 72
 
 A previsão pesa numa escolha ainda em aberto, a de como repartir os quatro anos da fase científica. O total muda muito com o roteiro, mas nos planetas pequenos de órbita temperada, foco central da missão, os três roteiros empatam dentro da margem estatística.
 
-PLATO é a sigla em inglês de trânsitos planetários e oscilações de estrelas. Escolhida pela ESA em 2014, com lançamento previsto para o início de 2027, segundo o artigo, a sonda leva 26 telescópios que juntos cobrem pouco mais de 5% do céu, umas 10 mil luas cheias.
+PLATO é a sigla em inglês de trânsitos planetários e oscilações de estrelas. Escolhida pela ESA em 2014, a sonda leva 26 telescópios que juntos cobrem, pelas contas da reportagem, pouco mais de 5% do céu, umas 10 mil luas cheias, e sobe no início de 2027, prevê o artigo.
 
 O estudo é liderado por Maria Grazia Albanese, da Universidade Sapienza de Roma e da Universidade de Roma Tor Vergata. Assinam com ela nove colegas de instituições como a Universidade Federico II de Nápoles e o INAF, o Instituto Nacional de Astrofísica da Itália.
 

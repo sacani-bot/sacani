@@ -16,7 +16,7 @@ Do lado do Gaia, a equipe selecionou, só com dados do satélite, 3.201 estrelas
 
 Os gigantes têm massa mediana de 9,9 vezes a de Júpiter, algo como 3.100 Terras, e período mediano de 1.425 dias, uns 3,9 anos. São sobretudo super-Júpiteres a 2 ou 3 vezes a distância Terra-Sol, onde fica o cinturão de asteroides no Sistema Solar.
 
-Cruzadas as listas, surgiram 11 sistemas com 12 candidatos internos. Sete têm sub-Netunos, de 2 a 4 raios terrestres, maiores que a Terra e, em geral, menores que Netuno; um tem um planeta de 4,6 raios terrestres; e três têm Júpiteres quentes, gigantes colados à estrela.
+Cruzadas as listas, surgiram 11 sistemas com 12 candidatos internos. Sete têm subnetunos, de 2 a 4 raios terrestres, maiores que a Terra e, em geral, menores que Netuno; um tem um planeta de 4,6 raios terrestres; e três têm Júpiteres quentes, gigantes colados à estrela.
 
 Partir das estrelas em que o Gaia já viu um gigante dispensa saber quantos ele deixou escapar. É como checar se donos de cachorro tendem a ter gato: uma lista incompleta deles basta, se comparada a vizinhos parecidos.
 
@@ -28,7 +28,7 @@ Para estimar o que o TESS acharia se os gigantes não fizessem diferença, cada 
 
 Ponderada pela chance de cada candidato ser real, a contagem de estrelas com gigante que têm planeta interno deu 8,30, contra 2,73 esperados. Isso dá um fator de 3,10, entre 2,2 e 4,3 no intervalo de 68% de probabilidade, e 99,7% de chance, no modelo estatístico, de haver excesso.
 
-Os sub-Netunos dominam o sinal, com fator de 3,79. Aplicado à frequência geral medida com o TESS, de 9,4%, o fator de 3,10 indica que 29% das estrelas com gigante do Gaia, quase um terço, têm um planeta de órbita curta.
+Os subnetunos dominam o sinal, com fator de 3,79. Aplicado à frequência medida pelo TESS, de 9,4%, o fator de 3,10 indica que 29% das estrelas com gigante do Gaia têm um planeta de órbita curta maior que 2 raios terrestres.
 
 O grupo refez a conta de seis jeitos, como limitar os gigantes a 13 massas de Júpiter, acima das quais um corpo funde deutério, um hidrogênio pesado. O excesso persistiu em todos; no corte mais rigoroso do TESS, com 2 dos 11 sistemas, o fator caiu para 2,14.
 
