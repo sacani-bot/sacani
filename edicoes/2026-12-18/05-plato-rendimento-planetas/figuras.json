@@ -1,0 +1,92 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 6,
+    "legenda_original": "Fig. 1. Median positive completeness for the NG75 population in the 2-year reference case, computed for a reference solar-like target with M⋆ = 1.0 M⊙, R⋆ = 1.0 R⊙, V = 11 mag, NSRtot ≈ 45 ppm in 1 h. Completeness is highest for close-in planets and decreases toward longer periods because of the decreasing geometric transit probability and the two-transit requirement. Sub-Earths lose sensitivity at shorter periods than larger planets because of their shallower transit depths. Masked values at short periods reflect regions not populated by the synthetic model, rather than instrumental limits.",
+    "legenda_pt": "Para uma estrela de referência parecida com o Sol (uma massa solar, um raio solar, magnitude V = 11 e ruído de cerca de 45 partes por milhão em uma hora), observada por dois anos, o gráfico mostra a completeza mediana, a porcentagem dos planetas sintéticos que o PLATO conseguiria detectar, em função do período orbital, em escalas logarítmicas. Cada cor é uma classe de tamanho. Pela leitura do gráfico, a completeza passa de 10% nas órbitas mais curtas, de um a dois dias, e cai abaixo de 1% perto de cem dias; as sub-Terras, em azul, perdem sensibilidade antes das outras classes.",
+    "alt": "Gráfico de linhas com eixos logarítmicos: no horizontal, período orbital de 0,5 a cerca de 700 dias; no vertical, completeza mediana em porcentagem, de 0,001 a cerca de 30. Cinco linhas com pontos, em azul, verde, laranja, vermelho e roxo, descem da esquerda para a direita, quase sobrepostas até cerca de 200 dias; a azul se afasta para baixo antes das outras.",
+    "credito": "Crédito: Albanese et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.25319 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 8,
+    "legenda_original": "Fig. 2. Expected PLATO detections across the radius–period parameter space for the 2+2, 3+1, and continuous 4-year observing strategies.",
+    "legenda_pt": "Detecções esperadas pelo modelo em cada combinação de tamanho de planeta (linhas, de Júpiteres a sub-Terras) e faixa de período orbital (colunas, de meio dia a 10 mil dias), nas três estratégias: 2+2 anos (em cima), 3+1 anos (no meio) e 4 anos contínuos (embaixo). Cada célula traz o número esperado e a incerteza estatística; a cor segue uma escala logarítmica, do roxo-azulado (0,1 detecção) ao vinho (10 mil). A grande maioria das detecções fica em órbitas de até 50 dias.",
+    "alt": "Três mapas de calor empilhados, cada um com cinco linhas (Jupiters, Neptunes, Super-Earths, Earths, Sub-Earths) e dez colunas de período orbital, de 0,5 a 10.000 dias. Cada célula traz um número com incerteza; as cores vão do roxo e do azul ao amarelo, laranja e vinho, com uma barra de cores logarítmica à direita, de 0,1 a 10 mil.",
+    "credito": "Crédito: Albanese et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.25319 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 9,
+    "legenda_original": "Fig. 3. Expected-yield distributions for the 2+2-year (top), 3+1-year (middle), and continuous 4-year (bottom) observing strategies. Expected detections are grouped by host-star spectral type (left), assigned stellar-mass bin (middle), and apparent V magnitude (right), and are subdivided by planet-radius class. The vertical scale differs among panels.",
+    "legenda_pt": "Como as detecções esperadas se distribuem pelas estrelas nas estratégias 2+2 anos (linha de cima), 3+1 anos (linha do meio) e 4 anos contínuos (linha de baixo). À esquerda, por tipo espectral; no centro, pela faixa de massa estelar usada no modelo, em massas solares; à direita, pelo brilho aparente (magnitude V, em que número maior indica estrela mais fraca). As cores separam as classes de tamanho, de Júpiteres (roxo) a sub-Terras (azul). Estrelas G e F, a faixa de massa mais alta e as magnitudes 12 e 13 dominam; a escala vertical muda de painel para painel.",
+    "alt": "Grade de nove gráficos de barras empilhadas, em três linhas e três colunas. No eixo horizontal das colunas estão os tipos espectrais F, G, K e M, as massas 0,3, 0,5, 0,7 e 1,0 e as magnitudes de 8 a 16. As barras são divididas em roxo, vermelho, laranja, verde e azul; as mais altas estão em G, em 1,0 e em 12 e 13.",
+    "credito": "Crédito: Albanese et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.25319 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 10,
+    "legenda_original": "Fig. 4. Expected detections of small planets in the HZ as a function of host-star spectral type for the three observing strategies.",
+    "legenda_pt": "Planetas pequenos, de 0,5 a 2 raios terrestres, que o modelo prevê detectar na zona habitável conservadora, separados pelo tipo da estrela hospedeira (F, G, K e M), nas três estratégias, de cima para baixo: 2+2 anos, 3+1 anos e 4 anos contínuos. Laranja indica super-Terras; verde, planetas do tamanho da Terra; azul, sub-Terras. As anãs M, estrelas pequenas e frias, concentram os planetas do tamanho da Terra e as sub-Terras; nas estrelas G, como o Sol, quase tudo são super-Terras.",
+    "alt": "Três gráficos de barras agrupadas, um sobre o outro, com os tipos espectrais F, G, K e M no eixo horizontal e o número de detecções na zona habitável no vertical, de 0 a cerca de 27. Em cada tipo, três barras lado a lado: laranja, verde e azul. As barras mais altas aparecem no grupo M.",
+    "credito": "Crédito: Albanese et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.25319 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 11,
+    "legenda_original": "Fig. 5. Expected detections of small planets in the HZ as a function of the required S/N threshold. The gradual decline from S/N = 6 to S/N = 10 indicates that the HZ yield is not concentrated exclusively near the fiducial detection threshold.",
+    "legenda_pt": "Quantos planetas pequenos na zona habitável o modelo prevê à medida que o critério de detecção, a razão sinal-ruído mínima, fica mais exigente, de 6 a 10, nas três estratégias (2+2 anos em cima, 3+1 no meio, 4 anos embaixo). Azul indica super-Terras; verde, planetas do tamanho da Terra; laranja, sub-Terras. A queda é gradual, sem desabamento logo acima de 6: na estratégia 2+2, os planetas do tamanho da Terra passam de 37,5 para 18,3.",
+    "alt": "Três gráficos de linhas empilhados, com o limiar de sinal-ruído de 6 a 10 no eixo horizontal e o número de detecções na zona habitável no vertical. Em cada um, três linhas com pontos, azul no alto, verde no meio e laranja embaixo, todas descendo suavemente da esquerda para a direita.",
+    "credito": "Crédito: Albanese et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.25319 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure A.1",
+    "pagina": 15,
+    "legenda_original": "Fig. A.1. Radius–period distribution of the NG75 population. The red dotted box marks the parameter space adopted for the occurrence-rate calculation, 0.5–16 R⊕ and 0.5–10 000 d.",
+    "legenda_pt": "Os planetas de computador da população NG75, gerada pelo modelo de formação planetária de Berna para mil sistemas em torno de uma estrela de uma massa solar, evoluídos até 5 bilhões de anos. Cada ponto é um planeta, posicionado pelo período orbital (horizontal) e pelo raio em raios terrestres (vertical), ambos em escala logarítmica; a cor também indica o raio. As linhas tracejadas vermelhas delimitam a região usada no estudo: de 0,5 a 16 raios terrestres e de meio dia a 10 mil dias.",
+    "alt": "Diagrama de dispersão com dezenas de milhares de pontos, com período orbital de 0,1 a mais de 100 mil dias no eixo horizontal e raio do planeta de cerca de 0,3 a 20 no vertical, ambos logarítmicos. Os pontos vão do roxo escuro, embaixo, ao azul, verde-azulado e verde-amarelado, no alto. Duas linhas tracejadas vermelhas horizontais e duas verticais formam um retângulo.",
+    "credito": "Crédito: Albanese et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.25319 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure A.2",
+    "pagina": 15,
+    "legenda_original": "Fig. A.2. Top: Intrinsic occurrence-rate matrix, η, for NG75. Bottom: Corresponding expected-yield matrix, yexp, for a reference solar-like target and a 2-year observing window.",
+    "legenda_pt": "Em cima, quantos planetas existem, em média, por 100 estrelas de uma massa solar na população sintética NG75, em cada célula de raio (vertical, em raios terrestres) e período orbital (horizontal, em dias). Embaixo, quantos deles o PLATO detectaria por 100 estrelas de referência parecidas com o Sol, de magnitude V = 11, em dois anos. Os planetas de órbita longa são os mais abundantes, mas quase somem depois dos filtros de trânsito e de sinal: o rendimento máximo, 1,27, fica em órbitas de 2 a 5 dias.",
+    "alt": "Dois mapas de calor quadriculados, um sobre o outro, com raio do planeta no eixo vertical (de 0,5 a 16) e período orbital no horizontal (de 0,5 a 10.000 dias). Cada célula traz um número; as cores vão do azul-escuro ao verde-claro e branco. O mapa de cima tem barra de cores até 81,3; o de baixo, até 1,27.",
+    "credito": "Crédito: Albanese et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.25319 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure A.3",
+    "pagina": 15,
+    "legenda_original": "Fig. A.3. Expected detections of small HZ planets as a function of apparent V magnitude for the three observing strategies.",
+    "legenda_pt": "Planetas pequenos na zona habitável que o modelo prevê detectar, separados pelo brilho aparente da estrela (magnitude V; número maior indica estrela mais fraca), nas três estratégias: 2+2 anos em cima, 3+1 no meio, 4 anos embaixo. Laranja indica super-Terras; verde, planetas do tamanho da Terra; azul, sub-Terras. Há dois picos: as super-Terras se concentram em V = 12 e 13, nas estrelas F, G e K mais brilhantes; os planetas do tamanho da Terra têm pico em V = 15, nas anãs M, mais fracas.",
+    "alt": "Três gráficos de barras agrupadas empilhados, com magnitudes de 8 a 16 no eixo horizontal e número de detecções na zona habitável no vertical, de 0 a 15. Em cada magnitude, barras laranja, verde e azul. As laranja são mais altas em 12 e 13; as verdes, em 15.",
+    "credito": "Crédito: Albanese et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.25319 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure A.4",
+    "pagina": 16,
+    "legenda_original": "Fig. A.4. Expected small-planet detections in the HZ, normalized by the number of observed targets, for the 2+2-year (upper), 3+1-year (middle), and continuous 4-year (lower) strategies, as a function of apparent V magnitude and spectral type. Each row corresponds to the NGPPS stellar-mass population assigned to the targets (0.3, 0.5, 0.7, and 1.0 M⊙). Empty cells are either unpopulated or have no positive predicted yield. Because the color scale is defined separately for each stellar-mass row, the numerical annotations should be used for comparisons across mass bins.",
+    "legenda_pt": "Rendimento por estrela: detecções esperadas de planetas pequenos na zona habitável divididas pelo número de estrelas observadas em cada célula de tipo espectral (linhas F, G, K e M) e magnitude V (colunas). Cada bloco é uma população de massa estelar do modelo (0,3, 0,5, 0,7 e 1,0 massa solar); os três grupos são as estratégias 2+2 anos, 3+1 anos e 4 anos contínuos, de cima para baixo. A cor muda de escala a cada bloco; para comparar, valem os números. As anãs M de baixa massa rendem mais por estrela: cerca de 0,01 detecção nas estratégias 2+2 e de 4 anos.",
+    "alt": "Figura alta com três grupos de quatro mapas de calor retangulares; cada mapa tem linhas F, G, K e M e colunas de magnitude de 8 a 16. Muitas células estão vazias; as preenchidas trazem números em notação científica, como 1.1e-02, com cores do amarelo-claro ao azul-escuro e uma barra de cores própria à direita de cada mapa.",
+    "credito": "Crédito: Albanese et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.25319 · reprodução para fins jornalísticos"
+  }
+]

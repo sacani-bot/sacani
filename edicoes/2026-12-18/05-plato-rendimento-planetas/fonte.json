@@ -1,0 +1,42 @@
+{
+  "titulo_original": "Forecasting the total and habitable zone exoplanet yield for the PLATO mission",
+  "autores": [
+    "Maria Grazia Albanese",
+    "R. M. Ienco",
+    "G. Covone",
+    "D. Esposito",
+    "A. G. Gaudio",
+    "V. Nascimbeni",
+    "I. Pagano",
+    "G. Piotto",
+    "V. Saggese",
+    "A. Balbi"
+  ],
+  "instituicoes": [
+    "Sapienza Università di Roma, Departamento de Física (Roma, Itália)",
+    "Università degli Studi di Roma Tor Vergata, Departamento de Física (Roma, Itália)",
+    "Università degli Studi di Napoli Federico II, Departamento de Física \"Ettore Pancini\" (Nápoles, Itália)",
+    "Istituto Nazionale di Fisica Nucleare (INFN), Seção de Nápoles (Itália)",
+    "INAF – Osservatorio Astronomico di Capodimonte (Nápoles, Itália)",
+    "Fondazione IDIS – Città della Scienza (Nápoles, Itália)",
+    "Scuola Superiore Meridionale (Nápoles, Itália)",
+    "INAF – Istituto di Astrofisica e Planetologia Spaziali, IAPS (Roma, Itália)",
+    "INAF – Osservatorio Astronomico di Padova (Pádua, Itália)",
+    "Università degli Studi di Padova: Centro de Estudos e Atividades Espaciais \"Giuseppe Colombo\" (CISAS) e Departamento de Física e Astronomia \"Galileo Galilei\" (Pádua, Itália)",
+    "INAF – Osservatorio Astrofisico di Catania (Catânia, Itália)"
+  ],
+  "veiculo": "Astronomy & Astrophysics (aceito para publicação, segundo o registro do arXiv e o PDF; versão disponível: arXiv:2612.25319v1 [astro-ph.EP], de 15 de dezembro de 2026)",
+  "veiculo_curto": "Astronomy & Astrophysics (aceito) · arXiv",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.25319",
+  "arxiv": "2612.25319",
+  "url_principal": "https://arxiv.org/abs/2612.25319",
+  "url_astrobiology": "https://astrobiology.com/2026/12/18/forecasting-the-total-and-habitable-zone-exoplanet-yield-for-the-plato-mission/",
+  "licenca": "Licença não exclusiva de distribuição do arXiv 1.0 (não é Creative Commons); figuras reproduzidas para fins jornalísticos",
+  "licenca_curta": "arXiv (não exclusiva)",
+  "licenca_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "citacao_completa": "Albanese, M. G., Ienco, R. M., Covone, G., Esposito, D., Gaudio, A. G., Nascimbeni, V., Pagano, I., Piotto, G., Saggese, V., & Balbi, A. (2026). Forecasting the total and habitable zone exoplanet yield for the PLATO mission. Astronomy & Astrophysics, aceito para publicação (manuscrito aa63426-26). arXiv:2612.25319v1 [astro-ph.EP]. https://doi.org/10.48550/arXiv.2612.25319",
+  "n_paginas": 17,
+  "n_figuras": 9
+}

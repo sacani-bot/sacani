@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "PLATO",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "EXOPLANETAS",
+    "MÉTODO DE TRÂNSITO",
+    "ZONA HABITÁVEL",
+    "SUPER-TERRAS",
+    "PLANETAS DO TAMANHO DA TERRA",
+    "SUB-TERRAS",
+    "ANÃS VERMELHAS",
+    "ANÃS M",
+    "LOPS2",
+    "GAIA DR3",
+    "CATÁLOGO DE ENTRADA DO PLATO",
+    "MODELO DE BERNA",
+    "NGPPS",
+    "SÍNTESE DE POPULAÇÕES PLANETÁRIAS",
+    "RAZÃO SINAL-RUÍDO",
+    "ESTRATÉGIA DE OBSERVAÇÃO",
+    "RENDIMENTO DE DETECÇÕES",
+    "KEPLER",
+    "TESS",
+    "JAMES WEBB",
+    "ARIEL",
+    "VELOCIDADE RADIAL",
+    "FALSOS POSITIVOS",
+    "FOTOMETRIA ESPACIAL",
+    "ASTRONOMY & ASTROPHYSICS",
+    "INAF",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 A sonda europeia PLATO ainda nem foi lançada, mas uma equipe italiana já calculou quantos planetas ela poderia detectar a partir do primeiro pedaço de céu que vai vigiar.",
+    "manchete": "🚨 SIMULAÇÃO PREVÊ QUE A SONDA PLATO DETECTARIA ATÉ 72 MIL PLANETAS E PERTO DE CEM PEQUENOS EM ZONAS HABITÁVEIS 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra a missão PLATO, da Agência Espacial Europeia, com lançamento previsto para o início de 2027, e como uma equipe italiana cercou 80.157 estrelas reais de planetas de computador para prever o que ela detectaria.",
+      "🪐 Você vai ver por que o roteiro 3+1 rende o maior total, 72.420 detecções esperadas, e por que os três roteiros empatam, na margem estatística, nos cerca de cem planetas pequenos em zonas habitáveis.",
+      "🔴 No fim, o vídeo explica por que as anãs vermelhas concentram os planetas do tamanho da Terra previstos nas zonas habitáveis e por que planeta na zona habitável não quer dizer planeta habitável. 🌍"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#PLATO",
+      "#Exoplanetas",
+      "#ESA",
+      "#ZonaHabitável",
+      "#AnãsVermelhas",
+      "#Astronomia",
+      "#Astrobiologia"
+    ]
+  },
+  "seo": {
+    "titulo": "Missão PLATO detectaria até 72 mil planetas, prevê simulação italiana",
+    "alternativos": [
+      "Simulação dá à missão PLATO perto de cem planetas pequenos temperados",
+      "Missão PLATO: três roteiros empatam nos planetas pequenos temperados"
+    ],
+    "linha_fina": "Estudo aceito pela Astronomy & Astrophysics compara três roteiros de observação, que empatam na margem estatística nos planetas pequenos temperados.",
+    "meta_descricao": "Missão PLATO detectaria de 19 mil a 72 mil planetas e de 85 a 102 pequenos em zonas habitáveis, conforme o roteiro, prevê simulação.",
+    "slug": "missao-plato-simulacao-72-mil-planetas-zona-habitavel",
+    "palavra_chave": "missão PLATO",
+    "secundarias": [
+      "zona habitável",
+      "método de trânsito",
+      "anãs vermelhas",
+      "super-Terras"
+    ],
+    "contagem_palavras": 820,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma sonda espacial inspirada na PLATO, com 26 pequenos telescópios cilíndricos agrupados sobre uma plataforma e protegidos do Sol por um painel solar em forma de escudo, flutuando no espaço profundo diante de um campo denso de estrelas do céu austral, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a silhueta escura de um planeta pequeno e rochoso cruzando o disco avermelhado de uma anã vermelha vista de perto, com manchas e granulação discretas na superfície da estrela e um campo de estrelas ao fundo, sem pessoas, sem textos e sem gráficos.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um planeta rochoso do tamanho da Terra, de superfície seca e acastanhada e atmosfera tênue, iluminado de lado por uma anã vermelha que lança uma erupção brilhante, com um planeta maior e enevoado, envolto em gás, ao fundo, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}
