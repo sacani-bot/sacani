@@ -735,9 +735,13 @@ def render_newsletter(m, unico=False, ultima=None, seguinte=None):
     # matéria copiada para uma edição especial: a pauta e a primeira publicação têm a data da edição de origem
     o = m.origem or {}
     data_pauta = str(o.get("data") or str(o.get("edicao") or "")[:10] or m.data)
+    # sem origem.json, a linha "Pauta" leva a data do post (do endereço /AAAA/MM/DD/ no Astrobiology.com): o editor
+    # pode pôr na edição de um dia um post publicado no dia anterior
+    dia_post = re.search(r"astrobiology\.com/(\d{4})/(\d{2})/(\d{2})/", str(f.get("url_astrobiology") or ""))
+    data_linha = data_pauta if m.origem or not dia_post else "-".join(dia_post.groups())
     tit_pauta = str(f.get("titulo_astrobiology") or f.get("titulo_original", "")).strip()
     fim_pauta = "" if tit_pauta.endswith(("?", "!", ".")) else "."   # título com interrogação não ganha ponto a mais
-    pauta = f'<p>Pauta: <a href="{esc(f.get("url_astrobiology", "#"))}">Astrobiology.com</a>, edição de {data_extenso(data_pauta)} — <em>{esc(tit_pauta)}</em>{fim_pauta}</p>' if f.get("url_astrobiology") else ""
+    pauta = f'<p>Pauta: <a href="{esc(f.get("url_astrobiology", "#"))}">Astrobiology.com</a>, edição de {data_extenso(data_linha)} — <em>{esc(tit_pauta)}</em>{fim_pauta}</p>' if f.get("url_astrobiology") else ""
     if m.origem:
         onde = {"avulsa": "como matéria avulsa em ", "especial": "na edição especial de "}.get(o.get("tipo"), "na edição de ")
         pauta += f"<p>Publicada antes {onde}{data_extenso(data_pauta)}.</p>"

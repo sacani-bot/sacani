@@ -14,11 +14,11 @@ Parte da luz estelar cruza o anel de atmosfera, e cada molécula deixa marcas no
 
 Måns Holmberg, coautor do novo estudo, e colegas já tinham achado a manhã abafada por nuvens e a tarde limpa. Onde a pressão é mil vezes menor que ao nível do mar, estimaram a manhã em 900 kelvin (K) e a tarde em 1.546 K.
 
-São 650 °C de diferença entre duas bordas do mesmo planeta, mais de quatro vezes a distância entre os recordes de calor e de frio da Terra. Os dois artigos a descrevem como a maior já medida, acima do previsto pelas simulações.
+A diferença, de 650 °C, é mais de quatro vezes, pelas contas da reportagem, a distância entre os recordes de calor e de frio da Terra. Os dois artigos a descrevem como a maior já medida, acima do previsto pelas simulações.
 
 Kennedy e colegas não fizeram observações novas. Usaram modelos que partem da física para prever o espectro, como assar o bolo pela receita e compará-lo com a foto. Um programa calcula ventos e temperaturas; outro, o CARMApy, faz as nuvens nascerem, crescerem e evaporarem; um terceiro gera os espectros.
 
-No CARMApy, em modo bidimensional (2-D), uma coluna de ar viaja para leste com o jato equatorial, de 3 a 4,5 quilômetros por segundo, dezenas de vezes mais rápido que as correntes de jato da Terra. Ela passa, como numa esteira, do congelador da noite ao forno do dia.
+No CARMApy, em modo bidimensional (2-D), uma coluna de ar viaja para leste com o jato equatorial, de 3,3 a 4,3 quilômetros por segundo, dezenas de vezes mais rápido que as correntes de jato da Terra. Ela passa, como numa esteira, do congelador da noite ao forno do dia.
 
 ## O mineral que sobra
 

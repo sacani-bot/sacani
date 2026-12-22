@@ -1,8 +1,8 @@
 {
   "cartola": "BIOLOGIA ESPACIAL · SPACELINE",
-  "titulo": "Lista semanal da NASA reúne 25 pesquisas sobre o que o espaço faz com cérebros, células e micróbios",
+  "titulo": "Lista semanal da NASA reúne 25 artigos, do cérebro de astronautas a células e micróbios",
   "linha_fina": "Perda média de 2% no hipocampo esquerdo de astronautas, micróglia sob radiação simulada e micróbios vivos num hábitat de ensaio abrem a lista nº 1.230",
-  "chamada_redes": "🧠 O hipocampo esquerdo de 15 astronautas encolheu, em média, 2% depois de meses na Estação Espacial Internacional.\n📚 O dado abre a lista SPACELINE nº 1.230, da NASA, com 25 pesquisas recentes sobre radiação, micróbios, ossos e remédios no espaço.\n#MedicinaEspacial #SpaceMedicine #NASA #Astronautas",
+  "chamada_redes": "🧠 O hipocampo esquerdo de 15 astronautas encolheu, em média, 2% depois de meses na Estação Espacial Internacional.\n📚 O dado abre a lista SPACELINE nº 1.230, da NASA, com 25 artigos recentes, de radiação e micróbios a ossos e remédios no espaço.\n#MedicinaEspacial #SpaceMedicine #NASA #Astronautas",
   "tags_blog": [
     "SPACELINE",
     "NASA",
@@ -35,7 +35,7 @@
     "LISA",
     "MISSÃO A MARTE"
   ],
-  "estimativa_palavras": 6174,
+  "estimativa_palavras": 6182,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -74,7 +74,7 @@
       "papel": "versão 2 do arXiv lida (a página da revista, DOI 10.1103/xr78-l2zs, não foi lida): proposta, geometria simulada, citações e ressalvas"
     },
     {
-      "titulo": "Microgravity-induced mRNA and miRNA deregulation in 3D murine osteoblast-endothelial co-cultures onboard the International Space Station (Maric et al., Frontiers in Bioengineering and Biotechnology, 1º de dezembro de 2026)",
+      "titulo": "Microgravity-induced mRNA and miRNA deregulation in 3D murine osteoblast-endothelial co-cultures on board the International Space Station (Maric et al., Frontiers in Bioengineering and Biotechnology, 1º de dezembro de 2026)",
       "url": "https://doi.org/10.3389/fbioe.2026.1840712",
       "papel": "texto integral lido (PubMed Central): montagem do experimento, voo na CRS-14, mRNAs e microRNAs alterados, citações e origem da figura fig07"
     },

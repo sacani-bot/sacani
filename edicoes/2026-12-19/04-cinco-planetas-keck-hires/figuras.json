@@ -1,122 +1,122 @@
 [
- {
-  "id": "fig01",
-  "arquivo": "imagens/fig01.png",
-  "rotulo_original": "Figure 1",
-  "pagina": 3,
-  "legenda_original": "Fig. 1. GLS periodograms of raw RVs (left) and residuals (right). The GLS power is normalized to the fractional improvement in the weighted chi-square relative to the null model. Horizontal lines show the 1%, 0.1%, and 0.01% global FAP levels from 10 000 permutations. Vertical dashed lines indicate the adopted orbital frequencies for the five planets and the Gaia DR4 astrometric frequency for HD 31423. For the latter, the residuals are relative to a cubic trend. The search extends from 3 d to Pmax, given in Table 4 for the planets and equal to 5104.0 d for HD 31423.",
-  "legenda_pt": "Periodogramas de Lomb-Scargle generalizados das velocidades radiais do HIRES, uma estrela por linha. À esquerda, os dados brutos; à direita, o que sobra depois de subtrair a órbita adotada (em HD 31423, uma tendência cúbica). O eixo horizontal é a frequência, em ciclos por dia, em escala logarítmica; o vertical, a força de cada periodicidade. A linha azul tracejada marca a frequência orbital adotada (em HD 31423, a da órbita astrométrica do Gaia DR4), e as horizontais, os limiares de falso alarme de 1%, 0,1% e 0,01%. Nos cinco planetas, o pico mais alto coincide com a órbita, e os resíduos ficam abaixo dos limiares.",
-  "alt": "Grade de doze gráficos de linha pretos, em duas colunas e seis linhas, cada um com picos estreitos, uma linha vertical azul tracejada e três linhas horizontais coloridas.",
-  "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
- },
- {
-  "id": "fig02",
-  "arquivo": "imagens/fig02.png",
-  "rotulo_original": "Figure 2",
-  "pagina": 5,
-  "legenda_original": "Fig. 2. Weighted two-harmonic RV periodograms. Blue dashed lines mark the same frequencies as in Fig. 1. Gray dotted lines mark half the orbital frequency for each planet.",
-  "legenda_pt": "Periodogramas de dois harmônicos, que testam ao mesmo tempo cada frequência e o dobro dela, recurso útil para órbitas excêntricas, cuja curva de velocidade não é uma senoide pura. Cada painel traz uma das seis estrelas. A linha azul tracejada marca a mesma frequência orbital adotada na figura anterior, e a cinza pontilhada, a metade dessa frequência, isto é, um período duas vezes maior. Os rótulos dão o período achado pela busca kepleriana completa; em HD 31423, só com o HIRES, a busca não encontra uma órbita única.",
-  "alt": "Seis gráficos de linha pretos, em três linhas e duas colunas, cada um com picos altos, uma linha vertical azul tracejada e uma linha vertical cinza pontilhada.",
-  "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
- },
- {
-  "id": "fig03",
-  "arquivo": "imagens/fig03.png",
-  "rotulo_original": "Figure 3",
-  "pagina": 6,
-  "legenda_original": "Fig. 3. GLS periodograms of HIRES activity indicators. The left and right columns show the S index and Hα, respectively. Vertical and horizontal lines have the same meanings as in Fig. 1. Each panel gives the global FAP of its highest peak.",
-  "legenda_pt": "Periodogramas dos indicadores de atividade magnética medidos nos mesmos espectros do HIRES: à esquerda, o índice S, ligado à emissão no centro das linhas do cálcio ionizado; à direita, o índice H-alfa, ligado à linha do hidrogênio. Cada linha é uma estrela. A linha preta tracejada marca a frequência orbital de referência, e as horizontais, os limiares de falso alarme de 1%, 0,1% e 0,01%. Nenhum pico ultrapassa esses limiares, e cada painel informa a probabilidade de falso alarme do seu pico mais alto.",
-  "alt": "Grade de doze gráficos de linha, em azul na coluna da esquerda e em rosa na da direita, cada um com uma linha vertical preta tracejada e três linhas horizontais coloridas.",
-  "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
- },
- {
-  "id": "fig04",
-  "arquivo": "imagens/fig04.png",
-  "rotulo_original": "Figure 4",
-  "pagina": 6,
-  "legenda_original": "Fig. 4. HIRES radial velocities of HD 165109. The left panel shows the measurements as a function of time together with the median-parameter Keplerian model. The upper-right panel shows the phase-folded RVs; the dark and light shaded regions contain 68% and 95% of the posterior model predictions. The lower-right panel shows the residuals from the model. Error bars represent the internal RV uncertainties.",
-  "legenda_pt": "Velocidades radiais da estrela gigante HD 165109 medidas pelo HIRES. À esquerda, as 20 medidas ao longo de 12 anos, em dias julianos baricêntricos, a contagem contínua de dias usada em astronomia, com a curva do modelo kepleriano em laranja. No alto, à direita, os mesmos dados dobrados em fase pelo período de 939,1 dias; as faixas sombreadas escura e clara contêm 68% e 95% das previsões do modelo. Embaixo, os resíduos, a diferença entre o observado e o calculado. As barras de erro são as incertezas internas das medidas.",
-  "alt": "Três gráficos: à esquerda, pontos pretos sobre uma senoide laranja que oscila ao longo do tempo; no alto, à direita, pontos sobre uma única onda laranja com faixa sombreada; embaixo, pontos espalhados em torno de uma linha horizontal.",
-  "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
- },
- {
-  "id": "fig05",
-  "arquivo": "imagens/fig05.png",
-  "rotulo_original": "Figure 5",
-  "pagina": 6,
-  "legenda_original": "Fig. 5. HIRES radial velocities of HD 85488. Panels and shading follow Fig. 4.",
-  "legenda_pt": "Velocidades radiais de HD 85488, anã alaranjada de tipo K5 a 20,5 parsecs, a estrela mais próxima da amostra. À esquerda, as 34 medidas do HIRES ao longo de 12 anos e a curva do modelo kepleriano; no alto, à direita, os dados dobrados em fase pelo período de 402,6 dias, com as faixas de 68% e 95% das previsões do modelo; embaixo, os resíduos. A curva, com vale mais estreito que a crista, reflete a excentricidade, perto de 0,2.",
-  "alt": "Três gráficos: à esquerda, pontos pretos sobre uma senoide laranja de oscilações rápidas e regulares; no alto, à direita, pontos sobre uma única onda laranja com um vale profundo; embaixo, pontos espalhados em torno de uma linha horizontal.",
-  "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
- },
- {
-  "id": "fig06",
-  "arquivo": "imagens/fig06.png",
-  "rotulo_original": "Figure 6",
-  "pagina": 6,
-  "legenda_original": "Fig. 6. HIRES radial velocities of HD 223869. Panels and shading follow Fig. 4.",
-  "legenda_pt": "Velocidades radiais da estrela gigante HD 223869. À esquerda, as 21 medidas do HIRES ao longo de 11 anos e o modelo kepleriano em laranja; no alto, à direita, os dados dobrados em fase pelo período de 576,7 dias, com as faixas de 68% e 95% das previsões do modelo; embaixo, os resíduos. A semiamplitude de 43,9 metros por segundo é pouco mais da metade da que tinha sido calculada antes, com apenas 14 medidas.",
-  "alt": "Três gráficos: à esquerda, pontos pretos sobre uma senoide laranja; no alto, à direita, pontos sobre uma única onda laranja com faixas sombreadas largas; embaixo, pontos espalhados em torno de uma linha horizontal.",
-  "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
- },
- {
-  "id": "fig07",
-  "arquivo": "imagens/fig07.png",
-  "rotulo_original": "Figure 7",
-  "pagina": 7,
-  "legenda_original": "Fig. 7. HIRES radial velocities of HD 61995. Panels and shading follow Fig. 4.",
-  "legenda_pt": "Velocidades radiais de HD 61995, estrela evoluída de tipo G5 III/IV. À esquerda, as 39 medidas do HIRES em 11,5 anos e a curva do modelo de órbita circular; no alto, à direita, os dados dobrados em fase pelo período de 469,3 dias, com as faixas de 68% e 95% das previsões; embaixo, os resíduos. Com semiamplitude de 19,2 metros por segundo, é o sinal mais fraco dos cinco e corresponde ao planeta de menor massa mínima, 0,91 massa de Júpiter.",
-  "alt": "Três gráficos: à esquerda, pontos pretos com barras de erro sobre uma senoide laranja; no alto, à direita, pontos sobre uma onda laranja simétrica com faixa sombreada; embaixo, pontos espalhados em torno de uma linha horizontal.",
-  "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
- },
- {
-  "id": "fig08",
-  "arquivo": "imagens/fig08.png",
-  "rotulo_original": "Figure 8",
-  "pagina": 7,
-  "legenda_original": "Fig. 8. HIRES radial velocities of HD 25311 after subtraction of the fitted linear trend. Panels and shading follow Fig. 4.",
-  "legenda_pt": "Velocidades radiais de HD 25311 depois de descontada a tendência linear de longo prazo, sinal de um companheiro externo ainda não determinado. À esquerda, as 34 medidas do HIRES em 15,5 anos e o modelo kepleriano; no alto, à direita, os dados dobrados em fase pelo período de 336,5 dias, com as faixas de 68% e 95% das previsões; embaixo, os resíduos. O pico agudo revela a órbita bem excêntrica, e o leque largo perto do máximo mostra onde faltam medidas.",
-  "alt": "Três gráficos: à esquerda, pontos pretos sobre uma curva laranja de picos agudos e repetidos; no alto, à direita, pontos sobre uma curva laranja com um pico estreito e uma faixa sombreada larga em volta dele; embaixo, pontos em torno de uma linha horizontal.",
-  "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
- },
- {
-  "id": "fig09",
-  "arquivo": "imagens/fig09.png",
-  "rotulo_original": "Figure 9",
-  "pagina": 8,
-  "legenda_original": "Fig. 9. HIRES radial velocities of HD 31423 and joint HIRES–Gaia DR4 model at the posterior maximum. The left panel shows the time series. The right panels show the phase-folded velocities after subtraction of the RV offset (top) and the residuals (bottom). Error bars show the internal HIRES uncertainties.",
-  "legenda_pt": "Velocidades radiais de HD 31423 e o modelo conjunto que combina o HIRES com a órbita astrométrica do Gaia DR4. À esquerda, a série temporal: 22 medidas concentradas em 178 dias e duas isoladas, de 2013 e 2018, ao lado de uma curva que sobe a milhares de metros por segundo. À direita, no alto, os dados dobrados em fase pelo período de uns 1.124 dias e, embaixo, os resíduos. O companheiro, de 0,226 massa solar, é provavelmente outra estrela.",
-  "alt": "À esquerda, curva laranja com dois picos altos e agudos e poucos pontos pretos perto da base; no alto, à direita, curva laranja com um único pico e pontos agrupados à direita; embaixo, pontos espalhados em torno de uma linha horizontal.",
-  "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
- },
- {
-  "id": "fig10",
-  "arquivo": "imagens/fig10.png",
-  "rotulo_original": "Figure 10",
-  "pagina": 9,
-  "legenda_original": "Fig. 10. Mass–period distribution of confirmed planets in the NASA Exoplanet Archive (Christiansen et al. 2025). Light and dark gray points indicate masses and minimum masses, respectively. Colored symbols show Mp sin i for the five planets reported here.",
-  "legenda_pt": "Massa em função do período orbital dos planetas confirmados no NASA Exoplanet Archive, os dois eixos em escala logarítmica: massa em massas de Júpiter, período em dias. Os pontos cinza-claros são massas medidas; os cinza-escuros, massas mínimas, típicas do método da velocidade radial. Os cinco símbolos coloridos são os planetas deste estudo, e todos caem no grupo dos gigantes de período longo, com massas mínimas próximas da de Júpiter e períodos de 337 a 939 dias, longe dos aglomerados de planetas pequenos e de período curto.",
-  "alt": "Gráfico de dispersão com milhares de pontos cinza-claros e cinza-escuros e cinco símbolos coloridos (círculo azul, quadrado laranja, triângulo verde, losango roxo e triângulo invertido amarelo) agrupados perto do centro do gráfico.",
-  "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
- },
- {
-  "id": "fig11",
-  "arquivo": "imagens/fig11.png",
-  "rotulo_original": "Figure A.1",
-  "pagina": 11,
-  "legenda_original": "Fig. A.1. Posterior distributions for HD 61995 (upper left), HD 165109 (upper right), and HD 85488 (bottom). The circular model for HD 61995 omits the eccentricity coordinates. Dashed lines on the diagonal mark the 16th, 50th, and 84th percentiles. Contours enclose approximately 39.3%, 86.5%, and 98.9% of the smoothed two-dimensional posterior probability.",
-  "legenda_pt": "Distribuições de probabilidade dos parâmetros orbitais, em gráficos de canto, para HD 61995 (no alto, à esquerda), HD 165109 (no alto, à direita) e HD 85488 (embaixo). Na diagonal, o histograma de cada parâmetro, com tracejados nos percentis 16, 50 e 84; abaixo dela, contornos que envolvem cerca de 39%, 87% e 99% da probabilidade de cada par. Entram período, semiamplitude, fase, ponto zero, ruído extra e, nas órbitas excêntricas, as coordenadas da excentricidade. Manchas compactas e picos únicos indicam parâmetros bem determinados.",
-  "alt": "Três gráficos triangulares em tons de azul, dois no alto e um embaixo, com histogramas na diagonal e manchas ovais de contornos concêntricos nos painéis abaixo dela.",
-  "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
- },
- {
-  "id": "fig12",
-  "arquivo": "imagens/fig12.png",
-  "rotulo_original": "Figure A.2",
-  "pagina": 12,
-  "legenda_original": "Fig. A.2. Posterior distributions for HD 223869 (top) and HD 25311 (bottom). The latter model includes a linear acceleration γ̇. Dashed lines and contours denote the same percentiles and probability levels as in Fig. A.1.",
-  "legenda_pt": "Distribuições de probabilidade dos parâmetros orbitais de HD 223869 (no alto) e HD 25311 (embaixo), no mesmo formato da figura anterior: histogramas na diagonal, com tracejados nos percentis 16, 50 e 84, e contornos de probabilidade para cada par de parâmetros. O modelo de HD 25311 inclui a aceleração linear de longo prazo. A mancha alongada em diagonal que liga essa aceleração ao período indica que uma rampa mais íngreme se acomoda com um período um pouco mais curto. As pequenas ilhas de semiamplitude alta combinam com a falta de medidas perto do máximo de velocidade, que, segundo o autor, deixa a forma da órbita menos restrita que o período.",
-  "alt": "Dois gráficos triangulares em tons de azul, um acima do outro, com histogramas na diagonal e manchas de contornos concêntricos, uma delas alongada em diagonal.",
-  "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
- }
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Fig. 1. GLS periodograms of raw RVs (left) and residuals (right). The GLS power is normalized to the fractional improvement in the weighted chi-square relative to the null model. Horizontal lines show the 1%, 0.1%, and 0.01% global FAP levels from 10 000 permutations. Vertical dashed lines indicate the adopted orbital frequencies for the five planets and the Gaia DR4 astrometric frequency for HD 31423. For the latter, the residuals are relative to a cubic trend. The search extends from 3 d to Pmax, given in Table 4 for the planets and equal to 5104.0 d for HD 31423.",
+    "legenda_pt": "Periodogramas de Lomb-Scargle generalizados das velocidades radiais do HIRES, uma estrela por linha. À esquerda, os dados brutos; à direita, o que sobra depois de subtrair a órbita adotada (em HD 31423, uma tendência cúbica). O eixo horizontal é a frequência, em ciclos por dia, em escala logarítmica; o vertical, a força de cada periodicidade. A linha azul tracejada marca a frequência orbital adotada (em HD 31423, a da órbita astrométrica do Gaia DR4), e as horizontais, os limiares de falso alarme de 1%, 0,1% e 0,01%. Nos cinco planetas, o pico mais alto coincide com a órbita, e os resíduos ficam abaixo dos limiares.",
+    "alt": "Grade de doze gráficos de linha pretos, em duas colunas e seis linhas, cada um com picos estreitos, uma linha vertical azul tracejada e três linhas horizontais coloridas.",
+    "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Fig. 2. Weighted two-harmonic RV periodograms. Blue dashed lines mark the same frequencies as in Fig. 1. Gray dotted lines mark half the orbital frequency for each planet.",
+    "legenda_pt": "Periodogramas de dois harmônicos, que testam ao mesmo tempo cada frequência e o dobro dela, recurso útil para órbitas excêntricas, cuja curva de velocidade não é uma senoide pura. Cada painel traz uma das seis estrelas. A linha azul tracejada marca a mesma frequência orbital adotada na figura anterior, e a cinza pontilhada, a metade dessa frequência, isto é, um período duas vezes maior. Os rótulos dão o período achado pela busca kepleriana completa; em HD 31423, só com o HIRES, a busca não encontra uma órbita única.",
+    "alt": "Seis gráficos de linha pretos, em três linhas e duas colunas, cada um com picos altos e uma linha vertical azul tracejada; todos, menos o de baixo à direita, têm também uma linha vertical cinza pontilhada.",
+    "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 6,
+    "legenda_original": "Fig. 3. GLS periodograms of HIRES activity indicators. The left and right columns show the S index and Hα, respectively. Vertical and horizontal lines have the same meanings as in Fig. 1. Each panel gives the global FAP of its highest peak.",
+    "legenda_pt": "Periodogramas dos indicadores de atividade magnética medidos nos mesmos espectros do HIRES: à esquerda, o índice S, ligado à emissão no centro das linhas do cálcio ionizado; à direita, o índice H-alfa, ligado à linha do hidrogênio. Cada linha é uma estrela. A linha preta tracejada marca a frequência orbital de referência, e as horizontais, os limiares de falso alarme de 1%, 0,1% e 0,01%. Nenhum pico ultrapassa esses limiares, e cada painel informa a probabilidade de falso alarme do seu pico mais alto.",
+    "alt": "Grade de doze gráficos de linha, em azul na coluna da esquerda e em rosa na da direita, cada um com uma linha vertical preta tracejada e três linhas horizontais coloridas.",
+    "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 6,
+    "legenda_original": "Fig. 4. HIRES radial velocities of HD 165109. The left panel shows the measurements as a function of time together with the median-parameter Keplerian model. The upper-right panel shows the phase-folded RVs; the dark and light shaded regions contain 68% and 95% of the posterior model predictions. The lower-right panel shows the residuals from the model. Error bars represent the internal RV uncertainties.",
+    "legenda_pt": "Velocidades radiais da estrela gigante HD 165109 medidas pelo HIRES. À esquerda, as 20 medidas ao longo de 12 anos, em dias julianos baricêntricos, a contagem contínua de dias usada em astronomia, com a curva do modelo kepleriano em laranja. No alto, à direita, os mesmos dados dobrados em fase pelo período de 939,1 dias; as faixas sombreadas escura e clara contêm 68% e 95% das previsões do modelo. Embaixo, os resíduos, a diferença entre o observado e o calculado. As barras de erro são as incertezas internas das medidas.",
+    "alt": "Três gráficos: à esquerda, pontos pretos sobre uma senoide laranja que oscila ao longo do tempo; no alto, à direita, pontos sobre uma única onda laranja com faixa sombreada; embaixo, pontos espalhados em torno de uma linha horizontal.",
+    "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 6,
+    "legenda_original": "Fig. 5. HIRES radial velocities of HD 85488. Panels and shading follow Fig. 4.",
+    "legenda_pt": "Velocidades radiais de HD 85488, anã alaranjada de tipo K5 a 20,5 parsecs, a mais próxima das seis estrelas do estudo. À esquerda, as 34 medidas do HIRES ao longo de 12 anos e a curva do modelo kepleriano; no alto, à direita, os dados dobrados em fase pelo período de 402,6 dias, com as faixas de 68% e 95% das previsões do modelo; embaixo, os resíduos. A curva, com vale mais estreito que a crista, reflete a excentricidade, perto de 0,2.",
+    "alt": "Três gráficos: à esquerda, pontos pretos sobre uma senoide laranja de oscilações rápidas e regulares; no alto, à direita, pontos sobre uma única onda laranja com um vale profundo; embaixo, pontos espalhados em torno de uma linha horizontal.",
+    "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 6,
+    "legenda_original": "Fig. 6. HIRES radial velocities of HD 223869. Panels and shading follow Fig. 4.",
+    "legenda_pt": "Velocidades radiais da estrela gigante HD 223869. À esquerda, as 21 medidas do HIRES ao longo de 11 anos e o modelo kepleriano em laranja; no alto, à direita, os dados dobrados em fase pelo período de 576,7 dias, com as faixas de 68% e 95% das previsões do modelo; embaixo, os resíduos. A semiamplitude de 43,9 metros por segundo é pouco mais da metade da que tinha sido calculada antes, com apenas 14 medidas.",
+    "alt": "Três gráficos: à esquerda, pontos pretos sobre uma senoide laranja; no alto, à direita, pontos sobre uma única onda laranja com faixas sombreadas largas; embaixo, pontos espalhados em torno de uma linha horizontal.",
+    "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 7,
+    "legenda_original": "Fig. 7. HIRES radial velocities of HD 61995. Panels and shading follow Fig. 4.",
+    "legenda_pt": "Velocidades radiais de HD 61995, estrela evoluída de tipo G5 III/IV. À esquerda, as 39 medidas do HIRES em 11,5 anos e a curva do modelo de órbita circular; no alto, à direita, os dados dobrados em fase pelo período de 469,3 dias, com as faixas de 68% e 95% das previsões; embaixo, os resíduos. Com semiamplitude de 19,2 metros por segundo, é o sinal mais fraco dos cinco e corresponde ao planeta de menor massa mínima, 0,91 massa de Júpiter.",
+    "alt": "Três gráficos: à esquerda, pontos pretos com barras de erro sobre uma senoide laranja; no alto, à direita, pontos sobre uma onda laranja simétrica com faixa sombreada; embaixo, pontos espalhados em torno de uma linha horizontal.",
+    "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 7,
+    "legenda_original": "Fig. 8. HIRES radial velocities of HD 25311 after subtraction of the fitted linear trend. Panels and shading follow Fig. 4.",
+    "legenda_pt": "Velocidades radiais de HD 25311 depois de descontada a tendência linear de longo prazo, sinal de um companheiro externo ainda não determinado. À esquerda, as 34 medidas do HIRES em 15,5 anos e o modelo kepleriano; no alto, à direita, os dados dobrados em fase pelo período de 336,5 dias, com as faixas de 68% e 95% das previsões; embaixo, os resíduos. O pico agudo revela a órbita bem excêntrica, e o leque largo perto do máximo mostra onde faltam medidas.",
+    "alt": "Três gráficos: à esquerda, pontos pretos sobre uma curva laranja de picos agudos e repetidos; no alto, à direita, pontos sobre uma curva laranja com um pico estreito e uma faixa sombreada larga em volta dele; embaixo, pontos em torno de uma linha horizontal.",
+    "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 8,
+    "legenda_original": "Fig. 9. HIRES radial velocities of HD 31423 and joint HIRES–Gaia DR4 model at the posterior maximum. The left panel shows the time series. The right panels show the phase-folded velocities after subtraction of the RV offset (top) and the residuals (bottom). Error bars show the internal HIRES uncertainties.",
+    "legenda_pt": "Velocidades radiais de HD 31423 e o modelo conjunto que combina o HIRES com a órbita astrométrica do Gaia DR4. À esquerda, a série temporal: 22 medidas concentradas em 178 dias e duas isoladas, de 2013 e 2018, ao lado de uma curva que sobe a milhares de metros por segundo. À direita, no alto, os dados dobrados em fase pelo período de uns 1.124 dias e, embaixo, os resíduos. O companheiro, de 0,226 massa solar, é provavelmente outra estrela.",
+    "alt": "À esquerda, curva laranja com dois picos altos e agudos e poucos pontos pretos perto da base; no alto, à direita, curva laranja com um único pico e pontos agrupados à direita; embaixo, pontos espalhados em torno de uma linha horizontal.",
+    "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 9,
+    "legenda_original": "Fig. 10. Mass–period distribution of confirmed planets in the NASA Exoplanet Archive (Christiansen et al. 2025). Light and dark gray points indicate masses and minimum masses, respectively. Colored symbols show Mp sin i for the five planets reported here.",
+    "legenda_pt": "Massa em função do período orbital dos planetas confirmados no NASA Exoplanet Archive, os dois eixos em escala logarítmica: massa em massas de Júpiter, período em dias. Os pontos cinza-claros são massas medidas; os cinza-escuros, massas mínimas, típicas do método da velocidade radial. Os cinco símbolos coloridos são os planetas deste estudo, e todos caem no grupo dos gigantes de período longo, com massas mínimas próximas da de Júpiter e períodos de 337 a 939 dias, longe dos aglomerados de planetas pequenos e de período curto.",
+    "alt": "Gráfico de dispersão com milhares de pontos cinza-claros e cinza-escuros e cinco símbolos coloridos (círculo azul, quadrado laranja, triângulo verde, losango roxo e triângulo invertido amarelo) agrupados perto do centro do gráfico.",
+    "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure A.1",
+    "pagina": 11,
+    "legenda_original": "Fig. A.1. Posterior distributions for HD 61995 (upper left), HD 165109 (upper right), and HD 85488 (bottom). The circular model for HD 61995 omits the eccentricity coordinates. Dashed lines on the diagonal mark the 16th, 50th, and 84th percentiles. Contours enclose approximately 39.3%, 86.5%, and 98.9% of the smoothed two-dimensional posterior probability.",
+    "legenda_pt": "Distribuições de probabilidade dos parâmetros orbitais, em gráficos de canto, para HD 61995 (no alto, à esquerda), HD 165109 (no alto, à direita) e HD 85488 (embaixo). Na diagonal, o histograma de cada parâmetro, com tracejados nos percentis 16, 50 e 84; abaixo dela, contornos que envolvem cerca de 39%, 87% e 99% da probabilidade de cada par. Entram período, semiamplitude, fase, ponto zero, ruído extra e, nas órbitas excêntricas, as coordenadas da excentricidade. Manchas compactas e picos únicos indicam parâmetros bem determinados.",
+    "alt": "Três gráficos triangulares em tons de azul, dois no alto e um embaixo, com histogramas na diagonal e manchas ovais de contornos concêntricos nos painéis abaixo dela.",
+    "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure A.2",
+    "pagina": 12,
+    "legenda_original": "Fig. A.2. Posterior distributions for HD 223869 (top) and HD 25311 (bottom). The latter model includes a linear acceleration γ̇. Dashed lines and contours denote the same percentiles and probability levels as in Fig. A.1.",
+    "legenda_pt": "Distribuições de probabilidade dos parâmetros orbitais de HD 223869 (no alto) e HD 25311 (embaixo), no mesmo formato da figura anterior: histogramas na diagonal, com tracejados nos percentis 16, 50 e 84, e contornos de probabilidade para cada par de parâmetros. O modelo de HD 25311 inclui a aceleração linear de longo prazo. A mancha alongada em diagonal que liga essa aceleração ao período indica que uma rampa mais íngreme se acomoda com um período um pouco mais curto. As pequenas ilhas de semiamplitude alta combinam com a falta de medidas perto do máximo de velocidade, que, segundo o autor, deixa a forma da órbita menos restrita que o período.",
+    "alt": "Dois gráficos triangulares em tons de azul, um acima do outro, com histogramas na diagonal e manchas de contornos concêntricos, uma delas alongada em diagonal.",
+    "credito": "Crédito: Binnenfeld (2026), Astronomy & Astrophysics (aceito), arXiv:2612.26186 · CC BY 4.0"
+  }
 ]

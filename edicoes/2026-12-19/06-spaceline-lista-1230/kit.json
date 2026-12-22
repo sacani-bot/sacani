@@ -36,7 +36,7 @@
     "manchete": "🚨 O HIPOCAMPO ESQUERDO DE 15 ASTRONAUTAS ENCOLHEU EM MÉDIA 2% APÓS MESES EM ÓRBITA, E O DADO ABRE A LISTA SEMANAL DA NASA 🚨",
     "paragrafos": [
       "🧠 O vídeo mostra o estudo que abre a lista SPACELINE nº 1.230: ressonâncias de 15 astronautas, antes e depois de seis ou doze meses na Estação Espacial Internacional, apontam perda média de 2% no hipocampo esquerdo. 🛰️",
-      "☢️ Você vai ver camundongos expostos em terra à radiação cósmica galáctica simulada, sem a inflamação clássica no cérebro, e os micróbios vivos de um hábitat de ensaio em Dakota do Norte, concentrados nos locais de mais trânsito. 🦠",
+      "☢️ Você vai ver camundongos expostos em terra à radiação cósmica galáctica simulada, sem a inflamação clássica no cérebro, e as bactérias vivas de um hábitat de ensaio em Dakota do Norte, concentradas nos locais de mais trânsito. 🦠",
       "💊 E ainda: remédios que passaram 8 horas perto do vácuo e, em sua maioria, mantiveram o princípio ativo, e o que essa lista de 25 artigos ainda não responde sobre viagens longas. 🚀"
     ],
     "hashtags": [
@@ -67,7 +67,7 @@
       "Estação Espacial Internacional",
       "radiação cósmica galáctica"
     ],
-    "contagem_palavras": 834,
+    "contagem_palavras": 836,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [
@@ -80,13 +80,13 @@
     {
       "n": 2,
       "posicao": "meio",
-      "cena": "Em formato 16:9, a sala de feixe de um acelerador de partículas, com um tubo metálico apontado para uma pequena caixa ventilada de acrílico com camundongos brancos de laboratório e finas trilhas luminosas representando íons pesados que atravessam a caixa, sem pessoas na cena.",
+      "cena": "Em formato 16:9, a sala de feixe de um acelerador de partículas, com um tubo metálico apontado para uma pequena caixa ventilada de acrílico com camundongos pretos de laboratório e finas trilhas luminosas representando íons pesados que atravessam a caixa, sem pessoas na cena.",
       "paragrafo": "antes do parágrafo 11"
     },
     {
       "n": 3,
       "posicao": "parte final",
-      "cena": "Em formato 16:9, o interior estreito e bem iluminado de um hábitat de ensaio de paredes brancas, com uma pequena cozinha de bordo e um corredor tubular ao fundo, mãos com luvas azuis passando um lenço estéril numa bancada e placas de cultura com colônias coloridas de micróbios em primeiro plano.",
+      "cena": "Em formato 16:9, o interior estreito e bem iluminado de um hábitat de ensaio de paredes brancas, com uma pequena cozinha de bordo e um corredor tubular ao fundo, mãos com luvas azuis passando um lenço estéril numa parede e placas de cultura com colônias coloridas de micróbios em primeiro plano.",
       "paragrafo": "antes do parágrafo 13"
     }
   ]

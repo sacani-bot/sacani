@@ -457,5 +457,5 @@ O que nenhum subcomando confere fica com `python3 tools/qa/confere_edicao.py edi
 - `edicao` e `materia`: a pasta da edição e a da matéria de onde veio a cópia; `data`: a data dessa edição.
 - `tipo` é o da edição de origem: `diaria`, `avulsa` ou `especial`.
 - Matéria que já tinha `origem.json` (veio de outra especial) mantém o original: vale a primeira publicação.
-- Montador: o rodapé da newsletter ganha a linha "Publicada antes {onde}.", em que `{onde}` é "na edição de {data}" (origem diária), "como matéria avulsa em {data}" (avulsa) ou "na edição especial de {data}" (especial); a linha "Pauta: Astrobiology.com, edição de {data}", que só aparece com `url_astrobiology`, usa a data de `origem.json`.
+- Montador: o rodapé da newsletter ganha a linha "Publicada antes {onde}.", em que `{onde}` é "na edição de {data}" (origem diária), "como matéria avulsa em {data}" (avulsa) ou "na edição especial de {data}" (especial); a linha "Pauta: Astrobiology.com, edição de {data}", que só aparece com `url_astrobiology`, usa a data de `origem.json`; fora das especiais, usa a data do endereço do post (`/AAAA/MM/DD/` em `url_astrobiology`), que pode ser anterior à da edição.
 - `tools/qa/confere_edicao.py` exige `origem.json` legível em toda matéria de uma especial.

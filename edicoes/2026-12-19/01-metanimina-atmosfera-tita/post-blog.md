@@ -10,7 +10,7 @@ Descoberta pelo astrônomo holandês Christiaan Huygens em 1655, Titã tem cerca
 
 No alto, a luz ultravioleta do Sol quebra esses gases, e os fragmentos formam compostos orgânicos que engrossam a névoa alaranjada. Boa parte do que se sabe dessa química vem da Cassini-Huygens, missão da NASA e das agências espaciais europeia e italiana que estudou Saturno de 2004 a 2017.
 
-Perto de 1.000 quilômetros de altitude, o espectrômetro de massa da Cassini contou íons de massa 30 que podiam ser metanimina com um próton a mais. Mas etano ionizado e óxido nítrico ionizado pesam o mesmo: o aparelho era uma balança que pesa malas sem abri-las.
+Perto de 1.000 quilômetros de altitude, o espectrômetro de massa da Cassini contou íons, partículas com carga, de massa 30, talvez metanimina com um próton a mais. Mas etano e óxido nítrico ionizados pesam o mesmo: o aparelho era uma balança que pesa malas sem abri-las.
 
 A confirmação veio de 15 pesquisadores de quatro países, liderados por Alexander E. Thelen, do Instituto de Tecnologia da Califórnia (Caltech) e do Centro de Voo Espacial Goddard, da NASA. O Observatório Nacional de Radioastronomia dos EUA (NRAO) divulgou o resultado em 14 de dezembro.
 
@@ -18,7 +18,7 @@ Em vez de pesar, a equipe escutou. Moléculas com cargas elétricas distribuída
 
 O ALMA, sigla em inglês do Grande Conjunto Milimétrico/Submilimétrico do Atacama, combina os sinais de dezenas de antenas como se fossem um só telescópio. Entre dezembro de 2024 e abril de 2026, ele sintonizou a metanimina em 245,126, 317,405 e 319,631 gigahertz, ou bilhões de oscilações por segundo.
 
-Os sinais são discretos: pela leitura dos gráficos, o pico da linha de 245 gigahertz fica menos de 1% acima do brilho do disco de Titã. As três linhas têm de 3,3 a 5,8 sigmas, medida de quanto o sinal supera o ruído, e a força do resultado vem do trio.
+São sinais discretos: pela leitura da reportagem nos gráficos, o pico da linha de 245 gigahertz fica menos de 1% acima do brilho do disco de Titã. As três linhas têm de 3,3 a 5,8 sigmas, medida de quanto o sinal supera o ruído, e o trio dá força ao resultado.
 
 ## O teste dos raios cósmicos
 

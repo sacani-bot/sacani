@@ -32,13 +32,13 @@ Três dos sinais, em HD 61995, HD 223869 e HD 25311, já tinham aparecido antes,
 
 [IMAGEM 3]
 
-Para o autor, o sistema potencialmente mais interessante é HD 25311, cujas velocidades sobem 6,99 metros por segundo por ano, indício de um companheiro distante ainda desconhecido. Seu planeta tem massa mínima de 1,46 vez a de Júpiter e órbita de 336,5 dias, tão alongada que iria de dentro da de Vênus até quase a de Marte.
+Para o autor, o sistema potencialmente mais interessante em dinâmica orbital é HD 25311, cujas velocidades sobem 6,99 metros por segundo por ano, indício de um companheiro distante ainda desconhecido. Seu planeta tem massa mínima de 1,46 vez a de Júpiter e órbita de 336,5 dias, tão alongada que iria de dentro da de Vênus até quase a de Marte.
 
 A sexta estrela, HD 31423, não ganhou planeta. Suas velocidades variam 3,08 quilômetros por segundo e, somadas à órbita medida pelo Gaia DR4, a quarta liberação de dados do observatório espacial europeu, revelam um companheiro de 0,226 massa solar, provavelmente outra estrela.
 
 As massas são mínimas porque a inclinação das órbitas é desconhecida, como a sombra de uma vara inclinada sob o sol a pino, que nunca é maior que a vara. Nenhum trânsito, a passagem diante da estrela, foi flagrado, e até 22 de dezembro os cinco não constavam no catálogo de exoplanetas da NASA.
 
-O próximo capítulo pode vir do próprio Gaia, cujas medidas de posição das estrelas talvez revelem as massas verdadeiras de alguns desses gigantes, enquanto outros arquivos seguem à espera de leitores atentos.
+O próximo capítulo pode vir do próprio Gaia, cujas medidas de posição das estrelas talvez restrinjam as massas verdadeiras de alguns desses gigantes, enquanto outros arquivos seguem à espera de leitores atentos.
 
 O estudo foi aceito para publicação na revista Astronomy & Astrophysics e está disponível no arXiv.
 

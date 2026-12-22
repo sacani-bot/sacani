@@ -6,7 +6,7 @@ O episódio mostra o lado menos visto da pesquisa polar, em que o tempo dita o c
 
 A notícia veio numa mensagem publicada em 19 de dezembro pelo site Astrobiology.com, editado por Keith Cowing. “Esperávamos voar para a Cidade do Cabo no dia 18 e seguir para casa no dia 19, mas o tempo tinha outros planos”, escreveu Andersen.
 
-A pesquisa de Andersen é coordenada pelo Centro Carl Sagan do Instituto SETI, sigla em inglês para busca por inteligência extraterrestre. O grupo passou 40 dias junto ao Untersee, lago sempre coberto de gelo na Terra da Rainha Maud, setor da Antártida Oriental ao sul da África.
+A pesquisa de Andersen é coordenada pelo Centro Carl Sagan do Instituto SETI, sigla em inglês para busca por inteligência extraterrestre. De 5 de novembro a 15 de dezembro, o grupo acampou junto ao Untersee, lago sempre coberto de gelo na Terra da Rainha Maud, setor da Antártida Oriental ao sul da África.
 
 No fundo do lago, tapetes de cianobactérias, micróbios que fazem fotossíntese, erguem estromatólitos, cones em camadas parecidos com os registros mais antigos de vida na Terra. Para a astrobiologia, ciência da vida no Universo, o lago ajuda a entender antigos lagos de Marte e luas com oceanos sob o gelo.
 

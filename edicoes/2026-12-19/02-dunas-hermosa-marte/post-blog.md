@@ -18,7 +18,7 @@ A segunda imagem, em tons de cinza, abre o quadro para menos de 5 quilômetros d
 
 O centro da foto fica a 85,078 graus de latitude norte, a uns 290 quilômetros do polo, menos que a distância de São Paulo ao Rio, pelas contas da reportagem. A sonda voava a 317,4 quilômetros de altitude, abaixo dos cerca de 400 da Estação Espacial Internacional.
 
-A página técnica registra 12h34, hora local, com o Sol a só 14 graus do horizonte, luz rasante como a de fim de tarde. A longitude solar, ângulo que marca a posição de Marte na órbita a partir do equinócio de primavera do norte, era de 21,9 graus: primavera recém-começada.
+A página técnica registra 12h34, hora local, com o Sol a só 14 graus do horizonte, luz rasante como a de fim de tarde. A longitude solar, ângulo que marca a posição de Marte na órbita a partir do equinócio de primavera do norte, era de 21,9 graus, no começo da primavera.
 
 ## A mesma encosta, ano após ano
 
@@ -36,7 +36,7 @@ Fotos repetidas daquele paredão, dizia a NASA em 2008, ajudariam a medir em que
 
 [IMAGEM 3]
 
-As dunas de Marte migram com o vento, como as da Terra. Em outras regiões do norte, segundo a NASA, cientistas usam a HiRISE para acompanhar a geada que se acumula e some na primavera, e pesquisas recentes mostraram que essa geada trava a areia até o degelo.
+As dunas de Marte migram com o vento, como as da Terra. Em outras regiões do norte, segundo a NASA, cientistas usam a HiRISE para acompanhar a geada que se acumula no inverno e some na primavera, e pesquisas recentes mostraram que essa geada trava a areia até o degelo.
 
 Nada disso foi dito sobre Hermosa. A legenda não interpreta as listras escuras, nenhuma fonte compara as quatro imagens nem diz se algo mudou, e a equipe não anunciou método nem prazo. Se a areia se mover, só a comparação entre as imagens, todas públicas, vai mostrar.
 

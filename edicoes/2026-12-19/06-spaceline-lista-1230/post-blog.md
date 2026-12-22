@@ -16,7 +16,7 @@ Do lado esquerdo, a perda estimada foi de 71,9 milímetros cúbicos, perto de 2%
 
 Os autores suspeitam do sistema vestibular, o sensor de equilíbrio do ouvido interno, que em órbita perde a referência da gravidade. Em 30 pacientes com perda vestibular dos dois lados, o hipocampo era 6% menor que o de voluntários saudáveis à esquerda e 4% à direita.
 
-Como hipocampo e ventrículos variaram de forma independente, a compressão pelo líquido não explicaria a perda, segundo os autores. A idade pesou: “Astronautas mais velhos apresentaram um grau maior de atrofia depois do voo espacial do que os mais jovens”, escreveram Kuldavletova e colegas.
+Como hipocampo e ventrículos variaram de forma independente, a compressão pelo líquido não explicaria a perda, segundo os autores. A idade pesou: “Astronautas mais velhos apresentaram um grau maior de atrofia depois do voo espacial do que os mais jovens”, escreveram Kuldavletova e colegas no artigo.
 
 O artigo admite a amostra pequena e uma associação que não prova causa. A lateralidade intriga: o grupo esperava a perda à direita, lado mais ligado à memória espacial, mas a achou à esquerda, assim como o único trabalho anterior conhecido a medir o hipocampo de astronautas.
 
@@ -24,7 +24,7 @@ O artigo admite a amostra pequena e uma associação que não prova causa. A lat
 
 [IMAGEM 2]
 
-Osabutey e colegas, da Universidade de Rochester, expuseram camundongos à radiação cósmica galáctica simulada, núcleos atômicos velozes vindos de fora do Sistema Solar. A dose única, de 1 gray, ou 1 joule por quilo de tecido, foi 2,5 a 3,3 vezes a estimada para uma ida e volta a Marte.
+Osabutey e colegas, da Universidade de Rochester, expuseram camundongos à radiação cósmica galáctica simulada, núcleos atômicos velozes vindos de fora do Sistema Solar. A dose única, de 1 gray, ou 1 joule por quilo de tecido, superou os 0,3 a 0,4 gray estimados para uma ida e volta a Marte.
 
 A radiação não deixou a assinatura inflamatória clássica na micróglia, as células de vigilância e faxina do cérebro. Nos machos, 43 genes mudaram de atividade, num programa de adaptação ao estresse puxado pelo gene Fkbp5, ligado a hormônios do estresse, e nas fêmeas foram 82, numa resposta embotada.
 
@@ -32,7 +32,7 @@ A radiação não deixou a assinatura inflamatória clássica na micróglia, as 
 
 Outro item vem do ILMAH, sigla em inglês de Hábitat Análogo Lunar-Marciano Integrado, base de ensaio da Universidade de Dakota do Norte, onde quatro tripulantes viveram 21 dias. “Distinguir a biomassa viva da morta é, portanto, essencial para a avaliação de riscos”, escreveram Boles e colegas no resumo.
 
-Nos quatro locais de muito trânsito, a carga de bactérias vivas foi em média 4,11 ordens de grandeza maior que nos outros quatro, umas 13 mil vezes, a razão entre cinco pessoas numa sala e 65 mil num estádio. Ali ficaram 82% dos genes de resistência a antimicrobianos (286 de 348).
+Nos quatro locais movimentados, a carga de bactérias vivas foi em média 4,11 ordens de grandeza maior que nos outros quatro (pelas contas da reportagem, umas 13 mil vezes, como cinco pessoas numa sala e 65 mil num estádio). Ali ficaram 82% dos genes de resistência a antimicrobianos (286 de 348).
 
 Já Brawley e colegas, dois deles do Centro Espacial Johnson, deixaram remédios 8 horas perto de 0,1 psi (libra-força por polegada quadrada), menos de 1% da pressão ao nível do mar. Até 9 meses depois, o princípio ativo de 15 dos 18 seguia entre 80% e 120% da dose do rótulo, com no máximo uma medição fora.
 
