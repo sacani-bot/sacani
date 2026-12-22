@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "JUICE",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "JUPITER ICY MOONS EXPLORER",
+    "JÚPITER",
+    "EUROPA",
+    "GANIMEDES",
+    "CALISTO",
+    "KALLICHORE",
+    "LUAS GELADAS",
+    "MUNDOS OCEÂNICOS",
+    "RADIAÇÃO",
+    "CINTURÕES DE RADIAÇÃO",
+    "MAGNETOSFERA DE JÚPITER",
+    "TRANSISTOR MOSFET",
+    "DOSE IONIZANTE TOTAL",
+    "ELETRÔNICA RESISTENTE À RADIAÇÃO",
+    "ESTEC",
+    "PORTAL COSMOS",
+    "TRAJETÓRIA DA SONDA",
+    "SOBREVOO",
+    "ASSISTÊNCIA GRAVITACIONAL",
+    "EUROPA CLIPPER",
+    "NASA",
+    "MODELO JOSE",
+    "LUA IRREGULAR",
+    "OCULTAÇÃO ESTELAR",
+    "ASTROBIOLOGIA",
+    "PROTEÇÃO PLANETÁRIA",
+    "EXPLORAÇÃO ESPACIAL"
+  ],
+  "meta_texto": {
+    "chamada": "☢️ A radiação de Júpiter pode mudar a rota da sonda europeia Juice e tirar do roteiro dela as duas passagens previstas perto da lua Europa! 🛰️",
+    "manchete": "🚨 RADIAÇÃO DE JÚPITER PODE TIRAR A LUA EUROPA DO ROTEIRO DA SONDA JUICE 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra por que a ESA avalia retirar os dois sobrevoos de Europa da sonda Juice, depois de um alerta de 2024 sobre transistores MOSFET que podem falhar com a radiação de Júpiter.",
+      "⚡ Você vai entender como a magnetosfera de Júpiter castiga a eletrônica de uma sonda, por que passar perto de Europa custa tão caro e o que ensina o precedente da Europa Clipper, da NASA.",
+      "📅 E vai ver o que pode mudar no roteiro: oportunidades para mais ciência em Calisto e um possível sobrevoo da pequena lua Kallichore, com a decisão da ESA esperada para o início de 2027. 🪐"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Juice",
+      "#ESA",
+      "#Júpiter",
+      "#Europa",
+      "#Ganimedes",
+      "#Radiação",
+      "#Astrobiologia",
+      "#JupiterIcyMoonsExplorer"
+    ]
+  },
+  "seo": {
+    "titulo": "Sonda Juice pode perder os sobrevoos de Europa por causa da radiação",
+    "alternativos": [
+      "ESA avalia tirar Europa da rota da Juice para proteger a sonda da radiação",
+      "Radiação de Júpiter pode tirar os sobrevoos de Europa do roteiro da Juice"
+    ],
+    "linha_fina": "Um alerta de 2024 sobre transistores, testes no centro técnico da ESA e um modelo novo da radiação de Júpiter levaram a ESA a reavaliar a rota da sonda, com decisão esperada para o início de 2027.",
+    "meta_descricao": "Sonda Juice: a ESA avalia retirar os dois sobrevoos de Europa para poupar a nave da radiação de Júpiter; decisão esperada para o início de 2027.",
+    "slug": "sonda-juice-pode-perder-sobrevoos-de-europa-radiacao-de-jupiter",
+    "palavra_chave": "sonda Juice",
+    "secundarias": [
+      "lua Europa",
+      "radiação de Júpiter",
+      "transistores MOSFET",
+      "Ganimedes"
+    ],
+    "contagem_palavras": 830,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma sonda espacial de corpo escuro em forma de caixa, com grandes painéis solares abertos em cruz e uma antena parabólica, passa diante da lua Europa, de superfície branca e bege riscada por longas fraturas avermelhadas, com Júpiter enorme e listrado ao fundo e um brilho violeta tênue sugerindo o cinturão de radiação, sem textos nem logotipos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista do alto do sistema de Júpiter, com o planeta listrado no centro envolto por um cinturão de radiação em forma de rosca, em tons violeta e mais brilhante perto do planeta, e as órbitas de Europa, Ganimedes e Calisto traçadas em linhas finas, Europa dentro da região mais brilhante e Calisto na mais tênue, sem textos nem logotipos.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma pequena lua escura e alongada, de superfície cor de carvão marcada por crateras, em primeiro plano contra o fundo estrelado, com Júpiter reduzido a um pequeno disco brilhante ao longe, sem textos nem logotipos.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

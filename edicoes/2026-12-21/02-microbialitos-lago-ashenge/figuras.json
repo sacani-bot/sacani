@@ -1,0 +1,168 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Fig 1",
+    "pagina": 2,
+    "pagina_tese": 22,
+    "legenda_original": "Fig 1. Location and geological context of Lake Ashenge (pale blue star) area, settled on the Ethiopian Plateau, Tigray Region, northern Ethiopia, within the East African Rift System.",
+    "legenda_pt": "Mapa de satélite do norte da Etiópia colorido por faixas de altitude: verde-escuro abaixo de 851 metros, verde-claro de 851 a 1.250 metros, amarelo de 1.251 a 2.000 metros e marrom acima de 2.000 metros. A estrela azul-clara marca o lago Ashenge, no alto do Planalto Etíope, dentro da região de Tigré (linha verde pontilhada) e perto da borda da Depressão de Afar. A linha vermelha tracejada indica o Sistema de Rifte da África Oriental, e o triângulo branco, Adis Abeba. Barra de escala: 200 quilômetros.",
+    "alt": "Mapa de satélite do nordeste da África com faixas de altitude em verde, amarelo e marrom, linhas de fronteira coloridas, uma estrela azul-clara e um pequeno mapa da África no canto.",
+    "credito": "Crédito: Cardoso Dorneles et al. (2025), versão submetida à Astrobiology, tese de doutorado, Universidade de Bolonha · CC BY-NC-ND 4.0 · Base: Google Earth Pro (imagem Landsat/Copernicus) e dados de elevação do USGS Earth Explorer, segundo a própria figura"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Fig 2",
+    "pagina": 5,
+    "pagina_tese": 25,
+    "legenda_original": "Fig 2. Lake Ashenge overview and outcrops images. A) 3D image of Lake Ashenge and all the spots where the samples were collected represented by the yellow arrows on the shores of the lake (Source: Google Earth). B) Palaeoshorelines of Lake Ashenge are delimited by yellow dashed lines and occurrences of domal stromatolites on the current shore domal stromatolites (yellow arrows). C-D) Outcrop view showing decimetre to metre-scale domal stromatolites on the northwestern shore of Lake Ashenge.",
+    "legenda_pt": "O lago e seus afloramentos. Em A, vista tridimensional do lago montada com imagem do Google Earth; as setas marcam os pontos de coleta ao longo da margem (barra de 1 quilômetro). Em B, antigas linhas de praia aparecem como degraus na encosta, marcadas por tracejados, e registram níveis mais altos do lago no passado; há também domos de estromatólito na beira atual da água (setas). Em C e D, domos de decímetros a metros no lado noroeste do lago; uma pessoa e um martelo de geólogo dão a escala.",
+    "alt": "Quatro fotografias: vista aérea de um lago escuro entre montanhas, com setas na margem; encosta em degraus com rochas arredondadas na água; pessoa ao lado de um grande bloco cinza; bloco arredondado em água rasa.",
+    "credito": "Crédito: Cardoso Dorneles et al. (2025), versão submetida à Astrobiology, tese de doutorado, Universidade de Bolonha · CC BY-NC-ND 4.0 · Painel A: imagem do Google Earth, segundo a legenda original"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Fig 3",
+    "pagina": 6,
+    "pagina_tese": 26,
+    "legenda_original": "Fig 3. Stromatolite field photographs and samples. A) Domal stromatolite showing an internally layered structure comprising a columnar fabric (B square) interleaved with carbonate crust layers. B) Close-up of the columnar fabric, showing the very-well developed columns (cl) forming a stromatolite layer. C) Basaltic boulder (bs) surrounded by millimetre-scale carbonate crust (cc), representing the initial stage of carbonate precipitation. B) Hand sample showing well-developed columnar and bulbous (bb) stromatolite growth over a basaltic substrate and the gradual contact between the microfacies (white dashed line). A, B and C, one birr coin for scale; D, one euro coin for scale.",
+    "legenda_pt": "Estromatólitos no campo e em amostra de mão. Em A, um domo partido mostra por dentro camadas de crosta carbonática alternadas com uma camada de colunas (quadrado B). Em B, o detalhe dessas colunas (cl). Em C, um bloco de basalto (bs) envolto por uma crosta carbonática de poucos milímetros (cc), o estágio inicial do crescimento. Em D, uma amostra em que o crescimento bulboso (bb), colado ao basalto, passa a colunar acima da linha tracejada. Moedas de 1 birr (A a C) e de 1 euro (D) dão a escala.",
+    "alt": "Quatro fotografias de rochas: domo cinza partido com camadas internas; close de colunas verticais com uma moeda; bloco escuro com crosta clara; amostra alaranjada sobre base escura, com moeda de euro.",
+    "credito": "Crédito: Cardoso Dorneles et al. (2025), versão submetida à Astrobiology, tese de doutorado, Universidade de Bolonha · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Fig 4",
+    "pagina": 8,
+    "pagina_tese": 28,
+    "legenda_original": "Fig 4. Overview of the representative examples of the Lake Ashenge stromatolites main components under optical microscope. A) Thin section scan showing the microstratigraphy of a representative laminated structure of a domal stromatolite, presenting a layered structure with a prevailing internal microcolumnar microfacies (MF) in the bottom part of the sample and a bulbous microfacies at the top. The yellow dashed line shows the contact between the microfacies. B) Columnar microfacies featuring internally layered columns (cl) that grow convex-upward showing closely linked branching columns and straight single columns. C) Bulbous microfacies composed of regular bulbous structures (bb) growing convex-upward directly on the underlying basaltic rock (bs) and forming the basal layer of the stromatolite. D) Microspar cement (cm) filling intercolumnar voids, showing different layers of precipitation, in association with a yellow-brown material.",
+    "legenda_pt": "Lâminas delgadas dos estromatólitos ao microscópio óptico. Em A, a varredura de uma lâmina inteira de um domo (barra de 10 milímetros) mostra a microfácies colunar na parte de baixo e a bulbosa no topo, separadas pela linha tracejada. Em B, colunas (cl) laminadas que crescem convexas para cima e se ramificam. Em C, estruturas bulbosas (bb) crescendo diretamente sobre o basalto (bs), na camada basal. Em D, cimento de microsparita (cm) preenchendo vazios entre colunas, ao lado de um material amarelo-acastanhado. Barras de 1.000 micrômetros em B, C e D.",
+    "alt": "Quatro micrografias de lâminas de rocha em cinza e marrom: uma faixa vertical longa com camadas onduladas e três detalhes com estruturas em arcos concêntricos.",
+    "credito": "Crédito: Cardoso Dorneles et al. (2025), versão submetida à Astrobiology, tese de doutorado, Universidade de Bolonha · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Fig 5",
+    "pagina": 9,
+    "pagina_tese": 29,
+    "legenda_original": "Fig 5. Optical photomicrograph and EDS compositional maps of columnar stromatolites. A) Optical photomicrograph showing an overview of columns surrounded by a void-filling yellow-brown material (white arrows). B-C-D) EDS elemental maps showing the respective distribution of calcium (Ca), silicon (Si) and magnesium (Mg). Mg is correlated with Si in the void-filling phase surrounding the columns, while the columns are represented as a Ca-rich phase.",
+    "legenda_pt": "Química de um estromatólito colunar. Em A, a fotomicrografia das colunas; em B, C e D, mapas de elementos da mesma área obtidos com espectroscopia de raios X por dispersão de energia, com cálcio em verde, silício em amarelo e magnésio em azul-claro (quanto mais brilho, mais elemento). As colunas são ricas em cálcio, enquanto o material amarelo-acastanhado que as envolve concentra silício e magnésio ao mesmo tempo (setas), o que os autores ligam a um silicato de magnésio. Barras de 1 milímetro.",
+    "alt": "Quatro painéis: fotomicrografia de arcos concêntricos claros e escuros e três mapas da mesma área em verde, amarelo e azul-claro sobre fundo escuro, com setas apontando as mesmas regiões.",
+    "credito": "Crédito: Cardoso Dorneles et al. (2025), versão submetida à Astrobiology, tese de doutorado, Universidade de Bolonha · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Fig 6",
+    "pagina": 10,
+    "pagina_tese": 30,
+    "legenda_original": "Fig 6. Optical photomicrograph and EDS compositional maps of bulbous stromatolites. A) Optical photomicrograph showing a bulbous microstructure surrounded by a void-filling yellow-brown material (white arrow); red arrows indicate holes in the section filled by resin. B-C-D) EDS elemental maps showing the respective distribution of calcium (Ca), silicon (Si) and magnesium (Mg). Mg occurs correlated with Si surrounding the bulbous microstructure, which is represented as a Ca-rich phase.",
+    "legenda_pt": "A mesma análise da figura anterior, agora numa estrutura bulbosa. Em A, a fotomicrografia; em B, C e D, os mapas de cálcio (verde), silício (amarelo) e magnésio (azul-claro). A estrutura bulbosa é rica em cálcio, e silício e magnésio aparecem juntos na borda que a envolve e no material que preenche um vazio (seta). Outras duas setas em A apontam furos da lâmina preenchidos pela resina do preparo, que aparecem escuros nos mapas. Barras de 1 milímetro.",
+    "alt": "Quatro painéis: fotomicrografia de uma estrutura em arcos concêntricos com dois buracos claros embaixo e três mapas da mesma área em verde, amarelo e azul-claro, com setas brancas.",
+    "credito": "Crédito: Cardoso Dorneles et al. (2025), versão submetida à Astrobiology, tese de doutorado, Universidade de Bolonha · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Fig 7",
+    "pagina": 11,
+    "pagina_tese": 31,
+    "legenda_original": "Fig 7. Optical photomicrograph and Raman microspectroscopic maps of filamentous structures. A) Optical photomicrograph showing an oveverview of the columns and the selected area for mapping the filamentous structures (red square). B) Close-up of the region of interest with the filamentous structures (arrowed). C) Raman microspectroscopic map showing the matrix composed of Mg-calcite (blue area). D) Raman map showing the distribution of carbonaceous matter-rich filaments highlighted in pale blue. E) Raman spectra representing in dark blue the Mg-calcite (157, 284, 714 and 1088 cm-1) as the main phase; and in pale blue the filamentous structure observed under optical microscope previously, filled up with carbonaceous matter represented by the D and G bands (1336 cm-1 and 1593 cm-1, respectively).",
+    "legenda_pt": "Espectroscopia Raman de filamentos. Em A, colunas laminadas, com o quadrado vermelho na área estudada (barra de 500 micrômetros); em B, o detalhe, com filamentos indicados por setas. Em C, o mapa da calcita magnesiana (azul), que forma a matriz; em D, o da matéria carbonosa (azul-claro), que desenha os filamentos. Em E, os espectros: a calcita magnesiana tem picos em 157, 284, 714 e 1.088 por centímetro, e o filamento mostra as bandas D (1.336) e G (1.593), típicas de matéria carbonosa.",
+    "alt": "Quatro imagens de microscopia, duas em cores naturais e duas em azul, e abaixo um gráfico com uma curva azul-escura de picos estreitos e uma azul-clara com dois picos largos.",
+    "credito": "Crédito: Cardoso Dorneles et al. (2025), versão submetida à Astrobiology, tese de doutorado, Universidade de Bolonha · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Fig 8",
+    "pagina": 13,
+    "pagina_tese": 33,
+    "legenda_original": "Fig 8. Photomicrographs of filamentous structures in Lake Ashenge stromatolites. A) Typical stromatolitic fabric showing filamentous structures preserved within columnar stromatolite as palisade-like (ps) textures in a variation of laminae composed of micrite (mc) and microsparite (ms). B) Bulbous stromatolites show filamentous structures forming a shrub-like (sb) textures. C) Close-up of B showing the cluster of filamentous structures preserved either as empty filamentous sheath molds (black arrow) or thinner filamentous structure (white arrow). D) Close-up of a single empty filamentous preserved isolated in the mineral matrix.",
+    "legenda_pt": "Filamentos preservados, vistos ao microscópio óptico. Em A, no estromatólito colunar, filamentos verticais lado a lado formam uma textura em paliçada (ps) que atravessa lâminas de micrita (mc) e de microsparita (ms). Em B, no bulboso, eles se abrem em tufos, como arbustos (sb). Em C, um detalhe de B, com moldes vazios de bainhas (seta preta) e filamentos mais finos (seta branca). Em D, um único molde vazio, isolado na matriz mineral. Barras de 100 micrômetros (A a C) e de 50 micrômetros (D).",
+    "alt": "Quatro fotomicrografias: feixes de linhas finas escuras verticais sobre fundo esverdeado; tufos de linhas que se abrem em leque; tubos finos alongados com uma seta preta e uma branca; um único filamento escuro e ondulado atravessando um fundo bege.",
+    "credito": "Crédito: Cardoso Dorneles et al. (2025), versão submetida à Astrobiology, tese de doutorado, Universidade de Bolonha · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Fig 9",
+    "pagina": 14,
+    "pagina_tese": 34,
+    "legenda_original": "Fig 9. SEM micrographs showing the different layers forming Lake Ashenge stromatolites. A) Layered fabric composed of massive micrite (mc) and microsparite containing densely vertical filamentous structures cluster that forms a palisade-like (ps) texture. B) High-magnification image showing densely packed filamentous structures with a vertical parallel growth pattern forming the palisade-like texture in A. Filamentous structures were preserved in this layer mainly as a cluster of semi-open and empty tubes. C) High-magnification image of the micrite layer in A showing molds of filamentous structures in a massive aphanitic micrite matrix. Filamentous mold structures present no preferential orientation of preservation in these layers; molds were recognized in both vertical and horizontal orientations (white arrows).",
+    "legenda_pt": "As camadas vistas ao microscópio eletrônico de varredura. Em A, duas faixas de micrita maciça (mc) com uma faixa de microsparita no meio, onde filamentos verticais densos formam a paliçada (ps); os quadrados indicam os detalhes seguintes. Em B, os filamentos da paliçada, preservados como tubos semiabertos e vazios, crescendo paralelos. Em C, na micrita, restam só os moldes dos filamentos, em orientações variadas (setas). A camada de grão mais grosso guarda melhor os filamentos. Barras de 100 micrômetros.",
+    "alt": "Três imagens de microscopia eletrônica em preto e branco, empilhadas: superfície rugosa com uma faixa central de estruturas alongadas entre linhas pontilhadas e dois quadrados; detalhe de fibras verticais emaranhadas; tubos e cavidades alongadas com setas brancas.",
+    "credito": "Crédito: Cardoso Dorneles et al. (2025), versão submetida à Astrobiology, tese de doutorado, Universidade de Bolonha · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Fig 10",
+    "pagina": 15,
+    "pagina_tese": 35,
+    "legenda_original": "Fig 10. SEM micrographs showing the nano- to micrometre-scale components of the Lake Ashenge stromatolites. A) Carbon-rich amorphous structure in the matrix, showing an alveolar network (white arrow); inset shows EDX elemental spectrum indicating a high carbon content. B) Representative example of preserved pennate diatom valve in association with amorphous-like structure. C) Occurrence of fractured and partially dissolved diatom frustule (yellow arrow) in association with amorphous carbon-rich material. D) High-magnification image showing amorphous structure in association with anhedral nanocrystalline precipitates of Mg-calcite in the matrix; inset shows EDX elemental spectrum indicating elevated magnesium content. E) Nanocrystalline precipitates occur also as tetrahedrons (red dashed line) formed by the coalescence of previous polyhedrons associated with the organic matrix. F) Opened filamentous mold structures showing nanocrystalline precipitates developed around the walls of the molds. EDX spectra were obtained with voltage 6.8 kV. Au peak corresponds to the gold used for coating the samples.",
+    "legenda_pt": "Detalhes de nanômetros a micrômetros, ao microscópio eletrônico. Em A, matéria amorfa rica em carbono, com uma rede alveolar parecida com espuma (o espectro inserido mostra carbono alto). Em B, a carapaça de uma diatomácea penada presa na matriz; em C, outra, fraturada e parcialmente dissolvida (seta). Em D, nanocristais de calcita magnesiana junto à matéria amorfa (espectro com magnésio). Em E, cristais em forma de tetraedro (tracejado). Em F, um molde de filamento aberto, com nanocristais crescendo nas paredes (setas). O pico de ouro vem do recobrimento das amostras.",
+    "alt": "Seis imagens de microscopia eletrônica em preto e branco: superfície porosa, carapaça alongada com fileiras de poros, fragmento estriado, cavidade com cristais em leque, cristais angulosos e um tubo aberto, com setas e dois gráficos inseridos.",
+    "credito": "Crédito: Cardoso Dorneles et al. (2025), versão submetida à Astrobiology, tese de doutorado, Universidade de Bolonha · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Fig 11",
+    "pagina": 16,
+    "pagina_tese": 36,
+    "legenda_original": "Fig 11. SEM micrographs of filamentous structures preserved in the Lake Ashenge stromatolites. A) Filamentous structure preserved as molds filled with amorphous material rich in Mg and Si, suggesting the presence of Mg-silicate phases (see inset EDX spectra). B) Close-up of a filamentous structure preserved as an empty mold in association with carbon-rich amorphous structures in the matrix, and amorphous structure remains preserved in the walls of the mold (white arrow). EDX spectra were obtained with voltage 6.8 kV. Au peak corresponds to the gold used for coating the samples.",
+    "legenda_pt": "Duas maneiras de os filamentos se preservarem, ao microscópio eletrônico. Em A, um filamento cujo molde foi preenchido por material amorfo com magnésio e silício, interpretado pelos autores como um silicato de magnésio; o espectro inserido mostra os elementos medidos no ponto Spct 3. Em B, um filamento preservado como molde vazio, com restos de matéria amorfa rica em carbono nas paredes (seta), como os de uma bainha. O pico de ouro vem do recobrimento da amostra. Barras de 10 micrômetros (A) e de 5 micrômetros (B).",
+    "alt": "Duas imagens de microscopia eletrônica em preto e branco: um bastão alongado em diagonal, rotulado “Mg-silicate”, com um gráfico de picos no canto inferior direito; uma cavidade tubular escura vista de frente, com uma seta branca.",
+    "credito": "Crédito: Cardoso Dorneles et al. (2025), versão submetida à Astrobiology, tese de doutorado, Universidade de Bolonha · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Fig 12",
+    "pagina": 17,
+    "pagina_tese": 37,
+    "legenda_original": "Fig 12. SEM-EDX image and compositional maps of filamentous structures. A) SEM micrograph showing filamentous mold structures (arrowed). B-C-D) EDX elemental maps showing the distribution of calcium (Ca), silicon (Si) and magnesium (Mg). Si is correlated with Mg within the filamentous structures, which are embedded in a Ca-rich matrix; O (not shown here) is ubiquitously distributed throughout the sample.",
+    "legenda_pt": "Mapas químicos de filamentos na escala de micrômetros. Em A, uma imagem de microscopia eletrônica com moldes de filamentos (seta). Em B, C e D, a distribuição de cálcio (verde), silício (amarelo) e magnésio (azul-claro) na mesma área. Os filamentos aparecem como faixas pobres em cálcio e ricas, ao mesmo tempo, em silício e magnésio, encaixadas numa matriz rica em cálcio; o oxigênio, presente em toda a amostra, não foi mostrado. Barras de 10 micrômetros.",
+    "alt": "Quatro painéis: imagem cinza de microscopia eletrônica com uma faixa escura diagonal e uma seta, e três mapas da mesma área em verde, amarelo e azul-claro, com faixas diagonais e setas brancas.",
+    "credito": "Crédito: Cardoso Dorneles et al. (2025), versão submetida à Astrobiology, tese de doutorado, Universidade de Bolonha · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Fig 13",
+    "pagina": 18,
+    "pagina_tese": 38,
+    "legenda_original": "Fig 13. Solid state 13C NMR spectra of Lake Ashenge stromatolites. 13C NMR spectrum represents the ranges of biomolecule bands recognized according to the 13C NMR intensity, in which the highlight colors correspond to aliphatic carbon (Cali, green), carbon-oxygen (C-O, yellow), unsaturated carbon (C=C, blue) and carboxylic acid (CO3, red) moieties. For comparison proposal, the spectrum of cyanobacterium Synechococcus (adapted from Mackay and Norton, 1987) showing a correlation in the C-O bands with Lake Ashenge data; and the algaenan spectrum (adapted from Nguyen et al., 2003), strongly correlated regarding the Cali signals from Lake Ashenge spectra.",
+    "legenda_pt": "Espectro de ressonância magnética nuclear de carbono-13, em estado sólido, de um estromatólito do lago Ashenge (no alto), comparado ao de uma cianobactéria do gênero Synechococcus (ao meio) e ao do biopolímero algaenano (embaixo), ambos adaptados de trabalhos anteriores. O eixo horizontal é o deslocamento químico, em partes por milhão. As cores marcam carbono alifático (verde), ligado a oxigênio (amarelo), insaturado (azul) e os sinais que o texto atribui a ácidos carboxílicos (vermelho, rotulados CO₃). Segundo os autores, o espectro do Ashenge se correlaciona com o da cianobactéria nas bandas de carbono ligado a oxigênio e, fortemente, com o do algaenano no carbono alifático.",
+    "alt": "Gráfico com três curvas empilhadas sobre um eixo em ppm: a de cima colorida em vermelho, azul, amarelo e verde, com vários picos; a do meio com picos estreitos; a de baixo com um único pico agudo.",
+    "credito": "Crédito: Cardoso Dorneles et al. (2025), versão submetida à Astrobiology, tese de doutorado, Universidade de Bolonha · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Fig 14",
+    "pagina": 19,
+    "pagina_tese": 39,
+    "legenda_original": "Fig 14. FTIR characterization of organic-rich laminations. Red box indicates the region analyzed in B–D. B–D) FTIR intensity mapping of aliphatic C–H moieties (see text for details). E) Representative FTIR spectra showing aliphatic C–H complexity in organic-rich laminations.",
+    "legenda_pt": "Espectroscopia no infravermelho (FTIR) de lâminas ricas em matéria orgânica. Em A, a fotomicrografia do estromatólito laminado, com o retângulo vermelho na área mapeada (barra de 200 micrômetros). Em B, C e D, mapas da intensidade de absorção em 2.848, 2.917 e 2.962 por centímetro, bandas das ligações entre carbono e hidrogênio de cadeias alifáticas; as cores vão do azul (sinal fraco) ao vermelho (forte), na convenção usual desses mapas. Em E, espectros representativos, com as bandas dos grupos CH₂ e CH₃ marcadas por linhas verticais.",
+    "alt": "Fotomicrografia de camadas concêntricas escuras com um retângulo vermelho, três mapas coloridos em azul, verde, amarelo e vermelho e, abaixo, um gráfico de absorbância por número de onda com duas curvas vermelhas e três linhas verticais.",
+    "credito": "Crédito: Cardoso Dorneles et al. (2025), versão submetida à Astrobiology, tese de doutorado, Universidade de Bolonha · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Fig, 15",
+    "pagina": 19,
+    "pagina_tese": 39,
+    "legenda_original": "Fig, 15. FTIR characterization of organic-rich filamentous structures. Red box indicates the region analyzed in B–E. B–D) FTIR intensity mapping of aliphatic C–H moieties (see text for details). F) Representative FTIR spectra showing aliphatic C–H complexity in organic-rich filamentous structures.",
+    "legenda_pt": "A mesma técnica da figura anterior, agora num tufo de filamentos. Em A, a fotomicrografia, com o retângulo vermelho na área mapeada (barra de 100 micrômetros). Em B a E, mapas de intensidade em 2.852, 2.868, 2.925 e 2.958 por centímetro, as bandas dos grupos CH₂ e CH₃. Em F, cinco espectros representativos, com as quatro bandas marcadas. O sinal se concentra no feixe de filamentos e, segundo o texto submetido, é em geral mais intenso do que nas lâminas da figura anterior.",
+    "alt": "Fotomicrografia de um leque escuro de filamentos com um retângulo vermelho, quatro mapas coloridos quase idênticos em azul, verde, amarelo e vermelho e, abaixo, um gráfico com cinco curvas vermelhas empilhadas e quatro linhas verticais.",
+    "credito": "Crédito: Cardoso Dorneles et al. (2025), versão submetida à Astrobiology, tese de doutorado, Universidade de Bolonha · CC BY-NC-ND 4.0",
+    "pagina_legenda": 20
+  }
+]
