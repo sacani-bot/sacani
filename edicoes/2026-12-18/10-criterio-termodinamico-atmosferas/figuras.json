@@ -1,0 +1,112 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "Figure 1",
+  "pagina": 4,
+  "legenda_original": "Figure 1. Regime map in the Bernoulli number B̃ and heating parameter H for rH → ∞. Loss continues (orange) only where the energy limit (black line) and the rate limit (dark orange dashed line) are both satisfied, and ends (blue) below the energy limit or left of the rate limit. Gray line: B = 0 at RB/5 in the simulations of W. Béthune & R. R. Rafikov (2019). Each curve follows a planet with Tdisk = 1000 K and tw = 1 Gyr as the RCB radius varies, for Mcore = 2, 5, and 10 M⊕ (color) and X = 0.01, 0.03, and 0.1 (solid, dashed, dotted). The rate limit is for Λ = 33.8; dotted lines show tw = 1 Myr (Λ = 25.8) and 3 Gyr (Λ = 35.1).",
+  "legenda_pt": "Mapa de regimes do critério. No eixo horizontal, o número de Bernoulli adimensional, que mede quão preso o gás está (mais negativo, mais preso); no vertical, o parâmetro de aquecimento, a energia que o calor do planeta entrega a cada quilo de envelope na janela disponível. A perda continua só na área laranja, onde valem juntos o limite de energia (curva preta) e o limite de taxa (tracejado vertical, janela de 1 bilhão de anos; as pontilhadas laranja valem para 1 milhão e 3 bilhões de anos). As curvas coloridas seguem planetas de 2, 5 e 10 massas terrestres a 1.000 K, com envelopes de 1%, 3% e 10% da massa do núcleo (linhas cheias, tracejadas e pontilhadas), à medida que a fronteira radiativo-convectiva muda de raio. A linha cinza vertical marca onde, nas simulações de Béthune e Rafikov (2019), o número de Bernoulli se anula, a um quinto do raio de Bondi.",
+  "alt": "Gráfico com eixo vertical logarítmico e fundo dividido em área azul à esquerda e embaixo e área laranja à direita; curva preta descendente perto da base, linhas verticais tracejadas e pontilhadas em tons de laranja e nove curvas coloridas, cheias, tracejadas e pontilhadas, subindo da esquerda para a direita.",
+  "credito": "Crédito: Inamdar (2026), preprint no arXiv (sem revisão por pares), arXiv:2612.22729 · CC BY 4.0"
+ },
+ {
+  "id": "fig02",
+  "arquivo": "imagens/fig02.png",
+  "rotulo_original": "Figure 2",
+  "pagina": 5,
+  "legenda_original": "Figure 2. Retention map for Mcore = 5 M⊕ and Tdisk = 1000 K in the envelope mass fraction X and B̃. Shading is for tw = 1 Gyr (orange lost, blue retained). Curves show the energy limit for three windows, the dotted curve the core-heat cap (Eq. 6, η = 1), and the dashed lines the rate limits; hatched bands show observed envelope ranges.",
+  "legenda_pt": "Mapa de retenção do planeta de referência, núcleo de 5 massas terrestres e gás a 1.000 K. No eixo horizontal, o número de Bernoulli; no vertical, em escala logarítmica, a massa do envelope dividida pela do núcleo. O fundo laranja marca perda e o azul, retenção, para janela de 1 bilhão de anos. As curvas cheias são o limite de energia para janelas de 1 milhão, 100 milhões e 1 bilhão de anos, e as tracejadas, os limites de taxa correspondentes. A pontilhada é o teto do calor guardado no núcleo. As faixas hachuradas marcam os envelopes típicos de mini-Netunos, de vários por cento, e o resíduo das super-Terras, de até um milésimo.",
+  "alt": "Gráfico com eixo vertical logarítmico de 1 a 10⁻⁸; fundo azul à esquerda e laranja à direita, duas faixas horizontais hachuradas em cinza, três curvas coloridas subindo para a direita, uma delas sobreposta a uma linha pontilhada preta, e três linhas verticais tracejadas.",
+  "credito": "Crédito: Inamdar (2026), preprint no arXiv (sem revisão por pares), arXiv:2612.22729 · CC BY 4.0"
+ },
+ {
+  "id": "fig03",
+  "arquivo": "imagens/fig03.png",
+  "rotulo_original": "Figure 3",
+  "pagina": 5,
+  "legenda_original": "Figure 3. Bare-core limit (rRCB = Rcore, black) and edge of retained envelopes with X = 10⁻³, 0.01, and 0.1 against orbital period for Tdisk = Teq, tw = 1 Gyr, and Rcore ∝ Mcore^(1/4). Dashed: the valley of V. Van Eylen et al. (2018).",
+  "legenda_pt": "Raio do planeta contra o período orbital, em escalas logarítmicas, no cálculo estático com janela de 1 bilhão de anos. A linha preta marca o maior núcleo que fica nu, sem gás; as coloridas, a borda dos planetas que guardam envelopes de 0,1%, 1% e 10% da massa do núcleo. A linha tracejada é o vale de raios medido por Van Eylen e colegas em 2018. As linhas tendem a descer quando o período cresce: em órbitas mais longas e frias, núcleos menores já conseguem guardar gás.",
+  "alt": "Gráfico em escalas logarítmicas com cinco linhas que descem suavemente da esquerda para a direita: uma amarela no alto, uma preta tracejada no meio, uma azul-clara e, embaixo, uma roxa quase colada a uma preta, cada uma com seu rótulo escrito sobre a linha.",
+  "credito": "Crédito: Inamdar (2026), preprint no arXiv (sem revisão por pares), arXiv:2612.22729 · CC BY 4.0"
+ },
+ {
+  "id": "fig04",
+  "arquivo": "imagens/fig04.png",
+  "rotulo_original": "Figure 4",
+  "pagina": 6,
+  "legenda_original": "Figure 4. Disk density history (left) and envelope mass fraction (right) for exponential and sigmoidal dispersal, for a 5 M⊕ core at Teq = 1000 K with td = 3 Myr and τ = 0.3 Myr.",
+  "legenda_pt": "A história do disco e do envelope no modelo dependente do tempo, para o planeta de referência, de 5 massas terrestres a 1.000 K. À esquerda, a densidade do disco: na versão exponencial (linha cheia), fica constante até 3 milhões de anos e então despenca; na versão sigmoide (tracejada), começa a cair antes, desce de forma mais suave e passa pela metade do valor inicial aos 3 milhões de anos. À direita, em escala logarítmica, o envelope cresce enquanto há disco, despenca quando ele some, desce abaixo do valor final, sobe de volta e se acomoda em cerca de 0,34% da massa do núcleo até 3 bilhões de anos.",
+  "alt": "Dois gráficos lado a lado. À esquerda, uma linha roxa reta no alto que cai de repente e uma tracejada verde que desce mais suavemente. À direita, em eixos logarítmicos, as duas curvas sobem, caem bruscamente com um pequeno pico estreito e seguem horizontais até o fim.",
+  "credito": "Crédito: Inamdar (2026), preprint no arXiv (sem revisão por pares), arXiv:2612.22729 · CC BY 4.0"
+ },
+ {
+  "id": "fig05",
+  "arquivo": "imagens/fig05.png",
+  "rotulo_original": "Figure 5",
+  "pagina": 11,
+  "legenda_original": "Figure 5. Retained fraction at 3 Gyr against B̃ and envelope mass fraction at the onset of dispersal, for Mcore = 1, 2, 4, 5 (fiducial), and 8 M⊕ at Tdisk = 1000 K. Color and gray contours (0.1, 0.5, 0.9) come from integrating Eq. (28) on a 110 × 100 grid. The solid black curve is the analytic energy limit Xmin = min(Xcrit, Xres), and the dashed orange line the rate limit of Eq. (29) for tw = 3 Gyr (below the core surface at 1 and 2 M⊕). Hatching: χ < 0.1 from the analytic sequence (Eqs. 23, 32, and 34), so its edge is the analytic χ = 0.1 contour.",
+  "legenda_pt": "Quanto do envelope sobrevive até 3 bilhões de anos, em cinco painéis para núcleos de 1, 2, 4, 5 e 8 massas terrestres a 1.000 K. Cada ponto do mapa é um estado inicial, no começo da dispersão do disco, com o número de Bernoulli no eixo horizontal e a fração de envelope no vertical. As cores vêm da integração numérica completa, do azul-escuro (quase tudo perdido) ao verde-claro (quase tudo retido); a hachura marca onde a sequência analítica prevê perda de mais de 90%. A curva preta grossa é o limite de energia, e a tracejada laranja, o limite de taxa, que não aparece nos painéis de 1 e 2 massas terrestres porque fica abaixo da superfície do núcleo. As linhas finas marcam onde sobram 10%, 50% e 90% do envelope.",
+  "alt": "Cinco painéis em grade de dois por três, com uma legenda e uma barra de cores no sexto espaço; mapas coloridos do azul-escuro ao verde-claro, áreas hachuradas em diagonal, curvas pretas finas e grossas e, em três painéis, uma linha vertical tracejada laranja.",
+  "credito": "Crédito: Inamdar (2026), preprint no arXiv (sem revisão por pares), arXiv:2612.22729 · CC BY 4.0"
+ },
+ {
+  "id": "fig06",
+  "arquivo": "imagens/fig06.png",
+  "rotulo_original": "Figure 6",
+  "pagina": 11,
+  "legenda_original": "Figure 6. As Fig. 5, with evolutionary paths from the full time-dependent integration for 18 starting states per core mass. Circles mark the start, colored by the outcome of the analytic sequence (Eqs. 23, 32, and 34; orange lost, blue retained), and diamonds the end, colored by the simulated outcome (χ < 0.1 lost). All starts the sequence predicts lost lie inside the hatched region, none predicted retained do, and the sequence matches the simulated outcome for every evolutionary path. The paths start at the onset of dispersal with instantaneous disk removal.",
+  "legenda_pt": "O mesmo mapa da figura anterior, agora com 18 trajetórias simuladas para cada massa de núcleo, a partir do instante em que o disco some de uma vez. Os círculos marcam o início e têm a cor da previsão da sequência analítica (laranja, perda; azul, retenção); os losangos marcam o fim e têm a cor do resultado da simulação completa, que conta como perda quando sobra menos de 10% do envelope. Em todas as trajetórias, previsão analítica e simulação chegam ao mesmo desfecho.",
+  "alt": "Os mesmos cinco painéis coloridos com hachuras, agora cruzados por linhas pretas finas que ligam círculos a losangos, em laranja e azul; legenda ampliada e barra de cores no sexto espaço.",
+  "credito": "Crédito: Inamdar (2026), preprint no arXiv (sem revisão por pares), arXiv:2612.22729 · CC BY 4.0"
+ },
+ {
+  "id": "fig07",
+  "arquivo": "imagens/fig07.png",
+  "rotulo_original": "Figure 7",
+  "pagina": 12,
+  "legenda_original": "Figure 7. As Fig. 5, with the heating parameter H of Eq. (24) for tw = 3 Gyr in place of X. The solid black line is the energy limit H = −B̃ and the dashed orange vertical line the rate limit B̃ = B̃*, crossing at H* as in Fig. 1. The colors show the retained fraction after integrating along the contraction path to 3 Gyr, whereas Fig. 1 marks where loss can occur at one instant (B̃ + H > 0 and B̃ > B̃*), so the hatched region of significant loss lies inside the region where loss is possible. The white region at low H is X > 0.3, beyond the grid.",
+  "legenda_pt": "Os mesmos resultados, agora com o parâmetro de aquecimento (janela de 3 bilhões de anos) no eixo vertical, no lugar da fração de envelope, como no mapa de regimes do início. A linha preta é o limite de energia e a tracejada laranja, o limite de taxa; elas se cruzam no ponto crítico do critério. A região hachurada de perda significativa fica toda dentro da região em que a perda é possível. A área branca embaixo corresponde a envelopes acima de 30% da massa do núcleo, fora da grade calculada.",
+  "alt": "Cinco painéis em grade de dois por três com eixo vertical logarítmico; áreas azuis hachuradas no alto, faixas verde-claras em diagonal, áreas brancas embaixo, uma curva preta grossa que desce para a direita e linhas tracejadas laranja verticais; legenda e barra de cores no sexto espaço.",
+  "credito": "Crédito: Inamdar (2026), preprint no arXiv (sem revisão por pares), arXiv:2612.22729 · CC BY 4.0"
+ },
+ {
+  "id": "fig08",
+  "arquivo": "imagens/fig08.png",
+  "rotulo_original": "Figure 8",
+  "pagina": 12,
+  "legenda_original": "Figure 8. As Fig. 7, with the evolutionary paths, starts, and ends of Fig. 6 mapped through Eq. (24). As a planet contracts, B̃ falls and the path moves left. Planets that lose their envelope see H ∝ Matm⁻² grow and leave through the top. Retained planets end below the energy limit or left of the rate limit, the regions of Fig. 1 where loss ends. H* marks the crossing of the two limits in the 5 M⊕ panel.",
+  "legenda_pt": "As trajetórias simuladas transportadas para o plano do número de Bernoulli e do parâmetro de aquecimento. Ao se contrair, o planeta fica com o número de Bernoulli mais negativo e a trajetória corre para a esquerda. Os planetas que perdem o envelope sobem e saem pelo topo, porque a energia por quilo de gás dispara quando resta pouco gás. Os que retêm gás terminam abaixo do limite de energia ou à esquerda do limite de taxa. O ponto preto no painel de 5 massas terrestres marca o cruzamento dos dois limites.",
+  "alt": "Cinco painéis em grade de dois por três com eixo vertical logarítmico de 0,1 a 10⁸; mapas coloridos com hachuras, muitas linhas pretas finas ligando círculos e losangos laranja e azuis, e um ponto preto marcado no painel inferior esquerdo; legenda e barra de cores no sexto espaço.",
+  "credito": "Crédito: Inamdar (2026), preprint no arXiv (sem revisão por pares), arXiv:2612.22729 · CC BY 4.0"
+ },
+ {
+  "id": "fig09",
+  "arquivo": "imagens/fig09.png",
+  "rotulo_original": "Figure 9",
+  "pagina": 14,
+  "legenda_original": "Figure 9. Retained fraction χ at 3 Gyr against core mass at P ≈ 10 d from Eqs. (3)–(8) of A. Gupta & H. E. Schlichting (2019), changing one element at a time (cumulatively): their equations; the exact potential; X from Eq. (24) of S. Ginzburg et al. (2016); constant opacity. The dashed line is the 50% retention defining the transition core mass.",
+  "legenda_pt": "Teste do autor sobre as equações de Gupta e Schlichting (2019), num período orbital de cerca de 10 dias: fração do envelope retida aos 3 bilhões de anos contra a massa do núcleo, trocando um ingrediente por vez, de forma cumulativa. Em roxo, as equações originais; em azul, com a energia potencial exata; em verde, com a fração de envelope inicial de Ginzburg e colegas (2016) para disco de 3 milhões de anos; em amarelo, com opacidade constante. A linha tracejada em 50% define a massa de transição.",
+  "alt": "Gráfico com quatro curvas que sobem da esquerda para a direita: uma roxa em forma de S que chega a 1, uma azul que sobe devagar e duas, verde e amarela, quase rentes ao eixo; linha horizontal tracejada na metade da altura e área cinza abaixo dela.",
+  "credito": "Crédito: Inamdar (2026), preprint no arXiv (sem revisão por pares), arXiv:2612.22729 · CC BY 4.0"
+ },
+ {
+  "id": "fig10",
+  "arquivo": "imagens/fig10.png",
+  "rotulo_original": "Figure 10",
+  "pagina": 15,
+  "legenda_original": "Figure 10. Retained envelope fraction Xret against core mass at four equilibrium temperatures. Solid: this work (full history). Dotted: this work where X < 0.01 (Sec. 6.2). Dashed: Eq. (27) of W. Misener & H. E. Schlichting (2021).",
+  "legenda_pt": "Fração de envelope retida contra a massa do núcleo para temperaturas de equilíbrio de 500, 1.000, 1.500 e 2.000 kelvins, em escala logarítmica. As linhas cheias são o modelo de Inamdar; as pontilhadas, o mesmo modelo na faixa cinza, de envelopes abaixo de 1%, fora da validade declarada; as tracejadas, a fórmula de Misener e Schlichting (2021). Nos dois tratamentos, a fração retida cresce exponencialmente com a massa do núcleo e, a 1.000 K, chega a 1% de envelope em massas que diferem só 4%.",
+  "alt": "Gráfico com eixo vertical logarítmico de 10⁻¹² a 10 e área cinza abaixo de 0,01; quatro cores (roxo, azul, verde e amarelo), cada uma com uma linha cheia no alto, uma pontilhada e uma tracejada que sobem da esquerda para a direita.",
+  "credito": "Crédito: Inamdar (2026), preprint no arXiv (sem revisão por pares), arXiv:2612.22729 · CC BY 4.0"
+ },
+ {
+  "id": "fig11",
+  "arquivo": "imagens/fig11.png",
+  "rotulo_original": "Figure 11",
+  "pagina": 15,
+  "legenda_original": "Figure 11. Envelope mass fraction Xret = Matm/Mcore retained at 3 Gyr from the full history (td = 3 Myr, τ = 0.3 Myr). Contours: Xret = 10⁻³ (solid), 10⁻⁴ (dashed), and 0.01 (dotted; Sec. 6.2).",
+  "legenda_pt": "Mapa da fração de envelope que resta aos 3 bilhões de anos, em função do período orbital (horizontal) e da massa do núcleo (vertical), para planetas em volta de uma estrela como o Sol. As cores vão do azul, praticamente sem gás, ao amarelo, com até 10% da massa do núcleo. A linha cheia branca é o limiar de retenção adotado, um milésimo; a tracejada, um décimo de milésimo; a pontilhada, 1%. Em geral, a fronteira desce quando o período cresce: em órbitas mais longas e frias, núcleos menores guardam gás.",
+  "alt": "Mapa de cores em quadrículas, azul no canto inferior esquerdo e amarelo no alto à direita, com barra de cores vertical à direita; três linhas brancas, uma cheia, uma tracejada e uma pontilhada, descem da esquerda para a direita com rótulos escritos sobre elas.",
+  "credito": "Crédito: Inamdar (2026), preprint no arXiv (sem revisão por pares), arXiv:2612.22729 · CC BY 4.0"
+ }
+]

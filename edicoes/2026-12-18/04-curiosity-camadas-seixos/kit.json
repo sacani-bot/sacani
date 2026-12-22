@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "CURIOSITY",
+    "MARTE",
+    "NASA",
+    "MARS ODYSSEY",
+    "CRATERA GALE",
+    "MONTE SHARP",
+    "VALLE GRANDE",
+    "SEIXOS ESCUROS",
+    "ROCHAS SEDIMENTARES",
+    "LAMINAÇÃO",
+    "ESTRATIFICAÇÃO CRUZADA",
+    "SULFATOS",
+    "BOXWORK",
+    "MISHE MOKWA",
+    "SULLIVAN FIELD",
+    "CHEMCAM",
+    "LIBS",
+    "APXS",
+    "MAHLI",
+    "MASTCAM",
+    "DAN",
+    "ESPECTRÔMETRO DE NÊUTRONS",
+    "GELO EM MARTE",
+    "REDE DE RETRANSMISSÃO DE MARTE",
+    "NUVENS DE CREPÚSCULO",
+    "GEOLOGIA PLANETÁRIA",
+    "JIPE-ROBÔ",
+    "CENTRO GODDARD",
+    "SOL MARCIANO",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🪨 Na subida de uma montanha de Marte, o jipe Curiosity atravessou rochas que se desfazem em lascas, salpicadas de seixos escuros cuja origem a equipe da NASA ainda investiga.",
+    "manchete": "🚨 CURIOSITY CRUZA ROCHAS QUE SE DESFAZEM EM LASCAS, CERCADAS DE SEIXOS ESCUROS DE ORIGEM AINDA INCERTA 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra uma semana de trabalho do jipe Curiosity, da NASA, numa camada de rocha clara e laminada do monte Sharp, em Marte, que a erosão desfez em blocos de aparência lascada.",
+      "🔬 Em volta dos blocos há muitos seixos escuros. A equipe programou escovadas, mirou o laser em seixos e fotografou os blocos, mas ainda não sabe se eles se soltam da própria pedra ou vieram de outro lugar.",
+      "🛰️ O vídeo também lembra a despedida da Mars Odyssey, sonda que estudou Marte por 25 anos, retransmitiu dados dos jipes e ajudou a revelar o gelo escondido sob o solo marciano."
+    ],
+    "hashtags": [
+      "#Marte",
+      "#Curiosity",
+      "#NASA",
+      "#MarsOdyssey",
+      "#MonteSharp",
+      "#Geologia",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Curiosity cruza rochas em “massa folhada” salpicadas de seixos escuros",
+    "alternativos": [
+      "Seixos escuros de origem incerta intrigam a equipe do Curiosity em Marte",
+      "Curiosity cruza rochas lascadas na semana do adeus à Mars Odyssey"
+    ],
+    "linha_fina": "Diário da equipe no blog da NASA relata escovadas, laser e fotos numa camada de rocha lascada do monte Sharp, ainda sem resultados de análise.",
+    "meta_descricao": "Curiosity atravessa rochas lascadas salpicadas de seixos escuros no monte Sharp; a equipe da NASA ainda investiga de onde vêm essas pedrinhas.",
+    "slug": "curiosity-rochas-lascadas-seixos-escuros-marte",
+    "palavra_chave": "Curiosity",
+    "secundarias": [
+      "seixos escuros",
+      "Marte",
+      "monte Sharp",
+      "Mars Odyssey"
+    ],
+    "contagem_palavras": 831,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um jipe de seis rodas parecido com o Curiosity estende o braço robótico sobre um bloco de rocha clara e laminada, de bordas lascadas, cercado de areia ondulada e de pequenos seixos escuros espalhados, no fundo de um vale marciano entre morros em camadas, sob céu amarelado e empoeirado.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista bem de perto do chão marciano: placas finas de rocha clara empilhadas como folhas, algumas se soltando, com pedrinhas escuras de vários tamanhos pousadas em cima e outras ainda presas na rocha, sobre areia alaranjada.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, o céu do crepúsculo sobre a cratera Gale, com nuvens altas, finas e onduladas ainda iluminadas pelo Sol que já se pôs, acima de dois morros em camadas e de um pequeno jipe em silhueta no fundo do vale.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

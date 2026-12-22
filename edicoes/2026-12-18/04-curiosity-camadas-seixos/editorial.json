@@ -1,0 +1,152 @@
+{
+  "cartola": "MARTE · CURIOSITY",
+  "titulo": "Curiosity investiga seixos escuros de origem incerta na semana do adeus à Mars Odyssey",
+  "linha_fina": "Relato no blog da NASA descreve escovadas, disparos de laser e fotos numa camada de rocha lascada do monte Sharp, ainda sem resultados de análise",
+  "chamada_redes": "🪨 Na subida do monte Sharp, o Curiosity cruzou rochas que se desfazem em lascas, cercadas de seixos escuros cuja origem a equipe ainda investiga.\n🛰️ Na mesma semana, a NASA se despediu da Mars Odyssey, a sonda que ajudou a revelar o gelo escondido sob o solo marciano.\n#Marte #Curiosity #Geologia #Mars #NASA",
+  "tags_blog": [
+    "CURIOSITY",
+    "MARTE",
+    "NASA",
+    "MARS ODYSSEY",
+    "CRATERA GALE",
+    "MONTE SHARP",
+    "VALLE GRANDE",
+    "SEIXOS ESCUROS",
+    "ROCHAS SEDIMENTARES",
+    "LAMINAÇÃO",
+    "ESTRATIFICAÇÃO CRUZADA",
+    "SULFATOS",
+    "BOXWORK",
+    "MISHE MOKWA",
+    "SULLIVAN FIELD",
+    "CHEMCAM",
+    "LIBS",
+    "APXS",
+    "MAHLI",
+    "MASTCAM",
+    "DAN",
+    "ESPECTRÔMETRO DE NÊUTRONS",
+    "GELO EM MARTE",
+    "REDE DE RETRANSMISSÃO DE MARTE",
+    "NUVENS DE CREPÚSCULO",
+    "GEOLOGIA PLANETÁRIA",
+    "JIPE-ROBÔ",
+    "CENTRO GODDARD",
+    "SOL MARCIANO",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 5616,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Lucy Lim (Centro de Voo Espacial Goddard, NASA). Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles. NASA Science, blog da equipe do Curiosity, 17 de dezembro de 2026 (planejamento de 11 de dezembro)",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+      "papel": "texto de origem lido na íntegra; fonte de todas as citações de Lim e origem da imagem principal (Navcam, sol 5.102)"
+    },
+    {
+      "titulo": "Astrobiology.com. Mars Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles, 18 de dezembro de 2026",
+      "url": "https://astrobiology.com/2026/12/18/mars-curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+      "papel": "republicação que trouxe o tema à edição; conferida contra o original da NASA"
+    },
+    {
+      "titulo": "NASA Science Editorial Team. NASA’s 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science, 8 de dezembro de 2026",
+      "url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
+      "papel": "falha das rodas de reação, combustível e comando de fim de missão da Odyssey; origem da ilustração da sonda"
+    },
+    {
+      "titulo": "NASA Science. Mars Odyssey (página da missão)",
+      "url": "https://science.nasa.gov/mission/odyssey/",
+      "papel": "datas de lançamento, chegada e fim de missão, número de órbitas, recorde de longevidade, massa e missões atendidas"
+    },
+    {
+      "titulo": "NASA Science. Mars Odyssey Science Highlights",
+      "url": "https://science.nasa.gov/mission/odyssey/science-highlights/",
+      "papel": "mapeamento do gelo no primeiro metro do solo, confirmação pela Phoenix e uso dos dados no planejamento de missões humanas"
+    },
+    {
+      "titulo": "NASA Science. Mars Odyssey Science Instruments",
+      "url": "https://science.nasa.gov/mission/odyssey/science-instruments/",
+      "papel": "funcionamento do GRS, dos detectores de nêutrons e do HEND, resolução espacial e haste do sensor"
+    },
+    {
+      "titulo": "NASA/JPL/University of Arizona/Los Alamos National Laboratories. Global Map of Epithermal Neutrons (PIA03800), 28 de maio de 2002",
+      "url": "https://science.nasa.gov/photojournal/global-map-of-epithermal-neutrons/",
+      "papel": "mapa global de nêutrons epitérmicos e sua legenda; origem da figura"
+    },
+    {
+      "titulo": "NASA Science. Mars Relay Network",
+      "url": "https://science.nasa.gov/mars/mars-relay-network/",
+      "papel": "funcionamento da rede de retransmissão, volumes de dados por orbitador e fim da MAVEN"
+    },
+    {
+      "titulo": "NASA Science. Mars Science Laboratory: Curiosity Rover (página da missão)",
+      "url": "https://science.nasa.gov/mission/msl-curiosity/",
+      "papel": "datas de lançamento e pouso, porte, instrumentos e objetivo da missão"
+    },
+    {
+      "titulo": "NASA Science. Curiosity Science Instruments",
+      "url": "https://science.nasa.gov/mission/msl-curiosity/science-instruments/",
+      "papel": "especificações do DAN, do REMS, do APXS, da MAHLI, da ChemCam e da Mastcam"
+    },
+    {
+      "titulo": "NASA Science. Curiosity Reaches 1-Kilometer Elevation Gain, 26 de agosto de 2026",
+      "url": "https://science.nasa.gov/mars/curiosity-reaches-1-kilometer-elevation-gain/",
+      "papel": "marca de 1 quilômetro de subida e altura do monte Sharp"
+    },
+    {
+      "titulo": "NASA/JPL-Caltech/MSSS. Curiosity’s Panorama of ‘Mishe Mokwa’ Butte (PIA26807), 8 de dezembro de 2026",
+      "url": "https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte/",
+      "papel": "Valle Grande, altura de Mishe Mokwa e posição de Cordillera; origem da figura"
+    },
+    {
+      "titulo": "NASA/JPL-Caltech/University of Arizona. HiRISE Views Mount Sharp’s Boxwork (PIA26306), 18 de novembro de 2024",
+      "url": "https://science.nasa.gov/photojournal/hirise-views-mount-sharps-boxwork/",
+      "papel": "extensão e formação dos boxworks do monte Sharp"
+    },
+    {
+      "titulo": "Amelie Roberts (Johns Hopkins University). Curiosity Blog, Sols 5077-5083: Investigating the Layers, 3 de dezembro de 2026",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
+      "papel": "texto citado por Lim: camadas do morro Tolhuaca, estratificação cruzada e objetivo de reconstruir o clima antigo; origem da figura"
+    },
+    {
+      "titulo": "Catherine O’Connell-Cooper (University of New Brunswick). Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science, 3 de dezembro de 2026",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
+      "papel": "chegada aos boxworks, material escuro em Monkhead e Rossland, grupo GEO, plano de sete sóis e valor de imagens de ângulos diferentes"
+    },
+    {
+      "titulo": "Catherine O’Connell-Cooper (University of New Brunswick). Curiosity Blog, Sols 5010-5015: Checking out the Bands, 22 de setembro de 2026",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5010-5015-checking-out-the-bands/",
+      "papel": "Valle Grande, superfície de erosão, faixas do terreno, nódulos e pedra solta escuros e homenagem a Robert Sullivan em Sullivan Field"
+    },
+    {
+      "titulo": "Lucy Thompson (University of New Brunswick). Curiosity Blog, Sols 4845-4851: Bye-Bye Boxwork, Bye-Bye, 13 de abril de 2026",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4845-4851-bye-bye-boxwork-bye-bye/",
+      "papel": "saída do terreno dos boxworks em março de 2026"
+    },
+    {
+      "titulo": "Lucy Thompson (University of New Brunswick). Curiosity Blog, Sols 5022-5028: Cashing in at Cache Creek, 4 de outubro de 2026",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5022-5028-cashing-in-at-cache-creek/",
+      "papel": "nomes dos alvos por setor do mapa, distância percorrida, blocos na base de Cordillera e restrições de energia"
+    },
+    {
+      "titulo": "Abigail Fraeman (JPL). Curiosity Blog, Sols 5070-5076: The Return of the Polygons, 17 de novembro de 2026",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5072-5076-the-return-of-the-polygons/",
+      "papel": "volta à subida rumo à unidade dos yardangs"
+    },
+    {
+      "titulo": "Alex Innanen (York University). Curiosity Blog, Sols 5036-5042: Watching the Clouds Go By, 19 de outubro de 2026",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5036-5042-watching-the-clouds-go-by/",
+      "papel": "ano marciano 39, outono em Gale e temporada de nuvens de crepúsculo; origem da figura"
+    },
+    {
+      "titulo": "NASA. NASA’s Curiosity Rover Captures Colorful Clouds Drifting Over Mars, 11 de fevereiro de 2025",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-rover-captures-colorful-clouds-drifting-over-mars/",
+      "papel": "composição e altitude das nuvens marcianas, histórico das observações e fala de Mark Lemmon"
+    },
+    {
+      "titulo": "Benjamin Tutolo (University of Calgary). Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’, 21 de dezembro de 2026",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "papel": "semana seguinte (sóis 5.104 a 5.110), nomes do quadrângulo Cache Creek e restrição de energia"
+    }
+  ]
+}

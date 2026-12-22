@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "EXOPLANETAS",
+    "SUPER-TERRAS",
+    "MINI-NETUNOS",
+    "SUBNETUNOS",
+    "VALE DE RAIOS",
+    "ATMOSFERAS PLANETÁRIAS",
+    "PERDA DE ATMOSFERA",
+    "NÚMERO DE BERNOULLI",
+    "TERMODINÂMICA",
+    "DISCO PROTOPLANETÁRIO",
+    "HIDROGÊNIO E HÉLIO",
+    "VENTO DE PARKER",
+    "RAIO DE BONDI",
+    "RAIO DE HILL",
+    "PERDA DE MASSA MOVIDA PELO NÚCLEO",
+    "CORE-POWERED MASS LOSS",
+    "FOTOEVAPORAÇÃO",
+    "BOIL-OFF",
+    "FORMAÇÃO PLANETÁRIA",
+    "EVOLUÇÃO PLANETÁRIA",
+    "TELESCÓPIO KEPLER",
+    "NASA",
+    "ARXIV",
+    "PREPRINT",
+    "NIRAJ K. INAMDAR",
+    "ASTROFÍSICA",
+    "CIÊNCIA PLANETÁRIA",
+    "PLANETAS ROCHOSOS",
+    "MODELO TEÓRICO",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 Por que alguns planetas pouco maiores que a Terra guardam um envelope de gás e outros viram rocha quase nua? Um preprint teórico propõe uma resposta com um só número!",
+    "manchete": "🚨 CALOR CONTRA GRAVIDADE: UM SÓ NÚMERO PODE PREVER QUEM VIRA SUPER-TERRA OU MINI-NETUNO 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra o vale de raios, a escassez de planetas entre 1,5 e 2 raios terrestres nos dados do telescópio Kepler, e a pergunta que ele levanta: por que uns mundos guardam hidrogênio e hélio e outros não?",
+      "🏦 Você vai entender o número de Bernoulli como um extrato bancário do gás: o calor do núcleo paga a conta, mas o relógio corre, porque o planeta esfria, encolhe e o vento que leva o gás enfraquece. ⏳",
+      "📉 O vídeo acompanha um planeta simulado de 5 massas terrestres que perde quase todo o envelope em cerca de 20 milhões de anos e compara a inclinação prevista para o vale, −0,08, com a medida, −0,09. 📄"
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#SuperTerras",
+      "#MiniNetunos",
+      "#ValeDeRaios",
+      "#Astrofísica",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Mini-Netunos: modelo usa um só número para prever quem guarda a atmosfera",
+    "alternativos": [
+      "Super-Terras ou mini-Netunos? Calor contra gravidade decide, propõe estudo",
+      "Corrida contra o relógio separa super-Terras de mini-Netunos, sugere modelo"
+    ],
+    "linha_fina": "Preprint teórico do físico Niraj K. Inamdar usa o número de Bernoulli para unir os limites de energia e de tempo e chega perto da inclinação observada do vale de raios.",
+    "meta_descricao": "Mini-Netunos ou super-Terras? Modelo teórico usa o número de Bernoulli para prever quem guarda o gás; preprint sem revisão por pares.",
+    "slug": "mini-netunos-super-terras-numero-de-bernoulli-atmosfera",
+    "palavra_chave": "mini-Netunos",
+    "secundarias": [
+      "super-Terras",
+      "vale de raios",
+      "número de Bernoulli",
+      "exoplanetas"
+    ],
+    "contagem_palavras": 827,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de uma estrela jovem parecida com o Sol, cercada pelos restos ralos de um disco de gás e poeira que se desfaz, e, em primeiro plano, um planeta pouco maior que a Terra envolto numa atmosfera espessa e azulada de hidrogênio e hélio, com um fluxo tênue de gás escapando para o espaço, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração em corte de um planeta jovem, com o núcleo rochoso incandescente no centro, um envelope de gás com correntes de convecção em tons de laranja ao redor, uma camada externa mais fria e azulada e, no alto, gás acelerando para o espaço num vento que se afasta do planeta, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção artística de dois planetas em órbita de uma estrela amarela ao fundo: à esquerda, uma super-Terra de superfície rochosa escura, sem atmosfera visível; à direita, um mini-Netuno um pouco maior, envolto numa atmosfera espessa e enevoada de hidrogênio, sobre um campo estrelado, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}
