@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "TITÃ",
+    "METANIMINA",
+    "SATURNO",
+    "LUAS DE SATURNO",
+    "ATMOSFERA DE TITÃ",
+    "MESOSFERA",
+    "ALMA",
+    "NRAO",
+    "ASTROQUÍMICA",
+    "ASTROBIOLOGIA",
+    "QUÍMICA PREBIÓTICA",
+    "GLICINA",
+    "ADENINA",
+    "AMINOÁCIDOS",
+    "IMINAS",
+    "NITRILAS",
+    "CIANETO DE HIDROGÊNIO",
+    "RAIOS CÓSMICOS GALÁCTICOS",
+    "FOTOQUÍMICA",
+    "ESPECTROSCOPIA ROTACIONAL",
+    "RADIOASTRONOMIA",
+    "CASSINI-HUYGENS",
+    "DRAGONFLY",
+    "OCEANO SUBTERRÂNEO",
+    "MEIO INTERESTELAR",
+    "THE ASTROPHYSICAL JOURNAL LETTERS",
+    "ALEXANDER THELEN",
+    "DESERTO DO ATACAMA",
+    "TOLINAS",
+    "ORIGEM DA VIDA"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 Antenas no deserto do Atacama sintonizaram, na névoa alaranjada de Titã, uma molécula que pode levar a aminoácidos!",
+    "manchete": "🚨 TITÃ GUARDA NO CÉU UM POSSÍVEL INGREDIENTE DE AMINOÁCIDOS, MAS INGREDIENTE NÃO É VIDA 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra por que a sonda Cassini não conseguiu confirmar a metanimina em Titã e como as antenas do ALMA, no Chile, resolveram a dúvida ao sintonizar o “rádio” das moléculas. 📡",
+      "🧪 Você vai ver o que significam 0,1 a 1 parte por bilhão na mesosfera da lua, por que a molécula pode levar à glicina e à adenina e por que ingrediente não é vida. 🪐",
+      "☄️ E mais: por que os modelos com raios cósmicos exageram a produção da molécula, o que a reanálise da Cassini diz sobre o interior de Titã e o que a Dragonfly vai estudar nos anos 2030. 🚁"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Titã",
+      "#Metanimina",
+      "#ALMA",
+      "#Saturno",
+      "#Astrobiologia",
+      "#Astroquímica",
+      "#Astronomia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Metanimina, possível ‘tijolo’ de aminoácidos, está em Titã, diz estudo",
+    "alternativos": [
+      "Metanimina na atmosfera de Titã contraria modelos com raios cósmicos",
+      "Metanimina em Titã: ALMA mede de 0,1 a 1 parte por bilhão na mesosfera"
+    ],
+    "linha_fina": "Três linhas de rádio captadas pelo ALMA indicam de 0,1 a 1 parte por bilhão da molécula na mesosfera da lua de Saturno e mostram que os modelos com raios cósmicos exageram sua produção.",
+    "meta_descricao": "Metanimina, possível precursora da glicina e da adenina, soma 0,1 a 1 parte por bilhão na mesosfera de Titã, mostra estudo feito com o ALMA.",
+    "slug": "metanimina-tijolo-aminoacidos-tita-estudo",
+    "palavra_chave": "metanimina",
+    "secundarias": [
+      "atmosfera de Titã",
+      "molécula prebiótica",
+      "ALMA",
+      "raios cósmicos"
+    ],
+    "contagem_palavras": 824,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, Titã visto do espaço como uma esfera envolta em névoa alaranjada espessa, sem detalhes da superfície, com uma fina camada azulada de névoa no contorno da lua e Saturno com seus anéis ao fundo, iluminados de lado pelo Sol distante, sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a borda da atmosfera de Titã vista do espaço, com a curva da lua na parte de baixo, camadas de névoa alaranjada que ficam mais tênues com a altura e riscos finos e brilhantes representando raios cósmicos que descem do céu estrelado e atravessam as camadas, sem textos.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a margem de um lago de metano e etano líquidos na superfície de Titã, com a superfície do lago escura e lisa, uma praia de sedimentos orgânicos escuros, colinas baixas ao fundo e um céu alaranjado e enevoado de luz fraca e difusa, sem Saturno visível através da névoa e sem textos.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

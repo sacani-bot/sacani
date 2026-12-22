@@ -1,0 +1,77 @@
+{
+  "cartola": "ASTROQUÍMICA · TITÃ",
+  "titulo": "Metanimina em Titã: estudo publicado mede a molécula prebiótica e expõe falhas dos modelos com raios cósmicos",
+  "linha_fina": "Três linhas captadas pelo ALMA indicam de 0,1 a 1 parte por bilhão na mesosfera, mas a presença do ingrediente não prova que aminoácidos se formem ali",
+  "chamada_redes": "🪐 A metanimina, que pode levar à glicina e à adenina, está na atmosfera de Titã, de 0,1 a 1 parte por bilhão na mesosfera.\n📡 No estudo publicado na revista The Astrophysical Journal Letters, dados do ALMA indicam que modelos com raios cósmicos exageram a produção da molécula.\n🧪 Ingrediente presente ainda não é vida.\n#Titã #Astrobiologia #ALMA #Titan #Astrobiology",
+  "tags_blog": [
+    "TITÃ",
+    "METANIMINA",
+    "SATURNO",
+    "LUAS DE SATURNO",
+    "ATMOSFERA DE TITÃ",
+    "MESOSFERA",
+    "ALMA",
+    "NRAO",
+    "ASTROQUÍMICA",
+    "ASTROBIOLOGIA",
+    "QUÍMICA PREBIÓTICA",
+    "GLICINA",
+    "ADENINA",
+    "AMINOÁCIDOS",
+    "IMINAS",
+    "NITRILAS",
+    "CIANETO DE HIDROGÊNIO",
+    "RAIOS CÓSMICOS GALÁCTICOS",
+    "FOTOQUÍMICA",
+    "ESPECTROSCOPIA ROTACIONAL",
+    "RADIOASTRONOMIA",
+    "CASSINI-HUYGENS",
+    "DRAGONFLY",
+    "OCEANO SUBTERRÂNEO",
+    "MEIO INTERESTELAR",
+    "THE ASTROPHYSICAL JOURNAL LETTERS",
+    "ALEXANDER THELEN",
+    "DESERTO DO ATACAMA",
+    "TOLINAS",
+    "ORIGEM DA VIDA"
+  ],
+  "estimativa_palavras": 6234,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Detection of CH2NH on Titan (Thelen et al., The Astrophysical Journal Letters, 2026)",
+      "url": "https://doi.org/10.3847/2041-8213/aec21c",
+      "papel": "registro da publicação na revista (DOI registrado em 14 de dezembro de 2026); estágio de publicação"
+    },
+    {
+      "titulo": "Detection of CH2NH on Titan (manuscrito aceito, arXiv:2611.19063v1, 14 de novembro de 2026)",
+      "url": "https://arxiv.org/abs/2611.19063",
+      "papel": "fonte principal: texto integral lido para a reportagem, dados, falas do artigo e origem das seis figuras do artigo"
+    },
+    {
+      "titulo": "Stepping Stone to Amino Acids Discovered on Titan (NRAO, 14 de dezembro de 2026)",
+      "url": "https://public.nrao.edu/news/stepping-stone-to-amino-acids-discovered-on-titan/",
+      "papel": "falas de Alexander Thelen, definição de prebiótico, contexto sobre o interior de Titã, financiamento e ilustrações de M. Weiss"
+    },
+    {
+      "titulo": "Prebiotic Molecule Methanimine Detected In Titan's Atmosphere (Astrobiology.com, 19 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/19/confirmed-the-presence-of-methanimine-in-the-atmosphere-of-titan/",
+      "papel": "origem da pauta; ressalvas sobre o alcance da detecção e gráfico reproduzido"
+    },
+    {
+      "titulo": "NASA Study Suggests Saturn's Moon Titan May Not Have Global Ocean (NASA, 17 de dezembro de 2025)",
+      "url": "https://www.nasa.gov/solar-system/planets/saturn/saturn-moons/titan/nasa-study-suggests-saturns-moon-titan-may-not-have-global-ocean/",
+      "papel": "contexto sobre o interior de Titã, falas de Flavio Petricca e dados da Dragonfly"
+    },
+    {
+      "titulo": "Titan's strong tidal dissipation precludes a subsurface ocean (Petricca et al., Nature, 2025)",
+      "url": "https://doi.org/10.1038/s41586-025-09818-x",
+      "papel": "título, data, autoria e resumo da reanálise dos dados de rádio da Cassini"
+    },
+    {
+      "titulo": "Media Resources (NRAO)",
+      "url": "https://public.nrao.edu/media-resources/",
+      "papel": "política de uso das ilustrações do comunicado"
+    }
+  ]
+}

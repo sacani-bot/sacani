@@ -1,0 +1,77 @@
+{
+  "cartola": "EXOPLANETAS · JWST",
+  "titulo": "Modelos de nuvens reproduzem o céu dividido de Kepler-12b, mas só depois de apagar o mineral do rubi",
+  "linha_fina": "Simulações recriam a manhã nublada e a tarde limpa vistas pelo Webb se o óxido de alumínio sair das contas, e os autores não sabem por que ele sumiria",
+  "chamada_redes": "🌅 Em Kepler-12b, a luz que cruza o amanhecer chega ao Webb embaçada por nuvens de rocha; a do entardecer, limpa.\n🪐 Modelos com ventos de mais de 10 mil km/h recriam esse céu dividido, mas só quando o óxido de alumínio, o mineral do rubi, sai das contas.\n#Exoplanetas #JWST #JamesWebb #Exoplanets",
+  "tags_blog": [
+    "KEPLER-12B",
+    "JÚPITER QUENTE",
+    "EXOPLANETAS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NIRSPEC",
+    "MIRI",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "NUVENS DE EXOPLANETAS",
+    "MICROFÍSICA DE NUVENS",
+    "NUVENS MINERAIS",
+    "SILICATOS",
+    "FORSTERITA",
+    "ÓXIDO DE ALUMÍNIO",
+    "CORÍNDON",
+    "DIÓXIDO DE TITÂNIO",
+    "LIMBO DA MANHÃ",
+    "LIMBO DA TARDE",
+    "ACOPLAMENTO DE MARÉ",
+    "CORRENTE DE JATO",
+    "MODELO DE CIRCULAÇÃO GERAL",
+    "CARMA",
+    "PICASO",
+    "METALICIDADE",
+    "MISSÃO KEPLER",
+    "NASA",
+    "SPACE TELESCOPE SCIENCE INSTITUTE",
+    "UNIVERSIDADE DE MICHIGAN",
+    "THE ASTROPHYSICAL JOURNAL"
+  ],
+  "estimativa_palavras": 6341,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Interpreting Kepler-12b's Asymmetric NIRSpec/PRISM Transmission Spectrum with 2-D Microphysical Cloud Modeling (Kennedy et al., arXiv:2612.25445v1, 15 de dezembro de 2026; aceito para publicação no The Astrophysical Journal)",
+      "url": "https://arxiv.org/abs/2612.25445",
+      "papel": "fonte principal: texto integral lido para a reportagem, origem dos resultados, das citações traduzidas e das 14 figuras (CC BY-NC-ND 4.0)"
+    },
+    {
+      "titulo": "DOI do arXiv do artigo de Kennedy et al.",
+      "url": "https://doi.org/10.48550/arXiv.2612.25445",
+      "papel": "identificador permanente do preprint, conferido em doi.org"
+    },
+    {
+      "titulo": "JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b (Holmberg et al., arXiv:2611.41912v1, 30 de novembro de 2026; aceito no The Astrophysical Journal Letters)",
+      "url": "https://arxiv.org/abs/2611.41912",
+      "papel": "artigo de observação em que o estudo se apoia: datas e duração das visitas, temperaturas dos limbos, detecções de moléculas, metalicidade, variação de 50 ppm e comparação com outros planetas; usado só como apoio de texto, sem figuras"
+    },
+    {
+      "titulo": "NASA Exoplanet Archive, parâmetros padrão de Kepler-12 b",
+      "url": "https://exoplanetarchive.ipac.caltech.edu",
+      "papel": "distância do sistema e valores de raio e temperatura de equilíbrio do catálogo, citados como diferentes dos do artigo"
+    },
+    {
+      "titulo": "Kepler (NASA Science)",
+      "url": "https://science.nasa.gov/mission/kepler/",
+      "papel": "datas de lançamento e aposentadoria do telescópio Kepler e número de planetas descobertos"
+    },
+    {
+      "titulo": "Webb (NASA Science)",
+      "url": "https://science.nasa.gov/mission/webb/",
+      "papel": "data de lançamento e parceria do Telescópio Espacial James Webb"
+    },
+    {
+      "titulo": "Interpreting Kepler-12b's Asymmetric NIRSpec/PRISM Transmission Spectrum with 2-D Microphysical Cloud Modeling (Astrobiology.com, 19 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/19/interpreting-kepler-12bs-asymmetric-nirspec-prism-transmission-spectrum-with-2-d-microphysical-cloud-modeling/",
+      "papel": "post que pautou a matéria na edição; reproduz o resumo e o registro do arXiv"
+    }
+  ]
+}
