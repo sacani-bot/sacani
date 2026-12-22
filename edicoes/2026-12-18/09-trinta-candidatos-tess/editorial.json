@@ -1,0 +1,72 @@
+{
+  "cartola": "EXOPLANETAS · TESS",
+  "titulo": "Busca independente nos dados do TESS lista 30 candidatos a planeta em torno de anãs K e M",
+  "linha_fina": "Preprint de autor único, feito com agentes de IA, reconhece que pelo menos 28 dos 30 sinais já tinham registro público e não valida nenhum",
+  "chamada_redes": "🔭 Uma busca independente nos dados públicos do TESS reuniu 30 candidatos a planeta em anãs K e M, entre eles um possível subnetuno temperado a 187 anos-luz.\n🤖 O preprint, de autor único e feito com agentes de IA, admite que pelo menos 28 sinais já tinham registro público e não valida nenhum.\n#Exoplanetas #TESS #Exoplanets #Astronomia",
+  "tags_blog": [
+    "EXOPLANETAS",
+    "TESS",
+    "NASA",
+    "CANDIDATOS A PLANETA",
+    "ANÃS VERMELHAS",
+    "ANÃS K",
+    "ANÃS M",
+    "MÉTODO DO TRÂNSITO",
+    "CURVAS DE LUZ",
+    "SUBNETUNOS",
+    "PLANETAS DE PERÍODO ULTRACURTO",
+    "FALSOS POSITIVOS",
+    "BINÁRIAS ECLIPSANTES",
+    "TRICERATOPS",
+    "VALIDAÇÃO ESTATÍSTICA",
+    "GAIA DR3",
+    "GAIA DR4",
+    "ÓPTICA ADAPTATIVA",
+    "ARXIV",
+    "PREPRINT",
+    "INTELIGÊNCIA ARTIFICIAL",
+    "DADOS PÚBLICOS",
+    "OBJETOS DE INTERESSE DO TESS",
+    "EXOFOP",
+    "IMAGENS DE QUADRO INTEIRO",
+    "BOX LEAST SQUARES",
+    "TIC 38699429",
+    "ANÃ BRANCA",
+    "TELESCÓPIO KEPLER",
+    "CAÇA A PLANETAS"
+  ],
+  "estimativa_palavras": 6066,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Faschian, M. (2026). Thirty Planet Candidates around K and M Dwarfs from an Independent Search of TESS Light Curves. arXiv:2612.26493v1 [astro-ph.EP], enviado em 16 de dezembro de 2026; preprint sem revisão por pares",
+      "url": "https://doi.org/10.48550/arXiv.2612.26493",
+      "papel": "fonte primária: texto integral lido em PDF para a reportagem; origem de todos os dados, das citações e das cinco figuras, reproduzidas sob a licença CC BY 4.0"
+    },
+    {
+      "titulo": "Página do artigo no arXiv (arXiv:2612.26493)",
+      "url": "https://arxiv.org/abs/2612.26493",
+      "papel": "conferência da data de envio, do estágio de publicação (preprint, sem menção a revista), do campo de comentários e da licença"
+    },
+    {
+      "titulo": "Tabela legível por máquina dos 30 candidatos (candidates.csv, arquivo anexo do arXiv)",
+      "url": "https://arxiv.org/src/2612.26493v1/anc/candidates.csv",
+      "papel": "conferência dos parâmetros das tabelas de candidatos e de estrelas e cálculo, pela reportagem, da mediana dos raios e da contagem de períodos"
+    },
+    {
+      "titulo": "Velardo, F. e Conzo, G. (2026). Independent Detection and Gaia DR4 Statistical Validation of TIC 9066956 b (TIC 9066956.01). arXiv:2612.10001, enviado em 6 de dezembro de 2026; submetido à New Astronomy",
+      "url": "https://arxiv.org/abs/2612.10001",
+      "papel": "conferência do estágio de publicação e dos números do trabalho que validou TIC 9066956 b, usado no artigo como checagem externa"
+    },
+    {
+      "titulo": "TESS (Transiting Exoplanet Survey Satellite), NASA Science",
+      "url": "https://science.nasa.gov/mission/tess/",
+      "papel": "data de lançamento do satélite e total de planetas confirmados ou candidatos da missão até setembro de 2025"
+    },
+    {
+      "titulo": "Thirty Planet Candidates around K and M Dwarfs from an Independent Search of TESS Light Curves (Astrobiology.com, 18 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/18/thirty-planet-candidates-around-k-and-m-dwarfs-from-an-independent-search-of-tess-light-curves/",
+      "papel": "post que levou o estudo à edição; reproduz o resumo do artigo"
+    }
+  ]
+}

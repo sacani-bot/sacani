@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "EXOPLANETAS",
+    "TESS",
+    "NASA",
+    "CANDIDATOS A PLANETA",
+    "ANÃS VERMELHAS",
+    "ANÃS K",
+    "ANÃS M",
+    "MÉTODO DO TRÂNSITO",
+    "CURVAS DE LUZ",
+    "SUBNETUNOS",
+    "PLANETAS DE PERÍODO ULTRACURTO",
+    "FALSOS POSITIVOS",
+    "BINÁRIAS ECLIPSANTES",
+    "TRICERATOPS",
+    "VALIDAÇÃO ESTATÍSTICA",
+    "GAIA DR3",
+    "GAIA DR4",
+    "ÓPTICA ADAPTATIVA",
+    "ARXIV",
+    "PREPRINT",
+    "INTELIGÊNCIA ARTIFICIAL",
+    "DADOS PÚBLICOS",
+    "OBJETOS DE INTERESSE DO TESS",
+    "EXOFOP",
+    "IMAGENS DE QUADRO INTEIRO",
+    "BOX LEAST SQUARES",
+    "TIC 38699429",
+    "ANÃ BRANCA",
+    "TELESCÓPIO KEPLER",
+    "CAÇA A PLANETAS"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Trinta candidatos a planeta, uma busca feita com agentes de IA e uma pergunta: o que os dados públicos do TESS ainda guardam?",
+    "manchete": "🚨 BUSCA FEITA COM AGENTES DE IA NOS DADOS DO TESS REÚNE 30 CANDIDATOS A PLANETA EM ANÃS K E M 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como uma busca independente nas curvas de luz públicas do TESS, da NASA, chegou a 30 candidatos a planeta em torno de anãs K e M, estrelas menores e mais frias que o Sol.",
+      "🤖 Explica que o artigo, de autor único e sem revisão por pares, declara que busca, triagem, análise e texto foram feitos com agentes de inteligência artificial e que o autor não conferiu os detalhes técnicos por conta própria.",
+      "🪐 Mostra também por que nenhum dos 30 foi validado, que pelo menos 28 já tinham registro público e quais deles, como um candidato a subnetuno temperado a 187 anos-luz, aguardam telescópios em solo. 🔭"
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#TESS",
+      "#NASA",
+      "#CandidatosAPlaneta",
+      "#AnãsVermelhas",
+      "#InteligênciaArtificial",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Candidatos a planeta: busca no TESS reúne 30 em anãs K e M, diz estudo",
+    "alternativos": [
+      "Busca independente no TESS lista 30 candidatos a planeta em anãs K e M",
+      "Com agentes de IA, busca nos dados do TESS reúne 30 candidatos a planeta"
+    ],
+    "linha_fina": "Preprint de autor único, feito com agentes de inteligência artificial, admite que pelo menos 28 dos 30 sinais já tinham registro público e não valida nenhum deles.",
+    "meta_descricao": "Candidatos a planeta: busca com agentes de IA nos dados públicos do TESS reúne 30 em anãs K e M; ao menos 28 já tinham registro e nenhum foi validado.",
+    "slug": "candidatos-a-planeta-tess-anas-k-e-m-busca-independente",
+    "palavra_chave": "candidatos a planeta",
+    "secundarias": [
+      "TESS",
+      "anãs K e M",
+      "inteligência artificial",
+      "falsos positivos"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma anã vermelha pequena e alaranjada, com manchas escuras na superfície, ocupa o centro do quadro enquanto a silhueta escura de um planeta com cerca de um sexto do diâmetro da estrela cruza a frente de seu disco, contra um campo de estrelas fracas, sem textos nem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma grade de pixels quadrados muito ampliados, como num detector de câmera astronômica, em que a luz de duas estrelas próximas, uma alaranjada e brilhante e outra mais fraca e avermelhada, se espalha e se funde numa só mancha borrada, sem textos nem pessoas.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um pequeno observatório com a cúpula aberta no alto de um morro, sob um céu noturno limpo do hemisfério sul com a Via Láctea e as Nuvens de Magalhães visíveis, e o telescópio apontado para uma estrela vermelha fraca, sem textos nem pessoas.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "EXOPLANETAS",
+    "GAIA",
+    "GAIA DR4",
+    "TESS",
+    "ESA",
+    "NASA",
+    "UNIVERSIDADE DE WARWICK",
+    "ASTROMETRIA",
+    "MÉTODO DO TRÂNSITO",
+    "VELOCIDADE RADIAL",
+    "SUB-NETUNOS",
+    "SUPERTERRAS",
+    "SUPER-JÚPITERES",
+    "JÚPITERES QUENTES",
+    "JÚPITERES FRIOS",
+    "PLANETAS GIGANTES",
+    "FORMAÇÃO PLANETÁRIA",
+    "ARQUITETURA DE SISTEMAS PLANETÁRIOS",
+    "DISCO PROTOPLANETÁRIO",
+    "LINHA DE NEVE",
+    "METALICIDADE",
+    "ANÃS MARRONS",
+    "DESERTO DAS ANÃS MARRONS",
+    "RUWE",
+    "RAVEN",
+    "TAXA DE OCORRÊNCIA DE PLANETAS",
+    "ESTATÍSTICA BAYESIANA",
+    "MNRAS LETTERS",
+    "ARXIV",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 Onde o Gaia flagra um planeta gigante longe da estrela, o TESS encontra com mais frequência planetas quase colados a ela.",
+    "manchete": "🚨 GAIA E TESS APONTAM: ESTRELAS COM SUPER-JÚPITERES TÊM CERCA DE TRÊS VEZES MAIS CHANCE DE TER PLANETAS DE ÓRBITA CURTA 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como astrônomos da Universidade de Warwick cruzaram candidatos a planeta do TESS, da NASA, com gigantes detectados pela astrometria do Gaia DR4, da ESA, entre 2,1 milhões de estrelas parecidas com o Sol.",
+      "📊 Com base em 11 sistemas que têm os dois tipos de candidato, planetas de órbita curta aparecem cerca de 3,1 vezes mais em estrelas com gigantes do Gaia do que em estrelas semelhantes, com 99,7% de probabilidade de haver excesso no modelo estatístico.",
+      "🌌 O resultado favorece a ideia de que gigantes e planetas menores nascem juntos em discos ricos em sólidos. É um preprint, ainda sem revisão por pares, e a metalicidade das estrelas pode pesar na conta. 🔭"
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#Gaia",
+      "#GaiaDR4",
+      "#TESS",
+      "#ESA",
+      "#NASA",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Planetas de órbita curta são 3 vezes mais comuns com gigantes do Gaia",
+    "alternativos": [
+      "Planetas de órbita curta 'andam' com gigantes do Gaia, aponta estudo",
+      "Gaia DR4 e TESS ligam super-Júpiteres a planetas de órbita curta"
+    ],
+    "linha_fina": "Preprint da Universidade de Warwick cruza dados do TESS e do Gaia DR4 e favorece a ideia de que gigantes e planetas internos nascem juntos em discos ricos em sólidos.",
+    "meta_descricao": "Planetas de órbita curta são cerca de 3 vezes mais comuns em estrelas com gigantes do Gaia DR4 do que em similares, aponta preprint com dados do TESS.",
+    "slug": "planetas-orbita-curta-gigantes-gaia-dr4-tess",
+    "palavra_chave": "planetas de órbita curta",
+    "secundarias": [
+      "Gaia DR4",
+      "TESS",
+      "sub-Netunos",
+      "super-Júpiteres"
+    ],
+    "contagem_palavras": 818,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de um sistema planetário visto de fora, com uma estrela amarela parecida com o Sol no centro, um pequeno sub-Netuno azulado em órbita bem próxima passando diante do disco estelar e, ao longe, um super-Júpiter avermelhado de faixas escuras, sobre um fundo de estrelas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração em estilo de infográfico, sem texto, sobre fundo escuro: à esquerda, uma estrela acompanhada de um gigante distante e de um pequeno planeta próximo, ligados por uma linha fina; à direita, uma grade de dezenas de estrelas semelhantes, em tons mais apagados, representando as estrelas de controle.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, disco de gás e poeira em torno de uma estrela jovem, denso em grãos e gelo, com um planeta gigante em formação abrindo uma faixa escura na parte externa e pequenos planetas se condensando perto da estrela, iluminados pela luz alaranjada do centro.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

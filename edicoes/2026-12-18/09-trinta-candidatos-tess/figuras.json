@@ -1,0 +1,52 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 7,
+    "legenda_original": "Figure 1. Phase-folded light curves of the 30 candidates, binned to about one seventh of the transit duration (black points with standard errors). The shaded band marks the fitted transit duration T14. Data: SPOC two-minute PDCSAP flux where available, otherwise TESS-SPOC FFI PDCSAP flux (for TIC 306470257 SPOC two-minute and QLP data), folded on the ephemeris of the reference fit of each candidate. The light curves are those used in the vetting; no model is shown.",
+    "legenda_pt": "Os 30 candidatos, um painel por estrela, com número TIC e período no alto. Em cada um, os trânsitos usados na triagem foram empilhados sobre o mesmo instante central: o eixo horizontal conta as horas antes e depois do meio do trânsito, e o vertical mostra a variação do brilho em partes por mil. A faixa cinza marca a duração ajustada; os pontos pretos são médias com barras de erro, sem modelo sobreposto. Repare nas escalas: a queda chega a cerca de 25 partes por mil em TIC 38699429 e fica perto de 0,3 em TIC 264392845.",
+    "alt": "Grade de 30 pequenos gráficos em cinco linhas e seis colunas. Em cada um, pontos pretos com barras de erro formam uma linha horizontal que afunda no centro, dentro de uma faixa vertical cinza; cada painel tem um título com número TIC e período.",
+    "credito": "Crédito: Faschian (2026), preprint no arXiv (sem revisão por pares), arXiv:2612.26493 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 10,
+    "legenda_original": "Figure 2. Planet radius versus orbital period for the 30 candidates (red) and for TOIs with a TFOPWG disposition of confirmed (CP) or known planet (KP) (gray; TOI catalog of 2026 December 9).",
+    "legenda_pt": "Tamanho contra período orbital, os dois eixos em escala logarítmica: raio do planeta em raios terrestres, na vertical, e período em dias, na horizontal. Os círculos vermelhos, com barras de erro, são os 30 candidatos; os pontos cinza, os objetos de interesse do TESS que o grupo de acompanhamento da missão classifica como planetas confirmados ou já conhecidos, no catálogo de 9 de dezembro de 2026. Os candidatos ficam entre cerca de 1 e 3,4 raios terrestres, bem abaixo do aglomerado de gigantes quentes no alto, e chegam a períodos menores que um dia.",
+    "alt": "Gráfico de dispersão em escala logarítmica com centenas de pontos cinza pequenos, mais densos no alto ao centro, e 30 círculos vermelhos com barras de erro espalhados na metade de baixo, da esquerda para a direita.",
+    "credito": "Crédito: Faschian (2026), preprint no arXiv (sem revisão por pares), arXiv:2612.26493 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 10,
+    "legenda_original": "Figure 3. Effective temperature and radius of the candidate hosts (blue), compared with the hosts of TOIs with a CP or KP disposition (gray).",
+    "legenda_pt": "As estrelas hospedeiras no plano temperatura contra tamanho: temperatura efetiva em kelvins no eixo horizontal, decrescendo para a direita, e raio da estrela em raios solares no vertical. Os círculos azuis, com barras de erro, são as 30 hospedeiras; os pontos cinza, as estrelas com planetas confirmados ou conhecidos do catálogo do TESS. As azuis ocupam a ponta fria e pequena da sequência, de cerca de 5.100 a 2.900 K e de 0,83 a 0,17 raio solar, território das anãs K e M; a nuvem cinza se concentra em estrelas mais quentes e maiores, parecidas com o Sol.",
+    "alt": "Gráfico de dispersão em que pontos cinza formam uma faixa diagonal que desce da esquerda para a direita; 30 círculos azuis com barras de erro horizontais ocupam a parte inferior direita dessa faixa.",
+    "credito": "Crédito: Faschian (2026), preprint no arXiv (sem revisão por pares), arXiv:2612.26493 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 11,
+    "legenda_original": "Figure 4. Examples of light-curve vetting. Top: TIC 38699429 (TESS-SPOC FFI PDCSAP, sectors 1–69): folded transit with the MCMC model (left), odd and even transits (middle) and the light curve around phase 0.5 (right). Bottom: test of the USP candidate TIC 137499615 (P = 0.99192 d) for one-day systematics: BLS fine scan around 1 d (left), box depth as a function of time of day and of time since the start of the TESS orbit (middle), and the depth at the candidate ephemeris in the common-mode light curve of 310 field stars compared with the target (right).",
+    "legenda_pt": "Dois exemplos de testes. Em cima, TIC 38699429: o trânsito dobrado com o modelo ajustado em vermelho; os trânsitos pares (azul) e ímpares (laranja), de profundidades compatíveis, como se espera de um planeta; e a fase oposta, sem eclipse secundário. Embaixo, o candidato ultracurto TIC 137499615, de 0,99192 dia, testado contra falsos sinais de um dia: o pico da busca fica fora de 1 dia e do dia sideral; a profundidade é medida por hora do dia e por momento da órbita; e estrelas do campo (azul e verde) não repetem o sinal do alvo (vermelho).",
+    "alt": "Seis gráficos em duas linhas. Em cima: uma queda profunda com curva vermelha ajustada; pontos azuis e laranja sobrepostos; e pontos cinza espalhados em torno de uma linha vermelha horizontal. Embaixo: um espectro ruidoso com um pico marcado por triângulo vermelho perto de linhas tracejadas; pontos azuis e laranja com barras de erro agrupados em faixas; e estrelas vermelhas acima de círculos azuis e quadrados verdes perto de zero.",
+    "credito": "Crédito: Faschian (2026), preprint no arXiv (sem revisão por pares), arXiv:2612.26493 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 12,
+    "legenda_original": "Figure 5. Example of the pixel-level analysis for TIC 229688275, where the M dwarf TIC 229688276 (28.8″ NE, ∆T = 4.4) would need a 5.5% eclipse to produce the signal. Top: difference image divided by its uncertainty and out-of-transit image for one sector (sector 58; white cross: target; red cross: neighbor; circles: Gaia DR3 sources), and the free position of the difference-image source for each sector block. Bottom: intrinsic depth of the neighbor per block in a joint fit with the target (measured 0.01 ± 0.47%, versus 5.5% required), the projection of the centroid shift onto the target–neighbor direction for different sky orientations of the pixel grid, and light curves of the target aperture, of the neighbor’s pixel and of the two half-apertures.",
+    "legenda_pt": "Teste para saber de qual estrela vem o sinal. TIC 229688275 tem uma anã M vizinha a 28,8 segundos de arco, que precisaria escurecer 5,5% para imitar o trânsito. Em cima: a imagem de diferença e a imagem fora do trânsito do setor 58 (cruz branca: alvo; X vermelho: vizinha; círculos: fontes do Gaia) e a posição da fonte do sinal em cada bloco de setores, agrupada em torno do alvo. Embaixo: a profundidade atribuída à vizinha, 0,01 ± 0,47%, longe dos 5,5% exigidos; o desvio do centroide; e curvas de luz de pixels e de meias-aberturas.",
+    "alt": "Seis painéis em duas linhas. Em cima: dois mapas quadriculados de pixels, um em tons de verde, azul e amarelo e outro quase todo roxo-escuro, com cruz branca, X vermelho e pequenos círculos; e um gráfico com pontos azuis agrupados perto de uma cruz vermelha. Embaixo: pontos pretos com barras de erro sob uma linha vermelha tracejada; quatro pontos coloridos, três deles perto de zero; e quatro curvas de luz coloridas empilhadas, cortadas por uma faixa cinza vertical.",
+    "credito": "Crédito: Faschian (2026), preprint no arXiv (sem revisão por pares), arXiv:2612.26493 · CC BY 4.0"
+  }
+]
