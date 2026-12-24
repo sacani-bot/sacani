@@ -1,0 +1,62 @@
+{
+  "cartola": "EXOPLANETAS · JAMES WEBB",
+  "titulo": "Espectro plano do James Webb deixa três cenários para a superterra quente HD 15337 b",
+  "linha_fina": "Último alvo do programa COMPASS não mostra sinal de gás, e a análise exclui que o planeta guarde hoje uma atmosfera leve, rica em hidrogênio",
+  "chamada_redes": "🔭 O James Webb observou a superterra HD 15337 b, a 146 anos-luz, e encontrou um espectro plano, sem sinal de gás.\n🪐 Dados e modelos deixam três cenários para esse mundo escaldante: envelope primordial pesado, mundo de vapor ou rocha nua.\n#JamesWebb #Exoplanetas #SuperEarth #Astronomia",
+  "tags_blog": [
+    "JAMES WEBB",
+    "JWST",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "NIRSPEC",
+    "G395H",
+    "COMPASS",
+    "HD 15337 B",
+    "HD 15337 C",
+    "TOI-402",
+    "SUPERTERRA",
+    "SUBNETUNO",
+    "EXOPLANETAS",
+    "ATMOSFERA DE EXOPLANETAS",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "VALE DE RAIOS",
+    "METALICIDADE",
+    "ESCAPE ATMOSFÉRICO",
+    "FOTOEVAPORAÇÃO",
+    "MUNDO DE VAPOR",
+    "ROCHA NUA",
+    "ANÃ LARANJA",
+    "TESS",
+    "NASA",
+    "UNIVERSIDADE DA CALIFÓRNIA EM SANTA CRUZ",
+    "STSCI",
+    "THE ASTRONOMICAL JOURNAL",
+    "ASTROBIOLOGIA",
+    "TOI-421 B",
+    "DIÓXIDO DE CARBONO",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 6211,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Gagnebin, A., Batalha, N. E., Gordon, T. A., et al. (2026). JWST COMPASS: NIRSpec/G395H Observations of super-Earth HD 15337 b. The Astronomical Journal, 173, 26 (volume datado de 2027). DOI 10.3847/1538-3881/aec13a. Versão consultada: arXiv:2612.35361v1 (CC BY 4.0)",
+      "url": "https://doi.org/10.3847/1538-3881/aec13a",
+      "papel": "texto integral lido para a reportagem (versão dos autores no arXiv, 28 páginas, com tabelas e apêndice) e origem das 16 figuras"
+    },
+    {
+      "titulo": "Registro do artigo no arXiv: arXiv:2612.35361 [astro-ph.EP], enviado em 21 de dezembro de 2026",
+      "url": "https://arxiv.org/abs/2612.35361",
+      "papel": "data de envio, versão única (v1), licença CC BY 4.0 e referência da revista (volume 173, artigo 26)"
+    },
+    {
+      "titulo": "NASA Exoplanet Archive: sistema HD 15337 (tabela composta e parâmetros de cada trabalho)",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%2015337",
+      "papel": "distância da estrela (44,8 parsecs), ano, método e instalação da descoberta (trânsito, satélite TESS) e tipo espectral, dados que não estão no artigo"
+    },
+    {
+      "titulo": "Astrobiology.com (23 de dezembro de 2026). JWST COMPASS: NIRSpec/G395H Observations Of Super-Earth HD 15337 b",
+      "url": "https://astrobiology.com/2026/12/23/jwst-compass-nirspec-g395h-observations-of-super-earth-hd-15337-b/",
+      "papel": "post de origem, que reproduz o resumo e o registro do arXiv com links para o arXiv e para o DOI da revista"
+    }
+  ]
+}

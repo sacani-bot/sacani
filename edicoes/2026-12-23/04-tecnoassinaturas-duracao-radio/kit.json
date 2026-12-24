@@ -1,0 +1,93 @@
+{
+ "tags_maiusculas": [
+  "SETI",
+  "TECNOASSINATURAS",
+  "TECHNOSIGNATURES",
+  "BUSCA POR INTELIGÊNCIA EXTRATERRESTRE",
+  "VIDA EXTRATERRESTRE",
+  "CIVILIZAÇÕES EXTRATERRESTRES",
+  "EQUAÇÃO DE DRAKE",
+  "PARADOXO DE FERMI",
+  "BREAKTHROUGH LISTEN",
+  "TELESCÓPIO GREEN BANK",
+  "RADIOTELESCÓPIO PARKES",
+  "RADIOASTRONOMIA",
+  "SINAIS DE BANDA ESTREITA",
+  "BANDA L",
+  "CADÊNCIA ABACAD",
+  "HAYATO SHIMABUKURO",
+  "UNIVERSIDADE DE YUNNAN",
+  "UNIVERSIDADE DE NAGOYA",
+  "ESTATÍSTICA BAYESIANA",
+  "CADEIA DE MARKOV",
+  "DISTRIBUIÇÃO DE WEIBULL",
+  "CAPTURA E RECAPTURA",
+  "DURAÇÃO DAS CIVILIZAÇÕES",
+  "SINAL WOW",
+  "MEERKAT",
+  "DEEP SPACE NETWORK",
+  "RESULTADO NULO",
+  "ARXIV",
+  "ASTROBIOLOGIA",
+  "ASTRONOMIA"
+ ],
+ "meta_texto": {
+  "chamada": "📡 Um sinal de rádio que some na segunda escuta de uma estrela acabou de vez ou o transmissor só desligou? Com duas escutas, diz um estudo, não há como saber.",
+  "manchete": "🚨 SINAL SUMIU? ESTUDO PROPÕE OUVIR CADA ESTRELA TRÊS VEZES PARA SABER SE ELE SÓ DESLIGOU 🚨",
+  "paragrafos": [
+   "🔭 O vídeo mostra por que duas escutas nunca bastam: no modelo de Hayato Shimabukuro, uma população de transmissores que ligam e desligam tem uma gêmea sempre ligada que produz exatamente as mesmas contagens.",
+   "📡 Você vai ver como a terceira escuta resolve o impasse, com a lógica de quem anilha aves, e por que, nos dados do Breakthrough Listen, o limite de 2,67% para transmissores constantes vira 25,4% para os que piscam e ficam ligados 30% do tempo.",
+   "🧮 No fim, o vídeo mostra as simulações: três visitas acertam a regra de duração em 82,2% dos levantamentos simulados, contra 17,5% com duas. O estudo ainda não foi revisado por pares. 👽"
+  ],
+  "hashtags": [
+   "#SETI",
+   "#Tecnoassinaturas",
+   "#BreakthroughListen",
+   "#EquaçãoDeDrake",
+   "#VidaExtraterrestre",
+   "#Radioastronomia",
+   "#Astrobiologia",
+   "#Astronomia",
+   "#SpaceToday"
+  ]
+ },
+ "seo": {
+  "titulo": "Tecnoassinaturas: 'escuta do meio' diria se o sinal pausou, diz estudo",
+  "alternativos": [
+   "SETI: três escutas por estrela diriam se um sinal pausou ou acabou",
+   "Estudo propõe medir duração de tecnoassinaturas com três visitas por alvo"
+  ],
+  "linha_fina": "Preprint de Hayato Shimabukuro relê o silêncio de 882 alvos do Breakthrough Listen e mostra, com teoria e simulações, que a escuta do meio isola o liga-desliga do transmissor.",
+  "meta_descricao": "Tecnoassinaturas: com teoria e simulações, preprint mostra que ouvir cada alvo três vezes separaria transmissor em pausa de outro calado de vez.",
+  "slug": "tecnoassinaturas-seti-radio-tres-escutas-duracao",
+  "palavra_chave": "tecnoassinaturas",
+  "secundarias": [
+   "SETI",
+   "Breakthrough Listen",
+   "equação de Drake",
+   "Green Bank Telescope"
+  ],
+  "contagem_palavras": 816,
+  "contagem_paragrafos": 18
+ },
+ "briefing_imagens": [
+  {
+   "n": 1,
+   "posicao": "abertura",
+   "cena": "Em formato 16:9, um grande radiotelescópio de prato único, branco e com estrutura treliçada, apontado para uma estrela brilhante num céu noturno limpo sobre colinas arborizadas, com três arcos tênues de ondas de rádio vindos da estrela, o do meio apagado, sem pessoas.",
+   "paragrafo": "antes do parágrafo 1"
+  },
+  {
+   "n": 2,
+   "posicao": "meio",
+   "cena": "Em formato 16:9, ilustração de uma faixa de seis quadros de escuta sobre fundo de céu estrelado, três voltados para a mesma estrela amarela alternados com três campos vazios de referência, e um traço vertical fino de sinal de banda estreita aceso no primeiro e no último quadro da estrela e ausente no do meio, sem pessoas.",
+   "paragrafo": "antes do parágrafo 11"
+  },
+  {
+   "n": 3,
+   "posicao": "parte final",
+   "cena": "Em formato 16:9, dezenas de antenas parabólicas espalhadas por um campo aberto e seco ao entardecer, voltadas para a faixa da Via Láctea que surge no céu, com milhares de estrelas marcadas por pequenos círculos tênues, como alvos de um grande levantamento, sem pessoas.",
+   "paragrafo": "antes do parágrafo 16"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "CURIOSITY",
+    "MARTE",
+    "NASA",
+    "JPL",
+    "OPPORTUNITY",
+    "RECORDE DE LONGEVIDADE",
+    "MISSÃO MAIS LONGA",
+    "SOL MARCIANO",
+    "SELFIE EM MARTE",
+    "AUTORRETRATO",
+    "MAHLI",
+    "MASTCAM",
+    "BRAÇO ROBÓTICO",
+    "CRATERA GALE",
+    "MONTE SHARP",
+    "VALLE GRANDE",
+    "CORDILLERA",
+    "MORRO TESTEMUNHO",
+    "NAZCA",
+    "PERSEVERANCE",
+    "SPIRIT",
+    "VIKING 1",
+    "MARS ODYSSEY",
+    "MARS RECONNAISSANCE ORBITER",
+    "MALIN SPACE SCIENCE SYSTEMS",
+    "JOSEPH CARSTEN",
+    "JIPE-ROBÔ",
+    "EXPLORAÇÃO DE MARTE",
+    "MARS SCIENCE LABORATORY",
+    "PLANETA VERMELHO"
+  ],
+  "meta_texto": {
+    "chamada": "🏆 Recorde em Marte: depois de 5.112 sóis, o Curiosity se tornou a missão que mais tempo operou na superfície do planeta e comemorou com uma selfie!",
+    "manchete": "🚨 CURIOSITY PASSA O OPPORTUNITY E VIRA A MISSÃO MAIS LONGA NA SUPERFÍCIE DE MARTE 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra como o jipe Curiosity, da NASA, chegou a 5.112 sóis em 23 de dezembro de 2026, um dia marciano a mais que o Opportunity, e virou a missão mais longa na superfície de Marte.",
+      "📸 Você vai ver a primeira selfie do jipe em cinco anos, montada com 57 imagens da câmera MAHLI e fotos da Mastcam, com o Curiosity coberto de poeira no Valle Grande, na subida do monte Sharp.",
+      "🦾 O vídeo explica ainda como a equipe poupou os freios do braço robótico, por que o Opportunity silenciou numa tempestade de poeira em 2018 e para onde o Curiosity segue agora."
+    ],
+    "hashtags": [
+      "#Curiosity",
+      "#Marte",
+      "#NASA",
+      "#Opportunity",
+      "#Mars",
+      "#MarsRover",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Curiosity vira a missão mais longa na superfície de Marte e faz selfie",
+    "alternativos": [
+      "Com 5.112 sóis, Curiosity passa o Opportunity e faz nova selfie em Marte",
+      "Jipe Curiosity bate o recorde de missão mais longa na superfície marciana"
+    ],
+    "linha_fina": "Com 5.112 sóis em 23 de dezembro de 2026, um a mais que o Opportunity, o jipe da NASA marcou a data com a primeira selfie em cinco anos, feita poupando os freios do braço.",
+    "meta_descricao": "Com 5.112 sóis, um a mais que o Opportunity, o Curiosity virou a missão mais longa na superfície de Marte e fez sua 1ª selfie em 5 anos.",
+    "slug": "curiosity-missao-mais-longa-na-superficie-de-marte",
+    "palavra_chave": "Curiosity",
+    "secundarias": [
+      "missão mais longa na superfície de Marte",
+      "Opportunity",
+      "sol marciano",
+      "cratera Gale"
+    ],
+    "contagem_palavras": 831,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um jipe de seis rodas parecido com o Curiosity, coberto de poeira avermelhada e visto de lado a meia distância, atravessa um vale de placas de rocha clara entre morros de topo achatado, com a borda distante de uma cratera esmaecida pela névoa sob o céu amarelado de Marte.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração do braço robótico articulado de um jipe marciano erguido acima do próprio veículo, com uma pequena câmera na torre da ponta voltada para o convés empoeirado e contornos translúcidos sugerindo as várias posições do braço, sobre chão de rocha clara e areia avermelhada.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um jipe menor, de seis rodas e painéis solares abertos cobertos de poeira, parado numa encosta rochosa de Marte enquanto uma tempestade de poeira escurece o céu e reduz o Sol a um disco pálido.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

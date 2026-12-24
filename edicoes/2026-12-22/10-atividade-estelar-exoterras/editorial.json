@@ -1,0 +1,57 @@
+{
+  "cartola": "EXOPLANETAS · ATIVIDADE ESTELAR",
+  "titulo": "Tese da Universidade do Porto enfrenta o tremor das estrelas que esconde planetas do tamanho da Terra",
+  "linha_fina": "José Rodrigues reúne resultados de 2022 a 2025, entre eles um planeta que escapou ao processamento oficial do TESS e a superterra TOI-512 b",
+  "chamada_redes": "🌞 Manchas e convecção fazem a velocidade de uma estrela variar metros por segundo. Uma Terra faria o Sol balançar 9 cm/s.\n🔭 Na tese defendida no Porto, José Rodrigues revisita o planeta que escapou ao processamento oficial do TESS e a superterra TOI-512 b, pesada com o ESPRESSO.\n#Exoplanetas #AtividadeEstelar #ESPRESSO #Exoplanets #TESS",
+  "tags_blog": [
+    "EXOPLANETAS",
+    "ATIVIDADE ESTELAR",
+    "VELOCIDADE RADIAL",
+    "TRÂNSITO PLANETÁRIO",
+    "TESS",
+    "ESPRESSO",
+    "HARPS",
+    "HARPS-N",
+    "VERY LARGE TELESCOPE",
+    "OBSERVATÓRIO EUROPEU DO SUL",
+    "UNIVERSIDADE DO PORTO",
+    "INSTITUTO DE ASTROFÍSICA E CIÊNCIAS DO ESPAÇO",
+    "JOSÉ RODRIGUES",
+    "TESE DE DOUTORADO",
+    "FULMAR",
+    "TOI-512 B",
+    "HD 23472",
+    "TOI-469",
+    "SUPERTERRAS",
+    "SUBNETUNOS",
+    "SUPER-MERCÚRIOS",
+    "VALE DE RAIOS",
+    "DESERTO DE NETUNO",
+    "MANCHAS ESTELARES",
+    "FÁCULAS",
+    "SUPERGRANULAÇÃO",
+    "ANÁLOGOS DA TERRA",
+    "TELESCÓPIO SOLAR POET",
+    "PLATO",
+    "ANÃS LARANJAS"
+  ],
+  "estimativa_palavras": 6640,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Mitigating stellar activity to characterise Earth-sized exoplanets (José Rodrigues, tese de doutorado, Universidade do Porto, arXiv:2612.29777v1, enviada ao arXiv em 17 de dezembro de 2026)",
+      "url": "https://arxiv.org/abs/2612.29777",
+      "papel": "fonte principal: texto integral lido para a reportagem, dados, falas do autor e origem das 46 figuras; registro do arXiv com a data da defesa e a licença"
+    },
+    {
+      "titulo": "TOI-512: A super-Earth transiting a K-type star discovered by TESS and ESPRESSO (Rodrigues et al., Astronomy & Astrophysics 695, A237, 2025; versão aceita no arXiv:2502.14472)",
+      "url": "https://arxiv.org/abs/2502.14472",
+      "papel": "conferência dos dados do capítulo 4 e do estágio de publicação do artigo (recebido em novembro de 2024, aceito em fevereiro de 2025)"
+    },
+    {
+      "titulo": "Mitigating Stellar Activity To Characterise Earth-Sized Exoplanets (Astrobiology.com, 22 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/22/mitigating-stellar-activity-to-characterise-earth-sized-exoplanets/",
+      "papel": "origem da pauta; reproduz o resumo e o registro da tese no arXiv"
+    }
+  ]
+}

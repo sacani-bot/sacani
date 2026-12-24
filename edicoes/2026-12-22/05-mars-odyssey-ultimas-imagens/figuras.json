@@ -1,0 +1,52 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1 do comunicado (imagem principal)",
+    "pagina": 1,
+    "legenda_original": "These three images were some of the last views of the Martian surface captured by NASA’s 2001 Mars Odyssey orbiter before it entered safe mode on Nov. 6, 2026. The center image shows Mount Sharp at the bottom of the frame and the rim of Gale Crater at the top. Credit: NASA/JPL-Caltech/ASU",
+    "legenda_pt": "Três tiras em preto e branco da câmera THEMIS, divulgadas pela NASA em 21 de dezembro de 2026 como algumas das últimas vistas da superfície de Marte feitas pela 2001 Mars Odyssey antes de a sonda entrar em modo de segurança, no início de novembro de 2026. Na tira do centro, o monte Sharp ocupa a parte de baixo do quadro e a borda da cratera Gale aparece no alto. É a região onde trabalha o jipe Curiosity, embora o local do jipe não tenha sido captado. A tira da esquerda mostra uma cratera em terreno salpicado de crateras menores, e a da direita, outra cratera com uma mancha clara que a NASA identifica como dunas de areia detectadas pela câmera sensível ao calor.",
+    "alt": "Três tiras inclinadas de terreno marciano em tons de cinza, lado a lado sobre fundo preto: à esquerda, uma cratera de borda clara em chão áspero; no centro, relevo acidentado no alto e embaixo, com uma planície lisa no meio; à direita, uma grande cratera com uma mancha muito clara na parte de baixo do seu interior.",
+    "credito": "Crédito: NASA/JPL-Caltech/ASU (2026) · imagem da NASA, uso livre com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "PIA03481 (Photojournal), apresentada na página da missão como “Odyssey’s First Science Image”",
+    "pagina": 1,
+    "legenda_original": "This visible-light image, taken by the thermal emission imaging system's camera on NASA's 2001 Mars Odyssey spacecraft, shows the highly fractured, faulted and deformed Acheron Fossae region of Mars. The scarps visible in this image are approximately one kilometer (3,300 feet) high, based on topography derived from the laser altimeter instrument on Mars Global Surveyor. Dark streaks only 50 meters (164 feet) across can be seen on some of the cliff faces. These streaks may be formed when the pervasive dust mantle covering this region gives way on steep slopes to create dust avalanches. The image also shows impact craters as small as 500 meters (1,640 feet) in diameter, as well as smooth and textured plains. Acheron Fossae is located 1,050 kilometers (650 miles) north of the large shield volcano Olympus Mons. This image covers an area about 18 by 9 kilometers (11 by 6 miles) centered at 37 degrees north, 131 degrees west. North is to the top of this image, which was acquired on February 19,2002, at about 3:15 p.m. local Martian time. Credits: NASA/JPL/Arizona State University",
+    "legenda_pt": "A região de Acheron Fossae, em Marte, em imagem de luz visível da câmera THEMIS obtida em 19 de fevereiro de 2002, por volta das 15h15 no horário local marciano, e apresentada pela NASA na página da missão como a primeira imagem científica da Odyssey. As escarpas desse terreno fraturado e falhado têm cerca de 1 quilômetro de altura, e a imagem cobre uma área de aproximadamente 18 por 9 quilômetros, com o norte para cima. Quase 25 anos separam este quadro das últimas vistas da superfície enviadas pela sonda.",
+    "alt": "Imagem em tons de cinza de uma faixa clara e alongada, em diagonal, ladeada por escarpas, sombras escuras e terreno enrugado, com estrias finas e escuras sobre a faixa clara e uma cratera arredondada no canto inferior direito.",
+    "credito": "Crédito: NASA/JPL/Arizona State University (2002), PIA03481 · imagem da NASA, uso livre com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Imagem principal do comunicado da NASA de 6 de junho de 2025 (nº 2025-077)",
+    "pagina": 1,
+    "legenda_original": "Arsia Mons, an ancient Martian volcano, was captured before dawn on May 2, 2025, by NASA’s 2001 Mars Odyssey orbiter while the spacecraft was studying the Red Planet’s atmosphere, which appears here as a greenish haze. Credit: NASA/JPL-Caltech/ASU",
+    "legenda_pt": "O vulcão Arsia Mons desponta acima de um manto de nuvens, visto de lado pela câmera THEMIS antes do amanhecer de 2 de maio de 2025, com a Odyssey girada para olhar o horizonte em vez do chão. Segundo a NASA, a faixa esverdeada acima das nuvens é a atmosfera marciana. Com 20 quilômetros de altura, o vulcão é o mais nublado dos três que formam os Tharsis Montes.",
+    "alt": "Panorama do horizonte de Marte: o cume escuro e arredondado de um vulcão emerge de um mar de nuvens brancas; acima, uma faixa fina e esverdeada de atmosfera e, no alto, o negro do espaço.",
+    "credito": "Crédito: NASA/JPL-Caltech/ASU (2025) · imagem da NASA, uso livre com crédito"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Imagem do comunicado da NASA de 8 de junho de 2020 (nº 2020-106)",
+    "pagina": 1,
+    "legenda_original": "Six views of the Martian moon Phobos captured by NASA’s Odyssey orbiter as of March 2020. The orbiter’s THEMIS camera is used to measure temperature variations that suggest what kind of material the moon is made of. Credits: NASA/JPL-Caltech/ASU/NAU",
+    "legenda_pt": "Seis vistas térmicas de Fobos, uma das duas luas de Marte, obtidas pela câmera THEMIS entre 29 de setembro de 2017 e 27 de março de 2020, com a Odyssey virada para apontar a câmera para a lua. As imagens infravermelhas foram coloridas segundo a temperatura, numa escala de −123 °C (violeta) a 27 °C (vermelho), e sobrepostas a imagens em luz visível feitas ao mesmo tempo. A exceção é a vista do eclipse de 25 de fevereiro de 2020, gerada por computador para mostrar como Fobos pareceria se não estivesse inteiramente na sombra de Marte.",
+    "alt": "Seis imagens de Fobos sobre fundo preto, em duas fileiras, coloridas do violeta ao vermelho conforme a temperatura e datadas de 2017 a 2020; a do centro da fileira de baixo, marcada como eclipse, aparece toda em azul e violeta; no canto, uma barra de escala de −123 °C a 27 °C.",
+    "credito": "Crédito: NASA/JPL-Caltech/ASU/NAU (2020) · imagem da NASA, uso livre com crédito"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Foto 2 do comunicado (infográfico PIA26845)",
+    "pagina": 1,
+    "legenda_original": "NASA’s 2001 Mars Odyssey mission, defined by some of its key numbers. Launched April 7, 2001, and arriving at Mars on Oct. 24 of that year, the mission ended Dec. 7, 2026. Credit: NASA/JPL-Caltech",
+    "legenda_pt": "Infográfico da NASA, atualizado em dezembro de 2026, com os números finais da missão 2001 Mars Odyssey: 25 anos em órbita, 110.816 órbitas, 20,07 terabits de dados enviados à Terra, 1,5 milhão de imagens, 1,45 terabit de dados retransmitidos das missões de superfície e apoio de retransmissão a 6 missões em Marte. A imagem da sonda, no centro, é uma ilustração. Segundo a NASA, a Odyssey foi lançada em 7 de abril de 2001, chegou a Marte em 24 de outubro daquele ano e encerrou a missão em 7 de dezembro de 2026.",
+    "alt": "Infográfico em tons de vermelho e roxo com o título “Mars Odyssey Orbiter – By the numbers”, uma ilustração da sonda com painéis solares e antena parabólica no centro e, dos lados, os números da missão em inglês: 25 anos em órbita, 110.816 órbitas, 20,07 terabits de dados, 1,45 terabit retransmitido, 1,5 milhão de imagens e apoio a 6 missões.",
+    "credito": "Crédito: NASA/JPL-Caltech (2026), PIA26845 · imagem da NASA, uso livre com crédito"
+  }
+]

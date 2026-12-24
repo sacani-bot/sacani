@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "TRAPPIST-1",
+    "TRAPPIST-1 H",
+    "TRAPPIST-1 B",
+    "JAMES WEBB",
+    "JWST",
+    "NIRSPEC",
+    "NASA",
+    "EXOPLANETAS",
+    "EXOPLANETS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "CONTAMINAÇÃO ESTELAR",
+    "EFEITO DA FONTE DE LUZ DO TRÂNSITO",
+    "ANÃ VERMELHA ULTRAFRIA",
+    "ERUPÇÃO ESTELAR",
+    "MANCHAS ESTELARES",
+    "FÁCULAS",
+    "TITÃ",
+    "LINHA COSTEIRA CÓSMICA",
+    "REFRAÇÃO ATMOSFÉRICA",
+    "PLANETAS ROCHOSOS",
+    "CROMOSFERA",
+    "MODELOS PHOENIX",
+    "KOSMOS",
+    "OBSERVATÓRIO APACHE POINT",
+    "STSCI",
+    "JOHNS HOPKINS",
+    "NASA GODDARD",
+    "THE ASTRONOMICAL JOURNAL",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 O James Webb observou duas vezes o planeta mais frio de TRAPPIST-1, e a própria estrela forjou uma atmosfera falsa no meio do caminho!",
+    "manchete": "🚨 JAMES WEBB NÃO VÊ SINAL DE ATMOSFERA EM TRAPPIST-1 H, MAS UM CÉU COMO O DE TITÃ AINDA É POSSÍVEL 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como o James Webb acompanhou duas passagens de TRAPPIST-1 h diante de sua estrela, em julho e dezembro de 2023, e, na segunda, encontrou um espectro plano, sem marcas claras de gases.",
+      "⭐ Você vai ver como manchas da estrela forjaram uma atmosfera falsa no primeiro trânsito e como uma erupção de 6.100 kelvins antecedeu a passagem simultânea de h e do planeta b.",
+      "🪐 No fim, o vídeo explica por que os dados descartam atmosferas sem nuvens ricas em hidrogênio e as espessas e limpas de metano ou água, mas ainda não excluem um céu parecido com o de Titã. 🌫️"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#TRAPPIST1",
+      "#JamesWebb",
+      "#Exoplanetas",
+      "#Titã",
+      "#Astronomia",
+      "#Astrobiologia",
+      "#NASA"
+    ]
+  },
+  "seo": {
+    "titulo": "TRAPPIST-1 h: Webb não vê atmosfera, mas um céu de Titã segue possível",
+    "alternativos": [
+      "TRAPPIST-1 h: estrela forjou 'miragem' de atmosfera no Webb, diz estudo",
+      "TRAPPIST-1 h: espectro plano ainda admite céu como o de Titã, diz estudo"
+    ],
+    "linha_fina": "No primeiro trânsito, manchas da estrela forjaram a miragem de uma atmosfera; no segundo, precedido por uma erupção de 6.100 kelvins, o espectro saiu plano.",
+    "meta_descricao": "TRAPPIST-1 h: dois trânsitos vistos pelo Webb descartam vários tipos de atmosfera, mas não um céu de nitrogênio e metano como o de Titã.",
+    "slug": "trappist-1-h-james-webb-atmosfera-tita-espectro-plano",
+    "palavra_chave": "TRAPPIST-1 h",
+    "secundarias": [
+      "James Webb",
+      "espectroscopia de transmissão",
+      "contaminação estelar",
+      "Titã"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de um planeta rochoso pequeno, escuro e gelado em primeiro plano, à esquerda, com a borda fina iluminada por uma grande estrela anã vermelha de brilho fraco, salpicada de manchas escuras e regiões mais claras, sobre um fundo negro com poucas estrelas, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a borda curva de um planeta rochoso vista contra o disco avermelhado de sua estrela, envolta por uma camada fina e translúcida de gás na qual feixes de luz vermelha se curvam levemente, como numa lente, sem setas, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma estrela anã vermelha com um ponto minúsculo e muito brilhante, branco-azulado, numa região ativa da superfície, a erupção, e dois planetas rochosos pequenos, em silhueta, prestes a cruzar faixas diferentes do disco, sem pessoas e sem textos.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

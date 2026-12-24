@@ -1,0 +1,132 @@
+{
+  "cartola": "EXOPLANETAS · TELESCÓPIO ROMAN",
+  "titulo": "Coronógrafo do Roman supera meta mínima da NASA ao reduzir a luz de uma estrela mais de 10 milhões de vezes",
+  "linha_fina": "Marco de engenharia, obtido antes do previsto com espelhos deformáveis e confirmado na estrela 11 Ursae Minoris, ainda não mostra planeta algum",
+  "chamada_redes": "🔭 O coronógrafo do telescópio Roman, da NASA, reduziu a luz de uma estrela mais de 10 milhões de vezes e superou antes do previsto sua meta mínima.\n🪞 O teste usou espelhos deformáveis e a estrela 11 Ursae Minoris. Planetas ainda não apareceram, mas gigantes como Júpiter podem vir depois.\n#TelescópioRoman #NASA #Exoplanetas #Coronagraph",
+  "tags_blog": [
+    "TELESCÓPIO ESPACIAL NANCY GRACE ROMAN",
+    "NANCY GRACE ROMAN SPACE TELESCOPE",
+    "NASA",
+    "CORONÓGRAFO",
+    "ROMAN CORONAGRAPH INSTRUMENT",
+    "11 URSAE MINORIS",
+    "BETA CARINAE",
+    "URSA MENOR",
+    "EXOPLANETAS",
+    "IMAGEM DIRETA DE EXOPLANETAS",
+    "ESPELHOS DEFORMÁVEIS",
+    "ATUADORES",
+    "BURACO ESCURO",
+    "SUPRESSÃO DA LUZ ESTELAR",
+    "CONTRASTE",
+    "IMAGEM DIFERENCIAL ANGULAR",
+    "SPECKLES",
+    "INTERFERÊNCIA DA LUZ",
+    "COMISSIONAMENTO",
+    "JET PROPULSION LABORATORY",
+    "CALTECH/IPAC",
+    "GODDARD SPACE FLIGHT CENTER",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "HABITABLE WORLDS OBSERVATORY",
+    "BERNARD LYOT",
+    "PONTO DE LAGRANGE L2",
+    "GIGANTE LARANJA",
+    "TECNOLOGIA ESPACIAL",
+    "VIDA FORA DA TERRA"
+  ],
+  "estimativa_palavras": 5646,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA’s Roman Coronagraph Achieves Key Goal (NASA Science, blog do telescópio Nancy Grace Roman, NASA Science Editorial Team, 22 de dezembro de 2026, atualizado em 23 de dezembro)",
+      "url": "https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal/",
+      "papel": "texto integral lido para a reportagem; origem do fato central, das falas de Tom Luchik e das duas imagens da NASA (a imagem de 11 Ursae Minoris e o infográfico da calibração)"
+    },
+    {
+      "titulo": "Roman Space Telescope Coronagraph Achieves A Key Goal (Astrobiology.com, 24 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/24/roman-space-telescope-coronagraph-achieves-a-key-goal/",
+      "papel": "republicação que trouxe o tema à edição; conferida frase a frase contra o texto da NASA; origem da inserção do desenho técnico do instrumento, que vem de Bailey et al. (2023)"
+    },
+    {
+      "titulo": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae (NASA, 7 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
+      "papel": "critério de sucesso da demonstração tecnológica, falas de Feng Zhao, Eric Cady e Ilya Poberezhskiy, escolha de Beta Carinae, máscaras, processamento em solo e metas do coronógrafo"
+    },
+    {
+      "titulo": "Roman Cancels Out Beta Carinae’s Light (página da animação, NASA)",
+      "url": "https://science.nasa.gov/asset/roman/roman-cancels-out-beta-carinaes-light/",
+      "papel": "distância (113 anos-luz) e datas de exposição de Beta Carinae (12 de novembro e 2 e 3 de dezembro de 2026), conferidas na página em 24 de dezembro de 2026; a página não informa a magnitude da estrela, que vem de catálogos estelares"
+    },
+    {
+      "titulo": "NASA Roman’s Planet Imager Has Powered On (blog do Roman, 1º de setembro de 2026)",
+      "url": "https://science.nasa.gov/blogs/roman/2026/09/01/nasa-romans-planet-imager-has-powered-on/",
+      "papel": "horário em que o coronógrafo foi ligado, descrição do instrumento e duração das observações de demonstração"
+    },
+    {
+      "titulo": "NASA Checks Roman Guidance System, Takes First Coronagraph Observation (blog do Roman, 30 de setembro de 2026)",
+      "url": "https://science.nasa.gov/blogs/roman/2026/09/30/nasa-checks-roman-guidance-system-takes-first-coronagraph-observation/",
+      "papel": "primeira luz do coronógrafo, confirmação do apontamento, estabilidade da guiagem fina e sala de comando do coronógrafo no IPAC"
+    },
+    {
+      "titulo": "NASA’s Roman Space Telescope Enters Final Commissioning Phase (blog do Roman, 22 de outubro de 2026)",
+      "url": "https://science.nasa.gov/blogs/roman/2026/10/22/nasas-roman-space-telescope-enters-final-commissioning-phase/",
+      "papel": "data de entrada na fase de comissionamento científico"
+    },
+    {
+      "titulo": "NASA’s Roman Completes Orbital Insertion Burn, Arrives at L2 (blog do Roman, 11 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
+      "papel": "chegada à órbita em torno do L2, manobra de inserção e data de início das operações científicas plenas"
+    },
+    {
+      "titulo": "Roman Coronagraph Instrument (página do instrumento, NASA, atualizada em 17 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/coronagraph/",
+      "papel": "descrição do coronógrafo, apelido de “óculos de estrela”, demonstração de 18 meses e expectativas de desempenho em relação a coronógrafos anteriores"
+    },
+    {
+      "titulo": "Roman Commissioning (página do comissionamento, NASA)",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/roman-commissioning/",
+      "papel": "definição de comissionamento"
+    },
+    {
+      "titulo": "Habitable Worlds Observatory (página do programa, NASA)",
+      "url": "https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/",
+      "papel": "descrição do conceito, recomendação do levantamento decenal e metas científicas (a data de lançamento do Roman citada na página está vencida e não foi usada)"
+    },
+    {
+      "titulo": "How We Find and Characterize (métodos de detecção de exoplanetas, NASA)",
+      "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/",
+      "papel": "métodos indiretos, 51 Pegasi b, limites das imagens diretas atuais e primeira imagem direta de exoplaneta do Webb"
+    },
+    {
+      "titulo": "Bailey, V. P. et al. (2023), Nancy Grace Roman Space Telescope Coronagraph Instrument Overview and Status, Proceedings of SPIE vol. 12680, arXiv:2309.08672",
+      "url": "https://arxiv.org/abs/2309.08672",
+      "papel": "documento técnico lido em PDF; requisito formal de desempenho, espelhos deformáveis, detectores, limites previstos, motivos da correção em órbita e origem do desenho dos subsistemas usado como figura"
+    },
+    {
+      "titulo": "NASA Exoplanet Archive, 11 UMi e 11 UMi b (consultado em 24 de dezembro de 2026)",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/overview/11%20UMi",
+      "papel": "distância, magnitude, tipo espectral, temperatura, massa e raio da estrela; período, órbita e massas mínimas do planeta"
+    },
+    {
+      "titulo": "Döllinger, M. P. et al. (2009), Planetary companions around the K giant stars 11 UMi and HD 32518, Astronomy & Astrophysics 505, 1311–1317, arXiv:0908.1753",
+      "url": "https://arxiv.org/abs/0908.1753",
+      "papel": "resumo lido; descoberta de 11 UMi b, levantamento de gigantes K e telescópio usado"
+    },
+    {
+      "titulo": "Marois, C. et al. (2006), Angular Differential Imaging: a Powerful High-Contrast Imaging Technique, The Astrophysical Journal 641, 556–564, arXiv:astro-ph/0512335",
+      "url": "https://arxiv.org/abs/astro-ph/0512335",
+      "papel": "resumo lido; princípio da imagem diferencial angular e ganho obtido no Gemini Norte"
+    },
+    {
+      "titulo": "Schneider, G. et al. (2017), Enabling Narrow(est) IWA Coronagraphy with STIS BAR5 and BAR10 Occulters, arXiv:1708.02643",
+      "url": "https://arxiv.org/abs/1708.02643",
+      "papel": "resumo lido; instalação do espectrógrafo STIS no Hubble em 1997, como contexto dos coronógrafos do Hubble"
+    },
+    {
+      "titulo": "NASA Images and Media Usage Guidelines",
+      "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "papel": "condições de uso e crédito das imagens da NASA"
+    }
+  ]
+}

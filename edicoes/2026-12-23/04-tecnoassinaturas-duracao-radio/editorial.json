@@ -1,0 +1,62 @@
+{
+ "cartola": "SETI · TECNOASSINATURAS",
+ "titulo": "Três visitas por estrela separariam o transmissor em pausa do que se calou de vez",
+ "linha_fina": "Preprint de Hayato Shimabukuro reanalisa o silêncio de 882 alvos do Breakthrough Listen e mostra que a escuta do meio isola o liga-desliga do sinal",
+ "chamada_redes": "📡 Um sinal de rádio que some na segunda visita a uma estrela pode ter acabado de vez ou só estar desligado, e duas visitas não resolvem.\n🔭 Um preprint propõe a terceira visita. Se a fonte aparece antes e depois, estava ativa no meio, e o que falta ali mede só o liga-desliga.\n#SETI #Tecnoassinaturas #Technosignatures #Astrobiologia",
+ "tags_blog": [
+  "SETI",
+  "TECNOASSINATURAS",
+  "TECHNOSIGNATURES",
+  "BUSCA POR INTELIGÊNCIA EXTRATERRESTRE",
+  "VIDA EXTRATERRESTRE",
+  "CIVILIZAÇÕES EXTRATERRESTRES",
+  "EQUAÇÃO DE DRAKE",
+  "PARADOXO DE FERMI",
+  "BREAKTHROUGH LISTEN",
+  "TELESCÓPIO GREEN BANK",
+  "RADIOTELESCÓPIO PARKES",
+  "RADIOASTRONOMIA",
+  "SINAIS DE BANDA ESTREITA",
+  "BANDA L",
+  "CADÊNCIA ABACAD",
+  "HAYATO SHIMABUKURO",
+  "UNIVERSIDADE DE YUNNAN",
+  "UNIVERSIDADE DE NAGOYA",
+  "ESTATÍSTICA BAYESIANA",
+  "CADEIA DE MARKOV",
+  "DISTRIBUIÇÃO DE WEIBULL",
+  "CAPTURA E RECAPTURA",
+  "DURAÇÃO DAS CIVILIZAÇÕES",
+  "SINAL WOW",
+  "MEERKAT",
+  "DEEP SPACE NETWORK",
+  "RESULTADO NULO",
+  "ARXIV",
+  "ASTROBIOLOGIA",
+  "ASTRONOMIA"
+ ],
+ "estimativa_palavras": 6644,
+ "nivel_tecnico": "Avançado",
+ "fontes": [
+  {
+   "titulo": "Hayato Shimabukuro, Identifying technosignature lifetime distributions with repeated radio SETI observations (arXiv:2612.34355v1 [astro-ph.IM], enviado em 21 de dezembro de 2026; preprint submetido à Publications of the Astronomical Society of Japan, sem revisão por pares; licença CC BY 4.0)",
+   "url": "https://arxiv.org/abs/2612.34355",
+   "papel": "fonte principal: texto integral (PDF) lido para a reportagem, origem dos dados, das citações traduzidas, do financiamento, da declaração sobre código e ferramentas de IA e das doze figuras (fig01 a fig12); a página do registro deu data de envio, categoria, comentários (30 páginas, 12 figuras, submetido à PASJ) e licença; as conversões marcadas como da reportagem foram calculadas a partir dos números do artigo"
+  },
+  {
+   "titulo": "Price e colegas, The Breakthrough Listen Search for Intelligent Life: Observations of 1327 Nearby Stars over 1.10–3.45 GHz (The Astronomical Journal 159, 86, 2020; arXiv:1906.07750)",
+   "url": "https://arxiv.org/abs/1906.07750",
+   "papel": "resultado nulo reanalisado no preprint; o resumo do registro no arXiv confirmou o número de estrelas (1.327, sendo 1.138 no GBT e 189 em Parkes), o período das observações (janeiro de 2016 a março de 2019), a faixa de frequência e o limite de potência de 2 × 10¹² watts"
+  },
+  {
+   "titulo": "Identifying Technosignature Lifetime Distributions With Repeated Radio SETI Observations (Astrobiology.com, 23 de dezembro de 2026)",
+   "url": "https://astrobiology.com/2026/12/23/identifying-technosignature-lifetime-distributions-with-repeated-radio-seti-observations/",
+   "papel": "post que trouxe o estudo para esta edição; reproduz o resumo do arXiv com o número 4,86 × 10⁵ desformatado como \"4.86×105\", e suas etiquetas (tecnoassinatura de rádio de banda larga, imagem, SETI Deep Field) não descrevem o artigo, que trata de busca de banda estreita; a reportagem usou o PDF"
+  },
+  {
+   "titulo": "Tsumura (2026), Lifetime Distributions in Galactic Civilization Networks (arXiv:2612.00593), e Marcy (2026), Extraterrestrial Silence within 100 Light-Years Despite Earth’s Detectable Biosphere (arXiv:2612.12114), conforme as matérias do Space Today de 7 e 10 de dezembro de 2026",
+   "url": "https://arxiv.org/abs/2612.00593",
+   "papel": "contexto: os dois estudos são citados no preprint e já foram noticiados pelo Space Today; a reportagem só os menciona, com o resumo dado pelo próprio Shimabukuro, sem reabri-los nesta etapa"
+  }
+ ]
+}

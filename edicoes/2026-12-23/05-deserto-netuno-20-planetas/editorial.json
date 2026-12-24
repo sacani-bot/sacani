@@ -1,0 +1,57 @@
+{
+  "cartola": "EXOPLANETAS · TESS",
+  "titulo": "Vinte planetas validados no deserto netuniano reforçam a hipótese de origem em gigantes de órbitas alongadas",
+  "linha_fina": "Equipe liderada pelo Caltech quase dobra a população conhecida e encontra estrelas ricas em metais, de idades variadas e sem rotação acelerada",
+  "chamada_redes": "🪐 Equipe liderada pelo Caltech validou 20 planetas no deserto netuniano, faixa quase vazia de mundos do porte de Netuno em órbitas de poucos dias.\n🔭 Com 48 planetas, o estudo favorece a origem em gigantes que perderam o gás ao passar rente às estrelas em órbitas alongadas.\n#DesertoNetuniano #Exoplanetas #TESS #NeptuneDesert #Exoplanets",
+  "tags_blog": [
+    "EXOPLANETAS",
+    "DESERTO NETUNIANO",
+    "DESERTO DE NETUNO",
+    "TESS",
+    "NASA",
+    "CALTECH",
+    "TRICERATOPS+",
+    "VALIDAÇÃO ESTATÍSTICA",
+    "MÉTODO DE TRÂNSITO",
+    "FALSOS POSITIVOS",
+    "BINÁRIAS ECLIPSANTES",
+    "JÚPITERES QUENTES",
+    "MIGRAÇÃO DE ALTA EXCENTRICIDADE",
+    "QUEDA POR MARÉ",
+    "LIMITE DE ROCHE",
+    "NÚCLEOS DE PLANETAS GIGANTES",
+    "METALICIDADE ESTELAR",
+    "GAIA",
+    "CINEMÁTICA GALÁCTICA",
+    "ROTAÇÃO ESTELAR",
+    "TOI-5638 B",
+    "TOI-4478 B",
+    "TOI-7008 B",
+    "MISSÃO ARIEL",
+    "GEMINI",
+    "TELESCÓPIO SOAR",
+    "LAS CUMBRES OBSERVATORY",
+    "THE ASTRONOMICAL JOURNAL",
+    "FORMAÇÃO PLANETÁRIA",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 6174,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Gomez Barrientos, J. et al. (2026). How is the Neptune Desert Populated? Insights from 20 Newly Validated Planets. Aceito em The Astronomical Journal; arXiv:2612.31483v1, enviado em 18/12/2026",
+      "url": "https://arxiv.org/abs/2612.31483",
+      "papel": "texto integral (PDF) lido para a reportagem; registro do arXiv com a data de envio, o estágio (aceito na revista) e a licença; origem de todos os dados, das falas traduzidas e das oito figuras"
+    },
+    {
+      "titulo": "Space Today, edição de 11/12/2026: “Teste em quatro cores valida só um de dez candidatos do TESS no deserto netuniano”",
+      "url": "https://claude.ai/artifact/8GC4sziyZnHsKwRxvUk8tz",
+      "papel": "reportagem anterior da newsletter sobre o trabalho de Lockley e colegas, consultada para a referência a TOI-5011 e à Universidade de Warwick"
+    },
+    {
+      "titulo": "Astrobiology.com, 23/12/2026: “How Is The Neptune Desert Populated? Insights From 20 Newly Validated Planets”",
+      "url": "https://astrobiology.com/2026/12/23/how-is-the-neptune-desert-populated-insights-from-20-newly-validated-planets/",
+      "papel": "post que apontou o estudo; não usado como fonte de dados"
+    }
+  ]
+}

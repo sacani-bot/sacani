@@ -1,0 +1,52 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem principal do texto da NASA",
+    "pagina": 1,
+    "legenda_original": "This artist’s concept depicts one of the twin Voyager probes speeding away. Credit: NASA/JPL-Caltech",
+    "legenda_pt": "Ilustração (concepção artística) de uma das gêmeas Voyager, que se afasta em silhueta contra um céu estrelado, com a grande antena parabólica, a longa haste treliçada do magnetômetro e o cilindro dos geradores de energia. A NASA usou a imagem para abrir o boletim de 22 de dezembro de 2026 sobre a volta dos dados científicos da Voyager 1.",
+    "alt": "Ilustração de uma sonda Voyager em silhueta, com antena parabólica e hastes longas, contra um céu estrelado em tons de roxo e azul.",
+    "credito": "Crédito: NASA/JPL-Caltech · uso livre com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Imagem de apoio (NASA, página “Spacecraft” da missão Voyager)",
+    "pagina": 1,
+    "legenda_original": "Voyager diagram. NASA/JPL-Caltech",
+    "legenda_pt": "Diagrama da NASA com as partes de uma Voyager, com rótulos em inglês. No alto fica a antena de alto ganho, de 3,7 metros de diâmetro, por onde passa todo o contato com a Terra, e no centro, o “bus”, a caixa de dez lados que abriga a eletrônica de bordo. À esquerda saem a haste do magnetômetro e o suporte dos três geradores termoelétricos de radioisótopos, que convertem em eletricidade o calor do plutônio-238. Para baixo e para a esquerda abrem-se em V as duas antenas longas que o experimento de radioastronomia planetária e o de ondas de plasma dividem. O magnetômetro e o subsistema de ondas de plasma são, segundo a NASA, os dois instrumentos científicos da Voyager 1 ainda em operação.",
+    "alt": "Desenho técnico colorido de uma sonda Voyager, com rótulos em inglês apontando a antena de alto ganho, a haste do magnetômetro, os geradores de radioisótopos, as antenas de ondas de plasma e os instrumentos científicos.",
+    "credito": "Crédito: NASA/JPL-Caltech · uso livre com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Imagem de apoio (NASA, PIA26275)",
+    "pagina": 1,
+    "legenda_original": "After receiving data about the health and status of Voyager 1 for the first time in five months, members of the Voyager flight team celebrate in a conference room at NASA’s Jet Propulsion Laboratory on April 20. Credit: NASA/JPL-Caltech",
+    "legenda_pt": "Foto de 20 de abril de 2024, feita durante o episódio anterior ao de 2026. Integrantes da equipe de voo da Voyager comemoram, numa sala de reuniões do JPL, as primeiras informações sobre a saúde da Voyager 1 recebidas em cinco meses. Naquela pane, iniciada em novembro de 2023, um chip de memória do computador que empacota os dados tinha parado de funcionar. Desta vez, a telemetria voltou em 24 dias.",
+    "alt": "Cerca de uma dúzia de pessoas em volta de uma mesa de reuniões com notebooks e uma caixa de doces aplaudem e sorriem; ao fundo, um homem ergue os dois braços diante de um quadro branco.",
+    "credito": "Crédito: NASA/JPL-Caltech (2024), PIA26275 · uso livre com crédito"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Imagem de apoio (NASA, PIA21737)",
+    "pagina": 1,
+    "legenda_original": "This image, taken on April 27, 1977, shows one of the Voyagers in the 25-Foot Space Simulator thermal vacuum chamber at NASA’s Jet Propulsion Laboratory in Southern California. Image Credit: NASA/JPL-Caltech",
+    "legenda_pt": "Foto de 27 de abril de 1977, uns quatro meses antes dos lançamentos. Uma das duas Voyager, suspensa por um gancho, é preparada por técnicos de macacão branco na câmara de vácuo térmico do simulador espacial de 25 pés do JPL, no sul da Califórnia, com a antena parabólica branca ao fundo. Câmaras como essa reproduzem na Terra o vácuo e os extremos de temperatura do espaço, para pôr a nave à prova antes do voo.",
+    "alt": "Foto antiga em cores de uma sonda Voyager suspensa por um gancho dentro de uma câmara escura, com a antena parabólica branca ao fundo e três técnicos de macacão e touca brancos ao redor.",
+    "credito": "Crédito: NASA/JPL-Caltech (1977), PIA21737 · uso livre com crédito"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Imagem de apoio (NASA, PIA22835)",
+    "pagina": 1,
+    "legenda_original": "This illustration shows the position of NASA's Voyager 1 and Voyager 2 probes, outside of the heliosphere, a protective bubble created by the Sun that extends well past the orbit of Pluto. Voyager 1 crossed the heliopause, or the edge of the heliosphere, in August 2012. Heading in a different direction, Voyager 2 crossed another part of the heliopause in November 2018. Credit: NASA/JPL-Caltech",
+    "legenda_pt": "Ilustração da NASA de 2018 com as duas Voyager já do lado de fora da heliosfera, a bolha protetora criada pelo Sol, que se estende muito além da órbita de Plutão e aparece aqui em tons de azul e cinza. Segundo a agência, a Voyager 1 cruzou a heliopausa, a borda dessa bolha, em agosto de 2012, e a Voyager 2, em outra direção, atravessou outra parte dela em novembro de 2018. A legenda original não indica qual sonda é qual nem a escala do desenho.",
+    "alt": "Ilustração de uma grande bolha azulada e alongada, com o Sol e as órbitas dos planetas dentro de uma esfera azul perto da ponta arredondada, e duas pequenas sondas logo além da borda da bolha, contra um fundo alaranjado e estrelado.",
+    "credito": "Crédito: NASA/JPL-Caltech (2018), PIA22835 · uso livre com crédito"
+  }
+]

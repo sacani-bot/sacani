@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "HABITABLE WORLDS OBSERVATORY",
+    "HWO",
+    "NASA",
+    "EXOPLANETAS",
+    "EXO-TERRAS",
+    "ZONA HABITÁVEL",
+    "CORONÓGRAFO",
+    "IMAGEM DIRETA",
+    "ASTROMETRIA",
+    "ÓRBITAS PLANETÁRIAS",
+    "CADÊNCIA DE OBSERVAÇÃO",
+    "AGENDAMENTO ADAPTATIVO",
+    "ETA-TERRA",
+    "TAXA DE OCORRÊNCIA DE PLANETAS",
+    "SAG13",
+    "DEMOGRAFIA DE EXOPLANETAS",
+    "COMPLETEZA",
+    "CONTRASTE",
+    "ÂNGULO INTERNO DE TRABALHO",
+    "SIMULAÇÃO",
+    "THE ASTRONOMICAL JOURNAL",
+    "ARXIV",
+    "ASTROBIOLOGIA",
+    "BIOASSINATURAS",
+    "SUPERTERRAS",
+    "SUBNETUNOS",
+    "INFERÊNCIA BAYESIANA",
+    "MCMC",
+    "TELESCÓPIO ESPACIAL",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Ver um ponto de luz ao lado de uma estrela não basta: para saber se ele é outra Terra, é preciso voltar a olhar, e na hora certa.",
+    "manchete": "🚨 OUTRA TERRA OU IMPOSTORA? SIMULAÇÃO MOSTRA QUE OLHAR NA HORA CERTA ACELERARIA A BUSCA DO TELESCÓPIO HWO 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra como 16 cientistas simularam em computador a busca por exo-Terras com um telescópio parecido com o Habitable Worlds Observatory, que a NASA ainda estuda, sorteando 390 planetas em 98 estrelas reais. 🪐",
+      "📊 Você vai ver por que uma imagem só não basta e como a cadência adaptativa reconheceria com 95% de confiança 13 das 24 exo-Terras simuladas até a quarta visita, contra 8 de um calendário fixo. 🌍",
+      "⚠️ E mais: por que um coronógrafo com contraste de 10⁻⁹ quase não veria exo-Terras, o que muda com 10⁻¹⁰ e quais limites a simulação ainda tem. 🔭"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Exoplanetas",
+      "#ExoTerras",
+      "#HWO",
+      "#ZonaHabitável",
+      "#Astrobiologia",
+      "#NASA",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "Exo-Terras: olhar na 'hora certa' aceleraria a busca do HWO, diz estudo",
+    "alternativos": [
+      "Simulação do HWO: contraste decide quantas exo-Terras o telescópio veria",
+      "Exo-Terras: em simulação, revisitas bem marcadas aceleram a busca do HWO"
+    ],
+    "linha_fina": "Estudo aceito pelo The Astronomical Journal sorteia 390 planetas em torno de 98 estrelas reais e mostra que o contraste do coronógrafo define quantas exo-Terras seriam vistas, enquanto a cadência adaptativa acelera a classificação delas.",
+    "meta_descricao": "De 24 exo-Terras simuladas, a cadência adaptativa num telescópio como o HWO situaria 13 na zona habitável com 95% de confiança até a 4ª visita; a fixa, 8.",
+    "slug": "exo-terras-hwo-simulacao-cadencia-adaptativa-contraste",
+    "palavra_chave": "exo-Terras",
+    "secundarias": [
+      "Habitable Worlds Observatory",
+      "coronógrafo",
+      "zona habitável",
+      "cadência adaptativa"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma estrela amarelada parecida com o Sol no centro, apagada por um disco escuro de coronógrafo que deixa só um halo tênue, e, a pouca distância dela, um ponto azulado fraco de um planeta rochoso, sobre o fundo negro do espaço com poucas estrelas, sem textos nem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista de cima de um sistema planetário em estilo de diagrama científico, com uma estrela no centro e um anel verde translúcido marcando a zona habitável, cruzado por dezenas de elipses finas de órbitas possíveis que se abrem em dois feixes, um dentro do anel e outro saindo dele, com um pequeno planeta sobre elas, sem textos nem pessoas.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um telescópio espacial genérico de espelho segmentado, sem reproduzir nenhum projeto real, flutuando diante de um campo de estrelas vizinhas, várias delas acompanhadas de pequenos pontos de planetas de tamanhos diferentes, em cores realistas, sem textos, logotipos nem pessoas.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

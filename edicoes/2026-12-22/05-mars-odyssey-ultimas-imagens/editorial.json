@@ -1,0 +1,152 @@
+{
+  "cartola": "MARTE · MARS ODYSSEY",
+  "titulo": "Uma das últimas imagens da Mars Odyssey mostra a cratera Gale, onde trabalha o jipe Curiosity",
+  "linha_fina": "A NASA divulgou fotos da câmera THEMIS feitas antes do modo de segurança de novembro e o balanço final de 25 anos em órbita",
+  "chamada_redes": "🛰️ Uma das últimas fotos que a sonda Mars Odyssey fez de Marte mostra a cratera Gale, casa do jipe Curiosity, embora o robô tenha ficado fora do quadro.\n📊 No balanço final, a NASA contou 25 anos em órbita, 110.816 voltas e 1,5 milhão de imagens.\n#Marte #MarsOdyssey #NASA #Mars #Curiosity",
+  "tags_blog": [
+    "MARS ODYSSEY",
+    "2001 MARS ODYSSEY",
+    "NASA",
+    "JPL",
+    "MARTE",
+    "ÚLTIMAS IMAGENS DE MARTE",
+    "THEMIS",
+    "CÂMERA TÉRMICA",
+    "INFRAVERMELHO",
+    "INÉRCIA TÉRMICA",
+    "CRATERA GALE",
+    "MONTE SHARP",
+    "JIPE CURIOSITY",
+    "DUNAS DE AREIA",
+    "CRATERAS DE IMPACTO",
+    "FIM DE MISSÃO",
+    "RODAS DE REAÇÃO",
+    "HIDRAZINA",
+    "LOCKHEED MARTIN",
+    "UNIVERSIDADE ESTADUAL DO ARIZONA",
+    "ARSIA MONS",
+    "OLYMPUS MONS",
+    "FOBOS",
+    "ACHERON FOSSAE",
+    "GELO DE ÁGUA EM MARTE",
+    "REDE DE RETRANSMISSÃO DE MARTE",
+    "SONDA PHOENIX",
+    "PERSEVERANCE",
+    "EXPLORAÇÃO DE MARTE",
+    "ORBITADOR MARCIANO"
+  ],
+  "estimativa_palavras": 5534,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape (NASA, comunicado de imprensa 2026-099 do Jet Propulsion Laboratory, 21 de dezembro de 2026)",
+      "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+      "papel": "texto de origem lido na íntegra: últimas imagens da THEMIS, fim da missão em 7 de dezembro, câmera, manobra de horizonte, Fobos e infográfico; origem das figuras fig01 e fig05"
+    },
+    {
+      "titulo": "2001 Mars Odyssey Orbiter Final Images of Mars (Astrobiology.com, 22 de dezembro de 2026, por Keith Cowing)",
+      "url": "https://astrobiology.com/2026/12/22/2001-mars-odyssey-orbiter-final-images-of-mars/",
+      "papel": "republicação do comunicado que deu origem à pauta; conferência do texto republicado e da data"
+    },
+    {
+      "titulo": "NASA’s Perseverance, Odyssey Teams Investigate Technical Issues (NASA Science Editorial Team, 19 de novembro de 2026)",
+      "url": "https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/",
+      "papel": "modo de segurança entre 4 e 6 de novembro, roda de reação parada, instrumentos desligados, vida útil projetada, retransmissão das primeiras imagens após o pouso de Phoenix, Spirit, Opportunity e Curiosity"
+    },
+    {
+      "titulo": "NASA’s 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science (NASA Science Editorial Team, 8 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/",
+      "papel": "causa do fim (roda de reação), 225,3 kg de hidrazina, ausência de medidor, queda de pressão em 6 de dezembro e comandos de fim de missão em 7 de dezembro"
+    },
+    {
+      "titulo": "NASA’s Perseverance Returns to Normal Radio Operations (NASA Science Editorial Team, 11 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/",
+      "papel": "mensagem simbólica do Perseverance à Odyssey em 8 de dezembro"
+    },
+    {
+      "titulo": "Mars Odyssey (página da missão, NASA Science, atualizada em 23 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/mission/odyssey/",
+      "papel": "recorde de missão em atividade contínua, datas, ficha técnica, primeira imagem científica, números arredondados de órbitas e imagens, Curiosity como sucessor"
+    },
+    {
+      "titulo": "Mars Odyssey Science Instruments (NASA Science)",
+      "url": "https://science.nasa.gov/mission/odyssey/science-instruments/",
+      "papel": "especificações da THEMIS, comparação com o TES da Mars Global Surveyor, espectrômetro de raios gama e MARIE"
+    },
+    {
+      "titulo": "Mars Odyssey Science Highlights (NASA Science)",
+      "url": "https://science.nasa.gov/mission/odyssey/science-highlights/",
+      "papel": "gelo raso confirmado pela Phoenix, mapa global da THEMIS, materiais mapeados, luas de Marte"
+    },
+    {
+      "titulo": "Odyssey Celebrates 25 Years (NASA Science, 2026)",
+      "url": "https://science.nasa.gov/mission/odyssey/odyssey-celebrates-25-years/",
+      "papel": "primeiros dados científicos em 19 de fevereiro de 2002, celebração de 15 de abril de 2026 e posição do MRO como segundo orbitador mais longevo"
+    },
+    {
+      "titulo": "NASA’s Odyssey Orbiter Marks 20 Historic Years of Mapping Mars (JPL, comunicado 2021-075, 7 de abril de 2021)",
+      "url": "https://www.nasa.gov/centers-and-facilities/jpl/nasas-odyssey-orbiter-marks-20-historic-years-of-mapping-mars/",
+      "papel": "origem do nome, mapas globais, inércia térmica, locais de pouso, falas de Jeffrey Plaut e Chris Potts, sessões de retransmissão, MMX"
+    },
+    {
+      "titulo": "NASA’s Mars Odyssey Captures Huge Volcano, Nears 100,000 Orbits (JPL, comunicado 2024-092, 27 de junho de 2024)",
+      "url": "https://www.nasa.gov/missions/odyssey/nasas-mars-odyssey-captures-huge-volcano-nears-100000-orbits/",
+      "papel": "Olympus Mons no horizonte, origem da ideia nos pousos de 2008 e 2012, falas de Plaut, Steve Sanders e Joseph Hunt"
+    },
+    {
+      "titulo": "NASA Mars Orbiter Captures Volcano Peeking Above Morning Cloud Tops (JPL, comunicado 2025-077, 6 de junho de 2025)",
+      "url": "https://www.nasa.gov/missions/odyssey/nasa-mars-orbiter-captures-volcano-peeking-above-morning-cloud-tops/",
+      "papel": "Arsia Mons, nuvens do afélio, falas de Michael D. Smith e Jonathon Hill; origem da figura fig03"
+    },
+    {
+      "titulo": "Three New Views of Mars’ Moon Phobos (JPL, comunicado 2020-106, 8 de junho de 2020)",
+      "url": "https://www.nasa.gov/centers-and-facilities/jpl/three-new-views-of-mars-moon-phobos/",
+      "papel": "temperaturas de Fobos, imagem do eclipse gerada por computador, fala de Christopher Edwards; origem da figura fig04"
+    },
+    {
+      "titulo": "Acheron Fossae in Visible Light (Photojournal PIA03481, NASA, 5 de março de 2002)",
+      "url": "https://science.nasa.gov/photojournal/acheron-fossae-in-visible-light/",
+      "papel": "dados da primeira imagem científica da Odyssey; origem da figura fig02"
+    },
+    {
+      "titulo": "Odyssey’s THEMIS Views the Horizon of Mars (Photojournal PIA26203, NASA, 28 de novembro de 2023)",
+      "url": "https://science.nasa.gov/photojournal/odysseys-themis-views-the-horizon-of-mars/",
+      "papel": "primeira vista do horizonte em 9 de maio de 2023, giro de quase 90 graus, perda de contato e órbita de duas horas"
+    },
+    {
+      "titulo": "Odyssey’s Accomplishments at Its 100,000th Orbit (Photojournal PIA26361, NASA, 27 de junho de 2024)",
+      "url": "https://science.nasa.gov/photojournal/odysseys-accomplishments-at-its-100000th-orbit/",
+      "papel": "números de junho de 2024 e lista das seis missões atendidas pela retransmissão"
+    },
+    {
+      "titulo": "Mars Relay Network (NASA Science, atualizada em 10 de dezembro de 2026)",
+      "url": "https://science.nasa.gov/mars/mars-relay-network/",
+      "papel": "funcionamento da retransmissão, distâncias Terra–Marte, altitude e volumes da Odyssey, fim da MAVEN e orbitadores listados"
+    },
+    {
+      "titulo": "Mars Science Laboratory: Curiosity Rover (página da missão, NASA Science)",
+      "url": "https://science.nasa.gov/mission/msl-curiosity/",
+      "papel": "pouso do Curiosity em 6 de agosto de 2012 e ganho de altitude de 1 km em 26 de agosto de 2026"
+    },
+    {
+      "titulo": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission (JPL, comunicado 2026-102, 23 de dezembro de 2026)",
+      "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "papel": "recorde do Curiosity no sol 5.112, duração do sol e altura do monte Sharp"
+    },
+    {
+      "titulo": "25 Years of Continuous Robotic Mars Exploration – From Pathfinder to Perseverance (NASA History, 2022)",
+      "url": "https://www.nasa.gov/history/25-years-of-continuous-robotic-mars-exploration-from-pathfinder-to-perseverance/",
+      "papel": "perdas da Mars Climate Orbiter e da Mars Polar Lander em 1999, aerofrenagem de três meses e pouso da Phoenix em 25 de maio de 2008"
+    },
+    {
+      "titulo": "The Development and Evaluation of an Operational Aerobraking Strategy for the Mars 2001 Odyssey Orbiter (Tartabini, Munk e Powell, NASA Technical Reports Server, 2002)",
+      "url": "https://ntrs.nasa.gov/citations/20030005808",
+      "papel": "data do fim da aerofrenagem (11 de janeiro de 2002), lida no resumo"
+    },
+    {
+      "titulo": "Images and Media Usage Guidelines (NASA)",
+      "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "papel": "normas de uso das imagens da NASA, base dos créditos das figuras"
+    }
+  ]
+}

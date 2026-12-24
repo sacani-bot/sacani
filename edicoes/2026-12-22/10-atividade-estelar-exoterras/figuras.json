@@ -1,0 +1,462 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1.1",
+    "pagina": 22,
+    "legenda_original": "Figure 1.1: Dome of the T193 telescope of Observatoire de Haute-Provence, used for the detection of 51 Peg b. Picture: José Rodrigues. Astronomy Picture of the Day on October 10th, 2025.",
+    "legenda_pt": "Cúpula que abriga o telescópio T193 do Observatório da Alta Provença, na França, com o qual foi detectado 51 Pegasi b, o primeiro planeta encontrado em torno de uma estrela parecida com o Sol, anunciado em 1995. Na foto, feita pelo próprio autor da tese, a posição de 51 Pegasi está marcada no céu, entre as linhas que desenham as constelações. Segundo a tese, a imagem foi destaque do Astronomy Picture of the Day, site da NASA, em 10 de outubro de 2025.",
+    "alt": "Fotografia noturna de um observatório de cúpula clara, com a fenda aberta e iluminada por dentro, entre árvores escuras. No céu estrelado, linhas verdes ligam estrelas em figuras de constelações, e rótulos com círculos marcam M31, M33, 51 Pegasi e Saturno.",
+    "credito": "Crédito: José Rodrigues (foto), em Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 1.2",
+    "pagina": 24,
+    "legenda_original": "Figure 1.2: Confirmed exoplanet detections over the years, by detection method from the NASA Exoplanet Archive.",
+    "legenda_pt": "Contagem acumulada de exoplanetas confirmados por ano de descoberta, separada pelo método de detecção, segundo o NASA Exoplanet Archive (a consulta, de 8 de janeiro de 2026, está impressa no canto do gráfico). Até o começo da década de 2010 dominavam as velocidades radiais; depois da missão Kepler, os trânsitos passaram a responder pela maior parte das descobertas. O total já passa de 6 mil planetas.",
+    "alt": "Gráfico de barras empilhadas, de 1992 a 2026, com a contagem acumulada de exoplanetas no eixo vertical, até pouco mais de 6.000. As barras crescem devagar até 2013 e saltam em 2014 e 2016. A maior parte de cada barra recente é marrom (trânsito), seguida de verde (velocidade radial), com faixas finas de outras cores para imagem direta, microlente e outros métodos listados na legenda.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 1.3",
+    "pagina": 25,
+    "legenda_original": "Figure 1.3: Illustration of the Doppler shift of a stellar spectrum. The spectrum is redshifted when the star (orange circle) moves away from the observer, and blueshifted when it moves towards the observer, located in your position.",
+    "legenda_pt": "Esquema do efeito Doppler na luz de uma estrela. Quando a estrela, puxada pelo planeta, se afasta de quem observa, suas linhas escuras de absorção se deslocam para o vermelho (espectro de cima); quando se aproxima, para o azul (espectro de baixo). No meio está o espectro em repouso. Os círculos à direita mostram a posição da estrela na órbita em cada caso. Medir esses deslocamentos minúsculos é a essência do método das velocidades radiais.",
+    "alt": "Três trechos de espectro empilhados, entre 6.168 e 6.187 angstroms: um vermelho no alto, um preto no meio e um azul embaixo, cada um com várias linhas de absorção apontando para baixo. Linhas verticais pontilhadas atravessam os três e mostram que as linhas do vermelho estão deslocadas para a direita e as do azul para a esquerda. À direita de cada espectro, um pequeno diagrama de órbita com um círculo laranja e um ponto preto em posições diferentes.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 1.4",
+    "pagina": 26,
+    "legenda_original": "Figure 1.4: Representation of orbital elements describing the star’s orbit around the system’s center of mass (CM). The radial velocity (vr) corresponds to the star’s velocity ˙r1 projected along the line of sight. The inclination of the orbit is i, the longitude of the periastron is ω and the true anomaly is f. Adapted from Murray & Correia (2010)",
+    "legenda_pt": "Os elementos que descrevem a órbita de uma estrela em torno do centro de massa (CM) do sistema que ela forma com o planeta. Quem observa está no alto, ao longo do eixo Z. A velocidade radial é apenas a parte do movimento da estrela que aponta na direção do observador. A inclinação da órbita (i), a longitude do periastro (ω) e a anomalia verdadeira (f) entram nas contas que convertem essa velocidade na massa mínima do planeta.",
+    "alt": "Diagrama tridimensional com três eixos (X, Y e Z). Uma elipse verde inclinada cruza uma elipse preta horizontal ao longo de uma barra cinza rotulada \"line of nodes\". Uma esfera cinza na elipse verde está ligada ao ponto central CM por uma seta. Ângulos marcados com Ω, ω, f e i. No alto do eixo Z, o desenho de um olho com a legenda \"observers' eye\"; uma seta verde vertical rotulada vr aponta para baixo.",
+    "credito": "Crédito: Rodrigues (2026), adaptada de Murray & Correia (2010), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 1.5",
+    "pagina": 29,
+    "legenda_original": "Figure 1.5: Illustration of a transit, showing the four contact points discussed in Sect. 1.2.2.2. From Winn (2010).",
+    "legenda_pt": "Anatomia de um trânsito: o planeta, o disco preto, cruza a frente da estrela, e o brilho medido cai. Os quatro instantes de contato, de tI a tIV, marcam quando o disco do planeta toca a borda da estrela por fora e por dentro, na entrada e na saída. A profundidade da queda, δ, depende da razão entre os tamanhos do planeta e da estrela; b, o parâmetro de impacto, é a distância do trajeto ao centro do disco estelar. Figura de Winn (2010).",
+    "alt": "Desenho em preto e branco. No alto, um grande círculo vazado com eixos X e Y, cruzado por uma seta horizontal sobre a qual aparecem quatro discos pretos em posições sucessivas, marcando a distância b até o centro. Embaixo, uma curva de fluxo em função do tempo: um patamar alto, uma descida inclinada, um fundo plano e uma subida. Linhas verticais pontilhadas ligam os discos aos instantes tI, tII, tIII e tIV; aparecem também as marcas τ, T e δ.",
+    "credito": "Crédito: Winn (2010), reproduzida em Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 1.6",
+    "pagina": 30,
+    "legenda_original": "Figure 1.6: Geometry of a transit, showing the conditions for a full and grazing transit.",
+    "legenda_pt": "Por que só uma pequena fração dos planetas transita. A órbita precisa ser vista quase de perfil: dentro da faixa central, o planeta passa inteiro na frente da estrela (trânsito completo); nas faixas de fora, apenas raspa a borda (trânsito rasante). Fora desse cone, não há trânsito. A chance cresce com o raio da estrela e diminui com a distância orbital, a; para a Terra vista de longe, segundo a tese, ela é de cerca de 0,5%.",
+    "alt": "Esquema com um círculo grande à esquerda, rotulado Star, com raio R⋆ e um ângulo i em verde, ligado por uma reta a um círculo menor, rotulado Planet, com raio Rp e a medida a cos(i). À direita, um ícone de olho rotulado Observer e três faixas cinzentas que se abrem em leque, rotuladas Grazing transit, Full transit e Grazing transit.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 1.7",
+    "pagina": 32,
+    "legenda_original": "Figure 1.7: Simulated transits for a uniform and a quadratic limb darkened source (Mandel & Agol 2002). Implemented through Pytransit (Parviainen 2015) .",
+    "legenda_pt": "Trânsito simulado de um mesmo planeta diante de uma estrela de brilho uniforme (tracejado preto, fundo plano) e diante de uma estrela mais escura nas bordas (linha verde, fundo curvo). O escurecimento de limbo, pelo qual a borda do disco estelar parece menos brilhante que o centro, arredonda o fundo da curva e muda a profundidade aparente. O modelo segue a lei quadrática de Mandel e Agol (2002), calculada com o programa PyTransit.",
+    "alt": "Gráfico de fluxo relativo em função do tempo, de −0,6 a 0,6 dia. Uma linha preta tracejada desce em degrau reto até 0,99992 e volta, formando um retângulo. Uma linha verde desce no mesmo ponto, mas forma um fundo arredondado que chega a cerca de 0,99990. Legenda: With LD e Without LD.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 1.8",
+    "pagina": 35,
+    "legenda_original": "Figure 1.8: M −R diagram for planets with precise mass and radius measurements from the PlanetS catalogue (Otegi et al. 2020; Parc et al. 2024). Overplotted composition models are from (Zeng et al. 2016) and (Zeng et al. 2019) .",
+    "legenda_pt": "Diagrama massa–raio dos planetas com massa e raio medidos com precisão, do catálogo PlanetS. As curvas coloridas mostram o raio esperado para cada composição: ferro puro, misturas de ferro e rocha silicatada, mundos com metade de água ou feitos só de água, a 700 K e uma Terra com 0,1% de hidrogênio. Planetas acima das curvas rochosas precisam de água ou gás. A região cinza exigiria um planeta mais denso que ferro puro. Modelos de Zeng e colegas (2016 e 2019).",
+    "alt": "Gráfico em escala logarítmica com massa do planeta (de 0,8 a cerca de 60 massas terrestres) no eixo horizontal e raio (de 0,8 a 10 raios terrestres) no vertical. Cerca de duas centenas de pontos cinzentos com barras de erro sobem da esquerda para a direita. Sete curvas coloridas, entre sólidas, tracejadas e pontilhadas, cruzam o gráfico; a curva preta de baixo delimita uma área sombreada em cinza no canto inferior direito.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 1.9",
+    "pagina": 37,
+    "legenda_original": "Figure 1.9: Timeline of key photometric missions (top) and european radial velocity spectrographs (bottom) used in exoplanet detection. Future is in dashed lines.",
+    "legenda_pt": "Linha do tempo das principais missões de fotometria (acima) e dos espectrógrafos europeus de velocidade radial (abaixo) usados na caça a exoplanetas. Em cima aparecem os levantamentos em solo, o CoRoT, o Kepler e o K2, o TESS e o PLATO; embaixo, o ELODIE, o CORALIE, o HARPS, o ESPRESSO e o ANDES, previsto para o Extremely Large Telescope. O trecho tracejado, à direita, representa o futuro.",
+    "alt": "Linha horizontal com marcas nos anos 2000, 2010, 2020 e 2030 e círculos vazados ligados a hastes verticais. Para cima, hastes rotuladas Ground-based surveys, CoRoT, Kepler/K2, TESS e PLATO; para baixo, ELODIE, CORALIE, HARPS, ESPRESSO e ANDES. A linha fica tracejada depois do PLATO e termina numa seta.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 1.10",
+    "pagina": 39,
+    "legenda_original": "Figure 1.10: Left: New Technology Telescope. Right: ESO 3.6-meter telescope, home of the exoplanet hunting HARPS and NIRPS spectrographs. Picture: José Rodrigues. Astronomy Picture of the Day on December 1st, 2023.",
+    "legenda_pt": "Os prédios de dois telescópios no alto do Observatório de La Silla, no Chile, sob o centro da Via Láctea. À esquerda, o New Technology Telescope; à direita, o telescópio de 3,6 metros do ESO, onde ficam os espectrógrafos caçadores de planetas HARPS e NIRPS. A foto é do próprio autor da tese e, segundo ele, foi destaque do Astronomy Picture of the Day, site da NASA, em 1º de dezembro de 2023.",
+    "alt": "Fotografia noturna de um céu tomado pela faixa da Via Láctea, com nuvens escuras de poeira, tons alaranjados e manchas rosadas. Embaixo, sobre morros escuros, à esquerda um prédio retangular de telescópio com luz vermelha numa janela e, à direita, no topo de uma elevação, um edifício branco com uma cúpula grande e outra menor.",
+    "credito": "Crédito: José Rodrigues (foto), em Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 1.11",
+    "pagina": 45,
+    "legenda_original": "Figure 1.11: The Kepler field lies at the border between Cygnus and Lyra. White lines represent the borders of the CCDs. Picture: José Rodrigues.",
+    "legenda_pt": "O campo de visão da missão Kepler, desenhado sobre uma foto da Via Láctea na região entre as constelações do Cisne e da Lira. As linhas brancas marcam as bordas dos detectores (CCDs) da câmera do telescópio espacial, que, segundo a tese, acompanhou cerca de 150 mil estrelas desse pedaço do céu de 2009 a 2013. Foto do próprio autor da tese.",
+    "alt": "Fotografia noturna da Via Láctea, com nuvens de gás vermelho e rosado e poeira escura, sobre uma cadeia de montanhas nevadas e luzes de cidade no vale. No alto, à direita, uma grade de linhas brancas finas forma um mosaico de quadrados, cada um dividido em quatro, num contorno quase quadrado com os cantos recortados.",
+    "credito": "Crédito: José Rodrigues (foto), em Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 1.12",
+    "pagina": 46,
+    "legenda_original": "Figure 1.12: K2 fields of view for all 20 campaigns. Image from https://archive.stsci.edu/k2/ffi_display.php",
+    "legenda_pt": "Os campos observados pela missão K2, a segunda vida do telescópio Kepler, entre 2014 e 2018, depois da falha de duas de suas quatro rodas de reação. Como passou a apontar ao longo da eclíptica, o telescópio enfileirou os campos, numerados de 0 a 20, numa faixa que passa por constelações como Aquário, Sagitário, Virgem, Leão e Touro. Segundo a tese, cada campanha durou cerca de 80 dias. Imagem do arquivo do K2 no MAST/STScI.",
+    "alt": "Mapa do céu com ascensão reta (de 360 a 0 graus) no eixo horizontal e declinação (de −30 a +30 graus) no vertical, intitulado \"K2 Campaigns 0 through 20 (2014-2018)\". Uma curva ondulada passa por blocos cinza-escuros numerados de 0 a 20, com nomes de constelações ao lado; o bloco 20 é azul. Duas faixas cinza-claras rotuladas Galactic Plane cruzam o mapa. Uma legenda azul diz que propostas para a campanha 20 vencem em 16 de agosto de 2018.",
+    "credito": "Crédito: MAST/STScI (arquivo do K2), reproduzida em Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 1.13",
+    "pagina": 47,
+    "legenda_original": "Figure 1.13: Left. Field of view of the four TESS cameras. Middle. TESS sectors projected onto the celestial sphere, 13 per hemisphere. Right. Duration of observations on the celestial sphere in one cycle, accounting for overlaps between sectors. The the ecliptic poles (dashed black circle) are a continuous viewing zone which JWST will be able to observe at any time From Ricker et al. (2015)",
+    "legenda_pt": "Como o satélite TESS cobre o céu. À esquerda, o campo combinado das quatro câmeras, uma faixa de 24 por 96 graus. No centro, os 13 setores de cada hemisfério, observados um de cada vez por cerca de 27 dias. À direita, o tempo total de observação em um ciclo: os setores se sobrepõem perto dos polos da eclíptica, onde a cobertura chega a 351 dias, região que coincide com a zona de visão contínua do telescópio James Webb. Figura de Ricker et al. (2015).",
+    "alt": "Três painéis. À esquerda, um retângulo vertical azul-claro de 24 por 96 graus, dividido em quatro quadrados, com os rótulos ecliptic pole e ecliptic latitude 6°. No centro, uma esfera transparente com faixas numeradas como gomos e um gomo destacado em azul, com o rótulo Ecliptic Pole no alto. À direita, um globo azul com raios marrons e azuis convergindo para um alvo colorido no polo e uma legenda de cores de 27 a 351 dias, mais um círculo pontilhado rotulado JWST continuous viewing zone.",
+    "credito": "Crédito: Ricker et al. (2015), reproduzida em Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 1.14",
+    "pagina": 49,
+    "legenda_original": "Figure 1.14: Mass-radius diagram of known exoplanets, with planets having the most precise parameter measurements shown in dark green. Adapted from Parc et al. (2024).",
+    "legenda_pt": "Diagrama massa–raio dos exoplanetas conhecidos, de planetas menores que a Terra aos gigantes gasosos. Os pontos verde-escuros, do catálogo PlanetS, são os de medidas mais precisas; os cinzentos, valores padrão do NASA Exoplanet Archive. As retas azuis marcam relações diferentes entre massa e raio para planetas pequenos, para os que têm envelopes de gás e para os gigantes, cujo raio praticamente deixa de crescer a partir de pouco mais de cem massas terrestres.",
+    "alt": "Gráfico em escala logarítmica com massa (de cerca de 0,3 a 10.000 massas terrestres) no eixo horizontal e raio (de cerca de 0,6 a 25 raios terrestres) no vertical. Milhares de pontos verdes, verde-claros e cinzentos formam uma faixa que sobe da esquerda para a direita e se achata à direita de uma linha vertical pontilhada. Três segmentos de reta azuis, com faixas sombreadas, acompanham os pontos; um traço lilás é rotulado 20% H2O.",
+    "credito": "Crédito: Rodrigues (2026), adaptada de Parc et al. (2024), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure 1.15",
+    "pagina": 53,
+    "legenda_original": "Figure 1.15: M–R diagram of small planets, showing different interior structure models (Zeng et al. 2016; Zeng et al. 2019; Turbet et al. 2020)",
+    "legenda_pt": "Diagrama massa–raio dos planetas pequenos, até quatro vezes o raio da Terra, com curvas de modelos de estrutura interna: núcleo de ferro e manto de rocha em várias proporções, mundos com metade de água, Terras com uma pitada de hidrogênio e Terras com atmosferas de vapor d'água. Composições diferentes podem cair no mesmo ponto do gráfico, e por isso massa e raio sozinhos nem sempre revelam do que um planeta é feito. Modelos de Zeng e colegas e de Turbet et al. (2020).",
+    "alt": "Gráfico com massa (de 0,5 a cerca de 30 massas terrestres) no eixo horizontal e raio (de 0,75 a 4 raios terrestres) no vertical. Pontos cinzentos com barras de erro sobem da esquerda para a direita. Dez curvas coloridas, entre sólidas, tracejadas e pontilhadas, listadas na legenda no alto à esquerda, cruzam o gráfico; abaixo da curva preta, uma área sombreada em cinza.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure 1.16",
+    "pagina": 55,
+    "legenda_original": "Figure 1.16: Planet radius as a function of orbital period for all known exoplanets. Adapted from Castro-González et al. (2024a)",
+    "legenda_pt": "Raio dos exoplanetas conhecidos em função do período orbital. As linhas tracejadas delimitam o deserto de Netuno, região quase vazia de planetas de tamanho intermediário em órbitas de poucos dias; a crista, um acúmulo inesperado de Netunos mornos na borda do deserto, entre cerca de 3 e 6 dias; e a savana, onde esses planetas voltam a aparecer em órbitas mais longas. As cores indicam onde os planetas conhecidos se concentram. Adaptado de Castro-González et al. (2024a).",
+    "alt": "Gráfico com período orbital (de cerca de 0,4 a 40 dias) no eixo horizontal e raio do planeta (de 1 a cerca de 20 raios terrestres) no vertical, sobre um fundo bege com manchas laranja, vermelhas e roxas onde há mais pontos cinzentos. Linhas tracejadas verdes e azuis desenham uma fronteira em degraus. Rótulos em letras grandes azuis: DESERT à esquerda, RIDGE na vertical no meio e SAVANNA à direita.",
+    "credito": "Crédito: Rodrigues (2026), adaptada de Castro-González et al. (2024a), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure 1.17",
+    "pagina": 56,
+    "legenda_original": "Figure 1.17: The distribution of close-in planet sizes for FGK stars observed by Kepler. The solid line shows the number of planets per star with orbital periods less than 100 days as a function of planet size. Adapted from Fulton & Petigura (2018)",
+    "legenda_pt": "Quantos planetas próximos, com órbitas de menos de 100 dias, existem por estrela do tipo FGK observada pelo Kepler, em função do tamanho. A linha preta forma dois picos, perto de 1,3 e de 2,4 vezes o raio da Terra, separados por uma queda em torno de 1,8. É o vale de raios, a escassez de planetas entre as superterras rochosas e os subnetunos, cuja origem a tese discute. Adaptado de Fulton e Petigura (2018).",
+    "alt": "Histograma em degraus com tamanho do planeta (de 0,7 a 20 raios terrestres, em escala logarítmica) no eixo horizontal e número de planetas por estrela (de 0 a 0,12) no vertical. A linha preta grossa, com barras de erro, tem um pico menor perto de 1,3, uma queda perto de 1,8 e um pico maior perto de 2,4, caindo depois de 3,5. Uma linha cinza pontilhada mais baixa segue forma parecida, e uma linha cinza-clara aparece à esquerda, abaixo de 1,2. No canto, uma barra de erro rotulada typical uncert.",
+    "credito": "Crédito: Rodrigues (2026), adaptada de Fulton & Petigura (2018), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure 1.18",
+    "pagina": 57,
+    "legenda_original": "Figure 1.18: Radial velocity time series of the Sun (green points) obtained with the HARPS-N solar telescope (Dumusque et al. 2021), compared with the expected signature of an Earth-like planet orbiting a Sun-like star (red curve). Adapted from Santos et al. (2025).",
+    "legenda_pt": "Velocidade radial do Sol medida pelo telescópio solar do espectrógrafo HARPS-N (pontos verdes), comparada com o sinal que uma Terra provocaria numa estrela como o Sol (curva vermelha, quase reta). A atividade do Sol faz sua velocidade aparente variar vários metros por segundo de um dia para outro; o sinal de uma Terra, segundo o rótulo do gráfico, tem amplitude de 0,08 metro por segundo e período de 365 dias. Adaptado de Santos et al. (2025).",
+    "alt": "Gráfico de velocidade radial (de −6 a 7 metros por segundo) em função da data, de cerca de 57.200 a 58.320 em dia juliano. Milhares de pontos verdes formam uma nuvem que oscila entre cerca de −6 e +7 e tende a descer da esquerda para a direita, com uma lacuna perto de 58.100. Uma curva laranja-avermelhada quase horizontal passa perto do zero. Legenda: HARPS-N observations e Sinusoidal curve (K = 0.08 ms−1, P = 365 days).",
+    "credito": "Crédito: Rodrigues (2026), adaptada de Santos et al. (2025), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Figure 2.1",
+    "pagina": 59,
+    "legenda_original": "Figure 2.1: Rv semiamplitude as a function of discovery year for exoplanets discovered by the transit method (green) or RV (orange). The 9 cm s−1 threshold corresponds to an Earth-analogue. Data from the NASA Exoplanet Archive.",
+    "legenda_pt": "Amplitude do sinal de velocidade radial, K, dos exoplanetas em função do ano de descoberta, para planetas achados por trânsito (verde) e por velocidade radial (laranja). A linha preta acompanha o 1% de sinais mais fracos de cada ano: caiu depressa até cerca de 2010 e desde então estacionou perto de meio metro por segundo, bem acima dos 9 centímetros por segundo que uma Terra provoca no Sol. Dados do NASA Exoplanet Archive.",
+    "alt": "Gráfico de dispersão com ano de descoberta (de 1995 a 2026) no eixo horizontal e semiamplitude K (de 0,03 a 3.000 metros por segundo, em escala logarítmica) no vertical. Pontos laranja dominam os primeiros anos e pontos verdes se multiplicam a partir de 2007. Uma linha preta desce de cerca de 50 em 1995 até perto de 0,4 em 2011 e depois oscila entre 0,4 e 0,8. Duas linhas tracejadas horizontais marcam 50 cm/s e, mais abaixo, em azul, 9 cm/s.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig20",
+    "arquivo": "imagens/fig20.png",
+    "rotulo_original": "Figure 2.2",
+    "pagina": 60,
+    "legenda_original": "Figure 2.2: Hα image of the Sun showing active regions, spots, and eruptions. Picture: José Rodrigues",
+    "legenda_pt": "O Sol fotografado na luz da linha H-alfa do hidrogênio. Aparecem regiões ativas brilhantes, manchas escuras, filamentos que surgem como traços escuros sobre o disco e erupções na borda. São estruturas magnéticas como essas que, em outras estrelas, deformam as linhas do espectro e alteram o brilho, a ponto de imitar ou esconder o sinal de um planeta. Foto do próprio autor da tese.",
+    "alt": "Fotografia do disco solar inteiro, em tons laranja, sobre fundo preto. A superfície tem textura fibrosa; duas áreas brilhantes com pontos escuros ficam no hemisfério de cima, à esquerda e à direita do centro, e vários traços escuros e curvos se espalham pelo disco. Na borda, pequenas projeções aparecem à direita e embaixo.",
+    "credito": "Crédito: José Rodrigues (foto), em Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig21",
+    "arquivo": "imagens/fig21.png",
+    "rotulo_original": "Figure 2.3",
+    "pagina": 62,
+    "legenda_original": "Figure 2.3: White light image of AR4420. Picture: José Rodrigues.",
+    "legenda_pt": "A região ativa AR4420 fotografada em luz branca, a luz visível comum, sem filtro de linha. As manchas escuras são áreas onde o campo magnético atrapalha localmente a convecção e o calor chega com menos força à superfície; no Sol, o centro delas, a umbra, fica em torno de 3.700 K, contra 5.778 K da fotosfera ao redor. Ao girar com a estrela, manchas assim alteram o brilho e a velocidade aparente medidos de longe. Foto do próprio autor da tese.",
+    "alt": "Fotografia de um trecho da superfície do Sol, em amarelo granulado. No centro, um grupo alongado de manchas escuras: à esquerda, uma mancha maior com núcleo preto cercado por uma auréola acinzentada; no meio, outra mancha arredondada; à direita, uma menor, ligadas por pontos escuros esparsos.",
+    "credito": "Crédito: José Rodrigues (foto), em Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig22",
+    "arquivo": "imagens/fig22.png",
+    "rotulo_original": "Figure 2.4",
+    "pagina": 63,
+    "legenda_original": "Figure 2.4: “Phase-folded EulerCam light curves of TOI-3884 b. Top panels: normalised flux corrected for instrumental systematics. The best-fit PyTranSpot models, obtained using the second approach (i.e. spin-spot misalignment), are overlaid. Lower panels: model residuals.” Caption and figure from Chakraborty et al. (2025).",
+    "legenda_pt": "Curvas de luz de seis trânsitos do planeta TOI-3884 b, obtidas com a câmera EulerCam em datas entre 2023 e 2025. Em cada uma, o ressalto dentro da queda de brilho, uma breve subida, é o efeito de uma mancha estelar ocultada: quando o planeta passa sobre ela, bloqueia menos luz por alguns instantes. A forma do ressalto varia de uma data para outra. Embaixo de cada curva, os resíduos do modelo. Figura e legenda originais de Chakraborty et al. (2025).",
+    "alt": "Seis painéis em duas fileiras, cada um com a data no alto (2023-05-09, 2024-02-10, 2024-03-13, 2025-02-03, 2025-03-07 e 2025-03-16). Em todos, pontos cinzentos e uma curva colorida descem de 1,0 para cerca de 0,96 em fluxo normalizado, com um degrau ou ressalto na metade da descida, e voltam a subir. Sob cada painel, uma faixa estreita de resíduos rotulada O-C.",
+    "credito": "Crédito: Chakraborty et al. (2025), reproduzida em Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig23",
+    "arquivo": "imagens/fig23.png",
+    "rotulo_original": "Figure 2.5",
+    "pagina": 64,
+    "legenda_original": "Figure 2.5: “RV modulations due to one spot as a function of time (expressed in rotational period unit). At t = 0, the dark spot of 1% of the visible stellar surface is in front of the line of sight. The shape of the signal changes with the inclination i of the star and the latitude lat of the spot, labelled in the top left of each panel”. From Boisse et al. (2011).",
+    "legenda_pt": "Simulação de como uma única mancha escura, cobrindo 1% da face visível da estrela, altera a velocidade radial medida ao longo de duas rotações. Cada painel muda a inclinação do eixo da estrela, i, e a latitude da mancha, lat; o sinal muda de forma e chega a dezenas de metros por segundo. Um planeta em órbita circular produziria uma senoide simples e regular. Figura e legenda originais de Boisse et al. (2011).",
+    "alt": "Três painéis lado a lado com velocidade radial (de −70 a +70 metros por segundo) em função do tempo, em unidades do período de rotação, de 0 a 2. No primeiro, rotulado i=90° e lat=+30°, a curva tem patamares em zero e dois picos estreitos que sobem a cerca de 70 e descem a −70. No segundo e no terceiro, rotulados i=40°, com lat=+30° e lat=+50°, as curvas são mais suaves e chegam a cerca de 55 e −55.",
+    "credito": "Crédito: Boisse et al. (2011), reproduzida em Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig24",
+    "arquivo": "imagens/fig24.png",
+    "rotulo_original": "Figure 2.6",
+    "pagina": 65,
+    "legenda_original": "Figure 2.6: “Summary of the approximate timescales and RV semi-amplitudes of the stellar phenomena that most directly impact EPRV science efforts for a Sun-like star, with the RV semi-amplitudes of Earth, Jupiter, and 51 Peg b for reference. These phenomena span timescales from minutes to decades and RV semi-amplitudes of cm s−1 to dozens of m s−1. The background grayscale image represents the solar power spectrum density from (Al Moulla et al. 2023) with fitted contributions for the different stellar phenomena as colored dashed lines. Adapted from (Al Moulla et al. 2023) and a figure concept from Ryan Rubenzahl.” Figure and caption adapted from Burt et al. (2025).",
+    "legenda_pt": "Resumo das escalas de tempo e das amplitudes dos fenômenos de uma estrela como o Sol que mais atrapalham as medidas de velocidade radial: oscilações de poucos minutos (modos p), granulação, supergranulação, manchas e fáculas e o ciclo magnético. Eles vão de minutos a décadas e de centímetros a dezenas de metros por segundo. Para comparação, aparecem os sinais da Terra, de Júpiter e de 51 Pegasi b. Figura de Burt et al. (2025), adaptada de Al Moulla et al. (2023).",
+    "alt": "Gráfico com escalas de tempo de 10 anos a 5 minutos no eixo horizontal e efeito na velocidade radial (de 0,05 a 15 metros por segundo, em escala logarítmica) no vertical. Ao fundo, um espectro cinza ruidoso. Curvas tracejadas preta, verdes, azul, ciano e roxa marcam cada fenômeno, com rótulos e imagens circulares: Magnetic cycle, Spots and Faculae, Super-granulation, Granulation e P-modes. Pequenas imagens de Júpiter, da Terra e de 51 peg b indicam seus sinais.",
+    "credito": "Crédito: Burt et al. (2025), adaptada de Al Moulla et al. (2023), reproduzida em Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig25",
+    "arquivo": "imagens/fig25.png",
+    "rotulo_original": "Figure 2.7",
+    "pagina": 66,
+    "legenda_original": "Figure 2.7: PDCSAP lightcurve of TOI-119 showing rotation-modulated variablity.",
+    "legenda_pt": "Brilho da estrela TOI-119 medido pelo TESS ao longo do setor 30. As ondulações lentas, de cerca de um milésimo do brilho, vêm da rotação da estrela: manchas e regiões brilhantes entram e saem da face visível e mudam a luz total. A linha preta é um modelo dessa variação; os pontos verdes, médias dos dados. Para achar planetas pequenos, essa oscilação precisa ser modelada e retirada sem apagar os trânsitos.",
+    "alt": "Gráfico intitulado \"TOI-119 PDCSAP Lightcurve sector 30\", com fluxo normalizado (de 0,996 a 1,008) em função do tempo, em dois blocos de dados separados por uma lacuna perto do meio. Uma nuvem de pontos cinzentos ondula suavemente em torno de 1,000, acompanhada por uma linha preta e por pontos verdes espaçados.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig26",
+    "arquivo": "imagens/fig26.png",
+    "rotulo_original": "Figure 2.8",
+    "pagina": 67,
+    "legenda_original": "Figure 2.8: Solar butterfly diagram (top) and average daily sunspot area (bottom) from 1874 to present, based on the combined RGO/USAF/NOAA dataset (Hathaway et al. 2025). The butterfly diagram, first created by astronomer Edward Walter Maunder (1904), shows the distribution of sunspot area as a function of heliographic latitude and time. Each solar cycle begins with spots emerging at mid-latitudes and drifting equatorward as the cycle progresses. Solar cycle numbers are indicated in grey.",
+    "legenda_pt": "O diagrama de borboleta do Sol (acima) e a área média diária coberta por manchas (abaixo), de 1874 até hoje. Em cada ciclo, de cerca de 11 anos, as manchas surgem em latitudes médias e migram para o equador, desenhando as asas de uma borboleta; a área de manchas sobe e desce no mesmo ritmo. Os números cinzentos indicam os ciclos solares, do 12 ao 25. Dados de Hathaway et al. (2025), que combinam três séries históricas.",
+    "alt": "Dois painéis com o tempo de 1870 a 2026 no eixo horizontal. No de cima, com seno da latitude de −1 a 1 no vertical, uma sequência de manchas em preto, vermelho e laranja forma pares de asas em V espelhadas acima e abaixo do zero, repetidas cerca de 14 vezes. No de baixo, pontos pretos formam picos regulares de área de manchas, até cerca de 0,8% do hemisfério, numerados de 12 a 25 em cinza.",
+    "credito": "Crédito: Rodrigues (2026), com dados de Hathaway et al. (2025), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig27",
+    "arquivo": "imagens/fig27.png",
+    "rotulo_original": "Figure 2.9",
+    "pagina": 69,
+    "legenda_original": "Figure 2.9: Ca II K line (left) and Ca II H line (right) of τ Ceti. Adapted from Gomes da Silva et al. (2011)",
+    "legenda_pt": "As linhas K (esquerda) e H (direita) do cálcio ionizado no espectro da estrela tau Ceti, perto de 3.934 e 3.968 angstroms. No centro de cada linha larga, a cromosfera acrescenta uma emissão fraca, mais forte quanto mais ativa é a estrela. Os triângulos azuis tracejados marcam as janelas usadas para medir esse fluxo, base dos índices S e log R'HK, os termômetros clássicos da atividade magnética. Adaptado de Gomes da Silva et al. (2011).",
+    "alt": "Dois painéis de fluxo normalizado em função do comprimento de onda: à esquerda, de cerca de 3.930 a 3.937 angstroms; à direita, de 3.965 a 3.972. Em cada um, uma linha preta desenha um vale largo em V, com pequenas linhas finas espalhadas, e um triângulo azul tracejado sobe de zero até 1,0 no centro do vale.",
+    "credito": "Crédito: Rodrigues (2026), adaptada de Gomes da Silva et al. (2011), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig28",
+    "arquivo": "imagens/fig28.png",
+    "rotulo_original": "Figure 2.10",
+    "pagina": 70,
+    "legenda_original": "Figure 2.10: Schematic CCF showing the exaggerated contributions from the blueshifted hot granules and the redshifted cool intergranular lanes. The resulting combined profile displays a characteristic C-shaped bisector. The contrast and full width at half maximum (FWHM) are indicated.",
+    "legenda_pt": "Esquema, exagerado de propósito, de como a convecção deforma uma linha do espectro. Os grânulos quentes, que sobem, contribuem com uma linha deslocada para o azul (pontilhado azul); as faixas frias entre eles, que descem, com uma linha deslocada para o vermelho (pontilhado vermelho). A soma, em preto, fica levemente torta, e o bissetor, em verde, ganha a forma de um C. A largura a meia altura e o contraste também servem como indicadores de atividade.",
+    "alt": "Gráfico de fluxo relativo (de 0 a 1) em função da velocidade, de −10 a +10 km/s. Uma curva preta forma um vale profundo com mínimo perto de 0,3. Duas curvas pontilhadas mais baixas, uma azul mais funda e deslocada para a esquerda e uma vermelha rasa e larga, aparecem embaixo. Uma linha verde curva sobe do fundo do vale. Setas cinzentas marcam FWHM, na horizontal, e Contrast, na vertical.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig29",
+    "arquivo": "imagens/fig29.png",
+    "rotulo_original": "Figure 3.1",
+    "pagina": 79,
+    "legenda_original": "Figure 3.1: FULMAR workflow overview",
+    "legenda_pt": "Fluxograma do FULMAR, o programa criado pelo autor para buscar trânsitos em curvas de luz. Ele reúne os parâmetros da estrela, calcula o escurecimento de limbo, baixa e limpa as curvas de luz e roda a busca TLS. Se o sinal passa do limiar (SDE igual ou maior que 9), refina os parâmetros, estima a massa e a amplitude esperada de velocidade radial, mascara os trânsitos e busca de novo; quando não acha mais nada, gera os resultados.",
+    "alt": "Fluxograma com caixas coloridas ligadas por setas. À esquerda, de cima para baixo: Target, Retrieve stellar parameters, Compute Limb Darkening, Download light curves e Clean Light Curves. No centro, um losango laranja com \"TLS search Is SDE ≥ 9 ?\". A saída Yes leva, à direita, a Refine Parameters, Estimate Mass and RV semi-amplitude e Mask transits, que volta ao losango. A saída No leva a uma caixa lilás, Generate outputs, com quatro itens.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig30",
+    "arquivo": "imagens/fig30.png",
+    "rotulo_original": "Figure 3.2",
+    "pagina": 83,
+    "legenda_original": "Figure 3.2: “Left panel: transit light curves for all 2346 transiting Kepler planets from the Exoplanet Orbit Database (as of 1 November 2018) with Rp/Rs < 0.05 ∼ 5.4 R⊕/R (black lines, one per planet). The default template for TLS is shown with a red dashed line and the optional grazing planet template is shown with a black dotted line. The best-fitting box is shown as a light blue solid line for comparison. Right panel, gray histogram: reduced χ2 residuals between the TLS default (median) transit template and the real transit light curves in the left panel. Open histogram: reduced χ2 residuals between the box and the real transit light curves. The separation between the two histograms confirms that the TLS default transit template is a substantially better match to the observations than a box in > 99% of the cases”. From Hippke & Heller (2019)",
+    "legenda_pt": "Por que o método TLS encontra trânsitos melhor que uma caixa. À esquerda, as curvas de trânsito de 2.346 planetas do Kepler (linhas pretas), o modelo padrão do TLS (vermelho), um modelo para trânsitos rasantes (pontilhado) e a caixa do método BLS (azul). À direita, o quanto cada modelo se afasta das curvas reais: o do TLS se ajusta muito melhor em mais de 99% dos casos. Figura e legenda originais de Hippke e Heller (2019).",
+    "alt": "Dois painéis. À esquerda, fluxo relativo normalizado em função do tempo a partir do centro do trânsito: um feixe de muitas curvas pretas em forma de U, uma curva vermelha tracejada no meio do feixe, uma pontilhada preta em V e um retângulo azul-claro. À direita, dois histogramas em escala logarítmica: um cinza, rotulado TLS residuals, mais à esquerda e espalhado, e um vazado, rotulado BLS residuals, estreito e mais à direita.",
+    "credito": "Crédito: Hippke & Heller (2019), reproduzida em Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig31",
+    "arquivo": "imagens/fig31.png",
+    "rotulo_original": "Figure 3.3",
+    "pagina": 84,
+    "legenda_original": "Figure 3.3: Auto-generated phase-folded transit plot of the first detection in the TOI-119 system.",
+    "legenda_pt": "Exemplo do gráfico que o FULMAR produz sozinho para cada detecção: a curva de luz da estrela TOI-119 dobrada no período de 5,541 dias, com todos os trânsitos sobrepostos. Os pontos cinzentos são as medidas individuais; os verdes, médias; a linha preta, o modelo ajustado. A queda de cerca de meio milésimo no brilho é o primeiro sinal encontrado no sistema. O gráfico serve para conferir a olho a qualidade do ajuste.",
+    "alt": "Gráfico intitulado \"TOI-119.01 phase folded at 5.541 d\", com fluxo normalizado (de 0,996 a 1,003) em função do tempo em relação ao centro do trânsito, de −0,2 a 0,2 dia. Uma nuvem densa de pontos cinzentos com barras de erro; uma linha preta com fundo arredondado desce a cerca de 0,9995 entre −0,055 e 0,055; pontos verdes acompanham a linha.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig32",
+    "arquivo": "imagens/fig32.png",
+    "rotulo_original": "Figure 3.4",
+    "pagina": 88,
+    "legenda_original": "Figure 3.4: SDE periodograms from the iterative TLS transit search on HD 23472, shown after masking each previously detected transit. Panels 1–5 correspond to the five detected planets in detection order (b, c, e, f, d); the final panel shows the first non-detection, rejected based on insufficient signal-to-noise (SNR = 2.5) at P = 34.863 days. The period axis is cut at 42 days as all detected signals have P < 40 days.",
+    "legenda_pt": "A busca em etapas do FULMAR no sistema HD 23472. Cada painel mostra o periodograma da busca TLS depois de mascarar os trânsitos já achados; o pico mais alto revela um novo planeta, na ordem b, c, e, f e d. No último painel, o pico em 34,86 dias foi descartado por ter relação sinal-ruído baixa demais, de 2,5. Segundo a tese, o planeta e, de 7,9 dias, havia escapado ao processamento oficial do TESS.",
+    "alt": "Seis painéis em duas fileiras, com período de 0 a 42 dias no eixo horizontal e SDE no vertical. Em cada um, um espectro de linhas pretas com um pico destacado em verde e linhas verdes tracejadas verticais. Os rótulos dizem: best period = 17.67, 29.80, 7.91, 12.16, 3.98 e 34.86 days; HD 23472 b, c, e, f, d e Non-detection; com SDE de 87.30 a 16.97 e SNR de 22.4 a 2.5.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig33",
+    "arquivo": "imagens/fig33.png",
+    "rotulo_original": "Figure 3.5",
+    "pagina": 88,
+    "legenda_original": "Figure 3.5: Phase-folded transits of the five planets in the HD 23472 system, from left to right: HD 23472b, HD 23472c, HD 23472d, HD 23472e, and HD 23472f. Grey points show the 2-minute cadence TESS photometry, orange points show the data binned to 25 phase bins, the green line shows the best-fit PyTransit model.",
+    "legenda_pt": "Os trânsitos dos cinco planetas de HD 23472, de b a f, cada um dobrado em seu período orbital: 17,667, 29,798, 3,977, 7,908 e 12,162 dias. Os pontos cinzentos são medidas do TESS a cada 2 minutos; os laranja, médias; a linha verde, o melhor modelo. Os raios vão de 0,83 a 2,25 vezes o da Terra: d, o menor, produz uma queda quase invisível, de pouco mais de cem partes por milhão.",
+    "alt": "Cinco painéis lado a lado, cada um intitulado com o nome do planeta, o período e o raio (HD 23472 b, c, d, e, f). Em todos, uma nuvem de pontos cinzentos em torno de fluxo 1,000, pontos laranja e uma linha verde. Nos dois primeiros, a linha desce a cerca de 0,9993 e 0,9995; nos outros três, as quedas são bem menores, quase planas no painel do planeta d.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig34",
+    "arquivo": "imagens/fig34.png",
+    "rotulo_original": "Figure 3.6",
+    "pagina": 91,
+    "legenda_original": "Figure 3.6: Raw TESS PDCSAP Lightcurve of TOI-469 in S6 and S33, with 2 minute data shown in light gray and 1.3-day binned data shown in green. The GP model used to detrend the stellar activity is shown in dark gray.",
+    "legenda_pt": "Curva de luz da estrela TOI-469 medida pelo TESS nos setores 6 e 33, separados por cerca de dois anos. Os pontos cinza-claros são medidas a cada 2 minutos; os verdes, médias em blocos de 1,3 dia; a linha cinza-escura, o modelo de processo gaussiano usado para retirar a variação causada pela atividade da estrela antes da busca por trânsitos. As quedas estreitas mais fundas se repetem a cada cerca de 13,6 dias, o período do planeta b.",
+    "alt": "Gráfico intitulado \"TOI-469 PDCSAP Lightcurve\", com fluxo normalizado (de 0,9965 a 1,0035) em função do tempo, com o eixo horizontal cortado entre 58.490 e 59.200. Dois blocos de pontos cinzentos de cada lado do corte, com lacunas no meio de cada setor. Uma linha cinza-escura e pontos verdes acompanham a nuvem; no segundo bloco, a linha ondula com mais amplitude. Quedas estreitas e fundas aparecem em quatro pontos.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig35",
+    "arquivo": "imagens/fig35.png",
+    "rotulo_original": "Figure 3.7",
+    "pagina": 91,
+    "legenda_original": "Figure 3.7: Iterative TLS periodograms of the detrended TESS light curve for the three planets. The green dashed lines correspond to the harmonics of the orbital periods.",
+    "legenda_pt": "As três buscas TLS sucessivas na curva de luz de TOI-469, já corrigida da atividade estelar. Cada pico verde marca um planeta: 13,63 dias (b), 3,54 dias (c) e 6,43 dias (d). O terceiro sinal fica abaixo do limiar usual de detecção e só foi aceito porque também aparece nas medidas de velocidade radial do ESPRESSO, onde os dois planetas internos tinham sido vistos.",
+    "alt": "Três painéis lado a lado, todos intitulados TOI-469, com período de 0 a 40 dias no eixo horizontal e SDE no vertical. Cada um tem um espectro de linhas pretas, linhas verdes tracejadas e uma faixa verde no pico principal. Rótulos embaixo: SDE = 26.92, best period = 13.63058 days; SDE = 9.10, best period = 3.53790 days; SDE = 7.23, best period = 6.42973 days.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig36",
+    "arquivo": "imagens/fig36.png",
+    "rotulo_original": "Figure 4.1",
+    "pagina": 95,
+    "legenda_original": "Figure 4.1: TESS Target Pixel File for sector 6, produced with tpfplotter (Aller et al. 2020). Orange squares mark the aperture mask used to extract the light curve. Sources cross-matched with the Gaia DR3 catalogue are shown as red circles, scaled by their magnitude relative to TOI-512. The pixel scale is 21′′ pixel−1.",
+    "legenda_pt": "Os pixels do TESS em torno de TOI-512 no setor 6. Os quadrados laranja formam a máscara de onde se extrai o brilho da estrela; os círculos vermelhos numerados são estrelas vizinhas do catálogo Gaia DR3, desenhadas maiores quanto mais brilhantes em relação ao alvo. Como cada pixel cobre 21 segundos de arco, é preciso saber se alguma vizinha contamina a medida. Gráfico feito com o programa tpfplotter.",
+    "alt": "Mapa de pixels quadrados, 11 por 11, intitulado \"TIC 119292328 - Sector 6\", com cores do roxo-escuro nas bordas ao amarelo no centro e uma barra de cores à direita. Um grupo de pixels centrais tem contorno laranja. No centro, um círculo vermelho com um x marcado 1; pontos vermelhos pequenos numerados de 2 a 6 e 13 ao redor. Legenda de tamanhos de Δm = −2 a 8 e setas indicando norte e leste.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig37",
+    "arquivo": "imagens/fig37.png",
+    "rotulo_original": "Figure 4.2",
+    "pagina": 96,
+    "legenda_original": "Figure 4.2: Speckle imaging of TOI-512 obtained with SOAR on 18 May 2019 in the Cousins I-band. The curve shows the 5σ contrast limit as a function of angular separation. No companion is detected within 3′′ of the target. The absence of a nearby source rules out blended eclipsing binaries as the origin of the transit and confirms that the TESS photometry is not significantly diluted.",
+    "legenda_pt": "Imagem de alta resolução de TOI-512 feita pela técnica de speckle no telescópio SOAR, de 4,1 metros, em 18 de maio de 2019, na banda I. A curva mostra quanto mais fraca que a estrela uma companheira teria de ser para escapar à detecção a cada distância; o quadro menor é a imagem. Nenhuma companheira aparece a menos de 3 segundos de arco, o que descarta uma binária disfarçada de planeta. Dados obtidos e analisados por C. Ziegler.",
+    "alt": "Gráfico com separação (de 0 a 3,2 segundos de arco) no eixo horizontal e diferença de magnitude na banda I (de 0 a 7, crescendo para baixo) no vertical. Uma linha preta desce rapidamente de cerca de 0,7 até 5,2 perto de 0,3 segundo de arco e depois segue em declive suave até perto de 7; pontos pretos sobre ela. No canto superior direito, uma imagem quadrada escura, rotulada TIC119292328 e SOAR Speckle ACF, com um ponto brilhante no centro.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig38",
+    "arquivo": "imagens/fig38.png",
+    "rotulo_original": "Figure 4.3",
+    "pagina": 98,
+    "legenda_original": "Figure 4.3: Left panel: Timeseries of the RV observations and spectroscopic activity indicators presented in Sec.4.2.3. Right panel: GLS periodograms of the RV and activity indicators’ timeseries. Horizontal lines represent the 0.1%, 1% and 10% False-Alarm Probability (FAP) derived following Baluev (2008). The green dashed vertical line represents the period of TOI-512b. The orange dotted vertical line represents the stellar rotational period from Suárez Mascareño et al. (2015)",
+    "legenda_pt": "As 37 medidas do ESPRESSO para TOI-512 (esquerda) e seus periodogramas (direita): velocidade radial e indicadores de atividade como FWHM, BIS, H-alfa, log R'HK, sódio e contraste. A linha verde marca o período do planeta, 7,19 dias, que só aparece forte na velocidade radial; a faixa laranja, o período de rotação estimado para a estrela, perto de 38 dias. As linhas horizontais indicam níveis de probabilidade de alarme falso.",
+    "alt": "Grade de sete linhas e duas colunas. À esquerda, séries temporais de pontos pretos de cerca de 59.460 a 59.700, rotuladas ΔRV, ΔFWHM, ΔBIS, ΔHα, ΔLogR'HK, ΔNaD e ΔContrast. À direita, periodogramas de 1 a 1.000 dias em escala logarítmica, com uma linha vertical verde tracejada rotulada Pb, uma faixa laranja com linha pontilhada rotulada Prot e linhas horizontais de FAP 0,1%, 1% e 10%. No painel de RV, o pico na linha verde passa da linha de 0,1%.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig39",
+    "arquivo": "imagens/fig39.png",
+    "rotulo_original": "Figure 4.4",
+    "pagina": 101,
+    "legenda_original": "Figure 4.4: Top panel: Timeseries of ESPRESSO RV observations of TOI-512. The green solid line and overlay display the best-fit RV component of the joint model presented in this study (cf. Sect. 4.3.4) with its relative 1-σ uncertainty. The grey dashed line represents the best-fit linear trend. Lower panel: RV residuals",
+    "legenda_pt": "Velocidade radial de TOI-512 medida pelo ESPRESSO entre setembro de 2021 e abril de 2022 (pontos pretos), com o modelo orbital do planeta b (curva verde) e uma leve tendência linear (tracejado cinza). O sinal do planeta tem amplitude de cerca de 1,5 metro por segundo, pouco mais que a velocidade de uma pessoa caminhando. Embaixo, os resíduos: o que sobra depois de subtrair o modelo.",
+    "alt": "Dois painéis com tempo de cerca de 59.455 a 59.705 no eixo horizontal. No de cima, velocidade radial de cerca de −3,5 a 3 metros por segundo: uma senoide verde com faixa clara oscila com período curto e amplitude perto de 1,5, sobre uma reta cinza tracejada que sobe levemente; pontos pretos com barras de erro, agrupados em blocos. No de baixo, resíduos espalhados em torno de uma linha tracejada em zero, entre −2 e +2.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig40",
+    "arquivo": "imagens/fig40.png",
+    "rotulo_original": "Figure 4.5",
+    "pagina": 101,
+    "legenda_original": "Figure 4.5: Top panel: GLS periodogram of the RV time series. Bottom panel: GLS periodogram of the RV residuals. The green dashed vertical line represents the period of TOI-512b. Horizontal lines represent the 0.1%, 1% and 10% False-Alarm Probability",
+    "legenda_pt": "Periodograma das velocidades radiais de TOI-512 antes (acima) e depois (abaixo) de subtrair o sinal do planeta. Em cima, o pico no período de 7,19 dias, marcado em verde, ultrapassa a linha de 0,1% de probabilidade de alarme falso. Embaixo, nos resíduos, nenhum pico ultrapassa sequer a linha de 10% de probabilidade de alarme falso, sinal de que não sobra nas medidas outro sinal significativo, nem de outro planeta nem da atividade da estrela.",
+    "alt": "Dois painéis de potência do periodograma (de 0 a 0,6) em função do período, de 1 a cerca de 600 dias em escala logarítmica. Três linhas horizontais (pontilhada, traço-ponto e tracejada) marcam FAP de 0,1%, 1% e 10%. Uma linha vertical verde tracejada, rotulada Pb, atravessa os dois painéis perto de 7 dias. No de cima, o pico mais alto, perto de 0,56, coincide com essa linha; no de baixo, todos os picos ficam abaixo de 0,33.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig41",
+    "arquivo": "imagens/fig41.png",
+    "rotulo_original": "Figure 4.6",
+    "pagina": 104,
+    "legenda_original": "Figure 4.6: Posterior distribution for fitted parameters from the joint fit of TOI-512 b",
+    "legenda_pt": "Distribuição de probabilidade dos parâmetros do ajuste conjunto de TOI-512 b, que combina os trânsitos do TESS e as velocidades radiais do ESPRESSO. Cada histograma mostra os valores aceitáveis de um parâmetro: período, instante do trânsito, parâmetro de impacto, razão entre os raios, excentricidade, densidade e amplitude K. Os mapas de contorno mostram como cada par se correlaciona, e as linhas verdes marcam os valores adotados.",
+    "alt": "Gráfico em forma de triângulo com sete histogramas na diagonal e 21 painéis de contornos abaixo dela, para os parâmetros P, T0, b, Rp/R⋆, e, ρp e K. Os contornos são manchas pretas e cinzentas, a maioria ovais; linhas verdes horizontais e verticais cruzam cada painel num ponto verde.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig42",
+    "arquivo": "imagens/fig42.png",
+    "rotulo_original": "Figure 4.7",
+    "pagina": 105,
+    "legenda_original": "Figure 4.7: Top: Phase-folded TESS light curve of TOI-512 at the period P = 7.18886 days. Black dots represent TESS 2-min cadence data. For clarity, we plot the binned light curve in big orange dots. The solid green line and overlay correspond to our best-fit solution and its relative 1−σ uncertainty.",
+    "legenda_pt": "Trânsito de TOI-512 b visto pelo TESS, com todos os eventos sobrepostos no período de 7,18886 dias. Os pontos pretos são medidas a cada 2 minutos; os laranja, médias; a linha verde, o melhor modelo. A queda é de cerca de 250 partes por milhão, ou 0,025% do brilho, e dura pouco mais de três horas. Embaixo, os resíduos depois de subtrair o modelo.",
+    "alt": "Dois painéis com tempo desde o trânsito, de −0,2 a 0,2 dia. No de cima, fluxo normalizado de 0,998 a 1,002: uma faixa densa de pontos cinza-escuros com barras de erro, uma linha verde que desce suavemente a cerca de 0,9997 entre −0,07 e 0,07 e pontos laranja sobre ela. No de baixo, rotulado O-C, os resíduos em faixa horizontal com pontos laranja alinhados em 1,000; há números de eixo sobrepostos na junção dos painéis.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig43",
+    "arquivo": "imagens/fig43.png",
+    "rotulo_original": "Figure 4.8",
+    "pagina": 106,
+    "legenda_original": "Figure 4.8: Top: Phase-folded ESPRESSO observations of TOI-512 at the period P = 7.18886 days. The solid green line and overlay correspond to our best-fit solution and its relative 1−σ uncertainty. Bottom: The residuals of the best model.",
+    "legenda_pt": "As velocidades radiais de TOI-512 medidas pelo ESPRESSO, dobradas no período orbital do planeta, de 7,18886 dias. A curva verde é o melhor modelo, uma senoide com amplitude de cerca de 1,5 metro por segundo, e a faixa clara, sua incerteza. Embaixo, os resíduos depois de subtrair o modelo. É desse balanço da estrela que sai a massa do planeta, de cerca de 3,6 vezes a da Terra.",
+    "alt": "Dois painéis com fase de −3,6 a 3,6 dias no eixo horizontal. No de cima, velocidade radial de −4 a 3 metros por segundo: uma senoide verde com faixa clara, com máximo perto de 1,4 em −1,8 dia e mínimo perto de −1,4 em 1,8 dia, e pontos pretos com barras de erro espalhados ao redor. No de baixo, resíduos entre −2 e +2 em torno de uma linha tracejada em zero.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig44",
+    "arquivo": "imagens/fig44.png",
+    "rotulo_original": "Figure 4.9",
+    "pagina": 107,
+    "legenda_original": "Figure 4.9: Mass-radius diagram for planets with mass < 30 M⊕ and radius < 2.5 R⊕ from the exoplanet.eu archive (Schneider et al. 2011), restricted to a fractional precision better than 20% in mass and 10% in radius. TOI-512b is the green pentagon. Solid composition tracks are from Zeng et al. (2016) and the steam-atmosphere models from Turbet et al. (2020). The diagram was produced with mr-plotter https://github.com/castro-gzlz/mr-plotter.",
+    "legenda_pt": "TOI-512 b, o pentágono verde, no diagrama massa–raio, entre planetas com menos de 30 massas terrestres e menos de 2,5 raios terrestres medidos com boa precisão (incerteza abaixo de 20% na massa e de 10% no raio). As curvas tracejadas são composições de ferro e rocha; as pontilhadas, Terras com 0,2% ou 1% de água em forma de vapor. O planeta fica um pouco acima da curva de composição terrestre, com um terço de ferro, e perto da linha de rocha pura, sinal de que precisa de um pouco de água ou de outro material volátil.",
+    "alt": "Gráfico com massa (de cerca de 0,5 a 20 massas terrestres) no eixo horizontal e raio (de 0,9 a cerca de 2,8 raios terrestres) no vertical, em escala logarítmica. Pontos cinzentos com barras de erro sobem da esquerda para a direita. Três retas tracejadas (preta, vermelha e laranja) e duas curvas pontilhadas azuis cruzam o gráfico; abaixo da preta, uma área cinza. No meio, um pentágono verde com barras de erro pretas e um rótulo verde, TOI-512 b.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig45",
+    "arquivo": "imagens/fig45.png",
+    "rotulo_original": "Figure 4.10",
+    "pagina": 108,
+    "legenda_original": "Figure 4.10: Radius-instellation diagram for known planets from the exoplanet.eu archive (Schneider et al. 2011). Grey dots show planets with known radius and instellation; TOI-512b is the green diamond. Its radius and instellation place it among the rocky super-Earths below the radius valley.",
+    "legenda_pt": "Raio dos planetas conhecidos em função da radiação que recebem da estrela, em múltiplos da que a Terra recebe do Sol. As cores mostram onde os planetas se concentram: os gigantes no alto e duas populações de planetas pequenos separadas pelo vale de raios. TOI-512 b, o losango verde, recebe 127 vezes a insolação terrestre e fica entre as superterras rochosas, abaixo do vale.",
+    "alt": "Gráfico com insolação (de 10.000 a 1 vez a da Terra, decrescendo para a direita) no eixo horizontal e raio (de cerca de 0,7 a 30 raios terrestres) no vertical, em escala logarítmica. Milhares de pontos cinzentos sobre um fundo amarelo com manchas laranja e vermelhas formam uma faixa horizontal no alto, perto de 13 raios terrestres, e duas nuvens embaixo, uma perto de 1,5 e outra perto de 2,5. Um losango verde fica na nuvem de baixo, perto de 130 de insolação.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  },
+  {
+    "id": "fig46",
+    "arquivo": "imagens/fig46.png",
+    "rotulo_original": "Figure 4.11",
+    "pagina": 109,
+    "legenda_original": "Figure 4.11: Corner plot of the derived internal structure parameters of TOI-512b.",
+    "legenda_pt": "Resultado do modelo de estrutura interna de TOI-512 b, feito pela colaboradora Jeanne Davoult. Os histogramas mostram as frações da massa do planeta no núcleo de ferro e enxofre (cerca de 13%), no manto rochoso (cerca de 69%) e na água, além da massa de gás, em escala logarítmica. Segundo a tese, só modelos com alguma água ou algum gás conseguem reproduzir a massa e o raio medidos.",
+    "alt": "Gráfico em forma de triângulo com quatro histogramas na diagonal e seis painéis de contornos em tons de cinza abaixo, para fm core, fm mantle, fm water e log M gas. Acima dos histogramas, os valores 0.13 (+0.13/−0.11), 0.69 (+0.20/−0.22), 0.16 (+0.26/−0.14) e −8.93 (+3.24/−2.76), com linhas tracejadas verticais em cada histograma.",
+    "credito": "Crédito: Rodrigues (2026), tese de doutorado (Universidade do Porto), arXiv:2612.29777 · CC BY 4.0"
+  }
+]

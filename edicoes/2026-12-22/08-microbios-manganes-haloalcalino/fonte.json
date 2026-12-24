@@ -1,0 +1,52 @@
+{
+  "tipo": "artigo",
+  "titulo_original": "Experimental and metagenomic evidence for microbial sulfide oxidation-coupled Mn(IV) oxide reduction in haloalkaline conditions",
+  "titulo_astrobiology": "Experimental And Metagenomic Evidence for Microbial Sulfide Oxidation-coupled Mn(IV) Oxide Reduction Iin Haloalkaline Conditions",
+  "titulo_astrobiology_nota": "O título do post tem um erro de digitação (“Iin”); vale o título do artigo.",
+  "autores": [
+    "Ramandeep Singh",
+    "Srishti Chaudhary",
+    "Sunil A. Patil"
+  ],
+  "autores_detalhe": "Três autores, na ordem do artigo. Sunil A. Patil é o autor de contato (“lead contact”).",
+  "instituicoes": [
+    "Departamento de Ciências da Terra e Ambientais, Instituto Indiano de Educação e Pesquisa Científica de Mohali (IISER Mohali), Knowledge City, Setor 81, SAS Nagar, Punjab, Índia (os três autores)"
+  ],
+  "veiculo": "iScience (Elsevier), volume 29, número 12, artigo 118401 (on-line em 8 de dezembro de 2026; edição de 22 de dezembro de 2026)",
+  "veiculo_curto": "iScience",
+  "editora": "Elsevier (Cell Press)",
+  "estagio": "Publicado, com revisão por pares. Recebido em 14 de dezembro de 2025, revisado em 31 de julho de 2026, aceito em 18 de novembro de 2026, publicado on-line em 8 de dezembro de 2026; a edição (número 12) tem data de 22 de dezembro de 2026. Não há preprint nem versão no arXiv.",
+  "ano": 2026,
+  "volume_paginas": "29(12), 118401",
+  "doi": "10.1016/j.isci.2026.118401",
+  "pii": "S2589-0042(26)03784-3",
+  "pmid": "43214528",
+  "pmcid": "PMC13883287",
+  "arxiv": "",
+  "url_principal": "https://doi.org/10.1016/j.isci.2026.118401",
+  "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43214528/",
+  "url_pmc": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13883287/",
+  "url_astrobiology": "https://astrobiology.com/2026/12/22/experimental-and-metagenomic-evidence-for-microbial-sulfide-oxidation-coupled-mniv-oxide-reduction-iin-haloalkaline-conditions/",
+  "licenca": "CC BY-NC-ND 4.0",
+  "licenca_curta": "CC BY-NC-ND 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "licenca_detalhe": "Artigo de acesso aberto sob a licença Creative Commons Atribuição-NãoComercial-SemDerivações 4.0 (declarada no rodapé da primeira página do artigo e no registro do PubMed Central). As figuras entram inteiras, sem separar painéis nem retocar; uso comercial depende de autorização.",
+  "citacao_completa": "Singh, R., Chaudhary, S. & Patil, S. A. (2026). Experimental and metagenomic evidence for microbial sulfide oxidation-coupled Mn(IV) oxide reduction in haloalkaline conditions. iScience, 29(12), 118401. DOI 10.1016/j.isci.2026.118401",
+  "n_paginas": 20,
+  "n_paginas_detalhe": "PDF da revista com 20 páginas: a primeira é a capa com o resumo gráfico e os destaques; o artigo ocupa as páginas impressas 1 a 19. Material suplementar à parte (21 páginas: Figuras S1 a S8, Tabelas S1 a S9 e Data S1).",
+  "n_figuras": 7,
+  "n_figuras_detalhe": "Seis figuras numeradas (Figuras 1 a 6) e um resumo gráfico sem número; sem esquemas e sem figuras de apêndice no PDF principal. As Figuras S1 a S8 do material suplementar não foram extraídas.",
+  "datas": {
+    "recebido": "2025-12-14",
+    "revisado": "2026-07-31",
+    "aceito": "2026-11-18",
+    "publicado_online": "2026-12-08",
+    "edicao_revista": "2026-12-22",
+    "post_astrobiology": "2026-12-22"
+  },
+  "dados_depositados": "Sequências metagenômicas e genomas montados no NCBI: BioProject PRJNA1367075; genomas montados nas BioSamples SAMN53840828 a SAMN53840838.",
+  "financiamento": "Conselho de Pesquisa em Ciência e Engenharia (SERB) do governo da Índia, auxílios SRG/2019/000934 e CRG/2023/0302 a S. A. Patil; bolsa de doutorado do IISER Mohali (R. Singh); Prime Minister’s Research Fellowship, do Ministério da Educação da Índia (S. Chaudhary).",
+  "conflito_de_interesses": "Os autores declaram não ter conflito de interesses (“The authors declare no competing interests.”).",
+  "papeis_autores": "R. Singh: investigação, metodologia, curadoria de dados, validação, análise formal, redação do rascunho original e revisão, visualização; S. Chaudhary: investigação, análise formal, curadoria de dados, redação e revisão; S. A. Patil: concepção, metodologia, supervisão, recursos, revisão e edição do texto, obtenção de financiamento.",
+  "origem_das_figuras": "Resumo gráfico e Figuras 1, 2 e 5: imagens embutidas no PDF da revista (1.190, 2.038, 1.744 e 1.993 pixels de largura), extraídas inteiras e salvas em PNG sem outra alteração. Figuras 3, 4 e 6: arquivos originais da editora no PubMed Central (gr3, gr4 e gr6, com 1.600, 1.600 e 1.328 pixels de largura, maiores que as versões do PDF), convertidos para PNG sem outra alteração. As imagens do post do Astrobiology.com não foram usadas."
+}

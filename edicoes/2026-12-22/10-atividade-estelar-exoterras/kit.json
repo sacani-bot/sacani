@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "EXOPLANETAS",
+    "ATIVIDADE ESTELAR",
+    "VELOCIDADE RADIAL",
+    "TRÂNSITO PLANETÁRIO",
+    "TESS",
+    "ESPRESSO",
+    "HARPS",
+    "HARPS-N",
+    "VERY LARGE TELESCOPE",
+    "OBSERVATÓRIO EUROPEU DO SUL",
+    "UNIVERSIDADE DO PORTO",
+    "INSTITUTO DE ASTROFÍSICA E CIÊNCIAS DO ESPAÇO",
+    "JOSÉ RODRIGUES",
+    "TESE DE DOUTORADO",
+    "FULMAR",
+    "TOI-512 B",
+    "HD 23472",
+    "TOI-469",
+    "SUPERTERRAS",
+    "SUBNETUNOS",
+    "SUPER-MERCÚRIOS",
+    "VALE DE RAIOS",
+    "DESERTO DE NETUNO",
+    "MANCHAS ESTELARES",
+    "FÁCULAS",
+    "SUPERGRANULAÇÃO",
+    "ANÁLOGOS DA TERRA",
+    "TELESCÓPIO SOLAR POET",
+    "PLATO",
+    "ANÃS LARANJAS"
+  ],
+  "meta_texto": {
+    "chamada": "🌟 Para achar outra Terra, primeiro é preciso entender por que as estrelas tremem.",
+    "manchete": "🚨 O TREMOR DAS PRÓPRIAS ESTRELAS VIROU O MAIOR OBSTÁCULO PARA ACHAR OUTRAS TERRAS 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra por que a Terra faz o Sol balançar só 9 cm/s, enquanto manchas, fáculas e o borbulhar do gás criam nas estrelas falsos balanços de metros por segundo. 🌞",
+      "🔭 Você vai conhecer o FULMAR, programa de José Rodrigues, da Universidade do Porto, que achou nos dados do TESS um planeta do tamanho da Terra que tinha escapado ao processamento oficial. 🪐",
+      "⚖️ E mais: a superterra TOI-512 b, com 1,54 vez o raio e 3,57 vezes a massa da Terra, pesada pelo ESPRESSO, e por que achar um gêmeo da Terra segue uma busca em aberto. 🌍"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Exoplanetas",
+      "#AtividadeEstelar",
+      "#ESPRESSO",
+      "#TESS",
+      "#TOI512b",
+      "#Astronomia",
+      "#Astrobiologia"
+    ]
+  },
+  "seo": {
+    "titulo": "Atividade estelar é o maior obstáculo para achar outras Terras, diz tese",
+    "alternativos": [
+      "Tremor das estrelas atrapalha a busca por planetas como a Terra, mostra tese do Porto",
+      "Tese do Porto reúne planeta perdido nos dados do TESS e a superterra TOI-512 b"
+    ],
+    "linha_fina": "Tese de José Rodrigues, defendida na Universidade do Porto, reúne o programa que achou um planeta perdido nos dados do TESS e a superterra TOI-512 b, pesada com o ESPRESSO.",
+    "meta_descricao": "Atividade estelar cria falsos balanços de metros por segundo; a Terra move o Sol só 9 cm/s. Tese do Porto reúne o FULMAR e a superterra TOI-512 b.",
+    "slug": "atividade-estelar-outras-terras-tese-porto-fulmar-toi-512b",
+    "palavra_chave": "atividade estelar",
+    "secundarias": [
+      "velocidade radial",
+      "ESPRESSO",
+      "TOI-512 b",
+      "superterra"
+    ],
+    "contagem_palavras": 832,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, close de uma estrela parecida com o Sol, com grupos de manchas escuras, fáculas claras perto da borda e a superfície granulada pelo sobe e desce do gás quente, e um minúsculo planeta rochoso em silhueta passando diante dela, sobre fundo negro, sem textos nem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma estrela anã laranja grande no quadro, com manchas discretas na superfície, e duas pequenas superterras rochosas em órbitas apertadas à sua frente, uma delas em silhueta cruzando o disco da estrela, sobre fundo negro com poucas estrelas, sem textos nem pessoas.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um pequeno telescópio solar genérico sobre um cume desértico ao entardecer, apontado para o Sol baixo no horizonte, com um prédio de observatório ao fundo e as primeiras estrelas surgindo no céu, sem reproduzir instalações reais, sem textos, logotipos nem pessoas.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

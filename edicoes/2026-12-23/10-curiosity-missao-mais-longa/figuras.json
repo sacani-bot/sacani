@@ -1,0 +1,62 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "Imagem principal da notícia da NASA de 23/12/2026 (notícia 2026-102), o autorretrato do Curiosity em Valle Grande",
+  "pagina": 1,
+  "legenda_original": "NASA’s Curiosity Mars rover captured this selfie to celebrate the mission becoming the longest operating spacecraft on another world — a record achieved Dec. 23, 2026, the 5,112th Martian day, or sol, of the mission.",
+  "legenda_pt": "O autorretrato com que o Curiosity marcou o recorde de missão mais longa na superfície de Marte, alcançado em 23 de dezembro de 2026, o sol 5.112. A montagem reúne 57 imagens da câmera MAHLI feitas em 11 de dezembro (sol 5.101) e costuradas na Terra, completadas no alto por imagens da Mastcam de 17 de dezembro (sol 5.106). O jipe, coberto de poeira, está no vale apelidado de Valle Grande, com o morro testemunho Cordillera atrás e, ao longe, a borda norte da cratera Gale na névoa. Foi a primeira selfie do jipe em cinco anos, e a cor foi ajustada para reproduzir a iluminação como o olho humano a veria na Terra.",
+  "alt": "Autorretrato do jipe Curiosity coberto de poeira avermelhada, de frente, sobre placas de rocha clara e areia. Atrás dele, a encosta de um morro à esquerda e um horizonte enevoado à direita.",
+  "credito": "Crédito: NASA/JPL-Caltech/MSSS (2026) · uso livre com crédito"
+ },
+ {
+  "id": "fig02",
+  "arquivo": "imagens/fig02.png",
+  "rotulo_original": "PIA16457, “Curiosity Self-Portrait, Wide View” (Photojournal da NASA, 11/12/2012)",
+  "pagina": 1,
+  "legenda_original": "On the 84th and 85th Martian days of the NASA Mars rover Curiosity’s mission on Mars (Oct. 31 and Nov. 1, 2012), NASA’s Curiosity rover used the Mars Hand Lens Imager (MAHLI) to capture dozens of high-resolution images to be combined into self-portrait images of the rover. This version of the full-color self-portrait includes more of the surrounding terrain than a version produced earlier (PIA16239). The mosaic shows the rover at “Rocknest,” the spot in Gale Crater where the mission’s first scoop sampling took place. Four scoop scars can be seen in the regolith in front of the rover. A fifth scoop was collected later. The base of Gale Crater’s 3-mile-high (5-kilometer) sedimentary mountain, Mount Sharp, rises on the horizon in the right half of the mosaic. Mountains in the background to the left are the northern wall of Gale Crater. The Martian landscape and the turret on the rover’s arm appear inverted within the round, reflective ChemCam instrument at the top of the rover’s mast. The rover’s robotic arm is not visible in the mosaic. MAHLI, which took the component images for this mosaic, is mounted on a turret at the end of the arm. Wrist motions and turret rotations on the arm allowed MAHLI to acquire the mosaic’s component images. The arm was positioned out of the shot in the images or portions of images used in the mosaic. An animation of the complex choreography the arm used for positioning the camera to take each of the images is at http://www.nasa.gov/multimedia/videogallery/index.html?media_id=156880341. Self-portraits like this one document the state of the rover and allow mission engineers to track changes over time, such as dust accumulation and wheel wear. Due to its location on the end of the robotic arm, only MAHLI (among the rover’s 17 cameras) is able to image some parts of the craft, including the port-side wheels.",
+  "legenda_pt": "O primeiro autorretrato do Curiosity, de 31 de outubro e 1º de novembro de 2012 (sóis 84 e 85), montado com dezenas de imagens da MAHLI, nesta versão ampla divulgada pela NASA em dezembro de 2012. O jipe está em Rocknest, onde a missão fez a primeira coleta de solo com a pá, e as marcas das coletas aparecem no chão à frente. A base do monte Sharp surge no horizonte, na metade direita. O braço que segurava a câmera ficou fora dos trechos usados no mosaico. Selfies assim servem para acompanhar o estado do jipe, como a poeira acumulada e o desgaste das rodas.",
+  "alt": "Mosaico de contorno irregular sobre fundo preto mostrando o Curiosity ainda limpo, de convés claro, sobre areia avermelhada com marcas de pá e de rodas; ao fundo, um monte largo no horizonte.",
+  "credito": "Crédito: NASA/JPL-Caltech/MSSS (2012), PIA16457 · uso livre com crédito"
+ },
+ {
+  "id": "fig03",
+  "arquivo": "imagens/fig03.png",
+  "rotulo_original": "PIA24938, “Two Versions of a Curiosity Selfie: Narrow and Wide”, versão ampla de 360 graus (Photojournal da NASA, 29/11/2021)",
+  "pagina": 1,
+  "legenda_original": "NASA’s Curiosity Mars rover took this 360-degree selfie using the Mars Hand Lens Imager, or MAHLI, at the end of its robotic arm. The selfie comprises 81 individual images taken on Nov. 20, 2021 – the 3,303rd Martian day, or sol, of the mission. The rock structure behind the rover is “Greenheugh Pediment”; the hill that is middle distance on the right, is “Rafael Navarro Mountain.” Curiosity is headed toward “Maria Gordon Notch,” the U-shaped opening behind the rover to the left. Also included here is Figure 1, a cropped version of the selfie.",
+  "legenda_pt": "O autorretrato anterior ao do recorde, feito em 20 de novembro de 2021 (sol 3.303): um panorama de 360 graus montado com 81 imagens da MAHLI, cuja projeção faz o horizonte aparecer curvado. Atrás do Curiosity fica a formação rochosa chamada de pedimento Greenheugh. À direita, a meia distância, está o morro Rafael Navarro, e o jipe seguia para Maria Gordon Notch, a abertura em forma de U atrás dele, à esquerda.",
+  "alt": "Panorama de 360 graus com o horizonte curvado: o Curiosity pequeno no centro, sobre rocha em camadas, entre paredões rochosos estratificados dos dois lados, sob um céu enevoado.",
+  "credito": "Crédito: NASA/JPL-Caltech/MSSS (2021), PIA24938 · uso livre com crédito"
+ },
+ {
+  "id": "fig04",
+  "arquivo": "imagens/fig04.png",
+  "rotulo_original": "PIA26691, Figura A (“Curiosity Reaches 1-Kilometer Elevation Gain”, NASA Science, 26/8/2026)",
+  "pagina": 1,
+  "legenda_original": "Curiosity obtained the accompanying mosaic image, a view looking back from its current position toward the floor of Gale Crater, on Aug. 1 and 2, 2026, the 4,972nd and 4,973rd Martian days, or sols, of the mission. This view, captured within a broad valley nicknamed “Valle Grande,” looks down the side of Mount Sharp, the 3-mile-tall (5-kilometer-tall) mountain that the rover has been climbing since 2014. The view is a single panorama made up of 323 individual images snapped by Curiosity’s Mast Camera, or Mastcam. The color has been adjusted to match lighting conditions as the human eye would see them on Earth. Figure A, below, is a crop from the center of the image that shows Curiosity’s rover tracks disappearing into the distance. The floor and northern rim of Gale Crater can be seen through the dusty, summertime atmosphere. — Figure A, a cropped portion of the panorama shown above, giving a view down the side of Mount Sharp.",
+  "legenda_pt": "Valle Grande visto pelo Curiosity em 1º e 2 de agosto de 2026 (sóis 4.972 e 4.973), num recorte do centro de um panorama de 323 imagens da Mastcam que olha encosta abaixo do monte Sharp, para o fundo da cratera Gale. As marcas das rodas do jipe somem na distância, e o piso e a borda norte da cratera aparecem através da atmosfera empoeirada do verão marciano. A NASA divulgou a imagem em 26 de agosto de 2026, quando o jipe completou 1 quilômetro de subida.",
+  "alt": "Duas trilhas de rodas atravessam um chão de placas de rocha e areia entre dois morros, em direção a uma planície e a montanhas distantes esmaecidas pela névoa.",
+  "credito": "Crédito: NASA/JPL-Caltech/MSSS (2026), PIA26691 · uso livre com crédito"
+ },
+ {
+  "id": "fig05",
+  "arquivo": "imagens/fig05.png",
+  "rotulo_original": "PIA26808, “Curiosity’s Close-up of Crystal Forms on ‘Nazca’” (Photojournal da NASA, 8/12/2026)",
+  "pagina": 1,
+  "legenda_original": "NASA’s Curiosity Mars rover captured this close-up look at bumpy crystal forms on a rock target nicknamed “Nazca” on Nov. 7, 2026, the 5,067th Martian day, or sol, of the mission. These crystal forms are not like the sparkling gemstones one sees in a cave on Earth. About the size of rolled oats or grains of rice, they are mostly made of ancient sediment, around which crystalline minerals grew to form flakelike and sticklike shapes. The sides of Curiosity’s 49th successful drill hole can just barely be seen at the top and center of the image. Figure A is the same image with a scale bar. This close-up is made up of 16 individual images captured by the Mars Hand Lens Imager (MAHLI) camera on the end of Curiosity’s robotic arm, then stitched together after being sent back to Earth. The color has been adjusted to match lighting conditions as the human eye would see them on Earth.",
+  "legenda_pt": "As formas de cristal na rocha apelidada de Nazca, no local da selfie do recorde, num mosaico de 16 imagens da MAHLI feito em 7 de novembro de 2026 (sol 5.067). Segundo a NASA, as lascas, do tamanho de flocos de aveia ou de grãos de arroz, são feitas sobretudo de sedimento antigo, em volta do qual cresceram minerais cristalinos. As paredes do 49º furo bem-sucedido do jipe mal aparecem no alto, ao centro.",
+  "alt": "Vista de perto de uma superfície de rocha acastanhada coberta de lascas e palitos salientes, arrumados em faixas horizontais, num mosaico de contorno irregular sobre fundo preto.",
+  "credito": "Crédito: NASA/JPL-Caltech/MSSS (2026), PIA26808 · uso livre com crédito"
+ },
+ {
+  "id": "fig06",
+  "arquivo": "imagens/fig06.png",
+  "rotulo_original": "Autorretrato do Opportunity de março de 2014 (página da missão Opportunity, NASA Science)",
+  "pagina": 1,
+  "legenda_original": "This self-portrait of Opportunity shows how the wind had cleaned much of the dust off the rover’s solar panels. It combines multiple frames taken by Opportunity’s panoramic camera (Pancam) through three different color filters from March 22 to March 24, 2014.",
+  "legenda_pt": "O Opportunity, dono do recorde anterior, com 5.111 sóis, num autorretrato montado com imagens da câmera panorâmica (Pancam) feitas de 22 a 24 de março de 2014 através de três filtros de cor. O vento tinha limpado boa parte da poeira dos painéis solares, a fonte de energia do jipe. Em 2018, ele silenciaria durante uma tempestade de poeira que cobriu o planeta inteiro.",
+  "alt": "O jipe Opportunity visto de cima, com os painéis solares de células escuras abertos em leque sobre o chão avermelhado e a sombra do mastro sobre o convés, num mosaico de contorno irregular.",
+  "credito": "Crédito: NASA/JPL-Caltech/Cornell Univ./Arizona State Univ. (2014) · uso livre com crédito"
+ }
+]

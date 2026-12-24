@@ -1,0 +1,142 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 4,
+    "legenda_original": "Figure 1. PEGASIS modelling framework for constructing and validating the physicochemical model of the Flying Saucer protoplanetary disk. The framework integrates RADMC-3D dust and molecular-line radiative transfer, PEGASIS astrochemical evolution, and DRive-based tomographic reconstruction. The dust structure is first constrained by the continuum emission and SED, after which the chemistry is evolved and synthetic molecular-line emission is generated and reconstructed tomographically. Direct comparison of the modelled and observed tomography provides a second feedback loop that further constrains the physical and chemical structure of the disk.",
+    "legenda_pt": "Fluxograma do método. No primeiro bloco, o código DRive descreve a estrutura física do disco e o RADMC-3D calcula a temperatura da poeira, o campo de radiação, as imagens de contínuo e a distribuição espectral de energia. No segundo, o código químico PEGASIS, com uma rede de reações que inclui o deutério e abundâncias iniciais variáveis, prevê onde fica cada molécula. No terceiro, o RADMC-3D gera cubos sintéticos de linhas, o DRive reconstrói a tomografia e o resultado é comparado ao observado. As setas que retornam indicam os ajustes repetidos.",
+    "alt": "Fluxograma em três faixas tracejadas, com caixas verdes, lilases, laranja, azul-turquesa e cinza ligadas por setas, e uma seta longa que volta do canto inferior direito para a faixa de cima.",
+    "credito": "Crédito: Kashyap et al. (2026), preprint (revisado e reenviado à The Astrophysical Journal), arXiv:2612.33124 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 6,
+    "legenda_original": "Figure 2. Physical structure of the edge-on Flying Saucer disk derived from our observation-guided modelling, reproducing the observed dust continuum (Figure 3), SED (Figure 4), and overall molecular tomography (Figures 6, 7 and 8) when coupled with the PEGASIS astrochemical model.",
+    "legenda_pt": "Estrutura física do modelo num corte do disco: distância à estrela (r, em unidades astronômicas) na horizontal e altura sobre o plano médio (z) na vertical. Em cima, da esquerda para a direita, a densidade dos grãos pequenos, a dos grãos grandes, que se concentram junto ao plano médio e minguam além de uns 190 ua, e a do gás. Embaixo, a temperatura da poeira e a do gás (nas duas, a curva pontilhada marca 20 K) e a intensidade da radiação ultravioleta. As retas tracejadas marcam z/r = 0,1 e 0,2.",
+    "alt": "Seis mapas coloridos em duas fileiras, cada um em forma de cunha que se abre a partir do canto inferior esquerdo, com escala de cores do azul ao vermelho no topo e duas retas tracejadas diagonais.",
+    "credito": "Crédito: Kashyap et al. (2026), preprint (revisado e reenviado à The Astrophysical Journal), arXiv:2612.33124 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 8,
+    "legenda_original": "Figure 3. Comparison of the observed and modelled continuum images at 341 and 231 GHz. The first and second rows show the 341 and 231 GHz continuum images, respectively. From left to right, the panels present the observed image, the best-fit model, and the residual image (Observation - Model). The solid white contours indicate the 3σ and 5σ emission levels, while the dashed white contours represent the −3σ and −5σ levels in all panels. Here, σ denotes the rms noise, which is 0.058 and 0.026 mJy beam−1 at 341 and 231 GHz, respectively.",
+    "legenda_pt": "Imagens do contínuo da poeira em duas frequências observadas pelo ALMA, 341 GHz (fileira de cima) e 231 GHz (de baixo). À esquerda, a observação; no centro, o melhor modelo; à direita, o resíduo, a observação menos o modelo. O disco aparece como uma faixa fina e alongada, visto de perfil. Os contornos brancos contínuos marcam três e cinco vezes o nível de ruído (0,058 milijansky por feixe em 341 GHz e 0,026 em 231 GHz), e os tracejados, os valores negativos correspondentes. Os resíduos ficam em poucos por cento do brilho máximo, sinal de que o modelo reproduz bem a poeira, embora restem algumas manchas acima de três vezes o ruído ao longo do disco.",
+    "alt": "Seis painéis em duas fileiras: quatro com uma faixa horizontal alaranjada sobre fundo preto, cercada por contornos brancos, e dois à direita com manchas roxas e laranja de textura granulada; pequenas elipses brancas no canto inferior esquerdo.",
+    "credito": "Crédito: Kashyap et al. (2026), preprint (revisado e reenviado à The Astrophysical Journal), arXiv:2612.33124 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 8,
+    "legenda_original": "Figure 4. Comparison of the observed spectral energy distribution (Guilloteau et al. 2025) with that predicted by our best-fit model.",
+    "legenda_pt": "Distribuição espectral de energia do disco na faixa milimétrica: o brilho total da poeira (densidade de fluxo, em milijanskys) em função da frequência, de 200 a 350 GHz. Os pontos vermelhos, com barras de incerteza, são as medidas compiladas no estudo de 2025 da equipe de Stéphane Guilloteau. A linha azul é a previsão do melhor modelo deste trabalho, que acompanha os cinco pontos dentro das barras de erro, do mais fraco, perto de 210 GHz, ao mais forte, perto de 340 GHz.",
+    "alt": "Gráfico com frequência no eixo horizontal e densidade de fluxo no vertical; uma linha azul sobe quase reta da esquerda para a direita, com quatro pontos vermelhos de barras rosadas à esquerda e um no extremo direito, todos sobre ela.",
+    "credito": "Crédito: Kashyap et al. (2026), preprint (revisado e reenviado à The Astrophysical Journal), arXiv:2612.33124 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 8,
+    "legenda_original": "Figure 5. Wavelength variation of dust opacities adopted for the small- and large-grain populations in our model.",
+    "legenda_pt": "Opacidade de absorção adotada para as duas populações de poeira do modelo (quanta radiação cada grama de grãos absorve), em função do comprimento de onda, dado em micrômetros, até 3 milímetros; o eixo vertical é logarítmico. Os grãos pequenos (azul), de até 1 micrômetro, absorvem muito no infravermelho e quase nada nas ondas milimétricas; os grãos grandes (vermelho), de até 1 milímetro, mantêm nessa faixa, a que o ALMA observa, uma opacidade dezenas de vezes maior.",
+    "alt": "Gráfico de eixo vertical logarítmico com duas curvas que despencam no início: a azul continua caindo até valores muito baixos à direita, enquanto a vermelha se achata num patamar bem mais alto.",
+    "credito": "Crédito: Kashyap et al. (2026), preprint (revisado e reenviado à The Astrophysical Journal), arXiv:2612.33124 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 9,
+    "legenda_original": "Figure 6. Tomographic reconstructions of the observed molecular line emission for the transitions presented by Dutrey et al. (2025) generated with our disk analysis code DRive. The dashed curves indicate surfaces of constant (z/r), with the midplane corresponding to (z/r = 0). Successive curves above and below the midplane represent (z/r = ±0.1), (±0.2), and (±0.3). Black contours trace the molecular emission at brightness temperatures of 0.5, 1.0, 1.5, 2.0, 3–10 K in 1 K intervals, and 12-30 K in 2 K intervals. We have used the Rayleigh-Jeans approximation to calculate the brightness temperature. The beam size of the original images from which tomography is constructed is indicated with an ellipse at the bottom right corner in each panel.",
+    "legenda_pt": "Tomografias observadas: o brilho de nove linhas moleculares medidas pelo ALMA, redistribuído pelo código DRive em distância à estrela (r, eixo horizontal, até 500 ua) e altura (z, eixo vertical, de –200 a +200 ua). As cores dão a temperatura de brilho média, em kelvins, com escala própria em cada painel; as curvas tracejadas marcam z/r = 0, ±0,1, ±0,2 e ±0,3. O CO, seus isotopólogos, o HCN, o CN, o CS e o formaldeído (o-H2CO) formam duas asas, acima e abaixo do plano médio. O DCN fica colado ao plano, e o N2D+, de sinal mais fraco, ocupa a mesma região e se estende até z/r de cerca de 0,2.",
+    "alt": "Grade de nove mapas coloridos, três por fileira, cada um com escala de cores no topo; a maioria mostra duas manchas alaranjadas e vermelhas simétricas acima e abaixo de uma linha horizontal central, e dois mostram uma mancha única sobre essa linha; leque de linhas tracejadas partindo da esquerda.",
+    "credito": "Crédito: Kashyap et al. (2026), preprint (revisado e reenviado à The Astrophysical Journal), arXiv:2612.33124 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 10,
+    "legenda_original": "Figure 7. Modelled molecular-line tomography of the Flying Saucer disk, generated from our physical and chemical model and reconstructed using DRive. The molecular transitions, z/r surfaces, beam-size indications and brightness-temperature contours are the same as in Figure 6.",
+    "legenda_pt": "As mesmas nove tomografias da figura anterior, agora calculadas a partir do modelo: o PEGASIS prevê as abundâncias, o RADMC-3D gera as linhas sintéticas e o DRive refaz a reconstrução, com os mesmos eixos, contornos e curvas de z/r. A comparação painel a painel mostra o DCN colado ao plano médio, o N2D+ mais alto e mais distante da estrela e o HCN, o CN e o CS na camada elevada. O H2CO (formaldeído) do modelo, ao contrário do observado, fica perto demais do plano médio.",
+    "alt": "Grade de nove mapas coloridos sobre fundo roxo liso, com formas suaves em leque abrindo da esquerda: algumas com duas asas simétricas, outras com uma mancha vermelha única sobre a linha central.",
+    "credito": "Crédito: Kashyap et al. (2026), preprint (revisado e reenviado à The Astrophysical Journal), arXiv:2612.33124 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 11,
+    "legenda_original": "Figure 8. Tomographic residuals between the observed and modelled molecular-line emission (Observation − Model). Residual spectral cubes are constructed by subtracting the modelled emission from the observed emission in each velocity channel and are subsequently reconstructed using DRive. The molecular transitions, dashed z/r surfaces, and beam size indications are the same as in Figures 6 and 7.",
+    "legenda_pt": "Resíduos das tomografias: para cada linha molecular, a emissão observada menos a do modelo, subtraída canal de velocidade por canal e depois reconstruída pelo DRive. Tons quentes indicam emissão observada que o modelo não produz; tons frios, excesso do modelo; o amarelo-claro, concordância. Segundo os autores, as principais discrepâncias estão no CO, cuja imagem sofre contaminação da nuvem de Rho Ophiuchi ao fundo, e no H2CO, que no modelo se concentra demais no plano médio e falta nas camadas de cima.",
+    "alt": "Grade de nove mapas em tons predominantemente amarelo-claros, com manchas vermelhas e azuis localizadas, contornos pretos em algumas delas e leque de linhas tracejadas partindo da esquerda.",
+    "credito": "Crédito: Kashyap et al. (2026), preprint (revisado e reenviado à The Astrophysical Journal), arXiv:2612.33124 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 12,
+    "legenda_original": "Figure 9. Radial profile of the initial elemental C/O ratio adopted in the PEGASIS chemical model. The profile is constructed by varying the initial atomic oxygen abundance in a dense molecular cloud model, while keeping the carbon abundance fixed, with elemental oxygen and carbon initially assigned to O (pink) and C+ (green), respectively. The final abundances from these molecular cloud models, representing varying degrees of oxygen depletion, are subsequently adopted as the initial chemical conditions for the disk at each radial location (see Section 3.2). The large-grain dust disk boundary at 190 au is indicated by a vertical grey dashed line. The adopted C/O profile is not a direct measurement of the disk elemental abundance ratio, but parameterises the radial variation in chemical conditions required to reproduce the observed molecular tomography. Within this parameterisation, the C/O ratio remains super-solar throughout the modelled disk, reflecting the reduced initial oxygen abundance favoured by the chemical modelling. Below 40 au and beyond 260 au, the sensitivity of the observations is insufficient to properly constrain the C/O ratio.",
+    "legenda_pt": "Perfil radial da razão inicial entre átomos de carbono e de oxigênio (C/O, curva azul com pontos, eixo da esquerda) adotado no modelo químico, com as abundâncias iniciais de carbono (curva verde tracejada, constante) e de oxigênio (curva rosa em traço e ponto) no eixo da direita, em unidades de 10⁻⁴ por átomo de hidrogênio. A razão vale 0,5 nos 10 ua internos, chega a 2 entre cerca de 40 e 90 ua, cai para 1 entre 150 e 180 ua e salta para 3 a partir da borda da poeira (linha cinza, 190 ua). Abaixo de 40 ua e além de 260 ua, os dados não bastam para restringir a razão. O perfil é um parâmetro de ajuste do modelo e não deve ser lido como medida.",
+    "alt": "Gráfico com dois eixos verticais: uma linha azul com pontos sobe em degraus, desce e salta para um patamar alto à direita; uma linha verde tracejada horizontal; uma linha rosa em traço e ponto com movimento inverso ao da azul; linha cinza vertical tracejada perto de 190.",
+    "credito": "Crédito: Kashyap et al. (2026), preprint (revisado e reenviado à The Astrophysical Journal), arXiv:2612.33124 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 15,
+    "legenda_original": "Figure 10. Radial deuterium-fractionation profiles predicted by the adopted astrochemical model for N2D+/N2H+ and DCN/HCN. The DCN/HCN ratio should be interpreted with caution because DCN and HCN trace different vertical layers (Figure 6).",
+    "legenda_pt": "Fracionamento do deutério previsto pelo modelo entre 80 e 260 ua. Em cima, a razão entre as colunas de N2D+ (íon diazenílio deuterado) e de N2H+, que oscila entre cerca de 0,3 e 0,55 até 170 ua e fica perto de 0,8 além de 190 ua. Embaixo, a razão DCN/HCN, que cai de cerca de 0,012, perto de 100 ua, para menos de 0,004 entre 200 e 230 ua e volta a subir. Os autores pedem cautela com a segunda: DCN e HCN vêm de camadas diferentes do disco.",
+    "alt": "Dois gráficos de pontos ligados por linhas, um sobre o outro, com o mesmo eixo horizontal: o de cima, azul, oscila e depois sobe para um patamar; o de baixo, vermelho, desce aos poucos até um mínimo e volta a subir no fim.",
+    "credito": "Crédito: Kashyap et al. (2026), preprint (revisado e reenviado à The Astrophysical Journal), arXiv:2612.33124 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure A.1",
+    "pagina": 24,
+    "legenda_original": "Figure A.1. Comparison of the parametric gas temperature structures adopted in Guilloteau et al. (2025) and in this work. The black contours represent z/r 0.1 and 0.2, while the white contours show temperature levels of 10, 15, 20 and 30 K from the midplane to the upper atmosphere.",
+    "legenda_pt": "Duas descrições da temperatura do gás no disco, em kelvins (escala de 5 a 80 K), com a distância à estrela na horizontal e a altura na vertical. À esquerda, o modelo do estudo de 2025 liderado por Stéphane Guilloteau; à direita, o deste trabalho, em que a atmosfera é mais quente perto da estrela, esfria mais depressa com a distância e a camada morna desce para mais perto do plano médio no disco interno. Contornos brancos marcam 10, 15, 20 e 30 K; os tracejados, z/r = 0,1 e 0,2.",
+    "alt": "Dois mapas coloridos lado a lado com barra de cores à direita, do roxo ao vermelho; o da esquerda tem faixas verticais esverdeadas e amarelas largas, o da direita faixas vermelhas e amarelas estreitas junto à borda esquerda; duas retas tracejadas diagonais em cada um.",
+    "credito": "Crédito: Kashyap et al. (2026), preprint (revisado e reenviado à The Astrophysical Journal), arXiv:2612.33124 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure B.1",
+    "pagina": 24,
+    "legenda_original": "Figure B.1. Two-dimensional distribution of the modelled CO abundance, nCO/nH, with the observationally constrained 13CO emitting layer overplotted. The solid curve shows the fitted emission height z0(r), while the shaded region represents the beam-deconvolved vertical FWHM, z0(r) ± FWHMdec(r)/2. Dashed curves indicate constant z/r = 0.1, 0.2, and 0.3. The observed 13CO emitting layer broadly overlaps the region of enhanced modelled CO abundance.",
+    "legenda_pt": "Abundância de monóxido de carbono (CO) prevista pelo modelo, em relação ao hidrogênio e em escala logarítmica, num corte do disco (distância à estrela na horizontal, altura na vertical). A faixa azul-clara marca a região de onde vem a emissão observada de 13CO, e a curva azul contínua, a altura média ajustada dessa região. O CO do modelo se acumula numa camada intermediária, perto de z/r = 0,2, que coincide em boa parte com a observada; abaixo, até perto de 190 ua, o CO congela nos grãos; acima, a radiação ultravioleta o destrói.",
+    "alt": "Mapa colorido em forma de cunha, com escala do roxo ao vinho no topo; uma faixa vermelho-escura diagonal no meio, regiões azuladas e amareladas embaixo, uma área azul-clara sombreada delimitada por linhas tracejadas finas e uma curva azul contínua.",
+    "credito": "Crédito: Kashyap et al. (2026), preprint (revisado e reenviado à The Astrophysical Journal), arXiv:2612.33124 · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure C.1",
+    "pagina": 25,
+    "legenda_original": "Figure C.1. Column density ratios of nine molecular species relative to the reference PEGASIS model, as a function of disk radius. Blue: C/O-depleted model (C and O halved at fixed C/O); red: C/O-depleted +2Mgas. A ratio of unity (grey line) indicates no change. HCN and DCN are suppressed by carbon depletion; N2D+, N2D+, and H2CO are counter-intuitively enhanced; CS responds primarily to gas mass; and CN is least sensitive. The H2 panel (bottom right) confirms self-consistency: blue ≈ 1 and red = 2 at all radii.",
+    "legenda_pt": "Teste de sensibilidade: a densidade de coluna de nove espécies, dividida pela do modelo de referência (C/O = 2), em função da distância à estrela. Em azul, carbono e oxigênio reduzidos à metade; em vermelho, a mesma redução com o dobro de gás. O CO cai para cerca da metade com a depleção e volta ao nível original com o dobro de gás; o CS reage menos à depleção e quase dobra com o gás; N2H+, N2D+, HCN e DCN aumentam na maior parte do disco; o H2CO cai; o CN muda de comportamento com a distância.",
+    "alt": "Grade de nove gráficos de linhas com eixo vertical logarítmico, cada um com uma linha cinza horizontal de referência, uma curva azul em traço e ponto e uma curva vermelha pontilhada, quase sempre acima da azul; legenda no topo.",
+    "credito": "Crédito: Kashyap et al. (2026), preprint (revisado e reenviado à The Astrophysical Journal), arXiv:2612.33124 · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure D.1",
+    "pagina": 26,
+    "legenda_original": "Figure D.1. Sensitivity of the Flying Saucer fluxes to the adopted disk masses. Panel (a) shows the 231 GHz continuum response to a ±20% change in dust mass, and panel (b) shows the 13CO J = 2−1 response to the same fractional change in gas mass. Fluxes are normalised to the fiducial model (open circles). Dashed lines show the observed fluxes, and shaded bands show their 1σ uncertainties, including calibration. Propagating these flux uncertainties through the logarithmic slopes S = d ln F/d ln M gives local mass uncertainties of 9.4% for dust and 28.3% for gas within the adopted model.",
+    "legenda_pt": "Como a equipe estimou a incerteza das massas. À esquerda (a), o fluxo do contínuo em 231 GHz quando a massa de poeira varia 20% para mais ou para menos; à direita (b), o fluxo da linha do 13CO quando a variação é na massa de gás. Os fluxos estão divididos pelos do modelo de referência (círculo aberto); a linha tracejada é o valor observado e a faixa sombreada, sua incerteza. A inclinação das retas converte a incerteza do fluxo em cerca de 9,4% na massa de poeira e 28,3% na de gás.",
+    "alt": "Dois gráficos lado a lado, cada um com três pontos ligados por uma reta ascendente, azul à esquerda e vermelha à direita, um círculo vazio no meio, uma linha tracejada horizontal e uma faixa horizontal sombreada.",
+    "credito": "Crédito: Kashyap et al. (2026), preprint (revisado e reenviado à The Astrophysical Journal), arXiv:2612.33124 · CC BY 4.0"
+  }
+]
