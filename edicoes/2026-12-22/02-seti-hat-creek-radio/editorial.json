@@ -1,0 +1,112 @@
+{
+ "cartola": "RADIOASTRONOMIA · SETI",
+ "titulo": "Câmera de rádio feita para Arecibo passa a vigiar o céu da Califórnia à espera de sinais breves",
+ "linha_fina": "Sem prato e com antenas resfriadas a 20 kelvins, o ALPACA já mapeou a Via Láctea em testes e se prepara para trabalhar com o Allen Telescope Array",
+ "chamada_redes": "📡 Feito para o radiotelescópio de Arecibo, que desabou em 2020, o ALPACA agora vigia grande parte do céu de rádio no norte da Califórnia.\n❄️ São 138 antenas resfriadas a 20 kelvins, à espera de lampejos breves como as rajadas rápidas de rádio. Nenhuma detecção foi anunciada ainda.\n#Radioastronomia #SETI #FastRadioBursts #InstitutoSETI",
+ "tags_blog": [
+  "ALPACA",
+  "INSTITUTO SETI",
+  "SETI INSTITUTE",
+  "SETI",
+  "OBSERVATÓRIO DE RADIOASTRONOMIA DE HAT CREEK",
+  "HAT CREEK RADIO OBSERVATORY",
+  "ALLEN TELESCOPE ARRAY",
+  "RADIOTELESCÓPIO DE ARECIBO",
+  "RADIOASTRONOMIA",
+  "RADIOTELESCÓPIO",
+  "RAJADAS RÁPIDAS DE RÁDIO",
+  "FAST RADIO BURSTS",
+  "SINAIS TRANSITÓRIOS",
+  "TECNOASSINATURAS",
+  "TECHNOSIGNATURES",
+  "INTELIGÊNCIA EXTRATERRESTRE",
+  "VIDA EXTRATERRESTRE",
+  "MATRIZ EM FASE",
+  "PHASED ARRAY",
+  "BANDA L",
+  "HIDROGÊNIO NEUTRO",
+  "LINHA DE 21 CENTÍMETROS",
+  "VIA LÁCTEA",
+  "PULSARES",
+  "MAGNETARES",
+  "RESFRIAMENTO CRIOGÊNICO",
+  "UNIVERSIDADE BRIGHAM YOUNG",
+  "UNIVERSIDADE CORNELL",
+  "FUNDAÇÃO NACIONAL DE CIÊNCIA",
+  "ASTROBIOLOGIA"
+ ],
+ "estimativa_palavras": 5707,
+ "nivel_tecnico": "Intermediário",
+ "fontes": [
+  {
+   "titulo": "Instituto SETI, New Radio Instrument at the SETI Institute’s Hat Creek Radio Observatory Expands the Search for Brief Signals from Space (comunicado à imprensa, Mountain View, Califórnia, 22 de dezembro de 2026, sem assinatura)",
+   "url": "https://www.seti.org/news/new-radio-instrument-at-hcro-expands-the-search-for-brief-signals-from-space/",
+   "papel": "fonte principal: texto integral lido para a reportagem, com o quadro de resumo, as legendas das fotos, a legenda do vídeo do mapa do hidrogênio e as legendas da galeria de imagens da página; origem de todos os dados do instrumento, da cronologia e das falas, e das quatro figuras (fig01, fig02 e fig04 são fotos do comunicado; fig03 é o último quadro do vídeo do mapa do hidrogênio)"
+  },
+  {
+   "titulo": "New Radio Instrument at the SETI Institute’s Hat Creek Radio Observatory Expands the Search for Brief Signals from Space (Astrobiology.com, 22 de dezembro de 2026)",
+   "url": "https://astrobiology.com/2026/12/22/new-radio-instrument-at-the-seti-institutes-hat-creek-radio-observatory-expands-the-search-for-brief-signals-from-space/",
+   "papel": "republicação que trouxe o comunicado para esta edição; corpo conferido frase por frase com o original (a legenda da montagem aparece repetida no meio do texto, defeito só da republicação)"
+  },
+  {
+   "titulo": "Instituto SETI, The Allen Telescope Array (ATA) (página do projeto, lida em dezembro de 2026)",
+   "url": "https://www.seti.org/projects/ata/",
+   "papel": "contexto sobre o ATA: primeiro radiotelescópio projetado para SETI, 42 antenas de 6 metros (20 pés), faixa de cerca de 1 a 14 GHz, interferometria e formação de feixe, pixels equivalentes a um prato de 1.000 pés, alimentadores Antonio, objetos já observados; fonte da divergência com as 43 antenas do comunicado"
+  },
+  {
+   "titulo": "Instituto SETI, Welcome to Hat Creek Radio Observatory (página do HCRO, lida em dezembro de 2026)",
+   "url": "https://www.seti.org/research/hcro/",
+   "papel": "localização do observatório (condado de Shasta, cerca de 300 milhas, ou 480 quilômetros, de San Francisco) e aviso aos visitantes para desligar celulares e aparelhos de GPS por causa da interferência"
+  },
+  {
+   "titulo": "Instituto SETI, Joe Bright (página do pesquisador, lida em dezembro de 2026)",
+   "url": "https://www.seti.org/people/joe-bright/",
+   "papel": "formação (doutorado em astrofísica pela Universidade de Oxford), linha de pesquisa e papel no comissionamento da capacidade de imageamento do ATA"
+  },
+  {
+   "titulo": "Sheikh, Hort et al., A Large-scale Technosignature Survey of the Antisolar Point with the Allen Telescope Array: Survey Design and Pilot Results (The Astronomical Journal 172, 288, publicado on-line em 3 de novembro de 2026; DOI 10.3847/1538-3881/aeaa59; CC BY 4.0; versão arXiv:2611.17376)",
+   "url": "https://arxiv.org/abs/2611.17376",
+   "papel": "texto da versão do arXiv lido para contexto: ATA com 42 antenas de 6,1 metros, 28 delas com alimentadores criogênicos de 1 a 10 GHz, feixe sintetizado cerca de 50 vezes mais estreito que o de cada prato, definição de tecnoassinatura, vantagens do rádio, preferência histórica pela banda L e pelo buraco d'água, frequência de 1.420 MHz proposta por Cocconi e Morrison em 1959 e interferência na banda L; dados de publicação conferidos na Crossref"
+  },
+  {
+   "titulo": "Welch et al., The Allen Telescope Array: The First Widefield, Panchromatic, Snapshot Radio Camera for Radio Astronomy and SETI (Proceedings of the IEEE 97, 1438, 2009; arXiv:0904.0762)",
+   "url": "https://arxiv.org/abs/0904.0762",
+   "papel": "resumo lido: os primeiros 42 elementos do ATA começavam a entregar dados em Hat Creek, para astrofísica e para buscas por civilizações tecnológicas"
+  },
+  {
+   "titulo": "NASA, APOD: 2020 December 9 – Arecibo Telescope Collapse (Robert Nemiroff e Jerry Bonnell, 9 de dezembro de 2020)",
+   "url": "https://science.nasa.gov/image-article/apod-2020-december-9-arecibo-telescope-collapse/",
+   "papel": "contexto sobre Arecibo: prato de 305 metros, em operação desde 1963, maior radiotelescópio de antena única por mais de 50 anos, principais resultados, colapso estrutural no começo de dezembro de 2020"
+  },
+  {
+   "titulo": "NASA, Webb Measures Distance to Farthest Fast Radio Burst, Suggesting Origin (8 de outubro de 2026)",
+   "url": "https://science.nasa.gov/missions/webb/webb-measures-distance-to-farthest-fast-radio-burst-suggesting-origin/",
+   "papel": "contexto sobre rajadas rápidas de rádio: descoberta em 2007, duração de milissegundos, maioria vista uma só vez, hipóteses da fusão de estrelas de nêutrons e do magnetar, caso da FRB 20240304B (MeerKAT e Webb)"
+  },
+  {
+   "titulo": "NASA, NASA’s Hubble Tracks a Roaming Magnetar of Unknown Origin (15 de abril de 2025)",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-tracks-a-roaming-magnetar-of-unknown-origin/",
+   "papel": "contexto sobre magnetares e estrelas de nêutrons: campo magnético cerca de um trilhão de vezes o da magnetosfera da Terra, mais massa que o Sol numa esfera de cerca de 12 milhas (19 quilômetros)"
+  },
+  {
+   "titulo": "NASA, Vela Pulsar (7 de janeiro de 2013)",
+   "url": "https://www.nasa.gov/missions/chandra/vela-pulsar/",
+   "papel": "exemplo de pulsar: estrela de nêutrons nascida do colapso de uma estrela de grande massa, a cerca de 1.000 anos-luz, com cerca de 12 milhas de diâmetro e mais de 11 voltas por segundo"
+  },
+  {
+   "titulo": "Lorimer, Bailes, McLaughlin, Narkevic e Crawford, A bright millisecond radio burst of extragalactic origin (Science, 2007; DOI 10.1126/science.1147532; arXiv:0709.4301)",
+   "url": "https://arxiv.org/abs/0709.4301",
+   "papel": "resumo lido: primeira rajada rápida de rádio, achada em dados de arquivo de um levantamento de pulsares, 30 Jy, menos de 5 ms, a três graus da Pequena Nuvem de Magalhães; levantamentos de pulsares monitoram cerca de 0,00001 do céu de rádio"
+  },
+  {
+   "titulo": "Bochenek et al., A fast radio burst associated with a Galactic magnetar (Nature, 2020; DOI 10.1038/s41586-020-2872-x; arXiv:2005.10828)",
+   "url": "https://arxiv.org/abs/2005.10828",
+   "papel": "resumo lido: rajada do magnetar SGR 1935+2154 detectada pelo STARE2 em 28 de abril de 2020, na faixa de 1.281 a 1.468 MHz; magnetares ativos podem produzir rajadas a distâncias extragalácticas; recomendação de buscas por rajadas de galáxias próximas"
+  },
+  {
+   "titulo": "Registros da Crossref: Cortes-Medellin e Campbell, Arecibo focal phased array feasibility study and instrument concept design (URSI, 2011; DOI 10.1109/ursigass.2011.6050402) e Cortes-Medellin, Vishwas, Parshley e Campbell, Fully cryogenic phased array prototype camera for the Arecibo radio telescope (SPIE, 2014; DOI 10.1117/12.2054940)",
+   "url": "https://api.crossref.org/works",
+   "papel": "busca bibliográfica na Crossref, só metadados (textos não lidos): base da frase de que o grupo de Cornell já publicava sobre uma matriz em fase para o foco de Arecibo em 2011 e 2014"
+  }
+ ]
+}

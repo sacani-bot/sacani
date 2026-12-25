@@ -1,0 +1,27 @@
+{
+  "titulo_original": "Earth Science Data Collections",
+  "titulo_astrobiology": "Ice Planet Metadata: ESA Antarctic Datacube In EarthCODE",
+  "autores": [
+    "Agência Espacial Europeia (ESA)"
+  ],
+  "instituicoes": [
+    "Agência Espacial Europeia (ESA), EarthCODE (Earth Science Collaborative Open Development Environment)",
+    "Polar Science Cluster da ESA (atividades em que os conjuntos de dados do cubo foram produzidos)",
+    "Astrobiology.com (post assinado por Keith Cowing, editor do site)"
+  ],
+  "veiculo": "ESA, páginas do EarthCODE sobre as coleções de dados e o cubo de dados da Antártida (texto institucional), divulgadas pelo Astrobiology.com",
+  "veiculo_curto": "ESA · EarthCODE · texto institucional",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "",
+  "doi_arxiv": "",
+  "arxiv": "",
+  "url_principal": "https://earthcode.esa.int/data-collections/",
+  "url_astrobiology": "https://astrobiology.com/2026/12/22/ice-planet-metadata-esa-antarctic-datacube-in-earthcode/",
+  "licenca": "Imagens: ESA/EarthCODE, licença não informada; reprodução para fins jornalísticos com crédito",
+  "licenca_curta": "ESA/EarthCODE; licença não informada; reprodução jornalística",
+  "licenca_url": "",
+  "citacao_completa": "Agência Espacial Europeia (ESA) (2026). Earth Science Data Collections e ESA Antarctica Datacube. EarthCODE. https://earthcode.esa.int/data-collections/ (consultado em 24 de dezembro de 2026)",
+  "n_paginas": 1,
+  "n_figuras": 3
+}

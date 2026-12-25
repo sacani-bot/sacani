@@ -1,0 +1,172 @@
+{
+  "cartola": "MARTE · NIAC",
+  "titulo": "Como um avião solar de 14 metros poderia cruzar Marte, segundo os cálculos da equipe do MAGGIE",
+  "linha_fina": "O conceito da Fase II do NIAC usaria asa grossa com jato soprado e decolagem vertical; por enquanto, existe só no computador",
+  "chamada_redes": "✈️ Um avião solar de 14 metros, com decolagem vertical, para voar mais de 40 mil km num ano marciano.\n🌬️ O MAGGIE ainda só existe no computador. Veja como uma asa com jato soprado enfrentaria um ar cem vezes mais rarefeito.\n🔭 Na mira estão metano, gelo, magnetismo antigo e o céu marciano.\n#Marte #Mars #NASA #NIAC #Astrobiologia",
+  "tags_blog": [
+    "MAGGIE",
+    "MARTE",
+    "NASA",
+    "NIAC",
+    "FASE II",
+    "AVIÃO SOLAR",
+    "AVIÃO MARCIANO",
+    "COFLOW JET",
+    "GE-CHENG ZHA",
+    "DECOLAGEM VERTICAL",
+    "VTOL",
+    "AERODINÂMICA",
+    "NÚMERO DE REYNOLDS",
+    "CAMADA-LIMITE",
+    "PERFIL AERODINÂMICO",
+    "DINÂMICA DOS FLUIDOS COMPUTACIONAL",
+    "INGENUITY",
+    "PERSEVERANCE",
+    "CURIOSITY",
+    "METANO EM MARTE",
+    "GELO DE ÁGUA",
+    "DÍNAMO MARCIANO",
+    "CAMPO MAGNÉTICO",
+    "UTOPIA PLANITIA",
+    "CRATERA GALE",
+    "TERRAS ALTAS DO SUL",
+    "ATMOSFERA MARCIANA",
+    "JPL",
+    "ASTROBIOLOGIA",
+    "EXPLORAÇÃO DE MARTE"
+  ],
+  "estimativa_palavras": 5996,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA, Mars Aerial and Ground Global Intelligent Explorer (MAGGIE), resumo do projeto na Fase II do NIAC 2026 (18 de dezembro de 2026)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+      "papel": "texto de origem; resumo escrito pela equipe e publicado pela NASA; origem da ilustração de 2026"
+    },
+    {
+      "titulo": "Astrobiology.com, NIAC 2026: Mars Aerial and Ground Global Intelligent Explorer (MAGGIE) (23 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/23/niac-2026-mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+      "papel": "republicação integral do resumo da NASA"
+    },
+    {
+      "titulo": "Zha, G.; Ren, Y.; Anhalzer, M.; Mischna, M. A.; Sori, M. M. (2026). Mars Aerial and Ground Global Intelligent Explorer (MAGGIE): Mission Feasibility Study. AIAA SciTech 2026 Forum",
+      "url": "https://doi.org/10.2514/6.2026-0937",
+      "papel": "trabalho técnico da Fase I lido na íntegra; configuração, aerodinâmica, massas, energia, alcance, transição, lançamento e missão científica"
+    },
+    {
+      "titulo": "JPL Open Repository, cópia aberta do trabalho apresentado no AIAA SciTech 2026 Forum",
+      "url": "https://doi.org/10.48577/jpl.KWHVRN",
+      "papel": "cópia de acesso público do trabalho técnico, usada na leitura"
+    },
+    {
+      "titulo": "NASA, Mars Aerial and Ground Global Intelligent Explorer, resumo do projeto na Fase I do NIAC 2024",
+      "url": "https://www.nasa.gov/general/mars-aerial-and-ground-global-intelligent-explorer/",
+      "papel": "números da proposta de 2024 e origem da ilustração de 2024"
+    },
+    {
+      "titulo": "NASA, NIAC 2024 Selections",
+      "url": "https://www.nasa.gov/general/niac-2024-selections/",
+      "papel": "turma da Fase I de 2024"
+    },
+    {
+      "titulo": "NASA, NIAC 2026 Selections",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/niac-2026-selections/",
+      "papel": "regras e valores das fases do NIAC em 2026"
+    },
+    {
+      "titulo": "NASA, NASA Announces New Awards for 11 Innovative Aerospace Concepts (18 de dezembro de 2026)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "papel": "comunicado da seleção da Fase II, teto de financiamento e descrição do MAGGIE"
+    },
+    {
+      "titulo": "NASA, NASA Awards 2026 Innovative Technology Concepts",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-2026-innovative-technology-concepts/",
+      "papel": "valores da Fase I de 2026 e aviso de que os projetos do NIAC não são missões oficiais"
+    },
+    {
+      "titulo": "NASA, About NIAC",
+      "url": "https://www.nasa.gov/about-niac/",
+      "papel": "funcionamento do programa NIAC"
+    },
+    {
+      "titulo": "NASA, Research and Technology Mission Directorate",
+      "url": "https://www.nasa.gov/directorates/rtmd/",
+      "papel": "diretoria e divisão que financiam o NIAC"
+    },
+    {
+      "titulo": "NASA, Silent and Efficient Supersonic Bi-Directional Flying Wing (NIAC 2012)",
+      "url": "https://www.nasa.gov/general/silent-and-efficient-supersonic-bi-directional-flying-wing/",
+      "papel": "projeto anterior de Ge-Cheng Zha no NIAC"
+    },
+    {
+      "titulo": "NASA NTRS, Evolution of a Mars Airplane Concept for the ARES Mars Scout Mission (2003)",
+      "url": "https://ntrs.nasa.gov/citations/20040034201",
+      "papel": "objetivos científicos do avião ARES e voo de teste em grande altitude da configuração básica"
+    },
+    {
+      "titulo": "NASA, Winners Named in NASA Space Tech Art Challenge (2024)",
+      "url": "https://www.nasa.gov/image-article/winners-named-in-nasa-space-tech-art-challenge/",
+      "papel": "concurso de arte do NIAC e origem do pôster de Luis Rivera Hernandez"
+    },
+    {
+      "titulo": "NASA, Technology Readiness Levels",
+      "url": "https://www.nasa.gov/directorates/somd/space-communications-navigation-program/technology-readiness-levels/",
+      "papel": "definições da escala TRL"
+    },
+    {
+      "titulo": "NASA Science, Mars Facts",
+      "url": "https://science.nasa.gov/mars/facts/",
+      "papel": "raio de Marte, campo magnético antigo e dados gerais do planeta"
+    },
+    {
+      "titulo": "NASA Science, Mars Global Surveyor: Science",
+      "url": "https://science.nasa.gov/mission/mars-global-surveyor/science/",
+      "papel": "campos magnéticos localizados da crosta"
+    },
+    {
+      "titulo": "NASA Science, Mars Global Surveyor: Science Highlights",
+      "url": "https://science.nasa.gov/mission/mars-global-surveyor/science-highlights/",
+      "papel": "resultados da missão sobre o magnetismo da crosta"
+    },
+    {
+      "titulo": "NASA, NASA Ingenuity Mars Helicopter Prepares for First Flight (23 de março de 2021)",
+      "url": "https://www.nasa.gov/news-release/nasa-ingenuity-mars-helicopter-prepares-for-first-flight/",
+      "papel": "densidade do ar, energia solar, frio noturno, massa do Ingenuity e o retalho do Flyer"
+    },
+    {
+      "titulo": "NASA, After Three Years on Mars, NASA's Ingenuity Helicopter Mission Ends (2024)",
+      "url": "https://www.nasa.gov/news-release/after-three-years-on-mars-nasas-ingenuity-helicopter-mission-ends/",
+      "papel": "balanço dos voos do Ingenuity e último voo"
+    },
+    {
+      "titulo": "NASA, NASA's Ingenuity Mars Helicopter Team Says Goodbye … for Now (2024)",
+      "url": "https://www.nasa.gov/missions/mars-2020-perseverance/ingenuity-helicopter/nasas-ingenuity-mars-helicopter-team-says-goodbye-for-now/",
+      "papel": "Valinor Hills, foto de 24 de fevereiro de 2024 e estação parada"
+    },
+    {
+      "titulo": "NASA Science Photojournal, PIA25968: Perseverance Checks Out Ingenuity",
+      "url": "https://science.nasa.gov/photojournal/perseverance-checks-out-ingenuity/",
+      "papel": "imagem e legenda do Ingenuity em Valinor Hills"
+    },
+    {
+      "titulo": "NASA, Methane Measurements by NASA's Curiosity in Mars' Gale Crater (2014)",
+      "url": "https://www.nasa.gov/image-article/methane-measurements-by-nasas-curiosity-mars-gale-crater/",
+      "papel": "medições de metano de 2012 a 2014 e origem do gráfico"
+    },
+    {
+      "titulo": "NASA, First You See It, Then You Don't: Scientists Closer to Explaining Mars Methane Mystery (2021)",
+      "url": "https://www.nasa.gov/solar-system/first-you-see-it-then-you-dont-scientists-closer-to-explaining-mars-methane-mystery/",
+      "papel": "metano em Gale, Trace Gas Orbiter e hipótese de John E. Moores"
+    },
+    {
+      "titulo": "NASA, NASA Is Locating Ice on Mars With This New Map (2023)",
+      "url": "https://www.nasa.gov/solar-system/planets/mars/nasa-is-locating-ice-on-mars-with-this-new-map/",
+      "papel": "projeto SWIM e origem do mapa de gelo"
+    },
+    {
+      "titulo": "NASA/JPL, Where Should Future Astronauts Land on Mars? Follow the Water (2021)",
+      "url": "https://www.nasa.gov/centers-and-facilities/jpl/where-should-future-astronauts-land-on-mars-follow-the-water/",
+      "papel": "gelo raso como recurso para missões tripuladas"
+    }
+  ]
+}

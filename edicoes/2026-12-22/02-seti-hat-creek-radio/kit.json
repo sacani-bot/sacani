@@ -1,0 +1,93 @@
+{
+ "tags_maiusculas": [
+  "ALPACA",
+  "INSTITUTO SETI",
+  "SETI INSTITUTE",
+  "SETI",
+  "OBSERVATÓRIO DE RADIOASTRONOMIA DE HAT CREEK",
+  "HAT CREEK RADIO OBSERVATORY",
+  "ALLEN TELESCOPE ARRAY",
+  "RADIOTELESCÓPIO DE ARECIBO",
+  "RADIOASTRONOMIA",
+  "RADIOTELESCÓPIO",
+  "RAJADAS RÁPIDAS DE RÁDIO",
+  "FAST RADIO BURSTS",
+  "SINAIS TRANSITÓRIOS",
+  "TECNOASSINATURAS",
+  "TECHNOSIGNATURES",
+  "INTELIGÊNCIA EXTRATERRESTRE",
+  "VIDA EXTRATERRESTRE",
+  "MATRIZ EM FASE",
+  "PHASED ARRAY",
+  "BANDA L",
+  "HIDROGÊNIO NEUTRO",
+  "LINHA DE 21 CENTÍMETROS",
+  "VIA LÁCTEA",
+  "PULSARES",
+  "MAGNETARES",
+  "RESFRIAMENTO CRIOGÊNICO",
+  "UNIVERSIDADE BRIGHAM YOUNG",
+  "UNIVERSIDADE CORNELL",
+  "FUNDAÇÃO NACIONAL DE CIÊNCIA",
+  "ASTROBIOLOGIA"
+ ],
+ "meta_texto": {
+  "chamada": "📡 Feita para o radiotelescópio de Arecibo, que desabou em 2020, uma câmera de rádio ganhou nova casa no norte da Califórnia e passou a vigiar o céu!",
+  "manchete": "🚨 CÂMERA DE RÁDIO FEITA PARA ARECIBO GANHA NOVA CASA E PASSA A VIGIAR O CÉU À ESPERA DE SINAIS BREVES 🚨",
+  "paragrafos": [
+   "🔭 O vídeo mostra o ALPACA, câmera de rádio sem antena parabólica feita por Cornell e pela Universidade Brigham Young para Arecibo, e a mudança dele para o Observatório de Radioastronomia de Hat Creek, do Instituto SETI. 🏔️",
+   "❄️ Você vai ver como 138 antenas resfriadas a 20 kelvins e 50 GPUs formam imagens de rádio em tempo real, e os primeiros mapas da Via Láctea feitos pelo ALPACA nos testes de engenharia. 🌌",
+   "⚡ O vídeo explica ainda o plano de procurar rajadas rápidas de rádio e possíveis tecnoassinaturas, sinais de tecnologia extraterrestre, com o Allen Telescope Array. Nenhuma rajada nem tecnoassinatura foi anunciada até agora: a ciência ainda está pela frente. 📡"
+  ],
+  "hashtags": [
+   "#ALPACA",
+   "#InstitutoSETI",
+   "#SETI",
+   "#Radioastronomia",
+   "#RajadasRápidasDeRádio",
+   "#Arecibo",
+   "#ViaLáctea",
+   "#Astronomia",
+   "#SpaceToday"
+  ]
+ },
+ "seo": {
+  "titulo": "ALPACA, a câmera 'órfã' de Arecibo, passa a vigiar o céu da Califórnia",
+  "alternativos": [
+   "Instituto SETI recebe em Hat Creek câmera de rádio feita para Arecibo",
+   "Sem antena parabólica, ALPACA vigia o céu à espera de sinais breves"
+  ],
+  "linha_fina": "Construído para Arecibo, que desabou em 2020, o instrumento do Instituto SETI fez mapas iniciais da Via Láctea em testes de engenharia, e a busca por rajadas rápidas de rádio com o Allen Telescope Array ainda está em preparação.",
+  "meta_descricao": "ALPACA, câmera de rádio feita para Arecibo, passa a vigiar o céu da Califórnia à espera de rajadas rápidas de rádio; nenhuma foi anunciada ainda.",
+  "slug": "alpaca-camera-de-radio-arecibo-hat-creek-instituto-seti",
+  "palavra_chave": "ALPACA",
+  "secundarias": [
+   "Instituto SETI",
+   "rajadas rápidas de rádio",
+   "Arecibo",
+   "Allen Telescope Array"
+  ],
+  "contagem_palavras": 835,
+  "contagem_paragrafos": 18
+ },
+ "briefing_imagens": [
+  {
+   "n": 1,
+   "posicao": "abertura",
+   "cena": "Em formato 16:9, ilustração de um vale de montanha coberto de neve ao anoitecer, com um pequeno instrumento cilíndrico branco voltado para o alto em primeiro plano e, ao fundo, uma fileira de antenas parabólicas brancas, enquanto ondas de rádio, representadas como anéis concêntricos azulados e tênues, descem de uma galáxia espiral distante no céu estrelado, sem pessoas.",
+   "paragrafo": "antes do parágrafo 1"
+  },
+  {
+   "n": 2,
+   "posicao": "meio",
+   "cena": "Em formato 16:9, ilustração em corte de um criostato cilíndrico branco, mostrando por dentro uma grade de pequenas antenas dipolo em forma de cruz sobre uma placa metálica gelada, com tubos de resfriamento e cabos de fibra óptica saindo pela base em direção a gabinetes de computadores com placas de vídeo, sobre fundo escuro, sem pessoas.",
+   "paragrafo": "antes do parágrafo 9"
+  },
+  {
+   "n": 3,
+   "posicao": "parte final",
+   "cena": "Em formato 16:9, ilustração noturna de um campo de montanha com dezenas de antenas parabólicas brancas de 6 metros apontadas para o mesmo ponto do céu, onde um lampejo breve, representado como um pulso estilizado de luz azulada entre as estrelas, acaba de surgir, com um pequeno cilindro branco em primeiro plano voltado para o alto, sem pessoas.",
+   "paragrafo": "antes do parágrafo 15"
+  }
+ ]
+}
