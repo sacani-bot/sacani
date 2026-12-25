@@ -12,7 +12,7 @@ O modelo supõe que os nove planetas mantêm um dínamo ativo, mas o campo de ne
 
 Na versão de partida, herdada de um rascunho anterior, só TRAPPIST-1f e g fechavam a conta do ferro. Nos outros sete, o núcleo pedia mais ferro do que o planeta inteiro teria, como saques acima do saldo num extrato.
 
-O modelo corrigido parte das proporções de ferro, magnésio e silício da estrela, já que planetas nascem do mesmo disco de gás e poeira que ela. De 63% a 66% do ferro vão para o núcleo, e o manto rochoso dos nove cai no campo do peridotito, rocha rica em olivina.
+O modelo corrigido parte das proporções de ferro, magnésio e silício da estrela, já que planetas nascem do mesmo disco de gás e poeira que ela. De 63% a 66% do ferro vão para o núcleo, e o manto rochoso dos nove cai na classe de rocha chamada peridotito.
 
 [IMAGEM 2]
 
@@ -40,7 +40,7 @@ Passar no teste “só mostra que exoplaneta examinar mais a fundo”, escreveu 
 
 O trabalho não passou por revisão por pares, e seis planetas usam a mesma química presumida, com proporções iguais às do Sol. A massa de Kepler-442b é inferida, LHS 1140 b pode ter muita água ou gás, e o modelo ignora o escape atmosférico.
 
-O próximo passo mais útil, segundo Hart, é trocar os limites genéricos por raios atmosféricos calculados para cada planeta e combiná-los com modelos do vento estelar de Proxima Centauri e de TRAPPIST-1.
+Para Proxima b e os planetas de TRAPPIST-1, o próximo passo mais útil, segundo Hart, é combinar modelos do vento estelar com raios atmosféricos calculados para cada planeta.
 
 O estudo está disponível no arXiv como preprint, ainda sem revisão por pares.
 

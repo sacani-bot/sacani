@@ -18,7 +18,7 @@ A observação começou em 17 de outubro de 2024 e durou 21,6 horas, pouco mais 
 
 O método é o eclipse secundário, quando o planeta passa por trás da estrela. É como medir um vaga-lume que ronda um farol, anotando o brilho do conjunto antes e durante o sumiço, e a diferença é a luz do lado diurno do planeta.
 
-Nos dois detectores do NIRSpec, o vaga-lume vale 379 e 452 partes por milhão do brilho da estrela, cerca de 0,04% e 0,05%. O espectro do planeta “mostra feições claras de absorção molecular”, escreveram os autores, vales nas cores em que certos gases escondem as camadas mais quentes.
+Nos dois detectores do NIRSpec, o vaga-lume vale 379 e 452 partes por milhão da luz estelar, cerca de 0,04% e 0,05%. O espectro do planeta “mostra feições claras de absorção molecular”, escreveram os autores no artigo, vales nas cores em que gases escondem as camadas mais quentes.
 
 Para identificar os gases, o grupo comparou o espectro com milhares de modelos e calculou o fator de Bayes, que mede quanto cada gás melhora o ajuste. Com chances iniciais iguais, o dióxido de carbono vence por 440 milhões contra um, e a água, por 122 contra um, evidência moderada.
 
@@ -36,7 +36,7 @@ Falta explicar a perda de tanto gás. Na fotoevaporação, a radiação de alta 
 
 Uma alternativa é o transbordamento do lobo de Roche, a região em que o gás obedece mais ao planeta que à estrela. Se a atmosfera incha além dela, o excesso escorre para a estrela, e uma versão desse processo exige metalicidade alta, compatível com a medida, segundo os autores.
 
-Essa versão deve deixar a órbita alinhada ao equador da estrela, algo que o efeito Rossiter-McLaughlin, a distorção que o planeta provoca na velocidade medida da estrela em rotação, pode verificar. “Por enquanto, ficamos apenas com sugestões”, escreveram os autores no artigo.
+Essa versão alinharia a órbita ao equador estelar, algo testável pelo efeito Rossiter-McLaughlin, distorção que o planeta provoca na velocidade medida da estrela em rotação, embora o giro lento complique a leitura. “Por enquanto, ficamos apenas com sugestões”, escreveram os autores no artigo.
 
 A água tem só evidência moderada, e as quantidades de cada gás mudam muito com o perfil de temperatura adotado. Um artigo-irmão de março de 2026, liderado por Reza Ashtari, coautor do estudo, analisou os mesmos dados e relatou evidência de monóxido de carbono, que a nova análise não encontra.
 

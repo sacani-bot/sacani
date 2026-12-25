@@ -44,14 +44,14 @@
       "papel": "texto integral (PDF) lido para a reportagem; registro do arXiv com a data de envio, o estágio (aceito na revista) e a licença; origem de todos os dados do estudo, das falas traduzidas e das 15 figuras"
     },
     {
-      "titulo": "Ashtari, R. et al. (2026). Artigo sobre a curva de fase de LTT 9779 b com o NIRSpec, The Astronomical Journal, vol. 171, artigo 215, publicado em 10/3/2026",
+      "titulo": "Ashtari, R. et al. (2026). Heat Reveals What Clouds Conceal: Global Carbon and Longitudinally Asymmetric Chemistry on LTT 9779 b. The Astronomical Journal, vol. 171, artigo 215, publicado em 10/3/2026",
       "url": "https://doi.org/10.3847/1538-3881/ae4494",
       "papel": "resumo e metadados da versão publicada, consultados via Crossref, para a data de publicação e os resultados do artigo-irmão citados na reportagem"
     },
     {
-      "titulo": "NASA Exoplanet Archive, tabela composta de parâmetros planetários (pscomppars), registro de LTT 9779 b",
+      "titulo": "NASA Exoplanet Archive, registro de LTT 9779 b na tabela composta de parâmetros planetários (pscomppars) e na tabela de parâmetros por referência",
       "url": "https://exoplanetarchive.ipac.caltech.edu/",
-      "papel": "contexto: distância do sistema (80,44 parsecs) e ano e missão da descoberta"
+      "papel": "contexto: distância do sistema (80,44 parsecs) e ano e missão da descoberta, na tabela composta (pscomppars), e massa da estrela no trabalho de descoberta (1,02 massa solar), na tabela de parâmetros por referência"
     },
     {
       "titulo": "ESA, 10/7/2023: “Cheops shows scorching exoplanet acts like a mirror”",

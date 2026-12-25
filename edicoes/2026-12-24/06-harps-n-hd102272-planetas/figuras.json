@@ -25,7 +25,7 @@
     "rotulo_original": "Figure 3",
     "pagina": 5,
     "legenda_original": "Fig. 3: Correlation matrices of parameters from HRS and HARPS. ∆Fe will be introduced in Sect. 4.3.",
-    "legenda_pt": "Quem anda junto com a velocidade. Matrizes de correlação de Pearson entre a velocidade radial (RV) e indicadores de atividade estelar: à esquerda, os do HRS (bissetor, índice H-alfa e um índice de ferro usado como controle); à direita, os do HARPS (índice cromático CRX, largura diferencial dLW, H-alfa, índice de cálcio S_HK, largura FWHM, contraste, bissetor e a diferença de larguras ΔFe). Cada célula traz o coeficiente r e o valor p; quanto mais escura, mais forte a correlação. No HRS nada acompanha a velocidade; no HARPS, destacam-se CRX (+0,75) e S_HK (−0,67).",
+    "legenda_pt": "Quem anda junto com a velocidade. Matrizes de correlação de Pearson entre a velocidade radial (RV) e indicadores de atividade estelar: à esquerda, os do HRS (bissetor, índice H-alfa e um índice de ferro usado como controle). À direita, os do HARPS (índice cromático CRX, largura diferencial dLW, H-alfa, índice de cálcio S_HK, largura FWHM, contraste, bissetor e a diferença de larguras ΔFe). Cada célula traz o coeficiente r e o valor p; quanto mais escura, mais forte a correlação. No HRS nada acompanha a velocidade; no HARPS, destacam-se CRX (+0,75) e S_HK (−0,67).",
     "alt": "Duas matrizes triangulares em tons de cinza com números em cada célula; a da esquerda tem quatro linhas e a da direita, nove, cada uma com uma barra de cores de 0 a 1 ao lado.",
     "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
   },
@@ -76,7 +76,7 @@
     "pagina": 7,
     "legenda_original": "Fig. 8: Phase-folded RV models for planet b (top) and planet c (bottom). Data are shown with total uncertainties (measurement ⊕ jitter). The solid curves are the best N-body solution and the grey lines are 50 random draws from the posterior.",
     "legenda_pt": "As duas órbitas dobradas sobre si mesmas. Em cima, as velocidades arrumadas pela fase da órbita de 128,4 dias do planeta b: os pontos desenham uma senoide quase perfeita, com semiamplitude de cerca de 180 metros por segundo. Embaixo, o mesmo para o candidato c, de 1.824 dias, com semiamplitude de cerca de 21 metros por segundo, muito mais espalhamento e um longo trecho da órbita com uma única medida. A curva preta é a melhor solução; as linhas cinza, 50 soluções sorteadas da distribuição posterior. Sob cada gráfico, os resíduos.",
-    "alt": "Dois gráficos de velocidade contra fase orbital de 0 a 1: no de cima, pontos azuis e laranja seguem de perto uma curva senoidal preta de grande amplitude; no de baixo, pontos mais dispersos em torno de uma curva preta suave cercada de linhas cinza claras; cada um com um painel de resíduos.",
+    "alt": "Dois gráficos de velocidade contra fase orbital de 0 a 1: no de cima, pontos azuis e laranja seguem de perto uma curva senoidal preta de grande amplitude. No de baixo, pontos mais dispersos ficam em torno de uma curva preta suave cercada de linhas cinza claras; cada um tem um painel de resíduos.",
     "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
   },
   {
@@ -95,7 +95,7 @@
     "rotulo_original": "Figure 10",
     "pagina": 9,
     "legenda_original": "Fig. 10. Left: Synthetic serval RV and CRX as a function of pulsation phase for the (ℓ, m, k, i) = (1, 1, 2410, 90°) NRO model. Right: Observed HARPS RVs phased with the best-fitting NRO template period, with the synthetic RV model template overplotted as a line.",
-    "legenda_pt": "Simulando uma estrela que pulsa. À esquerda, o que o modelo de oscilação não radial (um único modo com ℓ = 1, m = +1, k = 2.410 e inclinação de 90°) produz ao longo de um ciclo: a velocidade radial sintética (círculos escuros, escala à esquerda) e o índice cromático sintético (quadrados vermelhos, escala à direita) sobem e descem juntos. À direita, as velocidades observadas pelo HARPS arrumadas pela fase do período de melhor ajuste, com o modelo sintético sobreposto como linha. A amplitude da velocidade é reproduzida.",
+    "legenda_pt": "Simulando uma estrela que pulsa. À esquerda, o que o modelo de oscilação não radial (um único modo com ℓ = 1, m = +1, k = 2.410 e inclinação de 90°) produz ao longo de um ciclo. A velocidade radial sintética (círculos escuros, escala à esquerda) e o índice cromático sintético (quadrados vermelhos, escala à direita) sobem e descem juntos. À direita, as velocidades observadas pelo HARPS arrumadas pela fase do período de melhor ajuste, com o modelo sintético sobreposto como linha. A amplitude da velocidade é reproduzida.",
     "alt": "Dois painéis: à esquerda, duas curvas em forma de V, uma de círculos escuros e outra de quadrados vermelhos tracejados, com eixos verticais dos dois lados; à direita, poucos grupos de pontos cinza ao longo de uma linha preta quebrada em forma de pico.",
     "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
   },

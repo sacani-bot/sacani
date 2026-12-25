@@ -34,7 +34,7 @@ Os dois limiares definem três fases. Na Fase de Isolamento, com η abaixo de 1,
 
 O artigo também liga a contatabilidade à equação de Drake. Se as civilizações surgem a uma taxa fixa, dobrar o tempo de vida dobra o número delas e o alcance de cada uma, e o número médio de vizinhos fica oito vezes maior.
 
-Com uma estimativa que o autor chama de otimista, de uma nova civilização comunicativa a cada 70 anos na Galáxia, o contato só fica típico se elas durarem pelo menos 5.500 anos, mais que a idade da Grande Pirâmide de Gizé, e se umas 83 coexistirem.
+Com uma estimativa que o autor chama de otimista, de uma nova civilização comunicativa a cada 70 anos na Galáxia, o contato só fica típico se elas durarem pelo menos 5.500 anos e umas 83 coexistirem. Essa duração supera a idade da Grande Pirâmide de Gizé.
 
 Nesse cenário, o limiar de contato exige ao menos uma civilização comunicativa para cada 700 milhões de estrelas, segundo o artigo. A humanidade transmite há só cerca de um século, e por isso, avalia o autor, a falta de contato até aqui não é inesperada.
 

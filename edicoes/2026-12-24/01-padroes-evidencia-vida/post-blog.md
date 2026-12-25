@@ -2,7 +2,7 @@
 
 Nenhuma de onze alegações de detecção de vida extraterrestre feitas entre 1906 e 2024, dos canais de Marte ao gás fosfina nas nuvens de Vênus, conseguiu afastar as fontes não biológicas do sinal, e só três foram refutadas, uma delas em parte, segundo um novo estudo.
 
-A conclusão pesa porque a maioria das alegações desse tipo nunca é formalmente rejeitada, segundo o autor. Em muitos casos recentes, a maior parte dos cientistas fica cética, e um grupo menor segue defendendo a ideia sem que uma observação encerre a disputa.
+A conclusão pesa porque, segundo o autor, a maioria das alegações desse tipo nunca é formalmente rejeitada. Em muitos casos recentes, a maior parte dos cientistas fica cética, e um grupo menor segue defendendo a ideia sem que uma observação encerre a disputa.
 
 O trabalho é de Jacob Haqq-Misra, da Blue Marble Space, em Seattle (EUA). Enviado ao repositório arXiv em 18 de dezembro de 2026, o preprint, versão divulgada antes da revisão por pares, não traz observação nem dado novo e funciona como um exercício de método.
 
@@ -26,7 +26,7 @@ As outras oito seguem abertas. Cinco são testáveis, como a do sulfeto de dimet
 
 [IMAGEM 2]
 
-Também encalhado, o Wow!, sinal de rádio intenso captado em agosto de 1977 pelo radiotelescópio Big Ear, durou 72 segundos e nunca se repetiu. Como um transmissor pode ser intermitente, a alegação “não pode ser refutada por nenhuma quantidade de resultados nulos”, escreveu Haqq-Misra no artigo.
+Também encalhado, o Wow!, sinal de rádio intenso captado em agosto de 1977 pelo radiotelescópio Big Ear, durou 72 segundos e nunca reapareceu nas buscas. Como transmissores podem ser intermitentes, a alegação “não pode ser refutada por nenhuma quantidade de resultados nulos”, escreveu Haqq-Misra no artigo.
 
 No conjunto, a quarta pergunta, sobre a probabilidade de a vida produzir o sinal, ficou incerta em seis casos, e as quatro alegações que a satisfazem são tecnoassinaturas parecidas com a tecnologia humana. Na prática, diz o autor, ela mede a semelhança com o que a Terra já produz.
 

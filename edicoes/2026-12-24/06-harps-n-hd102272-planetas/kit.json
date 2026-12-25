@@ -51,7 +51,7 @@
     ]
   },
   "seo": {
-    "titulo": "Gigante vermelha tem ‘metrônomo’ de 128 dias, e um planeta é o suspeito",
+    "titulo": "Gigante vermelha tem 'metrônomo' de 128 dias, e um planeta é o suspeito",
     "alternativos": [
       "Planeta é a melhor explicação para o vaivém de uma gigante vermelha",
       "Gigante vermelha balança a cada 128 dias, e planeta é a melhor explicação"
@@ -66,7 +66,7 @@
       "atividade estelar",
       "exoplanetas"
     ],
-    "contagem_palavras": 824,
+    "contagem_palavras": 825,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [
@@ -85,7 +85,7 @@
     {
       "n": 3,
       "posicao": "parte final",
-      "cena": "Em formato 16:9, vista de longe de um sistema planetário sobre fundo estrelado, com a estrela gigante alaranjada no centro, um gigante gasoso numa órbita próxima e bem marcada e, muito mais longe, um segundo planeta menor, tênue e translúcido, como hipótese ainda incerta, sem nenhum texto.",
+      "cena": "Em formato 16:9, vista de longe de um sistema planetário sobre fundo estrelado, com a estrela gigante alaranjada no centro, um gigante gasoso numa órbita próxima e bem marcada e, muito mais longe, um segundo gigante gasoso, tênue e translúcido, como hipótese ainda incerta, sem nenhum texto.",
       "paragrafo": "antes do parágrafo 17"
     }
   ]

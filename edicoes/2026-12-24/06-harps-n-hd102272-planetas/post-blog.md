@@ -18,7 +18,7 @@ O HARPS-N, versão do HARPS para o hemisfério norte, nas Canárias, usado pelo 
 
 O planeta b dá uma volta a cada 128,448 dias, uns quatro meses, numa órbita quase circular a 0,501 unidade astronômica (ua), metade da distância Terra-Sol. No Sistema Solar, ficaria entre Mercúrio e Vênus. A estrela, no vaivém, chega a 180,8 metros por segundo, uns 650 km/h.
 
-Daí sai a massa mínima, de 4,52 massas de Júpiter, umas 1.440 Terras, um piso porque a inclinação da órbita é desconhecida. Em 2009 eram 5,9, e a queda vem sobretudo da massa estimada da estrela, revista de 1,9 para 1,01 massa solar, pelas contas da reportagem.
+Daí sai a massa mínima, de 4,52 massas de Júpiter, umas 1.440 Terras, um piso porque a inclinação da órbita é desconhecida. Em 2009 eram 5,9, e, pelas contas da reportagem, a queda vem sobretudo da massa estimada da estrela, revista de 1,9 para 1,01 massa solar.
 
 ## A estrela sob suspeita
 
@@ -26,7 +26,7 @@ Nos dados do HARPS, a velocidade sobe junto com o índice cromático (CRX), que 
 
 [IMAGEM 2]
 
-Ajustado com os indicadores, um processo gaussiano, modelo estatístico da atividade estelar, não explicou o sinal sem uma componente à parte de 128,5 dias. Com tão poucas medidas, isso é “uma verificação útil contra uma origem na atividade, e não uma validação”, escreveram os autores no artigo.
+Ajustado com os indicadores de atividade estelar, um processo gaussiano, modelo estatístico flexível, não explicou o sinal sem uma componente à parte de 128,5 dias. Com tão poucas medidas, isso é “uma verificação útil contra uma origem na atividade, e não uma validação”, escreveram os autores no artigo.
 
 A equipe exclui uma mancha escura girando com a estrela. Para imitar o sinal, ela teria de cobrir cerca de 12% da superfície e mudaria o brilho em uns 10%, algo fácil de notar nos levantamentos automáticos ASAS-3 e ASAS-SN, que não mostram sinal significativo.
 

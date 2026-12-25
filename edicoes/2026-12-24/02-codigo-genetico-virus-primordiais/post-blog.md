@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-O código genético, dicionário que traduz as trincas de letras do RNA, o ácido ribonucleico, em aminoácidos, as peças das proteínas, pode ter nascido para fabricar cascas que protegiam essas moléculas frágeis, ancestrais dos vírus, segundo um novo estudo que apresenta a ideia como hipótese.
+O código genético, dicionário que traduz as trincas de letras do RNA, o ácido ribonucleico, em aminoácidos, as peças das proteínas, pode ter nascido para fabricar cascas que protegiam RNAs frágeis, ancestrais dos vírus, segundo um novo estudo que apresenta a ideia como hipótese.
 
 O surgimento do código é central para a astrobiologia, que estuda a origem e a distribuição da vida no Universo, porque marca a passagem da química à biologia. O dicionário foi apresentado quase completo em 1966, mas, seis décadas depois, ninguém sabe ao certo de onde veio.
 

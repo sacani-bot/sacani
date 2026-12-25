@@ -15,7 +15,7 @@
     "rotulo_original": "Figure 2",
     "pagina": 6,
     "legenda_original": "Figure 2. Dayside emission spectra from both our Eureka! and Tiberius reductions, as well as from R. Ashtari et al. (2026). We find good agreement between Eureka! and Tiberius, and only slight deviations from R. Ashtari et al. (2026) at longer wavelengths. All three reach near-expected precision from Gen-TSO (P. E. Cubillos 2025) (with the R. Ashtari et al. (2026) precision scaled from that spectrum’s slightly higher resolution).",
-    "legenda_pt": "O espectro do lado diurno de LTT 9779 b em três versões. No painel de cima, a luz do planeta em relação à da estrela, em partes por milhão, contra o comprimento de onda: em azul e laranja, as duas reduções independentes da equipe (Eureka! e Tiberius); em verde, a de Ashtari e colegas (2026), feita com os mesmos dados. A queda funda entre 4,2 e 4,5 micrômetros coincide com a banda do dióxido de carbono. Nos comprimentos de onda mais longos, a série verde fica um pouco abaixo das outras duas. No painel de baixo, a incerteza de cada ponto, perto do ruído previsto (linha preta).",
+    "legenda_pt": "O espectro do lado diurno de LTT 9779 b em três versões. No painel de cima, a luz do planeta em relação à da estrela, em partes por milhão, contra o comprimento de onda: em azul e laranja, as duas reduções independentes da equipe (Eureka! e Tiberius); em verde, a de Ashtari e colegas (2026), feita com os mesmos dados. A queda funda entre 4,2 e 4,5 micrômetros (leitura aproximada do gráfico) coincide com a banda do dióxido de carbono. Nos comprimentos de onda mais longos, a série verde fica um pouco abaixo das outras duas. No painel de baixo, a incerteza de cada ponto, perto do ruído previsto (linha preta).",
     "alt": "Dois painéis empilhados: em cima, pontos azuis, laranja e verdes com barras de erro que sobem de cerca de 300 para 600 partes por milhão, despencam perto de 4,3 micrômetros e voltam a subir; embaixo, linhas tracejadas coloridas e uma linha preta contínua que crescem para a direita.",
     "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
   },
@@ -65,7 +65,7 @@
     "rotulo_original": "Figure 7",
     "pagina": 15,
     "legenda_original": "Figure 7. As Fig. 4, but for the combined NIRISS+NIRSpec retrievals.",
-    "legenda_pt": "Perfis de temperatura obtidos quando os dados do NIRISS e do NIRSpec são analisados juntos. A pressão, em bar, cresce para baixo; as linhas cheias e as faixas mostram os perfis mais prováveis e sua incerteza de um desvio-padrão (1σ) no modelo de química livre (azul) e no de equilíbrio (laranja); as tracejadas indicam de que camadas vem a luz medida; as pontilhadas marcam o critério de estabilidade convectiva. Os formatos diferem dos obtidos só com o NIRSpec, e o artigo não discute estes perfis em detalhe.",
+    "legenda_pt": "Perfis de temperatura obtidos quando os dados do NIRISS e do NIRSpec são analisados juntos. A pressão, em bar, cresce para baixo. As linhas cheias e as faixas mostram os perfis mais prováveis e sua incerteza de um desvio-padrão (1σ) no modelo de química livre (azul) e no de equilíbrio (laranja); as tracejadas indicam de que camadas vem a luz medida; as pontilhadas marcam o critério de estabilidade convectiva. Os formatos diferem dos obtidos só com o NIRSpec, e o artigo não discute estes perfis em detalhe.",
     "alt": "Gráfico de temperatura contra pressão logarítmica com faixas azul e laranja que se cruzam formando curvas em zigue-zague, duas curvas tracejadas em forma de bico voltadas para a direita e linhas pontilhadas cinza diagonais ao fundo.",
     "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
   },
@@ -85,8 +85,8 @@
     "rotulo_original": "Figure 9",
     "pagina": 16,
     "legenda_original": "Figure 9. Tiberius NRS1 raw white lightcurve, detrended white lightcurve, and residuals.",
-    "legenda_pt": "Controle de qualidade da medida no detector NRS1 (redução Tiberius). Em cima, o brilho somado da estrela e do planeta ao longo da observação, com o modelo completo (linha preta), que inclui as tendências do instrumento; no meio, os dados corrigidos dessas tendências, em que aparecem os dois eclipses (trechos planos mais baixos) e a variação suave de fase; embaixo, os resíduos, em partes por milhão, que servem para conferir se o modelo descreve bem os dados. O trecho omitido no meio é o do trânsito, excluído do ajuste.",
-    "alt": "Três painéis empilhados de pontos azuis com barras de erro ao longo do tempo, com um corte vertical no meio: em cima, uma nuvem descendente com uma linha preta; no meio, a mesma nuvem com uma curva preta suave e dois degraus; embaixo, pontos espalhados em torno de uma linha tracejada horizontal.",
+    "legenda_pt": "Controle de qualidade da medida no detector NRS1 (redução Tiberius). Em cima, o brilho somado da estrela e do planeta ao longo da observação, com o modelo completo (linha preta), que inclui as tendências do instrumento. No meio, os dados corrigidos dessas tendências, em que aparecem os dois eclipses (trechos planos mais baixos) e a variação suave de fase; embaixo, os resíduos, em partes por milhão, que servem para conferir se o modelo descreve bem os dados. O trecho omitido no meio é o do trânsito, excluído do ajuste.",
+    "alt": "Três painéis empilhados de pontos azuis com barras de erro ao longo do tempo, com um corte vertical no meio. Em cima, uma nuvem descendente com uma linha preta; no meio, a mesma nuvem com uma curva preta suave e dois degraus; embaixo, pontos espalhados em torno de uma linha tracejada horizontal.",
     "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
   },
   {
@@ -96,7 +96,7 @@
     "pagina": 17,
     "legenda_original": "Figure 10. Tiberius NRS2 raw white lightcurve, detrended white lightcurve, and residuals.",
     "legenda_pt": "A mesma conferência para o detector NRS2, que cobre os comprimentos de onda mais longos (redução Tiberius). Em cima, o brilho somado da estrela e do planeta com o modelo completo (linha preta); no meio, os dados corrigidos das tendências do instrumento, com os dois eclipses e a variação de fase do planeta; embaixo, os resíduos, em partes por milhão. Resíduos espalhados por igual em torno de zero indicam que o modelo descreve bem os dados. O trecho omitido no meio é o do trânsito, excluído do ajuste.",
-    "alt": "Três painéis empilhados de pontos laranja com barras de erro ao longo do tempo, com um corte vertical no meio: em cima e no meio, uma nuvem de pontos com uma linha preta que desce, sobe e mostra dois degraus nas pontas; embaixo, pontos em torno de uma linha tracejada horizontal.",
+    "alt": "Três painéis empilhados de pontos laranja com barras de erro ao longo do tempo, com um corte vertical no meio. Em cima e no meio, uma nuvem de pontos com uma linha preta que desce, sobe e mostra dois degraus nas pontas; embaixo, pontos em torno de uma linha tracejada horizontal.",
     "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
   },
   {

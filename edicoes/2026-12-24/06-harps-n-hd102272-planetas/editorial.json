@@ -35,7 +35,7 @@
     "ASTRONOMIA",
     "ASTROFÍSICA"
   ],
-  "estimativa_palavras": 6314,
+  "estimativa_palavras": 6319,
   "nivel_tecnico": "Avançado",
   "fontes": [
     {
@@ -45,7 +45,7 @@
     },
     {
       "titulo": "Registro do DOI 10.1051/0004-6361/202662193 na Crossref (Astronomy & Astrophysics, EDP Sciences)",
-      "url": "https://api.crossref.org/works/10.1051/0004-6361/202662193",
+      "url": "https://doi.org/10.1051/0004-6361/202662193",
       "papel": "estágio de publicação: artigo aceito, on-line na revista em 21 de dezembro de 2026, ainda sem volume nem página"
     },
     {
@@ -65,7 +65,7 @@
     },
     {
       "titulo": "Busca no arXiv pelos artigos da série “Tracking advanced planetary systems (TAPAS)”",
-      "url": "https://arxiv.org/search/?query=Tracking+advanced+planetary+systems&searchtype=title",
+      "url": "https://arxiv.org/search/?query=Tracking+advanced+planetary+systems+HARPS-N&searchtype=title",
       "papel": "contexto: início da série em 2014 e numeração deste artigo"
     }
   ]
