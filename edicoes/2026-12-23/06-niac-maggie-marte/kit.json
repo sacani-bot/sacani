@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "MAGGIE",
+    "MARTE",
+    "NASA",
+    "NIAC",
+    "FASE II",
+    "AVIÃO SOLAR",
+    "AVIÃO MARCIANO",
+    "COFLOW JET",
+    "GE-CHENG ZHA",
+    "DECOLAGEM VERTICAL",
+    "VTOL",
+    "AERODINÂMICA",
+    "NÚMERO DE REYNOLDS",
+    "CAMADA-LIMITE",
+    "PERFIL AERODINÂMICO",
+    "DINÂMICA DOS FLUIDOS COMPUTACIONAL",
+    "INGENUITY",
+    "PERSEVERANCE",
+    "CURIOSITY",
+    "METANO EM MARTE",
+    "GELO DE ÁGUA",
+    "DÍNAMO MARCIANO",
+    "CAMPO MAGNÉTICO",
+    "UTOPIA PLANITIA",
+    "CRATERA GALE",
+    "TERRAS ALTAS DO SUL",
+    "ATMOSFERA MARCIANA",
+    "JPL",
+    "ASTROBIOLOGIA",
+    "EXPLORAÇÃO DE MARTE"
+  ],
+  "meta_texto": {
+    "chamada": "✈️ E se um avião movido a energia solar decolasse na vertical e passasse um ano marciano inteiro voando sobre Marte?",
+    "manchete": "🚨 NASA BANCA ESTUDO DE AVIÃO SOLAR QUE VOARIA MAIS DE 40 MIL KM EM MARTE 🚨",
+    "paragrafos": [
+      "🛩️ O vídeo mostra o MAGGIE, conceito de avião solar de 14 metros e 153 quilos, de decolagem vertical, que a equipe de Ge-Cheng Zha estuda na Fase II do NIAC, programa de ideias avançadas da NASA.",
+      "🌬️ Você vai ver como uma asa grossa, com microcompressores que sopram ar rente ao flap, tentaria voar num ar com só 1% da densidade do nosso. Por enquanto, o avião existe apenas em simulações de computador. 💻",
+      "🔭 O vídeo mostra também os quatro alvos da missão de referência: o magnetismo antigo, o metano da cratera Gale, o gelo do subsolo e a baixa atmosfera. É estudo financiado, não missão aprovada."
+    ],
+    "hashtags": [
+      "#Marte",
+      "#Mars",
+      "#NASA",
+      "#NIAC",
+      "#MAGGIE",
+      "#AviãoSolar",
+      "#Ingenuity",
+      "#Astrobiologia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Avião solar para Marte: o MAGGIE voaria 40 mil km num ano marciano",
+    "alternativos": [
+      "Avião solar para Marte: MAGGIE, de 14 metros, ainda só voa no computador",
+      "NASA banca mais dois anos de estudo de avião solar que cruzaria Marte"
+    ],
+    "linha_fina": "Conceito da equipe de Ge-Cheng Zha chega à Fase II do NIAC, com até US$ 750 mil em dois anos, mas por enquanto só existe em simulações de computador.",
+    "meta_descricao": "Avião solar para Marte de 14 m voaria mais de 40 mil km num ano marciano, segundo simulações da equipe. O MAGGIE é estudo do NIAC, não missão aprovada.",
+    "slug": "aviao-solar-para-marte-maggie-niac",
+    "palavra_chave": "avião solar para Marte",
+    "secundarias": [
+      "MAGGIE",
+      "NIAC",
+      "CoFlow Jet",
+      "Ingenuity"
+    ],
+    "contagem_palavras": 830,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um avião solar sem cauda, com uma asa principal longa e estreita, coberta de painéis solares escuros e com uma fileira de pequenas hélices ao longo dela, e uma asa dianteira bem menor junto ao nariz, voa baixo sobre antigas terras altas marcianas cheias de crateras, sob um céu bege-rosado de fim de tarde, com a sombra do avião projetada no chão, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista aproximada, de lado, da asa grossa e arredondada na frente de um avião solar em voo sobre Marte, com o flap traseiro levemente baixado e finas linhas de ar estilizadas contornando o perfil, coladas à superfície até a borda de trás, contra um horizonte de planícies avermelhadas, sem pessoas.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, o avião solar pousado numa planície marciana das latitudes médias, ao lado de uma cratera pequena e recente que expõe gelo branco no fundo, sob a luz baixa do Sol da manhã e um céu empoeirado, sem pessoas.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}
