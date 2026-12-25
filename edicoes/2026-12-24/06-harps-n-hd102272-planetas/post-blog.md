@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-A gigante vermelha HD 102272, estrela envelhecida e inchada, repetiu o mesmo vaivém de 128 dias em quase 15 anos de medidas, e um planeta com pelo menos 4,5 vezes a massa de Júpiter segue como a explicação mais provável, segundo um novo estudo.
+A gigante vermelha HD 102272, estrela envelhecida e inchada, repetiu o mesmo vaivém de 128 dias em 15 anos de medidas, e um planeta com pelo menos 4,5 vezes a massa de Júpiter segue como a explicação mais provável, segundo um novo estudo.
 
 O resultado pesa porque gigantes vermelhas já enganaram caçadores de planetas. Pulsações e manchas dessas estrelas podem imitar o puxão de um planeta, e sinais tomados por planetas em Aldebarã e Gama Draconis caíram quando mudaram de amplitude ou de fase com o tempo.
 
@@ -8,13 +8,13 @@ A análise redesenha o resto do sistema. O segundo planeta sugerido em 2009 fica
 
 HD 102272 tem praticamente a massa do Sol, mas esgotou o hidrogênio do núcleo e inchou até oito vezes o raio solar, como o Sol fará um dia. Fica a cerca de 1.130 anos-luz, segundo o catálogo de exoplanetas da NASA.
 
-O planeta foi anunciado em 2008 por Andrzej Niedzielski, da Universidade Nicolau Copérnico, em Toruń, na Polônia, Aleksander Wolszczan, da Universidade Estadual da Pensilvânia, nos Estados Unidos, e colegas. Os dois voltam agora com Eva Villaver, do Instituto de Astrofísica de Canarias, na Espanha, e dois pesquisadores de Toruń.
+O planeta foi anunciado em 2008, num artigo publicado em 2009, por Andrzej Niedzielski, da Universidade Nicolau Copérnico, em Toruń, na Polônia, Aleksander Wolszczan, da Universidade Estadual da Pensilvânia, nos Estados Unidos, e colegas. Os dois voltam agora com Eva Villaver, do Instituto de Astrofísica de Canarias, na Espanha, e dois pesquisadores de Toruń.
 
 Ninguém viu o planeta. O método da velocidade radial mede o vaivém da estrela puxada por ele, como o dono puxado pela coleira denuncia um cachorro escondido. Pelo efeito Doppler, as linhas do espectro vão para o azul na aproximação e para o vermelho no afastamento.
 
 Os dados somam 82 medidas, de 2004 a 2019. As 58 primeiras vêm do HRS, espectrógrafo de alta resolução do Telescópio Hobby-Eberly, no Texas, e as 24 últimas, do arquivo do HARPS, espectrógrafo de alta precisão do Observatório Europeu do Sul (ESO), no Chile.
 
-O HARPS-N, versão do HARPS para o hemisfério norte, nas Canárias, está no nome da série TAPAS, de acompanhamento de sistemas planetários evoluídos, da qual este é o nono artigo, mas suas duas medidas, de 2017 e 2018, ficaram fora da análise.
+O HARPS-N, versão do HARPS para o hemisfério norte, nas Canárias, usado pelo projeto TAPAS, de acompanhamento de sistemas planetários evoluídos, dá nome à série da qual este é o nono artigo, mas suas duas medidas, de 2017 e 2018, ficaram fora da análise.
 
 O planeta b dá uma volta a cada 128,448 dias, uns quatro meses, numa órbita quase circular a 0,501 unidade astronômica (ua), metade da distância Terra-Sol. No Sistema Solar, ficaria entre Mercúrio e Vênus. A estrela, no vaivém, chega a 180,8 metros por segundo, uns 650 km/h.
 
@@ -40,7 +40,7 @@ Pesados os testes, o planeta b “continua a ser a explicação mais provável�
 
 O planeta b segue sem confirmação. O candidato c, que ficaria a 2,94 ua, na altura do cinturão de asteroides, só teve parte da órbita observada, e o máximo de uma temporada depende de uma única medida. As 24 medidas do HARPS, de apenas 10 noites, limitam os testes.
 
-Os autores pedem mais observações, e as próximas temporadas devem dizer se o compasso de HD 102272 vem de um planeta ou da própria estrela, e se o vizinho distante deixa a lista de candidatos.
+Os autores pedem mais observações, e as próximas temporadas poderão dizer se o compasso de HD 102272 vem de um planeta ou da própria estrela, e se o vizinho distante deixa a lista de candidatos.
 
 O estudo foi aceito para publicação na revista Astronomy & Astrophysics e está disponível no arXiv.
 
