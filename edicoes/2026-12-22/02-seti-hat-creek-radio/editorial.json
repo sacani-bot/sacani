@@ -35,13 +35,13 @@
     "FUNDAÇÃO NACIONAL DE CIÊNCIA",
     "ASTROBIOLOGIA"
   ],
-  "estimativa_palavras": 5707,
+  "estimativa_palavras": 5709,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
       "titulo": "Instituto SETI, New Radio Instrument at the SETI Institute’s Hat Creek Radio Observatory Expands the Search for Brief Signals from Space (comunicado à imprensa, Mountain View, Califórnia, 22 de dezembro de 2026, sem assinatura)",
       "url": "https://www.seti.org/news/new-radio-instrument-at-hcro-expands-the-search-for-brief-signals-from-space/",
-      "papel": "fonte principal: texto integral lido para a reportagem, com o quadro de resumo, as legendas das fotos, a legenda do vídeo do mapa do hidrogênio e as legendas da galeria de imagens da página; origem de todos os dados do instrumento, da cronologia e das falas, e das quatro figuras (fig01, fig02 e fig04 são fotos do comunicado; fig03 é o último quadro do vídeo do mapa do hidrogênio)"
+      "papel": "fonte principal: texto integral lido para a reportagem, com o quadro de resumo, as legendas das fotos, a legenda do vídeo do mapa do hidrogênio e as legendas da galeria de imagens da página. Origem de todos os dados do instrumento, da cronologia e das falas. Dela vêm as doze figuras: fotos do corpo do comunicado (fig01, fig03 e fig11), fotos da galeria (fig02, fig04 a fig09 e fig12) e a versão estática do mapa do hidrogênio, também da galeria (fig10)."
     },
     {
       "titulo": "New Radio Instrument at the SETI Institute’s Hat Creek Radio Observatory Expands the Search for Brief Signals from Space (Astrobiology.com, 22 de dezembro de 2026)",
@@ -51,7 +51,7 @@
     {
       "titulo": "Instituto SETI, The Allen Telescope Array (ATA) (página do projeto, lida em dezembro de 2026)",
       "url": "https://www.seti.org/projects/ata/",
-      "papel": "contexto sobre o ATA: primeiro radiotelescópio projetado para SETI, 42 antenas de 6 metros (20 pés), faixa de cerca de 1 a 14 GHz, interferometria e formação de feixe, pixels equivalentes a um prato de 1.000 pés, alimentadores Antonio, objetos já observados; fonte da divergência com as 43 antenas do comunicado"
+      "papel": "contexto sobre o ATA: primeiro radiotelescópio projetado para SETI, 42 antenas de 6 metros (20 pés), faixa de cerca de 1 a 14 GHz, interferometria e formação de feixe, pixels equivalentes a um prato de 1.000 pés, alimentadores Antonio, objetos já observados. Fonte da divergência com as 43 antenas do comunicado."
     },
     {
       "titulo": "Instituto SETI, Welcome to Hat Creek Radio Observatory (página do HCRO, lida em dezembro de 2026)",
@@ -66,7 +66,7 @@
     {
       "titulo": "Sheikh, Hort et al., A Large-scale Technosignature Survey of the Antisolar Point with the Allen Telescope Array: Survey Design and Pilot Results (The Astronomical Journal 172, 288, publicado on-line em 3 de novembro de 2026; DOI 10.3847/1538-3881/aeaa59; CC BY 4.0; versão arXiv:2611.17376)",
       "url": "https://arxiv.org/abs/2611.17376",
-      "papel": "texto da versão do arXiv lido para contexto: ATA com 42 antenas de 6,1 metros, 28 delas com alimentadores criogênicos de 1 a 10 GHz, feixe sintetizado cerca de 50 vezes mais estreito que o de cada prato, definição de tecnoassinatura, vantagens do rádio, preferência histórica pela banda L e pelo buraco d'água, frequência de 1.420 MHz proposta por Cocconi e Morrison em 1959 e interferência na banda L; dados de publicação conferidos na Crossref"
+      "papel": "texto da versão do arXiv lido para contexto: ATA com 42 antenas de 6,1 metros, 28 delas com alimentadores criogênicos de 1 a 10 GHz, e feixe sintetizado cerca de 50 vezes mais estreito que o de cada prato. Também a definição de tecnoassinatura, as vantagens do rádio, a preferência histórica pela banda L e pelo buraco d’água, a frequência de 1.420 MHz proposta por Cocconi e Morrison em 1959 e a interferência na banda L; dados de publicação conferidos na Crossref."
     },
     {
       "titulo": "Welch et al., The Allen Telescope Array: The First Widefield, Panchromatic, Snapshot Radio Camera for Radio Astronomy and SETI (Proceedings of the IEEE 97, 1438, 2009; arXiv:0904.0762)",
@@ -77,6 +77,11 @@
       "titulo": "NASA, APOD: 2020 December 9 – Arecibo Telescope Collapse (Robert Nemiroff e Jerry Bonnell, 9 de dezembro de 2020)",
       "url": "https://science.nasa.gov/image-article/apod-2020-december-9-arecibo-telescope-collapse/",
       "papel": "contexto sobre Arecibo: prato de 305 metros, em operação desde 1963, maior radiotelescópio de antena única por mais de 50 anos, principais resultados, colapso estrutural no começo de dezembro de 2020"
+    },
+    {
+      "titulo": "Haynes et al., The Arecibo Legacy Fast ALFA Survey: The ALFALFA Extragalactic HI Source Catalog (The Astrophysical Journal, 2018; DOI 10.3847/1538-4357/aac956; arXiv:1805.11499)",
+      "url": "https://arxiv.org/abs/1805.11499",
+      "papel": "tabela de parâmetros técnicos conferida na versão do arXiv: feixes do receptor ALFA de Arecibo com largura a meia potência de 3,8 por 3,3 minutos de arco, entre 1.335 e 1.435 MHz. Confirma a ordem de grandeza do feixe real de Arecibo citado no texto, perto de 3,4 minutos de arco."
     },
     {
       "titulo": "NASA, Webb Measures Distance to Farthest Fast Radio Burst, Suggesting Origin (8 de outubro de 2026)",
@@ -96,7 +101,7 @@
     {
       "titulo": "Lorimer, Bailes, McLaughlin, Narkevic e Crawford, A bright millisecond radio burst of extragalactic origin (Science, 2007; DOI 10.1126/science.1147532; arXiv:0709.4301)",
       "url": "https://arxiv.org/abs/0709.4301",
-      "papel": "resumo lido: primeira rajada rápida de rádio, achada em dados de arquivo de um levantamento de pulsares, 30 Jy, menos de 5 ms, a três graus da Pequena Nuvem de Magalhães; levantamentos de pulsares monitoram cerca de 0,00001 do céu de rádio"
+      "papel": "resumo lido e texto da versão do arXiv conferido. Primeira rajada rápida de rádio, achada em dados de arquivo de um levantamento das Nuvens de Magalhães feito com o receptor multifeixe do radiotelescópio de 64 metros de Parkes, na Austrália: 30 Jy, menos de 5 ms, a três graus da Pequena Nuvem de Magalhães. Levantamentos de pulsares monitoram cerca de 0,00001 do céu de rádio."
     },
     {
       "titulo": "Bochenek et al., A fast radio burst associated with a Galactic magnetar (Nature, 2020; DOI 10.1038/s41586-020-2872-x; arXiv:2005.10828)",

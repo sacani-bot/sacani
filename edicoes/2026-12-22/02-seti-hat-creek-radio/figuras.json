@@ -12,6 +12,16 @@
   {
     "id": "fig02",
     "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Galeria, imagem 7 de 10",
+    "pagina": 1,
+    "legenda_original": "Underneath ALPACA’s white plastic “top hat” cover are its 138 dipole antennas. When the top hat is in place, it forms a vacuum chamber where the antennas and amplifiers are cryogenically cooled to 20 Kelvin (-424 degrees Farenheit). Signals from these antennas are combined using digital signal processing to produce the pixels of the radio camera that monitors the radio sky. The array can be rotated as needed but is left in the upright position during observation.",
+    "legenda_pt": "A matriz de antenas do ALPACA exposta, sem a tampa de plástico branco que a galeria do comunicado apelida de “top hat” (cartola, em inglês). Debaixo dessa tampa ficam os 138 dipolos do instrumento. Com ela no lugar, forma-se uma câmara de vácuo onde antenas e amplificadores são resfriados a 20 kelvins. O processamento digital combina os sinais dessas antenas para formar os pixels da câmera de rádio que vigia o céu.",
+    "alt": "Disco metálico prateado visto de cima, em ângulo, com dezenas de pequenas peças amareladas em forma de cruz enfileiradas sobre a superfície e cercado por um aro preto envolto em plástico. Ao fundo, o terraço de um prédio, outros edifícios e um galpão de madeira com a porta aberta, sob céu nublado.",
+    "credito": "Crédito: Instituto SETI (2026) · direitos reservados, reprodução para fins jornalísticos com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
     "rotulo_original": "Foto 2 (montagem de duas fotos)",
     "pagina": 1,
     "legenda_original": "ALPACA begins its journey to a new home as it is lifted by crane from the roof of Brigham Young University’s Engineering Building in Provo, Utah (left). Following transport to Northern California, the instrument was unloaded at the SETI Institute’s Hat Creek Radio Observatory (right) in February 2026. Originally developed for the Arecibo telescope as a wide-field radio camera, ALPACA will now operate without a dish as an all-sky monitor.",
@@ -20,23 +30,93 @@
     "credito": "Crédito: Instituto SETI (2026) · direitos reservados, reprodução para fins jornalísticos com crédito"
   },
   {
-    "id": "fig03",
-    "arquivo": "imagens/fig03.png",
-    "rotulo_original": "Vídeo do mapa do hidrogênio (último quadro)",
-    "pagina": 1,
-    "legenda_original": "Left: Sky model showing neutral hydrogen emissions from the Milky Way’s galactic plane as seen from the Hat Creek Radio Observatory. Right: Radio camera image produced by ALPACA mapping the same neutral hydrogen emissions. ALPACA is designed to observe a much larger portion of the sky simultaneously than conventional dish telescopes, at the expense of finer angular resolution. These initial engineering results demonstrate ALAPCA’s ability to operate as a wide-field monitor, capturing large-scale astronomical structures across a broad region of the sky.",
-    "legenda_pt": "Um resultado inicial de engenharia do ALPACA, no último quadro do vídeo divulgado pelo Instituto SETI. À esquerda, um modelo do céu de rádio em 1.420,4 MHz, a frequência do hidrogênio neutro, visto do Observatório de Radioastronomia de Hat Creek (o título do painel indica 3 de junho de 2026, 13h39 UTC); à direita, o mapa da mesma emissão feito pelo próprio ALPACA. Nos dois, o plano da Via Láctea cruza o campo em diagonal. A imagem do ALPACA sai mais borrada porque o instrumento troca resolução angular por um campo de visão muito maior. O vídeo completo acompanha seis horas de céu.",
-    "alt": "Dois gráficos circulares lado a lado sobre fundo branco, com ângulos de 0° a 315° marcados em volta. À esquerda, um disco roxo cortado na diagonal por uma faixa alaranjada com pontos brilhantes; à direita, um disco formado por hexágonos, quase todo preto, com uma mancha amarela e roxa na mesma diagonal. Cada painel tem uma escala de cores ao lado.",
-    "credito": "Crédito: Instituto SETI (2026), quadro de vídeo do comunicado · direitos reservados, reprodução para fins jornalísticos com crédito"
-  },
-  {
     "id": "fig04",
     "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Galeria, imagem 8 de 10 (sem legenda)",
+    "pagina": 1,
+    "legenda_original": "[No caption in the original: image 8 of the 10-image gallery on the press release page.]",
+    "legenda_pt": "A matriz de dipolos do ALPACA vista de frente, com o disco girado de lado, numa foto que a galeria do comunicado publica sem legenda; o instituto não identifica as duas pessoas ao lado. Segundo o comunicado, Cornell liderou o projeto e a construção da matriz de antenas e do sistema de resfriamento. Outra legenda da galeria informa que a matriz pode ser girada quando necessário, mas fica voltada para o alto durante as observações.",
+    "alt": "Disco metálico grande, na vertical, preso a uma armação de alumínio com rodas sobre trilhos e coberto de pequenas peças douradas em forma de cruz. À esquerda, uma mulher de casaco cinza e luvas amarelas; à direita, um homem de óculos escuros e jaqueta azul-escura, ambos sorrindo, diante de um galpão e de morros encobertos por nuvens.",
+    "credito": "Crédito: Instituto SETI (2026) · direitos reservados, reprodução para fins jornalísticos com crédito"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Galeria, imagem 9 de 10",
+    "pagina": 1,
+    "legenda_original": "Alex Pollak (HCRO) is preparing ALPACA’s cryogenic cooling system. Following its arrival at the Hat Creek Radio Observatory, ALPACA underwent engineering commissioning, a process in which the instrument is installed, calibrated and its performance evaluated in preparation for scientific observations.",
+    "legenda_pt": "Alex Pollak, diretor do Observatório de Radioastronomia de Hat Creek, prepara o sistema de resfriamento criogênico do ALPACA, que aparece sobre sua armação com rodas, dentro de um abrigo de madeira. Segundo a galeria do comunicado, depois da chegada ao observatório o instrumento passou pelo comissionamento de engenharia, em que é instalado, calibrado e tem o desempenho avaliado antes das observações científicas. A legenda não indica qual das pessoas na foto é Pollak.",
+    "alt": "O instrumento cilíndrico branco, sobre uma armação de alumínio com rodas, dentro de um abrigo de paredes de madeira prensada. À direita, um homem agachado mexe em mangueiras metálicas e cabos, e outra pessoa aparece cortada na borda. À esquerda, um aparelho branco se liga ao instrumento por um tubo sanfonado.",
+    "credito": "Crédito: Instituto SETI (2026) · direitos reservados, reprodução para fins jornalísticos com crédito"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Galeria, imagem 6 de 10",
+    "pagina": 1,
+    "legenda_original": "The large, circular uppermost section of ALPACA is the cryostat, a vacuum vessel designed to maintain extremely low temperatures. Inside the cryostat are the antenna array and its associated low-noise amplifiers. Cryogenic cooling equipment located beneath the cryostat cools the array components to approximately 20 Kelvin (-424 degrees Farenheit). Lasers arranged in a ring around the exterior of the cryostat convert electrical signals from the base of the antennas into optical signals. The bottom rectangular section of the instrument houses the power distribution and instrument monitoring equipment. The optical fibers carrying the antenna signals exit through the base of this section and run underground to the computing equipment in a server room.",
+    "legenda_pt": "O ALPACA inteiro, de dia, sobre sua armação com rodas. Segundo a galeria do comunicado, a seção circular do alto é o criostato, recipiente a vácuo que guarda a matriz de antenas e os amplificadores de baixo ruído, resfriados a cerca de 20 kelvins pelo equipamento criogênico logo abaixo. Lasers dispostos em anel em volta do criostato convertem os sinais das antenas em sinais ópticos. A seção retangular de baixo abriga a distribuição de energia e o monitoramento; por sua base saem as fibras ópticas, que correm por baixo da terra até a sala de servidores.",
+    "alt": "Instrumento branco com uma parte cilíndrica larga no alto e uma caixa mais estreita embaixo, preso por um eixo lateral a uma armação de alumínio com rodas, num pátio de asfalto, com cabos saindo pela base. Ao fundo, uma cerca de arame, vegetação rasteira, pinheiros e céu carregado de nuvens.",
+    "credito": "Crédito: Instituto SETI (2026) · direitos reservados, reprodução para fins jornalísticos com crédito"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Galeria, imagem 3 de 10",
+    "pagina": 1,
+    "legenda_original": "ALPACA’s digital computing hardware is located in one of Hat Creek Radio Observatory’s laboratory facilities. Signals from the instrument’s 138 antenna elements are carried over optical fiber into 12 specialized digitizers. A high-speed network switch distributes digitized data to 25 high-performance computers, each equipped with two NVIDIA GPUs that perform the digital signal processing. The processed data are then saved to storage servers for further processing by astronomers.",
+    "legenda_pt": "O equipamento de computação do ALPACA, num dos laboratórios do Observatório de Radioastronomia de Hat Creek. Segundo a galeria do comunicado, os sinais dos 138 elementos de antena chegam por fibra óptica a 12 digitalizadores especializados. Um comutador de rede de alta velocidade distribui os dados a 25 computadores de alto desempenho, cada um com duas GPUs da NVIDIA, que fazem o processamento digital dos sinais. Os dados processados seguem para servidores de armazenamento, onde os astrônomos continuam o trabalho.",
+    "alt": "Cinco armários pretos de servidores lado a lado, numa sala de paredes brancas e piso azul. Nos três do meio, caixas metálicas com cabos amarelos ficam acima de fileiras de computadores; os das pontas estão em parte vazios.",
+    "credito": "Crédito: Instituto SETI (2026) · direitos reservados, reprodução para fins jornalísticos com crédito"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Galeria, imagem 10 de 10",
+    "pagina": 1,
+    "legenda_original": "Principal investigator Brian Jeffs (Brigham Young University) directs a calibration measurement experiment using an antenna mounted on an extended forklift.",
+    "legenda_pt": "Brian Jeffs, investigador principal do ALPACA na Universidade Brigham Young, dirige um experimento de medição para calibração com uma antena presa a uma empilhadeira de braço estendido, erguido contra o céu ao fundo. O instrumento aparece à esquerda, sobre sua armação com rodas. A legenda da galeria do comunicado não diz qual das pessoas na foto é Jeffs nem descreve como a medição foi feita.",
+    "alt": "Pátio de asfalto sob céu azul com nuvens e sol forte. À esquerda, um homem de pé sobre a armação de alumínio do instrumento cilíndrico branco. À direita, uma empilhadeira de braço telescópico estende o braço para o alto, com uma pequena placa presa à ponta, e outro homem caminha em direção a ela.",
+    "credito": "Crédito: Instituto SETI (2026) · direitos reservados, reprodução para fins jornalísticos com crédito"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Galeria, imagem 4 de 10",
+    "pagina": 1,
+    "legenda_original": "ALPACA utilizes the Sun during engineering commissioning at the Hat Creek Radio Observatory. The Sun serves as a bright radio source used to calibrate the individual pixels of the all-sky monitor’s radio camera. This calibration enabled ALPACA to produce its initial radio images of the Milky Way’s galactic plane using emissions from neutral hydrogen.",
+    "legenda_pt": "O Sol brilha entre nuvens acima do ALPACA durante o comissionamento de engenharia no Observatório de Radioastronomia de Hat Creek. Segundo a galeria do comunicado, ele serve como fonte de rádio brilhante para calibrar cada um dos pixels da câmera de rádio do monitor de céu inteiro. Foi essa calibração que permitiu ao instrumento produzir as primeiras imagens de rádio do plano da Via Láctea a partir da emissão do hidrogênio neutro.",
+    "alt": "A parte superior cilíndrica e branca do instrumento, presa a uma armação de alumínio, em primeiro plano. Acima, um céu cinzento coberto de nuvens, com o disco do Sol brilhando através delas; ao fundo, montanhas, pinheiros e um carro estacionado.",
+    "credito": "Crédito: Instituto SETI (2026) · direitos reservados, reprodução para fins jornalísticos com crédito"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Galeria, imagem 1 de 10 (versão estática do mapa do hidrogênio)",
+    "pagina": 1,
+    "legenda_original": "Sky model showing neutral hydrogen emissions from the Milky Way’s galactic plane as seen from the Hat Creek Radio Observatory. Right: Radio camera image produced by ALPACA mapping the same neutral hydrogen emissions. ALPACA is designed to observe a much larger portion of the sky simultaneously than conventional dish telescopes, at the expense of finer angular resolution. These initial engineering results demonstrate ALAPCA’s ability to operate as a wide-field monitor, capturing large-scale astronomical structures across a broad region of the sky.",
+    "legenda_pt": "Um resultado inicial de engenharia do ALPACA, na versão estática do mapa do hidrogênio que a galeria do comunicado publica. À esquerda, um modelo do céu de rádio em 1.420,4 MHz, a frequência do hidrogênio neutro, visto do Observatório de Radioastronomia de Hat Creek; o título do painel indica 3 de junho de 2026, 11h19 UTC. À direita, o mapa da mesma emissão feito pelo ALPACA. Nos dois, o plano da Via Láctea cruza o campo em diagonal. A imagem do ALPACA sai mais borrada porque o instrumento troca resolução angular por um campo de visão muito maior.",
+    "alt": "Dois gráficos circulares lado a lado sobre fundo branco, com ângulos de 0° a 315° marcados em volta e círculos concêntricos marcados com 30°, 60° e, no centro, 90°. À esquerda, um disco roxo cortado na diagonal por uma faixa alaranjada com pontos brilhantes. À direita, um disco formado por hexágonos, quase todo preto, com uma mancha amarela e roxa na mesma diagonal. Cada painel tem uma escala de cores ao lado.",
+    "credito": "Crédito: Instituto SETI (2026) · direitos reservados, reprodução para fins jornalísticos com crédito"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
     "rotulo_original": "Foto 3",
     "pagina": 1,
     "legenda_original": "Members of the BYU and Cornell ALPACA instrument team with Alex Pollak, director of the SETI Institute’s Hat Creek Radio Observatory, following the instrument’s arrival in February 2026. Pictured from left to right: Amit Vishwas (Cornell University), Alex Pollak (SETI Institute; HCRO), Mitchell Burnett and Rebecca Haymore (Brigham Young University).",
     "legenda_pt": "Integrantes da equipe do ALPACA com Alex Pollak, diretor do Observatório de Radioastronomia de Hat Creek, depois da chegada do instrumento, em fevereiro de 2026. Da esquerda para a direita: Amit Vishwas (Universidade Cornell), Alex Pollak (Instituto SETI), Mitchell Burnett e Rebecca Haymore (Universidade Brigham Young). Ao fundo, sobre a neve, antenas do Allen Telescope Array, o conjunto de radiotelescópios com que o instituto pretende coordenar o ALPACA.",
     "alt": "Quatro pessoas de casaco de inverno, lado a lado, num campo coberto de neve; atrás delas, várias antenas parabólicas brancas e, à direita, a base e a borda de uma antena grande; ao fundo, morros nevados.",
+    "credito": "Crédito: Instituto SETI (2026) · direitos reservados, reprodução para fins jornalísticos com crédito"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Galeria, imagem 5 de 10",
+    "pagina": 1,
+    "legenda_original": "ALPACA operates as an all-sky monitor, scanning the radio sky in search of brief and unpredictable flashes of radio waves, such as fast radio bursts (FRBs), as well as other transient radio signals and technosignatures indicative of intelligent life.",
+    "legenda_pt": "O ALPACA inteiro sob o céu estrelado, numa segunda foto noturna da galeria do comunicado, que repete a legenda da imagem de abertura. Segundo o Instituto SETI, o instrumento funciona como monitor de céu inteiro, à procura de lampejos breves e imprevisíveis de rádio, como as rajadas rápidas. No alto fica o criostato, com as antenas resfriadas; embaixo, a seção retangular que abriga a distribuição de energia e o monitoramento, segundo outra legenda da galeria.",
+    "alt": "O instrumento cilíndrico branco, com uma caixa retangular embaixo, fotografado à noite contra um céu azul-escuro cheio de estrelas. Luzes verde e laranja brilham na base, um cabo sai pela lateral e, no horizonte, aparece a silhueta escura de árvores.",
     "credito": "Crédito: Instituto SETI (2026) · direitos reservados, reprodução para fins jornalísticos com crédito"
   }
 ]

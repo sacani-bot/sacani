@@ -2,9 +2,9 @@
 
 A borda da poeira do Flying Saucer, o Disco Voador, um disco protoplanetário (estrutura de gás e poeira onde nascem planetas) visto quase de perfil, parece marcar também uma fronteira química, a cerca de 190 vezes a distância Terra-Sol, segundo um novo estudo baseado num modelo.
 
-Isso importa porque a composição de um planeta depende de onde, no disco, ele junta seu material. Se a química muda na borda, a matéria-prima dos futuros mundos seria diferente de cada lado dela, e o modelo ainda aponta bem menos gás do que se esperava.
+Isso importa porque a composição de um planeta depende de onde, no disco, ele junta seu material. Se a química muda na borda, a matéria-prima dos futuros mundos seria diferente de cada lado dela, e o modelo ainda aponta bem menos gás que o esperado.
 
-O Flying Saucer fica na nuvem escura L1688, de Rho Ophiuchi, na direção de Ofiúco, a cerca de 120 parsecs, uns 390 anos-luz, distância adotada por um estudo anterior da colaboração. Grosso e colegas descreveram a primeira imagem do disco num trabalho publicado em 2003.
+O Flying Saucer fica na nuvem escura L1688, de Rho Ophiuchi, na direção de Ofiúco, a cerca de 120 parsecs (uns 390 anos-luz, pelas contas da reportagem), distância adotada num estudo anterior da colaboração. Grosso e colegas descreveram a primeira imagem do disco num trabalho publicado em 2003.
 
 No centro há uma estrela T Tauri, jovem e de baixa massa, com 3.900 kelvins na superfície, contra quase 5.800 do Sol, e cerca de 0,6 massa solar. Inclinado perto de 88 graus, o disco mostra sua estrutura vertical projetada direto no céu, como um bolo visto de lado.
 
@@ -24,7 +24,9 @@ O ajuste pede 1,2 × 10⁻⁴ massa solar de poeira e 1,8 × 10⁻³ de gás, um
 
 ## Uma fronteira química na borda da poeira
 
-O modelo reproduz a química em andares. No porão, o plano central gelado, fica o cianeto de deutério (DCN), com pico perto de 100 ua. No andar do meio, numa altura de uns 20% da distância à estrela, brilham cianeto de hidrogênio (HCN), radical cianeto (CN) e monossulfeto de carbono (CS).
+O modelo reproduz a química em andares. No porão, o plano central gelado, fica o cianeto de deutério (DCN), com pico perto de 100 ua.
+
+No andar do meio, numa altura de uns 20% da distância à estrela, brilham cianeto de hidrogênio (HCN), radical cianeto (CN) e monossulfeto de carbono (CS).
 
 O íon diazenílio deuterado (N₂D⁺) traça o gás frio pobre em monóxido de carbono (CO) mais longe, perto de 200 ua. O deutério, hidrogênio pesado, se acumula em moléculas no frio, e mais ainda onde o CO, que destrói os íons que o carregam, congelou nos grãos.
 

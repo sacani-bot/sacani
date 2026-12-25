@@ -5,8 +5,8 @@
     "rotulo_original": "Foto 1 do comunicado (imagem principal)",
     "pagina": 1,
     "legenda_original": "These three images were some of the last views of the Martian surface captured by NASA’s 2001 Mars Odyssey orbiter before it entered safe mode on Nov. 6, 2026. The center image shows Mount Sharp at the bottom of the frame and the rim of Gale Crater at the top. Credit: NASA/JPL-Caltech/ASU",
-    "legenda_pt": "Três tiras em preto e branco da câmera THEMIS, divulgadas pela NASA em 21 de dezembro de 2026 como algumas das últimas vistas da superfície de Marte feitas pela 2001 Mars Odyssey antes de a sonda entrar em modo de segurança, no início de novembro de 2026. Na tira do centro, o monte Sharp ocupa a parte de baixo do quadro e a borda da cratera Gale aparece no alto. É a região onde trabalha o jipe Curiosity, embora o local do jipe não tenha sido captado. A tira da esquerda mostra uma cratera em terreno salpicado de crateras menores, e a da direita, outra cratera com uma mancha clara que a NASA identifica como dunas de areia detectadas pela câmera sensível ao calor.",
-    "alt": "Três tiras inclinadas de terreno marciano em tons de cinza, lado a lado sobre fundo preto: à esquerda, uma cratera de borda clara em chão áspero; no centro, relevo acidentado no alto e embaixo, com uma planície lisa no meio; à direita, uma grande cratera com uma mancha muito clara na parte de baixo do seu interior.",
+    "legenda_pt": "Três tiras em preto e branco da câmera THEMIS, divulgadas pela NASA em 21 de dezembro de 2026 como algumas das últimas vistas da superfície marciana feitas pela 2001 Mars Odyssey, antes do modo de segurança do início de novembro. Na do centro, o monte Sharp aparece embaixo e a borda da cratera Gale no alto, região onde trabalha o jipe Curiosity, cujo local não foi captado. À esquerda, uma cratera em terreno salpicado de crateras menores; à direita, outra cratera, com uma mancha clara que a NASA identifica como dunas de areia detectadas pela câmera sensível ao calor.",
+    "alt": "Três tiras inclinadas de terreno marciano em tons de cinza, lado a lado sobre fundo preto. À esquerda, uma cratera de borda clara em chão áspero; no centro, relevo acidentado no alto e embaixo, com uma planície lisa no meio. À direita, uma grande cratera com uma mancha muito clara na parte de baixo do seu interior.",
     "credito": "Crédito: NASA/JPL-Caltech/ASU (2026) · imagem da NASA, uso livre com crédito"
   },
   {
@@ -36,7 +36,7 @@
     "pagina": 1,
     "legenda_original": "Six views of the Martian moon Phobos captured by NASA’s Odyssey orbiter as of March 2020. The orbiter’s THEMIS camera is used to measure temperature variations that suggest what kind of material the moon is made of. Credits: NASA/JPL-Caltech/ASU/NAU",
     "legenda_pt": "Seis vistas térmicas de Fobos, uma das duas luas de Marte, obtidas pela câmera THEMIS entre 29 de setembro de 2017 e 27 de março de 2020, com a Odyssey virada para apontar a câmera para a lua. As imagens infravermelhas foram coloridas segundo a temperatura, numa escala de −123 °C (violeta) a 27 °C (vermelho), e sobrepostas a imagens em luz visível feitas ao mesmo tempo. A exceção é a vista do eclipse de 25 de fevereiro de 2020, gerada por computador para mostrar como Fobos pareceria se não estivesse inteiramente na sombra de Marte.",
-    "alt": "Seis imagens de Fobos sobre fundo preto, em duas fileiras, coloridas do violeta ao vermelho conforme a temperatura e datadas de 2017 a 2020; a do centro da fileira de baixo, marcada como eclipse, aparece toda em azul e violeta; no canto, uma barra de escala de −123 °C a 27 °C.",
+    "alt": "Seis imagens de Fobos sobre fundo preto, em duas fileiras, coloridas do violeta ao vermelho conforme a temperatura e datadas de 2017 a 2020. A do centro da fileira de baixo, marcada como eclipse, aparece toda em azul e violeta; no canto, uma barra de escala de −123 °C a 27 °C.",
     "credito": "Crédito: NASA/JPL-Caltech/ASU/NAU (2020) · imagem da NASA, uso livre com crédito"
   },
   {
@@ -46,7 +46,7 @@
     "pagina": 1,
     "legenda_original": "NASA’s 2001 Mars Odyssey mission, defined by some of its key numbers. Launched April 7, 2001, and arriving at Mars on Oct. 24 of that year, the mission ended Dec. 7, 2026. Credit: NASA/JPL-Caltech",
     "legenda_pt": "Infográfico da NASA, atualizado em dezembro de 2026, com os números finais da missão 2001 Mars Odyssey. São 25 anos em órbita, 110.816 órbitas, 20,07 terabits de dados enviados à Terra, 1,5 milhão de imagens, 1,45 terabit de dados retransmitidos das missões de superfície e apoio de retransmissão a 6 missões em Marte. A imagem da sonda, no centro, é uma ilustração. Segundo a NASA, a Odyssey foi lançada em 7 de abril de 2001, chegou a Marte em 24 de outubro daquele ano e encerrou a missão em 7 de dezembro de 2026.",
-    "alt": "Infográfico em tons de vermelho e roxo com o título “Mars Odyssey Orbiter – By the numbers”, uma ilustração da sonda com painéis solares e antena parabólica no centro e, dos lados, os números da missão em inglês: 25 anos em órbita, 110.816 órbitas, 20,07 terabits de dados, 1,45 terabit retransmitido, 1,5 milhão de imagens e apoio a 6 missões.",
+    "alt": "Infográfico em tons de vermelho e roxo com o título “Mars Odyssey Orbiter – By the numbers” e uma ilustração da sonda com painéis solares e antena parabólica no centro. Dos lados, em inglês, estão os números da missão, com 25 anos em órbita, 110.816 órbitas, 20,07 terabits de dados, 1,45 terabit retransmitido, 1,5 milhão de imagens e apoio a 6 missões.",
     "credito": "Crédito: NASA/JPL-Caltech (2026), PIA26845 · imagem da NASA, uso livre com crédito"
   }
 ]

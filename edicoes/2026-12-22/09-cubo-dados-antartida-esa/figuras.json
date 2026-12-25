@@ -15,7 +15,7 @@
     "rotulo_original": "Imagem 2",
     "pagina": 1,
     "legenda_original": "Example land-ice variables in the ESA Antarctica Datacube.",
-    "legenda_pt": "Um único mapa da Antártida dividido em nove quadros, cada um pintado com uma variável do cubo de gelo terrestre. Em cima, da esquerda para a direita, taxa de variação da altitude da superfície, mapas de perfis de temperatura do gelo e módulo da velocidade do gelo. No meio, espessura do gelo, contornos de lagos subglaciais e frentes de desprendimento. Embaixo, conteúdo de ar do firn, taxa de derretimento na base das plataformas de gelo e altitude do leito rochoso. O relevo sombreado do fundo continua de um quadro para o outro, e as camadas, por estarem na mesma grade, podem ser consultadas ponto a ponto. A página da ESA não identifica a área, e os quadros não têm escalas de cores.",
+    "legenda_pt": "Um único mapa da Antártida dividido em nove quadros, cada um pintado com uma variável do cubo de gelo terrestre. Em cima, da esquerda para a direita, taxa de variação da altitude da superfície, perfis de temperatura e módulo da velocidade do gelo. No meio, espessura do gelo, contornos de lagos subglaciais e frentes de desprendimento. Embaixo, conteúdo de ar do firn, taxa de derretimento na base das plataformas e altitude do leito rochoso. O relevo sombreado do fundo é contínuo entre os quadros. A página da ESA não identifica a área, e os quadros não têm escalas de cores.",
     "alt": "Mapa sobre relevo sombreado em cinza dividido em nove quadros, cada um com uma variável em cores e um rótulo em inglês no canto superior esquerdo.",
     "credito": "Crédito: ESA/EarthCODE (2026) · reprodução para fins jornalísticos, licença não informada"
   },
@@ -25,7 +25,7 @@
     "rotulo_original": "Imagem 3",
     "pagina": 1,
     "legenda_original": "Example sea-ice, sea-surface salinity and tidal-elevation data for April 2019.",
-    "legenda_pt": "Três mapas do oceano Austral em abril de 2019, tirados do cubo de gelo marinho e superfície do oceano, com o continente antártico em cinza no centro de cada um. Os painéis não têm rótulos nem escalas. Pela ordem da legenda original, a reportagem lê gelo marinho à esquerda (manchas azuis junto à costa), salinidade da superfície do mar no meio (com a faixa coberta de gelo em branco) e elevação de maré à direita, em faixas ao longo de trajetórias de satélite. Segundo a página da ESA, os dados de maré do cubo são previsões feitas com o satélite CryoSat-2 (conjunto ALBATROS).",
+    "legenda_pt": "Três mapas do oceano Austral em abril de 2019, tirados do cubo de gelo marinho e superfície do oceano, com a Antártida em cinza no centro. Os painéis não têm rótulos nem escalas. Pela ordem da legenda original, a reportagem lê gelo marinho à esquerda (manchas azuis junto à costa), salinidade da superfície do mar no meio (com a faixa coberta de gelo em branco) e elevação de maré à direita, em faixas ao longo de trajetórias de satélite. Segundo a página da ESA, os dados de maré do cubo são previsões feitas com o satélite CryoSat-2 (conjunto ALBATROS).",
     "alt": "Três mapas polares lado a lado com a Antártida em cinza no centro: à esquerda, manchas azuis junto à costa; no meio, oceano em tons de verde e uma faixa branca em volta do continente; à direita, faixas inclinadas em azul e vermelho ao redor da costa.",
     "credito": "Crédito: ESA/EarthCODE (2026) · reprodução para fins jornalísticos, licença não informada"
   }

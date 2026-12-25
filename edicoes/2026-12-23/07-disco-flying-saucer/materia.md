@@ -68,7 +68,7 @@ Quem refinou o ajuste foram as moléculas deuteradas. No disco real, o DCN tem p
 
 [[FIGURA:fig11]]
 
-Com a física ajustada, veio a comparação principal. O DRive foi aplicado aos cubos de dados publicados por Dutrey e colegas em 2025. Os mapas mostram o disco em corte, com a emissão de cada linha expressa em temperatura de brilho, a que um corpo negro, o emissor ideal da física, precisaria ter para brilhar com a mesma intensidade. O CO, seus isotopólogos, o HCN, o CN, o CS e o formaldeído desenham duas asas simétricas, acima e abaixo do plano médio. O DCN fica colado ao plano. O N₂D⁺, de sinal mais fraco, aparece junto dele e, pela descrição do artigo, se estende até z/r de 0,2, aproximadamente. É essa geometria que o modelo precisa repetir.
+Com a física ajustada, veio a comparação principal. O DRive foi aplicado aos cubos de dados publicados por Dutrey e colegas em 2025. Os mapas mostram o disco em corte, com a emissão de cada linha expressa em temperatura de brilho, a que um corpo negro, o emissor ideal da física, precisaria ter para brilhar com a mesma intensidade. O CO, seus isotopólogos, o HCN, o CN, o CS e o formaldeído desenham duas asas simétricas, acima e abaixo do plano médio. O DCN fica colado ao plano. O N₂D⁺, de sinal mais fraco, tem o pico principal mais longe da estrela, perto de 200 ua, e, pela descrição do artigo, se estende do plano até z/r de 0,2, aproximadamente. É essa geometria que o modelo precisa repetir.
 
 [[FIGURA:fig06]]
 

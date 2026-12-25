@@ -455,7 +455,7 @@ As 30 figuras do artigo, na ordem do PDF, todas extraídas da versão do arXiv (
 
 ## 9. Dúvidas de apuração e alertas para a redação
 
-1. Estágio e data: o artigo está publicado na The Astronomical Journal (volume 172, artigo 347; "Journal reference" do arXiv), mas a data de publicação na revista não foi verificada (a página da editora não abriu na apuração). Escrever "publicado na revista The Astronomical Journal", sem data. A versão lida é a dos autores no arXiv (v1 de 17 de dezembro de 2026); ignorar "Draft version December 21, 2026".
+1. Estágio e data: o artigo está publicado na The Astronomical Journal (volume 172, artigo 347; "Journal reference" do arXiv), mas a data de publicação na revista não foi verificada (a página da editora não abriu na apuração). Escrever "publicado na revista The Astronomical Journal", sem data. A versão lida é a dos autores no arXiv (v1 de 17 de dezembro de 2026); ignorar "Draft version December 21, 2026". (Atualização de 25 de dezembro de 2026: segundo a Crossref, consultada pela coordenação, o artigo saiu on-line em 26 de novembro de 2026, na edição de 1º de dezembro de 2026, e a versão da revista também tem licença CC BY 4.0.)
 2. Licença: CC BY 4.0 é a licença da versão do arXiv, de onde vêm as figuras. Crédito das figuras: "Crédito: Peacock et al. (2026), The Astronomical Journal, arXiv:2612.29605 · CC BY 4.0".
 3. Primeira autoria dividida: Peacock e Rustamkulov "contributed equally". Não apresentar só um como "autor principal".
 4. Não escrever que h "não tem atmosfera". O correto: espectro plano, nenhuma atmosfera detectada, atmosferas limpas leves e atmosferas espessas de CH4, NH3, H2O ou SO2 descartadas, atmosfera tipo Titã com névoa ainda possível.

@@ -68,26 +68,26 @@
       "John Mather"
     ],
     "contagem_palavras": 831,
-    "contagem_paragrafos": 17
+    "contagem_paragrafos": 18
   },
   "briefing_imagens": [
     {
       "n": 1,
       "posicao": "abertura",
-      "cena": "Em formato 16:9, uma enorme sombra estelar em forma de flor, com dezenas de pétalas finas e pontudas e superfície escura, flutua no espaço negro, vista de lado e alinhada entre uma estrela brilhante distante, à direita, e a Terra, à esquerda, com um pequeno ponto de luz laser no centro da tela voltado para o planeta, sem pessoas.",
+      "cena": "Em formato 16:9, uma enorme sombra estelar em forma de flor, com dezenas de pétalas finas e pontudas e superfície escura, flutua no espaço negro, vista de lado e alinhada entre uma estrela brilhante distante, à direita, e a Terra, à esquerda. No centro da sombra estelar, um pequeno ponto de luz laser aponta para o planeta, sem pessoas na cena.",
       "paragrafo": "antes do parágrafo 1"
     },
     {
       "n": 2,
       "posicao": "meio",
       "cena": "Em formato 16:9, a cúpula aberta de um telescópio gigante no alto de uma montanha árida do deserto do Atacama, no Chile, à noite, sob um céu estrelado com a Via Láctea, com um ponto de luz fraco e solitário no céu marcando a tela distante em órbita, sem pessoas.",
-      "paragrafo": "antes do parágrafo 7"
+      "paragrafo": "antes do parágrafo 8"
     },
     {
       "n": 3,
       "posicao": "parte final",
       "cena": "Em formato 16:9, uma única pétala de sombra estelar, longa, fina e escura, com dezenas de metros, aberta sobre suportes metálicos numa enorme sala de testes limpa e bem iluminada, cercada de equipamentos de medição, sem pessoas.",
-      "paragrafo": "antes do parágrafo 14"
+      "paragrafo": "antes do parágrafo 15"
     }
   ]
 }

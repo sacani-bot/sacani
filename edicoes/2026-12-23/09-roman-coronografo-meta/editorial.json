@@ -35,7 +35,7 @@
     "TECNOLOGIA ESPACIAL",
     "VIDA FORA DA TERRA"
   ],
-  "estimativa_palavras": 5649,
+  "estimativa_palavras": 5659,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -57,6 +57,11 @@
       "titulo": "Roman Cancels Out Beta Carinae’s Light (página da animação, NASA)",
       "url": "https://science.nasa.gov/asset/roman/roman-cancels-out-beta-carinaes-light/",
       "papel": "distância (113 anos-luz) e datas de exposição de Beta Carinae (12 de novembro e 2 e 3 de dezembro de 2026), conferidas na página em 24 de dezembro de 2026; a página não informa a magnitude da estrela, que vem de catálogos estelares"
+    },
+    {
+      "titulo": "NASA’s Roman Space Telescope Launches (blog do Roman, 30 de agosto de 2026)",
+      "url": "https://science.nasa.gov/blogs/roman/2026/08/30/nasas-roman-space-telescope-launches/",
+      "papel": "lançamento do Roman num foguete Falcon Heavy, da SpaceX, em 30 de agosto de 2026, conferido no blog em 25 de dezembro de 2026"
     },
     {
       "titulo": "NASA Roman’s Planet Imager Has Powered On (blog do Roman, 1º de setembro de 2026)",

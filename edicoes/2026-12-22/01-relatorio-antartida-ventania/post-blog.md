@@ -28,7 +28,7 @@ O post traz dois cartões de previsão creditados a Andersen, emitidos às 9h30 
 
 Para a terça, o cartão previa vento sustentado de 95 a 113 km/h até cerca das 13h UTC, rajadas de até 150 km/h e 12 a 25 cm de neve nova, até quase o comprimento de uma régua escolar. Na quarta, seriam 48 a 64 km/h.
 
-O segundo cartão mapeia as tempestades, áreas de baixa pressão em que o ar gira no sentido horário, no hemisfério Sul. No mapa, a tempestade 2 aparecia com força total, com o centro principal longe, ao norte-nordeste, e pressão central de 948 hPa; quanto menor esse número, mais forte a tempestade.
+O segundo cartão mapeia as tempestades, áreas de baixa pressão onde o ar gira no sentido horário, no hemisfério Sul. No mapa, a tempestade 2 aparecia com força total, com o centro principal longe, ao norte-nordeste, e pressão central de 948 hPa; quanto menor esse número, mais forte a tempestade.
 
 Pelo mapa, um segundo centro da tempestade 2 se formaria na terça à noite a cerca de 400 km da pista, pouco mais que de São Paulo ao Rio de Janeiro, e manteria o vento forte até quarta. A tempestade 3 passaria a uns 1.200 km a leste.
 
@@ -36,10 +36,10 @@ As posições vêm do AMPS, sigla em inglês do Sistema Antártico de Previsão 
 
 [IMAGEM 3]
 
-O cartão de atualização previa queda brusca do vento na tarde de quinta, ventos fracos de sexta ao fim de semana e o sábado, 26, como primeira data possível de voo, com 27 e 28 como as mais confiáveis.
+O cartão de atualização previa queda brusca do vento na tarde de quinta, ventos fracos de sexta ao fim de semana e o sábado, 26, como primeira data possível de voo, com domingo, 27, e segunda, 28, como as mais confiáveis.
 
 Nada no post indica voo marcado, e Andersen não dá data de volta. As datas são uma janela que cada nova execução dos modelos pode mover, e a pista teria de ser limpa dos montes de neve, que o cartão diz serem muito mais fundos que a nevada.
 
-Andersen prometeu novas atualizações, e a mais esperada delas será a de um céu limpo o bastante para um avião pousar no gelo e levar a equipe de volta para casa.
+Andersen escreveu que todos estavam bem, aquecidos e em boa companhia, e prometeu novas atualizações; a mais esperada será a de um céu limpo o bastante para um avião pousar no gelo e levar a equipe de volta para casa.
 
 Saiba mais: https://astrobiology.com/2026/12/22/astrobiologist-dale-andersens-antarctic-field-report-22-december-2026-storm-force-winds-all-day/

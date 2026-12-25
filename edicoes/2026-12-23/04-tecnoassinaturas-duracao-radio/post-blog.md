@@ -30,7 +30,7 @@ Supondo um software que acha um em cada oito sinais reais, o silêncio limita a 
 
 Se o transmissor piscar, a conta muda. Com ele ligado 30% do tempo e trocando de estado em escalas de dez minutos, o limite sobe a 25,4%, a 28,7% com os horários reais das escutas e a 49,9% se o sinal tiver de cobrir cada escuta inteira.
 
-Nas simulações, Shimabukuro testa quatro regras estatísticas de duração em populações hipotéticas. Na principal, as janelas duram 365 dias em média e tendem a acabar perto dessa idade, como lâmpadas que se desgastam. Um plano é aprovado se der 90% de probabilidade à regra certa em ao menos 80% das simulações.
+Nas simulações, Shimabukuro testa quatro regras estatísticas de duração em populações hipotéticas. Na principal, as janelas duram 365 dias em média e tendem a acabar perto dessa idade, como lâmpadas que se desgastam. Um plano passa se der 90% de probabilidade à regra certa em ao menos 80% das simulações.
 
 Com 96.960 medições, cada uma a observação de um alvo numa data, históricos de três visitas acertam a regra em 82,2% dos levantamentos simulados, contra 17,5% com duas visitas, pelo mesmo custo. Duas visitas só igualam isso com umas dez vezes mais medições.
 

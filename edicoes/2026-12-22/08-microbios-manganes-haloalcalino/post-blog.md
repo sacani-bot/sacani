@@ -30,7 +30,9 @@ Só esse genoma reunia os genes que poderiam ligar as duas reações: enzimas qu
 
 [IMAGEM 3]
 
-Como esse Desulfurivibrio não foi isolado, a equipe testou a cepa de referência de uma espécie parente, Desulfurivibrio alkaliphilus, comprada de um banco alemão de micróbios. Ela oxidou sulfeto mais depressa que os controles, mas só fez sulfato depois de aclimatada, 2,19 milimolar em 12 dias, o que reforça o papel do gênero.
+Para pôr o gênero à prova, a equipe usou a cepa de referência de uma espécie parente, Desulfurivibrio alkaliphilus, comprada de um banco alemão de micróbios.
+
+Ela oxidou sulfeto mais depressa que os controles, mas só fez sulfato depois de aclimatada, 2,19 milimolar em 12 dias, o que reforça o papel do gênero.
 
 No modelo proposto, a bactéria oxida o sulfeto até sulfato e entrega os elétrons ao mineral, enquanto a reação química, em paralelo, produz enxofre elementar. O acoplamento é “mais bem entendido como uma combinação de reações abióticas e bióticas”, escreveram os autores no artigo.
 

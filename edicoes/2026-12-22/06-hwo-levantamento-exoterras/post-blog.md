@@ -34,7 +34,7 @@ O contraste é decisivo. Em nove versões do coronógrafo, com ângulos internos
 
 [IMAGEM 3]
 
-O retrato da população sai fiel. Na versão de referência, de 10⁻¹⁰ e 60 milissegundos de arco, o ajuste devolve uma eta-Terra, fração de estrelas iguais ao Sol com uma exo-Terra, de 25,07%, contra 24,90% na população simulada. É um valor de entrada recuperado, não uma medida da Galáxia real.
+O retrato da população sai fiel. Na versão de referência, de 10⁻¹⁰ e 60 milissegundos de arco, o ajuste devolve uma eta-Terra, número médio de exo-Terras por estrela igual ao Sol, de 25,07%, contra 24,90% na população simulada. É um valor de entrada recuperado, não uma medida da Galáxia real.
 
 Os números saem de um único sorteio, e a análise principal ignora poeira e manchas residuais de luz estelar, atribui cada detecção ao planeta certo e supõe raio conhecido, cenário que os autores chamam de otimista. Um teste com ruído mais realista mudou pouco o catálogo.
 

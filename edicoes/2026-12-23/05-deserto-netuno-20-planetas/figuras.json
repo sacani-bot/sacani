@@ -1,85 +1,85 @@
 [
- {
-  "id": "fig01",
-  "arquivo": "imagens/fig01.png",
-  "rotulo_original": "Figure 1",
-  "pagina": 10,
-  "paginas": "10–11",
-  "legenda_original": "Figure 1. High-resolution images and their corresponding contrast sensitivity curves (black lines). There are no stellar companions detected around any of our targets except for TOI-1701. The companion is located 2.25′′ away from the target star and is 6.7 magnitudes fainter in Brackett-γ. [p. 11: Figure 1. (Continued)]",
-  "legenda_pt": "Imagens de alta resolução das 20 estrelas, uma por quadro, com o nome do alvo e do telescópio no título. A linha preta é o limite de detecção: para cada distância da estrela, em segundos de arco (eixo horizontal), mostra até quantas magnitudes mais fraca uma vizinha poderia ser e ainda aparecer (eixo vertical, crescendo para baixo). No detalhe colorido está a imagem do campo (nos quadros do SOAR, a função de autocorrelação da imagem speckle). Só em TOI-1701 surge uma companheira: o pontinho no canto do detalhe, a 2,25 segundos de arco e cerca de 6,7 magnitudes mais fraca.",
-  "alt": "Grade de vinte gráficos de linha preta descendente, cada um com um pequeno quadro colorido em tons de amarelo, laranja e roxo com um ponto escuro no centro; em um deles há um pontinho extra no canto.",
-  "credito": "Crédito: Gomez Barrientos et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31483 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
- },
- {
-  "id": "fig02",
-  "arquivo": "imagens/fig02.png",
-  "rotulo_original": "Figure 2",
-  "pagina": 16,
-  "paginas": "16–17",
-  "legenda_original": "Figure 2. Phase-folded TESS light curves of our validated targets. The data are binned in 2 minute (light grey circles) and 10 minute (black circles) intervals. We overplot the median model from our light curve fit as a blue line along with the shaded 68% confidence interval. [p. 17: Figure 2. (Continued)]",
-  "legenda_pt": "Os trânsitos dos 20 planetas vistos pelo satélite TESS, com todas as passagens de cada um sobrepostas numa só curva. O eixo horizontal mede o tempo, em dias, a partir do centro do trânsito; o vertical, o brilho da estrela em relação ao normal. Pontos cinza são medidas a cada 2 minutos, pontos pretos são médias de 10 minutos, e a linha azul, com faixa clara, é o modelo ajustado. Pela leitura dos gráficos, as quedas vão de cerca de 0,05% (TOI-5638 b) a 0,6% (TOI-3694 b) do brilho.",
-  "alt": "Grade de vinte gráficos com nuvens de pontos cinza e pretos que formam um degrau para baixo com fundo achatado no centro, acompanhados por uma linha azul.",
-  "credito": "Crédito: Gomez Barrientos et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31483 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
- },
- {
-  "id": "fig03",
-  "arquivo": "imagens/fig03.png",
-  "rotulo_original": "Figure 3",
-  "pagina": 18,
-  "paginas": "18–20",
-  "legenda_original": "Figure 3. Multi-color ground-based light curves of our validated targets. Data are color-coded by broadband filter. The black curve shows the median model from the global fit, with shaded regions indicating the 68% (dark grey) and 95% (light grey) confidence intervals. The dashed blue curve shows the best-fit TESS transit model projected into each broadband filter using the corresponding limb darkening coefficients. [pp. 19 e 20: Figure 3. (Continued)]",
-  "legenda_pt": "Trânsitos observados por telescópios no solo, em várias cores, para 18 dos planetas (TOI-3356 b e TOI-6823 b foram validados sem esses dados). Nos quadros, as curvas, empilhadas, têm a cor do filtro (de violeta a amarelo em g′, r′, i′ e z; outras nos demais) e etiqueta com observatório e filtro; a linha preta é o modelo conjunto, e a tracejada azul, o do TESS. Onde o trânsito aparece, a profundidade é compatível em todas as cores, o que favorece a hipótese de planeta; em TOI-5638 b, raso demais para o solo, a queda não se distingue do ruído.",
-  "alt": "Grade de dezoito gráficos, cada um com várias faixas horizontais de pontos violeta, vermelhos, laranja, amarelos, verdes ou azuis empilhadas, cada faixa com uma depressão rasa no centro marcada por linha preta.",
-  "credito": "Crédito: Gomez Barrientos et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31483 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
- },
- {
-  "id": "fig04",
-  "arquivo": "imagens/fig04.png",
-  "rotulo_original": "Figure 4",
-  "pagina": 21,
-  "legenda_original": "Figure 4. Left: The Neptune desert and ridge boundaries from Castro-González et al. (2024) (black dashed lines) overlaid on the confirmed exoplanet population orbiting FGK-type host stars (grey circles; NASA Exoplanet Archive, June 2026; Christiansen et al. 2025). Planets residing within the desert, ridge, and savanna are shown in red, orange, and gold, respectively. Filled circles indicate planets with a radius and mass precision better than 20%. Our validated sample of planets is shown as red stars. Right: Bulk density as a function of orbital period for confirmed Neptune-sized planets with radius and mass precision better than 20%, color-coded by their location within the Neptunian landscape. Under high-eccentricity migration, planets are expected to circularize at a semi-major axis that is twice their periastron distance, the minimum value of which is set by the Roche limit (Rappaport et al. 2013). The dashed black line marks the orbital period corresponding to twice the Roche limit, 2^(3/2) P_Roche.",
-  "legenda_pt": "À esquerda, raio (em raios terrestres) contra período orbital (em dias), em escala logarítmica. Cinza: exoplanetas confirmados em estrelas F, G e K; a tracejada em bico contorna o deserto netuniano e a vertical fecha a crista. Vermelho, laranja e dourado indicam deserto, crista e savana; as estrelas vermelhas são os 20 planetas novos. À direita, a densidade de planetas netunianos com massa e raio bem medidos: os do deserto tendem a ser mais densos. A diagonal marca o dobro do limite de Roche, a órbita final mais curta prevista para planetas que migraram por trajetórias alongadas.",
-  "alt": "Dois gráficos de dispersão lado a lado. À esquerda, milhares de pontos cinza, uma linha preta tracejada em forma de bico, pontos vermelhos, laranja e dourados e estrelas vermelhas. À direita, pontos com barras de erro sobre faixas de fundo rosa, pêssego e amarelo, cortadas por uma linha diagonal tracejada.",
-  "credito": "Crédito: Gomez Barrientos et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31483 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
- },
- {
-  "id": "fig05",
-  "arquivo": "imagens/fig05.png",
-  "rotulo_original": "Figure 5",
-  "pagina": 26,
-  "legenda_original": "Figure 5. Stellar metallicity cumulative distribution functions (CDFs) of Neptune desert planet hosts compared to hot Jupiter hosts (left), hosts of planets in the Neptune ridge (middle), and hosts of planets in the Neptune savanna (right). All metallicities originate from Gaia GSP-Spec. The dark lines show the observed CDF whereas the lighter-colored lines show CDFs constructed from realizations that propagate measurement uncertainties. The mean AD p-values are reported along with their 68% confidence intervals in brackets.",
-  "legenda_pt": "Distribuições acumuladas da metalicidade das estrelas, medida pelo satélite Gaia (eixo horizontal, em dex: valores positivos indicam mais elementos pesados que o Sol). Cada curva sobe de 0 a 1 à medida que inclui estrelas mais ricas em metais. Em laranja, as 27 estrelas com planetas no deserto; em preto, as de Júpiteres quentes (esquerda), da crista (centro) e da savana (direita); as linhas finas simulam as incertezas. A curva laranja fica deslocada para a direita nos painéis laterais; no central, as duas se confundem.",
-  "alt": "Três gráficos lado a lado com curvas em degraus que sobem da esquerda para a direita, uma laranja e uma preta em cada painel, cercadas de muitas linhas finas mais claras, com legenda e valores numéricos no alto.",
-  "credito": "Crédito: Gomez Barrientos et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31483 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
- },
- {
-  "id": "fig06",
-  "arquivo": "imagens/fig06.png",
-  "rotulo_original": "Figure 6",
-  "pagina": 27,
-  "legenda_original": "Figure 6. Galactic velocity dispersion of Neptune desert planet host stars compared to matched field star samples. The blue histogram shows the distribution of velocity dispersions measured from Monte Carlo ensembles. The solid blue line marks the median velocity dispersion of the field star distribution (σfield) while the solid red line marks the velocity dispersion of Neptune desert planet hosts (σD). Solid and dashed grey lines indicate the 68% and 95% confidence intervals of the field star distribution, respectively.",
-  "legenda_pt": "Dispersão de velocidades das estrelas na Via Láctea, uma medida indireta de idade: populações mais velhas têm movimentos mais desencontrados. O histograma azul mostra as dispersões de dez mil grupos de estrelas comuns parecidas com as hospedeiras, sorteados por Monte Carlo, e a linha azul marca a mediana, perto de 41,7 km/s. A linha vermelha é o valor das 45 estrelas com planetas no deserto, 46,8 km/s. As linhas cinza contínuas e tracejadas delimitam 68% e 95% dos casos: o vermelho sai da primeira faixa, mas fica dentro da segunda.",
-  "alt": "Histograma de barras azul-claras em forma de sino, com uma linha vertical azul perto do pico, uma vermelha à direita dela e quatro linhas cinza verticais, duas contínuas e duas tracejadas.",
-  "credito": "Crédito: Gomez Barrientos et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31483 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
- },
- {
-  "id": "fig07",
-  "arquivo": "imagens/fig07.png",
-  "rotulo_original": "Figure 7",
-  "pagina": 28,
-  "legenda_original": "Figure 7. Left: Projected rotational velocity as a function of isochrone age for G-type stars hosting Neptune desert planets (red), transiting hot Jupiters (blue), and small transiting planets (Rp < 4 R⊕) observed by the California-Kepler Survey (gray). The dashed lines correspond to the median spin-down model for each stellar population. Right: The posterior distribution of the typical v sin i at 5 Gyr (v0) for each population.",
-  "legenda_pt": "Rotação de estrelas do tipo solar. À esquerda, a velocidade de rotação projetada (em km/s) contra a idade estimada (em bilhões de anos): azul para estrelas com Júpiteres quentes, vermelho para as que têm planetas no deserto, cinza para as que têm planetas pequenos, do levantamento California-Kepler; as tracejadas mostram a desaceleração com a idade. À direita, a velocidade típica aos 5 bilhões de anos para cada grupo: o vermelho se sobrepõe ao cinza e fica longe do azul, sem sinal de aceleração por maré.",
-  "alt": "À esquerda, gráfico de dispersão com centenas de pontos azuis, vermelhos e cinza com barras de erro e três linhas tracejadas descendentes. À direita, três histogramas: um cinza estreito e alto, um vermelho-alaranjado largo e um azul separado à direita.",
-  "credito": "Crédito: Gomez Barrientos et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31483 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
- },
- {
-  "id": "fig08",
-  "arquivo": "imagens/fig08.png",
-  "rotulo_original": "Figure 8",
-  "pagina": 30,
-  "legenda_original": "Figure 8. Top: Stellar metallicity distribution ([M/H]) of Neptune desert planet host stars from Gaia GSP-Spec. Bottom: Planet bulk metallicity (Chachan et al. 2025) as a function of stellar metallicity from Gaia GSP-Spec for warm planets (Teq < 1000 K) with masses 0.2 MJ < MP < 2 MJ orbiting FGK-type stars. The dashed grey line marks ZP = 0.4. Planets with ZP higher than this threshold are only found around the most metal-rich stars ([M/H]> 0.2; see Section 7.3 for a discussion of the potential implications).",
-  "legenda_pt": "No alto, quantas estrelas com planetas no deserto há em cada faixa de metalicidade medida pelo Gaia: pela leitura do gráfico, todas acima de cerca de 0,1 dex, mais ricas em metais que o Sol. Embaixo, Júpiteres mornos (de 0,2 a 2 massas de Júpiter, abaixo de 1.000 K): no eixo vertical, a fração da massa do planeta feita de elementos pesados; no horizontal, a metalicidade da estrela. Acima da tracejada (0,4) só há planetas em estrelas com mais de 0,2 dex, padrão que os autores leem, com cautela, como pista de núcleos mais maciços.",
-  "alt": "Dois gráficos empilhados: no alto, histograma de barras laranja; embaixo, gráfico de dispersão com cerca de trinta pontos pretos com barras de erro verticais, uma linha cinza tracejada horizontal e uma seta com texto apontando para cima.",
-  "credito": "Crédito: Gomez Barrientos et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31483 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
- }
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 10,
+    "paginas": "10–11",
+    "legenda_original": "Figure 1. High-resolution images and their corresponding contrast sensitivity curves (black lines). There are no stellar companions detected around any of our targets except for TOI-1701. The companion is located 2.25′′ away from the target star and is 6.7 magnitudes fainter in Brackett-γ. [p. 11: Figure 1. (Continued)]",
+    "legenda_pt": "Imagens de alta resolução das 20 estrelas, uma por quadro, com o nome do alvo e do telescópio no título. A linha preta é o limite de detecção: para cada distância da estrela, em segundos de arco (eixo horizontal), mostra até quantas magnitudes mais fraca uma vizinha poderia ser e ainda aparecer (eixo vertical, crescendo para baixo). No detalhe colorido está a imagem do campo (nos quadros do SOAR, a função de autocorrelação da imagem speckle). Só em TOI-1701 surge uma companheira: o pontinho no canto do detalhe, a 2,25 segundos de arco e cerca de 6,7 magnitudes mais fraca.",
+    "alt": "Grade de vinte gráficos de linha preta descendente, cada um com um pequeno quadro colorido em tons de amarelo, laranja e roxo com um ponto escuro no centro; em um deles há um pontinho extra no canto.",
+    "credito": "Crédito: Gomez Barrientos et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31483 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 16,
+    "paginas": "16–17",
+    "legenda_original": "Figure 2. Phase-folded TESS light curves of our validated targets. The data are binned in 2 minute (light grey circles) and 10 minute (black circles) intervals. We overplot the median model from our light curve fit as a blue line along with the shaded 68% confidence interval. [p. 17: Figure 2. (Continued)]",
+    "legenda_pt": "Os trânsitos dos 20 planetas vistos pelo satélite TESS, com todas as passagens de cada um sobrepostas numa só curva. O eixo horizontal mede o tempo, em dias, a partir do centro do trânsito; o vertical, o brilho da estrela em relação ao normal. Pontos cinza são medidas a cada 2 minutos, pontos pretos são médias de 10 minutos, e a linha azul, com faixa clara, é o modelo ajustado. Pela leitura dos gráficos, as quedas vão de cerca de 0,05% (TOI-5638 b) a 0,6% (TOI-3694 b) do brilho.",
+    "alt": "Grade de vinte gráficos com nuvens de pontos cinza e pretos que formam um degrau para baixo com fundo achatado no centro, acompanhados por uma linha azul.",
+    "credito": "Crédito: Gomez Barrientos et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31483 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 18,
+    "paginas": "18–20",
+    "legenda_original": "Figure 3. Multi-color ground-based light curves of our validated targets. Data are color-coded by broadband filter. The black curve shows the median model from the global fit, with shaded regions indicating the 68% (dark grey) and 95% (light grey) confidence intervals. The dashed blue curve shows the best-fit TESS transit model projected into each broadband filter using the corresponding limb darkening coefficients. [pp. 19 e 20: Figure 3. (Continued)]",
+    "legenda_pt": "Trânsitos observados por telescópios no solo, em várias cores, para 18 dos planetas (TOI-3356 b e TOI-6823 b foram validados sem esses dados). Nos quadros, as curvas, empilhadas, têm a cor do filtro (de violeta a amarelo em g′, r′, i′ e z; outras nos demais) e etiqueta com observatório e filtro; a linha preta é o modelo conjunto, e a tracejada azul, o do TESS. Onde o trânsito aparece, a profundidade é compatível em todas as cores, o que favorece a hipótese de planeta; em TOI-5638 b, raso demais para o solo, a queda não se distingue do ruído.",
+    "alt": "Grade de dezoito gráficos, cada um com várias faixas horizontais de pontos violeta, vermelhos, laranja, amarelos, verdes ou azuis empilhadas, cada faixa com uma depressão rasa no centro marcada por linha preta.",
+    "credito": "Crédito: Gomez Barrientos et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31483 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 21,
+    "legenda_original": "Figure 4. Left: The Neptune desert and ridge boundaries from Castro-González et al. (2024) (black dashed lines) overlaid on the confirmed exoplanet population orbiting FGK-type host stars (grey circles; NASA Exoplanet Archive, June 2026; Christiansen et al. 2025). Planets residing within the desert, ridge, and savanna are shown in red, orange, and gold, respectively. Filled circles indicate planets with a radius and mass precision better than 20%. Our validated sample of planets is shown as red stars. Right: Bulk density as a function of orbital period for confirmed Neptune-sized planets with radius and mass precision better than 20%, color-coded by their location within the Neptunian landscape. Under high-eccentricity migration, planets are expected to circularize at a semi-major axis that is twice their periastron distance, the minimum value of which is set by the Roche limit (Rappaport et al. 2013). The dashed black line marks the orbital period corresponding to twice the Roche limit, 2^(3/2) P_Roche.",
+    "legenda_pt": "À esquerda, raio (em raios terrestres) contra período orbital (em dias), em escala logarítmica. Cinza: exoplanetas confirmados em estrelas F, G e K; a tracejada em bico contorna o deserto netuniano e a vertical fecha a crista. Vermelho, laranja e dourado indicam deserto, crista e savana; as estrelas vermelhas são os 20 planetas novos. À direita, a densidade de planetas netunianos com massa e raio bem medidos: os do deserto tendem a ser mais densos. A diagonal marca o dobro do limite de Roche, a órbita final mais curta prevista para planetas que migraram por trajetórias alongadas.",
+    "alt": "Dois gráficos de dispersão lado a lado. À esquerda, milhares de pontos cinza, uma linha preta tracejada em forma de bico, pontos vermelhos, laranja e dourados e estrelas vermelhas. À direita, pontos com barras de erro sobre faixas de fundo rosa, pêssego e amarelo, cortadas por uma linha diagonal tracejada.",
+    "credito": "Crédito: Gomez Barrientos et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31483 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 26,
+    "legenda_original": "Figure 5. Stellar metallicity cumulative distribution functions (CDFs) of Neptune desert planet hosts compared to hot Jupiter hosts (left), hosts of planets in the Neptune ridge (middle), and hosts of planets in the Neptune savanna (right). All metallicities originate from Gaia GSP-Spec. The dark lines show the observed CDF whereas the lighter-colored lines show CDFs constructed from realizations that propagate measurement uncertainties. The mean AD p-values are reported along with their 68% confidence intervals in brackets.",
+    "legenda_pt": "Distribuições acumuladas da metalicidade das estrelas, medida pelo satélite Gaia (eixo horizontal, em dex: valores positivos indicam mais elementos pesados que o Sol). Cada curva sobe de 0 a 1 à medida que inclui estrelas mais ricas em metais. Em laranja, as 27 estrelas com planetas no deserto; em preto, as de Júpiteres quentes (esquerda), da crista (centro) e da savana (direita); as linhas finas simulam as incertezas. A curva laranja fica deslocada para a direita nos painéis laterais; no central, as duas se confundem.",
+    "alt": "Três gráficos lado a lado com curvas em degraus que sobem da esquerda para a direita, uma laranja e uma preta em cada painel, cercadas de muitas linhas finas mais claras, com legenda e valores numéricos no alto.",
+    "credito": "Crédito: Gomez Barrientos et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31483 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 27,
+    "legenda_original": "Figure 6. Galactic velocity dispersion of Neptune desert planet host stars compared to matched field star samples. The blue histogram shows the distribution of velocity dispersions measured from Monte Carlo ensembles. The solid blue line marks the median velocity dispersion of the field star distribution (σfield) while the solid red line marks the velocity dispersion of Neptune desert planet hosts (σD). Solid and dashed grey lines indicate the 68% and 95% confidence intervals of the field star distribution, respectively.",
+    "legenda_pt": "Dispersão de velocidades das estrelas na Via Láctea, uma medida indireta de idade: populações mais velhas têm movimentos mais desencontrados. O histograma azul mostra as dispersões de dez mil grupos de estrelas comuns parecidas com as hospedeiras, sorteados por Monte Carlo, e a linha azul marca a mediana, perto de 41,7 km/s. A linha vermelha é o valor das 45 estrelas com planetas no deserto, 46,8 km/s. As linhas cinza contínuas e tracejadas delimitam 68% e 95% dos casos; pela leitura do gráfico, o vermelho sai da primeira faixa, mas fica dentro da segunda.",
+    "alt": "Histograma de barras azul-claras em forma de sino, com uma linha vertical azul perto do pico, uma vermelha à direita dela e quatro linhas cinza verticais, duas contínuas e duas tracejadas.",
+    "credito": "Crédito: Gomez Barrientos et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31483 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 28,
+    "legenda_original": "Figure 7. Left: Projected rotational velocity as a function of isochrone age for G-type stars hosting Neptune desert planets (red), transiting hot Jupiters (blue), and small transiting planets (Rp < 4 R⊕) observed by the California-Kepler Survey (gray). The dashed lines correspond to the median spin-down model for each stellar population. Right: The posterior distribution of the typical v sin i at 5 Gyr (v0) for each population.",
+    "legenda_pt": "Rotação de estrelas do tipo solar. À esquerda, a velocidade de rotação projetada (em km/s) contra a idade estimada (em bilhões de anos): azul para estrelas com Júpiteres quentes, vermelho para as que têm planetas no deserto, cinza para as que têm planetas pequenos, do levantamento California-Kepler; as tracejadas mostram a desaceleração com a idade. À direita, a velocidade típica aos 5 bilhões de anos para cada grupo: o vermelho se sobrepõe ao cinza e fica longe do azul, sem sinal de aceleração por maré.",
+    "alt": "À esquerda, gráfico de dispersão com centenas de pontos azuis, vermelhos e cinza com barras de erro e três linhas tracejadas descendentes. À direita, três histogramas: um cinza estreito e alto, um vermelho-alaranjado largo e um azul separado à direita.",
+    "credito": "Crédito: Gomez Barrientos et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31483 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 30,
+    "legenda_original": "Figure 8. Top: Stellar metallicity distribution ([M/H]) of Neptune desert planet host stars from Gaia GSP-Spec. Bottom: Planet bulk metallicity (Chachan et al. 2025) as a function of stellar metallicity from Gaia GSP-Spec for warm planets (Teq < 1000 K) with masses 0.2 MJ < MP < 2 MJ orbiting FGK-type stars. The dashed grey line marks ZP = 0.4. Planets with ZP higher than this threshold are only found around the most metal-rich stars ([M/H]> 0.2; see Section 7.3 for a discussion of the potential implications).",
+    "legenda_pt": "No alto, quantas estrelas com planetas no deserto há em cada faixa de metalicidade medida pelo Gaia: pela leitura do gráfico, todas acima de cerca de 0,1 dex, mais ricas em metais que o Sol. Embaixo, Júpiteres mornos (de 0,2 a 2 massas de Júpiter, abaixo de 1.000 K): no eixo vertical, a fração da massa do planeta feita de elementos pesados; no horizontal, a metalicidade da estrela. Acima da tracejada (0,4) só há planetas em estrelas com mais de 0,2 dex, padrão que os autores leem, com cautela, como pista de núcleos mais maciços.",
+    "alt": "Dois gráficos empilhados: no alto, histograma de barras laranja; embaixo, gráfico de dispersão com cerca de trinta pontos pretos com barras de erro verticais, uma linha cinza tracejada horizontal e uma seta com texto apontando para cima.",
+    "credito": "Crédito: Gomez Barrientos et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31483 · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  }
 ]
