@@ -1,0 +1,62 @@
+{
+  "cartola": "EXOPLANETAS · HWO",
+  "titulo": "Simulação mostra como contraste e agenda de revisitas pesam na busca do HWO por exo-Terras",
+  "linha_fina": "Com 390 planetas sorteados em 98 estrelas reais, estudo aceito pelo The Astronomical Journal compara nove coronógrafos e duas estratégias de visita",
+  "chamada_redes": "🔭 16 cientistas simularam a busca por exo-Terras com um telescópio parecido com o HWO, da NASA, que ainda não existe.\n🪐 Até a 4ª visita, a agenda adaptativa classificaria 13 das 24 exo-Terras simuladas com 95% de confiança, contra 8 da fixa. Com contraste de 10⁻⁹, quase nenhuma apareceria.\n#Exoplanetas #HWO #ExoEarth #Astrobiologia #NASA",
+  "tags_blog": [
+    "HABITABLE WORLDS OBSERVATORY",
+    "HWO",
+    "NASA",
+    "EXOPLANETAS",
+    "EXO-TERRAS",
+    "ZONA HABITÁVEL",
+    "CORONÓGRAFO",
+    "IMAGEM DIRETA",
+    "ASTROMETRIA",
+    "ÓRBITAS PLANETÁRIAS",
+    "CADÊNCIA DE OBSERVAÇÃO",
+    "AGENDAMENTO ADAPTATIVO",
+    "ETA-TERRA",
+    "TAXA DE OCORRÊNCIA DE PLANETAS",
+    "SAG13",
+    "DEMOGRAFIA DE EXOPLANETAS",
+    "COMPLETEZA",
+    "CONTRASTE",
+    "ÂNGULO INTERNO DE TRABALHO",
+    "SIMULAÇÃO",
+    "THE ASTRONOMICAL JOURNAL",
+    "ARXIV",
+    "ASTROBIOLOGIA",
+    "BIOASSINATURAS",
+    "SUPERTERRAS",
+    "SUBNETUNOS",
+    "INFERÊNCIA BAYESIANA",
+    "MCMC",
+    "TELESCÓPIO ESPACIAL",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 6195,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Abbas et al., Orbit Recovery and Demographics from a Simulated Exo-Earth Survey with the Habitable Worlds Observatory (arXiv:2612.29930v1)",
+      "url": "https://arxiv.org/abs/2612.29930",
+      "papel": "artigo científico aceito no The Astronomical Journal; texto integral lido para a reportagem e origem das figuras do artigo"
+    },
+    {
+      "titulo": "DOI do preprint no arXiv",
+      "url": "https://doi.org/10.48550/arXiv.2612.29930",
+      "papel": "identificador permanente do artigo"
+    },
+    {
+      "titulo": "NASA Science: Habitable Worlds Observatory",
+      "url": "https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/",
+      "papel": "contexto da missão e imagem de apoio do conceito de engenharia EAC-1"
+    },
+    {
+      "titulo": "Astrobiology.com: Orbit Recovery and Demographics from a Simulated Exo-Earth Survey with the Habitable Worlds Observatory",
+      "url": "https://astrobiology.com/2026/12/22/orbit-recovery-and-demographics-from-a-simulated-exo-earth-survey-with-the-habitable-worlds-observatory/",
+      "papel": "pauta do dia"
+    }
+  ]
+}

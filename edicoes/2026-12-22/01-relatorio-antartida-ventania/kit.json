@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "DALE ANDERSEN",
+    "ANTÁRTIDA",
+    "PISTA DE GELO ULTIMA",
+    "BASE AÉREA ULTIMA",
+    "ULTIMA ANTARCTIC LOGISTICS",
+    "LAGO UNTERSEE",
+    "ASTROBIOLOGIA",
+    "INSTITUTO SETI",
+    "ASTROBIOLOGY.COM",
+    "KEITH COWING",
+    "RELATO DE CAMPO",
+    "TERRA DA RAINHA MAUD",
+    "OÁSIS DE SCHIRMACHER",
+    "NOVOLAZAREVSKAYA",
+    "ESTAÇÃO MAITRI",
+    "TEMPESTADE",
+    "BRANCO TOTAL",
+    "WHITEOUT",
+    "RAJADAS DE VENTO",
+    "ESCALA BEAUFORT",
+    "PRESSÃO ATMOSFÉRICA",
+    "HECTOPASCAL",
+    "CICLONE EXTRATROPICAL",
+    "OCEANO AUSTRAL",
+    "PREVISÃO DO TEMPO",
+    "AMPS",
+    "MODELOS NUMÉRICOS",
+    "RIO ATMOSFÉRICO",
+    "CIANOBACTÉRIAS",
+    "CIDADE DO CABO"
+  ],
+  "meta_texto": {
+    "chamada": "🌨️ Rajadas de 133 km/h, visibilidade zero e uma pequena cabana na borda da Antártida: veja como foi o auge da segunda tempestade para a equipe de Dale Andersen! ❄️",
+    "manchete": "🚨 RAJADAS DE 133 KM/H E BRANCO TOTAL: TEMPESTADE NA ANTÁRTIDA CONFINA EQUIPE DE ASTROBIÓLOGO NAS CABANAS 🚨",
+    "paragrafos": [
+      "🌬️ O vídeo mostra a manhã de 22 de dezembro na pista de gelo Ultima, quando o astrobiólogo Dale Andersen relatou vento sustentado de cerca de 107 km/h, rajadas de até 133 km/h e queda de cerca de 20 hPa na pressão.",
+      "🗺️ Você vai entender os dois cartões de previsão publicados com o relato: o pico da tempestade 2, o segundo centro de baixa pressão previsto a cerca de 400 km da pista e o vento forte até quinta. 🌀",
+      "✈️ E vai ver por que a equipe, que encerrou a temporada no lago Untersee, ainda estava nas cabanas na terça, com o dia 26 como primeira data possível de voo na previsão, sem voo marcado. 🧊"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Antártida",
+      "#DaleAndersen",
+      "#Tempestade",
+      "#BrancoTotal",
+      "#Astrobiologia",
+      "#PrevisãoDoTempo",
+      "#LagoUntersee",
+      "#Antarctica"
+    ]
+  },
+  "seo": {
+    "titulo": "Tempestade na Antártida: rajadas de 133 km/h confinam equipe em cabanas",
+    "alternativos": [
+      "Branco total na Antártida: pressão cai uns 20 hPa e vento chega a 107 km/h",
+      "Pista de gelo Ultima: previsão vê dia 26 como primeira data possível de voo"
+    ],
+    "linha_fina": "No auge da segunda tempestade, Dale Andersen relatou vento sustentado de uns 107 km/h e queda de cerca de 20 hPa na pressão, e os cartões de previsão publicados com o relato indicavam vento forte até quinta.",
+    "meta_descricao": "Tempestade na Antártida: rajadas de 133 km/h e branco total confinam a equipe de Dale Andersen na pista de gelo Ultima, à espera do voo de volta.",
+    "slug": "tempestade-na-antartida-dale-andersen-rajadas-133-km-h-branco-total",
+    "palavra_chave": "tempestade na Antártida",
+    "secundarias": [
+      "Dale Andersen",
+      "pista de gelo Ultima",
+      "branco total",
+      "lago Untersee"
+    ],
+    "contagem_palavras": 829,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, pequenas cabanas pré-fabricadas e contêineres de uma base aérea antártica genérica quase apagados por uma nevasca em branco total, com neve soprada na horizontal, cabos esticados e um mastro com anemômetro castigado pelo vento, sem pessoas, sem aviões e sem logotipos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista do espaço de um grande ciclone extratropical sobre o oceano Austral, com nuvens em espiral girando no sentido horário e uma faixa de nuvens úmidas vinda do norte, do Atlântico Sul, em direção à costa branca da Antártida Oriental, sem textos nem logotipos.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma pista de gelo antártica genérica logo depois de uma tempestade, com montes de neve acumulados pelo vento atrás de contêineres e cabanas, uma máquina de neve começando a nivelar a pista e o céu se abrindo em azul ao fundo, sem aviões, sem pessoas identificáveis e sem logotipos.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

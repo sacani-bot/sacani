@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "PEIXE-DA-AREIA",
+    "SCINCUS SCINCUS",
+    "SANDFISH",
+    "LAGARTOS",
+    "ESCINCOS",
+    "DESERTO DO SAARA",
+    "AREIA",
+    "MEIOS GRANULARES",
+    "FÍSICA GRANULAR",
+    "FLUIDO FRICCIONAL",
+    "LOCOMOÇÃO ANIMAL",
+    "NADO ONDULATÓRIO",
+    "ONDA PROGRESSIVA",
+    "EFICIÊNCIA DE ONDA",
+    "TEORIA DE FORÇA RESISTIVA",
+    "ARRASTO GRANULAR",
+    "FRAÇÃO DE VOLUME",
+    "LEITO FLUIDIZADO",
+    "RAIOS X DE ALTA VELOCIDADE",
+    "NÚMERO DE REYNOLDS",
+    "NAVIER-STOKES",
+    "BIOFÍSICA",
+    "BIOMECÂNICA",
+    "GEORGIA TECH",
+    "DANIEL GOLDMAN",
+    "REVISTA SCIENCE",
+    "ARXIV",
+    "DUNA",
+    "ARRAKIS",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🦎 Já imaginou um lagarto que “nada” dentro da areia, sem usar as patas?",
+    "manchete": "🚨 RAIOS X MOSTRARAM COMO ESTE LAGARTO “NADA” DEBAIXO DA AREIA SEM USAR AS PATAS 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra o peixe-da-areia, lagarto de uns 10 centímetros do Saara, que se enterra em dois terços de segundo e, lá embaixo, encosta as patas no corpo e avança ondulando.",
+      "🔬 Você vai ver as imagens de raios X de um estudo publicado em 2009 na revista Science, agora aberto no arXiv, e como um cilindro de aço ajudou a medir a resistência dos grãos.",
+      "🏜️ O vídeo explica ainda por que, segundo os autores, a areia se comporta para esse lagarto como um “fluido friccional”, em que o atrito dos grãos, e não a viscosidade, governa o empurrão e a resistência."
+    ],
+    "hashtags": [
+      "#PeixeDaAreia",
+      "#Sandfish",
+      "#ScincusScincus",
+      "#Biofísica",
+      "#MeiosGranulares",
+      "#Ciência",
+      "#Duna",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Peixe-da-areia 'nada' enterrado sem usar as patas, diz estudo de 2009",
+    "alternativos": [
+      "Raios X mostraram em 2009 como o peixe-da-areia 'nada' sob a superfície",
+      "Peixe-da-areia avança num 'fluido' feito de atrito, aponta estudo de 2009"
+    ],
+    "linha_fina": "Publicado na Science em 2009 e aberto no arXiv em outubro de 2026, o estudo filmou com raios X o lagarto Scincus scincus e indica que ele avança num “fluido friccional”.",
+    "meta_descricao": "Peixe-da-areia: estudo de 2009 na Science, agora aberto no arXiv, filmou com raios X o lagarto avançando enterrado, com as patas recolhidas.",
+    "slug": "peixe-da-areia-lagarto-nada-sem-patas-raios-x-estudo-2009",
+    "palavra_chave": "peixe-da-areia",
+    "secundarias": [
+      "Scincus scincus",
+      "nado na areia",
+      "fluido friccional",
+      "raios X"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, vista de cima, em perspectiva, de uma duna do Saara sob o sol do fim da tarde, com um recorte na areia que revela, a poucos centímetros da superfície, um pequeno lagarto listrado de amarelo e marrom-escuro. O lagarto tem o corpo dobrado para os lados em curva de S, num plano levemente inclinado em relação à superfície, e as quatro patas coladas aos flancos, cercado de grãos de areia, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, bancada de laboratório com uma caixa transparente cheia de minúsculas esferas de vidro entre a fonte de raios X, no alto, e um detector, embaixo, e, num monitor ao lado, a silhueta clara e ondulada de um pequeno lagarto enterrado, em tons de cinza, sem pessoas.",
+      "paragrafo": "antes do parágrafo 6"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um braço robótico industrial que segura por uma haste fina um pequeno cilindro de aço inoxidável, inclinado em relação ao movimento e arrastado por dentro de um recipiente de esferas de vidro, com setas luminosas marcando as forças perpendicular e paralela ao cilindro, sem pessoas.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

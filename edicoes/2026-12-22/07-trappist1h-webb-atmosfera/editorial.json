@@ -1,0 +1,62 @@
+{
+  "cartola": "EXOPLANETAS · JAMES WEBB",
+  "titulo": "Espectro plano do Webb descarta vários tipos de atmosfera em TRAPPIST-1 h, mas não um céu como o de Titã",
+  "linha_fina": "Manchas na estrela simularam uma atmosfera no primeiro trânsito; no segundo, uma erupção de 6.100 kelvins precedeu a passagem dupla com o planeta b",
+  "chamada_redes": "🪐 Em dois trânsitos, o James Webb não achou sinal de atmosfera em TRAPPIST-1 h, o planeta rochoso de menor temperatura de equilíbrio já visto em trânsito.\n🔭 Manchas da estrela forjaram uma atmosfera falsa na primeira visita; a linha plana da segunda ainda admite um céu como o de Titã.\n#TRAPPIST1 #JamesWebb #Exoplanetas #Exoplanets",
+  "tags_blog": [
+    "TRAPPIST-1",
+    "TRAPPIST-1 H",
+    "TRAPPIST-1 B",
+    "JAMES WEBB",
+    "JWST",
+    "NIRSPEC",
+    "NASA",
+    "EXOPLANETAS",
+    "EXOPLANETS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "CONTAMINAÇÃO ESTELAR",
+    "EFEITO DA FONTE DE LUZ DO TRÂNSITO",
+    "ANÃ VERMELHA ULTRAFRIA",
+    "ERUPÇÃO ESTELAR",
+    "MANCHAS ESTELARES",
+    "FÁCULAS",
+    "TITÃ",
+    "LINHA COSTEIRA CÓSMICA",
+    "REFRAÇÃO ATMOSFÉRICA",
+    "PLANETAS ROCHOSOS",
+    "CROMOSFERA",
+    "MODELOS PHOENIX",
+    "KOSMOS",
+    "OBSERVATÓRIO APACHE POINT",
+    "STSCI",
+    "JOHNS HOPKINS",
+    "NASA GODDARD",
+    "THE ASTRONOMICAL JOURNAL",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 6814,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Atmospheric Characterization of TRAPPIST-1 h and its Active Host Star with JWST/NIRSpec-PRISM (Peacock, Rustamkulov et al., The Astronomical Journal 172, 347, 2026; arXiv:2612.29605)",
+      "url": "https://doi.org/10.3847/1538-3881/aeb943",
+      "papel": "fonte principal: texto integral da versão dos autores no arXiv (v1, licença CC BY 4.0) lido para a reportagem, dados, citações e origem das 30 figuras"
+    },
+    {
+      "titulo": "arXiv:2612.29605v1 [astro-ph.EP], página do artigo",
+      "url": "https://arxiv.org/abs/2612.29605",
+      "papel": "data de envio da versão dos autores (17 de dezembro de 2026), licença e referência da revista"
+    },
+    {
+      "titulo": "Atmospheric Characterization of TRAPPIST-1 h and its Active Host Star with JWST/NIRSpec-PRISM (Astrobiology.com, 22 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/22/atmospheric-characterization-of-trappist-1-h-and-its-active-host-star-with-jwst-nirspec-prism/",
+      "papel": "postagem que motivou a matéria nesta edição; reproduz o resumo do artigo"
+    },
+    {
+      "titulo": "NASA Exoplanet Archive, parâmetros do sistema TRAPPIST-1 (conjunto de Agol et al. 2021)",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/",
+      "papel": "ano da descoberta de TRAPPIST-1 h (2017) e período orbital"
+    }
+  ]
+}

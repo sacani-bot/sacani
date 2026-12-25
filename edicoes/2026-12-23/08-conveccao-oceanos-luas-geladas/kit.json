@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "ENCÉLADO",
+    "TITÃ",
+    "EUROPA",
+    "GANIMEDES",
+    "LUAS GELADAS",
+    "MUNDOS OCEÂNICOS",
+    "OCEANO SUBTERRÂNEO",
+    "CASCA DE GELO",
+    "CONVECÇÃO OBLÍQUA",
+    "TURBILHÕES BAROCLÍNICOS",
+    "TRANSPORTE DE CALOR",
+    "LEI DE ESCALA",
+    "PONTO DE CONGELAMENTO",
+    "CILINDRO TANGENTE",
+    "EFEITO BETA",
+    "ISOSTASIA",
+    "DISSIPAÇÃO DE MARÉ",
+    "MITGCM",
+    "SIMULAÇÃO NUMÉRICA",
+    "OCEANOGRAFIA PLANETÁRIA",
+    "UNIVERSIDADE DE CHICAGO",
+    "MIT",
+    "ARXIV",
+    "CASSINI",
+    "GALILEO",
+    "EUROPA CLIPPER",
+    "JUICE",
+    "SATURNO",
+    "JÚPITER",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🌊 Sob o gelo de Encélado e Titã, redemoinhos parecidos com os ciclones da Terra podem estar levando calor justamente para onde a casca é mais grossa!",
+    "manchete": "🚨 REDEMOINHOS ESCONDIDOS SOB O GELO DE ENCÉLADO E TITÃ LEVARIAM CALOR AO EQUADOR, APONTA ESTUDO 🚨",
+    "paragrafos": [
+      "🧊 O vídeo mostra como dois pesquisadores da Universidade de Chicago usaram teoria e simulações de computador para comparar os dois processos que disputam o calor nos oceanos escondidos das luas geladas. 🌊",
+      "🌀 Você vai ver por que redemoinhos parecidos com os ciclones da Terra provavelmente dominam em Encélado e, se o oceano existir mesmo, em Titã, levando calor ao equador, onde o gelo é mais grosso. 🔥",
+      "🪐 O vídeo explica ainda por que Europa e Ganimedes seguem sem veredito, com limiares de só 2 a 20 metros de diferença no gelo, num estudo que ainda é preprint, sem revisão por pares. 🔭"
+    ],
+    "hashtags": [
+      "#LuasGeladas",
+      "#Encélado",
+      "#Titã",
+      "#Europa",
+      "#Ganimedes",
+      "#OceanosSubterrâneos",
+      "#Astrobiologia",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Luas geladas: 'ciclones' em Encélado e Titã levariam calor ao equador",
+    "alternativos": [
+      "Oceanos de Encélado e Titã levariam calor ao equador, aponta estudo",
+      "Teoria indica quando a convecção vence os redemoinhos nas luas geladas"
+    ],
+    "linha_fina": "Preprint de dois pesquisadores da Universidade de Chicago calcula quando a convecção vence os turbilhões baroclínicos, redemoinhos movidos por diferenças de densidade sob o gelo; em Europa, a fronteira entre os dois regimes ficaria entre 10 e 20 metros de diferença na espessura do gelo do equador aos polos.",
+    "meta_descricao": "Luas geladas: teoria e simulações indicam que redemoinhos sob o gelo de Encélado e Titã levariam calor ao equador, onde a casca parece mais grossa.",
+    "slug": "luas-geladas-redemoinhos-calor-equador-encelado-tita",
+    "palavra_chave": "luas geladas",
+    "secundarias": [
+      "Encélado",
+      "Titã",
+      "turbilhões baroclínicos",
+      "convecção oblíqua"
+    ],
+    "contagem_palavras": 821,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, corte artístico de uma pequena lua gelada mostrando a casca de gelo branca e azulada, mais fina nos polos e mais grossa no equador, sobre um oceano escuro em que redemoinhos em espiral giram nas latitudes médias, com Saturno e seus anéis ao fundo no céu negro, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, visualização no estilo de uma simulação de computador de um oceano global sob o gelo, em corte do equador ao polo, com uma grade fina de células, faixas de cores quentes e frias, redemoinhos alongados nas latitudes médias e colunas inclinadas paralelas ao eixo de rotação perto do polo, sem texto e sem pessoas.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a superfície gelada e rachada de Europa vista de baixa altitude, com linhas avermelhadas cruzando o gelo claro, Júpiter enorme e listrado no horizonte negro e Ganimedes como um pequeno disco acinzentado no céu, sem pessoas.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem de destaque (sem número)",
+    "pagina": 1,
+    "legenda_original": "Current conditions at Ultima Airbase, Antarctica",
+    "legenda_pt": "Quadro da webcam com a marca “RW camp” e o carimbo 22-12-2026 15:30:12, de fuso não informado, publicado como imagem de destaque do relato, com a legenda “condições atuais na base aérea Ultima”. O branco total apagou o horizonte e tudo ao redor: restam dois cabos escuros e um mastro com fios à direita. No quadro da mesma câmera publicado em 21 de dezembro, na trégua, apareciam contêineres vermelhos meio soterrados à esquerda; aqui eles sumiram no branco.",
+    "alt": "Quadro de webcam quase todo cinza-claro, sem horizonte nem construções visíveis, com dois cabos escuros atravessando a imagem e um mastro com fios à direita.",
+    "credito": "Crédito: webcam da Ultima Antarctic Logistics (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Imagem no corpo do texto (sem número)",
+    "pagina": 1,
+    "legenda_original": "Ultima Airbase conditions. No flights today.",
+    "legenda_pt": "Quadro da webcam com a marca “Parking zone” e o carimbo 22-12-2026 15:30:10, de fuso não informado. O relato o publica com a linha “Condições na base aérea Ultima. Nenhum voo hoje.” Na neve soprada, as construções ao fundo viram vultos escuros, e só se destacam um poste fino no centro, uma torre de antena à direita e cabos em primeiro plano.",
+    "alt": "Quadro de webcam quase todo branco, com vultos escuros de construções ao fundo, um poste fino no centro, uma torre de antena à direita e cabos em primeiro plano.",
+    "credito": "Crédito: webcam da Ultima Antarctic Logistics (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Cartão “Antarctic Storm Update” (sem número)",
+    "pagina": 1,
+    "legenda_original": "Weather report – Dale Andersen [caption line below the image in the post; no alt text]. [Card heading:] ANTARCTIC STORM UPDATE. Ultima Ice Runway at Novo, Queen Maud Land | Tuesday 22 December 2026, 0930 UTC. [Card footer:] Forecast, not observation. Sources: Novolazarevskaya and Maitri station reports, Ultima airbase station and cameras, AMPS, and six global models (ECMWF, GFS, ICON, GEM, UKMO, ARPEGE) corrected with the runway wind record. Prepared 0930 UTC 22 December 2026.",
+    "legenda_pt": "Cartão de previsão publicado com o relato, creditado a Dale Andersen no post e emitido às 9h30 UTC de 22 de dezembro. O quadro do pico registrado até ali dá 107 km/h de vento sustentado em Novolazarevskaya e rajada de 133 km/h na base aérea, em branco total. O resto é previsão: 95 a 113 km/h até cerca de 13h UTC, rajadas de até 150 km/h e 12 a 25 cm de neve nova na terça, e 48 a 64 km/h na quarta. Na tarde de quinta, o vento cairia bruscamente, e o dia 26 seria a primeira data possível de voo (27 e 28 de dezembro, as mais confiáveis).",
+    "alt": "Cartão com três quadros de vento no topo, um gráfico de linhas das rajadas em laranja e do vento sustentado em azul, de terça a sexta, com faixas sombreadas de incerteza, e quadros sobre neve nova e próximos passos embaixo.",
+    "credito": "Crédito: Dale T. Andersen (2026), cartão de previsão do relato de campo, via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Cartão-mapa “Storm Tracker” (sem número)",
+    "pagina": 1,
+    "legenda_original": "Weather report – Dale Andersen [caption line below the image in the post; no alt text]. [Card heading:] STORM TRACKER: ULTIMA ICE RUNWAY AT NOVO. Queen Maud Land, Antarctica | Issued Tuesday 22 December 2026, 0930 UTC | All times UTC. [Card footer:] Forecast, not observation. Storm positions: AMPS 24 km model, run of 1200 UTC 21 December 2026 (forecastantarctica.com). The likely-position area widens by about 60 km per day of lead time, an estimate based on how far the forecast track moved between successive model runs; it is not an official product. Runway winds: multi-model forecast checked against Novolazarevskaya station reports and the airbase station.",
+    "legenda_pt": "Mapa de previsão emitido às 9h30 UTC de 22 de dezembro, com o norte para cima, em direção à África do Sul. A estrela amarela marca a pista de gelo Ultima, os anéis tracejados ficam a 250, 500 e 1.000 km dela, e cada ponto é a posição prevista do centro de uma tempestade a cada 12 horas, com a pressão central ao lado (quanto menor o número, mais forte a tempestade). O centro principal da tempestade 2, com 948 hPa, está longe, ao norte-nordeste. Um segundo centro, que manteria o vento forte até quarta, deveria se formar na terça à noite a cerca de 400 km da pista e depois derivar para oeste, enfraquecendo. A trajetória cinza da tempestade 1 termina num X, com a nota de que ela se dissipou na terça, e a tempestade 3, que se formaria na quinta, passaria a cerca de 1.200 km a leste. É previsão, não observação, e o rodapé avisa que “não é um produto oficial”.",
+    "alt": "Mapa do oceano Austral ao norte da costa da Terra da Rainha Maud, com a pista marcada por uma estrela amarela e anéis de distância tracejados. A trajetória da tempestade 2 desce do norte em linha preta até um símbolo L; um segundo L perto da costa segue para oeste numa faixa pontilhada; a trajetória cinza da tempestade 1 termina num X; a da tempestade 3, roxa e pontilhada, passa longe a leste. Embaixo, três quadros de previsão.",
+    "credito": "Crédito: Dale T. Andersen (2026), cartão de previsão do relato de campo, via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Foto no corpo do texto (sem número)",
+    "pagina": 1,
+    "legenda_original": "Dale’s bunk and gear inside the hut he shares with 2 other people. – Dale Andersen",
+    "legenda_pt": "O beliche e o equipamento de Dale Andersen dentro da cabana que ele divide com outras duas pessoas, segundo a legenda do post. Há beliches de madeira, um notebook aberto sobre a mesa, uma chaleira sobre uma caixa preta, botas de neve no chão e, pendurado num beliche, um casaco preto com óculos de neve. A foto acompanha a mensagem em que Andersen diz que todos estão bem, aquecidos e em boa companhia nas cabanas.",
+    "alt": "Interior de cabana com beliches de madeira, notebook aberto sobre uma mesa à esquerda, chaleira sobre caixa preta, bolsa no chão, botas de neve no centro e casaco preto com óculos de neve pendurado num beliche à direita.",
+    "credito": "Crédito: Dale T. Andersen (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  }
+]

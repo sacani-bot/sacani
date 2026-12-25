@@ -1,0 +1,137 @@
+{
+  "cartola": "ANTÁRTIDA · DADOS ABERTOS",
+  "titulo": "Cubo de dados da ESA junta 14 conjuntos sobre o gelo da Antártida e o oceano Austral, prontos para análise",
+  "linha_fina": "Coleção do EarthCODE, já usada numa maratona de programação em junho, alinha mapas de gelo, derretimento, salinidade e maré",
+  "chamada_redes": "🧊 A ESA reuniu 14 conjuntos de dados sobre o gelo da Antártida e o oceano Austral em dois cubos prontos para análise.\n🛰️ Espessura e velocidade do gelo, derretimento basal, gelo marinho, salinidade e maré, a partir de CryoSat-2, SMOS, Sentinel-1 e outras fontes.\n#Antártida #DadosAbertos #CiênciaAberta #Antarctica #OpenScience",
+  "tags_blog": [
+    "CUBO DE DADOS",
+    "ANTÁRTIDA",
+    "OCEANO AUSTRAL",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "ESA",
+    "EARTHCODE",
+    "CIÊNCIA ABERTA",
+    "DADOS ABERTOS",
+    "PRINCÍPIOS FAIR",
+    "METADADOS",
+    "DADOS PRONTOS PARA ANÁLISE",
+    "GEOZARR",
+    "POLAR SCIENCE CLUSTER",
+    "BEDMACHINE ANTARCTICA",
+    "CRYOSAT-2",
+    "SMOS",
+    "SENTINEL-1",
+    "INICIATIVA SOBRE MUDANÇAS CLIMÁTICAS",
+    "MANTO DE GELO",
+    "PLATAFORMAS DE GELO",
+    "GELO MARINHO",
+    "DERRETIMENTO BASAL",
+    "LINHA DE ATERRAMENTO",
+    "LAGOS SUBGLACIAIS",
+    "SALINIDADE DO MAR",
+    "NÍVEL DO MAR",
+    "IMBIE",
+    "OBSERVAÇÃO DA TERRA",
+    "SENSORIAMENTO REMOTO",
+    "ASTROBIOLOGY.COM"
+  ],
+  "estimativa_palavras": 5798,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "ESA/EarthCODE. Earth Science Data Collections (página sem data, consultada em 24 de dezembro de 2026)",
+      "url": "https://earthcode.esa.int/data-collections/",
+      "papel": "página para a qual o post do Astrobiology.com aponta: o que são as coleções de dados prontos para análise, o tempo poupado na preparação dos dados e a lista das coleções (cubo da Antártida e cubo do Mediterrâneo)"
+    },
+    {
+      "titulo": "ESA/EarthCODE. ESA Antarctica Datacube (página sem data, consultada em 24 de dezembro de 2026)",
+      "url": "https://earthcode.esa.int/data-collections/antarctica-cube",
+      "papel": "base factual principal: os dois cubos temáticos, grades e sistemas de coordenadas, formatos e acesso, os 14 conjuntos de origem, missões e programas de onde vêm os dados, cobertura temporal, itens ainda sem link e origem das três figuras"
+    },
+    {
+      "titulo": "Keith Cowing (ed.). Ice Planet Metadata: ESA Antarctic Datacube In EarthCODE. Astrobiology.com, 22 de dezembro de 2026",
+      "url": "https://astrobiology.com/2026/12/22/ice-planet-metadata-esa-antarctic-datacube-in-earthcode/",
+      "papel": "pauta; texto marcado como da ESA, cujas frases sobre a possível mudança de regime e a colaboração com laboratórios europeus não foram encontradas nas páginas da ESA consultadas e vão atribuídas ao texto reproduzido pelo site"
+    },
+    {
+      "titulo": "EarthCODE (2 de julho de 2026). Explore Antarctica Data with Open Resources: Dive into the Antarctica Datacube Hackathon Materials",
+      "url": "https://earthcode.esa.int/blog/polar-hackathon-polar-data",
+      "papel": "maratona de programação on-line do fim de junho de 2026, materiais abertos e cadernos Jupyter de cada conjunto"
+    },
+    {
+      "titulo": "EarthCODE (29 de julho de 2026). Polar Hackathon Success!",
+      "url": "https://earthcode.esa.int/blog/polar-hackathon-summary",
+      "papel": "balanço da maratona: 15 participantes, avaliação do cubo, debate sobre fluxos de trabalho na nuvem, interesse num cubo do Ártico, conferência do SCAR em agosto e EarthCODE Hackathon 2026 no ESRIN"
+    },
+    {
+      "titulo": "EarthCODE. ESA Science Clusters (página sem data)",
+      "url": "https://earthcode.esa.int/community/scientists/science-clusters",
+      "papel": "descrição dos grupos temáticos de ciência da ESA e do Polar Science Cluster"
+    },
+    {
+      "titulo": "EarthCODE. Página inicial (sem data)",
+      "url": "https://earthcode.esa.int/",
+      "papel": "lema da plataforma; as funções do catálogo de ciência aberta (Open Science Catalog) vêm da página de conjuntos de dados (Datasets) do mesmo site"
+    },
+    {
+      "titulo": "ESA (16 de setembro de 2026). Faster-flowing glaciers fuel decades of polar ice loss",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/faster-flowing-glaciers-fuel-decades-of-polar-ice-loss",
+      "papel": "contexto: resultados do IMBIE publicados na Scientific Data, perdas de gelo de 1979 a 2023, falas de Andrew Shepherd, Clement Albergel e Diego Fernandez, incerteza nas projeções do nível do mar e missões futuras"
+    },
+    {
+      "titulo": "ESA (3 de março de 2026). Antarctica retreat study signals future ice loss",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-1/antarctica-retreat-study-signals-future-ice-loss",
+      "papel": "contexto: estudo liderado por Eric Rignot na PNAS sobre linhas de aterramento de 1992 a 2025 e o papel da Água Profunda Circumpolar"
+    },
+    {
+      "titulo": "ESA (13 de outubro de 2023). Antarctic ice shelf demise",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-1/antarctic-ice-shelf-demise",
+      "papel": "contexto: trabalho da Universidade de Leeds na Science Advances sobre a perda de volume das plataformas de gelo e fala de Benjamin Davison"
+    },
+    {
+      "titulo": "ESA (7 de janeiro de 2026). Sentinel-1's decade of essential data over shifting ice sheets",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-1/sentinel-1-s-decade-of-essential-data-over-shifting-ice-sheets",
+      "papel": "contexto: velocidade do gelo medida pelo Sentinel-1, mapas do grupo de Jan Wuite e fala de Nuno Miranda"
+    },
+    {
+      "titulo": "ESA (9 de julho de 2026). Satellites in tandem reveal 30 years of Antarctic ice flow",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-1/satellites-in-tandem-reveal-30-years-of-antarctic-ice-flow",
+      "papel": "contexto: ERS-1 e ERS-2, linha de aterramento como ponto de ancoragem do fluxo de gelo"
+    },
+    {
+      "titulo": "ESA. ESA's ice mission (apresentação do CryoSat)",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/cryosat/esa-s-ice-mission",
+      "papel": "contexto: CryoSat-2, órbita, cobertura até 88 graus de latitude e altímetro SIRAL"
+    },
+    {
+      "titulo": "ESA. Introducing SMOS",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/smos/introducing-smos",
+      "papel": "contexto: medida da salinidade da superfície do mar e do gelo marinho fino pelo SMOS"
+    },
+    {
+      "titulo": "NASA Scientific Visualization Studio (12 de dezembro de 2019). BedMachine: A high-precision map of Antarctic ice sheet bed topography",
+      "url": "https://science.nasa.gov/svs/bedmachine-a-high-precision-map-of-antarctic-ice-sheet-bed-topography/",
+      "papel": "contexto: como foi feito o mapa do leito BedMachine Antarctica e as regiões com leito abaixo do nível do mar"
+    },
+    {
+      "titulo": "Morlighem, M. et al. (2019). Deep glacial troughs and stabilizing ridges unveiled beneath the margins of the Antarctic ice sheet. Nature Geoscience",
+      "url": "https://doi.org/10.1038/s41561-019-0510-8",
+      "papel": "artigo de referência do BedMachine Antarctica, citado pela NASA; endereço conferido, texto da revista não lido"
+    },
+    {
+      "titulo": "ESA (16 de outubro de 2026). Earth from Space: West Antarctica",
+      "url": "https://www.esa.int/media/about-us/directorates/earth-observation-programmes/copernicus/sentinel-3/antarctica-efsiow",
+      "papel": "contexto: largura do continente e data provável do máximo de gelo marinho de 2026 segundo o NSIDC"
+    },
+    {
+      "titulo": "Wilkinson, M. D. et al. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data",
+      "url": "https://doi.org/10.1038/sdata.2016.18",
+      "papel": "contexto: origem dos princípios FAIR adotados pelo EarthCODE"
+    },
+    {
+      "titulo": "Fricker, H. A. et al. (2007). An active subglacial water system in West Antarctica mapped from space. Science",
+      "url": "https://doi.org/10.1126/science.1136897",
+      "papel": "contexto: lagos subglaciais ativos detectados pelo altímetro a laser do ICESat"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "titulo_original": "Undulatory Swimming in Sand: Subsurface Locomotion of the Sandfish Lizard",
+  "autores": [
+    "Ryan D. Maladen",
+    "Yang Ding",
+    "Chen Li",
+    "Daniel I. Goldman"
+  ],
+  "instituicoes": [
+    "Interdisciplinary Bioengineering Program, Georgia Institute of Technology, Atlanta, GA, EUA (Maladen, Goldman)",
+    "School of Physics, Georgia Institute of Technology, Atlanta, GA, EUA (Ding, Li, Goldman)"
+  ],
+  "veiculo": "Science, volume 325, número 5938, páginas 314–318 (17 de julho de 2009); versão dos autores no arXiv (arXiv:2610.24934v1 [physics.bio-ph], enviada em 18 de outubro de 2026), republicada pelo Astrobiology.com em 22 de dezembro de 2026",
+  "veiculo_curto": "Science (2009)",
+  "ano": 2009,
+  "volume_paginas": "325(5938), 314–318",
+  "doi": "10.1126/science.1172490",
+  "doi_arxiv": "10.48550/arXiv.2610.24934",
+  "arxiv": "2610.24934",
+  "url_principal": "https://doi.org/10.1126/science.1172490",
+  "url_arxiv": "https://arxiv.org/abs/2610.24934",
+  "url_astrobiology": "https://astrobiology.com/2026/12/22/dune-biology-undulatory-swimming-in-sand-subsurface-locomotion-of-the-sandfish-lizard/",
+  "titulo_astrobiology": "Dune Biology: Undulatory Swimming in Sand: Subsurface Locomotion of the Sandfish Lizard",
+  "licenca": "Versão do arXiv sob a licença Creative Commons Atribuição-NãoComercial-SemDerivações 4.0 Internacional (CC BY-NC-ND 4.0): figuras reproduzidas inteiras, com crédito, sem alterações e para uso não comercial",
+  "licenca_curta": "CC BY-NC-ND 4.0 (versão do arXiv)",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "citacao_completa": "Maladen, R. D., Ding, Y., Li, C. & Goldman, D. I. (2009). Undulatory Swimming in Sand: Subsurface Locomotion of the Sandfish Lizard. Science, 325(5938), 314–318. https://doi.org/10.1126/science.1172490 (versão dos autores: arXiv:2610.24934)",
+  "n_paginas": 15,
+  "n_figuras": 7,
+  "n_figuras_detalhe": "4 figuras do texto principal (Figure 1 a Figure 4) e 3 do material suplementar (Figure S1 a Figure S3); a Tabela S1 e as equações, embora sejam imagens no PDF, não são figuras",
+  "tipo_artigo": "Artigo de pesquisa revisado por pares na Science; o PDF do arXiv é a versão depositada pelos autores, em formato próprio, com texto principal (páginas 1 a 8) e material suplementar corrigido em 5 de novembro de 2009 (páginas 9 a 15)",
+  "estagio": "Publicado, com revisão por pares, na Science em 2009; versão aberta no arXiv desde outubro de 2026",
+  "datas": {
+    "publicado_science": "2009-07-17",
+    "correcao_suplementar": "2009-11-05",
+    "arxiv_enviado": "2026-10-18",
+    "astrobiology": "2026-12-22"
+  },
+  "pmid": "19608917",
+  "financiamento": "National Science Foundation (NSF), programa Physics of Living Systems, bolsa PHY-0749991; Burroughs Wellcome Fund",
+  "material_suplementar": "Métodos, modelo de forças resistivas, equações S1 a S14, Tabela S1 e Figuras S1 a S3 incluídos no PDF do arXiv; os filmes S1 a S3 ficam no site da revista e não estão no arXiv",
+  "origem_das_figuras": "As sete figuras foram recortadas do PDF do arXiv (área exata de cada imagem embutida, renderizada a 300 dpi), inteiras e sem alterações"
+}

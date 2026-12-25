@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 5,
+    "legenda_original": "Fig. 1. (a) Evolution of the windows present at the first epoch for a long-lived (top) and a short-lived (bottom) population. At each epoch, filled circles denote windows that remain active and open circles those that have ended. (b) Normalized count covariance G(∆) for the four lifetime laws at fixed mean lifetime µ and formation rate. The symbols give the covariance at ∆ = µ.",
+    "legenda_pt": "À esquerda, um esquema: cada traço horizontal é uma janela de atividade, o período em que uma fonte consegue emitir um sinal de rádio. Das cinco janelas abertas na primeira observação, quatro seguem abertas na segunda numa população de vida longa e só uma numa de vida curta; círculos cheios indicam janela ativa, e os vazados, janela encerrada. À direita, resultado de modelo: a fração de janelas que sobrevivem entre duas observações, conforme o intervalo entre elas, para quatro leis de duração com a mesma média. As curvas quase se sobrepõem em intervalos curtos e só começam a se separar quando o intervalo se aproxima da duração média, marcada pela linha pontilhada e pelos símbolos.",
+    "alt": "Dois painéis. À esquerda, esquema com dois grupos de cinco traços horizontais pretos cortados por duas linhas verticais pontilhadas, com círculos cheios e vazados. À direita, gráfico em escala logarítmica com quatro curvas (azul contínua, laranja tracejada, verde traço-ponto e rosa pontilhada) que partem juntas do topo e descem em pontos diferentes.",
+    "credito": "Crédito: Shimabukuro (2026), preprint submetido à Publications of the Astronomical Society of Japan, arXiv:2612.34355 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 6,
+    "legenda_original": "Fig. 2. Normalized covariance of detected counts at ON fraction q = 0.1. (a) Exponential lifetimes with τc/µ = 0.1, 1, 10. (b) Four equal-mean lifetime laws with τc = µ. The ordinate is the re-detection probability of Equation (18).",
+    "legenda_pt": "Resultado de modelo para fontes que ficam ligadas 10% do tempo. O eixo vertical dá a chance de redetectar uma fonte vista na primeira visita depois de um intervalo, no eixo horizontal, medido em unidades da duração média; os dois eixos são logarítmicos. À esquerda, uma única lei de duração, a exponencial, com três tempos de correlação da emissão: quanto mais lenta a troca entre ligado e desligado, maior a redetecção. À direita, a mesma intermitência com quatro leis de duração. As diferenças têm tamanho parecido, e uma curva sozinha não revela qual efeito atua.",
+    "alt": "Dois gráficos lado a lado com eixos logarítmicos. No da esquerda, três curvas (cinza pontilhada, azul contínua e dourada tracejada) descem do topo em ritmos diferentes; no da direita, quatro curvas (azul, laranja, verde e rosa) seguem juntas e se afastam na parte direita do gráfico.",
+    "credito": "Crédito: Shimabukuro (2026), preprint submetido à Publications of the Astronomical Society of Japan, arXiv:2612.34355 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 8,
+    "legenda_original": "Fig. 3. Re-detection of populations A and B with two and three visits. Population A has exponential lifetimes of mean µ and two-state Markov emission with q = 0.1 and τc = 0.1µ. Windows in population B form at the same rate and remain ON throughout their lifetimes. Of the windows born in B, 99% have exponential lifetimes of mean µ/11 and 1% have exponential lifetimes of mean µ. (a) The two populations give the same ρ(∆) at all lags. For A, the thin gray lines show the factors entering ρ, the residual survival G(∆) (solid) and the conditional ON probability p11(∆) (dash-dot). (b) Probability of detection on the middle visit given detection at both endpoints, for visits at 0, g and 2g and complete recovery. This probability is unity for B and tends to q (dotted line) at long gaps for A. The symbols give results from simulations of individual windows, with 95% binomial confidence intervals.",
+    "legenda_pt": "Resultado de modelo, conferido por simulação (símbolos). A população A (azul) emite de forma intermitente e fica ligada 10% do tempo; a B (dourada) emite sem parar, mas mistura 99% de janelas curtas com 1% de longas. À esquerda, a chance de redetecção com duas visitas: as curvas coincidem em todos os intervalos, e as linhas cinza mostram os dois fatores de A, janela ainda aberta e fonte ainda ligada. À direita, com três visitas igualmente espaçadas, a chance de ver no meio uma fonte vista nas pontas fica em 1 para B e cai a 0,1 em A.",
+    "alt": "Dois gráficos. À esquerda, eixos logarítmicos com uma curva azul de círculos vazados e uma dourada tracejada de quadrados sobrepostas, além de duas linhas cinza finas. À direita, eixo vertical de 0 a 1: a linha dourada tracejada permanece no topo e a curva azul cai em degrau até uma linha pontilhada perto de 0,1.",
+    "credito": "Crédito: Shimabukuro (2026), preprint submetido à Publications of the Astronomical Society of Japan, arXiv:2612.34355 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 11,
+    "legenda_original": "Fig. 4. GBT L-band limits for windows that outlive the survey (nominal spacing between A-scan starts δON = 10 min, η = 0.127). (a) Probability of emission at all three samples. (b) The 95% prevalence limit for the published revisit schedule (thick) and one cadence per target (thin). At q = 0.30 and τc = 10 min, the limits are 25.4 and 28.6%, respectively. The horizontal gray dashed line marks the scalar duty-cycle limit of 8.90% at q = 0.30. (c) The same limit across q and τc for the published schedule. Gray regions admit all prevalences. Hatching marks correlation times shorter than the five-minute scan length, where switching within a scan can affect recovery. At q = 0.3, the dashed and dotted blue curves in (b) use measured A-scan starts for 996 cadences and nominal starts for the remaining 17. The dashed curve samples the emission state at each start, and the dotted curve requires emission throughout each five-minute A scan.",
+    "legenda_pt": "Limites calculados com um modelo de emissão intermitente aplicado ao calendário real do Green Bank Telescope na banda L, cujo levantamento não detectou sinal nenhum, para janelas de atividade que duram mais que todo o levantamento e eficiência de recuperação de 0,127. O eixo horizontal é o tempo de correlação da emissão, em unidades de dez minutos; a faixa hachurada marca tempos menores que a varredura de cinco minutos. Em (a), a chance de a fonte estar ligada nas três varreduras do alvo, para fontes ligadas 100%, 30% e 10% do tempo. Em (b), o limite superior de 95% para a fração de alvos com transmissor, com o calendário publicado (traço grosso) e uma só cadência nominal por alvo (fino); as curvas azuis tracejada e pontilhada usam os horários medidos, e a pontilhada exige emissão durante cada varredura inteira. Em (c), o mesmo limite conforme a fração ligada e o tempo de correlação; nas áreas cinza, nenhuma fração é excluída.",
+    "alt": "Três painéis. Os dois primeiros têm curvas azuis, laranja e pretas tracejadas sobre uma faixa hachurada à esquerda; no segundo, uma área cinza no topo traz a inscrição em inglês “No constraint” (sem restrição). O terceiro é um mapa de cores em tons de azul com curvas de nível pretas, região cinza no canto inferior esquerdo e barra de cores à direita.",
+    "credito": "Crédito: Shimabukuro (2026), preprint submetido à Publications of the Astronomical Society of Japan, arXiv:2612.34355 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 14,
+    "legenda_original": "Fig. 5. Lifetime inference across 512 simulations per scenario, with 882 targets per panel. (a) Median width of the 90% credible interval for log10 µ. (b) Mean posterior probability of the generating law (±1.96 Monte Carlo standard errors). The last design adds a panel following the schedule of Price et al. (2020).",
+    "legenda_pt": "Resultado de 512 levantamentos simulados por população, cada painel com 882 alvos. O eixo horizontal traz desenhos de observação cada vez mais completos: uma observação só, depois dois e cinco intervalos de revisita e, por fim, um painel com o calendário de Price et al. (2020). Em cima, a largura mediana do intervalo de 90% para a duração média, em dex (ordens de grandeza), que encolhe com as revisitas. Embaixo, a probabilidade média dada à lei de duração verdadeira, que fica perto de 0,25, o valor do puro acaso entre quatro leis.",
+    "alt": "Dois gráficos empilhados com quatro séries de marcadores ligados por linhas: círculos azuis, quadrados laranja, triângulos verdes e losangos rosa. No de cima, as séries descem de pouco mais de 4 até valores entre 1 e 2,5; no de baixo, ficam todas rentes a uma linha tracejada perto de 0,25.",
+    "credito": "Crédito: Shimabukuro (2026), preprint submetido à Publications of the Astronomical Society of Japan, arXiv:2612.34355 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 16,
+    "legenda_original": "Fig. 6. Lifetime-law identification from detection histories. The left column uses one snapshot and five two-epoch panels. The center (two visits) and right (three visits) use the same 12 epoch pairs and the same budget of 9696s target-epochs. Top, mean posterior probability of the generating law (±1.96 Monte Carlo standard errors). Bottom, fraction reaching 0.9 (95% Wilson intervals). For the long-lived Weibull k = 2 population at s = 10, the center and right columns use 30,000 realizations per design. The dashed line marks the 80% criterion.",
+    "legenda_pt": "Resultado de simulações. O eixo horizontal é o fator s que multiplica o número de alvos; cores e marcadores indicam a lei de duração verdadeira, e símbolos cheios e vazados, as duas distribuições a priori testadas. À esquerda e no centro, históricos de duas visitas; à direita, de três visitas, com o mesmo custo da coluna central. Em cima, a probabilidade média dada à lei correta; embaixo, a fração de levantamentos em que ela chega a 0,9, com o critério de 80% tracejado. Com três visitas e a distribuição a priori de referência, a lei Weibull k = 2 (verde) cruza o critério em s = 10; com a distribuição a priori larga, fica logo abaixo, em 79,5%.",
+    "alt": "Seis gráficos em duas linhas e três colunas, com eixo horizontal de 1 a 100. Séries de marcadores azuis, laranja, verdes e rosa, cheios e vazados, sobem da esquerda para a direita; na linha de baixo, uma linha tracejada horizontal marca 0,8. Nos painéis da direita, as curvas verdes sobem mais cedo.",
+    "credito": "Crédito: Shimabukuro (2026), preprint submetido à Publications of the Astronomical Society of Japan, arXiv:2612.34355 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 17,
+    "legenda_original": "Fig. 7. Weibull hazard direction from pair counts (left) and three-epoch histories (right). Top, mean posterior probability of increasing hazard (k > 1). Bottom, fraction assigning at least 0.95 probability to the correct direction (either direction counts as a false call for exponential lifetimes). Bars give 95% Monte Carlo (top) and Wilson (bottom) intervals.",
+    "legenda_pt": "Resultado de simulações em que a forma da lei de Weibull fica livre, para saber se o risco de término cresce ou cai com a idade das janelas. O eixo horizontal é o fator s que multiplica o número de alvos. À esquerda, só contagens de pares de duas visitas; à direita, históricos de três visitas. Em cima, a probabilidade média de o risco crescer; embaixo, a fração de levantamentos que acerta o sentido com 95% de confiança (na lei exponencial, de risco constante, qualquer sentido atribuído conta como erro). Com três visitas, o acerto chega a 80% com bem menos alvos.",
+    "alt": "Quatro gráficos em duas linhas e duas colunas, com eixo horizontal de 1 a 100. Séries de marcadores azuis, laranja, verdes e rosa; em cima, umas sobem e outras descem; embaixo, a maioria sobe até perto de 1, cruzando uma linha tracejada em 0,8, enquanto a azul fica rente a zero.",
+    "credito": "Crédito: Shimabukuro (2026), preprint submetido à Publications of the Astronomical Society of Japan, arXiv:2612.34355 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 17,
+    "legenda_original": "Fig. 8. (a) First visits and revisits at a fixed budget of 979 ABACAD visits (489.5 nominal hr). (b) Median width of the model-averaged 90% credible interval for log10 µ across 512 simulations per population and design under the baseline prior. The dashed line gives the width of the equal-tail 90% interval under the baseline prior.",
+    "legenda_pt": "Simulações com o mesmo orçamento de 979 visitas, ou 489,5 horas nominais. À esquerda, três maneiras de gastá-lo: o calendário real do arquivo (860 primeiras visitas e 119 revisitas), só alvos novos (979) ou cerca de metade dos alvos observada duas vezes (490 primeiras visitas e 489 revisitas). À direita, a largura mediana do intervalo de 90% para a duração média, em dex, em 512 simulações por população; a linha tracejada é a largura dada só pela distribuição a priori. Nas populações de vida longa, as revisitas estreitam bastante a incerteza.",
+    "alt": "Dois gráficos de barras. À esquerda, três barras empilhadas em azul-acinzentado e cinza-claro, com números brancos e pretos. À direita, quatro grupos de três barras (cinza-escura, azul e laranja) com valores escritos no topo e uma linha tracejada horizontal pouco acima de 4.",
+    "credito": "Crédito: Shimabukuro (2026), preprint submetido à Publications of the Astronomical Society of Japan, arXiv:2612.34355 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 20,
+    "legenda_original": "Fig. 9. Two visits seven days apart, each requiring three ON samples, at the GBT 95% abundance limit (η = 0.127). For long-lived windows and complete recovery in the new survey, (a) gives the maximum expected pairs per 10³ targets and (b) the minimum targets for 850 expected pairs in one panel. Hatching marks correlation times shorter than the five-minute scan length, where switching within a scan can affect recovery.",
+    "legenda_pt": "Projeção para um levantamento hipotético com duas visitas separadas por sete dias, cada uma exigindo três varreduras com a fonte ligada, na abundância máxima que o resultado nulo do Green Bank Telescope ainda permite, para janelas de vida longa e recuperação completa no novo levantamento; não há detecção nenhuma. O eixo horizontal é o tempo de correlação da emissão, em unidades de dez minutos. À esquerda, o número máximo de pares redetectados por mil alvos, conforme a fração do tempo ligada. À direita, o número mínimo de alvos num único painel para reunir 850 pares, para fontes ligadas 100%, 30% e 10% do tempo; linhas cinza marcam tamanhos de levantamentos já feitos.",
+    "alt": "Dois painéis. À esquerda, mapa de cores do branco ao azul-escuro com curvas de nível pretas rotuladas 1, 3, 10 e 20 e faixa hachurada à esquerda. À direita, gráfico logarítmico com uma linha preta tracejada horizontal, uma curva azul e uma laranja traço-ponto que descem em degraus, e três linhas cinza horizontais com rótulos.",
+    "credito": "Crédito: Shimabukuro (2026), preprint submetido à Publications of the Astronomical Society of Japan, arXiv:2612.34355 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 22,
+    "legenda_original": "Fig. 10. A window of age a at the first visit contributes to the covariance of the counts at both visits if its lifetime exceeds a + ∆.",
+    "legenda_pt": "Esquema da linha do tempo de uma janela de atividade (em azul) que nasceu num pequeno intervalo (em laranja) e tem idade a na primeira observação, feita no instante t. A janela só entra nas duas contagens, em t e em t + Δ, se sua duração total passar de a + Δ. Somando as contribuições de todas as idades possíveis, chega-se ao número médio de janelas vistas nas duas observações, a grandeza que liga as revisitas à distribuição de durações.",
+    "alt": "Diagrama de linha do tempo horizontal com seta para a direita. Um retângulo laranja à esquerda, seguido de uma barra azul grossa com dois círculos azuis; linhas verticais tracejadas cinza, duas setas horizontais pretas abaixo e uma caixa cinza com texto na parte inferior.",
+    "credito": "Crédito: Shimabukuro (2026), preprint submetido à Publications of the Astronomical Society of Japan, arXiv:2612.34355 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 26,
+    "legenda_original": "Fig. 11. Parameter posteriors for the four lifetime laws fitted to one realization of the long-lived Weibull k = 2 population at s = 10 under the baseline prior. The realization with the median posterior probability for the generating law is shown. The correlation time (upper panels) and the ON fraction (lower panels) are plotted as functions of the mean lifetime. The dotted lines represent the generating values. Each panel title gives the posterior probability of the fitted law.",
+    "legenda_pt": "Resultado de um levantamento simulado da população longa de corte abrupto, gerada com a lei Weibull k = 2, com dez vezes os 882 alvos por painel e a distribuição a priori de referência; foi escolhido o levantamento mediano quanto à probabilidade dada à lei verdadeira. Cada coluna mostra o ajuste de uma das quatro leis de duração, com a probabilidade posterior no título. O eixo horizontal é a duração média, em escala logarítmica de dias; em cima, o tempo de correlação, e embaixo, a fração do tempo ligada. As manchas coloridas indicam os valores compatíveis com os dados, e as linhas pontilhadas, os valores verdadeiros. As leis erradas explicam os mesmos dados ao ajustar a intermitência e a duração média.",
+    "alt": "Oito pequenos gráficos em duas linhas e quatro colunas, quase todos em branco, com manchas estreitas coloridas (azul, laranja, verde e rosa) perto do lado direito e linhas pontilhadas cinza horizontais e verticais.",
+    "credito": "Crédito: Shimabukuro (2026), preprint submetido à Publications of the Astronomical Society of Japan, arXiv:2612.34355 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 28,
+    "legenda_original": "Fig. 12. Identification of the lifetime law from pair counts at five lags with q and τc fitted (left) or fixed (center). The right panels use three-epoch histories with both emission parameters fitted. The long-lived Weibull k = 2 points at s = 10 in the right column use 30,000 realizations. Rows and symbols are as in Figure 6.",
+    "legenda_pt": "Resultado de simulações. O eixo horizontal é o fator s que multiplica o número de alvos; cores indicam a lei de duração verdadeira, e símbolos cheios e vazados, as duas distribuições a priori. À esquerda, contagens de pares em cinco intervalos com a intermitência ajustada; no centro, com a intermitência conhecida de antemão; à direita, três visitas com a intermitência ajustada. Em cima, a probabilidade média da lei correta; embaixo, a fração de acertos, com o critério de 80% tracejado. Praticamente ao mesmo custo, três visitas sem saber a intermitência rendem tanto ou mais que pares com ela conhecida.",
+    "alt": "Seis gráficos em duas linhas e três colunas, com eixo horizontal de 1 a 100. Séries de marcadores azuis, laranja, verdes e rosa, cheios e vazados, sobem da esquerda para a direita; na linha de baixo, uma linha tracejada horizontal marca 0,8.",
+    "credito": "Crédito: Shimabukuro (2026), preprint submetido à Publications of the Astronomical Society of Japan, arXiv:2612.34355 · CC BY 4.0"
+  }
+]

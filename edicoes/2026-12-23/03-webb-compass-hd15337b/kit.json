@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "JAMES WEBB",
+    "JWST",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "NIRSPEC",
+    "G395H",
+    "COMPASS",
+    "HD 15337 B",
+    "HD 15337 C",
+    "TOI-402",
+    "SUPERTERRA",
+    "SUBNETUNO",
+    "EXOPLANETAS",
+    "ATMOSFERA DE EXOPLANETAS",
+    "ESPECTROSCOPIA DE TRANSMISSÃO",
+    "VALE DE RAIOS",
+    "METALICIDADE",
+    "ESCAPE ATMOSFÉRICO",
+    "FOTOEVAPORAÇÃO",
+    "MUNDO DE VAPOR",
+    "ROCHA NUA",
+    "ANÃ LARANJA",
+    "TESS",
+    "NASA",
+    "UNIVERSIDADE DA CALIFÓRNIA EM SANTA CRUZ",
+    "STSCI",
+    "THE ASTRONOMICAL JOURNAL",
+    "ASTROBIOLOGIA",
+    "TOI-421 B",
+    "DIÓXIDO DE CARBONO",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 O James Webb mirou uma superterra escaldante a 146 anos-luz e encontrou uma linha reta: nenhum sinal de gás no espectro do planeta.",
+    "manchete": "🚨 JAMES WEBB VÊ ESPECTRO PLANO NA SUPERTERRA HD 15337 B, E SOBRAM TRÊS CENÁRIOS PARA ESSE MUNDO ESCALDANTE 🚨",
+    "paragrafos": [
+      "🪐 O vídeo mostra HD 15337 b, superterra com 1,77 vez o raio da Terra e 6,5 massas terrestres, que dá uma volta numa anã laranja a cada 4,76 dias, com temperatura de equilíbrio de 1.006 kelvins. 🔥",
+      "🔭 Você vai ver como o James Webb acompanhou a passagem do planeta diante da estrela, em julho de 2023, com o espectrógrafo NIRSpec, e por que o espectro saiu plano, sem a marca de nenhum gás.",
+      "🧪 O vídeo explica os três cenários que dados e modelos deixam de pé, um resto de gás primordial muito pesado, um mundo de vapor ou rocha nua, e como a razão entre carbono e oxigênio pode ajudar a desempatar. 🌍"
+    ],
+    "hashtags": [
+      "#JamesWebb",
+      "#Exoplanetas",
+      "#Superterra",
+      "#HD15337b",
+      "#COMPASS",
+      "#Astronomia",
+      "#Astrobiologia",
+      "#NASA",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "HD 15337 b: Webb vê espectro 'reto como régua' em superterra, diz estudo",
+    "alternativos": [
+      "Superterra HD 15337 b não mostra sinal de gás no espectro do James Webb",
+      "Espectro plano do James Webb deixa três cenários para HD 15337 b"
+    ],
+    "linha_fina": "Último alvo do programa COMPASS, a superterra quente não mostra sinal de gás, e dados e modelos deixam três cenários: resto de gás primordial pesado, mundo de vapor ou rocha nua.",
+    "meta_descricao": "HD 15337 b: o James Webb obteve um espectro plano da superterra quente, e dados e modelos excluem hoje uma atmosfera leve, rica em hidrogênio.",
+    "slug": "hd-15337-b-james-webb-espectro-plano-superterra",
+    "palavra_chave": "HD 15337 b",
+    "secundarias": [
+      "James Webb",
+      "superterra",
+      "espectroscopia de transmissão",
+      "vale de raios"
+    ],
+    "contagem_palavras": 827,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um planeta rochoso escuro visto em silhueta diante de uma grande estrela alaranjada, com um anel finíssimo e quase transparente de luz filtrada contornando a borda do planeta e um campo de estrelas ao fundo, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, o telescópio espacial James Webb, com o espelho dourado de segmentos hexagonais e o para-sol em camadas, no espaço escuro, apontado para uma estrela alaranjada distante, com um feixe tênue de luz estelar se abrindo em faixas de cor estilizadas ao lado do telescópio, sem pessoas.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a superterra vista do espaço, com o lado iluminado de rocha escura voltado para uma estrela laranja enorme e uma cauda tênue e azulada de gás escapando do planeta no sentido oposto ao da estrela, soprada pela radiação estelar, sem pessoas.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

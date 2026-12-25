@@ -1,0 +1,162 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. Median time stamp of the raw data (after flagging and replacing dead pixels using ExoTiC-JEDI) of the transit of HD 15337 b taken with JWST NIRSpec/G395H as part of the COMPASS program with (a) NRS1 on the top and (b) NRS2 on the bottom (b). NRS1 has pixels 0-500 removed because they do not include the trace, as well as the last five x-pixels as they are dead. NRS2 also has the first and last five x-pixels removed.",
+    "legenda_pt": "Imagem bruta do espectro da estrela HD 15337 nos dois detectores do NIRSpec, no instante mediano da observação do trânsito: em cima, o NRS1; embaixo, o NRS2. Não é uma foto do planeta. A faixa curva e brilhante é a luz da estrela decomposta em comprimentos de onda ao longo do eixo horizontal, medido em pixels; a curvatura vem do próprio instrumento. Colunas sem o rastro do espectro e colunas de pixels mortos foram retiradas.",
+    "alt": "Dois painéis empilhados, rotulados (a) e (b), com fundo vinho escuro. Em cada um, uma faixa clara e curva atravessa a imagem da esquerda para a direita: no de cima ela desce suavemente; no de baixo, sobe em arco. Eixos em pixels.",
+    "credito": "Crédito: Gagnebin et al. (2026), The Astronomical Journal, arXiv:2612.35361 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2. The white light curves with the results from ExoTiC-JEDI in the top row in teal and Eureka! in the bottom row in pink. For both reductions, we have trimmed out the initial 500 time stamps (shown in the plots above in gray), which we find to contain instrument settling. For the Eureka! reduction, we include the shifts in the x- and y-position of the trace in our model, which are not included in the ExoTiC-JEDI modeling. In all plots, NRS1 is in the lighter color and NRS2 is in the darker color. The plots in the left column are the white light curves as well as the median best-fit quadratic light-curve model in black. The plots in the right column show the residuals of the data with respect to the model, with zero difference shown as a horizontal black line. Each plot had the data offset vertically for clarity. Binned versions of the white light curves are also shown in a darker color for NRS1 and a lighter color for NRS2 for both reductions. We attribute the slope in the NRS1 as well as the different shapes of the light curves to instrumental systematics and not astrophysical effects.",
+    "legenda_pt": "Curvas de luz brancas do trânsito, que somam todas as cores captadas por cada detector, nas reduções ExoTiC-JEDI (verde-água, em cima) e Eureka! (rosa, embaixo), com o modelo de sistemática quadrático em preto. Em cada painel, a curva superior é o NRS1 e a inferior, o NRS2; o degrau de cerca de 2,5 horas é a passagem do planeta. A inclinação do NRS1 é atribuída ao instrumento. À direita, os resíduos e seus histogramas. Os pontos cinza iniciais, do período de acomodação do instrumento, foram descartados.",
+    "alt": "Grade de quatro gráficos. À esquerda, nuvens densas de pontos verde-água (em cima) e rosa (embaixo) formam duas faixas cada, com um degrau rebaixado no meio e uma curva preta sobreposta; a faixa superior de cada painel desce da esquerda para a direita. À direita, faixas horizontais de pontos com histogramas na borda.",
+    "credito": "Crédito: Gagnebin et al. (2026), The Astronomical Journal, arXiv:2612.35361 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 6,
+    "legenda_original": "Figure 3. The same as Figure 2, with the linear best-fit model shown in black instead of the quadratic model and without binning shown.",
+    "legenda_pt": "Os mesmos dados da figura anterior, agora com o modelo de sistemática linear, uma reta inclinada somada ao trânsito, desenhado em preto. A comparação mostra por que a escolha pesa: no NRS1, a reta acompanha mal a curvatura da linha de base e deixa o fluxo logo antes da passagem do planeta mais alto em relação ao fundo do trânsito, o que aumenta a profundidade medida. Os resíduos à direita guardam mais estrutura do que no ajuste quadrático.",
+    "alt": "Grade de quatro gráficos semelhante à anterior: faixas de pontos verde-água e rosa com um degrau rebaixado no meio e, sobreposta, uma linha preta formada por segmentos retos; à direita, faixas horizontais de resíduos com histogramas na borda.",
+    "credito": "Crédito: Gagnebin et al. (2026), The Astronomical Journal, arXiv:2612.35361 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 7,
+    "legenda_original": "Figure 4. RMS of the white light-curve residuals as the bin size increases. The top row is from the ExoTiC-JEDI reduction with NRS1 in the lighter turquoise and NRS2 in the darker teal. The bottom row shows the Eureka! reduction with NRS1 in lighter pink and NRS2 in darker pink. For all plots, the black line represents what we would expect from gaussian noise. The left column is from the linear systematics model in the white light curve and the right column is from the quadratic systematics model.",
+    "legenda_pt": "Teste do ruído: quanto cai a dispersão (RMS) dos resíduos quando os pontos da curva de luz são agrupados em blocos cada vez maiores, com o número de pontos por bloco no eixo horizontal, em escala logarítmica. As retas pretas mostram a queda esperada para ruído puramente aleatório; as curvas coloridas, os dados do NRS1 (tom claro) e do NRS2 (tom escuro). Em cima, ExoTiC-JEDI; embaixo, Eureka!; à esquerda, modelo linear; à direita, quadrático. Curvas acima das retas indicam ruído correlacionado no tempo.",
+    "alt": "Quatro gráficos em escala logarítmica dupla. Em cada um, duas retas pretas paralelas descem da esquerda para a direita, e duas curvas coloridas, verde-água em cima e rosa embaixo, começam junto delas e descem mais devagar, ficando acima das retas e cada vez mais ruidosas à direita.",
+    "credito": "Crédito: Gagnebin et al. (2026), The Astronomical Journal, arXiv:2612.35361 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 8,
+    "legenda_original": "Figure 5. Corner plot of the sampled posteriors for the quadratic systematics model for ExoTiC-JEDI with the median best-fit value provided. NRS1 is shown in teal and NRS2 in pink.",
+    "legenda_pt": "Gráfico de canto com as distribuições de probabilidade de quatro parâmetros do trânsito no ajuste quadrático da redução ExoTiC-JEDI: instante central (T0), semieixo maior da órbita medido em raios da estrela (a/R*), excentricidade (e) e argumento do periastro (ω). Na diagonal ficam os histogramas de cada parâmetro; fora dela, as nuvens de pontos que revelam correlações entre pares, com o NRS1 em verde-água e o NRS2 em rosa. A excentricidade apenas repete a informação prévia, e ω fica sem restrição.",
+    "alt": "Gráfico triangular de painéis: na diagonal, histogramas em verde-água e rosa; abaixo dela, nuvens de pontos com contornos sobrepostos nas duas cores. Uma legenda à direita identifica NRS1 e NRS2.",
+    "credito": "Crédito: Gagnebin et al. (2026), The Astronomical Journal, arXiv:2612.35361 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 10,
+    "legenda_original": "Figure 6. White light curve models for NRS1 (top left) and NRS2 (bottom left) for the ExoTiC-JEDI reduction. The linear model is shown in dark teal for both NRS1 and NRS2 with the quadratic model plotted in pink, the model using a Gaussian Process (GP) with a linear systematics model in green, and a GP with a quadratic systematics model in purple. The right panels show the residuals for each of the 4 models on the left, again with NRS1 on top and NRS2 on the bottom with the linear baseline model in dark teal, the quadratic baseline model in pink, the GP model with a linear systematics model in green, and the GP model with a quadratic systematics model in purple.",
+    "legenda_pt": "Quatro modelos ajustados às curvas de luz brancas da redução ExoTiC-JEDI, com o NRS1 em cima e o NRS2 embaixo (pontos cinza agrupados): reta (verde-escuro), curva quadrática (rosa) e essas mesmas duas versões combinadas a um processo gaussiano (verde e roxo), técnica estatística que acompanha as ondulações do ruído. À direita, os resíduos de cada modelo, deslocados na vertical para não se sobreporem. Absorver as ondulações praticamente não altera os parâmetros do planeta.",
+    "alt": "Quatro gráficos. À esquerda, pontos cinza com quatro curvas coloridas sobrepostas (verde-escuro, rosa, verde e roxo) que mostram uma queda em degrau no centro; em cima, a linha de base desce para a direita, embaixo é horizontal. À direita, quatro faixas horizontais de pontos coloridos empilhadas.",
+    "credito": "Crédito: Gagnebin et al. (2026), The Astronomical Journal, arXiv:2612.35361 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 11,
+    "legenda_original": "Figure 7. All best fit planetary parameters plotted together for NRS1 and NRS2 with the linear and quadratic out-of-transit baseline models, as well as both of the GP models. The values for NRS1 and NRS2 are plotted at the same x-value with NRS1 in black and NRS2 in turquoise. The linear GP model is plotted as a circle, the quadratic GP model as a triangle, the linear model as a diamond, the quadratic model as a square, and the literature value as a pink pentagon.",
+    "legenda_pt": "Comparação dos seis parâmetros do trânsito (razão entre os raios do planeta e da estrela, excentricidade, inclinação, a/R*, ω e instante central T0) obtidos com quatro modelos: processo gaussiano linear (círculo), processo gaussiano quadrático (triângulo), linear (losango) e quadrático (quadrado), em preto para o NRS1 e em turquesa para o NRS2. O pentágono rosa é o valor publicado antes. A maior divergência está na razão de raios do NRS1, que muda conforme o modelo de sistemática.",
+    "alt": "Seis gráficos de pontos com barras de erro verticais, em duas fileiras, com marcadores pretos e turquesa (círculos, triângulos, losangos e quadrados) e um pentágono rosa à direita de cada painel; eixo horizontal numerado de 0 a 4.",
+    "credito": "Crédito: Gagnebin et al. (2026), The Astronomical Journal, arXiv:2612.35361 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 13,
+    "legenda_original": "Figure 8. The transmission spectrum for both the ExoTiC-JEDI (in teal) and Eureka! (in pink) reductions. Both (a) and (b) have the spectrum on top and the errors on the bottom with the predicted errors from PandExo in black diamonds. Resulting spectra are from (a) the linear white light curve fits and (b) the quadratic fits, both in ppm. There is good agreement between the ExoTiC-JEDI and Eureka! spectra for both fitting regimes. The linear fit results in a slightly higher overall value for (Rp/R∗)² in NRS1 as well as lower errors for both NRS1 and NRS2. Both of these are a direct result of how the two models fit the data.",
+    "legenda_pt": "O espectro de transmissão de HD 15337 b: profundidade do trânsito, em partes por milhão, em função do comprimento de onda, nas reduções ExoTiC-JEDI (círculos verde-água) e Eureka! (estrelas rosa). Em cima, com o modelo de sistemática linear; embaixo, com o quadrático. Sob cada espectro, as barras de erro de cada faixa comparadas às previstas pelo simulador PandExo (losangos escuros). A lacuna perto de 3,7 micrômetros separa os dois detectores, e as duas reduções concordam entre si.",
+    "alt": "Dois blocos empilhados, (a) e (b), cada um com dois gráficos. No de cima de cada bloco, pontos verde-água e estrelas rosa com barras de erro espalhados em torno de uma faixa horizontal, com uma lacuna perto do meio. No de baixo, pontos que sobem da esquerda para a direita, com losangos escuros logo abaixo.",
+    "credito": "Crédito: Gagnebin et al. (2026), The Astronomical Journal, arXiv:2612.35361 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 15,
+    "legenda_original": "Figure 9. The transmission spectra shown in Figure 8 for the ExoTiC-JEDI (top panel) and Eureka! (bottom panel) reductions with the spectrum from the linear light-curve fit in teal circles for ExoTiC-JEDI and pink stars for Eureka! and the quadratic light curve fit in transparent teal diamonds for ExoTiC-JEDI and transparent pink diamonds for Eureka!",
+    "legenda_pt": "Os mesmos espectros da figura anterior, sobrepostos para comparar os dois modelos de sistemática: em cima, a redução ExoTiC-JEDI (círculos para o linear, losangos claros para o quadrático); embaixo, a Eureka! (estrelas para o linear, losangos claros para o quadrático). No NRS1, à esquerda da lacuna, o ajuste quadrático rebaixa a profundidade em cerca de 90 ppm; no NRS2, à direita, as duas versões quase coincidem. A escolha do modelo pesa mais do que a do programa de redução.",
+    "alt": "Dois gráficos empilhados de pontos com barras de erro: em cima, círculos verde-água escuros e losangos verde-água claros; embaixo, estrelas rosa fortes e losangos rosa claros. Há uma lacuna vertical perto do meio, e à esquerda dela os losangos ficam abaixo dos outros marcadores.",
+    "credito": "Crédito: Gagnebin et al. (2026), The Astronomical Journal, arXiv:2612.35361 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 16,
+    "legenda_original": "Figure 10. Results of the nonphysical model fits for both data reduction pipelines and types of fits (linear versus quadratic). Colored lines indicate the median fit for each of the tested models. The shaded colored bands show 3σ intervals for each corresponding fit. Both data reduction and fitting type require an offset between NRS1 and NRS2 to fit the data but do not require any additional model complexity.",
+    "legenda_pt": "Modelos sem significado físico ajustados aos espectros, nas duas reduções (colunas) e nos dois modelos de sistemática (linhas): um degrau entre os detectores (amarelo) e o mesmo degrau com uma feição gaussiana no NRS1 (laranja) ou no NRS2 (azul). Os pontos cinza são os dados; as linhas, o melhor ajuste de cada modelo; as faixas, o intervalo de 3 sigmas. O degrau basta para descrever os dados, para baixo no caso linear e para cima no quadrático.",
+    "alt": "Quatro gráficos com pontos cinza em forma de x e barras de erro. Sobre eles, faixas coloridas amarela, laranja e azul formam um degrau: nos dois de cima, a faixa desce perto do meio; nos dois de baixo, sobe. Há picos estreitos azuis e laranja nas faixas.",
+    "credito": "Crédito: Gagnebin et al. (2026), The Astronomical Journal, arXiv:2612.35361 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 17,
+    "legenda_original": "Figure 11. Results showing what atmospheric metallicities for HD 15337 b can be reasonably ruled out at what sigma-confidence levels, using a solar C/O ratio. Models above the 3σ horizontal dashed reference line can be ruled out by the data. The top panel shows the difference between data pipelines and systematic models with a cloud top pressure fixed at 10⁻² bar. When a quadratic systematic model is used to fit the data, the atmosphere is unconstrained at the 3σ level. The bottom panel shows the effect of different opaque pressure levels for the ExoTiC-JEDI linear systematic model. As discussed in §7.2, the vertical black dashed line that appears in both figures is the minimum atmospheric metallicity permitted by atmospheric escape models (i.e., metallicities to the right of the line are allowed).",
+    "legenda_pt": "Quanto os dados descartam atmosferas de cada metalicidade (eixo de baixo, em vezes a solar; eixo de cima, peso molecular médio). Curvas acima da linha tracejada horizontal, de 3 sigmas, indicam cenários descartados. Em cima, as duas reduções: com o modelo linear (traço cheio), a faixa de cerca de 10 a 55 vezes a solar ultrapassa a linha; com o quadrático (tracejado), nada é descartado. Embaixo, nuvens opacas em quatro níveis de pressão (ExoTiC-JEDI, modelo linear). A linha vertical tracejada marca a metalicidade mínima admitida pelos modelos de escape.",
+    "alt": "Dois gráficos empilhados, (a) e (b), com curvas em forma de sino sobre um eixo horizontal logarítmico, uma linha tracejada horizontal fina e uma linha tracejada vertical grossa preta. Em cima, curvas verde-água e rosa, cheias e tracejadas; embaixo, quatro curvas em tons de azul e verde-claro de alturas diferentes.",
+    "credito": "Crédito: Gagnebin et al. (2026), The Astronomical Journal, arXiv:2612.35361 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 18,
+    "legenda_original": "Figure 12. Representative spectra at different metallicities are shown with the spectrum produced by the ExoTiC-JEDI data reduction and the linear systematics model. All spectra shown are computed at solar C/O with no observable cloud deck. The data have been adjusted to account for the offset using the results shown in Table 7. The reduced χ²/N are shown for reference.",
+    "legenda_pt": "O espectro de HD 15337 b (pontos cinza, redução ExoTiC-JEDI com modelo linear, já corrigido do desnível entre detectores) diante de espectros simulados sem nuvens para atmosferas de 1, 10, 250 e 1.000 vezes a metalicidade solar. A curva de 10 vezes a solar (laranja) prevê uma elevação perto de 4,3 micrômetros, a banda do dióxido de carbono, que os dados não mostram, e tem o pior ajuste (qui-quadrado reduzido de 1,5). As curvas mais achatadas, de 250 e 1.000 vezes, ajustam-se melhor (1,2 e 1,1).",
+    "alt": "Gráfico largo com pontos cinza e barras de erro espalhados horizontalmente e quatro curvas coloridas (azul, laranja, amarela e rosa) sobrepostas; a curva laranja forma uma elevação larga à direita do centro. Legenda em uma faixa acima do gráfico.",
+    "credito": "Crédito: Gagnebin et al. (2026), The Astronomical Journal, arXiv:2612.35361 · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 20,
+    "legenda_original": "Figure 13. Mass-radius diagram of exoplanets from the NASA Exoplanet Archive as of 2025 June 13. Our planet selection for this plot follows the selection criteria listed by Akana Murphy et al. (2023), namely that they have > 50% fractional precision on mass and 15% fractional precision on radius. We also only include planets that have measured masses, radii, and errors for both values. The top plot has composition curves for H2-He dominant atmospheres from Lopez & Fortney (2014), and the bottom plot has composition curves for irradiated ocean planets from Aguichine et al. (2021). We have marked the COMPASS planets by keeping them fully opaque while setting the other targets to be semi-transparent. We further highlight HD 15337 b and c by plotting them as stars, with HD 15337 b also having a black border around the star. The error on mass and radius for HD 15337 b are relatively small, and are fully behind the marker. Additionally, the upper bound for radius of HD 15337 c is also behind the marker.",
+    "legenda_pt": "Diagrama massa-raio de exoplanetas pequenos com massa e raio medidos (NASA Exoplanet Archive, junho de 2025); a cor indica a temperatura. Os planetas do COMPASS aparecem opacos, e as estrelas marcam HD 15337 b (contorno preto) e HD 15337 c. As curvas indicam composições: em cima, núcleo tipo Terra com envelopes de hidrogênio e hélio de 0,01% a 5% da massa; embaixo, planetas com 3,4% a 50% da massa em água. A curva verde é a de um planeta tipo Terra; HD 15337 b fica pouco acima dela, junto das curvas de 0,01% de hidrogênio e hélio e de 3,4% de água.",
+    "alt": "Dois gráficos empilhados de raio contra massa, com eixo horizontal logarítmico, muitos pontos rosados semitransparentes com barras de erro, alguns círculos opacos com contorno, duas estrelas em destaque, curvas coloridas finas que sobem para a direita e uma barra de cor do branco ao vinho à direita.",
+    "credito": "Crédito: Gagnebin et al. (2026), The Astronomical Journal, arXiv:2612.35361 · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 22,
+    "legenda_original": "Figure 14. Atmospheric escape modeling results. The top panels show how the envelope radius changes with time and the bottom panels show how the hydrogen/helium mass fraction changes with time as the envelope escapes. The left panels show models assuming solar metallicity, with the final planetary mass varied within the observational uncertainty. The evolution of a planet whose final mass equals the best-fit value from Rosário et al. (2024) is shown in teal (the center line), the lower-bound of the mass in a lighter teal (the leftmost line at the bottom of the plot) and the upper-bound mass in gray (the rightmost line at the bottom of the plot). The right panels vary the atmospheric metallicity while fixing the final planetary mass to the best-fit observed value. Four atmospheric metallicities are considered – 50×, 55×, 100×, and 300× solar – with the result that a 50 × solar atmosphere would be lost by 5.7 Gyr (the lower 1-σ bound on the stellar age), while ≥ 55 × solar atmospheres could persist. As such, our modeling suggests that HD 15337 b cannot retain a primordial atmosphere that has a metallicity ≤ 50 × solar.",
+    "legenda_pt": "Simulações da perda do envelope primordial de hidrogênio e hélio ao longo do tempo (eixo horizontal, em anos, escala logarítmica). Em cima, o raio óptico do planeta; embaixo, a fração da massa em gás. À esquerda, metalicidade solar e três massas dentro da incerteza: o envelope desaparece entre cerca de 0,3 e 0,9 bilhão de anos. À direita, massa fixa e metalicidades de 50 a 300 vezes a solar: com 50 vezes, o gás acaba antes de 5,7 bilhões de anos; com 55 vezes ou mais, resiste. A linha tracejada marca o raio do núcleo de rocha e ferro.",
+    "alt": "Quatro gráficos com eixo horizontal logarítmico de idade. Em cima, curvas que descem de valores altos e caem quase na vertical sobre uma linha tracejada horizontal; à direita, curvas rosa em vários tons. Embaixo, curvas da fração de gás que ficam planas e depois despencam, algumas antes do fim do eixo.",
+    "credito": "Crédito: Gagnebin et al. (2026), The Astronomical Journal, arXiv:2612.35361 · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure 15",
+    "pagina": 23,
+    "legenda_original": "Figure 15. Evolutionary tracks for model planets with different initial conditions. Adopting the fiducial G16 initial envelope mass fraction from planet formation models, the planet is largely resistant to atmospheric escape and retains a large radius after 5 Gyr of evolution (pink). In contrast, reproducing the observed radius requires significantly smaller initial and present-day envelope mass fractions (cyan).",
+    "legenda_pt": "Duas histórias simuladas para HD 15337 b com atmosfera de 300 vezes a metalicidade solar. Em rosa, o envelope inicial previsto por modelos de formação (prescrição G16): ele quase não escapa, e o planeta terminaria bem maior do que o observado. Em verde-água, um envelope inicial de 1,5% da massa, que encolhe até cerca de 0,03% e reproduz o raio medido (ponto preto com barras de erro). Em cima, o raio ao longo do tempo; embaixo, a fração da massa em gás. A linha tracejada marca o raio do núcleo de rocha e ferro.",
+    "alt": "Dois gráficos empilhados com eixo horizontal logarítmico. Em cima, uma curva rosa desce de cerca de 5 e se estabiliza acima de 2, e uma curva verde-água desce mais baixo até encontrar um ponto preto com barras de erro, acima de uma linha tracejada. Embaixo, a curva rosa é quase plana e alta, e a verde-água, mais baixa, cai no fim.",
+    "credito": "Crédito: Gagnebin et al. (2026), The Astronomical Journal, arXiv:2612.35361 · CC BY 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure 16",
+    "pagina": 25,
+    "legenda_original": "Figure 16. Autocorrelation plots of the linear and quadratic residuals for NRS1 and NRS2 from the ExoTiC-JEDI reduction. There is no strong periodic signal present in NRS1 or NRS2 for both the linear and quadratic systematic models, indicating that there is no signal that is strongly present above the noise floor of the data. The structure is also different between NRS1 and NRS2, again for both models, indicating that any present structure in the white light curves is not correlated between the two detectors. The Eureka! reductions — not shown here — have similar autocorrelation plots, also indicating that the data is not correlated between detectors.",
+    "legenda_pt": "Autocorrelação dos resíduos das curvas de luz na redução ExoTiC-JEDI, medida de quanto o ruído em um instante se parece com o ruído algum tempo depois; o eixo horizontal é essa defasagem, em horas. Em cima, modelo linear; embaixo, quadrático; à esquerda, NRS1; à direita, NRS2. O NRS1 com modelo linear guarda estrutura nas primeiras horas, e os padrões dos dois detectores não coincidem, o que, para os autores, indica que as ondulações não vêm da estrela e provavelmente se devem ao instrumento.",
+    "alt": "Quatro gráficos de linha verde-água ruidosa em torno de zero, com linhas horizontais cinza cheias e tracejadas. No primeiro, a curva começa alta, desce abaixo de zero e oscila; nos demais, fica próxima de zero com um pico curto no início.",
+    "credito": "Crédito: Gagnebin et al. (2026), The Astronomical Journal, arXiv:2612.35361 · CC BY 4.0"
+  }
+]

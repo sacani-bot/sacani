@@ -1,0 +1,232 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 4,
+    "legenda_original": "Figure 1. Simulated planet population in radius-period space, sampled from the SAG13 double power-law occurrence rate model. Red horizontal lines mark the adopted radius range (0.5-3.4 R⊕), and blue vertical lines denote the period range (0.03-10 yr). Green circles represent the 24 exo-Earths in the sample (HZ planets with R ∈ (0.8, 1.4) R⊕). The increasing planet density toward longer periods and smaller radii reflects the positive period slope (β) and negative radius slope (α) of the SAG13 occurrence rate model.",
+    "legenda_pt": "População de planetas sorteada por computador para as 98 estrelas do levantamento simulado, segundo o modelo SAG13. Cada ponto azul é um planeta, posicionado pelo período orbital (eixo horizontal, em anos, escala logarítmica) e pelo raio (eixo vertical, em raios terrestres). As linhas tracejadas vermelhas e azuis delimitam as faixas sorteadas, de 0,5 a 3,4 raios terrestres e de 0,03 a 10 anos. Os 24 círculos verdes são as exo-Terras da amostra: planetas de 0,8 a 1,4 raio terrestre com a órbita inteira na zona habitável.",
+    "alt": "Gráfico de dispersão com centenas de pequenos pontos azuis sobre fundo branco e eixo horizontal logarítmico; duas linhas tracejadas vermelhas horizontais e duas azuis verticais formam um retângulo; cerca de duas dezenas de círculos verdes maiores, com contorno preto, ficam perto do valor 1 no eixo vertical.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 9,
+    "legenda_original": "Figure 2. 2000 draws from the orbital posteriors across eight epochs for the uniform (top) and adaptive (bottom) cadence strategies, shown for a large planet on a circular, face-on orbit (Rp = 3.4 R⊕, P = 1 yr, e = 0, i = 8.1°, M⋆ = 1.08 M⊙; true orbit shown in thick red). Red points mark the most recent observation, blue points previous epochs. The text shows whether the current epoch was a detection, and what the current HZ confidence is (Equation 6). Green and gray curves denote HZ-consistent and inconsistent orbital posteriors respectively. The planet is detectable at all times, so both cadences rapidly achieve classification and converge on the orbit. For bright, continuously visible planets, adaptive scheduling offers no significant advantage over uniform spacing.",
+    "legenda_pt": "O mais simples dos três exemplos simulados em torno da estrela HD 72905: um planeta de 3,4 raios terrestres em órbita circular de um ano, vista quase de frente. Cada quadro mostra 2.000 órbitas compatíveis com as medidas até aquela visita, verdes se ficam na zona habitável e cinzentas se não ficam; a órbita verdadeira é a curva vermelha grossa, o ponto vermelho é a medida mais recente e os azuis, as anteriores. Em cima, visitas a intervalos fixos; embaixo, a cadência adaptativa. Com o planeta sempre visível, as duas convergem igualmente rápido.",
+    "alt": "Duas grades de oito quadros, uma sob o título Uniform Cadence e outra sob Adaptive Cadence; em cada quadro, um emaranhado de elipses verdes e cinzentas em volta de um círculo vermelho grosso, largo e difuso nos primeiros quadros e reduzido a um anel fino com pontos azuis e um vermelho nos seguintes.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 10,
+    "legenda_original": "Figure 3. 2000 draws from the orbital posteriors across eight epochs for the uniform (top) and adaptive (bottom) cadence strategies, shown for an Earth-sized planet on an eccentric, moderately inclined orbit (Rp = 1 R⊕, P = 2 yr, e = 0.2, i = 25.8°; true orbit shown in thick red). Adaptive cadence classifies the planet as non-HZ with 100% confidence by the third epoch and constrains the orbit by epoch 4, while uniform cadence requires six epochs for classification and for comparable orbital constraints. Adaptive scheduling therefore accelerates both classification and orbit recovery for long-period planets, and efficiently reduces exo-Earth candidates requiring spectral follow-up. Color scheme follows Figure 2.",
+    "legenda_pt": "Segundo exemplo simulado: um planeta do tamanho da Terra, com período de dois anos, órbita levemente alongada (excentricidade 0,2) e inclinação de 25,8 graus. As cores seguem a figura anterior: órbitas compatíveis com a zona habitável em verde, incompatíveis em cinza, órbita verdadeira em vermelho. Com visitas a intervalos fixos (em cima), a classificação com 100% de confiança só sai na sexta visita; com a cadência adaptativa (embaixo), sai na terceira, e o veredito é que o planeta não fica o tempo todo na zona habitável. A vantagem está em descartar candidatos mais cedo.",
+    "alt": "Duas grades de oito quadros com elipses; nas de cima, o feixe de órbitas cinzentas e verdes se afina aos poucos em torno de uma elipse vermelha deslocada do centro; nas de baixo, já no terceiro quadro, o feixe fica todo cinzento, ainda largo, e se estreita nos quadros seguintes.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 11,
+    "legenda_original": "Figure 4. 2000 draws from the orbital posteriors across eight epochs for the uniform (top) and adaptive (bottom) cadence strategies, shown for an Earth-sized planet on an eccentric, nearly edge-on orbit (Rp = 1 R⊕, P = 2 yr, e = 0.2, i = 88°; true orbit shown in thick red). In this geometry, the planet is hidden inside the IWA for most of its orbit, detectable only near the nodes. The adaptive cadence correctly targets both nodes but suffers a non-detection at epoch 3 due to a photometrically unfavorable phase not predicted by the geometry-only scheduling metric. Even in this unfavorable case, adaptive scheduling achieves HZ classification by epoch 5, 2 epochs earlier than uniform cadence, highlighting its resilience to stochastic non-detections. Color scheme follows Figure 2.",
+    "legenda_pt": "Terceiro exemplo simulado: o mesmo planeta do caso anterior, mas visto quase de perfil (inclinação de 88 graus). A órbita aparece como uma elipse achatada em diagonal, e o planeta passa a maior parte do tempo escondido perto da estrela, dentro do ângulo interno do coronógrafo; os quadros marcados com “Non-detection” são visitas sem detecção. A cadência adaptativa (embaixo) mira os trechos em que o planeta se afasta da estrela, perde a terceira visita e ainda o classifica como fora da zona habitável na quinta, duas visitas antes da cadência fixa (em cima).",
+    "alt": "Duas grades de oito quadros; em todos, uma elipse vermelha muito achatada atravessa o quadro na diagonal; nos primeiros ela está coberta por uma nuvem arredondada de órbitas verdes, que nos últimos dá lugar a um feixe estreito de órbitas cinzentas alinhado com a elipse.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 13,
+    "legenda_original": "Figure 5. Number of exo-Earths classified as a function of attempted revisit epoch number under two cadence strategies and two contrast floor assumptions. Note that the epoch number only corresponds to the number of follow-up visits, and not to detections i.e. a planet around a target observed 3 times could have been detected 3, 2, 1 or 0 times. The left and right panels show classifications at the 68% and 95% confidence levels respectively, where confidence reflects the fraction of orbital posteriors consistent with HZ-membership (Equation 6). The red horizontal line denotes the total number of simulated exo-Earths in the SAG13 sample. Adaptive cadence with the deeper contrast (solid blue) consistently yields the highest number of classified planets at all epochs, with a pronounced advantage during epochs 3−6. Adaptive cadence with the shallower contrast (dashed orange) surpasses even the uniform cadence with the deeper contrast (dash-dot green) at intermediate epochs, before converging to similar totals by epoch 8. Even with the deepest contrast floor, 3 exo-Earths remain unclassified at 68% confidence and 4 at 95% confidence.",
+    "legenda_pt": "Quantas das 24 exo-Terras simuladas (linha tracejada vermelha no topo) cada estratégia classifica quanto à zona habitável, visita após visita: à esquerda com 68% de confiança, à direita com 95%. As curvas comparam cadência adaptativa e cadência fixa, cada uma com dois contrastes-limite do coronógrafo, 2,5 × 10⁻¹¹ (o mais profundo) e 4 × 10⁻¹¹. A adaptativa com o contraste mais profundo, em azul contínuo, fica à frente a partir da terceira visita; na quarta, com 95% de confiança, classifica 13 planetas, contra 8 da cadência fixa no mesmo contraste.",
+    "alt": "Dois gráficos de linhas lado a lado, com o número da visita de 1 a 8 no eixo horizontal e o número de planetas de 0 a 24 no vertical; quatro curvas com marcadores (azul contínua, laranja tracejada, verde traço-ponto e vermelha pontilhada) sobem da esquerda para a direita abaixo de uma linha tracejada vermelha horizontal.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 13,
+    "legenda_original": "Figure 6. Number of HZ planets classified as a function of mission calendar time for two cadence strategies and two contrast floors. Definitions and color scheme follow Figure 5. The adaptive cadence with the 4 × 10⁻¹¹ contrast floor (dashed orange) lags behind the other cadence strategies in clock time, while the others are largely indistinguishable during the early mission, classifying ∼50% of the planets within 1 year at 68% confidence and 2 years at 95% confidence. But the adaptive cadence makes these classifications in fewer epochs, as shown in Figure 5. The zoomed in inset panel compares early performance in detail for the first 2 years. The longer tail for adaptive cadences stems from a combination of sparse detections due to unfavorable geometry and contrast-limited recovery, especially for orbital phases where geometric information gain as computed by the adaptive scheduler and photometric detectability do not coincide. These long tail systems may require a different follow-up policy, such as the incorporation of photometric observability once radius and albedo constraints can be modeled from initial detections, or prioritization using precursor RV or astrometric information.",
+    "legenda_pt": "O mesmo experimento da figura anterior, agora contado em anos de missão em vez de número de visitas, com as mesmas cores: azul contínuo para a cadência adaptativa com contraste de 2,5 × 10⁻¹¹, laranja tracejado para a adaptativa com 4 × 10⁻¹¹, verde e vermelho para a cadência fixa. Nos dois primeiros anos, ampliados no quadro menor, as estratégias andam juntas e classificam cerca de metade das exo-Terras. A adaptativa com o contraste mais raso fica para trás no calendário, porque às vezes escolhe datas informativas em que o planeta está apagado demais.",
+    "alt": "Dois gráficos em degraus lado a lado, com o tempo de missão de 0 a 10 anos no eixo horizontal e o número de planetas no vertical; quatro curvas coloridas sobem depressa nos primeiros anos e depois se achatam; cada gráfico tem um quadro menor que amplia os dois primeiros anos e uma linha tracejada vermelha no valor 24.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 16,
+    "legenda_original": "Figure 7. Detection sensitivity (completeness) for our fiducial HWO configuration (IWA = 0.06″, contrast = 10⁻¹⁰, OWA = 1″) in planet radius - period space, with the simulated planet population overlaid. Small circular green and red points show detected (156 total) and undetected (234) planets, respectively, after 8 scheduled epochs of observation by the adaptive cadence. Larger diamonds denote exo-Earths (18 detected, 6 undetected), with the horizontal shading corresponding to our exo-Earth radius limits. Contour lines indicate the number of target stars (98 total) around which a planet in each (RP, P) cell could have been detected. The 2D completeness map is generated by marginalizing over the target stars and eccentricity, weighting by the Beta eccentricity distribution of D. M. Kipping (2013)",
+    "legenda_pt": "Mapa de completeza da configuração de referência simulada (ângulo interno de 0,06 segundo de arco e contraste-limite de 10⁻¹⁰): as cores indicam em quantas das 98 estrelas um planeta com aquele raio (eixo vertical) e aquele período (eixo horizontal) seria detectado ao menos uma vez em oito visitas, do amarelo-claro (poucas) ao azul (quase todas). Os pontos são planetas simulados, verdes os detectados (156) e vermelhos os perdidos (234). Os losangos são as exo-Terras simuladas, 18 detectadas e 6 perdidas, dentro da faixa cinza do intervalo de raio das exo-Terras.",
+    "alt": "Mapa colorido em forma de V inclinado, azul no centro e passando por roxo, vermelho e amarelo até o branco nas bordas, com linhas de contorno cinza-claras rotuladas em número de estrelas; sobre ele, pontos verdes e vermelhos espalhados e losangos verdes e vermelhos dentro de uma faixa horizontal cinza.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 21,
+    "legenda_original": "Figure 8. Cumulative number of unique planets detected as a function of observing epoch for the baseline working angle/contrast detection catalog and for catalogs additionally filtered by the noise-model limited exposure time criterion. All curves use the same target list, injected planet population, observing epochs, and cadence strategy - only the final detection criterion differs. The blue line corresponds to the baseline criterion and the red, green and orange lines correspond to texp = 3, 12, 24 hr respectively. Solid curves show all detected planets, while dashed curves show the subset classified as exo-Earths. By epoch 8, the baseline catalog contains 155 unique planets, compared to 143, 154 and 154 respectively for the three noise-model catalogs, corresponding to fractional reductions of 7.7%, 0.6% and 0.6%. Thus, for exposure times near the fiducial 12 hr case, imposing the additional noise model produces only a small reduction in the detected catalog.",
+    "legenda_pt": "Teste de sensibilidade com um modelo de ruído: número acumulado de planetas simulados detectados ao longo das oito visitas, sem filtro de ruído (azul) e exigindo tempos de exposição de 3, 12 ou 24 horas por visita, que pela legenda do gráfico são as curvas laranja, verde e vermelha. As linhas cheias contam todos os planetas; as tracejadas, perto da base, só as exo-Terras. Ao fim, o catálogo cai de 155 para 143, 154 e 154 planetas, reduções de 7,7%, 0,6% e 0,6%: com exposições perto de 12 horas, o ruído pesa pouco.",
+    "alt": "Gráfico de linhas com o número da visita de 1 a 8 no eixo horizontal e o número acumulado de planetas de 0 a 175 no vertical; três curvas cheias quase sobrepostas, azul, verde e vermelha, e uma laranja um pouco abaixo sobem e se achatam; perto da base, curvas tracejadas quase planas em torno de 20.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 23,
+    "legenda_original": "Figure 9. Posterior distributions of the parameters in the occurrence rate model fit to planets detected with our fiducial HWO configuration (IWA = 0.06″, contrast = 10⁻¹⁰, OWA = 1″). Contours show the 68%, 95%, and 99.7% credible regions (red, blue, and green, respectively). The model is defined over RP ∈ [0.5, 3.4] R⊕, P ∈ [0.03, 10] yr, and e ∈ (0, 0.99], with SAG13 shape parameters and the realized catalog mean f = 3.98 overplotted in red. The recovered posteriors closely reproduce the input slopes and realized normalization, demonstrating that an exoplanet survey of 98 stars conducted with our fiducial configuration can robustly recover the underlying occurrence parameters.",
+    "legenda_pt": "Resultado do ajuste estatístico na configuração de referência simulada. O gráfico em triângulo mostra, na diagonal, a distribuição de valores aceitos para cada parâmetro do modelo de população (expoentes de raio, período e massa estelar, dois parâmetros da excentricidade, taxa total de planetas e taxa de exo-Terras) e, fora dela, como cada par varia junto, com contornos de 68% (vermelho), 95% (azul) e 99,7% (verde). As linhas tracejadas e os pontos vermelhos marcam os valores de referência da população simulada, entre eles a média sorteada de 3,98 planetas por estrela: o método os recupera dentro das margens de erro.",
+    "alt": "Gráfico em triângulo com sete histogramas em degraus na diagonal, cada um cortado por uma linha tracejada vermelha vertical, e 21 quadros abaixo dela com contornos concêntricos vermelhos, azuis e verdes em torno de um ponto vermelho; uma legenda no canto superior direito identifica 1σ, 2σ e 3σ.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 24,
+    "legenda_original": "Figure 10. Cumulative distributions of detected planets (red) compared to 10,000 mock surveys generated from posterior draws of the occurrence rate model (blue). Thick blue curves denote the median and 16th-84th percentile ranges across the mock surveys. Panels show cumulative distributions in planet properties, while histograms summarize the total number of detections and the number of detected exo-Earths (defined as planets within the host star’s HZ and RP ∈ (0.8, 1.4) R⊕). The close agreement between the observed survey and the posterior-predicted distributions indicates that the choice of occurrence rate model is justified and fit reproduces the detections within statistical uncertainty.",
+    "legenda_pt": "Checagem preditiva do ajuste na configuração de referência: os planetas detectados na simulação (vermelho) são comparados com 10.000 levantamentos fictícios gerados pelo modelo ajustado (azul; as linhas mais grossas marcam a mediana e a faixa de 16% a 84%). Os quatro painéis de curvas acumuladas tratam de raio, período, massa da estrela e excentricidade; os dois histogramas, do total de detecções e do número de exo-Terras detectadas. O vermelho cai dentro da faixa azul em todos os casos, sinal de que o modelo descreve bem o que foi detectado.",
+    "alt": "Seis gráficos em duas fileiras: quatro com curvas acumuladas em forma de S, uma vermelha grossa sobre um feixe azul-claro com três linhas azul-escuras, e dois histogramas azul-claros em forma de sino cortados por linhas verticais azuis e uma vermelha.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 25,
+    "legenda_original": "Figure 11. Comparison of eccentricity distributions. The input Rayleigh distribution (σ = 0.061, maroon) is shown alongside the eccentricity distribution of the simulated detected planets (red). Blue curves are posterior draws from the fitted Beta distribution used in the occurrence rate model. Although the analytic forms differ slightly, the Beta distribution closely matches the detected-planet distribution, demonstrating its flexibility as a parameterization for eccentricity.",
+    "legenda_pt": "Excentricidade, a medida de quanto uma órbita se afasta do círculo, entre os planetas detectados na simulação (histograma vermelho tracejado). A curva cor de vinho é a distribuição de Rayleigh usada para sortear os planetas; as finas linhas azuis são versões da distribuição Beta ajustada pelos autores. As duas formas matemáticas diferem um pouco perto de zero, mas a Beta acompanha bem o que foi detectado, que é o que o levantamento efetivamente mede. Quase todas as órbitas têm excentricidade abaixo de 0,2.",
+    "alt": "Gráfico com a excentricidade de 0 a 0,3 no eixo horizontal e o número de planetas no vertical; um histograma em degraus vermelho tracejado, uma curva contínua cor de vinho com pico perto de 0,06 e um feixe denso de curvas azul-claras com pico um pouco mais alto.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 26,
+    "legenda_original": "Figure 12. Detection completeness maps in planet radius-period space across nine HWO architectures. Rows correspond to contrast floors of 10⁻⁹, 10⁻¹⁰, and 10⁻¹¹ (top to bottom), while columns correspond to IWAs of 0.04″, 0.06″, and 0.08″ (left to right). Green and red points mark simulated planets that are detected or undetected, respectively, under each architecture. The same underlying planet population is used in all panels, with only the instrument parameters varied. As expected, decreasing the IWA and improving the contrast floor broaden and deepen the completeness region, yielding higher detection rates, with contrast playing the dominant role in overall sensitivity.",
+    "legenda_pt": "Nove arquiteturas de coronógrafo simuladas lado a lado. Nas colunas, o ângulo interno de trabalho cresce da esquerda para a direita (0,04, 0,06 e 0,08 segundo de arco); nas linhas, o contraste-limite fica mais profundo de cima para baixo (10⁻⁹, 10⁻¹⁰ e 10⁻¹¹). Em cada mapa, a cor indica em quantas estrelas um planeta seria detectado, e os pontos e losangos verdes e vermelhos são planetas e exo-Terras simulados, detectados ou não. A população é a mesma em todos os quadros: com contraste de 10⁻⁹, na linha de cima, as exo-Terras ficam quase todas fora de alcance.",
+    "alt": "Grade de três por três mapas coloridos com o período em escala logarítmica; na fileira de cima predominam o branco e o amarelo, com pontos e losangos vermelhos; nas de baixo uma região azul larga ocupa o centro, coberta de pontos verdes; todos têm uma faixa horizontal cinza, e há uma barra de cores à direita.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 27,
+    "legenda_original": "Figure 13. One-dimensional posteriors for the occurrence rate f (planets per 1 M⊙ star) across nine HWO architectures, evaluated over RP ∈ [0.5, 3.4] R⊕, P ∈ [0.03, 10] yr, and e ∈ (0, 0.99]. Rows correspond to contrast floors of 10⁻⁹, 10⁻¹⁰, and 10⁻¹¹ (top to bottom), while columns correspond to IWAs of 0.04″, 0.06″, and 0.08″ (left to right). The red vertical line marks the realized catalog mean of 3.98 planets per star, f = 3.98. All architectures with contrast at or better than 10⁻¹⁰ recover posteriors tightly centered on this value. At the poorest contrast (10⁻⁹), reducing the IWA from 0.08″ to 0.06″ noticeably improves recovery of f, though the constraints remain weaker than for deeper contrasts",
+    "legenda_pt": "Taxa total de planetas por estrela de uma massa solar recuperada em cada uma das nove arquiteturas simuladas, na mesma disposição da grade anterior: ângulo interno crescendo para a direita, contraste mais profundo para baixo. Cada histograma azul é a distribuição de valores aceitos pelo ajuste; a linha tracejada vermelha marca o valor real da população sorteada, 3,98 planetas por estrela. Com contraste de 10⁻¹⁰ ou melhor, os histogramas são estreitos e ficam junto da linha, mas, na coluna de 0,08 segundo de arco, o pico cai um pouco abaixo dela; com 10⁻⁹, ficam largos e se estendem para valores altos.",
+    "alt": "Grade de três por três histogramas azuis em degraus, com a taxa de ocorrência de 1 a 13 no eixo horizontal e uma linha vertical tracejada vermelha perto de 4; na fileira de cima os histogramas são largos e assimétricos, com cauda longa para a direita; nas outras duas, estreitos e pontiagudos.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 29,
+    "legenda_original": "Figure 14. Exo-Earth-centric detection completeness for the fiducial HWO architecture. Green and red diamonds show detected and undetected exo-Earths, respectively, in the simulated population. Completeness is evaluated using the realized three-to-eight-visit adaptive schedule for each target and is restricted to the portion of period-eccentricity space corresponding to orbits that remain entirely within the host star’s HZ. The color scale and contours show the effective number of target stars around which a planet at a given radius and period would be detected at least once, after marginalizing over the eccentricity and stellar mass dimension as described in Section 4.3.2",
+    "legenda_pt": "Mapa de completeza da análise feita só com exo-Terras, na configuração de referência simulada, com programa de três a oito visitas por estrela. A região colorida, limitada à faixa de raio das exo-Terras e às órbitas que cabem inteiras na zona habitável, indica em quantas estrelas um planeta com aquele raio e período seria detectado ao menos uma vez; as linhas marcam 1, 10, 20 e 25 estrelas. Os losangos verdes são exo-Terras simuladas detectadas, e os vermelhos, as perdidas.",
+    "alt": "Mapa com uma faixa horizontal cinza entre dois tracejados; dentro dela, uma mancha colorida vertical, do amarelo ao azul, entre os períodos de cerca de 0,1 e 4 anos, com curvas pontilhadas, tracejadas e traço-ponto; losangos verdes e vermelhos estão espalhados pela faixa.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure 15",
+    "pagina": 30,
+    "legenda_original": "Figure 15. Posterior distributions from the exo-Earth-centric demographic analysis for our fiducial HWO architecture. The fit uses the 17 exo-Earths detected by the corresponding observing program and the exo-Earth completeness map shown in Figure 14. Diagonal panels show the one-dimensional marginalized posteriors, while off-diagonal panels show the 68%, 95%, and 99.7% joint credible regions in red, blue, and green, respectively. Red dashed lines and points mark the reference SAG13 population parameters. The derived η⊕ is the occurrence rate of planets with RP ∈ (0.8, 1.4) R⊕ whose entire orbits lie within the HZ of a Sun-like star.",
+    "legenda_pt": "Ajuste estatístico repetido apenas com as 17 exo-Terras simuladas detectadas no programa voltado a elas, na configuração de referência. A leitura é a do gráfico em triângulo anterior: distribuição de cada parâmetro na diagonal, pares de parâmetros fora dela, contornos de 68%, 95% e 99,7%, valores de entrada em vermelho. Os contornos ficam muito mais largos, porque sobram poucos planetas para informar a forma da população, mas a taxa de exo-Terras, no canto inferior direito, continua razoavelmente definida, em torno de 21%.",
+    "alt": "Gráfico em triângulo com sete histogramas na diagonal, alguns largos e irregulares, e 21 quadros com contornos vermelhos, azuis e verdes amplos, que muitas vezes tocam as bordas, em torno de pontos vermelhos; legenda com 1σ, 2σ e 3σ no alto à direita.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure 16",
+    "pagina": 31,
+    "legenda_original": "Figure 16. One-dimensional posteriors for the exo-Earth occurrence rate across nine HWO architectures. Rows correspond to contrast floors of 10⁻⁹, 10⁻¹⁰, and 10⁻¹¹ from top to bottom, while columns correspond to IWAs of 0.04″, 0.06″, and 0.08″ from left to right. In every panel, the exo-Earth OR (η⊕) denotes the occurrence rate of planets with RP ∈ (0.8, 1.4) R⊕ whose entire orbits lie within the HZ of a 1 M⊙, 1 L⊙ star. The red dashed line marks the reference exo-Earth occurrence rate derived from the SAG13 population. The 10⁻⁹ architectures detect only 3, 3, and 0 exo-Earths respectively, producing weakly constrained and prior-dominated posteriors. Architectures with contrast floors of 10⁻¹⁰ or 10⁻¹¹ recover the injected occurrence rate, with posterior widths that primarily reflect the number of detected exo-Earths. For consistency among panels, the displayed range is restricted to 0−40%; portions of the poorly constrained 10⁻⁹ posteriors extend beyond this interval.",
+    "legenda_pt": "Taxa de exo-Terras recuperada para uma estrela igual ao Sol na análise feita só com exo-Terras, nas nove arquiteturas simuladas, dispostas como nas grades anteriores. A linha tracejada vermelha marca a taxa de referência da população sorteada, perto de 25%. Com contraste de 10⁻⁹ (fileira de cima), as arquiteturas detectam só 3, 3 e 0 exo-Terras, e o histograma reflete mais as premissas do ajuste do que os dados; com 10⁻¹⁰ ou 10⁻¹¹, os histogramas se concentram em torno do valor injetado, com largura ditada pelo número de exo-Terras detectadas.",
+    "alt": "Grade de três por três histogramas azuis em degraus, com a taxa de exo-Terras de 0 a 40% no eixo horizontal e uma linha tracejada vermelha perto de 25%; na fileira de cima, cada histograma é um degrau alto à esquerda seguido de valores quase nulos; nas duas de baixo, formas de sino.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure 17",
+    "pagina": 32,
+    "legenda_original": "Figure 17. Detection completeness and posterior validation under artificially high planet occurrence rates. Top: Radius-period completeness map for the fiducial HWO configuration (IWA = 0.06″, contrast = 10⁻¹⁰), with detected planets shown in green and undetected planets in red. Despite inflating the SAG13 population by a factor of 10, more than 50% of planets remain undetected, underscoring the persistent role of completeness. Bottom: Cumulative distributions of detected planets (red) compared to 10,000 mock surveys drawn from the model posteriors (blue). The nearly perfect overlap between the model predictions and observed detections confirms that the inference pipeline reproduces the true population under ideal, high-yield conditions.",
+    "legenda_pt": "Teste extremo com uma população dez vezes mais numerosa, de 3.730 planetas simulados, cerca de 38 por estrela, observada na configuração de referência. Em cima, o mapa de completeza com os planetas detectados (verde) e perdidos (vermelho): mesmo assim, mais da metade escapa. Embaixo, a checagem preditiva, com as distribuições acumuladas e os histogramas dos detectados (vermelho) sobre 10.000 levantamentos fictícios (azul). A sobreposição quase perfeita mostra que o método, por si só, não introduz distorções quando o modelo está certo.",
+    "alt": "Composição em duas partes: em cima, um mapa colorido em V com milhares de pontos verdes e vermelhos e losangos dentro de uma faixa cinza; embaixo, seis gráficos, quatro com curvas acumuladas vermelhas sobrepostas a curvas azuis e dois histogramas azul-claros com linhas verticais azuis e vermelha.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure 18",
+    "pagina": 35,
+    "legenda_original": "Figure 18. Posterior predictive check when fitting an occurrence rate model in mass and semi-major axis rather than in radius and period. Red curves show the observed detections; blue curves show the median and 16-84th percentile ranges from 10,000 mock surveys drawn from the posterior. While the semi-major axis distribution remains broadly consistent, the mass distribution deviates beyond the 1σ band, illustrating how an apparently reasonable but incorrect functional form can bias demographic inferences.",
+    "legenda_pt": "Teste com um modelo de propósito errado: a população foi gerada em raio e período, mas aqui o ajuste usa massa do planeta e semieixo maior. Os painéis comparam os planetas detectados (vermelho) com 10.000 levantamentos fictícios do modelo ajustado (azul). Semieixo maior, massa da estrela e excentricidade ainda batem razoavelmente, mas a curva da massa do planeta, no primeiro painel, escapa da faixa azul. É assim que a checagem revela um modelo inadequado, mesmo quando o ajuste parece limpo.",
+    "alt": "Seis gráficos em duas fileiras; no primeiro, uma curva vermelha acumulada em S se afasta visivelmente de um feixe de curvas azuis; nos outros três de curvas, vermelho e azul quase coincidem; dois histogramas azul-claros em forma de sino têm linhas verticais azuis e uma vermelha.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Figure 19",
+    "pagina": 39,
+    "legenda_original": "Figure 19. Adaptive scheduling metrics for the second illustrative system from Section 3.4. Each panel shows the candidate revisit times considered after the corresponding completed epoch, with a minimum and maximum wait time of 0.25 PHZ − 1 yr between epochs (following the definition of PHZ in Equation 7). The blue curve shows the sky-separation weighted by the orbital spread of the HZ and non-HZ orbital class ∆(t) before HZ classification, or the internal spread of the non-HZ orbits after the non-HZ classification in epoch 2. The gray curve shows the geometric observability fraction pgeom(t), and the red curve shows their product J(t), all normalized for display. The vertical dashed line denotes the best revisit time, corresponding to the maximum J(t).",
+    "legenda_pt": "Como o agendador adaptativo escolheu as datas das visitas no segundo exemplo simulado, o planeta do tamanho da Terra com período de dois anos. Cada quadro cobre os intervalos possíveis depois de uma visita, de cerca de um quarto do período típico da zona habitável até um ano. A curva azul mede o quanto as órbitas compatíveis e incompatíveis com a zona habitável se separam no céu e, depois que o planeta é classificado como fora da zona habitável, a dispersão das órbitas que restam; a laranja, a chance geométrica de o planeta estar entre os ângulos interno e externo do coronógrafo; a vermelha é o produto das duas. A linha tracejada marca a data escolhida, no máximo da curva vermelha.",
+    "alt": "Sete pequenos gráficos de linhas em duas fileiras, cada um com o tempo desde a visita anterior, de 0 a 400 dias, no eixo horizontal e valor normalizado de 0 a 1 no vertical; curvas azul, laranja e vermelha e uma linha vertical tracejada preta em cada quadro; legenda no canto inferior direito.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig20",
+    "arquivo": "imagens/fig20.png",
+    "rotulo_original": "Figure 20",
+    "pagina": 41,
+    "legenda_original": "Figure 20. Numerical verification of the zero-uncertainty limit of the posterior-marginalized likelihood. Solid curves and contours show the posterior obtained with the ordinary binned Poisson likelihood, in which each planet is assigned to the cell containing its exact injected period and eccentricity. Dashed curves and contours show the posterior-marginalized calculation when each planet is represented by a zero-width posterior at the same values. Diagonal panels show the one-dimensional marginalized posteriors, while off-diagonal panels show the 68, 95, and 99.7% joint credible regions. The close agreement verifies that the posterior-marginalized implementation recovers the ordinary Poisson likelihood in the zero-uncertainty limit. Red markers indicate the injected population parameters.",
+    "legenda_pt": "Verificação numérica do método estatístico, feita com o catálogo da configuração de referência simulada, aqui com visitas a intervalos fixos. O gráfico em triângulo compara dois cálculos para os mesmos planetas: a contagem tradicional, que põe cada planeta numa única célula de período e excentricidade (linhas cheias), e a versão dos autores, que distribui cada planeta pelas células compatíveis com sua órbita, aqui com incerteza zero (linhas tracejadas). Os contornos de 68%, 95% e 99,7% praticamente coincidem, como deveriam; os marcadores vermelhos indicam os valores de entrada.",
+    "alt": "Gráfico em triângulo com sete histogramas na diagonal, cada um formado por duas linhas pretas quase idênticas, uma cheia e outra tracejada, e 21 quadros com pares de contornos vermelhos, azuis e verdes sobrepostos em torno de pontos vermelhos; legenda no alto à direita.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig21",
+    "arquivo": "imagens/fig21.png",
+    "rotulo_original": "Figure 21",
+    "pagina": 42,
+    "legenda_original": "Figure 21. Validation and stress test of the posterior-marginalized occurrence rate likelihood. The upper six panels show the marginalized 1D posteriors for the six demographic parameters. The black curves show the ordinary Poisson analysis using the exact planet parameters, while the colored curves show the posterior-marginalized analysis for orbital uncertainties of zero, one half, one, and two local demographic cell widths. The zero-uncertainty marginalized posteriors closely overlap the ordinary Poisson posteriors, numerically validating the limiting behavior derived in Appendix B. The lower panel shows the eccentricity distributions evaluated at the posterior median Beta-distribution parameters for each fit. The dashed lines show the median eccentricity of each distribution. This shows the apparently large changes in eα and eβ correspond to more modest changes in the implied eccentricity distribution, and almost no changes in the median eccentricity, because the two parameters are strongly correlated and jointly determine its shape.",
+    "legenda_pt": "Teste de estresse do método estatístico: o que acontece quando a incerteza na órbita de cada planeta simulado cresce de zero para meia, uma e duas larguras de célula. Os seis painéis de cima mostram a distribuição de cada parâmetro da população; os de raio, período, massa estelar e taxa total mal se mexem, enquanto os dois parâmetros da excentricidade se deslocam bastante. O painel de baixo traduz isso na forma da distribuição de excentricidades: ela fica mais estreita, mas a mediana, nas linhas verticais tracejadas, quase não muda.",
+    "alt": "Seis histogramas em degraus coloridos, preto, azul, azul-claro, amarelo e laranja, em duas fileiras, quase sobrepostos em quatro painéis e bem separados em dois; abaixo, um painel largo com quatro curvas em forma de sino com pico entre 0,06 e 0,07 e uma linha vertical tracejada.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig22",
+    "arquivo": "imagens/fig22.png",
+    "rotulo_original": "Figure 22",
+    "pagina": 44,
+    "legenda_original": "Figure 22. Comparison of injected and recovered orbital parameters across the fiducial simulated survey after three (left) and eight (right) attempted observing epochs. The upper panels show semi-major axis, while the lower panels show eccentricity. Points indicate recovered posterior estimates, with error bars showing the marginal 68% credible intervals. Filled markers represent orbital fits updated at the indicated epoch, while open markers represent previously obtained fits retained when no new fit was performed. Red dashed lines indicate perfect agreement between injected and recovered values. The samples contain 123 and 156 planets with available orbital solutions after three and eight attempted visits, respectively. The number of successful astrometric detections may be smaller than the number of attempted visits.",
+    "legenda_pt": "Comparação, para os planetas da configuração de referência simulada, entre o valor verdadeiro (eixo horizontal) e o recuperado pelo ajuste de órbita (eixo vertical), depois de três tentativas de visita (à esquerda, 123 planetas) e de oito (à direita, 156). Em cima, semieixo maior; embaixo, excentricidade. As barras são intervalos de 68%, os marcadores cheios indicam ajustes refeitos naquela visita e a diagonal tracejada vermelha marca a concordância perfeita. O semieixo maior cai sobre a diagonal; a excentricidade fica bem mais incerta.",
+    "alt": "Quatro gráficos de dispersão em grade de dois por dois, cada um com uma diagonal tracejada vermelha; em cima, pontos azuis com barras verticais alinhados ao longo da diagonal em escalas logarítmicas; embaixo, pontos agrupados à esquerda com barras verticais longas que chegam a 0,5.",
+    "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
+  },
+  {
+    "id": "fig23",
+    "arquivo": "imagens/fig23.png",
+    "rotulo_original": "Imagem de apoio (NASA Science)",
+    "pagina": 1,
+    "legenda_original": "EAC-1, an engineering concept of HWO. It is unlikely that this will be the telescope's final design. (NASA Science, Habitable Worlds Observatory)",
+    "legenda_pt": "Ilustração do EAC-1, um dos conceitos de engenharia que a NASA usa para estudar o Habitable Worlds Observatory: um espelho principal de segmentos hexagonais no fundo de um tubo aberto de painéis dourados, com painéis planos estendidos na base. A NASA ressalva que este provavelmente não será o desenho final do telescópio. A imagem não faz parte do artigo, cujo telescópio simulado tem espelho de 6 metros e um coronógrafo inspirado no do conceito HabEx.",
+    "alt": "Ilustração em fundo preto de um telescópio espacial: um espelho de segmentos hexagonais brancos no fundo de um tubo poligonal de painéis dourados, aberto na frente, com uma base escura e painéis planos estendidos para os lados.",
+    "credito": "Crédito: NASA Goddard/Conceptual Image Labs, via NASA Science (página do Habitable Worlds Observatory atualizada em 2026; imagem sem data) · material da NASA, uso livre com crédito"
+  }
+]

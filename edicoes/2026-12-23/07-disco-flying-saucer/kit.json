@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "DISCO PROTOPLANETÁRIO",
+    "FLYING SAUCER",
+    "DISCO VOADOR",
+    "ALMA",
+    "ASTROQUÍMICA",
+    "FORMAÇÃO DE PLANETAS",
+    "RHO OPHIUCHI",
+    "OFIÚCO",
+    "ESTRELA T TAURI",
+    "TOMOGRAFIA MOLECULAR",
+    "DEUTÉRIO",
+    "FRACIONAMENTO DO DEUTÉRIO",
+    "RAZÃO C/O",
+    "MONÓXIDO DE CARBONO",
+    "CIANETO DE HIDROGÊNIO",
+    "ÍON DIAZENÍLIO",
+    "RAZÃO GÁS-POEIRA",
+    "ASSENTAMENTO DA POEIRA",
+    "DERIVA RADIAL",
+    "PEGASIS",
+    "RADMC-3D",
+    "NISER",
+    "JPL",
+    "IRAM",
+    "UNIVERSIDADE DE BORDEAUX",
+    "EDGE-ON DISK STUDY",
+    "THE ASTROPHYSICAL JOURNAL",
+    "ARXIV",
+    "RADIOASTRONOMIA",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🛸 Visto quase de lado na direção de Ofiúco, o Disco Voador virou banco de provas para a química dos berçários de planetas!",
+    "manchete": "🚨 MODELO DO DISCO VOADOR DE OFIÚCO SUGERE UMA FRONTEIRA QUÍMICA ONDE A POEIRA GROSSA ACABA 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra o Flying Saucer, disco de gás e poeira visto quase de perfil em Rho Ophiuchi, e como uma equipe da Índia, da França e dos EUA modelou sua química com dados do ALMA. 🧪",
+      "🌫️ Você vai ver por que o modelo põe 99,75% da massa de poeira em grãos grandes assentados no plano do disco e aponta só umas 15 vezes mais gás que poeira, contra 100 no meio interestelar. ⚖️",
+      "❄️ E vai entender por que, além de onde a poeira grossa acaba, o modelo indica um disco pobre em monóxido de carbono e rico em moléculas com deutério, num estudo ainda em avaliação. 🛸"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#DiscoProtoplanetário",
+      "#FlyingSaucer",
+      "#ALMA",
+      "#Astroquímica",
+      "#FormaçãoDePlanetas",
+      "#Deutério",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "Disco protoplanetário visto de lado teria fronteira química, diz estudo",
+    "alternativos": [
+      "Flying Saucer: borda da poeira seria fronteira química, diz estudo",
+      "Disco Voador: modelo indica pouco gás e química distinta na borda"
+    ],
+    "linha_fina": "Preprint reenviado à The Astrophysical Journal ajusta um modelo físico e químico a dados do ALMA e indica pouco gás e um disco externo pobre em CO e rico em moléculas com deutério.",
+    "meta_descricao": "Modelo do disco protoplanetário Flying Saucer, ajustado a dados do ALMA, sugere pouco gás e uma fronteira química onde a poeira mais grossa acaba.",
+    "slug": "disco-protoplanetario-flying-saucer-fronteira-quimica",
+    "palavra_chave": "disco protoplanetário",
+    "secundarias": [
+      "Flying Saucer",
+      "ALMA",
+      "astroquímica",
+      "deutério"
+    ],
+    "contagem_palavras": 817,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, ilustração de um disco protoplanetário visto exatamente de perfil, uma faixa escura e fina de poeira que atravessa o centro da imagem e esconde a estrela jovem, com dois lóbulos de luz azulada espalhada acima e abaixo da faixa, contra o fundo avermelhado e difuso de uma nuvem molecular salpicada de estrelas, sem textos nem logotipos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, corte transversal esquemático de um disco protoplanetário em forma de cunha que se abre a partir de uma estrela jovem à esquerda, com uma lâmina fina e densa de grãos de poeira milimétricos colada ao plano central e terminando de forma abrupta antes da borda, envolvida por camadas mais altas e mais extensas de gás tênue e grãos finos em tons de azul e laranja, sem textos nem números.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, vista artística da borda externa de um disco protoplanetário, onde a faixa de seixos de poeira acaba de forma nítida e só um gás tênue continua para fora, com grãos cobertos de gelo cintilando junto ao plano do disco e um brilho fraco de luz ultravioleta da estrela distante penetrando na região além da borda, sem textos nem logotipos.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

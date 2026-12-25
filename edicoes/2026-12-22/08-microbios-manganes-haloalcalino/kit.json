@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "LAGO LONAR",
+    "ÍNDIA",
+    "CRATERA DE IMPACTO",
+    "LAGO DE SODA",
+    "EXTREMÓFILOS",
+    "HALOALCALIFÍLICOS",
+    "MICROBIOLOGIA",
+    "ASTROBIOLOGIA",
+    "DESULFURIVIBRIO",
+    "DESULFURIVIBRIO ALKALIPHILUS",
+    "SULFURIMONAS MARISNIGRI",
+    "DIÓXIDO DE MANGANÊS",
+    "MANGANÊS",
+    "SULFETO",
+    "ENXOFRE",
+    "OXIDAÇÃO DE SULFETO",
+    "CICLO DO ENXOFRE",
+    "BIOGEOQUÍMICA",
+    "METAGENÔMICA",
+    "GENOMAS MONTADOS DE METAGENOMAS",
+    "QUIMIOLITOAUTOTROFIA",
+    "TRANSFERÊNCIA EXTRACELULAR DE ELÉTRONS",
+    "BACTÉRIAS ELETROATIVAS",
+    "CITOCROMOS",
+    "ANÁLOGO DE MARTE",
+    "BASALTO",
+    "TRAPS DO DECÃ",
+    "IISER MOHALI",
+    "ISCIENCE",
+    "BIODESSULFURIZAÇÃO"
+  ],
+  "meta_texto": {
+    "chamada": "🦠 Da lama de uma cratera de meteorito na Índia saíram micróbios que, em laboratório, trocam o oxigênio por um mineral de manganês! ⚗️",
+    "manchete": "🚨 EM LABORATÓRIO, MICRÓBIOS DE UMA CRATERA DE METEORITO NA ÍNDIA USAM MANGANÊS NO LUGAR DO OXIGÊNIO 🚨",
+    "paragrafos": [
+      "🧪 O vídeo mostra como lama do lago Lonar, na Índia, foi parar em frascos sem oxigênio, com sal e pH 9,5, onde micróbios ajudaram a oxidar sulfeto umas seis vezes mais depressa que a química sozinha.",
+      "🧬 Você vai ver como o DNA apontou o principal suspeito, uma bactéria do gênero Desulfurivibrio, provavelmente de espécie ainda sem nome, com genes para passar elétrons a um mineral fora da célula. 🔬",
+      "🪐 E mostra por que a química também participa, o que ainda falta provar e por que os autores veem a cratera, aberta em basalto, como análogo de Marte, embora o estudo não trate de vida por lá. 🔴"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Astrobiologia",
+      "#Microbiologia",
+      "#Extremófilos",
+      "#LagoLonar",
+      "#Índia",
+      "#Manganês",
+      "#Enxofre",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Micróbios do lago Lonar 'respiram' manganês em laboratório, diz estudo",
+    "alternativos": [
+      "Lama de cratera na Índia tem micróbios que oxidam sulfeto com manganês",
+      "DNA aponta provável espécie nova de bactéria em cultura do lago Lonar"
+    ],
+    "linha_fina": "Em frascos com lama do lago Lonar, o sulfeto sumiu umas seis vezes mais depressa com micróbios, e parte virou sulfato; o DNA aponta uma provável espécie nova.",
+    "meta_descricao": "Micróbios do lago Lonar, na Índia, oxidaram sulfeto em laboratório entregando elétrons a um mineral de manganês, segundo estudo na revista iScience.",
+    "slug": "microbios-lago-lonar-manganes-oxidacao-de-sulfeto",
+    "palavra_chave": "lago Lonar",
+    "secundarias": [
+      "oxidação de sulfeto",
+      "dióxido de manganês",
+      "lago de soda",
+      "Desulfurivibrio"
+    ],
+    "contagem_palavras": 822,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, vista aérea de uma cratera de impacto circular, quase perfeita, aberta em rocha vulcânica escura num planalto do oeste da Índia, com um lago verde-escuro no fundo, encostas cobertas de mato e árvores, luz suave da manhã e nenhuma pessoa.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, bancada de laboratório com frascos de vidro vedados por rolhas de borracha cinza e lacres de alumínio, com água turva sobre uma camada de pó preto de dióxido de manganês, uns com grumos escuros e outros, idênticos, com o pó solto, sem nenhuma pessoa.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, ilustração científica em escala microscópica de bactérias em forma de vírgula aderidas a um grão escuro e irregular de dióxido de manganês, formando uma película fina de biofilme, com pontos de luz sugerindo elétrons que passam das células para o mineral.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

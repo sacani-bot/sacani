@@ -1,0 +1,107 @@
+{
+  "cartola": "EXOPLANETAS · NIAC",
+  "titulo": "Como uma sombra estelar de 100 metros no espaço ajudaria telescópios no Chile a fotografar outras Terras",
+  "linha_fina": "Relatório e artigo da equipe de John Mather mostram as simulações e os obstáculos de engenharia do HOEE, projeto que segue para a Fase II do NIAC",
+  "chamada_redes": "🌍 Uma tela de 100 metros a 170 mil km da Terra poderia apagar o brilho de outro sol para o ELT, no Chile, fotografar uma exo-Terra.\n🔭 As simulações da equipe de John Mather funcionam no papel. A Fase II do NIAC vai estudar se a tela pode ser construída.\n#Exoplanetas #Starshade #Astrobiologia #NASA #Exoplanets",
+  "tags_blog": [
+    "HOEE",
+    "NIAC",
+    "NASA",
+    "SOMBRA ESTELAR",
+    "STARSHADE",
+    "EXOPLANETAS",
+    "EXO-TERRA",
+    "JOHN MATHER",
+    "EXTREMELY LARGE TELESCOPE",
+    "GIANT MAGELLAN TELESCOPE",
+    "THIRTY METER TELESCOPE",
+    "ESO",
+    "ÓPTICA ADAPTATIVA",
+    "CORONÓGRAFO",
+    "HABITABLE WORLDS OBSERVATORY",
+    "NATURE ASTRONOMY",
+    "IMAGEM DIRETA",
+    "BIOASSINATURAS",
+    "OXIGÊNIO",
+    "ESPECTROSCOPIA",
+    "CENTRO DE VOO ESPACIAL GODDARD",
+    "JPL",
+    "CHILE",
+    "ESTRUTURAS INFLÁVEIS",
+    "PROPULSÃO ELÉTRICA SOLAR",
+    "ÓRBITA ASTROESTACIONÁRIA",
+    "VIDA FORA DA TERRA",
+    "ASTROBIOLOGIA",
+    "TELESCÓPIOS GIGANTES",
+    "MICHEL MAYOR"
+  ],
+  "estimativa_palavras": 6072,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA, Hybrid Observatory for Earthlike Exoplanets (HOEE), resumo do projeto na Fase II do NIAC 2026 (18 de dezembro de 2026)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
+      "papel": "texto de origem; resumo escrito pela equipe e publicado pela NASA"
+    },
+    {
+      "titulo": "Astrobiology.com, NIAC 2026: Hybrid Observatory for Earthlike Exoplanets (HOEE) (22 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/22/niac-2026-hybrid-observatory-for-earthlike-exoplanets-hoee/",
+      "papel": "republicação integral do resumo da NASA"
+    },
+    {
+      "titulo": "Soliman, Mather et al., manuscrito aceito do artigo da Nature Astronomy sobre o observatório híbrido, no NASA Technical Reports Server",
+      "url": "https://ntrs.nasa.gov/citations/20260001599",
+      "papel": "texto integral lido; simulações de contraste, imagens e espectros; origem de cinco figuras"
+    },
+    {
+      "titulo": "Nature Astronomy, vol. 10, pp. 349–356, DOI 10.1038/s41550-026-02787-9 (publicado on-line em 27 de fevereiro de 2026)",
+      "url": "https://www.nature.com/articles/s41550-026-02787-9",
+      "papel": "metadados, autores e resumo editorial do artigo"
+    },
+    {
+      "titulo": "Relatório final da Fase I do HOEE (NIAC 2022), no NASA Technical Reports Server",
+      "url": "https://ntrs.nasa.gov/citations/20250004996",
+      "papel": "requisitos, órbita, estudos de massa, conceitos inflável e robótico; origem de duas fotos"
+    },
+    {
+      "titulo": "NASA, Hybrid Observatory for Earth-like Exoplanets (HOEE), página da Fase I do NIAC 2022 (19 de fevereiro de 2022)",
+      "url": "https://www.nasa.gov/general/hybrid-observatory-for-earth-like-exoplanets-hoee/",
+      "papel": "descrição original do conceito e ilustração de 2022"
+    },
+    {
+      "titulo": "NASA, Inflatable Starshade for Earthlike Exoplanets (ISEE), página da Fase I do NIAC 2025",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/inflatable-starshade-for-earthlike-exoplanets/",
+      "papel": "metas de massa das sombras infláveis e ilustração de 2025"
+    },
+    {
+      "titulo": "NASA, NASA Announces New Awards for 11 Innovative Aerospace Concepts (18 de dezembro de 2026)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "papel": "anúncio da seleção da Fase II e valores do programa"
+    },
+    {
+      "titulo": "NASA, NIAC 2026 Selections",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/niac-2026-selections/",
+      "papel": "lista oficial das seleções de 2026"
+    },
+    {
+      "titulo": "NASA, NIAC 2022 Phase I, Phase II, and Phase III Selections",
+      "url": "https://www.nasa.gov/general/niac-2022-phase-i-and-phase-ii-selections/",
+      "papel": "seleção do HOEE na Fase I de 2022"
+    },
+    {
+      "titulo": "NASA, NASA Awards 2026 Innovative Technology Concepts (RELEASE26-057, 29 de julho de 2026)",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-2026-innovative-technology-concepts/",
+      "papel": "regras e valores da Fase I de 2026; aviso de que os projetos não são missões oficiais"
+    },
+    {
+      "titulo": "NASA, James Webb Space Telescope Senior Project Scientist John Mather (13 de julho de 2022)",
+      "url": "https://www.nasa.gov/image-article/james-webb-space-telescope-senior-project-scientist-john-mather/",
+      "papel": "biografia de Mather"
+    },
+    {
+      "titulo": "NASA, Curious Universe, Cosmic Dawn with Nobel Laureate John Mather (4 de junho de 2025)",
+      "url": "https://www.nasa.gov/podcasts/curious-universe/cosmic-dawn-with-nobel-laureate-john-mather/",
+      "papel": "Nobel de 2006, COBE e papel de Mather no Webb"
+    }
+  ]
+}

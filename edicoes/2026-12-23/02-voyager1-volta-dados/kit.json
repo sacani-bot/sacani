@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "VOYAGER 1",
+    "VOYAGER 2",
+    "NASA",
+    "JPL",
+    "LABORATÓRIO DE PROPULSÃO A JATO",
+    "DEEP SPACE NETWORK",
+    "REDE DE ESPAÇO PROFUNDO",
+    "ESPAÇO INTERESTELAR",
+    "HELIOSFERA",
+    "HELIOPAUSA",
+    "DIA-LUZ",
+    "SONDA ESPACIAL",
+    "SUBSISTEMA DE DADOS DE VOO",
+    "FDS",
+    "CCS",
+    "TELEMETRIA",
+    "ONDA PORTADORA",
+    "KAREEM BADARUDDIN",
+    "SUZANNE DODD",
+    "DISCO DE OURO",
+    "GOLDEN RECORD",
+    "MAGNETÔMETRO",
+    "ONDAS DE PLASMA",
+    "GERADOR TERMOELÉTRICO DE RADIOISÓTOPOS",
+    "PLUTÔNIO-238",
+    "CANBERRA",
+    "PÁLIDO PONTO AZUL",
+    "EXPLORAÇÃO ESPACIAL",
+    "HELIOFÍSICA",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "📡 A nave humana mais distante da Terra voltou a mandar dados científicos para casa, com a ajuda de registros de um problema parecido de 1981!",
+    "manchete": "🚨 A VOYAGER 1 ESTÁ DE VOLTA: A NAVE MAIS DISTANTE DA TERRA ENVIA DADOS CIENTÍFICOS DE NOVO 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como a Voyager 1, a pouco mais de um dia-luz da Terra, parou de mandar dados em 14 de novembro e deixou as antenas ouvindo só um sinal de rádio vazio. 📡",
+      "🛠️ Você vai ver como a equipe do JPL restaurou as configurações do computador que empacota os dados, com a ajuda de registros de um episódio parecido de 1981, até a ciência voltar em 19 de dezembro. 📜",
+      "⏳ O vídeo explica ainda o que falta: analisar as memórias de bordo, conferir o relógio do computador de comando e afinar a mira da antena, com cada ordem levando um dia para chegar. 🕰️"
+    ],
+    "hashtags": [
+      "#Voyager1",
+      "#NASA",
+      "#EspaçoInterestelar",
+      "#JPL",
+      "#ExploraçãoEspacial",
+      "#Astronomia",
+      "#Astrobiologia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Voyager 1 volta a mandar dados científicos à Terra após mais de um mês",
+    "alternativos": [
+      "Voyager 1 volta a mandar ciência à Terra com ajuda de registros de 1981",
+      "A um dia-luz da Terra, Voyager 1 retoma o envio de dados científicos"
+    ],
+    "linha_fina": "Os primeiros dados científicos da sonda da NASA, a uns 25,9 bilhões de quilômetros da Terra, chegaram em 19 de dezembro, e a equipe ainda vai checar as memórias de bordo e talvez acertar o relógio no começo de 2027.",
+    "meta_descricao": "Voyager 1 voltou a mandar dados científicos à Terra em 19 de dezembro, mais de um mês depois de parar; registros de 1981 ajudaram a NASA no conserto.",
+    "slug": "voyager-1-volta-a-mandar-dados-cientificos-a-terra",
+    "palavra_chave": "Voyager 1",
+    "secundarias": [
+      "dados científicos",
+      "espaço interestelar",
+      "dia-luz",
+      "Deep Space Network"
+    ],
+    "contagem_palavras": 826,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma sonda espacial dos anos 1970, com grande antena parabólica branca, uma longa haste treliçada e um braço com três geradores cilíndricos, avança pelo espaço escuro e estrelado, com o Sol reduzido ao longe a uma estrela muito mais brilhante que as outras, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista de perto, por trás, da antena parabólica de uma sonda antiga no espaço profundo, voltada para uma estrela brilhante que representa o Sol, com um pontinho azul quase colado a ela, a Terra, contra o fundo negro e estrelado, sem pessoas.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma grande antena parabólica branca de rádio para espaço profundo, com dezenas de metros de diâmetro, apontada para o céu noturno num campo aberto, com a Via Láctea ao fundo e poucas luzes discretas na base, sem pessoas.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

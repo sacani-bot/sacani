@@ -1,0 +1,32 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem 1",
+    "pagina": 1,
+    "legenda_original": "Variables from the ESA Antarctic Datacube",
+    "legenda_pt": "Sete mapas da Antártida empilhados na mesma grade, como as camadas do cubo de dados da ESA: de cima para baixo, altitude da superfície, conteúdo de ar do firn, variação da altitude da superfície, espessura do gelo, derretimento na base das plataformas de gelo, altitude do leito rochoso e extensão do gelo, traçada a partir das frentes de desprendimento de icebergs. Quatro dessas camadas vêm do BedMachine Antarctica, e as sete são só uma amostra das variáveis do cubo de gelo terrestre. O gráfico não traz escalas de cores nem unidades e, por isso, não serve para ler valores.",
+    "alt": "Ilustração em perspectiva de um cubo transparente com sete mapas coloridos da Antártida empilhados, cada um com o nome de uma variável e do produto de origem à direita, e o título ESA Antarctica Datacube no alto, à esquerda.",
+    "credito": "Crédito: ESA/EarthCODE (2026) · reprodução para fins jornalísticos, licença não informada"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Imagem 2",
+    "pagina": 1,
+    "legenda_original": "Example land-ice variables in the ESA Antarctica Datacube.",
+    "legenda_pt": "Um único mapa da Antártida dividido em nove quadros, cada um pintado com uma variável do cubo de gelo terrestre. Em cima, da esquerda para a direita, taxa de variação da altitude da superfície, mapas de perfis de temperatura do gelo e módulo da velocidade do gelo. No meio, espessura do gelo, contornos de lagos subglaciais e frentes de desprendimento. Embaixo, conteúdo de ar do firn, taxa de derretimento na base das plataformas de gelo e altitude do leito rochoso. O relevo sombreado do fundo continua de um quadro para o outro, e as camadas, por estarem na mesma grade, podem ser consultadas ponto a ponto. A página da ESA não identifica a área, e os quadros não têm escalas de cores.",
+    "alt": "Mapa sobre relevo sombreado em cinza dividido em nove quadros, cada um com uma variável em cores e um rótulo em inglês no canto superior esquerdo.",
+    "credito": "Crédito: ESA/EarthCODE (2026) · reprodução para fins jornalísticos, licença não informada"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Imagem 3",
+    "pagina": 1,
+    "legenda_original": "Example sea-ice, sea-surface salinity and tidal-elevation data for April 2019.",
+    "legenda_pt": "Três mapas do oceano Austral em abril de 2019, tirados do cubo de gelo marinho e superfície do oceano, com o continente antártico em cinza no centro de cada um. Os painéis não têm rótulos nem escalas. Pela ordem da legenda original, a reportagem lê gelo marinho à esquerda (manchas azuis junto à costa), salinidade da superfície do mar no meio (com a faixa coberta de gelo em branco) e elevação de maré à direita, em faixas ao longo de trajetórias de satélite. Segundo a página da ESA, os dados de maré do cubo são previsões feitas com o satélite CryoSat-2 (conjunto ALBATROS).",
+    "alt": "Três mapas polares lado a lado com a Antártida em cinza no centro: à esquerda, manchas azuis junto à costa; no meio, oceano em tons de verde e uma faixa branca em volta do continente; à direita, faixas inclinadas em azul e vermelho ao redor da costa.",
+    "credito": "Crédito: ESA/EarthCODE (2026) · reprodução para fins jornalísticos, licença não informada"
+  }
+]

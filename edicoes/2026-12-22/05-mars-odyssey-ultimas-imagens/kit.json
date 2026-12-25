@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "MARS ODYSSEY",
+    "2001 MARS ODYSSEY",
+    "NASA",
+    "JPL",
+    "MARTE",
+    "ÚLTIMAS IMAGENS DE MARTE",
+    "THEMIS",
+    "CÂMERA TÉRMICA",
+    "INFRAVERMELHO",
+    "INÉRCIA TÉRMICA",
+    "CRATERA GALE",
+    "MONTE SHARP",
+    "JIPE CURIOSITY",
+    "DUNAS DE AREIA",
+    "CRATERAS DE IMPACTO",
+    "FIM DE MISSÃO",
+    "RODAS DE REAÇÃO",
+    "HIDRAZINA",
+    "LOCKHEED MARTIN",
+    "UNIVERSIDADE ESTADUAL DO ARIZONA",
+    "ARSIA MONS",
+    "OLYMPUS MONS",
+    "FOBOS",
+    "ACHERON FOSSAE",
+    "GELO DE ÁGUA EM MARTE",
+    "REDE DE RETRANSMISSÃO DE MARTE",
+    "SONDA PHOENIX",
+    "PERSEVERANCE",
+    "EXPLORAÇÃO DE MARTE",
+    "ORBITADOR MARCIANO"
+  ],
+  "meta_texto": {
+    "chamada": "🛰️ Entre as últimas fotos que a sonda Mars Odyssey fez de Marte está a cratera onde trabalha o jipe Curiosity, o mesmo robô cujas primeiras imagens ela trouxe à Terra em 2012!",
+    "manchete": "🚨 UMA DAS ÚLTIMAS FOTOS DA MARS ODYSSEY MOSTRA A CRATERA ONDE TRABALHA O JIPE CURIOSITY 🚨",
+    "paragrafos": [
+      "📸 O vídeo mostra algumas das últimas imagens da superfície de Marte feitas pela 2001 Mars Odyssey antes do modo de segurança de novembro: crateras, uma mancha clara de dunas de areia e o monte Sharp, na cratera Gale. 🔴",
+      "🌡️ Você vai ver como a câmera THEMIS enxergava o calor do chão marciano para separar rocha, areia e poeira, e como a equipe girou a nave para fotografar o horizonte e o vulcão Olympus Mons. 🌋",
+      "📊 O vídeo também traz o balanço final: 25 anos em órbita, 110.816 órbitas, 1,5 milhão de imagens e dados retransmitidos de seis missões na superfície, até o fim em 7 de dezembro de 2026. 🛰️"
+    ],
+    "hashtags": [
+      "#MarsOdyssey",
+      "#Marte",
+      "#NASA",
+      "#Mars",
+      "#Curiosity",
+      "#CrateraGale",
+      "#THEMIS",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Mars Odyssey fotografa a 'casa' do Curiosity entre suas últimas imagens",
+    "alternativos": [
+      "Mars Odyssey: entre as últimas imagens, crateras, dunas e a cratera Gale",
+      "Mars Odyssey se despede com fotos de crateras e o balanço de 25 anos"
+    ],
+    "linha_fina": "A NASA divulgou tiras em preto e branco da câmera THEMIS, feitas antes do modo de segurança de novembro, e um infográfico com os números finais de 25 anos em órbita.",
+    "meta_descricao": "Mars Odyssey: NASA divulga algumas das últimas imagens da sonda, com a cratera Gale do jipe Curiosity, e os números finais de 25 anos em Marte.",
+    "slug": "mars-odyssey-ultimas-imagens-cratera-gale-curiosity",
+    "palavra_chave": "Mars Odyssey",
+    "secundarias": [
+      "últimas imagens de Marte",
+      "cratera Gale",
+      "jipe Curiosity",
+      "câmera THEMIS"
+    ],
+    "contagem_palavras": 837,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma sonda orbital de corpo envolto em manta térmica dourada, com painel solar escuro e antena parabólica, vista de lado bem acima da superfície avermelhada de Marte, sobre uma grande cratera com uma montanha de camadas no centro iluminada pela luz rasante do fim da tarde, com o espaço negro no alto, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma paisagem marciana logo depois do pôr do sol, com dunas de areia escura entre rochas grandes, dividida ao meio: à esquerda em cores naturais, sob o céu castanho-rosado do entardecer, e à direita em falsa cor térmica, com as rochas ainda mornas em laranja e a areia já fria em azul, sem pessoas.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, Marte inteiro visto de longe, metade iluminado pelo Sol, envolto por dezenas de linhas finas e luminosas de órbitas quase polares sobrepostas, que sugerem milhares de voltas, com uma pequena sonda de painel solar e antena parabólica no fim de uma das linhas, contra o espaço estrelado, sem pessoas.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

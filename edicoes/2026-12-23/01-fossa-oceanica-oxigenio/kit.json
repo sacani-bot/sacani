@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "FOSSA DE KERMADEC",
+    "KERMADEC TRENCH",
+    "ZONA HADAL",
+    "HADAL ZONE",
+    "OCEANOGRAFIA",
+    "OCEANOGRAPHY",
+    "OCEANOGRAFIA FÍSICA",
+    "MAR PROFUNDO",
+    "DEEP SEA",
+    "OXIGÊNIO NO OCEANO",
+    "VENTILAÇÃO OCEÂNICA",
+    "RADIOTRAÇADORES",
+    "CARBONO-14",
+    "ARGÔNIO-39",
+    "ISÓTOPOS DE RÁDIO",
+    "DIFUSIVIDADE TURBULENTA",
+    "ÁGUA ANTÁRTICA DE FUNDO",
+    "OCEANO AUSTRAL",
+    "DAP",
+    "DEEP AUTONOMOUS PROFILER",
+    "HWCP",
+    "CTD",
+    "DNA AMBIENTAL",
+    "UNIVERSITY OF RHODE ISLAND",
+    "UNIVERSIDADE DO HAVAÍ",
+    "WOODS HOLE OCEANOGRAPHIC INSTITUTION",
+    "NSF",
+    "NAVIO THOMAS G. THOMPSON",
+    "NOVA ZELÂNDIA",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🌊 Se há vida respirando a quase 10 km de profundidade, no escuro total, quem repõe o oxigênio que ela gasta?",
+    "manchete": "🚨 ROBÔ FAZ 42 MERGULHOS NA FOSSA DE KERMADEC E TRAZ ÁGUA DE QUASE 10 KM PARA DESCOBRIR COMO O ABISMO RENOVA SEU OXIGÊNIO 🚨",
+    "paragrafos": [
+      "🚢 O vídeo mostra a expedição de 43 dias da Universidade de Rhode Island à fossa de Kermadec, a quinta mais profunda do mundo, com cerca de 10.047 metros, a nordeste da Nova Zelândia. 🌊",
+      "🤖 Você vai ver como o robô DAP, sem ninguém a bordo, cai em queda livre, solta pesos para voltar e fez 42 mergulhos, muitos a quase 10.000 metros, trazendo a água do fundo. 💧",
+      "⏳ O vídeo também explica como isótopos de carbono, argônio e rádio funcionam como cronômetro para datar essa água e por que as respostas ainda vão levar de meses a anos. 🔬"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Oceanografia",
+      "#FossaDeKermadec",
+      "#ZonaHadal",
+      "#MarProfundo",
+      "#DeepSea",
+      "#Oxigênio",
+      "#Astrobiologia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Fossa de Kermadec: robô desce 42 vezes para saber como o fundo 'respira'",
+    "alternativos": [
+      "Robô traz água de quase 10 km da fossa de Kermadec para ser datada",
+      "Fossa de Kermadec: isótopos vão datar a água colhida a quase 10 km"
+    ],
+    "linha_fina": "Perfilador autônomo da Universidade de Rhode Island fez 42 mergulhos, muitos a quase 10.000 metros, e trouxe amostras que serão datadas com isótopos de carbono, argônio e rádio, mas os resultados ainda vão levar de meses a anos.",
+    "meta_descricao": "Fossa de Kermadec: robô da URI fez 42 mergulhos, muitos a quase 10 km, e trouxe água que será datada para entender como o abismo renova o oxigênio.",
+    "slug": "fossa-de-kermadec-robo-dap-oxigenio-zona-hadal",
+    "palavra_chave": "fossa de Kermadec",
+    "secundarias": [
+      "zona hadal",
+      "radiotraçadores",
+      "oceano profundo",
+      "Universidade de Rhode Island"
+    ],
+    "contagem_palavras": 829,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um robô de coleta autônomo amarelo, sem tripulação, desce em queda livre pela água azul-escura do oceano profundo rumo ao fundo de uma fossa, com uma roseta de garrafas cinzentas presa sob o flutuador e pesos de lastro na base, iluminado só pelas próprias luzes, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração em corte de uma fossa oceânica longa e estreita ao lado de uma cordilheira submarina, com camadas de água em tons de azul cada vez mais escuros com a profundidade, ondulações suaves entre as camadas junto à cordilheira e setas que mostram água fria e densa descendo até o fundo do vale e seguindo ao longo dele, sem textos nem pessoas.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a bancada de um laboratório de bordo com galões brancos e frascos de vidro cheios de água do mar, etiquetados, ao lado de um monitor que exibe um gráfico de temperatura e oxigênio em função da profundidade, com uma escotilha redonda mostrando o mar ao entardecer, sem pessoas.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

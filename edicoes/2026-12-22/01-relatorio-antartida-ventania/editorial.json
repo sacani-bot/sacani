@@ -1,0 +1,102 @@
+{
+  "cartola": "ANTÁRTIDA · METEOROLOGIA",
+  "titulo": "Rajadas de 133 km/h e branco total confinam a equipe de Dale Andersen no auge da segunda tempestade antártica",
+  "linha_fina": "Cartões de previsão publicados com o relato indicavam vento forte até quinta e o dia 26 de dezembro como primeira data possível de voo",
+  "chamada_redes": "🌬️ Na terça (22/12), rajadas de 133 km/h e branco total confinaram a equipe de Dale Andersen nas cabanas da pista de gelo Ultima, na Antártida.\n📉 A pressão caiu cerca de 20 hPa, e os cartões de previsão apontavam 26/12 como primeira data possível de voo.\n#Antártida #Astrobiologia #Tempestade #Antarctica #Whiteout",
+  "tags_blog": [
+    "DALE ANDERSEN",
+    "ANTÁRTIDA",
+    "PISTA DE GELO ULTIMA",
+    "BASE AÉREA ULTIMA",
+    "ULTIMA ANTARCTIC LOGISTICS",
+    "LAGO UNTERSEE",
+    "ASTROBIOLOGIA",
+    "INSTITUTO SETI",
+    "ASTROBIOLOGY.COM",
+    "KEITH COWING",
+    "RELATO DE CAMPO",
+    "TERRA DA RAINHA MAUD",
+    "OÁSIS DE SCHIRMACHER",
+    "NOVOLAZAREVSKAYA",
+    "ESTAÇÃO MAITRI",
+    "TEMPESTADE",
+    "BRANCO TOTAL",
+    "WHITEOUT",
+    "RAJADAS DE VENTO",
+    "ESCALA BEAUFORT",
+    "PRESSÃO ATMOSFÉRICA",
+    "HECTOPASCAL",
+    "CICLONE EXTRATROPICAL",
+    "OCEANO AUSTRAL",
+    "PREVISÃO DO TEMPO",
+    "AMPS",
+    "MODELOS NUMÉRICOS",
+    "RIO ATMOSFÉRICO",
+    "CIANOBACTÉRIAS",
+    "CIDADE DO CABO"
+  ],
+  "estimativa_palavras": 5568,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Dale T. Andersen (2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 22 December 2026: Storm Force Winds All Day. Astrobiology.com (relato de campo editado por Keith Cowing), 22 de dezembro de 2026",
+      "url": "https://astrobiology.com/2026/12/22/astrobiologist-dale-andersens-antarctic-field-report-22-december-2026-storm-force-winds-all-day/",
+      "papel": "texto integral lido para a reportagem (mensagem matinal de Andersen, legendas e metadados de publicação) e origem das cinco figuras: dois quadros da webcam da Ultima Antarctic Logistics, dois cartões de previsão creditados a Andersen no post, transcritos por inteiro, e a foto do alojamento; não há artigo científico associado e o vídeo do post não foi visto"
+    },
+    {
+      "titulo": "Astrobiology.com (21 de dezembro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 21 December 2026: Weather Report And Forecast From Antarctica",
+      "url": "https://astrobiology.com/2026/12/21/astrobiologist-dale-andersens-antarctic-field-report-21-december-2026-weather-report-and-forecast-from-antarctica/",
+      "papel": "relato anterior e seus dois cartões de previsão (8h e 8h30 UTC de 21 de dezembro), lidos para comparar as previsões de vento, neve, pressão central, trajetória e janela de voo, e quadro da webcam na trégua usado na comparação visual"
+    },
+    {
+      "titulo": "Astrobiology.com (19 de dezembro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 19 December 2026: Christmas Weather in Antarctica",
+      "url": "https://astrobiology.com/2026/12/19/astrobiologist-dale-andersens-antarctic-field-report-19-december-2026-christmas-weather-in-antarctica/",
+      "papel": "voo adiado e Natal na pista, previsão de 19 de dezembro para a segunda tempestade (vento, baixa de cerca de 948 hPa), rio atmosférico, aviso sobre o branco total e sobre os montes de neve"
+    },
+    {
+      "titulo": "Astrobiology.com (15 de dezembro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 15 December 2026: Traverse Back To Ultima Ice Runway Airbase Completed",
+      "url": "https://astrobiology.com/2026/12/15/astrobiologist-dale-andersens-antarctic-field-report-15-december-2026-traverse-back-to-ultima-ice-runway-airbase-completed/",
+      "papel": "travessia de 125 km em seis horas e partida prevista para o dia 18"
+    },
+    {
+      "titulo": "Astrobiology.com (16 de outubro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: Preview: Fall 2026 Lake Untersee Field Season",
+      "url": "https://astrobiology.com/2026/10/16/astrobiologist-dale-andersens-antarctic-field-report-preview-fall-2026-lake-untersee-field-season/",
+      "papel": "prévia da temporada: coordenadas da base e do lago, operadora da base, estações vizinhas, aproximação pelo oeste, aviões, descrição do lago por Andersen, objetivos científicos, relação com o programa Artemis e histórico de Cowing e Andersen"
+    },
+    {
+      "titulo": "Herman, A.; Wenta, M.; Cheng, S. (2021). Sizes and Shapes of Sea Ice Floes Broken by Waves–A Case Study From the East Antarctic Coast. Frontiers in Earth Science 9:655977. DOI 10.3389/feart.2021.655977 (CC BY)",
+      "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.655977/full",
+      "papel": "usado só pela descrição do sistema de previsão AMPS (instituições e resolução citada no artigo)"
+    },
+    {
+      "titulo": "National Hurricane Center (NOAA). Saffir-Simpson Hurricane Wind Scale",
+      "url": "https://www.nhc.noaa.gov/aboutsshws.php",
+      "papel": "limiar de 74 mph da categoria 1, baseado no vento sustentado de 1 minuto; consultado por resumo de busca registrado na apuração"
+    },
+    {
+      "titulo": "Environment and Climate Change Canada. Beaufort wind scale table",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/general-marine-weather-information/understanding-forecasts/beaufort-wind-scale-table.html",
+      "papel": "limites das forças 11 e 12 da escala Beaufort; consultado por resumo de busca registrado na apuração"
+    },
+    {
+      "titulo": "Organização Meteorológica Mundial (OSCAR). Variable: wind gust",
+      "url": "https://space.oscar.wmo.int/variables/view/wind_gust",
+      "papel": "definição de rajada como maior média de 3 segundos; consultado por resumo de busca registrado na apuração"
+    },
+    {
+      "titulo": "Met Office. How we measure wind",
+      "url": "https://weather.metoffice.gov.uk/guides/observations/how-we-measure-wind",
+      "papel": "vento sustentado como média de 10 minutos na recomendação da Organização Meteorológica Mundial; consultado por resumo de busca registrado na apuração"
+    },
+    {
+      "titulo": "Space Today (21 de dezembro de 2026). Na trégua entre duas tempestades, equipe de Dale Andersen aguarda na Antártida um vendaval ainda mais forte",
+      "url": "https://claude.ai/artifact/6ApkcMpKEiaMhzJNA7Zvwi",
+      "papel": "reportagem anterior da newsletter, lida para manter coerentes nomes, explicações (escala Beaufort, hectopascal, branco total, UTC) e cronologia"
+    },
+    {
+      "titulo": "Space Today (19 de dezembro de 2026). Duas tempestades prendem na Antártida a equipe de Dale Andersen, que passará o Natal na pista de gelo",
+      "url": "https://claude.ai/artifact/S1EvSd5JKxggyf9hmeY1XW",
+      "papel": "reportagem anterior da newsletter, lida para manter coerentes a explicação da escala Beaufort e o tratamento do rio atmosférico"
+    }
+  ]
+}

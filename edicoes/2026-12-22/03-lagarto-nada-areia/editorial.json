@@ -1,0 +1,77 @@
+{
+  "cartola": "BIOFÍSICA · MEIOS GRANULARES",
+  "titulo": "Estudo de 2009 com raios X mostrou como o lagarto peixe-da-areia “nada” enterrado, sem usar as patas",
+  "linha_fina": "Publicado na Science e agora aberto no arXiv, o trabalho indica que o réptil avança num “fluido friccional”, governado pelo atrito dos grãos",
+  "chamada_redes": "🦎 Enterrado, o lagarto peixe-da-areia recolhe as patas e avança ondulando o corpo inteiro, como quem nada.\n🔬 Estudo de 2009 na Science, feito com raios X e um cilindro de aço e agora aberto no arXiv, indica que ele se move num “fluido friccional”.\n#PeixeDaAreia #Biofísica #MeiosGranulares #Sandfish #GranularPhysics",
+  "tags_blog": [
+    "PEIXE-DA-AREIA",
+    "SCINCUS SCINCUS",
+    "SANDFISH",
+    "LAGARTOS",
+    "ESCINCOS",
+    "DESERTO DO SAARA",
+    "AREIA",
+    "MEIOS GRANULARES",
+    "FÍSICA GRANULAR",
+    "FLUIDO FRICCIONAL",
+    "LOCOMOÇÃO ANIMAL",
+    "NADO ONDULATÓRIO",
+    "ONDA PROGRESSIVA",
+    "EFICIÊNCIA DE ONDA",
+    "TEORIA DE FORÇA RESISTIVA",
+    "ARRASTO GRANULAR",
+    "FRAÇÃO DE VOLUME",
+    "LEITO FLUIDIZADO",
+    "RAIOS X DE ALTA VELOCIDADE",
+    "NÚMERO DE REYNOLDS",
+    "NAVIER-STOKES",
+    "BIOFÍSICA",
+    "BIOMECÂNICA",
+    "GEORGIA TECH",
+    "DANIEL GOLDMAN",
+    "REVISTA SCIENCE",
+    "ARXIV",
+    "DUNA",
+    "ARRAKIS",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 5716,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Maladen, Ding, Li e Goldman (2009), Undulatory Swimming in Sand: Subsurface Locomotion of the Sandfish Lizard, versão dos autores no arXiv (arXiv:2610.24934v1 [physics.bio-ph])",
+      "url": "https://arxiv.org/pdf/2610.24934v1",
+      "papel": "Texto integral lido para a reportagem (artigo e material suplementar corrigido em 5 de novembro de 2009), conferido nas páginas renderizadas, e origem das sete figuras"
+    },
+    {
+      "titulo": "Página do artigo no arXiv (arXiv:2610.24934)",
+      "url": "https://arxiv.org/abs/2610.24934",
+      "papel": "Data e autor do depósito (18 de outubro de 2026, Chen Li), licença CC BY-NC-ND 4.0, áreas e referência da revista"
+    },
+    {
+      "titulo": "Maladen, Ding, Li e Goldman (2009), Undulatory Swimming in Sand: Subsurface Locomotion of the Sandfish Lizard, Science 325(5938):314-318",
+      "url": "https://doi.org/10.1126/science.1172490",
+      "papel": "Identificador da versão publicada com revisão por pares; a página da revista não foi lida, e a reportagem usou só a versão do arXiv"
+    },
+    {
+      "titulo": "Registro do artigo no PubMed (PMID 19608917)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19608917/",
+      "papel": "Conferência da edição de 17 de julho de 2009, do volume, do número, das páginas e dos autores"
+    },
+    {
+      "titulo": "Dune Biology: Undulatory Swimming in Sand: Subsurface Locomotion of the Sandfish Lizard (Astrobiology.com, 22 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/22/dune-biology-undulatory-swimming-in-sand-subsurface-locomotion-of-the-sandfish-lizard/",
+      "papel": "Republicação do resumo que motivou a reportagem; data, assinatura, rótulo “Dune Biology” e etiquetas ligadas a Duna"
+    },
+    {
+      "titulo": "Maladen, Ding, Kamor e Goldman (2009), Sand swimming lizard: sandfish, arXiv:0910.3248",
+      "url": "https://arxiv.org/abs/0910.3248",
+      "papel": "Resumo usado só como contexto, para o modelo numérico do lagarto numa simulação de esferas macias"
+    },
+    {
+      "titulo": "Ding, Sharpe, Wiesenfeld e Goldman (2013), Emergence of the advancing neuromechanical phase in a resistive force dominated medium, PNAS (arXiv:1306.2065)",
+      "url": "https://arxiv.org/abs/1306.2065",
+      "papel": "Resumo usado só como contexto, para o trabalho posterior do grupo sobre a defasagem neuromecânica e a menção a robôs ondulatórios"
+    }
+  ]
+}

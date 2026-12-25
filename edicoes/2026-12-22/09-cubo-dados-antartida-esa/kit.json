@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "CUBO DE DADOS",
+    "ANTÁRTIDA",
+    "OCEANO AUSTRAL",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "ESA",
+    "EARTHCODE",
+    "CIÊNCIA ABERTA",
+    "DADOS ABERTOS",
+    "PRINCÍPIOS FAIR",
+    "METADADOS",
+    "DADOS PRONTOS PARA ANÁLISE",
+    "GEOZARR",
+    "POLAR SCIENCE CLUSTER",
+    "BEDMACHINE ANTARCTICA",
+    "CRYOSAT-2",
+    "SMOS",
+    "SENTINEL-1",
+    "INICIATIVA SOBRE MUDANÇAS CLIMÁTICAS",
+    "MANTO DE GELO",
+    "PLATAFORMAS DE GELO",
+    "GELO MARINHO",
+    "DERRETIMENTO BASAL",
+    "LINHA DE ATERRAMENTO",
+    "LAGOS SUBGLACIAIS",
+    "SALINIDADE DO MAR",
+    "NÍVEL DO MAR",
+    "IMBIE",
+    "OBSERVAÇÃO DA TERRA",
+    "SENSORIAMENTO REMOTO",
+    "ASTROBIOLOGY.COM"
+  ],
+  "meta_texto": {
+    "chamada": "🧊 Já imaginou a Antártida em pilhas de mapas alinhados, do leito rochoso escondido sob o gelo até o sal do mar em volta? A ESA fez isso, e os dados são abertos! 🛰️",
+    "manchete": "🚨 ESA EMPILHA 14 CONJUNTOS DE DADOS ABERTOS DA ANTÁRTIDA NUM SÓ CUBO PRONTO PARA ANÁLISE 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como o cubo de dados da Antártida da ESA reúne 14 conjuntos de dados abertos sobre o gelo do continente e o oceano Austral, a partir de satélites como CryoSat-2, SMOS e Sentinel-1.",
+      "🗺️ Você vai ver as duas partes do cubo, uma grade de 100 metros para o gelo terrestre e outra de 12,5 quilômetros para o gelo marinho, e por que alinhar mapas poupa tempo antes da análise.",
+      "❄️ O vídeo também explica derretimento basal, linha de aterramento e borda livre do gelo marinho, conta que cientistas já usavam o cubo em junho de 2026 e mostra o que ainda falta na coleção. 🔍"
+    ],
+    "hashtags": [
+      "#Antártida",
+      "#OceanoAustral",
+      "#ESA",
+      "#DadosAbertos",
+      "#CiênciaAberta",
+      "#GeloMarinho",
+      "#ObservaçãoDaTerra",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Cubo de dados da Antártida: ESA alinha 14 conjuntos sobre gelo e oceano",
+    "alternativos": [
+      "ESA empilha a Antártida em camadas: 14 conjuntos de gelo e mar num cubo",
+      "Antártida em camadas: cubo da ESA junta mapas de gelo, maré e salinidade"
+    ],
+    "linha_fina": "Coleção do EarthCODE alinha em duas grades espessura do gelo, derretimento basal, gelo marinho e salinidade, e já era usada por cientistas em junho de 2026.",
+    "meta_descricao": "Cubo de dados da Antártida da ESA reúne 14 conjuntos abertos sobre o gelo e o oceano Austral em duas grades, com dados prontos para análise.",
+    "slug": "cubo-de-dados-antartida-esa-earthcode-gelo-oceano-austral",
+    "palavra_chave": "cubo de dados da Antártida",
+    "secundarias": [
+      "EarthCODE",
+      "oceano Austral",
+      "gelo marinho",
+      "dados abertos"
+    ],
+    "contagem_palavras": 828,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, vista aérea ao entardecer da borda de uma plataforma de gelo antártica, um paredão branco e liso sobre o mar escuro salpicado de placas de gelo marinho, com uma grade fina de linhas luminosas de coordenadas estendida sobre o gelo e a água, como num mapa digital, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, corte transversal de uma plataforma de gelo flutuando sobre o oceano, com água mais quente em tons alaranjados avançando por baixo até a linha de aterramento, onde o gelo toca um leito rochoso que desce rumo ao interior do continente, e um satélite de radar em órbita no alto, sem pessoas.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, o oceano Austral no outono, coberto de placas finas de gelo marinho com neve por cima e canais de água escura entre elas, sob céu cinzento, com um satélite altímetro passando no alto e um feixe estreito de medida apontado para o gelo, sem pessoas.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

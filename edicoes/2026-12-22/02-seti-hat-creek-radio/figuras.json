@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1 (imagem de abertura)",
+    "pagina": 1,
+    "legenda_original": "ALPACA operates as an all-sky monitor, scanning the radio sky in search of brief and unpredictable flashes of radio waves, such as fast radio bursts (FRBs), as well as other transient radio signals and technosignatures indicative of intelligent life.",
+    "legenda_pt": "A parte superior do ALPACA, o criostato coberto pela tampa branca que protege as antenas, sob um céu noturno estrelado, na imagem que abre o comunicado do Instituto SETI. De acordo com o instituto, o instrumento funciona como monitor de céu inteiro, vasculhando o céu de rádio à procura de lampejos breves e imprevisíveis, como as rajadas rápidas de rádio, além de outros sinais transitórios e de tecnoassinaturas que indicariam vida inteligente. O comunicado não diz onde nem quando a foto foi feita; pelos dados do arquivo, foi em janeiro de 2025, em Utah, antes da mudança para a Califórnia.",
+    "alt": "Estrutura cilíndrica branca, com aros metálicos, rebites e uma alça preta, fotografada de baixo contra um céu noturno azul-escuro com estrelas e nuvens; à esquerda, a borda de outra estrutura.",
+    "credito": "Crédito: Instituto SETI (2026) · direitos reservados, reprodução para fins jornalísticos com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Foto 2 (montagem de duas fotos)",
+    "pagina": 1,
+    "legenda_original": "ALPACA begins its journey to a new home as it is lifted by crane from the roof of Brigham Young University’s Engineering Building in Provo, Utah (left). Following transport to Northern California, the instrument was unloaded at the SETI Institute’s Hat Creek Radio Observatory (right) in February 2026. Originally developed for the Arecibo telescope as a wide-field radio camera, ALPACA will now operate without a dish as an all-sky monitor.",
+    "legenda_pt": "A mudança do ALPACA. À esquerda, o instrumento é içado por um guindaste do telhado do prédio de Engenharia da Universidade Brigham Young, em Provo, Utah. À direita, depois da viagem até o norte da Califórnia, uma empilhadeira o descarrega no Observatório de Radioastronomia de Hat Creek, do Instituto SETI, em fevereiro de 2026, com neve no terreno e antenas do Allen Telescope Array ao fundo. Feito para o radiotelescópio de Arecibo como câmera de rádio de campo amplo, o ALPACA passa a operar sem antena parabólica, como monitor de céu inteiro.",
+    "alt": "Montagem de duas fotos. À esquerda, um cilindro branco sobre uma armação metálica, pendurado pelos cabos de um guindaste diante de uma montanha escura. À direita, uma empilhadeira amarela retira de um caminhão o mesmo instrumento, envolto em plástico branco, num pátio com neve e antenas parabólicas ao fundo.",
+    "credito": "Crédito: Instituto SETI (2026) · direitos reservados, reprodução para fins jornalísticos com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Vídeo do mapa do hidrogênio (último quadro)",
+    "pagina": 1,
+    "legenda_original": "Left: Sky model showing neutral hydrogen emissions from the Milky Way’s galactic plane as seen from the Hat Creek Radio Observatory. Right: Radio camera image produced by ALPACA mapping the same neutral hydrogen emissions. ALPACA is designed to observe a much larger portion of the sky simultaneously than conventional dish telescopes, at the expense of finer angular resolution. These initial engineering results demonstrate ALAPCA’s ability to operate as a wide-field monitor, capturing large-scale astronomical structures across a broad region of the sky.",
+    "legenda_pt": "Um resultado inicial de engenharia do ALPACA, no último quadro do vídeo divulgado pelo Instituto SETI. À esquerda, um modelo do céu de rádio em 1.420,4 MHz, a frequência do hidrogênio neutro, visto do Observatório de Radioastronomia de Hat Creek (o título do painel indica 3 de junho de 2026, 13h39 UTC); à direita, o mapa da mesma emissão feito pelo próprio ALPACA. Nos dois, o plano da Via Láctea cruza o campo em diagonal. A imagem do ALPACA sai mais borrada porque o instrumento troca resolução angular por um campo de visão muito maior. O vídeo completo acompanha seis horas de céu.",
+    "alt": "Dois gráficos circulares lado a lado sobre fundo branco, com ângulos de 0° a 315° marcados em volta. À esquerda, um disco roxo cortado na diagonal por uma faixa alaranjada com pontos brilhantes; à direita, um disco formado por hexágonos, quase todo preto, com uma mancha amarela e roxa na mesma diagonal. Cada painel tem uma escala de cores ao lado.",
+    "credito": "Crédito: Instituto SETI (2026), quadro de vídeo do comunicado · direitos reservados, reprodução para fins jornalísticos com crédito"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Foto 3",
+    "pagina": 1,
+    "legenda_original": "Members of the BYU and Cornell ALPACA instrument team with Alex Pollak, director of the SETI Institute’s Hat Creek Radio Observatory, following the instrument’s arrival in February 2026. Pictured from left to right: Amit Vishwas (Cornell University), Alex Pollak (SETI Institute; HCRO), Mitchell Burnett and Rebecca Haymore (Brigham Young University).",
+    "legenda_pt": "Integrantes da equipe do ALPACA com Alex Pollak, diretor do Observatório de Radioastronomia de Hat Creek, depois da chegada do instrumento, em fevereiro de 2026. Da esquerda para a direita: Amit Vishwas (Universidade Cornell), Alex Pollak (Instituto SETI), Mitchell Burnett e Rebecca Haymore (Universidade Brigham Young). Ao fundo, sobre a neve, antenas do Allen Telescope Array, o conjunto de radiotelescópios com que o instituto pretende coordenar o ALPACA.",
+    "alt": "Quatro pessoas de casaco de inverno, lado a lado, num campo coberto de neve; atrás delas, várias antenas parabólicas brancas e, à direita, a base e a borda de uma antena grande; ao fundo, morros nevados.",
+    "credito": "Crédito: Instituto SETI (2026) · direitos reservados, reprodução para fins jornalísticos com crédito"
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "EXOPLANETAS",
+    "DESERTO NETUNIANO",
+    "DESERTO DE NETUNO",
+    "TESS",
+    "NASA",
+    "CALTECH",
+    "TRICERATOPS+",
+    "VALIDAÇÃO ESTATÍSTICA",
+    "MÉTODO DE TRÂNSITO",
+    "FALSOS POSITIVOS",
+    "BINÁRIAS ECLIPSANTES",
+    "JÚPITERES QUENTES",
+    "MIGRAÇÃO DE ALTA EXCENTRICIDADE",
+    "QUEDA POR MARÉ",
+    "LIMITE DE ROCHE",
+    "NÚCLEOS DE PLANETAS GIGANTES",
+    "METALICIDADE ESTELAR",
+    "GAIA",
+    "CINEMÁTICA GALÁCTICA",
+    "ROTAÇÃO ESTELAR",
+    "TOI-5638 B",
+    "TOI-4478 B",
+    "TOI-7008 B",
+    "MISSÃO ARIEL",
+    "GEMINI",
+    "TELESCÓPIO SOAR",
+    "LAS CUMBRES OBSERVATORY",
+    "THE ASTRONOMICAL JOURNAL",
+    "FORMAÇÃO PLANETÁRIA",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 Planetas do porte de Netuno quase nunca aparecem colados às suas estrelas, mas uma equipe internacional acaba de validar 20 deles justamente nessa região.",
+    "manchete": "🚨 VINTE PLANETAS NO DESERTO NETUNIANO PODEM SER NÚCLEOS DE GIGANTES QUE PERDERAM O GÁS 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra o deserto netuniano, faixa de órbitas de poucos dias quase sem planetas do porte de Netuno, e como o satélite TESS, da NASA, e telescópios em solo ajudaram a validar 20 moradores.",
+      "🌈 Você vai ver o teste das cores e o programa TRICERATOPS+, que descartaram impostores como estrelas duplas, e conhecer TOI-5638 b, o menor, com ano de um dia, e TOI-4478 b, o maior.",
+      "⭐ O vídeo explica as três pistas tiradas das estrelas, metalicidade, idade e rotação, que favorecem gigantes lançados em órbitas alongadas e despidos do gás, sem descartar a queda por maré."
+    ],
+    "hashtags": [
+      "#DesertoNetuniano",
+      "#Exoplanetas",
+      "#TESS",
+      "#NASA",
+      "#NeptuneDesert",
+      "#Exoplanets",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Deserto netuniano: 20 planetas seriam 'caroços' de gigantes, diz estudo",
+    "alternativos": [
+      "Deserto netuniano ganha 20 planetas, talvez 'caroços' de gigantes",
+      "Vinte planetas no deserto netuniano reforçam origem em gigantes gasosos"
+    ],
+    "linha_fina": "Com 20 planetas validados, a população conhecida do deserto netuniano chega a 48, e as estrelas que os abrigam, ricas em metais, de idades variadas e sem rotação acelerada, favorecem a origem em gigantes de órbitas alongadas.",
+    "meta_descricao": "Deserto netuniano: equipe valida 20 planetas com o satélite TESS, e a análise de 48 mundos favorece a origem em gigantes que perderam o gás.",
+    "slug": "deserto-netuniano-20-planetas-validados-nucleos-de-gigantes",
+    "palavra_chave": "deserto netuniano",
+    "secundarias": [
+      "satélite TESS",
+      "Júpiteres quentes",
+      "migração de alta excentricidade",
+      "falsos positivos"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de um planeta escuro e denso, com cerca de duas vezes e meia o tamanho da Terra e uma atmosfera fina que brilha em tom avermelhado no lado iluminado, em órbita muito próxima de uma estrela amarela parecida com o Sol, que ocupa quase metade do quadro, contra um fundo de estrelas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração em escala, sobre fundo escuro, comparando quatro esferas alinhadas da esquerda para a direita: a Terra, um planeta azulado com 2,6 vezes o raio dela, Netuno e um planeta gasoso com 7,8 vezes o raio da Terra, com uma estrela amarela desfocada ao fundo e sem textos.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção artística de um planeta gigante gasoso numa órbita muito alongada, traçada como uma elipse fina, passando rente a uma estrela amarela e deixando para trás um rastro de gás arrancado pela maré, enquanto um segundo planeta gigante, pequeno e distante, aparece no alto do quadro.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

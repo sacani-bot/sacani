@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "HOEE",
+    "NIAC",
+    "NASA",
+    "SOMBRA ESTELAR",
+    "STARSHADE",
+    "EXOPLANETAS",
+    "EXO-TERRA",
+    "JOHN MATHER",
+    "EXTREMELY LARGE TELESCOPE",
+    "GIANT MAGELLAN TELESCOPE",
+    "THIRTY METER TELESCOPE",
+    "ESO",
+    "ÓPTICA ADAPTATIVA",
+    "CORONÓGRAFO",
+    "HABITABLE WORLDS OBSERVATORY",
+    "NATURE ASTRONOMY",
+    "IMAGEM DIRETA",
+    "BIOASSINATURAS",
+    "OXIGÊNIO",
+    "ESPECTROSCOPIA",
+    "CENTRO DE VOO ESPACIAL GODDARD",
+    "JPL",
+    "CHILE",
+    "ESTRUTURAS INFLÁVEIS",
+    "PROPULSÃO ELÉTRICA SOLAR",
+    "ÓRBITA ASTROESTACIONÁRIA",
+    "VIDA FORA DA TERRA",
+    "ASTROBIOLOGIA",
+    "TELESCÓPIOS GIGANTES",
+    "MICHEL MAYOR"
+  ],
+  "meta_texto": {
+    "chamada": "🌍 E se uma tela do tamanho de um campo de futebol, posta no espaço, apagasse o brilho de outro sol para telescópios no Chile procurarem planetas como o nosso?",
+    "manchete": "🚨 NASA ESTUDA TELA DE 100 METROS NO ESPAÇO PARA TELESCÓPIOS NO CHILE CAÇAREM OUTRAS TERRAS 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra o HOEE, projeto da equipe de John Mather, Nobel de Física de 2006, que juntaria uma sombra estelar de 100 metros, a 170 mil km da Terra, aos telescópios gigantes ELT e GMT, no Chile.",
+      "🪐 Você vai ver as simulações da equipe: uma cópia do Sistema Solar a 55 anos-luz, de Vênus a Saturno, e espectros de uma exo-Terra com marcas de água, oxigênio e metano. Tudo ainda no computador. 💻",
+      "🛠️ O vídeo mostra também o maior obstáculo: abrir no espaço uma tela gigante e leve, coisa que nunca voou. A Fase II do NIAC, programa de conceitos inovadores da NASA, vai estudar em dois anos se dá para construí-la."
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#SombraEstelar",
+      "#Starshade",
+      "#NASA",
+      "#NIAC",
+      "#JohnMather",
+      "#Astrobiologia",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Sombra estelar: a 'mão' de 100 metros que ajudaria a ver outras Terras",
+    "alternativos": [
+      "Sombra estelar de 100 metros ajudaria o ELT, no Chile, a ver exo-Terras",
+      "NASA financia estudo de tela gigante no espaço para caçar outras Terras"
+    ],
+    "linha_fina": "O HOEE, da equipe de John Mather, chega à Fase II do NIAC apoiado em simulações, mas ainda precisa mostrar que sua tela de 100 metros pode ser construída e aberta no espaço.",
+    "meta_descricao": "Sombra estelar de 100 metros a 170 mil km da Terra ajudaria telescópios no Chile a ver exo-Terras. O HOEE é estudo do NIAC, não missão aprovada.",
+    "slug": "sombra-estelar-hoee-niac-exo-terras-telescopios-chile",
+    "palavra_chave": "sombra estelar",
+    "secundarias": [
+      "HOEE",
+      "NIAC",
+      "exo-Terra",
+      "John Mather"
+    ],
+    "contagem_palavras": 831,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma enorme sombra estelar em forma de flor, com dezenas de pétalas finas e pontudas e superfície escura, flutua no espaço negro, vista de lado e alinhada entre uma estrela brilhante distante, à direita, e a Terra, à esquerda, com um pequeno ponto de luz laser no centro da tela voltado para o planeta, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a cúpula aberta de um telescópio gigante no alto de uma montanha árida do deserto do Atacama, no Chile, à noite, sob um céu estrelado com a Via Láctea, com um ponto de luz fraco e solitário no céu marcando a tela distante em órbita, sem pessoas.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma única pétala de sombra estelar, longa, fina e escura, com dezenas de metros, aberta sobre suportes metálicos numa enorme sala de testes limpa e bem iluminada, cercada de equipamentos de medição, sem pessoas.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

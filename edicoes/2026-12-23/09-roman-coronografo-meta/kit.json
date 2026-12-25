@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "TELESCÓPIO ESPACIAL NANCY GRACE ROMAN",
+    "NANCY GRACE ROMAN SPACE TELESCOPE",
+    "NASA",
+    "CORONÓGRAFO",
+    "ROMAN CORONAGRAPH INSTRUMENT",
+    "11 URSAE MINORIS",
+    "BETA CARINAE",
+    "URSA MENOR",
+    "EXOPLANETAS",
+    "IMAGEM DIRETA DE EXOPLANETAS",
+    "ESPELHOS DEFORMÁVEIS",
+    "ATUADORES",
+    "BURACO ESCURO",
+    "SUPRESSÃO DA LUZ ESTELAR",
+    "CONTRASTE",
+    "IMAGEM DIFERENCIAL ANGULAR",
+    "SPECKLES",
+    "INTERFERÊNCIA DA LUZ",
+    "COMISSIONAMENTO",
+    "JET PROPULSION LABORATORY",
+    "CALTECH/IPAC",
+    "GODDARD SPACE FLIGHT CENTER",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "HABITABLE WORLDS OBSERVATORY",
+    "BERNARD LYOT",
+    "PONTO DE LAGRANGE L2",
+    "GIGANTE LARANJA",
+    "TECNOLOGIA ESPACIAL",
+    "VIDA FORA DA TERRA"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 O coronógrafo do telescópio Roman, da NASA, bloqueou a luz de uma estrela por um fator de mais de 10 milhões e cumpriu sua meta mínima antes do previsto!",
+    "manchete": "🚨 TELESCÓPIO ROMAN BATE A META MÍNIMA DA NASA E REDUZ A LUZ DE UMA ESTRELA MAIS DE 10 MILHÕES DE VEZES 🚨",
+    "paragrafos": [
+      "🎬 O vídeo mostra como o coronógrafo do telescópio espacial Roman, da NASA, reduziu a luz de uma estrela por um fator de mais de 10 milhões e confirmou o resultado na estrela 11 Ursae Minoris. ✨",
+      "🪞 Você vai ver como dois espelhos deformáveis, pouco maiores que uma bola de golfe e com uns 1.600 pistões cada, “cavam o buraco escuro”, e como girar a nave ajuda a apagar o brilho que sobra.",
+      "🪐 O vídeo mostra que foi um marco de engenharia, sem planeta fotografado. Segundo a NASA, o coronógrafo já suprime a luz estelar cerca de 100 vezes melhor que o do Hubble, e gigantes como Júpiter podem vir depois. 🌌"
+    ],
+    "hashtags": [
+      "#TelescópioRoman",
+      "#NASA",
+      "#Coronógrafo",
+      "#Exoplanetas",
+      "#11UrsaeMinoris",
+      "#Astronomia",
+      "#Astrobiologia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Coronógrafo do Roman ‘cava’ escuridão e supera meta mínima da NASA",
+    "alternativos": [
+      "Coronógrafo do Roman reduz luz de estrela mais de 10 milhões de vezes",
+      "Telescópio Roman cumpre meta mínima do coronógrafo antes do previsto"
+    ],
+    "linha_fina": "Marco de engenharia anunciado pela NASA foi confirmado na estrela 11 Ursae Minoris, antes do previsto, e ainda não inclui a imagem de planeta algum.",
+    "meta_descricao": "Coronógrafo do Roman bloqueou a luz de uma estrela por um fator de mais de 10 milhões e superou a meta mínima da NASA, sem fotografar planetas.",
+    "slug": "coronografo-do-roman-meta-minima-11-ursae-minoris",
+    "palavra_chave": "coronógrafo do Roman",
+    "secundarias": [
+      "telescópio espacial Nancy Grace Roman",
+      "11 Ursae Minoris",
+      "espelhos deformáveis",
+      "exoplanetas"
+    ],
+    "contagem_palavras": 835,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um telescópio espacial de tubo cilíndrico, com para-sol prateado e painéis solares, flutua no espaço escuro apontado para uma estrela gigante alaranjada e brilhante, com um campo de estrelas fracas ao fundo, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, close de dois pequenos espelhos de superfície espelhada, cada um pouco maior que uma bola de golfe, montados numa bancada óptica escura, com uma grade densa de minúsculos pistões metálicos visível por trás de um deles e um feixe de luz azulada refletido, sem pessoas.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um gigante gasoso frio parecido com Júpiter, com faixas de nuvens creme e ferrugem, em órbita larga e em primeiro plano, iluminado de lado por uma estrela amarelada parecida com o Sol, pequena e distante, com estrelas fracas ao fundo, sem pessoas.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

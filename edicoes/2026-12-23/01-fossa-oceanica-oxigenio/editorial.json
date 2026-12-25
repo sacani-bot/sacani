@@ -1,0 +1,92 @@
+{
+  "cartola": "OCEANOGRAFIA · ZONA HADAL",
+  "titulo": "Expedição à fossa de Kermadec traz água de quase 10 km para medir como o abismo renova o seu oxigênio",
+  "linha_fina": "Robô autônomo da Universidade de Rhode Island desceu 42 vezes, mas a datação da água com radiotraçadores ainda vai levar de meses a anos",
+  "chamada_redes": "🌊 A quase 10 km de profundidade há vida respirando. Quem repõe o oxigênio que ela gasta?\n🤖 Na fossa de Kermadec, o robô DAP, da Universidade de Rhode Island, desceu 42 vezes e trouxe água que será datada com carbono, argônio e rádio.\n🔬 As respostas virão do laboratório, em meses ou anos.\n#Oceanografia #ZonaHadal #DeepSea #Kermadec",
+  "tags_blog": [
+    "FOSSA DE KERMADEC",
+    "KERMADEC TRENCH",
+    "ZONA HADAL",
+    "HADAL ZONE",
+    "OCEANOGRAFIA",
+    "OCEANOGRAPHY",
+    "OCEANOGRAFIA FÍSICA",
+    "MAR PROFUNDO",
+    "DEEP SEA",
+    "OXIGÊNIO NO OCEANO",
+    "VENTILAÇÃO OCEÂNICA",
+    "RADIOTRAÇADORES",
+    "CARBONO-14",
+    "ARGÔNIO-39",
+    "ISÓTOPOS DE RÁDIO",
+    "DIFUSIVIDADE TURBULENTA",
+    "ÁGUA ANTÁRTICA DE FUNDO",
+    "OCEANO AUSTRAL",
+    "DAP",
+    "DEEP AUTONOMOUS PROFILER",
+    "HWCP",
+    "CTD",
+    "DNA AMBIENTAL",
+    "UNIVERSITY OF RHODE ISLAND",
+    "UNIVERSIDADE DO HAVAÍ",
+    "WOODS HOLE OCEANOGRAPHIC INSTITUTION",
+    "NSF",
+    "NAVIO THOMAS G. THOMPSON",
+    "NOVA ZELÂNDIA",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 5584,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "How does the deepest ocean renew its oxygen? URI researchers explored the 10,000-meter-deep Kermadec Trench to find out (Mackensie duPont Crowley, Graduate School of Oceanography, University of Rhode Island, 17 de dezembro de 2026)",
+      "url": "https://web.uri.edu/gso/news/how-does-the-deepest-ocean-renew-its-oxygen-uri-researchers-explored-the-10000-meter-deep-kermadec-trench-to-find-out/",
+      "papel": "fonte principal: texto integral e legendas lidos para a reportagem; origem dos dados, das citações traduzidas e das sete fotos"
+    },
+    {
+      "titulo": "Ocean Planet Exploration: How Does Earth's Deepest Ocean Renew Its Oxygen? (Astrobiology.com, 23 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/23/ocean-planet-exploration-how-does-earths-deepest-ocean-renew-its-oxygen/",
+      "papel": "republicação que pautou a matéria, lida em cópia salva e conferida frase a frase com o original; título e rubrica do site; suas imagens não foram usadas"
+    },
+    {
+      "titulo": "Scientific mission will explore one of the deepest ocean trenches (University of Hawaiʻi News, 21 de abril de 2014)",
+      "url": "https://www.hawaii.edu/news/2014/04/21/scientific-mission-will-explore-one-of-the-deepest-ocean-trenches/",
+      "papel": "contexto: pressão no fundo de Kermadec, entrada de água de origem antártica e a expedição de biologia HADES, com a fala de Tim Shank"
+    },
+    {
+      "titulo": "Exploring the ocean’s deepest zone with $1.2M Keck Foundation grant (University of Hawaiʻi News, 30 de outubro de 2017)",
+      "url": "https://www.hawaii.edu/news/2017/10/30/exploring-the-oceans-deepest-zone/",
+      "papel": "contexto: financiamento e objetivos do Hadal Water Column Profiler (HWCP) e descrição de Glenn Carter"
+    },
+    {
+      "titulo": "Deep sea expedition provides inspiration, skills for students (University of Hawaiʻi News, 6 de março de 2024)",
+      "url": "https://www.hawaii.edu/news/2024/03/06/deep-sea-expedition/",
+      "papel": "contexto: teste do HWCP no navio Kilo Moana, ao largo de Oʻahu, no segundo semestre de 2023"
+    },
+    {
+      "titulo": "Projects – Hadal Profiler (Ocean Exploration Cooperative Institute, 2023)",
+      "url": "https://web.uri.edu/oeci/about/oeci-projects-main-page/projects-hadal-profiler/",
+      "papel": "contexto: descrição de projeto do HWCP, escassez de medições abaixo de 6.500 metros, tempos de residência sugeridos e estudos genéticos em fossas"
+    },
+    {
+      "titulo": "Projects – Lander Deep Autonomous Profiler (Ocean Exploration Cooperative Institute, 2023)",
+      "url": "https://web.uri.edu/oeci/projects-lander-deep-autonomous-profiler/",
+      "papel": "contexto: o DAP projetado para 11 km, montado em torno de uma roseta de CTD Sea-Bird"
+    },
+    {
+      "titulo": "Ebser et al. (2018), 39Ar dating with small samples provides new key constraints on ocean ventilation, Nature Communications 9, 5046 (CC BY 4.0)",
+      "url": "https://doi.org/10.1038/s41467-018-07465-7",
+      "papel": "explicação do método: ventilação, argônio-39 (meia-vida, raridade, tamanho das amostras) e limitações do carbono-14"
+    },
+    {
+      "titulo": "Cho et al. (2022), Tracing the depth-dependent changes in organic carbon and nutrient fluxes using high-resolution 228Ra profiles in the upper East Sea (Japan Sea), Frontiers in Marine Science 9 (CC BY 4.0)",
+      "url": "https://doi.org/10.3389/fmars.2022.987315",
+      "papel": "explicação do método: meias-vidas do carbono-14 e do rádio, origem do rádio no oceano, difusividade turbulenta e uso da idade da água para estimar o consumo de oxigênio"
+    },
+    {
+      "titulo": "Life under pressure: URI faculty, students research microbes in Puerto Rico Trench (Graduate School of Oceanography, 5 de abril de 2022)",
+      "url": "https://web.uri.edu/gso/news/life-under-pressure-uri-faculty-students-research-microbes-in-puerto-rico-trench/",
+      "papel": "consultada para não confundir o cruzeiro de sedimentos de 2022 em Porto Rico com a coleta de água hadal citada por D'Hondt; não citada no texto"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "cartola": "ESPAÇO INTERESTELAR · VOYAGER 1",
+  "titulo": "Voyager 1 volta a enviar dados científicos à Terra 35 dias depois de parar",
+  "linha_fina": "Registros de um caso de 1981 ajudaram a guiar o conserto, e a equipe vai examinar as memórias de bordo e talvez reajustar o relógio da nave em 2027",
+  "chamada_redes": "📡 A Voyager 1 voltou a mandar dados científicos à Terra 35 dias depois de parar, a pouco mais de um dia-luz daqui.\n🛠️ Registros de um episódio parecido, de 1981, ajudaram a NASA a guiar o conserto.\n⏳ Cada comando leva um dia para chegar, e a resposta, outro para voltar.\n#Voyager1 #NASA #EspaçoInterestelar #InterstellarSpace",
+  "tags_blog": [
+    "VOYAGER 1",
+    "VOYAGER 2",
+    "NASA",
+    "JPL",
+    "LABORATÓRIO DE PROPULSÃO A JATO",
+    "DEEP SPACE NETWORK",
+    "REDE DE ESPAÇO PROFUNDO",
+    "ESPAÇO INTERESTELAR",
+    "HELIOSFERA",
+    "HELIOPAUSA",
+    "DIA-LUZ",
+    "SONDA ESPACIAL",
+    "SUBSISTEMA DE DADOS DE VOO",
+    "FDS",
+    "CCS",
+    "TELEMETRIA",
+    "ONDA PORTADORA",
+    "KAREEM BADARUDDIN",
+    "SUZANNE DODD",
+    "DISCO DE OURO",
+    "GOLDEN RECORD",
+    "MAGNETÔMETRO",
+    "ONDAS DE PLASMA",
+    "GERADOR TERMOELÉTRICO DE RADIOISÓTOPOS",
+    "PLUTÔNIO-238",
+    "CANBERRA",
+    "PÁLIDO PONTO AZUL",
+    "EXPLORAÇÃO ESPACIAL",
+    "HELIOFÍSICA",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 5603,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA Science, blog da missão Voyager (NASA Science Editorial Team), 22/12/2026: “NASA’s Voyager 1 Returns Science Data to Earth Again”",
+      "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+      "papel": "texto integral lido para a reportagem; fonte principal, origem da única fala sobre a volta dos dados e da imagem de abertura"
+    },
+    {
+      "titulo": "Astrobiology.com, 23/12/2026: “Voyager 1 Interstellar Probe Returns Science Data To Earth Again”",
+      "url": "https://astrobiology.com/2026/12/23/voyager-1-interstellar-probe-returns-science-data-to-earth-again/",
+      "papel": "republicação do texto da NASA que pautou a matéria; conferida contra o original"
+    },
+    {
+      "titulo": "NASA Science, blog da missão Voyager, 10/12/2026: “NASA’s Voyager 1 Sending Data to Earth Again”",
+      "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/",
+      "papel": "volta da telemetria, reinício do FDS e vetores de estado, episódios de 1981 e 2023, causa ainda sob investigação"
+    },
+    {
+      "titulo": "NASA Science, blog da missão Voyager, 18/11/2026: “Voyager 1 Engineers Analyze Data Issue, Ready to Confirm Light-day”",
+      "url": "https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/",
+      "papel": "início da pane em 14/11, antena de Canberra, significado da portadora e do AACS, possível ligação com outubro sob investigação"
+    },
+    {
+      "titulo": "NASA, comunicado de 19/11/2026: “NASA’s Voyager 1 Makes History Reaching One Light-Day From Earth”",
+      "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/",
+      "papel": "marco de um dia-luz, comparações de distância, história da missão, Disco de Ouro, energia e falas de Linda Spilker e Suzanne Dodd"
+    },
+    {
+      "titulo": "NASA Science, blog da missão Voyager, 29/10/2026: “NASA’s Voyager 1 Conserves Power, Resolves Brief Communications Pause”",
+      "url": "https://science.nasa.gov/blogs/voyager/2026/10/29/nasas-voyager-1-conserves-power-resolves-brief-communications-pause/",
+      "papel": "perda de contato de outubro, proteção contra falhas, operação “Big Bang” na Voyager 1, falas de Kareem Badaruddin e Suzanne Dodd; origem da foto de 1977"
+    },
+    {
+      "titulo": "NASA Science, blog da missão Voyager, 04/08/2026: “NASA Engineers Help Prolong Voyager 2’s Science Mission”",
+      "url": "https://science.nasa.gov/blogs/voyager/2026/08/04/nasa-engineers-help-prolong-voyager-2s-science-mission/",
+      "papel": "contexto da operação “Big Bang” e da perda de potência dos geradores"
+    },
+    {
+      "titulo": "NASA Science, blog da missão Voyager, 17/04/2026: “NASA Shuts Off Instrument on Voyager 1 to Keep Spacecraft Operating”",
+      "url": "https://science.nasa.gov/blogs/voyager/2026/04/17/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/",
+      "papel": "desligamento do LECP e fala de Kareem Badaruddin sobre os dois instrumentos científicos em operação"
+    },
+    {
+      "titulo": "NASA Science, blog da missão Voyager, 22/04/2024: “NASA’s Voyager 1 Resumes Sending Engineering Updates to Earth”",
+      "url": "https://science.nasa.gov/blogs/voyager/2024/04/22/nasas-voyager-1-resumes-sending-engineering-updates-to-earth/",
+      "papel": "episódio de 2023-2024 (chip de memória do FDS e volta da telemetria) e origem da foto da equipe"
+    },
+    {
+      "titulo": "NASA Science, blog da missão Voyager, 22/05/2024: “Voyager 1 Resumes Sending Science Data from Two Instruments”",
+      "url": "https://science.nasa.gov/blogs/voyager/2024/05/22/voyager-1-resumes-sending-science-data-from-two-instruments/",
+      "papel": "volta dos dados científicos de dois instrumentos em maio de 2024"
+    },
+    {
+      "titulo": "NASA Science, missão Voyager, página “Spacecraft”",
+      "url": "https://science.nasa.gov/mission/voyager/spacecraft/",
+      "papel": "computadores de bordo, taxas de comunicação, antena, geradores e situação dos instrumentos; origem do diagrama da nave"
+    },
+    {
+      "titulo": "NASA Science, missão Voyager, página da Voyager 1",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-1/",
+      "papel": "lançamento, sobrevoos de Júpiter e Saturno, Titã, retrato de família, Pioneer 10, Disco de Ouro"
+    },
+    {
+      "titulo": "NASA Science, missão Voyager, página “Interstellar Mission”",
+      "url": "https://science.nasa.gov/mission/voyager/interstellar-mission/",
+      "papel": "heliosfera, choque de terminação, heliobainha, heliopausa e confirmação da entrada no espaço interestelar"
+    },
+    {
+      "titulo": "NASA Science, “Voyager 1: What Is a Light-Day”",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/",
+      "papel": "valor do dia-luz, rumo da Voyager 1 para Gliese 445 e previsão para a Voyager 2"
+    },
+    {
+      "titulo": "NASA Photojournal, PIA22835: “Two Interstellar Travelers”",
+      "url": "https://science.nasa.gov/photojournal/two-interstellar-travelers/",
+      "papel": "ilustração das duas Voyager fora da heliosfera e dados institucionais da missão"
+    },
+    {
+      "titulo": "NASA, 02/11/2020: “NASA Contacts Voyager 2 Using Upgraded Deep Space Network Dish”",
+      "url": "https://www.nasa.gov/centers-and-facilities/jpl/nasa-contacts-voyager-2-using-upgraded-deep-space-network-dish/",
+      "papel": "funcionamento da Deep Space Network e antena DSS-43"
+    },
+    {
+      "titulo": "NASA, diretrizes de uso de imagens e mídia",
+      "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "papel": "condições de uso e crédito das imagens"
+    }
+  ]
+}
