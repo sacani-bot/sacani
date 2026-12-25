@@ -4,9 +4,11 @@ A NASA vai bancar mais dois anos de estudo do HOEE, sigla em inglês de Observat
 
 Fotografar um mundo assim e decompor sua luz permitiria procurar oxigênio e água no ar dele, possíveis sinais de vida. O projeto “aborda a questão fundamental: estamos sozinhos?”, escreve a equipe no resumo do projeto. O obstáculo é que, em luz visível, uma estrela como o Sol brilha 10 bilhões de vezes mais que a Terra.
 
-A seleção saiu em 18 de dezembro de 2026, numa lista de onze projetos levados à Fase II do NIAC, o programa de Conceitos Avançados Inovadores da NASA. Cada um pode receber até US$ 750 mil em dois anos, e a agência avisa que esses estudos não são missões oficiais.
+A seleção saiu em 18 de dezembro de 2026, numa lista de onze projetos levados à Fase II do NIAC, o programa de Conceitos Avançados Inovadores da NASA.
 
-O resumo da equipe saiu no mesmo dia no site da NASA e foi republicado pelo Astrobiology.com em 22 de dezembro. O responsável é John Mather, do Centro de Voo Espacial Goddard, Nobel de Física de 2006, que foi cientista sênior de projeto do telescópio espacial James Webb.
+Cada um pode receber até US$ 750 mil em dois anos, e a agência avisa que esses estudos não são missões oficiais. O resumo da equipe saiu no mesmo dia no site da NASA e foi republicado pelo Astrobiology.com em 22 de dezembro.
+
+O responsável é John Mather, do Centro de Voo Espacial Goddard, Nobel de Física de 2006, que foi cientista sênior de projeto do telescópio espacial James Webb.
 
 O princípio lembra o gesto de erguer a mão contra o Sol para enxergar um avião. Em vez de barrar a estrela dentro do telescópio, como faz o coronógrafo, a tela ficaria longe dele, alinhada com o alvo, e deixaria passar ao lado a luz dos planetas.
 

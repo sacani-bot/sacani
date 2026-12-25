@@ -4,7 +4,7 @@ O telescópio espacial James Webb observou HD 15337 b, uma superterra, planeta p
 
 O resultado ajuda a entender superterras e subnetunos, mundos de uma a quatro vezes o raio da Terra, maioria dos planetas encontrados ao redor de estrelas dos tipos F, G e K, como o Sol. Não há nenhum no Sistema Solar, e seu ar, quando existe, é um enigma.
 
-HD 15337 b foi descoberto em 2019, independentemente, pelas equipes de Xavier Dumusque e Davide Gandolfi. Segundo o arquivo de exoplanetas da NASA, o achado veio do TESS, satélite caçador de planetas, e o sistema fica a 146 anos-luz.
+HD 15337 b foi descoberto em 2019, independentemente, pelas equipes de Xavier Dumusque e Davide Gandolfi. Segundo o arquivo de exoplanetas da NASA, o achado veio do TESS, satélite caçador de planetas, e o sistema fica a uns 146 anos-luz.
 
 A estrela é uma anã laranja do tipo K1, menor e mais fria que o Sol. O planeta a circunda a cada 4,76 dias, a uns 7,8 milhões de quilômetros, menos de um sétimo da distância de Mercúrio ao Sol, pelas contas da reportagem.
 
@@ -20,7 +20,7 @@ A técnica é a espectroscopia de transmissão. Quando o planeta passa diante da
 
 [IMAGEM 2]
 
-O Webb acompanhou o trânsito de 16 para 17 de julho de 2023 com o NIRSpec, espectrógrafo de infravermelho próximo, entre 2,87 e 5,14 micrômetros (milésimos de milímetro). O planeta bloqueou só 360 a 390 partes por milhão da luz, como apagar menos de 4 lâmpadas num painel de 10 mil.
+O Webb acompanhou o trânsito de 16 para 17 de julho de 2023 com o NIRSpec, espectrógrafo de infravermelho próximo, entre 2,87 e 5,14 micrômetros (milésimos de milímetro). O planeta bloqueou 360 a 390 partes por milhão da luz, como apagar menos de 4 lâmpadas num painel de 10 mil.
 
 ## Uma linha reta, três cenários
 

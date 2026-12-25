@@ -64,7 +64,7 @@ Cada setor, a faixa do céu que o TESS observa de uma vez, mede 24 por 96 graus 
 
 [[FIGURA:fig25]]
 
-O brilho da estrela TOI-119, vista pelo TESS no setor 30, oscila devagar, em cerca de um milésimo, enquanto manchas e regiões brilhantes entram e saem da face visível com a rotação. No Sol, laboratório de onde vem a maior parte do que se sabe sobre esses fenômenos, as manchas são áreas onde o campo magnético inibe a convecção, a circulação de gás que traz a energia do interior, e o calor chega com menos força à superfície. O centro delas fica em torno de 3.700 kelvins, contra 5.778 da fotosfera. As fáculas são o oposto, concentrações magnéticas mais brilhantes que o entorno, de vida mais longa e, no nível de atividade do Sol, espalhadas por área maior. Ambas giram com a estrela. Quando um planeta passa sobre uma mancha, a curva de trânsito ganha um pequeno ressalto, uma breve subida do brilho.
+O brilho da estrela TOI-119, vista pelo TESS no setor 30, oscila devagar, em cerca de um milésimo, valor lido no gráfico pela reportagem, enquanto manchas e regiões brilhantes entram e saem da face visível com a rotação. No Sol, laboratório de onde vem a maior parte do que se sabe sobre esses fenômenos, as manchas são áreas onde o campo magnético inibe a convecção, a circulação de gás que traz a energia do interior, e o calor chega com menos força à superfície. O centro delas fica em torno de 3.700 kelvins, contra 5.778 da fotosfera. As fáculas são o oposto, concentrações magnéticas mais brilhantes que o entorno, de vida mais longa e, no nível de atividade do Sol, espalhadas por área maior. Ambas giram com a estrela. Quando um planeta passa sobre uma mancha, a curva de trânsito ganha um pequeno ressalto, uma breve subida do brilho.
 
 [[FIGURA:fig22]]
 

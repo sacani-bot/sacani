@@ -35,7 +35,7 @@
     "SENSORIAMENTO REMOTO",
     "ASTROBIOLOGY.COM"
   ],
-  "estimativa_palavras": 5798,
+  "estimativa_palavras": 5802,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -62,6 +62,11 @@
       "titulo": "EarthCODE (29 de julho de 2026). Polar Hackathon Success!",
       "url": "https://earthcode.esa.int/blog/polar-hackathon-summary",
       "papel": "balanço da maratona: 15 participantes, avaliação do cubo, debate sobre fluxos de trabalho na nuvem, interesse num cubo do Ártico, conferência do SCAR em agosto e EarthCODE Hackathon 2026 no ESRIN"
+    },
+    {
+      "titulo": "EarthCODE (17 de dezembro de 2026). Hackathon Beyond the Data",
+      "url": "https://earthcode.esa.int/blog/Hackathon_wrap_up",
+      "papel": "balanço do EarthCODE Hackathon 2026, realizado no ESRIN: 11 equipes, com desafios científicos dos grupos polar, de carbono e de oceano, e a fala de Anca Anghelea, responsável pelo EarthCODE na ESA, sobre o uso das coleções de dados dos três grupos, sem citar o cubo da Antártida pelo nome"
     },
     {
       "titulo": "EarthCODE. ESA Science Clusters (página sem data)",

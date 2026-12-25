@@ -35,7 +35,7 @@
     "ASTROBIOLOGIA",
     "EXPLORAÇÃO DE MARTE"
   ],
-  "estimativa_palavras": 6285,
+  "estimativa_palavras": 6310,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -167,6 +167,31 @@
       "titulo": "NASA/JPL, Where Should Future Astronauts Land on Mars? Follow the Water (2021)",
       "url": "https://www.nasa.gov/centers-and-facilities/jpl/where-should-future-astronauts-land-on-mars-follow-the-water/",
       "papel": "gelo raso como recurso para missões tripuladas"
+    },
+    {
+      "titulo": "NASA, 15 Years Ago: Phoenix Mars Lander Launches to the Red Planet (4 de agosto de 2022)",
+      "url": "https://www.nasa.gov/history/15-years-ago-phoenix-mars-lander-launches-to-the-red-planet/",
+      "papel": "escolha da Phoenix, em 2003, como primeira missão do programa Mars Scout"
+    },
+    {
+      "titulo": "NASA Science, Mars Phoenix",
+      "url": "https://science.nasa.gov/mission/mars-phoenix/",
+      "papel": "dados da Phoenix sobre nuvens, neblina e poeira até 20 quilômetros de altitude, em 2008"
+    },
+    {
+      "titulo": "NASA Science, Viking 2",
+      "url": "https://science.nasa.gov/mission/viking-2/",
+      "papel": "pouso da Viking 2 em Utopia Planitia, em 3 de setembro de 1976"
+    },
+    {
+      "titulo": "NASA Science Photojournal, The Zhurong Rover Explores Utopia Planitia (29 de setembro de 2021)",
+      "url": "https://science.nasa.gov/photojournal/the-zhurong-rover-explores-utopia-planitia/",
+      "papel": "pouso do jipe chinês Zhurong em Utopia Planitia, em maio de 2021"
+    },
+    {
+      "titulo": "NASA, 1901 Wind Tunnel Tests (Beginner’s Guide to Aeronautics)",
+      "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/1901-wind-tunnel-tests/",
+      "papel": "planadores de 1900 e 1901 e túnel de vento construído pelos irmãos Wright em 1901"
     }
   ]
 }

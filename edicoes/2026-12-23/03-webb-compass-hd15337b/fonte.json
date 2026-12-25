@@ -50,8 +50,8 @@
   "n_paginas": 28,
   "n_figuras": 16,
   "tipo_artigo": "artigo observacional: espectro de transmissão de um trânsito com o NIRSpec/G395H do James Webb (programa COMPASS, GO-2512), com duas reduções de dados, modelos de atmosfera, de interior e de escape atmosférico",
-  "estagio": "publicado no The Astronomical Journal, segundo o registro do arXiv (Journal reference: Anna Gagnebin et al 2027 AJ 173 26); versão consultada: v1 do arXiv, versão dos autores",
-  "datas": "Enviado ao arXiv em 21 de dezembro de 2026 (v1, única versão); post do Astrobiology.com em 23 de dezembro de 2026; observação feita em 16 e 17 de julho de 2023",
-  "dados_codigo": "Produtos de dados no Zenodo: https://doi.org/10.5281/zenodo.25309363; observações no MAST: https://doi.org/10.17909/d5f4-eh17",
-  "observacoes": "Área do arXiv: astro-ph.EP. O PDF tem 28 páginas, 16 figuras e 8 tabelas (o comentário do arXiv diz 6 tabelas). Autora correspondente: Anna Gagnebin. Parte dos autores teve apoio do programa ICAR (Interdisciplinary Consortia for Astrobiology Research) da NASA, prêmio 80NSSC21K0597."
+  "estagio": "publicado no The Astronomical Journal em 17 de dezembro de 2026 (volume 173, artigo 26, edição de 1º de janeiro de 2027), com licença CC BY 4.0, segundo os registros do arXiv (Journal reference: Anna Gagnebin et al 2027 AJ 173 26) e da Crossref. Versão consultada: v1 do arXiv, versão dos autores, com a mesma licença",
+  "datas": "Publicação on-line no The Astronomical Journal em 17 de dezembro de 2026 (edição de 1º de janeiro de 2027); enviado ao arXiv em 21 de dezembro de 2026 (v1, única versão); post do Astrobiology.com em 23 de dezembro de 2026; observação feita em 16 e 17 de julho de 2023",
+  "dados_codigo": "Produtos de dados no Zenodo, segundo o artigo: https://doi.org/10.5281/zenodo.25309363 (DOI ainda não registrado no doi.org em 25 de dezembro de 2026); observações no MAST: https://doi.org/10.17909/d5f4-eh17 (DOI registrado, aponta para o arquivo do STScI)",
+  "observacoes": "Área do arXiv: astro-ph.EP. O PDF tem 28 páginas, 16 figuras e 8 tabelas (o comentário do arXiv diz 6 tabelas). Autora correspondente: Anna Gagnebin. Parte dos autores teve apoio do programa ICAR (Interdisciplinary Consortia for Astrobiology Research) da NASA, prêmio 80NSSC21K0597. A licença CC BY 4.0 é a da versão do arXiv, de onde as figuras foram extraídas; a versão da revista tem a mesma licença, segundo o registro da Crossref."
 }

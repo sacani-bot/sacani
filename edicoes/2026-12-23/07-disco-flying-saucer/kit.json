@@ -66,27 +66,27 @@
       "astroquímica",
       "deutério"
     ],
-    "contagem_palavras": 816,
-    "contagem_paragrafos": 17
+    "contagem_palavras": 818,
+    "contagem_paragrafos": 18
   },
   "briefing_imagens": [
     {
       "n": 1,
       "posicao": "abertura",
-      "cena": "Em formato 16:9, ilustração de um disco protoplanetário visto quase exatamente de perfil, uma faixa escura e fina de poeira que atravessa o centro da imagem e esconde a estrela jovem, com dois lóbulos de luz azulada espalhada acima e abaixo da faixa, contra o fundo avermelhado e difuso de uma nuvem molecular salpicada de estrelas, sem textos nem logotipos.",
+      "cena": "Em formato 16:9, ilustração de um disco protoplanetário visto quase exatamente de perfil, uma faixa escura e fina de poeira que atravessa o centro da imagem e esconde a estrela jovem. Acima e abaixo da faixa, dois lóbulos de luz azulada espalhada se destacam contra o fundo avermelhado e difuso de uma nuvem molecular salpicada de estrelas, sem textos nem logotipos.",
       "paragrafo": "antes do parágrafo 1"
     },
     {
       "n": 2,
       "posicao": "meio",
-      "cena": "Em formato 16:9, corte transversal esquemático de um disco protoplanetário em forma de cunha que se abre a partir de uma estrela jovem à esquerda, com uma lâmina fina e densa de grãos de poeira milimétricos colada ao plano central e terminando de forma abrupta antes da borda, envolvida por camadas mais altas e mais extensas de gás tênue e grãos finos em tons de azul e laranja, sem textos nem números.",
+      "cena": "Em formato 16:9, corte transversal esquemático de um disco protoplanetário em forma de cunha que se abre a partir de uma estrela jovem à esquerda. Uma lâmina fina e densa de grãos de poeira milimétricos fica colada ao plano central e termina de forma abrupta antes da borda. Ela é envolvida por camadas mais altas e mais extensas de gás tênue e grãos finos em tons de azul e laranja, sem textos nem números.",
       "paragrafo": "antes do parágrafo 9"
     },
     {
       "n": 3,
       "posicao": "parte final",
-      "cena": "Em formato 16:9, vista artística da borda externa de um disco protoplanetário, onde a faixa de seixos de poeira acaba de forma nítida e só gás tênue e poeira fina continuam para fora, com grãos cobertos de gelo cintilando junto ao plano do disco e um brilho fraco de luz ultravioleta da estrela distante penetrando na região além da borda, sem textos nem logotipos.",
-      "paragrafo": "antes do parágrafo 13"
+      "cena": "Em formato 16:9, vista artística da borda externa de um disco protoplanetário, onde a faixa de seixos de poeira acaba de forma nítida e só gás tênue e poeira fina continuam para fora. Junto ao plano do disco cintilam grãos cobertos de gelo, e um brilho fraco de luz ultravioleta da estrela distante penetra na região além da borda, sem textos nem logotipos.",
+      "paragrafo": "antes do parágrafo 14"
     }
   ]
 }
