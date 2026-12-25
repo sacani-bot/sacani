@@ -1,0 +1,22 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 4,
+    "legenda_original": "Fig. 1.— Most claims of life detection remain unresolved. Eleven claims of life detection are evaluated using the framework developed by Meadows et al. (2022). Q3–Q5 are assessed conditionally by presuming the preceding questions are yes/satisfied. The final column indicates the outcome of each claim as defined in Section 2.",
+    "legenda_pt": "Onze alegações de detecção de vida, de 1906 a 2024, submetidas às cinco perguntas originais do quadro de padrões de evidência, na avaliação de Haqq-Misra com o conhecimento atual. As colunas Q1 a Q5 perguntam se o sinal é autêntico, se foi bem identificado, se as fontes abióticas foram descartadas, se é provável que a vida produza aquilo naquele ambiente e se há evidência independente. Azul-esverdeado (Yes) indica sim; laranja (No), não; cinza-claro (Unsure), incerto. As três últimas respostas supõem satisfeitas as anteriores. A coluna final (Outcome) dá o desfecho: refutada (Refuted), refutada em parte (Refuted in part), testável (Testable) ou encalhada (Stranded). Nenhuma alegação satisfaz a terceira nem a quinta pergunta.",
+    "alt": "Quadro com onze linhas e sete colunas: à esquerda, o ano e o nome de cada alegação; no meio, cinco colunas de setas coloridas com as palavras Yes, No ou Unsure em azul-esverdeado, laranja ou cinza-claro; à direita, caixas brancas com o desfecho em inglês.",
+    "credito": "Crédito: Haqq-Misra (2026), preprint submetido ao The Open Journal of Astrophysics, arXiv:2612.31440 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 10,
+    "legenda_original": "Fig. 2.— The same eleven claims as in Figure 1 are evaluated using the revised questions suggested in Section 4.2, with Q1 and Q2 unchanged, Q3′ and Q5′ rephrased, and Q4 replaced by Q4′.",
+    "legenda_pt": "As mesmas onze alegações, agora avaliadas com as perguntas revistas que o autor propõe. As duas primeiras continuam iguais, com as mesmas respostas. A terceira (Q3′, revised) passa a perguntar se cada fonte abiótica já proposta foi testada e excluída; a quarta (Q4′, new), nova, se existe um teste capaz de refutar a alegação e se ele ainda pode ser feito; a quinta (Q5′, revised), se uma previsão arriscada da hipótese de vida foi testada e se confirmou. Azul-esverdeado (Yes) indica sim; laranja (No), não; cinza-claro (Unsure), incerto. Nas encalhadas, as duas últimas respostas são não; nas refutadas, no todo ou em parte, sim e não; nas testáveis, sim e incerto.",
+    "alt": "Quadro com onze linhas e sete colunas, com ano e nome de cada alegação, cinco colunas de setas coloridas com Yes, No ou Unsure em azul-esverdeado, laranja ou cinza-claro e caixas brancas com o desfecho em inglês; acima das colunas Q3′, Q4′ e Q5′ aparecem, em cinza, os rótulos revised, new e revised.",
+    "credito": "Crédito: Haqq-Misra (2026), preprint submetido ao The Open Journal of Astrophysics, arXiv:2612.31440 · CC BY 4.0"
+  }
+]

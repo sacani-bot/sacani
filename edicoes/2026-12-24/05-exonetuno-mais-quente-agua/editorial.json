@@ -1,0 +1,72 @@
+{
+  "cartola": "EXOPLANETAS · WEBB",
+  "titulo": "Webb vê dióxido de carbono e indícios de água em LTT 9779 b, Netuno ultraquente do deserto netuniano",
+  "linha_fina": "Artigo aceito na The Astronomical Journal aponta atmosfera com cerca de 58 vezes a metalicidade solar; a origem do planeta segue em aberto",
+  "chamada_redes": "🔥 LTT 9779 b, um Netuno ultraquente com ano de 19 horas, guarda dióxido de carbono e indícios de água na atmosfera, segundo dados do Telescópio Espacial James Webb.\n🪐 Artigo aceito na The Astronomical Journal testa se o planeta nasceu Netuno ou é o resto de um Júpiter quente.\n#Exoplanetas #JamesWebb #DesertoNetuniano #Exoplanets #JWST",
+  "tags_blog": [
+    "LTT 9779 B",
+    "EXOPLANETAS",
+    "NETUNO ULTRAQUENTE",
+    "DESERTO NETUNIANO",
+    "DESERTO DE NETUNO",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "NIRSPEC",
+    "NIRISS",
+    "DIÓXIDO DE CARBONO",
+    "VAPOR DE ÁGUA",
+    "ECLIPSE SECUNDÁRIO",
+    "ESPECTRO DE EMISSÃO",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "METALICIDADE",
+    "RAZÃO CARBONO-OXIGÊNIO",
+    "JÚPITERES QUENTES",
+    "MIGRAÇÃO PLANETÁRIA",
+    "FOTOEVAPORAÇÃO",
+    "LOBO DE ROCHE",
+    "NUVENS DE SILICATO",
+    "ALBEDO",
+    "SPITZER",
+    "CHEOPS",
+    "TESS",
+    "FATOR DE BAYES",
+    "MODELAGEM ATMOSFÉRICA",
+    "UNIVERSIDADE DE MARYLAND",
+    "UNIVERSIDADE DO KANSAS",
+    "THE ASTRONOMICAL JOURNAL",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 6360,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Brande, J. et al. (2026). Carbon dioxide and evidence for water in the hottest known exo-Neptune. Aceito em The Astronomical Journal; arXiv:2612.31088v1, enviado em 18/12/2026",
+      "url": "https://arxiv.org/abs/2612.31088",
+      "papel": "texto integral (PDF) lido para a reportagem; registro do arXiv com a data de envio, o estágio (aceito na revista) e a licença; origem de todos os dados do estudo, das falas traduzidas e das 15 figuras"
+    },
+    {
+      "titulo": "Ashtari, R. et al. (2026). Artigo sobre a curva de fase de LTT 9779 b com o NIRSpec, The Astronomical Journal, vol. 171, artigo 215, publicado em 10/3/2026",
+      "url": "https://doi.org/10.3847/1538-3881/ae4494",
+      "papel": "resumo e metadados da versão publicada, consultados via Crossref, para a data de publicação e os resultados do artigo-irmão citados na reportagem"
+    },
+    {
+      "titulo": "NASA Exoplanet Archive, tabela composta de parâmetros planetários (pscomppars), registro de LTT 9779 b",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/",
+      "papel": "contexto: distância do sistema (80,44 parsecs) e ano e missão da descoberta"
+    },
+    {
+      "titulo": "ESA, 10/7/2023: “Cheops shows scorching exoplanet acts like a mirror”",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/cheops/cheops-shows-scorching-exoplanet-acts-like-a-mirror",
+      "papel": "contexto: reflexão de cerca de 80% da luz e a frase sobre o maior “espelho” do Universo conhecido, atribuídas à ESA"
+    },
+    {
+      "titulo": "Space Today, edição de 23/12/2026: “Vinte planetas validados no deserto netuniano reforçam a hipótese de origem em gigantes de órbitas alongadas”",
+      "url": "https://claude.ai/artifact/S9VeBR8ZYdZj7ncNwaKouH",
+      "papel": "reportagem anterior da newsletter sobre o artigo de Gomez Barrientos e colegas, consultada para a referência ao trabalho enviado ao arXiv no mesmo dia e para manter os termos da cobertura"
+    },
+    {
+      "titulo": "Astrobiology.com, 24/12/2026: “Carbon Dioxide And Evidence For Water In The Hottest Known Exo-Neptune”",
+      "url": "https://astrobiology.com/2026/12/24/carbon-dioxide-and-evidence-for-water-in-the-hottest-known-exo-neptune/",
+      "papel": "post que apontou o estudo; não usado como fonte de dados"
+    }
+  ]
+}

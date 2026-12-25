@@ -1,0 +1,12 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Fig. 1 | A model for the stepwise emergence of the genetic code. The figure represents a simplified conceptual scenario and should not be interpreted as a detailed mechanistic reconstruction. a Initial binding of prebiotic amino acids to primordial genetic replicons in the RNA World environment; b Establishing specific interactions between amino acids and RNA sequences; c development of the rudimentary genetic code as a source of information for the protective envelope; and d emergence of the viral-like particles. Blue and red circles represent hydrophilic and hydrophobic amino acids; black lines represent primordial genetic elements; oversimplified RNA molecule is shown in green.",
+    "legenda_pt": "Esquema conceitual da hipótese de Nemchinov, lido de cima para baixo; o autor avisa que não se trata de uma reconstrução detalhada dos mecanismos. Em a, ligação inicial de aminoácidos prebióticos (círculos azuis, hidrofílicos; vermelhos, hidrofóbicos) a replicons genéticos primordiais (linhas pretas) no ambiente do mundo de RNA. Em b, aminoácidos estabelecem interações específicas com sequências de RNA, a fita verde, desenhada de forma muito simplificada. Em c, um código genético rudimentar orienta a formação de um envoltório protetor em torno do RNA. Em d, surge uma partícula semelhante a um vírus, com o RNA enovelado dentro da casca.",
+    "alt": "Diagrama vertical em quatro painéis, marcados de a a d e ligados por setas para baixo: uma caixa com círculos vermelhos e azuis, cada um com uma pequena molécula desenhada, entre linhas escuras sinuosas; uma fita verde ondulada com círculos vermelhos encostados a ela, alguns ligados por traços curtos a círculos azuis; a mesma fita cercada por muitos círculos, alguns translúcidos; e um anel de círculos vermelhos e azuis em volta de um emaranhado verde.",
+    "credito": "Crédito: Nemchinov (2026), npj Viruses 4, 43 · CC BY 4.0"
+  }
+]

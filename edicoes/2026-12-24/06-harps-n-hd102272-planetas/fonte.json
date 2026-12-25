@@ -1,0 +1,44 @@
+{
+  "titulo_original": "Tracking advanced planetary systems (TAPAS) with HARPS-N IX. On the number of planets orbiting HD 102272",
+  "autores": [
+    "Andrzej Niedzielski",
+    "D. Srivastava",
+    "S. Ali",
+    "Aleksander Wolszczan",
+    "Eva Villaver"
+  ],
+  "instituicoes": [
+    "Instituto de Astronomia, Faculdade de Física, Astronomia e Informática Aplicada, Universidade Nicolau Copérnico em Toruń, Polônia (Niedzielski, Srivastava e Ali)",
+    "Departamento de Astronomia e Astrofísica, Universidade Estadual da Pensilvânia (Penn State), University Park, Estados Unidos (Wolszczan)",
+    "Instituto de Astrofísica de Canarias, La Laguna, Tenerife, Espanha (Villaver)"
+  ],
+  "veiculo": "Astronomy & Astrophysics (aceito; on-line em 21 de dezembro de 2026 segundo a Crossref, ainda sem volume) · arXiv",
+  "veiculo_curto": "Astronomy & Astrophysics (aceito) · arXiv",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.1051/0004-6361/202662193",
+  "doi_arxiv": "10.48550/arXiv.2612.30673",
+  "arxiv": "2612.30673",
+  "url_principal": "https://doi.org/10.1051/0004-6361/202662193",
+  "url_arxiv": "https://arxiv.org/abs/2612.30673",
+  "url_astrobiology": "https://astrobiology.com/2026/12/24/tracking-advanced-planetary-systems-tapas-with-harps-n-ix-on-the-number-of-planets-orbiting-hd-102272/",
+  "titulo_astrobiology": "Tracking Advanced Planetary Systems (TAPAS) With HARPS-N IX. On The Number Of Planets Orbiting HD 102272",
+  "licenca": "CC BY 4.0 (versão do arXiv, de onde saem as figuras); licença da versão da revista não confirmada",
+  "licenca_curta": "CC BY 4.0 (versão do arXiv)",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Niedzielski, A., Srivastava, D., Ali, S., Wolszczan, A., & Villaver, E. (2026). Tracking advanced planetary systems (TAPAS) with HARPS-N. IX. On the number of planets orbiting HD 102272. Astronomy & Astrophysics (aceito; on-line em 21 de dezembro de 2026, ainda sem volume nem páginas). https://doi.org/10.1051/0004-6361/202662193 · arXiv:2612.30673 [astro-ph.EP]",
+  "n_paginas": 18,
+  "n_figuras": 19,
+  "n_figuras_detalhe": "13 figuras numeradas no corpo (Fig. 1 a Fig. 13) e 6 no apêndice B (Fig. B.1 a Fig. B.6); o artigo traz ainda 3 tabelas no corpo e a Tabela A.1 no apêndice A, que não entram como figuras",
+  "tipo_artigo": "artigo de pesquisa aceito pela Astronomy & Astrophysics; análise de dados observacionais de velocidade radial (HET/HRS e arquivo público do HARPS), com modelagem orbital de N corpos, processos gaussianos e modelos de oscilações não radiais",
+  "datas": {
+    "recebido": "2026-07-24",
+    "aceito": "dezembro de 2026 (dia em branco no PDF)",
+    "arxiv_v1": "2026-12-18",
+    "online_revista_crossref": "2026-12-21"
+  },
+  "manuscrito": "aa62193-26corr2",
+  "comentario_arxiv": "13 pages, 18 figures. Accepted by Astronomy & Astrophysics",
+  "categoria_arxiv": "astro-ph.EP (também astro-ph.IM e astro-ph.SR)",
+  "origem_do_pdf": "arXiv, versão v1"
+}

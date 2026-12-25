@@ -1,0 +1,87 @@
+{
+  "cartola": "SETI · PARADOXO DE FERMI",
+  "titulo": "Silêncio extraterrestre não exige civilizações raras, sugere modelo de redes",
+  "linha_fina": "Preprint que abre a série de Kohji Tsumura indica, em simulações, que um só número decide se civilizações ficam isoladas, em contato ou em rede",
+  "chamada_redes": "📡 Uma Galáxia cheia de civilizações não garante que elas conversem.\n🌌 Num preprint ainda sem revisão por pares, simulações indicam que o contato só fica comum com cerca de um vizinho ao alcance por civilização, e a rede que cruza a Galáxia exige uns 4,3.\n#SETI #ParadoxoDeFermi #FermiParadox #EquaçãoDeDrake #Astrobiologia",
+  "tags_blog": [
+    "SETI",
+    "PARADOXO DE FERMI",
+    "FERMI PARADOX",
+    "EQUAÇÃO DE DRAKE",
+    "DRAKE EQUATION",
+    "CONTATABILIDADE",
+    "TEORIA DE REDES",
+    "REDES DE CIVILIZAÇÕES GALÁCTICAS",
+    "PERCOLAÇÃO CONTÍNUA",
+    "GRAFO GEOMÉTRICO ALEATÓRIO",
+    "COMPONENTE GIGANTE",
+    "TRANSIÇÃO DE FASE",
+    "SIMULAÇÃO DE MONTE CARLO",
+    "COMUNICAÇÃO INTERESTELAR",
+    "TEMPO DE VIDA COMUNICATIVO",
+    "CIVILIZAÇÕES EXTRATERRESTRES",
+    "INTELIGÊNCIA EXTRATERRESTRE",
+    "VIDA EXTRATERRESTRE",
+    "TECNOASSINATURAS",
+    "VIA LÁCTEA",
+    "DISCO GALÁCTICO",
+    "KOHJI TSUMURA",
+    "UNIVERSIDADE TOHOKU",
+    "TOKYO CITY UNIVERSITY",
+    "ACTA ASTRONAUTICA",
+    "ARXIV",
+    "FRANK DRAKE",
+    "ENRICO FERMI",
+    "ASTROBIOLOGIA",
+    "BUSCA POR VIDA ALIENÍGENA"
+  ],
+  "estimativa_palavras": 6235,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Tsumura, K. (2026). Contactability and Connectivity in Galactic Civilization Networks: A Network-Theoretic Framework for SETI. Preprint no arXiv (submetido à Acta Astronautica), arXiv:2612.29475v1, texto integral em PDF",
+      "url": "https://arxiv.org/pdf/2612.29475",
+      "papel": "texto integral lido para a reportagem; origem dos dados do estudo, das citações traduzidas e das seis figuras (o resumo gráfico e as cinco figuras numeradas); o contexto histórico e de referência (o almoço de Fermi em Los Alamos, a reunião de Green Bank, a origem da teoria da percolação, as redes de Erdős e Rényi, a comparação da banheira de hidromassagem, as missões Kepler e Gaia e a idade da Grande Pirâmide) vem do conhecimento consolidado"
+    },
+    {
+      "titulo": "Página do preprint no arXiv (arXiv:2612.29475, DOI 10.48550/arXiv.2612.29475)",
+      "url": "https://arxiv.org/abs/2612.29475",
+      "papel": "resumo, data de envio (1 de novembro de 2026), classificação, licença e campo Comments com a submissão à Acta Astronautica"
+    },
+    {
+      "titulo": "Contactability and Connectivity in Galactic Civilization Networks: A Network-Theoretic Framework for SETI (Astrobiology.com, 24 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/24/contactability-and-connectivity-in-galactic-civilization-networks-a-network-theoretic-framework-for-seti/",
+      "papel": "post que trouxe o estudo para esta edição; reproduz o resumo do arXiv"
+    },
+    {
+      "titulo": "Registro do terceiro artigo da série no arXiv (arXiv:2611.12923)",
+      "url": "https://arxiv.org/abs/2611.12923",
+      "papel": "data de envio (1 de novembro de 2026) e submissão à Acta Astronautica do terceiro artigo"
+    },
+    {
+      "titulo": "Registro do quarto artigo da série no arXiv (arXiv:2612.00593), tema da reportagem do Space Today de 7 de dezembro de 2026",
+      "url": "https://arxiv.org/abs/2612.00593",
+      "papel": "data de envio (1 de dezembro de 2026) e conteúdo do quarto artigo, para manter a coerência com a reportagem anterior"
+    },
+    {
+      "titulo": "Metadados do segundo artigo da série na Crossref (Monthly Notices of the Royal Astronomical Society 553, stag2021)",
+      "url": "https://doi.org/10.1093/mnras/stag2021",
+      "papel": "revista, data de publicação on-line (24 de outubro de 2026) e acesso aberto do segundo artigo"
+    },
+    {
+      "titulo": "Tsumura, K. (2020). Estimating survival probability using the terrestrial extinction history for the search for extraterrestrial life. Scientific Reports 10, 12795",
+      "url": "https://doi.org/10.1038/s41598-020-69724-2",
+      "papel": "DOI conferido; origem da estimativa de 0,15 citada pelo artigo"
+    },
+    {
+      "titulo": "Prantzos, N. (2020). A probabilistic analysis of the Fermi paradox in terms of the Drake formula: the role of the L factor. Monthly Notices of the Royal Astronomical Society 493, 3464-3472",
+      "url": "https://doi.org/10.1093/mnras/staa512",
+      "papel": "DOI conferido; origem da taxa astronômica de 0,1 por ano e dos valores ilustrativos citados pelo artigo"
+    },
+    {
+      "titulo": "Rahvar, S.; Rouhani, S. (2026). Constraints on the lifespan of intelligent technological civilizations in the Galaxy. Monthly Notices of the Royal Astronomical Society 548, stag405",
+      "url": "https://doi.org/10.1093/mnras/stag405",
+      "papel": "DOI conferido; estudo comparado pelo autor ao tempo de vida crítico de 5.500 anos"
+    }
+  ]
+}

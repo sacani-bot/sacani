@@ -1,0 +1,192 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Fig. 1: Combined RV time series for HD 102272 with data from HRS (58 epochs) and HARPS (24 epochs).",
+    "legenda_pt": "Quinze anos de vaivém da estrela. Cada ponto é uma medida da velocidade radial de HD 102272, com a média de cada conjunto subtraída só para exibição: em azul, as 58 épocas do espectrógrafo HRS do Telescópio Hobby-Eberly (2004 a 2013); em laranja, as 24 épocas do HARPS, tiradas do arquivo público (2016 a 2019). O eixo horizontal está em data juliana modificada. Nas três temporadas, separadas por longos intervalos, a variação de pico a pico fica entre 345 e 395 metros por segundo.",
+    "alt": "Gráfico de dispersão com pontos azuis e quadrados laranja espalhados entre −200 e +200 no eixo vertical, ao longo de um eixo horizontal de datas de 53000 a 58500, formando três grupos separados por lacunas.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Fig. 2: Combined GLS periodogram for HD 102272 RVs. The top panel shows GLS for season 1 of the HRS data. The second one is for season 2 of the HRS data. The third one is for the HARPS data alone. GLS for all HRS data combined is presented in the fourth panel, while the last, bottom one shows GLS for all data combined. The 128 d period appears dominant in each distribution.",
+    "legenda_pt": "O mesmo ritmo em todas as temporadas. Periodogramas de Lomb-Scargle generalizados medem quanto cada período possível (eixo horizontal, em dias, escala logarítmica) explica as velocidades (eixo vertical, potência). De cima para baixo: primeira temporada do HRS, segunda temporada do HRS, só o HARPS, todo o HRS e tudo junto. As linhas horizontais marcam probabilidades de alarme falso de 10%, 1% e 0,1%; a linha vermelha tracejada, 128,5 dias. Em cada painel, o pico mais alto fica entre 128,1 e 129,5 dias.",
+    "alt": "Cinco gráficos empilhados de potência contra período em escala logarítmica, cada um com linhas horizontais coloridas e um pico estreito que chega ao topo junto de uma linha vertical vermelha tracejada.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Fig. 3: Correlation matrices of parameters from HRS and HARPS. ∆Fe will be introduced in Sect. 4.3.",
+    "legenda_pt": "Quem anda junto com a velocidade. Matrizes de correlação de Pearson entre a velocidade radial (RV) e indicadores de atividade estelar: à esquerda, os do HRS (bissetor, índice H-alfa e um índice de ferro usado como controle); à direita, os do HARPS (índice cromático CRX, largura diferencial dLW, H-alfa, índice de cálcio S_HK, largura FWHM, contraste, bissetor e a diferença de larguras ΔFe). Cada célula traz o coeficiente r e o valor p; quanto mais escura, mais forte a correlação. No HRS nada acompanha a velocidade; no HARPS, destacam-se CRX (+0,75) e S_HK (−0,67).",
+    "alt": "Duas matrizes triangulares em tons de cinza com números em cada célula; a da esquerda tem quatro linhas e a da direita, nove, cada uma com uma barra de cores de 0 a 1 ao lado.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 5,
+    "legenda_original": "Fig. 4: GLS periodograms of the HARPS RV and spectroscopic diagnostics for the 24 HARPS epochs. The vertical dashed line marks the RV peak at P = 128.50 d.",
+    "legenda_pt": "Os indicadores do HARPS também têm ritmo. Periodogramas das 24 épocas do HARPS, de 10 a 500 dias, para a velocidade radial e para oito indicadores espectroscópicos (CRX, dLW, H-alfa, S_HK, largura FWHM, contraste, bissetor e ΔFe). A linha vertical marca o pico da velocidade, em 128,50 dias; as horizontais, os níveis de alarme falso de 10%, 1% e 0,1%. CRX, dLW, FWHM e contraste passam do limite de 0,1% perto desse período, mas seus picos mais fortes caem em outros valores; H-alfa e S_HK não mostram o sinal.",
+    "alt": "Nove gráficos empilhados de potência contra período, de 10 a 500 dias, com curvas azuis muito recortadas, linhas horizontais tracejadas coloridas e uma linha vertical pontilhada comum a todos.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 5,
+    "legenda_original": "Fig. 5: Bayesian evidence difference ∆ln Z = ln Z_GP+128.5 d − ln Z_GP only between the joint RV–activity GP model including the 128.5 d sinusoid and the activity-only GP model.",
+    "legenda_pt": "O teste do processo gaussiano. Cada barra mostra a diferença de evidência bayesiana (Δ ln Z) entre um modelo que soma uma senoide de 128,5 dias à atividade estelar e outro que tenta explicar tudo só com atividade, ajustados às velocidades do HARPS sozinhas ou junto com indicadores. As linhas pontilhadas marcam os limiares de evidência moderada (2,5) e forte (5). Só com as velocidades, o resultado é inconclusivo (1,7); com dLW (14,3), H-alfa (6,9) ou os três indicadores (13,1), o termo de 128,5 dias é fortemente preferido; com o CRX (3,4), a preferência é moderada. Os autores falam em verificação útil, não em validação.",
+    "alt": "Gráfico de barras horizontais azuis com cinco barras de comprimentos diferentes, rotuladas com valores de 1,7 a 14,3, e duas linhas verticais pontilhadas marcadas como moderate e strong.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 6,
+    "legenda_original": "Fig. 6: GLS periodograms of the RV data. The top panel shows the periodogram of the combined RV measurements. The middle panel shows the periodogram of the residuals after subtracting the best-fit Keplerian model for the dominant 128.5 d signal. The bottom panel shows the residual periodogram after subtracting both planetary signals. No significant periodicity remains after the two-planet fit. All three panels are weighted using the same uncertainties as those adopted in the orbital fit, that is, the formal measurement errors added in quadrature to the fitted per-instrument jitter.",
+    "legenda_pt": "Tirando um sinal, aparece outro. No alto, o periodograma de todas as velocidades, dominado pelo pico de 128,5 dias do planeta b. No meio, o mesmo cálculo depois de subtrair esse sinal: o pico mais alto passa a ficar perto de 1.780,8 dias e alcança o nível de alarme falso de 0,1%. Embaixo, depois de subtrair os dois sinais, nada significativo sobra. As linhas tracejadas coloridas marcam os níveis de 10%, 1% e 0,1%; as incertezas incluem o ruído extra (jitter) de cada instrumento.",
+    "alt": "Três periodogramas empilhados com eixo de período de 4 a cerca de 5.000 dias em escala logarítmica; o primeiro tem um pico estreito alto, o segundo um pico largo à direita e o terceiro nenhum pico destacado; há linhas verticais pontilhadas e horizontais tracejadas coloridas.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 7,
+    "legenda_original": "Fig. 7: N-body best-fit RV model and the observations. The instrument-specific zero-point offsets and jitter terms are applied and they are free parameters of the fit.",
+    "legenda_pt": "O modelo de dois planetas contra os dados. No painel superior, a curva cinza é a melhor solução dinâmica de N corpos, que calcula as órbitas levando em conta a gravidade mútua dos planetas, sobreposta às medidas do HRS (azul) e do HARPS (laranja), já corrigidas pelo deslocamento de zero de cada instrumento. As oscilações rápidas são o planeta b; a lenta variação na altura dos picos vem do candidato c. No painel inferior, os resíduos (observado menos calculado), com dispersão de 17,2 metros por segundo.",
+    "alt": "Gráfico de série temporal com uma curva cinza que oscila rapidamente entre cerca de −200 e +200 e pontos azuis e laranja com barras de erro; abaixo, um painel estreito de resíduos espalhados em torno de zero.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 7,
+    "legenda_original": "Fig. 8: Phase-folded RV models for planet b (top) and planet c (bottom). Data are shown with total uncertainties (measurement ⊕ jitter). The solid curves are the best N-body solution and the grey lines are 50 random draws from the posterior.",
+    "legenda_pt": "As duas órbitas dobradas sobre si mesmas. Em cima, as velocidades arrumadas pela fase da órbita de 128,4 dias do planeta b: os pontos desenham uma senoide quase perfeita, com semiamplitude de cerca de 180 metros por segundo. Embaixo, o mesmo para o candidato c, de 1.824 dias, com semiamplitude de cerca de 21 metros por segundo, muito mais espalhamento e um longo trecho da órbita com uma única medida. A curva preta é a melhor solução; as linhas cinza, 50 soluções sorteadas da distribuição posterior. Sob cada gráfico, os resíduos.",
+    "alt": "Dois gráficos de velocidade contra fase orbital de 0 a 1: no de cima, pontos azuis e laranja seguem de perto uma curva senoidal preta de grande amplitude; no de baixo, pontos mais dispersos em torno de uma curva preta suave cercada de linhas cinza claras; cada um com um painel de resíduos.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 8,
+    "legenda_original": "Fig. 9: Time series of the RV residuals after the 128.5 d Keplerian of planet b has been removed. The solid curve is the ∼1800 d component of the solution and its 68% posterior range is shown as the grey band. The error bars are the total uncertainties (measurement ⊕ jitter). The three observing seasons are separated by gaps of 680 and 1119 d. All 24 HARPS exposures behind the 10 nightly means have been shown so that the sampling is clearly visible.",
+    "legenda_pt": "O rastro do candidato c. Velocidades que sobram depois de retirar o sinal de 128,5 dias do planeta b, ao longo de 15 anos (data juliana modificada). A curva preta é a componente de cerca de 1.800 dias da solução; a faixa cinza, o intervalo de 68% da distribuição posterior. Pontos azuis vêm do HRS; laranja, do HARPS, com as 24 exposições individuais que formam as 10 médias noturnas. As temporadas estão separadas por intervalos de 680 e 1.119 dias, e só parte da órbita externa foi coberta.",
+    "alt": "Gráfico de série temporal com uma curva preta ondulada de amplitude de cerca de 20 dentro de uma faixa cinza, pontos azuis e laranja com longas barras de erro e grandes lacunas entre três grupos de dados.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 9,
+    "legenda_original": "Fig. 10. Left: Synthetic serval RV and CRX as a function of pulsation phase for the (ℓ, m, k, i) = (1, 1, 2410, 90°) NRO model. Right: Observed HARPS RVs phased with the best-fitting NRO template period, with the synthetic RV model template overplotted as a line.",
+    "legenda_pt": "Simulando uma estrela que pulsa. À esquerda, o que o modelo de oscilação não radial (um único modo com ℓ = 1, m = +1, k = 2.410 e inclinação de 90°) produz ao longo de um ciclo: a velocidade radial sintética (círculos escuros, escala à esquerda) e o índice cromático sintético (quadrados vermelhos, escala à direita) sobem e descem juntos. À direita, as velocidades observadas pelo HARPS arrumadas pela fase do período de melhor ajuste, com o modelo sintético sobreposto como linha. A amplitude da velocidade é reproduzida.",
+    "alt": "Dois painéis: à esquerda, duas curvas em forma de V, uma de círculos escuros e outra de quadrados vermelhos tracejados, com eixos verticais dos dois lados; à direita, poucos grupos de pontos cinza ao longo de uma linha preta quebrada em forma de pico.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 9,
+    "legenda_original": "Fig. 11. Comparison between the HARPS observations and the adopted NRO model. The points are observed HARPS measurements colour-coded by fitted NRO phase. Left: Observed ∆CRX versus ∆RV (r = 0.754, p = 2.1 × 10⁻⁵). The small dots show the simulated values along the ascending and descending phases, together with a black fit to the simulations. The model produces a positive CRX–RV correlation but underpredicts the observed CRX amplitude; no independent CRX scaling is applied. Right: ∆dLW versus ∆RV. The dLW loop is shown after applying the separate dLW scale factor f_dLW = 0.235.",
+    "legenda_pt": "Onde o modelo de pulsação falha. Os pontos grandes são as medidas do HARPS, coloridas pela fase no período ajustado de 129,3 dias; os pontinhos e a reta preta são o modelo. À esquerda, índice cromático contra velocidade: a correlação observada é positiva (r = 0,754), e o modelo acerta o sentido da inclinação, mas prevê só cerca de metade da amplitude do índice. À direita, largura diferencial de linha contra velocidade: o laço do modelo aparece já multiplicado por 0,235; sem esse fator, sua amplitude seria quase quatro vezes a observada.",
+    "alt": "Dois gráficos de dispersão com pontos coloridos de roxo escuro a bege segundo uma barra de cores: à esquerda, pontos em torno de uma reta preta inclinada; à direita, pontos ao redor de um laço oval colorido.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 10,
+    "legenda_original": "Fig. 12: All 24-epoch HARPS co-added line profiles of the Fe I λ6842 and λ6810 high–low Landé pair in HD 102272. Red crosses (data) and the red curve (fit) show Fe I λ6842.7 Å (g_eff = 2.50), while black open circles (data) and the black curve (fit) show Fe I λ6810.3 Å (g_eff = 0.86), shifted into the λ6842 Å wavelength frame for direct comparison. The horizontal bars indicate the fitted FWHM values: 8.63 km s⁻¹ for Fe I λ6842 and 8.36 km s⁻¹ for Fe I λ6810.",
+    "legenda_pt": "Procurando o campo magnético nas linhas de ferro. Perfis de duas linhas do ferro neutro somados das 24 épocas do HARPS: em vermelho (cruzes e curva ajustada), a linha de 6.842,7 ångströms, sensível ao campo magnético (fator de Landé 2,50); em preto (círculos e curva), a de 6.810,3 ångströms, pouco sensível (0,86), deslocada para a mesma posição. As barras horizontais marcam a largura a meia altura: 8,63 km/s na linha sensível e 8,36 km/s na de referência. Como as linhas também diferem em profundidade, os autores acompanham só a variação da diferença entre as larguras.",
+    "alt": "Gráfico de fluxo normalizado contra comprimento de onda com duas linhas de absorção em forma de vale, uma vermelha menos profunda e uma preta mais profunda, cada uma com uma barra horizontal na meia altura.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 10,
+    "legenda_original": "Fig. 13: Relation between ∆Fe and the RV variation of HD 102272, for the 24 HARPS epochs alone, with the weighted mean of that single dataset removed. Although it shows a weak statistically insignificant correlation, it is intriguing.",
+    "legenda_pt": "Um indício que não passa no teste. Cada ponto é uma das 24 épocas do HARPS: no eixo horizontal, a velocidade radial, com a média subtraída; no vertical, ΔFe, a diferença de largura entre a linha de ferro sensível ao campo magnético e a de referência. As cores indicam a relação sinal-ruído de cada espectro. A reta preta mostra a tendência: r = +0,466 e p = 0,022, correlação que os autores chamam de fraca e estatisticamente não significativa (o limiar adotado por eles é p < 0,02), mas intrigante.",
+    "alt": "Gráfico de dispersão com 24 pontos coloridos de azul-claro a roxo escuro e bege, com barras de erro verticais, uma reta preta levemente inclinada para cima e uma caixa de texto no canto superior esquerdo.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure B.1",
+    "pagina": 14,
+    "legenda_original": "Fig. B.1. GLS periodograms of the HRS spectroscopic diagnostics. The RV period marked here corresponds to the most significant period we found in our RV datasets (P ≈ 128 d).",
+    "legenda_pt": "Nenhum eco do sinal nos indicadores do HRS. Periodogramas, de 10 a 500 dias, da velocidade radial medida com o HRS e de três indicadores tirados dos mesmos espectros: o bissetor (assimetria das linhas), o índice H-alfa (atividade cromosférica) e o índice de uma linha de ferro insensível à atividade, usado como controle. A linha vertical pontilhada marca o período de cerca de 128 dias; as horizontais, os níveis de alarme falso de 10%, 1% e 0,1%. Só a velocidade tem um pico forte ali.",
+    "alt": "Quatro periodogramas empilhados de 10 a 500 dias com curvas azuis, linhas horizontais tracejadas coloridas e uma linha vertical pontilhada; só o painel de cima tem um pico alto que ultrapassa as linhas.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure B.2",
+    "pagina": 15,
+    "legenda_original": "Fig. B.2. Scatter plots of the correlations of RV and various activity indicators. Open blue circles are the HRS data (58 epochs for BIS, 56 for IHα and IFe) and the filled red circles are the 24 HARPS epochs. The Pearson r and p values are given in the text and in Fig. 3.",
+    "legenda_pt": "Os dados por trás das correlações. Dezesseis gráficos de dispersão cruzam a velocidade radial com indicadores de atividade e alguns indicadores entre si. Círculos azuis vazados são do HRS (58 épocas para o bissetor e 56 para os índices de H-alfa e de ferro); círculos vermelhos cheios, das 24 épocas do HARPS. Nos dados do HARPS, o índice cromático CRX sobe junto com a velocidade, enquanto largura FWHM, dLW e contraste se alinham quase perfeitamente entre si, sinal de que respondem ao mesmo efeito.",
+    "alt": "Grade de dezesseis pequenos gráficos de dispersão em quatro linhas; os três primeiros têm círculos azuis vazados e os demais, pontos vermelhos cheios, alguns alinhados em diagonais.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure B.3",
+    "pagina": 16,
+    "legenda_original": "Fig. B.3. ASAS 3 photometric time-series analysis of HD 102272. The observations here are in the V filter, observed between December 2002 and July 2009. (a) Raw light curve consisting of 328 data points. (b) MAD-clipped data (326 data points) overplotted with 1-d binned data (299 data points). (c) GLS periodogram of the binned data. The top GLS peak is identified at P = 333.411 d (red dashed line). The established RV period of 128.5 d is indicated by the solid black line. Lunar alias regions are shaded in grey. (d) Residual GLS periodogram after pre-whitening the primary 333.411 d signal.",
+    "legenda_pt": "Nenhum ritmo no brilho da estrela, segundo o ASAS-3 (banda V, dezembro de 2002 a julho de 2009). (a) Curva de luz bruta, com 328 medidas, em magnitudes (valor maior, estrela mais fraca). (b) Dados após a limpeza de pontos discrepantes (326) e agrupados por dia (299). (c) Periodograma: o pico mais alto, em 333,411 dias (linha vermelha tracejada), cai na faixa de falsos sinais anuais e fica abaixo dos níveis de alarme falso; a linha preta marca 128,5 dias; faixas cinza, falsos períodos ligados à Lua. (d) Periodograma após remover esse pico.",
+    "alt": "Quatro painéis empilhados: dois gráficos de pontos azuis em sete grupos ao longo do tempo, entre as magnitudes 8,64 e 8,80, e dois periodogramas azuis com linhas horizontais pretas, faixas verticais cinza e linhas verticais preta, vermelha e azul.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure B.4",
+    "pagina": 17,
+    "legenda_original": "Fig. B.4. Same as Fig. B.3 but for ASAS-SN data collected between October 2013 and November 2018.",
+    "legenda_pt": "O mesmo teste com o ASAS-SN, entre outubro de 2013 e novembro de 2018, em parte simultâneo às medidas do HARPS. (a) Curva de luz bruta na banda V, com 1.684 medidas; a dispersão maior é atribuída a diferentes câmeras do levantamento. (b) Dados limpos e agrupados por dia (481 pontos). (c) Periodograma: o pico mais alto, em 2.583,1 dias, é de longo prazo, provavelmente instrumental, e não é significativo; a linha preta marca 128,5 dias. (d) Sem esse pico, o maior residual cai em 94,27 dias, também sem significância.",
+    "alt": "Quatro painéis empilhados: dois gráficos com milhares de pontos azuis em seis grupos, entre as magnitudes 8,6 e 9,2, e dois periodogramas com linhas horizontais pretas, faixas cinza e linhas verticais preta, vermelha e azul.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure B.5",
+    "pagina": 18,
+    "legenda_original": "Fig. B.5. Keplerian periodograms of the RV data, for the same 65 nightly binned epochs and the same error model as Fig. 6. At each trial period a full Keplerian (K, e, ω, M0) is fitted by maximum likelihood together with a zero-point offset and a jitter term for each instrument. The quantity plotted is the resulting improvement in log-likelihood over a model retaining the offsets and jitter terms alone. Panel (a) shows the periodogram for the original time series, panel (b) the residuals after the Keplerian of planet b has been removed, and panel (c) the residuals after both signals have been removed. The dotted vertical lines mark the fitted orbital periods of planets b and c from Table 1. They are only drawn here for reference. Unlike the GLS, this search does not assume the signal to be sinusoidal, which matters for the outer orbit, whose eccentricity is poorly constrained.",
+    "legenda_pt": "Uma busca que não supõe órbitas circulares. Em periodogramas keplerianos, para cada período de teste ajusta-se uma órbita completa, com excentricidade, e mede-se o ganho de verossimilhança (eixo vertical) sobre um modelo só com o deslocamento e o ruído de cada instrumento. (a) Dados originais: pico enorme perto de 128 dias. (b) Sem o planeta b, o pico mais alto fica perto de 1.800 dias. (c) Sem os dois sinais, nada se destaca. As linhas pontilhadas marcam os períodos ajustados dos dois planetas, só como referência.",
+    "alt": "Três gráficos empilhados de uma grandeza contra período de 10 a cerca de 6.000 dias em escala logarítmica, com curvas azuis recortadas e duas linhas verticais pontilhadas; o primeiro tem um pico estreito muito alto e o segundo, um pico largo à direita.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Figure B.6",
+    "pagina": 18,
+    "legenda_original": "Fig. B.6. Comparison of the N-body model (solid) and the Keplerian (dashed) evaluated at the maximum-a-posteriori parameters. The difference between the two models has an rms of 0.230 m s⁻¹ over a 15-yr baseline, which is more than two orders of magnitude lower than the highest fitted instrumental jitter.",
+    "legenda_pt": "Gravidade mútua real, mas desprezível. Em cima, a velocidade prevista ao longo de 15 anos pelo modelo de N corpos (linha contínua), que inclui a atração entre os dois planetas, e pelo modelo kepleriano simples (tracejada), com os mesmos parâmetros: as duas curvas se sobrepõem. Embaixo, a diferença entre elas, uma ondulação lenta que nunca passa de um quarto de metro por segundo, mais de cem vezes menor que o maior ruído instrumental ajustado no estudo.",
+    "alt": "Dois painéis: em cima, duas curvas sobrepostas, uma azul contínua e outra laranja tracejada, oscilando entre cerca de −200 e +200; embaixo, uma linha preta ondulada entre −0,2 e +0,15, com texto no canto superior esquerdo.",
+    "credito": "Crédito: Niedzielski et al. (2026), Astronomy & Astrophysics (aceito), arXiv:2612.30673 · CC BY 4.0"
+  }
+]
