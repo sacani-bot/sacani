@@ -1,0 +1,34 @@
+{
+  "titulo_original": "First-Order Geophysical Modeling of Core Size, Mantle Lithology, and Magnetospheric Shielding for Selected Rocky Exoplanets",
+  "autores": [
+    "Roger M. Hart"
+  ],
+  "instituicoes": [
+    "Department of Physics and Engineering, Community College of Rhode Island, Lincoln, Rhode Island, EUA"
+  ],
+  "veiculo": "arXiv (preprint sem revisão por pares; arXiv:2612.27503v1 [astro-ph.EP], enviado em 16 de dezembro de 2026)",
+  "veiculo_curto": "arXiv · preprint",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.27503",
+  "arxiv": "2612.27503",
+  "url_principal": "https://arxiv.org/abs/2612.27503",
+  "url_astrobiology": "https://astrobiology.com/2026/12/24/first-order-geophysical-modeling-of-core-size-mantle-lithology-and-magnetospheric-shielding-for-selected-rocky-exoplanets/",
+  "licenca": "CC BY-NC-ND 4.0 (Creative Commons Atribuição-NãoComercial-SemDerivações 4.0 Internacional), licença da versão do arXiv",
+  "licenca_curta": "CC BY-NC-ND 4.0 (atribuição, uso não comercial, sem obras derivadas)",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "citacao_completa": "Hart, R. M. (2026). First-Order Geophysical Modeling of Core Size, Mantle Lithology, and Magnetospheric Shielding for Selected Rocky Exoplanets. Preprint no arXiv, sem revisão por pares, arXiv:2612.27503v1 [astro-ph.EP]. https://doi.org/10.48550/arXiv.2612.27503",
+  "n_paginas": 47,
+  "n_figuras": 5,
+  "n_figuras_detalhe": "5 figuras numeradas (Figure 1 a Figure 5, nas páginas 17 a 21); 6 tabelas; sem resumo gráfico, sem esquemas e sem figuras de apêndice",
+  "tipo_artigo": "artigo de modelagem numérica (simulação de Monte Carlo sobre parâmetros publicados), sem observação nova",
+  "categorias_arxiv": "astro-ph.EP (Earth and Planetary Astrophysics); physics.geo-ph (Geophysics)",
+  "datas": {
+    "enviado_arxiv": "2026-12-16",
+    "versao": "v1 (única versão)"
+  },
+  "financiamento": "NASA Rhode Island Space Grant, prêmio 80NSSC20M0053, subprêmio 00002512",
+  "conflito_de_interesses": "o autor declara não haver",
+  "material_suplementar": "nenhum anexo ao registro do arXiv; o próprio artigo diz que os dados suplementares citados (Data S1 a S20), os vetores de sorteios, o código numérico original e as planilhas não estão incluídos na compilação",
+  "origem_das_figuras": "as cinco figuras, vetoriais, foram renderizadas a 300 dpi a partir das páginas 17 a 21 do PDF do arXiv e isoladas da página inteiras, sem separar painéis nem retocar"
+}

@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "SETI",
+    "PARADOXO DE FERMI",
+    "FERMI PARADOX",
+    "EQUAÇÃO DE DRAKE",
+    "DRAKE EQUATION",
+    "CONTATABILIDADE",
+    "TEORIA DE REDES",
+    "REDES DE CIVILIZAÇÕES GALÁCTICAS",
+    "PERCOLAÇÃO CONTÍNUA",
+    "GRAFO GEOMÉTRICO ALEATÓRIO",
+    "COMPONENTE GIGANTE",
+    "TRANSIÇÃO DE FASE",
+    "SIMULAÇÃO DE MONTE CARLO",
+    "COMUNICAÇÃO INTERESTELAR",
+    "TEMPO DE VIDA COMUNICATIVO",
+    "CIVILIZAÇÕES EXTRATERRESTRES",
+    "INTELIGÊNCIA EXTRATERRESTRE",
+    "VIDA EXTRATERRESTRE",
+    "TECNOASSINATURAS",
+    "VIA LÁCTEA",
+    "DISCO GALÁCTICO",
+    "KOHJI TSUMURA",
+    "UNIVERSIDADE TOHOKU",
+    "TOKYO CITY UNIVERSITY",
+    "ACTA ASTRONAUTICA",
+    "ARXIV",
+    "FRANK DRAKE",
+    "ENRICO FERMI",
+    "ASTROBIOLOGIA",
+    "BUSCA POR VIDA ALIENÍGENA"
+  ],
+  "meta_texto": {
+    "chamada": "📡 Uma Galáxia cheia de civilizações pode continuar em silêncio se cada uma tiver poucos vizinhos ao alcance do próprio sinal.",
+    "manchete": "🚨 A GALÁXIA PODE TER MUITAS CIVILIZAÇÕES E AINDA ASSIM FICAR EM SILÊNCIO, SUGERE MODELO DE REDES 🚨",
+    "paragrafos": [
+      "🌌 O vídeo mostra como o pesquisador Kohji Tsumura, da Universidade Tohoku, no Japão, espalhou civilizações hipotéticas num disco de 50 mil anos-luz de raio para testar quando elas conseguiriam se comunicar.",
+      "📡 Nas simulações, o contato fica típico quando cada civilização tem cerca de um vizinho ao alcance, com 63% delas ligadas e 37% isoladas, e uma rede que cruza a Galáxia só surge com uns 4,3 vizinhos.",
+      "⚠️ É um modelo teórico, num preprint ainda sem revisão por pares. O vídeo explica a equação de Drake, o paradoxo de Fermi e por que, no cenário otimista, o contato pede civilizações que durem pelo menos 5.500 anos. 👽"
+    ],
+    "hashtags": [
+      "#ParadoxoDeFermi",
+      "#SETI",
+      "#EquaçãoDeDrake",
+      "#VidaExtraterrestre",
+      "#ViaLáctea",
+      "#Astrobiologia",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Paradoxo de Fermi pode refletir civilizações 'ilhadas', aponta estudo",
+    "alternativos": [
+      "Paradoxo de Fermi pode ser também problema de conectividade, diz estudo",
+      "Galáxia povoada pode seguir em silêncio se faltar conexão, sugere modelo"
+    ],
+    "linha_fina": "Preprint que abre a série de Kohji Tsumura simula civilizações hipotéticas num disco galáctico e indica que o contato só fica comum com cerca de um vizinho ao alcance de cada uma, enquanto uma rede que cruze a Galáxia exige uns 4,3.",
+    "meta_descricao": "Paradoxo de Fermi: simulações com civilizações hipotéticas indicam que uma Galáxia povoada pode seguir em silêncio se cada uma tiver poucos vizinhos.",
+    "slug": "paradoxo-de-fermi-redes-de-civilizacoes-contatabilidade",
+    "palavra_chave": "paradoxo de Fermi",
+    "secundarias": [
+      "SETI",
+      "equação de Drake",
+      "contatabilidade",
+      "Via Láctea"
+    ],
+    "contagem_palavras": 824,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um radiotelescópio de prato solitário num planalto deserto à noite, apontado para a faixa luminosa da Via Láctea que cruza o céu estrelado, em tons frios de azul e violeta, com a sensação de uma escuta paciente diante de um céu silencioso.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração conceitual de um disco galáctico visto de cima, em fundo escuro, salpicado de pontos de luz espalhados ao acaso, cada um no centro de um círculo translúcido do mesmo tamanho, com finas linhas ligando os pontos que caem no círculo de outro e muitos pontos sozinhos.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, vista de cima de uma galáxia espiral escura em que finas linhas luminosas ligam pontos de luz de vizinho em vizinho, formando uma teia contínua que atravessa o disco de uma borda à outra, com pequenos grupos soltos e pontos isolados nas margens.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

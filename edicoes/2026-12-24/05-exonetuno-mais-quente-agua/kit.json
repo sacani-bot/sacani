@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "LTT 9779 B",
+    "EXOPLANETAS",
+    "NETUNO ULTRAQUENTE",
+    "DESERTO NETUNIANO",
+    "DESERTO DE NETUNO",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "NIRSPEC",
+    "NIRISS",
+    "DIÓXIDO DE CARBONO",
+    "VAPOR DE ÁGUA",
+    "ECLIPSE SECUNDÁRIO",
+    "ESPECTRO DE EMISSÃO",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "METALICIDADE",
+    "RAZÃO CARBONO-OXIGÊNIO",
+    "JÚPITERES QUENTES",
+    "MIGRAÇÃO PLANETÁRIA",
+    "FOTOEVAPORAÇÃO",
+    "LOBO DE ROCHE",
+    "NUVENS DE SILICATO",
+    "ALBEDO",
+    "SPITZER",
+    "CHEOPS",
+    "TESS",
+    "FATOR DE BAYES",
+    "MODELAGEM ATMOSFÉRICA",
+    "UNIVERSIDADE DE MARYLAND",
+    "UNIVERSIDADE DO KANSAS",
+    "THE ASTRONOMICAL JOURNAL",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🔥 Um planeta do porte de Netuno, com ano de 19 horas e temperatura estimada perto de 2.000 kelvins, deixou o Telescópio Espacial James Webb ler parte da química de sua atmosfera.",
+    "manchete": "🚨 JAMES WEBB ACHA DIÓXIDO DE CARBONO E INDÍCIOS DE ÁGUA NO EXO-NETUNO MAIS QUENTE CONHECIDO 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como o Telescópio Espacial James Webb observou LTT 9779 b por 21,6 horas e separou a luz do próprio planeta no momento em que ele passa por trás da estrela.",
+      "🧪 Você vai ver por que os cientistas falam em forte evidência de dióxido de carbono, mas só em indícios de água, numa atmosfera com cerca de 58 vezes a metalicidade do Sol.",
+      "🪐 O vídeo discute as duas histórias possíveis do planeta, um Netuno de nascença ou o núcleo de um Júpiter quente que perdeu o gás, e os testes que podem ajudar a decidir."
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#JamesWebb",
+      "#LTT9779b",
+      "#DesertoNetuniano",
+      "#JWST",
+      "#Exoplanets",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Exo-Netuno mais quente conhecido tem CO2 e indícios de água, diz estudo",
+    "alternativos": [
+      "James Webb vê dióxido de carbono num Netuno ultraquente, diz estudo",
+      "LTT 9779 b guarda dióxido de carbono e talvez água, aponta estudo"
+    ],
+    "linha_fina": "Artigo aceito na The Astronomical Journal analisa a luz do lado diurno de LTT 9779 b, aponta uma atmosfera com cerca de 58 vezes a metalicidade do Sol e deixa em aberto se o planeta nasceu Netuno ou é o resto de um gigante.",
+    "meta_descricao": "Exo-Netuno mais quente conhecido, LTT 9779 b tem dióxido de carbono e indícios de água, aponta estudo com o James Webb; sua origem segue aberta.",
+    "slug": "exo-netuno-mais-quente-ltt-9779-b-dioxido-de-carbono-indicios-de-agua",
+    "palavra_chave": "exo-Netuno mais quente",
+    "secundarias": [
+      "LTT 9779 b",
+      "Telescópio Espacial James Webb",
+      "deserto netuniano",
+      "dióxido de carbono"
+    ],
+    "contagem_palavras": 824,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de um planeta do porte de Netuno, de atmosfera enevoada e clara, com faixas de nuvens refletoras perto da linha entre o dia e a noite, em órbita muito próxima de uma estrela amarela que ocupa metade do quadro, sem nenhum texto na imagem.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista distante de um sistema planetário em que um pequeno planeta, visto pelo lado diurno, está prestes a desaparecer por trás de uma estrela amarela brilhante, com um arco tênue indicando a órbita e um campo de estrelas ao fundo, sem nenhum texto na imagem.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção artística de um planeta gasoso colado a uma estrela amarela, com a atmosfera inchada formando uma fina ponte de gás que escorre em espiral para a estrela, como no transbordamento do lobo de Roche, contra um fundo de estrelas, sem nenhum texto na imagem.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

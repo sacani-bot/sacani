@@ -6,14 +6,21 @@
 
 Todas as entregas ficam em `edicoes/<pasta>/<slug>/` (`<pasta>` é a data na diária e `AAAA-MM-DD-<nome>` na avulsa). Cada etapa só começa quando a anterior terminou, e as matérias avançam independentemente umas das outras.
 
-| Etapa | Papel do agente | O que grava |
-|---|---|---|
-| 1. Dossiê e figuras | lê a fonte inteira, faz o inventário de dados e extrai todas as figuras | `dossie.md`, `fonte.json`, `figuras.json`, `imagens/figNN.png` |
-| 2. Redação | escreve a reportagem de 4.000 palavras ou mais e os metadados editoriais | `materia.md`, `editorial.json` |
-| 3. Checagem de fatos | confere cada número, nome, data e citação contra a fonte e corrige | correções em `materia.md` e nos JSON; `verificacao.md` (seções 1 a 6) |
-| 4. Revisão de texto | copidesque em português e conformidade com as regras editoriais, sem mexer em fatos | correções em `materia.md`, `editorial.json` e legendas; guarda a versão anterior em `<tmp>/work/<slug>/materia-antes-da-revisao.md` |
-| 5. Pacote de divulgação | 30 tags, meta-texto, bloco de SEO, briefing de imagens e a postagem curta | `kit.json`, `post-blog.md` |
-| 6. Auditoria final | confere as frases mudadas na revisão, a postagem e o kit contra a matéria e a fonte, roda todos os validadores | correções finais; `verificacao.md` ganha a seção "7. Rodadas finais" |
+| Etapa | Especialista | Papel do agente | O que grava |
+|---|---|---|---|
+| 1. Dossiê e figuras | leitor científico | lê a fonte inteira, faz o inventário de dados e extrai todas as figuras | `dossie.md`, `fonte.json`, `figuras.json`, `imagens/figNN.png` |
+| 2. Redação | redator | escreve a reportagem de 4.000 palavras ou mais e os metadados editoriais | `materia.md`, `editorial.json` |
+| 3. Checagem de fatos | leitor científico | confere cada número, nome, data e citação contra a fonte e corrige | correções em `materia.md` e nos JSON; `verificacao.md` (seções 1 a 6) |
+| 4. Revisão de texto | redator | copidesque em português e conformidade com as regras editoriais, sem mexer em fatos | correções em `materia.md`, `editorial.json` e legendas; guarda a versão anterior em `<tmp>/work/<slug>/materia-antes-da-revisao.md` |
+| 5. Pacote de divulgação | redator | 30 tags, meta-texto, bloco de SEO, briefing de imagens e a postagem curta | `kit.json`, `post-blog.md` |
+| 6. Auditoria final | agente comum | confere as frases mudadas na revisão, a postagem e o kit contra a matéria e a fonte, roda todos os validadores | correções finais; `verificacao.md` ganha a seção "7. Rodadas finais" |
+
+Os especialistas são dois agentes do projeto, em `.claude/agents/`:
+
+- `leitor-artigo-cientifico.md` lê a fonte inteira como um revisor da área: registro e estágio de publicação, argumento, método, números com incerteza e página, todas as figuras, armadilhas como simulação tratada como observação ou indício tratado como detecção. Na checagem, confere a reportagem como adversário dela.
+- `redator-newsletter.md` escreve a reportagem, as legendas, o kit e a postagem curta nas regras dos prompts do editor, com o ofício e o estilo da newsletter.
+
+Um agente acrescentado a `.claude/agents/` pode levar um tempo para aparecer na lista de tipos de agente da sessão. Por isso cada tarefa das etapas 1 a 5 começa com a ordem de ler o perfil do especialista e trabalhar como ele, o que vale em qualquer sessão. Com `tipos_de_agente: true` nos argumentos, as etapas rodam também com o tipo de agente do especialista. Use essa opção só quando `leitor-artigo-cientifico` e `redator-newsletter` aparecem na lista de tipos de agente da sessão: um tipo desconhecido derruba a etapa. Os perfis valem abaixo da tarefa da etapa, da ficha de apuração e dos prompts do editor.
 
 A etapa 6 devolve um objeto com `palavras_materia`, `paragrafos_materia`, `figuras`, `palavras_post`, `total_post`, `validadores_ok`, `correcoes`, `pendencias` e `titulo`. O roteiro inteiro devolve uma lista com um item por matéria: `{ slug, ok, etapas }`, em que `ok` só é verdadeiro se a auditoria terminou com os validadores aprovados e `etapas` traz o retorno de cada etapa (`dossie`, `redacao`, `checagem`, `revisao`, `kit`, `auditoria`). As pendências da auditoria vão para o resumo final ao usuário.
 
@@ -168,7 +175,7 @@ Workflow({
 })
 ```
 
-Faça **uma execução para cada par de matérias** e dispare todas na mesma mensagem. Cada execução mantém no máximo dois agentes trabalhando ao mesmo tempo; pôr seis matérias numa execução só faria quatro esperarem na fila, enquanto três execuções de duas matérias andam lado a lado. Uma edição com número ímpar de matérias termina com uma execução de uma matéria só. Agrupe no mesmo par matérias do mesmo tipo, para que o campo `rede` sirva às duas.
+Faça **uma execução para cada matéria** e dispare todas na mesma mensagem. Cada execução mantém no máximo dois agentes trabalhando ao mesmo tempo, e uma matéria só usa um por vez (as etapas são encadeadas); com uma matéria por execução, todas andam lado a lado. Em edição com mais de oito matérias, agrupe em pares do mesmo tipo, para que o campo `rede` sirva às duas, e não passe de oito execuções ao mesmo tempo.
 
 A ferramenta responde na hora com o identificador da execução (`Run ID: wf_…`) e a pasta dos registros, e trabalha em segundo plano; quando a execução termina, chega um aviso com o retorno. O comando `/workflows` mostra o andamento ao vivo. Conte com algo em torno de duas horas por par de matérias (medida aproximada das primeiras edições; artigos longos e cheios de figuras demoram mais). Anote o identificador de cada execução ao lado das matérias dela.
 

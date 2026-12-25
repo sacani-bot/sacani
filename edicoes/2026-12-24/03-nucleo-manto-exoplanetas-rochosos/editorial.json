@@ -1,0 +1,62 @@
+{
+  "cartola": "EXOPLANETAS · GEOFÍSICA",
+  "titulo": "Conta do ferro encolhe núcleos e enfraquece o escudo magnético simulado de nove exoplanetas rochosos",
+  "linha_fina": "Preprint de autor único, ainda sem revisão por pares, supõe dínamos ativos e põe a magnetopausa mais perto do solo, de Proxima b a 55 Cancri e",
+  "chamada_redes": "🧲 Quanto ferro cabe no coração de um exoplaneta? Um preprint refez a conta para nove mundos rochosos, de Proxima b a TRAPPIST-1e.\n🌬️ Com núcleos menores, o escudo magnético simulado enfraquece, e o vento estelar chega mais perto da atmosfera nos sorteios do modelo.\n#Exoplanetas #CampoMagnético #Exoplanets #TRAPPIST1 #Astronomia",
+  "tags_blog": [
+    "EXOPLANETAS",
+    "PLANETAS ROCHOSOS",
+    "CAMPO MAGNÉTICO",
+    "ESCUDO MAGNÉTICO",
+    "MAGNETOSFERA",
+    "MAGNETOPAUSA",
+    "DÍNAMO PLANETÁRIO",
+    "NÚCLEO PLANETÁRIO",
+    "MANTO PLANETÁRIO",
+    "PERIDOTITO",
+    "GEOFÍSICA",
+    "VENTO ESTELAR",
+    "HABITABILIDADE",
+    "SUPER-TERRAS",
+    "ANÃS VERMELHAS",
+    "PROXIMA CENTAURI B",
+    "TRAPPIST-1",
+    "TRAPPIST-1E",
+    "LHS 1140 B",
+    "55 CANCRI E",
+    "KEPLER-442B",
+    "HD 219134",
+    "MONTE CARLO",
+    "ABUNDÂNCIAS ESTELARES",
+    "CATÁLOGO HYPATIA",
+    "NASA EXOPLANET ARCHIVE",
+    "ATMOSFERA PLANETÁRIA",
+    "ASTROBIOLOGIA",
+    "ARXIV",
+    "COMMUNITY COLLEGE OF RHODE ISLAND"
+  ],
+  "estimativa_palavras": 6669,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Hart, R. M. (2026). First-Order Geophysical Modeling of Core Size, Mantle Lithology, and Magnetospheric Shielding for Selected Rocky Exoplanets. Preprint no arXiv, sem revisão por pares, arXiv:2612.27503v1 [astro-ph.EP]",
+      "url": "https://arxiv.org/abs/2612.27503",
+      "papel": "texto integral (PDF de 47 páginas, com tabelas) lido para a reportagem e origem das cinco figuras"
+    },
+    {
+      "titulo": "Registro do preprint no arXiv (DOI 10.48550/arXiv.2612.27503): histórico de envio e licença CC BY-NC-ND 4.0",
+      "url": "https://doi.org/10.48550/arXiv.2612.27503",
+      "papel": "data de envio (16 de dezembro de 2026), versão única e licença das figuras"
+    },
+    {
+      "titulo": "NASA Exoplanet Archive, tabela de parâmetros compostos dos planetas (pscomppars), consultada em 25 de dezembro de 2026",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/",
+      "papel": "contexto dos planetas: distâncias, tipos e temperaturas das estrelas, períodos e temperatura de equilíbrio de 55 Cancri e"
+    },
+    {
+      "titulo": "Astrobiology.com, First-Order Geophysical Modeling of Core Size, Mantle Lithology, and Magnetospheric Shielding for Selected Rocky Exoplanets (24 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/24/first-order-geophysical-modeling-of-core-size-mantle-lithology-and-magnetospheric-shielding-for-selected-rocky-exoplanets/",
+      "papel": "post de origem que apontou o preprint para a edição"
+    }
+  ]
+}

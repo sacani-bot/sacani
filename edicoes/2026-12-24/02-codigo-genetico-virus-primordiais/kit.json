@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "CÓDIGO GENÉTICO",
+    "GENETIC CODE",
+    "ORIGEM DA VIDA",
+    "ORIGIN OF LIFE",
+    "ASTROBIOLOGIA",
+    "VÍRUS",
+    "ORIGEM DOS VÍRUS",
+    "VÍRUS PRIMEIRO",
+    "MUNDO DE RNA",
+    "RNA WORLD",
+    "CAPSÍDEO",
+    "PROTEÍNA DO CAPSÍDEO",
+    "PARTÍCULAS SEMELHANTES A VÍRUS",
+    "REPLICADORES EGOÍSTAS",
+    "RIBOZIMAS",
+    "APTÂMEROS",
+    "AMINOÁCIDOS PREBIÓTICOS",
+    "CÓDONS",
+    "RNA TRANSPORTADOR",
+    "ANTICÓDON",
+    "BARRIL BETA DPBB",
+    "JELLY ROLL",
+    "VÍRUS DO MOSAICO DO TABACO",
+    "QUÍMICA PREBIÓTICA",
+    "EVOLUÇÃO MOLECULAR",
+    "BIOLOGIA EVOLUTIVA",
+    "LEV NEMCHINOV",
+    "USDA",
+    "NPJ VIRUSES",
+    "SPRINGER NATURE"
+  ],
+  "meta_texto": {
+    "chamada": "🧬 E se o código genético, o dicionário comum a quase todos os seres vivos, tivesse nascido para fabricar a casca que protegia o RNA dos ancestrais dos vírus?",
+    "manchete": "🚨 OS VÍRUS NO COMEÇO DO CÓDIGO GENÉTICO? HIPÓTESE PROPÕE QUE A PRIMEIRA RECEITA FOI A DE UMA CASCA PROTETORA 🚨",
+    "paragrafos": [
+      "🦠 O vídeo mostra a hipótese de Lev Nemchinov, do Departamento de Agricultura dos EUA, segundo a qual o código genético teria surgido para fabricar cascas de proteína que protegiam RNAs frágeis, ancestrais dos vírus.",
+      "🧬 Você vai entender como as trincas de letras do RNA indicam os aminoácidos das proteínas e por que uma só proteína, repetida muitas vezes, pode bastar para montar a casca de um vírus. 🔬",
+      "⚠️ O vídeo também mostra os limites da ideia, apresentada num ensaio sem dados novos na revista npj Viruses: ela complementa outras hipóteses sem substituí-las, diz o próprio autor, e o artigo não propõe teste."
+    ],
+    "hashtags": [
+      "#CódigoGenético",
+      "#OrigemDaVida",
+      "#Vírus",
+      "#MundoDeRNA",
+      "#Astrobiologia",
+      "#Evolução",
+      "#Ciência",
+      "#GeneticCode",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Código genético teria nascido como 'receita' de casca viral, diz estudo",
+    "alternativos": [
+      "Vírus primordiais podem estar na origem do código genético, diz ensaio",
+      "Primeira receita do código genético teria sido a de uma casca viral"
+    ],
+    "linha_fina": "Ensaio de Lev Nemchinov, do USDA, publicado em junho na npj Viruses, propõe sem dados novos que o código teria surgido para fabricar cascas que protegiam RNAs frágeis.",
+    "meta_descricao": "Código genético teria surgido para fabricar cascas que protegiam RNAs frágeis, ancestrais dos vírus, sugere ensaio sem dados novos na npj Viruses.",
+    "slug": "codigo-genetico-virus-primordiais-capsideo-casca-rna",
+    "palavra_chave": "código genético",
+    "secundarias": [
+      "origem dos vírus",
+      "mundo de RNA",
+      "capsídeo",
+      "astrobiologia"
+    ],
+    "contagem_palavras": 829,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma fita de RNA verde e translúcida se enrola sobre um fundo escuro e neutro, cercada por pequenas esferas azuis e vermelhas que representam aminoácidos e começam a se agrupar em volta dela, como uma casca ainda incompleta.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração molecular em corte de um bastão helicoidal do vírus do mosaico do tabaco, com milhares de subunidades idênticas de proteína, em tons de azul, enroladas em espiral em volta de uma fita de RNA verde, sobre fundo escuro.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma célula primitiva arredondada, de membrana translúcida, flutua num meio escuro ao lado de várias partículas menores semelhantes a vírus, pequenas cascas de proteína com uma fita de RNA verde enovelada dentro de cada uma.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

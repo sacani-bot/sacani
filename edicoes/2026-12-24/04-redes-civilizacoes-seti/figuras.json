@@ -1,0 +1,62 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Graphical Abstract",
+    "pagina": 1,
+    "legenda_original": "[No caption in the source. Unnumbered graphical abstract on page 1 of the PDF, under the heading “Graphical Abstract”, the paper title and the author's name. Text inside the image: “Galactic civilization networks: contact is not connectivity” · left: “Contact Phase” “local contacts, fragmented clusters”; “Isolation Phase” “most civilizations isolated, P₀ ≈ 1” · centre: axes “number of civilizations, N (log)” and “communicative lifetime, L (log)”; lines “η ≃ 1” and “η ≃ 4.3”; regions “Isolation η < 1”, “Contact 1 < η < 4.3”, “Network η > 4.3”; dashed line “Drake: N = DL”; marks “N_c” and “L_c” · right: “Network Phase” “a Galaxy-spanning giant component”; legend “isolated civilization”, “local contact (finite cluster)”, “Galaxy-spanning giant component” · “Contactability η = N(cL/R)²” “N: number of civilizations” “L: communicative lifetime” “R: Galactic radius” “η: mean number of contact partners per civilization” “isolated fraction P₀ ≃ e^−η” “contact: η_contact ≃ 1” “network: η_network ≃ 4.3” “With Drake N = DL: η ∝ L³” “L_c ≈ 5.5 × 10³ yr, N_c ≈ 83” “for optimistic D ≈ 0.015 yr⁻¹”.]",
+    "legenda_pt": "Resumo gráfico do artigo, um esquema ilustrativo, sem dados observados. No centro, o número de civilizações aparece contra o tempo de vida comunicativo, ambos em escala logarítmica. Duas retas, em que a contatabilidade η vale cerca de 1 e cerca de 4,3, separam a Fase de Isolamento (cinza), a Fase de Contato (salmão) e a Fase de Rede (azul). A reta tracejada é a equação de Drake; seu cruzamento com o limiar de contato dá o tempo de vida e o número críticos. Nos discos, círculos vazios são civilizações isoladas; pontos laranja, pequenos aglomerados; a malha azul, um aglomerado que atravessa a Galáxia.",
+    "alt": "Infográfico horizontal: no centro, um gráfico com três faixas inclinadas cinza, salmão e azul separadas por retas pretas e cortadas por uma reta tracejada; à esquerda, dois círculos com pontos vazios e pontos laranja; à direita, um círculo com uma malha de pontos azuis ligados por traços e uma coluna de fórmulas.",
+    "credito": "Crédito: Tsumura (2026), preprint submetido à Acta Astronautica, arXiv:2612.29475 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 8,
+    "legenda_original": "Figure 1: Phase diagram of the isolation probability P0 in the (N, L) parameter space. The colour scale represents P0, the fraction of civilizations that remain isolated from all others. Three green dashed lines representing η = 0.1, 1, and 4.33 are overplotted, where ηcontact = 1 and ηnetwork = 4.33 are the contact and network thresholds, respectively. Regions with small N and short communicative lifetimes L are dominated by isolated civilizations (P0 ≃ 1), whereas increasing either quantity rapidly reduces the isolation probability. The transition separates a regime where interstellar contact is unlikely from one where contact becomes increasingly probable.",
+    "legenda_pt": "Resultado de simulações de Monte Carlo com civilizações hipotéticas, sem nenhuma observação. Para cada par de valores do tempo de vida comunicativo L (horizontal, logaritmo em anos) e do número de civilizações N (vertical, logaritmo), a cor dá a fração média de civilizações sem nenhum parceiro: branco, quase todas isoladas; preto, nenhuma. As linhas tracejadas verdes marcam, da esquerda para a direita, η = 0,1, η = 1 (limiar de contato) e η = 4,33 (limiar de rede). A fronteira inclinada sugere que uma combinação de N e L controla o isolamento.",
+    "alt": "Mapa de cores quadrado que vai do branco, embaixo à esquerda, ao preto, em cima à direita, passando por laranja e vermelho, com três linhas tracejadas verdes paralelas e inclinadas e uma barra de cores horizontal embaixo.",
+    "credito": "Crédito: Tsumura (2026), preprint submetido à Acta Astronautica, arXiv:2612.29475 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 9,
+    "legenda_original": "Figure 2: Isolation probability P0 as a function of the contactability parameter, η = N(cL/R)², which is the expected number of direct contacts per civilization in the limit cL/R → 0. Symbols represent Monte Carlo simulations for different combinations of N and L, while the red solid curve shows the Poisson prediction P0 = e^−η. The collapse of all simulation results onto a single curve indicates that the isolation probability is governed by the expected number of contacts per civilization. The departures from the curve at small η reflect the boundary deficit discussed in Section 3.1.2, since small η is necessarily reached at large cL/R.",
+    "legenda_pt": "Resultados de simulações com civilizações hipotéticas, organizados por um único número, a contatabilidade η, o número médio de parceiros ao alcance (horizontal, em escala logarítmica de 0,001 a 10). Cada asterisco é a fração de civilizações isoladas (vertical, de 0 a 1) numa combinação de N e L; a curva vermelha é a previsão de Poisson, P₀ = exp(−η). Combinações muito diferentes caem sobre a mesma curva. Segundo o autor, a dispersão maior com η pequeno vem do efeito da borda do disco galáctico, que pesa mais quando o alcance é grande em relação ao raio da Galáxia.",
+    "alt": "Gráfico de dispersão com centenas de asteriscos pretos que descem de 1 para 0 da esquerda para a direita, acompanhando uma curva vermelha em forma de S invertido; o eixo horizontal é logarítmico.",
+    "credito": "Crédito: Tsumura (2026), preprint submetido à Acta Astronautica, arXiv:2612.29475 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 10,
+    "legenda_original": "Figure 3: Phase diagrams of Galactic civilization networks in the (N, L) parameter space. In both panels, the green dashed line indicates the relation η = ηnetwork = 4.33. Left: Giant component fraction, g = S_max/N. The colour scale represents the fraction of civilizations belonging to the largest connected component. A sharp transition is observed between a fragmented regime (g ≃ 0) and a highly connected regime (g ≃ 1), indicating the emergence of a Galactic-scale communication network. Right: Network susceptibility, log χ. The colour scale represents the characteristic size of finite connected components. A pronounced ridge of enhanced susceptibility coincides with the transition region seen in the left panel, identifying the percolation transition of the network.",
+    "legenda_pt": "Dois mapas de simulações com civilizações hipotéticas, com o logaritmo do tempo de vida L na horizontal e o do número de civilizações N na vertical. À esquerda, a fração g de civilizações no maior aglomerado conectado: preto é rede fragmentada; branco, quase todas ligadas entre si. À direita, a suscetibilidade (log χ), que mede o tamanho típico dos aglomerados menores e atinge o máximo numa faixa estreita e brilhante. Nos dois painéis, a linha tracejada verde marca η = 4,33, o limiar de rede, que acompanha essa faixa.",
+    "alt": "Dois mapas de cores lado a lado com os mesmos eixos: à esquerda, metade preta e metade branca separadas por uma borda inclinada; à direita, fundo preto com uma faixa diagonal brilhante; os dois cortados por uma linha tracejada verde inclinada e com barras de cores embaixo.",
+    "credito": "Crédito: Tsumura (2026), preprint submetido à Acta Astronautica, arXiv:2612.29475 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 12,
+    "legenda_original": "Figure 4: Sharpening of the network transition with civilization number. Left: Giant component fraction g as a function of communicative lifetime L for civilization number N = 10², 10³, and 10⁴. The transition becomes progressively steeper with increasing N. Right: Dependence of the transition slope dg/dL on civilization number N. The solid line shows the best-fitting power-law relation, dg/dL ∝ N^0.8.",
+    "legenda_pt": "Nas simulações com civilizações hipotéticas, a passagem para a rede fica mais abrupta quando há mais civilizações. À esquerda, o logaritmo da fração g no maior aglomerado contra o logaritmo do tempo de vida L, para 100 (preto), 1.000 (vermelho) e 10.000 civilizações (azul): a subida até g = 1 é mais íngreme quanto maior o número. À direita, o logaritmo da inclinação dessa subida, dg/dL, contra o logaritmo de N; os asteriscos seguem a reta ajustada, uma lei de potência com expoente de cerca de 0,8, comportamento esperado numa transição de percolação contínua.",
+    "alt": "Dois gráficos lado a lado: à esquerda, três curvas, preta, vermelha e azul, que sobem até um mesmo patamar em pontos diferentes do eixo horizontal; à direita, asteriscos pretos alinhados ao longo de uma reta crescente.",
+    "credito": "Crédito: Tsumura (2026), preprint submetido à Acta Astronautica, arXiv:2612.29475 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 14,
+    "legenda_original": "Figure 5: Schematic phase diagram of Galactic civilization networks in the (L, N) parameter space. The solid lines correspond to the contact threshold, η = N(cL/R)² ≃ 1, and the network threshold, η = N(cL/R)² ≃ 4.3, which divide the parameter space into three connectivity regimes: the Isolation Phase, Contact Phase, and Network Phase. In the Isolation Phase (η < 1), most civilizations remain isolated (P0 ∼ 1). In the Contact Phase (1 < η < 4.3), interstellar contact becomes common, but the network remains fragmented into disconnected clusters (0 < P0 < 1). In the Network Phase (η > 4.3), a giant connected component emerges and Galactic-scale communication becomes possible (P0 ∼ 0). The dashed line represents the Drake relation, N = DL, for a fixed Drake parameter D. Its intersections with the contact threshold define the characteristic values (Lc, Nc) required for the onset of interstellar contact.",
+    "legenda_pt": "Diagrama esquemático, sem dados: tempo de vida comunicativo L na horizontal, número de civilizações N na vertical. Duas retas, em que η vale cerca de 1 e cerca de 4,3, dividem o plano na Fase de Isolamento, na Fase de Contato (contatos locais, rede partida) e na Fase de Rede (um aglomerado gigante). A reta tracejada é a equação de Drake, N = DL, para uma taxa de surgimento D fixa; o cruzamento com o limiar de contato define o tempo de vida crítico Lc e o número crítico Nc. Nos quadros, a fórmula aparece sem a velocidade da luz, c.",
+    "alt": "Diagrama em preto e branco com duas retas paralelas descendentes, uma reta tracejada ascendente que cruza as duas, nomes de três fases sublinhados e dois quadros com fórmulas; linhas pontilhadas ligam um dos cruzamentos aos dois eixos.",
+    "credito": "Crédito: Tsumura (2026), preprint submetido à Acta Astronautica, arXiv:2612.29475 · reprodução para fins jornalísticos"
+  }
+]

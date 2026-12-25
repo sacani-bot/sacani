@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "ASTROBIOLOGIA",
+    "ASTROBIOLOGY",
+    "VIDA EXTRATERRESTRE",
+    "DETECÇÃO DE VIDA",
+    "LIFE DETECTION",
+    "BIOASSINATURAS",
+    "TECNOASSINATURAS",
+    "TECHNOSIGNATURES",
+    "SETI",
+    "PADRÕES DE EVIDÊNCIA",
+    "STANDARDS OF EVIDENCE",
+    "FALSEABILIDADE",
+    "KARL POPPER",
+    "FILOSOFIA DA CIÊNCIA",
+    "JACOB HAQQ-MISRA",
+    "CANAIS DE MARTE",
+    "PERCIVAL LOWELL",
+    "SONDAS VIKING",
+    "SINAL WOW!",
+    "ALH 84001",
+    "1I/‘OUMUAMUA",
+    "FOSFINA EM VÊNUS",
+    "BLC-1",
+    "BREAKTHROUGH LISTEN",
+    "PLACAS FOTOGRÁFICAS",
+    "K2-18 B",
+    "JAMES WEBB",
+    "ESFERAS DE DYSON",
+    "PULSARES-ARANHA",
+    "MARTE"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Dos canais de Marte ao sinal Wow!, onze alegações de vida fora da Terra passaram pela mesma régua de evidências, e oito seguem sem veredito.",
+    "manchete": "🚨 PREPRINT PÕE ONZE ALEGAÇÕES DE VIDA FORA DA TERRA NA MESMA RÉGUA, E NENHUMA AFASTA AS EXPLICAÇÕES NÃO BIOLÓGICAS 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como Jacob Haqq-Misra aplicou as cinco perguntas de um quadro de padrões de evidência a onze alegações de vida fora da Terra, dos canais de Marte, de 1906, às candidatas a esfera de Dyson, de 2024.",
+      "📡 Você vai ver por que só três caíram, uma delas em parte, sempre por sinal irreal ou mal identificado, e por que o Wow!, de 1977, e o 1I/‘Oumuamua seguem encalhados, sem teste decisivo possível hoje.",
+      "🧪 No fim, o vídeo mostra a proposta do autor, inspirada em Karl Popper, de dizer de antemão que observação derrubaria cada alegação. O trabalho é um preprint, ainda sem revisão por pares. 👽"
+    ],
+    "hashtags": [
+      "#VidaExtraterrestre",
+      "#Astrobiologia",
+      "#SETI",
+      "#Tecnoassinaturas",
+      "#Bioassinaturas",
+      "#SinalWow",
+      "#KarlPopper",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Vida extraterrestre: oito de onze alegações seguem em aberto, diz estudo",
+    "alternativos": [
+      "Detecção de vida: preprint propõe dizer antes o que refutaria cada alegação",
+      "Dos canais de Marte ao sinal Wow!, só três de onze alegações de vida caíram"
+    ],
+    "linha_fina": "Num preprint ainda sem revisão por pares, Jacob Haqq-Misra aplica cinco perguntas a onze alegações, dos canais de Marte ao sinal Wow!, e propõe definir de antemão o teste capaz de derrubar cada uma.",
+    "meta_descricao": "Vida extraterrestre: preprint aplica cinco perguntas a onze alegações, de 1906 a 2024, e conclui que nenhuma afastou as fontes não biológicas.",
+    "slug": "vida-extraterrestre-onze-alegacoes-padroes-de-evidencia",
+    "palavra_chave": "vida extraterrestre",
+    "secundarias": [
+      "detecção de vida",
+      "Karl Popper",
+      "canais de Marte",
+      "tecnoassinaturas"
+    ],
+    "contagem_palavras": 820,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, à esquerda, um telescópio refrator antigo de latão numa cúpula de madeira aberta para o céu noturno e, à direita, o disco avermelhado de Marte como visto numa ocular, com traços finos e retos quase apagados cruzando a superfície, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um radiotelescópio antigo de grande porte formado por dois longos refletores de metal frente a frente, um plano e inclinado e outro curvo, sobre um campo plano e escuro, sob um céu noturno estrelado de onde chega um arco tênue de ondas de rádio que se apaga em seguida, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 12"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma pequena sonda atmosférica descendo de paraquedas entre camadas espessas de nuvens amareladas de Vênus, com o Sol difuso atrás da névoa e mais nuvens abaixo, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

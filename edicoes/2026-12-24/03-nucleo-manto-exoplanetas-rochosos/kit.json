@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "EXOPLANETAS",
+    "PLANETAS ROCHOSOS",
+    "CAMPO MAGNÉTICO",
+    "ESCUDO MAGNÉTICO",
+    "MAGNETOSFERA",
+    "MAGNETOPAUSA",
+    "DÍNAMO PLANETÁRIO",
+    "NÚCLEO PLANETÁRIO",
+    "MANTO PLANETÁRIO",
+    "PERIDOTITO",
+    "GEOFÍSICA",
+    "VENTO ESTELAR",
+    "HABITABILIDADE",
+    "SUPER-TERRAS",
+    "ANÃS VERMELHAS",
+    "PROXIMA CENTAURI B",
+    "TRAPPIST-1",
+    "TRAPPIST-1E",
+    "LHS 1140 B",
+    "55 CANCRI E",
+    "KEPLER-442B",
+    "HD 219134",
+    "MONTE CARLO",
+    "ABUNDÂNCIAS ESTELARES",
+    "CATÁLOGO HYPATIA",
+    "NASA EXOPLANET ARCHIVE",
+    "ATMOSFERA PLANETÁRIA",
+    "ASTROBIOLOGIA",
+    "ARXIV",
+    "COMMUNITY COLLEGE OF RHODE ISLAND"
+  ],
+  "meta_texto": {
+    "chamada": "🧲 Refazer a conta do ferro de nove exoplanetas rochosos, de Proxima b a 55 Cancri e, bastou para encolher seus núcleos e enfraquecer o escudo magnético simulado de todos eles.",
+    "manchete": "🚨 CONTA DO FERRO ENCOLHE NÚCLEOS E ENFRAQUECE O ESCUDO MAGNÉTICO SIMULADO DE NOVE EXOPLANETAS ROCHOSOS 🚨",
+    "paragrafos": [
+      "🪐 O vídeo mostra como Roger M. Hart, do Community College of Rhode Island, simulou núcleo, manto e campo magnético de nove exoplanetas rochosos, de Proxima b a TRAPPIST-1e, supondo que todos tenham um dínamo ativo.",
+      "🧲 Você vai ver por que, quando o núcleo não pode guardar mais ferro do que o planeta tem, ele cai de 40% a 52% para 17% a 20% da massa, e os campos calculados enfraquecem.",
+      "🌬️ O vídeo explica o cabo de guerra entre o campo e o vento estelar. Em 55 Cancri e, os sorteios com a magnetopausa além de dois raios planetários caem de 66,1% para 26,4%. Tudo é simulação, sem campo medido."
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#CampoMagnético",
+      "#ProximaB",
+      "#TRAPPIST1",
+      "#VentoEstelar",
+      "#Geofísica",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Escudo magnético de nove exoplanetas rochosos enfraquece em simulação",
+    "alternativos": [
+      "Conta do ferro encolhe núcleos e enfraquece 'ímã' simulado de 9 exoplanetas",
+      "Núcleos menores deixam nove exoplanetas mais expostos ao vento em simulação"
+    ],
+    "linha_fina": "Preprint de autor único, ainda sem revisão por pares, supõe dínamos ativos e calcula que, com o ferro bem contado, o campo magnético de nove planetas enfraquece e o vento estelar chega mais perto do solo.",
+    "meta_descricao": "Escudo magnético de nove exoplanetas rochosos enfraquece quando a simulação fecha a conta do ferro, segundo preprint ainda sem revisão por pares.",
+    "slug": "escudo-magnetico-exoplanetas-rochosos-nucleo-ferro-simulacao",
+    "palavra_chave": "escudo magnético",
+    "secundarias": [
+      "exoplanetas rochosos",
+      "campo magnético",
+      "vento estelar",
+      "magnetopausa"
+    ],
+    "contagem_palavras": 820,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, sem nenhum texto, um planeta rochoso escuro em órbita apertada de uma pequena anã vermelha, com o vento estelar em filamentos tênues de plasma alaranjado curvando-se ao redor de uma magnetosfera azulada em forma de gota, achatada do lado da estrela.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, sem nenhum texto, dois cortes do mesmo planeta rochoso lado a lado, cada um com crosta fina, manto de rocha esverdeada e núcleo metálico incandescente, o da esquerda com núcleo grande e o da direita com núcleo visivelmente menor, sobre fundo de estrelas.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, sem nenhum texto, três pequenos planetas rochosos em órbitas próximas de uma anã ultrafria avermelhada, que aparece grande ao fundo, com o vento estelar como névoa tênue de plasma roçando a borda de cada planeta.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

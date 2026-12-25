@@ -1,0 +1,72 @@
+{
+  "cartola": "EXOPLANETAS · GIGANTES VERMELHAS",
+  "titulo": "Planeta gigante continua a ser a explicação mais provável para o ritmo de 128 dias da estrela HD 102272",
+  "linha_fina": "Reanálise de 15 anos de medidas exclui o segundo planeta proposto em 2009 e aponta, com evidência ainda fraca, um candidato com órbita de cinco anos",
+  "chamada_redes": "🔭 Em 15 anos de medidas, a gigante vermelha HD 102272 vai e volta sempre no mesmo ritmo de 128 dias.\n🪐 Artigo aceito na Astronomy & Astrophysics mantém um planeta gigante como a explicação mais provável, exclui o segundo planeta de 2009 e aponta um candidato com evidência fraca.\n#Exoplanetas #GigantesVermelhas #Exoplanets #Astronomy",
+  "tags_blog": [
+    "HD 102272",
+    "EXOPLANETAS",
+    "EXOPLANETS",
+    "GIGANTE VERMELHA",
+    "VELOCIDADE RADIAL",
+    "EFEITO DOPPLER",
+    "PLANETA GIGANTE",
+    "JÚPITER QUENTE",
+    "CANDIDATO A PLANETA",
+    "MASSA MÍNIMA",
+    "HARPS",
+    "HARPS-N",
+    "TELESCÓPIO HOBBY-EBERLY",
+    "OBSERVATÓRIO EUROPEU DO SUL",
+    "LA SILLA",
+    "TAPAS",
+    "ATIVIDADE ESTELAR",
+    "OSCILAÇÕES NÃO RADIAIS",
+    "EFEITO ZEEMAN",
+    "PROCESSO GAUSSIANO",
+    "PERIODOGRAMA",
+    "ESTABILIDADE ORBITAL",
+    "EVOLUÇÃO ESTELAR",
+    "ALEKSANDER WOLSZCZAN",
+    "ANDRZEJ NIEDZIELSKI",
+    "UNIVERSIDADE NICOLAU COPÉRNICO",
+    "PENN STATE",
+    "ASTRONOMY AND ASTROPHYSICS",
+    "ASTRONOMIA",
+    "ASTROFÍSICA"
+  ],
+  "estimativa_palavras": 6319,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Niedzielski, Srivastava, Ali, Wolszczan e Villaver, “Tracking advanced planetary systems (TAPAS) with HARPS-N. IX. On the number of planets orbiting HD 102272”, Astronomy & Astrophysics (aceito), arXiv:2612.30673",
+      "url": "https://arxiv.org/abs/2612.30673",
+      "papel": "fonte principal: texto integral da versão do arXiv (provas da revista) lido para a reportagem, do título aos apêndices; origem dos dados, das citações traduzidas e das 19 figuras"
+    },
+    {
+      "titulo": "Registro do DOI 10.1051/0004-6361/202662193 na Crossref (Astronomy & Astrophysics, EDP Sciences)",
+      "url": "https://doi.org/10.1051/0004-6361/202662193",
+      "papel": "estágio de publicação: artigo aceito, on-line na revista em 21 de dezembro de 2026, ainda sem volume nem página"
+    },
+    {
+      "titulo": "Tracking Advanced Planetary Systems (TAPAS) With HARPS-N IX. On The Number Of Planets Orbiting HD 102272 (Astrobiology.com, 24 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/24/tracking-advanced-planetary-systems-tapas-with-harps-n-ix-on-the-number-of-planets-orbiting-hd-102272/",
+      "papel": "post que pautou a matéria; reproduz o resumo do arXiv; sua imagem de destaque não foi usada"
+    },
+    {
+      "titulo": "Niedzielski, Goździewski, Wolszczan, Konacki, Nowak e Zieliński, “A Planet in a 0.6-AU Orbit Around the K0 Giant HD 102272”, The Astrophysical Journal 693, 276 (2009), arXiv:0810.1710",
+      "url": "https://arxiv.org/abs/0810.1710",
+      "papel": "histórico: anúncio do sistema em 2008 e 2009, com a massa estelar então adotada e os valores originais do planeta b"
+    },
+    {
+      "titulo": "NASA Exoplanet Archive, parâmetros do sistema HD 102272",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/",
+      "papel": "distância de 347,1 parsecs e ano da descoberta, atribuídos ao catálogo no texto"
+    },
+    {
+      "titulo": "Busca no arXiv pelos artigos da série “Tracking advanced planetary systems (TAPAS)”",
+      "url": "https://arxiv.org/search/?query=Tracking+advanced+planetary+systems+HARPS-N&searchtype=title",
+      "papel": "contexto: início da série em 2014 e numeração deste artigo"
+    }
+  ]
+}

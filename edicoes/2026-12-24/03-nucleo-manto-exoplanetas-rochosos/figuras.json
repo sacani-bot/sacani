@@ -1,0 +1,52 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 17,
+    "legenda_original": "Figure 1. Composition and Fe accounting. (a) L0 masses and radii with density guides and object IDs. Coincident τ Ceti controls share a label. (b) Raw L0 core Fe versus Rlith, including values above the closed-reservoir bound with unverified oxygen normalization. (c) Mg/Si versus Rlith, showing the 55 Cancri A/B-to-A correction and six coincident scaled-solar cases. (d) Vector-recovered CMF curves at q_Fe^cat = 0.494 (C1) and 0.2/0.8 (C2/C3), with q_Ni^cat = 0.08, dry oxides, and no core light elements. Gray symbols show Rlith (right axis, threshold 0.85). Throughout, circles, squares, triangles, and diamonds denote L0, P, C1, and C2/C3. Filled and open symbols denote A0 and F1. Color identifies the cohort in panels (a)–(c). In (d), blue line styles distinguish the abundance sources.",
+    "legenda_pt": "A composição dos 22 corpos do estudo, identificados pela numeração da lista abaixo. Em (a), massa contra raio, em unidades terrestres, com curvas de densidade constante; azul marca os nove planetas principais, verde os de Kepler-11, laranja os candidatos de tau Ceti e rosa o Sistema Solar. Em (b), o ferro que a versão de partida punha no núcleo, em fração do ferro total; à direita da linha tracejada, acima de 100%, ficam as alocações impossíveis. Em (c), a razão magnésio/silício contra o índice que separa peridotito de piroxenito. Em (d), o núcleo encolhe quando mais ferro fica no manto.",
+    "alt": "Quatro gráficos de pontos coloridos numerados. No primeiro, pontos sobre curvas pontilhadas em eixos de massa e raio; no segundo, pontos dos dois lados de uma linha vertical tracejada; no terceiro, pontos agrupados entre linhas horizontais pontilhadas rotuladas; no quarto, três curvas azuis descendentes com losangos e triângulos e marcadores cinza. Abaixo, uma lista de 22 nomes numerados.",
+    "credito": "Crédito: Hart (2026), preprint sem revisão por pares, arXiv:2612.27503 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 18,
+    "legenda_original": "Figure 2. Magnetic capacity at ηB = 1. (a) L0, P, and C1 core fractions. Pairing can change Rc at similar CMF. P1–P3 share nominal geometry but differ in sampling. (b) Conditional dipole moment versus Rc, including Solar System cases. The top axis shows Rc/3850 with Rc in km. A0 (solid) and F1 (dashed) have slopes 11/3 and 3 in logarithmic coordinates and intersect at 3850 km. (c) Equatorial fields for L0 and C1 under both laws and for P/A0.",
+    "legenda_pt": "A capacidade magnética calculada, com dínamo ativo em força total. Em (a), a fração de massa do núcleo dos planetas 1 a 9 (Kepler-442b, HD 219134 c e b, 55 Cancri e, LHS 1140 b, Proxima b, TRAPPIST-1g, f e e), com círculos na versão de partida, quadrados na pareada e triângulos no modelo que conserva o ferro. Em (b), o momento magnético relativo ao terrestre contra o raio do núcleo; as retas das duas leis se cruzam em 3.850 km, e os corpos do Sistema Solar têm valores calculados, sem medição. Em (c), o campo no equador, em microteslas.",
+    "alt": "Três gráficos azuis. No alto à esquerda, nove linhas em que os triângulos ficam antes dos pares de círculos e quadrados; no alto à direita, pontos coloridos sobre duas retas que se cruzam em escala logarítmica; embaixo, nove linhas com nomes de planetas e círculos, quadrados e triângulos cheios e vazados espalhados num eixo de 0 a 80.",
+    "credito": "Crédito: Hart (2026), preprint sem revisão por pares, arXiv:2612.27503 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 19,
+    "legenda_original": "Figure 3. Pressure and source audit at ηB = 1. (a) L0/A0 magnetic versus external pressure with constant-E guides. At fixed external pressure, arrows run from L0/A0 to C1/A0 (solid) and C1/F1 (dashed). (b) Primary cases and τ Ceti f. Thick bars span L0/A0 percentiles 16–84, thin bars isolate pressure, ticks and triangles mark nominal L0/A0 and C1, and the upper axis gives Rmp/Rp. (c) Corrected minus source log E for 17 rows. The small shift for 55 Cancri e is resolved in the original vector data.",
+    "legenda_pt": "O cabo de guerra entre campo e vento estelar. Em (a), pressão externa contra pressão magnética, em pascals; as setas mostram a queda da pressão magnética ao trocar o núcleo antigo (círculos) pelo que conserva o ferro (triângulos). Em (b), o logaritmo da razão entre as duas pressões nos planetas principais e em tau Ceti f (10), com a faixa central de 68% dos sorteios. À direita do zero, a magnetopausa cairia abaixo da superfície, e o eixo de cima dá sua distância em raios planetários. Em (c), correções nos dados de entrada; a barra longa é Kepler-11 f.",
+    "alt": "Três gráficos. No primeiro, em escala logarítmica, pontos azuis com setas horizontais apontando para a esquerda até triângulos, diagonais pontilhadas e pontos verdes, laranja e amarelo abaixo. No segundo, dez linhas com barras horizontais azuis, traços pretos e triângulos, e uma barra amarela embaixo. No terceiro, 17 nomes com hastes horizontais, uma delas verde e muito mais longa.",
+    "credito": "Crédito: Hart (2026), preprint sem revisão por pares, arXiv:2612.27503 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 20,
+    "legenda_original": "Figure 4. Clearance at ηB = 1. (a) L0/A0 medians, 16th–84th percentiles, and nominal L0/A0 and C1 values at ξatm = 1.10. (b) L0/A0 and C1/A0 fractions for six boundaries share a color scale and use separate validity masks. (c) The ideal dipole cap relation has real values for Ssh ≥ 1. Open area and colatitude are reported only for Ssh > 1. Nominal points use ξatm = 1.10. Negative markers flag undefined caps. (d) Lines connect discrete A0 cases for Proxima b and TRAPPIST-1g/f/e. LEE–200 marks the modeled exobase.",
+    "legenda_pt": "Até onde a magnetopausa modelada empurra o vento estelar. Em (a), a margem (distância da magnetopausa dividida pelo raio de um limite atmosférico a 1,10 raio planetário) dos planetas 1 (Kepler-442b) a 9 (TRAPPIST-1e); à esquerda da linha tracejada, o limite não é liberado. Em (b), a fração de sorteios que liberam cada um dos seis limites testados, do amarelo (todos) ao azul-escuro (nenhum), no modelo antigo e no que conserva o ferro. Em (c), a área das calotas polares abertas num dipolo ideal. Em (d), a queda da fração com limites mais altos, em Proxima b e TRAPPIST-1.",
+    "alt": "Quatro painéis. Um gráfico de barras horizontais azul-claras com círculos, triângulos e traços pretos em nove linhas; dois mapas de quadrados coloridos do amarelo ao azul-escuro com barra de cor; uma curva descendente com pontos numerados e marcadores abaixo do zero; e linhas descendentes cheias, tracejadas e pontilhadas com círculos e triângulos em escala logarítmica.",
+    "credito": "Crédito: Hart (2026), preprint sem revisão por pares, arXiv:2612.27503 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 21,
+    "legenda_original": "Figure 5. Clearance at Ratm = 2Rp. (a) L0 and C1 under both laws and P2/P3 under A0 share draws within planets and use separate validity masks. Exact Clopper–Pearson 95% intervals show sampling error where counts are available. P2/P3 show fractions only (larger squares for P3). (b) Unweighted C1/F1 cases at ηB = 1, 0.3, and 0.1 from top to bottom. The symmetric-log scale includes sampled zeros. The dipole-off case is omitted.",
+    "legenda_pt": "A fração de sorteios com a magnetopausa além de dois raios planetários, o teste mais exigente. Em (a), em escala logarítmica, os planetas principais em seis combinações de interior e lei de campo. Círculos marcam a versão de partida; quadrados, os controles P2 e P3; e triângulos, o modelo que conserva o ferro, cheios na lei A0 e vazados na F1, com barras de erro de amostragem. Em (b), o modelo que conserva o ferro, na lei F1, com o dipolo a 100%, 30% e 10% (triângulos grande, médio e pequeno). A 10%, só Kepler-442b passa.",
+    "alt": "Dois gráficos com nove linhas de nomes de planetas. À esquerda, círculos, quadrados e triângulos azuis cheios e vazados num eixo logarítmico, alguns com pequenas barras horizontais; à direita, triângulos vazados de três tamanhos, muitos alinhados sobre o zero. Abaixo, a legenda dos símbolos e uma nota de uma linha.",
+    "credito": "Crédito: Hart (2026), preprint sem revisão por pares, arXiv:2612.27503 · CC BY-NC-ND 4.0"
+  }
+]

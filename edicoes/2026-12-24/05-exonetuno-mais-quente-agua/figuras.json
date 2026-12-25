@@ -1,0 +1,152 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. Mass-period plot showing LTT 9779 b’s position in the Neptune desert. The shaded region denotes the “Neptune savanna”, a region of lower planet occurrence rates, but not near-total absence (S. Kálmán et al. 2023; A. Castro-González et al. 2024).",
+    "legenda_pt": "Onde LTT 9779 b se encaixa entre os exoplanetas conhecidos. O eixo horizontal traz o período orbital, em dias, e o vertical a massa, em massas terrestres, ambos em escala logarítmica. Cada círculo laranja é um planeta; o triângulo azul é LTT 9779 b, com órbita de menos de um dia e cerca de 29 massas terrestres. As linhas tracejadas delimitam o deserto netuniano, quase vazio de planetas desse porte, e a faixa cinza marca a “savana”, onde eles são menos comuns, mas não chegam a faltar.",
+    "alt": "Gráfico de dispersão em escala logarítmica com centenas de círculos laranja, um triângulo azul isolado à esquerda rotulado LTT 9779 b, duas linhas tracejadas pretas em forma de cunha e um retângulo cinza à direita rotulado Savanna.",
+    "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 6,
+    "legenda_original": "Figure 2. Dayside emission spectra from both our Eureka! and Tiberius reductions, as well as from R. Ashtari et al. (2026). We find good agreement between Eureka! and Tiberius, and only slight deviations from R. Ashtari et al. (2026) at longer wavelengths. All three reach near-expected precision from Gen-TSO (P. E. Cubillos 2025) (with the R. Ashtari et al. (2026) precision scaled from that spectrum’s slightly higher resolution).",
+    "legenda_pt": "O espectro do lado diurno de LTT 9779 b em três versões. No painel de cima, a luz do planeta em relação à da estrela, em partes por milhão, contra o comprimento de onda: em azul e laranja, as duas reduções independentes da equipe (Eureka! e Tiberius); em verde, a de Ashtari e colegas (2026), feita com os mesmos dados. A queda funda entre 4,2 e 4,5 micrômetros (leitura aproximada do gráfico) coincide com a banda do dióxido de carbono. Nos comprimentos de onda mais longos, a série verde fica um pouco abaixo das outras duas. No painel de baixo, a incerteza de cada ponto, perto do ruído previsto (linha preta).",
+    "alt": "Dois painéis empilhados: em cima, pontos azuis, laranja e verdes com barras de erro que sobem de cerca de 300 para 600 partes por milhão, despencam perto de 4,3 micrômetros e voltam a subir; embaixo, linhas tracejadas coloridas e uma linha preta contínua que crescem para a direita.",
+    "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 9,
+    "legenda_original": "Figure 3. Left: The observed emission spectrum of LTT 9779 b at R ∼ 100, showing best-fit models and 1σ contours for the free (blue) and equilibrium chemistry (red) retrievals. Top Right: Posteriors for CO2 and H2O in our free chemistry model. Median values and ±1σ intervals shown as error bars, and dashed lines show the abundances calculated from our best-fit equilibrium chemistry model. Bottom Right: [Fe/H] and C/O posteriors from the equilibrium chemistry retrievals. Median values and ±1σ intervals shown as error bars. Retrieved temperature profiles are shown in Fig. 4.",
+    "legenda_pt": "O que os modelos de atmosfera leem no espectro. À esquerda, os pontos observados (círculos brancos) e os melhores ajustes: em azul, o modelo de química livre, que ajusta cada gás separadamente; em vermelho, o de equilíbrio químico, governado pela metalicidade e pela razão C/O. À direita, em cima, as distribuições das abundâncias de CO₂ (azul) e H₂O (laranja), em escala logarítmica, com um pico principal em valores baixos e um segundo pico, menor, em valores altos; as tracejadas mostram a previsão do melhor modelo de equilíbrio. Embaixo, as distribuições de [Fe/H] e C/O.",
+    "alt": "À esquerda, pontos brancos com barras de erro sobre faixas azul e vermelha que formam um vale perto de 4,3 micrômetros; à direita, três painéis de histogramas: um com distribuições azul-clara e laranja e duas linhas tracejadas verticais, e dois menores, lilás e marrom.",
+    "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 10,
+    "legenda_original": "Figure 4. Thermal profile comparisons between our free and equilibrium chemistry retrievals. Our smoothed thermal profiles are consistent with the convective stability criteria from V. Parmentier & T. Guillot (2014) and V. Parmentier et al. (2015), shown as the dotted lines.",
+    "legenda_pt": "Como a temperatura muda com a altura no lado diurno. O eixo vertical é a pressão, em bar, crescendo para baixo: o alto do gráfico é o alto da atmosfera. As linhas cheias são os perfis mais prováveis, com faixas de incerteza de um desvio-padrão (1σ), para o modelo de química livre (azul) e o de equilíbrio (laranja). As curvas tracejadas mostram de que camadas vem a luz medida: entre cerca de um décimo de bar e 1 bar no primeiro modelo e em camadas bem mais altas, de pressão muito menor, no segundo (leitura aproximada do gráfico). As pontilhadas cinza marcam o critério de estabilidade convectiva.",
+    "alt": "Gráfico de temperatura no eixo horizontal e pressão em escala logarítmica no vertical, com duas faixas sombreadas, azul e laranja, cada uma com uma linha central, duas curvas tracejadas em forma de bico voltadas para a direita e linhas pontilhadas cinza diagonais ao fundo.",
+    "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 13,
+    "legenda_original": "Figure 5. Comparisons of the N. Madhusudhan & S. Seager (2009) (MS09), T. Guillot (2010), and freely-fit temperature profiles for our free and equilibrium chemistry retrievals. Best-fit profiles are shown with 1σ contours, the dashed lines show the respective spectral contribution functions, and the dotted lines show the convective stability criterion from V. Parmentier & T. Guillot (2014) and V. Parmentier et al. (2015).",
+    "legenda_pt": "Teste de sensibilidade feito num apêndice do artigo. Os perfis de temperatura contra pressão foram refeitos com três receitas: a de Madhusudhan e Seager (2009, azul), a de Guillot (2010, laranja) e o perfil livre suavizado da análise principal (verde), à esquerda no modelo de química livre e à direita no de equilíbrio. As tracejadas indicam as camadas de onde vem a luz; as pontilhadas, o critério de estabilidade convectiva. Segundo os autores, a receita escolhida muda muito as abundâncias dos gases, mas pouco a metalicidade.",
+    "alt": "Dois gráficos lado a lado, intitulados Free Chemistry e Equilibrium Chemistry, com temperatura no eixo horizontal e pressão logarítmica no vertical; em cada um, faixas e linhas azuis, laranja e verdes, curvas tracejadas das mesmas cores e linhas pontilhadas cinza diagonais.",
+    "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 14,
+    "legenda_original": "Figure 6. As Fig. 3, but including the NIRISS dayside eclipse spectrum from L.-P. Coulombe et al. (2025).",
+    "legenda_pt": "O espectro ampliado com dados de outro instrumento do Webb. À esquerda, os pontos de 0,6 a 2,8 micrômetros vêm do espectro de eclipse do NIRISS publicado por Coulombe e colegas (2025); os demais, do NIRSpec. Em azul e vermelho, os melhores modelos de química livre e de equilíbrio; a curva laranja é a luz da estrela refletida por nuvens de silicato (Mg₂SiO₄), que domina abaixo de 1 micrômetro. À direita, as abundâncias de CO₂ e H₂O, agora concentradas em valores baixos, e as distribuições de [Fe/H] e C/O.",
+    "alt": "À esquerda, pontos brancos com barras de erro que sobem da esquerda para a direita sobre faixas azul e vermelha, com um vale perto de 4,3 micrômetros, e uma curva laranja baixa e decrescente; à direita, três painéis de histogramas azul-claro, laranja, lilás e marrom.",
+    "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 15,
+    "legenda_original": "Figure 7. As Fig. 4, but for the combined NIRISS+NIRSpec retrievals.",
+    "legenda_pt": "Perfis de temperatura obtidos quando os dados do NIRISS e do NIRSpec são analisados juntos. A pressão, em bar, cresce para baixo. As linhas cheias e as faixas mostram os perfis mais prováveis e sua incerteza de um desvio-padrão (1σ) no modelo de química livre (azul) e no de equilíbrio (laranja); as tracejadas indicam de que camadas vem a luz medida; as pontilhadas marcam o critério de estabilidade convectiva. Os formatos diferem dos obtidos só com o NIRSpec, e o artigo não discute estes perfis em detalhe.",
+    "alt": "Gráfico de temperatura contra pressão logarítmica com faixas azul e laranja que se cruzam formando curvas em zigue-zague, duas curvas tracejadas em forma de bico voltadas para a direita e linhas pontilhadas cinza diagonais ao fundo.",
+    "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 15,
+    "legenda_original": "Figure 8. The observed brightness spectrum of LTT 9779 b, from our Eureka! reduction. The red dashed line shows the calculated dayside temperature from the phase curve analysis in R. Ashtari et al. (2026). Our observed spectrum deviates from this temperature, implying the presence of significant absorbers in LTT 9779 b’s atmosphere.",
+    "legenda_pt": "O espectro convertido em temperatura de brilho, a temperatura que um corpo negro precisaria ter para emitir aquela luz em cada comprimento de onda (redução Eureka!). A linha vermelha tracejada marca 2.252 K, a temperatura do lado diurno calculada por Ashtari e colegas (2026) na análise da curva de fase. Antes de 4,2 micrômetros, os pontos ficam entre cerca de 1.900 e 2.350 K; entre 4,2 e 4,5 micrômetros, caem para 1.500 a 1.750 K (leitura aproximada do gráfico), desvio que, segundo os autores, indica absorvedores importantes na atmosfera.",
+    "alt": "Gráfico com pontos pretos e barras de erro entre 1.400 e 2.400 kelvin ao longo do comprimento de onda, uma linha vermelha tracejada horizontal perto de 2.250 kelvin e um vale fundo dos pontos entre 4,2 e 4,5 micrômetros.",
+    "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 16,
+    "legenda_original": "Figure 9. Tiberius NRS1 raw white lightcurve, detrended white lightcurve, and residuals.",
+    "legenda_pt": "Controle de qualidade da medida no detector NRS1 (redução Tiberius). Em cima, o brilho somado da estrela e do planeta ao longo da observação, com o modelo completo (linha preta), que inclui as tendências do instrumento. No meio, os dados corrigidos dessas tendências, em que aparecem os dois eclipses (trechos planos mais baixos) e a variação suave de fase; embaixo, os resíduos, em partes por milhão, que servem para conferir se o modelo descreve bem os dados. O trecho omitido no meio é o do trânsito, excluído do ajuste.",
+    "alt": "Três painéis empilhados de pontos azuis com barras de erro ao longo do tempo, com um corte vertical no meio. Em cima, uma nuvem descendente com uma linha preta; no meio, a mesma nuvem com uma curva preta suave e dois degraus; embaixo, pontos espalhados em torno de uma linha tracejada horizontal.",
+    "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 17,
+    "legenda_original": "Figure 10. Tiberius NRS2 raw white lightcurve, detrended white lightcurve, and residuals.",
+    "legenda_pt": "A mesma conferência para o detector NRS2, que cobre os comprimentos de onda mais longos (redução Tiberius). Em cima, o brilho somado da estrela e do planeta com o modelo completo (linha preta); no meio, os dados corrigidos das tendências do instrumento, com os dois eclipses e a variação de fase do planeta; embaixo, os resíduos, em partes por milhão. Resíduos espalhados por igual em torno de zero indicam que o modelo descreve bem os dados. O trecho omitido no meio é o do trânsito, excluído do ajuste.",
+    "alt": "Três painéis empilhados de pontos laranja com barras de erro ao longo do tempo, com um corte vertical no meio. Em cima e no meio, uma nuvem de pontos com uma linha preta que desce, sobe e mostra dois degraus nas pontas; embaixo, pontos em torno de uma linha tracejada horizontal.",
+    "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 18,
+    "legenda_original": "Figure 11. Left: Time-averaged RMS plot of the Tiberius NRS1 white lightcurve residuals. Right: As left, but for NRS2.",
+    "legenda_pt": "Teste de ruído correlacionado nos resíduos da curva de luz (redução Tiberius), para o NRS1, à esquerda, e o NRS2, à direita. O eixo horizontal é o tamanho dos blocos em que os dados são agrupados, em número de quadros (embaixo) e em segundos (em cima); o vertical, a dispersão dos resíduos (RMS), em partes por milhão. A linha vermelha mostra quanto a dispersão cairia se o ruído fosse puramente aleatório; a curva preta, com faixa cinza de incerteza, é a medida. Nos dois detectores, a curva preta acompanha a vermelha nos blocos pequenos e fica abaixo dela nos maiores, sem sinal de ruído correlacionado de sobra; o artigo não comenta o gráfico.",
+    "alt": "Dois gráficos lado a lado em escala logarítmica, cada um com uma linha reta vermelha descendente e uma curva preta serrilhada que acompanha a vermelha no começo e desce mais do que ela à direita.",
+    "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 19,
+    "legenda_original": "Figure 12. Posterior distributions and covariances for the Eureka! NRS1 lightcurve fit.",
+    "legenda_pt": "Gráfico de canto com as incertezas do ajuste que o pacote Eureka! fez para a curva de luz integrada do detector NRS1. Cada histograma da diagonal mostra a distribuição de um parâmetro, com a mediana e a faixa de um desvio-padrão (1σ) marcadas por tracejadas; os painéis abaixo mostram como cada par de parâmetros varia junto. Entre eles estão a profundidade do eclipse (fpfs, cerca de 379 partes por milhão), o período, o instante de referência, as amplitudes da variação de fase, os termos de tendência, os da granulação estelar e o fator de ajuste dos erros.",
+    "alt": "Matriz triangular de painéis em preto e branco: histogramas com três linhas tracejadas verticais na diagonal e nuvens de pontos com contornos fechados abaixo dela, com rótulos como fpfs, per, t0, AmpCos1, AmpSin1, c0, c1, A, m e scatter_mult.",
+    "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 20,
+    "legenda_original": "Figure 13. As Fig. 12, but for NRS2.",
+    "legenda_pt": "Gráfico de canto do ajuste que o pacote Eureka! fez para a curva de luz integrada do detector NRS2. Na diagonal, a distribuição de cada parâmetro, com mediana e faixa de um desvio-padrão (1σ) marcadas por tracejadas; fora dela, a relação entre pares de parâmetros. A profundidade do eclipse (fpfs) fica em cerca de 452 partes por milhão, maior que no NRS1, porque o planeta brilha mais, em relação à estrela, em comprimentos de onda mais longos. Contornos fechados e histogramas com um só pico indicam parâmetros bem determinados.",
+    "alt": "Matriz triangular de painéis em preto e branco: histogramas com três linhas tracejadas verticais na diagonal e nuvens de pontos com contornos fechados abaixo dela, com rótulos como fpfs, per, t0, AmpCos1, AmpSin1, c0, c1, A, m e scatter_mult.",
+    "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 21,
+    "legenda_original": "Figure 14. Posterior distributions and covariances for our full free chemistry retrieval. Results for the NIRSpec-only retrieval are shown in blue, and those including the NIRISS data in orange. Abundances are given in log10 volume mixing ratios. We omit the posteriors for the layer-by-layer temperature parameters, instead showing the T-P profiles with 1σ contours in Fig. 4.",
+    "legenda_pt": "Gráfico de canto do modelo de química livre. Na diagonal, as distribuições dos parâmetros (as temperaturas de cada camada ficam de fora): massa e raio do planeta, abundâncias de H₂O, CO₂, CO, H₂S e OCS (em logaritmo da fração em volume) e as correções de nível dos detectores; fora dela, como os pares se relacionam. Em azul, só com o NIRSpec; em laranja, somando os dados do NIRISS. Com o NIRISS, água e CO₂ se concentram em valores baixos; CO e H₂S continuam espalhados por uma faixa larga, sem pico definido.",
+    "alt": "Matriz triangular de painéis com histogramas azuis e laranja sobrepostos na diagonal e contornos azuis e laranja abaixo dela, com rótulos de massa, raio, H2O, CO2, CO, H2S, OCS e dois deslocamentos em partes por milhão.",
+    "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure 15",
+    "pagina": 22,
+    "legenda_original": "Figure 15. As in Fig. 14, but for our equilibrium chemistry retrieval.",
+    "legenda_pt": "Gráfico de canto do modelo de equilíbrio químico: massa e raio do planeta, metalicidade [Fe/H], razão C/O e correções de nível dos detectores, em azul só com o NIRSpec e em laranja com o NIRISS somado. A metalicidade fica em 1,76 (+0,35/−0,27), cerca de 58 vezes a solar, e passa a 1,88 com o NIRISS; a C/O, em 0,45 e 0,51. A distribuição da C/O cai de forma abrupta acima de cerca de 0,7 e tem uma cauda longa em direção a valores baixos.",
+    "alt": "Matriz triangular de painéis com histogramas azuis e laranja sobrepostos na diagonal e contornos azuis e laranja abaixo dela, com rótulos de massa, raio, [Fe/H], C/O e dois deslocamentos em partes por milhão.",
+    "credito": "Crédito: Brande et al. (2026), The Astronomical Journal (aceito), arXiv:2612.31088 · CC BY 4.0"
+  }
+]

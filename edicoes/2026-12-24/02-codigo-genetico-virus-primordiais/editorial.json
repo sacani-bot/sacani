@@ -1,0 +1,62 @@
+{
+  "cartola": "ORIGEM DA VIDA · VÍRUS",
+  "titulo": "Código genético teria nascido para fabricar cascas que protegiam o RNA, sugere ensaio sobre vírus primordiais",
+  "linha_fina": "Sem dados novos, artigo de Lev Nemchinov, do USDA, na npj Viruses situa os ancestrais dos vírus antes das células e diz complementar outras hipóteses",
+  "chamada_redes": "🧬 Por que existe um código genético? Ele foi decifrado há seis décadas, mas sua origem segue um mistério.\n🦠 Um ensaio na npj Viruses propõe, sem dados novos, que o código teria nascido para fabricar cascas de proteína que protegessem RNAs frágeis, ancestrais dos vírus.\n#CódigoGenético #OrigemDaVida #Vírus #GeneticCode #Astrobiology",
+  "tags_blog": [
+    "CÓDIGO GENÉTICO",
+    "GENETIC CODE",
+    "ORIGEM DA VIDA",
+    "ORIGIN OF LIFE",
+    "ASTROBIOLOGIA",
+    "VÍRUS",
+    "ORIGEM DOS VÍRUS",
+    "VÍRUS PRIMEIRO",
+    "MUNDO DE RNA",
+    "RNA WORLD",
+    "CAPSÍDEO",
+    "PROTEÍNA DO CAPSÍDEO",
+    "PARTÍCULAS SEMELHANTES A VÍRUS",
+    "REPLICADORES EGOÍSTAS",
+    "RIBOZIMAS",
+    "APTÂMEROS",
+    "AMINOÁCIDOS PREBIÓTICOS",
+    "CÓDONS",
+    "RNA TRANSPORTADOR",
+    "ANTICÓDON",
+    "BARRIL BETA DPBB",
+    "JELLY ROLL",
+    "VÍRUS DO MOSAICO DO TABACO",
+    "QUÍMICA PREBIÓTICA",
+    "EVOLUÇÃO MOLECULAR",
+    "BIOLOGIA EVOLUTIVA",
+    "LEV NEMCHINOV",
+    "USDA",
+    "NPJ VIRUSES",
+    "SPRINGER NATURE"
+  ],
+  "estimativa_palavras": 6034,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Nemchinov, L. G. (2026). The genetic code as a hypothetical product of primordial viral evolution. npj Viruses, 4, 43 (Perspective, publicado em 18 de junho de 2026)",
+      "url": "https://doi.org/10.1038/s44298-026-00206-4",
+      "papel": "texto integral (PDF da versão da revista) lido para a reportagem e origem da figura"
+    },
+    {
+      "titulo": "Versão do mesmo artigo no PubMed Central (PMC13614965), em XML e texto",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13614965/",
+      "papel": "conferência de datas, licença, financiamento, legenda da figura e lista de referências"
+    },
+    {
+      "titulo": "Yagi, S.; Tagami, S. (2024). An ancestral fold reveals the evolutionary link between RNA polymerase and ribosomal proteins. Nature Communications, 15, 5938",
+      "url": "https://doi.org/10.1038/s41467-024-50013-9",
+      "papel": "fonte de apoio sobre os barris beta DPBB, a versão de sete tipos de aminoácido e a ligação desses barris a DNA e RNA"
+    },
+    {
+      "titulo": "Astrobiology.com: The Genetic Code As A Hypothetical Product Of Primordial Viral Evolution (24 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/24/the-genetic-code-as-a-hypothetical-product-of-primordial-viral-evolution/",
+      "papel": "publicação que destacou o artigo e originou a matéria"
+    }
+  ]
+}

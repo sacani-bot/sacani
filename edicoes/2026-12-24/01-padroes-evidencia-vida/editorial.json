@@ -1,0 +1,67 @@
+{
+  "cartola": "ASTROBIOLOGIA · SETI",
+  "titulo": "Preprint avalia onze alegações de vida extraterrestre e propõe definir de antemão o que poderia refutá-las",
+  "linha_fina": "Na avaliação do autor, nenhum caso afastou as fontes não biológicas, e as três refutações vieram de sinais irreais ou mal identificados",
+  "chamada_redes": "🔭 Dos canais de Marte à fosfina de Vênus, onze alegações de vida fora da Terra passaram pela mesma régua de evidências.\n🧪 Num preprint sem revisão por pares, Jacob Haqq-Misra conclui que só três caíram, uma delas em parte, e propõe definir de antemão o teste que derrubaria cada uma.\n#Astrobiologia #VidaExtraterrestre #SETI #Astrobiology",
+  "tags_blog": [
+    "ASTROBIOLOGIA",
+    "ASTROBIOLOGY",
+    "VIDA EXTRATERRESTRE",
+    "DETECÇÃO DE VIDA",
+    "LIFE DETECTION",
+    "BIOASSINATURAS",
+    "TECNOASSINATURAS",
+    "TECHNOSIGNATURES",
+    "SETI",
+    "PADRÕES DE EVIDÊNCIA",
+    "STANDARDS OF EVIDENCE",
+    "FALSEABILIDADE",
+    "KARL POPPER",
+    "FILOSOFIA DA CIÊNCIA",
+    "JACOB HAQQ-MISRA",
+    "CANAIS DE MARTE",
+    "PERCIVAL LOWELL",
+    "SONDAS VIKING",
+    "SINAL WOW!",
+    "ALH 84001",
+    "1I/‘OUMUAMUA",
+    "FOSFINA EM VÊNUS",
+    "BLC-1",
+    "BREAKTHROUGH LISTEN",
+    "PLACAS FOTOGRÁFICAS",
+    "K2-18 B",
+    "JAMES WEBB",
+    "ESFERAS DE DYSON",
+    "PULSARES-ARANHA",
+    "MARTE"
+  ],
+  "estimativa_palavras": 7075,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Haqq-Misra, J. (2026). Comparing the Standards of Evidence for Recent Life Detection Claims. Preprint no arXiv (arXiv:2612.31440v1, enviado em 18 de dezembro de 2026), submetido à The Open Journal of Astrophysics, sem revisão por pares. CC BY 4.0",
+      "url": "https://arxiv.org/abs/2612.31440",
+      "papel": "texto integral lido para a reportagem (13 páginas) e origem das duas figuras; registro do arXiv com data de envio, comentário de submissão e licença"
+    },
+    {
+      "titulo": "Astrobiology.com (24 de dezembro de 2026). Comparing The Standards Of Evidence For Recent Life Detection Claims",
+      "url": "https://astrobiology.com/2026/12/24/this-paper-applies-the-five-questions-of-the-standards-of-evidence-framework-developed-by-meadows-et-al/",
+      "papel": "post de origem, que pautou a matéria e reproduz o resumo e o registro do arXiv; sua imagem de destaque não foi usada"
+    },
+    {
+      "titulo": "Meadows, V., et al. (2022). Community Report from the Biosignatures Standards of Evidence Workshop. Preprint no arXiv, arXiv:2210.14293",
+      "url": "https://arxiv.org/abs/2210.14293",
+      "papel": "registro do arXiv do quadro avaliado: datas de envio, oficina virtual de julho de 2021, 86 páginas e número de autores"
+    },
+    {
+      "titulo": "Stevenson, K. B., et al. (2025). K2-18b Does Not Meet the Standards of Evidence for Life. The Astronomical Journal, 170, 257 (registro no Crossref)",
+      "url": "https://doi.org/10.3847/1538-3881/ae0338",
+      "papel": "lista de autores, para registrar a coautoria de Haqq-Misra e de Ravi Kopparapu num trabalho citado"
+    },
+    {
+      "titulo": "Directory of Open Access Journals (DOAJ): The Open Journal of Astrophysics (eISSN 2565-6120)",
+      "url": "https://doaj.org/toc/2565-6120",
+      "papel": "dados da revista à qual o preprint foi submetido"
+    }
+  ]
+}
