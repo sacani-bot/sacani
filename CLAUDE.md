@@ -21,6 +21,7 @@ Uma edição que já existe nunca é sobrescrita nem apagada. A edição nova va
 | `.claude/skills/edicao-diaria/` | a rotina (`SKILL.md`) e o formato de cada arquivo (`formatos.md`) |
 | `.claude/skills/materia-avulsa/` | matéria avulsa a partir de uma fonte enviada pelo editor e junção numa edição especial (`SKILL.md`) |
 | `tools/rotina/` | roteiro de produção para a ferramenta Workflow (`producao.workflow.js`) e o `LEIAME.md` dele |
+| `.claude/agents/` | os especialistas do roteiro: `leitor-artigo-cientifico` (leitura da fonte e checagem) e `redator-newsletter` (redação, revisão, kit e postagem) |
 | `tools/nova_edicao.py` | cria `edicoes/<pasta>/edicao.json` (diária ou, com `--tipo avulsa`, avulsa); recusa edição que já existe |
 | `tools/juntar.py` | junta matérias prontas, em cópia, numa edição especial nova; `--listar` mostra o que há |
 | `tools/validar.py`, `tools/figtool.py` | validador das matérias; extração de figuras de PDF |

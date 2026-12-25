@@ -28,6 +28,9 @@ export const meta = {
 //   hoje     (opcional) data de hoje por extenso, só para situar os redatores
 //   rede     (opcional) texto com os hosts liberados no ambiente
 //   materias lista de { slug, tipo: 'artigo' | 'sem-artigo', titulo, natureza?, notas?, flagMateria?, flagPost? }
+//   tipos_de_agente (opcional) true quando a sessão já carregou os agentes de .claude/agents/ (sessão aberta depois que
+//            os perfis entraram no repositório): as etapas 1 a 5 rodam com o tipo de agente do especialista. Sem ele, cada
+//            etapa recebe a ordem de ler o perfil e trabalhar como o especialista (o efeito é o mesmo)
 const A = args || {}
 const REPO = A.raiz
 const DATA = A.data
@@ -50,6 +53,16 @@ const DATA_EXT = `${Number(DATA.slice(8, 10))} de ${MESES[Number(DATA.slice(5, 7
 const HOJE = A.hoje ? ` Hoje é ${A.hoje}.` : ''
 const REDE = A.rede || (EDITOR ? 'arxiv.org, doi.org e poucos outros' : 'astrobiology.com, arxiv.org, doi.org e poucos outros')
 const SKILL = `${REPO}/prompts/01-jornalismo-espacial-ptbr.md`
+// especialistas (.claude/agents/): o leitor científico lê a fonte e confere os fatos; o redator escreve, revisa e
+// monta o pacote de divulgação; a auditoria final fica com o agente comum
+const PERFIS = { 1: 'leitor-artigo-cientifico', 2: 'redator-newsletter', 3: 'leitor-artigo-cientifico', 4: 'redator-newsletter', 5: 'redator-newsletter' }
+const NOME_PERFIL = { 'leitor-artigo-cientifico': 'o leitor científico da redação', 'redator-newsletter': 'o redator sênior da newsletter' }
+const TIPOS = A.tipos_de_agente === true
+function perfil(n) {
+  const p = PERFIS[n]
+  return p ? `PERFIL DESTA ETAPA: você é ${NOME_PERFIL[p]}. Antes de tudo, leia ${REPO}/.claude/agents/${p}.md e trabalhe como esse especialista; o que esta tarefa e a ficha de apuração disserem prevalece sobre o perfil.\n\n` : ''
+}
+const comPerfil = (n, o) => TIPOS && PERFIS[n] ? { ...o, agentType: PERFIS[n] } : o
 
 function ctx(s) {
   return { OUT: `${REPO}/edicoes/${PASTA}/${s.slug}`, SRC: `${SCR}/src/${s.slug}`, TMP: `${SCR}/work/${s.slug}`, FICHA: `${SCR}/fichas/${s.slug}.md` }
@@ -351,11 +364,11 @@ function exige(prev, etapa) {
 
 const results = await pipeline(
   stories,
-  s => agent(p1(s), { label: `dossie:${s.slug}`, phase: 'Dossiê e figuras' }),
-  (prev, s) => { exige(prev, 'Redação'); return agent(p2(s), { label: `redacao:${s.slug}`, phase: 'Redação' }).then(r => ({ dossie: prev, redacao: r })) },
-  (prev, s) => { exige(prev.redacao, 'Checagem'); return agent(p3(s), { label: `checagem:${s.slug}`, phase: 'Checagem de fatos' }).then(r => ({ ...prev, checagem: r })) },
-  (prev, s) => { exige(prev.checagem, 'Revisão'); return agent(p4(s), { label: `revisao:${s.slug}`, phase: 'Revisão de texto' }).then(r => ({ ...prev, revisao: r })) },
-  (prev, s) => { exige(prev.revisao, 'Pacote'); return agent(p5(s), { label: `kit:${s.slug}`, phase: 'Pacote de divulgação' }).then(r => ({ ...prev, kit: r })) },
+  s => agent(perfil(1) + p1(s), comPerfil(1, { label: `dossie:${s.slug}`, phase: 'Dossiê e figuras' })),
+  (prev, s) => { exige(prev, 'Redação'); return agent(perfil(2) + p2(s), comPerfil(2, { label: `redacao:${s.slug}`, phase: 'Redação' })).then(r => ({ dossie: prev, redacao: r })) },
+  (prev, s) => { exige(prev.redacao, 'Checagem'); return agent(perfil(3) + p3(s), comPerfil(3, { label: `checagem:${s.slug}`, phase: 'Checagem de fatos' })).then(r => ({ ...prev, checagem: r })) },
+  (prev, s) => { exige(prev.checagem, 'Revisão'); return agent(perfil(4) + p4(s), comPerfil(4, { label: `revisao:${s.slug}`, phase: 'Revisão de texto' })).then(r => ({ ...prev, revisao: r })) },
+  (prev, s) => { exige(prev.revisao, 'Pacote'); return agent(perfil(5) + p5(s), comPerfil(5, { label: `kit:${s.slug}`, phase: 'Pacote de divulgação' })).then(r => ({ ...prev, kit: r })) },
   (prev, s) => { exige(prev.kit, 'Auditoria'); return agent(p6(s), { label: `auditoria:${s.slug}`, phase: 'Auditoria final', schema: FECHO }).then(r => ({ ...prev, auditoria: r })) },
 )
 
