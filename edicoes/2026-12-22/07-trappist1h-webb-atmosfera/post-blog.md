@@ -16,9 +16,9 @@ O Webb usou o NIRSpec, espectrógrafo de infravermelho próximo, no modo PRISM, 
 
 Em h, uma atmosfera de nitrogênio seria compacta: a cada 9 quilômetros de subida, aproximadamente a altura do Everest, a pressão cairia a pouco mais de um terço. Mesmo um ar como o da Terra deixaria marcas de só umas 50 partes por milhão (ppm).
 
-Em julho, a sombra do planeta oscilou 500 a 600 ppm entre cores, e as bandas de água da estrela surgiram invertidas no espectro de h. Era o efeito da fonte de luz do trânsito (TLS, em inglês): manchas frias e fáculas quentes fora da faixa coberta distorcem a conta.
+Em julho, a sombra do planeta oscilou 500 a 600 ppm entre cores, e as bandas de água da estrela surgiram invertidas no espectro de h. Era o efeito da fonte de luz do trânsito: manchas frias e fáculas, regiões quentes e brilhantes, fora da faixa coberta distorcem a conta.
 
-Uma análise estatística preferiu essa contaminação estelar a uma reta por um fator de Bayes, medida de quanto os dados favorecem um modelo, de 1.212. Ao ajustar estrela e planeta juntos, porém, surgia uma atmosfera de nitrogênio da ordem de 10 bar, com traços de metano.
+Uma análise estatística preferiu essa contaminação estelar a uma reta por um fator de Bayes, que mede essa preferência, de 1.212. Ao ajustar estrela e planeta juntos, porém, surgia uma atmosfera de nitrogênio da ordem de 10 bar, dez vezes a terrestre, com traços de metano.
 
 ## A miragem se desfaz
 
@@ -34,7 +34,7 @@ Uma atmosfera de nitrogênio com até uns 10% de metano continua possível, e os
 
 [IMAGEM 3]
 
-Em dezembro, uma hora antes do trânsito simultâneo de h e do planeta b, o mais interno, uma erupção aqueceu 0,004% do disco estelar a 6.100 kelvins, mais que a superfície solar. O clarão liberou uns 10²⁵ joules, o que a estrela irradia em menos de um minuto, numa conta da reportagem.
+Em dezembro, antes do trânsito simultâneo de h e do planeta b, o mais interno, uma erupção aqueceu 0,004% do disco estelar a 6.100 kelvins, mais que a superfície solar. O clarão liberou uns 10²⁵ joules, o que a estrela irradia em menos de um minuto, numa conta da reportagem.
 
 O grupo tentou usar b, supostamente sem ar, para limpar o sinal de h, descontando o efeito da estrela como a tara de um pote na balança. As conclusões não mudaram, e a incerteza média ainda subiu de 68 para 96 ppm.
 

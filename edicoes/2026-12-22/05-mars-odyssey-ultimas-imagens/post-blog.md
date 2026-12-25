@@ -12,7 +12,7 @@ Ali fica “a casa do jipe Curiosity, da NASA, embora o local do jipe não tenha
 
 Segundo a NASA, o monte Sharp se ergue 5 km acima do fundo da cratera, o que dá pouco mais da metade da altura do Everest. Suas camadas de rocha sedimentar guardam a história do clima marciano, e o Curiosity, que pousou em 6 de agosto de 2012, sobe por elas.
 
-Lançada em 7 de abril de 2001 e posta em órbita de Marte em 24 de outubro, a Odyssey foi projetada para pouco mais de dois anos e meio e durou quase dez vezes isso. Nenhuma missão operou sem pausa por tanto tempo na órbita de outro planeta, diz a NASA.
+Lançada em 7 de abril de 2001 e posta em órbita de Marte em 24 de outubro, a Odyssey, projetada para pouco mais de 2,5 anos, durou quase dez vezes isso, pelas contas da reportagem. Nenhuma missão operou sem pausa por tanto tempo na órbita de outro planeta, diz a NASA.
 
 Segundo o comunicado, a missão acabou em 7 de dezembro, quando os tanques indicaram que a nave estava quase sem combustível. Textos anteriores da NASA contam a causa: no início de novembro parou mais uma das rodas de reação, discos que giram para orientar a nave sem gastar combustível.
 
@@ -30,7 +30,7 @@ O sensor térmico mostrava que rochas, areia e poeira esquentam e esfriam em rit
 
 Comparando o chão de dia e de noite, a THEMIS separava rocha, areia e poeira, e por anos fez os mapas globais mais completos de Marte, segundo o JPL. Eles ajudaram a escolher onde desceria o Perseverance e ainda servem na busca por novos locais de pouso.
 
-Engenheiros do JPL e da Lockheed Martin, que construiu e operava a nave, criaram um jeito de girá-la cerca de 90 graus para a câmera fixa mirar o horizonte. Desde 2023, essas vistas mostraram nuvens altas e o Olympus Mons, de 27 km, pouco mais do triplo do Everest.
+Engenheiros do JPL e da Lockheed Martin, que construiu e operava a nave, criaram um jeito de girá-la cerca de 90 graus para a câmera fixa mirar o horizonte. Desde 2023, essas vistas mostraram nuvens altas e o vulcão Olympus Mons, de 27 km, pouco mais do triplo do Everest.
 
 [IMAGEM 3]
 
@@ -40,6 +40,6 @@ Pelas contas da reportagem, os 20,07 terabits dão pouco mais de 2,5 terabytes, 
 
 A NASA não diz a data de cada imagem, se as tiras vêm do canal visível ou do infravermelho, nem por que as dunas são tão claras. Não informa se a nave foi desligada nem o que será dela, e seus textos divergem sobre a data do modo de segurança.
 
-Daqui em diante, o bastão fica com o Curiosity, que segue subindo o monte Sharp camada por camada, enquanto os cientistas garimpam no acervo da Odyssey os próximos lugares onde pousar em Marte.
+Para a NASA, o bastão fica agora com o Curiosity, que segue subindo o monte Sharp camada por camada, enquanto cientistas garimpam no acervo da Odyssey os próximos lugares onde pousar em Marte.
 
 Saiba mais: https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/

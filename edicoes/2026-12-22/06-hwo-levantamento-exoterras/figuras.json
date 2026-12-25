@@ -26,7 +26,7 @@
     "pagina": 10,
     "legenda_original": "Figure 3. 2000 draws from the orbital posteriors across eight epochs for the uniform (top) and adaptive (bottom) cadence strategies, shown for an Earth-sized planet on an eccentric, moderately inclined orbit (Rp = 1 R⊕, P = 2 yr, e = 0.2, i = 25.8°; true orbit shown in thick red). Adaptive cadence classifies the planet as non-HZ with 100% confidence by the third epoch and constrains the orbit by epoch 4, while uniform cadence requires six epochs for classification and for comparable orbital constraints. Adaptive scheduling therefore accelerates both classification and orbit recovery for long-period planets, and efficiently reduces exo-Earth candidates requiring spectral follow-up. Color scheme follows Figure 2.",
     "legenda_pt": "Segundo exemplo simulado: um planeta do tamanho da Terra, com período de dois anos, órbita levemente alongada (excentricidade 0,2) e inclinação de 25,8 graus. As cores seguem a figura anterior: órbitas compatíveis com a zona habitável em verde, incompatíveis em cinza, órbita verdadeira em vermelho. Com visitas a intervalos fixos (em cima), a classificação com 100% de confiança só sai na sexta visita; com a cadência adaptativa (embaixo), sai na terceira, e o veredito é que o planeta não fica o tempo todo na zona habitável. A vantagem está em descartar candidatos mais cedo.",
-    "alt": "Duas grades de oito quadros com elipses; nas de cima, o feixe de órbitas cinzentas e verdes se afina aos poucos em torno de uma elipse vermelha deslocada do centro; nas de baixo, já no terceiro quadro, o feixe fica todo cinzento e estreito.",
+    "alt": "Duas grades de oito quadros com elipses; nas de cima, o feixe de órbitas cinzentas e verdes se afina aos poucos em torno de uma elipse vermelha deslocada do centro; nas de baixo, já no terceiro quadro, o feixe fica todo cinzento, ainda largo, e se estreita nos quadros seguintes.",
     "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
   },
   {
@@ -125,7 +125,7 @@
     "rotulo_original": "Figure 13",
     "pagina": 27,
     "legenda_original": "Figure 13. One-dimensional posteriors for the occurrence rate f (planets per 1 M⊙ star) across nine HWO architectures, evaluated over RP ∈ [0.5, 3.4] R⊕, P ∈ [0.03, 10] yr, and e ∈ (0, 0.99]. Rows correspond to contrast floors of 10⁻⁹, 10⁻¹⁰, and 10⁻¹¹ (top to bottom), while columns correspond to IWAs of 0.04″, 0.06″, and 0.08″ (left to right). The red vertical line marks the realized catalog mean of 3.98 planets per star, f = 3.98. All architectures with contrast at or better than 10⁻¹⁰ recover posteriors tightly centered on this value. At the poorest contrast (10⁻⁹), reducing the IWA from 0.08″ to 0.06″ noticeably improves recovery of f, though the constraints remain weaker than for deeper contrasts",
-    "legenda_pt": "Taxa total de planetas por estrela de uma massa solar recuperada em cada uma das nove arquiteturas simuladas, na mesma disposição da grade anterior: ângulo interno crescendo para a direita, contraste mais profundo para baixo. Cada histograma azul é a distribuição de valores aceitos pelo ajuste; a linha tracejada vermelha marca o valor real da população sorteada, 3,98 planetas por estrela. Com contraste de 10⁻¹⁰ ou melhor, os histogramas são estreitos e centrados na linha; com 10⁻⁹, ficam largos e se estendem para valores altos.",
+    "legenda_pt": "Taxa total de planetas por estrela de uma massa solar recuperada em cada uma das nove arquiteturas simuladas, na mesma disposição da grade anterior: ângulo interno crescendo para a direita, contraste mais profundo para baixo. Cada histograma azul é a distribuição de valores aceitos pelo ajuste; a linha tracejada vermelha marca o valor real da população sorteada, 3,98 planetas por estrela. Com contraste de 10⁻¹⁰ ou melhor, os histogramas são estreitos e ficam junto da linha, mas, na coluna de 0,08 segundo de arco, o pico cai um pouco abaixo dela; com 10⁻⁹, ficam largos e se estendem para valores altos.",
     "alt": "Grade de três por três histogramas azuis em degraus, com a taxa de ocorrência de 1 a 13 no eixo horizontal e uma linha vertical tracejada vermelha perto de 4; na fileira de cima os histogramas são largos e assimétricos, com cauda longa para a direita; nas outras duas, estreitos e pontiagudos.",
     "credito": "Crédito: Abbas et al. (2026), The Astronomical Journal (aceito), arXiv:2612.29930 · CC BY 4.0"
   },
@@ -223,10 +223,10 @@
     "id": "fig23",
     "arquivo": "imagens/fig23.png",
     "rotulo_original": "Imagem de apoio (NASA Science)",
-    "pagina": 0,
+    "pagina": 1,
     "legenda_original": "EAC-1, an engineering concept of HWO. It is unlikely that this will be the telescope's final design. (NASA Science, Habitable Worlds Observatory)",
     "legenda_pt": "Ilustração do EAC-1, um dos conceitos de engenharia que a NASA usa para estudar o Habitable Worlds Observatory: um espelho principal de segmentos hexagonais no fundo de um tubo aberto de painéis dourados, com painéis planos estendidos na base. A NASA ressalva que este provavelmente não será o desenho final do telescópio. A imagem não faz parte do artigo, cujo telescópio simulado tem espelho de 6 metros e um coronógrafo inspirado no do conceito HabEx.",
     "alt": "Ilustração em fundo preto de um telescópio espacial: um espelho de segmentos hexagonais brancos no fundo de um tubo poligonal de painéis dourados, aberto na frente, com uma base escura e painéis planos estendidos para os lados.",
-    "credito": "Crédito: NASA Goddard/Conceptual Image Labs · material da NASA, uso livre com crédito"
+    "credito": "Crédito: NASA Goddard/Conceptual Image Labs, via NASA Science (página do Habitable Worlds Observatory atualizada em 2026; imagem sem data) · material da NASA, uso livre com crédito"
   }
 ]

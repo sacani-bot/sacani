@@ -1,12 +1,12 @@
 [IMAGEM 1]
 
-Rajadas de até 133 km/h e o branco total, em que neve e céu se confundem, confinaram na terça, 22 de dezembro, a equipe do astrobiólogo Dale Andersen, que estuda micróbios antárticos, nas cabanas da pista de gelo Ultima, na Antártida, à espera de um voo adiado desde o dia 18.
+Rajadas de até 133 km/h e o branco total, em que neve e céu se confundem, confinaram na terça, 22 de dezembro, a equipe do astrobiólogo Dale Andersen, que estuda micróbios antárticos, nas cabanas da pista de gelo Ultima, na Antártida, à espera do voo adiado desde o dia 18.
 
 O grupo encerrou a temporada no lago Untersee, cujos tapetes de cianobactérias, micróbios que fazem fotossíntese, lembram a biosfera mais antiga da Terra e ajudam a astrobiologia, ciência da vida no Universo, a orientar a busca de sinais de vida em Marte. Agora, a tempestade na Antártida decide a volta.
 
 O relato saiu no Astrobiology.com, site editado por Keith Cowing, que foi gerente de cargas úteis da Estação Espacial na NASA. A pesquisa de Andersen é coordenada pelo Centro Carl Sagan do Instituto SETI, sigla em inglês de busca por inteligência extraterrestre.
 
-“Hoje de manhã acordamos com ventos muito, muito mais fortes, que dobraram de velocidade nas 12 horas anteriores”, escreveu Andersen. Pouco antes, disse, o vento sustentado, a média de alguns minutos, estava em cerca de 107 km/h, com rajadas, picos de segundos, de 133 km/h.
+“Hoje de manhã acordamos com ventos muito, muito mais fortes, que dobraram de velocidade nas 12 horas anteriores”, escreveu Andersen. Pouco antes, disse, o vento sustentado, a média de alguns minutos, estava em uns 107 km/h, com rajadas, picos de segundos, de até 133 km/h.
 
 O vento ficava pouco abaixo da força de furacão, que começa em 74 milhas por hora, lembrou ele, uns 119 km/h pela conta da reportagem. Na escala Beaufort, que classifica o vento médio, 107 km/h ficam na força 11, a tempestade violenta, e a de furacão começa em 118 km/h.
 
@@ -32,7 +32,7 @@ O segundo cartão mapeia as tempestades, áreas de baixa pressão em que o ar gi
 
 Pelo mapa, um segundo centro da tempestade 2 se formaria na terça à noite a cerca de 400 km da pista, pouco mais que de São Paulo ao Rio de Janeiro, e manteria o vento forte até quarta. A tempestade 3 passaria a uns 1.200 km a leste.
 
-As posições vêm do AMPS, sigla em inglês do Sistema Antártico de Previsão de Mesoescala, um modelo de computador, e a área provável de cada centro cresce uns 60 km por dia de antecedência. Os cartões de segunda, 21, previam para a terça rajadas de até 138 km/h.
+As posições vêm do AMPS, sigla em inglês do Sistema Antártico de Previsão de Mesoescala, um modelo de computador, e a área provável do centro cresce uns 60 km por dia de antecedência, estima o cartão. Os cartões de segunda previam para terça rajadas de até 138 km/h.
 
 [IMAGEM 3]
 

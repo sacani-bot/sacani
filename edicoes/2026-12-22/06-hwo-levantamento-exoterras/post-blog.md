@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-Um telescópio parecido com o Habitable Worlds Observatory (HWO), ainda em estudo na NASA, reconheceria com 95% de confiança 13 de 24 exo-Terras simuladas, planetas do porte do nosso em órbitas temperadas, até a quarta visita se marcasse cada retorno no melhor momento, contra 8 num calendário fixo, segundo um novo estudo.
+Um telescópio parecido com o Habitable Worlds Observatory (HWO), ainda em estudo na NASA, reconheceria com 95% de confiança 13 de 24 exo-Terras simuladas, planetas do porte do nosso em órbitas temperadas, até a quarta visita, com retornos no melhor momento, contra 8 num calendário fixo, segundo um novo estudo.
 
 Nenhum planeta foi observado: os mundos do estudo foram sorteados em computador. A conta importa porque o HWO quer obter espectros, a luz decomposta em cores, de umas 25 exo-Terras em busca de sinais de vida, e cada revisita custa tempo de telescópio.
 
@@ -24,7 +24,7 @@ Foram testadas duas cadências, ou calendários de revisita. A uniforme volta a 
 
 [IMAGEM 2]
 
-O ganho está no descarte. Para um planeta simulado do tamanho da Terra em torno da estrela HD 72905, com período de dois anos e órbita alongada, a cadência adaptativa conclui com 100% de certeza, na terceira visita, que sua órbita sai da zona habitável, e a uniforme precisa de seis.
+O ganho está no descarte. Para um planeta simulado do tamanho da Terra em torno da estrela HD 72905, com período de dois anos e órbita levemente alongada, a adaptativa conclui com 100% de confiança, na terceira visita, que sua órbita sai da zona habitável, e a uniforme precisa de seis.
 
 Com contraste-limite, o brilho relativo mais fraco que o coronógrafo distingue, de 2,5 × 10⁻¹¹, uma parte em 40 bilhões, o placar favorece a adaptativa. Até a quarta visita, ela situa 13 das 24 exo-Terras na zona habitável com 95% de confiança, contra 8 da uniforme.
 

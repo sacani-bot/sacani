@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-O cubo de dados da Antártida da Agência Espacial Europeia (ESA), uma pilha de mapas alinhados na mesma grade, reúne 14 conjuntos de dados abertos sobre o gelo do continente e o oceano Austral, prontos para análise e leitura direta pela internet.
+O cubo de dados da Antártida da Agência Espacial Europeia (ESA), uma pilha de mapas alinhados em duas grades, reúne 14 conjuntos de dados abertos sobre o gelo do continente e o oceano Austral, prontos para análise e leitura direta pela internet.
 
 O motivo está no texto atribuído à ESA e reproduzido pelo Astrobiology.com: “O manto de gelo da Antártida e o oceano Austral passam por grandes mudanças e, possivelmente, por uma mudança de regime que precisa ser mais bem compreendida”. Regime, aqui, é o estado de funcionamento do sistema.
 

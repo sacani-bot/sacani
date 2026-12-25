@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-A NASA vai bancar mais dois anos de estudo do HOEE, sigla em inglês de Observatório Híbrido para Exoplanetas Parecidos com a Terra, que poria no espaço uma sombra estelar de 100 metros, tela capaz de apagar o brilho de uma estrela, para telescópios gigantes no Chile verem planetas como o nosso.
+A NASA vai bancar mais dois anos de estudo do HOEE, sigla em inglês de Observatório Híbrido para Exoplanetas Parecidos com a Terra, que poria no espaço uma sombra estelar de 100 metros, tela que apagaria o brilho de uma estrela, para telescópios gigantes no Chile verem outras Terras.
 
 Fotografar um mundo assim e decompor sua luz permitiria procurar oxigênio e água no ar dele, possíveis sinais de vida. O projeto “aborda a questão fundamental: estamos sozinhos?”, escreve a equipe no resumo do projeto. O obstáculo é que, em luz visível, uma estrela como o Sol brilha 10 bilhões de vezes mais que a Terra.
 
@@ -14,7 +14,7 @@ A tela, em forma de flor, mediria, de ponta a ponta, quase um campo de futebol e
 
 [IMAGEM 2]
 
-No solo ficariam os maiores telescópios em construção, o ELT (Telescópio Extremamente Grande), de 39 metros, do Observatório Europeu do Sul (ESO), e o GMT (Telescópio Gigante de Magalhães), ambos no Chile. Pela regra citada pela equipe, dobrar o diâmetro do espelho divide por 16 o tempo para registrar um mesmo planeta.
+No solo ficariam os maiores telescópios em construção, o ELT (Telescópio Extremamente Grande), de 39 metros, do Observatório Europeu do Sul (ESO), e o GMT (Telescópio Gigante de Magalhães), ambos no Chile. Pelas contas da reportagem, com a regra citada pela equipe, dobrar o diâmetro divide por 16 o tempo de exposição.
 
 A sombra se forma acima do ar, mas a luz do planeta ainda atravessa a atmosfera, que a faz tremular como a paisagem sobre o asfalto quente. A óptica adaptativa, que corrige essa distorção com um espelho deformável, usaria como referência um farol laser no centro da tela.
 
@@ -34,9 +34,9 @@ O gargalo está na mecânica. Em 2022, a equipe admitia que a tela não podia se
 
 Na Fase II, a equipe vai escolher entre dois conceitos ultraleves de tela, projetar testes de abertura em escala reduzida e um ensaio em solo, em tamanho real, de uma pétala. Com o ESO, vai modelar os instrumentos e planejar testes ópticos, com o alinhamento guiado pelo farol laser. Também quer estimar custos e prazos.
 
-O estudo enfrenta “a maior barreira tecnológica, o desdobramento confiável de estruturas mecânicas imensas e de baixa massa no espaço”, escreve a equipe. Sombras estelares nunca voaram, e estruturas infláveis voam desde o fim dos anos 1950, mas nenhuma desse tamanho e com essa precisão.
+O projeto enfrenta “a maior barreira tecnológica, o desdobramento confiável de estruturas mecânicas imensas e de baixa massa no espaço”, escreve a equipe. Sombras estelares nunca voaram, e estruturas infláveis voam desde o fim dos anos 1950, mas nenhuma desse tamanho e com essa precisão.
 
-Há muito em aberto. O ELT segue em construção, e o oxigênio, em alguns cenários, pode se acumular sem vida. Os autores dizem que o conceito sairia mais barato que o Habitable Worlds Observatory (Observatório de Mundos Habitáveis), telescópio espacial de 6 metros com coronógrafo estudado pela NASA, mas não dão números.
+Há muito em aberto. O ELT segue em construção, e o oxigênio, em alguns cenários, pode se acumular sem vida. Os autores dizem que o conceito teria melhor custo-benefício que o Habitable Worlds Observatory (Observatório de Mundos Habitáveis), telescópio espacial de 6 metros com coronógrafo estudado pela NASA, mas não dão números.
 
 Nos próximos dois anos, a equipe de Mather vai passar das contas aos desenhos de peças e aos planos de teste, o passo que dirá se a mão erguida contra o brilho de outro sol pode um dia sair do papel.
 

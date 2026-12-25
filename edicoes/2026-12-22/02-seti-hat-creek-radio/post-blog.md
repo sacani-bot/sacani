@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-Uma câmera de rádio feita para o radiotelescópio de Arecibo, em Porto Rico, que desabou em 2020, passou a vigiar o céu do norte da Califórnia à espera de lampejos breves, anunciou em 22 de dezembro de 2026 o Instituto SETI, dedicado à busca por inteligência extraterrestre.
+Uma câmera de rádio feita para o radiotelescópio de Arecibo, em Porto Rico, que desabou em 2020, vigia agora o céu do norte californiano à espera de lampejos breves, anunciou em 22 de dezembro de 2026 o Instituto SETI, sigla em inglês de busca por inteligência extraterrestre.
 
 Isso importa porque os grandes radiotelescópios enxergam pedaços minúsculos do céu e quase sempre olham para outro lado quando chega uma rajada rápida de rádio, lampejo vindo de galáxias distantes. Buscá-las assim é como esperar estrelas cadentes olhando por um canudo.
 
@@ -26,7 +26,7 @@ Essas somas rodam em 50 GPUs da NVIDIA, unidades de processamento gráfico criad
 
 Nos testes de comissionamento, a fase que antecede a ciência, a equipe usou o Sol, o objeto mais brilhante do céu de rádio, para calibrar cada pixel. Depois, fez mapas iniciais do plano da Via Láctea pelo hidrogênio neutro, gás abundante nas galáxias.
 
-Esse gás emite em 1.420,4 megahertz (MHz), a linha de 21 centímetros, a largura de uma folha A4, que cai dentro da faixa do ALPACA. Em 1959, os físicos Giuseppe Cocconi e Philip Morrison propuseram buscar mensagens de outras civilizações em torno dessa frequência.
+Esse gás emite em 1.420,4 megahertz, ou 1,42 gigahertz, dentro da faixa do ALPACA, na linha de 21 centímetros, a largura de uma folha A4. Em 1959, os físicos Giuseppe Cocconi e Philip Morrison propuseram buscar mensagens de outras civilizações em torno dessa frequência.
 
 No mapa do ALPACA, a faixa da galáxia sai mais borrada que num modelo do mesmo céu. É a troca que define o instrumento, diz o instituto: ver de uma vez muito mais céu que um radiotelescópio de prato, abrindo mão de resolução angular mais fina, a capacidade de separar detalhes.
 

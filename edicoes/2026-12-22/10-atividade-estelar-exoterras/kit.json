@@ -53,8 +53,8 @@
   "seo": {
     "titulo": "Atividade estelar é o maior obstáculo para achar outras Terras, diz tese",
     "alternativos": [
-      "Tremor das estrelas atrapalha a busca por planetas como a Terra, mostra tese do Porto",
-      "Tese do Porto reúne planeta perdido nos dados do TESS e a superterra TOI-512 b"
+      "Tese do Porto trata o tremor das estrelas como sinal, não como incômodo",
+      "Tese reúne planeta perdido nos dados do TESS e a superterra TOI-512 b"
     ],
     "linha_fina": "Tese de José Rodrigues, defendida na Universidade do Porto, reúne o programa que achou um planeta perdido nos dados do TESS e a superterra TOI-512 b, pesada com o ESPRESSO.",
     "meta_descricao": "Atividade estelar cria falsos balanços de metros por segundo; a Terra move o Sol só 9 cm/s. Tese do Porto reúne o FULMAR e a superterra TOI-512 b.",
@@ -66,7 +66,7 @@
       "TOI-512 b",
       "superterra"
     ],
-    "contagem_palavras": 832,
+    "contagem_palavras": 840,
     "contagem_paragrafos": 18
   },
   "briefing_imagens": [
@@ -85,7 +85,7 @@
     {
       "n": 3,
       "posicao": "parte final",
-      "cena": "Em formato 16:9, um pequeno telescópio solar genérico sobre um cume desértico ao entardecer, apontado para o Sol baixo no horizonte, com um prédio de observatório ao fundo e as primeiras estrelas surgindo no céu, sem reproduzir instalações reais, sem textos, logotipos nem pessoas.",
+      "cena": "Em formato 16:9, um pequeno telescópio solar genérico sobre um cume desértico ao entardecer, apontado para o Sol baixo no horizonte, com um prédio de observatório ao fundo e o céu limpo em tons de laranja, sem reproduzir instalações reais, sem textos, logotipos nem pessoas.",
       "paragrafo": "antes do parágrafo 16"
     }
   ]

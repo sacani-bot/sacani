@@ -1,6 +1,6 @@
 [IMAGEM 1]
 
-Em frascos com lama do lago Lonar, aberto por um meteorito na Índia, micróbios ajudaram a oxidar sulfeto, um composto de enxofre, umas seis vezes mais depressa que a química sem vida, entregando os elétrons a um mineral de manganês no lugar do oxigênio, segundo um novo estudo.
+Em frascos com lama do lago Lonar, aberto por um meteorito na Índia, micróbios ajudaram a oxidar sulfeto, composto de enxofre, umas seis vezes mais depressa que a química sem vida, pelas contas da reportagem, usando um mineral de manganês no lugar do oxigênio, segundo um novo estudo.
 
 Sem oxigênio, como na lama do fundo de lagos e mares, a vida precisa de outro destino para os elétrons. Usar manganês na oxidação de sulfeto já fora confirmado numa bactéria do mar Negro, em pH 7,5; a novidade, segundo os autores, é a evidência em água salgada e alcalina.
 
@@ -16,7 +16,7 @@ Só que o mineral reage sozinho com o sulfeto. Por isso, cada rodada teve frasco
 
 [IMAGEM 2]
 
-Na segunda rodada, a cultura aclimatada derrubou o sulfeto a 0,07 milimolar em três dias, a 0,79 milimolar por dia, contra 0,13 nos controles, ritmo cerca de seis vezes maior. Em todas as rodadas, só nos frascos com vida surgiu sulfato; sem micróbios, a química parou em formas intermediárias, como o enxofre elementar.
+Na segunda rodada, a cultura aclimatada derrubou o sulfeto a 0,07 milimolar em três dias, a 0,79 milimolar por dia, contra 0,13 nos controles. Em todas as rodadas, só nos frascos com vida surgiu sulfato; sem micróbios, a química parou em formas intermediárias, como o enxofre elementar.
 
 Num quarto ciclo, com quase nove vezes mais bicarbonato, o sulfeto foi consumido a 0,40 milimolar por dia e o manganês se dissolveu a 0,80, ritmos cerca de sete e dez vezes maiores que sem micróbios, segundo o resumo gráfico. Sem o mineral ou sem o sulfeto, o processo quase não andou.
 

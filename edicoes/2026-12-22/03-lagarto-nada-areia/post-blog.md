@@ -20,11 +20,11 @@ Dentro do leito, ele ondula a 2,1 centímetros de profundidade, num plano inclin
 
 O movimento segue uma onda que corre da cabeça para a cauda, como a ola de um estádio, que viaja enquanto cada torcedor só se levanta e se senta. Para ir mais rápido, o lagarto faz mais ondulações por segundo, e a forma das curvas fica estável durante cada nado.
 
-Se não escorregasse, o animal andaria na velocidade da onda. Não anda: a eficiência de onda, razão entre as duas velocidades, ficou em 0,54 no vidro frouxo e em 0,49 no compacto. “O animal não está se movendo num tubo”, escreveram os autores no artigo.
+Se não escorregasse, o animal andaria na velocidade da onda. Mas a eficiência de onda, razão entre as duas velocidades, ficou em 0,54 no vidro frouxo e em 0,49 no compacto. “O animal não está se movendo num tubo”, escreveram os autores no artigo.
 
 ## Um fluido feito de atrito
 
-Um carro atolado que gira as rodas o equivalente a dois metros e anda um teria eficiência parecida. Nematoides, vermes de menos de 1 milímetro, ficam em 0,25 nos líquidos, e organismos que rastejam sobre ágar, gel de laboratório, chegam a 0,8 ou 0,9; o lagarto fica entre fluidos e sólidos.
+Um carro atolado que gira as rodas o equivalente a dois metros e anda um teria eficiência parecida. Vermes nematoides de menos de 1 milímetro ficam em 0,25 nos líquidos, e organismos que rastejam sobre ágar, gel de laboratório, chegam a 0,8 ou 0,9; o lagarto fica entre fluidos e sólidos.
 
 Como a força para acelerar a areia, estimada em 0,4 newton, é pequena diante dos 2 newtons do arrasto, a resistência do meio, equivalente ao peso de uns 200 gramas, a inércia quase não conta. Daí a hipótese de um “fluido friccional”, governado pelo atrito entre grãos e entre grãos e corpo.
 
@@ -38,7 +38,7 @@ Somadas ao longo da onda medida nos animais, as forças previram eficiência ent
 
 Pelo modelo, a eficiência não muda com a compactação porque, do vidro frouxo para o compacto, a força perpendicular ao cilindro e a paralela crescem pelo mesmo fator, 2,1. Grãos mais apertados resistem mais ao avanço, mas também dão mais apoio ao empurrão.
 
-Os autores apontam limites: faltavam medidas de arrasto numa peça com a forma da cabeça, trocar a força de cada instante pela média falha no material compacto e uma simulação citada era só preliminar. O artigo não relata testes com areia do Saara, só com esferas de vidro.
+Os autores apontam limites: faltavam medidas de arrasto numa peça com a forma da cabeça, trocar a força perpendicular instantânea pela média falha no material compacto e uma simulação citada era só preliminar. O artigo não relata testes com areia do Saara, só com esferas de vidro.
 
 Com a versão aberta, qualquer leitor pode consultar o trabalho que o grupo levou adiante em 2013, ao propor que o nado na areia ajude a projetar e controlar robôs ondulatórios em ambientes complexos.
 

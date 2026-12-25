@@ -1,8 +1,12 @@
 {
   "titulo_original": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
   "titulo_astrobiology": "NIAC 2026: Hybrid Observatory for Earthlike Exoplanets (HOEE)",
-  "autores": ["John Mather"],
-  "instituicoes": ["NASA Goddard Space Flight Center (Greenbelt, Maryland, EUA)"],
+  "autores": [
+    "John Mather"
+  ],
+  "instituicoes": [
+    "NASA Goddard Space Flight Center (Greenbelt, Maryland, EUA)"
+  ],
   "veiculo": "NASA, programa NIAC (resumo do projeto da Fase II, texto institucional), republicado pelo Astrobiology.com",
   "veiculo_curto": "NASA · projeto do NIAC",
   "ano": 2026,
