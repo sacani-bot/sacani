@@ -1,12 +1,12 @@
 [IMAGEM 1]
 
-Redemoinhos parecidos com os ciclones da Terra provavelmente dominam o oceano sob o gelo de Encélado, lua de Saturno, e o de Titã, se ele existir, e levam calor ao equador, onde a casca parece quilômetros mais grossa que nos polos, segundo um novo estudo com teoria e simulações.
+Redemoinhos parecidos com ciclones terrestres provavelmente dominam o oceano sob o gelo de Encélado, lua de Saturno, e o de Titã, se ele existir, e levam calor ao equador, onde a casca parece até 25 quilômetros mais grossa que nos polos, segundo um novo estudo com teoria e simulações.
 
 Isso importa porque ninguém enxerga esses mares, e o desenho do gelo é uma das poucas pistas do que se passa embaixo. “A geometria da casca de gelo pode revelar a circulação desses oceanos escondidos”, escreveram os autores no artigo.
 
 Os oceanos de várias luas geladas foram revelados pelas sondas Galileo, da NASA, a agência espacial americana, em Júpiter, e Cassini, em Saturno, entre 1995 e 2017. Em Encélado e na lua Europa, a água tocaria a rocha, possível fonte de energia química para micróbios.
 
-A pesquisa é de Yaoxuan Zeng e Malte F. Jansen, do Departamento de Ciências Geofísicas da Universidade de Chicago. Zeng, que fez o trabalho na Universidade de Chicago e hoje está no Instituto de Tecnologia de Massachusetts (MIT), segundo o artigo, é o autor correspondente.
+A pesquisa é de Yaoxuan Zeng e Malte F. Jansen, do Departamento de Ciências Geofísicas da Universidade de Chicago. Zeng, autor de contato do estudo, fez o trabalho na Universidade de Chicago e hoje está no Instituto de Tecnologia de Massachusetts (MIT), segundo o artigo.
 
 A dupla comparou dois processos que levam o calor em sentidos opostos e afetam onde o gelo derrete. Um é a convecção oblíqua (slantwise convection), que leva calor aos polos: o sobe e desce da água aquecida pelo fundo, com plumas alinhadas ao eixo de rotação.
 

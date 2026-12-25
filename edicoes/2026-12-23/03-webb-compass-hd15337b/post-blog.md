@@ -10,7 +10,7 @@ A estrela é uma anã laranja do tipo K1, menor e mais fria que o Sol. O planeta
 
 Com 6,519 massas terrestres e densidade de 6,458 gramas por centímetro cúbico, acima da média terrestre, de 5,51 segundo a NASA, ele é provavelmente rochoso. A temperatura de equilíbrio, estimada só pela luz que recebe, é de 1.006 kelvins, ou 733 graus Celsius pelas contas da reportagem.
 
-Mais para fora gira HD 15337 c, subnetuno de massa parecida e 2,53 vezes o raio terrestre. Os dois ficam em lados opostos do vale de raios, a escassez de planetas entre 1,5 e 2 raios terrestres que separa superterras, em geral rochosas, de subnetunos, inchados por gás.
+Mais para fora gira HD 15337 c, subnetuno de massa parecida e 2,53 raios terrestres. Os dois ficam em lados opostos do vale de raios, escassez de planetas que, em algum ponto entre 1,5 e 2 raios terrestres, separa superterras, em geral rochosas, de subnetunos, inchados por gás.
 
 O trabalho, de 17 pesquisadores, é liderado por Anna Gagnebin, da Universidade da Califórnia em Santa Cruz (UCSC). Natasha Batalha, do Centro de Pesquisa Ames da NASA, conduziu a interpretação da atmosfera, e há coautores do Space Telescope Science Institute, que opera o Webb.
 

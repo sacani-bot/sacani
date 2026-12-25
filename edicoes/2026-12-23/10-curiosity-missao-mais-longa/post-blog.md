@@ -4,7 +4,7 @@ O jipe-robô Curiosity, da NASA, a agência espacial americana, tornou-se na qua
 
 O marco pesa porque a missão principal foi planejada para um ano marciano, ou 687 dias terrestres, e o jipe segue trabalhando mais de 14 anos depois do pouso. Para marcar a data, ele fez sua primeira selfie em cinco anos, poupando os freios do braço.
 
-O recorde vale para quem trabalha no chão. Em órbita, a 2001 Mars Odyssey operou mais de 25 anos, até 7 de dezembro de 2026, e a Mars Reconnaissance Orbiter (MRO, o Orbitador de Reconhecimento de Marte) está lá desde março de 2006 e segue ativa.
+O recorde vale para quem trabalha no chão. Em órbita, a sonda 2001 Mars Odyssey operou mais de 25 anos, até 7 de dezembro de 2026, e a Mars Reconnaissance Orbiter (MRO, o Orbitador de Reconhecimento de Marte) está lá desde março de 2006, ainda ativa.
 
 A informação vem da NASA, num texto do Laboratório de Propulsão a Jato (JPL), que construiu o jipe e conduz a missão, publicado no dia 23 e republicado no dia 24 pelo portal Astrobiology.com. Não há artigo científico nem resultado novo, só um marco de longevidade e uma fotografia.
 
@@ -16,7 +16,7 @@ O sol marciano dura 24 horas e 39 minutos, e a diferença para o dia terrestre s
 
 A selfie, montada com imagens de 11 e 17 de dezembro, os sóis 5.101 e 5.106, mostra o jipe empoeirado no vale apelidado de Valle Grande. Atrás dele está Cordillera, um morro testemunho, elevação isolada de topo plano que sobrou quando a erosão levou o terreno em volta.
 
-Ao longe, a borda norte da cratera Gale mal aparece na névoa. No mesmo local, o jipe perfurou há pouco a rocha Nazca, no 49º furo bem-sucedido da missão, e os cientistas notaram lascas do tamanho de grãos de arroz feitas de sedimento cristalizado.
+Ao longe, a borda norte da cratera Gale mal aparece na névoa. Ali, no vale, o jipe perfurou há pouco a rocha Nazca, no 49º furo bem-sucedido da missão, e os cientistas notaram lascas do tamanho de grãos de arroz feitas de sedimento cristalizado.
 
 Selfies de jipe não são simples, avisa a NASA. As do Curiosity saem da MAHLI, sigla em inglês de imageador de lente de mão de Marte, câmera de fotos de perto na ponta de um braço robótico de cerca de 2 metros, usado como bastão de selfie.
 

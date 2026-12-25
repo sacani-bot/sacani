@@ -26,7 +26,7 @@ O robô cai em queda livre até o leito e solta pesos para subir, como o balonis
 
 “Fizemos 42 mergulhos, muitos deles a quase 10.000 metros, mais fundo do que o veículo jamais tinha ido”, disse Burbank, no comunicado da URI. Os mergulhos são do robô, sem ninguém a bordo, numa operação tocada dia e noite em turnos de 12 horas.
 
-Nas amostras, os radiotraçadores, versões instáveis (isótopos) de carbono, argônio e rádio, funcionam como cronômetro, diz a GSO, porque metade dos átomos se desintegra num prazo fixo, a meia-vida. É como um carimbo de tinta que desbota em ritmo conhecido e revela há quanto tempo a água saiu da superfície.
+Nas amostras, os radiotraçadores, versões instáveis (isótopos) de carbono, argônio e rádio, funcionam como cronômetro, diz a GSO, porque metade dos átomos se desintegra num prazo fixo, a meia-vida. Com carbono e argônio, é como um carimbo que desbota em ritmo conhecido e revela quando a água saiu da superfície.
 
 O carbono-14, com meia-vida de 5.730 anos, já serviu à GSO para datar água da fossa de Porto Rico. O argônio-39, com meia-vida de 269 anos, cobre a escala de séculos e é a especialidade de Kern, pioneiro de um novo método para medi-lo, segundo a escola.
 

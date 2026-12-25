@@ -16,11 +16,11 @@ O teste mais elegante foi o das cores, feito com telescópios em solo. Um planet
 
 O veredito coube ao programa TRICERATOPS+, que age como detetive diante de um apagão: lista os suspeitos, da estrela dupla à vizinha escondida no mesmo pixel, e calcula a chance de cada um. Os 20 passaram com menos de 1,5% de chance de falso positivo, segundo o modelo.
 
-Validar não é pesar, e a massa da maioria segue desconhecida. TOI-5646 b já tem massa medida por outro grupo, 45,93 vezes a da Terra, ou 2,7 Netunos, e TOI-4030 b e TOI-7008 b, que dá uma volta em 20,2 horas, também foram validados por outra equipe.
+Validar não é pesar, e a massa da maioria segue desconhecida. TOI-5646 b já tem massa medida por outro grupo, 45,93 vezes a da Terra, e TOI-4030 b e TOI-7008 b, que dá uma volta em 20,2 horas, também foram validados por outra equipe.
 
 [IMAGEM 2]
 
-O menor, TOI-5638 b, tem 2,56 raios terrestres e circula a pouco mais de 3 milhões de quilômetros da estrela, umas oito vezes a distância Terra-Lua. O maior, TOI-4478 b, com 7,83 raios terrestres, está entre os alvos prioritários da Ariel, futuro telescópio espacial europeu.
+O menor, TOI-5638 b, tem 2,56 raios terrestres e, pelas contas da reportagem, circula a uns 3 milhões de quilômetros da estrela, oito vezes a distância Terra-Lua. O maior, TOI-4478 b, com 7,83 raios terrestres, está entre os alvos prioritários da Ariel, futuro telescópio espacial europeu.
 
 ## Três pistas nas estrelas
 

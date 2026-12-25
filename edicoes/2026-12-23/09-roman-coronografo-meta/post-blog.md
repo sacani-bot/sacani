@@ -4,7 +4,7 @@ O coronógrafo do telescópio espacial Nancy Grace Roman, que tapa o brilho de e
 
 O número importa porque supera o patamar fixado pela agência para dar o instrumento por bem-sucedido e equivale a barrar mais de 99,99999% da luz estelar, pelas contas da reportagem. É um marco de engenharia, não uma descoberta, e nenhum planeta foi fotografado.
 
-Pelo critério da NASA, o coronógrafo teria de enxergar exoplanetas, planetas de outras estrelas, e discos de material 10 milhões de vezes mais fracos que suas estrelas, com sinal ao menos cinco vezes maior que o ruído. É a proporção entre um copo de 250 mililitros e uma piscina olímpica.
+Pelo critério da NASA, o coronógrafo precisaria poder ver exoplanetas, planetas de outras estrelas, e discos de material 10 milhões de vezes mais fracos que suas estrelas, com sinal ao menos cinco vezes maior que o ruído. É a proporção entre um copo de 250 mililitros e uma piscina olímpica.
 
 A imagem de Beta Carinae, a 113 anos-luz, divulgada em 7 de dezembro, mostrava a luz da estrela reduzida por um fator de vários milhões. A meta exigia mais um fator de 10 e a confirmação numa estrela mais fraca, 11 Ursae Minoris, observada entre 1º e 4 de dezembro.
 
@@ -20,11 +20,11 @@ O coronógrafo do Roman vai além, segundo a NASA, com dois espelhos deformávei
 
 Por isso a correção é feita em órbita, com base na interferência, a propriedade das ondas de se somarem ou se anularem. Os espelhos criam um padrão de luz que cancela os pontinhos espalhados pela óptica, como fones que emitem uma onda invertida contra o ruído.
 
-O ajuste em Beta Carinae levou dezenas de rodadas de horas cada uma, com um software do JPL que calcula a nova forma dos espelhos. A equipe do instrumento no IPAC, centro do Instituto de Tecnologia da Califórnia, envia essa informação ao Roman.
+O ajuste em Beta Carinae levou dezenas de rodadas de horas cada uma, com um software do JPL que calcula a nova forma dos espelhos. A equipe de operações do instrumento no IPAC, centro do Instituto de Tecnologia da Califórnia, envia essa informação ao Roman.
 
 ## A prova numa estrela mais fraca
 
-Depois, a equipe apontou o coronógrafo para 11 Ursae Minoris e, com os espelhos já ajustados, viu de imediato a redução da luz espúria, relata a NASA. O resultado indica que a forma calculada numa estrela brilhante serviu para outra, mais fraca, porque corrige defeitos do próprio telescópio.
+Depois, a equipe apontou o coronógrafo para 11 Ursae Minoris e, com os espelhos já ajustados, viu de imediato a redução da luz espalhada, relata a NASA. O resultado indica que a forma calculada numa estrela brilhante serviu para outra, mais fraca, porque corrige defeitos do próprio telescópio.
 
 Pelo catálogo NASA Exoplanet Archive, 11 Ursae Minoris é uma gigante laranja a uns 409 anos-luz, com quase 30 vezes o raio do Sol. Seu planeta conhecido, 11 UMi b, que a NASA não cita, não aparece nas imagens: pelas contas da reportagem, fica perto demais da estrela para escapar da máscara.
 

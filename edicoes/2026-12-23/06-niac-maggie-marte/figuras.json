@@ -1,62 +1,62 @@
 [
- {
-  "id": "fig01",
-  "arquivo": "imagens/fig01.png",
-  "rotulo_original": "Ilustração da página da Fase II do MAGGIE (NASA, 2026)",
-  "pagina": 1,
-  "legenda_original": "Artist illustration depicting a futuristic concept of Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-  "legenda_pt": "Ilustração de conceito do MAGGIE, publicada pela NASA com o resumo da Fase II em dezembro de 2026, com o avião em duas situações. À esquerda, ele segue em cruzeiro sobre dunas, visto de cima, com a asa longa coberta de painéis escuros. À direita, paira diante de um paredão rochoso, com as hélices enfileiradas ao longo da asa e o flap abaixado, que desvia o sopro delas para o chão, como faria para decolar e pousar na vertical. No detalhe, uma simulação de computador do escoamento do ar em torno do perfil da asa, em cores que indicam o número de Mach.",
-  "alt": "Dois painéis: à esquerda, avião de asa longa e estreita, visto de cima, sobre dunas alaranjadas; à direita, o mesmo avião, com várias hélices, diante de um paredão marciano e um quadro de simulação colorida do fluxo de ar em torno de um perfil de asa.",
-  "credito": "Crédito: Ge-Cheng Zha/NASA NIAC (2026) · reprodução para fins jornalísticos"
- },
- {
-  "id": "fig02",
-  "arquivo": "imagens/fig02.png",
-  "rotulo_original": "Ilustração da página da Fase I do MAGGIE (NASA, 2024)",
-  "pagina": 1,
-  "legenda_original": "Graphic depiction of Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-  "legenda_pt": "Ilustração de conceito da proposta da Fase I, publicada pela NASA em janeiro de 2024. Um avião com duas asas compridas, uma à frente da outra, cobertas de células solares e cheias de hélices, sobrevoa um terreno rochoso avermelhado, com o nome CoFlow Jet na fuselagem. A comparação com a ilustração de 2026 mostra que o desenho mudou entre as duas fases do estudo, e as fontes não explicam por quê.",
-  "alt": "Avião de duas asas longas e paralelas, cobertas de painéis solares azul-escuros e com muitas hélices, sobre montes rochosos avermelhados; na fuselagem branca, o logotipo e o nome CoFlow Jet.",
-  "credito": "Crédito: Ge-Cheng Zha/NASA NIAC (2024) · reprodução para fins jornalísticos"
- },
- {
-  "id": "fig03",
-  "arquivo": "imagens/fig03.png",
-  "rotulo_original": "PIA25968, Figure A (Photojournal da NASA)",
-  "pagina": 1,
-  "legenda_original": "This enhanced color view of NASA's Ingenuity Mars Helicopter was generated using data collected by the Mastcam-Z instrument aboard the agency's Perseverance Mars rover on Aug. 2, 2023, the 871st Martian day, or sol, of the mission. The image was taken a day before the rotorcraft's 54th flight.",
-  "legenda_pt": "Foto real do helicóptero Ingenuity no solo de Marte, feita pela câmera Mastcam-Z do jipe Perseverance em 2 de agosto de 2023, o sol (dia marciano) 871 da missão, um dia antes do 54º voo. A versão tem cores realçadas, que exageram diferenças sutis de tonalidade. Com 1,8 quilo, o Ingenuity fez 72 voos até janeiro de 2024 e é o precedente que a equipe do MAGGIE invoca.",
-  "alt": "Pequeno helicóptero de dois rotores sobrepostos e quatro pernas finas, pousado num chão marciano plano, coberto de areia e pedriscos.",
-  "credito": "Crédito: NASA/JPL-Caltech/ASU/MSSS (2023) · imagem da NASA, uso livre com crédito"
- },
- {
-  "id": "fig04",
-  "arquivo": "imagens/fig04.png",
-  "rotulo_original": "Gráfico da página “Methane Measurements by NASA's Curiosity in Mars' Gale Crater” (NASA, 2014)",
-  "pagina": 1,
-  "legenda_original": "This graphic shows tenfold spiking in the abundance of methane in the Martian atmosphere surrounding NASA's Curiosity Mars rover, as detected by a series of measurements made with the Tunable Laser Spectrometer instrument in the rover's Sample Analysis at Mars laboratory suite.",
-  "legenda_pt": "Gráfico das medições de metano feitas pelo espectrômetro a laser TLS, do laboratório SAM do jipe Curiosity, na cratera Gale, entre agosto de 2012 e setembro de 2014 (sóis 1 a 750 da missão). Cada quadrado preto é uma medição, com sua barra de incerteza. Num trecho curto, a concentração subiu dez vezes, para uma média de cerca de 7 partes por bilhão em volume (ppbv), contra 0,7 ppbv antes e depois. Localizar a fonte desses sinais é uma das quatro investigações propostas para o MAGGIE.",
-  "alt": "Gráfico de abundância de metano em partes por bilhão contra o sol da missão, de 0 a cerca de 750, com quadrados pretos e barras de erro, faixas verdes e dois blocos verdes altos onde os valores sobem até perto de 10.",
-  "credito": "Crédito: NASA/JPL-Caltech (2014) · imagem da NASA, uso livre com crédito"
- },
- {
-  "id": "fig05",
-  "arquivo": "imagens/fig05.png",
-  "rotulo_original": "PIA26045, mapa do projeto SWIM (NASA, 2023)",
-  "pagina": 1,
-  "legenda_original": "The blue areas on this map of Mars are regions where NASA missions have detected subsurface water ice (from the equator to 60 degrees north latitude). Scientists can use the map – part of the Subsurface Water Ice Mapping project – to decide where the first astronauts to set foot on the Red Planet should land.",
-  "legenda_pt": "Mapa do projeto SWIM, de mapeamento do gelo de água subterrâneo, divulgado pela NASA em 2023. Em azul, as regiões de Marte, do equador a 60 graus de latitude norte, onde missões da agência detectaram gelo de água no subsolo; em cinza, o relevo, com os grandes vulcões da região de Tharsis. Mapear esse gelo em alta resolução nas latitudes médias, onde ele foi visto de órbita, é outra investigação da missão de referência do MAGGIE.",
-  "alt": "Mapa em relevo cinza de uma faixa de Marte, com grandes áreas azul-claras na metade de cima, alguns círculos coloridos e triângulos brancos, vulcões arredondados em destaque mais abaixo e um grande sistema de cânions no canto inferior direito.",
-  "credito": "Crédito: NASA/JPL-Caltech/Planetary Science Institute (2023) · imagem da NASA, uso livre com crédito"
- },
- {
-  "id": "fig06",
-  "arquivo": "imagens/fig06.png",
-  "rotulo_original": "Pôster vencedor do NASA Space Tech Art Challenge (NASA, 2024)",
-  "pagina": 1,
-  "legenda_original": "An illustration created by Luis Rivera Hernandez depicting his interpretation of the Mars Aerial and Ground Global Intelligent Explorer (MAGGIE), a novel aerospace concept study led by Ge-Cheng Zha with Coflow Jet, LLC",
-  "legenda_pt": "Pôster de Luis Rivera Hernandez, um dos nove vencedores do concurso NASA Space Tech Art Challenge, de 2024, em que artistas criaram imagens de tecnologias estudadas pelo programa NIAC. É a interpretação do artista para o MAGGIE, em cores chapadas, e não um desenho da equipe. No pôster, o avião de duas asas e muitas hélices sobrevoa uma planície marciana, com montanhas e o Sol ao fundo.",
-  "alt": "Ilustração vertical em cores chapadas: céu amarelo-claro com um Sol pálido, montanhas bege e planície vermelha; no centro, visto de cima, um avião de duas asas azul-escuras com hélices brancas, e sua sombra no chão.",
-  "credito": "Crédito: Luis Rivera Hernandez/NASA Space Tech Art Challenge (2024) · reprodução para fins jornalísticos"
- }
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Ilustração da página da Fase II do MAGGIE (NASA, 2026)",
+    "pagina": 1,
+    "legenda_original": "Artist illustration depicting a futuristic concept of Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+    "legenda_pt": "Ilustração de conceito do MAGGIE, publicada pela NASA com o resumo da Fase II em dezembro de 2026, com o avião em duas situações. À esquerda, ele segue em cruzeiro sobre dunas, visto de cima, com a asa longa coberta de painéis escuros. À direita, paira diante de um paredão rochoso, com as hélices enfileiradas ao longo da asa e o flap abaixado, que desvia o sopro delas para o chão, como faria para decolar e pousar na vertical. No detalhe, uma simulação de computador do escoamento do ar em torno do perfil da asa, em cores que indicam o número de Mach.",
+    "alt": "Dois painéis: à esquerda, avião de asa longa e estreita, visto de cima, sobre dunas alaranjadas; à direita, o mesmo avião, com várias hélices, diante de um paredão marciano e um quadro de simulação colorida do fluxo de ar em torno de um perfil de asa.",
+    "credito": "Crédito: Ge-Cheng Zha/NASA NIAC (2026) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Ilustração da página da Fase I do MAGGIE (NASA, 2024)",
+    "pagina": 1,
+    "legenda_original": "Graphic depiction of Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+    "legenda_pt": "Ilustração de conceito da proposta da Fase I, publicada pela NASA em janeiro de 2024. Um avião com duas asas compridas, uma à frente da outra, cobertas de células solares e cheias de hélices, sobrevoa um terreno rochoso avermelhado, com o nome CoFlow Jet na fuselagem. A comparação com a ilustração de 2026, cujos dois painéis já estavam no trabalho de janeiro de 2026 com os resultados da Fase I, mostra que o desenho mudou desde a proposta, e as fontes não explicam por quê.",
+    "alt": "Avião de duas asas longas e paralelas, cobertas de painéis solares azul-escuros e com muitas hélices, sobre montes rochosos avermelhados; na fuselagem branca, o logotipo e o nome CoFlow Jet.",
+    "credito": "Crédito: Ge-Cheng Zha/NASA NIAC (2024) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "PIA25968, Figure A (Photojournal da NASA)",
+    "pagina": 1,
+    "legenda_original": "This enhanced color view of NASA's Ingenuity Mars Helicopter was generated using data collected by the Mastcam-Z instrument aboard the agency's Perseverance Mars rover on Aug. 2, 2023, the 871st Martian day, or sol, of the mission. The image was taken a day before the rotorcraft's 54th flight.",
+    "legenda_pt": "Foto real do helicóptero Ingenuity no solo de Marte, feita pela câmera Mastcam-Z do jipe Perseverance em 2 de agosto de 2023, o sol (dia marciano) 871 da missão, um dia antes do 54º voo. A versão tem cores realçadas, que exageram diferenças sutis de tonalidade. Com 1,8 quilo, o Ingenuity fez 72 voos até janeiro de 2024 e é o precedente que a equipe do MAGGIE invoca.",
+    "alt": "Pequeno helicóptero de dois rotores sobrepostos e quatro pernas finas, pousado num chão marciano plano, coberto de areia e pedriscos.",
+    "credito": "Crédito: NASA/JPL-Caltech/ASU/MSSS (2023) · imagem da NASA, uso livre com crédito"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Gráfico da página “Methane Measurements by NASA's Curiosity in Mars' Gale Crater” (NASA, 2014)",
+    "pagina": 1,
+    "legenda_original": "This graphic shows tenfold spiking in the abundance of methane in the Martian atmosphere surrounding NASA's Curiosity Mars rover, as detected by a series of measurements made with the Tunable Laser Spectrometer instrument in the rover's Sample Analysis at Mars laboratory suite.",
+    "legenda_pt": "Gráfico das medições de metano feitas pelo espectrômetro a laser TLS, do laboratório SAM do jipe Curiosity, na cratera Gale, entre agosto de 2012 e setembro de 2014 (sóis 1 a 750 da missão). Cada quadrado preto é uma medição, com sua barra de incerteza. Num trecho curto, a concentração subiu dez vezes, para uma média de cerca de 7 partes por bilhão em volume (ppbv), contra 0,7 ppbv antes e depois. Localizar a fonte desses sinais é uma das quatro investigações propostas para o MAGGIE.",
+    "alt": "Gráfico de abundância de metano em partes por bilhão contra o sol da missão, de 0 a cerca de 750, com quadrados pretos e barras de erro, faixas verdes e dois blocos verdes altos onde os valores sobem até perto de 10.",
+    "credito": "Crédito: NASA/JPL-Caltech (2014) · imagem da NASA, uso livre com crédito"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "PIA26045, mapa do projeto SWIM (NASA, 2023)",
+    "pagina": 1,
+    "legenda_original": "The blue areas on this map of Mars are regions where NASA missions have detected subsurface water ice (from the equator to 60 degrees north latitude). Scientists can use the map – part of the Subsurface Water Ice Mapping project – to decide where the first astronauts to set foot on the Red Planet should land.",
+    "legenda_pt": "Mapa do projeto SWIM, de mapeamento do gelo de água subterrâneo, divulgado pela NASA em 2023. Em azul, as regiões de Marte, do equador a 60 graus de latitude norte, onde missões da agência detectaram gelo de água no subsolo; em cinza, o relevo, com os grandes vulcões da região de Tharsis. Mapear esse gelo em alta resolução nas latitudes médias, onde ele foi visto de órbita, é outra investigação da missão de referência do MAGGIE.",
+    "alt": "Mapa em relevo cinza de uma faixa de Marte, com grandes áreas azul-claras na metade de cima, alguns círculos coloridos e triângulos brancos, vulcões arredondados em destaque mais abaixo e um grande sistema de cânions no canto inferior direito.",
+    "credito": "Crédito: NASA/JPL-Caltech/Planetary Science Institute (2023) · imagem da NASA, uso livre com crédito"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Pôster vencedor do NASA Space Tech Art Challenge (NASA, 2024)",
+    "pagina": 1,
+    "legenda_original": "An illustration created by Luis Rivera Hernandez depicting his interpretation of the Mars Aerial and Ground Global Intelligent Explorer (MAGGIE), a novel aerospace concept study led by Ge-Cheng Zha with Coflow Jet, LLC",
+    "legenda_pt": "Pôster de Luis Rivera Hernandez, um dos nove vencedores do concurso NASA Space Tech Art Challenge, de 2024, em que artistas criaram imagens de tecnologias estudadas pelo programa NIAC. É a interpretação do artista para o MAGGIE, em cores chapadas, e não um desenho da equipe. No pôster, o avião de duas asas e muitas hélices sobrevoa uma planície marciana, com montanhas e o Sol ao fundo.",
+    "alt": "Ilustração vertical em cores chapadas: céu amarelo-claro com um Sol pálido, montanhas bege e planície vermelha; no centro, visto de cima, um avião de duas asas azul-escuras com hélices brancas, e sua sombra no chão.",
+    "credito": "Crédito: Luis Rivera Hernandez/NASA Space Tech Art Challenge (2024) · reprodução para fins jornalísticos"
+  }
 ]

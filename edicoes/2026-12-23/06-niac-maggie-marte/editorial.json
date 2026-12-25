@@ -1,8 +1,8 @@
 {
   "cartola": "MARTE · NIAC",
-  "titulo": "Como voaria o MAGGIE, o avião solar de 14 metros proposto para cruzar Marte",
+  "titulo": "Como voaria o MAGGIE, o avião solar com 14 metros de envergadura proposto para cruzar Marte",
   "linha_fina": "Conceito da Fase II do NIAC aposta numa asa grossa com jato soprado para voar no ar rarefeito e, por enquanto, existe só no computador",
-  "chamada_redes": "✈️ Um avião solar de 14 metros, de decolagem vertical, que voaria mais de 40 mil km num ano marciano.\n🌬️ O MAGGIE ainda só existe no computador. Veja como uma asa com jato soprado enfrentaria um ar cem vezes mais rarefeito.\n🔭 Na mira estão o metano, o gelo, o magnetismo antigo e o céu de Marte.\n#Marte #Mars #NASA #NIAC #Astrobiologia",
+  "chamada_redes": "✈️ Um avião solar com 14 m de envergadura e decolagem vertical voaria mais de 40 mil km num ano marciano.\n🌬️ O MAGGIE ainda só existe no computador. Veja como uma asa com jato soprado enfrentaria um ar cem vezes mais rarefeito.\n🔭 Na mira estão o metano, o gelo, o magnetismo antigo e o céu de Marte.\n#Marte #Mars #NASA #NIAC #Astrobiologia",
   "tags_blog": [
     "MAGGIE",
     "MARTE",
@@ -35,7 +35,7 @@
     "ASTROBIOLOGIA",
     "EXPLORAÇÃO DE MARTE"
   ],
-  "estimativa_palavras": 6283,
+  "estimativa_palavras": 6285,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -71,7 +71,7 @@
     {
       "titulo": "NASA, NIAC 2026 Selections",
       "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/niac-2026-selections/",
-      "papel": "regras e valores das fases do NIAC em 2026"
+      "papel": "lista oficial das seleções de 2026 do NIAC, com o MAGGIE na Fase II e a Coflow Jet Aerospace Inc., de Cutler Bay, na Flórida"
     },
     {
       "titulo": "NASA, NASA Announces New Awards for 11 Innovative Aerospace Concepts (18 de dezembro de 2026)",
@@ -146,7 +146,7 @@
     {
       "titulo": "NASA Science Photojournal, PIA25968: Perseverance Checks Out Ingenuity",
       "url": "https://science.nasa.gov/photojournal/perseverance-checks-out-ingenuity/",
-      "papel": "imagem e legenda do Ingenuity em Valinor Hills"
+      "papel": "foto do Ingenuity feita pelo Perseverance em 2 de agosto de 2023, um dia antes do 54º voo (Figure A, de cores realçadas), e crédito da imagem"
     },
     {
       "titulo": "NASA, Methane Measurements by NASA's Curiosity in Mars' Gale Crater (2014)",
