@@ -125,6 +125,18 @@ Médio:
    - menção ao índice SEPHI 2.0 (p. 12);
    - a frase "Observational confidence, dynamo likelihood, and habitability require separate evidence" (p. 8).
 9. Versão conferida: arXiv:2612.27503v1 (única versão no registro), PDF de 47 páginas. Nenhum endereço foi recusado nesta etapa; iopscience.iop.org e www.pnas.org não foram usados.
+10. Contexto externo acrescentado pela revisão de texto, depois da checagem (não está na fonte). Foi conferido na auditoria final contra conhecimento de referência, sem busca na web, com grau de confiança alto. Numeração da versão final:
+   - P5: ímã de geladeira com “alguns milhares” de microteslas junto à face (valor típico de referência, da ordem de 5 militeslas);
+   - P25: ar ao nível do mar com uns 100 mil pascals;
+   - P30: 1 bar “praticamente” igual a essa pressão;
+   - P46: ciclo de atividade de 11 anos do Sol;
+   - P10: estrela G8 “da mesma classe do Sol” e kelvin como graus acima do zero absoluto;
+   - P11: anã ultrafria definida como “as anãs vermelhas menores e mais frias”; é uma simplificação, porque a categoria também abrange anãs marrons, que a matéria não cita;
+   - explicações curtas de mini-Netuno (P12), da origem da barreira induzida de Vênus (P7), de magnésio-wüstita e piroxênios (P19), de equação de estado e ferro férrico (P42), de intemperismo de silicatos e fotossíntese oxigênica (P44) e de Python (P45).
+11. Atualização do item 5, na numeração da versão final:
+   - a caracterização da amostra (antigo P12, hoje P12) passou a “Os nove formam uma seleção, sem valor de levantamento estatístico”; continua caracterização da reportagem;
+   - a avaliação sobre o que o trabalho acrescenta (antigo P45, hoje P46) passou a vir marcada no texto: “Na leitura da reportagem”;
+   - a inferência sobre onde pode estar o erro de L0 (antigo P15, hoje P16) ganhou “Em tese”.
 
 ## 5. Contas refeitas
 
@@ -155,3 +167,85 @@ Médio:
 - fig04 (página 20). Inteira, com os quatro painéis e a barra de cor. A legenda confere: margem a 1,10 raio com a linha tracejada em 1; mapas das frações nos seis limites, do amarelo (todos) ao azul-escuro (nenhum); calotas abertas do dipolo ideal; queda da fração com o limite para Proxima b e TRAPPIST-1. Marcador depois do P34 (calotas), antes do P35 (mapas de cor): posição correta.
 - fig05 (página 21). Inteira, com os dois painéis, a legenda de símbolos e a nota de rodapé da figura. A legenda confere: seis combinações a dois raios, com barras de Clopper–Pearson; caso C1/F1 com o dipolo a 100%, 30% e 10%, e só Kepler-442b acima de zero a 10%. Marcador depois do P37 (troca de lei a dois raios), antes do P38 (amplitude do dipolo) e do P39 (barras de erro): posição correta.
 - Créditos: os cinco usam "Crédito: Hart (2026), preprint sem revisão por pares, arXiv:2612.27503 · CC BY-NC-ND 4.0", conforme a ficha. Nenhuma legenda cita figura ou tabela pelo número do artigo. As cinco imagens foram renderizadas inteiras do PDF, sem separar painéis, e a imagem de destaque do post de origem não foi usada. Nenhuma alteração em figuras.json.
+
+## 7. Rodadas finais
+
+Auditoria final feita em 25 de dezembro de 2026, depois da revisão de texto. Base da conferência: o PDF integral do preprint arXiv:2612.27503v1 e o texto extraído dele.
+
+### Numeração e contagens
+
+- Os números de parágrafo (P N) e as contagens das seções 1 a 6 vêm da versão conferida na checagem: 6.252 palavras, 47 parágrafos e 5 figuras.
+- A revisão de texto dividiu o antigo P13, o dos grupos de comparação, em dois: o novo P13 trata de tau Ceti, e o novo P14, de Kepler-11 e do Sistema Solar.
+- Do antigo P14 em diante, some 1 para achar o parágrafo na versão final (o antigo P47 virou o P48).
+- Os itens 10 e 11 da seção 4 e esta seção usam a numeração final.
+
+### O que a revisão de texto mudou e a conferência dessas frases
+
+- Alcance da revisão: mexeu em 45 dos 47 parágrafos, em 72 trechos. Só o antigo P34 (calotas, hoje P35) e o antigo P46 (PREM e SWMF, hoje P47) ficaram intactos.
+- Tipo das mudanças: frases longas divididas, “cerca de” trocado por “uns”, “perto de” ou “aproximadamente”, ordem de alguns elementos invertida e explicações curtas para o leitor leigo.
+- Volume: a matéria passou de 6.252 para 6.655 palavras e de 47 para 48 parágrafos, todos abaixo do teto de 185 palavras do validador (o maior, o P32, tem 164).
+- Método: comparei com a fonte cada trecho alterado que contém número, unidade, nome, data, citação, relação de causa ou grau de certeza.
+- Números: nenhum número mudou de valor.
+- Reordenações conferidas, pares mantidos:
+  - P16: razões de ferro de 1,338, 1,079 e 1,261 para HD 219134 c, Kepler-442b e 55 Cancri e (Tabela 4b);
+  - P23: raios do núcleo de 3.406 para 2.608 km em TRAPPIST-1e e de 7.580 para 5.793 km em 55 Cancri e (Tabela 5a);
+  - P36: a frase dos limites de TRAPPIST-1 (1,05, 1,25 e 1,50 raio), que mudou de parágrafo, continua presa à versão de partida (p. 9).
+- Arredondamentos que mudaram de forma e continuam certos:
+  - “12,7 vezes”, sem o “cerca de”: 2 elevado a 11/3 dá 12,70;
+  - “quase 12 vezes”: a conta dá 11,95;
+  - “perto de 46%”: a conta dá 46,4%.
+- Frases novas ou reescritas que conferem com a fonte:
+  - P9: “balizam até que ponto a química da estrela permite deduzir, de forma direta, a composição do planeta” traduz melhor “guardrails on how directly stellar abundances can be used to infer overall planetary composition” (p. 2) do que a versão anterior;
+  - P14: “Esses cinco corpos ficam fora dos sorteios” corresponde a “Solar System controls are unsampled” (p. 8);
+  - P22: “sem dar mais peso a uma que a outra e sem esgotar as possibilidades” corresponde a “unweighted, nonexhaustive cases” (p. 8);
+  - P30: “A conta deixa de fora a coroa de oxigênio quente” corresponde a “excludes extended coronae” e a “beneath the extended hot-O corona” (p. 8 e 9);
+  - P34: a definição do percentil 16 está correta;
+  - P38: “permite isolar o tamanho do núcleo das diferenças de amostragem” corresponde a “P2 also varies CMF, so its comparison with C1 mixes the effects of core size and sampling” (p. 11);
+  - P41: “entre os percentis 16 e 84” corresponde a “16th–84th percentile width” (p. 9).
+- Grau de certeza:
+  - P4: “nenhum deles diz se há ar ou água nesses mundos” mantém a cautela de “nada dizem sobre ar, oceanos ou vida”;
+  - P16: “Em tese” deixa clara a hipótese;
+  - P46: a avaliação da reportagem passou a vir marcada no texto.
+- Três trechos mudaram de sentido na revisão e foram corrigidos:
+  1. P10. A divisão da frase fez o “lhe” de “O catálogo de exoplanetas da NASA lhe atribui temperatura de equilíbrio de 1.958 kelvins” apontar para a estrela, que tem 5.172 K. A temperatura de equilíbrio é a do planeta. Ficou: “O catálogo de exoplanetas da NASA atribui ao planeta temperatura de equilíbrio de 1.958 kelvins”.
+  2. P25. A frase inserida sobre o ar ao nível do mar (uns 100 mil pascals) ficou entre a pressão de referência do vento, de 2 nanopascals, e “O autor multiplica esse valor por um peso”. Com isso, “esse valor” passou a apontar para a pressão do ar. Ficou: “O autor multiplica os 2 nanopascals por um peso”. A conta descrita é a diluição pelo inverso do quadrado da distância, com pesos por tipo de estrela (p. 8).
+  3. P32. A revisão trocou “uma nota do artigo avisa que a fração” por “uma das notas avisa que a liberação”, aplicando à liberação nos seis limites uma nota que trata de outra fração: a dos sorteios com a magnetopausa acima da superfície (notas da Tabela 5b, p. 37). Ficou: “uma nota do artigo avisa que uma fração desse tipo, a dos sorteios com a magnetopausa acima da superfície, “não é uma probabilidade de sobrevivência atmosférica ou de habitabilidade””. A ideia geral, de que liberação não é sobrevivência nem habitabilidade, está no resumo e nas conclusões (p. 1 e 12).
+- Contexto externo: o que a revisão acrescentou está no item 10 da seção 4.
+- Figuras e editorial: a revisão mexeu nas cinco legendas, num texto alternativo (fig02) e na linha fina de editorial.json. Nenhuma mudança alterou o sentido. A linha fina trocou “vê a magnetopausa recuar” por “põe a magnetopausa mais perto do solo”; agora diz o certo, porque a magnetopausa se aproxima da superfície.
+
+### Auditoria da postagem curta e do kit
+
+- O que foi conferido:
+  - cada número, nome, data e citação de post-blog.md e de kit.json, contra a matéria e a fonte: título SEO, alternativos, linha fina, meta-descrição, manchete e parágrafos do meta-texto, chamada e briefing;
+  - números: 40% a 52% para 17% a 20%; 63% a 66%; 56,74 para 21,17 e 25,57 para 9,60 microteslas; 66,1% para 26,4% e 55,1% para 17,3%; 79,6% para 39,5%; 9,67% para 0,135% (27 sorteios); 99,93% para 99,30%; 16,9%; 0,4% para 2,3%; 34,1% contra 99,5%; 4,2 anos-luz; umas 117 mil vezes; 46%; 20.000 sorteios; 16 de dezembro de 2026. Todos batem.
+- Também conferido:
+  - as duas citações da postagem são traduções fiéis do resumo (p. 1);
+  - o estágio está certo: preprint sem revisão por pares, enviado em 16 de dezembro, sem “publicado”;
+  - o link do “Saiba mais” é o DOI de fonte.json;
+  - a palavra-chave “escudo magnético” está no título SEO, na meta-descrição e no lide, e as quatro secundárias estão no texto;
+  - nenhuma frase apresenta simulação como observação, e não há “descobriu” nem “comprovou”;
+  - os termos técnicos vêm explicados na primeira vez;
+  - o briefing aponta os parágrafos certos (antes dos parágrafos 1, 8 e 13).
+- Correções:
+  1. post-blog.md, sexto parágrafo: “o núcleo pedia mais metal do que o planeta inteiro teria” → “mais ferro”. A grandeza é o ferro do núcleo comparado ao ferro total do planeta; a matéria recebeu a mesma correção na checagem (item 2).
+  2. kit.json, primeiro título alternativo: aspas retas em 'ímã' → curvas, ‘ímã’.
+  3. kit.json, segundo título alternativo: tinha 79 caracteres, acima do teto de 75 do prompt 03. Ficou “Núcleos menores deixam nove exoplanetas mais expostos ao vento em simulação” (75).
+  4. kit.json, meta-descrição: “quando a simulação conserva o ferro do núcleo” → “quando a simulação fecha a conta do ferro”. O que se conserva é o ferro do planeta; o do núcleo é justamente o que diminui.
+
+### Metadados
+
+- tags_blog (editorial.json) e tags_maiusculas (kit.json): idênticas, 30 itens, todos em maiúsculas, sem repetição.
+- seo.contagem_palavras e seo.contagem_paragrafos (826 e 18): iguais aos números do validador.
+- estimativa_palavras: 6.655 → 6.669, contagem do validador depois das correções desta auditoria.
+- fonte.json: tem veiculo_curto (“arXiv · preprint”) e licenca_curta, ambos publicáveis.
+- Créditos das cinco figuras: trazem autor, ano, estágio, identificador e licença.
+- Nenhuma legenda, nem a matéria, nem a postagem cita figura ou tabela pelo número do artigo.
+- Nenhum caminho de máquina nem anotação de trabalho nos arquivos da pasta, incluindo os metadados das imagens PNG.
+
+### Alterado por último
+
+- As três correções da matéria, a da postagem e as três do kit foram feitas nesta auditoria e conferidas contra a fonte pelo próprio auditor, sem uma segunda leitura independente. O mesmo vale para a regravação de estimativa_palavras.
+- A postagem curta e o kit foram escritos depois da checagem; esta auditoria foi a primeira conferência dos dois.
+- Nada mais mudou depois disso.
+
+Estado final: reportagem com 6.669 palavras, 48 parágrafos e 5 figuras; corpo da postagem com 826 palavras e 18 parágrafos; 847 palavras ao todo, somando o intertítulo (5), a linha da revista (13) e o “Saiba mais” (3), dentro do teto de 850; os seis validadores (fonte, figuras, materia, editorial, kit e post) deram APROVADO, com 0 erro e 0 aviso cada.

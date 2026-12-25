@@ -40,7 +40,7 @@ Nesse cenário, o limiar de contato exige ao menos uma civilização comunicativ
 
 Tudo isso é teoria, calculada numa Galáxia uniforme e estática e divulgada num preprint, ainda sem a avaliação de outros especialistas. O arcabouço oferece “uma possível interpretação do paradoxo de Fermi, e não uma solução para ele”, escreveu Tsumura no artigo, e as observações atuais pouco restringem η.
 
-Os três artigos seguintes da série já trocam a Galáxia de brinquedo por versões mais realistas, com zonas habitáveis galácticas, o tempo de viagem dos sinais e civilizações de vidas diferentes, enquanto os radiotelescópios do SETI seguem à escuta.
+Os três artigos seguintes da série já trocam a Galáxia de brinquedo por versões mais realistas, com regiões mais favoráveis à vida, o tempo de viagem dos sinais e civilizações de vidas diferentes, enquanto os radiotelescópios do SETI seguem à escuta.
 
 O estudo foi submetido à revista Acta Astronautica e está disponível no arXiv, ainda sem revisão por pares.
 

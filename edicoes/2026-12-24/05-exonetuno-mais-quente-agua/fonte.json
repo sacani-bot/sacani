@@ -82,5 +82,5 @@
   "n_paginas": 22,
   "n_figuras": 15,
   "dados": "MAST, doi:10.17909/qc4j-tp93",
-  "observacoes": "Versão v1 enviada ao arXiv em 18 de dezembro de 2026; o campo Comments do arXiv diz 'Accepted at AJ. 22 Pages, 15 Figures'. A versão da revista ainda não tem DOI, volume nem páginas; o campo doi fica vazio e doi_arxiv é o DOI do próprio arXiv. Artigo-irmão com os mesmos dados do Webb: Ashtari et al. (2026), The Astronomical Journal 171, 215, doi:10.3847/1538-3881/ae4494."
+  "observacoes": "Versão v1 enviada ao arXiv em 18 de dezembro de 2026; o campo Comments do arXiv diz “Accepted at AJ. 22 Pages, 15 Figures”. A versão da revista ainda não tem DOI, volume nem páginas; o campo doi fica vazio e doi_arxiv é o DOI do próprio arXiv. Artigo-irmão com os mesmos dados do Webb: Ashtari et al. (2026), The Astronomical Journal 171, 215, doi:10.3847/1538-3881/ae4494."
 }

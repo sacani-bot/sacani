@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "HD 102272",
+    "EXOPLANETAS",
+    "EXOPLANETS",
+    "GIGANTE VERMELHA",
+    "VELOCIDADE RADIAL",
+    "EFEITO DOPPLER",
+    "PLANETA GIGANTE",
+    "JÚPITER QUENTE",
+    "CANDIDATO A PLANETA",
+    "MASSA MÍNIMA",
+    "HARPS",
+    "HARPS-N",
+    "TELESCÓPIO HOBBY-EBERLY",
+    "OBSERVATÓRIO EUROPEU DO SUL",
+    "LA SILLA",
+    "TAPAS",
+    "ATIVIDADE ESTELAR",
+    "OSCILAÇÕES NÃO RADIAIS",
+    "EFEITO ZEEMAN",
+    "PROCESSO GAUSSIANO",
+    "PERIODOGRAMA",
+    "ESTABILIDADE ORBITAL",
+    "EVOLUÇÃO ESTELAR",
+    "ALEKSANDER WOLSZCZAN",
+    "ANDRZEJ NIEDZIELSKI",
+    "UNIVERSIDADE NICOLAU COPÉRNICO",
+    "PENN STATE",
+    "ASTRONOMY AND ASTROPHYSICS",
+    "ASTRONOMIA",
+    "ASTROFÍSICA"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Em quase 15 anos de medidas, a gigante vermelha HD 102272 foi e voltou sempre no mesmo compasso de 128 dias, e o principal suspeito é um planeta gigante.",
+    "manchete": "🚨 GIGANTE VERMELHA BALANÇA A CADA 128 DIAS, E UM PLANETA GIGANTE É O PRINCIPAL SUSPEITO 🚨",
+    "paragrafos": [
+      "🪐 O vídeo mostra como uma equipe de instituições da Polônia, dos Estados Unidos e da Espanha reanalisou 82 medidas, de 2004 a 2019, e manteve um planeta de pelo menos 4,52 massas de Júpiter como explicação mais provável.",
+      "🔬 O vídeo mostra como a equipe testou se manchas e pulsações da própria estrela poderiam imitar o puxão de um planeta, e por que a hipótese planetária saiu desses testes como a mais provável, ainda sem confirmação.",
+      "🌌 O vídeo mostra ainda que o segundo planeta sugerido em 2009 foi excluído e que surgiu no lugar dele um candidato com órbita de cerca de cinco anos, apoiado por uma evidência que os próprios autores chamam de fraca."
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#GiganteVermelha",
+      "#VelocidadeRadial",
+      "#HD102272",
+      "#HARPS",
+      "#Astronomia",
+      "#Astrofísica",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Gigante vermelha tem 'metrônomo' de 128 dias, e um planeta é o suspeito",
+    "alternativos": [
+      "Planeta é a melhor explicação para o vaivém de uma gigante vermelha",
+      "Gigante vermelha balança a cada 128 dias, e planeta é a melhor explicação"
+    ],
+    "linha_fina": "Reanálise de quase 15 anos de medidas mantém um planeta de pelo menos 4,52 massas de Júpiter como a explicação mais provável, exclui o segundo planeta sugerido em 2009 e aponta um candidato ainda fraco.",
+    "meta_descricao": "Gigante vermelha HD 102272 oscila a cada 128 dias. Artigo aceito na Astronomy & Astrophysics vê num planeta gigante a explicação mais provável.",
+    "slug": "gigante-vermelha-hd-102272-planeta-128-dias",
+    "palavra_chave": "gigante vermelha",
+    "secundarias": [
+      "HD 102272",
+      "velocidade radial",
+      "atividade estelar",
+      "exoplanetas"
+    ],
+    "contagem_palavras": 818,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma enorme estrela alaranjada e inchada, com a superfície granulada por grandes células de convecção, ocupa o lado esquerdo de um céu escuro, enquanto um gigante gasoso de faixas acastanhadas, iluminado de lado por ela, aparece em primeiro plano à direita, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, o disco de uma estrela gigante alaranjada visto de perto, com uma metade levemente azulada e a outra levemente avermelhada, sugerindo regiões da superfície que se aproximam e se afastam numa pulsação, ao lado de uma faixa de espectro com linhas escuras, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 12"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, vista de longe de um sistema planetário sobre fundo estrelado, com a estrela gigante alaranjada no centro, um gigante gasoso numa órbita próxima e bem marcada e, muito mais longe, um segundo planeta menor, tênue e translúcido, como hipótese ainda incerta, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}
