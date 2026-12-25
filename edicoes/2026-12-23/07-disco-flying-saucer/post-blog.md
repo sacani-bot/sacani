@@ -8,9 +8,9 @@ O Flying Saucer fica na nuvem escura L1688, de Rho Ophiuchi, na direção de Ofi
 
 No centro há uma estrela T Tauri, jovem e de baixa massa, com 3.900 kelvins na superfície, contra quase 5.800 do Sol, e cerca de 0,6 massa solar. Inclinado perto de 88 graus, o disco mostra sua estrutura vertical projetada direto no céu, como um bolo visto de lado.
 
-Os sete autores são liderados por Parashmoni Kashyap e Liton Majumdar, do Instituto Nacional de Educação e Pesquisa Científica (NISER), na Índia, com colegas da Universidade de Bordeaux, na França, e do Laboratório de Propulsão a Jato, nos EUA. O artigo chegou ao arXiv em 20 de dezembro.
+Parashmoni Kashyap e Liton Majumdar, do Instituto Nacional de Educação e Pesquisa Científica (NISER), na Índia, lideram os sete autores, com colegas da Universidade de Bordeaux, na França, e do Laboratório de Propulsão a Jato, nos EUA. O artigo chegou ao arXiv, repositório aberto, em 20 de dezembro.
 
-A equipe não fez observações novas. Usou dados já publicados do ALMA (Grande Conjunto Milimétrico e Submilimétrico do Atacama), radiotelescópio de 66 antenas no Chile, e a tomografia molecular, técnica que mapeia em distância à estrela e em altura a emissão de sete moléculas, em nove linhas espectrais.
+A equipe não fez observações novas. Usou dados já publicados do ALMA (Grande Conjunto Milimétrico e Submilimétrico do Atacama), radiotelescópio de 66 antenas no Chile, e a tomografia molecular, técnica que mapeia em distância à estrela e altura sete moléculas, em nove linhas espectrais, frequências em que brilham.
 
 Funciona como olhar do chão uma pista de atletismo, com os corredores sobrepostos. Se cada raia tem seu ritmo, o cronômetro diz onde corre cada atleta. No disco, o gás perto da estrela gira mais rápido, e o cronômetro é o efeito Doppler, desvio na frequência da luz.
 
@@ -20,13 +20,13 @@ A equipe encadeou três programas. O DRive descreve o disco e refaz os mapas, o 
 
 O modelo favorece uma poeira muito assentada, como num globo de neve recém-sacudido, em que os flocos grandes descem e a purpurina flutua. São 99,75% da massa de poeira em grãos de até 1 milímetro, junto ao plano central, até 190 unidades astronômicas (ua); o gás vai a 300 ua.
 
-O ajuste pede 1,2 × 10⁻⁴ massa solar de poeira, umas 40 Terras, e 1,8 × 10⁻³ massa solar de gás, perto de 1,9 Júpiter. A razão gás-poeira fica perto de 15, contra 100 no meio interestelar, talvez porque a radiação tenha evaporado gás da superfície, sugerem os autores.
+O ajuste pede 1,2 × 10⁻⁴ massa solar de poeira e 1,8 × 10⁻³ de gás, umas 40 Terras e 1,9 Júpiter, pelas contas da reportagem. A razão gás-poeira beira 15, contra 100 no meio interestelar, talvez porque a radiação tenha evaporado gás da superfície, sugerem os autores.
 
 ## Uma fronteira química na borda da poeira
 
 O modelo reproduz a química em andares. No porão, o plano central gelado, fica o cianeto de deutério (DCN), com pico perto de 100 ua. No andar do meio, numa altura de uns 20% da distância à estrela, brilham cianeto de hidrogênio (HCN), radical cianeto (CN) e monossulfeto de carbono (CS).
 
-O íon diazenílio deuterado (N₂D⁺) traça o gás frio e sem monóxido de carbono (CO) mais longe, perto de 200 ua. O deutério, hidrogênio pesado, se acumula em moléculas no frio, e mais ainda onde o CO, que destrói os íons que o carregam, congelou nos grãos.
+O íon diazenílio deuterado (N₂D⁺) traça o gás frio pobre em monóxido de carbono (CO) mais longe, perto de 200 ua. O deutério, hidrogênio pesado, se acumula em moléculas no frio, e mais ainda onde o CO, que destrói os íons que o carregam, congelou nos grãos.
 
 [IMAGEM 3]
 

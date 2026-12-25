@@ -12,7 +12,7 @@ O responsável é Ge-Cheng Zha, da Coflow Jet Aerospace, empresa da Flórida que
 
 A equipe descreve um avião compacto, de asa fixa, elétrico, com 153 quilos e envergadura quase igual à largura de uma quadra de basquete. O ano marciano dura 687 dias terrestres, e os mais de 40 mil quilômetros dariam perto de 1,9 volta no planeta pelo equador, pelas contas da reportagem.
 
-O obstáculo é o ar, que junto ao solo marciano tem 1% da densidade do terrestre. Para se sustentar nele, um avião precisa voar rápido ou ter asas enormes. Velocidade gasta energia, e lá o Sol entrega cerca de metade da que chega à Terra, segundo a NASA.
+O obstáculo é o ar, que na superfície marciana tem 1% da densidade do terrestre. Para se sustentar nele, um avião comum precisaria voar rápido ou ter asas enormes. Velocidade gasta energia, e lá o Sol entrega cerca de metade da que chega à Terra, segundo a NASA.
 
 [IMAGEM 2]
 
@@ -40,6 +40,6 @@ A equipe invoca o precedente do Ingenuity, helicóptero de 1,8 quilo que em 2021
 
 Ainda não se sabe se as peças funcionam juntas. Cada uma foi desenhada em separado, e “falta ao sistema integração e acoplamento como um todo coeso”, admite a equipe. A Fase II prevê simular em 3D o avião inteiro, inclusive a transição entre pairar e voar para a frente.
 
-Agora a equipe de Zha vai juntar as peças num avião inteiro, ainda no computador, para saber se essa asa grossa um dia trocará a tela pelo céu de Marte.
+A equipe de Zha vai juntar as peças num avião inteiro, ainda no computador, para saber se essa asa grossa poderia um dia trocar a tela pelo céu de Marte.
 
 Saiba mais: https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/

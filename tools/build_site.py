@@ -1044,8 +1044,9 @@ def rotulo_edicao(ed, cfg, materias):
     return data
 
 
-def pauta_capa(ed, cfg, n):
-    """Parágrafo da seção "pauta" da capa: de onde vieram as matérias da edição."""
+def pauta_capa(ed, cfg, n, materias=()):
+    """Parágrafo da seção "pauta" da capa: de onde vieram as matérias da edição. Sem resumo no X, a frase cita também,
+    com a quantidade, os posts de outros dias que o editor pôs na edição (data do endereço /AAAA/MM/DD/ em url_astrobiology)."""
     tipo = tipo_edicao(cfg)
     if tipo == "avulsa":
         fonte = str(cfg.get("fonte_editor") or "").strip().rstrip(".")
@@ -1062,7 +1063,10 @@ def pauta_capa(ed, cfg, n):
     pauta_url = cfg.get("pauta_url", "")
     if pauta_url and host_de(pauta_url) not in ("x.com", "twitter.com"):
         # sem resumo único no X: o editor mandou os links das matérias do dia, e pauta_url é o arquivo do dia do site
-        return (f'<p>Pauta do dia: as matérias publicadas pelo <a href="{esc(pauta_url)}">Astrobiology.com</a> em {data_extenso(ed[:10])}, '
+        dias = [re.search(r"astrobiology\.com/(\d{4})/(\d{2})/(\d{2})/", str(m.fonte.get("url_astrobiology") or "")) for m in materias]
+        outros = ["-".join(x.groups()) for x in dias if x and "-".join(x.groups()) != ed[:10]]
+        extra = "".join(f" e {NUMEROS.get(outros.count(d), str(outros.count(d)))} de {data_extenso(d)}" for d in sorted(set(outros)))
+        return (f'<p>Pauta do dia: as matérias publicadas pelo <a href="{esc(pauta_url)}">Astrobiology.com</a> em {data_extenso(ed[:10])}{extra}, '
                 'com os links enviados pelo editor do Space Today. Cada matéria foi escrita a partir da fonte original (artigo científico, '
                 'comunicado, notícia institucional ou relato de campo), citada ao pé da respectiva newsletter, com DOI ou identificador do arXiv quando há artigo.</p>')
     return (f'<p>Pauta do dia: o resumo publicado pelo <a href="{esc(pauta_url)}">@astrobiology no X</a> em {data_extenso(ed[:10])}, '
@@ -1164,7 +1168,7 @@ def render_capa(ed, materias, prefixo, edicoes, cfg, unico=False, anteriores=(),
         outras = '<p class="outras">Edições anteriores: ' + " · ".join(f'<a href="{esc(u)}">{esc(r)}</a>' for d, u, r in anteriores) + "</p>"
     if len(edicoes) > 1 and not unico:
         outras = '<p class="outras">Outras edições: ' + " · ".join(f'<a href="{u}">{esc(r)}</a>' for d, u, r in edicoes if d != ed) + "</p>"
-    pauta = pauta_capa(ed, cfg, parte.total if parte else n)
+    pauta = pauta_capa(ed, cfg, parte.total if parte else n, [x for g in parte.grupos for x in g] if parte else materias)
     tag = "div" if unico else "main"
     leitor = "" if unico else f"""<div id="leitor" role="dialog" aria-modal="true" aria-labelledby="leitor-titulo">
   <div class="topo"><span id="leitor-titulo"></span><button class="botao vazado" id="leitor-fechar" type="button">{"Voltar à capa" if len(materias) == 1 else "Voltar à edição"}</button></div>

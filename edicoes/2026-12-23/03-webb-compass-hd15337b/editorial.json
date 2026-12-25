@@ -1,8 +1,8 @@
 {
   "cartola": "EXOPLANETAS · JAMES WEBB",
-  "titulo": "Espectro plano do James Webb deixa três cenários para a superterra quente HD 15337 b",
+  "titulo": "Espectro plano do James Webb e modelos deixam três cenários para a superterra quente HD 15337 b",
   "linha_fina": "Último alvo do programa COMPASS não mostra sinal de gás, e a análise exclui que o planeta guarde hoje uma atmosfera leve, rica em hidrogênio",
-  "chamada_redes": "🔭 O James Webb observou a superterra HD 15337 b, a 146 anos-luz, e encontrou um espectro plano, sem sinal de gás.\n🪐 Dados e modelos deixam três cenários para esse mundo escaldante: envelope primordial pesado, mundo de vapor ou rocha nua.\n#JamesWebb #Exoplanetas #SuperEarth #Astronomia",
+  "chamada_redes": "🔭 O James Webb observou a superterra HD 15337 b, a 146 anos-luz, e encontrou um espectro plano, sem sinal de gás.\n🪐 Dados e modelos deixam três cenários para esse mundo escaldante: resto de gás primordial rico em elementos pesados, ar pesado exalado do interior ou rocha nua.\n#JamesWebb #Exoplanetas #SuperEarth #Astronomia",
   "tags_blog": [
     "JAMES WEBB",
     "JWST",
@@ -35,7 +35,7 @@
     "DIÓXIDO DE CARBONO",
     "ASTRONOMIA"
   ],
-  "estimativa_palavras": 6211,
+  "estimativa_palavras": 6218,
   "nivel_tecnico": "Avançado",
   "fontes": [
     {
@@ -51,7 +51,7 @@
     {
       "titulo": "NASA Exoplanet Archive: sistema HD 15337 (tabela composta e parâmetros de cada trabalho)",
       "url": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%2015337",
-      "papel": "distância da estrela (44,8 parsecs), ano, método e instalação da descoberta (trânsito, satélite TESS) e tipo espectral, dados que não estão no artigo"
+      "papel": "distância da estrela (44,8 parsecs), método e instalação da descoberta (trânsito, satélite TESS), dados que não estão no artigo, além do ano da descoberta e do tipo espectral, que o artigo também dá"
     },
     {
       "titulo": "Astrobiology.com (23 de dezembro de 2026). JWST COMPASS: NIRSpec/G395H Observations Of Super-Earth HD 15337 b",

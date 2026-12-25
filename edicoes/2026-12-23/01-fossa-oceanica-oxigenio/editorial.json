@@ -35,7 +35,7 @@
     "NOVA ZELÂNDIA",
     "ASTROBIOLOGIA"
   ],
-  "estimativa_palavras": 5584,
+  "estimativa_palavras": 5597,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -74,12 +74,12 @@
       "papel": "contexto: o DAP projetado para 11 km, montado em torno de uma roseta de CTD Sea-Bird"
     },
     {
-      "titulo": "Ebser et al. (2018), 39Ar dating with small samples provides new key constraints on ocean ventilation, Nature Communications 9, 5046 (CC BY 4.0)",
+      "titulo": "Ebser et al. (2018), ³⁹Ar dating with small samples provides new key constraints on ocean ventilation, Nature Communications 9, 5046 (CC BY 4.0)",
       "url": "https://doi.org/10.1038/s41467-018-07465-7",
       "papel": "explicação do método: ventilação, argônio-39 (meia-vida, raridade, tamanho das amostras) e limitações do carbono-14"
     },
     {
-      "titulo": "Cho et al. (2022), Tracing the depth-dependent changes in organic carbon and nutrient fluxes using high-resolution 228Ra profiles in the upper East Sea (Japan Sea), Frontiers in Marine Science 9 (CC BY 4.0)",
+      "titulo": "Cho et al. (2022), Tracing the depth-dependent changes in organic carbon and nutrient fluxes using high-resolution ²²⁸Ra profiles in the upper East Sea (Japan Sea), Frontiers in Marine Science 9 (CC BY 4.0)",
       "url": "https://doi.org/10.3389/fmars.2022.987315",
       "papel": "explicação do método: meias-vidas do carbono-14 e do rádio, origem do rádio no oceano, difusividade turbulenta e uso da idade da água para estimar o consumo de oxigênio"
     },

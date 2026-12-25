@@ -1,8 +1,13 @@
 {
   "titulo_original": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
   "titulo_astrobiology": "NIAC 2026: Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-  "autores": ["Ge-Cheng Zha"],
-  "instituicoes": ["Coflow Jet Aerospace Inc. (Cutler Bay, Flórida)", "NASA, programa NIAC"],
+  "autores": [
+    "Ge-Cheng Zha"
+  ],
+  "instituicoes": [
+    "Coflow Jet Aerospace Inc. (Cutler Bay, Flórida)",
+    "NASA, programa NIAC"
+  ],
   "veiculo": "NASA, programa NIAC (resumo do projeto da Fase II, texto institucional), republicado pelo Astrobiology.com",
   "veiculo_curto": "NASA · projeto do NIAC",
   "ano": 2026,

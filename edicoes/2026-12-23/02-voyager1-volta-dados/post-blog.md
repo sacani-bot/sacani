@@ -18,7 +18,7 @@ A telemetria, os dados de engenharia sobre a saúde da nave, voltou em 8 de deze
 
 Registros de um episódio parecido, de 45 anos atrás, ajudaram a guiar o conserto, e o mesmo boletim dá o ano, 1981. A nave ficou num modo que só transmitia telemetria até a equipe confiar que ela podia voltar com segurança à ciência.
 
-Pelas contas da reportagem, foram 24 dias sem dado nenhum e 35 sem ciência. Na pane anterior, iniciada também num 14 de novembro, em 2023, um chip de memória do FDS falhou, e a telemetria só voltou em 20 de abril de 2024, cinco meses depois.
+Pelas contas da reportagem, foram 24 dias sem dado nenhum e 35 sem ciência. Na pane de 2023, iniciada também num 14 de novembro, um chip de memória do FDS falhou, e a telemetria só voltou em 20 de abril de 2024, cinco meses depois.
 
 ## O que falta acertar
 

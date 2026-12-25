@@ -2,7 +2,7 @@
   "cartola": "LUAS GELADAS · OCEANOS",
   "titulo": "Redemoinhos nos oceanos de Encélado e Titã levariam calor ao equador e não sustentariam o gelo polar mais fino",
   "linha_fina": "Teoria e simulações indicam quando a convecção vence os turbilhões; em Europa, a virada viria com só 10 a 20 metros de diferença no gelo",
-  "chamada_redes": "🌊 Sob o gelo de Encélado e Titã, redemoinhos parecidos com os ciclones da Terra levariam calor ao equador, onde a casca é mais grossa.\n🧊 Preprint no arXiv calcula quando a convecção vence; em Europa, o limiar seria de só 10 a 20 metros de diferença no gelo.\n#LuasGeladas #Encélado #IcyMoons #Astrobiology",
+  "chamada_redes": "🌊 Sob o gelo de Encélado e Titã, redemoinhos parecidos com os ciclones da Terra levariam calor ao equador, onde a casca parece mais grossa.\n🧊 Preprint no arXiv calcula quando a convecção vence; em Europa, o limiar seria de só 10 a 20 metros de diferença no gelo.\n#LuasGeladas #Encélado #IcyMoons #Astrobiology",
   "tags_blog": [
     "ENCÉLADO",
     "TITÃ",
@@ -72,6 +72,11 @@
       "titulo": "Space Today (21 de dezembro de 2026). ESA avalia retirar os dois sobrevoos de Europa da sonda Juice por causa da radiação de Júpiter",
       "url": "https://claude.ai/artifact/6ApkcMpKEiaMhzJNA7Zvwi",
       "papel": "reportagem anterior da newsletter, consultada para as datas de lançamento e de chegada da Juice e para não atribuir à sonda observações de Europa que estão em revisão"
+    },
+    {
+      "titulo": "Space Today (19 de dezembro de 2026). Metanimina em Titã: estudo publicado mede a molécula prebiótica e expõe falhas dos modelos com raios cósmicos",
+      "url": "https://claude.ai/artifact/S1EvSd5JKxggyf9hmeY1XW",
+      "papel": "reportagem anterior da newsletter, consultada para o prenome de Flavio Petricca, primeiro autor do estudo da Nature (2025) que contesta o oceano global de Titã, citado no artigo só como Petricca, F."
     }
   ]
 }

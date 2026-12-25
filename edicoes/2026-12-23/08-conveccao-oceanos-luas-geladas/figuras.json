@@ -1,112 +1,112 @@
 [
- {
-  "id": "fig01",
-  "arquivo": "imagens/fig01.png",
-  "rotulo_original": "Figure 1",
-  "pagina": 6,
-  "legenda_original": "Figure 1. Schematic of the regime transition. Blue lines represent isopycnals, green loops represent schematic baroclinic eddy motions along isopycnals, thin red arrows represent the meridional and vertical components of the baroclinic eddy buoyancy flux, and thick red arrows denote the prescribed bottom buoyancy flux. See text for details.",
-  "legenda_pt": "Esquema da troca de regime. No alto de cada painel, a flutuação da água junto ao gelo conforme a latitude; embaixo, um corte do oceano, com as superfícies de densidade constante em azul-escuro, os turbilhões baroclínicos em laços verdes, os componentes vertical e norte–sul do fluxo levado por eles nas setas vermelhas finas e o calor do fundo na seta vermelha grossa. À esquerda, com grande diferença de espessura do gelo ou pouco aquecimento, as superfícies são inclinadas e os turbilhões levam o calor para cima. À direita, com contraste pequeno ou aquecimento forte, elas ficam bem mais íngremes, o sobe e desce de que os turbilhões precisariam passa da profundidade do oceano (laço tracejado), e eles já não bastam.",
-  "alt": "Diagrama em dois painéis lado a lado. Em cada um, no alto, um gráfico com uma reta em subida, mais inclinada à esquerda e quase plana à direita; embaixo, um retângulo azul-claro cortado por linhas diagonais azul-escuras, com laços verdes alongados ao longo delas, setas vermelhas finas e uma seta vermelha grossa em degradê apontando para cima.",
-  "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
-  "fonte_imagem": "figura vetorial renderizada a 300 dpi a partir da página 6 do PDF do arXiv (v1), sem a legenda"
- },
- {
-  "id": "fig02",
-  "arquivo": "imagens/fig02.png",
-  "rotulo_original": "Figure 2",
-  "pagina": 6,
-  "legenda_original": "Figure 2. Vertical isopycnal displacement. The horizontal axis shows the scaling B_bot^(3/5) β^(1/5) |∂_y b|^(−1), and the vertical axis shows the diagnostic from simulations for the RMS vertical isopycnal displacement, D_e. Circles indicate baroclinic-eddy-dominated simulations in Kang (2023), with the black line indicating the prediction with the fitted prefactor, k_D ≈ 5.1. Stars show the six baroclinic-eddy-dominated simulations in this study, including sensitivity tests. See Appendix B for the detailed diagnostic method.",
-  "legenda_pt": "Teste de um ingrediente da teoria: o quanto as superfícies de densidade constante sobem e descem dentro do oceano (eixo vertical, em quilômetros) contra o valor previsto pela combinação de aquecimento do fundo, rotação e contraste de flutuação na superfície (eixo horizontal), ambos em escala logarítmica. Os círculos são simulações de Kang (2023), usadas para ajustar a reta preta; as estrelas são as seis simulações de Zeng e Jansen dominadas por turbilhões, inclusive as de aquecimento reduzido (0,1 B) e a de ajuste convectivo (CA). Elas seguem a tendência, um pouco acima da reta.",
-  "alt": "Gráfico de dispersão com eixos logarítmicos: círculos pretos, estrelas pretas com rótulos como 150 m, 50 m e CA e uma reta preta em diagonal ascendente; as estrelas ficam em geral acima da reta.",
-  "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
-  "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 6, sem alterações além do aparo das margens brancas"
- },
- {
-  "id": "fig03",
-  "arquivo": "imagens/fig03.png",
-  "rotulo_original": "Figure 3",
-  "pagina": 9,
-  "legenda_original": "Figure 3. Simulation setup. Panels (a)-(c) show the vertical gravity profile, the bottom heat flux profile, and the surface freezing point (relative to −3.94 °C), respectively. Panel (c) corresponds to the simulation with ΔH_ice = 150 m. For other simulations, the amplitude of the freezing point variation is scaled in proportion to ΔH_ice. In panels (b) and (c), the gray shading indicates the region outside the tangent cylinder.",
-  "legenda_pt": "As condições impostas ao oceano simulado. À esquerda, a gravidade, de cerca de 1,31 m/s² no topo do oceano (raio de 1.550 km) a cerca de 1,43 m/s² no fundo (1.430 km). No meio, o calor que entra pelo fundo, de cerca de 0,16 W/m² no equador a cerca de 0,26 W/m² perto dos polos. À direita, o ponto de congelamento da água sob o gelo, relativo a −3,94 °C, no caso de 150 m de diferença de espessura: mais baixo no equador, onde o gelo é mais grosso. A faixa cinza marca a região fora do cilindro tangente.",
-  "alt": "Três gráficos de linha azul lado a lado: o primeiro, uma linha descendente quase reta de raio contra gravidade; o segundo e o terceiro, curvas em forma de U contra a latitude, de −80 a 80 graus, com uma faixa cinza vertical no centro.",
-  "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
-  "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 9, sem alterações além do aparo das margens brancas"
- },
- {
-  "id": "fig04",
-  "arquivo": "imagens/fig04.png",
-  "rotulo_original": "Figure 4",
-  "pagina": 10,
-  "legenda_original": "Figure 4. Meridional heat transport and stratification. From left to right, the five columns correspond to simulations with ΔH_ice = 150, 50, 15, 1.5, and 0 m, respectively. Panels (a) show the vertically integrated meridional heat transport. Red, blue, purple, and black lines represent the transport by resolved eddies, parameterized slantwise convection, the combined contribution from background diffusion and mean circulation, and total transport, respectively (see Appendix D1 for details). Note that the resolved eddy contribution may include resolved convection and therefore cannot be attributed entirely to baroclinic eddies where the stratification is unstable. Gray shading indicates regions outside the tangent cylinder. Panels (b) show the zonal-mean temperature T, with gray dashed lines indicating the tangent cylinder. The magenta box indicates regions shown in Fig. 5. Panels (c) show the stability measure, (∂b/∂z) sin θ, where z denotes the direction along the rotation axis. Positive and negative values indicate stable and unstable stratification along the rotation axis, respectively. Black lines mark the zero contours. This criterion applies in the low-Rossby-number regime relevant to convection in icy moon oceans and differs from the conventional radial stability criterion, N² ≡ ∂b/∂r. Regions outside the tangent cylinder are masked in (c) because the stability criterion for slantwise convection may not apply there (Zeng & Jansen, 2025).",
-  "legenda_pt": "As cinco simulações principais, da maior diferença de espessura do gelo (150 m, à esquerda) à nula (0 m, à direita). Na linha de cima, o calor levado na direção norte–sul, em gigawatts: vermelho para os turbilhões resolvidos, azul para a convecção oblíqua parametrizada, magenta para a soma da circulação média com a difusão de fundo, preto para o total; valores positivos indicam transporte para o norte. No meio, a temperatura média. Embaixo, a estabilidade ao longo do eixo de rotação, vermelho para estável e azul para instável, com a fração estável anotada (de 96,2% a 1,2%). Da esquerda para a direita, o transporte rumo ao equador dá lugar ao transporte rumo aos polos.",
-  "alt": "Painel de 15 gráficos em três linhas e cinco colunas: na primeira linha, curvas preta, azul, vermelha e magenta contra a latitude; na segunda, mapas de cor em vermelho e azul com linhas de contorno pretas e retângulos tracejados em magenta; na terceira, mapas de cor com uma região cinza em forma de V no centro e porcentagens anotadas no alto.",
-  "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
-  "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 10, sem alterações além do aparo das margens brancas"
- },
- {
-  "id": "fig05",
-  "arquivo": "imagens/fig05.png",
-  "rotulo_original": "Figure 5",
-  "pagina": 11,
-  "legenda_original": "Figure 5. Heat flux and isopycnal slopes. Shading and black contours show the zonal-mean, time-averaged temperature. Gray contours mark ∂b/∂z sin θ = 0, i.e., boundaries between stable and unstable stratification. Contour labels in (a)–(c) give the isopycnal slope s at mid-depth (r = 1490 km), and green arrows show the total heat flux. The aspect ratio of the plots represents the realistic aspect ratio at mid-depth of the ocean.",
-  "legenda_pt": "Recorte das latitudes médias, de cerca de 33° a 60°, nas cinco simulações, de 150 m (no alto) a 0 m (embaixo). A cor e os contornos pretos mostram a temperatura; os números, nos três primeiros painéis, são a inclinação das superfícies de densidade constante a meia profundidade; as setas verdes, o fluxo total de calor; as linhas cinza, as fronteiras entre água estável e instável. Nos casos de 150 e 50 m, as setas acompanham as superfícies inclinadas, como prevê a teoria dos turbilhões; nos de 1,5 e 0 m, apontam para cima e atravessam as superfícies de densidade, marca da convecção.",
-  "alt": "Cinco mapas de cor horizontais empilhados, azuis à esquerda e vermelhos à direita, com contornos pretos ondulados, setas verdes e pequenos rótulos numéricos em caixas brancas; nos dois primeiros as setas apontam para a esquerda e para cima, nos dois últimos apontam quase na vertical e os contornos ficam horizontais.",
-  "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
-  "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 11, sem alterações além do aparo das margens brancas"
- },
- {
-  "id": "fig06",
-  "arquivo": "imagens/fig06.png",
-  "rotulo_original": "Figure 6",
-  "pagina": 14,
-  "legenda_original": "Figure 6. Ocean heat transport regimes for different icy moons. The horizontal axis shows the critical equator-to-pole ice thickness contrast ΔH_ice,c predicted by Equation 11. The vertical axis shows the equator-to-pole ice shell thickness contrast, ΔH_ice, from simulations or inferred from observational constraints for icy moons. The black one-to-one line marks the estimated transition between the baroclinic-eddy-dominated regime above the line and the slantwise-convection-dominated regime below it. Shaded rectangles indicate the parameter ranges considered for each moon. The horizontal ranges are calculated using the planetary parameters listed in Table 1. The vertical ranges are based on observationally constrained models: Enceladus from Hemingway and Mittal (2019); Europa from Nimmo et al. (2007); Titan from Soderlund et al. (2020); and Ganymede spans the full plotted vertical range because no observational constraint on its equator-to-pole thickness contrast is adopted (cf. Sections 1 and 4 for details). Markers denote simulation results. Marker shapes distinguish the simulations: stars for this study, circles for Kang (2023), and squares for Kvorka and Čadek (2024). Marker colors indicate the fraction of the ocean volume within the tangent cylinder that is stably stratified along the rotation axis. Red and blue indicate baroclinic-eddy-dominated and slantwise-convection-dominated regimes, respectively, with white indicating the 50% threshold between the two regimes. For clarity, markers for sensitivity experiments that share the same coordinates as their corresponding control experiments are slightly offset and plotted behind the control markers. The simulations with ΔH_ice = 0 m are not shown on the logarithmic vertical axis. Slantwise convection dominates heat transport in these simulations, consistent with the theoretical prediction.",
-  "legenda_pt": "O mapa dos regimes. No eixo horizontal, a diferença crítica de espessura do gelo entre equador e polo prevista pela lei de escala; no vertical, a diferença inferida das observações ou imposta nas simulações, ambas em metros e em escala logarítmica. Acima da diagonal dominam os turbilhões baroclínicos; abaixo, a convecção oblíqua. Os retângulos são as faixas de Encélado, Titã, Europa e Ganimedes, esta sem limite observacional. Estrelas, círculos e quadrados são simulações deste trabalho, de Kang (2023) e de Kvorka e Čadek (2024), em vermelho quando a maior parte da água é estável e em azul quando não é.",
-  "alt": "Gráfico log-log com uma diagonal preta, retângulos semitransparentes rotulados Enceladus, Titan, Europa e Ganymede, estrelas, círculos e quadrados coloridos de vermelho a azul, os textos Baroclinic Eddies Dominated acima e Slantwise Convection Dominated abaixo da diagonal e uma barra de cor à direita.",
-  "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
-  "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 14, sem alterações além do aparo das margens brancas"
- },
- {
-  "id": "fig07",
-  "arquivo": "imagens/fig07.png",
-  "rotulo_original": "Figure B1",
-  "pagina": 20,
-  "legenda_original": "Figure B1. Eddy size at mid-latitudes and mid-depth. Color shading shows the temperature anomaly from the zonal mean (T_e), and arrows show the horizontal velocity. From left to right, the meridional eddy sizes diagnosed from EKE are labeled in the upper-left corner, corresponding to latitude at this radius (r = 1490 km) as 5.62°, 4.46°, 3.54°, 3.00°, and 3.08°.",
-  "legenda_pt": "Retrato dos redemoinhos a meia profundidade (raio de 1.490 km), entre 35° e 50° de latitude, nas cinco simulações, de 150 m (à esquerda) a 0 m (à direita). As cores mostram o quanto a água está mais quente (vermelho) ou mais fria (azul) que a média da mesma latitude, e as setas, a velocidade horizontal, com seta de referência de 3 milímetros por segundo nos três primeiros painéis e de 2 nos dois últimos. O tamanho típico anotado em cada painel cai de 146 km para cerca de 80 km: com turbilhões dominando, as estruturas são largas; com convecção, ficam estreitas e alongadas.",
-  "alt": "Cinco mapas de cor estreitos lado a lado, salpicados de manchas vermelhas e azuis com setas pretas; as manchas são grandes e arredondadas à esquerda e finas e alongadas na vertical à direita.",
-  "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
-  "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 20, sem alterações além do aparo das margens brancas"
- },
- {
-  "id": "fig08",
-  "arquivo": "imagens/fig08.png",
-  "rotulo_original": "Figure C1",
-  "pagina": 21,
-  "legenda_original": "Figure C1. Sensitivity test with decreased B_bot. The same as Fig. 4, but with B_bot reduced by a factor of 10, and with a coarser resolution of 0.5° in the horizontal direction. From left to right, the four columns correspond to ΔH_ice = 150, 50, 15, and 1.5 m, respectively. Here, we combine the heat transport by the mean circulation and resolved eddies into the total advective contribution.",
-  "legenda_pt": "Teste de sensibilidade com o calor do fundo dez vezes menor e grade mais grossa, de 0,5°, para diferenças de espessura de 150, 50, 15 e 1,5 m. As linhas repetem o formato do conjunto principal: transporte de calor norte–sul (vermelho para o transporte pelo movimento da água, azul para a convecção parametrizada, magenta para a difusão, preto para o total), temperatura média e estabilidade ao longo do eixo de rotação. Com menos aquecimento, o caso de 15 m fica majoritariamente estável (64,3%), do lado dos turbilhões, e só o de 1,5 m (29,9%) cai no regime da convecção.",
-  "alt": "Painel de 12 gráficos em três linhas e quatro colunas: curvas preta, vermelha, azul e magenta na primeira linha; mapas de cor em vermelho e azul com contornos pretos na segunda; mapas de cor com uma região cinza em forma de V e porcentagens anotadas na terceira.",
-  "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
-  "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 21, sem alterações além do aparo das margens brancas"
- },
- {
-  "id": "fig09",
-  "arquivo": "imagens/fig09.png",
-  "rotulo_original": "Figure C2",
-  "pagina": 21,
-  "legenda_original": "Figure C2. Sensitivity test with a different convection scheme. The same as Fig. 4, but with the “convective adjustment” (CA) scheme, and a coarser resolution of 0.5° in the horizontal direction. Here, we combine the heat transport by the mean circulation and resolved eddies into the total advective contribution.",
-  "legenda_pt": "O mesmo tipo de painel, agora com o esquema tradicional de ajuste convectivo (CA) no lugar da parametrização da convecção oblíqua, grade de 0,5° e diferenças de espessura de 50, 15 e 1,5 m. A classificação pela estabilidade não muda: 79,9% de água estável no caso de 50 m (turbilhões), 40,1% e 14,1% nos de 15 e 1,5 m (convecção). Mas o transporte de calor norte–sul, nas curvas vermelhas, segue rumo ao equador em todos os casos, porque esse esquema não reproduz o transporte da convecção em direção aos polos.",
-  "alt": "Painel de nove gráficos em três linhas e três colunas: curvas vermelhas contra a latitude na primeira linha; mapas de cor em vermelho e azul com contornos pretos na segunda; mapas de cor com uma região cinza em forma de V e porcentagens anotadas na terceira.",
-  "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
-  "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 21, sem alterações além do aparo das margens brancas"
- },
- {
-  "id": "fig10",
-  "arquivo": "imagens/fig10.png",
-  "rotulo_original": "Figure D1",
-  "pagina": 24,
-  "legenda_original": "Figure D1. Thermal wind balance in the simulations. From top to bottom, the rows correspond to simulations with ΔH_ice = 150, 50, 15, 1.5, and 0 m, respectively. The first column shows the zonal-mean zonal velocity u. The color scale is saturated outside the tangent cylinder to better illustrate the mid-latitude jets. The second column shows the diagnosed shear along the rotational axis, ∂u/∂z. The third column shows the thermal wind prediction, −(1/2Ωr)(∂b/∂θ). The fourth column shows the diagnosed shear minus the predicted shear. All shear values are normalized by 2Ω to represent shear-based Rossby numbers. Black dashed lines indicate the tangent cylinder.",
-  "legenda_pt": "Teste do equilíbrio de vento térmico, a relação entre a mudança das correntes ao longo do eixo de rotação e a variação de flutuação com a latitude. Cada linha é uma simulação, de 150 m (no alto) a 0 m (embaixo). As colunas trazem a corrente leste–oeste média, o cisalhamento medido, o previsto pela relação e a diferença entre os dois; os três últimos vêm divididos por duas vezes a taxa de rotação. Nos casos dominados por turbilhões, medido e previsto quase coincidem; com convecção, o cisalhamento enfraquece, ganha variações de pequena escala e se afasta da previsão. As maiores diferenças aparecem entre as linhas tracejadas, na faixa equatorial que fica fora do cilindro tangente, e perto dos polos.",
-  "alt": "Grade de 20 mapas de cor em cinco linhas e quatro colunas, em vermelho e azul, com uma curva tracejada preta em forma de V no centro de cada mapa; a quarta coluna é quase toda branca nas linhas de cima e mostra um V colorido nas de baixo.",
-  "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
-  "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 24, sem alterações além do aparo das margens brancas"
- }
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 6,
+    "legenda_original": "Figure 1. Schematic of the regime transition. Blue lines represent isopycnals, green loops represent schematic baroclinic eddy motions along isopycnals, thin red arrows represent the meridional and vertical components of the baroclinic eddy buoyancy flux, and thick red arrows denote the prescribed bottom buoyancy flux. See text for details.",
+    "legenda_pt": "Esquema da troca de regime. No alto de cada painel, a flutuação da água junto ao gelo conforme a latitude; embaixo, um corte do oceano, com as superfícies de densidade constante em azul-escuro, os turbilhões baroclínicos em laços verdes, os componentes vertical e norte–sul do fluxo levado por eles nas setas vermelhas finas e o calor do fundo na seta vermelha grossa. À esquerda, com grande diferença de espessura do gelo ou pouco aquecimento, as superfícies são inclinadas e os turbilhões levam o calor para cima. À direita, com contraste pequeno ou aquecimento forte, elas ficam bem mais íngremes, o sobe e desce de que os turbilhões precisariam passa da profundidade do oceano (laço tracejado), e eles já não bastam.",
+    "alt": "Diagrama em dois painéis lado a lado. Em cada um, no alto, um gráfico com uma reta em subida, mais inclinada à esquerda e quase plana à direita; embaixo, um retângulo azul-claro cortado por linhas diagonais azul-escuras, com laços verdes alongados ao longo delas, setas vermelhas finas e uma seta vermelha grossa em degradê apontando para cima.",
+    "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
+    "fonte_imagem": "figura vetorial renderizada a 300 dpi a partir da página 6 do PDF do arXiv (v1), sem a legenda"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 6,
+    "legenda_original": "Figure 2. Vertical isopycnal displacement. The horizontal axis shows the scaling B_bot^(3/5) β^(1/5) |∂_y b|^(−1), and the vertical axis shows the diagnostic from simulations for the RMS vertical isopycnal displacement, D_e. Circles indicate baroclinic-eddy-dominated simulations in Kang (2023), with the black line indicating the prediction with the fitted prefactor, k_D ≈ 5.1. Stars show the six baroclinic-eddy-dominated simulations in this study, including sensitivity tests. See Appendix B for the detailed diagnostic method.",
+    "legenda_pt": "Teste de um ingrediente da teoria: o quanto as superfícies de densidade constante sobem e descem dentro do oceano (eixo vertical, em quilômetros) contra o valor previsto pela combinação de aquecimento do fundo, rotação e contraste de flutuação na superfície (eixo horizontal), ambos em escala logarítmica. Os círculos são simulações de Kang (2023), usadas para ajustar a reta preta; as estrelas são as seis simulações de Zeng e Jansen dominadas por turbilhões, inclusive as de aquecimento reduzido (0,1 B) e a de ajuste convectivo (CA). Elas seguem a tendência, um pouco acima da reta.",
+    "alt": "Gráfico de dispersão com eixos logarítmicos: círculos pretos, estrelas pretas com rótulos como 150 m, 50 m e CA e uma reta preta em diagonal ascendente; as estrelas ficam em geral acima da reta.",
+    "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
+    "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 6, sem alterações além do aparo das margens brancas"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 9,
+    "legenda_original": "Figure 3. Simulation setup. Panels (a)-(c) show the vertical gravity profile, the bottom heat flux profile, and the surface freezing point (relative to −3.94 °C), respectively. Panel (c) corresponds to the simulation with ΔH_ice = 150 m. For other simulations, the amplitude of the freezing point variation is scaled in proportion to ΔH_ice. In panels (b) and (c), the gray shading indicates the region outside the tangent cylinder.",
+    "legenda_pt": "As condições impostas ao oceano simulado. À esquerda, a gravidade, de cerca de 1,31 m/s² no topo do oceano (raio de 1.550 km) a cerca de 1,43 m/s² no fundo (1.430 km). No meio, o calor que entra pelo fundo, de cerca de 0,16 W/m² no equador a cerca de 0,26 W/m² perto dos polos. À direita, o ponto de congelamento da água sob o gelo, relativo a −3,94 °C, no caso de 150 m de diferença de espessura: mais baixo no equador, onde o gelo é mais grosso. A faixa cinza marca a região fora do cilindro tangente.",
+    "alt": "Três gráficos de linha azul lado a lado: o primeiro, uma linha descendente quase reta de raio contra gravidade; o segundo e o terceiro, curvas em forma de U contra a latitude, de −80 a 80 graus, com uma faixa cinza vertical no centro.",
+    "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
+    "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 9, sem alterações além do aparo das margens brancas"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 10,
+    "legenda_original": "Figure 4. Meridional heat transport and stratification. From left to right, the five columns correspond to simulations with ΔH_ice = 150, 50, 15, 1.5, and 0 m, respectively. Panels (a) show the vertically integrated meridional heat transport. Red, blue, purple, and black lines represent the transport by resolved eddies, parameterized slantwise convection, the combined contribution from background diffusion and mean circulation, and total transport, respectively (see Appendix D1 for details). Note that the resolved eddy contribution may include resolved convection and therefore cannot be attributed entirely to baroclinic eddies where the stratification is unstable. Gray shading indicates regions outside the tangent cylinder. Panels (b) show the zonal-mean temperature T, with gray dashed lines indicating the tangent cylinder. The magenta box indicates regions shown in Fig. 5. Panels (c) show the stability measure, (∂b/∂z) sin θ, where z denotes the direction along the rotation axis. Positive and negative values indicate stable and unstable stratification along the rotation axis, respectively. Black lines mark the zero contours. This criterion applies in the low-Rossby-number regime relevant to convection in icy moon oceans and differs from the conventional radial stability criterion, N² ≡ ∂b/∂r. Regions outside the tangent cylinder are masked in (c) because the stability criterion for slantwise convection may not apply there (Zeng & Jansen, 2025).",
+    "legenda_pt": "As cinco simulações principais, da maior diferença de espessura do gelo (150 m, à esquerda) à nula (0 m, à direita). Na linha de cima, o calor levado na direção norte–sul, em gigawatts: vermelho para os turbilhões resolvidos, azul para a convecção oblíqua parametrizada, magenta para a soma da circulação média com a difusão de fundo, preto para o total; valores positivos indicam transporte para o norte. No meio, a temperatura média. Embaixo, a estabilidade ao longo do eixo de rotação, vermelho para estável e azul para instável, com a fração estável anotada (de 96,2% a 1,2%). Da esquerda para a direita, o transporte rumo ao equador dá lugar ao transporte rumo aos polos.",
+    "alt": "Painel de 15 gráficos em três linhas e cinco colunas: na primeira linha, curvas preta, azul, vermelha e magenta contra a latitude; na segunda, mapas de cor em vermelho e azul com linhas de contorno pretas e retângulos tracejados em magenta; na terceira, mapas de cor com uma região cinza em forma de V no centro e porcentagens anotadas no alto.",
+    "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
+    "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 10, sem alterações além do aparo das margens brancas"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 11,
+    "legenda_original": "Figure 5. Heat flux and isopycnal slopes. Shading and black contours show the zonal-mean, time-averaged temperature. Gray contours mark ∂b/∂z sin θ = 0, i.e., boundaries between stable and unstable stratification. Contour labels in (a)–(c) give the isopycnal slope s at mid-depth (r = 1490 km), and green arrows show the total heat flux. The aspect ratio of the plots represents the realistic aspect ratio at mid-depth of the ocean.",
+    "legenda_pt": "Recorte das latitudes médias, de cerca de 33° a 60°, nas cinco simulações, de 150 m (no alto) a 0 m (embaixo). A cor e os contornos pretos mostram a temperatura; os números, nos três primeiros painéis, são a inclinação das superfícies de densidade constante a meia profundidade; as setas verdes, o fluxo total de calor; as linhas cinza, as fronteiras entre água estável e instável. Nos casos de 150 e 50 m, as setas acompanham as superfícies inclinadas, como prevê a teoria dos turbilhões; nos de 1,5 e 0 m, apontam para cima e atravessam as superfícies de densidade, marca da convecção.",
+    "alt": "Cinco mapas de cor horizontais empilhados, com contornos pretos ondulados e setas verdes; os três primeiros vão do azul, à esquerda, ao vermelho, à direita, e têm pequenos rótulos numéricos em caixas brancas, e os dois últimos são azuis em cima e vermelhos embaixo. Nos dois primeiros as setas apontam para a esquerda e para cima, nos dois últimos apontam quase na vertical e os contornos ficam horizontais.",
+    "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
+    "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 11, sem alterações além do aparo das margens brancas"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 14,
+    "legenda_original": "Figure 6. Ocean heat transport regimes for different icy moons. The horizontal axis shows the critical equator-to-pole ice thickness contrast ΔH_ice,c predicted by Equation 11. The vertical axis shows the equator-to-pole ice shell thickness contrast, ΔH_ice, from simulations or inferred from observational constraints for icy moons. The black one-to-one line marks the estimated transition between the baroclinic-eddy-dominated regime above the line and the slantwise-convection-dominated regime below it. Shaded rectangles indicate the parameter ranges considered for each moon. The horizontal ranges are calculated using the planetary parameters listed in Table 1. The vertical ranges are based on observationally constrained models: Enceladus from Hemingway and Mittal (2019); Europa from Nimmo et al. (2007); Titan from Soderlund et al. (2020); and Ganymede spans the full plotted vertical range because no observational constraint on its equator-to-pole thickness contrast is adopted (cf. Sections 1 and 4 for details). Markers denote simulation results. Marker shapes distinguish the simulations: stars for this study, circles for Kang (2023), and squares for Kvorka and Čadek (2024). Marker colors indicate the fraction of the ocean volume within the tangent cylinder that is stably stratified along the rotation axis. Red and blue indicate baroclinic-eddy-dominated and slantwise-convection-dominated regimes, respectively, with white indicating the 50% threshold between the two regimes. For clarity, markers for sensitivity experiments that share the same coordinates as their corresponding control experiments are slightly offset and plotted behind the control markers. The simulations with ΔH_ice = 0 m are not shown on the logarithmic vertical axis. Slantwise convection dominates heat transport in these simulations, consistent with the theoretical prediction.",
+    "legenda_pt": "O mapa dos regimes. No eixo horizontal, a diferença crítica de espessura do gelo entre equador e polo prevista pela lei de escala; no vertical, a diferença inferida das observações ou imposta nas simulações, ambas em metros e em escala logarítmica. Acima da diagonal dominam os turbilhões baroclínicos; abaixo, a convecção oblíqua. Os retângulos são as faixas de Encélado, Titã, Europa e Ganimedes, esta sem limite observacional. Estrelas, círculos e quadrados são simulações deste trabalho, de Kang (2023) e de Kvorka e Čadek (2024), em vermelho quando a maior parte da água é estável e em azul quando não é.",
+    "alt": "Gráfico log-log com uma diagonal preta, retângulos semitransparentes rotulados Enceladus, Titan, Europa e Ganymede, estrelas, círculos e quadrados coloridos de vermelho a azul, os textos Baroclinic Eddies Dominated acima e Slantwise Convection Dominated abaixo da diagonal e uma barra de cor à direita.",
+    "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
+    "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 14, sem alterações além do aparo das margens brancas"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure B1",
+    "pagina": 20,
+    "legenda_original": "Figure B1. Eddy size at mid-latitudes and mid-depth. Color shading shows the temperature anomaly from the zonal mean (T_e), and arrows show the horizontal velocity. From left to right, the meridional eddy sizes diagnosed from EKE are labeled in the upper-left corner, corresponding to latitude at this radius (r = 1490 km) as 5.62°, 4.46°, 3.54°, 3.00°, and 3.08°.",
+    "legenda_pt": "Retrato dos redemoinhos a meia profundidade (raio de 1.490 km), entre 35° e 50° de latitude, nas cinco simulações, de 150 m (à esquerda) a 0 m (à direita). As cores mostram o quanto a água está mais quente (vermelho) ou mais fria (azul) que a média da mesma latitude, e as setas, a velocidade horizontal, com seta de referência de 3 milímetros por segundo nos três primeiros painéis e de 2 nos dois últimos. O tamanho típico anotado em cada painel cai de 146 km para cerca de 80 km: com turbilhões dominando, as estruturas são largas; com convecção, ficam estreitas e alongadas.",
+    "alt": "Cinco mapas de cor estreitos lado a lado, salpicados de manchas vermelhas e azuis com setas pretas; as manchas são grandes e arredondadas à esquerda e finas e alongadas na vertical à direita.",
+    "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
+    "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 20, sem alterações além do aparo das margens brancas"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure C1",
+    "pagina": 21,
+    "legenda_original": "Figure C1. Sensitivity test with decreased B_bot. The same as Fig. 4, but with B_bot reduced by a factor of 10, and with a coarser resolution of 0.5° in the horizontal direction. From left to right, the four columns correspond to ΔH_ice = 150, 50, 15, and 1.5 m, respectively. Here, we combine the heat transport by the mean circulation and resolved eddies into the total advective contribution.",
+    "legenda_pt": "Teste de sensibilidade com o calor do fundo dez vezes menor e grade mais grossa, de 0,5°, para diferenças de espessura de 150, 50, 15 e 1,5 m. As linhas repetem o formato do conjunto principal: transporte de calor norte–sul (vermelho para o transporte pelo movimento da água, azul para a convecção parametrizada, magenta para a difusão, preto para o total), temperatura média e estabilidade ao longo do eixo de rotação. Com menos aquecimento, o caso de 15 m fica majoritariamente estável (64,3%), do lado dos turbilhões, e só o de 1,5 m (29,9%) cai no regime da convecção.",
+    "alt": "Painel de 12 gráficos em três linhas e quatro colunas: curvas preta, vermelha, azul e magenta na primeira linha; mapas de cor em vermelho e azul com contornos pretos na segunda; mapas de cor com uma região cinza em forma de V e porcentagens anotadas na terceira.",
+    "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
+    "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 21, sem alterações além do aparo das margens brancas"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure C2",
+    "pagina": 21,
+    "legenda_original": "Figure C2. Sensitivity test with a different convection scheme. The same as Fig. 4, but with the “convective adjustment” (CA) scheme, and a coarser resolution of 0.5° in the horizontal direction. Here, we combine the heat transport by the mean circulation and resolved eddies into the total advective contribution.",
+    "legenda_pt": "O mesmo tipo de painel, agora com o esquema tradicional de ajuste convectivo (CA) no lugar da parametrização da convecção oblíqua, grade de 0,5° e diferenças de espessura de 50, 15 e 1,5 m. A classificação pela estabilidade não muda: 79,9% de água estável no caso de 50 m (turbilhões), 40,1% e 14,1% nos de 15 e 1,5 m (convecção). Mas o transporte de calor norte–sul, nas curvas vermelhas, segue rumo ao equador em todos os casos, porque esse esquema não reproduz o transporte da convecção em direção aos polos.",
+    "alt": "Painel de nove gráficos em três linhas e três colunas: curvas vermelhas contra a latitude na primeira linha; mapas de cor em vermelho e azul com contornos pretos na segunda; mapas de cor com uma região cinza em forma de V e porcentagens anotadas na terceira.",
+    "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
+    "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 21, sem alterações além do aparo das margens brancas"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure D1",
+    "pagina": 24,
+    "legenda_original": "Figure D1. Thermal wind balance in the simulations. From top to bottom, the rows correspond to simulations with ΔH_ice = 150, 50, 15, 1.5, and 0 m, respectively. The first column shows the zonal-mean zonal velocity u. The color scale is saturated outside the tangent cylinder to better illustrate the mid-latitude jets. The second column shows the diagnosed shear along the rotational axis, ∂u/∂z. The third column shows the thermal wind prediction, −(1/2Ωr)(∂b/∂θ). The fourth column shows the diagnosed shear minus the predicted shear. All shear values are normalized by 2Ω to represent shear-based Rossby numbers. Black dashed lines indicate the tangent cylinder.",
+    "legenda_pt": "Teste do equilíbrio de vento térmico, a relação entre a mudança das correntes ao longo do eixo de rotação e a variação de flutuação com a latitude. Cada linha é uma simulação, de 150 m (no alto) a 0 m (embaixo). As colunas trazem a corrente leste–oeste média, o cisalhamento medido, o previsto pela relação e a diferença entre os dois; os três últimos vêm divididos por duas vezes a taxa de rotação. Nos casos dominados por turbilhões, medido e previsto quase coincidem; com convecção, o cisalhamento enfraquece, ganha variações de pequena escala e se afasta da previsão. As maiores diferenças aparecem entre as linhas tracejadas, na faixa equatorial que fica fora do cilindro tangente, e perto dos polos.",
+    "alt": "Grade de 20 mapas de cor em cinco linhas e quatro colunas, em vermelho e azul, com uma curva tracejada preta em forma de V no centro de cada mapa; a quarta coluna é quase toda branca nas linhas de cima e mostra um V colorido nas de baixo.",
+    "credito": "Crédito: Zeng e Jansen (2026), preprint submetido ao Journal of Geophysical Research: Planets, arXiv:2612.31828 · CC BY 4.0",
+    "fonte_imagem": "imagem original embutida no PDF do arXiv (v1), página 24, sem alterações além do aparo das margens brancas"
+  }
 ]

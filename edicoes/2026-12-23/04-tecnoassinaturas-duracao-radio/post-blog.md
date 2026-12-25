@@ -10,7 +10,7 @@ O trabalho é de Hayato Shimabukuro, autor único, da Universidade de Yunnan, na
 
 O primeiro resultado fecha uma porta. No modelo, com duas visitas, toda população de transmissores que ligam e desligam tem uma gêmea que emite sem parar, com outras durações, e as duas dão as mesmas contagens, com qualquer intervalo entre as visitas.
 
-No exemplo do artigo, uma população fica ligada 10% do tempo, e a gêmea, sempre ligada, imita sua curva de redetecção com janelas mais curtas. Quem lesse os dados da primeira como os da segunda acharia uma duração média de um décimo da verdadeira.
+No exemplo do artigo, uma população fica ligada 10% do tempo, e a gêmea, sempre ligada e de janelas mais curtas, reaparece na mesma proporção. Quem lesse os dados da primeira como os da segunda acharia uma duração média de um décimo da verdadeira.
 
 A saída está numa terceira visita. Se uma fonte aparece na primeira e na última, sua janela estava aberta na do meio, pois “uma janela não pode reabrir depois de terminar”, escreveu Shimabukuro no artigo. A fração também vista no meio mede só o liga-desliga.
 
@@ -36,7 +36,7 @@ Com 96.960 medições, cada uma a observação de um alvo numa data, históricos
 
 [IMAGEM 3]
 
-Nas simulações, com a abundância máxima de transmissores que o silêncio de Green Bank permite, o acerto passaria de 80% com cerca de 486 mil medições, ou 162 mil alvos vistos três vezes, quase 184 vezes os 882 originais. Isso com software perfeito.
+Com software perfeito e o máximo de transmissores permitido pelo silêncio de Green Bank, o acerto simulado superaria 80% com cerca de 486 mil medições, ou 162 mil alvos vistos três vezes. Pelas contas da reportagem, são quase 184 vezes os 882 originais.
 
 Há ressalvas. Com a recuperação de um sinal em oito, a regra não é identificada nem com dez vezes o orçamento, e a duração medida seria a da atividade que gera o sinal, “e não necessariamente a duração da civilização que o produz”, escreveu Shimabukuro no artigo.
 
