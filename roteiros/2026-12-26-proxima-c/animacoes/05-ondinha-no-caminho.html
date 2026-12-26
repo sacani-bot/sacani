@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><title>A ondinha no caminho</title><body><script src="lib/base.js"></script><script>
+const X0=200,X1=1700,Y1=330,Y2=740,AMP=70,N=20; // 7 s de percurso, um ponto a cada 0,35 s
+const px=k=>lerp(X0,X1,k), onda=k=>Y2+AMP*Math.sin(2*Math.PI*.95*k);
+const ponto=(ctx,x,y,r,cor,a)=>{ctx.save();ctx.globalAlpha=a;ctx.fillStyle=cor;ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill();ctx.restore();};
+animacao({dur:18,desenha(ctx,t){
+ fundo(ctx,Math.min(t,16));
+ ctx.save();ctx.globalAlpha=.13*p(t,0,1);ctx.strokeStyle=C.apoio;ctx.lineWidth=1.5;ctx.beginPath();
+ for(let x=60;x<W;x+=150){ctx.moveTo(x,0);ctx.lineTo(x,H);}for(let y=90;y<H;y+=150){ctx.moveTo(0,y);ctx.lineTo(W,y);}ctx.stroke();ctx.restore();
+ // em cima: sozinha, caminho reto
+ const k1=clamp((t-1)/7),a1=p(t,.6,1.2);
+ for(let i=0;i<=N;i++){const ti=1+i*.35;ponto(ctx,px(i/N),Y1,8*p(t,ti,ti+.3),C.apoio,t>=ti?1:0);}
+ estrela(ctx,px(k1),Y1,24,C.estrela,a1);
+ texto(ctx,'sozinha',X0,Y1-85,{tam:40,cor:C.apoio,alinha:'left',a:p(t,1.6,2.3)});
+ // embaixo: referência reta, área, pontos medidos, curva
+ const a2=p(t,6.4,7),k2=clamp((t-7)/7);
+ ctx.save();ctx.globalAlpha=.75*a2;ctx.strokeStyle=C.apoio;ctx.lineWidth=3;ctx.setLineDash([4,14]);ctx.lineCap='round';ctx.beginPath();ctx.moveTo(X0,Y2);ctx.lineTo(X1,Y2);ctx.stroke();ctx.restore();
+ const kc=clamp((t-14)/1.4)*.5+p(t,14,15.4)*.5;
+ if(kc>0){const M=Math.max(2,Math.round(200*kc));
+  const cam=()=>{ctx.beginPath();ctx.moveTo(X0,onda(0));for(let i=1;i<=M;i++)ctx.lineTo(px(kc*i/M),onda(kc*i/M));};
+  ctx.save();cam();ctx.lineTo(px(kc),Y2);ctx.lineTo(X0,Y2);ctx.closePath();ctx.globalAlpha=.15;ctx.fillStyle=C.gaia;ctx.fill();
+  cam();ctx.globalAlpha=.95;ctx.strokeStyle=C.gaia;ctx.lineWidth=5;ctx.lineCap='round';ctx.stroke();ctx.restore();}
+ for(let i=0;i<=N;i++){const ti=7+i*.35;ponto(ctx,px(i/N),onda(i/N)+(rnd(i+41)*2-1)*14,8*p(t,ti,ti+.3),C.gaia,t>=ti?1:0);}
+ estrela(ctx,px(k2),onda(k2),24,C.estrela,a2);
+ texto(ctx,'com companhia?',X0,Y2-105,{tam:40,cor:C.gaia,alinha:'left',a:p(t,14.8,15.7)});
+ nota(ctx,'Ondulação muito ampliada',.9*p(t,6.4,7));
+}});
+</script>

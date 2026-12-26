@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8"><title>O puxão</title><body><script src="lib/base.js"></script><script>
+// Vista de cima. Duas voltas em 10 s; o trecho de 5 a 10 s repete sem salto (volta completa, mesmos elementos).
+const X=960,Y=540,RP=370,RE=45,T=5,A0=52*Math.PI/180,TAU=2*Math.PI;
+const arco=(ctx,r,a,b)=>{ctx.beginPath();ctx.arc(X,Y,r,a,b);};
+animacao({dur:10,desenha(ctx,t){
+ fundo(ctx,t*TAU/T/1.3); // cintilação com período de 5 s, para a repetição casar
+ const ap=A0+TAU*t/T,ae=ap+Math.PI,volta=clamp(t/T),k=p(t,0,1);
+ const px=X+RP*Math.cos(ap),py=Y+RP*Math.sin(ap),ex=X+RE*Math.cos(ae),ey=Y+RE*Math.sin(ae);
+ ctx.lineCap='round';
+ ctx.save();ctx.globalAlpha=.45*k;ctx.strokeStyle=C.planeta;ctx.lineWidth=5;arco(ctx,RP,A0,A0+TAU*volta);ctx.stroke();ctx.restore();
+ estrela(ctx,ex,ey,90,C.estrela,k);
+ // rastro da estrela por cima dela, com contorno escuro para não sumir
+ for(const [c,l,a] of [['#3A0F08',13,.75],[C.gaia,6,.9]]){ctx.save();ctx.globalAlpha=a*k;ctx.strokeStyle=c;ctx.lineWidth=l;arco(ctx,RE,A0+Math.PI,A0+Math.PI+TAU*volta);ctx.stroke();ctx.restore();}
+ const kc=p(t,1,1.7);
+ for(const [c,l] of [['#3A0F08',11],['#fff',5]]){ctx.save();ctx.globalAlpha=kc;ctx.strokeStyle=c;ctx.lineWidth=l;ctx.beginPath();ctx.moveTo(X-14,Y);ctx.lineTo(X+14,Y);ctx.moveTo(X,Y-14);ctx.lineTo(X,Y+14);ctx.stroke();ctx.restore();}
+ brilho(ctx,px,py,60,C.planeta+'55',k);
+ planeta(ctx,px,py,22,C.planeta,ap+Math.PI,k);
+ texto(ctx,'planeta',px+122*Math.cos(ap),py+62*Math.sin(ap),{tam:40,cor:C.planeta,a:janela(t,1.5,4.5,.5)});
+ texto(ctx,'a estrela dá uma voltinha',X,975,{tam:44,cor:C.gaia,a:janela(t,5.5,9)});
+ nota(ctx,'Balanço muito exagerado',.9*k);
+}});
+</script>

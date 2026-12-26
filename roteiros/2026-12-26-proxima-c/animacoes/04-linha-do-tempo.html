@@ -1,0 +1,45 @@
+<!doctype html><meta charset="utf-8"><title>O vai e vem da candidata</title><body><script src="lib/base.js"></script><script>
+const Y0=800,X=a=>220+148*(a-2016);
+// trechos da curva (altura ilustrativa): [x0,y0,x1,y1,início,fim]
+const TR=[[X(2019.2),Y0,X(2020),340,1.7,3.7],[X(2020),340,X(2022),760,4.1,5.7],[X(2022),760,X(2025),570,6.2,8.4]];
+const yc=x=>{for(const [a,b,c,d] of TR)if(x<=c)return lerp(b,d,(1-Math.cos(Math.PI*clamp((x-a)/(c-a))))/2);return 570;};
+const cabeca=t=>{let x=TR[0][0];for(const [a,,c,,i,f] of TR)if(t>i){const k=clamp((t-i)/(f-i));x=lerp(a,c,k*k*(3-2*k));}return x;};
+function pontilhado(k){const P=[];for(let i=0;i<=60*k;i++){const s=i/60,u=1-s;P.push([u*u*1552+2*u*s*1602+s*s*1640,u*u*570+2*u*s*545+s*s*390]);}return P;}
+function ponto(ctx,x,y,r,cor,a){brilho(ctx,x,y,r*4,cor+'99',a);ctx.save();ctx.globalAlpha=a;ctx.fillStyle=cor;ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill();ctx.restore();}
+animacao({dur:13,desenha(ctx,t){
+ // eixo
+ const xe=lerp(180,1760,p(t,.1,1.4));
+ ctx.save();ctx.strokeStyle=C.apoio;ctx.lineWidth=4;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(180,Y0);ctx.lineTo(xe,Y0);ctx.stroke();
+ for(let a=2016;a<=2026;a++)if(X(a)<=xe){ctx.globalAlpha=.6;ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(X(a),Y0);ctx.lineTo(X(a),Y0+14);ctx.stroke();}ctx.restore();
+ for(const [a,i] of [[2016,.7],[2020,3],[2022,5.2],[2025,7.9],[2026,9.8]])texto(ctx,a,X(a),Y0+56,{tam:42,cor:C.apoio,a:p(t,i,i+.5)});
+ // área e curva da candidata
+ const xh=cabeca(t),x0=TR[0][0];
+ if(t>TR[0][4]){
+  const g=ctx.createLinearGradient(x0,0,1552,0),px=x=>(x-x0)/(1552-x0);
+  g.addColorStop(0,C.planeta);g.addColorStop(px(850),C.planeta);g.addColorStop(px(1040),C.alerta);g.addColorStop(px(1170),C.alerta);g.addColorStop(px(1400),'#4A9FD0');g.addColorStop(1,'#4A9FD0');
+  const tr=()=>{ctx.beginPath();ctx.moveTo(x0,Y0);for(let x=x0;x<xh;x+=3)ctx.lineTo(x,yc(x));ctx.lineTo(xh,yc(xh));};
+  ctx.save();tr();ctx.lineTo(xh,Y0);ctx.closePath();ctx.globalAlpha=.13;ctx.fillStyle=g;ctx.fill();ctx.restore();
+  ctx.save();ctx.lineJoin=ctx.lineCap='round';ctx.strokeStyle=g;tr();ctx.globalAlpha=.22;ctx.lineWidth=24;ctx.stroke();ctx.globalAlpha=1;ctx.lineWidth=8;ctx.stroke();ctx.restore();
+  // pontos dos três momentos
+  if(t>3.5)ponto(ctx,X(2020),340,12,C.planeta,p(t,3.5,3.9));
+  if(t>5.5)ponto(ctx,X(2022),760,12,C.alerta,p(t,5.5,5.9));
+  if(t>8.2)ponto(ctx,X(2025),570,12,'#4A9FD0',p(t,8.2,8.6));
+  const cab=1-p(t,8.3,8.7);if(cab>0){brilho(ctx,xh,yc(xh),60,'#FFFFFF99',cab*p(t,1.7,1.9));ctx.save();ctx.globalAlpha=cab*p(t,1.7,1.9);ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(xh,yc(xh),9,0,7);ctx.fill();ctx.restore();}
+ }
+ // Proxima b: outro planeta, confirmado, no eixo
+ const b=p(t,.7,1.2),cai=i=>lerp(1,.45,p(t,i,i+.5));
+ ponto(ctx,X(2016),Y0,lerp(4,16,b),C.ok,b);
+ texto(ctx,'Proxima b',X(2016),Y0-70,{tam:46,cor:C.ok,a:b*cai(3.2)});
+ texto(ctx,'candidata c',X(2020),265,{tam:54,cor:C.planeta,a:p(t,3.2,3.8)*cai(5.2)});
+ texto(ctx,'não confirmada',1200,570,{tam:48,cor:C.alerta,a:p(t,5.2,5.8)*cai(7.8)});
+ texto(ctx,'indícios',1465,500,{tam:48,cor:C.planeta,a:p(t,7.8,8.4)*cai(9.8)});
+ // pontilhado até 2026
+ const k=clamp((t-9)/1);if(k>0)pontilhado(k).forEach(([x,y],i)=>{if(i%6==0&&i>5){ctx.save();ctx.globalAlpha=.9;ctx.fillStyle=C.gaia;ctx.beginPath();ctx.arc(x,y,5,0,7);ctx.fill();ctx.restore();}});
+ // "?": pulsa e repousa antes do quadro final parado
+ const q=p(t,9.8,10.4);if(q>0){const pul=Math.pow(Math.sin(Math.PI*clamp((t-10)/1.5)*2),2);
+  brilho(ctx,1700,320,170+50*pul,C.gaia+'66',q*(.75+.25*pul));
+  ctx.save();ctx.translate(1700,320);const s=lerp(.7,1,q)*(1+.07*pul);ctx.scale(s,s);texto(ctx,'?',0,0,{tam:150,peso:800,cor:C.gaia,a:q});ctx.restore();
+  texto(ctx,'Gaia',1715,445,{tam:54,cor:C.gaia,a:p(t,10.1,10.7)});}
+ nota(ctx,'Altura da curva ilustrativa',.9*p(t,1.7,2.4));
+}});
+</script>

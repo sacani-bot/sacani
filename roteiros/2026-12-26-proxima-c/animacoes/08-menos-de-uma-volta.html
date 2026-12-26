@@ -1,0 +1,26 @@
+<!doctype html><meta charset="utf-8"><title>O Gaia viu menos de uma volta</title><body><script src="lib/base.js"></script><script>
+const X=820,Y=540,R=330,TOPO=-Math.PI/2,TAU=2*Math.PI,FIM=5.5/5.8*TAU; // 341 graus
+const arco=(ctx,r,a,b,cor,l,al,dash)=>{ctx.save();ctx.globalAlpha=al;ctx.strokeStyle=cor;ctx.lineWidth=l;ctx.lineCap='round';if(dash)ctx.setLineDash(dash);ctx.beginPath();ctx.arc(X,Y,r,TOPO+a,TOPO+b);ctx.stroke();ctx.restore();};
+animacao({dur:16,desenha(ctx,t){
+ fundo(ctx,Math.min(t,14.4));
+ const k0=p(t,0,1.2),k=clamp((t-2)/9),ang=FIM*k;
+ arco(ctx,R+40,0,TAU,C.apoio,8,.15*p(t,13,14.1));
+ arco(ctx,R,0,TAU,C.apoio,4,.8*k0,[2,TAU*R/90-2]);
+ ctx.save();ctx.globalAlpha=k0;ctx.strokeStyle=C.texto;ctx.lineWidth=4;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(X-14,Y);ctx.lineTo(X+14,Y);ctx.moveTo(X,Y-14);ctx.lineTo(X,Y+14);ctx.stroke();ctx.restore();
+ texto(ctx,'volta estimada: 5,8 anos',X,112,{tam:40,cor:C.apoio,a:p(t,.6,1.6)});
+ if(k>0){arco(ctx,R,0,ang,C.gaia,12,1);
+  for(let i=0;i<=22;i++){const a=FIM*i/22;if(a>ang+1e-9)break;const s=p((ang-a)/FIM*9,0,.35);ctx.save();ctx.fillStyle=C.gaia;ctx.strokeStyle=C.fundo;ctx.lineWidth=3;ctx.beginPath();ctx.arc(X+R*Math.cos(TOPO+a),Y+R*Math.sin(TOPO+a),11*s,0,7);ctx.fill();if(s>0)ctx.stroke();ctx.restore();}}
+ estrela(ctx,X+R*Math.cos(TOPO+ang),Y+R*Math.sin(TOPO+ang),34,C.estrela,p(t,1,1.8));
+ // contador em casas fixas, para os algarismos não dançarem
+ const v=Math.floor(55*k+1e-6),ac=p(t,1.4,2),[i,d]=[Math.floor(v/10),v%10],o={tam:110,cor:C.gaia,peso:700,a:ac};
+ texto(ctx,i,1435,470,o);texto(ctx,',',1482,470,o);texto(ctx,d,1529,470,o);
+ texto(ctx,'anos de Gaia',1480,570,{tam:40,cor:C.apoio,a:ac});
+ // pedaço que falta: pisca duas vezes e fica
+ if(t>11){const pis=t<12.6?.5-.5*Math.cos((t-11)/.64*TAU):1,q=t<12.28?pis:Math.max(pis,p(t,12.28,12.6));
+  arco(ctx,R,FIM+.135,TAU-.055,C.alerta,11,q,[1,17]);
+  const a=p(t,11.2,11.8);ctx.save();ctx.globalAlpha=a;ctx.strokeStyle=C.alerta;ctx.lineWidth=5;ctx.lineCap=ctx.lineJoin='round';ctx.beginPath();ctx.moveTo(786,318);ctx.lineTo(786,244);ctx.moveTo(772,260);ctx.lineTo(786,244);ctx.lineTo(800,260);ctx.stroke();ctx.restore();
+  texto(ctx,'falta este pedaço',800,356,{tam:40,cor:C.alerta,a});}
+ texto(ctx,'e vai repetir?',X,966,{tam:44,a:p(t,13.2,14.2)});
+ nota(ctx,'Volta estimada: 5,8 ± 2,0 anos · tamanhos fora de escala',.9*p(t,.6,1.6));
+}});
+</script>

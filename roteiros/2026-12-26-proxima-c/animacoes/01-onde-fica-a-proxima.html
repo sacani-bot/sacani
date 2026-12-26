@@ -1,0 +1,35 @@
+<!doctype html><meta charset="utf-8"><title>A vizinha do Sol</title><body><script src="lib/base.js"></script><script>
+const Y=540,XP=1600,XS=300,DIST=4.24,T0=5,T1=13;
+const marca=n=>lerp(XP,XS,n/DIST), chega=n=>T0+(T1-T0)*n/DIST; // luz em velocidade constante
+animacao({dur:16,desenha(ctx,t){
+ // linha tracejada, da Proxima para o Sol
+ const k=p(t,4,5);
+ if(k>0){ctx.save();ctx.strokeStyle=C.apoio;ctx.globalAlpha=.75;ctx.lineWidth=3;ctx.setLineDash([12,14]);ctx.beginPath();ctx.moveTo(XP-44,Y);ctx.lineTo(lerp(XP-44,XS+62,k),Y);ctx.stroke();ctx.restore();}
+ for(let n=1;n<=4;n++){const x=marca(n),a=p(t,4+.2*n,4.35+.2*n),on=p(t,chega(n),chega(n)+.25),flash=on*(1-p(t,chega(n)+.2,chega(n)+1.1));
+  if(a<=0)continue;ctx.save();ctx.globalAlpha=a;ctx.lineCap='round';ctx.lineWidth=5;const h=lerp(20,30,on);
+  ctx.strokeStyle=C.apoio;ctx.beginPath();ctx.moveTo(x,Y-h);ctx.lineTo(x,Y+h);ctx.stroke();
+  if(on>0){ctx.globalAlpha=on;ctx.strokeStyle=C.gaia;ctx.lineWidth=7;ctx.stroke();}ctx.restore();
+  if(on>0)brilho(ctx,x,Y,lerp(40,95,flash),C.gaia+'99',on*(.35+.65*flash));}
+ // estrelas
+ const s1=p(t,.3,1.5),s2=p(t,2,3.2);
+ const pulsoSol=p(t,13,13.3)*(1-p(t,13.3,14.2));
+ if(s1>0)estrela(ctx,XP,Y,26*lerp(.4,1,s1),C.estrela,s1);
+ if(s2>0){brilho(ctx,XS,Y,190+60*pulsoSol,'#FFD98A55',s2*(.7+.3*pulsoSol));estrela(ctx,XS,Y,48*lerp(.6,1,s2),'#FFD98A',s2);}
+ texto(ctx,'Proxima Centauri',XP,Y+110,{tam:44,a:p(t,1,1.8)});
+ texto(ctx,'Sol',XS,Y+110,{tam:44,a:p(t,2.7,3.5)});
+ // pulso de luz: interpolação linear
+ if(t>=T0&&t<T1+.25){const x=lerp(XP,XS,clamp((t-T0)/(T1-T0))),a=clamp((t-T0)/.15)*(1-p(t,T1,T1+.25)),c=Math.min(220,XP-x);
+  if(c>1){const g=ctx.createLinearGradient(x,0,x+c,0);g.addColorStop(0,'rgba(255,255,255,.95)');g.addColorStop(1,'rgba(255,255,255,0)');
+   ctx.save();ctx.globalAlpha=a;ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(x,Y-8);ctx.lineTo(x+c,Y);ctx.lineTo(x,Y+8);ctx.fill();ctx.restore();}
+  brilho(ctx,x,Y,75,'#FFFFFFBB',a);ctx.save();ctx.globalAlpha=a;ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(x,Y,12,0,7);ctx.fill();ctx.restore();}
+ // anel na chegada
+ for(const d of [0,.18]){const q=(t-13-d)/.8;if(q>0&&q<1){ctx.save();ctx.globalAlpha=(1-q)*.85;ctx.strokeStyle='#FFE9B8';ctx.lineWidth=lerp(9,2,q);ctx.beginPath();ctx.arc(XS,Y,lerp(48,96,1-(1-q)*(1-q)),0,7);ctx.stroke();ctx.restore();}}
+ // contador
+ const passos=[[chega(1),'1 ano'],[chega(2),'2 anos'],[chega(3),'3 anos'],[chega(4),'4 anos'],[13.2,'4,24 anos-luz']];
+ passos.forEach(([a,s],i)=>{const fim=i<4?passos[i+1][0]:99,al=clamp((t-a)/.22)*(1-clamp((t-fim+.12)/.12));
+  if(al>0)texto(ctx,s,960,260-14*(1-p(t,a,a+.3)),{tam:i==4?120:90,peso:700,cor:i==4?C.texto:C.gaia,a:al});});
+ const v=p(t,chega(1),chega(1)+.4);
+ texto(ctx,'de viagem da luz',960,340,{tam:44,cor:C.apoio,peso:500,a:v*(1-p(t,12.9,13.15))});
+ nota(ctx,'Tamanhos fora de escala',.9*p(t,1,1.8));
+}});
+</script>

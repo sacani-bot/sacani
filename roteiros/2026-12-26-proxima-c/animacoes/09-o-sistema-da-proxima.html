@@ -1,0 +1,32 @@
+<!doctype html><meta charset="utf-8"><body><script src="lib/base.js"></script><script>
+const RD=.029,RB=.049,RC=1.6;
+function circ(ctx,x,y,r,cor,larg,a,tr=[],a0=0,a1=Math.PI*2){ctx.save();ctx.globalAlpha=a;ctx.strokeStyle=cor;ctx.lineWidth=larg;ctx.setLineDash(tr);ctx.beginPath();ctx.arc(x,y,r,a0,a1);ctx.stroke();ctx.restore();}
+function linha(ctx,x0,y0,x1,y1,cor,larg,a,tr=[]){ctx.save();ctx.globalAlpha=a;ctx.strokeStyle=cor;ctx.lineWidth=larg;ctx.setLineDash(tr);ctx.beginPath();ctx.moveTo(x0,y0);ctx.lineTo(x1,y1);ctx.stroke();ctx.restore();}
+// relógio dos planetas: freia de 14,5 a 16,5 s e para
+const rel=t=>{if(t<14.5)return t;const u=Math.min(t-14.5,2);return 14.5+u-u*u/4;};
+animacao({dur:18,desenha(ctx,t){
+ const e=p(t,0,.9),k=clamp((t-5)/5),kc=k*k*(3-2*k),esc=8000*Math.pow(870/8000,kc),kx=(Math.pow(870/8000,kc)-1)/(870/8000-1);
+ const sx=lerp(700,260,kx),sy=540,rs=70*Math.pow(16/70,kc),rd=RD*esc,rb=RB*esc,q=rel(t);
+ // zona de água líquida possível
+ const z=p(t,1.2,2)*(1-p(t,5.6,8));
+ circ(ctx,sx,sy,rb,C.ok,160*esc/8000,.12*z);
+ const zl=janela(t,1.5,5,.6);linha(ctx,1180,540,1240,540,C.ok,3,zl);texto(ctx,'água líquida\npossível',1262,540,{tam:48,cor:C.ok,alinha:'left',a:zl});
+ circ(ctx,sx,sy,rd,C.ok,lerp(3,2,kc),.75*e);circ(ctx,sx,sy,rb,C.ok,lerp(3,2,kc),.75*e);
+ estrela(ctx,sx,sy,rs,C.estrela,e);
+ // sentido anti-horário para todos; períodos 5,1 e 11,2 dias
+ const w=2*Math.PI/3.2,ad=-.6-w*q,ab=-2.5-w*q*5.1/11.2,lb=e*(1-p(t,5.2,6));
+ for(const [n,a,R,r0,r1,dl] of [['d',ad,rd,13,3,46],['b',ab,rb,20,5,52]]){const c=Math.cos(a),s=Math.sin(a);planeta(ctx,sx+c*R,sy+s*R,r0*Math.pow(r1/r0,kc),C.planeta,a+Math.PI,e);texto(ctx,n,sx+c*(R+dl),sy+s*(R+dl),{tam:44,a:lb});}
+ texto(ctx,'d e b',sx,460,{tam:44,a:p(t,9.2,10)});
+ // órbita da candidata c
+ const R=RC*870,ar=p(t,10,11.6);if(ar>0){const g=ctx.createLinearGradient(0,880,0,985);g.addColorStop(0,C.gaia);g.addColorStop(1,'rgba(255,209,102,0)');circ(ctx,260,540,R,g,4,.9*ar,[4,14],-.42*ar,.42*ar);}
+ const pc=p(t,11.2,12.4),ac=lerp(.025,-.025,clamp((q-11)/(rel(18)-11))),cx=260+R*Math.cos(ac),cy=540+R*Math.sin(ac);
+ if(pc>0){ctx.save();ctx.globalAlpha=pc;ctx.fillStyle=C.fundo;ctx.beginPath();ctx.arc(cx,cy,48,0,7);ctx.fill();ctx.restore();
+  brilho(ctx,cx,cy,110,'#BFE6FF44',pc);{const g=ctx.createRadialGradient(cx-14,cy,3,cx,cy,36);g.addColorStop(0,'#fff');g.addColorStop(.45,'#BFE6FF');g.addColorStop(1,'#6FA3C8');ctx.save();ctx.globalAlpha=.75*pc;ctx.fillStyle=g;ctx.beginPath();ctx.arc(cx,cy,34,0,7);ctx.fill();ctx.restore();}circ(ctx,cx,cy,43,C.gaia,4,pc,[11,8]);
+  texto(ctx,'c?',cx+66,cy,{tam:64,cor:C.gaia,alinha:'left',a:pc});}
+ texto(ctx,'cerca de \u2212230 °C',cx-70,cy,{tam:56,cor:C.planeta,alinha:'right',a:p(t,13,13.8)});
+ const co=p(t,13.6,15),xe=lerp(260,1652,co);
+ if(co>0){linha(ctx,260,596,260,692,C.apoio,3,.8*co);linha(ctx,260,670,xe,670,C.apoio,3,.9);linha(ctx,1652,640,1652,692,C.apoio,3,.8*p(t,14.6,15.1));}
+ texto(ctx,'cerca de 1,6 vez a distância Terra-Sol',950,722,{tam:44,cor:C.apoio,a:p(t,14.2,15.2)});
+ nota(ctx,'Tamanhos fora de escala; c é candidata',.9*e);
+}});
+</script>
