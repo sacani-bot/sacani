@@ -62,6 +62,8 @@
 		/* Pulsos e eventos esperam a visualização chegar; se a página vai embora, saem assim mesmo. */
 		function mandar(o) {
 			o.id = id;
+			/* Página isolada: cada envio leva a assinatura, no lugar da origem que o navegador esconde. */
+			if (cfg.o) { o.d = cfg.d; o.s = cfg.s; }
 			if (pronto) { despachar(corpo(o)); } else { fila.push(corpo(o)); }
 		}
 		function despachar(s) {

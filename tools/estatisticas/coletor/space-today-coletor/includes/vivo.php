@@ -140,7 +140,7 @@ footer{color:var(--tinta2);font-size:14px;margin-top:40px;max-width:70ch}
 		paises = null,
 		PERIODO = { 5: "nos últimos 5 minutos", 30: "nos últimos 30 minutos", 60: "na última hora", 240: "nas últimas 4 horas", 1440: "nas últimas 24 horas" },
 		CANAL = { direto: "Direto", busca: "Busca", youtube: "YouTube", redes: "Redes sociais", ia: "Assistente de IA", newsletter: "Newsletter", indicacao: "Outro site", campanha: "Campanha", retomada: "Continuou no site" },
-		FIXAS = { "(busca)": "Busca no site", "(404)": "Página não encontrada", "(arquivo)": "Listagem do site", "/": "Página inicial" };
+		FIXAS = { "(busca)": "Busca no site", "(404)": "Página não encontrada", "(arquivo)": "Listagem do site", "/": "Página inicial", "/newsletter-astrobiologia/": "Newsletter de astrobiologia" };
 	try { paises = new Intl.DisplayNames(["pt-BR"], { type: "region" }); } catch (e) {}
 
 	function el(tag, texto, classe) {

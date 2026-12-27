@@ -86,7 +86,8 @@ class STC_Coleta {
 
 	/** Barreiras comuns a todos os tipos de envio. */
 	private static function barrar( array $c, array $srv, $t ) {
-		if ( ! self::mesma_origem( $srv ) ) {
+		$isolada = 'null' === self::srv( $srv, 'HTTP_ORIGIN' ) && STC_Secao::assinada( self::campo( $c, 'd' ), self::campo( $c, 's' ) );
+		if ( ! $isolada && ! self::mesma_origem( $srv ) ) {
 			return 'origem';
 		}
 		if ( STC_Classifica::robo( self::srv( $srv, 'HTTP_USER_AGENT' ) ) ) {

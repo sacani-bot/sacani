@@ -12,6 +12,11 @@ Plugin de WordPress que mede a audiência e entrega só totais ao painel. Exige 
 
 O primeiro dia aparece no dia seguinte, depois das 3h, medido só em parte: entra nos totais e fica fora das médias. Não há histórico anterior à instalação. Mantenha a ferramenta atual por 30 dias e compare a tendência; os números não serão iguais.
 
+A leitura dos totais aceita a chave **ou** um administrador identificado pelo WordPress (senha de aplicativo). O ambiente do Claude guarda uma credencial por site: se a senha de aplicativo da newsletter ocupar esse lugar, o painel lê com ela e a chave deixa de ser necessária.
+
+## Newsletter de astrobiologia
+As páginas de `/newsletter-astrobiologia/` são entregues prontas pelo plugin Space Today Newsletter, fora do tema e em origem isolada. O coletor põe o rastreador na saída, só para navegador de leitor: robôs e o programa de envio, que confere cada página byte a byte, recebem o arquivo original. Como o navegador esconde a origem dessas páginas, cada envio leva a assinatura da página. O "Não contar minhas visitas" não alcança essa seção (página isolada não lê o que está guardado no aparelho); "Não rastrear" e GPC valem.
+
 ## Página ao vivo
 `https://<site>/painel-ao-vivo/` mostra quem está no site nos últimos 5 minutos, 30 minutos, 1 hora, 4 horas ou 24 horas, com pessoas e visualizações de cada período, o que lê e de onde veio, e se renova a cada 15 segundos. Fica fora do wp-admin e só existe depois que o dono escolhe uma senha (12 a 72 caracteres) na tela do plugin. O site guarda só o hash; a sessão dura 30 dias por aparelho, e trocar a senha derruba todas. Freio: 5 tentativas por minuto e 60 por dia por rede. A página recebe só contagens. Usa um cookie apenas para quem entra, nunca para o leitor.
 

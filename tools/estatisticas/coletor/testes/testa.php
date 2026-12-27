@@ -325,6 +325,9 @@ confere( '9 sem chave', array( $r->status, $r->data['code'], $r->headers['X-Spac
 confere( '9 chave errada', pedir( 'resumo', array( 'periodo' => '7d' ), array( 'X-Spacetoday-Token' => strrev( $chave ) ) )->status, 401 );
 confere( '9 chave na URL', pedir( 'resumo', array( 'periodo' => '7d', 'X-Spacetoday-Token' => $chave ) )->status, 401 );
 confere( '9 recusa não consulta tabelas', $wpdb->consultas, $n );
+$GLOBALS['stc_mundo']['cookie'] = 7;
+confere( '9 administrador identificado lê sem a chave', pedir( 'estado', array(), array( 'X-Spacetoday-Token' => '' ) )->status, 200 );
+$GLOBALS['stc_mundo']['cookie'] = 0;
 $c = array( 'X-Spacetoday-Token' => $chave );
 confere( 'período inválido', pedir( 'resumo', array( 'periodo' => '9d' ), $c )->data['code'], 'stc_periodo' );
 $_SERVER['HTTPS'] = '';
@@ -474,6 +477,23 @@ em( '2027-01-20 00:01' );
 $r = STC_Leitura::resumo( 'hoje' );
 confere( 'soma ocupada na virada', array( $r['totais'], $r['dados_ate'] ), array( null, null ) );
 $outra->close();
+
+/* Seção da newsletter: página isolada, sem origem, vale pela assinatura */
+$secao = '0|page|0|0|/newsletter-astrobiologia/edicoes/2026-12-26/01-a/';
+$so    = static function ( $o ) { return array( 'HTTP_ORIGIN' => $o, 'HTTP_SEC_FETCH_SITE' => 'cross-site' ); };
+confere( 'seção: isolada e assinada entra', vista( '', array(), srv( '9.1.0.1', UA1, $so( 'null' ) ), $secao )[0], 'ok' );
+confere( 'seção: assinatura falsa não entra', vista( '', array( 's' => str_repeat( 'a', 32 ) ), srv( '9.1.0.2', UA1, $so( 'null' ) ), $secao )[0], 'origem' );
+confere( 'seção: outro site não entra', vista( '', array(), srv( '9.1.0.3', UA1, $so( 'https://outro.test' ) ), $secao )[0], 'origem' );
+confere( 'seção: página comum isolada não entra', vista( '/a/', array(), srv( '9.1.0.4', UA1, $so( 'null' ) ) )[0], 'origem' );
+foreach ( array(
+	'/newsletter-astrobiologia/?a=b'            => '/newsletter-astrobiologia/',
+	'/newsletter-astrobiologia/e/1-a/index.html' => '/newsletter-astrobiologia/e/1-a/',
+	'/newsletter-astrobiologia/recursos/a.jpg'  => '',
+	'/newsletter-astrobiologia/%3Cb%3E/'        => '',
+	'/outra/'                                    => '',
+) as $entra => $sai ) {
+	confere( "seção: caminho $entra", STC_Secao::caminho( $entra ), $sai );
+}
 
 /* Rastro da página e tela */
 ob_start();

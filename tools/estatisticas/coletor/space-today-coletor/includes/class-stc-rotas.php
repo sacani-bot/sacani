@@ -18,17 +18,20 @@ class STC_Rotas {
 		if ( is_admin() || is_feed() || is_embed() || is_preview() || is_customize_preview() || current_user_can( 'edit_posts' ) ) {
 			return;
 		}
-		$d     = self::descrever_pagina();
+		$z = is_search() && ! $GLOBALS['wp_query']->found_posts ? 1 : 0;
+		echo self::codigo( self::descrever_pagina(), array( 'z' => $z ) ); // phpcs:ignore WordPress.Security.EscapeOutput -- montado e escapado em codigo().
+	}
+
+	/** O trecho que vai na página: dados assinados e o r.js. */
+	public static function codigo( $d, array $mais = array() ) {
 		$dados = array(
 			'u' => esc_url_raw( rest_url( STC_ESPACO . '/v' ) ),
 			'x' => esc_url_raw( admin_url( 'admin-ajax.php?action=stc_v' ) ),
 			'd' => $d,
 			's' => STC_Coleta::assinar( $d ),
-			'z' => is_search() && ! $GLOBALS['wp_query']->found_posts ? 1 : 0,
-		);
+		) + $mais;
 		// JSON com < > e & escapados: não há como fechar a tag.
-		echo '<script type="application/json" id="stc-d">' . wp_json_encode( $dados, JSON_HEX_TAG | JSON_HEX_AMP | JSON_UNESCAPED_SLASHES ) . "</script>\n"; // phpcs:ignore WordPress.Security.EscapeOutput
-		printf(
+		return '<script type="application/json" id="stc-d">' . wp_json_encode( $dados, JSON_HEX_TAG | JSON_HEX_AMP | JSON_UNESCAPED_SLASHES ) . "</script>\n" . sprintf(
 			"<script src=\"%s\" defer data-no-optimize=\"1\" data-no-defer=\"1\" data-cfasync=\"false\"></script>\n",
 			esc_url( add_query_arg( 'ver', STC_VERSAO, plugins_url( 'assets/r.js', STC_ARQUIVO ) ) )
 		);
@@ -191,7 +194,8 @@ class STC_Rotas {
 		}
 		$chave = (string) $pedido->get_header( 'X-Spacetoday-Token' );
 		$hash  = (string) get_option( 'stc_chave_hash', '' );
-		if ( '' === $hash || ! hash_equals( $hash, hash( 'sha256', $chave ) ) ) {
+		// Vale a chave ou um administrador identificado pelo WordPress (senha de aplicativo, por exemplo).
+		if ( ( '' === $hash || ! hash_equals( $hash, hash( 'sha256', $chave ) ) ) && ! current_user_can( 'manage_options' ) ) {
 			return self::erro( 'stc_chave', 'Chave recusada.', 401 );
 		}
 		return true;
