@@ -1,0 +1,82 @@
+{
+  "cartola": "PALEOCLIMA · CARBONO",
+  "titulo": "Conta do carbono das eras glaciais só fecha se parte dele saiu de circulação, aponta estudo da USC",
+  "linha_fina": "Num modelo de caixas, só a retirada de 300 a 690 bilhões de toneladas de carbono concilia os isótopos do oceano com a queda do CO₂",
+  "chamada_redes": "🧊 Nas eras glaciais, o ar perdeu de 80 a 100 ppm de CO₂. Para onde foi esse carbono?\n🌊 Estudo da USC sugere que o oceano profundo não explica tudo: no modelo, de 300 a 690 bilhões de toneladas de carbono saíram de circulação.\n🔍 Onde ficaram guardadas ainda é mistério.\n#EraGlacial #CicloDoCarbono #Paleoclima #IceAge #CarbonCycle",
+  "tags_blog": [
+    "ERA GLACIAL",
+    "IDADE DO GELO",
+    "CICLO DO CARBONO",
+    "PALEOCLIMA",
+    "PALEOCEANOGRAFIA",
+    "PLEISTOCENO",
+    "DIÓXIDO DE CARBONO",
+    "CO2 ATMOSFÉRICO",
+    "ISÓTOPOS DE CARBONO",
+    "CARBONO-13",
+    "TESTEMUNHOS DE GELO",
+    "ANTÁRTIDA",
+    "OCEANO PROFUNDO",
+    "OCEANO AUSTRAL",
+    "BOMBA BIOLÓGICA",
+    "PLÂNCTON",
+    "FORAMINÍFEROS",
+    "PERMAFROST",
+    "SEDIMENTOS MARINHOS",
+    "CARBONATOS AUTIGÊNICOS",
+    "GELO MARINHO",
+    "ESTÁGIOS ISOTÓPICOS MARINHOS",
+    "MODELO DE CAIXAS",
+    "LOWELL STOTT",
+    "UNIVERSIDADE DO SUL DA CALIFÓRNIA",
+    "USC",
+    "PALEOCEANOGRAPHY AND PALEOCLIMATOLOGY",
+    "UNIÃO GEOFÍSICA AMERICANA",
+    "MUDANÇAS CLIMÁTICAS",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 2824,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Stott, L. D. (2026). Testing Closed-System Assumptions in Late Pleistocene Carbon Cycle Change. Paleoceanography and Paleoclimatology, 41(12), e2026PA005612",
+      "url": "https://doi.org/10.1029/2026PA005612",
+      "papel": "artigo de origem; o texto completo não pôde ser lido, e a reportagem usou o resumo e o esquema do modelo"
+    },
+    {
+      "titulo": "Registro do artigo no Crossref (resumo, datas de recebimento, aceite e publicação, licença e lista de referências)",
+      "url": "https://api.crossref.org/works/10.1029/2026PA005612",
+      "papel": "resumo integral do artigo, histórico de publicação, licença CC BY 4.0, financiamento e referências citadas"
+    },
+    {
+      "titulo": "Ice Planet Biogeochemistry: Where Did Carbon Go During Earth's Ice Ages? (Astrobiology.com, 26 de dezembro de 2026, reprodução da notícia da Universidade do Sul da Califórnia)",
+      "url": "https://astrobiology.com/2026/12/26/ice-planet-biogeochemistry-where-did-carbon-go-during-earths-ice-ages/",
+      "papel": "texto da notícia da USC, com as falas de Stott, e cópia do esquema do modelo com a legenda do artigo"
+    },
+    {
+      "titulo": "Versões preliminares do artigo no ESS Open Archive (versões 1 a 4, 2026)",
+      "url": "https://doi.org/10.22541/essoar.15003574/v4",
+      "papel": "histórico das versões sem revisão por pares, consultado nos registros do Crossref"
+    },
+    {
+      "titulo": "Stott, L. D. (2026). Code and data for 'Testing Closed-System Assumptions in Late Pleistocene Carbon Cycle Change'. Zenodo",
+      "url": "https://doi.org/10.5281/zenodo.20970907",
+      "papel": "existência do depósito público de código e dados (conteúdo não aberto)"
+    },
+    {
+      "titulo": "Lüthi, D. et al. (2008). High-resolution carbon dioxide concentration record 650,000–800,000 years before present. Nature, 453",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18480821/",
+      "papel": "contexto: registro de CO₂ de EPICA Dome C e valores glaciais de 180 a 190 ppm"
+    },
+    {
+      "titulo": "Peterson, C. D.; Lisiecki, L. E.; Stern, J. V. (2014). Deglacial whole-ocean δ13C change estimated from 480 benthic foraminiferal records. Paleoceanography, 29",
+      "url": "https://doi.org/10.1002/2013pa002552",
+      "papel": "contexto: mudança de 0,34 ± 0,19‰ no δ13C do oceano inteiro no último degelo (consultado por resumo de busca)"
+    },
+    {
+      "titulo": "Hugelius, G. et al. (2014). Estimated stocks of circumpolar permafrost carbon with quantified uncertainty ranges and identified data gaps. Biogeosciences, 11",
+      "url": "https://doi.org/10.5194/bg-11-6573-2014",
+      "papel": "contexto: estoque atual de carbono do permafrost em volta do Ártico (consultado por resumo de busca)"
+    }
+  ]
+}

@@ -2,7 +2,10 @@
 """validar — controle de qualidade automático das matérias da newsletter.
 
 Uso:
-  validar.py materia   DIR [--mergulho-literal]   materia.md (>= 4000 palavras, proibições, parágrafos, figuras)
+  validar.py materia   DIR [--mergulho-literal] [--curta]
+                                                   materia.md (>= 4000 palavras, proibições, parágrafos, figuras);
+                                                   --curta, ou "extensao": "curta" em fonte.json: reportagem curta
+                                                   (2000 a 3000 palavras), a do tipo resumo do roteiro de produção
   validar.py figuras   DIR                         figuras.json + arquivos em imagens/
   validar.py fonte     DIR                         fonte.json (url_astrobiology dispensado com "origem_pauta": "editor")
   validar.py editorial DIR                         editorial.json (metadados editoriais)
@@ -125,8 +128,17 @@ def checa_marcacao(blocos, rel, permite_h2=False):
             rel.erro(f"bloco {i}: marcação de itálico (*termo*) desbalanceada")
 
 
-def v_materia(d, mergulho_literal=False):
+def curta_em(d):
+    """Reportagem curta (tipo resumo: artigo lido só pelo resumo e pelo comunicado): "extensao": "curta" em fonte.json."""
+    try:
+        return str(json.load(open(os.path.join(d, "fonte.json"), encoding="utf-8")).get("extensao", "")).strip() == "curta"
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def v_materia(d, mergulho_literal=False, curta=False):
     rel = Rel("materia.md")
+    curta = curta or curta_em(d)
     path = os.path.join(d, "materia.md")
     if not os.path.exists(path):
         rel.erro("materia.md ausente")
@@ -143,11 +155,19 @@ def v_materia(d, mergulho_literal=False):
             rel.erro(f"parágrafo com quebra de linha interna (cada parágrafo deve ficar em uma única linha): {p[:50]!r}")
             break
     total = sum(n_palavras(p) for p in paras)
-    rel.info(f"palavras: {total} | parágrafos: {len(paras)} | figuras no texto: {len(figs)}")
-    if total < 4000:
-        rel.erro(f"texto com {total} palavras — o mínimo é 4000 (faltam {4000 - total})")
-    if not 32 <= len(paras) <= 50:
-        rel.aviso(f"{len(paras)} parágrafos (a skill indica entre 32 e 50 parágrafos densos)")
+    rel.info(f"palavras: {total} | parágrafos: {len(paras)} | figuras no texto: {len(figs)}" + (" | reportagem curta" if curta else ""))
+    if curta:
+        if total < 2000:
+            rel.erro(f"texto com {total} palavras — a reportagem curta tem de 2000 a 3000 (faltam {2000 - total})")
+        elif total > 3000:
+            rel.erro(f"texto com {total} palavras — a reportagem curta tem no máximo 3000 (sobram {total - 3000})")
+        if not 16 <= len(paras) <= 30:
+            rel.aviso(f"{len(paras)} parágrafos (a reportagem curta pede entre 16 e 30 parágrafos densos)")
+    else:
+        if total < 4000:
+            rel.erro(f"texto com {total} palavras — o mínimo é 4000 (faltam {4000 - total})")
+        if not 32 <= len(paras) <= 50:
+            rel.aviso(f"{len(paras)} parágrafos (a skill indica entre 32 e 50 parágrafos densos)")
     for i, p in enumerate(paras, 1):
         w = n_palavras(p)
         if w < 55:
@@ -483,7 +503,7 @@ def main():
         sys.exit(__doc__)
     cmd, d = args
     todos = {
-        "materia": lambda: v_materia(d, "--mergulho-literal" in flags),
+        "materia": lambda: v_materia(d, "--mergulho-literal" in flags, "--curta" in flags),
         "figuras": lambda: v_figuras(d),
         "fonte": lambda: v_fonte(d),
         "editorial": lambda: v_editorial(d),

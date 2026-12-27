@@ -204,8 +204,8 @@ Texto puro em UTF-8: um parágrafo por linha, linha em branco entre parágrafos.
 
 | Item | Limite do validador | Consequência |
 |---|---|---|
-| Total de palavras | mínimo de 4.000 | ERRO |
-| Número de parágrafos | de 32 a 50 | AVISO fora da faixa |
+| Total de palavras | mínimo de 4.000 (reportagem curta do tipo resumo, com `--curta` ou `"extensao": "curta"` em `fonte.json`: de 2.000 a 3.000) | ERRO |
+| Número de parágrafos | de 32 a 50 (reportagem curta: de 16 a 30) | AVISO fora da faixa |
 | Cada parágrafo | de 55 a 185 palavras | ERRO |
 | Parágrafo acima de 165 palavras | | AVISO |
 | Primeiro parágrafo | mínimo de 100 palavras | ERRO |

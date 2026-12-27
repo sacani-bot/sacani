@@ -1044,6 +1044,19 @@ def rotulo_edicao(ed, cfg, materias):
     return data
 
 
+def nota_resumo(materias):
+    """Frase da pauta para a edição com reportagem curta (tipo resumo: "extensao": "curta" em fonte.json), escrita a partir
+    do resumo do artigo e do comunicado porque o texto completo não pôde ser lido; vazia nas demais edições."""
+    n = sum(1 for m in materias if str(m.fonte.get("extensao") or "").strip() == "curta")
+    if not n:
+        return ""
+    if n == 1:
+        return (" Uma das newsletters é mais curta: o texto completo do artigo não pôde ser consultado, e ela parte do resumo "
+                "publicado pela revista e do comunicado da instituição, como informa no próprio texto.")
+    return (f" {NUMEROS.get(n, str(n)).capitalize()} newsletters são mais curtas: o texto completo dos artigos não pôde ser consultado, "
+            "e elas partem do resumo publicado pela revista e do comunicado da instituição, como informam no próprio texto.")
+
+
 def pauta_capa(ed, cfg, n, materias=()):
     """Parágrafo da seção "pauta" da capa: de onde vieram as matérias da edição. Sem resumo no X, a frase cita também,
     com a quantidade, os posts de outros dias que o editor pôs na edição (data do endereço /AAAA/MM/DD/ em url_astrobiology)."""
@@ -1068,10 +1081,10 @@ def pauta_capa(ed, cfg, n, materias=()):
         extra = "".join(f" e {NUMEROS.get(outros.count(d), str(outros.count(d)))} de {data_extenso(d)}" for d in sorted(set(outros)))
         return (f'<p>Pauta do dia: as matérias publicadas pelo <a href="{esc(pauta_url)}">Astrobiology.com</a> em {data_extenso(ed[:10])}{extra}, '
                 f'{"reunidas a partir do arquivo do dia do site" if str(cfg.get("pauta_descricao") or "").startswith("Arquivo do dia") else "com os links enviados pelo editor do Space Today"}. Cada matéria foi escrita a partir da fonte original (artigo científico, '
-                'comunicado, notícia institucional ou relato de campo), citada ao pé da respectiva newsletter, com DOI ou identificador do arXiv quando há artigo.</p>')
+                f'comunicado, notícia institucional ou relato de campo), citada ao pé da respectiva newsletter, com DOI ou identificador do arXiv quando há artigo.{nota_resumo(materias)}</p>')
     return (f'<p>Pauta do dia: o resumo publicado pelo <a href="{esc(pauta_url)}">@astrobiology no X</a> em {data_extenso(ed[:10])}, '
             'com os links do <a href="https://astrobiology.com/">Astrobiology.com</a>. Cada matéria foi escrita a partir da fonte original (artigo científico, '
-            'comunicado, notícia institucional ou relato de campo), citada ao pé da respectiva newsletter, com DOI ou identificador do arXiv quando há artigo.</p>') if pauta_url else ""
+            f'comunicado, notícia institucional ou relato de campo), citada ao pé da respectiva newsletter, com DOI ou identificador do arXiv quando há artigo.{nota_resumo(materias)}</p>') if pauta_url else ""
 
 
 # rótulo da barra e cartola da capa, por tipo de edição ({d} é a data por extenso)

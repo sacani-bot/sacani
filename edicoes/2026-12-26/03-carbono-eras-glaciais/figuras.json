@@ -1,0 +1,12 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Esquema do modelo (número da figura no artigo não confirmado)",
+    "pagina": 1,
+    "legenda_original": "Schematic of the three-box (low-latitude L/polar H/deep D) carbon-isotope framework. Terrestrial organic carbon (−25‰) and geologic carbon enter the reactive atmosphere–ocean pool via the atmosphere, with a buried/sequestered fraction (1−f) removed from it. The low-latitude surface (L) re-equilibrates rapidly with the atmosphere (ηL ≈ 1), whereas the polar surface (H) may undergo reduced air–sea exchange under sea ice (ηH ≤ 1) and, with overturning, sets the deep preformed δ13C. Arrows denote air–sea exchange, biological export (δsurf − 20‰), overturning/mixing, and open-system exchange with geologic reservoirs. Reservoir masses and interglacial reference δ13C values (L +2.35‰, H +0.54‰, D +0.06‰) are shown in each box. The polar equilibration efficiency ηH is not prescribed. It is swept over 0.4–1.0 in the parameter search.",
+    "legenda_pt": "O modelo de caixas com que Stott testou a ideia de um sistema fechado: a atmosfera troca carbono com a superfície do oceano nas baixas latitudes, que se reequilibra depressa com o ar, e com a superfície polar, onde o gelo marinho pode frear a troca de gases; as duas trocam água e carbono com o oceano profundo, de longe o maior estoque. O carbono orgânico vindo dos continentes, com assinatura isotópica (δ¹³C) de cerca de −25‰, entra pela atmosfera, e uma fração (1−f) sai de circulação, enterrada. A caixa da direita representa os reservatórios geológicos (vulcanismo, intemperismo, hidratos), cuja troca com o sistema é o que torna o modelo aberto.",
+    "alt": "Diagrama de caixas coloridas ligadas por setas: no alto, carbono terrestre, atmosfera e Terra sólida; no meio, a superfície do oceano em baixas latitudes e a superfície polar; embaixo, o oceano profundo; à esquerda, uma caixa cinza de carbono enterrado. Cada caixa traz um valor de δ¹³C em por mil e, em algumas, a massa de carbono em GtC.",
+    "credito": "Crédito: Stott (2026), Paleoceanography and Paleoclimatology, doi:10.1029/2026PA005612 · CC BY 4.0 (esquema do artigo, na cópia publicada pelo Astrobiology.com)"
+  }
+]

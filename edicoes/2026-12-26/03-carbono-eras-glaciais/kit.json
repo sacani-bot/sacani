@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "ERA GLACIAL",
+    "IDADE DO GELO",
+    "CICLO DO CARBONO",
+    "PALEOCLIMA",
+    "PALEOCEANOGRAFIA",
+    "PLEISTOCENO",
+    "DIÓXIDO DE CARBONO",
+    "CO2 ATMOSFÉRICO",
+    "ISÓTOPOS DE CARBONO",
+    "CARBONO-13",
+    "TESTEMUNHOS DE GELO",
+    "ANTÁRTIDA",
+    "OCEANO PROFUNDO",
+    "OCEANO AUSTRAL",
+    "BOMBA BIOLÓGICA",
+    "PLÂNCTON",
+    "FORAMINÍFEROS",
+    "PERMAFROST",
+    "SEDIMENTOS MARINHOS",
+    "CARBONATOS AUTIGÊNICOS",
+    "GELO MARINHO",
+    "ESTÁGIOS ISOTÓPICOS MARINHOS",
+    "MODELO DE CAIXAS",
+    "LOWELL STOTT",
+    "UNIVERSIDADE DO SUL DA CALIFÓRNIA",
+    "USC",
+    "PALEOCEANOGRAPHY AND PALEOCLIMATOLOGY",
+    "UNIÃO GEOFÍSICA AMERICANA",
+    "MUDANÇAS CLIMÁTICAS",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🧊 Nas eras glaciais, o ar perdeu de 80 a 100 ppm de CO₂, e talvez nem todo esse carbono tenha ido parar no fundo do mar!",
+    "manchete": "🚨 PARA ONDE FOI O CARBONO DAS ERAS GLACIAIS? MODELO DA USC SUGERE QUE PARTE DELE SAIU DE CIRCULAÇÃO 🚨",
+    "paragrafos": [
+      "🧊 O vídeo mostra como bolhas de ar presas no gelo da Antártida registram a queda do CO₂ a cada era glacial e por que a explicação clássica manda esse carbono para o oceano profundo.",
+      "🔬 Você vai ver como Lowell Stott, da USC, testou essa ideia num modelo de caixas com isótopos de carbono, em que nenhuma versão de sistema fechado reproduz os registros.",
+      "🌊 E vai entender por que, no modelo, de 300 a 690 bilhões de toneladas de carbono precisam sair de circulação, e quais são os esconderijos candidatos, do permafrost a bolsões de CO₂ sob o fundo do mar. ❓"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#EraGlacial",
+      "#CicloDoCarbono",
+      "#Paleoclima",
+      "#MudançasClimáticas",
+      "#Permafrost",
+      "#Oceano",
+      "#Ciência",
+      "#IceAge"
+    ]
+  },
+  "seo": {
+    "titulo": "Eras glaciais podem ter trancado carbono em 'cofres', aponta estudo",
+    "alternativos": [
+      "Carbono das eras glaciais não coube só no fundo do mar, sugere modelo",
+      "Modelo indica que parte do carbono das eras glaciais saiu de circulação"
+    ],
+    "linha_fina": "Num modelo de caixas, Lowell Stott, da USC, só concilia os isótopos do oceano com a queda do CO₂ das eras glaciais se de 300 a 690 bilhões de toneladas de carbono tiverem saído de circulação.",
+    "meta_descricao": "Eras glaciais: no modelo de Lowell Stott, da USC, a conta do CO₂ só fecha se de 300 a 690 bilhões de toneladas de carbono saíram de circulação.",
+    "slug": "eras-glaciais-carbono-fora-de-circulacao-modelo-usc",
+    "palavra_chave": "eras glaciais",
+    "secundarias": [
+      "ciclo do carbono",
+      "dióxido de carbono",
+      "oceano profundo",
+      "permafrost"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um cilindro de gelo antártico recém-perfurado, iluminado por trás sobre uma bancada fria de laboratório, mostra milhares de bolhas de ar minúsculas presas no gelo, com o planalto branco e plano da Antártida visto por uma janela ao fundo.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, corte vertical do oceano em que algas microscópicas e foraminíferos de conchas calcárias flutuam perto da superfície iluminada, enquanto partículas de plâncton morto afundam como neve rumo ao fundo escuro, com uma borda de gelo marinho cobrindo parte da superfície à esquerda.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, tundra glacial com solo congelado rachado em polígonos e um manto de gelo no horizonte, sobre um corte do subsolo e do leito marinho vizinho que revela camadas de sedimento escuro e bolsões de gás perto de uma fonte hidrotermal.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

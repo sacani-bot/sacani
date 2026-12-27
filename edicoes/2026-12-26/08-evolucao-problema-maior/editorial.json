@@ -1,0 +1,137 @@
+{
+  "cartola": "EVOLUÇÃO · MICROBIOLOGIA",
+  "titulo": "Experimento com levedura sugere que a evolução nem sempre resolve primeiro o maior problema",
+  "linha_fina": "Sob calor, sal, falta de nutrientes e um antifúngico, a resistência ao remédio surgiu antes, embora o sal pesasse mais no início",
+  "chamada_redes": "🍞 A levedura do pão enfrentou calor, sal, fome e um antifúngico, sozinhos e combinados, por cerca de 85 gerações.\n🧬 A resistência ao remédio em geral surgiu antes, embora o sal pesasse mais. A evolução tende a usar primeiro a solução genética mais à mão.\n#Evolução #Levedura #Genética #Evolution #Yeast",
+  "tags_blog": [
+    "EVOLUÇÃO",
+    "EVOLUÇÃO EXPERIMENTAL",
+    "BIOLOGIA EVOLUTIVA",
+    "LEVEDURA",
+    "LEVEDURA DE PADEIRO",
+    "SACCHAROMYCES CEREVISIAE",
+    "ADAPTAÇÃO",
+    "SELEÇÃO NATURAL",
+    "MUTAÇÃO",
+    "GENÉTICA",
+    "GENÔMICA",
+    "SEQUENCIAMENTO DE DNA",
+    "PLEIOTROPIA",
+    "CUSTOS DE ADAPTAÇÃO",
+    "ACESSIBILIDADE MUTACIONAL",
+    "EVOLUÇÃO COMPENSATÓRIA",
+    "GENERALISTAS E ESPECIALISTAS",
+    "APTIDÃO",
+    "ESTRESSE AMBIENTAL",
+    "MÚLTIPLOS ESTRESSORES",
+    "RESISTÊNCIA A ANTIFÚNGICOS",
+    "RESISTÊNCIA ANTIMICROBIANA",
+    "FUNGOS",
+    "MICROBIOLOGIA",
+    "MUDANÇAS CLIMÁTICAS",
+    "ASTROBIOLOGIA",
+    "UNIVERSIDADE DE ESTOCOLMO",
+    "RIKE STELKENS",
+    "ALEXANDRE RÊGO",
+    "NATURE ECOLOGY & EVOLUTION"
+  ],
+  "estimativa_palavras": 2906,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Rêgo, A., Stajic, D., Bautista, C., Rouot, S., Gierer, C., Celorio-Mancera, M. de la P. & Stelkens, R. (2026). Adaptation to complex environments reveals pervasive trade-offs and genetic targets with pleiotropic effects. Nature Ecology & Evolution",
+      "url": "https://doi.org/10.1038/s41559-026-03250-8",
+      "papel": "artigo de origem; o texto completo não pôde ser consultado, e a reportagem usa o resumo publicado pela revista"
+    },
+    {
+      "titulo": "Registro do artigo no Crossref",
+      "url": "https://api.crossref.org/works/10.1038/s41559-026-03250-8",
+      "papel": "resumo, autores, histórico de publicação, licença, financiamento e declaração de conflitos de interesse"
+    },
+    {
+      "titulo": "Registro do artigo no PubMed (PMID 43199599)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199599/",
+      "papel": "resumo, afiliações dos autores e primeira autoria compartilhada"
+    },
+    {
+      "titulo": "Universidade de Estocolmo, \"Evolution does not always solve the biggest problem first\" (comunicado de 22 de dezembro de 2026)",
+      "url": "https://www.su.se/english/news/articles/2026-12-22-evolution-does-not-always-solve-the-biggest-problem-first",
+      "papel": "descrição do experimento (60 populações, quatro estressores, cerca de 85 gerações), falas de Rike Stelkens e Alexandre Rêgo e origem das três fotos"
+    },
+    {
+      "titulo": "Astrobiology.com, \"Evolution Does Not Always Solve The Biggest Problem First\" (26 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/26/evolution-does-not-always-solve-the-biggest-problem-first/",
+      "papel": "republicação do comunicado que trouxe o estudo para a edição"
+    },
+    {
+      "titulo": "Universidade de Estocolmo, página do grupo Stelkens",
+      "url": "https://www.su.se/english/research/research-catalogue/research-groups/7/group-stelkens",
+      "papel": "cargo e grupo de pesquisa de Rike Stelkens"
+    },
+    {
+      "titulo": "Versão preliminar do trabalho no bioRxiv (versão 3, agosto de 2025)",
+      "url": "https://doi.org/10.1101/2024.01.24.577006",
+      "papel": "histórico do trabalho antes da publicação; nada dela entra como resultado"
+    },
+    {
+      "titulo": "Elena, S. F. & Lenski, R. E. (2003). Evolution experiments with microorganisms. Nature Reviews Genetics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12776215/",
+      "papel": "contexto sobre evolução experimental"
+    },
+    {
+      "titulo": "Wiser, M. J., Ribeck, N. & Lenski, R. E. (2013). Long-term dynamics of adaptation in asexual populations. Science",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24231808/",
+      "papel": "contexto sobre o experimento de longo prazo com Escherichia coli"
+    },
+    {
+      "titulo": "Johnson, M. S. et al. (2021). eLife 10, e63910",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33464204/",
+      "papel": "contexto sobre 205 populações de levedura ao longo de 10.000 gerações"
+    },
+    {
+      "titulo": "Goffeau, A. et al. (1996). Life with 6000 genes. Science",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8849441/",
+      "papel": "contexto sobre o genoma da levedura"
+    },
+    {
+      "titulo": "Bennett, A. F. & Lenski, R. E. (2007). PNAS 104, 8649–8654",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17494741/",
+      "papel": "contexto sobre custos de adaptação à temperatura"
+    },
+    {
+      "titulo": "Dhar, R. et al. (2011). Journal of Evolutionary Biology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21375649/",
+      "papel": "contexto sobre a tolerância ao sal como característica complexa"
+    },
+    {
+      "titulo": "Wagner, G. P. & Zhang, J. (2011). Nature Reviews Genetics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21331091/",
+      "papel": "contexto sobre pleiotropia"
+    },
+    {
+      "titulo": "Jerison, E. R. et al. (2020). Nature Ecology & Evolution 4, 601–611",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32152531/",
+      "papel": "contexto sobre generalistas em levedura"
+    },
+    {
+      "titulo": "Robbins, N., Caplan, T. & Cowen, L. E. (2017). Annual Review of Microbiology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28886681/",
+      "papel": "contexto sobre resistência a antifúngicos"
+    },
+    {
+      "titulo": "Vincent, B. M. et al. (2013). PLoS Biology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24204207/",
+      "papel": "contexto sobre o custo da resistência à anfotericina B em Candida albicans"
+    },
+    {
+      "titulo": "deMayo, J. A. et al. (2025). Trends in Ecology & Evolution",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41130803/",
+      "papel": "contexto sobre custos de adaptação sob múltiplos estressores"
+    },
+    {
+      "titulo": "Organização Mundial da Saúde, primeira lista de fungos prioritários (25 de outubro de 2022)",
+      "url": "https://www.who.int",
+      "papel": "contexto sobre fungos prioritários, conferido por busca na web"
+    }
+  ]
+}
