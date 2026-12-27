@@ -1,0 +1,22 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto de abertura (diego-cardenosa-north-pole.jpg na FIU News; researchers.jpg no Astrobiology.com)",
+    "pagina": 1,
+    "legenda_original": "Courtesy photo provided by Diego Cardenosa (FIU News). Caption on the Astrobiology.com repost: “Standing on sea ice at the geographic North Pole, where every time zone on Earth meets and the sun never sets, he lowered a pump into the Arctic Ocean and filtered 50 liters of water through a coaster-sized piece of paper -- Florida International University”",
+    "legenda_pt": "Dois pesquisadores com casacos polares laranja abrem a bandeira da Colômbia sobre o gelo do Ártico, diante da popa do navio de passageiros em que se lê o nome Le Commandant Charcot. A foto foi cedida por Diego Cardeñosa à FIU, que não identifica as pessoas nem diz onde exatamente a imagem foi feita; pelo nome do arquivo na universidade, uma delas é, provavelmente, o próprio Cardeñosa.",
+    "alt": "Duas pessoas de casaco laranja com capuz de pele seguram a bandeira amarela, azul e vermelha da Colômbia sobre a neve; atrás delas, a popa escura de um navio com o nome Le Commandant Charcot e, à esquerda, um canal de água aberta no gelo.",
+    "credito": "Crédito: foto cedida por Diego Cardeñosa / Florida International University (2026) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Imagem de contexto: NASA Earth Observatory, Image of the Day de 7 de outubro de 2026 (arctic_nsidc_20260912_lrg.jpg)",
+    "pagina": 1,
+    "legenda_original": "Arctic sea ice reaches its annual minimum extent on September 12, 2026, tying several past years for the 10th-lowest minimum in the satellite record. (Alt text on the NASA page: “A map of the [sic] shows sea ice in September 2026 covering a smaller area than the 1981–2010 median, which is outlined in yellow.”)",
+    "legenda_pt": "Imagem de contexto, que não faz parte do texto da FIU: o gelo marinho do Ártico no mínimo anual de 2026, em 12 de setembro, quando cobria cerca de 4,6 milhões de km², mínimo empatado com os de 2008, 2010 e 2025 como o 10º menor do registro de satélites, segundo a NASA e o NSIDC. A linha amarela contorna a extensão mediana de 1981 a 2010, e o quadradinho branco perto do polo é o “buraco polar”, área sem dados de satélite que as estimativas supõem coberta de gelo.",
+    "alt": "Mapa do hemisfério norte com continentes em cinza e oceanos em azul-escuro; no meio, a mancha branca e azul-clara do gelo marinho do Ártico, menor que o contorno amarelo que a envolve, com um pequeno quadrado branco perto do polo e a Groenlândia em branco logo abaixo.",
+    "credito": "Crédito: NASA Earth Observatory/Michala Garrison, dados do NSIDC (2026) · imagem da NASA, uso livre com crédito"
+  }
+]

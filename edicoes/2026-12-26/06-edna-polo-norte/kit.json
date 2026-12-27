@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "DNA AMBIENTAL",
+    "EDNA",
+    "ENVIRONMENTAL DNA",
+    "POLO NORTE",
+    "NORTH POLE",
+    "OCEANO ÁRTICO",
+    "ARCTIC OCEAN",
+    "ÁRTICO",
+    "GELO MARINHO",
+    "SEA ICE",
+    "BIOLOGIA MARINHA",
+    "BIODIVERSIDADE MARINHA",
+    "OCEANOGRAFIA",
+    "GENÔMICA",
+    "LINHA DE BASE ECOLÓGICA",
+    "MUDANÇAS CLIMÁTICAS",
+    "AQUECIMENTO DO ÁRTICO",
+    "QUEBRA-GELO",
+    "EXPEDIÇÃO POLAR",
+    "DIEGO CARDEÑOSA",
+    "ALEJANDRA HERRERA",
+    "FLORIDA INTERNATIONAL UNIVERSITY",
+    "FIU",
+    "INSTITUTE OF ENVIRONMENT",
+    "COLÔMBIA",
+    "CIENTISTAS COLOMBIANOS",
+    "BACALHAU-POLAR",
+    "NASA EARTH OBSERVATORY",
+    "NSIDC",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🧊 De pé sobre o gelo do Polo Norte, um biólogo colombiano baixou uma bomba no oceano Ártico para recolher o rastro genético da vida escondida sob o gelo.",
+    "manchete": "🚨 BIÓLOGO COLOMBIANO FILTRA ÁGUA DO POLO NORTE EM BUSCA DO DNA DA VIDA ESCONDIDA SOB O GELO DO ÁRTICO 🚨",
+    "paragrafos": [
+      "🚢 O vídeo mostra como o biólogo marinho Diego Cardeñosa, da FIU, baixou uma bomba no oceano Ártico e filtrou 50 litros de água 44 vezes em 18 dias, numa viagem que chegou ao Polo Norte. 🧊",
+      "🧬 Você vai entender o que é DNA ambiental, o rastro genético que os seres vivos deixam na água, e por que a equipe esterilizava as carcaças dos filtros com luz ultravioleta e mantinha as amostras congeladas. 🔬",
+      "🌍 O vídeo também explica por que essas amostras devem servir de linha de base para medir as mudanças no Ártico e por que a lista das espécies captadas só deve sair até o fim de 2027. ⏳"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#DNAAmbiental",
+      "#eDNA",
+      "#PoloNorte",
+      "#Ártico",
+      "#OceanoÁrtico",
+      "#BiologiaMarinha",
+      "#Astrobiologia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "DNA ambiental: biólogo colhe no Polo Norte a “foto de antes” do Ártico",
+    "alternativos": [
+      "Polo Norte: biólogo colombiano colhe o rastro genético da vida no Ártico",
+      "Só dois cientistas colheram DNA ambiental no Polo Norte, diz a FIU"
+    ],
+    "linha_fina": "Diego Cardeñosa, da Florida International University, filtrou 50 litros de água 44 vezes em 18 dias numa viagem que chegou ao Polo Norte, e a lista das espécies captadas só deve sair até o fim de 2027.",
+    "meta_descricao": "DNA ambiental: biólogo filtrou 50 litros do Ártico 44 vezes em 18 dias, com coleta no Polo Norte; a lista de espécies deve sair até o fim de 2027.",
+    "slug": "dna-ambiental-polo-norte-oceano-artico-linha-de-base",
+    "palavra_chave": "DNA ambiental",
+    "secundarias": [
+      "Polo Norte",
+      "oceano Ártico",
+      "gelo marinho",
+      "linha de base"
+    ],
+    "contagem_palavras": 837,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma pequena bomba presa a uma mangueira desce num canal de água escura aberto no gelo marinho do oceano Ártico, sob o Sol baixo do verão polar, com um navio quebra-gelo de casco escuro e sem nome visível ao fundo, sem pessoas nem textos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração em corte da água gelada sob o gelo marinho, com um peixe, pequenos crustáceos do plâncton e algas presas à face de baixo do gelo soltando partículas minúsculas e fragmentos estilizados de DNA que derivam até um filtro redondo de papel branco, sem textos nem pessoas.",
+      "paragrafo": "antes do parágrafo 6"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, vista aérea do oceano Ártico no fim do verão, com placas de gelo marinho fragmentadas separadas por canais de água azul-escura, um pequeno navio de casco escuro abrindo caminho entre elas e o Sol baixo no horizonte, sem pessoas nem textos.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}
