@@ -1,0 +1,47 @@
+<!doctype html><meta charset=utf-8><title>Cena 05</title><body><script src="lib.js"></script><script>
+const DURATION=20,CY='#7FD4FF';
+// câmera: [t, x, y, zoom] em coordenadas da nave (0,0 = sola das patas)
+const K=[[0,-150,-20,1.0],[4.6,-150,-45,1.06],[5.7,0,-335,2.05],[8.2,15,-325,2.15],[9.1,170,-300,1.85],[10.7,185,-295,1.95],[11.6,60,-100,2.3],[13.2,75,-92,2.42],[14.1,-130,145,1.5],[16.5,-125,155,1.56],[17.7,0,50,.87],[20,0,50,.9]];
+function cam(t){let i=0;while(i<K.length-2&&t>K[i+1][0])i++;const a=K[i],b=K[i+1],k=seg(t,a[0],b[0]),e=(b[0]-a[0]<1.3)?ease(k):k;return{x:lerp(a[1],b[1],e),y:lerp(a[2],b[2],e),z:a[3]*Math.pow(b[3]/a[3],e)}}
+const mk=()=>{const o=document.createElement('canvas');o.width=W;o.height=H;return o.getContext('2d')},O=mk(),S=mk();
+function wipe(g){g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.globalCompositeOperation='source-over';g.clearRect(0,0,W,H)}
+function grid(c,q,p,step,a){const s=step*(1+(q.z-1)*p),ox=960-q.x*q.z*p,oy=470-q.y*q.z*p;c.strokeStyle=`rgba(110,185,255,${a})`;c.lineWidth=1.5;c.beginPath();for(let x=((ox%s)+s)%s;x<W;x+=s){c.moveTo(x,0);c.lineTo(x,H)}for(let y=((oy%s)+s)%s;y<H;y+=s){c.moveTo(0,y);c.lineTo(W,y)}c.stroke()}
+function co(c,t,a,b,p,x,y,big,small){const f=fade(t,a,b,.35);if(f<=0)return;const k=seg(t,a,a+.8),e=easeOut(k),s=x<p[0]?-1:1;c.save();c.globalAlpha=f;c.lineWidth=4;c.strokeStyle=P.gold;c.beginPath();c.moveTo(...p);c.lineTo(lerp(p[0],x,e),lerp(p[1],y,e));c.stroke();const pu=(t*1.2)%1;c.fillStyle=P.gold;c.beginPath();c.arc(...p,9,0,TAU);c.fill();c.globalAlpha=f*(1-pu);c.beginPath();c.arc(...p,9+pu*34,0,TAU);c.stroke();
+ const h=easeOut(seg(k,.35,1));c.globalAlpha=f*h;c.font='800 50px Inter';let w=c.measureText(big).width;c.font='500 36px Inter';w=Math.max(w,c.measureText(small).width)+48;const X=s>0?x:x-w;c.fillStyle='rgba(6,16,40,.78)';c.fillRect(X,y-56,w,126);c.fillStyle=P.gold;c.fillRect(s>0?x:x-6,y-56+63*(1-h),6,126*h);const tx=x+s*(24+18*(1-h));txt(c,big,tx,y,{size:50,w:800,align:s>0?'left':'right'});txt(c,small,tx,y+48,{size:36,w:500,col:'#C9E4FF',align:s>0?'left':'right'});c.restore()}
+function draw(c,t){const q=cam(t),pr=(x,y)=>[960+(x-q.x)*q.z,470+(y-q.y)*q.z];
+ const g=c.createRadialGradient(960,440,60,960,540,1200);g.addColorStop(0,'#123064');g.addColorStop(.55,'#0A1A3C');g.addColorStop(1,'#050B1E');c.fillStyle=g;c.fillRect(0,0,W,H);
+ grid(c,q,.35,60,.13);grid(c,q,.6,240,.28);
+ // anéis de projeção girando ao fundo
+ const m=pr(0,-60);c.save();c.translate(lerp(960,m[0],.6),lerp(470,m[1],.5));[300,430,570].forEach((r,i)=>{const R=r*(.75+q.z*.25);c.strokeStyle=`rgba(127,212,255,${.24-i*.05})`;c.lineWidth=i===1?9:2.5;c.setLineDash(i===1?[4,22]:[R*.9,R*.18]);c.beginPath();c.arc(0,0,R,t*(i%2?-.11:.08)+i,TAU+t*(i%2?-.11:.08)+i);c.stroke()});c.restore();
+ const pn=t<3.2?0:Math.max(.001,back(seg(t,3.2,4.7))),gap=190*easeOut(seg(t,16.9,18.5))+4*Math.sin(t*1.6)*seg(t,18.5,19),up=-5*Math.sin(t*1.3)*seg(t,18.3,19),legs=lerp(.15,1,ease(seg(t,17.4,18.9)));
+ const pth=.62*ease(seg(t,15.1,15.6))*(1-seg(t,16.3,16.7));
+ // eixo da vista explodida
+ if(gap>5){const a=pr(0,-30),b=pr(0,-48+gap);c.strokeStyle=CY;c.lineWidth=3;c.setLineDash([12,10]);c.lineDashOffset=-t*40;c.beginPath();[-90,0,90].forEach(d=>{c.moveTo(a[0]+d*q.z,a[1]);c.lineTo(b[0]+d*q.z,b[1])});c.stroke();c.setLineDash([])}
+ if(pth>0){const n=pr(0,392-70);c.save();c.translate(...n);c.scale(q.z,q.z);flame(c,0,0,54,360*pth,t);c.restore()}
+ // nave em camada própria: cor real + tinta de holograma
+ wipe(O);const o0=pr(0,0);const s1=lerp(20,900,ease(seg(t,.5,3))),s2=lerp(900,-20,ease(seg(t,3.1,4.8)));
+ lanyue(O,o0[0],o0[1]+gap*q.z,q.z,{t,prop:1,lander:false});lanyue(O,o0[0],o0[1]+up*q.z,q.z,{t,panels:pn,legs});
+ wipe(S);S.drawImage(O.canvas,0,0);S.globalCompositeOperation='source-in';S.fillStyle=CY;S.fillRect(0,0,W,H);
+ O.globalCompositeOperation='source-atop';if(s2>0){O.fillStyle='rgba(14,62,130,.8)';O.fillRect(0,0,W,s2)}O.fillStyle='rgba(50,140,230,.2)';O.fillRect(0,Math.max(0,s2),W,H);
+ O.fillStyle='rgba(150,225,255,.10)';for(let y=(t*30)%8-8;y<H;y+=8)O.fillRect(0,y,W,3);
+ const sw=((t*.28)%1)*1300-100,gg=O.createLinearGradient(0,sw-90,0,sw+20);gg.addColorStop(0,'rgba(160,230,255,0)');gg.addColorStop(1,'rgba(160,230,255,.35)');O.fillStyle=gg;O.fillRect(0,sw-90,W,110);
+ c.save();if(t<3.05){c.beginPath();c.rect(0,0,W,s1);c.clip()}
+ c.globalAlpha=.10;for(let r=10;r>4;r-=3)for(let i=0;i<8;i++)c.drawImage(S.canvas,Math.cos(i/8*TAU)*r,Math.sin(i/8*TAU)*r);c.globalAlpha=.75;for(let i=0;i<8;i++)c.drawImage(S.canvas,Math.cos(i/8*TAU)*2.5,Math.sin(i/8*TAU)*2.5);c.globalAlpha=1;c.drawImage(O.canvas,0,0);c.restore();
+ // varreduras de luz
+ const beam=(y,a,col)=>{if(a<=0)return;const X=o0[0],w=440;c.save();c.globalCompositeOperation='lighter';c.globalAlpha=a;const l=c.createLinearGradient(X-w,0,X+w,0);l.addColorStop(0,'rgba(0,0,0,0)');l.addColorStop(.5,col);l.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=l;c.fillRect(X-w,y-3,2*w,6);c.globalAlpha=a*.25;c.fillRect(X-w,y-46,2*w,46);const r=rng(5);for(let i=0;i<46;i++){const u=(t*1.4+r())%1,x=X+(r()-.5)*420;c.globalAlpha=a*(1-u);c.fillStyle='#CFF2FF';c.fillRect(x,y-u*110*r(),3,3)}c.restore();glow(c,X,y,240,'rgba(90,190,255,.6)',a*.5)};
+ beam(s1,fade(t,.3,3.2,.3),'#BDEBFF');beam(s2,fade(t,3.05,4.85,.25),'#FFE2A0');
+ // YF-36: anéis acendem um a um
+ const ef=fade(t,11.3,13.5,.35);if(ef>0)[-108,-38,38,108].forEach((x,i)=>{const k=seg(t,11.4+i*.18,11.8+i*.18);if(k<=0)return;const p=pr(x,-102),v=.6+.4*Math.sin(t*5-i*1.3);glow(c,...p,95*q.z*.5,'rgba(255,170,60,.8)',ef*k*v*.7);c.save();c.globalAlpha=ef*k;c.strokeStyle=P.gold;c.lineWidth=4;c.beginPath();c.arc(...p,31*q.z*(1.6-.6*back(k)),0,TAU);c.stroke();c.restore()});
+ // partículas em primeiro plano (parallax)
+ {const r=rng(9);c.fillStyle='#A9E2FF';for(let i=0;i<70;i++){const z=.5+r()*1.6,x=((r()*W-q.x*q.z*z*.5+t*9*z)%W+W)%W,y=((r()*H-q.y*q.z*z*.5-t*14*z)%H+H)%H;c.globalAlpha=.12+.25*r();c.beginPath();c.arc(x,y,z*1.7,0,TAU);c.fill()}c.globalAlpha=1}
+ lower(c,t,.9,5.2,'Anatomia do Lanyue','Módulo de pouso + módulo de propulsão');
+ co(c,t,5.6,8.5,pr(20,-407),1230,150,'Acoplamento','no topo da nave');
+ co(c,t,6.6,8.5,pr(-50,-322),560,770,'Cabine','para dois astronautas');
+ co(c,t,9,11,pr(250,-350),1400,230,'Painéis solares','circulares');
+ co(c,t,11.6,13.5,pr(122,-90),1360,330,'4 motores YF-36','empuxo variável');
+ co(c,t,14,16.7,pr(-98,70),810,270,'Módulo de propulsão','separa-se antes do pouso');
+ co(c,t,14.9,16.7,pr(24,280),1370,600,'Motor YF-58','cerca de 8 t de empuxo');
+ co(c,t,17.7,21,pr(100,-240),1340,350,'Módulo de pouso','pousa e decola inteiro');
+ co(c,t,18.2,21,pr(-98,100+gap),720,660,'Módulo de propulsão','cai na Lua');
+}
+</script>

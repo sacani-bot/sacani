@@ -1,0 +1,77 @@
+{
+  "cartola": "EXPLORAÇÃO LUNAR · CHINA",
+  "titulo": "China planeja pousar um módulo vazio na Lua em 2027 para que dois astronautas possam confiar nele",
+  "linha_fina": "Lanyue 1 deve descer e decolar sem tripulação, um ensaio que o programa Apollo não fez antes de levar gente à superfície",
+  "chamada_redes": "🌕 A China planeja pousar na Lua, em 2027, uma nave feita para duas pessoas. Sem ninguém dentro.\n🚀 O Lanyue 1 terá de descer, acender de novo os mesmos motores e decolar inteiro, pernas incluídas.\n#Lanyue #Lua #China #Artemis #SpaceToday",
+  "tags_blog": [
+    "LANYUE",
+    "LANYUE 1",
+    "MÓDULO LUNAR",
+    "CHINA",
+    "LUA",
+    "CMSA",
+    "PROGRAMA LUNAR CHINÊS",
+    "LONGA MARCHA 10",
+    "CZ-10",
+    "MENGZHOU",
+    "POUSO LUNAR",
+    "EXPLORAÇÃO LUNAR",
+    "EXPLORAÇÃO ESPACIAL",
+    "ASTRONAUTAS CHINESES",
+    "CORRIDA ESPACIAL",
+    "CHANG’E 7",
+    "POLO SUL LUNAR",
+    "RIMAE BODE",
+    "ARTEMIS",
+    "NASA",
+    "STARSHIP HLS",
+    "BLUE MOON MARK 2",
+    "APOLLO 11",
+    "MOTOR YF-36",
+    "MOTOR YF-58",
+    "ÓRBITA LUNAR",
+    "FOGUETES",
+    "ASTRONÁUTICA",
+    "MISSÕES DE 2027",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4795,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Marín, D. (2026). El módulo lunar chino Lanyue 1 volará a la Luna en 2027 sin tripulación. Eureka/Naukas",
+      "url": "https://danielmarin.naukas.com/2026/12/26/el-modulo-lunar-chino-lanyue-1-volara-a-la-luna-en-2027-sin-tripulacion/",
+      "papel": "texto integral lido; fonte principal e origem das figuras"
+    },
+    {
+      "titulo": "Marín, D. (2026). Aplazamiento de la misión Chang’e 7. Eureka/Naukas",
+      "url": "https://danielmarin.naukas.com/2026/08/29/aplazamiento-de-la-mision-change-7-una-pausa-en-la-carrera-por-el-polo-sur-lunar/",
+      "papel": "contexto da Chang’e 7"
+    },
+    {
+      "titulo": "People’s Daily: as oito missões de 2027",
+      "url": "https://en.people.cn/n3/2026/1225/c90000-20532833.html",
+      "papel": "lista de missões (consultada em resumo de busca)"
+    },
+    {
+      "titulo": "China Daily: teste do Lanyue 1 em 2027",
+      "url": "https://global.chinadaily.com.cn/a/202612/25/WS6b2da495e4b03ebf851a4479.html",
+      "papel": "anúncio (consultado em resumo de busca)"
+    },
+    {
+      "titulo": "Nasa: módulos para as missões lunares de 2028",
+      "url": "https://www.nasa.gov/missions/artemis/nasa-partners-accelerate-lander-development-for-2028-moon-missions/",
+      "papel": "situação dos módulos dos EUA"
+    },
+    {
+      "titulo": "Nature Astronomy: geologia de Rimae Bode",
+      "url": "https://www.nature.com/articles/s41550-026-02790-0",
+      "papel": "região candidata ao pouso tripulado (consultado em resumo de busca)"
+    },
+    {
+      "titulo": "Arquivos Nacionais dos EUA: In Event of Moon Disaster",
+      "url": "https://www.archives.gov/presidential-libraries/events/centennials/nixon/exhibit/nixon-online-exhibit-disaster.html",
+      "papel": "discurso de William Safire (consultado em resumo de busca)"
+    }
+  ]
+}

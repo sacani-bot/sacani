@@ -1,0 +1,70 @@
+<!doctype html><meta charset=utf-8><title>Cena 02</title><body><script src="lib.js"></script><script>
+const DURATION=18;
+const panel=(c,x,y,w,h)=>{c.fillStyle='#14296B';c.fillRect(x,y,w,h);c.strokeStyle='#F2B84B';c.lineWidth=2;c.strokeRect(x,y,w,h);c.strokeStyle='rgba(120,160,255,.45)';c.beginPath();for(let i=1;i<4;i++){c.moveTo(x+w*i/4,y);c.lineTo(x+w*i/4,y+h);c.moveTo(x,y+h*i/4);c.lineTo(x+w,y+h*i/4)}c.stroke()};
+const vg=(c,h)=>{const g=c.createLinearGradient(0,-h,0,h);g.addColorStop(0,'#fff');g.addColorStop(.5,'#D3D7DF');g.addColorStop(1,'#6F7480');return g};
+const box=(c,x,y,w,h,r=6)=>{c.beginPath();c.roundRect(x,y,w,h,r);c.fill()};
+function shenzhou(c){panel(c,-92,-116,44,78);panel(c,-92,38,44,78);c.fillStyle=vg(c,38);box(c,-120,-34,86,68,4);c.fillStyle='#7D838F';box(c,-34,-30,8,60,1);c.fillStyle=vg(c,40);c.beginPath();c.moveTo(-26,-36);c.quadraticCurveTo(22,-34,28,-18);c.lineTo(28,18);c.quadraticCurveTo(22,34,-26,36);c.fill();box(c,32,-30,74,60,24);c.fillStyle='#8A909B';box(c,106,-14,16,28,2);c.fillStyle='#1C2230';c.beginPath();c.arc(68,-8,8,0,TAU);c.fill();c.fillStyle='#D62828';c.fillRect(-92,-9,28,18);c.fillStyle='#3A3F4B';box(c,-134,-18,14,36,2)}
+function tianzhou(c){panel(c,-108,-124,50,80);panel(c,-108,44,50,80);c.fillStyle=vg(c,44);box(c,-130,-34,80,68,4);box(c,-48,-46,150,92,16);c.fillStyle='#8A909B';box(c,102,-18,18,36,2);c.fillStyle='rgba(60,66,80,.4)';for(let i=0;i<4;i++)c.fillRect(-20+i*28,-46,3,92);c.fillStyle='#D62828';c.fillRect(24,-11,34,22);c.fillStyle='#3A3F4B';box(c,-144,-18,14,36,2)}
+function qingzhou(c){panel(c,-60,-112,56,64);panel(c,-60,48,56,64);c.fillStyle=vg(c,48);box(c,-76,-46,112,92,18);c.beginPath();c.moveTo(38,-42);c.lineTo(76,-22);c.lineTo(76,22);c.lineTo(38,42);c.fill();c.fillStyle='#8A909B';box(c,76,-16,14,32,2);c.fillStyle=P.blue;c.fillRect(-50,-46,10,92);c.fillStyle='#D62828';c.fillRect(-16,-10,30,20);c.fillStyle='#3A3F4B';box(c,-90,-16,14,32,2)}
+// eixo vertical, motor para baixo
+function change7(c,th,t){flame(c,0,62,30,170*th,t);c.strokeStyle='#C8922F';c.lineWidth=7;[-1,1].forEach(k=>{c.beginPath();c.moveTo(k*48,10);c.lineTo(k*92,84);c.moveTo(k*40,40);c.lineTo(k*74,54);c.stroke();c.fillStyle='#D8DCE4';c.beginPath();c.ellipse(k*92,86,17,6,0,0,TAU);c.fill();panel(c,k>0?62:-142,-50,80,42)});
+ c.fillStyle='#3A3F4B';c.beginPath();c.moveTo(-10,40);c.lineTo(10,40);c.lineTo(18,64);c.lineTo(-18,64);c.fill();c.fillStyle=lg(c,0,62,'#A8741C','#F0C15A','#8A5E14');box(c,-60,-34,120,78,8);c.fillStyle=lg(c,0,50,'#9DA3AF','#fff','#7F8592');box(c,-46,-64,92,32,5);c.fillStyle='#D62828';c.fillRect(-15,-10,30,20);c.strokeStyle='#D5D9E1';c.lineWidth=5;c.beginPath();c.moveTo(22,-64);c.lineTo(34,-92);c.stroke();c.beginPath();c.arc(40,-104,19,.5,3.5);c.stroke()}
+const SH=[
+['Shenzhou 25','nave tripulada',(c)=>shenzhou(c)],
+['Shenzhou 26','nave tripulada',(c)=>shenzhou(c)],
+['Tianzhou 11','nave de carga',(c)=>tianzhou(c)],
+['Qingzhou 1','nave de carga leve',(c)=>qingzhou(c)],
+['Mengzhou 1','a nova nave',(c)=>{c.translate(10,0);mengzhou(c,0,0,.44)}],
+['Longa Marcha 10','voo de verificação',(c,t)=>{c.rotate(.9);cz10(c,0,125,.28,{t,thrust:.35})}],
+['Chang’e 7','sonda lunar',(c,t,th)=>change7(c,th,t)],
+['Lanyue 1','módulo lunar',(c,t,th,u)=>lanyue(c,0,lerp(108,60,u),lerp(.5,.42,u),{t,prop:u,pthrust:th,legs:lerp(1,.2,u)})]];
+const CW=412,CH=350,gx=i=>98+CW/2+(i%4)*(CW+25.3),gy=i=>i<4?255:631;
+const orb=(i,t)=>{const a=i/8*TAU+t*.62+.3;return{x:960+Math.cos(a)*800,y:400+Math.sin(a)*235-Math.cos(a)*50,z:Math.sin(a)}};
+const land=i=>4.1+i*.42;
+// trajetórias de voo (bezier) dos dois lunares
+const bz=(p,k)=>{const m=1-k;return[0,1].map(j=>m*m*m*p[0][j]+3*m*m*k*p[1][j]+3*m*k*k*p[2][j]+k*k*k*p[3][j])};
+const PATH={6:[[gx(6),gy(6)],[gx(6),330],[1420,190],[1850,300]],7:[[gx(7),gy(7)],[gx(7)+5,330],[1700,360],[2010,500]]},PAN=450;
+const flyT={6:11.6,7:12.1},FD=5.9;
+function big(c,t){const a=1-ease(seg(t,3.6,4.7));if(a<=0)return;const s=lerp(1.5,1,easeOut(seg(t,0,1.6)))+.03*t+.5*easeIn(seg(t,3.4,4.7));c.save();c.translate(960,410);c.scale(s,s);c.globalAlpha=a;c.font='900 520px Inter';c.textBaseline='middle';c.textAlign='left';
+ const w1=c.measureText('202').width,w2=c.measureText('7').width,x=-(w1+w2)/2;const g=c.createLinearGradient(0,-200,0,200);g.addColorStop(0,'#FFFFFF');g.addColorStop(.55,'#F2B84B');g.addColorStop(1,'#E5383B');c.shadowColor='rgba(242,120,60,.55)';c.shadowBlur=60;c.fillStyle=g;c.fillText('202',x,0);
+ const k=clamp(back(seg(t,.7,1.5)),0,1.12);c.save();c.beginPath();c.rect(x+w1-60,-240,w2+160,480);c.clip();c.fillText('6',x+w1,-500*k);c.fillText('7',x+w1,500*(1-k));c.restore();c.restore();
+ const q=seg(t,1.3,2.3);if(q>0&&q<1)glow(c,960,410,300+900*q,'rgba(255,200,120,.6)',(1-q)*.8)}
+function ship(c,i,t,x,y,s,rot,th=0,u=0,a=1){c.save();c.globalAlpha=a;c.translate(x,y);c.rotate(rot);c.scale(s,s);SH[i][2](c,t,th,u);c.restore()}
+function draw(c,t){
+ const out=ease(seg(t,11.4,14.2));sky(c,t,{vx:lerp(6,14,out)});
+ glow(c,300,200,900,'rgba(60,70,160,.35)',.5);
+ const ed=ease(seg(t,3.6,6));earth(c,960-out*300,1690+ed*170,880,t*.4);
+ // Lua entra pela direita
+ const mk=ease(seg(t,10.4,14.5));if(mk>0){const mx=lerp(2500,1560,mk)-10*seg(t,14.5,18),r=lerp(260,350,mk)+18*seg(t,14.5,18);glow(c,mx,430,r*1.8,'rgba(190,205,240,.5)',.55);moon(c,mx,430,r,-.3+t*.012)}
+ c.save();const z=1+.018*Math.sin(t*.45);c.translate(960,430);c.scale(z,z);c.translate(-960,-430);
+ // trilhas orbitais
+ const oa=(1-seg(t,4,5.4))*seg(t,.4,1.6);const trail=(front)=>{if(oa<=0)return;for(let i=0;i<8;i++)for(let k=0;k<14;k++){const p=orb(i,t-k*.045);if((p.z>0)!==front)continue;c.globalAlpha=oa*(1-k/14)*.4;c.fillStyle=i>5?P.gold:P.blue;c.beginPath();c.arc(p.x,p.y,5*(1-k/14)+1,0,TAU);c.fill()}c.globalAlpha=1};
+ const orbiting=(front)=>{trail(front);for(let i=0;i<8;i++){if(t>=land(i)-1.1)continue;const p=orb(i,t);if((p.z>0)!==front)continue;const e=back(seg(t,.5+i*.1,1.3+i*.1));if(e>0)ship(c,i,t,p.x,p.y,e*lerp(.62,1.12,(p.z+1)/2),.12*Math.sin(t+i),0,0,lerp(.6,1,(p.z+1)/2))}};
+ orbiting(false);big(c,t);
+ // grade
+ for(let i=0;i<8;i++){const T=land(i);if(t<T-1.1)continue;const lunar=i>5,k=ease(seg(t,T-1.1,T)),o=orb(i,Math.min(t,T-1.1)+.25*seg(t,T-1.1,T)),cx=gx(i),cy=gy(i),cd=back(seg(t,T-.25,T+.4));
+  const lit=lunar?ease(seg(t,9.4+(i-6)*.35,10.1+(i-6)*.35)):0,dim=lunar?0:ease(seg(t,9.2,10));
+  const ox=lunar?-out*PAN:-out*(500+(3-i%4)*120),oy=out*60,ca=(1-seg(t,lunar?flyT[i]-.5:11.6,lunar?flyT[i]+.3:13.2));
+  const sc=1+.05*lit*(1+.3*Math.sin(t*4));
+  if(cd>0&&ca>0){c.save();c.translate(cx+ox,cy+oy);c.scale(cd*sc,cd*sc);c.globalAlpha=ca*lerp(1,.3,dim);
+   if(lit>0)glow(c,0,0,330,'rgba(242,184,75,.75)',lit*.7*ca);
+   c.beginPath();c.roundRect(-CW/2,-CH/2,CW,CH,24);const g=c.createLinearGradient(0,-CH/2,0,CH/2);g.addColorStop(0,lit?`rgba(${46+50*lit|0},${58+16*lit|0},${100-50*lit|0},.94)`:'rgba(38,54,100,.92)');g.addColorStop(1,'rgba(10,15,34,.95)');c.fillStyle=g;c.fill();c.lineWidth=3+3*lit;c.strokeStyle=lit>.05?P.gold:'rgba(110,160,220,.6)';c.stroke();
+   // brilho que varre o cartão ao chegar
+   const sw=seg(t,T+.1,T+.9);if(sw>0&&sw<1){c.save();c.clip();const X=lerp(-CW,CW,sw),q=c.createLinearGradient(X-90,0,X+90,0);q.addColorStop(0,'rgba(255,255,255,0)');q.addColorStop(.5,'rgba(255,255,255,.22)');q.addColorStop(1,'rgba(255,255,255,0)');c.fillStyle=q;c.fillRect(-CW/2,-CH/2,CW,CH);c.restore()}
+   const ta=seg(t,T+.1,T+.5);txt(c,SH[i][0],0,110,{size:44,w:800,align:'center',a:ta,col:lit>.5?'#FFE0A0':P.ink});txt(c,SH[i][1],0,151,{size:30,w:500,align:'center',a:ta,col:'#C9D2E3'});c.restore()}
+  if(lunar&&t>=flyT[i])continue;if(!lunar&&ca<=0)continue;
+  const bob=4*Math.sin(t*1.6+i)*k,x=lerp(o.x,cx,k)+ox,y=lerp(o.y,cy-48,k)-120*Math.sin(k*Math.PI)*(i<4?1:.5)+bob+oy;
+  const ig=lunar?seg(t,flyT[i]-.5,flyT[i]):0;ship(c,i,t,x,y,lerp(lerp(.62,1.12,(o.z+1)/2),.92,k)*sc,.12*Math.sin(t+i)*(1-k)+.02*Math.sin(t+i),ig*.6,lunar?ease(seg(t,10.6,11.5)):0,lunar?1:ca*lerp(1,.35,dim))}
+ orbiting(true);
+ // voo rumo à Lua
+ for(const i of[6,7]){if(t<flyT[i])continue;const kk=u=>{const v=clamp((u-flyT[i])/FD);return .35*v*v+.65*ease(v)},p=PATH[i].map(a=>[...a]);p[0][1]-=48;const v=kk(t),[x,y]=bz(p,v),[x2,y2]=bz(p,Math.min(1,v+.012)),[x1,y1]=bz(p,Math.max(0,v-.012));
+  c.save();c.translate(-out*PAN,0);c.globalCompositeOperation='lighter';for(let j=1;j<70;j++){const w=v-j*.006;if(w<0)break;const[X,Y]=bz(p,w);c.globalAlpha=(1-j/70)*.45;c.fillStyle=i===6?P.blue:P.gold;c.beginPath();c.arc(X,Y,7*(1-j/70)+1,0,TAU);c.fill()}c.restore();
+  const tr=Math.atan2(y2-y1,x2-x1)+Math.PI/2,rot=tr*ease(seg(v,0,.22)),s=lerp(.95,.42,ease(v))*lerp(1.0,1.15,Math.sin(v*Math.PI));
+  ship(c,i,t,x-out*PAN,y,s,rot,.75+.1*Math.sin(t*9),1);
+ }
+ c.restore();
+ const f=t>13.4?1:0;if(f){const e=(a)=>easeOut(seg(t,a,a+.8));[['Duas rumo',13.4,90,P.ink],['à Lua',13.6,90,P.gold]].forEach(([s,a,z,col],j)=>txt(c,s,130-60*(1-e(a)),420+j*100,{size:z,w:900,a:e(a),col}));
+  c.fillStyle=P.red;c.fillRect(134,566,520*e(14),6);txt(c,'Chang’e 7 e Lanyue 1',130,640,{size:48,w:700,a:e(14.2)})}
+ lower(c,t,1.2,11.4,'Oito missões em 2027','Anúncio da CMSA, 24 de dezembro de 2026');
+}
+</script>

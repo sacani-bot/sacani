@@ -1,0 +1,53 @@
+<!doctype html><meta charset=utf-8><title>Cena 07</title><body><script src="lib.js"></script><script>
+const DURATION=20,TS=5.6,TI=11,TP=16.6; // separação, impacto, pouso
+const key=(t,ks)=>{if(t<=ks[0][0])return ks[0][1];for(let i=1;i<ks.length;i++)if(t<ks[i][0])return lerp(ks[i-1][1],ks[i][1],ease(seg(t,ks[i-1][0],ks[i][0])));return ks[ks.length-1][1]};
+const scr=t=>-5200*easeOut(seg(t,-1,13));
+const hor=t=>key(t,[[0,790],[6,730],[11,690],[16.6,630]]);
+const ship=t=>{const y=key(t,[[0,460],[5,505],[7.2,515],[11,460]]);const k=seg(t,11,TP);
+ return{x:key(t,[[0,700],[4.5,900],[6.6,880],[10.5,600],[14,640]]),y:lerp(y,885,1-Math.pow(1-k,1.9)),s:key(t,[[0,.6],[7,.62],[TP,.95]]),r:key(t,[[0,-1.3],[4.8,-.6],[6.6,-.5],[8.2,-.62],[11.6,.04],[13,0]])}};
+const impX=t=>1470+(scr(t)-scr(TI))*.35,impY=t=>hor(t)+26;
+function propPose(t){const S=ship(Math.min(t,TS)),d=80*S.s,x0=S.x-Math.sin(S.r)*d,y0=S.y+Math.cos(S.r)*d;if(t<=TS)return{x:x0,y:y0,s:S.s,r:S.r};
+ const k=seg(t,TS,TI);return{x:lerp(x0,impX(t),Math.pow(k,1.15)),y:lerp(y0,impY(t),Math.pow(k,1.3)),s:S.s*lerp(1,.09,ease(Math.pow(k,.8))),r:S.r+k*k*1.5}}
+function drawProp(c,p,t,pth){c.save();c.translate(p.x,p.y);c.rotate(p.r);lanyue(c,0,-80*p.s,p.s,{lander:false,prop:1,pthrust:pth,t});c.restore()}
+function terrain(c,t){const y0=hor(t),k=seg(t,3,8),z=key(t,[[0,1],[11,1.12],[TP,1.5]]),top=y0-lerp(0,95,ease(seg(t,6.8,9.6))),R=2500/Math.pow(1-.985*ease(k),1);
+ c.save();c.beginPath();c.arc(960,top+R,R,0,TAU);c.clip();c.translate(960,y0);c.scale(z,z);c.translate(-960,-y0);ground(c,y0,scr(t),3);c.restore();
+ // brilho do limbo e sombra em profundidade
+ c.save();c.globalAlpha=1-seg(t,3,7);c.strokeStyle='rgba(235,240,250,.55)';c.lineWidth=3;c.beginPath();c.arc(960,top+R,R,0,TAU);c.stroke();c.restore();
+ const g=c.createLinearGradient(0,y0-90,0,H);g.addColorStop(0,'rgba(5,8,20,.12)');g.addColorStop(1,'rgba(5,8,20,.5)');c.fillStyle=g;c.save();c.beginPath();c.arc(960,top+R,R,0,TAU);c.clip();c.fillRect(0,y0-100,W,H);c.restore()}
+function impact(c,t){const u=t-TI;if(u<0)return;const x=impX(t),y=impY(t),q=rng(77);
+ // raios claros do material recém-escavado
+ c.save();c.translate(x,y);c.scale(1,.2);for(let i=0;i<22;i++){const a=q()*TAU,l=(50+q()*170)*easeOut(seg(u,.3,3.2));c.strokeStyle='rgba(240,243,250,.4)';c.lineWidth=5;c.beginPath();c.moveTo(0,0);c.lineTo(Math.cos(a)*l,Math.sin(a)*l);c.stroke()}
+ c.fillStyle='#262932';c.beginPath();c.arc(0,0,30*easeOut(seg(u,0,.6)),0,TAU);c.fill();c.restore();
+ // jato balístico: cada grão segue uma parábola própria e volta ao solo
+ const G=105;c.save();c.lineCap='round';for(let i=0;i<620;i++){const a=-Math.PI/2+(q()-.5)*1.75+.12,v=14+Math.pow(q(),1.35)*245,vx=Math.cos(a)*v,vy=Math.sin(a)*v,sz=1+q()*2.2,dl=q()*.18,T=u-dl;if(T<0||T>-2*vy/G)continue;
+  const px=x+vx*T,py=y+vy*T+.5*G*T*T,w=.07,qx=px-vx*w,qy=py-(vy+G*T)*w;c.globalAlpha=.85*(1-.45*seg(T,1,4));c.strokeStyle=T<.35?'#FFD9A0':'#E3E6EC';c.lineWidth=sz;c.beginPath();c.moveTo(qx,qy);c.lineTo(px,py);c.stroke()}c.restore();
+ const f=Math.pow(1-seg(u,0,.9),2.2);if(f>0){glow(c,x,y,480,'rgba(255,225,180,.9)',f);glow(c,x,y,130,'rgba(255,255,255,1)',f);c.save();c.globalCompositeOperation='lighter';c.globalAlpha=f;const g=c.createLinearGradient(x-800,0,x+800,0);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(.5,'#FFF0D8');g.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=g;c.fillRect(x-800,y-3,1600,6);c.restore()}}
+function sepBurst(c,t){const u=t-TS;if(u<0||u>1.8)return;const S=ship(TS),q=rng(31);c.save();c.translate(S.x-Math.sin(S.r)*-20*S.s+0,S.y-20*S.s);c.rotate(S.r);
+ for(let i=0;i<90;i++){const sd=q()>.5?1:-1,v=120+q()*480,ang=(q()-.5)*.5,X=sd*(55+v*u*Math.cos(ang)),Y=v*u*Math.sin(ang);c.globalAlpha=(1-u/1.8)*(.4+q()*.6);c.fillStyle=q()>.5?'#FFD98A':'#fff';c.fillRect(X,Y,2+q()*5,2+q()*3)}c.restore();
+ const f=Math.pow(1-seg(u,0,.7),2);glow(c,S.x,S.y-10,430,'rgba(255,240,210,1)',f);glow(c,S.x,S.y-10,130,'rgba(255,255,255,1)',f)}
+function hud(c,t){const n=['Frenagem','Separação','Desvio','Pouso'],b=[0,TS-.4,7.2,11.9,TP],w=400,a=seg(t,.4,1);c.save();c.globalAlpha=a;
+ n.forEach((s,i)=>{const x=110+i*433,on=t>=b[i]&&(i===3||t<b[i+1]),k=seg(t,b[i],b[i+1]);c.fillStyle='rgba(154,166,189,.28)';c.fillRect(x,118,w,5);c.fillStyle=on?P.gold:'rgba(242,184,75,.55)';c.fillRect(x,118,w*k,5);
+  txt(c,(i+1)+' '+s,x,98,{size:on?42:36,w:on?800:600,col:on?P.ink:t>b[i]?'#C2A567':P.dim})});c.restore()}
+function draw(c,t){const S=ship(t),pp=propPose(t),y0=hor(t);
+ sky(c,t,{vx:-9,n:460});earth(c,1775-t*3,205,40,t);
+ const z=key(t,[[0,1.12],[3.5,1],[4.6,1],[5.9,1.2],[6.6,1.2],[8.4,1],[16.8,1],[20,1.07]]),cx=t<12?900:S.x+130,cy=t<12?330:760;
+ c.save();c.translate(cx,cy);c.scale(z,z);c.translate(-cx,-cy);
+ terrain(c,t);impact(c,t);
+ // sombra e luz dos motores no solo
+ const h=clamp((885-S.y)/430),n=seg(t,12,15.5);if(n>0){c.save();c.fillStyle='rgba(8,10,20,'+.55*n*(1-h*.7)+')';c.beginPath();c.ellipse(S.x+40+h*190,890,250*(1-h*.35),24,0,0,TAU);c.fill();c.restore()}
+ const thr=t<6.7?0:t<TP?(.85+.15*Math.sin(t*3))*seg(t,6.7,7.1)*lerp(1,.72,seg(t,14.5,16.4)):1-seg(t,TP,TP+.12);
+ if(n>0&&thr>0){c.save();c.translate(S.x,888);c.scale(1,.22);glow(c,0,0,430,'rgba(255,190,110,.9)',thr*n*(1-h)*.8);c.restore()}
+ const pth=t<TS-.4?seg(t,.1,.5):1-seg(t,TS-.4,TS-.2);
+ if(t<TI)drawProp(c,pp,t,pth);
+ lanyue(c,S.x,S.y,S.s,{t,rot:S.r,thrust:thr,legs:.15+.85*ease(seg(t,8.6,10.4)),panels:1});
+ sepBurst(c,t);
+ dust(c,S.x,892,seg(t,14,16)*(1-seg(t,TP,TP+1)),t,1000);
+ c.restore();
+ const cf=(a,b)=>Math.min(seg(t,a,a+.7),1),al=(a,b)=>{c.globalAlpha=1-seg(t,b-.4,b)};
+ if(t>1.5&&t<4.9){al(0,4.9);const e=[pp.x-Math.sin(pp.r)*200*pp.s,pp.y+Math.cos(pp.r)*200*pp.s],Z=q=>[cx+(q[0]-cx)*z,cy+(q[1]-cy)*z],E=Z(e);callout(c,cf(1.5),E[0],E[1],1290,300,'Motor YF-58','freia a nave: cerca de 8 t de empuxo')}
+ if(t>8&&t<10.9){al(0,10.9);const k=ease(seg(t,8,8.6));c.strokeStyle=P.gold;c.lineWidth=3;c.beginPath();c.moveTo(pp.x,pp.y-14);c.lineTo(pp.x,lerp(pp.y-14,440,k));c.stroke();const o={align:'center',a:seg(t,8.3,8.8)};txt(c,'Módulo de propulsão',pp.x+30,372,{size:42,w:800,...o});txt(c,'cai e vai se chocar com a Lua',pp.x+30,418,{size:30,w:500,col:'#C9D2E3',...o})}
+ if(t>11.5&&t<14.4){al(0,14.4);txt(c,'Choque com a Lua',impX(t)-20,360,{size:46,w:800,align:'center',a:seg(t,11.5,12)})}
+ if(t>14.2&&t<17.2){al(0,17.2);callout(c,cf(14.2),S.x+108*S.s,S.y-100*S.s,1130,430,'4 motores YF-36','7,5 kN cada um, segundo Daniel Marín')}
+ if(t>17.4){c.globalAlpha=1;const k=easeOut(seg(t,17.4,18.1));txt(c,'Pouso concluído',1120+40*(1-k),440,{size:60,w:800,a:k});txt(c,'Lanyue 1: ninguém a bordo',1120+40*(1-k),496,{size:36,w:500,col:'#D3DAE8',a:k})}
+ c.globalAlpha=1;hud(c,t);lower(c,t,.7,7.4,'O estágio que se choca com a Lua','Quatro motores YF-36 fazem o pouso')}
+</script>
