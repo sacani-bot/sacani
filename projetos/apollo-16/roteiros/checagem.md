@@ -60,3 +60,7 @@ Ajustes menores: cargo de Slayton, janeiro como mês da pneumonia de Duke, o inv
 ## Siglas
 
 PSR: *Apollo 16 Preliminary Science Report*, NASA SP-315. Mission Report: MSC-07230. SP-368: *Biomedical Results of Apollo*. Endereços em `podcast_fontes.md` e `video_fontes.md`.
+
+## Corte do vídeo para 20 minutos
+
+A pedido do editor, a narração do vídeo foi encurtada depois da checagem, só com cortes e duas emendas. Saíram: a causa provável do defeito, a mancha de Lobachevsky, o estudo de 2026 sobre o subsolo, o debate da idade da crosta, a mudança de lugar da câmera ultravioleta, a quarta carga dos morteiros, a data de 29 de maio para a queda do Orion, a doença coronariana na Apollo 15, os capacetes grudados e a distância do alvo no pouso no mar. As linhas acima e as fontes que tratam desses pontos valem para a versão longa e para o podcast.
