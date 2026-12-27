@@ -1,0 +1,152 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. Population of known transiting exoplanets. Two features that are related to the evolutionary impact of atmospheric escape are highlighted: the hot-Neptune desert and the radius valley (approximate location). Adapted from L. Doyle et al. (2025).",
+    "legenda_pt": "Os exoplanetas conhecidos que passam à frente de suas estrelas, distribuídos por período orbital (eixo horizontal, em dias, escala logarítmica) e raio (eixo vertical, em raios terrestres). As manchas coloridas marcam as regiões onde a população se concentra. A linha tracejada contorna o deserto de netunos quentes, quase vazio em órbitas de poucos dias, e a pontilhada indica a posição aproximada do vale de raios. Os círculos destacados são coloridos pela fração da massa do planeta que está no envelope de gás (barra de 0 a 0,6). Adaptado de Doyle et al. (2025).",
+    "alt": "Gráfico de dispersão com milhares de pontos cinza sobre manchas coloridas de amarelo a roxo, uma linha tracejada em forma de cunha à esquerda, uma linha pontilhada descendente e círculos de branco a vermelho-escuro, com barra de cores à direita.",
+    "credito": "Crédito: Dos Santos et al. (2026), Publications of the Astronomical Society of the Pacific (aceito), arXiv:2612.34943 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2. Outflow profiles for a typical Hot Jupiter (with properties similar to HD209458b) around a Sun-like star. Reprinted from Icarus, Vol 170, Yelle et al., Aeronomy of extra-solar giant planets at small orbital distances, Pages 167-179, ©2004, with permission from Elsevier.",
+    "legenda_pt": "Perfis calculados por um modelo para o gás que escapa de um Júpiter quente parecido com HD 209458 b, em órbita de uma estrela como o Sol. No alto, temperatura (a), velocidade (b) e densidade (c); embaixo, as densidades de hidrogênio molecular, atômico e ionizado, de hélio e do íon H₃⁺. No eixo horizontal está a razão entre o raio do planeta e a distância ao centro, em que 1,0 é a base e os valores menores ficam mais longe. A temperatura passa de 10 mil kelvins, e o H₂ se desfaz no trecho mais baixo. Figura de Yelle (2004).",
+    "alt": "Quatro gráficos de linhas empilhados: três painéis estreitos com curvas de temperatura, velocidade e densidade e, embaixo, um painel maior com várias curvas de densidade identificadas por rótulos.",
+    "credito": "Crédito: Dos Santos et al. (2026), Publications of the Astronomical Society of the Pacific (aceito), arXiv:2612.34943, com figura de Yelle (2004), Icarus, © Elsevier reproduzida com permissão (fora da licença CC BY-NC-SA 4.0) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Figure 3. Outflow profiles for the representative sub-Neptune GJ 1214b. Figure adapted from A. R. Taylor et al. (2026).",
+    "legenda_pt": "Escoamento calculado por um modelo para o subnetuno GJ 1214 b. No alto, a densidade de cada espécie (moléculas e íons de hidrogênio, hidrogênio excitado, hélio neutro, ionizado e no estado metaestável 2³S, o íon HeH⁺ e elétrons) contra a distância ao centro do planeta, em raios planetários. Embaixo, a temperatura (laranja, eixo da esquerda), com pico perto de 3.000 kelvins, bem abaixo da de um Júpiter quente, e a velocidade (amarelo, eixo da direita), que chega a quase 4 km/s; a caixa traz a taxa de perda de massa do modelo, 7,33 × 10⁸ g/s. Adaptado de Taylor et al. (2026).",
+    "alt": "Dois gráficos de linhas: em cima, curvas coloridas de densidade de várias espécies com legenda ao lado; embaixo, uma curva laranja com um pico e uma curva amarela que sobe, com uma caixa de texto.",
+    "credito": "Crédito: Dos Santos et al. (2026), Publications of the Astronomical Society of the Pacific (aceito), arXiv:2612.34943 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 7,
+    "legenda_original": "Figure 4. Normalized photoevaporative mass loss rates as a function of upper atmosphere metallicity. For planets at 0.05 au around a solar-like star with XUV flux of 1095 ergs s−1 cm−2. Produced using Wind-AE (M. I. Broome et al. 2025), which assumes all atomic species are entrained in the outflow and, therefore, likely returns lower mass loss rates than a fractionating atmosphere will.",
+    "legenda_pt": "Simulação feita com o código Wind-AE. A taxa de perda de massa por fotoevaporação (normalizada, eixo vertical) cai à medida que a alta atmosfera fica mais rica em elementos pesados (metalicidade de 0 a 200 vezes a solar, eixo horizontal). Cada cor é um planeta-modelo a 0,05 unidade astronômica (um vigésimo da distância entre a Terra e o Sol) de uma estrela parecida com o Sol, identificado pela velocidade de escape, de 15 km/s (superterra) a 45 km/s (Netuno). No gráfico, as curvas de velocidade de escape mais alta caem mais depressa. O código supõe todas as espécies levadas juntas pelo vento e, por isso, deve subestimar a perda em relação a uma atmosfera em que os gases se separam.",
+    "alt": "Gráfico de linhas com seis curvas coloridas que descem a partir do valor 1 à esquerda, umas curtas e íngremes, outras longas e suaves, com legenda no canto superior direito.",
+    "credito": "Crédito: Dos Santos et al. (2026), Publications of the Astronomical Society of the Pacific (aceito), arXiv:2612.34943 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 8,
+    "legenda_original": "Figure 5. Impact of ionization and stellar tides on fractionation. Left panel: Increasing the UV flux shortwards of 24 eV, in which He predominantly absorbs photons, shows that the total He flux ṁHe is linearly sensitive to the He-ionizing flux and not solely determined by ṁH, as in (K. J. Zahnle & J. F. Kasting 1986; D. M. Hunten et al. 1987). He+ is dragged into the outflow, while neutral He fractionates and flows back towards the planet. Right panel: The mass-flux ratio ṁHe/ṁH as function of planet-star distance d for stellar spectra of different types. A ratio deviating from a constant value indicates fractionation. This value scales more strongly than either the stellar high-energy flux SUV ∝ d−2 or tidal force scaling Ftidal ∝ d−3. All simulations analogues of the Hot Jupiter HD189733b run with AIOLOS, adapted from M. Schulik & J. E. Owen (2025).",
+    "legenda_pt": "Simulações (código AIOLOS) de um análogo do Júpiter quente HD 189733 b mostram o fracionamento, em que o gás leve escapa mais que o pesado. À esquerda, o fluxo de massa de hidrogênio (linhas cheias) e de hélio (tracejadas) contra a distância ao planeta, no caso nominal e com o ultravioleta que ioniza o hélio triplicado e decuplicado; o hélio que escapa cresce com essa radiação. À direita, a razão entre os fluxos de hélio e hidrogênio cai com a distância à estrela, para estrelas dos tipos G2 (como o Sol), K2 e M2, mais depressa que as quedas com o quadrado (d⁻²) e com o cubo (d⁻³) da distância. Adaptado de Schulik e Owen (2025).",
+    "alt": "Dois gráficos lado a lado: à esquerda, curvas cheias e tracejadas em marrom, cinza e ciano em função da distância; à direita, três linhas com pontos em amarelo, laranja e vermelho que descem, com duas retas cinza tracejadas de referência.",
+    "credito": "Crédito: Dos Santos et al. (2026), Publications of the Astronomical Society of the Pacific (aceito), arXiv:2612.34943 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 10,
+    "legenda_original": "Figure 6. The fractional 90 – 360 Å EUV activity level of solar analogs as a function of time. The data are comprised of pre-main sequence solar analogs located in the Upper Scorpius star-forming region (K. France et al. 2025; orange triangles), the young Suns with available synthetic spectra in the literature (dark magenta open squares, e.g., G. M. Duvvuri et al. 2025), and fractional EUV luminosities derived from the N V-based scaling relations developed by (K. France et al. 2018; open black circles); early-M dwarf EUV activity evolution from J. S. Pineda et al. (2021) is shown in brown. The integrated L(EUV)/Lbol area in the M dwarf EUV history is a factor of ∼10 higher than the solar case.",
+    "legenda_pt": "Fração da luz de estrelas como o Sol que sai no ultravioleta extremo (90 a 360 Å, eixo vertical) conforme a idade (bilhões de anos, na horizontal). Triângulos: estrelas jovens de Upper Scorpius; quadrados: sóis jovens com espectros sintéticos; círculos: estimativas pela linha do nitrogênio quatro vezes ionizado (N V). O ajuste, em verde-azulado, fica constante até cerca de 73 milhões de anos e depois desce. A curva marrom, de anãs M de tipo espectral inicial (Pineda et al. 2021), é mais alta e só cai perto de 1 bilhão de anos. Dados: France et al. (2025 e 2018) e Duvvuri et al. (2025).",
+    "alt": "Gráfico em escala logarítmica com pontos e barras de erro, uma linha verde-azulada horizontal que depois desce em reta e uma curva marrom mais alta, rotulada M dwarfs, que desce mais tarde.",
+    "credito": "Crédito: Dos Santos et al. (2026), Publications of the Astronomical Society of the Pacific (aceito), arXiv:2612.34943 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 11,
+    "legenda_original": "Figure 7. Schematic of the three main atmospheric escape dynamic structures. (Left) Unmagnetized or weakly magnetized planet. (Middle) Magnetized planet under a sub-Alfvénic interaction with the stellar wind. (Right) Magnetized planet under a super-Alfvénic interaction with the stellar wind. Adapted from A. Presa et al. (2024).",
+    "legenda_pt": "Esquema das três formas que o gás em fuga pode assumir, conforme o campo magnético do planeta e o vento da estrela. À esquerda, planeta sem campo ou com campo fraco: o gás forma uma cauda parecida com a de um cometa. No meio, planeta magnetizado em interação sub-alfvénica com o vento estelar: um fluxo sai pelos polos e linhas de campo ligam o planeta à estrela. À direita, interação super-alfvénica: fluxos polares envoltos por uma onda de choque em arco (tracejado azul). Adaptado de Presa et al. (2024).",
+    "alt": "Esquema com três desenhos de um planeta negro: à esquerda com uma cauda lilás horizontal; no meio com lóbulos, um fluxo inclinado e setas; à direita com dois fluxos e uma linha azul tracejada em arco.",
+    "credito": "Crédito: Dos Santos et al. (2026), Publications of the Astronomical Society of the Pacific (aceito), arXiv:2612.34943 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 14,
+    "legenda_original": "Figure 8. Equilibrium composition of volcanic gases as a function of magma redox state. Both panels use oxygen fugacity relative to the iron–wüstite (IW) buffer, ∆IW = log10(fO2/fO2,IW). Top. Logarithmic volume mixing ratios, log10 Xi, at P = 1 bar. As oxygen fugacity increases, H2 gives way to H2O as the dominant species, while CO2 and SO2 become more abundant. Bottom. Mean molecular weight µ of the outgassed gas at surface pressures of 0.1, 1, 10, and 100 bar. The curves nearly coincide at µ ≃ 6 amu under strongly reducing conditions and diverge as µ rises under more oxidizing conditions. A higher µ in the atmosphere can inhibit hydrodynamic escape (L. Gkouvelis et al. 2025). All calculations use a melt temperature of 1600 K, a graphite activity of ac = 10−6, a sulfur fugacity offset of ∆ log fS2 = −8, and a nitrogen partial pressure of pN2 = 5 × 10−5 bar.",
+    "legenda_pt": "Cálculo de equilíbrio da composição dos gases vulcânicos conforme o estado de oxidação do magma (eixo horizontal: fugacidade de oxigênio em relação ao tampão ferro-wüstita, do redutor ao oxidante). No alto, a fração de cada gás a 1 bar, em escala logarítmica: com magma mais oxidado, o vapor de água toma o lugar do hidrogênio como gás dominante, e CO₂ e SO₂ crescem. Embaixo, o peso molecular médio do gás para pressões de superfície de 0,1 a 100 bar: cerca de 6 unidades de massa atômica no magma redutor e várias dezenas no oxidante. Magma a 1.600 kelvins.",
+    "alt": "Dois gráficos de linhas: em cima, oito retas e curvas coloridas; embaixo, quatro curvas coloridas que sobem juntas e depois se separam, sobre uma seta horizontal que vai do azul, rotulado reducing, ao rosa, rotulado oxidizing.",
+    "credito": "Crédito: Dos Santos et al. (2026), Publications of the Astronomical Society of the Pacific (aceito), arXiv:2612.34943 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 14,
+    "legenda_original": "Figure 9. Cosmic shoreline identifying bodies that are more or less likely to retain atmospheres, as described in K. J. Zahnle & D. C. Catling (2017). Reproduced with permission, ©The American Astronomical Society.",
+    "legenda_pt": "A costa cósmica na versão de Zahnle e Catling (2017): insolação relativa à da Terra (eixo vertical, escala logarítmica) contra a velocidade de escape (eixo horizontal, em km/s). A reta verde-água é a fronteira clássica, em que a insolação cresce com a quarta potência da velocidade de escape. Vênus, Terra e Titã, que têm atmosfera, ficam abaixo e à direita dela; Lua, Mercúrio e asteroides, sem ar, ficam acima e à esquerda. Os pontos coloridos no alto, à direita, são exoplanetas, e a faixa amarela marca o limiar do efeito estufa descontrolado da água.",
+    "alt": "Gráfico log-log com corpos do Sistema Solar rotulados, pontos coloridos de exoplanetas no canto superior direito, uma reta verde-água diagonal, curvas azul, preta e verde e uma faixa amarela horizontal.",
+    "credito": "Crédito: Dos Santos et al. (2026), Publications of the Astronomical Society of the Pacific (aceito), arXiv:2612.34943, com figura de Zahnle e Catling (2017), © AAS reproduzida com permissão (fora da licença CC BY-NC-SA 4.0) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 16,
+    "legenda_original": "Figure 10. Rocky exoplanets with confirmed/tentative atmospheric detections or rejections relative to proposed cosmic shorelines, where planets above a given shaded region are expected to have lost their atmosphere and those below to have retained them. The gray shaded region represents the original XUV-driven shoreline from K. J. Zahnle & D. C. Catling (2017), with the cumulative XUV flux converted to bolometric for stellar mass ranging from 0.1 M⊙ (lower boundary) to 1 M⊙ (upper boundary), following their Equation (27). The yellow shading is based on Equation (10) of E. K. Pass et al. (2025), using a refined cumulative XUV history and pre-main-sequence/flare corrections for M dwarfs with 0.1 M⊙ ≤ M∗ ≤ 0.3M⊙. The red shading represents a 90% retention probability shoreline from X. Ji et al. (2025), estimated from the hydrodynamic escape of the CO2 atmosphere, assuming an initial carbon inventory of 1 wt% planetary mass. The y-axis shows bolometric insolation (left) and the corresponding equilibrium temperature (right) assuming zero albedo and full heat redistribution. There is a group of rocky planets with detected atmospheres that are very highly irradiated, in contradiction with the cosmic shoreline hypothesis.",
+    "legenda_pt": "Planetas rochosos conhecidos (pontos cinza) e os já sondados em busca de atmosfera (símbolos), sobre três versões da costa cósmica: a original de Zahnle e Catling (2017, faixa cinza), a de Pass et al. (2025, amarela, anãs M de 0,1 a 0,3 massa solar) e a de Ji et al. (2025, vermelha, 90% de chance de reter CO₂). Acima de uma faixa, o planeta deveria ter perdido a atmosfera. Eixos: velocidade de escape (horizontal); insolação e temperatura de equilíbrio (vertical). Círculos: mundos de lava de estrelas como o Sol, com indícios de atmosfera; quadrados: casos tentativos em anãs M; X: sem atmosfera espessa. Para os autores, esses mundos de lava, muito irradiados, contradizem a hipótese.",
+    "alt": "Gráfico com três faixas diagonais sombreadas, vermelha, cinza e amarela, pontos cinza ao fundo, círculos azuis no alto, quadrados azuis e marcas em X rotulados com nomes de planetas e legendas embaixo.",
+    "credito": "Crédito: Dos Santos et al. (2026), Publications of the Astronomical Society of the Pacific (aceito), arXiv:2612.34943 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 21,
+    "legenda_original": "Figure 11. Lyman-α transit spectroscopy time-series observations of GJ 436b. Left panel: Lyman-α spectra showing absorption in the blue wing of the emission line. Right panel: Lyman-α blue wing light curve displaying a ∼50% absorption during the planet’s transit (L. A. Dos Santos et al. 2019, reproduced with permission ©ESO).",
+    "legenda_pt": "Observações do planeta do tamanho de Netuno GJ 436 b na linha Lyman-alfa do hidrogênio, no ultravioleta. À esquerda, o perfil da linha da estrela fora do trânsito (azul) e em três fases da passagem da nuvem de gás, entrada, trânsito e cauda: a asa azul, de velocidades negativas (gás que se aproxima de nós), perde luz. À direita, o brilho dessa asa (entre −120 e −40 km/s) ao longo do tempo, em horas: cai para perto da metade durante a passagem e leva horas para voltar ao normal. Dados de Dos Santos et al. (2019) e Lavie et al. (2017).",
+    "alt": "Dois gráficos: à esquerda, perfis de uma linha de emissão com dois picos em quatro cores; à direita, pontos com barras de erro que caem a cerca de metade perto do tempo zero e depois voltam para perto de 1.",
+    "credito": "Crédito: Dos Santos et al. (2026), Publications of the Astronomical Society of the Pacific (aceito), arXiv:2612.34943, com figura de Dos Santos et al. (2019), © ESO reproduzida com permissão (fora da licença CC BY-NC-SA 4.0) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 21,
+    "legenda_original": "Figure 12. CARMENES transmission spectrum of HAT-P-11b showing an excess absorption of metastable He at 1.083 µm caused by the planet’s escaping atmosphere (black symbols; R. Allart et al. 2018). The red curves correspond to a family of isothermal Parker-wind models fit to the data (L. A. Dos Santos et al. 2022, reproduced with permission ©ESO).",
+    "legenda_pt": "Espectro de transmissão do planeta HAT-P-11 b obtido com o espectrógrafo CARMENES: os pontos pretos, com barras de erro, mostram a luz da estrela filtrada pela atmosfera do planeta em comprimentos de onda próximos de 10.830 ångströms. A queda estreita, de pouco mais de 1%, é a absorção do hélio metaestável que escapa do planeta. As curvas vermelhas são uma família de modelos de vento de Parker isotérmico ajustados aos dados. Dados de Allart et al. (2018); modelos de Dos Santos et al. (2022).",
+    "alt": "Espectro com pontos pretos e barras de erro que mostra uma queda estreita perto de 10.830 ångströms, sobreposto a um feixe de curvas vermelhas de modelos.",
+    "credito": "Crédito: Dos Santos et al. (2026), Publications of the Astronomical Society of the Pacific (aceito), arXiv:2612.34943, com figura de Dos Santos et al. (2022), © ESO reproduzida com permissão (fora da licença CC BY-NC-SA 4.0) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 21,
+    "legenda_original": "Figure 13. Metastable helium equivalent scale height (a measure of signal strength) relative to atmospheric scale height as a function of XUV irradiation for a sample of observed exoplanets (J. Orell-Miquel et al. 2024). Blue symbols represent detections and red symbols represent the upper limits for non-detections.",
+    "legenda_pt": "Força do sinal de hélio metaestável (altura equivalente da absorção dividida pela altura de escala da atmosfera, eixo vertical logarítmico) contra a radiação XUV que o planeta recebe (watts por metro quadrado, eixo horizontal logarítmico), para os exoplanetas observados reunidos por Orell-Miquel et al. (2024). Círculos azuis, com barras de erro, são detecções; triângulos vermelhos são limites superiores de planetas em que o sinal não apareceu. Detecções e não detecções se misturam na mesma faixa de irradiação. Adaptado de Orell-Miquel et al. (2024).",
+    "alt": "Gráfico de dispersão em escala log-log com círculos azuis com barras de erro e triângulos vermelhos apontando para baixo, cada um rotulado com o nome de um planeta.",
+    "credito": "Crédito: Dos Santos et al. (2026), Publications of the Astronomical Society of the Pacific (aceito), arXiv:2612.34943 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 24,
+    "legenda_original": "Figure 14. The The Colorado Ultraviolet Transit Experiment (CUTE) SmallSat mission observed WASP-189b NUV transit light curves illustrating how a phase-shifted early-ingress component (orange dashed curve) can be tested against a nominal planet-only transit model (blue solid curve) across multiple visits. The insets show the corresponding residuals, ∆F, relative to each model. The EI model is constructed as the pointwise minimum of the base transit and a phase-shifted replica, providing a diagnostic test for the presence of an earlier ingress. Early-ingress signatures, when present, may appear only in specific epochs, consistent with geometry- or regime-dependent SPI conditions. Adapted from (Y. Duann et al. 2025).",
+    "legenda_pt": "Três visitas do pequeno satélite CUTE ao planeta gigante WASP-189 b, que orbita uma estrela do tipo A, no ultravioleta próximo. Em cada painel, o brilho da estrela (pontos) contra a fase do trânsito: a curva azul é o modelo só do planeta, e a laranja tracejada acrescenta uma entrada antecipada, como se algo à frente do planeta bloqueasse luz mais cedo; a linha pontilhada marca o início do trânsito no óptico. Os quadros menores mostram os resíduos. O sinal antecipado, quando aparece, pode surgir só em algumas épocas. Adaptado de Duann et al. (2025).",
+    "alt": "Três painéis empilhados de curvas de luz com pontos e barras de erro, uma curva azul e uma laranja tracejada que descem perto da fase zero, uma linha vertical pontilhada e um gráfico menor de resíduos em cada painel.",
+    "credito": "Crédito: Dos Santos et al. (2026), Publications of the Astronomical Society of the Pacific (aceito), arXiv:2612.34943 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure 15",
+    "pagina": 24,
+    "legenda_original": "Figure 15. Schematic illustration of chemically selective atmospheric escape and stellar accretion in ultrahot Jupiter systems. Species with β > 1 experience radiative acceleration and escape the system, while material with β < 1 remains gravitationally bound and may accrete onto the stellar photosphere. Sustained accretion can modify the composition of the stellar surface layer, producing a measurable photospheric contamination fraction fph. Adapted from (A. Lehtmets et al. 2026).",
+    "legenda_pt": "Esquema do escape quimicamente seletivo em sistemas de Júpiteres ultraquentes. Cada espécie do gás que deixa a atmosfera do planeta (círculo à direita) sente a pressão da luz da estrela e a gravidade dela: as que têm β maior que 1, com pressão de radiação maior que a gravidade, são aceleradas para fora do sistema (evaporação); as que têm β menor que 1 continuam presas e podem cair na estrela (acreção), mudando a composição da fotosfera, medida pela fração de contaminação f_ph. Adaptado de Lehtmets et al. (2026).",
+    "alt": "Esquema com um disco amarelo dentro de um quadrado, cortado por uma mancha escura, e, à direita, um pequeno círculo azul de onde saem duas setas curvas, uma em direção ao disco e outra para fora.",
+    "credito": "Crédito: Dos Santos et al. (2026), Publications of the Astronomical Society of the Pacific (aceito), arXiv:2612.34943 · CC BY-NC-SA 4.0"
+  }
+]
