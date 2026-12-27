@@ -1,0 +1,130 @@
+<!doctype html><meta charset="utf-8"><title>Quatro anos de luz</title><body><script src="lib/three.js"></script><script src="lib/motor.js"></script><script>
+// Tempo e espaço da viagem: a luz anda em velocidade constante. 4,24 anos em 10,6 s = 2,5 s por ano.
+const SAI=1.3,CHEGA=11.9,ANO=(CHEGA-SAI)/4.24,V=30,VELAS=[1,2,3,4].map(n=>SAI+n*ANO);
+const PX=2.32,PY=-.35,Z0=.5,RT=1.75;                       // trilho da luz (tangente à borda da Proxima) e raio da Terra
+const zLuz=t=>Z0-V*(Math.min(t,CHEGA)-SAI),ZT=zLuz(CHEGA)-RT*.97,TERRA=[PX+.25,PY+.25,ZT],SOL=[TERRA[0]-11.2,TERRA[1]+2.2,TERRA[2]-6];
+const FREIA=11.15;
+function camera(S,t){const c=S.camera,follow=q=>zLuz(q)+14;let z;
+ const lento=6.75-.22*t;
+ if(t<FREIA)z=lerp(lento,follow(t),ease((t-1.75)/2.1));
+ else{const fim=ZT+9.3,d=follow(FREIA)-fim,q=t-FREIA;z=fim+d*Math.exp(-V/d*q)-.05*Math.max(0,t-13)**1.2;}
+ const x=chaves(t,[[0,2.65],[1.75,2.75],[3.7,PX+4.8],[7.2,PX+3.9],[10.7,PX+4.7],[13.2,TERRA[0]-3]]),y=chaves(t,[[0,.35],[1.75,.42],[3.7,PY+2.6],[7.2,PY+3.1],[10.7,PY+2.4],[13.2,TERRA[1]+1]]);
+ const tr=.012*janela(t,2.1,3.7,.5);
+ c.position.set(x+tr*Math.sin(t*31),y+tr*Math.sin(t*37+1),z);
+ c.fov=chaves(t,[[0,40],[1.75,40],[3.0,64],[4.6,58],[10.6,58],[12.9,45]]);c.updateProjectionMatrix();
+ const f=540/Math.tan(c.fov*Math.PI/360),vx=chaves(t,[[0,1035],[1.75,1035],[3.9,1010],[10.6,1030],[13.2,1050]])-960,vy=chaves(t,[[0,500],[1.75,500],[3.9,320],[10.6,330],[13.2,430]])-540;
+ c.rotation.order='YXZ';c.rotation.set(Math.atan(vy/f),Math.atan(vx/f),chaves(t,[[1.75,0],[2.9,-.05],[4.4,.012],[7.5,-.035],[10.6,.01],[13,0]]));c.updateMatrixWorld();return f;}
+
+// Mapa simplificado dos continentes (lon, lat), desenhado à mão e desfocado; o relevo fino vem do shader
+const MAPA=[
+ [[-78,8],[-72,12],[-62,10.5],[-52,5],[-50,0],[-44,-2.5],[-37,-5],[-35,-8],[-39,-14],[-40,-21],[-48,-26],[-53,-33],[-57,-36],[-62,-39],[-65,-44],[-68,-50],[-68,-55],[-73,-52],[-75,-46],[-73,-37],[-71,-28],[-70,-18],[-76,-14],[-81,-6],[-80,0]],
+ [[-78,8],[-83,10],[-84,15],[-88,16],[-87,21],[-91,19],[-97,20],[-97,27],[-90,30],[-83,30],[-80.5,25],[-81,31],[-75,36],[-70,42],[-60,46],[-56,52],[-64,60],[-78,62],[-80,52],[-93,58],[-85,68],[-110,68],[-140,70],[-165,68],[-165,60],[-150,60],[-135,58],[-124,48],[-124,40],[-117,32],[-109,23],[-105,20],[-95,16],[-86,11]],
+ [[-55,60],[-43,60],[-22,70],[-20,80],[-40,83],[-65,80],[-55,70]],
+ [[-6,35],[10,37],[20,32],[32,31],[43,12],[51,11],[40,-3],[40,-15],[35,-24],[27,-34],[18,-34],[12,-18],[9,-1],[8,4],[-7,4.5],[-17,14],[-16,22],[-10,30]],
+ [[-9,37],[-9,43],[-2,44],[-4,48],[8,54],[10,58],[5,60],[14,68],[28,71],[60,69],[100,77],[140,72],[178,68],[160,60],[140,54],[130,42],[121,38],[121,28],[108,20],[105,10],[98,16],[90,22],[80,10],[73,20],[60,25],[57,18],[45,13],[35,30],[36,36],[27,37],[23,38],[14,45],[18,40],[8,44],[0,38]],
+ [[114,-22],[130,-12],[142,-11],[153,-27],[147,-38],[131,-32],[115,-34]],[[-5,50],[1,52],[-3,58],[-6,56]],[[44,-16],[50,-16],[46,-25]],[[-85,22],[-75,20],[-77,22]],
+ [[-180,-74],[-90,-73],[-60,-65],[-55,-74],[0,-70],[90,-67],[180,-74],[180,-90],[-180,-90]]];
+function mapa(){const c=document.createElement('canvas');c.width=2048;c.height=1024;const x=c.getContext('2d',{willReadFrequently:true});x.fillStyle='#000';x.fillRect(0,0,2048,1024);x.filter='blur(7px)';x.fillStyle='#fff';for(const q of MAPA){x.beginPath();q.forEach(([a,b],i)=>x[i?'lineTo':'moveTo']((a+180)/360*2048,(90-b)/180*1024));x.fill();}const T=new THREE.CanvasTexture(c);T.generateMipmaps=false;T.minFilter=THREE.LinearFilter;return T;}
+const FIM_SH='\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}';
+function terra(S){const T=THREE,g=new T.Group(),u={mp:{value:mapa()},l:{value:new T.Vector3(1,0,0)},ht:{value:new T.Vector3(0,0,1)},k:{value:0},gl:{value:0},t:{value:0},ouro:{value:new T.Color(C.gaia)}};
+ const m=new T.ShaderMaterial({uniforms:u,vertexShader:VS,fragmentShader:NOISE+`uniform sampler2D mp;uniform vec3 l,ht,ouro;uniform float k,gl,t;varying vec3 vP,vN,vV,vW;
+ void main(){vec3 b=vP*13.,b2=vP*31.;vec3 q=vP+.028*(.6*vec3(n3(b),n3(b+5.),n3(b+9.))+.36*vec3(n3(b2),n3(b2+5.),n3(b2+9.))-.48);q=normalize(q);
+  float te=smoothstep(.42,.56,texture2D(mp,vec2(atan(q.x,q.z)/6.2831853+.5,asin(clamp(q.y,-1.,1.))/3.14159265+.5)).r);
+  float n=fbm(vP*8.),lat=abs(vP.y);vec3 mar=mix(vec3(.008,.045,.16),vec3(.02,.14,.34),fbm(vP*4.)*1.1);
+  vec3 ch=mix(vec3(.035,.13,.035),vec3(.30,.22,.10),smoothstep(.5,.78,n+.25*smoothstep(.2,.42,lat)*(1.-smoothstep(.45,.6,lat))));ch=mix(ch,vec3(.8,.86,.9),smoothstep(.86,.93,lat+.06*n));
+  vec3 L=normalize(l);float d=dot(vW,L),luz=smoothstep(-.18,.75,d);
+  vec3 cp=vP*vec3(3.,5.,3.)+vec3(t*.012,0.,0.);float nu=smoothstep(.53,.76,fbm(cp*1.25+4.7+1.6*fbm(cp*1.7)));
+  vec3 so=mix(mar,ch,te);so=mix(so,vec3(.92),nu*.85);
+  float esp=pow(max(dot(normalize(vN),normalize(vV+mat3(viewMatrix)*L)),0.),40.)*(1.-te)*(1.-nu);
+  vec3 c=so*(luz*1.55+.02)+vec3(1.,.8,.5)*esp*.7*smoothstep(0.,.3,d);
+  float ci=te*smoothstep(.62,.8,n3(vP*85.))*smoothstep(.75,.6,lat)*(1.-smoothstep(.2,.3,vP.y)*(1.-smoothstep(.45,.55,vP.y))*.85)*smoothstep(.42,.6,fbm(vP*7.+3.))*(1.-nu);c+=vec3(1.,.62,.25)*ci*(1.-smoothstep(-.18,.06,d))*.9;
+  float rim=1.-max(dot(vN,vV),0.);c+=vec3(.25,.55,1.)*pow(rim,2.6)*(.05+.6*smoothstep(-.25,.45,d));
+  float an=acos(clamp(dot(vW,ht),-1.,1.)),fr=k*2.3,on=exp(-pow((an-fr)/.16,2.))+.35*exp(-max(fr-an,0.)*2.2)*step(an,fr);c+=ouro*on*(1.-smoothstep(.55,1.,k))*1.1*step(.0001,k);
+  c+=ouro*pow(rim,3.2)*gl*.75;gl_FragColor=vec4(c,1.);`+FIM_SH});
+ const bola=new T.Mesh(new T.SphereGeometry(RT,96,64),m);bola.rotation.set(-.33,.3,0);g.add(bola);
+ // brilho do ar em volta: azul do lado do dia, dourado quando a luz chega
+ const a=new T.Mesh(new T.PlaneGeometry(RT*4,RT*4),new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,uniforms:{gl:u.gl,k:u.k,ouro:u.ouro,ds:{value:new T.Vector2(-1,0)}},vertexShader:'varying vec2 q;void main(){q=(uv-.5)*4.;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:`varying vec2 q;uniform float gl,k;uniform vec3 ouro;uniform vec2 ds;void main(){float r=length(q),e=max(r-1.,0.);if(r<.97||r>1.99)discard;float b=smoothstep(2.,1.5,r);float dia=smoothstep(-.35,.8,dot(q/r,ds));vec3 c=vec3(.2,.5,1.)*exp(-e*13.)*dia*.5+ouro*(exp(-e*9.)*.62+exp(-e*3.4)*.2)*gl*(1.-.45*dia);float w=1.+k*.75;c+=ouro*exp(-pow((r-w)/.05,2.))*.3*(1.-k)*step(.001,k);gl_FragColor=vec4(c*b,1.);`+FIM_SH}));
+ g.add(a);g.position.set(...TERRA);S.scene.add(g);g.u=u;g.ar=a;return g;}
+// fita voltada para a câmera, entre dois pontos do trilho
+function cauda(S){const T=THREE,ge=new T.BufferGeometry();ge.setAttribute('position',new T.Float32BufferAttribute(new Float32Array(18*40),3));const uv=[],N=39,ix=[];for(let i=0;i<=N;i++)uv.push(i/N,0,i/N,1);for(let i=0;i<N;i++){const a=i*2;ix.push(a,a+1,a+2,a+1,a+3,a+2);}ge.setAttribute('position',new T.Float32BufferAttribute(new Float32Array((N+1)*6),3));ge.setAttribute('uv',new T.Float32BufferAttribute(uv,2));ge.setIndex(ix);
+ const m=new T.ShaderMaterial({transparent:true,depthWrite:false,side:T.DoubleSide,blending:T.AdditiveBlending,uniforms:{t:{value:0},a:{value:1},cor:{value:new T.Color(C.gaia)}},vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:NOISE+`varying vec2 u;uniform float t,a;uniform vec3 cor;void main(){float y=(u.y-.5)*2.,s=u.x;float w=mix(.16,.5,s);float fio=.55+.9*n3(vec3(y*9.,s*3.-t*2.2,t*.35));float b=exp(-y*y/(w*w))*fio*.75+exp(-y*y/.006)*1.3*(1.-s);b*=pow(1.-s,1.7)*smoothstep(0.,.02,s);vec3 c=mix(vec3(1.,.93,.78),cor,smoothstep(0.,.25,s));c=mix(c,vec3(1.,.5,.2),smoothstep(.35,1.,s)*.6);gl_FragColor=vec4(c*b*a*(1.-smoothstep(.75,1.,abs(y))),1.);`+FIM_SH});
+ const o=new T.Mesh(ge,m);o.frustumCulled=false;S.scene.add(o);const v=new T.Vector3(),dir=new T.Vector3(0,0,1),la=new T.Vector3();
+ o.poe=(z,comp,larg,cam)=>{const P=ge.attributes.position;for(let i=0;i<=N;i++){v.set(PX,PY,z+comp*i/N);la.copy(cam.position).sub(v).cross(dir).normalize().multiplyScalar(larg);P.setXYZ(i*2,v.x-la.x,v.y-la.y,v.z);P.setXYZ(i*2+1,v.x+la.x,v.y+la.y,v.z);}P.needsUpdate=true;};return o;}
+let _an;function texAnel(){if(_an)return _an;const c=document.createElement('canvas');c.width=c.height=512;const x=c.getContext('2d',{willReadFrequently:true}),q=x.createRadialGradient(256,256,0,256,256,256);[[0,0],[.62,0],[.78,.12],[.86,.95],[.89,1],[.93,.2],[1,0]].forEach(([p,a])=>q.addColorStop(p,`rgba(255,255,255,${a})`));x.fillStyle=q;x.fillRect(0,0,512,512);return _an=new THREE.CanvasTexture(c);}
+
+// ---------- bolo e velas (2D) ----------
+const VX=[708,876,1044,1212],YB=900,ALT=118;
+function chama(g,x,y,t,i,k){const s=saida(k)*(1+.5*Math.exp(-k*7)*Math.sin(k*16)),v=Math.sin(t*7.3+i*2.1)*.5+Math.sin(t*12.7+i*4.3)*.3+Math.sin(t*3.1+i)*.4,h=(58+5*v)*s,w=15*s*(1-.05*v),d=(Math.sin(t*4.1+i*1.7)+.5*Math.sin(t*9.7+i*3))*4.2*s;if(s<=.01)return;
+ brilho(g,x,y-22*s,(150+8*v)*s,'#ff9a3c',.42);brilho(g,x,y-20*s,58*s,'#ffd98a',.6);
+ g.save();g.globalCompositeOperation='lighter';const f=(H_,W_,cor0,cor1,a)=>{const q=g.createLinearGradient(0,y+6,0,y-H_);q.addColorStop(0,cor0);q.addColorStop(1,cor1);g.fillStyle=q;g.globalAlpha=a;g.beginPath();g.moveTo(x,y+7);g.bezierCurveTo(x-W_*1.25,y+4,x-W_*1.1+d*.3,y-H_*.45,x+d,y-H_);g.bezierCurveTo(x+W_*1.1+d*.3,y-H_*.45,x+W_*1.25,y+4,x,y+7);g.fill();};
+ f(h,w,'#ff7a1e','#ffb347',.95);f(h*.74,w*.68,'#ffb040','#ffe9a8',.95);f(h*.42,w*.42,'#fff1cf','#ffffff',.9);g.restore();}
+function bolo(g,t){const e=p(t,2.5,3.45);if(e<=0)return;const dy=(1-saida((t-2.5)/1.1))*70,L=VELAS.map(q=>clamp((t-q)/1.1)),luz=L.reduce((a,k)=>a+saida(k),0)/4;
+ g.save();g.translate(0,dy);g.globalAlpha=e;const x0=560,x1=1360,y0=YB-6,y1=984;
+ // corpo do bolo
+ const mist=(a,b,k)=>{const q=[1,3,5].map(i=>Math.round(lerp(parseInt(a.substr(i,2),16),parseInt(b.substr(i,2),16),k)));return`rgb(${q})`;};
+ let q=g.createLinearGradient(0,y0,0,y1);q.addColorStop(0,mist('#1c1620','#8a4a2c',luz*.9));q.addColorStop(1,mist('#0a0910','#2c1613',luz));
+ g.fillStyle=q;g.beginPath();g.roundRect(x0+12,y0,x1-x0-24,y1-y0,[20,20,14,14]);g.fill();
+ // cobertura com pingos
+ q=g.createLinearGradient(0,y0-14,0,y0+58);q.addColorStop(0,mist('#3a3f52','#fff0d2',luz*.92));q.addColorStop(1,mist('#232737','#d99a68',luz*.92));g.fillStyle=q;g.beginPath();g.moveTo(x0,y0+6);g.quadraticCurveTo(x0,y0-16,x0+30,y0-16);g.lineTo(x1-30,y0-16);g.quadraticCurveTo(x1,y0-16,x1,y0+6);const n=17,lw=(x1-x0)/n;for(let i=0;i<n;i++){const a=x1-i*lw,h=i%2?2+8*rnd(i*3.3):22+34*rnd(i*3.3+2);g.bezierCurveTo(a,y0+h+12,a-lw,y0+h+12,a-lw,y0+6);}g.fill();
+ g.globalCompositeOperation='lighter';VX.forEach((x,i)=>{const k=saida(L[i]);if(k>0){const r=g.createRadialGradient(x,y0-8,0,x,y0-8,120);r.addColorStop(0,`rgba(255,190,100,${.38*k})`);r.addColorStop(1,'rgba(255,150,60,0)');g.fillStyle=r;g.fillRect(x-120,y0-16,240,104);}});g.globalCompositeOperation='source-over';
+ // velas
+ VX.forEach((x,i)=>{const ent=saida((t-2.65-i*.12)/.7),k=L[i],s=saida(k),w=15,yt=YB-12-ALT*ent;if(ent<=0)return;g.save();g.globalAlpha=e;g.beginPath();g.roundRect(x-w,yt,2*w,YB-10-yt,[7,7,2,2]);g.clip();
+  g.fillStyle=mist('#59617a','#fff4dc',s);g.fillRect(x-w,yt,2*w,ALT);g.strokeStyle=mist('#363d54','#ff8a4a',s);g.lineWidth=11;for(let j=-1;j<7;j++){g.beginPath();g.moveTo(x-w-3,yt+j*27+26);g.lineTo(x+w+3,yt+j*27);g.stroke();}
+  let r=g.createLinearGradient(x-w,0,x+w,0);r.addColorStop(0,'rgba(0,0,0,.5)');r.addColorStop(.35,'rgba(0,0,0,0)');r.addColorStop(.6,'rgba(0,0,0,0)');r.addColorStop(1,'rgba(0,0,0,.55)');g.fillStyle=r;g.fillRect(x-w,yt,2*w,ALT);
+  r=g.createLinearGradient(0,yt,0,yt+ALT);r.addColorStop(0,`rgba(255,220,140,${.5*s})`);r.addColorStop(.35,'rgba(255,200,120,0)');r.addColorStop(1,'rgba(10,5,15,.5)');g.fillStyle=r;g.fillRect(x-w,yt,2*w,ALT);g.restore();
+  g.strokeStyle=mist('#8a90a6','#5a3520',s);g.lineWidth=3.5;g.lineCap='round';g.beginPath();g.moveTo(x,yt+1);g.quadraticCurveTo(x+1,yt-6,x+3,yt-12);g.stroke();
+  if(k>0){chama(g,x+2,yt-10,t,i,k);const c=t-VELAS[i];if(c<.9){const a=Math.pow(1-c/.9,2);brilho(g,x,yt-30,90+saida(c/.9)*230,'#ffc46b',a*.8);g.save();g.globalCompositeOperation='lighter';g.fillStyle='#ffd99a';for(let j=0;j<9;j++){const an=-Math.PI/2+(rnd(j+i*20)-.5)*2.6,dd=saida(c/.9)*(60+60*rnd(j*3+i));g.globalAlpha=a;g.beginPath();g.arc(x+Math.cos(an)*dd,yt-30+Math.sin(an)*dd+c*c*40,2.6*(1-c)+.6,0,7);g.fill();}g.restore();}}});
+ g.restore();}
+
+const DESL=t=>-250*p(t,10.5,12.2);
+cena({dur:15,fov:40,ceu:false,bloom:{forca:.5,raio:26},
+monta(S){const T=THREE;S.camera.near=.1;const ceu=new T.Group();S.scene.add(ceu);ceu3d({scene:ceu,R:S.R});ceu.rotation.set(.25,.9,0);
+ const px=estrela3d(S,{r:2.4,halo:1.75,manchas:.8,forca:.62});px.rotation.set(.2,-.6,.1);
+ // superfície da Proxima: correntes, filamentos e manchas escuras (mesma pele de brasa da animação 08)
+ px.mat.fragmentShader=NOISE+`uniform float t,f,mk;uniform vec3 cor;varying vec3 vP,vN,vV;
+ float f3(vec3 p){return .53*n3(p)+.29*n3(p*2.1+3.)+.18*n3(p*4.3+7.);}
+ void main(){float mu=max(dot(vN,vV),0.);vec3 q=vP*3.1;float w=f3(q+vec3(0.,t*.10,t*.05));vec3 d=vec3(w,1.-w,w*.6)*1.7;
+ float a=f3(q*1.7+d+vec3(t*.07,0.,-t*.12));float r=1.-abs(2.*(.66*n3(vP*11.+d*2.2+vec3(0.,-t*.2,t*.16))+.34*n3(vP*24.+d*4.6+vec3(3.,-t*.4,t*.3)))-1.);float g=n3(vP*46.+d*5.+vec3(0.,t*.9,0.));
+ float mancha=smoothstep(.60,.80,n3(vP*2.1+vec3(4.2,1.3,2.)+d*.9)*.8+(1.-a)*.25),h=a*.62+r*.34+g*.10;
+ vec3 k=mix(vec3(.05,.006,.005),vec3(.34,.034,.010),smoothstep(.42,.74,h));k=mix(k,vec3(.86,.15,.028),smoothstep(.64,.86,h));k=mix(k,vec3(1.6,.56,.14),smoothstep(.81,.98,h)*.85);k*=1.-mk*mancha;
+ k*=.38+.85*pow(mu,.6);k+=vec3(1.2,.24,.06)*pow(1.-mu,3.2)*.65;gl_FragColor=vec4(k*f*1.75,1.);`+FIM_SH;
+ const sol=estrela3d(S,{r:2.7,cor:'#FFC869',halo:3.1,manchas:.05,forca:.72});sol.position.set(...SOL);
+ // superfície própria do Sol: granulação fina, poucas manchas, borda mais escura e alaranjada
+ sol.mat.fragmentShader=NOISE+`uniform float t;varying vec3 vP,vN,vV;void main(){float mu=max(dot(vN,vV),0.);float g=fbm(vP*26.+vec3(0.,t*.12,0.)),a=fbm(vP*6.+g*.6-t*.03);vec3 k=mix(vec3(1.,.42,.08),vec3(1.,.70,.24),smoothstep(.0,.75,mu));k*=.80+.42*smoothstep(.3,.7,g)*(.6+.7*a);k+=vec3(.22,.14,.05)*smoothstep(.55,.72,a);float mk=fbm(vP*3.4+11.)-.06*g;k*=1.-.55*smoothstep(.665,.72,mk)*smoothstep(.62,.45,abs(vP.y));k*=.5+.62*pow(mu,.5);gl_FragColor=vec4(k*.56,1.);`+FIM_SH;const pt=halo3d('#FFC860',1,1);pt.position.set(...SOL);S.scene.add(pt);
+ // estrelas do entorno (longe do trilho) e poeira finíssima, só para dar paralaxe
+ const e=[],ce=[];for(let i=0;i<420;i++){const a=rnd(i*1.3)*TAU,r=38+150*Math.pow(rnd(i*2.9),.8);e.push([PX+r*Math.cos(a),PY+r*Math.sin(a)*.8,-rnd(i*4.7)*520-10]);const q=rnd(i*8.3),b=.25+.75*rnd(i*6.1)**2;ce.push(q<.55?[b,b*.55,b*.32]:q<.8?[b,b*.85,b*.6]:[b*.72,b*.85,b]);}
+ const est=pontos3d(S,e,{tam:3.4,cores:ce,op:.95});
+ const d=[];for(let i=0;i<900;i++){const a=rnd(i*1.9+7)*TAU,r=7+34*rnd(i*3.7+3);d.push([PX+r*Math.cos(a),PY+r*Math.sin(a),-rnd(i*5.3+1)*300-8]);}const po=pontos3d(S,d,{tam:.13,cor:'#b9c6ea',op:.5});
+ const nuc=halo3d('#fff6e0',1,1),aura=halo3d(C.gaia,1,.8);nuc.material.depthTest=aura.material.depthTest=false;S.scene.add(nuc,aura);
+ const an=[0,1,2].map(()=>{const s=new T.Sprite(new T.SpriteMaterial({map:texAnel(),color:'#ffc861',transparent:true,blending:T.AdditiveBlending,depthWrite:false}));S.scene.add(s);return s;});
+ const fl=halo3d('#ffedc4',1,0);fl.material.depthTest=false;S.scene.add(fl);
+ const mar=VELAS.map(q=>[[2.3,3,.9],[2.3,14,.16]].map(([r,esp,op])=>{const l=linha3d(S,orbitaPts(r,{n:120}).map(v=>[PX+v[0],PY+v[2],zLuz(q)]),{cor:C.gaia,esp,op});l.material.blending=T.AdditiveBlending;l.op=op;return l;}));
+ return{mar,ceu,px,sol,pt,est,po,nuc,aura,an,fl,ca:cauda(S),te:terra(S)};},
+quadro(t,S,g,o){const f=camera(S,t),cam=S.camera,z=zLuz(t),dist=Math.hypot(cam.position.x-PX,cam.position.y-PY,cam.position.z-z);
+ o.ceu.position.copy(cam.position);
+ // Proxima
+ o.px.visible=cam.position.z>-60;o.px.tempo(t*1.6);o.px.rotation.y=-.6+t*.05;const carga=Math.exp(-Math.pow((t-SAI)/.28,2));o.px.mat.uniforms.f.value=.62+.22*carga;o.px.halo.material.opacity=.7+.2*carga;
+ // Sol: um ponto o caminho inteiro, até virar astro
+ o.sol.tempo(t);const ds=Math.hypot(SOL[0]-cam.position.x,SOL[1]-cam.position.y,SOL[2]-cam.position.z);const raioPx=2.7/ds*f;o.pt.scale.setScalar((24+raioPx*1.5)*2/f*ds);o.pt.material.opacity=p(t,3.2,4.6)*(1-clamp(raioPx/160))*(.85+.08*Math.sin(t*5));o.sol.visible=t>5;o.sol.scale.setScalar(Math.max(.001,p(t,5,9.4)));o.sol.halo.material.opacity=.4*clamp(raioPx/60);
+ o.po.material.opacity=.5*p(t,2.4,4)*(1-p(t,11,12.4));o.est.material.opacity=.95*p(t,.2,1.5);
+ // Pulso
+ const viva=t>=SAI&&t<CHEGA+.12,ap=p(t,CHEGA,CHEGA+.12),pul=1+.07*Math.sin(t*9)+.04*Math.sin(t*17);
+ for(const s of[o.nuc,o.aura]){s.visible=viva;s.position.set(PX,PY,z);}
+ const min=dist/f,tam=Math.max(.85,34*min)*pul;o.nuc.scale.setScalar(tam);o.aura.scale.setScalar(Math.max(2.9,110*min)*pul);o.nuc.material.opacity=1-ap;o.aura.material.opacity=.75*(1-ap);
+ const comp=Math.min(12.5,V*Math.max(0,t-SAI));o.ca.visible=viva&&comp>.05;o.ca.poe(z,comp,.5,cam);o.ca.mat=o.ca.material;o.ca.material.uniforms.t.value=t;o.ca.material.uniforms.a.value=.95*(1-ap);
+ // anéis que se desprendem da Proxima e correm atrás do pulso
+ o.an.forEach((s,i)=>{const q=(t-SAI-i*.13);s.visible=q>0&&q<1.3;if(!s.visible)return;s.position.set(PX,PY,Z0-V*q*(.32-.07*i)*(.35+q));s.scale.setScalar(.3+saida(q/1.1)*(3.6-i*.9));s.material.opacity=(1-i*.25)*Math.pow(1-q/1.3,1.4);});
+ // clarões: na partida e na chegada
+ const c1=t-SAI,c2=t-CHEGA;o.fl.visible=false;if(c1>-.5&&c1<.8){o.fl.visible=true;o.fl.position.set(PX,PY,Z0+.05);o.fl.scale.setScalar(c1<0?1.1*ease((c1+.5)/.5):1.1+3.4*saida(c1/.5));o.fl.material.opacity=c1<0?ease((c1+.5)/.5):Math.pow(1-c1/.8,2);}else if(c2>0&&c2<1.1){o.fl.visible=true;o.fl.position.set(PX,PY,z+.1);o.fl.scale.setScalar(1.4+4.2*saida(c2/.6));o.fl.material.opacity=.9*Math.pow(1-c2/1.1,2);}
+ // marcos: um anel no espaço para cada ano; acende quando a luz o atravessa
+ o.mar.forEach((m,i)=>{const q=t-VELAS[i],al=q<0?.34*p(q,-1.9,-.5):.34+.66*Math.exp(-q*3.5);m.forEach(l=>{l.visible=q>-1.9&&q<.62;l.material.opacity=l.op*al*(i===3?1-p(q,.1,.5):1);});});
+ // Terra
+ const te=o.te,u=te.u;te.visible=t>8.2;te.scale.setScalar(Math.max(.001,p(t,8.2,10)));u.t.value=t;u.l.value.set(SOL[0]-TERRA[0],SOL[1]-TERRA[1],SOL[2]-TERRA[2]);u.ht.value.set(PX-TERRA[0],PY-TERRA[1],RT).normalize();u.k.value=clamp(c2/1.7)**.8;u.gl.value=c2<=0?0:p(c2,.15,1.4)*(.8+.14*Math.sin((t-CHEGA)*2.2));te.ar.quaternion.copy(cam.quaternion);
+ const a=naTela(S,te),b=naTela(S,o.sol),n=Math.hypot(b.x-a.x,b.y-a.y);te.ar.material.uniforms.ds.value.set((b.x-a.x)/n,-(b.y-a.y)/n);
+ // ---- 2D ----
+ texto(g,'Proxima Centauri',1150,300,{tam:60,alinha:'left',k:p(t,.35,1.05),a:1-p(t,1.95,2.5)});
+ g.save();g.translate(DESL(t),0);bolo(g,t);g.restore();
+ VELAS.forEach((q,i)=>{const fim=i<3?VELAS[i+1]-.35:12.6,k=clamp((t-q)/.6),al=1-p(t,fim-.35,fim);if(k<=0||al<=0)return;const s=.82+.18*mola(k);g.save();g.translate(960+DESL(t),618);g.scale(s,s);texto(g,String(i+1),0,0,{tam:150,cor:C.gaia,peso:750,k,a:al});texto(g,i?'anos':'ano',62,30,{tam:56,cor:C.gaia,alinha:'left',peso:650,k,a:al});g.restore();});
+ texto(g,'4,2 anos-luz',960,168,{tam:96,peso:720,k:p(t,12.45,13.35)});
+ credito(g,undefined,.85*p(t,12.6,13.4)); nota(g,'Tamanhos fora de escala',.85*p(t,12.5,13.3));}});
+</script>

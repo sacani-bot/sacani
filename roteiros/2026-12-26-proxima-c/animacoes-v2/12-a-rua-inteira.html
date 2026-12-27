@@ -1,0 +1,85 @@
+<!doctype html><meta charset="utf-8"><title>A rua inteira</title><body><script src="lib/three.js"></script><script src="lib/motor.js"></script><script src="dados/estrelas10pc.js"></script><script src="dados/fig16_candidatas.js"></script><script>
+// ---------- dados ----------
+const RAIO=10,R_ANEL=.27,INCL=.98;                       // esfera de 10 parsecs = 33 anos-luz; anel igual para todas
+const BR=DADOS.estrelas10pc.dados.filter(e=>e.distancia_pc<=RAIO).sort((a,b)=>a.distancia_pc-b.distancia_pc);
+const norm=s=>s.replace('ϵ','ε'),PER={};DADOS.fig16_candidatas.dados.candidatas.forEach(c=>PER[norm(c.nome)]=c.periodo_dias[0]);
+// mapa (x, z, -y), girado como corpo rígido só para a Proxima cair num bom lugar do quadro
+const V=(x,y,z)=>new THREE.Vector3(x,y,z),PX=BR[0].xyz_pc;
+const GIRO=new THREE.Quaternion().setFromUnitVectors(V(PX[0],PX[2],-PX[1]).normalize(),V(.34,.05,1).normalize());
+const EST=BR.map((e,i)=>({i,pos:V(e.xyz_pc[0],e.xyz_pc[2],-e.xyz_pc[1]).applyQuaternion(GIRO),d:e.distancia_pc,anaBranca:/^D|^WD/.test(e.tipo_espectral||'')||/branca/.test(e.categoria),viva:e.orbita_A8==='robusta',eri:norm(e.nome)==='ε Eri',per:PER[norm(e.nome)]}));
+const VIVAS=EST.filter(e=>e.viva);
+// onda: raio suave em t; cada estrela acende quando a onda chega (com respiro mínimo entre uma e outra, para o olho contar)
+const T0=7,T1=11,raioOnda=t=>t<=T0?0:RAIO*(k=>k*(1.12-.12*k))(clamp((t-T0)/(T1-T0)));
+const chega=d=>{let a=T0,b=T1;for(let i=0;i<30;i++){const m=(a+b)/2;raioOnda(m)<d?a=m:b=m;}return b;};
+{let u=0;VIVAS.forEach((e,n)=>{u=e.on=Math.max(chega(e.d),u+.125);e.w=TAU/chaves(Math.log10(e.per),[[1.7,1.15],[3.6,2.7]]);e.fase=rnd(n*3.3+2)*TAU;e.rol=(rnd(n*7.7+1)-.5)*.9;});EST.forEach(e=>{if(!e.viva)e.on=chega(e.d);});}
+const PROX=VIVAS[0];PROX.w=TAU/2.3;PROX.fase=2.2;PROX.rol=-.3;
+// ---------- curva suave de câmera (Hermite, sem paradas nos nós) ----------
+function curva(t,ks){const n=ks.length;if(t<=ks[0][0])return ks[0][1];if(t>=ks[n-1][0])return ks[n-1][1];let i=1;while(t>ks[i][0])i++;const m=j=>j<=0||j>=n-1?(j<=0?0:(ks[n-1][1]-ks[n-2][1])/(ks[n-1][0]-ks[n-2][0])):(()=>{const a=(ks[j][1]-ks[j-1][1])/(ks[j][0]-ks[j-1][0]),b=(ks[j+1][1]-ks[j][1])/(ks[j+1][0]-ks[j][0]);return a*b<=0?0:2*a*b/(a+b);})();
+ const h=ks[i][0]-ks[i-1][0],s=(t-ks[i-1][0])/h,s2=s*s,s3=s2*s;return(2*s3-3*s2+1)*ks[i-1][1]+(s3-2*s2+s)*h*m(i-1)+(-2*s3+3*s2)*ks[i][1]+(s3-s2)*h*m(i);}
+// azimute, elevação, distância ao alvo, avanço do alvo (Sol -> Proxima), deslocamento do quadro em px
+const CAM={az:[[0,-104],[3,-74],[5.2,-16],[7,-4],[9,24],[11,68],[13.3,114],[17,138]],el:[[0,7],[3,9],[5.2,6],[7,13],[8.4,20],[11,-8],[13.4,-28],[17,-30]],
+ d:[[0,.95],[3,1.2],[5.2,1.62],[7,1.95],[8,6.3],[9.5,14.5],[11,22.5],[13.2,31.2],[17,32.4]],
+ al:[[0,0],[3,.05],[5.2,.6],[7,.52],[8.6,0],[17,0]],dx:[[0,0],[3,0],[7,0],[9,240],[11,310],[13.2,330],[17,330]]};
+// ---------- shaders ----------
+const FIM='\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}';
+const VQ=`uniform vec3 off;uniform float tam;varying vec2 q;void main(){q=position.xy;vec4 m=modelViewMatrix*vec4(0.,0.,0.,1.);m.xyz+=off;m.xy+=position.xy*tam;gl_Position=projectionMatrix*m;}`;
+const FE=NOISE+`uniform vec3 cor;uniform float f,gl,s,t,det;varying vec2 q;void main(){float d=length(q)*8.;vec3 k=vec3(0.);
+ float borda=1.-smoothstep(1.-det,1.+det,d);if(borda>0.){float z=sqrt(max(0.,1.-d*d));vec3 n=vec3(q*8.,z);float c=cos(t*.12+s),e=sin(t*.12+s);n=vec3(n.x*c+n.z*e,n.y,n.z*c-n.x*e);float a=fbm(n*2.6+vec3(23.7,31.3+t*.05,17.9)+s),b=fbm(n*6.+vec3(41.3,19.1,53.7)+a*2.5);
+  a=mix(a,.5,smoothstep(.05,.2,det));b=mix(b,.55,smoothstep(.05,.2,det));vec3 su=mix(cor*.5,cor*1.25,smoothstep(.3,.62,a));su=mix(su,cor*1.5+vec3(.4,.26,.14),smoothstep(.45,.75,b)*.65);su*=.18+.9*pow(z,.7);k+=su*borda*(.3+f*.7);}
+ float h=max(0.,1.-d/8.);float g=h*h*h*(.10+.55/(.55+d*d*.55));k+=mix(cor,vec3(1.,.42,.1),.25*step(cor.b,.5)*step(.9,cor.r))*g*gl*(1.-borda*.8);k+=mix(cor,vec3(1.),.6)*exp(-d*d*1.1)*max(0.,gl-.7)*mix(.12,.8,clamp(det*4.-.2,0.,1.));gl_FragColor=vec4(k,1.);`+FIM;
+const VA=`uniform float tam,rol,inc;varying vec2 q;void main(){q=position.xy;vec4 m=modelViewMatrix*vec4(0.,0.,0.,1.);vec2 a=vec2(q.x,q.y*cos(inc));float c=cos(rol),s=sin(rol);m.xyz+=vec3(a.x*c-a.y*s,a.x*s+a.y*c,-q.y*sin(inc))*tam;gl_Position=projectionMatrix*m;}`;
+const FA=`uniform vec3 cor;uniform float k,op,esp,ang;varying vec2 q;void main(){float d=length(q)*1.3;float px=abs(d-1.)/fwidth(d);float li=1.-smoothstep(esp*.5-.6,esp*.5+.6,px);float w=atan(q.y,q.x);float u=fract((w-ang)/6.2831853);float x=fract(w/6.2831853*22.);float aw=min(.2,fwidth(q.x*3.5)*1.0);float tr=smoothstep(.0,aw+.02,x)*(1.-smoothstep(.6,.62+aw,x));float rev=1.-smoothstep(k-.03,k,1.-u);if(k>=1.)rev=1.;float cauda=pow(u,3.);float lum=exp(-px*px/(esp*esp*5.))*.09*smoothstep(1.28,1.12,d);gl_FragColor=vec4(cor*(tr*li*(.75+.9*cauda)+lum*(.5+cauda))*op*rev,1.);`+FIM;
+const FP=`uniform vec3 l;uniform float op;varying vec2 q;void main(){float d=length(q)*2.6;float z=sqrt(max(0.,1.-d*d));float b=1.-smoothstep(.93,1.05,d);float lu=smoothstep(-.15,.8,dot(vec3(q*2.6,z),l));float fa=.85+.15*sin(q.y*26.+q.x*5.);vec3 k=mix(vec3(.02,.09,.17),vec3(.36,.82,1.25)*fa,lu)*b;float h=max(0.,1.-d/2.6);k+=vec3(.12,.5,1.)*h*h*.5*(1.-b);gl_FragColor=vec4(k*op,1.);`+FIM;
+const FO=NOISE+`uniform float ri,bas,gr,t;uniform vec3 cor;varying vec3 vP,vN,vV;void main(){float m=abs(dot(normalize(vN),normalize(vV)));float r=pow(1.-m,4.)*.16+pow(1.-m,14.);float n=n3(vP*5.+t*.4);float a=atan(vP.z,vP.x)*12./6.2831853,b=asin(clamp(vP.y,-1.,1.))*6./3.14159265;float ga=abs(fract(a+.5)-.5)/fwidth(a),gb=abs(fract(b+.5)-.5)/fwidth(b);float g=max(1.-smoothstep(.4,1.5,ga),1.-smoothstep(.4,1.5,gb))*step(abs(vP.y),.985);gl_FragColor=vec4(cor*(r*ri*(.6+.8*n)+bas*(.3+n)+g*gr*(.35+.65*(1.-m))),1.);`+FIM;
+const add=o=>new THREE.ShaderMaterial({transparent:true,depthWrite:false,depthTest:false,blending:THREE.AdditiveBlending,...o}),U=o=>Object.fromEntries(Object.entries(o).map(([k,v])=>[k,{value:v}]));
+cena({dur:17,fov:45,bloom:{forca:.6,raio:26},
+monta(S){const T=THREE,pl=new T.PlaneGeometry(2,2);
+ S.scene.traverse(o=>{if(o.isPoints)o.material.opacity=.38;});
+ const quad=(vs,fs,u)=>{const m=new T.Mesh(pl,add({vertexShader:vs,fragmentShader:fs,uniforms:U(u)}));m.frustumCulled=false;S.scene.add(m);m.u=m.material.uniforms;return m;};
+ const novaE=(cor,s)=>quad(VQ,FE,{off:V(0,0,0),tam:1,cor:new T.Color(cor),f:1,gl:1,s,t:0,det:.02});
+ // poeira: só para sentir a velocidade
+ const po=[];for(let i=0;i<1100;i++){const z=rnd(i*3.1)*2-1,a=rnd(i*1.3)*TAU,r=11*Math.cbrt(rnd(i*5.7)),q=Math.sqrt(1-z*z);if(r>.5)po.push([r*q*Math.cos(a),r*z,r*q*Math.sin(a)]);}
+ const poeira=pontos3d(S,po,{cor:'#8fa6d8',tam:.03,op:.8});
+ const onda=new T.Mesh(new T.SphereGeometry(1,128,80),add({side:T.DoubleSide,vertexShader:VS,fragmentShader:FO,uniforms:U({ri:1,bas:0,gr:0,t:0,cor:new T.Color(C.gaia)})}));onda.frustumCulled=false;S.scene.add(onda);
+ const sol=novaE(C.sol,.3);
+ for(const e of EST){e.quente=new T.Color(e.eri?'#FFB066':e.anaBranca?'#9FB2D8':e.viva?'#FF7A3C':'#D9743C');e.fria=new T.Color('#7F93BE');e.m=novaE('#fff',e.i*.77);e.m.position.copy(e.pos);
+  if(e.viva){e.fio=linha3d(S,[[0,0,0],e.pos.toArray()],{cor:C.gaia,esp:1.8,op:.35});e.anel=quad(VA,FA,{tam:1,rol:e.rol,inc:INCL,cor:new T.Color(C.c),k:0,op:1,esp:3,ang:0});e.anel.position.copy(e.pos);e.pla=quad(VQ,FP,{off:V(0,0,0),tam:1,l:V(1,0,0),op:1});e.pla.position.copy(e.pos);}}
+ return{sol,onda,poeira};},
+quadro(t,S,g,{sol,onda,poeira}){
+ // ---- câmera
+ const cam=S.camera,az=curva(t,CAM.az)*Math.PI/180,el=curva(t,CAM.el)*Math.PI/180,D=curva(t,CAM.d),al=PROX.pos.clone().multiplyScalar(curva(t,CAM.al));
+ cam.position.set(al.x+D*Math.sin(az)*Math.cos(el),al.y+D*Math.sin(el),al.z+D*Math.cos(az)*Math.cos(el));cam.up.set(Math.sin(curva(t,[[0,-.06],[5.2,.1],[9,-.05],[13,0]])),1,0);cam.lookAt(al);cam.setViewOffset(W,H,-curva(t,CAM.dx),0,W,H);cam.updateMatrixWorld();
+ const pxu=H/2/Math.tan(22.5*Math.PI/180),tmp=V(0,0,0),prof=v=>-tmp.copy(v).applyMatrix4(cam.matrixWorldInverse).z;
+ const longe=p(t,11,13.4),rOn=raioOnda(t);
+ // ---- Sol
+ {const z=Math.max(.05,prof(sol.position)),pulso=Math.exp(-Math.pow((t-7.05)/.28,2)),r=Math.max(.05,7*z/pxu)*(1+.35*pulso);sol.u.tam.value=r*8;sol.u.t.value=t;sol.u.f.value=.75+.6*pulso;sol.u.gl.value=(.62+.04*Math.sin(t*2.1)+.35*p(t,5,8))*p(t,-.6,.9)+1.5*pulso;sol.u.det.value=clamp(z/pxu/r*1.2,.004,.6);}
+ // ---- onda que vira a casca de 33 anos-luz
+ {const fim=p(t,T1-.3,T1+1.4);onda.visible=rOn>.02;onda.scale.setScalar(Math.max(.001,rOn));const u=onda.material.uniforms;u.t.value=t;u.ri.value=lerp(1.1,.5,fim)*clamp((t-T0)/.2);u.bas.value=lerp(.0045,.0015,fim)*clamp((t-T0)/.3);u.gr.value=.045*fim;u.cor.value.set(C.gaia).lerp(new THREE.Color('#7FA4E6'),fim*.85);}
+ poeira.material.opacity=.85*(1-p(t,10.5,12.5))*p(t,0,1.5);
+ // ---- estrelas
+ for(const e of EST){const z=prof(e.pos),u=e.m.u,on=t-e.on;e.m.visible=z>.08;const perto=clamp((z-.08)/.3);
+  const cint=.88+.12*Math.sin(t*(1.7+rnd(e.i)*2.2)+e.i*2.4);u.t.value=t;
+  if(!e.viva){const fl=on>0?Math.exp(-on*3.2)*clamp(on/.08):0,r=Math.max(.032,2.5*z/pxu);u.tam.value=r*8;u.cor.value.copy(e.quente).lerp(e.fria,on>0?p(on,0,.8):0);u.gl.value=(lerp(.5,.34,p(on,0,1))*cint+fl*.9)*perto*p(t,.1+rnd(e.i)*.9,1.3+rnd(e.i));u.f.value=(.1+fl)*perto;u.det.value=clamp(z/pxu/r*1.2,.01,.6);continue;}
+  const px=e===PROX,ini=px?4.3:e.on,k=clamp((t-ini)/.9),vida=mola(k),bal=px?p(t,4.2,5.4):p(t,e.on,e.on+.7);
+  const Ra=Math.max(R_ANEL,33*z/pxu),w=e.fase+e.w*(t-ini),c=Math.cos(w),s=Math.sin(w)*Math.cos(INCL),d3=-Math.sin(w)*Math.sin(INCL),cr=Math.cos(e.rol),sr=Math.sin(e.rol),dir=V(c*cr-s*sr,c*sr+s*cr,d3);
+  const cl=on>0?Math.exp(-on*2.6)*clamp(on/.07):0,jan=.5+.5*Math.sin(t*(1.5+rnd(e.i*3)*1.7)+e.i*1.9),acesa=px?Math.max(p(t,4.2,5.2)*.55,clamp(on/.12)):clamp(on/.12);
+  const r=Math.max(.047,lerp(2.9,lerp(5.6,7,longe),acesa)*z/pxu);u.tam.value=r*8*(1+cl*.55);u.off.value.copy(dir).multiplyScalar(-Ra*.2*bal);u.cor.value.copy(e.quente);
+  u.gl.value=(lerp(.5*cint,lerp(1.05,.72+.62*jan*jan,longe),acesa)+cl*1.9)*perto*p(t,.1+rnd(e.i)*.9,1.3+rnd(e.i));u.f.value=(lerp(.2,.85,acesa)+cl)*perto;u.det.value=clamp(z/pxu/r*1.2,.01,.6);
+  const a=px?p(t,4.9,6.1):p(t,e.on+.05,e.on+.75),entra=px?saida((t-4.9)/.9):mola((t-e.on)/.8);e.anel.visible=e.pla.visible=a>0&&z>.1;
+  if(a>0){e.anel.u.tam.value=Ra*1.3*lerp(.5,1,entra);e.anel.u.k.value=a;e.anel.u.ang.value=w;e.anel.u.op.value=.95*perto;e.anel.u.esp.value=clamp(Ra*pxu/z*.022,2.3,4.5);
+   const rp=Math.max(.017,3.6*z/pxu);e.pla.u.tam.value=rp*2.6;e.pla.u.off.value.copy(dir).multiplyScalar(Ra*lerp(.5,1,entra));e.pla.u.l.value.copy(dir).negate();e.pla.u.op.value=Math.min(1,a*7)*perto;}
+  const f=p(t,11.1+VIVAS.indexOf(e)*.05,12.3+VIVAS.indexOf(e)*.05);e.fio.visible=f>0;e.fio.scale.setScalar(Math.max(.001,f));e.fio.material.opacity=.42*f;}
+ // ---------- textos
+ {const b=g.createLinearGradient(0,930,0,H);b.addColorStop(0,'rgba(2,4,12,0)');b.addColorStop(.75,'rgba(2,4,12,.72)');g.fillStyle=b;g.globalAlpha=p(t,5.4,7.6);g.fillRect(0,930,W,150);g.globalAlpha=1;}
+ {const a=janela(t,.6,3.7,.6),q=naTela(S,sol);if(a>0){const y=q.y-190;traco(g,[[q.x,y+48],[q.x,q.y-105]],{cor:C.sol,esp:3,k:p(t,.9,1.5),a:a*.8,luz:8});texto(g,'Você está aqui',q.x,y,{tam:56,a,k:p(t,.6,1.4)});}}
+ {const a=janela(t,5.1,7.35,.45),q=naTela(S,PROX.pos);texto(g,'Proxima',q.x,q.y-R_ANEL*pxu/prof(PROX.pos)*.78-52,{tam:48,cor:C.proxima,a,k:p(t,5.1,5.9)});}
+ const n=Math.max(1,VIVAS.filter(e=>t>=e.on).length),ka=p(t,6.9,7.6);
+ if(ka>0){const ult=n>1?VIVAS[n-1].on:T0,pop=1+.13*Math.exp(-Math.max(0,t-ult)*7),y=lerp(200,400,p(t,11.6,13.2)),e=lerp(1,1.35,p(t,11.6,13.2))*pop;g.save();g.translate(90,y);g.scale(e,e);texto(g,n,0,0,{tam:160,peso:750,cor:C.gaia,alinha:'left',k:ka});g.restore();}
+ if(ka>0)texto(g,n>1?'estrelas com\nsinais de planeta':'estrela com\nsinal de planeta',90,352,{tam:44,peso:560,alinha:'left',k:p(t,7,7.7),a:1-p(t,11.4,11.9)});
+ texto(g,'estrelas com',90,560,{tam:68,alinha:'left',k:p(t,12.2,13.0)});texto(g,'sinais de planeta',90,644,{tam:68,alinha:'left',k:p(t,12.4,13.2)});
+ texto(g,'a até 33 anos-luz do Sol',90,742,{tam:44,cor:C.apoio,peso:520,alinha:'left',k:p(t,12.9,13.7)});
+ {const a=p(t,13.6,14.5),q=naTela(S,sol);const lx=q.x-125,ly=q.y+262;traco(g,[[lx+17,ly-38],[q.x-6,q.y+13]],{cor:C.sol,esp:2.5,luz:6,a:.75*a,k:a});texto(g,'Sol',lx,ly,{tam:48,cor:C.sol,k:a});}
+ nota(g,'Balanço e órbitas exagerados',.85*janela(t,5.4,13.4,.6));
+ nota(g,'Candidatas; algumas já conhecidas. Mapa parcial, fora de escala',.85*p(t,13.6,14.4));credito(g,undefined,.85*p(t,7.4,8.2));
+}});
+</script>

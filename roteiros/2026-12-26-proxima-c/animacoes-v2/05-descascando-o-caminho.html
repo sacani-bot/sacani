@@ -1,0 +1,116 @@
+<!doctype html><meta charset="utf-8"><title>Descascando o caminho da estrela</title><body>
+<script src="lib/motor.js"></script><script src="dados/fig05_proxima_trajetoria.js"></script><script src="dados/fig12_proxima.js"></script><script>
+// Três cascas: viagem da estrela -> reflexo da órbita da Terra -> (mergulho) sobra provisória.
+// Uma única escala contínua em px por segundo de arco, do quadro 0 ao fim. x do céu sempre invertido (leste à esquerda).
+const EP=DADOS.fig05_proxima_trajetoria.dados.epocas,F12=DADOS.fig12_proxima.dados,OC=F12.orbita_fotocentro.orbita_com_data;
+const PM=[-3.7821464,.76967],PER=OC[120][0]-OC[0][0],AZ='#7FA8FF';
+// elipse anual contínua: ajuste harmônico às 1.390 posições (em segundos de arco)
+const base=y=>[1,Math.cos(TAU*y),Math.sin(TAU*y),Math.cos(2*TAU*y),Math.sin(2*TAU*y)];
+const CO=[3,4].map(j=>{const n=5,M=Array.from({length:n},()=>Array(n+1).fill(0));for(const e of EP){const b=base(e[0]);for(let r=0;r<n;r++){for(let c=0;c<n;c++)M[r][c]+=b[r]*b[c];M[r][n]+=b[r]*e[j]/1000;}}
+ for(let i=0;i<n;i++){const d=M[i][i];for(let c=i;c<=n;c++)M[i][c]/=d;for(let r=0;r<n;r++)if(r!==i){const f=M[r][i];for(let c=i;c<=n;c++)M[r][c]-=f*M[i][c];}}return M.map(r=>r[n]);});
+const anual=y=>{const b=base(y);return CO.map(c=>c.reduce((s,v,i)=>s+v*b[i],0));};
+const orb=y=>{const u=(((y-OC[0][0])/PER)%1+1)%1*120,i=Math.floor(u)%120,f=u-Math.floor(u);return[lerp(OC[i][1],OC[i+1][1],f),lerp(OC[i][2],OC[i+1][2],f)];};
+// linha contínua do caminho: [ano, elipse x, y]
+const LIN=Array.from({length:560},(_,i)=>{const y=2014.885+5.2*i/559;return[y,...anual(y)];});
+// risquinhos da fig. 12: posição e direção da varredura (vetor até a posição da órbita na mesma data)
+const RIS=F12.observacoes.filter(o=>o[3]!=null&&o[4]!=null).map(o=>{const q=orb(o[0]),dx=o[3]-q[0],dy=o[4]-q[1],r=Math.hypot(dx,dy);return{y:o[0],x0:o[3],y0:o[4],r,dx:dx/(r||1),dy:dy/(r||1)};});
+RIS.forEach((a,i)=>{if(a.r<.012){let m=null;for(const b of RIS)if(b.r>.04&&(!m||Math.abs(b.y-a.y)<Math.abs(m.y-a.y)))m=b;a.dx=m.dx;a.dy=m.dy;}a.ouro=rnd(i*3.3)<.5;});
+const mk=(n,f)=>{const c=document.createElement('canvas');c.width=c.height=n;f(c.getContext('2d',{willReadFrequently:true}),n);return c;};
+const faisca=cor=>mk(64,(x,n)=>{const g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'#fff');g.addColorStop(.13,cor);g.addColorStop(.3,cor+'66');g.addColorStop(.6,cor+'18');g.addColorStop(1,cor+'00');x.fillStyle=g;x.fillRect(0,0,n,n);});
+const SP=faisca(C.gaia),SB=faisca('#FFF2CF');
+// ruído de valor para a granulação da estrela
+const vn=(x,y)=>{const i=Math.floor(x),j=Math.floor(y),f=x-i,h=y-j,u=f*f*(3-2*f),v=h*h*(3-2*h),q=(a,b)=>rnd(a*1.37+b*57.7);return lerp(lerp(q(i,j),q(i+1,j),u),lerp(q(i,j+1),q(i+1,j+1),u),v);};
+const ESTR=mk(220,(x,n)=>{const d=x.createImageData(n,n),R=n/2-1;for(let j=0;j<n;j++)for(let i=0;i<n;i++){const a=(i-n/2)/R,b=(j-n/2)/R,r=Math.hypot(a,b),o=(j*n+i)*4;const mu=Math.sqrt(Math.max(0,1-r*r)),s=.6*vn(a*5+9,b*5+9)+.4*vn(a*13+4,b*13),k=(.5+.62*Math.pow(mu,.5))*(.72+.6*s);d.data[o]=Math.min(255,275*k);d.data[o+1]=Math.min(255,150*k*k+22);d.data[o+2]=Math.min(255,92*k*k*k+18);d.data[o+3]=255*clamp((1-r)*R);}x.putImageData(d,0,0);});
+const TERRA=mk(96,(x,n)=>{const d=x.createImageData(n,n),R=n/2-1;for(let j=0;j<n;j++)for(let i=0;i<n;i++){const a=(i-n/2)/R,b=(j-n/2)/R,r=Math.hypot(a,b),o=(j*n+i)*4,l=clamp(.5-a*.75)+.06,s=vn(a*3+5,b*3+2),nu=vn(a*5+20,b*8+7)>.62;const c=nu?[235,242,250]:s>.55?[86,160,96]:[40,112,205];for(let q=0;q<3;q++)d.data[o+q]=c[q]*l*1.15;d.data[o+3]=255*clamp((1-r)*R);}x.putImageData(d,0,0);});
+// brilho com queda suave (sem borda visível)
+const _gl={},luz=(g,x,y,r,cor,a=1)=>{if(a<=0)return;const c=_gl[cor]||(_gl[cor]=mk(256,(q,n)=>{const w=q.createRadialGradient(128,128,0,128,128,128);for(let i=0;i<=16;i++){const u=i/16,v=Math.round(255*(Math.exp(-u*u*9)*.6+Math.exp(-u*5)*.4)*(1-u*u));w.addColorStop(u,cor+v.toString(16).padStart(2,'0'));}q.fillStyle=w;q.fillRect(0,0,n,n);}));g.save();g.globalCompositeOperation='lighter';g.globalAlpha=a;g.drawImage(c,x-r,y-r,2*r,2*r);g.restore();};
+// quantas medidas quase no mesmo dia: divide o brilho para o ouro não estourar em branco
+EP.forEach(q=>q.n=EP.filter(b=>Math.abs(b[0]-q[0])<.012).length);
+const estrela=(g,x,y,r,t,a=1)=>{if(r<=0||a<=0)return;luz(g,x,y,r*7,C.proxima,.6*a);luz(g,x,y,r*2.8,'#FFB27A',.8*a);g.save();g.globalAlpha=a;g.translate(x,y);g.rotate(t*.25);g.drawImage(ESTR,-r,-r,2*r,2*r);g.restore();};
+// escala: interpolação em logaritmo (mergulho uniforme para o olho)
+const LZ=t=>chaves(t,[[.4,Math.log(175)],[4.5,Math.log(88)],[5.25,Math.log(88)],[7.7,Math.log(520)],[9.9,Math.log(560)],[11.05,Math.log(640)],[14.15,Math.log(1.42e6)],[18.6,Math.log(1.56e6)]]);
+const rampa=k=>k<.12?k*k/.24:k-.06;
+const ano=t=>t<.25?2014.885:t<4.75?2014.885+5.115*rampa((t-.25)/4.5)/.94:2020+.8*(t<6.15?(t-4.75)**2/2.8:t-5.45);
+const T0=14.25,VOLTA=3.5; // início e duração da volta na casca 3
+cena({dur:18,so2d:true,quadro(t,S,g){
+ const L=LZ(t),z=Math.exp(L),v=L-LZ(t-.07),Y=ano(t);
+ const cx=chaves(t,[[13,960],[14.6,1130]]),cy=chaves(t,[[4.9,585],[7.5,540]]);
+ // câmera colada na estrela no começo; recua até mostrar o caminho inteiro
+ const sg=1-p(t,.6,4.5),A0=anual(Y),px=sg*(700+500*(1-sg)-(960-(A0[0]+PM[0]*(Y-2017.5))*z)),py=sg*(600-(585-(A0[1]+PM[1]*(Y-2017.5))*z));
+ // fundo: ceu2d empurrado para fora + estrelas em profundidade que riscam no mergulho
+ g.save();const es=1.02+.012*t+.35*p(t,11,14);g.translate(960,540);g.scale(es,es);g.translate(-960,-540);ceu2d(g,t);g.restore();
+ const sil=janela(t,10.3,11.7,.5);
+ g.save();if(sil>0){g.globalAlpha=.72*sil;g.fillStyle='#010207';g.fillRect(0,0,W,H);}
+ g.globalCompositeOperation='lighter';g.lineCap='round';
+ for(let i=0;i<300;i++){const f=.1+.17*rnd(i*2.9),u=(rnd(i*7.7)+L*f)%1,a0=rnd(i*4.1)*TAU,r=24*Math.exp(u*3.95),r2=24*Math.exp(Math.max(0,u-v*f-.004)*3.95);
+  g.globalAlpha=clamp(u*2.2)*clamp((1-u)*7)*(.2+.6*rnd(i*9.1))*(1-.75*sil)*Math.min(1,.55+v*2);g.strokeStyle=i%3?'#cfdcff':i%2?C.gaia:AZ;g.lineWidth=.8+u*2.3;g.beginPath();g.moveTo(cx+r2*Math.cos(a0),cy+r2*Math.sin(a0));g.lineTo(cx+r*Math.cos(a0),cy+r*Math.sin(a0));g.stroke();}
+ g.restore();
+ // ---------- cascas 1 e 2 ----------
+ const k=t<5.05?1:Math.pow(1-p(t,5.0,7.4),1.8),e=1-p(t,9.95,10.85);   // k: viagem; e: reflexo da Terra
+ const D=.15*p(t,5.3,6.7)*(1-p(t,7.1,8.5));                            // hélice: os anos em profundidade
+ const pos=(y,ex,ey)=>{const d=Math.exp(D*(y-2017.5)),q=y-2017.5;return[cx+px-(ex*e+k*PM[0]*q)*z*d,cy+py-(ey*e+k*PM[1]*q)*z*d];};
+ if(t<11.05){const al=1-p(t,10.55,10.95);
+  const fim=Math.min(Y,2020.1),pts=[];for(const q of LIN){if(q[0]>fim)break;pts.push(pos(...q));}
+  if(Y<2020.1)pts.push(pos(Y,...anual(Y)));
+  g.save();g.lineJoin='round';g.globalCompositeOperation='lighter';g.strokeStyle=C.gaia;g.beginPath();pts.forEach((q,i)=>i?g.lineTo(...q):g.moveTo(...q));
+  const lk=lerp(1,.45,p(t,6,8));g.globalAlpha=.1*al*lk;g.lineWidth=16;g.stroke();g.globalAlpha=.6*al*lk;g.lineWidth=3;g.stroke();
+  // medidas: faísca ao nascer; na casca 2 acendem quando a estrela passa pela mesma época do ano
+  const c2=p(t,7.4,8.2)*(1-p(t,9.9,10.3)),fase=Y%1;
+  for(let i=0;i<EP.length;i++){const q=EP[i];if(q[0]>Y)break;const id=(Y-q[0])/1.12,fl=t<6?Math.exp(-id*3.2):0;let r=lerp(12,10,c2)+20*fl+3*rnd(i),a=.5+.5*fl;
+   if(c2>0){const w=Math.exp(-((fase-q[0]%1+1)%1)*9);r+=9*w*c2;a=lerp(a,.3+.7*w,c2);}
+   const s=pos(q[0],q[3]/1000,q[4]/1000);if(fl>.03&&t<6){const b=rnd(i*5.3)*TAU,m=(1-Math.exp(-id*6))*(20+46*rnd(i*8.1)),w=4+7*fl;g.globalAlpha=fl*.55*al;g.drawImage(SB,s[0]+Math.cos(b)*m-w,s[1]+Math.sin(b)*m-w,2*w,2*w);}
+   g.globalAlpha=a*al*Math.min(1,lerp(2.3,1.9,c2)/Math.pow(q.n,.82))*(.82+.18*Math.sin(t*5+i*2.1));g.drawImage(fl>.4?SB:SP,s[0]-r,s[1]-r,2*r,2*r);}
+  g.restore();
+  // marcas de ano
+  for(let y=2015;y<=2020;y++){const q=pos(y,...anual(y)),b=y===2020?4.4:.25+4.5*((y-2014.885)/5.115*.94+.06),a=p(t,b,b+.5)*(1-p(t,4.95,5.4));texto(g,y,clamp(q[0],150,1770),q[1]+98,{tam:44,cor:C.apoio,peso:600,a:a*clamp((q[0]+20)/60),esp:0});}
+  // Sol e Terra: a Terra fica sempre do lado oposto ao deslocamento aparente da estrela
+  const sk=p(t,7.0,7.9)*(1-p(t,9.75,10.25)),A=anual(Y),cen=[CO[0][0],CO[1][0]],ox=cx-cen[0]*z,oy=cy-cen[1]*z,m=.43*lerp(.6,1,sk);
+  const tx=ox+(A[0]-cen[0])*z*m,ty=oy+(A[1]-cen[1])*z*m;
+  const eY=Math.min(Y,2020)-2017.5,dE=Math.exp(D*eY),sx=cx+px-(A[0]*e+k*PM[0]*eY)*z*dE,sy=cy+py-(A[1]*e+k*PM[1]*eY)*z*dE;
+  if(sk>0){g.save();g.globalAlpha=sk*.6;g.strokeStyle=C.apoio;g.lineWidth=2.5;g.beginPath();for(let i=0;i<=90;i++){const q=anual(2017+i/90);g.lineTo(ox+(q[0]-cen[0])*z*m,oy+(q[1]-cen[1])*z*m);}g.stroke();
+   const gr=g.createLinearGradient(tx,ty,sx,sy);gr.addColorStop(0,'#8fc4ff');gr.addColorStop(.35,C.sol);gr.addColorStop(1,C.proxima);g.strokeStyle=gr;g.setLineDash([4,13]);g.lineDashOffset=-t*40;g.lineCap='round';g.lineWidth=4;g.globalAlpha=sk*.8;g.beginPath();g.moveTo(tx,ty);g.lineTo(sx,sy);g.stroke();g.restore();
+   luz(g,ox,oy,170,C.sol,.7*sk);g.save();g.globalAlpha=sk;const q=g.createRadialGradient(ox-5,oy-5,2,ox,oy,26);q.addColorStop(0,'#fffdf2');q.addColorStop(.6,'#FFE2A0');q.addColorStop(1,'#FFB347');g.fillStyle=q;g.beginPath();g.arc(ox,oy,26*sk,0,7);g.fill();g.restore();
+   luz(g,tx,ty,80,'#6FB2FF',.6*sk);g.save();g.globalAlpha=sk;g.translate(tx,ty);g.rotate(Math.atan2(oy-ty,ox-tx)+Math.PI);const tr=25*sk;g.drawImage(TERRA,-tr,-tr,2*tr,2*tr);g.restore();
+   const dx=tx-ox,dy=ty-oy,n=Math.hypot(dx,dy)||1;texto(g,'Terra',tx+dx/n*84,ty+dy/n*52,{tam:44,cor:'#9CCBFF',a:sk});}
+  estrela(g,sx,sy,lerp(28*p(t,0,.5),5,p(t,9.95,10.8)),t,al*p(t,0,.4));}
+ // ---------- virada: um ponto ----------
+ const pt=p(t,10.35,10.85)*(1-p(t,13.0,13.55));
+ if(pt>0){const pu=Math.exp(-Math.pow((t-10.9)/.16,2)),r=6+5*pu+p(t,11.4,13)*6;luz(g,cx,cy,110+330*pu+330*p(t,11.3,12.9),'#CFE0FF',pt*.95);g.save();g.globalAlpha=pt;g.fillStyle='#fff';g.beginPath();g.arc(cx,cy,r,0,7);g.fill();g.restore();}
+ // halos do mergulho: presos à mesma escala do zoom
+ if(t>11&&t<14.6){g.save();g.globalCompositeOperation='lighter';for(let j=0;j<15;j++){const r=300*Math.exp((L-Math.log(640)-.55-j*.5)*.92);if(r<3||r>1500)continue;const a=clamp(r/60)*clamp((1500-r)/900)*(1-p(t,13.3,14.3));if(a<=0)continue;const w=1+r*.006,arco=q=>{g.beginPath();g.arc(cx,cy,q,0,7);g.stroke();};
+   g.strokeStyle=j%3===1?C.gaia:j%3?'#CFE0FF':AZ;for(const[lw,o]of[[26,.022],[18,.028],[11,.04],[5,.09],[1,.62]]){g.lineWidth=w*lw;g.globalAlpha=o*a;arco(r);}
+   g.globalAlpha=.55*a;g.lineWidth=w*1.4;const c=r*1.055*TAU;g.setLineDash([c/360,c/90-c/360]);g.lineDashOffset=r*(rnd(j)*6+t*(j%2?.25:-.25));arco(r*1.055);g.setLineDash([]);}g.restore();}
+ // ---------- casca 3 ----------
+ const mz=z/1000,tem=clamp((mz-22)/160);   // px por mas
+ if(tem>0){const esc=1-.7*p(t,14.0,14.9),Yo=2014.95+(t-T0)/VOLTA*PER,on=p(t,14.5,15.2),h=.03*mz,st=1+v*1.1;
+  g.save();g.lineCap='round';g.lineWidth=2.2;
+  for(let i=0;i<RIS.length;i++){const q=RIS[i],x=cx-q.x0*mz,y=cy-q.y0*mz,viz=on*Math.exp(-Math.pow((q.y-Yo)/.1,2));
+   g.strokeStyle=q.ouro?C.gaia:AZ;g.globalAlpha=clamp(tem*(lerp(.14,.5,(esc-.3)/.7)*(1+.3*Math.sin(t*3+i*1.9))+viz*.16));g.beginPath();g.moveTo(x+q.dx*h,y+q.dy*h);g.lineTo(x-q.dx*h,y-q.dy*h);
+   if(v>.12){g.moveTo(cx+(x-cx)/st,cy+(y-cy)/st);g.lineTo(x,y);}g.stroke();}
+  g.restore();
+  const traj=s=>Array.from({length:141},(_,i)=>{const q=orb(2014.95+PER*i/140);return[cx-q[0]*mz*s,cy-q[1]*mz*s];});
+  const nk=p(t,14.05,15.0),bk=p(t,15.1,16.1);
+  if(bk>0){const s1=lerp(1,44/155,bk),s2=lerp(1,266/155,bk);g.save();g.beginPath();for(const s of[s1,s2]){traj(s).forEach((q,i)=>i?g.lineTo(...q):g.moveTo(...q));g.closePath();}const gr=g.createRadialGradient(cx,cy,30,cx,cy,.27*mz);gr.addColorStop(0,'rgba(79,195,255,.34)');gr.addColorStop(1,'rgba(79,195,255,.15)');g.fillStyle=gr;g.globalAlpha=bk;g.fill('evenodd');g.restore();
+   for(const s of[s1,s2])traco(g,traj(s),{cor:C.c,esp:2,a:.5*bk,luz:0});}
+  if(nk>0){// órbita provisória tracejada; atrás da estrela, rastro cheio
+   traco(g,traj(1),{cor:C.c,esp:5,a:.95*nk,k:nk,luz:0,tracejado:[16,14]});
+   const u=(t-T0)/VOLTA,n=46;if(u>0){g.save();g.lineCap='round';g.strokeStyle='#8fd9ff';for(let i=0;i<n;i++){const a=u-.42*(1-i/n),b=u-.42*(1-(i+1)/n);if(b<0)continue;const q=orb(2014.95+PER*Math.max(0,a)),w=orb(2014.95+PER*b);for(const[lw,o]of[[18,.13],[7,.8]]){g.lineWidth=lw*(.35+.65*i/n);g.globalAlpha=o*i/n;g.beginPath();g.moveTo(cx-q[0]*mz,cy-q[1]*mz);g.lineTo(cx-w[0]*mz,cy-w[1]*mz);g.stroke();}}g.restore();}
+   g.save();g.globalAlpha=nk;g.strokeStyle=C.texto;g.lineWidth=4;g.lineCap='round';const c=15*nk;g.beginPath();g.moveTo(cx-c,cy);g.lineTo(cx+c,cy);g.moveTo(cx,cy-c);g.lineTo(cx,cy+c);g.stroke();g.restore();
+   const q=orb(Math.max(Yo,2014.95));estrela(g,cx-q[0]*mz,cy-q[1]*mz,25*mola((t-14.05)/.9),t);}
+  const lb=p(t,15.7,16.4);if(lb>0){const y0=cy-150,xb=cx+118;g.save();g.globalAlpha=lb*.9;g.strokeStyle=g.fillStyle=C.c;g.lineWidth=3;g.beginPath();g.moveTo(xb,y0);g.lineTo(xb+150*lb,y0);g.stroke();g.beginPath();g.arc(xb,y0,6,0,7);g.fill();g.restore();texto(g,'margem de erro',xb+172,y0,{tam:48,cor:C.c,alinha:'left',k:lb});}
+  const vl=g.createLinearGradient(0,0,760,0);vl.addColorStop(0,'rgba(3,5,12,.8)');vl.addColorStop(1,'rgba(3,5,12,0)');g.save();g.globalAlpha=p(t,14.3,15);g.fillStyle=vl;g.fillRect(0,0,760,H);g.restore();
+  texto(g,'sobrou uma\nvoltinha?',90,470,{tam:88,alinha:'left',k:clamp((t-14.7)/.9),linha:1.12});}
+ // ---------- textos ----------
+ const T=(s,a,b,o)=>{if(t>a&&t<b)texto(g,s,90,170,{alinha:'left',k:clamp((t-a)/.7),a:1-p(t,b-.4,b),...o});};
+ T('o caminho da Proxima',.5,5.0,{tam:72});
+ T('tirando a viagem dela',5.1,7.55,{tam:66});
+ T('isto é a Terra girando',7.6,10.05,{tam:66,cor:"#9CCBFF"});
+ T('tirando a Terra também',10.1,11.3,{tam:66});
+ const ck=clamp((t-11.15)/.5),ca=1-p(t,13.25,13.6);if(ck>0&&ca>0){const q=p(t,11.2,12.4),n=2*Math.exp(q*Math.log(2500)),ps=n<100?1:n<1000?10:50,s=q>=.995?'5 mil':(Math.floor(n/ps)*ps).toLocaleString('pt-BR',{useGrouping:'always'}),o={tam:96,k:ck,a:ca};
+  g.save();g.translate(960,850);g.scale(1,.24);const f=g.createRadialGradient(0,0,0,0,0,640);f.addColorStop(0,'rgba(2,4,12,.86)');f.addColorStop(.6,'rgba(2,4,12,.7)');f.addColorStop(1,'rgba(2,4,12,0)');g.globalAlpha=ck*ca;g.fillStyle=f;g.fillRect(-640,-640,1280,1280);g.restore();
+  texto(g,'o que pode sobrar é cerca de',960,790,{tam:48,cor:C.apoio,k:ck,a:ca});texto(g,s,812,880,{...o,alinha:'right',cor:C.gaia});texto(g,'vezes menor',838,880,{...o,alinha:'left'});}
+ credito(g,undefined,.85*p(t,.4,1.2));
+ nota(g,'Estrela fora de escala',.85*janela(t,.6,7.3));nota(g,'Sol, Terra e estrela fora de escala',.85*janela(t,7.4,10.2,.4));
+ nota(g,'Sinal provisório • estrela fora de escala',.95*p(t,14.6,15.3));
+}});
+</script>

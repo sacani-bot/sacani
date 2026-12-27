@@ -1,0 +1,75 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>A trança de três estrelas</title><body><script src="lib/three.js"></script><script src="lib/motor.js"></script><script src="dados/fig11_gj1245.js"></script><script>
+// Trança luminosa: dois eixos no plano do céu (dados da fig. 11) e o tempo como altura.
+const D=DADOS.fig11_gj1245.dados,BR=D.orbita_externa_com_data,INT=D.orbita_interna_com_data,Y0=2014,ALT=.06,PI17=17.052;
+// média gaussiana curta (cerca de 2 anos) nas órbitas longas, só para tirar o serrilhado do arredondamento a 0,001
+const EXT=BR.map((l,i)=>l.map((v,j)=>{if(!j)return v;let s=0,w=0;const m=Math.min(8,i,BR.length-1-i);for(let q=-m;q<=m;q++){const e=Math.exp(-q*q/18);s+=e*BR[i+q][j];w+=e;}return s/w;}));
+// curva suave (Hermite monotônica) por chaves: sem arrancos entre trechos, ao contrário de chaves()
+function trilha(ks){const n=ks.length,d=[],m=[];for(let i=0;i<n-1;i++)d.push((ks[i+1][1]-ks[i][1])/(ks[i+1][0]-ks[i][0]));for(let i=0;i<n;i++)m.push(i==0?d[0]:i==n-1?d[n-2]*.35:d[i-1]*d[i]<=0?0:2*d[i-1]*d[i]/(d[i-1]+d[i]));
+ return t=>{if(t<=ks[0][0])return ks[0][1];if(t>=ks[n-1][0])return ks[n-1][1];let i=0;while(t>ks[i+1][0])i++;const h=ks[i+1][0]-ks[i][0],k=(t-ks[i][0])/h,k2=k*k,k3=k2*k;return(2*k3-3*k2+1)*ks[i][1]+(k3-2*k2+k)*h*m[i]+(-2*k3+3*k2)*ks[i+1][1]+(k3-k2)*h*m[i+1];};}
+const ANO=trilha([[0,2017.5],[3.7,2033],[4.8,2040],[6,2078],[7.5,2132],[9.3,2215],[11.2,2308],[13,2334],[15,2347],[19.5,2356]]);
+const cr=(a,b,c,d,k)=>.5*(2*b+(c-a)*k+(2*a-5*b+4*c-d)*k*k+(3*b-a-3*c+d)*k*k*k);
+function ext(ano,j){const u=clamp((ano-Y0)/(EXT[1][0]-EXT[0][0]),0,EXT.length-1.001),i=Math.floor(u),q=n=>EXT[clamp(n,0,EXT.length-1)][j];return cr(q(i-1),q(i),q(i+1),q(i+2),u-i);}
+function int(ano,j){const n=INT.length-1,u=(((ano-Y0)%PI17)/PI17)*n,i=Math.floor(u);return lerp(INT[i][j],INT[Math.min(n,i+1)][j],u-i);}
+// fio 0 e 1: o par (centro do par + órbita interna); fio 2: a terceira. Devolve [x, z, xPar, zPar] na cena
+function fio(f,ano){const bx=-ext(ano,3),bz=-ext(ano,4);return f===2?[-ext(ano,1),-ext(ano,2),bx,bz]:[bx-int(ano,1+2*f),bz-int(ano,2+2*f),bx,bz];}
+const VSF=`attribute vec3 a0,a1;attribute vec2 b0,b1;attribute float lado;uniform float uF,uH,uR,uMin,luz;varying float vL,vA,vD,vS;varying vec3 vN,vV;
+vec3 pos(vec3 a,vec2 b){vec2 q=a.xz-b*(1.-uF);return vec3(q.x,(a.y-2014.)*.06*uH,q.y);}
+void main(){vec3 P=pos(a0,b0),Q=pos(a1,b1);vec4 p=modelViewMatrix*vec4(P,1.),q=modelViewMatrix*vec4(Q,1.);vec3 T=normalize(q.xyz-p.xyz+1e-7),s=cross(T,normalize(-p.xyz));float l=length(s);s=l>1e-4?s/l:vec3(1,0,0);
+float r=max(uR,uMin*(-p.z)/(1080.*projectionMatrix[1][1]*.5));vA=a0.y;vD=-p.z;vS=smoothstep(.12,.55,l);
+// brilho: fita voltada para a câmera; núcleo: tubo de verdade
+if(luz>.5){vL=lado;p.xyz+=s*r*lado;}else{vL=0.;vec3 u=normalize(cross(T,normalize(normalMatrix*vec3(.05,1.,.03)))),w=cross(T,u);vN=u*cos(lado)+w*sin(lado);p.xyz+=vN*r;}vV=normalize(-p.xyz);gl_Position=projectionMatrix*p;}`;
+const FSF=NOISE+`uniform float uF,ano,cauda,piso,op,luz,gaia,t,brilho2;uniform vec3 cor;varying float vL,vA,vD,vS;varying vec3 vN,vV;void main(){if(vA>ano||vA<2014.01||(uF<.001&&ano-vA>16.4))discard;float d=ano-vA,k=exp(-d/cauda),I=mix(piso,1.,k),n=max(0.,dot(normalize(vN),normalize(vV)));
+float g=gaia*smoothstep(2014.4,2014.8,vA)*(1.-smoothstep(2020.,2020.6,vA));float fl=.5+.5*sin(vA*.11-t*2.2);fl=pow(fl,10.)*.35*brilho2;vec3 k3;float a;
+if(luz>.5){float w=exp(-vL*vL*5.)-.0067;k3=cor*(I*.8+fl*.5)*w+vec3(1.)*g*w*1.6;a=op*vS*smoothstep(.6,3.,vD);gl_FragColor=vec4(k3*a,1.);}
+else{float fib=.78+.44*n3(vec3(vA*1.6,vN.x*1.5+vA*.35,vN.y*1.5));k3=cor*(.3+.92*pow(n,1.6))*fib*(I*1.15+fl)+mix(cor,vec3(1.),.75)*pow(n,7.)*(.5*k*k+.14*I);k3=mix(k3,vec3(1.9),g);
+float sf=smoothstep(6.,1.2,vD);a=op*smoothstep(0.,max(.22,sf),n)*smoothstep(.25,1.6,vD);if(a<.02)discard;gl_FragColor=vec4(k3,a);}
+\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}`;
+function malha(S,f,cor,luz){const T=THREE,PA=f===2?4:10,N=342*PA,L=luz?[-1,1]:Array.from({length:10},(_,i)=>i/9*TAU),nl=L.length,a0=[],a1=[],b0=[],b1=[],ld=[],ix=[];const P=[];for(let i=0;i<=N+1;i++){const y=Math.min(2356,Y0+i/PA)+(i>N?.1:0),q=fio(f,y);P.push([q[0],y,q[1],q[2],q[3]]);}
+ for(let i=0;i<=N;i++){const p=P[i],q=i===N?P[N].map((v,j)=>2*v-P[N-1][j]):P[i+1];for(const s of L){a0.push(p[0],p[1],p[2]);a1.push(q[0],q[1],q[2]);b0.push(p[3],p[4]);b1.push(q[3],q[4]);ld.push(s);}if(i<N)for(let j=0;j<nl-1;j++){const v=i*nl+j;ix.push(v,v+1,v+nl,v+1,v+nl+1,v+nl);}}
+ const ge=new T.BufferGeometry(),at=(n,v,k)=>ge.setAttribute(n,new T.Float32BufferAttribute(v,k));at('position',a0,3);at('a0',a0,3);at('a1',a1,3);at('b0',b0,2);at('b1',b1,2);at('lado',ld,1);ge.setIndex(ix);
+ const U={uF:0,uH:0,uR:.01,uMin:1,ano:2014,cauda:14,piso:0,op:1,luz:luz?1:0,gaia:0,t:0,brilho2:0};const m=new T.ShaderMaterial({uniforms:Object.fromEntries(Object.entries(U).map(([k,v])=>[k,{value:v}])),vertexShader:VSF,fragmentShader:FSF,transparent:true,depthWrite:!luz,side:T.DoubleSide,forceSinglePass:true,blending:luz?T.AdditiveBlending:T.NormalBlending});m.uniforms.cor={value:new T.Color(cor)};
+ const o=new T.Mesh(ge,m);o.frustumCulled=false;o.renderOrder=luz?2:3;o.u=v=>{for(const k in v)m.uniforms[k].value=v[k];o.visible=v.op>0;ge.setDrawRange(0,Math.ceil((v.ano-Y0)*PA+1)*(nl-1)*6);};S.scene.add(o);return o;}
+const CORES=[C.proxima,C.gaia,C.c];
+// CÂMERA: alvo + azimute/elevação/distância
+const cAz=trilha([[0,97],[4,91],[7.5,90],[9.4,74],[11,46],[13,-8],[15,-72],[19.5,-99]]),cEl=trilha([[0,90],[7.3,90],[8,80],[9.6,24],[11,6],[12.4,-4],[14,8],[15,16],[19.5,6]]),
+ cD=trilha([[0,1.95],[3.6,2.15],[4.3,4.4],[5.6,15.2],[7.5,18.5],[9.2,25],[10.3,30],[11.3,18],[12.4,9.6],[13.6,8.8],[14.9,12.5],[16.6,37.5],[19.5,39]]),
+ aY=trilha([[7.4,0],[9.2,3.6],[10.3,7.2],[11.3,8],[12.4,11],[13.8,18.1],[14.9,18.7],[16.6,9.2],[19.5,8.8]]),aX=trilha([[4,0],[6,1.2],[7.5,2],[10,2.2],[12.4,3],[14.2,-.4],[15,-1.1],[16.7,1.6],[19.5,1.6]]);
+cena({dur:18,fov:40,ceu:false,bloom:{forca:.6,raio:26},monta(S){
+ // Via Láctea de pé: atrás do par visto de cima, no começo, e atrás da trança, no fim
+ const T=THREE;const abobada=new T.Group();S.scene.add(abobada);ceu3d({scene:abobada,R:S.R});abobada.rotation.z=.98;
+ const poeira=[];for(let i=0;i<900;i++){const a=rnd(i*1.3)*TAU,r=2+16*Math.sqrt(rnd(i*2.9));poeira.push([Math.cos(a)*r+2,rnd(i*4.7)*26-3,Math.sin(a)*r]);}
+ const fundo=[];for(let i=0;i<1500;i++)fundo.push([(rnd(i*1.9)-.5)*90,-3-60*rnd(i*3.3),(rnd(i*5.9)-.5)*60]);
+ return{fu:pontos3d(S,fundo,{cor:'#c9d6ff',tam:.2,op:0}),nucleo:CORES.map((c,i)=>malha(S,i,c,false)),luz:CORES.map((c,i)=>malha(S,i,c,true)),chao:CORES.map((c,i)=>malha(S,i,c,true)),est:CORES.map(()=>estrela3d(S,{r:1,cor:C.proxima,halo:3,forca:1.05,manchas:.35})),
+ anel:CORES.map(c=>halo3d(c,1,.5)),po:pontos3d(S,poeira,{cor:'#9fb6e6',tam:.07,op:0}),v:new THREE.Vector3()};},
+quadro(t,S,g,o){
+ // tempo de tela (18 s) -> tempo da coreografia (19,5 s): só a subida pela trança, de 7 a 14 s, corre mais depressa
+ {const w=Math.min(1,Math.max(0,(t-7)/7));t+=1.5*w*w*(3-2*w);}
+ const ano=ANO(t),uF=p(t,3.7,5.6),uH=p(t,7.6,10.2),y=(ano-Y0)*ALT*uH,fim=p(t,15,16.6);
+ // câmera
+ const az=cAz(t)*Math.PI/180,el=cEl(t)*Math.PI/180,d=cD(t);const ax=aX(t),ay=aY(t);const bc=fio(2,ano).slice(2),seg=1-p(t,4.4,6);
+ const A=[ax*(1-seg)+bc[0]*uF*seg,ay,bc[1]*uF*seg];const ce=Math.cos(el),se=Math.sin(el);
+ S.camera.up.set(-se*Math.cos(az),ce,-se*Math.sin(az));S.camera.position.set(A[0]+d*ce*Math.cos(az),A[1]+d*se,A[2]+d*ce*Math.sin(az));S.camera.lookAt(...A);S.camera.updateMatrixWorld();
+ // fios
+ const R=chaves(t,[[3.6,.0095],[6,.05],[11,.06],[13,.055],[15,.05],[16.6,.075]]),cauda=chaves(t,[[3.8,9],[6,22],[10,45],[15,60]]),piso=chaves(t,[[3.8,.02],[6,.34],[10,.4],[15,.46],[16.6,.62]]),gaia=p(t,15.6,16.5);
+ for(let i=0;i<3;i++){const u={uF,uH,uR:R,uMin:1.5,ano,cauda,piso,t,gaia,brilho2:p(t,9,11),op:i===2?p(t,3.9,5):1};o.nucleo[i].u(u);o.luz[i].u({...u,uR:R*(i===2?5:lerp(5,2.6,p(t,4.4,6))),uMin:i===2?9:lerp(9,5,p(t,4.4,6)),op:u.op*(i===2?.34:lerp(.34,.26,p(t,4.4,6)))});const c=o.chao[i];const oc=.26*p(t,7.8,8.8)*(1-p(t,10.6,12));c.u({...u,uH:0,uR:.09,uMin:2,cauda:1e4,piso:1,gaia:0,brilho2:0,op:oc});}
+ // estrelas: três anãs vermelhas iguais; só o rastro as distingue
+ const r=chaves(t,[[3.6,.062],[6,.2],[11,.2],[15,.22],[16.6,.3]]),pos=[];
+ for(let i=0;i<3;i++){const q=fio(i,ano),P=[q[0]-q[2]*(1-uF),y,q[1]-q[3]*(1-uF)],e=o.est[i],k=i===2?p(t,4,5):1;pos.push(P);const rr=i===2?r:Math.min(r,.24);e.position.set(...P);e.scale.setScalar(rr*Math.max(.001,k));e.rotation.set(.3,t*.25+i*2,.1);e.tempo(t+i*20);e.halo.material.opacity=.7*k;const h=o.anel[i];h.position.set(...P);h.scale.setScalar(rr*9);h.material.opacity=.3*k;}
+o.fu.material.opacity=.75*(1-p(t,7.6,9));o.po.material.opacity=.55*p(t,8,10);
+ // plano 2D
+ const N=q=>naTela(S,q),aC=janela(t,4.7,8.6,.8);
+ if(aC>0){const c=N([0,0,0]),a=N(pos[2]),b=N([bc[0]*uF,y,bc[1]*uF]);g.save();g.globalAlpha=aC*.4*(1-p(t,7.4,8));g.strokeStyle=C.texto;g.lineWidth=2;g.setLineDash([4,12]);g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke();g.setLineDash([]);g.globalAlpha=aC;g.lineWidth=4;const s=20*mola((t-4.9)/1);g.beginPath();g.moveTo(c.x-s,c.y);g.lineTo(c.x+s,c.y);g.moveTo(c.x,c.y-s);g.lineTo(c.x,c.y+s);g.stroke();g.restore();}
+ texto(g,'uma volta: 17 anos',960,952,{tam:60,k:p(t,.7,1.5),a:1-p(t,3.5,4.1)});
+ texto(g,'e há uma terceira',960,952,{tam:60,k:p(t,4.9,5.7),a:1-p(t,7.1,7.7)});
+ const cA=p(t,5,5.6)*(1-p(t,12.2,12.7)),n=Math.floor((ano-Y0)/10)*10;
+ if(cA>0){texto(g,String(n),268,912,{tam:80,cor:C.apoio,alinha:'right',a:cA,peso:700});texto(g,'anos',290,922,{tam:48,cor:C.apoio,alinha:'left',a:cA,peso:550});}
+ nota(g,'Estrelas fora de escala',.85*janela(t,.8,4.4,.6));nota(g,'Altura = tempo',.95*janela(t,7.9,12.2,.6));
+ texto(g,'uma trança\nno tempo',1330,640,{tam:88,peso:720,alinha:'left',linha:1.12,k:p(t,12.7,13.5),a:1-p(t,15.2,15.7)});
+ // o trecho do Gaia
+ if(t>15.6){const gA=N([...(q=>[q[0],(2017.4-Y0)*ALT,q[1]])(fio(2,2017.4))]),gB=N((q=>[q[2],(2017.4-Y0)*ALT,q[3]])(fio(2,2017.4))),k=p(t,16.35,17);
+  brilho(g,gA.x,gA.y,60,'#ffffff',.5*gaia*(.88+.12*Math.sin(t*4)));brilho(g,gB.x,gB.y,70,'#ffffff',.5*gaia*(.88+.12*Math.sin(t*4)));
+  const yb=Math.max(gA.y,gB.y)+48;traco(g,[[1330,yb],[gA.x,yb],[gA.x,gA.y+24]],{esp:3,k,luz:6,a:.9});if(k>.5)traco(g,[[gA.x,yb],[gB.x,yb],[gB.x,gB.y+24]],{esp:3,k:(k-.5)*2,luz:6,a:.9});
+  texto(g,'O Gaia viu só isto',1350,yb-2,{tam:60,alinha:'left',k:p(t,16.2,16.9)});}
+ nota(g,'Volta longa: cerca de 340 anos, projetada por modelo',.9*p(t,16.2,16.9));credito(g,undefined,.85*p(t,16.2,16.9));
+}});
+</script></body></html>

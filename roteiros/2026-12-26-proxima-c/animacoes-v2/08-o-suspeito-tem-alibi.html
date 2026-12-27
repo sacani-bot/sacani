@@ -1,0 +1,131 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>O suspeito tem álibi</title><body><script src="lib/three.js"></script><script src="lib/motor.js"></script><script>
+// Se os clarões enganassem o Gaia, a posição pularia junto com eles. Ela não pula. Curvas ilustrativas (o artigo não publica valores).
+const FOV=50,CX=960,CY=596,OURO=C.gaia;
+// ang: direção na borda do disco; t0: início; f: força; q: duração da queda
+const CL=[{ang:16,t0:3.55,f:.95,q:.95,alt:.42},{ang:176,t0:8.55,f:.6,q:.5,alt:.26},{ang:122,t0:10.05,f:.8,q:.55,alt:.32},{ang:12,t0:11.8,f:1.35,q:.6,alt:.58}];
+const sm=(a,b,x)=>{x=clamp((x-a)/(b-a));return x*x*(3-2*x);};
+const pulso=(t,c,s=.16,q=c.q)=>{const d=t-c.t0;return d<=0?0:sm(0,s,d)*Math.exp(-Math.max(0,d-s)/q);};
+const hip=t=>sm(2.9,3.5,t)*(1-sm(6.75,7.35,t));   // 1 = estamos na hipótese (imagem dessaturada)
+
+function sol(){const T=THREE,m=new T.ShaderMaterial({uniforms:{t:{value:0},ds:{value:0},fp:{value:CL.map(()=>new T.Vector3())},fi:{value:CL.map(()=>0)}},
+ vertexShader:VS,fragmentShader:NOISE+`uniform float t,ds;uniform vec3 fp[4];uniform float fi[4];varying vec3 vP,vN,vV;
+ float f3(vec3 p){return .53*n3(p)+.29*n3(p*2.1+3.)+.18*n3(p*4.3+7.);}
+ void main(){float mu=max(dot(vN,vV),0.);
+ vec3 q=vP*3.1;float w=f3(q+vec3(0.,t*.10,t*.05));vec3 d=vec3(w,1.-w,w*.6)*1.7;
+ float a=f3(q*1.7+d+vec3(t*.07,0.,-t*.12));                         // grandes correntes
+ float r=1.-abs(2.*(.66*n3(vP*11.+d*2.2+vec3(0.,-t*.2,t*.16))+.34*n3(vP*24.+d*4.6+vec3(3.,-t*.4,t*.3)))-1.);        // filamentos
+ float g=n3(vP*46.+d*5.+vec3(0.,t*.9,0.));                           // fervura fina
+ float mancha=smoothstep(.60,.80,n3(vP*2.1+vec3(4.2,1.3,2.)+d*.9)*.8+(1.-a)*.25);
+ float h=a*.62+r*.34+g*.10;
+ vec3 k=mix(vec3(.035,.004,.004),vec3(.27,.024,.008),smoothstep(.42,.74,h));
+ k=mix(k,vec3(.72,.115,.022),smoothstep(.66,.88,h));
+ k=mix(k,vec3(1.5,.5,.12),smoothstep(.83,.99,h)*.8);
+ k*=1.-.8*mancha;
+ k*=.38+.85*pow(mu,.6);k+=vec3(1.1,.2,.05)*pow(1.-mu,3.2)*.6;
+ for(int i=0;i<4;i++){if(fi[i]>.003){float D=distance(vP,fp[i]);float e=fi[i]*(exp(-D*D*26.)*1.9+exp(-D*3.1)*.5);k+=e*mix(vec3(1.,.42,.24),vec3(.72,.86,1.),clamp(e*.7,0.,1.))*(.16+1.2*smoothstep(.45,.85,h));}}
+ k=mix(k,vec3(dot(k,vec3(.36,.5,.14)))*vec3(.70,.74,.84),ds*.8);
+ gl_FragColor=vec4(k,1.);
+ #include <tonemapping_fragment>
+ #include <colorspace_fragment>
+ }`});return new T.Mesh(new T.SphereGeometry(1,128,96),m);}
+
+function coroa(){const T=THREE,m=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,uniforms:{t:{value:0},ds:{value:0},fa:{value:CL.map(c=>new T.Vector2(Math.cos(c.ang/360*TAU),Math.sin(c.ang/360*TAU)))},fi:{value:CL.map(()=>0)}},
+ vertexShader:'varying vec2 u;void main(){u=position.xy;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+ fragmentShader:NOISE+`uniform float t,ds;uniform vec2 fa[4];uniform float fi[4];varying vec2 u;void main(){float r=length(u);vec2 d=u/r;float x=r-1.05;if(r<.8)discard;
+ float n=n3(vec3(d*7.,r*1.1-t*.25))*.6+n3(vec3(d*21.,r*1.6-t*.4))*.4;
+ float b=exp(-max(x,0.)*3.6)*(.10+.8*n*n)+exp(-max(x,0.)*14.)*.5;vec3 k=mix(vec3(.85,.12,.03),vec3(1.,.42,.16),exp(-max(x,0.)*8.))*b;
+ float R=fi[0]+fi[1]+fi[2]+fi[3]>.003?n3(vec3(d*34.,t*.5)):0.;
+ for(int i=0;i<4;i++){if(fi[i]>.003){float c=max(dot(d,fa[i]),0.);k+=vec3(.55,.75,1.)*fi[i]*pow(c,26.)*exp(-max(x,0.)*2.3)*(.12+1.1*R*R)*.6;}}
+ k=mix(k,vec3(dot(k,vec3(.36,.5,.14)))*vec3(.70,.74,.84),ds*.8);k*=1.-smoothstep(2.4,3.2,r);
+ gl_FragColor=vec4(k,1.);
+ #include <colorspace_fragment>
+ }`});const o=new T.Mesh(new T.PlaneGeometry(6.6,6.6),m);o.position.z=.0;return o;}
+
+// Fita de plasma: filamentos que correm ao longo do laço magnético
+const FITA=sem=>new THREE.ShaderMaterial({transparent:true,depthWrite:false,side:THREE.DoubleSide,blending:THREE.AdditiveBlending,uniforms:{t:{value:0},k:{value:0},a:{value:0},cor:{value:new THREE.Color()},s:{value:sem}},
+ vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+ fragmentShader:NOISE+`uniform float t,k,a,s;uniform vec3 cor;varying vec2 u;void main(){float x=u.x,v=u.y;float on=1.-smoothstep(k-.10,k,x*.9);if(on<=0.)discard;
+ float wv=(n3(vec3(x*5.-t*.7,s,t*.3))-.5)*.7;float q=v+wv*(1.-v*v);
+ float f=1.-abs(2.*n3(vec3(q*3.2+s,x*2.2-t*1.1,t*.35))-1.);float f2=1.-abs(2.*n3(vec3(q*8.+s*3.,x*4.-t*1.9,t*.5))-1.);
+ float fil=pow(f,5.)*.9+pow(f2,6.)*.75;float nos=.45+1.1*n3(vec3(x*13.-t*3.,q*2.,s));
+ float pf=pow(1.-v*v,1.3);float pe=mix(1.7,.75,sin(x*3.14159));float frente=exp(-pow((x*.9-k+.06)*16.,2.))*2.*step(k,.99);
+ float b=(fil*nos+.035)*pf*pe+frente*pf*(.4+f);gl_FragColor=vec4((cor*b*.62+vec3(.9,.95,1.)*min(b*b*b,3.)*.07)*on*a,1.);
+ }`});
+// Um clarão: arcada de laços de plasma + brasas correndo neles + jato + halos
+function clarao(S,c,id){const T=THREE,g=new T.Group(),A=c.ang/360*TAU,sz=.47,cz=Math.sqrt(1-sz*sz);
+ const n=new T.Vector3(Math.cos(A)*cz,Math.sin(A)*cz,sz),tg=new T.Vector3(-Math.sin(A),Math.cos(A),0),bi=new T.Vector3().crossVectors(n,tg);
+ g.position.copy(n);const lin=[],curvas=[],NL=5;
+ for(let l=0;l<NL;l++){const v=id*31+l*7,tm=[.5,.98,.7,.36,.82][l],h=c.alt*tm,w=c.alt*(.14+.27*tm),o=(l-2)*.05,inc=(rnd(v+4)-.5)*.7,lado=c.alt*[-.62,.05,.55,.95,-.3][l];
+  const NS=90,pos=[],uv=[],ix=[],cu=[],ponto=(s,j)=>{const th=s*Math.PI,sn=Math.sin(th),x=Math.cos(th)*(w*(1+.12*sn)+j)+sn*lado*.45,y=Math.pow(Math.max(sn,0),.8)*(h+j*1.2),z=o+sn*inc*h+x*.35;
+   return n.clone().addScaledVector(tg,x).addScaledVector(bi,z).normalize().multiplyScalar(.975+y).sub(n).addScaledVector(tg,.05*h*Math.sin(s*9+l*2)*sn).addScaledVector(n,.03*h*Math.sin(s*13+l));};
+  for(let i=0;i<=NS;i++){const s=i/NS,lg=c.alt*(.055+.085*tm)*(.35+.8*Math.sin(s*Math.PI));for(const v of[-1,1]){const q=ponto(s,v*lg);pos.push(q.x,q.y,q.z);uv.push(s,v);}if(i<NS){const a=i*2;ix.push(a,a+1,a+2,a+1,a+3,a+2);}const q=ponto(s,0);if(i%2===0)cu.push([q.x,q.y,q.z]);}
+  const ge=new T.BufferGeometry();ge.setAttribute('position',new T.Float32BufferAttribute(pos,3));ge.setAttribute('uv',new T.Float32BufferAttribute(uv,2));ge.setIndex(ix);
+  const L=new T.Mesh(ge,FITA(v));L.frustumCulled=false;L.l=l;g.add(L);lin.push(L);curvas.push(cu);}
+ S.scene.add(g);
+ const NP=170,NJ=150,ps=pontos3d(S,Array.from({length:NP},()=>[0,0,0]),{tam:.03}),jt=pontos3d(S,Array.from({length:NJ},()=>[0,0,0]),{tam:.05});
+ const mk=(cor,tam,z)=>{const s=halo3d(cor,tam,0);s.position.copy(n).multiplyScalar(1.03);s.material.depthTest=false;s.renderOrder=z;S.scene.add(s);return s;};
+ const h1=mk('#5f9dff',3,5),h2=mk('#a9cdff',1.6,6),h3=mk('#ffffff',.5,7);
+ const frio=new T.Color('#cfe4ff'),quente=new T.Color('#ffa066'),cor=new T.Color();
+ const vel=Array.from({length:NJ},(_,i)=>{const s=id*777+i;return n.clone().multiplyScalar(.35+.95*rnd(s)).addScaledVector(tg,(rnd(s+.3)-.5)*.9).addScaledVector(bi,(rnd(s+.6)-.5)*.6).multiplyScalar(c.f);});
+ return{n,passo(t){const d=t-c.t0,I=pulso(t,c),vida=d<=0?0:sm(0,.12,d)*(1-sm(c.q*2.2,c.q*3.6+.35,d)),vis=vida>.002;g.visible=ps.visible=jt.visible=vis;
+  h1.visible=h2.visible=h3.visible=I>.003;const tr=1+.12*Math.sin(t*31+id)*I;
+  h1.material.opacity=I*.26*c.f;h2.material.opacity=clamp(I*.34*c.f);h3.material.opacity=clamp(I*.95);h1.scale.setScalar(3*(.7+.5*c.f*sm(0,.5,d)));h2.scale.setScalar(1.6*(.6+.6*c.f)*tr);h3.scale.setScalar(.5*(.5+.7*c.f)*tr);
+  if(!vis)return I;const esf=sm(.1,c.q*2.4,d);cor.copy(frio).lerp(quente,esf);const cr=.55+.5*saida(d/.75)+.05*d;g.scale.setScalar(cr);
+  for(const L of lin){const U=L.material.uniforms;U.t.value=t;U.k.value=saida((d-L.l*.05)/.55)*1.02;U.cor.value.copy(cor);U.a.value=(.42+.95*c.alt)*vida*(1-.25*esf);}
+  const pa=ps.geometry.attributes.position,ja=jt.geometry.attributes.position;
+  for(let i=0;i<NP;i++){const cu=curvas[i%NL],s=((rnd(i*3.1+id)+d*(.28+.4*rnd(i*1.9)))%1)*44,k=Math.min(43,Math.floor(s)),f=s-k,A=cu[k],B=cu[k+1],e=.02*(rnd(i*5.7)-.5);pa.setXYZ(i,n.x+cr*(lerp(A[0],B[0],f)+e),n.y+cr*(lerp(A[1],B[1],f)+e),n.z+cr*lerp(A[2],B[2],f));}
+  for(let i=0;i<NJ;i++){const v=vel[i],x=(1-Math.exp(-d*1.5))/1.5,gr=.22*d*d;ja.setXYZ(i,n.x+v.x*x-n.x*gr,n.y+v.y*x-n.y*gr,n.z+v.z*x-n.z*gr);}
+  pa.needsUpdate=ja.needsUpdate=true;ps.material.color.copy(cor).multiplyScalar(1.5);ps.material.opacity=vida*.9;jt.material.color.copy(frio).lerp(quente,sm(0,.6,d)).multiplyScalar(1.3);jt.material.opacity=vida*.85;return I;}};}
+
+// Brasas: caem em volta do marcador depois do maior clarão
+const NB=130;
+function brasas(o,t,d){o.visible=t>12.3;if(!o.visible)return;const a=o.geometry.attributes.position;for(let i=0;i<NB;i++){const per=3.2+2.6*rnd(i*2.7),u=((t/per+rnd(i*9.1))%1),z=1.03+.62*rnd(i*6.1)*rnd(i*8.3),q=(d-z)*Math.tan(FOV/2*Math.PI/180),x0=(rnd(i*4.3)-.5)*3.7;a.setXYZ(i,q*(x0+.07*Math.sin(t*1.3+i)+.2*u),q*(1.25-2.5*u*(.7+.3*u)),z);}a.needsUpdate=true;o.material.opacity=.9*p(t,12.3,13.6);}
+
+function marcador(g,x,y,{cor=OURO,k=1,a=1,esc=1,trac=false,giro=0,esp=4}={}){if(k<=0||a<=0)return;const e=saida(k),R=46*esc*(1+1.3*(1-e));g.save();g.translate(x,y);g.globalAlpha=a*clamp(k*2);g.lineCap='round';
+ for(const[c,l,s]of[['rgba(10,2,2,.75)',esp+5,0],[cor,esp,18]]){g.strokeStyle=c;g.lineWidth=l;g.shadowColor=cor;g.shadowBlur=s;g.setLineDash(trac?[13,11]:[]);g.save();g.rotate(giro);g.beginPath();g.arc(0,0,R,-Math.PI/2,-Math.PI/2+TAU*e);g.stroke();g.restore();g.setLineDash([]);g.beginPath();for(const[u,v]of[[1,0],[-1,0],[0,1],[0,-1]]){g.moveTo(u*11*esc,v*11*esc);g.lineTo(u*(11+(R*1.55-11)*e),v*(11+(R*1.55-11)*e));}g.stroke();}
+ g.fillStyle=cor;g.beginPath();g.arc(0,0,4.5*esc,0,7);g.fill();g.restore();}
+
+const X0=300,X1=1830,T0=8,T1=13.3,YB=906,YP=956,ALTP=104;
+const xt=t=>lerp(X0,X1,(t-T0)/(T1-T0));
+const lum=t=>{let s=0;for(let i=1;i<4;i++)s+=[0,.42,.68,1][i]*pulso(t,CL[i],.12,.24);return s;};
+const liso=(x,s)=>{const i=Math.floor(x),f=x-i,k=f*f*(3-2*f);return lerp(rnd(i+s),rnd(i+1+s),k)-.5;};
+const N=420,TS=Array.from({length:N+1},(_,i)=>T0+(T1-T0)*i/N);
+const LB=TS.map((t,i)=>[xt(t),YB-lum(t)*ALTP+liso(i*.45,3)*5]),LP=TS.map((t,i)=>[xt(t),YP+liso(i*.3,91)*5]);
+
+cena({dur:16,fov:FOV,bloom:{forca:.5,raio:26},monta(S){const e=sol(),co=coroa();S.scene.add(e,co);const cl=CL.map((c,i)=>clarao(S,c,i+1));cl.forEach((c,i)=>e.material.uniforms.fp.value[i].copy(c.n));const br=pontos3d(S,Array.from({length:NB},()=>[0,0,1.2]),{cor:'#ffa050',tam:.028});return{e,co,cl,br};},
+quadro(t,S,g,{e,co,cl,br}){
+ // câmera: aproximação lenta; o tremor é um giro em torno do marcador, que assim nunca sai do lugar na tela
+ const f=540/Math.tan(FOV/2*Math.PI/180);let I=cl.map(c=>c.passo(t)),tot=I.reduce((s,v,i)=>s+v*CL[i].f,0);
+ const R=chaves(t,[[0,488],[8,512],[12.4,530],[15.2,676]])+t*1.2+7*tot*Math.sin(t*43),d=1/Math.sin(Math.atan(R/f));
+ S.camera.up.set(Math.sin(.0065*tot*Math.sin(t*57)+.0035*t),1,0);S.camera.position.set(0,0,d);S.camera.lookAt(0,0,0);S.camera.setViewOffset(W,H,W/2-CX,H/2-CY,W,H);
+ const h=hip(t);for(const o of[e,co]){const u=o.material.uniforms;u.t.value=t;u.ds.value=h;I.forEach((v,i)=>u.fi.value[i]=v*CL[i].f);}
+ brasas(br,t,d);
+ const m=naTela(S,[0,0,0]),x=m.x,y=m.y;
+ // miras longas: testemunhas de que nada se moveu
+ const mi=p(t,7.6,8.5);if(mi>0){g.save();g.strokeStyle=OURO;g.lineWidth=2;const q=lerp(1,.45,p(t,12.8,14));for(const[u,v]of[[1,0],[-1,0],[0,1],[0,-1]]){const a0=92,a1=92+(v?120:300)*mi*q;const gr=g.createLinearGradient(x+u*a0,y+v*a0,x+u*a1,y+v*a1);gr.addColorStop(0,'rgba(255,209,102,.75)');gr.addColorStop(1,'rgba(255,209,102,0)');g.strokeStyle=gr;g.beginPath();g.moveTo(x+u*a0,y+v*a0);g.lineTo(x+u*a1,y+v*a1);g.stroke();}g.restore();}
+ const pop=1+.18*Math.exp(-Math.pow((t-13.15)/.28,2))+.22*p(t,13,15);
+ marcador(g,x,y,{k:(t-.45)/1,a:1-.62*h,esc:pop});
+ // pulso de confirmação visual depois do maior clarão
+ for(const t1 of[12.95,13.3]){const k=(t-t1)/1.3;if(k>0&&k<1){g.save();g.globalAlpha=.7*(1-k);g.strokeStyle=OURO;g.lineWidth=3;g.beginPath();g.arc(x,y,60+190*saida(k),0,7);g.stroke();g.restore();}}
+ // rótulo do marcador
+ const kr=p(t,1,1.7),ar=1-p(t,2.75,3.2);if(ar>0&&kr>0){g.save();g.globalAlpha=ar;traco(g,[[x+50,y-50],[x+112,y-112],[x+150,y-112]],{cor:OURO,esp:3,k:kr,luz:6,a:ar});g.restore();texto(g,'centro da luz',x+168,y-112,{tam:48,cor:OURO,alinha:'left',k:(t-1.35)/.7,a:ar});}
+ // fantasma arrastado
+ const af=sm(3.3,3.6,t)*(1-sm(6.8,7.3,t));if(af>0){const s=chaves(t,[[3.6,0],[4.25,1],[5,.94],[6.6,0]]),A=CL[0].ang/360*TAU,D=250*s,fx=x+Math.cos(A)*D,fy=y-Math.sin(A)*D;
+  if(D>70){const u=Math.cos(A),v=-Math.sin(A),a=af*clamp((D-70)/60);traco(g,[[x+u*20,y+v*20],[fx-u*78,fy-v*78]],{cor:'#1a0508',esp:13,tracejado:[3,19],a:a*.7,luz:0});traco(g,[[x+u*20,y+v*20],[fx-u*78,fy-v*78]],{cor:C.alerta,esp:8,tracejado:[3,19],a,luz:10});}
+  for(let i=3;i>0;i--){const s2=chaves(t-i*.07,[[3.6,0],[4.25,1],[5,.94],[6.6,0]]);if(Math.abs(s2-s)>.02)marcador(g,x+Math.cos(A)*250*s2,y-Math.sin(A)*250*s2,{cor:C.alerta,a:af*.16,trac:true});}
+  marcador(g,fx,fy,{cor:C.alerta,a:af,trac:true,giro:t*.7,esc:1.12,esp:6});}
+ // o maior clarão lava a tela
+ const lv=pulso(t,{t0:11.86,q:.27},.2);if(lv>.004){const q=g.createRadialGradient(1500,CY-110,60,1500,CY-110,1500);q.addColorStop(0,`rgba(255,255,255,${clamp(lv*1.25)})`);q.addColorStop(.3,`rgba(248,251,255,${clamp(lv*1.15)*.97})`);q.addColorStop(.42,`rgba(232,242,255,${clamp(lv*.95)*.88})`);q.addColorStop(.56,`rgba(205,226,255,${lv*.55})`);q.addColorStop(.74,`rgba(170,200,255,${lv*.2})`);q.addColorStop(1,'rgba(120,165,255,0)');g.fillStyle=q;g.fillRect(0,0,W,H);}
+ // rodapé
+ const kb=p(t,7.5,8.2);{const q=g.createLinearGradient(0,740,0,H);const b=.55+.4*kb;q.addColorStop(0,'rgba(5,3,8,0)');q.addColorStop(.38,`rgba(5,3,8,${.8*kb})`);q.addColorStop(.8,`rgba(5,3,8,${b})`);q.addColorStop(1,`rgba(5,3,8,${b})`);g.fillStyle=q;if(kb>0){g.translate(0,-28);g.fillRect(0,740,W,368);g.translate(0,28);}else{const r=g.createLinearGradient(0,960,0,H);r.addColorStop(0,'rgba(5,3,8,0)');r.addColorStop(1,'rgba(5,3,8,.7)');g.fillStyle=r;g.fillRect(0,960,W,120);}}
+ if(kb>0){texto(g,'brilho',90,888,{tam:44,cor:'#FFFFFF',alinha:'left',k:(t-7.6)/.7});texto(g,'posição',90,950,{tam:44,cor:OURO,alinha:'left',k:(t-7.75)/.7});
+  const k=clamp((t-T0)/(T1-T0));for(let i=1;i<4;i++){const tp=CL[i].t0+.13,a=p(t,tp+.1,tp+.6);if(a>0){const px=xt(tp);traco(g,[[px,YB-lum(tp)*ALTP+16],[px,YP-12]],{cor:'#BBD6FF',esp:2.5,tracejado:[5,9],luz:0,a:.75*a,k:a});}}
+  if(k>0){const a1=traco(g,LB,{cor:'#FFFFFF',esp:4.5,k,luz:0}),a2=traco(g,LP,{cor:OURO,esp:5,k,luz:0});const v=1-p(t,T1,T1+.6);if(v>0){brilho(g,a1[0],a1[1],34,'#BBD6FF',v);brilho(g,a2[0],a2[1],34,OURO,v);}}}
+ // textos
+ texto(g,'Se fosse o clarão...',90,140,{tam:60,alinha:'left',k:(t-3.1)/.8,a:1-p(t,6.7,7.15)});
+ texto(g,'O que o teste mostrou',90,140,{tam:60,alinha:'left',k:(t-7.15)/.8,a:1-p(t,9.1,9.5)});
+ {const a=p(t,13.1,14);if(a>0){const q=g.createRadialGradient(0,0,0,0,0,1);q.addColorStop(0,'rgba(10,2,4,.94)');q.addColorStop(.5,'rgba(10,2,4,.74)');q.addColorStop(1,'rgba(12,2,4,0)');g.save();g.globalAlpha=a;g.translate(x,y-262);g.scale(560,170);g.fillStyle=q;g.fillRect(-1,-1,2,2);g.restore();}}
+ texto(g,'Nenhuma ligação',x,y-262,{tam:104,cor:C.ok,peso:750,k:(t-13.35)/.9});
+ nota(g,'Ilustração, sem dados reais',.9*p(t,.4,1.2));credito(g,'Teste: Gaia Collaboration, P. Kervella et al. (2026)',.9*p(t,7.4,8.2));
+}});
+</script></body></html>

@@ -1,0 +1,70 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>O par invisível</title><body><script src="lib/three.js"></script><script src="lib/motor.js"></script><script>
+// Um par em torno de um ponto fixo. Tudo sai de um ângulo só: planeta em a(t), estrela em a(t)+180 graus.
+const RE=.75,RP=5.5,PER=6,GR=Math.PI/180,VIRA=7;
+const PHI0=95;                                                              // azimute inicial da câmera (graus)
+const macio=k=>{k=clamp(k);return k*k*k*(k*(k*6-15)+10);};
+const azim=t=>PHI0-4*t-122*macio((t-4.4)/6);                                // a câmera acompanha o planeta na virada
+const A7=azim(VIRA)-9;                                                      // em 7 s ele está quase na frente da estrela
+const ang=t=>(A7-(t-VIRA)*360/PER)*GR;
+// curva suave que passa pelas chaves sem parar em cada uma
+function curva(t,k){const n=k.length;if(t<=k[0][0])return k[0][1];if(t>=k[n-1][0])return k[n-1][1];let i=1;while(t>=k[i][0])i++;
+ const inc=j=>(k[j+1][1]-k[j][1])/(k[j+1][0]-k[j][0]),m=j=>{if(j===0||j===n-1)return 0;const a=inc(j-1),b=inc(j);return a*b<=0?0:2*a*b/(a+b);};
+ const h=k[i][0]-k[i-1][0],s=(t-k[i-1][0])/h,s2=s*s,s3=s2*s;
+ return(2*s3-3*s2+1)*k[i-1][1]+(s3-2*s2+s)*h*m(i-1)+(-2*s3+3*s2)*k[i][1]+(s3-s2)*h*m(i);}
+// Fita de luz sempre de frente para a câmera: largura em pixels constante, miolo claro e borda que se desfaz (sem emendas).
+// tipo 'arco': começa no corpo (+x local) e segue para trás. tipo 'fio': reta de comprimento 1 em +x.
+function luzFita(pai,{tipo='arco',r=1,cor,px=6,bri=.3,nuc=.16}){const T=THREE,n=tipo==='arco'?420:60,arco=tipo==='arco',pos=[],tg=[],s=[],ix=[];
+ for(let i=0;i<=n;i++){const u=i/n,w=u*TAU;for(const l of[-1,1]){pos.push(...(arco?[r*Math.cos(w),0,r*Math.sin(w)]:[u,0,0]));tg.push(...(arco?[-Math.sin(w),0,Math.cos(w)]:[1,0,0]));s.push(u,l);}if(i<n){const q=i*2;ix.push(q,q+1,q+2,q+1,q+3,q+2);}}
+ const ge=new T.BufferGeometry();ge.setAttribute('position',new T.Float32BufferAttribute(pos,3));ge.setAttribute('tg',new T.Float32BufferAttribute(tg,3));ge.setAttribute('s',new T.Float32BufferAttribute(s,2));ge.setIndex(ix);
+ const mt=new T.ShaderMaterial({transparent:true,depthWrite:false,side:T.DoubleSide,blending:T.AdditiveBlending,uniforms:{cor:{value:new T.Color(cor)},k:{value:0},op:{value:1},px:{value:px},min:{value:.3},bri:{value:bri},ext:{value:1},nl:{value:nuc},vao:{value:0}},
+ vertexShader:`attribute vec2 s;attribute vec3 tg;uniform float px,ext;varying vec2 u;varying float sg;void main(){u=s;vec4 c=modelViewMatrix*vec4(position.x*ext,position.yz,1.);vec3 d=cross(normalize(mat3(modelViewMatrix)*tg),normalize(c.xyz));sg=length(d);d/=max(sg,1e-4);c.xyz+=d*s.y*px*-c.z*tan(.349066)/540.;gl_Position=projectionMatrix*c;}`,
+ fragmentShader:`uniform vec3 cor;uniform float k,op,min,bri,nl,vao;varying vec2 u;varying float sg;void main(){if(u.x>k)discard;float d=abs(u.y),nuc=1.-smoothstep(nl*.6,nl*1.4,d),aur=pow(1.-d,2.2);float b=min+(1.-min)*pow(1.-u.x,1.7);b*=smoothstep(0.,.03,k-u.x+step(.999,k))*smoothstep(vao,vao*2.1+1e-5,u.x)*mix(.25,1.,smoothstep(.05,.45,sg));vec3 q=mix(cor,vec3(1.),.3*nuc*b);gl_FragColor=vec4(q*(nuc*.85+aur*bri)*b*op,1.);\n#include <colorspace_fragment>\n}`});
+ const o=new T.Mesh(ge,mt);o.frustumCulled=false;o.u=mt.uniforms;o.ate=k=>{mt.uniforms.k.value=clamp(k);o.visible=k>0;};pai.add(o);return o;}
+cena({dur:15,fov:40,bloom:{forca:.6,raio:26},monta(S){
+ const gira=new THREE.Group();S.scene.add(gira);                            // eixo +x local aponta para o planeta
+ const est=estrela3d(S,{r:.38,halo:2.7,forca:.85,manchas:.75}),pl=planeta3d(S,{r:.33,tipo:'gelo',candidata:true,semente:2});
+ const clarao=halo3d(C.c,1,0);S.scene.add(clarao);
+ const tE=luzFita(gira,{r:RE,cor:C.gaia,px:17}),tP=luzFita(gira,{r:RP,cor:C.c,px:22,nuc:.13});tE.rotation.y=Math.PI;tE.u.min.value=.22;tE.u.vao.value=.38/(TAU*RE);tP.u.vao.value=.33/(TAU*RP);tP.u.min.value=.38;
+ const fio=luzFita(gira,{tipo:'fio',cor:'#8fd4ff',px:12,bri:.22,nuc:.1});fio.position.x=-RE;fio.u.min.value=.12;
+ for(const o of[tE,tP,fio])o.renderOrder=3;
+ pl.children[0].renderOrder=1;const base=['a','b','c','at'].map((n,i)=>[pl.mat.uniforms[n].value,pl.mat.uniforms[n].value.clone().multiplyScalar([2.2,1.9,1.5,1.35][i])]);
+ const contas=[0,1,2,3].map(()=>{const h=halo3d('#a9deff',.2,0);gira.add(h);return h;});
+ // poeira muito fina: só para sentir a câmera andar
+ const po=[];for(let i=0;i<420;i++)po.push([(rnd(i*1.3)-.5)*30,(rnd(i*2.9)-.5)*14,(rnd(i*4.7)-.5)*30]);
+ const poeira=pontos3d(S,po,{cor:'#8fa6d8',tam:.05,op:0});
+ return{gira,est,pl,clarao,base,tE,tP,fio,contas,poeira};},
+quadro(t,S,g,o){
+ const a=ang(t),xp=RP*Math.cos(a),zp=RP*Math.sin(a),xe=-RE*Math.cos(a),ze=-RE*Math.sin(a);
+ // ---- câmera: guindaste
+ const R=curva(t,[[0,3.25],[3.8,3.6],[5.6,5.6],[7.1,7.25],[8.1,7.9],[10.4,17],[15,17.6]]),el=curva(t,[[0,17],[3.8,16],[7,8],[8,10],[10.8,57],[15,61]])*GR,fi=azim(t)*GR;
+ const w=.62*macio((t-5.4)/1.6)*(1-macio((t-8)/2.2));
+ S.camera.position.set(R*Math.cos(el)*Math.cos(fi),R*Math.sin(el),R*Math.cos(el)*Math.sin(fi));S.camera.lookAt(xp*w,-.55*macio((t-7.6)/2),zp*w);S.camera.setViewOffset(W,H,-215*macio((t-12.4)/1.8),66*macio((t-12.4)/1.8),W,H);S.camera.updateMatrixWorld();
+ // de longe, os corpos crescem um pouco para continuar legíveis (ilustração fora de escala)
+ const cre=macio((t-8.6)/2.2),eP=1+.65*cre,eE=1+.2*cre;o.pl.scale.setScalar(eP);o.est.scale.setScalar(eE);o.tP.u.vao.value=.33*eP/(TAU*RP);o.tE.u.vao.value=.38*eE/(TAU*RE);
+ // ---- corpos
+ o.gira.rotation.y=-a;o.est.position.set(xe,0,ze);o.est.rotation.y=t*.25;o.est.tempo(t);
+ const nasce=macio((t-VIRA+.05)/.3),acende=macio((t-VIRA+.08)/.75),anel=p(t,7.45,8.2);
+ o.pl.visible=nasce>.001;o.pl.position.set(xp,0,zp);o.pl.rotation.y=t*.35;o.pl.mat.uniforms.op.value=nasce;for(const[u,c]of o.base)u.copy(c).multiplyScalar(acende);o.pl.updateMatrixWorld();o.pl.luz(xe,0,ze);o.pl.encara(S.camera);
+ o.pl.anel.children.forEach((l,i)=>{const k=p(anel,i/40*.7,i/40*.7+.3);l.visible=k>.01&&(cre<.5||i%2===0);l.material.linewidth=lerp(3,3.4,cre);l.material.opacity=lerp(.85,1,cre)*k;});
+ const fl=Math.exp(-Math.pow((t-7.42)/.26,2));o.clarao.position.set(xp,0,zp);const cl=1.35+1.1*fl;o.clarao.scale.set(cl,cl,1);o.clarao.material.opacity=acende*(.2+.4*fl);
+ // ---- rastros
+ o.tE.ate((t-.25)/PER);o.tP.ate((t-VIRA-.15)/PER);
+ const forte=p(t,8.4,9.4);o.tE.u.op.value=lerp(.6,1,forte);o.tE.u.px.value=lerp(15,18,forte);
+ // ---- fio
+ const kf=macio((t-3.9)/3),comp=Math.max(.001,kf*(RE+RP)),af=chaves(t,[[3.9,0],[4.6,1],[8.4,1],[9.6,.5],[13,.5],[14,.38]]);
+ o.fio.ate(af>0?1:0);o.fio.u.ext.value=comp;o.fio.u.vao.value=Math.min(.9,.38/comp);o.fio.u.op.value=.95*af;
+ o.contas.forEach((h,i)=>{const s=((t-4.4)/2.6+i/4)%1,v=t>4.4?Math.sin(Math.PI*clamp(s))*janela(t,4.6,8.4,.8):0;h.visible=v>0;h.position.x=-RE+Math.max(0,s)*comp;h.scale.set(.26,.26,1);h.material.opacity=.7*v;});
+ o.poeira.material.opacity=.55*p(t,4,6);
+ // ---- cruz: marca fixa, sempre legível
+ const q=naTela(S,[0,0,0]),kc=saida((t-.35)/.8),pu=Math.exp(-Math.pow((t-13.75)/.3,2)),br=curva(t,[[0,46],[4,42],[8,26],[11,22],[15,22]])*kc*(1+.7*pu);
+ g.save();g.translate(q.x,q.y);g.strokeStyle='#fff';g.lineCap='round';g.shadowColor='rgba(0,0,0,.9)';g.shadowBlur=6;g.globalAlpha=.95*kc;g.lineWidth=3+1.5*pu;g.beginPath();g.moveTo(-br,0);g.lineTo(br,0);g.moveTo(0,-br);g.lineTo(0,br);g.stroke();
+ const kp=(t-13.4)/1.3;if(kp>0&&kp<1){g.shadowBlur=0;g.globalAlpha=.75*(1-kp)*clamp(kp*6);g.lineWidth=3;g.beginPath();g.arc(0,0,24+110*saida(kp),0,7);g.stroke();}g.restore();
+ // ---- textos
+ texto(g,'Quem está puxando?',960,945,{tam:72,k:clamp((t-1)/.9),a:1-p(t,3.5,4)});
+ const rot=(P,s,cor,dx,dy,t0)=>{const n=naTela(S,P),ux=n.x-q.x,uy=n.y-q.y,m=Math.hypot(ux,uy)||1;texto(g,s,n.x+ux/m*dx,n.y+uy/m*dy,{tam:48,cor,k:clamp((t-t0)/.8),a:1-p(t,12.5,13.1)});};
+ rot([xp,0,zp],'volta grande',C.c,240,104,9.1);rot([xe,0,ze],'voltinha',C.gaia,150,82,9.5);
+ texto(g,'Um puxa\no outro',90,520,{tam:88,peso:720,alinha:'left',linha:1.12,k:clamp((t-12.9)/.9)});
+ nota(g,'Movimento exagerado, fora de escala',.85*p(t,7.4,8));
+ texto(g,'Anel tracejado: planeta ainda candidato',90,1032,{tam:28,cor:C.apoio,peso:500,alinha:'left',a:.85*p(t,9.1,9.8),esp:0});
+}});
+</script></html>

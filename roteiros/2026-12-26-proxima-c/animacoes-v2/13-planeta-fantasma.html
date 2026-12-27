@@ -1,0 +1,152 @@
+<!doctype html><meta charset="utf-8"><title>O planeta fantasma de Barnard</title><body>
+<script src="lib/three.js"></script><script src="lib/motor.js"></script><script src="dados/fig18_tempo_da_luz.js"></script><script>
+// 1 unidade = 0,2 mas (dado x 5); x do céu invertido (leste à esquerda); mesma escala nos dois estados.
+// As posições das medidas são as da figura 18; o voo entre um conjunto e outro é só visual (associado por índice).
+const D18=DADOS.fig18_tempo_da_luz.dados,SEM=D18['Barnard sem correção'],COM=D18['Barnard com correção'];
+const A=SEM.pontos_gaia.map(q=>[-q[0]*5,q[1]*5]),B=COM.pontos_gaia.map(q=>[-q[0]*5,q[1]*5]),NP=B.length,NA=A.length;
+const CON=SEM.contorno.map(q=>[-q[0]*5,q[1]*5,0]);
+const COR='#FF8F5A',FOV=35,CY=-.75;
+// ---- tempos
+const T_LINHA=4.25,T_ORB=6.1,T_PLA=6.3,T_CLI=10.35,T_VIR=11;
+// ---- prólogo: velocidades constantes (unidades por segundo)
+const XL=14.2,VS_=2.2,CL=5.2,DTE=.72,xs=t=>-15.8+VS_*t,NPUL=19,te=n=>-8.6+n*DTE,chega=n=>te(n)+(XL-xs(te(n)))/CL;
+const HITS=Array.from({length:NPUL},(_,n)=>chega(n)).filter(h=>h>.05&&h<T_LINHA-.05);
+// ângulo do planeta visto do centro de massa; a estrela fica sempre do lado oposto, com o mesmo período
+const angP=t=>.74-.2*(t-T_PLA);
+const raioCont=a=>{let m=null,d=9;for(const q of CON){const e=Math.abs(Math.atan2(Math.sin(Math.atan2(q[1],q[0])-a),Math.cos(Math.atan2(q[1],q[0])-a)));if(e<d){d=e;m=q;}}return m;};
+function noCont(a){// interseção da direção a com o contorno
+ const ux=Math.cos(a),uy=Math.sin(a);for(let i=1;i<CON.length;i++){const p0=CON[i-1],p1=CON[i],dx=p1[0]-p0[0],dy=p1[1]-p0[1],den=ux*dy-uy*dx;if(Math.abs(den)<1e-9)continue;const r=(p0[0]*dy-p0[1]*dx)/den,s=(p0[0]*uy-p0[1]*ux)/den;if(r>0&&s>=-1e-6&&s<=1+1e-6)return[ux*r,uy*r];}const q=raioCont(a);return[q[0],q[1]];}
+const RP=3.1,DP=9.6,ZP=-6,VENTO=[1,.16,.22];
+// ---- posição de cada medida em qualquer instante
+const PT=Array.from({length:NP},(_,i)=>{const h=Math.floor(rnd(i*2.17+4)*HITS.length),b=B[i],a=i<NA?A[i]:null;return{nasc:HITS[h],ly:(rnd(i*5.3)+rnd(i*8.9)-1)*9.5+CY,a,b,s1:rnd(i*3.1),s2:rnd(i*6.7),s3:rnd(i*9.2),r:a?Math.hypot(...a):0,br:.55+.6*rnd(i*4.9)};});
+function medida(q,t,o){// o=[x,y,z,brilho]
+ let x=XL,y=q.ly,z=0,l=0;
+ if(!q.a){const k=saida((t-12.1-q.s1*.5)/.6);o[0]=q.b[0];o[1]=q.b[1];o[2]=0;o[3]=k*q.br;return;}
+ l=clamp((t-q.nasc)/.12)*q.br*(.75+1.6*Math.exp(-Math.max(0,t-q.nasc)*5));
+ const t0=T_LINHA+q.s1*.75+.25*Math.abs(q.ly-CY)/9.5,k=clamp((t-t0)/1.35),e=ease(k);
+ if(k>0){const g=(1-e)*(1.0+q.s2*1.1),X=lerp(XL,q.a[0],e),Y=lerp(q.ly,q.a[1],e),w=Math.sin(k*Math.PI);
+  const c=Math.cos(g*Math.min(1,k*3)*w),s=Math.sin(g*Math.min(1,k*3)*w);x=X*c-Y*s;y=X*s+Y*c;z=w*(q.s3*13-4.5);}
+ if(t>T_VIR){const d=clamp((t-T_VIR-q.s2*.28-q.r*.022)/.95),e2=d*d*d*(d*(d*6-15)+10),f=Math.pow(d,2.2)*(1-d)+e2*d,g=.9*Math.sin(d*Math.PI)*(.6+.8*q.s3);
+  const X=lerp(q.a[0],q.b[0],f),Y=lerp(q.a[1],q.b[1],f),c=Math.cos(g),s=Math.sin(g);x=X*c-Y*s;y=X*s+Y*c;z=Math.sin(d*Math.PI)*(q.s1*7-2);l*=1+1.1*Math.sin(d*Math.PI);}
+ // leve tremular
+ l*=.86+.14*Math.sin(t*(1.3+q.s2*1.8)+q.s1*40);
+ o[0]=x;o[1]=y;o[2]=z;o[3]=l;}
+// ---- poeira do gigante: forma, some e é soprada, tudo no shader
+const ERO=`float ero(vec3 p){return fbm(p*2.6+vec3(4.,9.,2.))+.10*p.x;}`;
+function poeira(S,n,grande){const T=THREE,ge=new T.BufferGeometry(),ps=[],sd=[];for(let i=0;i<n;i++){const z=1-2*(i+.5)/n,f=i*2.39996,q=Math.sqrt(1-z*z);ps.push(q*Math.cos(f),z,q*Math.sin(f));sd.push(rnd(i*1.9+n),rnd(i*4.3+n),rnd(i*7.7+n));}
+ ge.setAttribute('position',new T.Float32BufferAttribute(ps,3));ge.setAttribute('sd',new T.Float32BufferAttribute(sd,3));
+ const m=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,uniforms:{form:{value:0},d:{value:-1},e0:{value:.12},e1:{value:.86},dur:{value:1},R:{value:RP},l:{value:new T.Vector3()},w:{value:new T.Vector3(...VENTO)},gr:{value:grande?1:0},mapa:{value:texHalo()},sm:{value:1},rot:{value:0},cc:{value:new T.Vector3()}},
+ vertexShader:NOISE+ERO+`attribute vec3 sd;uniform float form,d,e0,e1,dur,R,gr,sm,rot;uniform vec3 l,w,cc;varying vec4 vC;
+ void main(){vec3 n=position;float c=cos(rot),s=sin(rot);vec3 N=vec3(c*n.x+s*n.z,n.y,-s*n.x+c*n.z);
+ float q=ero(n);float ts=clamp((q-e0)/(e1-e0),0.,1.)*dur-.04;float ag=max(0.,d-ts);
+ vec3 W=N*R*sm*(1.+.03*sd.x);
+ float kf=clamp(form*1.7-sd.x*.7,0.,1.);kf=kf*kf*(3.-2.*kf);
+ float an=(1.-kf)*(2.2+sd.y*2.)+sd.z*6.283,rr=R*(1.7+2.2*sd.y);vec3 D=vec3(cos(an)*rr,sin(an)*rr*.42+cos(an)*rr*.22,sin(an)*rr*.6);
+ W=mix(D,W,kf);
+ vec3 tb=vec3(n3(N*3.+vec3(d*1.1,sd.x*3.,0.)),n3(N*3.+vec3(7.,d*1.2,sd.y*3.)),n3(N*3.+vec3(sd.z*3.,3.,d)))-.5;
+ W+=w*(ag*3.2+ag*ag*(9.+7.*sd.y))+tb*(ag*7.+ag*ag*5.)+vec3(0.,sin(W.x*.5+ag*4.+sd.z*2.)*ag*.9,0.);
+ vec4 mv=viewMatrix*vec4(cc+W,1.);gl_Position=projectionMatrix*mv;
+ float b=fbm(vec3(n.x*.6+q*0.,n.y*7.,n.z*.6)+.7);vec3 k=mix(vec3(.36,.2,.1),vec3(.85,.6,.36),smoothstep(.3,.6,b));k=mix(k,vec3(1.,.9,.72),smoothstep(.55,.75,b));
+ float lu=.12+.95*smoothstep(-.15,.8,dot(N,normalize(l)));lu=mix(.55,lu,kf);
+ float formando=smoothstep(0.,.25,form*1.7-sd.x*.7+.25)*(1.-smoothstep(.75,1.,form));
+ float soprado=ag>0.?smoothstep(0.,.06,ag)*exp(-ag*1.15):0.;
+ float a=d>0.?max(soprado,formando*(ag>0.?0.:1.)):formando;
+ vC=vec4(k*lu,a*mix(mix(.34,.75,smoothstep(0.,.35,ag)),mix(.06,.17,smoothstep(0.,.3,ag)),gr));
+ float tam=mix(.13+.16*sd.y,2.3+1.6*sd.y+ag*2.4,gr)*(1.+gr*0.+(1.-gr)*ag*.5);
+ gl_PointSize=min(tam*1713./-mv.z,340.);if(a<.004)gl_Position=vec4(2.,2.,2.,1.);}`,
+ fragmentShader:`uniform sampler2D mapa;varying vec4 vC;void main(){float m=texture2D(mapa,gl_PointCoord).a;gl_FragColor=vec4(vC.rgb*vec3(.8,.62,.48),vC.a*m);
+#include <tonemapping_fragment>
+#include <colorspace_fragment>
+}`});const o=new T.Points(ge,m);o.frustumCulled=false;o.renderOrder=3;S.scene.add(o);return o;}
+
+cena({dur:17,fov:FOV,pos:[0,CY,39],bloom:{forca:.6,raio:24},
+monta(S){const T=THREE;luzes(S,{pos:[-7,5,14],forca:3.4,amb:1.3});
+ const e=estrela3d(S,{r:1.12,cor:COR,halo:2.7,forca:.62,manchas:.6});
+ const sat=gaia3d(S,.62);
+ // frentes de luz: arco claro voltado para nós + círculo inteiro bem fraco
+ const pul=[],ng=160,pp=[],ix=[];for(let i=0;i<=ng;i++){const a=(i/ng*2-1)*Math.PI;for(const s of[0,.5,1])pp.push(a,s,0);if(i<ng)for(const j of[0,1]){const q=i*3+j;ix.push(q,q+1,q+3,q+1,q+4,q+3);}}
+ const gp=new T.BufferGeometry();gp.setAttribute('position',new T.Float32BufferAttribute(pp,3));gp.setIndex(ix);
+ for(let n=0;n<NPUL;n++){const m=new T.ShaderMaterial({transparent:true,depthWrite:false,side:T.DoubleSide,blending:T.AdditiveBlending,uniforms:{r:{value:1},cx:{value:0},op:{value:1},xl:{value:XL},cor:{value:new T.Color('#FFB968')}},
+  vertexShader:`uniform float r,cx;varying float s,a,X;void main(){a=position.x;s=position.y;float R=r+mix(-1.15,.16,s);R=max(R,0.);vec3 p=vec3(cx+R*cos(a),R*sin(a),0.);X=p.x;gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`,
+  fragmentShader:`uniform float op,xl;uniform vec3 cor;varying float s,a,X;void main(){if(X>xl)discard;float d=s-.878;float fr=exp(-d*d*1500.)*1.5,es=d<0.?exp(d*5.)*.34*smoothstep(0.,.25,s):0.;float f=pow(max(0.,cos(clamp(a/.29,-1.,1.)*1.5708)),.8);float v=(fr+es)*f+(fr*.13+es*.05);gl_FragColor=vec4(mix(cor,vec3(1.,.95,.82),fr*f*.7),v*op);
+#include <colorspace_fragment>
+}`});const q=new T.Mesh(gp,m);q.frustumCulled=false;S.scene.add(q);pul.push(q);}
+ const linha=linha3d(S,Array.from({length:41},(_,i)=>[XL,CY-9.5+19*i/40,0]),{cores:Array.from({length:41},(_,i)=>{const f=Math.sin(i/40*Math.PI);return[f*.75,f*.82,f];}),esp:4});
+ const cont=linha3d(S,[...CON,CON[0]],{cor:C.alerta,esp:6});const cont2=linha3d(S,[...CON,CON[0]],{cor:C.alerta,esp:20,op:.18});cont.renderOrder=cont2.renderOrder=4;
+ // gigante
+ const pl=planeta3d(S,{r:RP,tipo:'gas',atm:'#FFB48A',semente:.7,candidata:true});
+ Object.assign(pl.mat.uniforms,{er:{value:0},qb:{value:0}});
+ pl.mat.fragmentShader=pl.mat.fragmentShader.replace('uniform vec3 l,a,b,c,at;',ERO+'uniform float er,qb;uniform vec3 l,a,b,c,at;').replace('op);','op);float Q=ero(vP),M=smoothstep(er-.015,er+.05,Q);gl_FragColor.rgb*=vec3(.62,.55,.5);gl_FragColor.rgb+=vec3(1.,.42,.3)*(1.-smoothstep(er+.02,er+.13,Q))*M*qb;gl_FragColor.a*=M;');
+ pl.mat.depthWrite=false;pl.children[0].renderOrder=2;pl.anel.children.forEach(l=>l.renderOrder=4);
+ const glow=halo3d('#FF9E7A',1,.0);glow.renderOrder=1;S.scene.add(glow);
+ const po=poeira(S,9000,false),fu=poeira(S,170,true);
+ // medidas + três ecos que viram rastro
+ const nu=[1,.42,.24,.13].map((f,i)=>{const o=pontos3d(S,Array.from({length:NP},()=>[0,0,0]),{tam:1.02-.08*i,cores:Array.from({length:NP},()=>[0,0,0])});o.material.depthTest=false;o.renderOrder=6-i*.1;return{o,f,dt:i*.035};});
+ return{e,sat,pul,linha,cont,cont2,pl,glow,po,fu,nu,cg:new T.Color(C.gaia)};},
+quadro(t,S,g,o){const T=THREE,cam=S.camera;
+ // ---- câmera: frontal; uma aproximação seduzida, um tranco para trás, repouso
+ let D=chaves(t,[[4.2,39],[5.6,40],[10.7,29.5]]);if(t>T_VIR-.05){const k=t-(T_VIR-.05);D=lerp(29.5,38.5,saida(k/.75));D=lerp(D,26,ease((t-12.3)/4.7));}
+ const tr=t>T_VIR?Math.exp(-(t-T_VIR)*4.2)*clamp((t-T_VIR)/.05):0;
+ cam.position.set(.45*tr*Math.sin(t*41),CY+.35*tr*Math.sin(t*53+1),D);cam.lookAt(.45*tr*Math.sin(t*41)*.6,CY,0);cam.rotation.z+=tr*.012*Math.sin(t*37);cam.updateMatrixWorld();
+ const D2=t-T_VIR;
+ // ---- estrela
+ const T4=4,te5=5.25;let sx,sy=0;if(t<T4)sx=xs(t);else if(t<te5){const h=te5-T4,k=(t-T4)/h;sx=xs(T4)*(2*k*k*k-3*k*k+1)+VS_*h*(k*k*k-2*k*k+k);}else sx=0;
+ const ap=angP(t),k0=p(t,T_ORB,T_ORB+1.1)*(1-clamp(D2/.95)**2*(3-2*clamp(D2/.95)));if(k0>0){const q=noCont(ap+Math.PI);sx+=q[0]*k0;sy=q[1]*k0;}
+ o.e.position.set(sx,sy,0);const pul0=t<4.6?Math.exp(-((((t-te(0))%DTE)+DTE)%DTE)*9):0;
+ o.e.scale.setScalar(lerp(.72,1.08,p(t,-1.5,5))*(1+.04*pul0)*(1+.06*Math.max(0,Math.sin(Math.PI*clamp((t-11.85)/.6)))));o.e.tempo(t);o.e.rotation.set(.18,t*.32,.1);
+ o.e.mat.uniforms.f.value=.62+.35*pul0-.06*p(t,12.2,13.4);o.e.halo.material.opacity=.7+.3*pul0-.25*p(t,12.2,13.4);
+ // ---- pulsos do prólogo, velocidade constante
+ const ap0=1-p(t,3.95,4.5);o.pul.forEach((m,n)=>{const r=CL*(t-te(n)),x=xs(te(n)),u=m.material.uniforms;m.visible=r>.6&&ap0>0&&te(n)<3.95&&x+r<XL+6;u.r.value=r;u.cx.value=x;u.op.value=ap0*clamp((r-.8)/1.5);});
+ let fl=0;for(const h of HITS)if(t>=h)fl=Math.max(fl,Math.exp(-(t-h)*9));
+ const kl=1-p(t,T_LINHA,T_LINHA+.7);o.linha.visible=kl>0;o.linha.material.opacity=kl*(.45+.55*fl)*p(t,-.4,.5);o.linha.material.linewidth=3.5+5*fl;
+ const ks=ease((t-4.1)/.9);o.sat.visible=ks<1;o.sat.position.set(XL+2.35+ks*9,CY*0+.0,ks*4);o.sat.rotation.set(.75,-.5+t*.12,.75);
+ // ---- contorno da órbita
+ const kc=p(t,T_ORB-.1,T_ORB+1),ec=1-ease(D2/.9),som=1-p(t,11.75,12.35);for(const l of[o.cont,o.cont2]){l.ate(kc);l.visible=kc>0&&som>0;l.scale.setScalar(Math.max(.083,lerp(.083,1,D2>0?ec:1)));}
+ o.cont.material.opacity=som;o.cont2.material.opacity=som*(.14+.07*Math.sin(t*3));
+ // ---- gigante gasoso
+ const form=clamp((t-T_PLA)/2),des=D2-.12,U=clamp(des/1),cx=Math.cos(ap)*DP,cy=Math.sin(ap)*DP;
+ const vivo=t>T_PLA&&t<13.9,sm=(1-.24*ease(des/.9))*(.9+.1*ease(form));
+ o.pl.visible=vivo&&des<1.05;o.pl.position.set(cx+Math.max(0,des)**2*2.6,cy,ZP);
+ if(vivo){const kE=clamp((form-.35)/.65);const er=des>0?lerp(.12,.86,U):lerp(.86,.05,ease(kE));
+  o.pl.mat.uniforms.er.value=er;o.pl.mat.uniforms.qb.value=des>0?1.1:(1-kE)*.3;o.pl.mat.uniforms.op.value=.8*clamp(kE*3);
+  const est=1+.5*ease(des/1);o.pl.children[0].rotation.set(0,t*.16,0);o.pl.scale.set(sm*est,sm*(1-.12*ease(des)),sm);o.pl.rotation.set(0,0,-.12);
+  o.pl.updateMatrixWorld();o.pl.luz(sx,sy,1.6);o.pl.encara(cam);
+  o.pl.anel.children.forEach((l,i)=>{const k=clamp(form*2.2-1.1-i/40*.1),a=(i+.3)/40*TAU,q=clamp(des/.55-rnd(i*3)*.35);l.material.opacity=.9*ease(k)*(1-ease(q));l.position.set(Math.cos(a)*q*2.2+q*q*3,Math.sin(a)*q*2.2,0);});
+  o.pl.anel.rotation.z+=0;const L=[sx-cx,sy-cy,1.6-ZP];
+  for(const n of[o.po,o.fu]){const u=n.material.uniforms;u.form.value=form;u.d.value=des;u.l.value.set(...L);u.sm.value=sm;u.rot.value=t*.16;u.cc.value.set(cx,cy,ZP);}}
+ o.po.visible=o.fu.visible=vivo&&(form<1||des>0);
+ o.glow.position.set(cx,cy,ZP-1);const gs=RP*5.4;o.glow.scale.set(gs,gs,1);o.glow.material.opacity=vivo?.3*ease(form)*(1-ease(des/.6)):0;
+ // ---- medidas do Gaia
+ const q=[0,0,0,0],mov=(t>T_LINHA&&t<6.8)||(t>T_VIR&&t<12.9);for(const n of o.nu){n.o.visible=n.dt===0||mov;if(!n.o.visible)continue;const P=n.o.geometry.attributes.position,K=n.o.geometry.attributes.color,fim=p(t,12.2,13.4);
+  for(let i=0;i<NP;i++){medida(PT[i],t-n.dt,q);P.setXYZ(i,q[0],q[1],q[2]);const l=q[3]*n.f*(1-fim*(q[0]*q[0]+q[1]*q[1]<1.5?.74:-.1)),w=.12*fim;K.setXYZ(i,l*(o.cg.r+w*0),l*(o.cg.g+w*.5),l*(o.cg.b+w));}
+  P.needsUpdate=K.needsUpdate=true;n.o.material.size=(1.02-.3*fim);}
+ // =================== textos e gráficos por cima
+ const ce=naTela(S,[0,0,0]),es=naTela(S,o.e);
+ {const q=g.createLinearGradient(0,985,0,1050);q.addColorStop(0,'rgba(3,5,12,0)');q.addColorStop(1,'rgba(3,5,12,.88)');g.fillStyle=q;g.fillRect(0,985,W,95);}
+ // cruz do centro de massa
+ const kx=p(t,6.35,6.95)*(1-p(t,11.2,11.7));if(kx>0){g.save();g.translate(ce.x,ce.y);g.rotate((1-kx)*.8);g.globalAlpha=kx;g.strokeStyle=C.texto;g.lineWidth=4;g.lineCap='round';g.shadowColor='#000';g.shadowBlur=8;const r=20;g.beginPath();g.moveTo(-r,0);g.lineTo(r,0);g.moveTo(0,-r);g.lineTo(0,r);g.stroke();g.restore();}
+ // onda de choque do colapso
+ const kw=clamp((t-11.8)/.9); if(kw>0&&kw<1){const R=60+saida(kw)*520,q=g.createRadialGradient(ce.x,ce.y,R*.55,ce.x,ce.y,R);q.addColorStop(0,C.ok+'00');q.addColorStop(.8,C.ok+'30');q.addColorStop(.94,C.ok+'AA');q.addColorStop(1,C.ok+'00');g.save();g.globalCompositeOperation='lighter';g.globalAlpha=.6*(1-kw)**1.5;g.fillStyle=q;g.beginPath();g.arc(ce.x,ce.y,R,0,7);g.fill();g.restore();brilho(g,ce.x,ce.y,240,C.gaia,.35*(1-kw)**2);}
+ // prólogo
+ const k1=janela(t,.15,4.35,.55);texto(g,'ela vem chegando',960,150,{tam:56,k:p(t,.2,1),a:k1});
+ texto(g,'Estrela de Barnard',Math.max(290,es.x),es.y+118,{tam:44,cor:COR,k:p(t,.4,1.1),a:1-p(t,3.7,4.2)});
+ // ---- chave
+ const kk=saida((t-4.35)/.8),cy0=932+(1-kk)*70,lig=mola((t-T_CLI)/.42)*(t>T_CLI?1:0),pr=t>T_CLI-.22&&t<T_CLI?1-.05*Math.sin((t-T_CLI+.22)/.22*Math.PI):1;
+ if(kk>0){const w=156,h=80,cor=t>T_CLI+.06?C.ok:C.alerta,m=clamp((t-T_CLI)/.2);g.save();g.globalAlpha=kk;
+  // base escura que garante a leitura sobre as medidas
+  const pw=540;g.fillStyle='rgba(5,8,20,.72)';g.beginPath();g.roundRect(960-pw,cy0-62,pw*2,124,62);g.fill();g.strokeStyle='rgba(174,187,214,.22)';g.lineWidth=2;g.stroke();
+  g.translate(960,cy0);g.scale(pr,pr);g.shadowColor=cor;g.shadowBlur=26+50*Math.exp(-Math.max(0,t-T_CLI)*3)*(t>T_CLI);g.fillStyle=cor;g.globalAlpha=kk*.28;g.beginPath();g.roundRect(-w/2,-h/2,w,h,h/2);g.fill();g.globalAlpha=kk;g.lineWidth=5;g.strokeStyle=cor;g.stroke();
+  const kx2=lerp(-w/2+h/2,w/2-h/2,lig),gr=g.createRadialGradient(kx2-8,-10,2,kx2,0,34);gr.addColorStop(0,'#fff');gr.addColorStop(1,cor);g.shadowBlur=18;g.fillStyle=gr;g.beginPath();g.arc(kx2,0,28,0,7);g.fill();g.restore();
+  texto(g,'atraso da luz',960-w/2-34,cy0+2,{tam:44,alinha:'right',a:kk});
+  texto(g,'fora da conta',960+w/2+34,cy0+2,{tam:44,alinha:'left',cor:C.alerta,a:kk*(1-clamp(m*1.6))});texto(g,'na conta',960+w/2+34,cy0+2,{tam:44,alinha:'left',cor:C.ok,k:clamp((t-T_CLI-.12)/.4)});
+  // clique: clarão e pulso que sobe até a estrela
+  const f=t-T_CLI-.05;if(f>0&&f<1.1){brilho(g,960+38,cy0,340,C.ok,.9*Math.exp(-f*5));const u=clamp(f/.6);if(u<1){const Y=lerp(cy0-60,ce.y,u*u*(1.6-.6*u));g.save();g.globalCompositeOperation='lighter';const q=g.createLinearGradient(0,Y,0,Y+240);q.addColorStop(0,C.ok);q.addColorStop(1,C.ok+'00');g.globalAlpha=.85*(1-u*.3)*clamp(u*8);g.fillStyle=q;g.beginPath();g.moveTo(960-7,Y);g.lineTo(960+7,Y);g.lineTo(960+1,Math.min(cy0-60,Y+240));g.lineTo(960-1,Math.min(cy0-60,Y+240));g.fill();g.restore();brilho(g,960,Y,80,C.ok,1);}}}
+ // gigante?
+ const kg=1-p(t,T_VIR,T_VIR+.45);if(t>7&&kg>0){const dx=(1-kg)*-60;texto(g,'Um gigante?',100+dx,165,{tam:88,peso:750,alinha:'left',k:p(t,7.3,8.2),a:kg});texto(g,'1,4 ± 0,6 vez a massa de Júpiter',104+dx,255,{tam:44,peso:550,alinha:'left',cor:C.alerta,k:p(t,7.9,8.7),a:kg});}
+ // final
+ texto(g,'Era só a conta',960,170,{tam:88,peso:750,k:p(t,12.9,13.8)});
+ texto(g,'Estrela de Barnard',960,ce.y+225,{tam:44,cor:COR,k:p(t,13.5,14.3)});
+ nota(g,'Ilustração fora de escala',.85*janela(t,.2,4.4,.5));nota(g,'Medidas reais; estrela e planeta fora de escala',.85*janela(t,5.4,11.2,.5));nota(g,'Teste dos autores, não anúncio. Não exclui planetas pequenos',.85*p(t,12.6,13.3));
+ credito(g,undefined,.85*p(t,5.2,5.8));
+}});
+</script>

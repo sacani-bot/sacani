@@ -1,0 +1,93 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Sozinha no frio</title><body><script src="lib/three.js"></script><script src="lib/motor.js"></script><script>
+// Escala: 1 UA = 20 unidades. As três órbitas estão nas proporções reais; os tamanhos dos corpos, não.
+const UA=20,AD=.029*UA,AB=.049*UA,AC=1.60*UA,RC=1.2,CX=2.75,CZ=Math.sqrt(AC*AC-CX*CX),FOCO=540/Math.tan(20*Math.PI/180);
+// Curva suave e monótona: a câmera nunca para nas chaves (diferente de chaves(), que freia em cada uma)
+function curva(t,ks){const n=ks.length;if(t<=ks[0][0])return ks[0][1];if(t>=ks[n-1][0])return ks[n-1][1];
+ const d=i=>(ks[i+1][1]-ks[i][1])/(ks[i+1][0]-ks[i][0]),m=i=>{if(i===0||i===n-1)return 0;const a=d(i-1),b=d(i);return a*b<=0?0:2*a*b/(a+b);};
+ let i=0;while(t>ks[i+1][0])i++;const h=ks[i+1][0]-ks[i][0],u=(t-ks[i][0])/h,u2=u*u,u3=u2*u;
+ return(2*u3-3*u2+1)*ks[i][1]+(u3-2*u2+u)*h*m(i)+(-2*u3+3*u2)*ks[i+1][1]+(u3-u2)*h*m(i+1);}
+const DIST=[[-1,1.6],[2,2.2],[4,3],[6,8.2],[8,27],[8.9,32.1],[10,34.7],[11.3,36.1],[17,37]].map(([t,v])=>[t,Math.log(v)]);
+const QUENTE=new THREE.Color('#ffb98a');
+const dist=t=>Math.exp(curva(t,DIST));
+
+// Superfície gelada calculada uma única vez e guardada em textura: R relevo, G fraturas, B tom
+function assaGelo(S){const T=THREE,rt=new T.WebGLRenderTarget(3072,1536,{type:T.HalfFloatType,wrapS:T.RepeatWrapping}),sc=new T.Scene();
+ sc.add(new T.Mesh(new T.PlaneGeometry(2,2),new T.ShaderMaterial({vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:NOISE+`varying vec2 u;
+ vec3 hh(vec3 p){return vec3(h3(p),h3(p+31.7),h3(p+77.3));}
+ float cra(vec3 p,float dens){vec3 i=floor(p),f=fract(p);float s=0.;for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)for(int z=-1;z<=1;z++){vec3 o=vec3(x,y,z),r=hh(i+o+3.);if(r.x>dens)continue;float R=.22+.3*r.y;float d=length(o+.5+(r-.5)*.5-f)/R;s+=(-.9*(1.-smoothstep(.0,.85,d))+.55*exp(-pow((d-.95)*6.,2.)))*R;}return s;}
+ float rac(vec3 p,float w){float v=abs(fbm(p)-.47);return 1.-smoothstep(0.,w,v);}
+ void main(){float fi=u.x*6.28318530718,th=(1.-u.y)*3.14159265359;vec3 q=vec3(-cos(fi)*sin(th),cos(th),sin(fi)*sin(th));
+  vec3 w=vec3(fbm(q*2.+5.),fbm(q*2.+17.),fbm(q*2.+29.));float base=fbm(q*2.6+w*1.4),fino=fbm(q*15.+w*3.);
+  float c1=rac(q*1.9+w*.9+4.,.011),c2=rac(q*4.2+w*1.2+11.,.012)*.6,c=max(c1,c2*smoothstep(.42,.55,base));
+  float cr=cra(q*3.1+1.3,.32)+cra(q*7.7+8.,.34)*.5+cra(q*16.+2.,.3)*.25;
+  gl_FragColor=vec4(base*.75+fino*.34+cr*.62-c*.10,c,smoothstep(.34,.66,base*.75+fino*.3+cr*.25),1.);}`})));
+ const tm=S.R.toneMapping;S.R.toneMapping=T.NoToneMapping;S.R.setRenderTarget(rt);S.R.render(sc,new T.OrthographicCamera(-1,1,1,-1,0,1));S.R.setRenderTarget(null);S.R.toneMapping=tm;return rt.texture;}
+function globoGelo(S){const T=THREE,m=new T.ShaderMaterial({uniforms:{mapa:{value:assaGelo(S)},l:{value:new T.Vector3()},pre:{value:new T.Vector3()},cam:{value:new T.Vector3()},fr:{value:0},ex:{value:1}},
+ vertexShader:'varying vec2 u;varying vec3 n,w,te,to;void main(){u=uv;n=normalize(mat3(modelMatrix)*normal);te=normalize(mat3(modelMatrix)*vec3(normal.z,0.,-normal.x)+1e-5);to=cross(n,te);vec4 q=modelMatrix*vec4(position,1.);w=q.xyz;gl_Position=projectionMatrix*viewMatrix*q;}',
+ fragmentShader:`uniform sampler2D mapa;uniform vec3 l,pre,cam;uniform float fr,ex;varying vec2 u;varying vec3 n,w,te,to;
+ void main(){vec2 e=vec2(1./2200.,1./1100.);vec4 m=texture2D(mapa,u);float hx=texture2D(mapa,u+vec2(e.x,0.)).r-texture2D(mapa,u-vec2(e.x,0.)).r,hy=texture2D(mapa,u+vec2(0.,e.y)).r-texture2D(mapa,u-vec2(0.,e.y)).r;
+  vec3 N0=normalize(n),N=normalize(N0-(normalize(te)*hx-normalize(to)*hy)*mix(3.2,8.,smoothstep(-.25,.05,dot(N0,normalize(l))))),V=normalize(cam-w),L=normalize(l);float s=dot(N0,L),d=dot(N,L),mu=max(dot(N0,V),0.);
+  vec3 al=mix(vec3(.11,.27,.44),vec3(.62,.82,.93),m.b);al=mix(al,vec3(.16,.42,.62),m.g*.8);
+  float luz=smoothstep(-.02,.55,d)*smoothstep(-.09,.10,s);
+  vec3 k=al*luz*vec3(1.65,1.42,1.32)*ex;                                    // luz da estrela (fina, na borda)
+  float pr=max(dot(N,normalize(pre)),0.);k+=al*vec3(.10,.20,.34)*(.085+.20*pr*pr)*fr;     // brilho do céu, só para o gelo não sumir no preto
+  k+=vec3(.75,.9,1.)*pow(max(dot(reflect(-L,N),V),0.),18.)*luz*.8*ex*ex;
+  k+=vec3(.30,.72,1.)*pow(1.-mu,5.)*(.10*fr+1.2*ex*smoothstep(-.25,.35,s));
+  gl_FragColor=vec4(k,1.);\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}`});
+ const o=new T.Mesh(new T.SphereGeometry(RC,160,100),m);o.position.set(CX,0,CZ);S.scene.add(o);o.u=m.uniforms;return o;}
+// Lavagem de cor da cena inteira (soma luz por trás de tudo): fornalha no começo, gelo no fim
+function lavagem(S){const T=THREE,m=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,uniforms:{t:{value:0},q:{value:0},f:{value:0},c:{value:new T.Vector2()},e:{value:1}},vertexShader:'varying vec2 u;void main(){u=position.xy*vec2(1.7778,1.);gl_Position=vec4(position.xy,.99999,1.);}',
+ fragmentShader:NOISE+`uniform float t,q,f,e;uniform vec2 c;varying vec2 u;void main(){vec3 k=vec3(0.);
+ if(q>.002){vec2 d=(u-c)/e;float r=length(d);vec2 a=d/max(r,.001);float raio=n3(vec3(a*3.,r*.9-t*.55))*.6+n3(vec3(a*8.,r*1.6-t*.9))*.4;float g=exp(-r*1.15);k+=q*(vec3(1.,.19,.035)*g*(.16+.62*raio)+vec3(.13,.017,.003)*(.5+.5*raio));}
+ if(f>.002){float n=n3(vec3(u*1.3,t*.12))*.6+n3(vec3(u*3.1+4.,t*.16))*.4;k+=f*(vec3(.003,.018,.042)*(.3+n)*(.45+.55*smoothstep(-1.8,1.4,u.x))+vec3(.004,.032,.066)*exp(-length(u-vec2(.75,0.))*1.5));}
+ gl_FragColor=vec4(k,1.);\n#include <colorspace_fragment>\n}`});const o=new T.Mesh(new T.PlaneGeometry(2,2),m);o.frustumCulled=false;o.renderOrder=-5;S.scene.add(o);o.u=m.uniforms;return o;}
+function arco(S,a,ini,ang,cor,esp){const G=new THREE.Group(),n=14,L=[];for(let i=0;i<n;i++){const P=[];for(let j=0;j<=5;j++){const w=ini+ang*(i+j/5)/n;P.push([a*Math.cos(w),0,a*Math.sin(w)]);}const l=linha3d(null,P,{cor,esp:esp*(1-.6*i/n)});l.k=Math.pow(1-(i+.5)/n,1.8);L.push(l);G.add(l);}G.op=v=>{G.visible=v>.01;for(const l of L)l.material.opacity=v*l.k;};S.scene.add(G);return G;}
+// cristais: plaquinhas hexagonais paradas no espaço; quem se move é a câmera
+function cristais(S,n=320){const T=THREE,ge=new T.CylinderGeometry(1,1,.12,6),m=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,uniforms:{op:{value:0}},vertexShader:'varying vec3 n,v;varying float z;void main(){vec4 q=modelViewMatrix*instanceMatrix*vec4(position,1.);n=normalize(mat3(modelViewMatrix)*mat3(instanceMatrix)*normal);v=normalize(-q.xyz);z=-q.z;gl_Position=projectionMatrix*q;}',
+ fragmentShader:'uniform float op;varying vec3 n,v;varying float z;void main(){float d=abs(dot(normalize(n),normalize(v)));float b=.05+1.5*pow(d,12.)+.4*pow(1.-d,2.);gl_FragColor=vec4(vec3(.62,.86,1.)*b*op*smoothstep(.35,1.6,z)*(1.-smoothstep(4.5,8.,z)),1.);}'});
+ const o=new T.InstancedMesh(ge,m,n);o.frustumCulled=false;const q=new T.Object3D();o.tempo=(t,op)=>{o.visible=op>.004;m.uniforms.op.value=op;if(!o.visible)return;for(let i=0;i<n;i++){const an=rnd(i*3.3)*TAU,r=.16+2.4*rnd(i*5.9);q.position.set(.35+Math.cos(an)*r*1.5+Math.sin(t*.25+i)*.05,.55+Math.sin(an)*r*.85-t*.012,30.4+rnd(i*8.1)*6);q.rotation.set(i+t*(.3+.7*rnd(i)),i*2.1+t*.5,i*.7);q.scale.setScalar(.005+.017*Math.pow(rnd(i*1.9),3));q.updateMatrix();o.setMatrixAt(i,q.matrix);}o.instanceMatrix.needsUpdate=true;};S.scene.add(o);return o;}
+
+cena({dur:16,fov:40,bloom:{forca:.5,raio:26},monta(S){const T=THREE;
+ const ceu=S.scene.children.find(o=>o.isPoints),fundo=S.scene.children.find(o=>o.isMesh),lav=lavagem(S),est=estrela3d(S,{r:.34,halo:2.5,forca:.80,manchas:.75}),ponto=halo3d('#ff7a45',1,.9);S.scene.add(ponto);
+ const od=linha3d(S,orbitaPts(AD),{cor:C.ok,esp:2.5,op:1}),ob=linha3d(S,orbitaPts(AB),{cor:C.ok,esp:2.5,op:1}),rd=arco(S,AD,.13,1.9,'#ffe3c4',7),rb=arco(S,AB,.11,1.5,'#ffe3c4',8);
+ const d=planeta3d(S,{r:.05,tipo:'rocha',semente:3,atm:'#ff8a55'}),b=planeta3d(S,{r:.07,tipo:'rocha',semente:6,atm:'#ff8a55'});
+ // régua no chão: cada marca é uma distância de b até a estrela
+ const regua=[];const base=linha3d(S,Array.from({length:331},(_,i)=>[0,0,AB*(.0+i*.1)]),{cor:'#6d7892',esp:3,op:.8});
+ for(let i=1;i<=32;i++){const f=i%10===0,w=f?.28:.14;const l=linha3d(S,[[-w,0,i*AB],[w,0,i*AB]],{cor:f?C.texto:C.apoio,esp:f?6:3,op:.8});l.z=i*AB;l.f=f;regua.push(l);}
+ // órbita de c: nasce no planeta e corre para os dois lados
+ const a0=Math.atan2(CZ,CX),kc=new T.Color(C.c),meia=s=>{const P=[],K=[];for(let i=0;i<=700;i++){const w=a0+s*Math.PI*Math.pow(i/700,1.5),x=AC*Math.cos(w),z=AC*Math.sin(w),q=Math.exp(-Math.hypot(x-CX,z-CZ)/10);P.push([x,0,z]);K.push([lerp(.012,kc.r,q),lerp(.06,kc.g,q),lerp(.17,kc.b,q)]);}const l=linha3d(S,P,{esp:4,cores:K});return l;};
+ return{ceu,fundo,lav,est,ponto,od,ob,rd,rb,d,b,base,regua,oc:[meia(1),meia(-1)],gelo:globoGelo(S),cri:cristais(S)};},
+quadro(t,S,g,o){const cam=S.camera,D=dist(t);
+ // ---- câmera: um único recuo, rente ao plano
+ const az=curva(t,[[0,-.62],[3,-.3],[6,0]]),h=curva(t,[[0,.30],[3,.62],[6,1.0],[8.6,1.0],[11.3,.62],[17,.56]]);
+ const sx=curva(t,[[0,960],[8.3,960],[11.2,585],[17,560]]),sy=curva(t,[[0,500],[4,470],[6.5,400],[8.6,400],[11.2,392],[17,385]]),rol=curva(t,[[0,.10],[4,.05],[6.5,0],[8.6,0],[11,.04],[17,.03]]);
+ cam.position.set(Math.sin(az)*D,h,Math.cos(az)*D);cam.up.set(0,1,0);cam.lookAt(0,0,0);cam.rotateY(-Math.atan((960-sx)/FOCO));cam.rotateX(-Math.atan((540-sy)/FOCO));cam.rotateZ(rol);cam.updateMatrixWorld();
+ const quente=1-p(t,3.9,6.6),frio=p(t,8.9,11.2);
+ // ---- estrela e planetas quentes
+ o.est.tempo(t);o.est.halo.material.opacity=lerp(.55,.8,1-quente);const pz=D/FOCO;o.ponto.scale.setScalar(pz*lerp(10,150,1-quente));o.ponto.material.opacity=.75*(1-quente);
+ const ps=naTela(S,[0,0,0]);o.lav.u.t.value=t;o.lav.u.q.value=quente*(1+.05*Math.sin(t*3.1)*Math.sin(t*1.7));o.lav.u.f.value=frio;o.lav.u.c.value.set((ps.x/960-1)*1.7778,1-ps.y/540);o.lav.u.e.value=Math.max(.35,2.4/D);
+ o.ceu.material.opacity=lerp(1,.25,quente);o.fundo.material.color.setRGB(...[.30,.36,.46].map((v,i)=>lerp(v,[.3,.12,.1][i],quente)));
+ const T0=4.8,wb=2.55-t*TAU/T0,wd=.75+Math.PI-t*TAU/(T0*5.1234/11.185),rs=1-p(t,5,7);
+ const poe=(pl,r,w,rasto)=>{pl.position.set(r*Math.cos(w),0,r*Math.sin(w));pl.rotation.y=-t*.6;pl.luz(0,0,0);rasto.rotation.y=-w;rasto.op(rs*.8);};
+ poe(o.b,AB,wb,o.rb);poe(o.d,AD,wd,o.rd);o.b.visible=o.d.visible=D<20;for(const l of[o.od,o.ob]){l.ate(p(t,-.3,1.1));l.material.color.set('#4b9a74').lerp(QUENTE,quente);}
+ // ---- régua
+ const ru=p(t,4.6,5.6)*(1-p(t,9.2,10.3));o.base.visible=ru>.01;o.base.material.opacity=ru;o.base.ate((D+1)/(AB*33));for(const l of o.regua){const q=ru*clamp((D-l.z+.6)/1.2);l.visible=q>.01;l.material.opacity=q*(l.f?1:.75);}
+ // ---- candidata
+ const G=o.gelo;G.visible=t>8;G.rotation.set(.25,2.2-t*.035,.18);G.u.l.value.set(-CX,0,-CZ);G.u.cam.value.copy(cam.position);G.u.pre.value.set(.55,.75,.75);G.u.ex.value=lerp(.34,1,p(t,9.3,10.9));G.u.fr.value=lerp(.6,1,p(t,9,11));
+ const ko=p(t,9.3,12.4);for(const l of o.oc){l.ate(ko);}
+ o.cri.tempo(t,p(t,8.4,9.2)*lerp(1,.16,p(t,10.8,12.4)));
+ // ---- textos
+ const rot=(pl,nome,lado)=>{const q=naTela(S,pl),px=pl.getWorldPosition(new THREE.Vector3()).distanceTo(cam.position),atras=px>D&&Math.hypot(q.x-ps.x,q.y-ps.y)<.40/D*FOCO;const r=(nome==='b'?.07:.05)/px*FOCO;return{x:q.x,y:q.y+lado*(r+52),a:atras?0:1};};
+ const ka=Math.min(p(t,.5,1.1),1-p(t,3.9,4.7));if(ka>0){for(const[pl,n,s]of[[o.b,'b',-1],[o.d,'d',1]]){const q=rot(pl,n,s);texto(g,n,q.x,q.y,{tam:56,cor:C.ok,peso:750,a:q.a*ka});}}
+ texto(g,'coladas na brasa',960,945,{tam:60,k:p(t,1.4,2.3),a:1-p(t,3.7,4.4)});
+ const N=Math.min(30,Math.floor(D/AB+.001)),aN=1-p(t,8.95,9.35),kN=p(t,5.0,5.8);
+ if(aN>0&&kN>0){const pu=1+.10*Math.exp(-Math.max(0,t-8.36)*5)*(N===30?1:0);g.save();g.translate(106,640);g.scale(pu,pu);texto(g,`${N}`,0,0,{tam:170,peso:750,alinha:'left',k:kN,a:aN});g.restore();texto(g,'vezes mais longe que b',110,768,{tam:56,cor:C.apoio,alinha:'left',k:p(t,5.2,6),a:aN});}
+ const an=p(t,10.7,12.1);if(an>0){const q=naTela(S,G),L=cam.position.distanceTo(G.position),R=RC*1.2/L*FOCO*1.03,n=36,gi=t*.035;g.save();g.strokeStyle=C.texto;g.lineWidth=4;g.lineCap='round';g.globalAlpha=.9;g.shadowColor=C.c;g.shadowBlur=14;for(let i=0;i<n;i++){const k=clamp(an*n-i);if(k<=0)break;const a=-2.6+gi+i/n*TAU;g.beginPath();g.arc(q.x,q.y,R,a,a+k*TAU/n*.55);g.stroke();}g.restore();}
+ texto(g,'Proxima',ps.x,ps.y-92,{tam:44,cor:C.proxima,k:p(t,11,11.8)});
+ texto(g,'cerca de',ps.x,668,{tam:50,cor:C.apoio,k:p(t,11.5,12.3)});
+ texto(g,'−230 °C',ps.x,770,{tam:150,cor:C.c,peso:780,k:p(t,11.7,12.7)});
+ texto(g,'candidata c, se existir',ps.x,884,{tam:54,k:p(t,12.5,13.4)});
+ nota(g,'Órbitas em escala; tamanhos, não',.85*(t<10?Math.min(p(t,.6,1.4),1-p(t,9,9.5)):p(t,11.3,12)));
+ const f=p(t,12.8,13.6);texto(g,'Temperatura: conta simples, sem atmosfera',70,990,{tam:28,cor:C.apoio,peso:500,alinha:'left',a:.85*f,esp:0});credito(g,undefined,.85*f);
+}});
+</script></body></html>

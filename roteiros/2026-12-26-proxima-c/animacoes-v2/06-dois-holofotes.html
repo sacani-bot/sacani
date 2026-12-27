@@ -1,0 +1,128 @@
+<!doctype html><meta charset="utf-8"><title>Dois holofotes no mesmo lugar</title><body><script src="lib/three.js"></script><script src="lib/motor.js"></script><script src="dados/fig13_sistema_proxima.js"></script><script>
+// ---- dados da Fig. 13 -> posições no chão (escala logarítmica) ----
+const PL=Object.fromEntries(DADOS.fig13_sistema_proxima.dados.planetas.map(q=>[q.nome,q])),ANO=365.25;
+const L10=Math.log10,GX=d=>6*(L10(d)-2),GZ=m=>-5*(L10(m)-.5);
+const D=[GX(PL.d.periodo_dias),GZ(PL.d.massa_Mterra)],B=[GX(PL.b.periodo_dias),GZ(PL.b.massa_Mterra)];
+function mancha(q){const x=GX(q.periodo_dias),z=GZ(q.massa_Mterra),[a,b]=q.periodo_intervalo,[m,n]=q.massa_intervalo;return{x,z,r:[GX(b)-x,x-GX(a),GZ(m)-z,z-GZ(n)]};} // raios: +x, -x, +z, -z
+const AZ=mancha(PL.c),OU=mancha(PL.DR4),MEIO=[(AZ.x+OU.x)/2,(AZ.z+OU.z)/2];
+const T_AZ=7.3,T_VIR=10.35,FIM=12.55;
+// spline cúbica contínua (sem paradas nos nós), tangentes de Catmull-Rom com tempo real
+function spline(t,ks){const n=ks.length;if(t<=ks[0][0])return ks[0][1];if(t>=ks[n-1][0])return ks[n-1][1];let i=0;while(t>=ks[i+1][0])i++;
+ const tg=(j,c)=>j<=0||j>=n-1?0:(ks[j+1][1][c]-ks[j-1][1][c])/(ks[j+1][0]-ks[j-1][0]);
+ const h=ks[i+1][0]-ks[i][0],u=(t-ks[i][0])/h,u2=u*u,u3=u2*u;
+ return ks[i][1].map((a,c)=>(2*u3-3*u2+1)*a+(u3-2*u2+u)*h*tg(i,c)+(3*u2-2*u3)*ks[i+1][1][c]+(u3-u2)*h*tg(i+1,c));}
+const ESC=162,FOV=42,ALT=H/ESC/2/Math.tan(FOV/2*Math.PI/180); // vista final: 162 px por unidade
+const CX=OU.x-400/ESC,CZ=-.02;
+const CAM=[[0,[-10.6,.95,10.2]],[1.6,[-8.6,1.0,9.3]],[3.1,[-6.7,1.05,8.2]],[4.3,[-1.6,1.15,6.9]],[5.6,[3.6,2.5,6.3]],[7.4,[5.7,3.3,6.6]],[10.4,[7.0,3.8,6.9]],[11.5,[6.7,6.2,3.6]],[FIM,[CX,ALT,CZ+.03]]];
+const ALVO=[[0,[-7.4,.5,3.2]],[1.6,[-6.6,.55,2.6]],[3.1,[-4.6,.5,1.6]],[4.3,[3.2,.4,0]],[5.6,[7.0,1.3,-1.4]],[7.4,[7.6,1.6,-1.6]],[10.4,[7.7,1.35,-1.3]],[11.5,[6.9,.2,-.5]],[FIM,[CX,0,CZ]]];
+const VCHAO=`varying vec3 w;void main(){vec4 q=modelMatrix*vec4(position,1.);w=q.xyz;gl_Position=projectionMatrix*viewMatrix*q;}`;
+const FCHAO=`uniform sampler2D rel;uniform vec4 rA,rO;uniform vec2 pA,pO,D,B,M;uniform vec3 lA,lO,cA,cO,cV;uniform float kA,kO,kV,onda,ko,flash,orla,limpo;varying vec3 w;
+float el(vec2 d,vec4 r){return length(vec2(d.x/(d.x>0.?r.x:r.y),d.y/(d.y>0.?r.z:r.w)));}
+float lin(float v){float m=pow(10.,fract(v)),d=abs(fract(m-.5)-.5)/(m*2.302585);return d;} // distância (em décadas) à linha inteira mais próxima
+float forte(float v){return abs(fract(v-.5)-.5);}
+void main(){vec2 q=w.xz;vec4 tx=texture2D(rel,(q+vec2(14.,9.))/vec2(28.,21.));vec3 n=normalize(vec3((.5-tx.r)*2.2,1.,(.5-tx.g)*2.2));
+ float dist=length(cameraPosition-w),nev=exp(-dist*.055);
+ float gx=q.x/6.+2.-2.562590,gz=-q.y/5.+.5;vec2 f=vec2(fwidth(gx),fwidth(gz));
+ vec2 e=vec2(lin(gx),lin(gz))/f,e2=vec2(forte(gx),forte(gz))/f;
+ // esmaece linhas mais finas que o pixel (sem moiré)
+ vec2 fa=clamp(.02/f,0.,1.);
+ float g1=max((1.-smoothstep(.3,1.3,e.x))*fa.x,(1.-smoothstep(.3,1.3,e.y))*fa.y),g2=max((1.-smoothstep(.6,1.9,e2.x))*min(1.,fa.x*2.),(1.-smoothstep(.6,1.9,e2.y))*min(1.,fa.y*2.));
+ float gr=max(g1*.5,g2);
+ float alb=.55+.75*tx.b;
+ vec3 lua=normalize(vec3(-.75,.42,-.5));float dl=max(dot(n,lua),0.);
+ vec3 k=vec3(.010,.016,.034)*alb*(.2+2.3*dl)+vec3(.10,.155,.27)*gr*.85;
+ // holofotes
+ float a=el(q-pA,rA),o=el(q-pO,rO);
+ float ma=1.-smoothstep(.82,1.04,a),mo=1.-smoothstep(.82,1.04,o);
+ float fa2=.16*exp(-max(a-1.,0.)*1.5)*step(.001,kA),fo=.10*exp(-max(o-1.,0.)*3.2);
+ vec3 LA=normalize(lA-w),LO=normalize(lO-w);float da=mix(.25+.75*max(dot(n,LA),0.)/max(LA.y,.3),1.,limpo*.6),dO=mix(.25+.75*max(dot(n,LO),0.)/max(LO.y,.3),1.,limpo*.6);
+ float la=(ma*(.60+.20*exp(-a*a*2.5))+fa2)*da*kA,lo=(mo*(.30+.34*exp(-o*o*2.6))+fo)*dO*kO;
+ float base=.5+.5*tx.b;
+ lo*=1.-.86*ma*kA/1.25;k+=cA*la*(base*.62+gr*.6)+cO*lo*(base*.62+gr*.8);
+ // orla das margens
+ float wa=fwidth(a),wo=fwidth(o);k+=cA*orla*kA*(1.-smoothstep(1.,2.6,abs(a-1.)/wa))*.9+cO*orla*kO*(1.-smoothstep(1.,2.6,abs(o-1.)/wo))*.9;
+ // casas acesas
+ vec2 dd=q-D,db=q-B;float v=.045/(dot(dd,dd)+.05)+.045/(dot(db,db)+.05);k+=cV*v*kV*(.25+gr*1.1)*alb;
+ // encontro: clarão e onda na malha
+ float rr=length(q-M);k+=vec3(1.,.97,.9)*flash*exp(-rr*rr*.55)*(.55+gr);
+ float on=exp(-pow((rr-onda)*1.5,2.))+.35*exp(-pow((rr-onda+1.1)*1.2,2.));k+=mix(vec3(.75,.88,1.),vec3(1.,.9,.65),.4)*on*ko*(gr*1.5+.05*alb);
+ k=mix(vec3(.016,.026,.056),k,nev);
+ gl_FragColor=vec4(k,exp(-max(dist-14.,0.)*.035));
+ #include <tonemapping_fragment>
+ #include <colorspace_fragment>
+}`;
+function relevo(S){const T=THREE,rt=new T.WebGLRenderTarget(3584,2688,{generateMipmaps:true,minFilter:T.LinearMipmapLinearFilter,magFilter:T.LinearFilter});rt.texture.wrapS=rt.texture.wrapT=T.MirroredRepeatWrapping;rt.texture.anisotropy=4;
+ const sc=new T.Scene(),m=new T.ShaderMaterial({vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:NOISE+`varying vec2 u;float al(vec2 q){float a=fbm(vec3(q*.55,1.3)),b=fbm(vec3(q*2.1+a*2.,4.7)),c=n3(vec3(q*19.,2.));return a*1.5+b*.36+c*.022;}
+ void main(){vec2 q=u*vec2(28.,21.)-vec2(14.,9.);float h=al(q),e=.02;vec2 g=vec2(al(q+vec2(e,0.))-h,al(q+vec2(0.,e))-h)/e;gl_FragColor=vec4(clamp(.5+g*.38,0.,1.),clamp(fbm(vec3(q*3.,9.))*.75+n3(vec3(q*30.,1.))*.25,0.,1.),1.);}`});
+ sc.add(new T.Mesh(new T.PlaneGeometry(2,2),m));const tm=S.R.toneMapping;S.R.toneMapping=T.NoToneMapping;S.R.setRenderTarget(rt);S.R.render(sc,new T.OrthographicCamera(-1,1,1,-1,0,1));S.R.setRenderTarget(null);S.R.toneMapping=tm;return rt.texture;}
+// cone de luz: do topo (lâmpada) até a borda exata da mancha
+function feixe(S,cor){const T=THREE,N=96,ps=[],ix=[];for(let j=0;j<=20;j++)for(let i=0;i<=N;i++)ps.push(i/N*TAU,j/20,0);for(let j=0;j<20;j++)for(let i=0;i<N;i++){const a=j*(N+1)+i,b=a+N+1;ix.push(a,b,a+1,b,b+1,a+1);}
+ const ge=new T.BufferGeometry();ge.setAttribute('position',new T.Float32BufferAttribute(ps,3));ge.setIndex(ix);
+ const m=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,side:T.DoubleSide,uniforms:{ap:{value:new T.Vector3()},ce:{value:new T.Vector2()},r:{value:new T.Vector4()},cor:{value:new T.Color(cor)},op:{value:0},t:{value:0}},
+ vertexShader:NOISE+`uniform float t;varying float po;uniform vec3 ap;uniform vec2 ce;uniform vec4 r;varying vec3 w,nn;varying float v;vec3 bo(float a){float c=cos(a),s=sin(a);return vec3(ce.x+c*(c>0.?r.x:r.y),0.,ce.y+s*(s>0.?r.z:r.w));}
+ void main(){float a=position.x;v=position.y;vec3 b=bo(a),tg=bo(a+.02)-bo(a-.02);vec3 raio=b-ap,b0=ap+normalize(raio)*.02;b0=ap+vec3(cos(a),0.,sin(a))*.07;w=mix(b0,b,v);nn=normalize(cross(raio,tg));po=.72+.56*n3(w*1.7+vec3(t*.18,-t*.12,t*.1));gl_Position=projectionMatrix*viewMatrix*vec4(w,1.);}`,
+ fragmentShader:`uniform vec3 cor;uniform float op;varying float po;varying vec3 w,nn;varying float v;void main(){vec3 V=normalize(cameraPosition-w);float d=abs(dot(normalize(nn),V));float a=pow(d,1.6)*(.50*pow(1.-v,1.7)+.07)*po*smoothstep(0.,.05,v)*op;gl_FragColor=vec4(cor*a,1.);
+ #include <tonemapping_fragment>
+ #include <colorspace_fragment>
+ }`});
+ const o=new T.Mesh(ge,m);o.frustumCulled=false;o.renderOrder=5;S.scene.add(o);
+ const g=new T.Group(),mt=new T.MeshStandardMaterial({color:'#39435a',roughness:.35,metalness:.8});
+ const c1=new T.Mesh(new T.CylinderGeometry(.13,.2,.34,32,1,true),mt);mt.side=T.DoubleSide;c1.position.y=.12;const c2=new T.Mesh(new T.SphereGeometry(.13,24,16,0,TAU,0,Math.PI/2),mt);c2.position.y=.28;const len=new T.Mesh(new T.CircleGeometry(.17,32),new T.MeshBasicMaterial({color:cor,side:T.DoubleSide}));len.rotation.x=Math.PI/2;len.position.y=-.03;
+ g.add(c1,c2,len);S.scene.add(g);const h=halo3d(cor,2.4,.0),h2=halo3d('#ffffff',.55,0);h.renderOrder=h2.renderOrder=6;S.scene.add(h,h2);const y=new T.Vector3(0,1,0),d=new T.Vector3();
+ return{poe(ap,ce,r,op,t,lamp){m.uniforms.ap.value.set(...ap);m.uniforms.ce.value.set(...ce);m.uniforms.r.value.set(...r);m.uniforms.op.value=op;m.uniforms.t.value=t;o.visible=op>.002;g.position.set(...ap);d.set(ap[0]-ce[0],ap[1],ap[2]-ce[1]).normalize();g.quaternion.setFromUnitVectors(y,d);g.visible=lamp>.02;h.position.set(...ap);h2.position.set(...ap);h.material.opacity=.75*lamp;h2.material.opacity=.9*lamp;len.material.color.set(cor).multiplyScalar(1.2*lamp+.02);}};}
+// marcação pintada no chão, como em pista
+function pintura(S,s,x,z,ang,larg){const T=THREE,c=document.createElement('canvas');c.width=1024;c.height=256;const g=c.getContext('2d',{willReadFrequently:true});g.font=`650 170px ${F}`;g.textAlign='center';g.textBaseline='middle';g.fillStyle='#fff';g.fillText(s,512,135);const tx=new T.CanvasTexture(c);tx.anisotropy=8;
+ const m=new T.Mesh(new T.PlaneGeometry(larg,larg/4),new T.MeshBasicMaterial({map:tx,transparent:true,opacity:0,color:'#b9c8e8',depthWrite:false}));m.rotation.order='YXZ';m.rotation.set(-Math.PI/2,ang,0);m.position.set(x,.012,z);S.scene.add(m);return m;}
+function arcos(S,r,n,cor){const g=new THREE.Group();for(let i=0;i<n;i++){const pt=[];for(let j=0;j<7;j++){const a=(i+j/6*.56)/n*TAU;pt.push([Math.cos(a)*r,0,Math.sin(a)*r]);}g.add(linha3d(null,pt,{cor,esp:4,op:0}));}S.scene.add(g);g.op=a=>g.children.forEach(l=>{l.material.opacity=a;l.visible=a>.01;});return g;}
+
+cena({dur:15,fov:FOV,bloom:{forca:.5,raio:26},monta(S){const T=THREE;luzes(S,{pos:[-6,5,3],forca:2,amb:.5});
+ const u={rel:{value:relevo(S)},rA:{value:new T.Vector4(...AZ.r)},rO:{value:new T.Vector4(...OU.r)},pA:{value:new T.Vector2()},pO:{value:new T.Vector2()},D:{value:new T.Vector2(...D)},B:{value:new T.Vector2(...B)},M:{value:new T.Vector2(...MEIO)},lA:{value:new T.Vector3()},lO:{value:new T.Vector3()},cA:{value:new T.Color(C.c)},cO:{value:new T.Color(C.gaia)},cV:{value:new T.Color(C.ok)}};
+ for(const k of['kA','kO','kV','onda','ko','flash','orla','limpo'])u[k]={value:0};
+ const ch=new T.Mesh(new T.PlaneGeometry(400,400),new T.ShaderMaterial({transparent:true,uniforms:u,vertexShader:VCHAO,fragmentShader:FCHAO}));ch.rotation.x=-Math.PI/2;ch.renderOrder=-1;S.scene.add(ch);
+ const casas=[D,B].map(([x,z],i)=>{const g=new T.Group(),r=i?.17:.12,e=new T.Mesh(new T.SphereGeometry(r,32,24),new T.ShaderMaterial({uniforms:{c:{value:new T.Color(C.ok)}},vertexShader:VS,fragmentShader:`uniform vec3 c;varying vec3 vN,vV;void main(){float m=max(dot(vN,vV),0.);gl_FragColor=vec4(c*(.42+.55*m)+vec3(.55,.6,.5)*pow(m,5.),1.);\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n}`}));e.position.y=r*1.05;const h=halo3d(C.ok,r*10,.5);h.position.y=r*1.05;g.add(e,h);g.position.set(x,0,z);S.scene.add(g);g.h=h;g.r=r;return g;});
+ const po=[];for(let i=0;i<420;i++)po.push([-13+26*rnd(i*1.9),.08+2.6*Math.pow(rnd(i*3.3),2),-7+15*rnd(i*5.7)]);const poeira=pontos3d(S,po,{cor:'#8fb4ff',tam:.06,op:.8});
+ const A=pontoC(S,C.c),O=pontoC(S,C.gaia);
+ function pontoC(S,cor){const g=new T.Group(),m=new T.Mesh(new T.CircleGeometry(.058,40),new T.MeshBasicMaterial({color:cor,transparent:true})),b=new T.Mesh(new T.CircleGeometry(.084,40),new T.MeshBasicMaterial({color:'#03050c',transparent:true}));m.position.z=.004;g.add(b,m);g.rotation.x=-Math.PI/2;S.scene.add(g);g.op=a=>{m.material.opacity=a;b.material.opacity=a;g.visible=a>.01;};return g;}
+ return{u,casas,poeira,A,O,anel:arcos(S,.36,16,C.texto),fA:feixe(S,C.c),fO:feixe(S,C.gaia),
+  pin:[pintura(S,'10 dias',GX(10),3.3,-.6,2.6),pintura(S,'100 dias',GX(100),3.9,-.55,2.9),pintura(S,'1 ano',GX(ANO),2.6,-.45,2.6)]};},
+quadro(t,S,g,o){const{u}=o,cam=S.camera,sub=p(t,10.9,FIM);
+ const cp=spline(t,CAM),al=spline(t,ALVO);cam.position.set(...cp);cam.up.set(0,1,0);cam.lookAt(...al);
+ const resp=.5+.5*Math.sin((t-FIM)*2.1);
+ // casas
+ u.kV.value=p(t,.1,1.1);o.casas.forEach((c,i)=>{const k=saida((t-.25-i*.45)/.9);c.scale.setScalar(Math.max(.001,k));c.h.material.opacity=.5*k*(.94+.06*Math.sin(t*2+i*2));});
+ o.pin[0].material.opacity=.75*janela(t,2.2,4.6,.6);o.pin[1].material.opacity=.75*janela(t,3,5.6,.6);o.pin[2].material.opacity=.75*janela(t,3.7,6.6,.6);
+ // holofote azul: desce, abre e varre o chão até parar
+ const kA=p(t,5.5,6.2),hA=lerp(8.5,3.5,saida((t-5.2)/1.6)),sA=spline(t,[[5.6,[4.1,-2.2]],[6.3,[6.1,-2.9]],[6.85,[8.45,-.75]],[T_AZ,[AZ.x,AZ.z]]]);
+ const apA=[5.0,hA,-3.4],apO=[11.2-1.0*p(t,8,10),lerp(9,3.7,saida((t-7.9)/1.5)),-2.6];
+ // holofote dourado: entra do outro lado, passa do ponto e volta
+ const kO=p(t,8.05,8.7),sO=spline(t,[[8,[12.6,-1.6]],[8.9,[9.1,-1.3]],[9.5,[6.6,-1.75]],[9.95,[7.3,-1.5]],[T_VIR,[OU.x,OU.z]]]);
+ const des=lerp(1,.1,p(t,10.9,12.2));
+ u.pA.value.set(...sA);u.pO.value.set(...sO);u.lA.value.set(...apA);u.lO.value.set(...apO);
+ const v=t>FIM?.04*resp*p(t,FIM,FIM+.8):0;u.kA.value=kA*(1.25+v*3);u.kO.value=kO*(1+v*3);u.limpo.value=sub;u.orla.value=.35+.65*sub;
+ o.fA.poe(apA,sA,AZ.r,kA*des*1.5,t,p(t,5.2,5.7)*(1-p(t,11.2,12)));o.fO.poe(apO,sO,OU.r,kO*des*.75,t,p(t,7.9,8.4)*(1-p(t,11.2,12)));
+ // virada
+ const dt=t-T_VIR;u.flash.value=dt<-.12?0:1.0*p(dt,-.12,.08)*Math.exp(-Math.max(dt,0)*2.6);u.onda.value=Math.max(0,dt)*8.5;u.ko.value=dt<0?0:1.7*Math.exp(-dt*.75)*clamp(dt*8);
+ o.A.position.set(sA[0],.02,sA[1]);o.A.op(p(t,T_AZ-.2,T_AZ+.3));o.O.position.set(sO[0],.024,sO[1]);o.O.op(p(t,T_VIR-.1,T_VIR+.3));
+ const ka=p(t,T_VIR+.25,T_VIR+1);o.anel.position.set(MEIO[0],.03,MEIO[1]);o.anel.rotation.y=-t*.12;o.anel.scale.setScalar(lerp(2.2,1,saida((dt-.25)/.9)));o.anel.op(.95*ka);
+ o.poeira.material.opacity=.8*(1-sub);
+ cam.updateMatrixWorld();
+ // ---- textos ----
+ const kc=janela(t,.7,3.75,.5);
+ o.casas.forEach((c,i)=>{const q=naTela(S,[c.position.x,c.r*2.2,c.position.z]);if(!q.atras)texto(g,i?'b':'d',q.x,q.y-62,{tam:56,cor:C.ok,k:p(t,.6+i*.4,1.3+i*.4),a:1-p(t,3.2,3.7)});});
+ texto(g,'confirmados',960,190,{tam:56,cor:C.ok,k:p(t,1.4,2.1),a:1-p(t,3.2,3.7)});
+ texto(g,'E a letra c?',960,190,{tam:84,peso:720,k:p(t,3.95,4.6),a:1-p(t,5.45,5.85)});
+ // rótulos: o azul nasce junto da mancha e desliza para a coluna; o dourado já nasce na coluna
+ const qa=naTela(S,[AZ.x,0,AZ.z]),m=p(t,8.1,9.0),COL=120;
+ texto(g,'2020: pela cor',lerp(qa.x-560,COL,m),lerp(qa.y-20,610,m),{tam:56,cor:C.c,alinha:'left',k:p(t,6.45,7.1)});
+ texto(g,'2026: pela posição',COL,700,{tam:56,cor:C.gaia,alinha:'left',k:p(t,9.15,9.8)});
+ texto(g,'Quase o\nmesmo lugar',COL,430,{tam:80,alinha:'left',peso:750,k:p(t,11.8,12.5)});
+ // escala do mapa na vista final
+ const ke=p(t,12.0,12.55),ap={tam:44,cor:C.apoio,peso:550,a:.85,k:ke};
+ for(const[a,s]of[[4,'4'],[6,'6'],[8,'8 anos']]){const q=naTela(S,[GX(a*ANO),0,2.24]);texto(g,s,q.x+(s=='8 anos'?18:0),q.y,ap);}
+ for(const[a,s]of[[10,'10 Terras'],[5,'5 Terras'],[2,'2 Terras']]){const q=naTela(S,[9.02,0,GZ(a)]);texto(g,s,q.x+14,q.y-30,{...ap,alinha:'left'});}
+ {const q=naTela(S,[MEIO[0]+.06,0,-.2]);texto(g,'c?',q.x,q.y,{tam:56,k:p(t,11.9,12.5)});}
+ credito(g,undefined,.85*p(t,.4,1));
+ nota(g,'Mapa: duração da volta × massa (escala logarítmica)',.85*janela(t,.6,8.1,.5));
+ nota(g,'Manchas = margem de erro. A massa de 2020 é a mínima.',.85*p(t,12,12.5));
+}});
+</script>
