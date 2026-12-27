@@ -3,7 +3,7 @@ Tags: statistics, analytics, privacy
 Requires at least: 5.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -49,6 +49,9 @@ Quem pode editar o site não é contado. Use uma janela anônima para testar.
 Desativar para a coleta e guarda tudo. Excluir apaga todas as estatísticas, de forma definitiva.
 
 == Changelog ==
+
+= 1.2.1 =
+* Página ao vivo: logo do Space Today.
 
 = 1.2.0 =
 * Página ao vivo: pessoas e visualizações em 5 minutos, 30 minutos, 1 hora, 4 horas e 24 horas.

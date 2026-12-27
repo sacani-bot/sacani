@@ -26,6 +26,7 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}
 .so{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .eixo{max-width:1200px;margin:auto;padding:0 24px 48px;overflow-x:clip}
 header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:18px 0;border-bottom:1px solid var(--linha)}
+h1{display:flex;align-items:center;gap:16px}h1 img{display:block;width:auto;height:46px}h1 span{border-left:1px solid var(--linha);padding:8px 0 8px 16px;font-weight:600}
 header h1{margin-right:auto}
 .estado{color:var(--tinta2);font-size:14px;display:flex;align-items:center;gap:8px}
 .estado i{width:9px;height:9px;border-radius:50%;background:var(--bom)}
@@ -69,7 +70,7 @@ li b{flex:none;font-variant-numeric:tabular-nums}
 footer{color:var(--tinta2);font-size:14px;margin-top:40px;max-width:70ch}
 .porta{min-height:100vh;display:grid;place-items:center;padding:24px}
 .porta form{width:100%;max-width:360px;display:grid;gap:14px}
-.porta h1{font-size:28px}.porta p{color:var(--tinta2)}
+.porta h1{font-size:22px;margin-bottom:6px}.porta h1 img{height:60px}.porta p{color:var(--tinta2)}
 .porta input{width:100%;min-height:50px;background:var(--cartao);border:1px solid #7c75b8;border-radius:10px;padding:0 14px;margin-top:6px}
 .porta button{min-height:50px;border:0;border-radius:10px;background:#fff;color:var(--fundo);font-weight:600}
 .porta .erro{color:var(--aviso)}
@@ -80,7 +81,7 @@ footer{color:var(--tinta2);font-size:14px;margin-top:40px;max-width:70ch}
 <?php if ( ! $dentro ) : ?>
 <main class="porta">
 <form method="post" action="<?php echo esc_url( STC_Vivo::url() ); ?>">
-	<h1>Space Today ao vivo</h1>
+	<h1><img src="<?php echo esc_url( plugins_url( 'assets/logo.png', __DIR__ ) ); ?>" alt="Space Today" width="480" height="174"><span>ao vivo</span></h1>
 	<p>Página privada. Entre com a senha que você escolheu.</p>
 	<?php if ( '' !== $aviso ) : ?>
 	<p class="erro" role="alert"><?php echo esc_html( $aviso ); ?></p>
@@ -92,7 +93,7 @@ footer{color:var(--tinta2);font-size:14px;margin-top:40px;max-width:70ch}
 <?php else : ?>
 <div class="eixo">
 <header>
-	<h1>Space Today ao vivo</h1>
+	<h1><img src="<?php echo esc_url( plugins_url( 'assets/logo.png', __DIR__ ) ); ?>" alt="Space Today" width="480" height="174"><span>ao vivo</span></h1>
 	<p class="estado" id="estado" role="status"><i></i><span>Carregando</span></p>
 	<form method="post" action="<?php echo esc_url( STC_Vivo::url() ); ?>"><button class="simples" name="sair" value="1">Sair</button></form>
 </header>

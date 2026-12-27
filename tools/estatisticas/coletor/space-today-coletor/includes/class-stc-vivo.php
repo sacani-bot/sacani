@@ -166,7 +166,7 @@ class STC_Vivo {
 			'X-Frame-Options'         => 'DENY',
 			'X-Content-Type-Options'  => 'nosniff',
 			'Referrer-Policy'         => 'same-origin',
-			'Content-Security-Policy' => "default-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; connect-src 'self'"
+			'Content-Security-Policy' => "default-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; connect-src 'self'; img-src 'self'"
 				. ( $nonce ? "; script-src 'nonce-$nonce'; style-src 'nonce-$nonce'" : '' ),
 		);
 	}

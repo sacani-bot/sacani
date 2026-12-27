@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Space Today Coletor
  * Description:       Mede a audiência do site sem cookies e sem gravar IP, e entrega só totais ao painel privado, por um endereço protegido por chave.
- * Version:           1.2.0
+ * Version:           1.2.1
  * Requires at least: 5.5
  * Requires PHP:      7.4
  * Author:            Space Today
@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'STC_VERSAO', '1.2.0' );
+define( 'STC_VERSAO', '1.2.1' );
 define( 'STC_VERSAO_BD', '1' );
 define( 'STC_ARQUIVO', __FILE__ );
 define( 'STC_ESPACO', 'spacetoday/v1' );
