@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "LANYUE",
+    "LANYUE 1",
+    "MÓDULO LUNAR",
+    "CHINA",
+    "LUA",
+    "CMSA",
+    "PROGRAMA LUNAR CHINÊS",
+    "LONGA MARCHA 10",
+    "CZ-10",
+    "MENGZHOU",
+    "POUSO LUNAR",
+    "EXPLORAÇÃO LUNAR",
+    "EXPLORAÇÃO ESPACIAL",
+    "ASTRONAUTAS CHINESES",
+    "CORRIDA ESPACIAL",
+    "CHANG’E 7",
+    "POLO SUL LUNAR",
+    "RIMAE BODE",
+    "ARTEMIS",
+    "NASA",
+    "STARSHIP HLS",
+    "BLUE MOON MARK 2",
+    "APOLLO 11",
+    "MOTOR YF-36",
+    "MOTOR YF-58",
+    "ÓRBITA LUNAR",
+    "FOGUETES",
+    "ASTRONÁUTICA",
+    "MISSÕES DE 2027",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🌕 Em 2027, um módulo chinês deve pousar na Lua com a cabine vazia e voltar a subir, pernas incluídas, antes que alguém embarque nele.",
+    "manchete": "🚨 CHINA ANUNCIA PARA 2027 O PRIMEIRO VOO DO MÓDULO LUNAR LANYUE, SEM TRIPULAÇÃO, COM POUSO E DECOLAGEM NA LUA 🚨",
+    "paragrafos": [
+      "🚀 O vídeo mostra o que a China anunciou para 2027: oito missões, entre elas a Lanyue 1, que levará um módulo sem tripulação para testar pouso e decolagem na superfície da Lua.",
+      "🛰️ O vídeo acompanha a viagem passo a passo, da freada em órbita lunar à separação do estágio de propulsão, que cai na Lua, e explica por que o Lanyue decola inteiro, diferente do módulo da Apollo.",
+      "🌕 O vídeo compara o Lanyue com os módulos da SpaceX e da Blue Origin, conta de onde vem o nome “abraçar a Lua” e parte da análise do divulgador Daniel Marín, do blog Eureka."
+    ],
+    "hashtags": [
+      "#Lanyue",
+      "#Lua",
+      "#China",
+      "#LongaMarcha10",
+      "#Mengzhou",
+      "#Artemis",
+      "#ExploraçãoEspacial",
+      "#Astronáutica",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Módulo lunar chinês Lanyue fará 'ensaio geral' na Lua em 2027",
+    "alternativos": [
+      "Módulo lunar Lanyue: China anuncia pouso sem tripulação para 2027",
+      "China quer pousar o módulo Lanyue na Lua em 2027 sem astronautas"
+    ],
+    "linha_fina": "Voo anunciado pela agência espacial tripulada da China vai testar pouso e decolagem na superfície antes da missão com astronautas, prometida para antes do fim de 2030.",
+    "meta_descricao": "Módulo lunar chinês Lanyue deve voar em 2027 sem tripulação para testar pouso e decolagem na Lua. Entenda a missão e o que ainda não foi divulgado.",
+    "slug": "modulo-lunar-chines-lanyue-1-lua-2027",
+    "palavra_chave": "módulo lunar chinês",
+    "secundarias": [
+      "Lanyue",
+      "Longa Marcha 10",
+      "Mengzhou",
+      "pouso tripulado"
+    ],
+    "contagem_palavras": 769,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um módulo lunar de quatro pernas, sem ninguém por perto, pousado numa planície cinzenta com pequenas crateras. A luz rasante do Sol alonga a sombra do veículo. O céu é negro e a Terra aparece pequena e azul ao fundo.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, acima da Lua, um módulo de pouso de quatro pernas se afasta de um estágio cilíndrico de propulsão recém-separado. Os dois estão sobre crateras em relevo nítido, sob céu negro. O estágio está apagado e o módulo tem quatro jatos tênues.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um módulo lunar completo, com as quatro pernas presas ao corpo, sobe da superfície cinzenta da Lua. Quatro motores acesos na base levantam poeira em trajetórias retas e rasantes. Nenhuma peça do veículo fica no solo e o céu é negro.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

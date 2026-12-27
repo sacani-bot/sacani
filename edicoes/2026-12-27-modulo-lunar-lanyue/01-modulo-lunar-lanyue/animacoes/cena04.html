@@ -1,0 +1,52 @@
+<!doctype html><meta charset=utf-8><title>Cena 04</title><body><script src="lib.js"></script><script>
+const DURATION=18;
+const E={x:330,y:560,r:150},M={x:1520,y:420,r:112},RO=176,D2=Math.PI/180;
+const A=[[330,410],[330,130],[1080,244],[1520,244]],B=[[436,454],[590,300],[1344,860],[1344,420]];
+const bz=(p,k)=>[0,1].map(i=>{const q=1-k;return q*q*q*p[0][i]+3*q*q*k*p[1][i]+3*q*k*k*p[2][i]+k*k*k*p[3][i]});
+const dir=(p,k)=>{const a=bz(p,Math.max(0,k-.004)),b=bz(p,Math.min(1,k+.004));return Math.atan2(b[1]-a[1],b[0]-a[0])};
+const WV=94*D2; // velocidade angular em órbita (tempo comprimido)
+function trail(c,p,k,col){c.save();c.lineCap='round';c.strokeStyle='rgba(200,215,240,.16)';c.lineWidth=3;c.setLineDash([4,14]);c.beginPath();for(let i=0;i<=80;i++)c.lineTo(...bz(p,i/80));c.stroke();c.setLineDash([]);
+ [[14,.18],[5,1]].forEach(([w,a])=>{c.globalAlpha=a;c.lineWidth=w;c.strokeStyle=col;c.beginPath();for(let i=0;i<=80;i++)c.lineTo(...bz(p,i/80*k));if(k>0)c.stroke()});c.restore()}
+function ship(c,kind,x,y,a,s,t,burn){if(kind)mengzhou(c,x,y,.21*s,{rot:a,thrust:burn,t});else{c.save();c.translate(x,y);c.rotate(a+Math.PI/2);lanyue(c,0,5*s,.13*s,{t,prop:1,legs:.2,pthrust:burn});c.restore()}}
+// voo completo: foguete -> nave -> órbita. t0 decolagem, t1 chegada
+function voo(c,t,p,t0,t1,col,kind,ang0){const s=seg(t,t0,t1);const k=s<.3?.17*Math.pow(s/.3,1.7):.17+.83*(1-Math.pow(1-(s-.3)/.7,1.45));
+ trail(c,p,t<t0?0:k,col);if(t<t0-.9)return;
+ const [x,y]=bz(p,k),a=dir(p,k),sw=seg(s,.3,.42);
+ if(t>=t1){const an=ang0+(t-t1)*WV,X=M.x+RO*Math.cos(an),Y=M.y+RO*Math.sin(an);c.save();c.strokeStyle=col;c.lineCap='round';for(let i=0;i<34;i++){const q=an-i*.05;if(q<ang0)break;c.globalAlpha=.9*(1-i/34);c.lineWidth=5;c.beginPath();c.arc(M.x,M.y,RO,q-.055,q);c.stroke()}c.restore();glow(c,X,Y,60,col,.4);ship(c,kind,X,Y,an+Math.PI/2,1,t,0);return}
+ if(sw<1){c.save();c.globalAlpha=(1-sw)*seg(t,t0-.9,t0-.4);cz10(c,x,y,.135,{rot:a+Math.PI/2,thrust:seg(t,t0-.25,t0+.1),t,crew:kind,boosters:s<.24});c.restore();
+  if(s>.24){const j=(s-.24)*(t1-t0),[bx,by]=bz(p,.1),ba=dir(p,.1)+Math.PI/2;[-1,1].forEach(q=>{c.save();c.globalAlpha=clamp(1-j*1.1);c.translate(bx+Math.cos(ba)*q*(10+j*46),by+Math.sin(ba)*q*(10+j*46)-30+j*26);c.rotate(ba+q*j*1.3);c.fillStyle='#DADEE6';c.fillRect(-4,-34,8,68);c.restore()})}}
+ if(sw>0){const f=Math.sin(Math.PI*seg(s,.3,.5));glow(c,x,y,120,'rgba(255,220,160,.9)',f);c.save();c.globalAlpha=sw;glow(c,x,y,60,col,.35);ship(c,kind,x,y,a,1.15,t,s>.42?0:.7);c.restore()}}
+function mapa(c,t){const o=ease(seg(t,2,3.7)),z=ease(seg(t,9.3,10.7));let s=lerp(1.75-.08*seg(t,0,2),1,o)+.05*Math.sin(Math.PI*seg(t,3.7,9.3)),fx=lerp(480,960,o),fy=lerp(490,540,o);
+ s=lerp(s,5.2,z);fx=lerp(fx,M.x,Math.min(1,z*1.6));fy=lerp(fy,M.y-60,Math.min(1,z*1.6));
+ c.save();c.translate(W/2,H/2);c.scale(s,s);c.translate(-fx,-fy);
+ glow(c,E.x,E.y,420,'rgba(60,130,230,.28)');earth(c,E.x,E.y,E.r,t*.5);
+ c.save();c.strokeStyle='rgba(200,215,240,.22)';c.lineWidth=2;c.setLineDash([3,10]);c.beginPath();c.arc(M.x,M.y,RO,0,TAU);c.stroke();c.restore();glow(c,M.x,M.y,260,'rgba(190,205,235,.25)');moon(c,M.x,M.y,M.r,t*.02);
+ voo(c,t,A,1.0,5.2,P.red,0,-90*D2);voo(c,t,B,4.7,8.6,P.gold,1,-180*D2);
+ const lb=1-seg(t,9.1,9.5);txt(c,'Terra',E.x,E.y+205,{size:34,align:'center',a:seg(t,3.3,3.8)*lb,w:600,col:'#D3DAE8'});txt(c,'Lua',M.x,M.y+245,{size:34,align:'center',a:seg(t,3.3,3.8)*lb,w:600,col:'#D3DAE8'});
+ const k1=easeOut(seg(t,3.5,4.2)),k2=easeOut(seg(t,6.5,7.2));
+ txt(c,'1º  Lanyue',690+30*(1-k1),338,{size:46,w:800,col:'#FF6469',a:k1*lb});txt(c,'sem ninguém a bordo',690+30*(1-k1),382,{size:32,w:500,a:k1*lb});
+ txt(c,'2º  Mengzhou-Y',690+30*(1-k2),692,{size:46,w:800,col:P.gold,a:k2*lb});txt(c,'com a tripulação',690+30*(1-k2),736,{size:32,w:500,a:k2*lb});
+ c.restore()}
+function jato(c,x,y,a,k){if(k<=0)return;c.save();c.translate(x,y);c.rotate(a);c.globalCompositeOperation='lighter';const g=c.createLinearGradient(0,0,90,0);g.addColorStop(0,`rgba(210,230,255,${.75*k})`);g.addColorStop(1,'rgba(160,200,255,0)');c.fillStyle=g;c.beginPath();c.moveTo(0,-3);c.lineTo(90,-22);c.lineTo(90,22);c.lineTo(0,3);c.fill();c.restore()}
+function perto(c,t){const T0=10,TD=14.6;const u=seg(t,T0,TD),gap=640*Math.pow(1-u,1.9),dk=t>=TD,zi=ease(seg(t,11.5,TD)),zo=ease(seg(t,15.1,17.2));
+ moon(c,960,2130,1360,-.03*(t-10)+.6);c.save();c.strokeStyle='rgba(225,232,248,.35)';c.lineWidth=3;c.shadowColor='#DDE6FF';c.shadowBlur=22;c.beginPath();c.arc(960,2130,1360,-2.4,-.7);c.stroke();c.restore();
+ const s=lerp(lerp(.88,1.05,zi),.94,zo),Y=420,X=890,sh=dk?3*Math.exp(-(t-TD)*5)*Math.sin((t-TD)*38):0;
+ c.save();c.translate(W/2,452);c.scale(s,s);c.rotate(.018*Math.sin(t*.45));c.translate(-lerp(960,930,zi),-Y+7*Math.sin(t*.9)+sh);
+ const ls=.76,ms=1.15,lx=X+412*ls+gap*.32,mx=X-144*ms-gap*.68;
+ glow(c,X,Y,620,'rgba(120,160,240,.16)');
+ lanyue(c,lx,Y,ls,{rot:-Math.PI/2,t,prop:1,legs:.2,panels:1});
+ mengzhou(c,mx,Y,ms,{t});
+ // pequenos jatos de freio da Mengzhou, para a frente
+ [11.6,12.7,13.7].forEach(b=>{const k=Math.sin(Math.PI*seg(t,b,b+.42));jato(c,mx+34*ms,Y-70*ms,-.55,k);jato(c,mx+34*ms,Y+70*ms,.55,k)});
+ if(!dk){c.save();c.globalAlpha=.75*seg(t,11,11.6)*(1-seg(t,TD-.35,TD));c.strokeStyle=P.gold;c.lineWidth=3;c.setLineDash([10,12]);c.lineDashOffset=-t*40;c.beginPath();c.moveTo(X-gap*.68,Y);c.lineTo(X+gap*.32,Y);c.stroke();c.restore()}
+ else{const q=t-TD;glow(c,X,Y,70+190*easeOut(clamp(q*2)),'rgba(255,215,130,.95)',Math.exp(-q*2.2)+.18);c.strokeStyle=P.gold;c.lineWidth=6*(1-seg(q,0,.9));if(q<.9){c.globalAlpha=1-q/.9;c.beginPath();c.arc(X,Y,40+150*easeOut(q/.9),0,TAU);c.stroke();c.globalAlpha=1}}
+ c.restore();
+ const n=fade(t,10.9,14.7,.5);txt(c,'Mengzhou-Y',420,820,{size:48,w:800,col:P.gold,a:n,align:'center'});txt(c,'com a tripulação',420,868,{size:34,w:500,a:n,align:'center'});
+ txt(c,'Lanyue',1440,820,{size:48,w:800,col:'#FF6469',a:n,align:'center'});txt(c,'à espera em órbita',1440,868,{size:34,w:500,a:n,align:'center'});
+ const f=easeOut(seg(t,14.9,15.6));txt(c,'Acoplamento em órbita lunar',960,880+24*(1-f),{size:64,w:800,a:f,align:'center'})}
+function selo(c,t){const k=easeOut(seg(t,3.2,3.9));c.save();c.globalAlpha=k;c.translate(0,-24*(1-k));c.fillStyle='rgba(8,13,30,.82)';c.strokeStyle='rgba(242,184,75,.8)';c.lineWidth=2;c.beginPath();c.roundRect(80,50,778,58,29);c.fill();c.stroke();c.fillStyle=P.gold;c.beginPath();c.arc(112,79,7,0,TAU);c.fill();txt(c,'Plano do pouso tripulado · antes do fim de 2030',134,90,{size:30,w:600,shadow:false});c.restore()}
+function draw(c,t){sky(c,t,{vx:t>10.4?7:3});const x=seg(t,10.1,10.7);
+ if(x<1)mapa(c,t);
+ if(x>0){c.save();c.globalAlpha=1;if(x<1){const o=cached('_l',W,H,()=>{}),g=o.getContext('2d');g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;sky(g,t,{vx:7});perto(g,t);c.globalAlpha=ease(x);c.drawImage(o,0,0)}else perto(c,t);c.restore()}
+ selo(c,t);lower(c,t,.9,6.3,'Dois foguetes, um encontro','A arquitetura do pouso tripulado chinês')}
+</script>

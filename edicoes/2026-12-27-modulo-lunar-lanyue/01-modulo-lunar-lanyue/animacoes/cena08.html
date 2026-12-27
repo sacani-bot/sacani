@@ -1,0 +1,44 @@
+<!doctype html><meta charset=utf-8><title>Cena 08</title><body><script src="lib.js"></script><script>
+const DURATION=19,T0=6,GY=760,S=1.1;
+const alt=t=>{const u=Math.max(0,t-T0-.25);return 78*u*u+4*u*u*u};
+const camAt=t=>{const f=u=>{const h=alt(u);return h*h/(h+70)};return t<10?f(t):f(10)*(1-ease(seg(t,10,11.3)))+0};
+function flakes(c,x,y,t){const u=t-T0-.2;if(u<0||u>5)return;const q=rng(77);c.save();for(let i=0;i<46;i++){const s=q()>.5?1:-1,vx=s*(60+q()*330),vy=-(40+q()*250),X=x+s*60*q()+vx*u,Y=y+vy*u+62*u*u,r=q()*9,z=3+q()*6;if(Y>GY+90*q())continue;c.save();c.translate(X,Y);c.rotate(u*(2+r));c.fillStyle=i%3?'#F2B84B':'#FFE7AE';c.fillRect(-z,-z*.4*Math.cos(u*7+r),2*z,Math.max(1,z*.8*Math.abs(Math.cos(u*7+r))));c.restore()}c.restore()}
+function panel(c,t,side){const L=side===0,h=alt(t),cam=camAt(t),fire=seg(t,T0,T0+.25);
+ const x0=L?lerp(-960,0,easeOut(seg(t,0,.9))):lerp(1920,960,easeOut(seg(t,0,.9)));
+ c.save();c.beginPath();c.rect(x0,0,960,H);c.clip();c.translate(x0,0);
+ const sy=(cam*.3)%H;c.fillStyle=P.bg;c.fillRect(0,0,960,H);[sy,sy-H].forEach(d=>{c.save();c.translate(0,d);sky(c,t,{seed:L?7:19,b:P.bg,n:260,vx:2});c.restore()});
+ earth(c,L?800:810,120+cam*.12,44,t);
+ const z=1+.1*ease(seg(t,.5,5.8))-.1*ease(seg(t,6.4,8.5))+.08*ease(seg(t,10.6,14.4)),sh=t>T0&&t<8?5*(1-seg(t,T0,8)):0;
+ c.translate(480+sh*Math.sin(t*71),GY+sh*Math.cos(t*83));c.scale(z,z);c.translate(-480,-GY+cam);
+ c.save();c.translate(-480,0);ground(c,570,L?0:260,L?3:9);c.restore();
+ // sombra no solo, some com a altura
+ const near=1-seg(h,0,420);
+ c.fillStyle=`rgba(20,22,30,${L?.42:.42*near})`;c.beginPath();c.ellipse(500,GY+6,L?225:250,17,0,0,TAU);c.fill();
+ if(!L&&h>0){c.save();c.globalAlpha=seg(h,0,60);const g=c.createRadialGradient(0,0,0,0,0,190);g.addColorStop(0,'rgba(228,231,238,.55)');g.addColorStop(1,'rgba(228,231,238,0)');c.save();c.translate(480,GY-6);c.scale(1.5,.2);c.fillStyle=g;c.fillRect(-190,-190,380,380);c.restore();
+  [[-212,-6],[212,-6],[-92,-12],[92,-12]].forEach(([a,b])=>{const X=480+a*S,Y=GY+b*S,r=Math.abs(a)>100?34:26;c.fillStyle='rgba(30,32,40,.88)';c.beginPath();c.ellipse(X,Y,r,r*.32,0,0,TAU);c.fill();c.strokeStyle='rgba(240,243,248,.85)';c.lineWidth=3;c.beginPath();c.ellipse(X,Y+2,r+2,r*.34,0,.1,3.04);c.stroke()});c.restore()}
+ if(L){apolloLM(c,480,GY,S,{asc:h/S,thrust:fire*clamp((h/S+34)/210,0,1),t});if(near>0&&fire)glow(c,480,GY-165*S,200,'rgba(255,170,80,.8)',.7*fire*near);flakes(c,480,GY-160*S,t);dust(c,480,GY,.4*fire*near,t,480)}
+ else{dust(c,480,GY,fire*near,t,620);lanyue(c,480,GY-h,S,{t,thrust:fire*clamp((h/S+78)/190,0,1)});if(near>0&&fire)glow(c,480,GY-20,330,'rgba(255,160,70,.7)',.7*fire*near)}
+ if(L)callout(c,seg(t,11.5,12.2),480,GY-164*S,540,455,'A base ficou','metade de baixo, no solo');
+ else callout(c,seg(t,12.1,12.8),480-212*S,GY-10,330,430,'Só as marcas das patas','o módulo foi embora inteiro');
+ c.restore();
+ // rótulos
+ const a=seg(t,.8,1.4);c.save();c.beginPath();c.rect(x0,0,960,H);c.clip();txt(c,L?'Apollo':'Lanyue',x0+80,128,{size:60,w:800,a});txt(c,L?'1969':'China',x0+80,178,{size:36,w:600,col:P.gold,a});
+ const k=fade(t,L?7.3:7.7,10.2,.5);if(k>0)txt(c,L?'Sobe só a parte de cima':'Sobe tudo, com as pernas',x0+480,930+20*(1-k),{size:46,w:800,align:'center',a:k});c.restore()}
+function count(c,t){if(t<3||t>6.6)return;const i=Math.min(3,Math.floor(t-3)),u=t-3-i,x=960,y=330;c.save();if(i<3){const k=back(clamp(u/.3)),a=1-seg(u,.82,1);c.globalAlpha=a;c.fillStyle='rgba(5,8,20,.85)';c.beginPath();c.arc(x,y,82,0,TAU);c.fill();c.lineWidth=9;c.strokeStyle='rgba(255,255,255,.18)';c.stroke();c.strokeStyle=P.gold;c.beginPath();c.arc(x,y,82,-Math.PI/2,-Math.PI/2+TAU*(1-u));c.stroke();c.translate(x,y);c.scale(k,k);txt(c,String(3-i),0,42,{size:116,w:900,align:'center'})}
+ else{c.globalAlpha=1-seg(u,0,.6);c.strokeStyle=P.gold;c.lineWidth=8*(1-u);c.beginPath();c.arc(x,y,82+u*260,0,TAU);c.stroke()}c.restore()}
+function finale(c,t){const k=ease(seg(t,14.3,15.1));if(k<=0)return;const X=W*(1-k);c.save();c.beginPath();c.rect(X,0,W,H);c.clip();sky(c,t,{seed:31,vy:46,vx:-6,b:P.bg});
+ const u=t-14.3;moon(c,900,2010+u*26,1050,.05*u);
+ const cut=ease(seg(t,16.2,16.6)),s=1.42+.05*ease(seg(t,15,19)),y=800-u*9+12*Math.sin(t*1.3);
+ // sem os dois motores internos: os de fora aumentam
+ const two=t>=16.4;glow(c,560,y-60,520,'rgba(255,150,70,.35)',.6);lanyue(c,560,y,s,{t,rot:.018*Math.sin(t*1.1),thrust:two?lerp(.6,1,easeOut(seg(t,16.4,17))):lerp(.8,.6,cut),engines:two?2:4});
+ c.save();c.translate(1130,0);const e=back(seg(t,15.1,15.7));
+ txt(c,'Em princípio,',0,300,{size:44,w:600,col:'#D3DAE8',a:seg(t,15.1,15.6)});
+ c.save();c.translate(0,440);c.scale(e,e);txt(c,'2 dos 4',0,0,{size:140,w:900,col:P.gold});c.restore();
+ txt(c,'motores bastam',0,520,{size:68,w:800,a:seg(t,15.5,16)});
+ for(let i=0;i<4;i++){const on=two?(i===0||i===3):true,a=seg(t,15.5+i*.12,15.9+i*.12),x=44+i*116;c.save();c.globalAlpha=a;if(on)glow(c,x,630,85,'rgba(255,150,60,.8)',a*(.8+.15*Math.sin(t*30+i)));c.beginPath();c.arc(x,630,38,0,TAU);c.fillStyle=on?'#FFB35A':'#1A2030';c.fill();c.lineWidth=5;c.strokeStyle=on?'#FFE7C2':'#5B6478';c.stroke();c.restore()}
+ txt(c,'segundo Daniel Marín',0,740,{size:36,w:500,col:'#C9D2E3',a:seg(t,16,16.6)});c.restore();c.restore();
+ if(k<1){c.fillStyle=P.gold;c.fillRect(X-3,0,6,H)}}
+function draw(c,t){c.fillStyle=P.bg;c.fillRect(0,0,W,H);
+ if(t<15.2){panel(c,t,0);panel(c,t,1);c.fillStyle=P.gold;const d=H*easeOut(seg(t,.5,1.2));c.fillRect(957,H/2-d/2,6,d);count(c,t);lower(c,t,.9,5.9,'Um deixa metade. O outro sobe inteiro','Apollo (1969) × Lanyue')}
+ finale(c,t)}
+</script>

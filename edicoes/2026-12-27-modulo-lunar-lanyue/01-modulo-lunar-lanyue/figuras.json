@@ -1,0 +1,192 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1",
+    "pagina": 1,
+    "legenda_original": "Prueba de propulsión del Lanyue en 2025 (CMSA).",
+    "legenda_pt": "Os motores do protótipo do Lanyue acesos durante um teste de propulsão realizado em 2025. O módulo aparece suspenso por uma estrutura de cabos, com os jatos saindo entre as pernas de pouso. A foto foi divulgada pela agência espacial tripulada da China, a CMSA.",
+    "alt": "Módulo lunar branco e prateado, suspenso por cabos vermelhos contra um fundo preto, com jatos amarelados saindo dos motores entre as pernas.",
+    "credito": "Crédito: CMSA (2025), via Eureka/Daniel Marín · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Infográfico 1",
+    "pagina": 1,
+    "legenda_original": "Partes del módulo Lanyue según diseño de 2022.",
+    "legenda_pt": "As partes do Lanyue no projeto de 2022. À esquerda: janela (1), dois painéis solares circulares (2), tanques de ar (3), escotilha de acesso à superfície (4), propulsores de manobra (5) e jipe dobrado (6). À direita: acoplamento andrógino (7), tanques de propelentes (8), quatro motores YF-36 (9), estágio de inserção orbital (10) e motor YF-58 (11).",
+    "alt": "Infográfico com duas fotos de uma maquete do módulo Lanyue, marcadas por números de 1 a 11 ligados a uma lista de componentes em espanhol.",
+    "credito": "Crédito: Eureka/Daniel Marín (2026) · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Foto 2",
+    "pagina": 1,
+    "legenda_original": "El prototipo del Lanyue durante las pruebas de 2025 (CMSA).",
+    "legenda_pt": "O protótipo do Lanyue pendurado na torre de testes, em 2025, diante de um céu com nuvens iluminadas pelo Sol. Ficam à vista as quatro pernas abertas, com sapatas nas pontas, a escada e o corpo do módulo que serviu aos ensaios de pouso feitos na Terra.",
+    "alt": "Protótipo de módulo lunar com quatro pernas, suspenso por cabos sob uma armação metálica vermelha, com nuvens alaranjadas ao fundo.",
+    "credito": "Crédito: CMSA (2025), via Eureka/Daniel Marín · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Recreación del módulo lunar Lanyue con el rover no presurizado Tansuo (CMSA).",
+    "legenda_pt": "Concepção artística da missão tripulada chinesa na superfície: o Lanyue com os painéis solares abertos, dois astronautas ao lado da bandeira da China e o Tansuo, o jipe lunar não pressurizado que deve ajudar a dupla a explorar os arredores do local de pouso.",
+    "alt": "Ilustração da superfície cinzenta da Lua com um módulo de pouso à esquerda, dois astronautas junto a uma bandeira chinesa e um jipe branco à direita.",
+    "credito": "Crédito: CMSA (2024), via Eureka/Daniel Marín · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Infográfico 2",
+    "pagina": 1,
+    "legenda_original": "Posible calendario de vuelos del programa espacial tripulado chino (Eureka).",
+    "legenda_pt": "Calendário possível dos voos chineses, montado por Daniel Marín; missões e datas a partir de 2028 são estimativas. Em 2027 aparecem o voo de verificação do CZ-10A, a Mengzhou-1, rumo à estação Tiangong, e o Lanyue-1, no CZ-10 Y1. Depois vêm um ensaio de pouso sem tripulação, com dois foguetes, e o primeiro pouso tripulado.",
+    "alt": "Linha do tempo com dez foguetes brancos divididos entre 2026, 2027 e o período de 2028 a 2030, com o nome da carga acima e do lançador abaixo.",
+    "credito": "Crédito: Eureka/Daniel Marín (2026) · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Infográfico 3",
+    "pagina": 1,
+    "legenda_original": "Versiones del CZ-10 (Eureka).",
+    "legenda_pt": "A família Longa Marcha 10 em escala, sempre com corpo central de 5 metros de diâmetro. As duas versões lunares, para a Mengzhou-Y (92,5 metros) e para o Lanyue (88,8 metros), usam 21 motores YF-100K na decolagem e enviam ao menos 27 toneladas rumo à Lua. As versões A, B e C atendem à órbita baixa.",
+    "alt": "Cinco foguetes desenhados lado a lado sobre uma escala de altura em metros, com motores e capacidade de carga indicados em cada um.",
+    "credito": "Crédito: Eureka/Daniel Marín (2026) · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Infográfico 4",
+    "pagina": 1,
+    "legenda_original": "Arriba, el LM del Apolo en la Luna y el prototipo del Lanyue en Huailai. Abajo, los dos vehículos completos a una escala aproximada. Ojo al tamaño del módulo de propulsión del Lanyue (NASA/CMSA/Eureka).",
+    "legenda_pt": "No alto, o módulo lunar do programa Apollo na Lua e o protótipo do Lanyue em Huailai, na China. Embaixo, os dois veículos completos em escala aproximada, com uma barra de 5 metros como referência. Chama a atenção o tamanho do módulo de propulsão, o cilindro preso sob o Lanyue.",
+    "alt": "Montagem com quatro imagens: duas fotos de módulos lunares pousados, em cima, e os dois veículos recortados sobre fundo branco, com escala de 5 metros, embaixo.",
+    "credito": "Crédito: NASA/CMSA/Eureka, montagem de Daniel Marín (2026) · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Infográfico 5",
+    "pagina": 1,
+    "legenda_original": "Comparativa entre el Lanyue el los módulos lunares de EE. UU.",
+    "legenda_pt": "Os módulos lunares da China e dos Estados Unidos na mesma escala. O Lanyue tem cerca de 6 metros de altura pousado e cerca de 10 metros com o estágio de descida; o Blue Moon Mark 2, da Blue Origin, chega a 16 metros, e a Starship HLS, da SpaceX, a 52 metros. Os bonecos de astronautas dão a proporção.",
+    "alt": "Comparação de altura sobre a superfície lunar: um módulo pequeno à esquerda, um médio no centro e um foguete prateado muito mais alto à direita.",
+    "credito": "Crédito: Eureka/Daniel Marín (2026) · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Infográfico 6",
+    "pagina": 1,
+    "legenda_original": "Laboratorio móvil chino que se acoplará al Lanyue a partir de 2030.",
+    "legenda_pt": "A proposta da CMSA de uma base sobre rodas: dois laboratórios móveis pressurizados, com painéis solares que se abrem em leque, conectados a um Lanyue para prolongar as estadias na Lua. Segundo o infográfico, a variante derivada do módulo ficaria na superfície e, sem o propelente da subida, levaria mais víveres e ferramentas.",
+    "alt": "Infográfico com um módulo lunar ligado por cilindros a dois veículos com rodas e painéis em leque; embaixo, dois quadros com texto em espanhol.",
+    "credito": "Crédito: Eureka/Daniel Marín (2026) · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Infográfico 7",
+    "pagina": 1,
+    "legenda_original": "En 2027 China lanzará la Chang’e 7 al polo sur lunar y el Lanyue 1.",
+    "legenda_pt": "As duas missões que a China pretende mandar à Lua em 2027, em escala, ao lado de uma pessoa de 1,8 metro: a Chang’e 7, que levará um jipe e um saltador ao polo sul para procurar gelo em crateras de sombra permanente, e o Lanyue 1, que deve pousar e decolar sem tripulação. Ambas têm cerca de 6 metros de altura.",
+    "alt": "Duas naves sobre solo lunar com escala de altura em metros: uma sonda com painel vertical à esquerda e um módulo de painéis circulares à direita, com uma silhueta humana entre elas.",
+    "credito": "Crédito: Eureka/Daniel Marín (2026) · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Infográfico 8",
+    "pagina": 1,
+    "legenda_original": "Plan lunar tripulado de China.",
+    "legenda_pt": "O roteiro do pouso tripulado chinês. Um CZ-10 lança o Lanyue vazio e outro leva a Mengzhou com três pessoas; as naves se acoplam em órbita lunar baixa. Duas pessoas descem e uma fica em órbita. Depois da estadia, o módulo decola, acopla-se de novo à Mengzhou, e a cápsula volta à Terra de paraquedas.",
+    "alt": "Diagrama com setas entre a Terra, embaixo, e a Lua, no alto, mostrando dois foguetes, o encontro das naves em órbita lunar, o pouso, a decolagem e a volta de paraquedas.",
+    "credito": "Crédito: Eureka/Daniel Marín (2026) · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Foto 3",
+    "pagina": 1,
+    "legenda_original": "AS11-40-5927 (20 July 1969) --- Astronaut Edwin E. Aldrin Jr., lunar module pilot, prepares to deploy the Early Apollo Scientific Experiments Package (EASEP) during the Apollo 11 lunar surface extravehicular activity (EVA). Astronaut Neil A. Armstrong, commander, took this picture with a 70mm lunar surface camera.",
+    "legenda_pt": "O módulo lunar Eagle, da Apollo 11, na superfície da Lua em 20 de julho de 1969. Buzz Aldrin retira os experimentos científicos guardados no estágio de descida, a metade inferior dourada do veículo, que ficou na Lua quando a metade de cima decolou. A foto é de Neil Armstrong.",
+    "alt": "Astronauta de costas diante de um módulo lunar com pernas douradas e corpo prateado, sobre solo cinzento e sob céu preto.",
+    "credito": "Crédito: NASA (1969), foto AS11-40-5927 · domínio público"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Foto 4",
+    "pagina": 1,
+    "legenda_original": "AS11-44-6642 (21 July 1969) --- The Apollo 11 Lunar Module ascent stage, with astronauts Neil A. Armstrong and Edwin E. Aldrin Jr. aboard, is photographed from the Command and Service Modules (CSM) during rendezvous in lunar orbit.",
+    "legenda_pt": "O estágio de subida da Apollo 11 volta ao encontro do módulo de comando em 21 de julho de 1969, com Neil Armstrong e Buzz Aldrin a bordo e a Terra acima do horizonte lunar. Só a parte superior do veículo subiu; o Lanyue foi projetado para decolar inteiro, com as pernas.",
+    "alt": "Estágio superior de um módulo lunar, sem pernas, flutuando sobre a superfície cinzenta da Lua, com a Terra parcialmente iluminada acima do horizonte.",
+    "credito": "Crédito: NASA (1969), foto AS11-44-6642 · domínio público"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Foto 5",
+    "pagina": 1,
+    "legenda_original": "AS12-51-7507 (19 Nov. 1969) --- The Apollo 12 Lunar Module (LM), in a lunar landing configuration, is photographed in lunar orbit from the Command and Service Modules (CSM). […] The largest crater in the foreground is Ptolemaeus; and the second largest is Herschel.",
+    "legenda_pt": "O módulo lunar da Apollo 12 em órbita da Lua, já com as pernas abertas para o pouso, em 19 de novembro de 1969. Charles Conrad e Alan Bean estavam a bordo; Richard Gordon permaneceu no módulo de comando, de onde a foto foi feita. É o mesmo tipo de separação que a dupla chinesa terá de realizar.",
+    "alt": "Pequeno módulo lunar com as pernas abertas contra o céu preto, acima do horizonte curvo e cheio de crateras da Lua.",
+    "credito": "Crédito: NASA (1969), foto AS12-51-7507 · domínio público"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Foto 6",
+    "pagina": 1,
+    "legenda_original": "AS11-37-5445 (20 July 1969) --- The Apollo 11 Command and Service Modules (CSM) are photographed from the Lunar Module (LM) in lunar orbit during the Apollo 11 lunar landing mission. The lunar surface below is in the north central Sea of Fertility.",
+    "legenda_pt": "O módulo de comando e serviço da Apollo 11 visto do módulo lunar, sobre o Mar da Fecundidade, em 20 de julho de 1969. Era essa nave que freava o conjunto para entrar em órbita da Lua; o Lanyue terá de fazer a manobra sozinho, com o motor do próprio módulo de propulsão.",
+    "alt": "Nave cônica e metálica vista de frente, com a superfície lunar clara e salpicada de crateras ao fundo e a borda escura de uma janela à direita.",
+    "credito": "Crédito: NASA (1969), foto AS11-37-5445 · domínio público"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Infográfico Space Today 1",
+    "pagina": 1,
+    "legenda_original": "O caminho do Lanyue 1, do lançamento no CZ-10 à decolagem da Lua. O motor YF-58 freia a nave, que passa de cerca de 26 para cerca de 20 toneladas em órbita lunar, e inicia a descida; o módulo de propulsão então se separa e se choca com a Lua. Quatro motores YF-36 fazem o pouso e a decolagem do módulo inteiro. Desenho esquemático, sem escala.",
+    "legenda_pt": "O caminho do Lanyue 1, do lançamento no CZ-10 à decolagem da Lua. O motor YF-58 freia a nave, que passa de cerca de 26 para cerca de 20 toneladas em órbita lunar, e inicia a descida; o módulo de propulsão então se separa e se choca com a Lua. Quatro motores YF-36 fazem o pouso e a decolagem do módulo inteiro. Desenho esquemático, sem escala.",
+    "alt": "Esquema com a Terra à esquerda, a superfície da Lua à direita, sete posições numeradas da nave no trajeto e, embaixo, oito cartões de texto.",
+    "credito": "Crédito: Space Today (2026), com dados de Daniel Marín/Eureka e da CMSA · infográfico original"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Infográfico Space Today 2",
+    "pagina": 1,
+    "legenda_original": "O que cada módulo deixa na superfície quando decola. No Apollo, o estágio de descida ficava na Lua e só o de subida voltava com a tripulação. No Lanyue, os mesmos quatro motores que pousam levam o módulo inteiro de volta, pernas incluídas; o módulo de propulsão já terá caído na Lua antes do pouso. Desenho esquemático, sem escala.",
+    "legenda_pt": "O que cada módulo deixa na superfície quando decola. No Apollo, o estágio de descida ficava na Lua e só o de subida voltava com a tripulação. No Lanyue, os mesmos quatro motores que pousam levam o módulo inteiro de volta, pernas incluídas; o módulo de propulsão já terá caído na Lua antes do pouso. Desenho esquemático, sem escala.",
+    "alt": "Dois desenhos lado a lado: à esquerda, o módulo do Apollo com a parte de cima subindo e a de baixo no solo; à direita, o Lanyue inteiro acima do solo, com as pernas.",
+    "credito": "Crédito: Space Today (2026), com dados de Daniel Marín/Eureka e da CMSA · infográfico original"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Infográfico Space Today 3",
+    "pagina": 1,
+    "legenda_original": "O calendário da nova corrida à Lua. Em vermelho, o que a CMSA anunciou: o Lanyue 1 em 2027 e a meta de pousar astronautas antes do fim de 2030. Em dourado tracejado, a sequência de voos estimada por Daniel Marín, sem datas oficiais. Em cinza, os prazos do programa Artemis, que dependem de testes sem tripulação no fim de 2027 ou início de 2028.",
+    "legenda_pt": "O calendário da nova corrida à Lua. Em vermelho, o que a CMSA anunciou: o Lanyue 1 em 2027 e a meta de pousar astronautas antes do fim de 2030. Em dourado tracejado, a sequência de voos estimada por Daniel Marín, sem datas oficiais. Em cinza, os prazos do programa Artemis, que dependem de testes sem tripulação no fim de 2027 ou início de 2028.",
+    "alt": "Linha do tempo de 2027 a 2030 com cartões vermelhos cheios, cartões dourados tracejados e cartões cinza tracejados, além de uma legenda de cores no alto.",
+    "credito": "Crédito: Space Today (2026), com dados de Daniel Marín/Eureka e da CMSA · infográfico original"
+  },
+  {
+    "id": "fig20",
+    "arquivo": "imagens/fig20.png",
+    "rotulo_original": "Infográfico Space Today 4",
+    "pagina": 1,
+    "legenda_original": "O Lanyue em números: cerca de 26 toneladas enviadas rumo à Lua, cerca de 20 em órbita lunar, um motor YF-58 de cerca de 8 toneladas de empuxo e quatro YF-36 de 7,5 quilonewtons cada. Em princípio, dois dos quatro bastam para voltar à órbita, com a ajuda dos propulsores de manobra. Nas missões tripuladas, dois astronautas descem à superfície.",
+    "legenda_pt": "O Lanyue em números: cerca de 26 toneladas enviadas rumo à Lua, cerca de 20 em órbita lunar, um motor YF-58 de cerca de 8 toneladas de empuxo e quatro YF-36 de 7,5 quilonewtons cada. Em princípio, dois dos quatro bastam para voltar à órbita, com a ajuda dos propulsores de manobra. Nas missões tripuladas, dois astronautas descem à superfície.",
+    "alt": "Desenho do módulo Lanyue sobre o módulo de propulsão, no centro, com três cartões de números grandes de cada lado.",
+    "credito": "Crédito: Space Today (2026), com dados de Daniel Marín/Eureka e da CMSA · infográfico original"
+  }
+]

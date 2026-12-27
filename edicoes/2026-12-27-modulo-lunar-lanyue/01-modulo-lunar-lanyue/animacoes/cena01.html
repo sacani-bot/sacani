@@ -1,0 +1,52 @@
+<!doctype html><meta charset=utf-8><title>Cena 01</title><body><script src="lib.js"></script><script>
+const DURATION=18,TD=13;
+// tomada única: [t, escala, x da janela, y da janela, rotação]
+const K=[[0,.34,1500,190,.42],[3.9,.74,1080,330,.14],[6.2,8.4,960,455,0],[8.7,9.1,960,470,0],[10.5,.8,960,250,0],[TD,1,960,512,0],[18,.9,960,538,0]];
+function cam(t){let i=0;while(i<K.length-2&&t>=K[i+1][0])i++;const a=K[i],b=K[i+1],k0=seg(t,a[0],b[0]),k=i==0?easeOut(k0)*.5+k0*.5:i==4?1-Math.pow(1-k0,2):ease(k0);return{s:Math.exp(lerp(Math.log(a[1]),Math.log(b[1]),k)),x:lerp(a[2],b[2],k),y:lerp(a[3],b[3],k),r:lerp(a[4],b[4],k)}}
+const win=(c,k)=>{c.beginPath();c.moveTo(k*22,-338);c.lineTo(k*60,-338);c.lineTo(k*74,-308);c.lineTo(k*26,-308);c.closePath()};
+function cabin(c,t,m){ // m: 0..1 detalhe do close
+ [-1,1].forEach(k=>{c.save();win(c,k);c.clip();const g=c.createLinearGradient(0,-338,0,-308);g.addColorStop(0,'#070B18');g.addColorStop(1,'#1A2946');c.fillStyle=g;c.fillRect(-80,-340,160,34);
+  c.fillStyle='#111B30';c.fillRect(k*46-22,-333,44,13);c.strokeStyle='#33476E';c.lineWidth=.5;c.strokeRect(k*46-22,-333,44,13);
+  // telas
+  [-13,4].forEach((dx,j)=>{const X=k*46+dx-4;c.fillStyle=j?'#0D3A4E':'#123A2C';c.fillRect(X,-331,14,8.5);c.strokeStyle=j?'#6FD6FF':'#7DF0B0';c.lineWidth=.45;c.beginPath();for(let i=0;i<=14;i++)c.lineTo(X+i,-326.8+Math.sin(i*.9+t*(j?3:2)+k)*2.2*Math.sin(i*.35+t));c.stroke()});
+  // luzes de painel
+  const q=rng(k+40);for(let r=0;r<2;r++)for(let i=0;i<13;i++){const ph=q()*6,sp=1.5+q()*4,on=Math.sin(t*sp+ph)>-.1,col=['#FF5A4E','#F2B84B','#6BE38F','#6FC8FF'][(q()*4)|0],X=k*46-20+i*3.4,Y=-318+r*2.8;c.globalAlpha=on?1:.18;c.fillStyle=col;c.fillRect(X,Y,1.7,1.1);if(on&&m>.2)glow(c,X+.8,Y+.5,3.6,col,.35)}
+  c.globalAlpha=1;
+  // cinto de retenção solto, sem ninguém
+  const X=k*47,w=Math.sin(t*1.7+k)*.9;c.strokeStyle='#C7CEDC';c.lineWidth=1.3;c.beginPath();c.moveTo(X-9,-340);c.quadraticCurveTo(X-8,-326,X+w,-319);c.quadraticCurveTo(X+8,-326,X+9,-340);c.moveTo(X+w,-319);c.lineTo(X+w*1.8,-310);c.stroke();c.fillStyle='#E5383B';c.beginPath();c.roundRect(X+w-2.2,-320.6,4.4,3.6,.8);c.fill();
+  // reflexo do solo subindo no vidro
+  const R=lerp(-303,-311,seg(t,5,9.5));c.fillStyle='rgba(190,198,212,.22)';c.beginPath();c.ellipse(k*46,R+20,70,20,0,0,TAU);c.fill();
+  c.fillStyle='rgba(170,215,255,.13)';c.beginPath();const sx=lerp(-22,14,seg(t,5,10));c.moveTo(k*46+sx,-340);c.lineTo(k*46+sx+9,-340);c.lineTo(k*46+sx-3,-306);c.lineTo(k*46+sx-12,-306);c.fill();c.restore();
+  win(c,k);c.strokeStyle='#777E8C';c.lineWidth=1.8;c.stroke();c.strokeStyle='rgba(255,255,255,.7)';c.lineWidth=.4;c.stroke()});
+ if(m>0){c.save();c.globalAlpha=m;c.strokeStyle='rgba(70,78,96,.45)';c.lineWidth=.5;c.beginPath();c.moveTo(0,-344);c.lineTo(0,-286);c.moveTo(-88,-326);c.lineTo(-76,-326);c.moveTo(76,-326);c.lineTo(88,-326);c.moveTo(-102,-292);c.lineTo(-40,-292);c.moveTo(40,-292);c.lineTo(52,-292);c.stroke();
+  c.fillStyle='rgba(80,88,106,.65)';for(let i=-16;i<=16;i++){c.beginPath();c.arc(i*6.2,-303.2,.65,0,TAU);c.fill()}[-1,1].forEach(k=>{for(let i=0;i<8;i++){c.beginPath();c.arc(k*(17-i*.1),-339+i*4.4,.55,0,TAU);c.fill()}});
+  const g=c.createLinearGradient(-110,0,110,0);g.addColorStop(0,'rgba(5,10,30,.62)');g.addColorStop(.4,'rgba(5,10,30,.12)');g.addColorStop(1,'rgba(5,10,30,.72)');c.fillStyle=g;c.beginPath();c.moveTo(-100,-172);c.lineTo(100,-172);c.lineTo(106,-300);c.lineTo(74,-344);c.lineTo(-74,-344);c.lineTo(-106,-300);c.fill();c.restore();[-1,1].forEach(k=>glow(c,k*47,-318,40,'rgba(90,170,255,.5)',.22*m))}
+}
+function streaks(c,x,y,t){ // grãos rasantes em linha reta/balística, sem ar
+ const q=rng(77);c.save();c.lineCap='round';for(let i=0;i<230;i++){const t0=10.9+q()*2.1,l=.7+q()*.9,s=q()>.5?1:-1,v=500+q()*1100,vy=30+q()*190,pz=q()*90-15,a=(t-t0)/l,w=1+q()*2.4;if(a<=0||a>=1)continue;const u=t-t0,g=2*vy/l,p=u=>[x+s*(60+v*u),y+pz-vy*u+g*u*u/2],A=p(u),B=p(Math.max(0,u-.035));c.globalAlpha=(1-a)*.75*seg(t0,10.9,12);c.strokeStyle='#E9ECF2';c.lineWidth=w;c.beginPath();c.moveTo(...B);c.lineTo(...A);c.stroke()}c.restore()}
+function draw(c,t){
+ const v=cam(t),shake=Math.max(0,1-Math.abs(t-TD-.12)/.35)*(t>TD?1:.2),low=seg(t,11,TD)*(t<TD?1:0);c.save();c.translate(Math.sin(t*83)*(3*low+7*shake),Math.cos(t*71)*(2*low+7*shake));
+ const bfade=ease(seg(t,6.6,7.6)); // troca de fundo escondida atrás do casco
+ sky(c,t,{vx:t<7?10:2,seed:9});
+ if(bfade<1){const z=1+.9*easeIn(seg(t,3.6,6.2));c.save();c.translate(960,430);c.scale(z,z);c.translate(-960,-430);earth(c,430+t*16,300-t*7,165,t*.4);const r=1500+t*28;moon(c,820-t*16,2130-t*18+(r-1500)*.75,r,-.5-t*.022);c.restore()}
+ let feet=v.y+323*v.s;
+ if(bfade>0){c.save();c.globalAlpha=bfade;sky(c,t,{vx:1,seed:15});c.restore();if(bfade>=1){
+  const pd=ease(seg(t,8.7,TD)),y0=lerp(870,640,pd)+ease(seg(t,TD,18))*8,x=960;earth(c,430,lerp(330,205,pd),62,t*.2);ground(c,y0,t*3+90*seg(t,8.7,TD));
+  const gy=t<TD?lerp(1010,835,pd):feet,h=clamp((gy-feet)/480),k=1-h,on=t<TD?1:1-seg(t,TD,TD+.12);
+  c.save();c.globalAlpha=.25+.45*k;c.fillStyle='#14161D';c.beginPath();c.ellipse(x+(60+260*h),gy+8,(230+80*h)*v.s,24*v.s,0,0,TAU);c.fill();c.restore();
+  if(on>0){c.save();c.translate(x,gy);c.scale(1,.2);glow(c,0,0,560,'rgba(255,190,110,.75)',on*k*.8);c.restore()}
+  const dk=ease(seg(t,10.9,12.4))*(1-ease(seg(t,TD,TD+1.3)));dust(c,x,gy+2,dk*1.15,Math.min(t,TD+1.3),900);streaks(c,x,gy,t);
+ }}
+ const thr=t<TD?(t<10?.55:lerp(.8,.5,seg(t,10.5,TD))):.5*(1-seg(t,TD,TD+.18)),m=ease(seg(v.s,1.8,5));
+ const sq=t>TD?9*Math.sin(seg(t,TD,TD+.55)*Math.PI)*Math.exp(-(t-TD)*2):0,d=323*v.s,lx=v.x-Math.sin(v.r)*d,ly=v.y+Math.cos(v.r)*d+sq*.5;
+ lanyue(c,lx,ly,v.s,{t,thrust:thr,rot:v.r});
+ c.save();c.translate(lx,ly);c.rotate(v.r);c.scale(v.s,v.s);cabin(c,t,m);
+ if(m<.5&&Math.sin(t*4.2)>.55){glow(c,0,-414,26,'#FF5A4E',.9)}c.restore();
+ if(t>TD-1.6&&t<TD+2){const dk=ease(seg(t,11.4,12.5))*(1-ease(seg(t,TD,TD+1.1)));dust(c,960,feet+34,dk*.7,t+.37,760)}
+ c.restore();
+ // textos
+ const ta=fade(t,.7,3.9,.5);txt(c,'Animação ilustrativa',1810,800,{size:28,w:500,align:'right',a:ta,col:'#D3DAE8'});
+ const f=fade(t,6.3,8.95,.35);if(f>0){const e=back(seg(t,6.3,6.85));c.save();c.globalAlpha=f;c.translate(960,770+40*(1-e));c.fillStyle='rgba(5,8,20,.9)';c.beginPath();c.roundRect(-390,-68,780,136,16);c.fill();c.strokeStyle=P.gold;c.lineWidth=3;c.stroke();c.fillStyle=P.red;c.globalAlpha=f*(Math.sin(t*6)>-.2?1:.25);c.beginPath();c.arc(-326,0,15,0,TAU);c.fill();c.globalAlpha=f;txt(c,'Tripulação: 0',30,27,{size:80,w:800,align:'center'});c.restore()}
+ lower(c,t,13.7,19,'Um pouso sem ninguém a bordo','Lanyue 1 · previsto para 2027');
+}
+</script>
