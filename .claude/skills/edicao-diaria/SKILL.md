@@ -373,6 +373,19 @@ mcp__Claude_Docs__update({
 
 Se a ferramenta recusar a forma da chamada, siga o guia dela; o conteúdo vem sempre dos arquivos gerados. Nunca grave no documento de outra edição. Grave o endereço em `doc_url` (mesmo trecho de Python acima, com o endereço no quarto argumento) e confira: `python3 tools/qa/confere_edicao.py edicoes/AAAA-MM-DD --publicada`.
 
+**Seção do site** (https://spacetoday.com.br/newsletter-astrobiologia/). A newsletter também fica no site do editor, como ela está, servida pelo plugin `tools/wordpress/space-today-newsletter/` (instalado uma vez no WordPress; zip com `python3 tools/wordpress/empacota.py --saida <arquivo.zip>`). Depois de montar e testar a edição (e de publicar o artefato), exporte a versão pública de todas as edições e envie; só vai o que mudou (a edição nova e as capas que passam a apontar para ela):
+
+```bash
+REPO=$(git rev-parse --show-toplevel); TMP=<pasta de trabalho da edição>
+python3 "$REPO/tools/exporta_site.py" --saida "$TMP/site-publico"          # fora do repositório; pasta vazia ou exportação anterior
+python3 "$REPO/tools/envia_site.py" --pasta "$TMP/site-publico" --site https://spacetoday.com.br
+```
+
+- A exportação só lê as páginas montadas (nada muda no repositório): tira os botões do kit, separa imagens e fontes em `recursos/`, põe link canônico e etiquetas de compartilhamento e a faixa "← spacetoday.com.br". Ela confere a si mesma e sai com código 1 se algo não fechar.
+- O envio usa a senha de aplicativo do WordPress salva no ambiente para `spacetoday.com.br` (o proxy injeta o cabeçalho; a sessão nunca vê a senha). Se ele parar dizendo que a credencial não chegou (401), chame `mcp__claude-code-remote__request_credential` com `host: "spacetoday.com.br"` e `suggested_type: "basic"` e diga ao usuário que crie a senha em Usuários → Perfil → Senhas de aplicativo, num administrador; nunca peça a senha no chat. Outras paradas (403, desafio do Cloudflare, 413, 507 de espaço) vêm com a causa e o que fazer na própria mensagem: relate ao usuário.
+- Código 0 quer dizer que tudo chegou e a conferência pela URL pública bateu. O primeiro envio de muitas edições passa de 10 minutos: rode em segundo plano; interrompido, rode de novo (ele retoma). Nunca use `--remover-sobras` sem motivo; ele tem trava de remoção em massa.
+- No resumo final, ponha o link da seção ao lado do artefato. Se o envio falhou, a edição continua valendo: diga o motivo e siga com o passo f.
+
 **Sem ferramenta de documentos** na sessão (o prompt 03 manda, nesse caso, entregar no chat): envie `documento.md` como arquivo, cole no chat as seções das postagens, deixe `doc_url` vazio, diga isso no resumo final e confira com `--publicada --sem-doc`.
 
 ## Passo f — Entregar
@@ -382,7 +395,7 @@ Se a ferramenta recusar a forma da chamada, siga o guia dela; o conteúdo vem se
 3. **Resumo final ao usuário**, em português, neste molde:
 
 ```markdown
-**Links:** site <url> (edição dividida: parte 1 <url> · parte 2 <url>) · documento <url> · PR #N <url> (merge na main: feito / não feito, porque…). O site e o documento são privados até você compartilhar.
+**Links:** site <url> (edição dividida: parte 1 <url> · parte 2 <url>) · no spacetoday.com.br https://spacetoday.com.br/newsletter-astrobiologia/edicoes/<pasta>/ (enviada / não enviada, porque…) · documento <url> · PR #N <url> (merge na main: feito / não feito, porque…). O site e o documento são privados até você compartilhar.
 | Nº | Título | Palavras da reportagem | Figuras | Postagem (corpo / total) |
 **Licenças:** Creative Commons: …; sem licença aberta, embutidas com "reprodução para fins jornalísticos": … (o prompt 01 pede para não embutir: decida); NC/ND: …
 **Pendências que pedem sua decisão:** uma linha por matéria (seção 4 de verificacao.md e pendências da auditoria e da revisão final), mais as decisões em aberto do fim da skill.
