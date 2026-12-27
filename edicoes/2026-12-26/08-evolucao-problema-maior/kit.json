@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "EVOLUÇÃO",
+    "EVOLUÇÃO EXPERIMENTAL",
+    "BIOLOGIA EVOLUTIVA",
+    "LEVEDURA",
+    "LEVEDURA DE PADEIRO",
+    "SACCHAROMYCES CEREVISIAE",
+    "ADAPTAÇÃO",
+    "SELEÇÃO NATURAL",
+    "MUTAÇÃO",
+    "GENÉTICA",
+    "GENÔMICA",
+    "SEQUENCIAMENTO DE DNA",
+    "PLEIOTROPIA",
+    "CUSTOS DE ADAPTAÇÃO",
+    "ACESSIBILIDADE MUTACIONAL",
+    "EVOLUÇÃO COMPENSATÓRIA",
+    "GENERALISTAS E ESPECIALISTAS",
+    "APTIDÃO",
+    "ESTRESSE AMBIENTAL",
+    "MÚLTIPLOS ESTRESSORES",
+    "RESISTÊNCIA A ANTIFÚNGICOS",
+    "RESISTÊNCIA ANTIMICROBIANA",
+    "FUNGOS",
+    "MICROBIOLOGIA",
+    "MUDANÇAS CLIMÁTICAS",
+    "ASTROBIOLOGIA",
+    "UNIVERSIDADE DE ESTOCOLMO",
+    "RIKE STELKENS",
+    "ALEXANDRE RÊGO",
+    "NATURE ECOLOGY & EVOLUTION"
+  ],
+  "meta_texto": {
+    "chamada": "🍞 A levedura que faz o pão crescer enfrentou calor, sal, falta de nutrientes e um antifúngico, e a evolução em geral não começou pelo problema mais pesado.",
+    "manchete": "🚨 A EVOLUÇÃO NEM SEMPRE RESOLVE PRIMEIRO O MAIOR PROBLEMA, SUGERE EXPERIMENTO COM LEVEDURA 🚨",
+    "paragrafos": [
+      "🧪 O vídeo mostra como pesquisadores da Universidade de Estocolmo e colaboradores cultivaram 60 populações de levedura de padeiro sob calor, excesso de sal, falta de nutrientes e um antifúngico, sozinhos e combinados, por cerca de 85 gerações.",
+      "🧬 A resistência ao antifúngico em geral surgiu antes, embora o sal pesasse mais no início. Para a equipe, a ordem das adaptações depende principalmente da facilidade com que aparece uma solução genética.",
+      "⚖️ Adaptar-se trouxe custos, como a perda inicial de tolerância ao calor, mas muitos diminuíram ou sumiram. Sob vários estresses juntos, os generalistas ficaram mais comuns, e estudar estresses isolados não basta para prever o que ocorre quando coincidem."
+    ],
+    "hashtags": [
+      "#Evolução",
+      "#Levedura",
+      "#EvoluçãoExperimental",
+      "#Genética",
+      "#Microbiologia",
+      "#Biologia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Evolução nem sempre resolve primeiro o maior problema, aponta estudo",
+    "alternativos": [
+      "Levedura sob calor, sal e antifúngico costuma resistir antes ao remédio, diz estudo",
+      "Evolução usa antes a solução genética mais à mão, sugere experimento com levedura"
+    ],
+    "linha_fina": "Experimento com 60 populações de levedura de padeiro, ao longo de cerca de 85 gerações, sugere que a ordem das adaptações depende principalmente da facilidade de surgir uma solução genética.",
+    "meta_descricao": "Evolução em 60 populações de levedura: a resistência a um antifúngico em geral surgiu antes da resistência ao sal, embora o sal pesasse mais.",
+    "slug": "evolucao-levedura-maior-problema-primeiro-solucao-genetica",
+    "palavra_chave": "evolução",
+    "secundarias": [
+      "levedura de padeiro",
+      "evolução experimental",
+      "custos de adaptação",
+      "resistência antimicrobiana"
+    ],
+    "contagem_palavras": 826,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, células ovais de levedura, algumas com brotos de células-filhas, vistas como ao microscópio num meio líquido, sob uma luz quente alaranjada que sugere calor, com partículas finas em suspensão, sem rótulos e sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração de uma dupla hélice de DNA que atravessa o quadro na diagonal sobre um fundo escuro com células de levedura desfocadas, com alguns pares de bases destacados em cor quente para sugerir mutações, sem rótulos e sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um rio raso de planície sob sol forte de verão, com água baixa e esverdeada, margens esbranquiçadas por crostas de sal e vegetação ressecada ao fundo, sem pessoas e sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

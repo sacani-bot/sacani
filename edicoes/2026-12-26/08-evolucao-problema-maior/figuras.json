@@ -1,0 +1,32 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1",
+    "pagina": 1,
+    "legenda_original": "Some mutations in yeast can be seen with the naked eye, as illustrated by these red colonies, but DNA sequencing allows researchers to reveal the hidden genetic changes that enable organisms to adapt to their environment. Photo: Stelkens Lab",
+    "legenda_pt": "Colônias brancas e colônias vermelhas de levedura crescem lado a lado numa placa de Petri. Segundo a Universidade de Estocolmo, algumas mutações da levedura se veem a olho nu, como nessas colônias vermelhas, mas é o sequenciamento do DNA que revela as mudanças genéticas escondidas que permitem aos organismos se adaptar ao ambiente.",
+    "alt": "Placa de Petri transparente sobre fundo escuro, com colônias redondas brancas espalhadas à esquerda e colônias vermelhas, algumas agrupadas numa faixa densa, à direita.",
+    "credito": "Crédito: Stelkens Lab/Universidade de Estocolmo (2026) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Foto 2",
+    "pagina": 1,
+    "legenda_original": "Rike Stelkens Photo: Stockholm University",
+    "legenda_pt": "Rike Stelkens, professora de genômica evolutiva da Universidade de Estocolmo, que assina o estudo com outros seis pesquisadores, em sua mesa de trabalho.",
+    "alt": "Mulher de cabelos loiros e blusa cor de ferrugem sorri para a câmera, sentada diante de um notebook e de um monitor, numa mesa com plantas e objetos ao fundo.",
+    "credito": "Crédito: Universidade de Estocolmo (2026) · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Foto 3",
+    "pagina": 1,
+    "legenda_original": "Yeast populations grown in individual culture tubes. Photo: Stelkens Lab",
+    "legenda_pt": "Tubos de cultura de tampa vermelha, numerados à mão, numa estante verde; ao fundo, pilhas de placas de Petri. Cultivadas em tubos separados, as populações de levedura podem ser acompanhadas ao longo de muitas gerações em condições controladas de laboratório.",
+    "alt": "Dezenas de tubos de ensaio com tampas vermelhas etiquetadas com números escritos à mão, dispostos em fileiras numa estante verde, com pilhas de placas de Petri ao fundo.",
+    "credito": "Crédito: Stelkens Lab/Universidade de Estocolmo (2026) · reprodução para fins jornalísticos"
+  }
+]
