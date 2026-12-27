@@ -1,0 +1,32 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto de destaque (sem número)",
+    "pagina": 1,
+    "legenda_original": "Weather Improving at Ultima Airbase - Dale T. Andersen",
+    "legenda_pt": "Foto de Dale T. Andersen publicada como imagem de destaque do relato, com a legenda “o tempo melhora na base aérea Ultima”. À esquerda há um contêiner verde. À direita, uma estrutura verde, uma construção amarela com janela e um contêiner azul têm montes de neve encostados que chegam perto do teto, e no horizonte uma faixa de céu azul aparece sob as nuvens cinzentas. Pelos metadados do arquivo, a foto é de 25 de dezembro.",
+    "alt": "Planície de neve sob céu cinzento, com um contêiner verde à esquerda e, à direita, uma estrutura verde, uma construção amarela com janela e um contêiner azul, estes cercados por montes de neve quase da altura do teto; no horizonte, uma faixa de céu azul.",
+    "credito": "Crédito: Dale T. Andersen (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Quadro de webcam no corpo do texto (sem número)",
+    "pagina": 1,
+    "legenda_original": "Base Camp – Crew Quarters",
+    "legenda_pt": "Quadro da webcam com a marca “RW camp” e o carimbo 26-12-2026 20:50:18, de fuso não informado, publicado no relato com a legenda “acampamento-base, alojamentos da equipe”. Em primeiro plano, um módulo vermelho com a porta marcada “A”, duas janelas e uma escadinha aparece entre montes de neve. Atrás dele ficam outros módulos, um veículo e construções ao longe, sob céu cinza. No quadro da mesma câmera publicado em 22 de dezembro, dia da segunda tempestade, o branco total escondia tudo isso.",
+    "alt": "Quadro de webcam com um módulo vermelho de teto plano, porta branca marcada com a letra A, duas janelas e uma escadinha, cercado por montes de neve; atrás, outros módulos vermelhos, um veículo escuro e construções distantes; cabos e um mastro com fios cruzam a imagem à direita.",
+    "credito": "Crédito: webcam da Ultima Antarctic Logistics (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Quadro de webcam no corpo do texto (sem número)",
+    "pagina": 1,
+    "legenda_original": "Ultima airstrip",
+    "legenda_pt": "Quadro da webcam com a marca “Parking zone” e o carimbo 26-12-2026 20:50:16, de fuso não informado, publicado no relato com a legenda “pista da Ultima”. Dois aviões estão estacionados na neve, entre contêineres, um módulo escuro com o logotipo da Ultima Antarctic Logistics e uma barraca azul em forma de cúpula; à direita, uma pessoa caminha. O céu cinza quase apaga o horizonte.",
+    "alt": "Quadro de webcam de uma área plana de neve com um avião pequeno vermelho e branco à esquerda, um avião branco ao fundo, contêineres vermelho e azul, um módulo escuro sobre pés com logotipo, uma barraca azul em cúpula e uma pessoa caminhando à direita; mastro com estais em primeiro plano e torre de antena na borda direita.",
+    "credito": "Crédito: webcam da Ultima Antarctic Logistics (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  }
+]

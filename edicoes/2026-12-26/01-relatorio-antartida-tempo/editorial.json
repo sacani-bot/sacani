@@ -1,0 +1,112 @@
+{
+  "cartola": "ANTÁRTIDA · METEOROLOGIA",
+  "titulo": "Depois de onze dias de mau tempo na Antártida, Dale Andersen prevê céu quase limpo e espera voar na segunda",
+  "linha_fina": "No balanço, o astrobiólogo cita para o dia 22 vento sustentado de 117 km/h na estação Novolazarevskaya e rajadas de até 133 km/h na base",
+  "chamada_redes": "❄️ Depois de onze dias de mau tempo, Dale Andersen relata brisa de 37 km/h e neve fraca na base aérea Ultima, na Antártida.\n🌬️ No dia 22, diz ele, o vento sustentado chegou a 117 km/h numa estação vizinha. Para segunda, prevê céu quase limpo e espera, com sorte, voar de volta.\n#Antártida #Astrobiologia #DaleAndersen #Antarctica #Weather",
+  "tags_blog": [
+    "DALE ANDERSEN",
+    "ANTÁRTIDA",
+    "BASE AÉREA ULTIMA",
+    "PISTA DE GELO ULTIMA",
+    "ULTIMA ANTARCTIC LOGISTICS",
+    "LAGO UNTERSEE",
+    "ASTROBIOLOGIA",
+    "INSTITUTO SETI",
+    "ASTROBIOLOGY.COM",
+    "KEITH COWING",
+    "RELATO DE CAMPO",
+    "EXPEDIÇÃO ANTÁRTICA",
+    "TERRA DA RAINHA MAUD",
+    "OÁSIS DE SCHIRMACHER",
+    "NOVOLAZAREVSKAYA",
+    "ESTAÇÃO MAITRI",
+    "TEMPESTADE",
+    "NEVASCA",
+    "BRANCO TOTAL",
+    "WHITEOUT",
+    "RAJADAS DE VENTO",
+    "VENTO SUSTENTADO",
+    "ESCALA BEAUFORT",
+    "PREVISÃO DO TEMPO",
+    "JANELA DE VOO",
+    "MONTES DE NEVE",
+    "LUZ CHAPADA",
+    "DIA POLAR",
+    "CIANOBACTÉRIAS",
+    "CIDADE DO CABO"
+  ],
+  "estimativa_palavras": 5673,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Dale T. Andersen (2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 26 December 2026: Weather Improving. Astrobiology.com (relato de campo editado por Keith Cowing), 26 de dezembro de 2026",
+      "url": "https://astrobiology.com/2026/12/26/astrobiologist-dale-andersens-antarctic-field-report-26-december-2026-weather-improving/",
+      "papel": "texto integral lido para a reportagem (mensagem de Andersen, legendas e metadados de publicação) e origem das três figuras: a foto de destaque creditada a Andersen e dois quadros da webcam da Ultima Antarctic Logistics. Não há artigo científico associado"
+    },
+    {
+      "titulo": "Astrobiology.com (22 de dezembro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 22 December 2026: Storm Force Winds All Day",
+      "url": "https://astrobiology.com/2026/12/22/astrobiologist-dale-andersens-antarctic-field-report-22-december-2026-storm-force-winds-all-day/",
+      "papel": "relato do dia do pico da segunda tempestade (107 km/h e rajadas de 133 km/h pela manhã, queda de pressão, citações) e cartões de previsão das 9h30 UTC, lidos para comparar previsões, pico e janela de voo; quadros de webcam usados na comparação visual"
+    },
+    {
+      "titulo": "Astrobiology.com (21 de dezembro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 21 December 2026: Weather Report And Forecast From Antarctica",
+      "url": "https://astrobiology.com/2026/12/21/astrobiologist-dale-andersens-antarctic-field-report-21-december-2026-weather-report-and-forecast-from-antarctica/",
+      "papel": "trégua de 21 de dezembro, visibilidade de 20 e 21 de dezembro, cartões de previsão das 8h e 8h30 UTC (vento previsto, temperatura, janela de voo) e quadros de webcam de 20 e 21 de dezembro usados na comparação visual"
+    },
+    {
+      "titulo": "Astrobiology.com (19 de dezembro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 19 December 2026: Christmas Weather in Antarctica",
+      "url": "https://astrobiology.com/2026/12/19/astrobiologist-dale-andersens-antarctic-field-report-19-december-2026-christmas-weather-in-antarctica/",
+      "papel": "voo adiado, chegada da primeira tempestade, medição de Novolazarevskaya às 18h UTC, previsão para as duas tempestades e para a temperatura, aviso sobre branco total e montes de neve, Weatherport e motos de neve"
+    },
+    {
+      "titulo": "Astrobiology.com (15 de dezembro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 15 December 2026: Traverse Back To Ultima Ice Runway Airbase Completed",
+      "url": "https://astrobiology.com/2026/12/15/astrobiologist-dale-andersens-antarctic-field-report-15-december-2026-traverse-back-to-ultima-ice-runway-airbase-completed/",
+      "papel": "travessia de 125 km em seis horas sob nevasca de chão, previsão de mau tempo para o dia seguinte, partida prevista para o dia 18 e contêiner para o trabalho do ano seguinte"
+    },
+    {
+      "titulo": "Astrobiology.com (16 de outubro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: Preview: Fall 2026 Lake Untersee Field Season",
+      "url": "https://astrobiology.com/2026/10/16/astrobiologist-dale-andersens-antarctic-field-report-preview-fall-2026-lake-untersee-field-season/",
+      "papel": "prévia da temporada: coordenadas da base e do lago, operadora da base, estações vizinhas, webcam, aproximação pelo oeste, aviões, descrição do lago por Andersen, objetivos científicos, relação com o programa Artemis e histórico de Cowing e Andersen"
+    },
+    {
+      "titulo": "Herman, A.; Wenta, M.; Cheng, S. (2021). Sizes and Shapes of Sea Ice Floes Broken by Waves–A Case Study From the East Antarctic Coast. Frontiers in Earth Science 9:655977. DOI 10.3389/feart.2021.655977 (CC BY)",
+      "url": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2021.655977/full",
+      "papel": "usado só pela descrição do sistema de previsão AMPS (resolução citada no artigo e instituição que o roda)"
+    },
+    {
+      "titulo": "National Weather Service (NOAA). Glossary: blizzard; Winter weather definitions",
+      "url": "https://forecast.weather.gov/glossary.php?word=blizzard",
+      "papel": "critérios de nevasca nos Estados Unidos e no Canadá (também weather.gov/dtx/winter_defs); consultado por resumo de busca registrado na apuração"
+    },
+    {
+      "titulo": "American Meteorological Society. Glossary of Meteorology: Whiteout",
+      "url": "https://glossary.ametsoc.org/wiki/whiteout/",
+      "papel": "definição de branco total; conferida na checagem por resumo de busca restrito ao glossário oficial da sociedade"
+    },
+    {
+      "titulo": "Royal Meteorological Society. The Beaufort Scale; Environment and Climate Change Canada. Beaufort wind scale table",
+      "url": "https://www.rmets.org/metmatters/beaufort-scale",
+      "papel": "limites das forças 5, 9, 11 e 12 da escala Beaufort e convenção de vento médio (também canada.ca); consultados por resumo de busca registrado na apuração"
+    },
+    {
+      "titulo": "Met Office. How we measure wind; Organização Meteorológica Mundial (OSCAR). Variable: wind gust",
+      "url": "https://weather.metoffice.gov.uk/guides/observations/how-we-measure-wind",
+      "papel": "vento sustentado como média de 10 minutos e rajada como maior média de 3 segundos (também space.oscar.wmo.int); definições confirmadas por busca na apuração da matéria de 22 de dezembro"
+    },
+    {
+      "titulo": "Space Today (22 de dezembro de 2026). Rajadas de 133 km/h e branco total confinam a equipe de Dale Andersen no auge da segunda tempestade antártica",
+      "url": "https://claude.ai/artifact/CQyWjmuBbf73z82B2bQ7NE",
+      "papel": "reportagem anterior da newsletter, lida para manter coerentes nomes, explicações (escala Beaufort, branco total, vento sustentado e rajada) e números de 22 de dezembro"
+    },
+    {
+      "titulo": "Space Today (21 de dezembro de 2026). Na trégua entre duas tempestades, equipe de Dale Andersen aguarda na Antártida um vendaval ainda mais forte",
+      "url": "https://claude.ai/artifact/6ApkcMpKEiaMhzJNA7Zvwi",
+      "papel": "reportagem anterior da newsletter, lida para a comparação com o quadro da webcam na trégua e para manter coerentes nomes e cronologia"
+    },
+    {
+      "titulo": "Space Today (5 de dezembro de 2026). Equipe de Dale Andersen mergulha sob o gelo do lago Untersee, na Antártida, após dias de vendaval",
+      "url": "https://claude.ai/artifact/CWB3EVrQgtR5TCFicFnnXZ",
+      "papel": "reportagem anterior da newsletter, citada pela profundidade máxima do lago (169 m) e pelo ano de abertura da estação Novolazarevskaya (1961)"
+    }
+  ]
+}

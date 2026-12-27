@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "DALE ANDERSEN",
+    "ANTÁRTIDA",
+    "BASE AÉREA ULTIMA",
+    "PISTA DE GELO ULTIMA",
+    "ULTIMA ANTARCTIC LOGISTICS",
+    "LAGO UNTERSEE",
+    "ASTROBIOLOGIA",
+    "INSTITUTO SETI",
+    "ASTROBIOLOGY.COM",
+    "KEITH COWING",
+    "RELATO DE CAMPO",
+    "EXPEDIÇÃO ANTÁRTICA",
+    "TERRA DA RAINHA MAUD",
+    "OÁSIS DE SCHIRMACHER",
+    "NOVOLAZAREVSKAYA",
+    "ESTAÇÃO MAITRI",
+    "TEMPESTADE",
+    "NEVASCA",
+    "BRANCO TOTAL",
+    "WHITEOUT",
+    "RAJADAS DE VENTO",
+    "VENTO SUSTENTADO",
+    "ESCALA BEAUFORT",
+    "PREVISÃO DO TEMPO",
+    "JANELA DE VOO",
+    "MONTES DE NEVE",
+    "LUZ CHAPADA",
+    "DIA POLAR",
+    "CIANOBACTÉRIAS",
+    "CIDADE DO CABO"
+  ],
+  "meta_texto": {
+    "chamada": "❄️ Depois de onze dias de nevasca e tempestades, o tempo começa a dar sinais de melhora para a equipe de Dale Andersen na Antártida!",
+    "manchete": "🚨 APÓS ONZE DIAS DE NEVASCA E TEMPESTADES NA ANTÁRTIDA, DALE ANDERSEN PREVÊ CÉU QUASE LIMPO E TORCE PELO VOO DE VOLTA 🚨",
+    "paragrafos": [
+      "🌨️ O vídeo mostra o balanço que o astrobiólogo Dale Andersen fez de onze dias de mau tempo na base aérea Ultima, da nevasca de 15 de dezembro ao branco total e às duas tempestades seguintes.",
+      "🌬️ Você vai ver os números da mais forte delas, no dia 22, segundo Andersen: vento sustentado de 117 km/h na estação Novolazarevskaya, ali perto, e rajadas de 122 a 133 km/h na base.",
+      "✈️ E vai entender a previsão dele, com domingo seco e segunda-feira, 28, de céu quase limpo e vento fraco, dia em que a equipe espera, com sorte, começar a viagem para casa. 🏠"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Antártida",
+      "#DaleAndersen",
+      "#Astrobiologia",
+      "#BaseAéreaUltima",
+      "#Nevasca",
+      "#PrevisãoDoTempo",
+      "#LagoUntersee",
+      "#Antarctica"
+    ]
+  },
+  "seo": {
+    "titulo": "Tempo na Antártida dá sinais de melhora após nevasca e duas tempestades",
+    "alternativos": [
+      "Dale Andersen prevê céu quase limpo na Antártida e espera voar na segunda",
+      "Depois de rajadas de até 133 km/h, Dale Andersen relata brisa de 37 km/h"
+    ],
+    "linha_fina": "No relato de 26 de dezembro, o astrobiólogo Dale Andersen faz o balanço de onze dias de mau tempo na base aérea Ultima e prevê para segunda-feira, 28, céu quase limpo e vento fraco, quando espera, com sorte, começar a viagem de volta para casa.",
+    "meta_descricao": "Tempo na Antártida: após onze dias de nevasca e tempestades, Dale Andersen relata brisa de 37 km/h e prevê céu quase limpo para segunda-feira.",
+    "slug": "tempo-na-antartida-melhora-dale-andersen-base-aerea-ultima",
+    "palavra_chave": "tempo na Antártida",
+    "secundarias": [
+      "Dale Andersen",
+      "base aérea Ultima",
+      "lago Untersee",
+      "Cidade do Cabo"
+    ],
+    "contagem_palavras": 830,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, contêineres coloridos e pequenos módulos de uma base aérea antártica genérica cercados por montes de neve quase até o teto, sob céu cinza de luz difusa e sem sombras, com uma faixa mais clara no horizonte, sem pessoas, textos ou logotipos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, nevasca intensa sobre uma pista de gelo antártica genérica, com neve soprada na horizontal, visibilidade quase nula, um mastro com anemômetro castigado pelo vento e vultos apagados de módulos pré-fabricados ao fundo, sem pessoas, textos ou logotipos.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma pista de gelo antártica vazia, com marcas de máquinas de nivelamento em primeiro plano, sob nuvens cinzentas que se abrem ao longe numa faixa de céu azul, com luz do sol sobre a neve, sem aviões, pessoas, textos ou logotipos.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}
