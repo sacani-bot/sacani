@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "NUVENS MOLECULARES",
+    "VIA LÁCTEA",
+    "MONÓXIDO DE CARBONO",
+    "ISOTOPÓLOGOS",
+    "13CO",
+    "C18O",
+    "MWISP",
+    "MILKY WAY IMAGING SCROLL PAINTING",
+    "OBSERVATÓRIO DA MONTANHA PÚRPURA",
+    "ACADEMIA CHINESA DE CIÊNCIAS",
+    "RADIOTELESCÓPIO PMO-13.7M",
+    "RADIOASTRONOMIA",
+    "ONDAS MILIMÉTRICAS",
+    "MEIO INTERESTELAR",
+    "FORMAÇÃO DE ESTRELAS",
+    "BERÇÁRIOS ESTELARES",
+    "PLANO GALÁCTICO",
+    "TEMPERATURA DE EXCITAÇÃO",
+    "PROFUNDIDADE ÓPTICA",
+    "DENSIDADE DE COLUNA",
+    "GRUMOS E NÚCLEOS",
+    "COLAPSO HIERÁRQUICO GLOBAL",
+    "NUVEM DE MADDALENA",
+    "FUGIN",
+    "ANÁLISE VIRIAL",
+    "CATÁLOGO DE NUVENS",
+    "CLASSIFICAÇÃO DE NUVENS",
+    "MOLECULAR CLOUDS",
+    "THE ASTROPHYSICAL JOURNAL",
+    "ARXIV"
+  ],
+  "meta_texto": {
+    "chamada": "🌌 Um censo de 103.517 nuvens de gás frio da Via Láctea, os berços das estrelas, acaba de ganhar uma classificação em três tipos.",
+    "manchete": "🚨 SÓ 304 DE 103.517 NUVENS MOLECULARES DA VIA LÁCTEA MOSTRAM A MARCA DO GÁS MAIS DENSO 🚨",
+    "paragrafos": [
+      "📡 O vídeo mostra como sete pesquisadores do Observatório da Montanha Púrpura, na China, separaram em três tipos as 103.517 nuvens moleculares do levantamento MWISP, pelas versões do monóxido de carbono que cada uma exibe.",
+      "☁️ Nove em cada dez nuvens só mostram a forma comum da molécula. Uma em cada dez exibe também o ¹³CO, versão com carbono-13, e só 304, ou 0,3%, revelam ainda o C¹⁸O, a marca do gás mais denso.",
+      "🔭 Nas nuvens maiores, os grumos de gás denso ficam mais longe do centro, indício, segundo os autores, de que se descolam do entorno. Eles alertam que a divisão pode depender da sensibilidade da antena e que a sequência evolutiva segue incerta."
+    ],
+    "hashtags": [
+      "#NuvensMoleculares",
+      "#ViaLáctea",
+      "#MilkyWay",
+      "#Radioastronomia",
+      "#FormaçãoDeEstrelas",
+      "#MWISP",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Nuvens moleculares: só 304 de 103.517 mostram a marca do gás mais denso",
+    "alternativos": [
+      "Nuvens moleculares da Via Láctea ganham classificação em três tipos",
+      "Nove em cada dez nuvens moleculares do MWISP só mostram o CO comum"
+    ],
+    "linha_fina": "Artigo aceito pelo The Astrophysical Journal separa as nuvens de um levantamento chinês pelas versões do monóxido de carbono que exibem, e só 0,3% delas mostram as três.",
+    "meta_descricao": "Nuvens moleculares da Via Láctea: artigo aceito divide 103.517 nuvens em três tipos pelo monóxido de carbono, e só 304 mostram a marca do gás mais denso.",
+    "slug": "nuvens-moleculares-via-lactea-tres-tipos-monoxido-de-carbono",
+    "palavra_chave": "nuvens moleculares",
+    "secundarias": [
+      "Via Láctea",
+      "monóxido de carbono",
+      "MWISP",
+      "formação de estrelas"
+    ],
+    "contagem_palavras": 819,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um trecho do plano da Via Láctea visto da Terra, com o brilho difuso de milhões de estrelas recortado por nuvens escuras de gás frio e poeira de tamanhos variados, muitas pequenas e tênues e poucas grandes e densas, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração em corte de uma nuvem molecular gigante sobre fundo estrelado, com um envoltório amplo e tênue de gás azulado, regiões internas mais densas em verde e poucos núcleos pequenos e compactos em vermelho, alguns longe do centro, sem rótulos nem texto.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, o interior de uma nuvem escura e densa onde algumas estrelas recém-nascidas brilham envoltas em gás iluminado, cercadas por filamentos de poeira, vistas de longe, sem pessoas e sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

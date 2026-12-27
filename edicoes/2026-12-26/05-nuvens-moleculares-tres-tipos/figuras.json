@@ -1,0 +1,202 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 5,
+    "legenda_original": "Figure 1. Distributions of four basic observational properties of three cloud types. See Table 1 for the classification of molecular clouds. 12CO Tmb is averaged over the PPV volume of each individual cloud.",
+    "legenda_pt": "Quatro retratos estatísticos das 103.517 nuvens moleculares, separadas por tipo: azul para as que só mostram 12CO (Tipo 1), verde para as que mostram também 13CO (Tipo 2) e vermelho para as que mostram ainda C18O (Tipo 3). Os painéis trazem a área no céu (minutos de arco quadrados, escala logarítmica), a temperatura de brilho média do 12CO (kelvin), a dispersão de velocidade (km/s) e o fluxo total de 12CO. As linhas tracejadas marcam as medianas, que crescem do Tipo 1 ao Tipo 3 nos quatro casos.",
+    "alt": "Quatro histogramas em escada, dois em escala logarítmica, cada um com três curvas sobrepostas em azul, verde e vermelho e três linhas verticais tracejadas nas mesmas cores; as curvas vermelhas ficam mais à direita.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 6,
+    "legenda_original": "Figure 2. Comparison of the median angular areas traced by CO isotopologue emission for each cloud type. Type 1 clouds contain only 12CO (blue), Type 2 clouds contain both 12CO and 13CO (green), and Type 3 clouds contain all three CO isotopologue lines. The median angular areas of 12CO in Type 1 clouds, 13CO in Type 2 clouds, and C18O (red) in Type 3 clouds are all approximately 7 arcmin2.",
+    "legenda_pt": "A área mediana que cada versão do monóxido de carbono ocupa no céu, por tipo de nuvem, em escala logarítmica: azul para 12CO, verde para 13CO e vermelho para C18O. A área de 12CO sobe de 7 para 38,25 e 313,12 minutos de arco quadrados do Tipo 1 ao Tipo 3, e o 13CO das nuvens do Tipo 3 ocupa 131,125. A reta tracejada marca uma coincidência. A emissão mais fraca detectada em cada tipo tem área mediana perto de 7 minutos de arco quadrados, o que, segundo os autores, pode vir do tamanho finito do feixe do telescópio.",
+    "alt": "Gráfico de barras em escala logarítmica com três grupos: uma barra azul no primeiro, uma azul e uma verde no segundo, uma azul, uma verde e uma vermelha no terceiro; uma linha horizontal tracejada passa pelo topo das barras mais baixas de cada grupo.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 7,
+    "legenda_original": "Figure 3. Integrated 12CO intensity maps (top row) and corresponding Tex maps (bottom row) for three example clouds of different types. In the upper-right corner of each panel, a histogram shows the distribution of pixel values in that map.",
+    "legenda_pt": "Três nuvens de exemplo, com áreas próximas da mediana de cada tipo: a 9952 (Tipo 1), a 29787 (Tipo 2) e a 41430 (Tipo 3). Na linha de cima, o brilho integrado do 12CO, em K km/s; na de baixo, a temperatura de excitação, em kelvin, em cores que vão do azul (valores baixos) ao vermelho-escuro (altos). Os eixos são longitude e latitude galácticas, e cada quadradinho é um pixel do mapa; no canto, um histograma rosa resume os valores. A nuvem do Tipo 3 é maior, mais estruturada e tem as regiões de temperatura de excitação mais alta.",
+    "alt": "Seis mapas pixelados em duas linhas, com escala de cores do azul-escuro ao vermelho-escuro: à esquerda uma mancha pequena de poucos quadrados azuis, no meio uma forma em cruz azul e verde, à direita uma nuvem grande e irregular com núcleos amarelos e vermelhos; cada mapa tem um pequeno histograma rosa no canto.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 7,
+    "legenda_original": "Figure 4. Distributions of cloud Tex for subsamples grouped by cloud type (left), Galactic latitude (middle), and Galactic longitude (right). Tex increases systematically from Type 1 to Type 3 clouds, but shows no significant variation with Galactic latitude or longitude.",
+    "legenda_pt": "Distribuição da temperatura de excitação média das nuvens. À esquerda, por tipo: as medianas sobem de 4,70 K (Tipo 1, azul) para 5,52 K (Tipo 2, verde) e 6,92 K (Tipo 3, vermelho), e a distribuição se alarga. No centro, todas as 103.517 nuvens divididas em cinco faixas de latitude galáctica, em escala logarítmica; à direita, Galáxia interna (longitude até 90°, azul) contra Galáxia externa (vermelho). As curvas do centro e da direita quase se sobrepõem, sinal de que a temperatura não muda de modo significativo com a posição na Via Láctea, ao contrário do que ocorre entre os tipos.",
+    "alt": "Três painéis de histogramas: o primeiro com três curvas azul, verde e vermelha deslocadas da esquerda para a direita; o segundo com cinco curvas coloridas quase idênticas em escala logarítmica; o terceiro com duas curvas, azul e vermelha, praticamente sobrepostas.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 8,
+    "legenda_original": "Figure 5. Example maps of 13CO optical depth (top row) and 13CO column density (bottom row) for two cloud types. The left column, corresponding to Type 1 clouds, is left blank because 13CO is not detected. The middle and right columns show Type 2 and Type 3 clouds, respectively. The gray background indicates the area of 12CO emission.",
+    "legenda_pt": "Mapas da nuvem 29787 (Tipo 2, à esquerda) e da 41430 (Tipo 3, à direita). Em cima, a profundidade óptica do 13CO, que indica quanto o gás é opaco nessa linha; embaixo, a densidade de coluna do 13CO, em unidades de 10¹⁶ moléculas por centímetro quadrado. O fundo cinza mostra toda a área onde há 12CO, e o 13CO ocupa só parte dela. A profundidade óptica é baixa quase em toda parte, com poucos pontos mais opacos, e a densidade de coluna chega a valores maiores na nuvem do Tipo 3.",
+    "alt": "Quatro mapas pixelados em duas linhas e duas colunas: manchas coloridas, sobretudo azuis com alguns pontos verdes, amarelos e vermelhos, sobre um fundo cinza de contorno irregular; cada mapa tem barra de cores à direita e um histograma rosa no canto.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 8,
+    "legenda_original": "Figure 6. Distributions of 13CO optical depth (left) and N(13CO) (right) for Type 2 (green) and Type 3 (red) clouds. Compared with Type 2 clouds, Type 3 clouds show a more pronounced shift toward higher N(13CO), whereas the shift in 13CO optical depth is relatively small. The 13CO optical depth and column density characterize only the regions where 13CO emission is detected, rather than the entire cloud.",
+    "legenda_pt": "Distribuição da profundidade óptica (à esquerda) e da densidade de coluna (à direita) do 13CO nas nuvens do Tipo 2 (verde) e do Tipo 3 (vermelho). As medianas de profundidade óptica quase coincidem, 0,29 e 0,32, enquanto as de densidade de coluna vão de 6,24 × 10¹⁴ para 2,06 × 10¹⁵ moléculas por centímetro quadrado, mais que o triplo. Os valores valem só para a região em que o 13CO foi detectado, não para a nuvem inteira.",
+    "alt": "Dois histogramas em escada com uma curva verde e uma vermelha cada: à esquerda as duas curvas quase sobrepostas, à direita, em escala logarítmica, a curva vermelha deslocada para a direita da verde; linhas verticais tracejadas marcam as medianas.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 10,
+    "legenda_original": "Figure 7. Maps of C18O optical depth (left) and C18O column density (right) for a Type 3 cloud (index 41430). The gray background indicates the area of 12CO emission. The C18O area is significantly smaller than those of 12CO and 13CO.",
+    "legenda_pt": "A mesma nuvem 41430, do Tipo 3, agora vista em C18O, a versão mais rara do monóxido de carbono no estudo. À esquerda, a profundidade óptica; à direita, a densidade de coluna, com escala em unidades de 10¹⁵ moléculas por centímetro quadrado. O fundo cinza é a área com 12CO. O C18O aparece só numa mancha pequena à esquerda do mapa, muito menor que as regiões de 12CO e de 13CO, e com profundidade óptica baixa.",
+    "alt": "Dois mapas lado a lado com um grande fundo cinza de contorno irregular e, à esquerda de cada um, uma pequena mancha de pixels azuis; barras de cores à direita e um histograma rosa no canto superior de cada mapa.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 10,
+    "legenda_original": "Figure 8. Distributions of optical depth (left) and column density (right) of C18O for Type 3 clouds. The C18O optical depth and column density characterize only the regions where C18O emission is detected, rather than the entire cloud. The median values of τ(C18O) and N(C18O) are both significantly lower than those of 13CO.",
+    "legenda_pt": "Distribuição da profundidade óptica (à esquerda) e da densidade de coluna (à direita) do C18O nas 304 nuvens do Tipo 3, as únicas em que essa linha foi detectada. As medianas são 0,11 e 5,00 × 10¹⁴ moléculas por centímetro quadrado, ambas abaixo das do 13CO, o que, segundo os autores, é coerente com o C18O ser a mais transparente das três versões do monóxido de carbono. Os valores descrevem apenas a região onde o C18O aparece.",
+    "alt": "Dois histogramas em escada vermelhos: o da esquerda com um pico alto junto ao início do eixo e uma cauda que desce para a direita; o da direita, em escala logarítmica, em forma de corcova; linhas verticais tracejadas marcam as medianas.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 11,
+    "legenda_original": "Figure 9. Distributions of (a) the equivalent line width and (b) eccentricity. Uncertainties in the equivalent line width are estimated by standard error propagation based on uncertainties in the brightness temperature. The eccentricity is defined as the separation between centroids of 13CO clumps and 12CO emission. Clumps in single-clump clouds are marked in red. The two-sample Kolmogorov–Smirnov (K-S) distances are DKS = 0.286 for 13CO and DKS = 0.776 for C18O, indicating that the 13CO line-width distribution is more similar to that of 12CO, whereas the C18O distribution differs from that of 12CO substantially.",
+    "legenda_pt": "Dois testes feitos nas nuvens do Tipo 3. Em (a), a largura de linha equivalente do gás denso contra a do 12CO, em km/s: o 13CO (verde) acompanha de perto o 12CO, enquanto o C18O (vermelho) se espalha muito mais; a distância de Kolmogorov–Smirnov entre as distribuições é 0,286 para o 13CO e 0,776 para o C18O. Em (b), a distância entre o centro de cada grumo de 13CO e o centro da emissão de 12CO, em minutos de arco, contra a área da nuvem: ela cresce com o tamanho. Vermelho indica nuvens com um só grumo; azul, com vários.",
+    "alt": "Dois gráficos de dispersão em escala logarítmica: à esquerda, pontos verdes alinhados numa faixa estreita diagonal e pontos vermelhos espalhados abaixo dela, com barras de erro; à direita, pontos vermelhos à esquerda e muitos pontos azuis subindo para a direita, formando colunas verticais.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 12,
+    "legenda_original": "Figure 10. Relationship between cloud 12CO angular area and the similarity indices based on cloud-averaged line profiles. The reference spectra for 13CO and C18O are 12CO and 13CO, respectively. As an individual case, we highlight the similarity indices of the Maddalena GMC with distinctive colors. The right panel shows the binned mean similarity indices for clouds within each area range. The similarity index of C18O decreases more rapidly with increasing area than that of 13CO. See Appendix C for the definition of similarity index.",
+    "legenda_pt": "O índice de semelhança entre perfis de linha, métrica criada pelos autores, contra a área da nuvem. Em (a), verde compara o 13CO com o 12CO e vermelho compara o C18O com o 13CO; o quadrado verde-claro e o roxo marcam a nuvem gigante de Maddalena. Em (b), as médias por faixa de área, com ajustes em lei de potência de expoentes −0,096 (13CO) e −0,342 (C18O). Quanto maior a nuvem, menos o perfil do gás denso se parece com o do gás ao redor, e o C18O se distancia mais depressa.",
+    "alt": "À esquerda, nuvem de pontos verdes e vermelhos em escala logarítmica com duas retas tracejadas descendentes, uma quase plana e outra mais inclinada, e dois quadrados destacados; à direita, duas curvas em escada, verde e vermelha, que descem da esquerda para a direita com retas tracejadas sobrepostas.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 14,
+    "legenda_original": "Figure 11. Relative uncertainties in pixel-wise Tex (left), τ(13CO) (middle), and N(13CO) (right) for a Type 3 cloud (index 70793). Both axes are shown on logarithmic scales, and the red lines show the power-law fits.",
+    "legenda_pt": "Incerteza relativa de cada pixel da nuvem 70793, do Tipo 3, de área angular relativamente grande. Da esquerda para a direita: temperatura de excitação, profundidade óptica do 13CO e densidade de coluna do 13CO, com os dois eixos em escala logarítmica. Cada ponto azul é um pixel; as retas vermelhas são ajustes em lei de potência. Nos três casos, quanto maior o valor medido, menor o erro relativo. Nos pixels de valores mais baixos, a profundidade óptica e a densidade de coluna têm incertezas da ordem de 40% ou mais.",
+    "alt": "Três gráficos de dispersão com milhares de pontos azuis em faixas descendentes, cada um atravessado por uma reta vermelha; o do meio tem pontos mais espalhados.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 14,
+    "legenda_original": "Figure 12. Absolute uncertainties in pixel-wise Tex (left), τ(13CO) (middle), and N(13CO) (right) for a Type 3 cloud (index 70793). Both axes are shown on logarithmic scales.",
+    "legenda_pt": "Incerteza absoluta das mesmas três grandezas, pixel a pixel, na nuvem 70793: temperatura de excitação (em kelvin), profundidade óptica do 13CO (sem unidade) e densidade de coluna do 13CO (moléculas por centímetro quadrado). A da temperatura fica em torno de 0,5 K, perto do ruído do próprio brilho medido, e diminui um pouco nos pixels de temperatura mais alta; as das outras duas grandezas crescem com o valor medido, embora o erro relativo caia.",
+    "alt": "Três gráficos de dispersão com milhares de pontos azuis: o primeiro numa nuvem larga levemente descendente, o segundo e o terceiro em faixas que sobem da esquerda para a direita.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 15,
+    "legenda_original": "Figure 13. Distribution of relative uncertainties in the total 13CO column density for Type 2 clouds. The total 13CO column density for each cloud is obtained by summing the pixel values over the entire cloud. Histograms of the number of pixels per cloud and the relative uncertainty in N(13CO) are also shown.",
+    "legenda_pt": "Nas nuvens do Tipo 2, a incerteza relativa da densidade de coluna total de 13CO, somada sobre a nuvem inteira, contra o número de pixels da nuvem, com os dois eixos em escala logarítmica. Quanto mais pixels, menor a incerteza relativa; a mediana é de 3%. Os histogramas nas margens mostram como as nuvens se distribuem pelo número de pixels (em cima) e pela incerteza (à direita, com uma linha horizontal na mediana).",
+    "alt": "Gráfico de dispersão com milhares de pontos azuis numa faixa que desce da esquerda para a direita, em escala logarítmica, com um histograma azul em cima e outro deitado à direita.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 16,
+    "legenda_original": "Figure 14. Comparison of uncertainties between MWISP DR1 (blue) and anticipated higher-sensitivity observations (red). The red bars represent observations with twice the sensitivity of the MWISP survey. Uncertainties in Tex τ(13CO), and N(13CO) all decrease significantly, whereas the mass uncertainty remains essentially unchanged.",
+    "legenda_pt": "O que mudaria com observações mais sensíveis. Barras azuis: incerteza relativa da temperatura de excitação, da profundidade óptica do 13CO, da densidade de coluna do 13CO e da massa com o ruído atual do MWISP (0,47 K em 12CO e 0,25 K em 13CO): 0,10, 0,64, 0,22 e 0,26. Barras vermelhas: com ruído de 0,2 K e 0,1 K, ganho de sensibilidade de cerca de 2,5 vezes segundo o texto do artigo: 0,04, 0,19, 0,11 e 0,26. Só a massa não melhora, porque depende sobretudo da distância e da abundância de CO.",
+    "alt": "Gráfico de barras com quatro pares de barras, uma azul e uma vermelha em cada par, com os valores escritos no topo; no terceiro par a barra azul é a mais alta do gráfico e no último par as duas barras têm a mesma altura.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure 15",
+    "pagina": 17,
+    "legenda_original": "Figure 15. Distributions of the peak Tex for the three cloud types. The peak Tex distributions are significantly broader than those of the cloud-averaged Tex.",
+    "legenda_pt": "Distribuição da temperatura de excitação de pico de cada nuvem, em vez da média, para os três tipos: azul (Tipo 1), verde (Tipo 2) e vermelho (Tipo 3). As medianas sobem de 6,07 K para 9,62 K e 16,31 K. As curvas são bem mais largas que as das médias por nuvem, e a do Tipo 3 tem uma cauda longa que chega a cerca de 40 K.",
+    "alt": "Histograma com três curvas em escada: uma azul estreita e alta à esquerda, uma verde mais baixa no meio e uma vermelha baixa e muito larga que se estende até a borda direita; linhas verticais tracejadas nas três cores.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure 16",
+    "pagina": 17,
+    "legenda_original": "Figure 16. Comparison of Tex and τ(13CO) derived from the original MWISP DR1 data (blue) and the smoothed data (red) for a Type 3 cloud (index 41430). This smoothing is performed by averaging each spectrum with its four neighboring spectra. The larger effective beam size results in a slight decrease in both Tex and τ(13CO). See Figure 3 for the Tex images of this cloud.",
+    "legenda_pt": "Teste do efeito da resolução na nuvem 41430, do Tipo 3. Os histogramas contam pixels pela temperatura de excitação (à esquerda) e pela profundidade óptica do 13CO (à direita). Em azul, os dados originais do MWISP; em vermelho, os mesmos dados depois de cada espectro ser combinado, pela média, com os dos quatro pixels vizinhos, o que imita um telescópio de resolução pior. A versão suavizada desloca as duas distribuições ligeiramente para valores mais baixos.",
+    "alt": "Dois histogramas em escada com uma curva azul e uma vermelha cada, de formas parecidas, com a vermelha um pouco deslocada para a esquerda.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure 17",
+    "pagina": 18,
+    "legenda_original": "Figure 17. Pearson correlation coefficients between measured properties and derived parameters for Type 2 (left) and Type 3 (right) clouds. The coefficients are calculated in logarithmic space. τ(13CO) exhibits weak correlations with the other quantities in both cloud types.",
+    "legenda_pt": "Matrizes de correlação de Pearson entre sete propriedades das nuvens do Tipo 2 (à esquerda) e do Tipo 3 (à direita), calculadas com os logaritmos das grandezas. Cada quadrado traz o coeficiente, de −1 a 1: vermelho indica que as duas grandezas sobem juntas; azul, que uma cai quando a outra sobe. Fluxo e área andam quase juntos (0,96 e 0,98), assim como temperatura de excitação e brilho de pico (0,84 e 0,73). A profundidade óptica do 13CO só tem correlações moderadas ou fracas, a maioria negativas, entre −0,58 e 0,25.",
+    "alt": "Duas matrizes triangulares de quadrados coloridos, do azul ao vermelho-escuro, cada quadrado com um número escrito; rótulos das grandezas à esquerda e embaixo e uma barra de cores ao lado de cada matriz.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure 18",
+    "pagina": 18,
+    "legenda_original": "Figure 18. Scaling relation between the peak integrated intensity and the velocity dispersion measured at corresponding pixel positions. The three cloud types span distinct parameter ranges but follow a similar increasing trend.",
+    "legenda_pt": "A dispersão de velocidade do gás medida no ponto de maior brilho integrado de 12CO de cada nuvem, contra esse brilho máximo, com os dois eixos em escala logarítmica. Cada ponto é uma nuvem: azul para as 92.727 do Tipo 1, verde para as 10.486 do Tipo 2 e vermelho para as 304 do Tipo 3. Os três grupos seguem a mesma tendência de alta, mas ocupam faixas diferentes, com as nuvens do Tipo 3 nos valores mais altos.",
+    "alt": "Gráfico de dispersão em escala logarítmica com uma grande nuvem de pontos azuis, uma nuvem verde sobreposta mais à direita e quadradinhos vermelhos no alto à direita, todos numa faixa diagonal ascendente.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Figure 19",
+    "pagina": 19,
+    "legenda_original": "Figure 19. Comparison of two methods for estimating 13CO column density (left) and its uncertainty (right). The optically thin approximation (red) systematically underestimates the column density relative to the full radiative transfer solution (blue), while producing only a minor change in the associated uncertainties.",
+    "legenda_pt": "Duas maneiras de calcular a densidade de coluna do 13CO, pixel a pixel, na nuvem 70793, do Tipo 3. Em azul, a solução completa, calculada canal por canal de velocidade; em vermelho, a versão simplificada que os autores chamam de aproximação de linha opticamente fina. À esquerda, a distribuição dos valores; à direita, a das incertezas. Segundo os autores, a aproximação subestima a densidade de coluna dessa nuvem em cerca de 34%, mais que o erro estatístico típico de 25%, e quase não muda as incertezas.",
+    "alt": "Dois histogramas em escada em escala logarítmica, cada um com uma curva azul e uma vermelha que descem da esquerda para a direita e quase se sobrepõem.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig20",
+    "arquivo": "imagens/fig20.png",
+    "rotulo_original": "Figure 20",
+    "pagina": 20,
+    "legenda_original": "Figure 20. Distributions of pixel-wise Tex (left), τ(13CO) (middle), and N(13CO) (right) for three cloud types (top panels). Each distribution is constructed from all pixels in clouds of the corresponding type. This approach differs from the cloud-averaged distributions shown elsewhere, which are constructed from the mean values of individual clouds. For comparison, the distributions of cloud mean values are reproduced in the bottom panels, and the K–S distances between the distributions of pixel-wise values and cloud mean values are presented in the top panels.",
+    "legenda_pt": "Comparação entre duas maneiras de fazer a estatística. Em cima, cada distribuição junta todos os pixels das nuvens de um tipo: temperatura de excitação (medianas de 4,68, 5,39 e 6,38 K nos Tipos 1, 2 e 3), profundidade óptica do 13CO (0,26 nos Tipos 2 e 3) e densidade de coluna do 13CO (5,94 × 10¹⁴ e 1,17 × 10¹⁵ moléculas por centímetro quadrado). Embaixo, as distribuições das médias por nuvem, repetidas para comparação. Os pixels espalham mais os valores, mas a tendência do Tipo 1 ao Tipo 3 continua visível.",
+    "alt": "Seis histogramas em duas linhas, com curvas em escada azuis, verdes e vermelhas e linhas verticais tracejadas; as curvas da linha de cima são mais largas e se sobrepõem mais que as da linha de baixo.",
+    "credito": "Crédito: Yan et al. (2026), The Astrophysical Journal (aceito), arXiv:2612.07214 · reprodução para fins jornalísticos"
+  }
+]

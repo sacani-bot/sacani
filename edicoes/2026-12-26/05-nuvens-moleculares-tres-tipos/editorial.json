@@ -1,0 +1,62 @@
+{
+  "cartola": "RADIOASTRONOMIA · VIA LÁCTEA",
+  "titulo": "Em 103.517 nuvens moleculares da Via Láctea, só 304 mostram a marca do gás mais denso",
+  "linha_fina": "Artigo aceito pelo The Astrophysical Journal separa as nuvens em três tipos, e nove em cada dez só mostram a forma comum do monóxido de carbono",
+  "chamada_redes": "🌌 Artigo aceito pelo The Astrophysical Journal divide em três tipos 103.517 nuvens moleculares da Via Láctea, berços de estrelas.\n📡 Em nove de cada dez, só aparece a forma comum do monóxido de carbono, e em três de cada mil, a marca do gás mais denso.\n#ViaLáctea #NuvensMoleculares #Radioastronomia #MolecularClouds #MilkyWay",
+  "tags_blog": [
+    "NUVENS MOLECULARES",
+    "VIA LÁCTEA",
+    "MONÓXIDO DE CARBONO",
+    "ISOTOPÓLOGOS",
+    "13CO",
+    "C18O",
+    "MWISP",
+    "MILKY WAY IMAGING SCROLL PAINTING",
+    "OBSERVATÓRIO DA MONTANHA PÚRPURA",
+    "ACADEMIA CHINESA DE CIÊNCIAS",
+    "RADIOTELESCÓPIO PMO-13.7M",
+    "RADIOASTRONOMIA",
+    "ONDAS MILIMÉTRICAS",
+    "MEIO INTERESTELAR",
+    "FORMAÇÃO DE ESTRELAS",
+    "BERÇÁRIOS ESTELARES",
+    "PLANO GALÁCTICO",
+    "TEMPERATURA DE EXCITAÇÃO",
+    "PROFUNDIDADE ÓPTICA",
+    "DENSIDADE DE COLUNA",
+    "GRUMOS E NÚCLEOS",
+    "COLAPSO HIERÁRQUICO GLOBAL",
+    "NUVEM DE MADDALENA",
+    "FUGIN",
+    "ANÁLISE VIRIAL",
+    "CATÁLOGO DE NUVENS",
+    "CLASSIFICAÇÃO DE NUVENS",
+    "MOLECULAR CLOUDS",
+    "THE ASTROPHYSICAL JOURNAL",
+    "ARXIV"
+  ],
+  "estimativa_palavras": 6814,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Yan, Q.-Z.; Yang, J.; Wang, C.; Su, Y.; Zhang, S.; Zhou, X.; Sun, Y. (2026). Three-type Classification and Characterization of Galactic Molecular Clouds. The Astrophysical Journal (aceito para publicação, segundo o registro do arXiv; ainda sem volume nem páginas). arXiv:2612.07214v1 [astro-ph.GA], enviado em 4 de dezembro de 2026",
+      "url": "https://arxiv.org/abs/2612.07214",
+      "papel": "texto integral lido para a reportagem (PDF da versão v1, 26 páginas) e origem das 20 figuras; registro do arXiv com data de envio, comentário de aceitação e licença"
+    },
+    {
+      "titulo": "Yang, J.; Yan, Q.-Z.; et al. (2026). The Milky Way Imaging Scroll Painting Survey: Data Release 1. The Astrophysical Journal Supplement Series, 282, 65 (DOI 10.3847/1538-4365/ae29e7; arXiv:2512.08260)",
+      "url": "https://arxiv.org/abs/2512.08260",
+      "papel": "registro do arXiv e metadados da Crossref do artigo de dados do levantamento: período das observações (2011 a 2022), células de 30 por 30 minutos de arco, pixel de 30 segundos de arco, frequência de 115 GHz do ¹²CO, cerca de 33 milhões de espectros por linha, algoritmo DBSCAN e contagens de nuvens com ¹³CO e C¹⁸O"
+    },
+    {
+      "titulo": "Astrobiology.com (26 de dezembro de 2026). Three-type Classification and Characterization of Galactic Molecular Clouds",
+      "url": "https://astrobiology.com/2026/12/26/three-type-classification-and-characterization-of-galactic-molecular-clouds/",
+      "papel": "post de origem, que pautou a matéria e reproduz o resumo do arXiv; suas imagens, recortes de uma tabela do artigo, não foram usadas"
+    },
+    {
+      "titulo": "Yan, Q.-Z., et al. (2026). Atlas e tabela das 103.517 nuvens do MWISP DR1, repositório ScienceDB (DOI 10.57760/sciencedb.28684)",
+      "url": "https://doi.org/10.57760/sciencedb.28684",
+      "papel": "repositório de dados citado no texto; o DOI foi conferido, mas o conteúdo do repositório não foi consultado"
+    }
+  ]
+}

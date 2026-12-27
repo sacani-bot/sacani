@@ -1,0 +1,42 @@
+{
+  "titulo_original": "Three-type Classification and Characterization of Galactic Molecular Clouds",
+  "autores": [
+    "Qing-Zeng Yan",
+    "Ji Yang",
+    "Chen Wang",
+    "Yang Su",
+    "Shaobo Zhang",
+    "Xin Zhou",
+    "Yan Sun"
+  ],
+  "instituicoes": [
+    "Observatório da Montanha Púrpura (Purple Mountain Observatory), Academia Chinesa de Ciências, Nanjing, China (os sete autores)",
+    "Laboratório Estatal-Chave de Radioastronomia e Tecnologia (State Key Laboratory of Radio Astronomy and Technology), Observatório da Montanha Púrpura, Academia Chinesa de Ciências, Nanjing, China (todos menos Chen Wang)"
+  ],
+  "veiculo": "preprint no arXiv (arXiv:2612.07214v1 [astro-ph.GA], enviado em 4 de dezembro de 2026), aceito para publicação no The Astrophysical Journal segundo o campo Comments do registro do arXiv; ainda sem volume, páginas nem DOI da revista",
+  "veiculo_curto": "The Astrophysical Journal (aceito) · arXiv",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.07214",
+  "arxiv": "2612.07214",
+  "url_principal": "https://arxiv.org/abs/2612.07214",
+  "url_astrobiology": "https://astrobiology.com/2026/12/26/three-type-classification-and-characterization-of-galactic-molecular-clouds/",
+  "licenca": "Licença não exclusiva de distribuição do arXiv (não é licença aberta); figuras reproduzidas para fins jornalísticos, com crédito aos autores",
+  "licenca_curta": "arXiv, licença não exclusiva · reprodução para fins jornalísticos",
+  "licenca_url": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "citacao_completa": "Yan, Q.-Z., Yang, J., Wang, C., Su, Y., Zhang, S., Zhou, X., & Sun, Y. (2026). Three-type Classification and Characterization of Galactic Molecular Clouds. The Astrophysical Journal (aceito para publicação, segundo o registro do arXiv; ainda sem volume nem páginas). arXiv:2612.07214v1 [astro-ph.GA]. https://doi.org/10.48550/arXiv.2612.07214",
+  "n_paginas": 26,
+  "n_figuras": 20,
+  "n_figuras_detalhe": "20 figuras numeradas (Figure 1 a Figure 20), todas no corpo do artigo; não há figura em apêndice nem resumo gráfico; as três tabelas (a Tabela 1 traz um pequeno esquema dos três tipos) não entram como figuras",
+  "tipo_artigo": "artigo de pesquisa aceito pelo The Astrophysical Journal; estudo observacional e estatístico de um catálogo já publicado (103.517 nuvens moleculares da primeira liberação de dados do levantamento MWISP, feita com o radiotelescópio PMO-13.7m)",
+  "datas": {
+    "arxiv_v1": "2026-12-04",
+    "data_impressa_no_pdf": "2026-12-07 (folha de rosto: Draft version December 7, 2026; Submitted to ApJ)",
+    "post_astrobiology": "2026-12-26"
+  },
+  "comentario_arxiv": "Accepted for publication in ApJ",
+  "categoria_arxiv": "astro-ph.GA",
+  "autor_correspondente": "Qing-Zeng Yan",
+  "dados_publicos": "atlas das nuvens e tabela legível por máquina no repositório ScienceDB, DOI 10.57760/sciencedb.28684",
+  "origem_do_pdf": "arXiv, versão v1"
+}
