@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ESCAPE ATMOSFÉRICO",
+    "EXOPLANETAS",
+    "ATMOSFERAS PLANETÁRIAS",
+    "ANÃS VERMELHAS",
+    "ANÃS M",
+    "PLANETAS ROCHOSOS",
+    "COSTA CÓSMICA",
+    "MUNDOS DE LAVA",
+    "SUBNETUNOS",
+    "JÚPITERES QUENTES",
+    "HÉLIO METAESTÁVEL",
+    "LYMAN-ALFA",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "STSCI",
+    "VULCANISMO",
+    "DESGASEIFICAÇÃO",
+    "ATMOSFERA SECUNDÁRIA",
+    "FOTOEVAPORAÇÃO",
+    "ULTRAVIOLETA EXTREMO",
+    "ATIVIDADE ESTELAR",
+    "LHS 1140 B",
+    "TRAPPIST-1",
+    "HD 209458 B",
+    "MARTE",
+    "VÊNUS",
+    "HABITABILIDADE",
+    "HABITABLE WORLDS OBSERVATORY",
+    "DESERTO DE NETUNOS QUENTES",
+    "ASTROBIOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🌍 Todo planeta com atmosfera vaza gás para o espaço, e a disputa entre esse vazamento e os vulcões decide quem continua com ar!",
+    "manchete": "🚨 NENHUM PLANETA ROCHOSO DE ANÃ VERMELHA TEVE ATMOSFERA DETECTADA COM SEGURANÇA, APONTA REVISÃO DE 51 CIENTISTAS 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra como 51 cientistas, liderados por pesquisadores do STScI, resumem o que se sabe sobre o escape atmosférico e a disputa entre o gás que os planetas perdem e o que os vulcões repõem. 🌋",
+      "🌍 Você vai ver por que a Terra perde uns 3 quilos de hidrogênio por segundo e ainda assim segue com ar, e por que as anãs vermelhas, mais ativas, dificultam que planetas rochosos guardem atmosfera. ⭐",
+      "🔭 O vídeo explica a costa cósmica e por que os candidatos mais promissores a atmosfera em rochosos são mundos de lava, enquanto o James Webb e o Hubble seguem caçando o gás em fuga. 🪐"
+    ],
+    "hashtags": [
+      "#EscapeAtmosférico",
+      "#Exoplanetas",
+      "#AnãsVermelhas",
+      "#JamesWebb",
+      "#Hubble",
+      "#Astrobiologia",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Escape atmosférico põe em xeque o ar de planetas de anãs vermelhas",
+    "alternativos": [
+      "Nenhum rochoso de anã vermelha tem atmosfera confirmada, diz revisão",
+      "Mundos de lava são os melhores candidatos a rochosos com ar, diz revisão"
+    ],
+    "linha_fina": "Artigo de revisão de 51 cientistas, aceito na PASP, resume encontro no STScI sobre o gás que os planetas perdem para o espaço e o que os vulcões repõem.",
+    "meta_descricao": "Escape atmosférico: revisão de 51 cientistas registra que nenhum planeta rochoso de anã vermelha teve atmosfera detectada com segurança até hoje.",
+    "slug": "escape-atmosferico-planetas-rochosos-anas-vermelhas-revisao",
+    "palavra_chave": "escape atmosférico",
+    "secundarias": [
+      "anãs vermelhas",
+      "planetas rochosos",
+      "costa cósmica",
+      "mundos de lava"
+    ],
+    "contagem_palavras": 818,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um planeta rochoso escuro em primeiro plano, iluminado por uma pequena estrela anã vermelha que solta uma erupção brilhante ao fundo, enquanto um véu tênue de gás escapa do lado iluminado e se espalha como uma cauda contra o céu estrelado.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um mundo de lava muito próximo de uma estrela amarela parecida com o Sol, com o lado voltado para ela coberto por um mar incandescente de rocha derretida sob uma névoa alaranjada de vapor de rocha, e o lado noturno escuro e solidificado.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um pequeno planeta rochoso em silhueta passando diante do disco avermelhado de uma estrela anã vermelha, com a luz da estrela atravessando uma faixa finíssima e quase invisível de atmosfera na borda do planeta, contra o fundo negro do espaço.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

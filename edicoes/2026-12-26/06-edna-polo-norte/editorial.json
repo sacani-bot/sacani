@@ -1,0 +1,92 @@
+{
+  "cartola": "DNA AMBIENTAL · ÁRTICO",
+  "titulo": "Biólogo colombiano colhe DNA ambiental no Polo Norte para criar uma linha de base da vida no Ártico",
+  "linha_fina": "Diego Cardeñosa, da FIU, filtrou 50 litros de água 44 vezes em 18 dias; a lista das espécies captadas está prevista para até o fim de 2027",
+  "chamada_redes": "🧊 Sobre o gelo do Polo Norte, um biólogo colombiano passou 50 litros de água do mar por um filtro do tamanho de um porta-copos.\n🧬 Diego Cardeñosa, da FIU, busca o DNA ambiental da vida sob o gelo; a lista das espécies está prevista para até o fim de 2027.\n#DNAAmbiental #PoloNorte #Ártico #eDNA #ArcticOcean",
+  "tags_blog": [
+    "DNA AMBIENTAL",
+    "EDNA",
+    "ENVIRONMENTAL DNA",
+    "POLO NORTE",
+    "NORTH POLE",
+    "OCEANO ÁRTICO",
+    "ARCTIC OCEAN",
+    "ÁRTICO",
+    "GELO MARINHO",
+    "SEA ICE",
+    "BIOLOGIA MARINHA",
+    "BIODIVERSIDADE MARINHA",
+    "OCEANOGRAFIA",
+    "GENÔMICA",
+    "LINHA DE BASE ECOLÓGICA",
+    "MUDANÇAS CLIMÁTICAS",
+    "AQUECIMENTO DO ÁRTICO",
+    "QUEBRA-GELO",
+    "EXPEDIÇÃO POLAR",
+    "DIEGO CARDEÑOSA",
+    "ALEJANDRA HERRERA",
+    "FLORIDA INTERNATIONAL UNIVERSITY",
+    "FIU",
+    "INSTITUTE OF ENVIRONMENT",
+    "COLÔMBIA",
+    "CIENTISTAS COLOMBIANOS",
+    "BACALHAU-POLAR",
+    "NASA EARTH OBSERVATORY",
+    "NSIDC",
+    "ASTROBIOLOGIA"
+  ],
+  "estimativa_palavras": 5686,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "FIU researcher takes second-ever eDNA sample at the North Pole (Clay Wear, FIU News, Florida International University, 17 de dezembro de 2026)",
+      "url": "https://news.fiu.edu/2026/fiu-researcher-takes-second-ever-edna-sample-at-the-north-pole",
+      "papel": "fonte principal: texto integral lido para a reportagem; origem dos dados, das falas traduzidas e da legenda original da foto"
+    },
+    {
+      "titulo": "Researchers Take second-ever eDNA sample at the North Pole (Astrobiology.com, 26 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/26/only-two-scientists-have-taken-edna-samples-from-north-pole-waters/",
+      "papel": "republicação que pautou a matéria, lida em cópia salva e conferida parágrafo por parágrafo com o original; título, marcas do site e arquivo da foto usada"
+    },
+    {
+      "titulo": "Clay Wear, página de autor na FIU News",
+      "url": "https://news.fiu.edu/author/clay-wear",
+      "papel": "consultada para o cargo do autor, que a página não informa"
+    },
+    {
+      "titulo": "Cardeñosa, D. (2025). Ghosts of the current: environmental DNA assays to detect conservation priority areas for three critically endangered hammerhead sharks. Frontiers in Marine Science 12:1688088",
+      "url": "https://doi.org/10.3389/fmars.2025.1688088",
+      "papel": "artigo de apoio, de autor único: definição de DNA ambiental, método, controles e trabalho anterior do pesquisador com tubarões-martelo no Pacífico colombiano"
+    },
+    {
+      "titulo": "Kawakami, T. et al. (2023). Distribution and habitat preference of polar cod (Boreogadus saida) in the Bering and Chukchi Seas inferred from species-specific detection of environmental DNA. Frontiers in Marine Science 10:1193083",
+      "url": "https://doi.org/10.3389/fmars.2023.1193083",
+      "papel": "contexto: histórico do DNA ambiental, uso no Ártico, volumes filtrados, meia-vida, dispersão e limitações da técnica"
+    },
+    {
+      "titulo": "Arctic Sea Ice Reaches 2026 Annual Minimum Extent (James Riordon, NASA, 23 de setembro de 2026)",
+      "url": "https://science.nasa.gov/science-research/earth-science/climate-science/sea-ice/arctic-sea-ice-2026-min/",
+      "papel": "contexto: mínimo do gelo marinho de 2026, série de satélites e declarações de Walt Meier e Linette Boisvert"
+    },
+    {
+      "titulo": "Arctic Sea Ice Shrinks to Its 2026 Minimum (NASA Earth Observatory, Image of the Day de 7 de outubro de 2026)",
+      "url": "https://science.nasa.gov/earth/earth-observatory/arctic-sea-ice-shrinks-to-its-2026-minimum/",
+      "papel": "contexto sobre gelo mais jovem e fino, máximo de março, projeções e medição por micro-ondas; origem da imagem de contexto do mínimo de 12 de setembro de 2026"
+    },
+    {
+      "titulo": "Arctic Sea Ice Minimum Extent, Earth Indicator (NASA, atualizado em 15 de janeiro de 2026)",
+      "url": "https://science.nasa.gov/earth/explore/earth-indicators/arctic-sea-ice-minimum-extent/",
+      "papel": "contexto: tendência de queda de 12,2% por década do gelo de setembro"
+    },
+    {
+      "titulo": "Rantanen, M. et al. (2022). The Arctic has warmed nearly four times faster than the globe since 1979. Communications Earth & Environment 3:168",
+      "url": "https://doi.org/10.1038/s43247-022-00498-3",
+      "papel": "contexto sobre o aquecimento da região ártica, a partir dos metadados e do resumo na Crossref"
+    },
+    {
+      "titulo": "Expanding eDNA Research and Physical Oceanography Into Critical Polar Regions (Johns Hopkins APL, 12 de setembro de 2023)",
+      "url": "https://www.jhuapl.edu/news/news-releases/230912b-apl-expands-environmental-dna-research-into-polar-regions",
+      "papel": "contexto: viagens do APL ao Ártico em 2022 e coleta de DNA ambiental a bordo de navio de turismo na Antártida"
+    }
+  ]
+}

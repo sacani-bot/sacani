@@ -1,0 +1,62 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 4,
+    "legenda_original": "Figure 1. SDSS-V LVM RGB composite image of M8, with [S II] λλ6717+6731 in red, Hβ in green, and [O III] λ5007 in blue; the dark spaxels correspond to masked spaxels. The gray box represents a zoom-in region satisfying the S/N > 3 for λ4363, the subsequent diagnostic maps are shown within this gray box in Section 4.",
+    "legenda_pt": "A Nebulosa da Lagoa (M8) vista pelo Local Volume Mapper, do SDSS-V. Em vez de uma fotografia comum, o mosaico reúne um espectro completo em cada ponto, e as cores combinam o brilho de três linhas de emissão, com enxofre ionizado ([S II]) em vermelho, hidrogênio (Hβ) em verde e oxigênio duplamente ionizado ([O III]) em azul. Os eixos dão a posição no céu, em graus; a barra branca marca 1 parsec. Os pontos pretos são posições mascaradas, deixadas de fora da análise. O retângulo cinza delimita a região central, onde a fraca linha de 4.363 ångströms tem sinal suficiente, e é essa a área que os mapas seguintes mostram.",
+    "alt": "Mosaico de hexágonos em forma de flor sobre fundo preto, preenchido por uma nuvem de gás em tons de rosa, roxo e azul, com um núcleo branco-azulado brilhante perto do centro, pontos pretos espalhados e um retângulo cinza-claro na parte central. Há eixos em graus de ascensão reta e declinação, seta de orientação norte-leste e barra de escala.",
+    "credito": "Crédito: Singh et al. (2026), The Astrophysical Journal, arXiv:2610.40045 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2. Comparison of measured electron temperatures derived from (a) CELs and (b) RLs/CEL against the intrinsic average electron temperature of the gas, T0 for varying t2. The dashed black line marks the 1:1 relation. At t2 = 0, they follow the intrinsic average temperature of the gas and overlap with the 1:1 line.",
+    "legenda_pt": "O que o modelo de flutuações prevê para os dois termômetros do gás. Nos dois painéis, o eixo horizontal é a temperatura média verdadeira (T₀, de 4.000 a 12.000 kelvins) e o vertical, a temperatura que um astrônomo mediria; cada cor corresponde a um valor do parâmetro de flutuação t², de 0 a 0,10, e a linha tracejada marca a igualdade. Em cima, a temperatura tirada só das linhas excitadas por colisão sobe cada vez mais acima da verdadeira conforme t² cresce. Embaixo, a temperatura híbrida, que combina linhas de recombinação com uma linha de colisão, quase não sai da diagonal.",
+    "alt": "Dois gráficos de linhas empilhados com eixos de temperatura em kelvins; no de cima, seis retas coloridas paralelas e cada vez mais afastadas, acima de uma diagonal tracejada; no de baixo, as seis retas quase sobrepostas à diagonal.",
+    "credito": "Crédito: Singh et al. (2026), The Astrophysical Journal, arXiv:2610.40045 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 6,
+    "legenda_original": "Figure 3. Comparison of O2+ ionic abundances derived from CELs and RLs as a function of t2. (a) CEL-based O2+ ionic abundances are significantly suppressed with increasing t2. (b) RL-based O2+ abundances show negligible variation with t2. The dashed black line marks the 1:1 relation. At t2 = 0, they follow the intrinsic abundance of the gas and overlap with the 1:1 line. The “true abundance” assumed in the theoretical model is denoted on x-axes of the two plots.",
+    "legenda_pt": "O efeito das flutuações de temperatura sobre a quantidade de oxigênio calculada, segundo o modelo. O eixo horizontal é a abundância verdadeira de oxigênio duplamente ionizado, na escala logarítmica 12 + log(O²⁺/H⁺); o vertical, a abundância que se obteria. Cada cor é um valor de t², de 0 a 0,10, e a linha tracejada marca a igualdade. Em cima, pelas linhas excitadas por colisão, o resultado fica cada vez mais baixo que o real conforme t² aumenta. Embaixo, pelas linhas de recombinação, todas as retas coincidem com a diagonal, sinal de que esse método praticamente não é afetado.",
+    "alt": "Dois gráficos de linhas empilhados com eixos de 6,5 a 9,5; no de cima, seis retas coloridas paralelas abaixo de uma diagonal tracejada; no de baixo, todas as retas sobrepostas à diagonal.",
+    "credito": "Crédito: Singh et al. (2026), The Astrophysical Journal, arXiv:2610.40045 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 6,
+    "legenda_original": "Figure 4. Relation between theoretical temperature fluctuation, temperature discrepancy, and the abundance discrepancy. (a) Temperature discrepancy ∆Te as a function of t2, shown for a range of average temperatures T0. The linear trend illustrates how ∆Te traces the amplitude of small-scale temperature fluctuations. (b) Abundance discrepancy factor (ADF) as a function of t2, highlighting how the difference between CEL- and RL-based temperatures provides a direct physical link to the observed abundance discrepancies in ionized nebulae.",
+    "legenda_pt": "A ideia central do trabalho, ainda no modelo. Em cima, a diferença entre as duas temperaturas medidas (ΔTₑ, em kelvins) cresce em linha reta com o parâmetro das flutuações t² (o quadrado da amplitude relativa), e as curvas para temperaturas médias de 4.000 a 12.000 K praticamente se sobrepõem. Chegam a cerca de 3.200 K em t² = 0,10 (valor lido no gráfico). Por isso ΔTₑ funciona como medidor das flutuações. Embaixo, a discrepância de abundância (ADF, em dex) também cresce com t², mas se achata, depende muito da temperatura média e é maior quanto mais frio for o gás.",
+    "alt": "Dois gráficos de linhas empilhados; no de cima, nove retas coloridas quase idênticas subindo da origem até cerca de 3.200; no de baixo, nove curvas coloridas que partem da origem e se abrem em leque, a mais alta em azul e a mais baixa em amarelo.",
+    "credito": "Crédito: Singh et al. (2026), The Astrophysical Journal, arXiv:2610.40045 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 7,
+    "legenda_original": "Figure 5. Spatially resolved maps, within the zoomed region and overlaid with the spatial binning scheme in light cyan, presented in this work – 1′ wide annular bins out to 17′, where the faint O++ RLs are still reliable. Left column: Spatially resolved maps of measured CEL- and RL-based O++ abundances and the ADF(O++); Right column: Spatially resolved maps of CEL, RLs/CEL based Te(O++), and ∆Te(O++).",
+    "legenda_pt": "Seis mapas da região central da Lagoa, ponto a ponto, com os anéis de 1 minuto de arco de largura centrados na estrela Herschel 36, desenhados em ciano até 17 minutos de arco. Na coluna da esquerda, de cima para baixo: abundância de oxigênio duplamente ionizado pelas linhas de colisão, pelas linhas de recombinação e a discrepância entre as duas (ADF). Na da direita: temperatura pelas linhas de colisão, temperatura híbrida e a diferença entre elas (ΔTₑ). As barras de cor dão a escala, do roxo-escuro (baixo) ao amarelo (alto). A discrepância e a diferença de temperatura crescem juntas rumo ao centro.",
+    "alt": "Grade de seis mapas em duas colunas, cada um com uma nuvem de pontos coloridos do roxo-escuro ao amarelo sobre fundo branco, sobreposta a círculos concêntricos tracejados em ciano, e com uma barra de cor numerada no topo.",
+    "credito": "Crédito: Singh et al. (2026), The Astrophysical Journal, arXiv:2610.40045 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 8,
+    "legenda_original": "Figure 6. The ADF is shown as a function of ∆Te. Gray density contours represent spatially resolved measurements. Colored squares denote annular binned measurements, color-coded by projected distance from the Her36, while the cyan diamond indicates the average measurements over the full M8 field. Pink curves show theoretical predictions for different average temperatures of the nebula, T0, with the upper axis indicating the corresponding temperature fluctuation parameter, t2. The observed measurements closely follow the theoretical average temperature, T0 = 6000K.",
+    "legenda_pt": "O resultado principal. O eixo horizontal é a diferença entre as duas temperaturas (ΔTₑ, em kelvins); o vertical, a discrepância de abundância (ADF, em dex); o de cima converte ΔTₑ no parâmetro de flutuação t², para uma média de 6.000 K. As manchas cinza englobam 50%, 75% e 90% das medidas ponto a ponto; os quadrados são os anéis, do vermelho-escuro (perto de Herschel 36) ao quase branco (17 minutos de arco); o losango ciano é a média da nebulosa. As curvas rosa são o modelo para médias de 4.000 a 12.000 K, e os dados seguem a de 6.000 K.",
+    "alt": "Gráfico de dispersão com três manchas cinza alongadas e inclinadas, quadrados em tons de vermelho a quase branco e um losango ciano alinhados ao longo da diagonal, um leque de linhas rosa tracejadas saindo da origem com rótulos de temperatura e uma barra de cor vertical à direita.",
+    "credito": "Crédito: Singh et al. (2026), The Astrophysical Journal, arXiv:2610.40045 · CC BY 4.0"
+  }
+]

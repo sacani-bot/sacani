@@ -1,0 +1,147 @@
+{
+  "cartola": "MARTE · HIRISE",
+  "titulo": "Cratera de 2 km aberta no fundo de outra muito maior expõe camadas antigas em Terra Sirenum, no sul de Marte",
+  "linha_fina": "Na foto da câmera HiRISE, faixas finas cobrem camadas mais extensas, e James Wray vê nas cores realçadas um provável sinal de composições diferentes",
+  "chamada_redes": "🔴 Em Terra Sirenum, no sul de Marte, uma cratera de cerca de 2 km aberta no fundo de outra muito maior expôs camadas que estavam enterradas.\n📸 Na foto da câmera HiRISE, da sonda Mars Reconnaissance Orbiter, da NASA, as cores realçadas provavelmente marcam composições diferentes, escreve James Wray.\n#Marte #Mars #HiRISE #NASA #Geologia",
+  "tags_blog": [
+    "MARTE",
+    "TERRA SIRENUM",
+    "HIRISE",
+    "MARS RECONNAISSANCE ORBITER",
+    "MRO",
+    "NASA",
+    "UNIVERSIDADE DO ARIZONA",
+    "JAMES WRAY",
+    "GEORGIA TECH",
+    "CRATERA DE IMPACTO",
+    "CRATERA DENTRO DE CRATERA",
+    "TERRAS ALTAS DO SUL",
+    "CAMADAS GEOLÓGICAS",
+    "ESTRATIGRAFIA",
+    "SEDIMENTOS",
+    "INTEMPERISMO",
+    "COR REALÇADA",
+    "IMAGEM DO DIA",
+    "HIPOD",
+    "FOTOGRAFIA ORBITAL",
+    "MANTO DE POEIRA",
+    "CRISM",
+    "BACIA GORGONUM",
+    "JIPES DE MARTE",
+    "CRATERA JEZERO",
+    "GEOLOGIA PLANETÁRIA",
+    "ASTROGEOLOGIA",
+    "ASTROBIOLOGIA",
+    "EXPLORAÇÃO DE MARTE",
+    "JPL"
+  ],
+  "estimativa_palavras": 5900,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Ancient Layers Exposed by a Crater within a Crater (HiRISE Picture of the Day, 29 de outubro de 2026, legenda de James Wray; Universidade do Arizona)",
+      "url": "https://hirise.lpl.arizona.edu/hipod/ESP_092552_1420",
+      "papel": "texto de origem lido na íntegra (as seis frases da legenda e a nota técnica) e origem da imagem do dia (fig01) e da vista aproximada a que a legenda remete (fig02)"
+    },
+    {
+      "titulo": "Ancient Layers Exposed by a Crater within a Crater, observação ESP_092552_1420 (HiRISE, Universidade do Arizona)",
+      "url": "https://hirise.lpl.arizona.edu/ESP_092552_1420",
+      "papel": "assinatura de James Wray, tema científico, data da foto, hora local, coordenadas, altitude, escala, binning, projeção, ângulos de luz e de visada, longitude solar, larguras das faixas, produtos, política de uso e créditos"
+    },
+    {
+      "titulo": "Terra Sirenum: Ancient Layers Exposed By A Crater Within A Crater (Astrobiology.com, 26 de dezembro de 2026, post assinado por Keith Cowing)",
+      "url": "https://astrobiology.com/2026/12/26/terra-sirenum-ancient-layers-exposed-by-a-crater-within-a-crater/",
+      "papel": "republicação da legenda que deu origem à matéria; conferência do título, da etiqueta “[NASA]” e do texto republicado"
+    },
+    {
+      "titulo": "About Us: Principal and Co-Investigators (HiRISE, Universidade do Arizona, página sem data)",
+      "url": "https://hirise.lpl.arizona.edu/epo/about/",
+      "papel": "cargo, funções e linha de pesquisa de James Wray; descrição da câmera pela equipe; investigador principal e investigador principal emérito"
+    },
+    {
+      "titulo": "All HiRISE Captioned Images (catálogo de legendas da HiRISE)",
+      "url": "https://hirise.lpl.arizona.edu/catalog/captions/",
+      "papel": "data da legenda no catálogo e número de imagens legendadas (2.406) na consulta de 27 de dezembro de 2026"
+    },
+    {
+      "titulo": "Information for Scientific Users of HiRISE Color Products (Alfred McEwen e Eric Eliason, 10 de outubro de 2007)",
+      "url": "https://hirise.lpl.arizona.edu/pdf/color-products.pdf",
+      "papel": "como se montam as imagens em cor realçada, detectores de cor, faixa central de 20%, orientação das imagens não projetadas e comparação com os mapas minerais do CRISM"
+    },
+    {
+      "titulo": "Mars Reconnaissance Orbiter, página da missão (NASA Science)",
+      "url": "https://science.nasa.gov/mission/mars-reconnaissance-orbiter/",
+      "papel": "lançamento, chegada a Marte, massa, aerofrenagem, objetivo da missão, comparação ônibus escolar e mesa de jantar e frase sobre a água e o hábitat para a vida"
+    },
+    {
+      "titulo": "Mars Reconnaissance Orbiter, instrumentos científicos (NASA Science)",
+      "url": "https://science.nasa.gov/mission/mars-reconnaissance-orbiter/science-instruments/",
+      "papel": "especificações da HiRISE (massa, potência, dimensões, dados, filtros, altitudes, largura da faixa, campo de cada pixel, distância focal) e descrição do CRISM"
+    },
+    {
+      "titulo": "NASA Retires Mineral Mapping Instrument on Mars Orbiter (NASA/JPL, 25 de abril de 2023)",
+      "url": "https://www.nasa.gov/solar-system/nasa-retires-mineral-mapping-instrument-on-mars-orbiter/",
+      "papel": "desligamento do CRISM em 3 de abril de 2023, depois de 17 anos revelando minerais como argilas, hematita e sulfatos"
+    },
+    {
+      "titulo": "One of NASA’s Key Cameras Orbiting Mars Takes 100,000th Image (NASA/JPL, 16 de dezembro de 2025)",
+      "url": "https://www.nasa.gov/missions/mars-reconnaissance-orbiter/one-of-nasas-key-cameras-orbiting-mars-takes-100000th-image/",
+      "papel": "100.000ª imagem da HiRISE, programa HiWish, fala de Shane Byrne e construtora da sonda"
+    },
+    {
+      "titulo": "Light-toned Mounds in Gorgonum Basin (NASA Photojournal PIA21767, 30 de junho de 2017)",
+      "url": "https://science.nasa.gov/photojournal/light-toned-mounds-in-gorgonum-basin/",
+      "papel": "bacia Gorgonum, hipótese do lago antigo de Terra Sirenum e vale Ma’adim; origem da fig03"
+    },
+    {
+      "titulo": "Colorful Layers in a Crater Wall (NASA Photojournal PIA24861, 20 de agosto de 2021)",
+      "url": "https://science.nasa.gov/photojournal/colorful-layers-in-a-crater-wall/",
+      "papel": "crateras como cortes de estrada naturais e duas interpretações para camadas coloridas em outra cratera; origem da fig04"
+    },
+    {
+      "titulo": "New Gully Deposit in a Crater in Terra Sirenum (NASA Photojournal PIA09027, 6 de dezembro de 2006, câmera MOC da Mars Global Surveyor)",
+      "url": "https://science.nasa.gov/photojournal/new-gully-deposit-in-a-crater-in-terra-sirenum/",
+      "papel": "depósito claro novo numa ravina de Terra Sirenum entre 2001 e 2005 e a ressalva da equipe sobre a água"
+    },
+    {
+      "titulo": "Mars Exploration Rover Spirit, página da missão (NASA Science)",
+      "url": "https://science.nasa.gov/mission/mer-spirit/",
+      "papel": "pouso dentro da cratera Gusev em 3 de janeiro de 2004"
+    },
+    {
+      "titulo": "Mars Exploration Rover Opportunity, página da missão (NASA Science)",
+      "url": "https://science.nasa.gov/mission/mer-opportunity/",
+      "papel": "pouso na cratera Eagle e passagem pelas crateras Endurance, Erebus, Victoria e Endeavour"
+    },
+    {
+      "titulo": "Mars Science Laboratory Curiosity, página da missão (NASA Science)",
+      "url": "https://science.nasa.gov/mission/msl-curiosity/",
+      "papel": "pouso em 6 de agosto de 2012 na cratera Gale"
+    },
+    {
+      "titulo": "Gale Crater’s History Book (NASA Science, 2012)",
+      "url": "https://science.nasa.gov/resource/gale-craters-history-book/",
+      "papel": "diâmetro de cerca de 154 km da cratera Gale"
+    },
+    {
+      "titulo": "Mars 2020 Perseverance, página da missão (NASA Science)",
+      "url": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+      "papel": "pouso em Jezero, tamanho e localização da cratera, lago antigo e possibilidade de vida microbiana segundo a NASA"
+    },
+    {
+      "titulo": "Registro do Crossref: Columbus crater and other possible groundwater-fed paleolakes of Terra Sirenum, Mars (J. J. Wray e outros 13 autores, Journal of Geophysical Research, volume 116, E01001, 2011)",
+      "url": "https://doi.org/10.1029/2010JE003694",
+      "papel": "título, autores, revista e data (o artigo não foi lido)"
+    },
+    {
+      "titulo": "Registro do Crossref: Discovery of alunite in Cross crater, Terra Sirenum, Mars: Evidence for acidic, sulfurous waters (Bethany L. Ehlmann e outros, American Mineralogist, volume 101, 2016)",
+      "url": "https://doi.org/10.2138/am-2016-5574",
+      "papel": "título, autores, revista e data (o artigo não foi lido)"
+    },
+    {
+      "titulo": "Resumos de resultados de busca na web sobre a idade da transição Noachiano–Hesperiano (Wikipédia, ESA, Planetary Society), 27 de dezembro de 2026",
+      "url": "",
+      "papel": "estimativa aproximada da idade da passagem entre os dois períodos (em torno de 3,7 bilhões de anos, com estimativas de cerca de 3,5 a 3,7 bilhões, inclusive a das Academias Nacionais dos EUA, de 2003), dependente do modelo de cronologia"
+    }
+  ]
+}

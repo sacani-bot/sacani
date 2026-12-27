@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "MARTE",
+    "TERRA SIRENUM",
+    "HIRISE",
+    "MARS RECONNAISSANCE ORBITER",
+    "MRO",
+    "NASA",
+    "UNIVERSIDADE DO ARIZONA",
+    "JAMES WRAY",
+    "GEORGIA TECH",
+    "CRATERA DE IMPACTO",
+    "CRATERA DENTRO DE CRATERA",
+    "TERRAS ALTAS DO SUL",
+    "CAMADAS GEOLÓGICAS",
+    "ESTRATIGRAFIA",
+    "SEDIMENTOS",
+    "INTEMPERISMO",
+    "COR REALÇADA",
+    "IMAGEM DO DIA",
+    "HIPOD",
+    "FOTOGRAFIA ORBITAL",
+    "MANTO DE POEIRA",
+    "CRISM",
+    "BACIA GORGONUM",
+    "JIPES DE MARTE",
+    "CRATERA JEZERO",
+    "GEOLOGIA PLANETÁRIA",
+    "ASTROGEOLOGIA",
+    "ASTROBIOLOGIA",
+    "EXPLORAÇÃO DE MARTE",
+    "JPL"
+  ],
+  "meta_texto": {
+    "chamada": "🔴 No sul de Marte, uma cratera de cerca de 2 km aberta no fundo de outra, muito maior, deixou à mostra camadas antigas que estavam enterradas.",
+    "manchete": "🚨 CRATERA ABERTA DENTRO DE OUTRA CRATERA EXPÕE CAMADAS ANTIGAS ENTERRADAS NO SUL DE MARTE 🚨",
+    "paragrafos": [
+      "🎥 O vídeo mostra a foto da câmera HiRISE, da sonda Mars Reconnaissance Orbiter, da NASA, que virou imagem do dia em 29 de outubro, com uma cratera de cerca de 2 km aberta no fundo entulhado de outra, em Terra Sirenum.",
+      "🌈 Na vista aproximada, camadas finas rosadas e azuladas ficam por cima de camadas amareladas bem mais extensas. As cores são realçadas, e James Wray, da equipe da câmera, escreve que provavelmente marcam composições diferentes.",
+      "🧭 Duas explicações ficam em aberto, mudança na origem dos sedimentos ou desgaste desigual das camadas. A legenda não fala de água nem de vida, e o vídeo lembra os jipes que já exploraram crateras marcianas, de Gusev a Jezero."
+    ],
+    "hashtags": [
+      "#Marte",
+      "#Mars",
+      "#TerraSirenum",
+      "#HiRISE",
+      "#MRO",
+      "#NASA",
+      "#Geologia",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Terra Sirenum: cratera dentro de cratera expõe camadas antigas de Marte",
+    "alternativos": [
+      "Câmera HiRISE mostra camadas claras expostas em cratera de Terra Sirenum",
+      "Cratera de 2 km aberta dentro de outra revela camadas antigas em Marte"
+    ],
+    "linha_fina": "Foto de abril de 2026, escolhida como imagem do dia da HiRISE em outubro, mostra, na vista aproximada, camadas finas rosadas e azuladas sobre camadas amareladas, e James Wray vê nas cores realçadas um provável sinal de composições diferentes.",
+    "meta_descricao": "Terra Sirenum: foto da câmera HiRISE mostra cratera de uns 2 km no fundo de outra e camadas cujas cores provavelmente marcam composições diferentes.",
+    "slug": "terra-sirenum-cratera-dentro-de-cratera-camadas-antigas-marte",
+    "palavra_chave": "Terra Sirenum",
+    "secundarias": [
+      "camadas antigas",
+      "câmera HiRISE",
+      "Mars Reconnaissance Orbiter",
+      "sul de Marte"
+    ],
+    "contagem_palavras": 832,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, vista aérea oblíqua de uma cratera pequena, de paredes íngremes, aberta no fundo plano e entulhado de uma cratera muito maior, num planalto marciano empoeirado e cheio de crateras, com faixas claras em camadas nas paredes internas da cratera menor, sob o Sol da tarde.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a parede íngreme de uma pequena cratera marciana vista de perto, do chão, com camadas claras empilhadas como fatias de bolo, as finas no alto sobre outras bem mais extensas, em tons naturais e levemente diferentes de bege e creme, sem veículos nem pessoas.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um jipe-robô genérico de seis rodas, sem logotipos nem bandeiras, parado no fundo de uma grande cratera marciana diante de um paredão com camadas sedimentares claras, sob o céu rosado de Marte, com a borda da cratera ao fundo.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}
