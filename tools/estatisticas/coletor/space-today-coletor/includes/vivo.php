@@ -14,24 +14,27 @@ if ( ! defined( 'ABSPATH' ) ) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#17133f">
+<link rel="icon" type="image/jpeg" href="<?php echo esc_url( plugins_url( 'assets/logo.jpg', __DIR__ ) ); ?>">
 <title>Ao vivo: Space Today</title>
 <style nonce="<?php echo esc_attr( $nonce ); ?>">
-:root{color-scheme:dark;--fundo:#17133f;--cartao:#241f55;--tinta:#fff;--tinta2:#c3bfe0;--linha:#3a3569;--serie:#338ced;--acento:#ff7aa2;--bom:#53c556;--aviso:#fbb315}
+:root{color-scheme:dark;--fundo:#17133f;--cartao:#241f55;--tinta:#fff;--tinta2:#dad7f0;--linha:rgba(205,200,255,.28);--vidro:rgba(20,16,56,.62);--serie:#338ced;--acento:#ff7aa2;--bom:#53c556;--aviso:#fbb315}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--fundo);color:var(--tinta);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-h1,h2,p{margin:0}h1{font-size:19px;line-height:1.2}h2{font-size:18px;line-height:1.3}
+body{margin:0;min-height:100vh;color:var(--tinta);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(rgba(16,12,46,.42),rgba(16,12,46,.6)),url("<?php echo esc_url( plugins_url( 'assets/ceu.jpg', __DIR__ ) ); ?>") center/cover no-repeat}
+html{background:var(--fundo)}h1,h2,p{margin:0}h1{font-size:19px;line-height:1.2}h2{font-size:18px;line-height:1.3}
 button,input{font:inherit;color:inherit}button{cursor:pointer}
 :focus-visible{outline:2px solid var(--acento);outline-offset:2px;border-radius:4px}
 [hidden]{display:none!important}
+.eixo,.porta{text-shadow:0 0 3px rgba(16,12,46,.95),0 0 10px rgba(16,12,46,.8)}.dica,.porta button,.per [aria-pressed=true]{text-shadow:none}
 .so{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .eixo{max-width:1200px;margin:auto;padding:0 24px 48px;overflow-x:clip}
 header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:18px 0;border-bottom:1px solid var(--linha)}
-h1{display:flex;align-items:center;gap:16px}h1 img{display:block;width:auto;height:46px}h1 span{border-left:1px solid var(--linha);padding:8px 0 8px 16px;font-weight:600}
+h1{display:flex;align-items:center;gap:16px}h1 img{display:block;width:88px;height:88px;border-radius:14px}h1 span{font-weight:600}
 header h1{margin-right:auto}
 .estado{color:var(--tinta2);font-size:14px;display:flex;align-items:center;gap:8px}
 .estado i{width:9px;height:9px;border-radius:50%;background:var(--bom)}
 .estado.mau{color:var(--aviso)}.estado.mau i{background:var(--aviso);border-radius:1px}
-.simples{background:none;border:1px solid var(--linha);border-radius:10px;min-height:44px;padding:0 16px;font-size:14px}
+.simples{background:var(--vidro);border:1px solid var(--linha);border-radius:10px;min-height:44px;padding:0 16px;font-size:14px}
 .simples:hover{border-color:var(--tinta2)}
 .topo{display:grid;grid-template-columns:minmax(280px,auto) 1fr;gap:32px 56px;padding:36px 0;align-items:end}
 .num b{display:block;font-size:clamp(76px,11vw,128px);line-height:.9;letter-spacing:-.04em}
@@ -39,7 +42,7 @@ header h1{margin-right:auto}
 .num .v{display:block;font-size:clamp(34px,4.4vw,48px);line-height:1;letter-spacing:-.02em;margin-top:24px}
 .num .v+span{margin-top:8px}
 .per{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding-bottom:28px}
-.per button{display:block;text-align:left;background:none;border:1px solid var(--linha);border-radius:12px;padding:14px 16px;line-height:1.3}
+.per button{display:block;text-align:left;background:var(--vidro);border:1px solid var(--linha);border-radius:12px;padding:14px 16px;line-height:1.3}
 .per button:hover{border-color:var(--tinta2)}
 .per button[aria-pressed=true]{background:#fff;border-color:#fff;color:var(--fundo)}
 .per span,.per small{display:block;font-size:14px;color:var(--tinta2)}
@@ -54,8 +57,8 @@ header h1{margin-right:auto}
 .barras div:last-child i{opacity:.5}.barras div:hover i,.barras div.on i{background:#8fc2f8}
 .eixox{display:flex;justify-content:space-between;color:var(--tinta2);font-size:13px;margin-top:6px}
 .dica{position:absolute;top:26px;background:#fff;color:#17133f;border-radius:8px;padding:6px 10px;font-size:14px;pointer-events:none;white-space:nowrap;transform:translateX(-50%)}
-.fatos{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--linha);border-block:1px solid var(--linha)}
-.fatos div{background:var(--fundo);padding:20px 24px 20px 0}.fatos div+div{padding-left:24px}
+.fatos{display:grid;grid-template-columns:repeat(2,1fr);border-block:1px solid var(--linha)}
+.fatos div{padding:20px 24px 20px 0}.fatos div+div{padding-left:24px;border-left:1px solid var(--linha)}
 .fatos b{display:block;font-size:30px;line-height:1.1}.fatos span{color:var(--tinta2);font-size:14px}
 .listas{display:grid;grid-template-columns:1.7fr 1fr;gap:40px 56px;padding-top:36px}
 .lado{display:grid;gap:36px;align-content:start}
@@ -64,13 +67,13 @@ li{padding:10px 0;border-top:1px solid var(--linha)}
 li .l{display:flex;justify-content:space-between;gap:20px;align-items:baseline}
 li a{color:inherit;text-decoration:none}li a:hover{text-decoration:underline}
 li b{flex:none;font-variant-numeric:tabular-nums}
-.tr{height:4px;margin-top:7px;border-radius:2px;background:var(--cartao)}
+.tr{height:4px;margin-top:7px;border-radius:2px;background:rgba(205,200,255,.18)}
 .tr i{display:block;height:100%;min-width:4px;border-radius:2px;background:var(--serie)}
 .vazio{color:var(--tinta2);padding:16px 0}
 footer{color:var(--tinta2);font-size:14px;margin-top:40px;max-width:70ch}
 .porta{min-height:100vh;display:grid;place-items:center;padding:24px}
 .porta form{width:100%;max-width:360px;display:grid;gap:14px}
-.porta h1{font-size:22px;margin-bottom:6px}.porta h1 img{height:60px}.porta p{color:var(--tinta2)}
+.porta h1{font-size:22px;margin-bottom:6px}.porta h1{display:grid;gap:18px}.porta h1 img{width:160px;height:160px;border-radius:20px}.porta p{color:var(--tinta2)}
 .porta input{width:100%;min-height:50px;background:var(--cartao);border:1px solid #7c75b8;border-radius:10px;padding:0 14px;margin-top:6px}
 .porta button{min-height:50px;border:0;border-radius:10px;background:#fff;color:var(--fundo);font-weight:600}
 .porta .erro{color:var(--aviso)}
@@ -81,7 +84,7 @@ footer{color:var(--tinta2);font-size:14px;margin-top:40px;max-width:70ch}
 <?php if ( ! $dentro ) : ?>
 <main class="porta">
 <form method="post" action="<?php echo esc_url( STC_Vivo::url() ); ?>">
-	<h1><img src="<?php echo esc_url( plugins_url( 'assets/logo.png', __DIR__ ) ); ?>" alt="Space Today" width="480" height="174"><span>ao vivo</span></h1>
+	<h1><img src="<?php echo esc_url( plugins_url( 'assets/logo.jpg', __DIR__ ) ); ?>" alt="Space Today" width="400" height="400"><span>Ao vivo</span></h1>
 	<p>Página privada. Entre com a senha que você escolheu.</p>
 	<?php if ( '' !== $aviso ) : ?>
 	<p class="erro" role="alert"><?php echo esc_html( $aviso ); ?></p>
@@ -93,7 +96,7 @@ footer{color:var(--tinta2);font-size:14px;margin-top:40px;max-width:70ch}
 <?php else : ?>
 <div class="eixo">
 <header>
-	<h1><img src="<?php echo esc_url( plugins_url( 'assets/logo.png', __DIR__ ) ); ?>" alt="Space Today" width="480" height="174"><span>ao vivo</span></h1>
+	<h1><img src="<?php echo esc_url( plugins_url( 'assets/logo.jpg', __DIR__ ) ); ?>" alt="Space Today" width="400" height="400"><span>Ao vivo</span></h1>
 	<p class="estado" id="estado" role="status"><i></i><span>Carregando</span></p>
 	<form method="post" action="<?php echo esc_url( STC_Vivo::url() ); ?>"><button class="simples" name="sair" value="1">Sair</button></form>
 </header>
