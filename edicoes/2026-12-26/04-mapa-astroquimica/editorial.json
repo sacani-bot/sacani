@@ -1,0 +1,67 @@
+{
+  "cartola": "QUÍMICA DAS NEBULOSAS",
+  "titulo": "Na Nebulosa da Lagoa, flutuações de temperatura explicam discrepância de mais de 80 anos na medida do oxigênio",
+  "linha_fina": "Mapas do Local Volume Mapper, do SDSS-V, indicam que bolsões mais quentes enganam um dos métodos, e a correção põe os dois praticamente de acordo",
+  "chamada_redes": "🌌 Faz mais de 80 anos que dois métodos dão respostas diferentes para a quantidade de oxigênio nas nebulosas.\n🔭 Na Nebulosa da Lagoa, mapas do SDSS-V indicam que bolsões de gás mais quentes enganam um dos termômetros, e a diferença praticamente some quando isso é corrigido.\n#NebulosaDaLagoa #Astronomia #SDSS #LagoonNebula #Astronomy",
+  "tags_blog": [
+    "NEBULOSA DA LAGOA",
+    "M8",
+    "MESSIER 8",
+    "REGIÃO H II",
+    "SDSS-V",
+    "SLOAN DIGITAL SKY SURVEY",
+    "LOCAL VOLUME MAPPER",
+    "LVM",
+    "OBSERVATÓRIO LAS CAMPANAS",
+    "CARNEGIE INSTITUTION FOR SCIENCE",
+    "UNIVERSIDADE DO CHILE",
+    "OXIGÊNIO",
+    "ABUNDÂNCIA QUÍMICA",
+    "DISCREPÂNCIA DE ABUNDÂNCIA",
+    "FLUTUAÇÕES DE TEMPERATURA",
+    "LINHAS DE RECOMBINAÇÃO",
+    "LINHAS EXCITADAS POR COLISÃO",
+    "ESPECTROSCOPIA",
+    "ESPECTROSCOPIA DE CAMPO INTEGRAL",
+    "MEIO INTERESTELAR",
+    "METALICIDADE",
+    "HERSCHEL 36",
+    "NGC 6530",
+    "SAGITÁRIO",
+    "THE ASTROPHYSICAL JOURNAL",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "EVOLUÇÃO QUÍMICA DAS GALÁXIAS",
+    "METAIS AUSENTES",
+    "NEBULOSAS",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 5980,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Singh, A.; Blanc, G. A.; Kreckel, K.; Méndez-Delgado, J. E.; Morisset, C.; et al. (2026). SDSS-V LVM: Mapping of Plasma Temperatures in the Lagoon Nebula Reveals the Origin of Long-standing Chemical Abundance Discrepancies. Versão aceita dos autores, arXiv:2610.40045v1",
+      "url": "https://arxiv.org/abs/2610.40045",
+      "papel": "texto integral lido para a reportagem e origem das figuras"
+    },
+    {
+      "titulo": "Registro da versão publicada: The Astrophysical Journal, 1013(2), 239 (2026), DOI 10.3847/1538-4357/aebb20 (metadados da Crossref)",
+      "url": "https://doi.org/10.3847/1538-4357/aebb20",
+      "papel": "volume, número, datas de publicação e licença da versão publicada; a página da revista não foi aberta"
+    },
+    {
+      "titulo": "Singh, A.; Blanc, G. A.; Kumari, N.; et al. (2026). SDSS-V LVM: A spatially resolved study of the physical conditions and the chemical abundance discrepancy in the Lagoon Nebula (M 8). The Astrophysical Journal, 1001(2), 238 (arXiv:2603.22382)",
+      "url": "https://arxiv.org/abs/2603.22382",
+      "papel": "artigo anterior do grupo, consultado para o instrumento LVM-I, as observações da M8, a distância, o aglomerado NGC 6530 e as medidas da discrepância publicadas em abril"
+    },
+    {
+      "titulo": "Blanc, G. A.; Drory, N.; Sánchez, S. F.; et al. The SDSS-V Local Volume Mapper (LVM): Technical Overview. Preprint submetido ao Astronomical Journal, arXiv:2610.31936 (resumo)",
+      "url": "https://arxiv.org/abs/2610.31936",
+      "papel": "resumo consultado para a descrição do projeto LVM (alvos, cobertura espectral, resoluções)"
+    },
+    {
+      "titulo": "Astrobiology.com: Astrochemistry: New Map Solves Old Mystery (26 de dezembro de 2026), republicação do comunicado do Sloan Digital Sky Survey",
+      "url": "https://astrobiology.com/2026/12/26/astrochemistry-new-map-solves-old-mystery/",
+      "papel": "pauta; falas de Singh, Blanc e Kollmeier, cargos e informações do comunicado do SDSS, não conferidos contra o texto original"
+    }
+  ]
+}

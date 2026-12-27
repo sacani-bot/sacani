@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "NEBULOSA DA LAGOA",
+    "M8",
+    "MESSIER 8",
+    "REGIÃO H II",
+    "SDSS-V",
+    "SLOAN DIGITAL SKY SURVEY",
+    "LOCAL VOLUME MAPPER",
+    "LVM",
+    "OBSERVATÓRIO LAS CAMPANAS",
+    "CARNEGIE INSTITUTION FOR SCIENCE",
+    "UNIVERSIDADE DO CHILE",
+    "OXIGÊNIO",
+    "ABUNDÂNCIA QUÍMICA",
+    "DISCREPÂNCIA DE ABUNDÂNCIA",
+    "FLUTUAÇÕES DE TEMPERATURA",
+    "LINHAS DE RECOMBINAÇÃO",
+    "LINHAS EXCITADAS POR COLISÃO",
+    "ESPECTROSCOPIA",
+    "ESPECTROSCOPIA DE CAMPO INTEGRAL",
+    "MEIO INTERESTELAR",
+    "METALICIDADE",
+    "HERSCHEL 36",
+    "NGC 6530",
+    "SAGITÁRIO",
+    "THE ASTROPHYSICAL JOURNAL",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "EVOLUÇÃO QUÍMICA DAS GALÁXIAS",
+    "METAIS AUSENTES",
+    "NEBULOSAS",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🌡️ Por mais de 80 anos, dois métodos discordaram sobre quanto oxigênio existe nas nebulosas, e na Nebulosa da Lagoa um novo estudo acaba de mostrar por quê.",
+    "manchete": "🚨 BOLSÕES DE GÁS MAIS QUENTES EXPLICAM ENIGMA DE MAIS DE 80 ANOS NA NEBULOSA DA LAGOA 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como o Local Volume Mapper, do SDSS-V, registrou um espectro em cada ponto da Nebulosa da Lagoa, a cerca de 4.000 anos-luz, para comparar dois métodos de medir oxigênio.",
+      "🌡️ O vídeo explica por que bolsões de gás mais quentes enganam um dos termômetros e mostra que, onde as temperaturas mais discordavam, as medidas de oxigênio também se afastavam, com correlação de 0,93.",
+      "✅ Com a temperatura média de 6.240 kelvins estimada pelo modelo, a diferença entre os dois métodos praticamente desapareceu na Lagoa. O próximo passo é testar centenas de outras nebulosas. 🌌"
+    ],
+    "hashtags": [
+      "#NebulosaDaLagoa",
+      "#Astronomia",
+      "#Astrofísica",
+      "#SDSS",
+      "#Nebulosas",
+      "#Oxigênio",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Nebulosa da Lagoa: calor desigual explica enigma do oxigênio, diz estudo",
+    "alternativos": [
+      "Bolsões de gás mais quentes explicam discrepância de mais de 80 anos na Nebulosa da Lagoa",
+      "Mapa do SDSS-V e modelo de temperatura praticamente igualam dois métodos de medir oxigênio na Lagoa"
+    ],
+    "linha_fina": "Mapas do Local Volume Mapper, do SDSS-V, e um modelo de flutuações de temperatura praticamente eliminam a diferença entre os dois métodos de medir oxigênio na M8.",
+    "meta_descricao": "Na Nebulosa da Lagoa, bolsões de gás mais quentes enganam um dos métodos de medir oxigênio; corrigido o efeito, a discrepância praticamente some.",
+    "slug": "nebulosa-da-lagoa-flutuacoes-temperatura-discrepancia-oxigenio",
+    "palavra_chave": "Nebulosa da Lagoa",
+    "secundarias": [
+      "flutuações de temperatura",
+      "discrepância de abundância",
+      "Local Volume Mapper",
+      "SDSS-V"
+    ],
+    "contagem_palavras": 823,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma vasta nebulosa de emissão em tons de rosa e magenta, com regiões azul-esverdeadas perto do centro, iluminada por um aglomerado de estrelas jovens azuladas e cortada por faixas escuras de poeira, sobre o fundo estrelado e denso da Via Láctea, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista aproximada de gás ionizado em volutas e filamentos ao redor de uma estrela azul-branca muito brilhante, com bolsões de brilho mais intenso espalhados entre regiões mais apagadas, sugerindo um gás de temperatura irregular, sem texto nem escalas.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma galáxia espiral vista de frente, com braços azulados salpicados de dezenas de pequenas nebulosas rosadas, cada uma em torno de um aglomerado de estrelas jovens, e um núcleo amarelado, sobre um fundo escuro com galáxias distantes, sem texto.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}
