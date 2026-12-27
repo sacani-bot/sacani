@@ -21,6 +21,9 @@ class STC_Vivo {
 	/** Leitura longa: a visita pode ter começado bem antes da janela. */
 	const ALCANCE = 7200;
 
+	/** Períodos da página, em minutos. */
+	const JANELAS = array( 5, 30, 60, 240, 1440 );
+
 	/* ---------- Endereço e acesso ---------- */
 
 	public static function url() {
@@ -90,9 +93,13 @@ class STC_Vivo {
 			return self::entrar( $srv, isset( $post['senha'] ) && is_string( $post['senha'] ) ? $post['senha'] : '' );
 		}
 		if ( isset( $get['dados'] ) ) {
-			return self::json( $dentro, isset( $get['janela'] ) && '30' === $get['janela'] ? 30 : 5 );
+			return self::json( $dentro, self::janela( isset( $get['janela'] ) ? $get['janela'] : '' ) );
 		}
 		return self::pagina( 200, $dentro, '' );
+	}
+
+	private static function janela( $pedida ) {
+		return is_string( $pedida ) && in_array( $pedida, array_map( 'strval', self::JANELAS ), true ) ? (int) $pedida : 5;
 	}
 
 	private static function entrar( array $srv, $senha ) {
@@ -212,7 +219,8 @@ class STC_Vivo {
 
 		// Uma pessoa vale uma vez, na página em que deu o último sinal: as listas somam o número grande.
 		$pessoas = array();
-		foreach ( STC_Banco::linhas( $wpdb->prepare( "SELECT LOWER(HEX(vis)) v,pag,canal,origem,disp,pais FROM $vistas WHERE dia>=%s AND ts>=%d AND ult>%d ORDER BY ult DESC,id DESC", STC_Banco::dia( $agora - self::ALCANCE ), $agora - self::ALCANCE, $agora - 60 * $janela ) ) as $l ) {
+		$desde   = $agora - 60 * $janela - self::ALCANCE;
+		foreach ( STC_Banco::linhas( $wpdb->prepare( "SELECT LOWER(HEX(vis)) v,pag,canal,origem,disp,pais FROM $vistas WHERE dia>=%s AND ts>=%d AND ult>%d ORDER BY ult DESC,id DESC", STC_Banco::dia( $desde ), $desde, $agora - 60 * $janela ) ) as $l ) {
 			// O código do visitante muda à meia-noite: quem atravessa a virada pode contar duas vezes por alguns minutos.
 			$pessoas += array( $l['v'] => $l );
 		}
@@ -228,11 +236,16 @@ class STC_Vivo {
 		$meia  = STC_Banco::linhas( $wpdb->prepare( "SELECT SUM(ts>%d) a,SUM(ts<=%d) b FROM $vistas WHERE dia>=%s AND ts>%d", $agora - 1800, $agora - 1800, STC_Banco::dia( $agora - 3600 ), $agora - 3600 ) )[0];
 		$total = STC_Banco::linhas( $wpdb->prepare( "SELECT COUNT(*) v,COUNT(DISTINCT vis) p FROM $vistas WHERE dia=%s", $hoje ) )[0];
 
+		$periodos = self::periodos( $agora );
+		$atual    = $periodos[ array_search( $janela, self::JANELAS, true ) ];
+
 		return array(
 			'hora'       => STC_Banco::local( $agora )->format( 'H:i:s' ),
 			'minuto'     => STC_Banco::local( $agora )->format( 'H:i' ),
 			'janela'     => $janela,
 			'pessoas'    => count( $pessoas ),
+			'vistas'     => $atual['vistas'],
+			'periodos'   => $periodos,
 			'por_minuto' => $serie,
 			'meia_hora'  => (int) $meia['a'],
 			'antes'      => (int) $meia['b'],
@@ -242,6 +255,26 @@ class STC_Vivo {
 			'aparelhos'  => self::contar( $pessoas, 'disp', STC_Classifica::APARELHOS ),
 			'paises'     => self::paises( $pessoas ),
 		);
+	}
+
+	/**
+	 * Pessoas e visualizações de cada período, numa leitura só. Pessoa: abriu página ou deu sinal de leitura no período.
+	 * O código do visitante muda à meia-noite: quem veio antes e depois dela conta duas vezes nos períodos que a atravessam.
+	 */
+	private static function periodos( $agora ) {
+		global $wpdb;
+		$campos = array();
+		foreach ( self::JANELAS as $i => $min ) {
+			$corte    = $agora - 60 * $min;
+			$campos[] = $wpdb->prepare( "COUNT(DISTINCT IF(ult>%d AND ts>=%d,vis,NULL)) p$i,COALESCE(SUM(ts>%d),0) v$i", $corte, $corte - self::ALCANCE, $corte ); // phpcs:ignore WordPress.DB.PreparedSQL -- $i é índice da lista fixa.
+		}
+		$desde = $agora - 60 * max( self::JANELAS ) - self::ALCANCE;
+		$l     = STC_Banco::linhas( 'SELECT ' . implode( ',', $campos ) . ' FROM ' . STC_Banco::t( 'vistas' ) . $wpdb->prepare( ' WHERE dia>=%s AND ts>=%d', STC_Banco::dia( $desde ), $desde ) )[0];
+		$r     = array();
+		foreach ( self::JANELAS as $i => $min ) {
+			$r[] = array( 'min' => $min, 'pessoas' => (int) $l[ "p$i" ], 'vistas' => (int) $l[ "v$i" ] );
+		}
+		return $r;
 	}
 
 	private static function somar( array $pessoas, $campo ) {
