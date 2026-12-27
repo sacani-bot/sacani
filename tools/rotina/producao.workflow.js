@@ -1,9 +1,9 @@
 export const meta = {
   name: 'producao-edicao-space-today',
-  description: 'Produz as matérias de uma edição da newsletter Space Today: dossiê e figuras, redação de 4000+ palavras, checagem de fatos, revisão de texto, pacote de divulgação e auditoria final',
+  description: 'Produz as matérias de uma edição da newsletter Space Today: dossiê e figuras, redação de 4000+ palavras (até 3000 no tipo resumo), checagem de fatos, revisão de texto, pacote de divulgação e auditoria final',
   phases: [
     { title: 'Dossiê e figuras', detail: 'leitura integral da fonte, inventário de dados e extração de todas as figuras' },
-    { title: 'Redação', detail: 'reportagem de 4000+ palavras e metadados editoriais' },
+    { title: 'Redação', detail: 'reportagem de 4000+ palavras (até 3000 no tipo resumo) e metadados editoriais' },
     { title: 'Checagem de fatos', detail: 'conferência adversarial de cada dado contra a fonte' },
     { title: 'Revisão de texto', detail: 'copidesque em português e conformidade com as regras editoriais' },
     { title: 'Pacote de divulgação', detail: '30 tags, meta-texto, bloco SEO e postagem curta' },
@@ -27,7 +27,11 @@ export const meta = {
 //              <tmp>/work/<slug>/    rascunhos das etapas (criado pelo roteiro)
 //   hoje     (opcional) data de hoje por extenso, só para situar os redatores
 //   rede     (opcional) texto com os hosts liberados no ambiente
-//   materias lista de { slug, tipo: 'artigo' | 'sem-artigo', titulo, natureza?, notas?, flagMateria?, flagPost? }
+//   materias lista de { slug, tipo: 'artigo' | 'sem-artigo' | 'resumo', titulo, natureza?, notas?, flagMateria?, flagPost? }
+//            tipo 'resumo': artigo científico publicado cujo texto completo não pôde ser lido, com o editor de acordo em
+//            seguir sem ele; a leitura parte do resumo do artigo, do comunicado e da apuração (como no tipo sem-artigo,
+//            com fotos/ e sem paper.pdf), a reportagem é curta (2000 a 3000 palavras, validar.py --curta) e a postagem
+//            segue o formato de artigo (linha da revista, citações do resumo)
 //   tipos_de_agente (opcional) true quando a sessão já carregou os agentes de .claude/agents/ (sessão aberta depois que
 //            os perfis entraram no repositório): as etapas 1 a 5 rodam com o tipo de agente do especialista. Sem ele, cada
 //            etapa recebe a ordem de ler o perfil e trabalhar como o especialista (o efeito é o mesmo)
@@ -37,6 +41,7 @@ const DATA = A.data
 const SCR = A.tmp
 const stories = A.materias || []
 if (!REPO || !DATA || !SCR || !stories.length) throw new Error('args incompletos: informe raiz, data, tmp e materias')
+for (const s of stories) if (!['artigo', 'sem-artigo', 'resumo'].includes(s.tipo)) throw new Error(`matéria ${s.slug}: tipo deve ser 'artigo', 'sem-artigo' ou 'resumo', e não ${JSON.stringify(s.tipo)}`)
 if (!/^\d{4}-\d{2}-\d{2}$/.test(DATA)) throw new Error('args.data deve ser AAAA-MM-DD')
 const PASTA = A.pasta === undefined || A.pasta === null ? DATA : String(A.pasta)
 if (!/^\d{4}-\d{2}-\d{2}(-[a-z0-9]+(-[a-z0-9]+)*)?$/.test(PASTA)) throw new Error('args.pasta deve ser AAAA-MM-DD ou AAAA-MM-DD-nome (nome em minúsculas sem acento, com hífens)')
@@ -68,9 +73,16 @@ function ctx(s) {
   return { OUT: `${REPO}/edicoes/${PASTA}/${s.slug}`, SRC: `${SCR}/src/${s.slug}`, TMP: `${SCR}/work/${s.slug}`, FICHA: `${SCR}/fichas/${s.slug}.md` }
 }
 const ehArtigo = s => s.tipo === 'artigo'
-const flagM = s => s.flagMateria || ''
-const flagP = s => s.flagPost || (ehArtigo(s) ? '' : '--sem-artigo')
-const natureza = s => ehArtigo(s) ? 'artigo científico em PDF' : (s.natureza || 'texto publicado em site, sem artigo científico (comunicado, notícia ou relato)')
+// artigo publicado lido só pelo resumo e pelo comunicado: reportagem curta, postagem no formato de artigo
+const ehResumo = s => s.tipo === 'resumo'
+const flagM = s => [s.flagMateria || '', ehResumo(s) ? '--curta' : ''].filter(Boolean).join(' ')
+const flagP = s => s.flagPost || (ehArtigo(s) || ehResumo(s) ? '' : '--sem-artigo')
+const natureza = s => ehArtigo(s) ? 'artigo científico em PDF'
+  : ehResumo(s) ? (s.natureza || 'artigo científico publicado cujo texto completo não pôde ser lido: a matéria parte do resumo do artigo, do comunicado da instituição e da apuração complementar')
+  : (s.natureza || 'texto publicado em site, sem artigo científico (comunicado, notícia ou relato)')
+// extensão da reportagem: a padrão (4000+) ou a curta do tipo resumo (2000 a 3000 no validador; mira de 2500 a 2800)
+const LIMITE = s => ehResumo(s) ? 'entre 2200 e 3000 palavras' : 'mínimo de 4000 palavras'
+const RESUMO_FONTE = s => `o resumo do artigo (transcrito na ficha de apuração e nos registros do Crossref ou do PubMed em ${ctx(s).SRC}/apuracao/), o comunicado da instituição (${ctx(s).SRC}/original_*.txt, quando existir) e ${textoOrigem(s)}`
 // texto de origem da matéria sem artigo: o post do Astrobiology.com (edição diária) ou o texto enviado pelo editor
 // (matéria avulsa); comHtml acrescenta, na diária, o HTML original do post
 function textoOrigem(s, comHtml) {
@@ -146,6 +158,7 @@ ${fotos}
     const paraEsta = EDITOR
       ? `Para esta matéria: autores = quem assina o texto de origem (pessoa ou instituição), veiculo = o veículo em que o texto de origem foi publicado (a instituição ou o site de origem); url_principal = o endereço do texto original, o que a ficha indicar; origem_pauta = "editor"; n_paginas = 1; doi e arxiv vazios.`
       : `Para esta matéria: autores = quem assina o texto de origem (pessoa ou instituição), veiculo = o veículo de origem e, se for o caso, "via Astrobiology.com"; url_principal = o endereço do texto original, se conhecido, senão o do post; url_astrobiology = a URL do post; n_paginas = 1; doi e arxiv vazios.`
+    const paraResumo = `Para esta matéria (tipo resumo): fonte.json descreve o ARTIGO científico, mesmo que a leitura parta do resumo e do comunicado — autores, instituicoes, veiculo (revista e estágio), doi, licenca e citacao_completa como na ficha de apuração; url_principal = https://doi.org/ seguido do DOI; ${EDITOR ? 'origem_pauta = "editor"' : 'url_astrobiology = a URL do post'}; n_paginas = 1; n_figuras = o número de imagens preparadas; e a chave extensao = "curta" (o validador usa essa chave para aplicar a extensão da reportagem curta). O dossiê separa o que vem do resumo do artigo ("RESUMO"), do comunicado ("COMUNICADO") e da apuração ("CONTEXTO"), porque só o resumo é texto do artigo.`
     const idioma = EDITOR ? 'no idioma original' : 'em inglês'
     const exemploCredito = EDITOR
       ? '"Crédito: ETH Zurich (2026) · direitos reservados, reprodução jornalística com crédito"'
@@ -156,7 +169,7 @@ ${fontes}
 ${dossie}
 No item 6 do dossiê, o contexto externo só pode entrar se você tiver certeza; números de que você não tenha certeza devem ser dados como aproximados ou omitidos. Prefira os fatos que conseguir confirmar nas páginas lidas, e diga de qual página saiu cada um.
 ${fonteJson}
-${paraEsta}
+${ehResumo(s) ? paraResumo : paraEsta}
 
 IMAGENS — salvo instrução diferente na ficha: abra e veja cada imagem de ${SRC}/fotos/. Use todas as que forem imagens reais do assunto (fotos, ilustrações oficiais, gráficos), na ordem em que aparecem na fonte. Imagem gerada por inteligência artificial ou meramente decorativa só entra se não houver nenhuma outra, e nesse caso a legenda diz com todas as letras o que ela é. Converta para RGB e salve em ${OUT}/imagens/fig01.png, fig02.png, … (largura original; não amplie nem retoque). Escreva ${OUT}/figuras.json: lista de objetos {id ("fig01"…), arquivo ("imagens/fig01.png"), rotulo_original ("Foto 1"… ou o rótulo da fonte), pagina (1), legenda_original (a legenda ou o texto alternativo publicado na fonte, integral, ${idioma}), legenda_pt (legenda própria em português do Brasil, de uma a três frases, descrevendo o que a imagem mostra de fato e por que importa — só afirme o que a legenda original ou a própria imagem sustentam), alt (texto alternativo curto e descritivo), credito (começa por "Crédito:", com o autor ou a instituição da imagem conforme a fonte, o ano e a situação de direitos, por exemplo ${exemploCredito} ou "Crédito: NASA (2026) · domínio público")}. É obrigatório haver pelo menos uma imagem.
 
@@ -189,11 +202,17 @@ function p2(s) {
   const { OUT, SRC, TMP } = ctx(s)
   const fonteTxt = ehArtigo(s)
     ? `o artigo completo (${TMP}/paper.txt, gerado na etapa anterior; se não existir, gere com "pdftotext -layout ${SRC}/paper.pdf ${TMP}/paper.txt") — o dossiê orienta, mas confira no artigo todo dado que for usar`
+    : ehResumo(s)
+    ? `${RESUMO_FONTE(s)}, e a apuração complementar salva em ${TMP}/apuracao/ e em ${SRC} — só use fatos que estejam nessas fontes ou no dossiê como contexto seguro`
     : `o texto de origem (${textoOrigem(s)}) e a apuração complementar salva em ${TMP}/apuracao/ e em ${SRC} — só use fatos que estejam nessas fontes ou no dossiê como contexto seguro`
-  const estagio = ehArtigo(s)
+  const estagio = ehResumo(s)
+    ? 'Diga quem fez (autores e instituições, como na ficha), onde saiu e em que estágio está, exatamente como consta na ficha de apuração. O texto completo do artigo não pôde ser lido: diga isso ao leitor uma vez, numa frase simples e sem alarde (a reportagem se baseia no resumo publicado pela revista e no comunicado da instituição), e nunca atribua ao artigo um detalhe que só o comunicado traz — o que vem do comunicado é "segundo o comunicado da universidade"; o que vem do resumo é do artigo.'
+    : ehArtigo(s)
     ? 'Diga quem fez (autores e instituições, como na fonte), onde saiu e em que estágio está (publicado, aceito, no prelo ou preprint ainda sem revisão por pares — exatamente como consta na ficha de apuração; "enviado ao arXiv em" é diferente de "publicado em").'
     : 'Diga quem informa (a instituição ou a pessoa que assina o texto de origem), quando e por qual canal; deixe claro o que é anúncio institucional e o que é resultado científico já publicado. Não há artigo científico nesta matéria: não escreva "o estudo" nem "os autores do artigo".'
-  const aspas = ehArtigo(s)
+  const aspas = ehResumo(s)
+    ? 'Citações entre aspas só podem ser traduções fiéis de frases do resumo do artigo, atribuídas aos autores ("escrevem os autores no resumo do artigo"; autor único: "escreve Sobrenome"), ou de falas do comunicado, atribuídas a quem falou, com cargo e instituição como na ficha; o corte de uma citação não pode suprimir uma condição. Nada de falas novas.'
+    : ehArtigo(s)
     ? 'Citações entre aspas só podem ser traduções fiéis de frases que estão na fonte, atribuídas aos autores ("escrevem os autores"; em artigo de um único autor, "escreve o autor", "escreve a autora" ou "escreve Sobrenome"); o corte de uma citação não pode suprimir uma condição.'
     : `Citações entre aspas só podem ser traduções fiéis de falas e frases que estão no texto de origem, atribuídas a quem as disse, com cargo e instituição como na fonte (veja a ficha); o corte de uma citação não pode suprimir uma condição. Nada de falas novas.`
   return `${cabecalho(s)}
@@ -206,7 +225,7 @@ ENTREGA A — ${OUT}/materia.md: a reportagem integral, pronta para publicar. Fo
 - Itálico só com *asteriscos simples*: termos em inglês indispensáveis na primeira ocorrência (com explicação imediata), nomes de periódicos e de naves quando couber.
 - Fórmulas e unidades com caracteres Unicode (C₆H₅, NH₃⁺, H₂O, 10⁻¹² cm³ s⁻¹, M☉, R⊕, µm). Vírgula decimal e separação de milhar à brasileira (1,39; 1.045). Unidades e siglas explicadas na primeira vez, inclusive nomes de missões e telescópios (diga o que é e de quem é).
 - Figuras: cada figura de figuras.json entra exatamente uma vez, numa linha isolada no formato [[FIGURA:fig03]], entre dois parágrafos, no ponto em que o texto trata do assunto daquela figura. Nunca antes do primeiro parágrafo nem depois do último; evite duas figuras seguidas e jamais três; distribua ao longo de todo o texto. Não escreva "como mostra a Figura 3": a newsletter não usa a numeração do artigo. O parágrafo vizinho deve preparar ou comentar o que a imagem mostra, de modo natural (a legenda da figura será exibida junto com ela).
-- Extensão: mínimo absoluto de 4000 palavras; mire em 4400 a 5500. Entre 36 e 46 parágrafos, cada um com 70 a 150 palavras (o validador reprova abaixo de 55 e acima de 185; a checagem de fatos ainda vai acrescentar dados, por isso deixe folga). Abertura com pelo menos 110 palavras; fechamento com pelo menos 90. Vale a contagem do validador, não a do wc -w.
+- ${ehResumo(s) ? 'Extensão: reportagem CURTA, a pedido do editor, porque o texto completo do artigo não pôde ser lido: no máximo 3000 palavras e no mínimo 2200; mire em 2500 a 2800 (a checagem de fatos ainda pode acrescentar dados, por isso deixe folga abaixo do teto). Entre 18 e 28 parágrafos, cada um com 70 a 150 palavras (o validador reprova abaixo de 55 e acima de 185, e o texto fora de 2000 a 3000 palavras). Concentre o texto no que o resumo e o comunicado sustentam e no contexto que o leigo precisa; nada de enchimento.' : 'Extensão: mínimo absoluto de 4000 palavras; mire em 4400 a 5500. Entre 36 e 46 parágrafos, cada um com 70 a 150 palavras (o validador reprova abaixo de 55 e acima de 185; a checagem de fatos ainda vai acrescentar dados, por isso deixe folga).'} Abertura com pelo menos 110 palavras; fechamento com pelo menos 90. Vale a contagem do validador, não a do wc -w.
 
 CONTEÚDO E VOZ — siga a arquitetura da FASE 2 (abertura impactante, contextualização progressiva, aprofundamento técnico humanizado, dimensão histórica e comparativa, implicações e horizonte, fechamento memorável) sem que ela apareça como estrutura visível. Pontos inegociáveis:
 - Todos os dados concretos do dossiê entram no texto, com fidelidade absoluta: números, unidades, incertezas, nomes, datas, instrumentos, tamanhos de amostra. Contextualize cada número importante com uma comparação concreta e correta (refaça as contas). Conta ou leitura feita pela redação aparece em terceira pessoa ("pelas contas da reportagem", "valor lido no gráfico pela reportagem"), nunca "pelas nossas contas".
@@ -231,6 +250,8 @@ function p3(s) {
   const { OUT, SRC, TMP } = ctx(s)
   const fonte = ehArtigo(s)
     ? `o artigo completo (${SRC}/paper.pdf; texto em ${TMP}/paper.txt — gere com pdftotext -layout se não existir; material suplementar e XML em ${SRC}, se houver). Use a ferramenta Read com pages para conferir tabelas, eixos de figuras e equações diretamente no PDF`
+    : ehResumo(s)
+    ? `${RESUMO_FONTE(s)}, além da apuração complementar em ${TMP}/apuracao/ e em ${SRC} (você pode buscar outras páginas dos hosts liberados com curl para conferir um fato). O texto completo do artigo não pôde ser lido: afirmação atribuída ao artigo tem de estar no resumo; o que só o comunicado diz vai atribuído ao comunicado`
     : `o texto de origem (${textoOrigem(s, true)}) e a apuração complementar em ${TMP}/apuracao/ e em ${SRC} (você pode buscar outras páginas dos hosts liberados com curl para conferir um fato)`
   return `${cabecalho(s)}
 ETAPA 3 de 6 — CHECAGEM DE FATOS (adversarial)
@@ -244,9 +265,9 @@ Leia a matéria (${OUT}/materia.md), o dossiê (${OUT}/dossie.md), as legendas (
    - ERRADO (o que a fonte realmente diz) — corrija;
    - NÃO ESTÁ NA FONTE — é contexto externo. Mantenha apenas se for fato consolidado e você tiver certeza de que está correto; se houver a ferramenta WebSearch (procure com ToolSearch), use-a para confirmar os casos duvidosos; se continuar duvidoso, suavize ou remova.
    Atenção redobrada a: conversões de unidade e comparações do cotidiano (refaça cada conta), ordens de grandeza, sinais e sentidos (maior/menor, antes/depois), o que é resultado e o que é hipótese, verbos fortes demais ("prova", "descobre", "confirma") para o que a fonte sustenta, afirmações absolutas, citações diretas (têm de ser tradução fiel de frase existente na fonte, sem suprimir condição), estágio de publicação e datas (enviado, aceito, publicado), nomes e afiliações, e datas ou especificações de missões e telescópios que não estão na fonte. Valor lido num gráfico, e não escrito no texto da fonte, é apresentado como leitura aproximada da reportagem e vai para as pendências.
-2. Completude. Compare a matéria com o inventário de dados do dossiê e com a fonte: falta algum dado concreto relevante (a skill exige "todos os dados e especificações concretas da fonte original preservados com fidelidade")? Acrescente o que faltar no ponto certo do texto, mantendo a voz da reportagem. Ao acrescentar, divida o parágrafo que passar de 160 palavras e não deixe o texto passar de 50 parágrafos.
+2. Completude. Compare a matéria com o inventário de dados do dossiê e com a fonte: falta algum dado concreto relevante (a skill exige "todos os dados e especificações concretas da fonte original preservados com fidelidade")? Acrescente o que faltar no ponto certo do texto, mantendo a voz da reportagem. Ao acrescentar, divida o parágrafo que passar de 160 palavras e não deixe o texto passar de ${ehResumo(s) ? '3000 palavras nem de 30 parágrafos' : '50 parágrafos'}.
 3. Legendas. Para cada item de figuras.json, abra a imagem e compare legenda_pt com a legenda original e com o que a imagem mostra; corrija erros (legenda não cita outra figura pelo número do artigo; crédito com autores, ano, veículo/estágio e licença). Confira se cada marcador [[FIGURA:id]] está junto do parágrafo que trata do assunto daquela figura; mova o marcador se não estiver.
-4. Corrija diretamente ${OUT}/materia.md (e figuras.json, editorial.json ou fonte.json, se necessário) com edições cirúrgicas, sem reescrever o que está certo e sem quebrar as regras de formato (um parágrafo por linha, sem subtítulos, sem listas, sem negrito; parágrafos de 55 a 185 palavras; mínimo de 4000 palavras).
+4. Corrija diretamente ${OUT}/materia.md (e figuras.json, editorial.json ou fonte.json, se necessário) com edições cirúrgicas, sem reescrever o que está certo e sem quebrar as regras de formato (um parágrafo por linha, sem subtítulos, sem listas, sem negrito; parágrafos de 55 a 185 palavras; ${LIMITE(s)}).
 5. Rode e deixe APROVADO (e regrave estimativa_palavras em editorial.json com o número do validador):
    python3 ${REPO}/tools/validar.py materia ${OUT} ${flagM(s)}
    python3 ${REPO}/tools/validar.py editorial ${OUT}
@@ -285,7 +306,7 @@ Leia a matéria inteira duas vezes, a segunda em voz baixa, parágrafo a parágr
 - Formato: um parágrafo por linha, linha em branco entre parágrafos, marcadores [[FIGURA:figNN]] intactos e isolados, nenhum subtítulo, lista, negrito ou HTML.
 - Metadados (${OUT}/editorial.json): o título é direto e forte, sem clichê nem trocadilho, até 110 caracteres? A linha fina é uma frase só, de até 150 caracteres, que amplia sem repetir? A cartola situa o tema? A chamada tem até 340 caracteres em três ou quatro linhas? Ajuste se preciso. Revise também o português de legenda_pt e alt em ${OUT}/figuras.json.
 
-Mantenha o mínimo de 4000 palavras (se cortar, compense com desenvolvimento real, não com enchimento). Ao final:
+${ehResumo(s) ? 'Mantenha a reportagem entre 2200 e 3000 palavras (se cortar, compense com desenvolvimento real, não com enchimento; se passar do teto, corte o que for menos importante).' : 'Mantenha o mínimo de 4000 palavras (se cortar, compense com desenvolvimento real, não com enchimento).'} Ao final:
 python3 ${REPO}/tools/validar.py materia ${OUT} ${flagM(s)}
 python3 ${REPO}/tools/validar.py editorial ${OUT}
 python3 ${REPO}/tools/validar.py figuras ${OUT}
@@ -296,9 +317,9 @@ DEVOLVA (texto curto): contagem final de palavras e parágrafos, quantos trechos
 
 function p5(s) {
   const { OUT } = ctx(s)
-  const adaptacao = !ehArtigo(s)
+  const adaptacao = !ehArtigo(s) && !ehResumo(s)
     ? `ADAPTAÇÃO PARA ESTA MATÉRIA (não há artigo científico): o lide traz o fato principal em uma frase, sem "segundo um novo estudo"; as citações curtas (uma ou duas) saem do próprio texto de origem, traduzidas, atribuídas a quem falou, como indica a ficha; não há a linha "O estudo foi publicado…"; a última linha é "Saiba mais:" seguida da URL do texto de origem (a de fonte.json: url_principal). No lugar do parágrafo de ressalvas do estudo, um parágrafo sobre o que ainda não se sabe ou depende dos próximos passos.`
-    : `Para a linha da revista use o status real: "O estudo foi publicado na revista X." (publicado), "O estudo foi aceito para publicação na revista X e está disponível no arXiv." (aceito/no prelo) ou "O estudo está disponível no repositório de preprints arXiv, ainda sem revisão por pares." (preprint) — sempre começando com "O estudo foi" ou "O estudo está". A última linha é "Saiba mais:" seguida do link do DOI (ou do arXiv, se não houver DOI de periódico). As citações (uma ou duas, curtas: só o núcleo da frase entre aspas) são frases do próprio artigo, traduzidas fielmente, atribuídas como "escreveram os autores no artigo" (artigo de um único autor: "escreveu o autor no artigo", "escreveu a autora no artigo" ou "escreveu Sobrenome no artigo").`
+    : `Para a linha da revista use o status real: "O estudo foi publicado na revista X." (publicado), "O estudo foi aceito para publicação na revista X e está disponível no arXiv." (aceito/no prelo) ou "O estudo está disponível no repositório de preprints arXiv, ainda sem revisão por pares." (preprint) — sempre começando com "O estudo foi" ou "O estudo está". A última linha é "Saiba mais:" seguida do link do DOI (ou do arXiv, se não houver DOI de periódico). As citações (uma ou duas, curtas: só o núcleo da frase entre aspas) são frases do próprio artigo, traduzidas fielmente, atribuídas como "escreveram os autores no artigo" (artigo de um único autor: "escreveu o autor no artigo", "escreveu a autora no artigo" ou "escreveu Sobrenome no artigo").` + (ehResumo(s) ? ' ADAPTAÇÃO PARA ESTA MATÉRIA (o texto completo do artigo não pôde ser lido): as citações atribuídas como "escreveram os autores no artigo" saem do RESUMO do artigo, que é parte dele, traduzidas fielmente; fala do comunicado, se entrar, vai atribuída a quem falou ("disse Fulano no comunicado da universidade"). Nada que só o comunicado diga é atribuído ao artigo.' : '')
   return `${cabecalho(s)}
 ETAPA 5 de 6 — PACOTE DE DIVULGAÇÃO E POSTAGEM CURTA
 
@@ -342,6 +363,8 @@ function p6(s) {
   const { OUT, SRC, TMP } = ctx(s)
   const fonte = ehArtigo(s)
     ? `${SRC}/paper.pdf (texto em ${TMP}/paper.txt)`
+    : ehResumo(s)
+    ? `${RESUMO_FONTE(s)}, e a apuração em ${TMP}/apuracao/ e em ${SRC} (o texto completo do artigo não pôde ser lido: o que for atribuído ao artigo tem de estar no resumo)`
     : `${textoOrigem(s)} e a apuração em ${TMP}/apuracao/ e em ${SRC}`
   return `${cabecalho(s)}
 ETAPA 6 de 6 — AUDITORIA FINAL E FECHAMENTO

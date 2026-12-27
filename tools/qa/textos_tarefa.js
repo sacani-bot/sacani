@@ -3,9 +3,9 @@
 // (tools/rotina/producao.workflow.js) entregaria aos seis agentes de cada matéria.
 //
 // Uso:
-//   node tools/qa/textos_tarefa.js                  confere o roteiro com duas matérias de mentira
-//                                                   (uma "artigo", uma "sem-artigo"): sintaxe e os doze textos;
-//                                                   depois, num bloco próprio, as mesmas duas no modo da matéria
+//   node tools/qa/textos_tarefa.js                  confere o roteiro com três matérias de mentira
+//                                                   (uma "artigo", uma "sem-artigo", uma "resumo"): sintaxe e os
+//                                                   dezoito textos; depois, num bloco próprio, as mesmas três no modo da matéria
 //                                                   avulsa (pasta "2026-01-01-teste", pauta "editor")
 //   node tools/qa/textos_tarefa.js ARGS.json SAIDA  com os args reais (o mesmo objeto que a ferramenta Workflow
 //                                                   recebe), grava SAIDA/<slug>/etapa1.txt … etapa6.txt
@@ -32,7 +32,8 @@ const args = cli.length
   ? JSON.parse(fs.readFileSync(cli[0], 'utf8'))
   : { raiz: '/r', data: '2026-01-01', tmp: '/t', materias: [
       { slug: '01-teste', tipo: 'artigo', titulo: 'T' },
-      { slug: '02-teste', tipo: 'sem-artigo', titulo: 'T' }] };
+      { slug: '02-teste', tipo: 'sem-artigo', titulo: 'T' },
+      { slug: '03-teste', tipo: 'resumo', titulo: 'T' }] };
 const saida = cli[1];
 // sem argumentos, a segunda rodada: as mesmas matérias de mentira, no modo da matéria avulsa
 const argsEditor = cli.length ? null : { ...args, pasta: '2026-01-01-teste', pauta: 'editor' };
