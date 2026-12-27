@@ -1,0 +1,82 @@
+[
+  {
+    "arquivo": "01_planalto_descartes_amanhecer.jpg",
+    "credito": "Ilustração gerada por IA",
+    "legenda_pt": "Concepção do planalto de Descartes ao amanhecer lunar, com sombras longas e céu preto.",
+    "prompt": "Wide digital painting illustration of the lunar highlands at lunar dawn: gently rolling pale gray cratered plains, rounded smooth ancient mountains on the horizon, scattered boulders, very long hard black shadows from a low Sun just outside the frame on the left. The sky is pure solid black, no atmosphere, no haze, no glow at horizon, no stars, no Earth, no Moon in the sky. Muted gray palette with a faint warm light on the ridges. No people, no astronauts, no spacecraft, no text, no logos. Painterly science magazine illustration, clearly not a photograph.",
+    "ferramenta": "Gamma",
+    "observacao": "Moldura branca recortada."
+  },
+  {
+    "arquivo": "02_impacto_e_ejeta.jpg",
+    "credito": "Ilustração gerada por IA",
+    "legenda_pt": "Um impacto na Lua antiga lança fragmentos em arcos. Choques assim soldaram os pedaços que formam as brechas.",
+    "prompt": "Digital painting illustration of a large asteroid impact on the ancient gray Moon, seen from low orbit: a brilliant white-orange flash at the point of impact, a thin conical curtain of ejected rock fragments spreading outward along clean ballistic arcs in vacuum, some fragments glowing orange, gray heavily cratered surface. No mushroom cloud, no billowing smoke, no fire flames, no atmosphere. Sky pure black. Muted gray palette with a single orange accent. No people, no spacecraft, no text, no logos. Painterly science magazine illustration.",
+    "ferramenta": "Gamma",
+    "observacao": "Clarão e rastros estilizados."
+  },
+  {
+    "arquivo": "03_interior_lua_antiga_dinamo.jpg",
+    "credito": "Ilustração gerada por IA",
+    "legenda_pt": "Corte da Lua antiga, com núcleo metálico quente e as linhas do campo que um dínamo teria gerado. Esquema fora de escala.",
+    "prompt": "Scientific cutaway illustration of the early Moon with a quarter wedge removed to show its interior: thin pale gray crust, very thick dark gray-brown rocky mantle, and a small glowing orange metallic core at the center (core radius only about one fifth of the Moon's radius). Thin elegant pale blue dipole magnetic field lines loop from the poles around the whole globe, symmetric. Cratered gray surface without dark maria. Pure black background. No labels, no letters, no numbers, no text, no logos. Clean painterly science magazine illustration.",
+    "ferramenta": "Gamma",
+    "observacao": "A existência e a duração do dínamo ainda são debatidas."
+  },
+  {
+    "arquivo": "04_oceano_de_magma_lunar.jpg",
+    "credito": "Ilustração gerada por IA",
+    "legenda_pt": "A Lua recém-formada, coberta por um oceano de magma em que a crosta clara começa a flutuar.",
+    "prompt": "Digital painting illustration of the newborn Moon covered by a global magma ocean, whole globe in view: dark cooling crust plates floating on glowing orange-red molten rock, bright cracks between plates, a few pale gray rafts of solid light-colored rock. No atmosphere halo around the globe, no flames. Pure black space background with no other planets. No people, no spacecraft, no text, no logos. Painterly science magazine illustration.",
+    "ferramenta": "Gamma",
+    "observacao": "Placas exageradas."
+  },
+  {
+    "arquivo": "05_brecha_em_close.jpg",
+    "credito": "Ilustração gerada por IA",
+    "legenda_pt": "Brecha lunar: fragmentos de rochas diferentes presos numa mesma massa.",
+    "prompt": "Ink and painted color illustration, natural geology close-up of a lunar breccia boulder resting on fine gray lunar regolith under a pure black sky: a rounded, lumpy, irregular rough rock, dusty dark gray matrix full of irregular broken clasts of many sizes, from tiny specks to fist-sized, white, pale gray and charcoal, ragged edges, a few small pits, crumbly texture. Hard sunlight from the right, deep black shadow to the left. Nothing geometric, no polygons, no crystals, no gems, no plants, no people, no text, no logos.",
+    "ferramenta": "Gamma",
+    "observacao": "Moldura branca recortada. Não representa uma amostra real."
+  },
+  {
+    "arquivo": "06_modulo_de_comando_lado_oculto.jpg",
+    "credito": "Ilustração gerada por IA",
+    "legenda_pt": "Módulos de comando e de serviço, como os do Casper, sobre o lado oculto da Lua.",
+    "prompt": "Ink and flat color illustration of the 1970s Apollo-type command and service module orbiting over the cratered far side of the Moon. Exact shape: a smooth, plain, wide-angle silver cone whose base has EXACTLY the same diameter as the plain silver cylinder it is attached to, flush, with no gap, no flange, no overhang between cone and cylinder; the cylinder is about twice as long as the cone; one single large bell-shaped engine nozzle at the rear end; four tiny thruster clusters around the front part of the cylinder. Side view, spacecraft occupying a third of the frame width, in the upper half. No solar panels, no flame, no flags, no markings. Lower half: rugged pale gray craters with hard black shadows. Pure black sky, no stars, no Earth, no atmosphere. No people, no text, no logos.",
+    "ferramenta": "Gamma",
+    "observacao": "Nave simplificada, sem detalhes próprios da Apollo 16."
+  },
+  {
+    "arquivo": "07_geocoroa_da_terra.jpg",
+    "credito": "Ilustração gerada por IA",
+    "legenda_pt": "A geocoroa, nuvem de hidrogênio em volta da Terra, em cor artificial. Esquema fora de escala.",
+    "prompt": null,
+    "ferramenta": "Desenho por código (fontes/geocoroa.py) escrito por IA; sem gerador de imagens",
+    "observacao": "Substitui a geração do Gamma, descartada por erro físico. Brilho ilustrativo, não é dado medido."
+  },
+  {
+    "arquivo": "08_paraquedas_sobre_o_pacifico.jpg",
+    "credito": "Ilustração gerada por IA",
+    "legenda_pt": "Cápsula sob três paraquedas sobre o Pacífico, como na volta da Apollo 16.",
+    "prompt": "Ink and flat color illustration, wide distant shot: a small Apollo-type command module, a simple squat gumdrop cone wider than it is tall, with a truncated flat top and NO neck or cylinder on top, silver-brown and scorched, rounded blunt base facing straight down, descending over the deep blue open Pacific Ocean. All lines rise from the single top point of the capsule to exactly three fully inflated large round orange-and-white parachutes clustered side by side high above it. The three complete parachutes and the capsule are all entirely inside the frame, centered, with sky margin above. Bright afternoon sky, a few scattered clouds, sea far below. No land, no ships, no aircraft, no people, no flags, no text, no logos.",
+    "ferramenta": "Gamma",
+    "observacao": "Desenho simplificado; a cápsula não é réplica da original."
+  },
+  {
+    "arquivo": "09_estacao_cientifica_no_solo.jpg",
+    "credito": "Ilustração gerada por IA",
+    "legenda_pt": "Estação científica no solo lunar, com unidade central, instrumentos ligados por cabos e gerador nuclear.",
+    "prompt": "Digital painting illustration of an unattended 1970s scientific station on the gray lunar surface: a small box-shaped central unit with a thin vertical rod antenna, flat ribbon cables running across the dust to a few small separate instruments spread apart (a squat silver drum seismometer on a foil skirt, a three-armed tripod magnetometer, a finned dark cylindrical generator). Boot-trodden regolith, long hard black shadows, low rolling hills. Pure black sky, no stars, no Earth, no atmosphere. No solar panels, no dish antennas, no people, no astronauts, no spacecraft, no flags, no text, no logos. Painterly science magazine illustration.",
+    "ferramenta": "Gamma",
+    "observacao": "Concepção livre: proporções e desenho dos aparelhos diferem dos reais; a unidade central aparece grande demais."
+  },
+  {
+    "arquivo": "10_capa_podcast_quadrada.jpg",
+    "credito": "Ilustração gerada por IA",
+    "legenda_pt": "Brecha nas terras altas lunares, arte para capa de podcast.",
+    "prompt": "Ink and painted color illustration, square composition: the pale gray cratered lunar highlands fill the lower third of the frame, with long hard black shadows, and in the middle one large rough irregular breccia boulder stands on the ground, dark gray matrix with ragged white and light gray fragments and a few thin orange seams, lit from the right. The entire upper half is an empty near-black blue sky (#0B0E14), left clear, no stars, no Earth, no atmosphere, no haze. Muted grays with one single orange accent. No text, no letters, no logos, no people, no spacecraft, no border.",
+    "ferramenta": "Gamma",
+    "observacao": "Moldura branca recortada. Os veios laranja são recurso gráfico, sem correspondente nas rochas reais."
+  }
+]
