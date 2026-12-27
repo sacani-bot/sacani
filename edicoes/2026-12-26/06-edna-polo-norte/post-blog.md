@@ -16,7 +16,7 @@ A técnica parte de um fato simples. Todo ser vivo perde pedaços de si, como mu
 
 O filtro era um pedaço de papel do tamanho de um porta-copos, que deixa a água passar e retém as células e as partículas com DNA. Pelas contas da reportagem, se cada filtragem teve 50 litros, o total chega a 2.200 litros, umas 11 banheiras cheias.
 
-No mar aberto, o rastro genético é ralo, e filtrar mais água aumenta a chance de achá-lo. Em 2020, pesquisadores japoneses filtraram em média 7,4 litros por filtro nos mares de Bering e de Chukchi, e os 50 litros de Cardeñosa são quase sete vezes isso, pelas mesmas contas.
+No mar aberto, o rastro genético é ralo, e filtrar mais água ajuda a achá-lo. Em 2020, cientistas da Universidade de Hokkaido filtraram em média 7,4 litros por filtro nos mares de Bering e Chukchi, e os 50 litros de Cardeñosa são quase sete vezes isso, pelas mesmas contas.
 
 A viagem foi a última etapa de uma pesquisa longa. Segundo a FIU, o laboratório dele tinha levantado antes o DNA ambiental do Atlântico, da África do Sul aos Açores. Com a Groenlândia e o polo, esse transecto, a linha de pontos de coleta, cobre quase toda a extensão do oceano.
 

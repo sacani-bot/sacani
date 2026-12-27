@@ -24,7 +24,7 @@ Vento sustentado é a média de alguns minutos, e rajada, o pico de segundos. Na
 
 ## Depois do vendaval, a brisa
 
-O tempo da manhã de sábado era ameno em comparação com os últimos dias, escreveu Andersen, com brisa de 37 km/h e neve fraca sob um céu cinza e chapado, de luz sem sombras. Os −6 °C cabiam na faixa de −7 a −2 °C prevista por ele uma semana antes.
+O tempo da manhã de sábado era ameno em comparação com os últimos dias, escreveu Andersen, com brisa de 37 km/h e neve fraca sob um céu cinza e chapado, de luz sem sombras. Os −6 °C cabiam na faixa de −7 a −2 °C que ele previra para as tempestades.
 
 Na escala Beaufort, 37 km/h correspondem à força 5, a brisa fresca. Como a força do ar sobre uma parede cresce com o quadrado da velocidade, o vento de 117 km/h empurra uma superfície com umas dez vezes a força dessa brisa, pelas contas da reportagem.
 

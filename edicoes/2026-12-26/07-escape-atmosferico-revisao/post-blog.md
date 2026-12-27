@@ -10,9 +10,9 @@ A atmosfera se comporta como a água de um balde com um furo no fundo, o escape,
 
 Vista pela sonda japonesa PROCYON a uns 15 milhões de quilômetros, a Terra exibe um halo de hidrogênio de mais de 38 raios terrestres, ou, pelas contas da reportagem, mais de 240 mil quilômetros, quase dois terços do caminho até a Lua.
 
-Esse hidrogênio está de partida, a uns 3 quilos por segundo, mas a torneira ganha de longe. Segundo a revisão, os vulcões terrestres liberam por ano 100 teramols (trilhões de mols) de vapor d’água, umas 19 mil vezes a massa que escapa, pelas contas da reportagem.
+Esse hidrogênio foge a uns 3 quilos por segundo, mas a torneira ganha. Segundo a revisão, os vulcões terrestres liberam por ano 100 teramols (trilhões de mols, unidade para contar moléculas) de vapor d’água, umas 19 mil vezes a massa que escapa, pelas contas da reportagem.
 
-No escape mais brando, o de Jeans, fogem só as partículas mais rápidas do gás, como as que deixam um copo d’água ao evaporar. Sob aquecimento forte pela radiação XUV, soma de raios X e ultravioleta extremo, a atmosfera inteira pode escoar como um vento.
+No escape mais brando, o de Jeans, fogem só as partículas mais rápidas do gás, como as que deixam um copo d’água ao evaporar. Sob aquecimento forte pela radiação XUV, soma de raios X e ultravioleta extremo, a alta atmosfera pode escoar como um vento.
 
 As anãs M pioram a conta, porque são, em proporção, bem mais ativas que estrelas mais quentes, e por mais tempo. Pelas contas dos autores, as maiores da classe depositam umas 11 vezes mais energia no ultravioleta extremo, relativa ao brilho total, que estrelas como o Sol.
 

@@ -230,3 +230,15 @@ Corrigido no kit:
 - Todo o resto da revisão de texto foi conferido nesta rodada.
 
 Estado final: reportagem com 6.814 palavras, 50 parágrafos e 20 figuras; corpo da postagem com 819 palavras e 18 parágrafos; total da postagem de 843 palavras, contando corpo, intertítulo (5), linha da revista (16) e "Saiba mais" (3); seis validadores (fonte, figuras, matéria, editorial, kit e postagem) APROVADOS, com 0 erro e 0 aviso.
+
+Revisão final da edição: duas mudanças de texto, feitas depois da auditoria acima; nenhuma altera as contagens. Nenhum achado confirmado ficou sem aplicar. Uma conferência independente posterior checou as mudanças contra o artigo (p. 6) e só corrigiu este registro: as formas N(13CO) e τ(13CO) estão apenas na legenda_original, não na legenda_pt.
+
+- post-blog.md, parágrafo 7. Estava: "Assim é o ¹²CO, de linha opticamente espessa, que mostra só a camada externa da nuvem, enquanto o ¹³CO e o C¹⁸O soam como apitos raros". Ficou: "Assim é o ¹²CO, cuja linha, sinal de rádio opticamente espesso, mostra só a camada externa da nuvem, enquanto ¹³CO e C¹⁸O soam como apitos raros". Motivo: "linha", no sentido de linha espectral, aparecia sem explicação e volta nos parágrafos 12 e 13; o prompt 03 pede termo técnico explicado em meia frase na primeira vez. O artigo fala em "optically thick emission lines, such as 12CO (J = 1 → 0)" (p. 6). O parágrafo segue com 50 palavras.
+- figuras.json, legenda_pt de 18 figuras (fig01 a fig03, fig05 a fig14 e fig16 a fig20). Estava: "12CO", "13CO" e "C18O", 56 vezes. Ficou: "¹²CO", "¹³CO" e "C¹⁸O". Motivo: a página mostrava duas grafias da mesma molécula; a reportagem, a postagem e o kit usam sobrescrito (formatos.md, "Fórmulas e unidades em Unicode"). Só a grafia mudou. Ficaram como estavam a legenda_original, o alt, o crédito e as tags "13CO" e "C18O".
+- editorial.json e fonte.json: só ganharam a quebra de linha no fim do arquivo (formatos.md, seção 1), sem mudança de conteúdo.
+
+Estado final: reportagem com 6.814 palavras, 50 parágrafos e 20 figuras; corpo da postagem com 819 palavras e 18 parágrafos; total da postagem de 843 palavras, contando corpo, intertítulo (5), linha da revista (16) e "Saiba mais" (3); seis validadores (fonte, figuras, matéria, editorial, kit e postagem) APROVADOS, com 0 erro e 0 aviso.
+
+Revisão final da edição: a coordenação, depois da rodada de aplicação, em figuras.json, a primeira frase do texto alternativo da fig03 (53 palavras) e a segunda frase da legenda em português da fig20 (56 palavras) foram divididas, por passarem do teto de 50; sem mudança de conteúdo.
+
+Estado final: reportagem com 6.814 palavras, 50 parágrafos e 20 figuras; corpo da postagem com 819 palavras e 18 parágrafos; total da postagem de 843 palavras, contando corpo, intertítulo (5), linha da revista (16) e "Saiba mais" (3); seis validadores (fonte, figuras, matéria, editorial, kit e postagem) APROVADOS, com 0 erro e 0 aviso.

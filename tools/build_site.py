@@ -1062,12 +1062,12 @@ def pauta_capa(ed, cfg, n, materias=()):
                 'Cada uma mantém o texto, as figuras e o kit de divulgação da publicação original; a origem está indicada ao pé de cada newsletter.</p>')
     pauta_url = cfg.get("pauta_url", "")
     if pauta_url and host_de(pauta_url) not in ("x.com", "twitter.com"):
-        # sem resumo único no X: o editor mandou os links das matérias do dia, e pauta_url é o arquivo do dia do site
+        # sem resumo único no X: pauta_url é o arquivo do dia do site; os links vieram do editor ou, quando pauta_descricao começa com "Arquivo do dia", do próprio arquivo
         dias = [re.search(r"astrobiology\.com/(\d{4})/(\d{2})/(\d{2})/", str(m.fonte.get("url_astrobiology") or "")) for m in materias]
         outros = ["-".join(x.groups()) for x in dias if x and "-".join(x.groups()) != ed[:10]]
         extra = "".join(f" e {NUMEROS.get(outros.count(d), str(outros.count(d)))} de {data_extenso(d)}" for d in sorted(set(outros)))
         return (f'<p>Pauta do dia: as matérias publicadas pelo <a href="{esc(pauta_url)}">Astrobiology.com</a> em {data_extenso(ed[:10])}{extra}, '
-                'com os links enviados pelo editor do Space Today. Cada matéria foi escrita a partir da fonte original (artigo científico, '
+                f'{"reunidas a partir do arquivo do dia do site" if str(cfg.get("pauta_descricao") or "").startswith("Arquivo do dia") else "com os links enviados pelo editor do Space Today"}. Cada matéria foi escrita a partir da fonte original (artigo científico, '
                 'comunicado, notícia institucional ou relato de campo), citada ao pé da respectiva newsletter, com DOI ou identificador do arXiv quando há artigo.</p>')
     return (f'<p>Pauta do dia: o resumo publicado pelo <a href="{esc(pauta_url)}">@astrobiology no X</a> em {data_extenso(ed[:10])}, '
             'com os links do <a href="https://astrobiology.com/">Astrobiology.com</a>. Cada matéria foi escrita a partir da fonte original (artigo científico, '

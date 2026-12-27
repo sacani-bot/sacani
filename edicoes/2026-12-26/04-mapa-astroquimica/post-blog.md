@@ -38,7 +38,7 @@ Com essa média nos dois cálculos, a discrepância da Lagoa caiu de 0,47 para �
 
 A correção toca o problema dos metais ausentes (no jargão astronômico, metal é todo elemento mais pesado que o hélio). Cálculos citados no artigo indicam que de 35% a 90% dos metais já produzidos não aparecem nas contas, e levar as flutuações em conta pode aliviar parte dessa falta.
 
-A demonstração vale, por ora, para a parte central de uma única nebulosa, e os autores lembram que as flutuações podem ser bem diferentes em galáxias distantes. A temperatura média e as flutuações saem do ajuste de um modelo, e o trabalho não diz o que produz essas variações.
+A demonstração vale, por ora, para a parte central de uma única nebulosa. Em galáxias distantes, dizem os autores, as flutuações podem ter tamanho bem diferente, mas têm o mesmo efeito. A temperatura média e as flutuações saem do ajuste de um modelo, e o trabalho não diz o que produz essas variações.
 
 O próximo teste é o Local Volume Mapper 2, que deve repetir a comparação em centenas de nebulosas da Via Láctea e de galáxias próximas para saber se a Lagoa é regra ou exceção.
 

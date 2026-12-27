@@ -12,7 +12,7 @@ Nenhuma nuvem nova foi descoberta. A equipe partiu do catálogo já publicado e 
 
 O ¹²CO comum junta carbono-12 e oxigênio-16. No ¹³CO entra o carbono-13, dezenas de vezes mais raro na vizinhança solar, e no C¹⁸O, o oxigênio-18, centenas de vezes mais raro. Essas moléculas revelam o hidrogênio molecular, que domina as nuvens mas quase não emite no frio.
 
-Num estádio lotado, de fora se ouve apenas a gritaria da beira da arquibancada. Assim é o ¹²CO, de linha opticamente espessa, que mostra só a camada externa da nuvem, enquanto o ¹³CO e o C¹⁸O soam como apitos raros, que atravessam a multidão e revelam onde ela se aperta.
+Num estádio lotado, de fora se ouve apenas a gritaria da beira da arquibancada. Assim é o ¹²CO, cuja linha, sinal de rádio opticamente espesso, mostra só a camada externa da nuvem, enquanto ¹³CO e C¹⁸O soam como apitos raros, que atravessam a multidão e revelam onde ela se aperta.
 
 Feita a triagem, 92.727 nuvens, ou 89,6% do total, caíram no Tipo 1, em que só o ¹²CO foi detectado. O Tipo 2, com ¹²CO e ¹³CO, reúne 10.486, ou 10,1%, e o Tipo 3, com as três versões, fica com as 304 restantes, apenas 0,3%.
 

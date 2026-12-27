@@ -24,7 +24,7 @@ Uma vista aproximada, com o norte para baixo e a borda da cratera no alto, mostr
 
 [IMAGEM 2]
 
-As cores são realçadas e não correspondem ao que um astronauta veria. Segundo um guia da equipe, a luz azul-esverdeada, a vermelha e a do infravermelho próximo, invisível ao olho, aparecem como azul, verde e vermelho, e o contraste de cada canal costuma ser esticado, como num equalizador de som.
+As cores são realçadas e não correspondem ao que um astronauta veria. Segundo um guia da equipe, a luz azul-esverdeada, a vermelha e a do infravermelho próximo, invisível ao olho, aparecem como azul, verde e vermelho, e o contraste de cada canal pode ser esticado, como num equalizador de som.
 
 “Essas cores variadas provavelmente marcam composições diferentes”, escreve Wray, seja por mudanças nas fontes de sedimento, o material solto levado pelo vento ou pela água, seja pelo intemperismo diferencial, as alterações que atingem camadas distintas em ritmos diferentes depois de depositadas.
 
