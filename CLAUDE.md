@@ -27,7 +27,9 @@ Uma edição que já existe nunca é sobrescrita nem apagada. A edição nova va
 | `tools/validar.py`, `tools/figtool.py` | validador das matérias; extração de figuras de PDF |
 | `tools/build_site.py` | montador do site (`--edicao <pasta>`); para testar, use `--raiz` numa cópia temporária |
 | `tools/secao_doc.py` | markdown do documento das postagens curtas |
-| `tools/qa/` | testes: `confere_edicao.py`, `qa_site.js`, `teste_unico.js`, `teste_lento.js`; `textos_tarefa.js` (confere o roteiro e monta as tarefas do plano B); `confere_blog.js` (HTML do blog) |
+| `tools/exporta_site.py`, `tools/envia_site.py` | versão pública do site (sem kit, recursos separados) e envio dela para a seção https://spacetoday.com.br/newsletter-astrobiologia/ (só o que mudou) |
+| `tools/wordpress/` | plugin WordPress que serve a seção e recebe os arquivos (`space-today-newsletter/`) e o empacotador do zip (`empacota.py`) |
+| `tools/qa/` | testes: `confere_edicao.py`, `qa_site.js`, `teste_unico.js`, `teste_lento.js`, `confere_site_publico.js` (versão pública, no disco ou no site); `textos_tarefa.js` (confere o roteiro e monta as tarefas do plano B); `confere_blog.js` (HTML do blog) |
 | `edicoes/<pasta>/` | `AAAA-MM-DD` na diária (data das notícias); `AAAA-MM-DD-<nome>` na avulsa (dia em que o editor mandou a fonte) e na especial (dia da junção) |
 | `edicoes/<pasta>/edicao.json` | tipo, pauta (ou fonte do editor, ou origem das cópias) e links da edição publicada (`artefato_url`, `artefato_slug`, `doc_url`; na edição dividida em partes, também `partes` e `artefatos_partes`) |
 

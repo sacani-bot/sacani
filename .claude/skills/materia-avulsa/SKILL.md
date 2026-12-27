@@ -187,6 +187,7 @@ mcp__claude-artifacts__publish_files({
 
 - O documento novo sai de `python3 tools/secao_doc.py edicoes/$PASTA --saida "$TMP/doc"`, com uma seção só (`secao01.md`), além de `como-usar.md`, `documento.md` e `esqueleto.json`; criação e preenchimento como na diária.
 - Os links vão para `edicoes/$PASTA/edicao.json` com o trecho de Python da diária (primeiro argumento `edicoes/$PASTA/edicao.json`). Confira com `python3 tools/qa/confere_edicao.py edicoes/$PASTA --publicada` (sem ferramenta de documentos: `--publicada --sem-doc`).
+- A seção do site recebe a matéria avulsa (ou a especial) como na "Seção do site" do passo e da diária: a exportação inclui todas as pastas de `edicoes/`, e o envio manda só o que mudou. O link vai no resumo final: `https://spacetoday.com.br/newsletter-astrobiologia/edicoes/<pasta>/`.
 
 ## Passo g — Git
 
