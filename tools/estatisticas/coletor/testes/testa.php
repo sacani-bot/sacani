@@ -519,6 +519,66 @@ list( $regras, $erros ) = STC_Ajustes::validar_regras( array(
 ) );
 confere( 'regras limpas', array( array_column( $regras, 'id' ), array_column( $regras, 'padrao' ), count( $erros ) ), array( array( 101, 102 ), array( 'loja.com/x', '/obrigado/' ), 1 ) );
 
+/* Página ao vivo */
+$GLOBALS['stc_mundo']['cookie'] = 0;
+em( '2027-02-10 00:03' );
+vista( '/materia/', array( 'r' => 'www.google.com' ), srv( '50.0.0.1' ) );
+em( '2027-02-10 00:20' );
+$_SERVER = array( 'REQUEST_URI' => '/painel-ao-vivo/', 'HTTPS' => 'on' );
+STC_Vivo::atender();
+confere( 'vivo: sem senha não existe', STC_Vivo::ligada(), false );
+$pede = static function ( $post = null, $cookie = '', $get = array(), $mais = array() ) {
+	return STC_Vivo::resposta( $mais + srv( '60.0.0.1' ) + array( 'REQUEST_METHOD' => null === $post ? 'GET' : 'POST' ), $get, (array) $post, array( 'stc_vivo' => $cookie ) );
+};
+confere( 'vivo: sem senha ninguém entra', $pede( array( 'senha' => '' ) )['status'], 401 );
+confere( 'vivo: senha curta', array( '' !== STC_Vivo::definir_senha( 'curta', 'curta' ), '' !== STC_Vivo::definir_senha( 'senha-comprida-1', 'senha-comprida-2' ), STC_Vivo::ligada() ), array( true, true, false ) );
+confere( 'vivo: senha aceita', STC_Vivo::definir_senha( 'senha\\comprida"1', 'senha\\comprida"1' ), '' );
+confere( 'vivo: só o hash fica', (int) um( "SELECT COUNT(*) FROM wp_options WHERE option_value LIKE '%comprida%'" ), 0 );
+$r = $pede();
+confere( 'vivo: porta não traz números', array( $r['status'], strpos( $r['corpo'], 'name="senha"' ) > 0, strpos( $r['corpo'], '<script' ), $r['cabecalhos']['Cache-Control'] ), array( 200, true, false, 'no-store, private' ) );
+confere( 'vivo: dados sem sessão', array( $pede( null, '', array( 'dados' => '1' ) )['status'], $pede( null, '', array( 'dados' => '1' ) )['corpo'] ), array( 401, '{"erro":"senha"}' ) );
+confere( 'vivo: senha errada', array( $pede( array( 'senha' => 'errada-errada' ) )['status'], $pede( array( 'senha' => 'errada-errada' ) )['cookie'] ), array( 401, null ) );
+confere( 'vivo: outro site não envia', $pede( array( 'senha' => 'senha\\comprida"1' ), '', array(), array( 'HTTP_ORIGIN' => 'https://mau.net' ) )['status'], 403 );
+$r  = $pede( array( 'senha' => 'senha\\comprida"1' ) );
+$ck = $r['cookie'];
+confere( 'vivo: entra e volta por leitura', array( $r['status'], $r['cabecalhos']['Location'], strpos( $pede( null, $ck )['corpo'], '<script' ) > 0 ), array( 303, 'https://exemplo.test/painel-ao-vivo/', true ) );
+$falso = ( (int) $ck + 9 ) . substr( $ck, 10 );
+confere( 'vivo: sessão mexida', $pede( null, $falso, array( 'dados' => '1' ) )['status'], 401 );
+$pede( array( 'senha' => 'x' ) );
+confere( 'vivo: 6ª tentativa no minuto, mesmo certa', $pede( array( 'senha' => 'senha\\comprida"1' ) )['status'], 429 );
+confere( 'vivo: outra rede segue livre', $pede( array( 'senha' => 'senha\\comprida"1' ), '', array(), array( 'REMOTE_ADDR' => '60.0.0.2' ) )['status'], 303 );
+em( '2027-02-10 00:21' );
+for ( $i = 0; $i < 60; $i++ ) {
+	em( '2027-02-10 ' . sprintf( '%02d:%02d', 1 + intdiv( $i, 60 ), $i ) );
+	$fim = $pede( array( 'senha' => 'x' ) )['status'];
+}
+confere( 'vivo: teto do dia', $fim, 429 );
+$_SERVER['HTTPS'] = '';
+confere( 'vivo: exige https', $pede( null, $ck )['status'], 403 );
+$_SERVER['HTTPS'] = 'on';
+
+em( '2027-02-10 02:20' );
+vista( '/materia/', array(), srv( '50.0.0.1' ) );
+em( '2027-02-10 02:58' );
+vista( '/materia/', array( 'r' => 'www.google.com' ), srv( '50.0.0.2', UA2 ) );
+vista( '/outra/', array(), srv( '50.0.0.2', UA2 ), '12|post|3|7|/outra/' );
+em( '2027-02-10 03:00:30' );
+vista( '/', array(), srv( '172.71.3.4', UA1, array( 'HTTP_CF_CONNECTING_IP' => '8.8.8.8', 'HTTP_CF_IPCOUNTRY' => 'BR' ) ), '0|home|0|0|/' );
+$j = json_decode( $pede( null, $ck, array( 'dados' => '1' ) )['corpo'], true );
+confere( 'vivo: cada pessoa uma vez, na última página', array( $j['pessoas'], array_sum( array_column( $j['paginas'], 'n' ) ), array_sum( array_column( $j['origens'], 'n' ) ), array_sum( array_column( $j['paises'], 'n' ) ) ), array( 2, 2, 2, 2 ) );
+$p = array_column( $j['paginas'], 'titulo', 'caminho' );
+ksort( $p );
+confere( 'vivo: títulos', $p, array( '/' => null, '/outra/' => 'Dois' ) );
+confere( 'vivo: origem', array_column( $j['origens'], 'canal', 'nome' ), array( '' => 'direto', 'Google' => 'busca' ) );
+confere( 'vivo: minutos', array( $j['por_minuto'][29], $j['por_minuto'][27], array_sum( $j['por_minuto'] ), $j['meia_hora'], $j['antes'] ), array( 1, 2, 3, 3, 1 ) );
+confere( 'vivo: hoje', $j['hoje'], array( 'vistas' => 5, 'visitantes' => 3 ) );
+confere( 'vivo: nenhum código de visitante sai', array_keys( $j['paginas'][0] ), array( 'titulo', 'caminho', 'n' ) );
+em( '2027-02-10 03:10' );
+confere( 'vivo: janela', array( STC_Vivo::dados( 5 )['pessoas'], STC_Vivo::dados( 30 )['pessoas'] ), array( 0, 2 ) );
+STC_Vivo::definir_senha( 'outra-senha-longa', 'outra-senha-longa' );
+confere( 'vivo: trocar a senha derruba', $pede( null, $ck, array( 'dados' => '1' ) )['status'], 401 );
+confere( 'vivo: sair apaga', $pede( array( 'sair' => '1' ), $ck )['cookie'], '' );
+
 /* 14: desinstalar */
 $GLOBALS['stc_desativar']();
 confere( 'desativar guarda os dados', (int) um( 'SELECT COUNT(*) FROM wp_stc_diario' ) > 0 && false !== get_option( 'stc_chave_hash' ) );

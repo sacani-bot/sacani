@@ -3,7 +3,7 @@ Tags: statistics, analytics, privacy
 Requires at least: 5.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -18,7 +18,7 @@ O plugin coleta e soma. Os gráficos ficam num painel privado, fora do WordPress
 * Buscas no site, endereços quebrados e links de saída.
 * Funciona com páginas em cache: a contagem é feita pelo navegador do leitor.
 
-A única tela é Configurações > Space Today Coletor: chave, regras de conversão, estado da coleta e texto para a política de privacidade.
+A única tela é Configurações > Space Today Coletor: senha da página ao vivo, chave, regras de conversão, estado da coleta e texto para a política de privacidade.
 
 == Installation ==
 
@@ -49,6 +49,9 @@ Quem pode editar o site não é contado. Use uma janela anônima para testar.
 Desativar para a coleta e guarda tudo. Excluir apaga todas as estatísticas, de forma definitiva.
 
 == Changelog ==
+
+= 1.1.0 =
+* Página ao vivo em /painel-ao-vivo/, protegida por senha própria.
 
 = 1.0.0 =
 * Primeira versão.

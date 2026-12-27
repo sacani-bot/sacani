@@ -357,7 +357,7 @@ class STC_Leitura {
 
 	/* ---------- Conteúdo ---------- */
 
-	private static function textos( array $ids ) {
+	public static function textos( array $ids ) {
 		if ( ! $ids ) {
 			return array();
 		}
@@ -369,7 +369,7 @@ class STC_Leitura {
 	}
 
 	/** Caminho, título e data de cada página. Título null: início, arquivo ou conteúdo fora do ar. */
-	private static function fichas( array $ids ) {
+	public static function fichas( array $ids ) {
 		global $wpdb;
 		$textos = self::textos( $ids );
 		$posts  = array();

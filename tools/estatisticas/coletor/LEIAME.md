@@ -12,6 +12,11 @@ Plugin de WordPress que mede a audiência e entrega só totais ao painel. Exige 
 
 O primeiro dia aparece no dia seguinte, depois das 3h, medido só em parte: entra nos totais e fica fora das médias. Não há histórico anterior à instalação. Mantenha a ferramenta atual por 30 dias e compare a tendência; os números não serão iguais.
 
+## Página ao vivo
+`https://<site>/painel-ao-vivo/` mostra quem está no site nos últimos 5 ou 30 minutos, o que lê e de onde veio, e se renova a cada 15 segundos. Fica fora do wp-admin e só existe depois que o dono escolhe uma senha (12 a 72 caracteres) na tela do plugin. O site guarda só o hash; a sessão dura 30 dias por aparelho, e trocar a senha derruba todas. Freio: 5 tentativas por minuto e 60 por dia por rede. A página recebe só contagens. Usa um cookie apenas para quem entra, nunca para o leitor.
+
+Se o site já tiver uma página com esse endereço, a ao vivo toma o lugar dela enquanto estiver ligada. "Agora" é quem abriu página ou mandou sinal de leitura na janela; como o sinal sai aos 60 segundos e ao deixar a página, quem lê parado por mais tempo que a janela deixa de contar.
+
 ## Marcar ações de receita
 Em links, botões ou formulários (no formulário, conta no envio):
 

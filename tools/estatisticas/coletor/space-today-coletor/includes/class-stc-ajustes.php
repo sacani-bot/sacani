@@ -45,6 +45,16 @@ class STC_Ajustes {
 		} elseif ( 'regras' === $acao ) {
 			$enviadas = isset( $_POST['stc_regra'] ) && is_array( $_POST['stc_regra'] ) ? wp_unslash( $_POST['stc_regra'] ) : array(); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- limpo em validar_regras.
 			self::salvar_regras( $enviadas );
+		} elseif ( 'vivo' === $acao ) {
+			$s = array();
+			foreach ( array( 'stc_senha', 'stc_senha2' ) as $campo ) {
+				$s[] = isset( $_POST[ $campo ] ) && is_string( $_POST[ $campo ] ) ? wp_unslash( $_POST[ $campo ] ) : ''; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput -- senha não se limpa: vai direto para o hash.
+			}
+			$erro           = STC_Vivo::definir_senha( $s[0], $s[1] );
+			self::$avisos[] = '' === $erro ? array( 'success', 'Senha salva. A página ao vivo está ligada, e quem estava nela precisa entrar de novo.' ) : array( 'error', $erro );
+		} elseif ( 'vivo_desligar' === $acao ) {
+			delete_option( 'stc_vivo_senha' );
+			self::$avisos[] = array( 'success', 'Página ao vivo desligada.' );
 		}
 	}
 
@@ -149,6 +159,7 @@ class STC_Ajustes {
 		foreach ( self::$avisos as $a ) {
 			printf( '<div class="notice notice-%s"><p>%s</p></div>', esc_attr( $a[0] ), esc_html( $a[1] ) );
 		}
+		self::bloco_vivo();
 		self::bloco_chave();
 		self::bloco_regras();
 		self::bloco_estado();
@@ -160,6 +171,25 @@ class STC_Ajustes {
 		echo '<form method="post" action="' . esc_url( admin_url( 'options-general.php?page=' . self::PAGINA ) ) . '">';
 		wp_nonce_field( 'stc_ajustes', 'stc_nonce' );
 		echo '<input type="hidden" name="stc_acao" value="' . esc_attr( $acao ) . '">';
+	}
+
+	private static function bloco_vivo() {
+		$ligada = STC_Vivo::ligada();
+		echo '<h2>Página ao vivo</h2>';
+		echo '<p>Mostra quem está no site agora, quase em tempo real, fora do WordPress e só com senha. ';
+		if ( $ligada ) {
+			echo 'Está ligada em <a href="' . esc_url( STC_Vivo::url() ) . '" target="_blank" rel="noopener">' . esc_html( STC_Vivo::url() ) . '</a></p>';
+		} else {
+			echo 'Está desligada: escolha uma senha para ligar.</p>';
+		}
+		self::abrir( 'vivo' );
+		echo '<p><label for="stc-senha">' . ( $ligada ? 'Nova senha' : 'Senha' ) . ' (12 caracteres ou mais; não repita a do WordPress)</label><br><input id="stc-senha" name="stc_senha" type="password" class="regular-text" minlength="12" maxlength="72" required autocomplete="new-password"></p>';
+		echo '<p><label for="stc-senha2">Repita a senha</label><br><input id="stc-senha2" name="stc_senha2" type="password" class="regular-text" minlength="12" maxlength="72" required autocomplete="new-password"></p>';
+		echo '<p><button class="button button-primary">' . ( $ligada ? 'Trocar senha' : 'Salvar senha e ligar' ) . '</button></p></form>';
+		if ( $ligada ) {
+			self::abrir( 'vivo_desligar' );
+			echo '<p><button class="button">Desligar página ao vivo</button></p></form>';
+		}
 	}
 
 	private static function bloco_chave() {

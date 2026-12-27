@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Space Today Coletor
  * Description:       Mede a audiência do site sem cookies e sem gravar IP, e entrega só totais ao painel privado, por um endereço protegido por chave.
- * Version:           1.0.0
+ * Version:           1.1.0
  * Requires at least: 5.5
  * Requires PHP:      7.4
  * Author:            Space Today
@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'STC_VERSAO', '1.0.0' );
+define( 'STC_VERSAO', '1.1.0' );
 define( 'STC_VERSAO_BD', '1' );
 define( 'STC_ARQUIVO', __FILE__ );
 define( 'STC_ESPACO', 'spacetoday/v1' );
@@ -25,12 +25,14 @@ require_once __DIR__ . '/includes/class-stc-coleta.php';
 require_once __DIR__ . '/includes/class-stc-agrega.php';
 require_once __DIR__ . '/includes/class-stc-leitura.php';
 require_once __DIR__ . '/includes/class-stc-rotas.php';
+require_once __DIR__ . '/includes/class-stc-vivo.php';
 require_once __DIR__ . '/includes/class-stc-ajustes.php';
 
 register_activation_hook( __FILE__, array( 'STC_Banco', 'instalar' ) );
 register_deactivation_hook( __FILE__, array( 'STC_Banco', 'desativar' ) );
 
 add_action( 'init', array( 'STC_Banco', 'conferir_versao' ) );
+add_action( 'init', array( 'STC_Vivo', 'atender' ), 20 );
 add_action( 'stc_hora', array( 'STC_Agrega', 'pelo_cron' ) );
 add_action( 'wp_footer', array( 'STC_Rotas', 'injetar' ), 99 );
 add_action( 'rest_api_init', array( 'STC_Rotas', 'registrar' ) );

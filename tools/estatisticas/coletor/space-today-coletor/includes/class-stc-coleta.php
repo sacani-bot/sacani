@@ -105,7 +105,7 @@ class STC_Coleta {
 		return '';
 	}
 
-	private static function mesma_origem( array $srv ) {
+	public static function mesma_origem( array $srv ) {
 		// O navegador conta de onde partiu o pedido, e a página não consegue forjar isto.
 		$de = self::srv( $srv, 'HTTP_SEC_FETCH_SITE' );
 		if ( '' !== $de && 'same-origin' !== $de && 'same-site' !== $de ) {
@@ -158,6 +158,14 @@ class STC_Coleta {
 			return true;
 		}
 		return $n <= (int) apply_filters( 'stc_teto_rede', 300 ) * $rede['folga'];
+	}
+
+	/** Freio de senha: soma a tentativa e diz se esta rede ainda pode tentar, por minuto e por dia. */
+	public static function pode_tentar( array $srv, $para, $por_minuto, $por_dia ) {
+		$agora = STC_Banco::agora();
+		$dia   = STC_Banco::dia( $agora );
+		$chave = self::codigo_da_rede( self::rede( $srv ) + array( 'sal' => self::sal( $dia ) ), $para );
+		return self::contar( $chave, intdiv( $agora, 60 ), $dia ) <= $por_minuto && self::contar( $chave, 0, $dia ) <= $por_dia;
 	}
 
 	/** Quantos textos novos uma rede cria por dia: um emissor só não esgota o teto de todos. */

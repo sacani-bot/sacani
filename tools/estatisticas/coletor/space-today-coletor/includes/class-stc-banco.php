@@ -25,6 +25,7 @@ class STC_Banco {
 		'stc_regras',
 		'stc_chave_hash',
 		'stc_chave_criada',
+		'stc_vivo_senha',
 		'stc_inicio',
 		'stc_fechado_ate',
 		'stc_dobrado_ate',
