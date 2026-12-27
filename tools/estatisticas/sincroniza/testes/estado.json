@@ -1,0 +1,27 @@
+{
+  "esquema": 1,
+  "ok": true,
+  "sincronizado_em": "2026-12-27T07:02:20-03:00",
+  "tentativa_em": "2026-12-27T07:02:20-03:00",
+  "intervalo_min": 60,
+  "erro": null,
+  "site": {"nome": "Space Today", "url": "https://spacetoday.com.br", "fuso": "America/Sao_Paulo"},
+  "coletor": {
+    "versao": "1.0.0",
+    "inicio_coleta": "2026-11-20",
+    "ultima_coleta": "2026-12-27T07:02:05-03:00",
+    "ultima_agregacao": "2026-12-27T07:02:09-03:00",
+    "fechado_ate": "2026-12-26",
+    "dias_pendentes": 0,
+    "cobertura_tempo": 0.8104,
+    "descartes_7d": {"robo": 5120, "limite": 14, "assinatura": 3, "origem": 2, "admin": 88, "teto": 0, "invalido": 6},
+    "cdn": "cloudflare",
+    "ip_real": true,
+    "pais": true,
+    "cron": "ok"
+  },
+  "regras": [
+    {"id": 1, "nome": "Assinatura (marcada na página)", "tipo": "assinatura", "modo": "atributo"},
+    {"id": 101, "nome": "Página de obrigado da newsletter", "tipo": "newsletter", "modo": "pagina"}
+  ]
+}

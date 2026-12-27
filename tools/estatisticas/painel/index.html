@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Estatísticas do Space Today</title>
+<meta name="claude:search" content="Painel privado de estatísticas de um site de astronomia, uma alternativa própria ao Google Analytics. Mostra visualizações, visitantes por dia, páginas, origens, horários de leitura e ações de receita, com comparação entre períodos, exportação em CSV, simulador de receita e resumo para patrocinador. Visual de céu ao anoitecer: faixa violeta profunda com o gráfico do período e planos claros abaixo.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light;--sombra:#17133f59;--fundo:#fff;--plano:#f1effb;--cartao:#fff;--mastro:#17133f;--tinta:#1a1638;--tinta-2:#5b5778;--linha:#e4e1f2;--acento:#c2185b;
+--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--bom:#006c10;--ruim:#b3261e;--aviso:#8a5200;
+--c1:#cce3fd;--c2:#9dc8f7;--c3:#6aabf1;--c4:#338ced;--c5:#1b64be;--c6:#0e3d7e;
+--tit:"Space Grotesk",system-ui,sans-serif;--txt:Inter,system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--sombra:#000c;--fundo:#0d0a22;--plano:#1b1740;--cartao:#1b1740;--tinta:#f1effb;--tinta-2:#a9a4c8;--linha:#332e5e;--acento:#ff7aa2;
+--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--bom:#53c556;--ruim:#ff8a80;--aviso:#fbb315;
+--c1:#0e3d7e;--c2:#1b64be;--c3:#338ced;--c4:#6aabf1;--c5:#9dc8f7;--c6:#cce3fd}}
+:root[data-theme=dark]{color-scheme:dark;--sombra:#000c;--fundo:#0d0a22;--plano:#1b1740;--cartao:#1b1740;--tinta:#f1effb;--tinta-2:#a9a4c8;--linha:#332e5e;--acento:#ff7aa2;
+--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--bom:#53c556;--ruim:#ff8a80;--aviso:#fbb315;
+--c1:#0e3d7e;--c2:#1b64be;--c3:#338ced;--c4:#6aabf1;--c5:#9dc8f7;--c6:#cce3fd}
+.noite{color-scheme:dark;--fundo:var(--mastro);--plano:#241f55;--cartao:#1b1740;--sombra:#000c;--tinta:#fff;--tinta-2:#c3bfe0;--linha:#3a3569;--acento:#ff7aa2;--s1:#338ced;--bom:#53c556;--ruim:#ff8a80;--aviso:#fbb315;background:var(--mastro);color:var(--tinta)}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fundo);color:var(--tinta);font:16px/1.5 var(--txt);overflow-x:clip}
+h1,h2,h3{font-family:var(--tit);font-weight:500;line-height:1.12;margin:0;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:26px}h3{font-size:19px}
+p{margin:0;text-wrap:pretty}
+a{color:var(--acento);text-underline-offset:3px;text-decoration-thickness:1px}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--acento);outline-offset:2px;border-radius:4px}
+[hidden]{display:none!important}
+svg{display:block}
+.so{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.pular{position:absolute;left:16px;top:-80px;z-index:30;background:#fff;color:#17133f;padding:12px 16px;border-radius:8px}.pular:focus{top:8px}
+.eixo{max-width:1264px;margin-inline:auto;padding-inline:32px}
+
+/* barra */
+.barra{border-bottom:1px solid var(--linha);z-index:20}
+.barra .eixo{display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap;min-height:72px}
+.marca{font:700 19px/1.15 var(--tit);letter-spacing:-.02em;margin-right:auto;padding-block:12px}
+.marca span{display:block;font:400 13px/1.4 var(--txt);letter-spacing:0;color:var(--tinta-2)}
+.nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.nav a{flex:none;color:var(--tinta-2);text-decoration:none;font-weight:500;font-size:15px;padding:0 13px;height:72px;display:flex;align-items:center;box-shadow:inset 0 0 0 var(--tinta)}
+.nav a:hover{color:var(--tinta)}
+.nav a[aria-current]{color:var(--tinta);box-shadow:inset 0 -3px 0 var(--acento)}
+.nav a:focus-visible{outline-offset:-4px}
+.seg{display:flex;border:1px solid var(--linha);border-radius:12px;padding:3px}
+.seg button{border:0;background:none;color:var(--tinta-2);min-height:44px;padding:0 13px;font-size:14px;font-weight:500;border-radius:9px;white-space:nowrap}
+.seg button:hover{color:var(--tinta)}
+.seg button[aria-pressed=true]{background:var(--tinta);color:var(--mastro)}
+@media(min-width:900px){.barra{position:sticky;top:0}}
+
+/* mastro */
+.mastro{position:relative;overflow:hidden}
+.ceu{position:absolute;inset:0 0 auto;width:100%;height:210px;fill:#fff}
+.ceu .lg{display:none}
+.mastro .eixo{position:relative;padding-block:44px 40px}
+.topo{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 56px;align-items:end}
+.topo h1{font-size:clamp(29px,3.6vw,46px);line-height:1.06;max-width:17em;overflow-wrap:anywhere;outline:0}
+.contexto{color:var(--tinta-2);font-size:15px;margin-top:14px}
+.heroi{text-align:right}
+.heroi b{display:block;font:700 clamp(60px,8.4vw,112px)/.86 var(--tit);letter-spacing:-.03em;margin-right:-.03em;white-space:nowrap}
+.heroi span.r{display:block;font-size:15px;color:var(--tinta-2);margin-top:14px;max-width:24em;margin-left:auto}
+.medida{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;margin-top:34px}
+.medida button{border:0;background:none;padding:0;min-height:44px;color:var(--tinta-2);font-size:15px;font-weight:500;box-shadow:inset 0 0 0}
+.medida button span{padding-block:4px;border-bottom:2px solid transparent}
+.medida button:hover{color:var(--tinta)}
+.medida button[aria-pressed=true]{color:var(--tinta)}.medida button[aria-pressed=true] span{border-color:var(--s1)}
+.leg{display:flex;gap:18px;font-size:14px;color:var(--tinta-2);margin-left:auto}
+.leg i{display:inline-block;width:18px;height:0;border-top:2px solid;vertical-align:middle;margin-right:7px}
+.esq{height:250px;margin-top:40px;border-bottom:1px solid var(--linha);display:flex;gap:2%;align-items:flex-end}
+.esq i{flex:1;background:var(--linha);border-radius:4px 4px 0 0;opacity:.5;animation:pulsa 1.6s ease-in-out infinite alternate}
+@keyframes pulsa{to{opacity:.22}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* avisos */
+.aviso{display:flex;gap:10px;align-items:flex-start;padding-block:13px;font-size:15px}
+.aviso svg,.ic{flex:none;width:18px;height:18px;margin-top:2px;fill:none;stroke:var(--aviso);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#topo-aviso{background:var(--plano)}
+
+/* faixas */
+.faixa{padding-block:60px}
+.faixa.p{background:var(--plano)}
+.grade{display:grid;gap:56px}
+.pilha{display:grid;gap:52px}
+.cab{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center}
+.cab h2,.cab h3{flex:1 1 240px}
+.sub{color:var(--tinta-2);font-size:15px;max-width:68ch;margin-top:6px}
+.corpo{margin-top:20px}
+.lk{border:0;background:none;padding:0;min-height:44px;font-size:14px;font-weight:500;color:var(--acento);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.lk:hover{text-decoration-thickness:2px}
+.acoes{display:flex;flex-wrap:wrap;gap:0 18px}
+.nada{color:var(--tinta-2);border-top:1px solid var(--linha);padding-top:14px;max-width:68ch}
+.p .nada,.p{--linha:#d9d5ee}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .p{--linha:#3a3569}}:root[data-theme=dark] .p{--linha:#3a3569}
+code{font:500 .9em/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere;background:var(--plano);padding:1px 5px;border-radius:4px}
+.p code{background:var(--fundo)}
+
+/* indicadores */
+.inds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ind{padding:16px 14px 6px 0}
+.ind .n{font:500 31px/1.1 var(--tit);letter-spacing:-.015em;margin-block:6px 8px}
+.ind .r{font-size:14px;color:var(--tinta-2)}
+.ind small,.min{font-size:13px;color:var(--tinta-2)}
+.ind summary{list-style:none;cursor:pointer;min-height:44px;display:inline-flex;align-items:center;font-size:13px;color:var(--tinta-2);gap:6px}
+.ind summary::-webkit-details-marker{display:none}
+.ind summary i{width:18px;height:18px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;font:600 13px/1 var(--txt)}
+.ind summary:hover{color:var(--tinta)}
+.ind details p{font-size:13px;color:var(--tinta-2);padding-bottom:12px}
+.var{font-size:14px;font-weight:600;white-space:nowrap}.var svg{display:inline-block;width:10px;height:10px;margin-right:4px;fill:currentColor}
+.bom{color:var(--bom)}.ruim{color:var(--ruim)}.neutro{color:var(--tinta-2);font-weight:400}
+
+/* barras */
+.barras{display:grid;gap:4px}
+.lin{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 16px;padding:7px 0;align-items:end}
+.lin .nm{font-size:15px;line-height:1.35;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lin .vl{font-weight:600;font-size:15px;font-variant-numeric:tabular-nums}
+.lin .tr{grid-column:1/-1;height:10px;background:var(--plano);border-radius:0 4px 4px 0}
+.p .lin .tr{background:var(--linha)}
+.lin .tr i{display:block;height:100%;min-width:2px;border-radius:0 4px 4px 0;background:var(--s1)}
+.gr .lin .tr,.gr .lin .tr i{height:20px}
+.lin.on .nm{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}.lin.on .tr i{filter:brightness(1.15)}
+
+/* tabelas */
+.rolar{overflow-x:auto;position:relative;overscroll-behavior-x:contain;--sob:var(--fundo);background:linear-gradient(90deg,transparent,var(--sob) 65%) 100% 0/40px 100% no-repeat local,linear-gradient(270deg,var(--sombra),transparent) 100% 0/14px 100% no-repeat scroll}
+.p .rolar{--sob:var(--plano)}#sim-saida .rolar{--sob:var(--fundo)}
+.tc{display:none}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:10px 0 10px 22px;border-bottom:1px solid var(--linha);vertical-align:top;white-space:nowrap}
+th{font-weight:500;color:var(--tinta-2);padding-block:0;vertical-align:bottom}
+th button{border:0;background:none;padding:0;min-height:44px;font-weight:500;color:inherit;text-align:inherit;white-space:nowrap}
+th button:hover,th[aria-sort] button{color:var(--tinta)}
+th button{position:relative}th button::after{content:"";position:absolute;left:-12px;top:50%;margin-top:-4px;border:4px solid transparent}
+th.t button::after,th:first-child button::after{left:auto;right:-12px}
+th[aria-sort=descending] button::after{border-top-color:currentColor;transform:translateY(2px)}
+th[aria-sort=ascending] button::after{border-bottom-color:currentColor;transform:translateY(-2px)}
+th.t,td.t{text-align:left}
+th:first-child,td:first-child{position:sticky;left:0;background:var(--fundo);padding-left:0;padding-right:8px;text-align:left;white-space:normal;min-width:min(15rem,44vw);overflow-wrap:anywhere;z-index:1}
+.p th:first-child,.p td:first-child{background:var(--plano)}
+.larga td:first-child{min-width:min(17rem,46vw)}.larga th+th,.larga td+td{padding-left:15px}
+td a{color:inherit;text-decoration-color:var(--tinta-2)}td a:hover{color:var(--acento)}
+td small{display:block;font-size:13px;color:var(--tinta-2)}
+.busca{border:1px solid var(--tinta-2);background:var(--cartao);border-radius:10px;min-height:44px;padding:0 14px;width:min(100%,280px);font-size:16px}
+
+/* calor */
+.cel{stroke:transparent}.cel.on{stroke:var(--tinta);stroke-width:2}
+.escala{display:flex;align-items:center;gap:4px;font-size:13px;color:var(--tinta-2);margin-top:14px;flex-wrap:wrap}
+.escala i{width:26px;height:12px;border-radius:3px}
+.escala :first-child{margin-right:6px}.escala :last-child{margin-left:6px}
+
+/* simulador */
+.selo{display:inline-block;border:1px solid var(--aviso);color:var(--aviso);border-radius:99px;padding:5px 14px;font-size:14px;font-weight:600}
+.sim{display:grid;gap:40px;margin-top:30px}
+fieldset{border:0;padding:0;margin:0 0 26px}
+legend{font:500 17px/1.3 var(--tit);padding:0;margin-bottom:10px;display:flex;align-items:center;gap:9px}
+.pt{flex:none;display:inline-block;width:11px;height:11px;border-radius:3px}
+.campos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;align-items:end}
+.campo label{display:block;font-size:14px;line-height:1.35;color:var(--tinta-2);margin-bottom:6px}
+.cx{display:flex;align-items:center;background:var(--cartao);border:1px solid var(--tinta-2);border-radius:10px;padding-inline:13px;gap:7px;color:var(--tinta-2);font-size:14px}
+.cx:focus-within{outline:2px solid var(--acento);outline-offset:1px}
+.cx input{flex:1;width:100%;border:0;background:none;outline:0;min-height:46px;font-size:17px;font-weight:500;color:var(--tinta);font-variant-numeric:tabular-nums}
+.cx.erro{border-color:var(--ruim);box-shadow:inset 0 0 0 1px var(--ruim)}
+.campo em{font-style:normal;font-size:13px;color:var(--ruim)}
+.fichas{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.bt{border:1px solid var(--tinta-2);background:none;border-radius:10px;min-height:44px;padding:0 15px;font-size:14px;font-weight:500}
+.bt:hover{border-color:var(--tinta);background:var(--fundo)}
+.bt.cheio{background:var(--tinta);color:var(--fundo);border-color:var(--tinta)}
+.mes{display:grid;grid-template-columns:4.6rem minmax(0,1fr);gap:4px 14px;align-items:center;margin-bottom:18px}
+.mes b{font:500 24px/1.1 var(--tit);letter-spacing:-.02em}
+.mes .m{font-size:14px;color:var(--tinta-2);grid-row:span 2;align-self:center}
+.emp{display:flex;gap:2px;height:22px}.emp i{border-radius:4px;min-width:0}
+#sim-saida{background:var(--fundo);border-radius:12px;padding:28px}
+#sim-saida th,#sim-saida td{padding-left:12px;padding-block:9px}
+#sim-saida th:first-child,#sim-saida td:first-child{background:var(--fundo);min-width:7.5rem;padding-left:0!important}
+tr.tot td{font-weight:600;border-bottom:0}
+textarea{width:100%;border:1px solid var(--tinta-2);background:var(--cartao);border-radius:12px;padding:18px;line-height:1.6;font-size:16px;resize:vertical;display:block}
+
+/* coleta */
+.passos{list-style:none;margin:0;padding:0;display:grid;gap:28px}
+.passos li{border-top:2px solid var(--tinta);padding-top:14px}
+.passos h3{margin-bottom:8px}.passos p{font-size:15px;color:var(--tinta-2)}
+.saude{margin:14px 0 0;display:grid}
+.saude div{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:2px 10px;padding-block:12px;border-bottom:1px solid var(--linha)}
+.saude dt{font-size:15px}.saude dd{margin:0;font-weight:600;font-size:15px;text-align:right}
+.saude small{grid-column:2/-1;font-size:13px;color:var(--tinta-2)}
+.ic.ok{stroke:var(--bom)}.ic.nt{stroke:var(--tinta-2)}
+.glos{margin:24px 0 0;display:grid;gap:22px 48px}
+.glos dt{font-weight:600}.glos dd{margin:3px 0 0;color:var(--tinta-2);font-size:15px}
+footer{padding-block:28px 48px;font-size:14px;color:var(--tinta-2);border-top:1px solid var(--linha)}
+
+#dica{position:fixed;z-index:40;pointer-events:none;background:var(--cartao);color:var(--tinta);border:1px solid var(--tinta-2);border-radius:10px;padding:10px 13px;font-size:13px;line-height:1.45;max-width:min(270px,calc(100vw - 16px));left:0;top:0;overflow-wrap:anywhere}
+#dica b{display:block;font:500 20px/1.2 var(--tit)}#dica span{display:block;color:var(--tinta-2)}
+dialog{border:1px solid var(--tinta-2);border-radius:12px;background:var(--fundo);color:var(--tinta);width:min(620px,calc(100vw - 32px));padding:24px}dialog::backdrop{background:#0d0a22b3}
+dialog textarea{margin-block:14px}
+
+@media(min-width:600px){.inds{grid-template-columns:repeat(3,minmax(0,1fr))}.passos{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){
+.ceu .lg{display:inline}.g2{grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 64px}.g3{grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}
+.inds{grid-template-columns:repeat(6,minmax(0,1fr))}.ind{border-left:1px solid var(--linha);padding-left:20px}.ind:first-child{border:0;padding-left:0}
+.sim{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px}#sim-saida{align-self:start}
+.passos{grid-template-columns:repeat(4,minmax(0,1fr))}.glos{grid-template-columns:1fr 1fr}}
+@media(min-width:900px) and (min-height:800px){#sim-saida{position:sticky;top:96px}}
+@media(max-width:1179px){.barra .eixo{padding-top:4px}.nav{order:3;flex:1 0 100%}.nav a{height:48px}html{scroll-padding-top:140px}#sim-saida{top:144px}}
+@media(max-width:719px){.tl{display:none}.tc{display:inline}th:first-child,td:first-child,.larga td:first-child{min-width:38vw}.eixo{padding-inline:16px}.seg{width:100%}.seg button{flex:1 1 auto;padding:0 3px;font-size:13px}.nav{margin-inline:-16px;padding-inline:8px;width:calc(100% + 32px);flex-basis:calc(100% + 32px)}.nav a{padding-inline:8px;font-size:14px}
+.marca{flex-basis:100%;padding-block:8px 4px}
+.mastro .eixo{padding-block:30px 26px}.topo{grid-template-columns:minmax(0,1fr);gap:26px}.heroi{text-align:left}.heroi span.r{margin-left:0}.medida{gap:0 18px;margin-top:22px}.leg{margin-left:0;flex-basis:100%}
+.faixa{padding-block:42px}.grade{gap:44px}h2{font-size:23px}#sim-saida{padding:20px 16px;margin-inline:-6px}th,td{padding-left:16px}#sim-saida th,#sim-saida td{padding-left:8px;font-size:13px}.esq{height:170px}}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo-principal">Pular para o conteúdo</a>
+<header class="barra noite"><div class="eixo">
+<div class="marca">Space Today<span id="atualizado">Lendo os dados</span></div>
+<nav class="nav" aria-label="Seções"><a href="#visao">Visão geral</a><a href="#conteudo">Conteúdo</a><a href="#origens">Origens</a><a href="#dinheiro">Dinheiro</a><a href="#coleta">Coleta</a></nav>
+<div class="seg" id="periodos" role="group" aria-label="Período"></div>
+</div></header>
+<div id="topo-aviso" aria-live="polite" hidden></div>
+<main id="conteudo-principal" tabindex="-1" style="outline:0">
+<div class="mastro noite"><svg class="ceu" aria-hidden="true"><circle cx="80%" cy="6%" r="1.1" opacity="0.3"/><circle cx="46%" cy="13%" r="1.1" opacity="0.65"/><circle cx="95%" cy="11%" r="1.1" opacity="0.9"/><circle cx="68%" cy="2%" r="1.1" opacity="0.45"/><circle cx="60%" cy="13%" r="1.6" opacity="0.9"/><circle cx="32%" cy="11%" r="0.9" opacity="0.3"/><circle cx="21%" cy="4%" r="1.1" opacity="0.3"/><circle cx="61%" cy="14%" r="1.1" opacity="0.9"/><circle cx="49%" cy="10%" r="0.7" opacity="0.9"/><circle cx="74%" cy="5%" r="1.1" opacity="0.9"/><circle cx="94%" cy="5%" r="0.7" opacity="0.9"/><circle cx="36%" cy="5%" r="0.7" opacity="0.45"/><circle cx="99%" cy="7%" r="0.9" opacity="0.3"/><circle cx="98%" cy="13%" r="0.9" opacity="0.9"/><circle cx="18%" cy="11%" r="1.1" opacity="0.65"/><circle cx="57%" cy="4%" r="1.1" opacity="0.9"/><circle cx="1%" cy="16%" r="0.7" opacity="0.65"/><circle cx="1%" cy="5%" r="1.1" opacity="0.3"/><circle cx="28%" cy="15%" r="1.6" opacity="0.3"/><circle cx="22%" cy="14%" r="0.9" opacity="0.65"/><circle class="lg" cx="55%" cy="44%" r="1.1" opacity="0.45"/><circle class="lg" cx="54%" cy="61%" r="1.1" opacity="0.65"/><circle class="lg" cx="61%" cy="68%" r="0.7" opacity="0.65"/><circle class="lg" cx="53%" cy="92%" r="1.1" opacity="0.65"/><circle class="lg" cx="62%" cy="35%" r="0.9" opacity="0.3"/><circle class="lg" cx="57%" cy="43%" r="0.9" opacity="0.65"/><circle class="lg" cx="56%" cy="52%" r="1.6" opacity="0.45"/><circle class="lg" cx="53%" cy="40%" r="0.7" opacity="0.3"/><circle class="lg" cx="56%" cy="43%" r="1.6" opacity="0.3"/><circle class="lg" cx="60%" cy="65%" r="0.9" opacity="0.65"/></svg><div class="eixo" id="mastro"></div></div>
+<section id="v-visao" aria-label="Visão geral" hidden></section>
+<section id="v-conteudo" aria-label="Conteúdo" hidden></section>
+<section id="v-origens" aria-label="Origens" hidden></section>
+<section id="v-dinheiro" aria-label="Dinheiro" hidden>
+<div id="din-dados"></div>
+<div class="faixa p" id="simulador"><div class="eixo">
+<div class="cab"><h2>Simulador de receita</h2><span class="selo">Simulação, não é previsão</span></div>
+<p class="sub">A audiência inicial, 190 mil visualizações por mês, é a que você informou. Os outros valores são premissas de exemplo, não dados de mercado. Troque pelos seus: <span id="sim-guarda">o que você digitar fica guardado neste navegador.</span></p>
+<div class="sim"><form id="sim-campos" novalidate></form><div id="sim-saida"></div></div>
+</div></div>
+<div id="din-patro"></div>
+</section>
+<section id="v-coleta" aria-label="Coleta" hidden>
+<div id="col-dados"></div>
+<div class="faixa"><div class="eixo"><h2>Como conectar o site</h2><p class="sub">A chave nunca é digitada nesta página. Ela fica guardada no ambiente do Claude, que a envia ao site por você.</p><div class="corpo" id="col-passos"></div></div></div>
+<div class="faixa p"><div class="eixo"><h2>O que cada número significa</h2><dl class="glos" id="glossario"></dl></div></div>
+</section>
+</main>
+<footer><div class="eixo">Medição própria, sem cookies. Os números chegam por sincronização periódica, no máximo uma vez por hora.</div></footer>
+<div id="dica" role="tooltip" hidden></div>
+<div id="fala" class="so" aria-live="polite"></div>
+<dialog id="cx-copia" aria-labelledby="cx-t"><h2 id="cx-t">Copie o texto abaixo</h2><p class="sub">O navegador não deixou copiar sozinho. O texto já está selecionado: use Ctrl+C ou Cmd+C, ou o menu do celular.</p><textarea id="cx-texto" rows="9" readonly aria-label="Texto para copiar"></textarea><button class="bt cheio" id="cx-fecha">Fechar</button></dialog>
+<script>
+{
+"use strict";
+/* ---------- utilidades ---------- */
+const $=i=>document.getElementById(i);
+const SVG="http://www.w3.org/2000/svg";
+const poe=(e,a,f)=>{for(const k in a||{}){const v=a[k];if(v==null||v===false)continue;
+  if(k==="class")e.setAttribute("class",v);else if(k.startsWith("on"))e.addEventListener(k.slice(2),v);
+  else if(k==="style")e.style.cssText=v;else e.setAttribute(k,v===true?"":v)}
+  for(const x of f.flat(3))if(x!=null&&x!==false)e.append(x);return e};
+const h=(t,a,...f)=>poe(document.createElement(t),a,f);
+const s=(t,a,...f)=>poe(document.createElementNS(SVG,t),a,f);
+const guarda=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);return true}catch(e){return null}};
+const nf=(o)=>new Intl.NumberFormat("pt-BR",o);
+const F0=nf({maximumFractionDigits:0}),F2=nf({minimumFractionDigits:2,maximumFractionDigits:2}),FC=nf({notation:"compact",maximumFractionDigits:1}),FM=nf({notation:"compact",maximumFractionDigits:2}),FR=nf({style:"currency",currency:"BRL",maximumFractionDigits:0});
+const ok=v=>typeof v==="number"&&isFinite(v);
+const int=v=>ok(v)?F0.format(v):"sem dado";
+const comp=v=>!ok(v)?"sem dado":Math.abs(v)>=1e6?FM.format(v):Math.abs(v)>=1e4?FC.format(v):F0.format(v);
+const pct=v=>!ok(v)?"sem dado":nf({minimumFractionDigits:v>0&&v<.01?2:1,maximumFractionDigits:v>0&&v<.01?2:1}).format(v*100)+"%";
+const seg=v=>{if(!ok(v))return"sem dado";v=Math.round(v);const m=Math.floor(v/60),r=v%60;return m?m+" min"+(r?" "+r+" s":""):r+" s"};
+const plural=(n,u,p)=>int(n)+" "+(n===1?u:p);
+const partes=d=>/^\d{4}-\d\d-\d\d$/.test(d||"")?d.split("-").map(Number):null;
+const dia=(d,o)=>{const p=partes(d);return p?new Intl.DateTimeFormat("pt-BR",{timeZone:"UTC",...(o||{day:"2-digit",month:"2-digit"})}).format(Date.UTC(p[0],p[1]-1,p[2])):"data desconhecida"};
+const diaAno=d=>dia(d,{day:"2-digit",month:"2-digit",year:"numeric"});
+const difDias=(a,b)=>{const x=partes(a),y=partes(b);return x&&y?Math.round((Date.UTC(y[0],y[1]-1,y[2])-Date.UTC(x[0],x[1]-1,x[2]))/864e5):null};
+const inst=(t,o)=>{const n=Date.parse(t);if(!isFinite(n))return null;const f=dados.estado?.site?.fuso;const g=z=>new Intl.DateTimeFormat("pt-BR",{...o,...(z?{timeZone:z}:{})}).format(n);try{return g(f||"America/Sao_Paulo")}catch(e){return g()}};
+const quando=t=>{const d=inst(t,{day:"2-digit",month:"2-digit"});return d?d+" às "+inst(t,{hour:"2-digit",minute:"2-digit"}):"horário desconhecido"};
+const lista=v=>Array.isArray(v)?v:[];
+// A data de hoje no fuso do site: é ela, e não a do aparelho, que diz se "Hoje" ainda é hoje.
+const hojeLa=()=>{const f=z=>new Intl.DateTimeFormat("en-CA",{timeZone:z,year:"numeric",month:"2-digit",day:"2-digit"}).format(Date.now());try{return f(dados.estado?.site?.fuso||"America/Sao_Paulo")}catch(e){return f("America/Sao_Paulo")}};
+const SEM=["segunda","terça","quarta","quinta","sexta","sábado","domingo"];
+const TIPOS={assinatura:["Assinatura","--s2"],afiliado:["Afiliado","--s3"],patrocinador:["Patrocinador","--s4"],newsletter:["Newsletter","--s5"]};
+const CANAIS={direto:"Direto",busca:"Busca",youtube:"YouTube",redes:"Redes sociais",ia:"Assistentes de IA",newsletter:"Newsletter",indicacao:"Outros sites",campanha:"Campanhas",retomada:"Continuação da visita"};
+const canal=c=>CANAIS[c]||(c?String(c):"Vários");
+const PER={hoje:["Hoje","hoje"],"7d":["7 dias","em 7 dias"],"28d":["28 dias","em 28 dias"],"90d":["3 meses","em 3 meses (13 semanas)"],"12m":["12 meses","em 12 meses (52 semanas)"]};
+const soma=c=>Object.keys(TIPOS).reduce((t,k)=>t+(ok(c?.[k])?c[k]:0),0);
+const razao=(a,b)=>ok(a)&&ok(b)&&b>0?a/b:null;
+const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
+const seta=(cima)=>s("svg",{viewBox:"0 0 10 10","aria-hidden":"true"},s("path",{d:cima?"M5 1l4.5 8h-9z":"M5 9L.5 1h9z"}));
+const varia=(a,b,inv)=>{const v=ok(b)&&b!==0&&ok(a)?(a-b)/b:null;
+  if(v===null)return h("span",{class:"var neutro"},"sem base");
+  const r=Math.round(v*1000)/1000;if(!r)return h("span",{class:"var neutro"},"estável");
+  return h("span",{class:"var "+((r>0)!==!!inv?"bom":"ruim")},seta(r>0),(r>0?"+":"−")+nf({maximumFractionDigits:Math.abs(r)>=10?0:1}).format(Math.abs(r)*100)+"%")};
+const icone=(t)=>s("svg",{class:"ic "+t,viewBox:"0 0 24 24","aria-hidden":"true"},s("path",{d:t==="ok"?"M4 12.5l5.5 5.5L20 6.5":t==="nt"?"M6 12h12":"M12 3L2 20.5h20zM12 10v5M12 17.8v.2"}));
+
+/* ---------- estado da página ---------- */
+const dados={},est={per:PER[guarda("st-periodo")]?guarda("st-periodo"):"7d",ver:"visao",fase:"carregando",met:"vistas",tab:{}};
+let salvar=null;
+const E=()=>dados.estado;
+const D=()=>dados[est.per];
+const velho=()=>est.per==="hoje"&&D()?.fim&&D().fim!==hojeLa();
+const noPer=()=>velho()?"em "+dia(D().fim):PER[est.per][1];
+
+/* ---------- dica única ---------- */
+const dica=$("dica");let dono=null;
+const mostra=(x,y,valor,...linhas)=>{dica.replaceChildren(h("b",{},valor),...linhas.filter(Boolean).map(t=>h("span",{},t)));dica.hidden=false;
+  const r=dica.getBoundingClientRect();let l=x+14,t=y-r.height-12;
+  if(l+r.width>innerWidth-8)l=x-r.width-14;if(l<8)l=Math.max(8,Math.min(x-r.width/2,innerWidth-r.width-8));
+  if(t<8)t=y+18;t=Math.min(t,innerHeight-r.height-8);dica.style.transform=`translate(${l}px,${Math.max(8,t)}px)`};
+const some=()=>{dica.hidden=true;for(const e of document.querySelectorAll(".on"))e.classList.remove("on");for(const e of document.querySelectorAll(".mira"))e.setAttribute("visibility","hidden")};
+addEventListener("keydown",e=>{if(e.key==="Escape")some()});
+addEventListener("scroll",()=>{if(!dica.hidden&&dono&&dono===document.activeElement&&dono.matches(":focus-visible"))dono._re();else some()},{passive:true});
+addEventListener("pointerdown",e=>{if(!e.target.closest?.("[data-g]"))some()});
+// Teclado e ponteiro iguais para todo gráfico: um ponto de tabulação, setas andam.
+const navega=(el,n,ativa,passo)=>{let i=-1;const vai=k=>{dono=el;i=Math.max(0,Math.min(n-1,k));ativa(i);$("fala").textContent=[...dica.children].map(x=>x.textContent).join(". ")};
+  el._re=()=>ativa(i);el.setAttribute("tabindex","0");el.setAttribute("data-g","");
+  el.addEventListener("keydown",e=>{const m={ArrowRight:1,ArrowLeft:-1,ArrowDown:passo||1,ArrowUp:-(passo||1)}[e.key];
+    if(m){e.preventDefault();vai(i<0?0:i+m)}else if(e.key==="Home"){e.preventDefault();vai(0)}else if(e.key==="End"){e.preventDefault();vai(n-1)}});
+  el.addEventListener("focus",()=>{if(el.matches(":focus-visible"))vai(i<0?0:i)});
+  el.addEventListener("blur",()=>{if(dono===el)some()});el.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse")some()});return k=>{dono=null;i=k;ativa(k)}};
+
+/* ---------- desenho na largura real ---------- */
+const obs=new ResizeObserver(l=>{for(const {target:t} of l){const w=Math.round(t.clientWidth);if(w&&w!==t._w){t._w=w;try{t._d(w)}catch(e){t.replaceChildren(h("p",{class:"nada"},"Este gráfico não pôde ser desenhado."))}}}});
+const tela=(d,a)=>{const e=h("div",a||{});e._d=w=>e.replaceChildren(d(w));obs.observe(e);return e};
+
+/* ---------- tabelas, CSV e cópia ---------- */
+const cel=(c,r)=>{const v=c.v(r);
+  switch(c.f){case"int":return int(v);case"pct":return pct(v);case"seg":return seg(v);case"var":return c.nova?.(r)?h("span",{class:"var neutro"},"nova"):varia(v,c.ant(r));
+    case"taxa":return[pct(v),c.peq(r)?h("small",{},"base pequena"):null];case"dia":return v?diaAno(v):"sem data";default:return v==null?"sem dado":String(v)}};
+const cru=(c,r)=>{let v=c.v(r);if(c.f==="var"){const b=c.ant(r);return ok(b)&&b!==0&&ok(v)?String(Math.round((v-b)/b*1e4)/100).replace(".",","):""}
+  if(v==null)return"";if(c.f==="pct"||c.f==="taxa")v=Math.round(v*1e4)/100;if(typeof v==="number")return String(v).replace(".",",");
+  if(c.f==="dia")return diaAno(v);v=String(v);return/^[\s"']*[=+\-@＝＋－＠]/.test(v)?"'"+v:v};
+const titCru=c=>c.t+(c.f==="pct"||c.f==="taxa"||c.f==="var"?" (%)":c.f==="seg"?" (s)":"");
+// No CSV todo campo vai entre aspas: programa nenhum confunde vírgula, quebra ou fórmula. Na cópia, aspas no começo abririam uma célula.
+const colunas=cs=>{const i=cs.indexOf(cPag);return i<0||cs.includes(cEnd)?cs:[...cs.slice(0,i+1),cEnd,...cs.slice(i+1)]};
+const planilha=(c0,rs,sep)=>{const cs=colunas(c0);return[cs.map(titCru),...rs.map(r=>cs.map(c=>cru(c,r)))].map(l=>l.map(x=>sep===";"?'"'+x.replace(/"/g,'""')+'"':x.replace(/[\t\n\r]/g," ").replace(/^"/,"'\"")).join(sep)).join("\r\n")};
+const avisaBotao=(b,t)=>{b._t=b._t||b.textContent;b.textContent=t;clearTimeout(b._r);b._r=setTimeout(()=>b.textContent=b._t,2600)};
+const copia=async(txt,b)=>{try{await navigator.clipboard.writeText(txt);avisaBotao(b,"Copiado")}catch(e){const c=$("cx-copia"),a=$("cx-texto");a.value=txt;try{c.showModal()}catch(x){c.setAttribute("open","")}a.focus();a.select()}};
+$("cx-fecha").onclick=()=>$("cx-copia").close();
+const exporta=async(nome,cs,rs,b)=>{try{await salvar.save({filename:nome,data:"\uFEFF"+planilha(cs,rs,";")});avisaBotao(b,"Arquivo entregue")}
+  catch(e){const c=e&&e.code;avisaBotao(b,c==="declined"?"Tudo bem, nada foi salvo":c==="rate_limited"?"Espere um pouco e tente de novo":"Não foi possível salvar: use Copiar")}};
+const T=(t,v,f,x)=>({t,v,f,...x});
+const tabela=o=>{const st=est.tab[o.id]||(est.tab[o.id]={});const casa=h("div",{}),conta=h("span",{class:"min"});
+  const ordena=()=>{let r=o.rs.slice();if(st.q){const n=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase(),q=n(st.q);r=r.filter(x=>n(o.busca(x)).includes(q))}
+    if(st.c!=null){const c=o.cs[st.c],k=x=>{if(c.f==="var"){const b=c.ant(x),v=c.v(x);return ok(b)&&b?(v-b)/b:null}if(c.f==="taxa"&&c.peq(x))return null;return c.v(x)};
+      r.sort((a,b)=>{const x=k(a),y=k(b);if(x==null||y==null)return(x==null)-(y==null);return(typeof x==="string"?x.localeCompare(y,"pt-BR"):x-y)*st.d})}return r};
+  const pinta=()=>{const r=ordena(),v=st.tudo?r:r.slice(0,10);
+    const cab=h("tr",{},o.cs.map((c,i)=>h("th",{scope:"col",class:c.f?null:"t","aria-sort":st.c===i?(st.d>0?"ascending":"descending"):null},
+      h("button",{type:"button",id:o.id+"-c"+i,onclick:()=>{st.d=st.c===i?-st.d:c.f?-1:1;st.c=i;pinta();$(o.id+"-c"+i)?.focus()}},c.ct?[h("span",{class:"tl"},c.t),h("span",{class:"tc"},c.ct)]:c.t))));
+    casa.replaceChildren(r.length?h("div",{class:"rolar"+(o.larga?" larga":""),tabindex:"0",role:"region","aria-label":"Tabela: "+o.t},h("table",{},h("caption",{class:"so"},o.t),h("thead",{},cab),
+      h("tbody",{},v.map(x=>h("tr",{},o.cs.map(c=>h("td",{class:c.f?null:"t"},c.no?c.no(x):cel(c,x)))))))):h("p",{class:"nada"},"Nada encontrado para essa busca."),
+      r.length>10?h("button",{type:"button",class:"lk",id:o.id+"-mais",onclick:()=>{st.tudo=!st.tudo;pinta();$(o.id+"-mais")?.focus()}},st.tudo?"Mostrar só 10":"Mostrar todas as "+r.length):"");
+    conta.textContent=st.q?plural(r.length,"resultado","resultados"):""};
+  pinta();
+  const nome=`space-today-${o.id}-${o.per||est.per}-${o.fim||D()?.fim||"sem-data"}.csv`;
+  const ac=h("div",{class:"acoes"},salvar?h("button",{type:"button",class:"lk",id:o.id+"-csv",onclick:e=>exporta(nome,o.cs,ordena(),e.currentTarget)},"Exportar CSV"):null,
+    h("button",{type:"button",class:"lk",id:o.id+"-cop",onclick:e=>copia(planilha(o.cs,ordena(),"\t"),e.currentTarget)},"Copiar"));
+  const bus=o.busca?h("div",{style:"display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px"},h("label",{class:"so",for:o.id+"-q"},"Buscar em "+o.t),h("input",{type:"search",class:"busca",id:o.id+"-q",placeholder:"Buscar por título ou endereço",value:st.q||"",oninput:e=>{st.q=e.target.value;pinta()}}),conta):null;
+  return{casa,ac,bus}};
+// Quadro só de tabela
+const qTab=o=>{const c=h("article",{},h("div",{class:"cab"},h("h2",{},o.t)));const p=o.sub&&h("p",{class:"sub"},o.sub);
+  if(!o.rs.length){c.append(p||"",h("p",{class:"nada corpo"},o.nada));return c}
+  const t=tabela(o);c.firstChild.append(t.ac);c.append(p||"",t.bus?h("div",{style:"margin-top:14px"},t.bus):"",h("div",{class:"corpo",style:"margin-top:10px"},t.casa));return c};
+// Quadro de gráfico, com a tabela equivalente a um toque
+const qGraf=o=>{const c=h("article",{},h("div",{class:"cab"},h("h2",{},o.t)));const p=o.sub&&h("p",{class:"sub"},o.sub);
+  if(!o.rs.length){c.append(p||"",h("p",{class:"nada corpo"},o.nada));return c}
+  const v=verTabela(o);c.firstChild.append(v.b);c.append(p||"",h("div",{class:"corpo"},o.g()),v.c);return c};
+const verTabela=o=>{const k="v:"+o.id,cx=h("div",{id:o.id+"-tab",hidden:!est.tab[k],style:"margin-top:14px"}),ench=()=>{const t=tabela(o);cx.replaceChildren(t.ac,t.casa)};
+  if(est.tab[k])ench();
+  const b=h("button",{type:"button",class:"lk",id:o.id+"-ver","aria-expanded":String(!!est.tab[k]),"aria-controls":o.id+"-tab",onclick:()=>{est.tab[k]=!est.tab[k];cx.hidden=!est.tab[k];if(est.tab[k])ench();b.textContent=est.tab[k]?"Esconder tabela":"Ver tabela";b.setAttribute("aria-expanded",String(!!est.tab[k]))}},est.tab[k]?"Esconder tabela":"Ver tabela");
+  return{b,c:cx}};
+
+/* ---------- gráficos ---------- */
+const barras=(id,rs,o)=>{const mx=Math.max(...rs.map(o.v),0);const el=h("div",{class:"barras"+(o.gr?" gr":""),id:id+"-g",role:"img","aria-label":o.t+": "+rs.slice(0,8).map(r=>o.n(r)+", "+(o.fv||int)(o.v(r))).join("; ")});
+  const ls=rs.map(r=>h("div",{class:"lin"},h("span",{class:"nm"},o.n(r)),h("span",{class:"vl"},(o.fv||int)(o.v(r))),h("span",{class:"tr"},h("i",{style:`width:${mx?o.v(r)/mx*100:0}%;${o.v(r)?"":"min-width:0;"}${o.cor?`background:var(${o.cor(r)})`:""}`}))));
+  el.append(...ls);
+  const at=(i,x,y)=>{some();ls[i].classList.add("on");const b=ls[i].getBoundingClientRect();mostra(x??b.left+Math.min(b.width*.4,220),y??b.top,(o.fv||int)(o.v(rs[i])),o.n(rs[i]),...o.d(rs[i]))};
+  const vai=navega(el,rs.length,i=>at(i));
+  ls.forEach((l,i)=>{const f=e=>{vai(i);at(i,e.clientX,e.clientY)};l.addEventListener("pointermove",f);l.addEventListener("pointerdown",f)});return el};
+const antes=(r,k="vistas_ant")=>ok(r[k])?"Período anterior: "+int(r[k]):"Sem período anterior";
+
+const degraus=m=>{if(!(m>0))return[0,1];const b=m/3,p=10**Math.floor(Math.log10(b)),q=[1,2,2.5,5,10].map(x=>x*p).find(x=>x>=b),r=[];const z=Math.max(q,1);for(let i=0;i<m+z*.999;i+=z)r.push(Math.round(i));return r};
+const rotSerie=(d,r,l)=>{const u=d.serie.unidade;return u==="hora"?(l?`Das ${r}h às ${String((+r+1)%24).padStart(2,"0")}h`:r+"h"):u==="semana"?(l?"Semana de "+diaAno(r):dia(r)):l?cap(dia(r,{weekday:"long",day:"2-digit",month:"2-digit",year:"numeric"})):dia(r)};
+const METS={vistas:["Visualizações","visualizações","com mais visualizações"],visitantes:["Visitantes","visitantes","com mais visitantes"],sessoes:["Sessões","sessões","com mais sessões"],conversoes:["Ações de receita","ações de receita","com mais ações de receita"]};
+const serie=(d,met)=>w=>{const S=d.serie,v=lista(S[met]),a=met==="vistas"?lista(S.vistas_ant):[],n=v.length,H=w<600?210:300,T0=26,B=30,todos=[...v,...a].filter(ok),y=degraus(Math.max(...todos,0)),mx=y[y.length-1];
+  const fy=x=>mx>=1e4?FC.format(x):F0.format(x),L=Math.max(...y.map(x=>fy(x).length))*7.6+12,R=14;
+  const X=i=>L+(n<2?(w-L-R)/2:i*(w-L-R)/(n-1)),Y=x=>H-B-x/mx*(H-B-T0);
+  const g=s("svg",{width:w,height:H,id:"serie-g",role:"img","aria-label":`${METS[met][0]} por ${S.unidade}. ${resumoPico(d,met)}`,style:"touch-action:pan-y;font:13px var(--txt)"});
+  for(const t of y)g.append(s("line",{x1:L,x2:w-R,y1:Y(t),y2:Y(t),stroke:"var(--linha)"}),s("text",{x:L-10,y:Y(t)+4.5,"text-anchor":"end",fill:"var(--tinta-2)",style:"font-variant-numeric:tabular-nums"},fy(t)));
+  const us=[],ps=Math.max(1,Math.ceil((n-1)/((w<480?4:6)-1)));for(let k=n-1;k>=0;k-=ps)us.push(k);
+  for(const i of us)g.append(s("text",{x:X(i),y:H-6,"text-anchor":i===0&&n>1?"start":i===n-1&&n>1?"end":"middle",fill:"var(--tinta-2)"},rotSerie(d,S.rotulos[i])));
+  const tre=z=>{const o=[];let c=[];z.forEach((x,i)=>{if(ok(x))c.push([X(i),Y(x)]);else if(c.length){o.push(c);c=[]}});if(c.length)o.push(c);return o};
+  const cam=c=>"M"+c.map(p=>p[0].toFixed(1)+" "+p[1].toFixed(1)).join("L");
+  for(const c of tre(a))g.append(s("path",{d:cam(c),fill:"none",stroke:"var(--tinta-2)","stroke-width":1.25,"stroke-linejoin":"round",opacity:.75}));
+  for(const c of tre(v)){if(c.length===1){g.append(s("circle",{cx:c[0][0],cy:c[0][1],r:3,fill:"var(--s1)"}));continue}
+    g.append(s("path",{d:cam(c)+`L${c[c.length-1][0]} ${Y(0)}L${c[0][0]} ${Y(0)}Z`,fill:"var(--s1)",opacity:.1}),s("path",{d:cam(c),fill:"none",stroke:"var(--s1)","stroke-width":2.25,"stroke-linejoin":"round","stroke-linecap":"round"}))}
+  const p=pico(v);if(p>=0&&v[p]>0){const px=X(p);g.append(s("circle",{cx:px,cy:Y(v[p]),r:4.5,fill:"var(--s1)",stroke:"var(--mastro)","stroke-width":2}),s("text",{x:Math.max(L+4,Math.min(w-R,px)),y:Y(v[p])-12,"text-anchor":px>w-60?"end":px<L+50?"start":"middle",fill:"var(--tinta)",style:"font-weight:600"},int(v[p])))}
+  const ln=s("line",{class:"mira",y1:T0-6,y2:H-B,stroke:"var(--tinta-2)",visibility:"hidden"}),pt=s("circle",{class:"mira",r:5,fill:"var(--s1)",stroke:"#fff","stroke-width":2,visibility:"hidden"});g.append(ln,pt);
+  const at=i=>{some();const x=X(i);ln.setAttribute("x1",x);ln.setAttribute("x2",x);ln.setAttribute("visibility","visible");if(ok(v[i])){pt.setAttribute("cx",x);pt.setAttribute("cy",Y(v[i]));pt.setAttribute("visibility","visible")}
+    const b=g.getBoundingClientRect(),u=METS[met][1];mostra(b.left+x,b.top+(ok(v[i])?Y(v[i]):T0+30),ok(v[i])?int(v[i])+" "+u:"Sem dado",rotSerie(d,S.rotulos[i],1),
+      met==="vistas"?(ok(a[i])?"Período anterior: "+int(a[i]):"Sem período anterior"):ok(S.vistas?.[i])?int(S.vistas[i])+" visualizações":null,met==="visitantes"&&S.unidade==="semana"?"Média por dia da semana":null)};
+  const vai=navega(g,n,at,1);const f=e=>{const x=e.clientX-g.getBoundingClientRect().left;vai(Math.max(0,Math.min(n-1,n<2?0:Math.round((x-L)/((w-L-R)/(n-1))))))};
+  g.addEventListener("pointermove",f);g.addEventListener("pointerdown",f);return g};
+const pico=v=>{let p=-1;v.forEach((x,i)=>{if(ok(x)&&(p<0||x>v[p]))p=i});return p};
+const resumoPico=(d,met)=>{const v=lista(d.serie?.[met]),p=pico(v);if(p<0||!v[p])return"Nenhum registro no período.";const r=d.serie.rotulos[p],u=d.serie.unidade;
+  return(u==="hora"?`O pico de ${METS[met][1]} foi às ${+r}h`:u==="semana"?`O pico de ${METS[met][1]} foi na semana de ${diaAno(r)}`:`${cap(dia(r,{weekday:"long"}))}, ${dia(r)}, foi o dia ${METS[met][2]}`)};
+
+const calor=c=>w0=>{const w=Math.max(w0,620),L=62,cw=(w-L)/24,ch=w0<700?26:32,H=7*ch+24,mx=Math.max(...c.flat().filter(ok),0),g=s("svg",{width:w,height:H,id:"calor-g",role:"img","aria-label":"Média de visualizações por dia da semana e hora. "+fraseCalor(c),style:"font:13px var(--txt)"}),cs=[];
+  c.forEach((l,d)=>{g.append(s("text",{x:0,y:d*ch+ch/2+4,fill:"var(--tinta-2)"},cap(SEM[d])));l.forEach((v,k)=>{const f=!ok(v)||v<=0||!mx?0:Math.min(6,Math.ceil(v/mx*6));const r=s("rect",{class:"cel",x:L+k*cw+1,y:d*ch+1,width:cw-2,height:ch-2,rx:3,fill:f?`var(--c${f})`:"var(--plano)"});cs.push(r);g.append(r)})});
+  for(let k=0;k<24;k+=3)g.append(s("text",{x:L+k*cw+1,y:H-4,fill:"var(--tinta-2)"},k+"h"));
+  const at=i=>{some();const d=Math.floor(i/24),k=i%24,b=cs[i].getBoundingClientRect();cs[i].classList.add("on");mostra(b.left+b.width/2,b.top,nf({maximumFractionDigits:1}).format(c[d][k]||0)+" visualizações",`${cap(SEM[d])}, das ${k}h às ${(k+1)%24}h`,"Média por ocorrência do dia")};
+  const vai=navega(g,168,i=>{const cx=g.parentNode,x=L+(i%24)*cw;if(x<cx.scrollLeft+L||x+cw>cx.scrollLeft+cx.clientWidth)cx.scrollLeft=x-cx.clientWidth/2;at(i)},24);
+  const f=e=>{const b=g.getBoundingClientRect(),k=Math.floor((e.clientX-b.left-L)/cw),d=Math.floor((e.clientY-b.top)/ch);if(k>=0&&k<24&&d>=0&&d<7)vai(d*24+k)};g.addEventListener("pointermove",f);g.addEventListener("pointerdown",f);return g};
+const fraseCalor=c=>{let m=[-1,0,0];c.forEach((l,d)=>l.forEach((v,k)=>{if(ok(v)&&v>m[0])m=[v,d,k]}));return m[0]>0?`O horário mais cheio é ${SEM[m[1]]}, das ${m[2]}h às ${(m[2]+1)%24}h, com ${int(m[0])} visualizações em média.`:"Ainda não há visualizações suficientes."};
+
+/* ---------- blocos ---------- */
+const bloco=f=>{try{return f()}catch(e){return h("p",{class:"nada"},"Este quadro não pôde ser montado com os dados recebidos.")}};
+const faixa=(p,...f)=>h("div",{class:"faixa"+(p?" p":"")},h("div",{class:"eixo"},f));
+const grade=(c,...f)=>h("div",{class:"grade "+c},f);
+const FIXAS={"/":"Página inicial","(busca)":"Resultados de busca","(404)":"Página não encontrada","(arquivo)":"Outras listagens"};
+const nomePag=r=>r.titulo||FIXAS[r.caminho]||r.caminho||"Sem endereço";
+const link=r=>{const u=E()?.site?.url,c=r.caminho;return typeof u==="string"&&/^https:\/\/[^\s/]+\/?$/.test(u)&&typeof c==="string"&&/^\/(?!\/)/.test(c)?h("a",{href:u.replace(/\/$/,"")+c,target:"_blank",rel:"noopener noreferrer"},nomePag(r)):nomePag(r)};
+const cPag=T("Página",nomePag,null,{no:r=>[link(r),nomePag(r)!==r.caminho?h("small",{},r.caminho):null]}),cEnd=T("Endereço",r=>r.caminho);
+const cVis=T("Visualizações",r=>r.vistas,"int"),cVar=T("Variação",r=>r.vistas,"var",{ant:r=>r.vistas_ant}),cVarP=T("Variação",r=>r.vistas,"var",{ant:r=>r.vistas_ant,nova:r=>!(r.vistas_ant>0)&&!!r.publicado&&r.publicado>=(D()?.inicio||"9")}),cSes=T("Sessões",r=>r.sessoes,"int"),cTmp=T("Tempo engajado",r=>r.tempo_s,"seg"),cRej=T("Rejeição",r=>r.rejeicao,"pct"),cAco=T("Ações de receita",r=>soma(r.conversoes),"int",{ct:"Ações"});
+const peq=r=>!(r.vistas>=100)||soma(r.conversoes)<5;
+const taxa=k=>T(k==="vistas"?"Taxa por visualização":"Taxa por sessão",r=>razao(soma(r.conversoes),r[k]),"taxa",{peq});
+const faixaDatas=(a,b,ano)=>{const x=String(a).slice(0,4)!==String(b).slice(0,4);return(x?diaAno(a):dia(a))+" a "+(x||ano?diaAno(b):dia(b))};
+const intervalo=d=>{if(est.per!=="hoje")return`De ${faixaDatas(d.inicio,d.fim,1)}`;const ate=inst(d.dados_ate||d.gerado_em,{hour:"2-digit",minute:"2-digit"});
+  return velho()?`${diaAno(d.fim)}${ate?", até "+ate:""} (ainda sem dados de hoje)`:`Hoje, ${dia(d.fim)}${ate?", até "+ate:""}`};
+const compara=d=>!d.anterior?"Ainda sem período anterior":d.anterior.ate?`comparado com ${velho()?"o dia anterior":"ontem"} até ${d.anterior.ate}`:`comparado com ${faixaDatas(d.anterior.inicio,d.anterior.fim)}`;
+const contexto=d=>{const ini=E()?.coletor?.inicio_coleta;return h("p",{class:"contexto"},intervalo(d)+". "+cap(compara(d))+"."+(ok(d.dias)&&d.dias_com_dado<d.dias?` ${plural(d.dias_com_dado,"dia inteiro medido","dias inteiros medidos")} de ${int(d.dias)}.`:"")+(ini&&ini>=d.inicio&&ini<=d.fim?` A coleta começou em ${dia(ini)}, que foi medido só em parte.`:""))};
+const topo=(t,ctx,num,rot)=>h("div",{class:"topo"},h("div",{},h("h1",{id:"titulo",tabindex:"-1"},t),ctx),num==null?null:h("div",{class:"heroi"},h("b",{},num),h("span",{class:"r"},rot)));
+
+const G={
+ vistas:["Visualizações","Cada vez que uma página é aberta. Robôs e a equipe do site não entram na conta."],
+ visitantes:["Visitantes por dia","Média de pessoas diferentes por dia. A identificação é apagada à meia-noite: quem volta em cinco dias conta uma vez em cada um deles. Por isso não há total de pessoas no período. Pessoas na mesma rede, com aparelhos iguais, podem contar como uma só."],
+ sessoes:["Sessões","Visita de uma pessoa, com até 30 minutos entre uma página e outra. A virada do dia encerra a sessão."],
+ tempo:["Tempo engajado","Segundos com a página visível e em uso, por visualização medida. Aba esquecida aberta não conta."],
+ rejeicao:["Rejeição","Parte das sessões medidas que viu uma só página, por menos de 10 segundos, sem nenhuma ação. Quanto menor, melhor."],
+ acoes:["Ações de receita","Visualizações com ao menos um clique ou confirmação de assinatura, afiliado, patrocinador ou newsletter. Um clique não é uma venda."]};
+const GX=[["Rolagem e leitura até o fim","Rolagem é a profundidade média alcançada no texto. Leitura até o fim é a parte das visualizações medidas que passou de 75% do texto."],["Taxa por página, por canal e do site","Na página, ações divididas por visualizações. No canal e na origem, ações divididas por sessões. A taxa do site usa sessões com ao menos uma ação."],["Base pequena","Menos de 100 visualizações ou menos de 5 ações. A taxa existe, mas é instável demais para decidir algo, e fica fora da ordenação."],["Sem base","Não há número anterior para comparar, ou ele era zero."],["Nova","Página publicada dentro do período: não há o que comparar."],["3 meses e 12 meses","13 e 52 semanas completas, para comparar períodos com o mesmo número de sábados e domingos."],["Página de confirmação","Quem chega nela conta uma ação por sessão, e o mérito é da última página lida antes. Sem página anterior, a ação entra só no total."],["Continuação da visita","Sessão que recomeça por um link do próprio site, depois de 30 minutos parada ou da virada do dia. A origem dela já foi contada antes."],["Listas","Páginas, categorias e autores com menos de 5 visitantes ficam fora. Origens, termos, destinos e endereços quebrados, com menos de 5 sessões. É para proteger os leitores."]];
+
+/* ---------- impedimentos: o que mostrar quando não há números ---------- */
+const impede=()=>{const d=D();
+  if(d){if(d.esquema!==1)return["Formato desconhecido","Os dados deste período chegaram num formato que esta página não reconhece. Atualize o plugin, o script e a página para a mesma versão."];
+    if(est.per!=="hoje"&&!d.dias_com_dado)return["O primeiro dia completo aparece amanhã, depois das 3h","A coleta começou, mas nenhum dia fechou ainda.","hoje"];
+    if(!d.totais&&E()?.coletor?.inicio_coleta&&E().coletor.inicio_coleta<d.fim)return["Os números de hoje ainda não chegaram","A última atualização rodou na virada do dia. A próxima traz o que já foi lido hoje."];
+    if(!d.totais)return["Nenhuma visita registrada ainda","Assim que alguém abrir o site e a próxima atualização rodar, os números aparecem aqui."];return null}
+  if(est.fase==="sem")return["Abra esta página dentro do Claude","Os números ficam num banco privado, visível só na conta do dono do site. Entre com essa conta em claude.ai e abra a página de novo.","sim"];
+  if(est.fase==="falhou")return["Não foi possível ler os dados","Se você já está no Claude, com a conta do dono do site, recarregue a página. Os números continuam guardados.","sim"];
+  if(est.fase==="lento")return["Ainda não consegui ler os dados","A conexão está demorando mais que o normal. Continuo tentando: a página se atualiza sozinha quando eles chegarem."];
+  if(est.fase==="carregando")return["Lendo os números do site","Buscando a última atualização no seu banco privado.","esq"];
+  if(E()&&E().esquema!==1)return["Formato desconhecido","O estado da coleta chegou num formato que esta página não reconhece. Atualize o plugin, o script e a página para a mesma versão."];
+  if(E()&&!E().ok&&!E().sincronizado_em)return["A primeira leitura do site falhou",String(E().erro?.mensagem||"O motivo não foi informado.")+" Confira os passos de conexão.","passos"];
+  if(est.fase==="vazio"&&!E())return["Falta conectar o site","Quatro passos, feitos uma vez só. Depois disso os números chegam sozinhos.","passos"];
+  return["Este período ainda não chegou","A última atualização não trouxe estes números. Escolha outro período ou espere a próxima."]};
+const passos=()=>h("ol",{class:"passos"},[["Instale o plugin","No WordPress, envie o arquivo do Space Today Coletor em Plugins, Adicionar novo, e ative."],["Gere a chave","Em Configurações, Space Today Coletor, clique em Gerar. Ela aparece uma única vez: copie na hora."],["Cadastre a chave no Claude","No ambiente do Claude, salve a chave como credencial do endereço do seu site, no cabeçalho ",h("span",{style:"white-space:nowrap"},"X-Spacetoday-Token"),"."],["Ligue a atualização","Peça ao Claude para ligar a tarefa agendada de sincronização. A primeira rodada preenche este painel."]].map(p=>h("li",{},h("h3",{},p[0]),h("p",{},p.slice(1)))));
+
+/* ---------- avisos ---------- */
+const avisos=()=>{const e=E(),r=[];if(est.erro)r.push("A ligação com o banco caiu. Estes são os últimos números lidos; recarregue a página para tentar de novo.");if(!e||e.esquema!==1)return r;if(e.demonstracao===true)r.push("DEMONSTRAÇÃO: todos os números abaixo são fictícios, só para mostrar o painel. Os dados reais entram quando o coletor estiver ligado no site.");const c=e.coletor||{},sy=Date.parse(e.sincronizado_em),h1=36e5,id=Date.now()-sy;
+  if(e.ok===false)r.push(`A última atualização falhou: ${String(e.erro?.mensagem||"motivo não informado").replace(/\.$/,"")}. ${isFinite(sy)?"Números de "+quando(e.sincronizado_em)+".":"Ainda não há números."}`);
+  if(id>24*h1)r.push(`Dados velhos: última atualização há ${int(Math.floor(id/h1))} horas.`);
+  else if(id>2.5*(e.intervalo_min||60)*6e4){const n=Math.floor(id/h1);r.push("Atualização atrasada: a última foi há "+(n<1?"menos de uma hora":plural(n,"hora","horas"))+".")}
+  const uc=Date.parse(c.ultima_coleta);if(isFinite(sy)&&isFinite(uc)&&sy-uc>6*h1)r.push(`A coleta pode ter parado: nenhuma visita registrada desde ${quando(c.ultima_coleta)}.`);
+  if(c.ip_real===false)r.push("O site está atrás de um serviço que esconde o IP: visitantes podem estar subcontados.");
+  if(c.dias_pendentes>1)r.push("Há dias aguardando processamento.");
+  if(/^(UTC|Etc\/UTC)$/.test(e.site?.fuso||""))r.push("O WordPress está no fuso UTC: o dia das estatísticas vira às 21h de Brasília. Troque para São Paulo em Configurações, Geral.");
+  if(c.descartes_7d?.teto>0)r.push("O limite diário de textos novos foi atingido nesta semana: parte das origens, buscas ou links foi somada em conjunto. Pode ser robô.");return r};
+const linhaAviso=t=>h("div",{class:"aviso"},icone("av"),h("span",{},t));
+const idade=()=>{const e=E(),a=$("atualizado"),t=e?.sincronizado_em?"Atualizado em "+quando(e.sincronizado_em):est.fase==="carregando"?"Lendo os dados":"Sem atualização ainda";if(a.textContent!==t)a.textContent=t;
+  const l=avisos(),x=$("topo-aviso"),c=l.join("|");if(x._c!==c){x._c=c;x.hidden=!l.length;x.replaceChildren(l.length?h("div",{class:"eixo"},linhaAviso(l[0]+(l.length>1?` Há mais ${l.length-1===1?"um aviso":(l.length-1)+" avisos"} em Coleta.`:""))):"");const k=$("col-avisos");if(k)k.replaceChildren(...l.map(linhaAviso))}};
+
+/* ---------- visões ---------- */
+const V={
+visao(d){const t=d.totais,a=d.totais_ant,S=d.serie,m=lista(S[est.met]).some(ok)?est.met:"vistas",un=S.unidade==="hora";
+  const val={vistas:[t.vistas,a?.vistas],visitantes:[t.visitantes_media,a?.visitantes_media],sessoes:[t.sessoes,a?.sessoes],conversoes:[soma(t.conversoes),a&&soma(a.conversoes)]}[m];
+  const rot=m==="visitantes"?(un?"visitantes "+noPer():"visitantes por dia, em média"):METS[m][1]+" "+noPer();
+  const mts=Object.keys(METS).filter(k=>lista(S[k]).some(ok));
+  const cs=[T(cap(S.unidade),r=>un?S.rotulos[r]+"h":S.rotulos[r],un?null:"dia"),...mts.map(k=>T(METS[k][0],r=>S[k]?.[r],"int")),T("Visualizações do período anterior",r=>S.vistas_ant?.[r],"int")];
+  const vt=verTabela({id:"serie",t:"Série do período",cs,rs:S.rotulos.map((_,i)=>i)});
+  const M=[topo(resumoPico(d,m).replace(/\.$/,""),contexto(d),comp(val[0]),[rot+" ",varia(val[0],val[1])]),
+    h("div",{class:"medida",role:"group","aria-label":"Medida do gráfico"},mts.map(k=>h("button",{type:"button",id:"met-"+k,"aria-pressed":String(k===m),onclick:()=>{est.met=k;desenha();$("met-"+k)?.focus()}},h("span",{},k==="conversoes"?"Ações":METS[k][0]))),
+      m==="vistas"&&S.vistas_ant?h("div",{class:"leg"},h("span",{},h("i",{style:"border-color:var(--s1)"}),"Este período"),h("span",{},h("i",{style:"border-color:var(--tinta-2);border-width:1.25px"}),"Anterior")):null),
+    tela(serie(d,m),{style:"margin-top:14px;min-height:210px"}),vt.b,vt.c];
+  const I=(k,v,f,b,inv,rt)=>h("div",{class:"ind"},h("div",{class:"r"},rt||G[k][0]),h("div",{class:"n"},f(v)),varia(v,b,inv),h("details",{},h("summary",{id:"def-"+k},h("i",{"aria-hidden":"true"},"i"),"O que é",h("span",{class:"so"},G[k][0])),h("p",{},G[k][1])));
+  const p=lista(d.paginas).slice(0,5),o=lista(d.origens).filter(x=>x.canal).slice(0,5);
+  return[M,[h("div",{class:"eixo",style:"padding-block:32px 24px"},h("div",{class:"inds"},I("vistas",t.vistas,comp,a?.vistas),I("visitantes",t.visitantes_media,comp,a?.visitantes_media,0,un?"Visitantes "+noPer():null),I("sessoes",t.sessoes,comp,a?.sessoes),I("tempo",t.tempo_s,seg,a?.tempo_s),I("rejeicao",t.rejeicao,pct,a?.rejeicao,1),I("acoes",soma(t.conversoes),comp,a&&soma(a.conversoes))),
+      h("p",{class:"min",style:"padding-top:14px"},d.anterior?`Variação ${compara(d).replace("comparado com","em relação a")}.`:"Ainda sem período anterior.")),
+    faixa(1,grade("g2",bloco(()=>qGraf({id:"top-paginas",t:"As páginas mais lidas",rs:p,nada:"Nenhuma página com 5 visitantes ou mais neste período.",cs:[cPag,cEnd,cVis,cVarP],g:()=>barras("top-paginas",p,{t:"Páginas mais lidas",n:nomePag,v:r=>r.vistas,d:r=>[antes(r)]})})),
+      bloco(()=>qGraf({id:"top-origens",t:"De onde o público veio",rs:o,nada:"Nenhuma origem com 5 sessões ou mais neste período.",cs:[T("Origem",r=>r.nome),cSes,cVis,cVar],g:()=>barras("top-origens",o,{t:"Sessões por origem",n:r=>r.nome,v:r=>r.sessoes,fv:v=>int(v)+" sessões",d:r=>[int(r.vistas)+" visualizações",antes(r)]})})))),
+    faixa(0,bloco(()=>{const c=d.calor;if(!Array.isArray(c))return h("article",{},h("h2",{},"Quando o público lê"),h("p",{class:"nada corpo"},"O mapa de horários precisa de dias completos. Escolha 7 dias ou mais."));
+      const rs=c.flatMap((l,i)=>l.map((v,k)=>({i,k,v}))),mx=Math.max(...c.flat().filter(ok),0);
+      return qGraf({id:"horarios",t:"Quando o público lê",sub:fraseCalor(c),rs,cs:[T("Dia",r=>cap(SEM[r.i])),T("Hora",r=>r.k,"int"),T("Média de visualizações",r=>r.v,"int")],
+        g:()=>[tela(calor(c),{class:"rolar"}),h("div",{class:"escala"},h("span",{},"menos"),[1,2,3,4,5,6].map(i=>h("i",{style:`background:var(--c${i})`})),h("span",{},`mais (até ${int(mx)})`))]})}))]]},
+
+conteudo(d){const t=d.totais,p=lista(d.paginas),ob=(id,ti,l)=>bloco(()=>qGraf({id,t:ti,rs:l,nada:"Sem dados neste período.",cs:[T("Nome",r=>r.nome),cVis,cVar,cTmp],g:()=>barras(id,l.slice(0,10),{t:ti,n:r=>r.nome,v:r=>r.vistas,d:r=>[seg(r.tempo_s)+" de tempo engajado",antes(r)]})}));
+  const al=lista(d.oportunidades?.acervo_em_alta);
+  return[[topo(p[0]?`“${nomePag(p[0])}” foi a página mais lida`:"Nenhuma página lida neste período",contexto(d),pct(t.leu_fim),["das leituras medidas passaram de 75% do texto ",varia(t.leu_fim,d.totais_ant?.leu_fim)])],[
+   faixa(0,bloco(()=>qTab({id:"paginas",t:"Páginas",larga:1,sub:p.length>=40?"As 40 páginas mais vistas do período.":null,rs:p,nada:"Nenhuma página com 5 visitantes ou mais neste período.",busca:r=>nomePag(r)+" "+r.caminho,
+     cs:[cPag,cVis,cVarP,T("Entradas",r=>r.entradas,"int"),cTmp,T("Rolagem",r=>r.rolagem,"pct"),T("Leu até o fim",r=>r.leu_fim,"pct"),cRej,cAco,T("Publicada em",r=>r.publicado,"dia")]}))),
+   faixa(1,grade("g2",ob("categorias","Categorias",lista(d.categorias)),ob("autores","Autores",lista(d.autores)))),
+   faixa(0,bloco(()=>qTab({id:"acervo-em-alta",t:"Acervo em alta",sub:"Textos com mais de 180 dias que cresceram 50% ou mais. Bons candidatos a atualização, a um link para a assinatura ou a um vídeo novo.",rs:al,nada:est.per==="hoje"?"Esta lista precisa de dias completos. Escolha 7 dias ou mais.":!d.anterior?"Precisa de um período anterior para comparar.":"Nenhum texto antigo cresceu 50% neste período.",
+     cs:[cPag,cVis,T("Antes",r=>r.vistas_ant,"int"),cVar,T("Publicada em",r=>r.publicado,"dia")]}))),
+   faixa(1,grade("g2",bloco(()=>qTab({id:"buscas",t:"O que buscam no site",sub:"Termo buscado sem resultado é sugestão de pauta.",rs:lista(d.buscas),nada:"Nenhum termo buscado em 5 sessões ou mais.",cs:[T("Termo",r=>r.termo),T("Buscas",r=>r.n,"int"),T("Sem resultado",r=>r.sem_resultado,"int")]})),
+     bloco(()=>qTab({id:"nao-encontradas",t:"Endereços quebrados",sub:"Páginas que não existem mais, mas ainda recebem visita. Redirecione as primeiras da lista.",rs:lista(d.nao_encontradas),nada:"Nenhum endereço quebrado visitado em 5 sessões ou mais.",cs:[T("Endereço",r=>r.caminho),T("Visitas",r=>r.n,"int")]}))))]]},
+
+origens(d){const c=lista(d.canais).slice().sort((a,b)=>b.sessoes-a.sessoes),t=d.totais,c0=c.find(x=>x.canal!=="retomada"),pa=c0&&razao(c0.sessoes,t.sessoes);
+  const reg=x=>{if(x==="outros")return"Outros";try{return new Intl.DisplayNames("pt-BR",{type:"region"}).of(x)}catch(e){return String(x)}};
+  const gb=(id,ti,l,n,nada)=>bloco(()=>qGraf({id,t:ti,rs:l,nada,cs:[T("Nome",n),cVis,cSes,...(id==="aparelhos"?[cRej,cTmp]:[])],g:()=>barras(id,l.slice(0,8),{t:ti,n,v:r=>razao(r.vistas,t.vistas)||0,fv:pct,d:r=>[int(r.vistas)+" visualizações",int(r.sessoes)+" sessões"]})}));
+  return[[topo(c0?`${({direto:"O acesso direto",busca:"A busca",youtube:"O YouTube",redes:"As redes sociais",ia:"Os assistentes de IA",newsletter:"A newsletter",indicacao:"Os outros sites",campanha:"As campanhas"})[c0.canal]||canal(c0.canal)} ${/^(redes|ia|indicacao|campanha)$/.test(c0.canal)?"trouxeram":"trouxe"} mais sessões que qualquer outro canal`:"Nenhuma origem registrada neste período",contexto(d),pa==null?null:pct(pa),`das sessões vieram por esse canal`)],[
+   faixa(0,bloco(()=>qGraf({id:"canais",t:"Canais",sub:"Sessões por canal. A tabela traz rejeição, tempo e taxa de ações de cada um.",rs:c,nada:"Nenhum canal registrado.",cs:[T("Canal",r=>canal(r.canal)),cSes,cVis,cVar,cRej,cTmp,cAco,taxa("sessoes")],
+     g:()=>barras("canais",c,{t:"Sessões por canal",gr:1,n:r=>canal(r.canal),v:r=>r.sessoes,d:r=>[pct(razao(r.sessoes,t.sessoes))+" das sessões",int(r.vistas)+" visualizações",int(soma(r.conversoes))+" ações de receita"]})}))),
+   faixa(1,bloco(()=>qTab({id:"origens",t:"Origens",rs:lista(d.origens),nada:"Nenhuma origem com 5 sessões ou mais.",cs:[T("Origem",r=>r.canal?r.nome:"Outras, somadas"),T("Canal",r=>canal(r.canal)),cSes,cVis,cVar,cAco,taxa("sessoes")]}))),
+   faixa(0,bloco(()=>lista(d.utm).length?qTab({id:"campanhas",t:"Links marcados",sub:"Links com etiquetas UTM, como os da descrição dos vídeos.",rs:d.utm,cs:[T("Campanha",r=>r.campanha||"sem nome"),T("Fonte",r=>r.fonte),T("Meio",r=>r.meio),cSes,cVis,cVar,cAco,taxa("sessoes")]}):h("article",{},h("h2",{},"Links marcados"),h("p",{class:"sub"},"Nenhum link marcado com 5 sessões ou mais. Para saber qual vídeo traz leitores, acrescente isto ao fim do link na descrição, trocando o nome da campanha:"),h("p",{class:"corpo"},h("code",{},"?utm_source=youtube&utm_medium=descricao&utm_campaign=nome-do-video"))))),
+   faixa(1,grade("g3",gb("aparelhos","Aparelhos",lista(d.dispositivos),r=>cap(String(r.nome||"")),"Sem dados."),gb("navegadores","Navegadores",lista(d.navegadores),r=>r.nome,"Sem dados."),gb("paises","Países",lista(d.paises),r=>reg(r.codigo),"O servidor do site não informa o país das visitas."))),
+   faixa(0,bloco(()=>qTab({id:"saidas",t:"Para onde os leitores saem",sub:"Links externos mais clicados. Quem aparece aqui recebe público seu: é uma boa lista para propor parceria.",rs:lista(d.saidas),nada:"Nenhum destino clicado em 5 sessões ou mais.",cs:[T("Destino",r=>r.destino),T("Cliques",r=>r.n,"int")]})))]]},
+
+dinheiro(d){const t=d.totais,a=d.totais_ant,tt=soma(t.conversoes),L=Object.keys(TIPOS).map(k=>({k,n:t.conversoes?.[k]||0,b:a?.conversoes?.[k]})),m=L.slice().sort((x,y)=>y.n-x.n)[0];
+  const pg=lista(d.paginas),bp=pg.filter(r=>!peq(r)).sort((x,y)=>soma(y.conversoes)/y.vistas-soma(x.conversoes)/x.vistas).slice(0,8),cn=lista(d.canais),bc=cn.filter(r=>!peq(r)&&r.sessoes>0).sort((x,y)=>soma(y.conversoes)/y.sessoes-soma(x.conversoes)/x.sessoes),sc=lista(d.oportunidades?.sem_conversao);
+  const modo={pagina:"Concluída na página de confirmação",clique:"Clique em link",atributo:"Clique marcado na página"};
+  return[[topo(tt?`${TIPOS[m.k][0]} teve o maior número de ações de receita`:"Nenhuma ação de receita registrada neste período",contexto(d),comp(tt),["ações de receita ",varia(tt,a&&soma(a.conversoes)),h("br"),pct(t.taxa_sessao)+" das sessões tiveram ao menos uma"])],[
+   faixa(0,grade("g2",bloco(()=>qGraf({id:"acoes",t:"Ações por tipo",sub:"Cliques e confirmações, não vendas. O valor recebido está na plataforma de pagamento.",rs:L,cs:[T("Tipo",r=>TIPOS[r.k][0]),T("Ações",r=>r.n,"int"),T("Variação",r=>r.n,"var",{ant:r=>r.b})],g:()=>barras("acoes",L,{t:"Ações por tipo",gr:1,n:r=>TIPOS[r.k][0],v:r=>r.n,cor:r=>TIPOS[r.k][1],d:r=>[antes(r,"b")]})})),
+     bloco(()=>qTab({id:"regras",t:"Ações por regra",sub:"O que exatamente foi contado em cada tipo.",rs:lista(d.regras),nada:"Nenhuma regra disparou. Marque um botão com data-st-evento=\"assinatura\" ou crie uma regra em Configurações, Space Today Coletor.",cs:[T("Regra",r=>r.nome,null,{no:r=>[String(r.nome),h("small",{},modo[r.modo]||"")]}),T("Tipo",r=>TIPOS[r.tipo]?.[0]||r.tipo),T("Ações",r=>r.n,"int"),T("Sessões",r=>r.sessoes,"int")]})))),
+   faixa(1,grade("g2",bloco(()=>qGraf({id:"taxa-paginas",t:"Páginas que mais geram ação",sub:"Ações por visualização, entre as páginas mais vistas do período. Fora daqui: bases pequenas.",rs:bp,nada:"Nenhuma página tem 100 visualizações e 5 ações, o mínimo para uma taxa confiável.",cs:[cPag,cVis,cAco,taxa("vistas")],g:()=>barras("taxa-paginas",bp,{t:"Taxa por página",n:nomePag,v:r=>soma(r.conversoes)/r.vistas,fv:pct,d:r=>[int(soma(r.conversoes))+" ações em "+int(r.vistas)+" visualizações"]})})),
+     bloco(()=>qGraf({id:"taxa-canais",t:"Canais que mais geram ação",sub:"Ações por sessão. Mostra onde vale divulgar a assinatura primeiro.",rs:bc,nada:"Nenhum canal tem 100 visualizações e 5 ações, o mínimo para uma taxa confiável.",cs:[T("Canal",r=>canal(r.canal)),cSes,cAco,taxa("sessoes")],g:()=>barras("taxa-canais",bc,{t:"Taxa por canal",n:r=>canal(r.canal),v:r=>soma(r.conversoes)/r.sessoes,fv:pct,d:r=>[int(soma(r.conversoes))+" ações em "+int(r.sessoes)+" sessões"]})})))),
+   faixa(0,bloco(()=>qTab({id:"trafego-sem-acao",t:"Muito tráfego, pouca ação",sub:"Páginas com taxa abaixo da metade da média. São os melhores lugares para pôr um convite de assinatura ou um link de afiliado.",rs:sc,nada:tt<20?"Esta lista precisa de pelo menos 20 ações no período.":"Nenhuma página ficou abaixo da metade da média.",cs:[cPag,cVis,T("Ações de receita",r=>r.conversoes_total,"int")]})))]]},
+
+coleta(){const e=E(),c=e?.coletor||{},l=avisos(),ini=difDias(c.inicio_coleta,c.fechado_ate);if(!e||e.esquema!==1)return null;
+  const desc=c.descartes_7d||{},nm={robo:"Robôs",admin:"Equipe do site",limite:"Excesso de pedidos",origem:"Pedido de outro site",assinatura:"Assinatura inválida",invalido:"Formato inválido",teto:"Teto diário de itens"},dl=Object.keys(desc).filter(k=>desc[k]>0).map(k=>({k:nm[k]||k,n:desc[k]})).sort((a,b)=>b.n-a.n);
+  const li=(st,t,v,n)=>h("div",{},icone(st),h("dt",{},t),h("dd",{},v),n?h("small",{},n):null),at=x=>l.some(y=>y.startsWith(x));
+  return[[topo(l.length?(l.length===1?"Há um ponto da coleta para verificar":`Há ${l.length} pontos da coleta para verificar`):"A coleta está em dia",h("p",{class:"contexto"},c.inicio_coleta?`Coletando desde ${diaAno(c.inicio_coleta)}. Plugin versão ${c.versao||"desconhecida"}.`:"O site ainda não informou o estado da coleta."),ini==null||ini<1?null:int(ini),ini===1?"dia completo de histórico próprio":"dias completos de histórico próprio")],[
+   faixa(0,h("div",{id:"col-avisos",style:"margin-bottom:"+(l.length?28:0)+"px"},l.map(linhaAviso)),grade("g2",bloco(()=>h("article",{},h("div",{class:"cab"},h("h2",{},"Saúde da coleta")),h("dl",{class:"saude"},
+     li(e.ok&&!at("Dados")&&!at("Atualização")?"ok":"av","Última atualização do painel",e.sincronizado_em?quando(e.sincronizado_em):"nunca",`Prevista a cada ${int(e.intervalo_min)} minutos`),
+     li(c.ultima_coleta&&!at("A coleta pode")?"ok":"av","Última visita registrada",c.ultima_coleta?quando(c.ultima_coleta):"nenhuma"),
+     li(c.ultima_agregacao?"ok":"av","Último processamento",c.ultima_agregacao?quando(c.ultima_agregacao):"nenhum",c.fechado_ate?"Dias completos até "+diaAno(c.fechado_ate):null),
+     li(!ok(c.dias_pendentes)?"nt":c.dias_pendentes>1?"av":"ok","Dias aguardando processamento",int(c.dias_pendentes)),
+     li(!ok(c.cobertura_tempo)?"nt":c.cobertura_tempo<.5?"av":"ok","Visualizações com tempo medido",pct(c.cobertura_tempo),"Parte dos navegadores fecha a página antes de enviar o tempo"),
+     li(c.cron==="ok"?"ok":c.cron?"av":"nt","Agendador do WordPress",{ok:"funcionando",atrasado:"atrasado",desligado:"desligado"}[c.cron]||"sem dado",c.cron==="desligado"?"Normal se a hospedagem usa um agendador próprio; confirme com ela":c.cron==="atrasado"?"O processamento também roda a cada atualização do painel":null),
+     li(c.ip_real===false?"av":c.ip_real?"ok":"nt","Separação de visitantes",c.ip_real===false?"parcial":c.ip_real?"normal":"sem dado",{cloudflare:"Site atrás da Cloudflare, reconhecida",outra:"Há um intermediário não reconhecido na frente do site",nenhuma:"Sem intermediário na frente do site"}[c.cdn]),
+     li(c.pais?"ok":"nt","País das visitas",c.pais?"disponível":"não informado")))),
+     bloco(()=>qGraf({id:"descartes",t:"O que ficou de fora",sub:"Pedidos recusados nos últimos 7 dias. É o filtro que deixa os números confiáveis.",rs:dl,nada:"Nada foi descartado.",per:"7d",fim:c.fechado_ate,cs:[T("Motivo",r=>r.k),T("Pedidos",r=>r.n,"int")],g:()=>barras("descartes",dl,{t:"Pedidos descartados",n:r=>r.k,v:r=>r.n,d:()=>["Últimos 7 dias"]})})))),
+   faixa(1,bloco(()=>qTab({id:"regras-ativas",t:"Regras ativas",per:"estado",fim:c.fechado_ate,sub:"Crie e edite no WordPress, em Configurações, Space Today Coletor. Uma regra nova vale dali em diante.",rs:lista(e.regras),nada:"Nenhuma regra informada.",cs:[T("Regra",r=>r.nome),T("Tipo",r=>TIPOS[r.tipo]?.[0]||r.tipo),T("Como conta",r=>({pagina:"Visita à página de confirmação",clique:"Clique em link externo",atributo:"Clique em botão marcado"})[r.modo]||r.modo)]})))]]}
+};
+
+/* ---------- resumo para patrocinador ---------- */
+const patro=()=>{const k=["28d","12m","90d","7d"].find(p=>{const d=dados[p];return d&&d.esquema===1&&d.totais&&d.dias>0&&d.dias_com_dado===d.dias});
+  if(!k)return h("article",{},h("h2",{},"Resumo para patrocinador"),h("p",{class:"sub"},"O texto com os números de audiência aparece aqui quando houver um período completo, a partir de 7 dias."));
+  const d=dados[k],t=d.totais,L=[],ce=lista(d.dispositivos).find(x=>x.nome==="celular"),pc=ce&&razao(ce.vistas,t.vistas),cat=lista(d.categorias).slice(0,3).map(x=>x.nome),ps=lista(d.paises).filter(x=>x.codigo!=="outros").slice(0,3);
+  const N=E()?.site?.nome||"Site";L.push(`${N}: audiência de ${diaAno(d.inicio)} a ${diaAno(d.fim)}`,"",`Visualizações de página: ${int(t.vistas)}`,`Sessões: ${int(t.sessoes)}`,`Média diária de visitantes: ${int(t.visitantes_media)}`);
+  if(ok(t.tempo_s))L.push(`Tempo engajado por visualização medida: ${seg(t.tempo_s)}`);if(cat.length)L.push("Assuntos mais lidos: "+cat.join(", "));if(pc!=null)L.push(`Leitura no celular: ${pct(pc)}`);
+  if(ps.length){let n;try{n=new Intl.DisplayNames("pt-BR",{type:"region"})}catch(e){}L.push("Principais países: "+ps.map(x=>{let q=x.codigo;try{q=n.of(q)}catch(e){}return`${q} (${pct(razao(x.vistas,t.vistas))})`}).join(", "))}
+  L.push("","Medição própria, sem cookies e não auditada. Visitantes são contados por dia; não representam pessoas únicas no período.");
+  const a=h("textarea",{id:"patro-texto",readonly:true,rows:L.length+2,"aria-label":"Resumo para patrocinador"});a.value=L.join("\n");
+  return h("article",{},h("div",{class:"cab"},h("h2",{},"Resumo para patrocinador"),h("button",{type:"button",class:"bt cheio",id:"patro-copiar",onclick:e=>copia(a.value,e.currentTarget)},"Copiar texto")),h("p",{class:"sub"},`Pronto para colar num e-mail. Usa sempre o período ${PER[k][1].replace("em ","de ")}, qualquer que seja o escolhido no topo.`),h("div",{class:"corpo"},a))};
+
+/* ---------- simulador ---------- */
+const PREM={"sim-vistas":"190.000","sim-anuncio-parte":"80","sim-rpm":"5","sim-assina-taxa":"2","sim-assina-preco":"19,90","sim-assina-custo":"10","sim-assina-saida":"8","sim-afiliado-cliques":"3","sim-afiliado-valor":"0,30","sim-patrocinio":"0"};
+const CPS=[["Audiência",null,[["sim-vistas","Visualizações por mês","","",1e10]]],["Anúncios","--s1",[["sim-anuncio-parte","Visualizações com anúncio","","%",100],["sim-rpm","Por mil visualizações com anúncio","R$","",1e6]]],
+ ["Assinatura","--s2",[["sim-assina-taxa","Novos assinantes por 10 mil visualizações","","",1e4],["sim-assina-preco","Preço por mês","R$","",1e6],["sim-assina-custo","Taxas do meio de pagamento","","%",100],["sim-assina-saida","Cancelamento por mês","","%",100]]],
+ ["Afiliados","--s3",[["sim-afiliado-cliques","Cliques por mil visualizações","","",1000],["sim-afiliado-valor","Valor por clique","R$","",1e6]]],["Patrocínio","--s4",[["sim-patrocinio","Valor fixo por mês","R$","",1e9]]]];
+const le=t=>{t=String(t).replace(/[\sR$%]/g,"");if(t.includes(","))t=t.replace(/\./g,"").replace(",",".");else if(/^[1-9]\d{0,2}(\.\d{3})+$/.test(t))t=t.replace(/\./g,"");return/^\d+(\.\d*)?$|^\.\d+$/.test(t)?+t:NaN};
+const conta=(p,m)=>{const v=p["sim-vistas"],N=v/1e4*p["sim-assina-taxa"],c=p["sim-assina-saida"]/100,at=c===0?N*m:N*(1-(1-c)**m)/c;
+  return{at,an:v*p["sim-anuncio-parte"]/100*p["sim-rpm"]/1000,as:at*p["sim-assina-preco"]*(1-p["sim-assina-custo"]/100),af:v/1000*p["sim-afiliado-cliques"]*p["sim-afiliado-valor"],pa:p["sim-patrocinio"]}};
+const simEst=()=>Object.fromEntries(Object.keys(PREM).map(k=>[k,$(k).value]));
+const simSaida=()=>{const p={};let mau=false;for(const g of CPS)for(const[id,,,,mx]of g[2]){const e=$(id),v=le(e.value),r=!isFinite(v)||v<0||v>mx||(id==="sim-vistas"&&/,/.test(e.value));p[id]=v;mau=mau||r;e.setAttribute("aria-invalid",String(r));e.parentNode.classList.toggle("erro",r);const m=$(id+"-erro");m.textContent=r?(id==="sim-vistas"?"Use um número inteiro, como 190.000":mx<=1e4?`Use um número de 0 a ${F0.format(mx)}`:"Use só números, maiores ou iguais a zero"):"";m.hidden=!r}
+  const o=$("sim-saida");if(mau){o.replaceChildren(h("h3",{},"Receita simulada"),h("p",{class:"sub"},"Corrija o campo destacado para ver o resultado."));return}
+  const FT=[["an","Anúncios","--s1"],["as","Assinaturas","--s2"],["af","Afiliados","--s3"],["pa","Patrocínio","--s4"]],R=[1,6,12].map(m=>{const x=conta(p,m),r={m,at:x.at};let t=0;for(const[k]of FT)t+=r[k]=Math.round(x[k]);r.t=t;return r}),mx=Math.max(...R.map(r=>r.t));
+  const u=R[2],md=FT.slice().sort((a,b)=>u[b[0]]-u[a[0]])[0];
+  o.replaceChildren(h("h3",{},"Receita simulada por mês"),h("p",{class:"sub",style:"margin-bottom:22px"},u.t?`No mês 12, ${md[1].toLowerCase()} ${md[0]==="pa"?"responde":"respondem"} por ${pct(u[md[0]]/u.t)} do total, com estas premissas.`:"Com estas premissas, não há receita."),
+    h("div",{role:"img","aria-label":R.map(r=>`Mês ${r.m}: ${FR.format(r.t)}`).join("; ")},R.map(r=>h("div",{class:"mes"},h("span",{class:"m"},"Mês "+r.m),h("b",{},FR.format(r.t)),h("div",{class:"emp",style:`width:${mx?r.t/mx*100:0}%`},FT.filter(f=>r[f[0]]>0).map(f=>h("i",{"data-g":true,style:`flex:${r[f[0]]} 0 0;background:var(${f[2]})`,onpointermove:e=>mostra(e.clientX,e.clientY,FR.format(r[f[0]]),f[1]+", mês "+r.m,pct(r[f[0]]/r.t)+" do total"),onpointerdown:e=>mostra(e.clientX,e.clientY,FR.format(r[f[0]]),f[1]+", mês "+r.m,pct(r[f[0]]/r.t)+" do total"),onpointerleave:some})))))),
+    h("div",{class:"rolar",style:"margin-top:6px"},h("table",{},h("caption",{class:"so"},"Receita simulada por fonte nos meses 1, 6 e 12"),h("thead",{},h("tr",{},h("th",{scope:"col"},"Fonte"),R.map(r=>h("th",{scope:"col"},"Mês "+r.m)))),h("tbody",{},FT.map(f=>h("tr",{},h("td",{},h("span",{class:"pt",style:`background:var(${f[2]});margin-right:8px`}),f[1]),R.map(r=>h("td",{},FR.format(r[f[0]]))))),h("tr",{},h("td",{},"Assinantes ativos"),R.map(r=>h("td",{},int(r.at)))),h("tr",{class:"tot"},h("td",{},"Total"),R.map(r=>h("td",{},FR.format(r.t))))))),
+    h("p",{class:"min",style:"margin-top:14px"},"Receita antes de impostos. Supõe audiência constante e que os assinantes entram no ritmo informado desde o primeiro mês."))};
+let mexeu=false;
+const simGuarda=()=>{mexeu=true;if(!guarda("st-simulador-v1",JSON.stringify(simEst())))$("sim-guarda").textContent="este navegador não deixa guardar o que você digitar.";simSaida()};
+const simPoe=o=>{for(const k in PREM)if(o&&typeof o[k]==="string"&&o[k].length<20)$(k).value=o[k]};
+const simMonta=()=>{const f=$("sim-campos");f.addEventListener("submit",e=>e.preventDefault());f.addEventListener("input",simGuarda);
+  f.append(...CPS.map(([t,c,l],i)=>h("fieldset",{},h("legend",{},c?h("span",{class:"pt",style:`background:var(${c})`}):null,t),h("div",{class:"campos"},l.map(([id,r,a,b])=>h("div",{class:"campo",style:i===0||i===4?"grid-column:1/-1":null},h("label",{for:id},r),h("div",{class:"cx"},a,h("input",{id,type:"text",inputmode:"decimal",autocomplete:"off",maxlength:"16",value:PREM[id],"aria-describedby":id+"-erro"}),b),h("em",{id:id+"-erro",hidden:true})))),
+    i===0?h("div",{class:"fichas"},[[5e4,"50 mil"],[19e4,"190 mil"],[2e5,"200 mil"],[1e6,"1 milhão"]].map(([v,n])=>h("button",{type:"button",class:"bt",onclick:()=>{$("sim-vistas").value=F0.format(v);simGuarda()}},n)),h("button",{type:"button",class:"bt",id:"sim-medido",hidden:true,onclick:()=>{const m=medido();if(!m)return;$("sim-vistas").value=F0.format(m.v);$("sim-afiliado-cliques").value=nf({maximumFractionDigits:2}).format(m.c);simGuarda()}})):null)),
+    h("button",{type:"button",class:"lk",id:"sim-voltar",onclick:()=>{simPoe(PREM);simGuarda()}},"Voltar às premissas de exemplo"));
+  let g=null;try{g=JSON.parse(guarda("st-simulador-v1"))}catch(e){}if(g)simPoe(g);simSaida();
+  try{const q=window.claude?.hot;if(q){q.snapshot?.(simEst);if(q.ready!=null)Promise.resolve(q.ready).then(v=>{const o=v?.data??v;if(!mexeu&&!g&&o&&typeof o==="object"){simPoe(o);simSaida()}}).catch(()=>{})}}catch(e){}};
+const medido=()=>{const d=dados["28d"];return d&&d.esquema===1&&d.dias_com_dado===28&&d.totais?.vistas>0?{v:Math.round(d.totais.vistas*30/28),c:(d.totais.conversoes?.afiliado||0)/d.totais.vistas*1000}:null};
+
+/* ---------- desenho geral ---------- */
+const desenha=()=>{est.dia=hojeLa();some();const f=document.activeElement?.id,sel=f&&document.activeElement.selectionStart,abertos=[...document.querySelectorAll("details[open] summary")].map(x=>x.id),v=est.ver;
+  for(const a of document.querySelectorAll(".nav a")){if(a.hash==="#"+v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")}
+  for(const b of $("periodos").children)b.setAttribute("aria-pressed",String(b.dataset.p===est.per));
+  for(const k in V)$("v-"+k).hidden=k!==v;
+  const alvo={dinheiro:"din-dados",coleta:"col-dados"}[v]||"v-"+v;let r=null,im=null;
+  if(v==="coleta"){try{r=V.coleta()}catch(e){r=null}if(!r)im=impede()||["O estado da coleta ainda não chegou","Os números existem, mas a última atualização não trouxe o estado do plugin."]}
+  else{im=impede();if(!im)try{r=V[v](D())}catch(e){im=["Não consegui montar esta seção","Os dados chegaram incompletos. A próxima atualização costuma resolver."]}}
+  if(im){const c=[];if(im[2]==="hoje")c.push(h("button",{type:"button",class:"bt",style:"margin-top:24px",onclick:()=>periodo("hoje")},"Ver Hoje"));if(im[2]==="esq"&&v==="visao")c.push(h("div",{class:"esq","aria-hidden":"true"},[38,52,45,70,62,84,58,66,49,74,60,42].map(x=>h("i",{style:`height:${x}%`}))));
+    r=[[topo(im[0],h("p",{class:"contexto",style:"max-width:60ch;font-size:17px"},im[1])),...c],v!=="coleta"&&v!=="dinheiro"&&/passos|sim/.test(im[2]||"")?[faixa(0,im[2]==="sim"?null:passos(),h("p",{style:im[2]==="sim"?null:"margin-top:40px"},"Enquanto isso, o ",h("a",{href:"#dinheiro",onclick:e=>vaiPara(e,"dinheiro")},"simulador de receita")," já funciona."))]:[]]}
+  for(const k in V){if(k!==v&&$("v-"+k)&&k!=="dinheiro"&&k!=="coleta")$("v-"+k).replaceChildren()}
+  $("mastro").replaceChildren(...r[0]);$(alvo).replaceChildren(...r[1]);
+  if(v==="dinheiro")$("din-patro").replaceChildren(faixa(0,bloco(patro)));
+  const m=medido(),b=$("sim-medido");b.hidden=!m;if(m)b.textContent=`Usar o medido (${comp(m.v)} por mês)`;
+  for(const i of abertos)if(i&&$(i))$(i).parentNode.open=true;
+  if(f&&document.activeElement?.id!==f&&$(f)){$(f).focus({preventScroll:true});if(sel!=null)try{$(f).setSelectionRange(sel,sel)}catch(e){}}
+  idade()};
+const periodo=p=>{est.per=p;guarda("st-periodo",p);desenha()};
+const vaiPara=(e,v)=>{e?.preventDefault();if(!V[v])return;est.ver=v;try{history.replaceState(null,"","#"+v)}catch(x){}desenha();scrollTo(0,0);if(e)$("titulo")?.focus({preventScroll:true})};
+
+$("periodos").append(...Object.keys(PER).map(p=>h("button",{type:"button","data-p":p,id:"per-"+p,onclick:()=>periodo(p)},PER[p][0])));
+for(const a of document.querySelectorAll(".nav a"))a.addEventListener("click",e=>vaiPara(e,a.hash.slice(1)));
+document.querySelector(".pular").addEventListener("click",e=>{e.preventDefault();$("conteudo-principal").focus()});
+addEventListener("hashchange",()=>{const v=location.hash.slice(1);if(V[v]&&v!==est.ver)vaiPara(null,v)});
+$("glossario").append(...[...Object.values(G),...GX].map(([t,d])=>h("div",{},h("dt",{},t),h("dd",{},d))));
+$("col-passos").append(passos());
+simMonta();if(V[location.hash.slice(1)])est.ver=location.hash.slice(1);desenha();
+const giro=()=>{if(est.dia!==hojeLa())desenha();else idade()};
+setInterval(giro,6e4);document.addEventListener("visibilitychange",()=>{if(!document.hidden)giro()});
+
+/* ---------- ligação com o banco do artefato (só leitura) ---------- */
+const lento=setTimeout(()=>{if(est.fase==="carregando"){est.fase="lento";desenha()}},1e4);
+const falha=()=>{clearTimeout(lento);if(Object.keys(dados).length)est.erro=true;else est.fase=typeof window.claude?.use==="function"?"falhou":"sem";desenha()};
+const recebe=q=>{const ds=lista(q.docs),n={};for(const d of ds){try{if(d.exists===false)continue;const v=d.data();if(v&&typeof v==="object")n[d.id]=v}catch(e){}}
+  if(!Object.keys(n).length&&q.metadata?.fromCache)return;
+  clearTimeout(lento);let mudou=est.fase!=="pronto"||est.erro;est.erro=false;est.fase=Object.keys(n).length?"pronto":"vazio";
+  for(const k of new Set([...Object.keys(n),...Object.keys(dados)])){const t=JSON.stringify(n[k]);if(t!==JSON.stringify(dados[k])){mudou=true;if(n[k])dados[k]=n[k];else delete dados[k]}}
+  if(mudou)desenha();else idade()};
+(async()=>{const u=window.claude?.use;if(typeof u!=="function"){falha();return}
+  Promise.resolve().then(()=>window.claude.use("downloads")).then(d=>{if(d){salvar=d;desenha()}}).catch(()=>{});
+  try{const db=await window.claude.use("db");if(!db){falha();return}db.collection("painel").onSnapshot(recebe,falha)}catch(e){falha()}})();
+}
+</script>
+</body>
+</html>
