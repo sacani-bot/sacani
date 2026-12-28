@@ -1,403 +1,339 @@
-# A máquina do tempo que se apagaria sozinha
+# O universo pode ter criado as próprias máquinas do tempo
 
 *Roteiro de podcast para uma voz: Sérgio Sacani. As indicações entre colchetes não são lidas.*
 
-## Bloco 1 — A festa vazia de Hawking
+## Bloco 1 — Para onde você iria?
 
-[Som: burburinho distante de copos, que some devagar até sobrar o silêncio de uma sala vazia]
+[Som: um relógio de parede, tique-taque lento, que fica baixinho por baixo da voz]
 
-Vinte e oito de junho de 2009. Uma sala em Cambridge, na Inglaterra. Tem balões. Tem champanhe nas taças. Tem comidinha servida na mesa. E tem uma faixa de boas-vindas pendurada, dirigida aos viajantes do tempo.
+Se eu te desse uma passagem de viagem no tempo agora, só uma, para onde você iria?
 
-O dono da festa está ali, na cadeira de rodas, esperando. É o Stephen Hawking.
+Pensa aí um segundo.
 
-Ele olha para a porta. O tempo passa. Ninguém entra.
+Tem gente que responde na hora. Quer ver dinossauro. Quer ver a construção das pirâmides. Tem gente que quer uma coisa bem menor, e que é enorme. Quer voltar para um almoço de domingo na casa da avó, com todo mundo ainda na mesa.
 
-Hawking não ficou chateado. Ele já contava com isso, porque tinha feito uma coisa que nenhum anfitrião faz. Não avisou ninguém. Os convites só foram divulgados depois que a festa acabou.
+Repara que quase todo mundo escolhe o passado.
 
-Pensa um pouco no truque. Se você recebe hoje um convite para uma festa que já passou, você joga fora. Você perdeu, paciência. Só que, se um dia alguém construir uma máquina do tempo, essa pessoa pode achar o convite num arquivo qualquer, daqui a quinhentos anos, ver a data e o endereço, e aparecer. Para ela, a festa ainda dá tempo.
+E é justamente aí que mora o problema. Porque, das duas viagens, a física libera uma e trava na outra. Para o futuro, dá para ir. Eu vou te mostrar que já tem gente que foi. Para o passado, ninguém sabe como.
 
-Então, se aquela porta se abrisse naquela tarde, e entrasse uma pessoa com o convite na mão, um convite que ainda nem tinha circulado, Hawking teria a prova.
+Só que agora apareceu um estudo com uma ideia que me deixou pensando. E se o próprio universo já tiver feito máquinas do tempo? Máquinas naturais, sem ninguém construir, lá no comecinho de tudo. Elas teriam nascido de fissuras no espaço-tempo. Umas rachaduras tão extremas que, em volta delas, o tempo faria a curva e voltaria para trás.
 
-A porta ficou fechada.
+É essa história que eu vou te contar hoje.
 
-Ele contava essa história com aquele humor seco dele, como uma evidência experimental de que viagem ao passado não existe. Era brincadeira.
+Eu sou o Sérgio Sacani, este é o podcast do Space Today, e pode se ajeitar aí, que a gente vai sem pressa.
 
-Mas a brincadeira tinha um fundo sério. Muito antes da festa, em 1992, Hawking tinha publicado uma ideia chamada conjectura de proteção cronológica. O nome assusta, e a ideia é simples. Ele suspeitava que as leis da física sempre dão um jeito de impedir que alguém volte ao passado. Quando uma máquina do tempo estivesse para nascer, alguma coisa a estragaria.
+[Som: o relógio para]
 
-Conjectura quer dizer isso mesmo, um palpite bem informado. Ninguém provou até hoje.
+## Bloco 2 — Para o futuro, a estrada está aberta
 
-E eu queria que você guardasse essa sala na cabeça. Os balões, as taças cheias, a porta fechada. Porque hoje eu vou te contar sobre um trabalho que olha para essa mesma porta de um jeito diferente.
+Vamos começar pela viagem fácil.
 
-[Pausa curta]
+Desde que você deu play, já se passou um minuto e pouco. Você está um minuto e pouco no futuro. Parabéns, você viajou no tempo.
 
-Eu sou o Sérgio Sacani, este é o podcast do Space Today, e a história de hoje é sobre máquinas do tempo. Pode se ajeitar aí, que a gente vai sem pressa.
+Eu sei, parece piada. Mas segura essa ideia, porque ela é o começo de tudo. A gente está sempre indo para o futuro. O que a gente não percebe é que nem todo mundo vai na mesma velocidade.
 
-Antes de qualquer coisa, deixa eu combinar uma regra com você. Ninguém achou uma máquina do tempo. O que eu vou contar é matemática no papel. É um modelo, feito com as equações do Einstein, para perguntar o que aconteceria se um certo objeto existisse. Então você vai me ouvir falar "teria", "poderia", "se", o tempo todo. É de propósito.
+Durante muito tempo, as pessoas imaginaram que existia um relógio só, do universo inteiro, batendo igual para todo mundo. Aí veio o Einstein, no começo do século vinte, e disse que não. Cada um tem o seu relógio. Se você se mexe muito rápido, o seu tempo passa mais devagar. Se você está perto de uma coisa muito pesada, também.
 
-Com isso combinado, a pergunta que carrega o episódio é esta. As equações que descrevem o espaço e o tempo aceitam, em certas situações, caminhos que voltam ao passado. Se elas aceitam, por que a gente nunca viu um?
+Deixa eu te dar um exemplo de gente de verdade.
 
-Uma resposta possível é a do Hawking, a natureza proíbe. A resposta de hoje é mais estranha, e começa com uma máquina do tempo que funciona. Pelo menos no papel.
+Tem um astronauta chamado Scott Kelly. Ele tem um irmão gêmeo, o Mark. Em 2015, o Scott foi para a Estação Espacial e ficou lá quase um ano. A estação dá volta na Terra a quase vinte e oito mil quilômetros por hora. E o Mark ficou aqui embaixo.
 
-## Bloco 2 — A pergunta de Guadalajara
+Quando o Scott voltou, ele tinha envelhecido um tiquinho menos que o irmão. Quanto? Menos de um centésimo de segundo. Não dá nem para piscar. Mas é real. O Scott chegou uma fraçãozinha de segundo no futuro do irmão dele.
 
-Vamos para o México. Guadalajara, no estado de Jalisco. Ali fica uma universidade grande, a Universidade de Guadalajara, e dentro dela um departamento de física. É de lá que sai o nosso trabalho.
+Agora, aumenta isso.
 
-O autor se chama Jaime Mendoza Hernández. Ele assina sozinho. No dia 30 de novembro de 2026, ele colocou um artigo no arXiv, que é aquele repositório aberto na internet onde os físicos deixam seus textos para qualquer um ler. No dia 12 de dezembro, subiu uma versão revista.
+Imagina uma nave que voa a noventa e nove vírgula cinco por cento da velocidade da luz. A gente não tem nada assim, nem perto, mas imagina. Você dá um beijo na família, entra na nave e passa dois anos viajando. Dois Natais lá dentro, dois aniversários. Aí você volta e abre a porta.
 
-São sete páginas. Se você abrir o arquivo, não vai achar nenhuma figura. Nenhuma tabela. Nenhuma foto de telescópio. É texto e equação, do começo ao fim.
+Aqui na Terra passaram vinte anos.
 
-O título, em português, seria algo como "Curvas fechadas do tipo tempo a partir da formação de cordas cósmicas". Tem dois palavrões aí dentro, e eu prometo que a gente chega nos dois. Por enquanto, fica com uma tradução de mesa de bar. Voltas ao passado que aparecem enquanto um fio cósmico está nascendo.
-
-Agora, a parte que eu faço questão de dizer cedo. Esse artigo é um preprint. Isso significa que ele ainda não passou pela revisão por pares, aquela etapa em que outros especialistas leem, cutucam, pedem conta, às vezes derrubam. E, nas reportagens que eu li sobre ele, não aparece nenhum cientista de fora comentando. Então eu não tenho uma segunda opinião para te dar. Seria desonesto fingir que tenho.
-
-Por que contar, então? Porque a pergunta é boa. E porque ela mexe num canto da física em que gente muito séria já perdeu o sono.
-
-A pergunta dele começa num objeto antigo. Em 1974, um físico imaginou um cilindro gigantesco, girando muito rápido, e mostrou que, no papel, aquilo funcionaria como máquina do tempo. Esse cilindro gira para sempre. Ele nunca cansa, nunca perde velocidade, nunca para.
-
-Mendoza Hernández olhou para isso e fez uma mudança pequena. E se o cilindro fosse freando?
+Aquela criança que você deixou no colo agora é adulta. O seu cachorro já se foi. O seu celular virou peça de museu. E você está ali, dois anos mais velho, no meio do futuro de todo mundo.
 
 [Pausa curta]
 
-É só isso. Aí ele foi ver o que as equações diziam sobre as voltas ao passado enquanto o cilindro perdia o fôlego.
+Isso é viagem no tempo. Não tem truque nenhum. A física permite. O que falta é motor.
 
-O que apareceu nessa conta eu vou te mostrar aos poucos. Só uma ressalva, desde já. O artigo não mostra que um cilindro desses existiu. Mostra o que aconteceria com ele.
+E tem um pedacinho disso no seu bolso. Quando você abre o mapa no celular, ele conversa com satélites. Os relógios desses satélites adiantam, em relação aos nossos, uns trinta e oito milionésimos de segundo por dia. É quase nada. Mas, se ninguém corrigisse, o mapa ia se perdendo, e uma hora ele ia te mandar entrar numa rua que não é a sua.
 
-Para entender por que alguém faria essa pergunta, a gente precisa saber como foi que a volta ao passado entrou na física do Einstein. E essa história tem dois amigos, uma caminhada e um presente de aniversário.
+Quer dizer que os engenheiros precisam levar em conta que o tempo lá em cima corre diferente. Todo santo dia.
 
-## Bloco 3 — O presente de Gödel a Einstein
+Então guarda isso. Para o futuro, a estrada está aberta.
 
-[Som: passos lentos de duas pessoas sobre folhas secas; some em poucos segundos]
+Só que é uma estrada de mão única. Se você pegou aquela nave, chegou vinte anos à frente e se arrependeu, quer voltar para ver a criança pequena de novo, acabou. Não tem retorno.
 
-Princeton, Estados Unidos, anos 1940. Dois homens voltam a pé do trabalho.
+Ou, pelo menos, a gente nunca viu o retorno.
 
-Um deles você reconheceria de longe. Cabelo branco despenteado, roupa amarrotada, a figura mais famosa da ciência no mundo. É o Albert Einstein, já perto dos setenta anos.
+## Bloco 3 — O nó da viagem ao passado
 
-O outro é magro, de óculos redondos, bem mais novo, sempre agasalhado. Chama-se Kurt Gödel. Na rua, ninguém virava o pescoço para ele. Entre os matemáticos, era uma lenda. Ainda com vinte e poucos anos, ele tinha provado que a matemática sempre terá afirmações verdadeiras que ela não consegue demonstrar com as próprias regras.
+[Som: chave girando numa fechadura]
 
-Os dois eram refugiados da Europa. Os dois trabalhavam no Instituto de Estudos Avançados. E os dois gostavam de conversar andando, em alemão. Conta-se que Einstein, já no fim da vida, dizia que ia ao escritório só pelo privilégio de voltar para casa com Gödel.
+Vamos supor que dá. Vamos supor que você achou um jeito de voltar.
 
-Em 1949, Einstein fez setenta anos. E Gödel deu a ele um presente de matemático. Deu um universo.
+Você programa a máquina para hoje de manhã. Chega na rua da sua casa, e a porta se abre. Quem sai de lá é você. O você de hoje cedo, de chave na mão, indo fazer essa viagem.
+
+Aí você chega perto e fala: olha, não vai. Não vale a pena. Fica em casa.
+
+E ele te escuta. Ele fecha a porta, tira o sapato e vai fazer um café.
+
+Pronto. Agora me responde. Se ele não viajou, quem foi que deu o recado?
+
+[Pausa]
+
+Você só está ali porque ele viajou. E ele não viajou por causa do que você falou. Uma coisa desmancha a outra. É como puxar a ponta de um fio da sua blusa e descobrir que a outra ponta estava segurando a manga.
+
+Esse é o nó. A gente vive num mundo em que primeiro vem a causa, depois vem o efeito. Primeiro o copo cai, depois ele quebra. Quando você volta no tempo, o copo pode estar quebrado antes de cair.
+
+O cinema adora esse nó. Lembra do De Volta para o Futuro? O rapaz volta no tempo, atrapalha o namoro dos pais e começa a sumir da fotografia. É a mesma confusão, com uma trilha sonora melhor.
+
+E teve um físico que resolveu testar isso do jeito mais divertido possível. O Stephen Hawking.
+
+[Som: burburinho distante de copos, que some até virar silêncio de sala vazia]
+
+Em junho de 2009, o Hawking deu uma festa. Tinha balão, tinha champanhe, tinha comidinha na mesa. E tinha uma faixa de boas-vindas aos viajantes do tempo.
+
+Ele ficou lá, na cadeira dele, olhando para a porta.
+
+Ninguém entrou.
+
+E ele já esperava por isso, porque fez uma coisa que nenhum dono de festa faz. Só mandou o convite depois. Primeiro a festa, depois o convite.
+
+Pensa no truque. Se hoje você recebe um convite de uma festa que já passou, você joga fora. Mas, se daqui a quinhentos anos alguém tiver uma máquina do tempo, essa pessoa pode achar o convite num arquivo, ver o endereço e aparecer. Para ela, ainda dá tempo.
+
+Não apareceu ninguém. E o Hawking brincava que aquilo era a prova.
+
+Ele tinha um palpite sério por trás da piada. Em 1992, ele escreveu que a natureza deve ter algum jeito de proibir máquinas do tempo. Toda vez que uma estivesse para nascer, alguma coisa daria errado. Era só um palpite, e até hoje ninguém provou.
+
+E aqui a história podia acabar. O futuro pode, o passado não pode, obrigado por ouvir.
+
+Só que tem um detalhe que incomoda os físicos há muito tempo. As contas do Einstein, as mesmas que acertam o mapa do seu celular, não dizem que é proibido.
+
+## Bloco 4 — Um tempo que dá a volta
+
+Deixa eu te explicar o que essas contas permitem.
+
+Imagina que você sai da sua casa a pé e decide andar sempre em frente. Reto. Sem virar nunca. E finge que você consegue andar por cima do mar.
+
+Você vai andando, vai andando, atravessa oceano, atravessa continente. E um dia, muito tempo depois, você vê uma casa conhecida. É a sua. Você chegou nela por trás.
+
+Você não deu meia-volta. Você andou para a frente o tempo todo. Quem fez a curva foi o chão, porque a Terra é redonda.
+
+Agora troca o chão pelo tempo.
+
+Você vai sempre para a frente. O relógio no seu pulso vai andando normal, segundo por segundo. Você nunca anda para trás. E, uma hora, você chega em ontem. Porque ali, naquele lugar, o tempo é que fez a curva.
+
+É isso que as contas deixam acontecer. Os físicos têm um nome complicado para esse caminho, e a gente não precisa dele. Eu vou chamar de volta no tempo mesmo.
 
 [Pausa curta]
 
-Para entender o tamanho desse presente, eu preciso te lembrar do que Einstein tinha feito em 1915. A relatividade geral. Até ali, espaço e tempo eram como um palco. As coisas aconteciam em cima dele, e o palco ficava quieto. Einstein disse que o palco se mexe. A matéria e a energia entortam o espaço e o tempo em volta delas, e essa curvatura é o que a gente sente como gravidade.
+Tá, mas o que é que entorta o tempo desse jeito?
 
-E olha que isso está no seu bolso. O telefone que te mostra o caminho de casa ouve satélites. Os relógios desses satélites, lá em cima, adiantam cerca de 38 microssegundos por dia em relação aos daqui do chão. Um microssegundo é um milionésimo de segundo. É muito pouco, e basta para estragar o mapa se ninguém corrigir. Então os engenheiros corrigem.
+Coisa pesada entorta. O Einstein mostrou que o espaço e o tempo são uma coisa só, um tecido só, e que tudo que tem massa afunda esse tecido. O Sol entorta. A Terra entorta. Você entorta também, mas fica tranquilo, é pouquinho.
 
-Quer dizer que o tempo passa em ritmos diferentes em lugares diferentes. Todo mundo viaja para o futuro, cada um no seu passo.
+Só que, para o tempo dar a volta completa e encontrar com ele mesmo, a torção teria que ser uma coisa brutal. Não é um planeta que faz isso. Não é o Sol.
 
-Isso é viagem para a frente. Com ela a física convive bem. O problema é a marcha a ré.
+A gente precisaria de um dos lugares mais violentos que o universo já produziu.
 
-E foi a marcha a ré que Gödel achou.
+E os físicos têm um candidato. Para achar, a gente tem que voltar para o começo de tudo.
 
-Ele pegou as equações do amigo e procurou uma solução em que o universo inteiro girasse. Toda a matéria, em todo lugar, rodando. Achou. E, dentro daquele universo, percebeu uma coisa que não tinha como agradar ao aniversariante.
+## Bloco 5 — As fissuras do universo
 
-Imagina que você sai de casa numa nave muito veloz e escolhe bem a rota. Cada trecho te leva para o futuro, como sempre. O relógio no seu pulso anda normal. Você nunca corre mais que a luz, nunca faz nada proibido. Aí, depois de uma viagem enorme, você chega a um lugar conhecido. É a sua casa. E a data é a do dia em que você saiu. Você olha pela janela e se vê calçando o sapato.
+[Som: ronco grave e contínuo, que vai abrindo; depois estalos de gelo]
 
-[Pausa]
+O universo acabou de nascer.
 
-Um caminho assim tem nome. Os físicos chamam de curva fechada do tipo tempo. É aquele primeiro palavrão do título, lembra? Curva fechada, porque ela volta ao ponto de partida. Do tipo tempo, porque é um caminho que uma pessoa ou uma pedra poderiam percorrer, sempre abaixo da velocidade da luz. Eu vou chamar de volta ao passado, que é mais humano.
+Não tem estrela. Não tem planeta. Não tem nem átomo ainda. Tem um calor que não cabe na cabeça de ninguém, e tudo está crescendo e esfriando muito depressa.
 
-Einstein leu o trabalho e respondeu com respeito, num livro publicado em homenagem a ele naquele mesmo ano. Disse que essa questão já o incomodava desde a época em que construía a teoria. E deixou no ar se soluções daquele tipo não deveriam ser descartadas por motivos físicos.
+E, quando uma coisa esfria depressa, às vezes ela racha.
 
-Esse "por motivos físicos" é uma fresta que ficou aberta. Porque a conta de Gödel estava certa. O que dava para dizer é que o nosso universo não é aquele. O nosso se expande, o dele não. E ninguém encontrou sinal de que o cosmos inteiro esteja girando.
+Você já fez isso na sua cozinha. Pega uma forminha de gelo, enche de água, põe no congelador. No outro dia, você tira um cubo e olha contra a luz. Ele não é liso por dentro. Tem uns riscos brancos, umas trincas.
 
-Só que a gaveta não fechou mais. A partir dali, todo mundo sabia que a teoria do Einstein, sozinha, não proíbe a volta ao passado. Se existe uma proibição, ela tem que vir de outro lugar.
+Por quê? Porque a água não congelou toda junta. Começou a congelar num canto, começou em outro, e, quando os pedaços se encontraram, não encaixaram direito. Ficou a marca.
 
-E sobrou uma dúvida incômoda. Precisa mesmo girar o universo inteiro? Ou bastaria girar uma coisa só, com força suficiente?
-
-## Bloco 4 — O garfo no espaguete e o cilindro de Tipler
-
-Para responder, eu vou te levar até a cozinha. A comparação é da jornalista Michelle Starr, do site ScienceAlert.
-
-Pensa num prato fundo de espaguete, com bastante molho. Você enfia o garfo no meio e começa a girar. O que acontece? Os fios perto do garfo vão junto, se enrolam. Os que estão um pouco mais longe são puxados também, com menos vontade. Lá na beira do prato, o macarrão quase não se mexe.
-
-Agora troca o garfo por uma coisa muito pesada, girando. E troca o macarrão pelo próprio espaço-tempo.
-
-É isso que a relatividade geral diz que acontece. Um corpo que gira puxa consigo o espaço e o tempo à sua volta. Quem estiver por perto é levado junto, mesmo sem encostar em nada. O nome técnico é arrasto de referenciais.
-
-E tem uma diferença em relação ao prato. No macarrão, o que gira são os fios. Aqui, o que se torce também é o tempo. O tempo entra no molho.
-
-A Terra gira. Ela é um garfo bem fraquinho, mas é um garfo. E isso já foi medido. A NASA pôs em órbita uma sonda chamada Gravity Probe B, com giroscópios lá dentro. Giroscópio é um pião muito bem feito. Se nada o perturba, ele aponta sempre para o mesmo lado. A ideia era apontar os piões para uma direção no céu e esperar. Se a Terra estivesse mesmo arrastando o espaço em volta, eles sairiam do rumo, bem devagar.
-
-O resultado foi divulgado em 2011. Os piões saíram do rumo. O arrasto deu cerca de 37 milésimos de segundo de arco por ano. Segundo de arco, aqui, é medida de ângulo. Um grau tem três mil e seiscentos deles. A previsão era 39,2, e a diferença cabe na margem de erro da medida.
-
-Então o arrasto existe. No caso da Terra, é quase nada. E a pergunta natural é o que acontece quando o garfo é monstruoso.
-
-[Som: um zumbido grave e contínuo, muito baixo, que cresce um pouco e se mantém sob a próxima fala]
-
-Imagina um cilindro. Uma coluna perfeita, comprida, sem começo e sem fim. Ela atravessa o céu de um lado a outro e continua. É feita de uma matéria tão apertada que nada na Terra serve de comparação. E gira em torno do próprio eixo numa velocidade absurda.
-
-Esse é o cilindro de Tipler. Frank Tipler, físico americano, publicou a ideia em 1974. Ele não partiu do zero. Outros já tinham estudado matéria girante nas equações do Einstein, o húngaro Cornelius Lanczos em 1924, o holandês Willem van Stockum em 1937. Tipler olhou para esse tipo de solução e viu nela uma máquina do tempo.
-
-Deixa eu tentar te mostrar o porquê sem nenhuma equação.
-
-Você está parado, agora, ouvindo a minha voz. O seu futuro é tudo aquilo que você ainda consegue alcançar. Imagina esse futuro como o facho de uma lanterna que você carrega, sempre apontada para a frente, para o amanhã. Você pode ir um pouco para a esquerda, um pouco para a direita, dentro do facho. O que você não consegue é sair dele. Para sair, teria que correr mais que a luz.
-
-Os físicos chamam esse facho de cone de luz.
-
-Onde não há nada girando, a lanterna aponta reto para o amanhã. Em volta de uma coisa pesada que gira, o arrasto entorta a lanterna. Ela se inclina de lado. Com um garfo fraco como a Terra, ela mal se mexe. Com o cilindro, ela pode inclinar tanto que o facho deita.
-
-[O zumbido some]
-
-E aí acontece o truque. Com a lanterna deitada, um caminho que dá a volta no cilindro passa a caber dentro do facho. Você anda em círculo, em volta daquela coluna, e cada passo seu é um passo permitido. Você nunca passa da velocidade da luz. Para você, está sempre indo para o seu futuro. Mas, quando fecha o círculo, pode chegar antes da hora em que saiu.
-
-E o viajante não rejuvenesce. Ele envelhece um pouquinho, como todo mundo que faz uma viagem. O que mudou foi a data do lado de fora.
+Em 1976, um físico chamado Tom Kibble pensou que o universo inteiro pode ter passado por algo parecido. Ele também estava esfriando. Também foi mudando de estado, um pedaço de cada vez. E, onde os pedaços não encaixaram, pode ter ficado uma marca. Uma fissura no próprio espaço-tempo.
 
 [Pausa]
 
-Bom, se é assim, onde está o problema? O problema está no cilindro.
+Presta atenção no tamanho disso. A gente não está falando de uma rachadura numa pedra, ou no chão. É uma rachadura naquilo em que a pedra e o chão existem.
 
-Para começar, ele é infinito. A conta de Tipler funciona com uma coluna sem fim, e não existe nada sem fim que a gente possa construir ou visitar. Um cilindro com começo e fim, tão denso assim, poderia desabar sob o próprio peso e virar um buraco negro giratório. A reportagem do ScienceAlert faz essa ressalva, e ela é justa.
+Essas fissuras têm um nome bonito. Cordas cósmicas.
 
-O outro ponto é mais sutil. O cilindro de Tipler está pronto desde sempre. Ele gira hoje como girava ontem e como vai girar amanhã. Ninguém ligou, ninguém desliga. É uma máquina sem história.
+E elas seriam muito esquisitas. Imagina um fio mais fino que um próton. O próton é um pedacinho do miolo do átomo, então esse fio seria menor do que qualquer coisa que você já tentou imaginar. Só que ele pode ser comprido o bastante para atravessar o universo de ponta a ponta. Fininho que ninguém vê, comprido que não acaba.
 
-E no universo as coisas têm história. Estrela nasce e morre. Pião perde força e tomba.
+E, dentro desse fiozinho, tem uma quantidade absurda de energia espremida. Um pedacinho dele pesaria como uma montanha, ou muito mais.
 
-Foi nesse ponto que Mendoza Hernández mexeu. O cilindro dele começa girando e vai perdendo o giro. Preciso ser franco com você sobre isso. Quem pôs esse freio foi ele, à mão, na equação. O artigo não diz que força da natureza faria o cilindro frear. É uma hipótese de partida.
+Agora, eu preciso te contar uma coisa. Ninguém nunca encontrou uma corda cósmica. Já procuraram, e continuam procurando. Elas fazem sentido no papel, e pode ser que existam. Também pode ser que não.
 
-Antes de ver o que o freio faz, a gente precisa achar um lugar. Se eu te perguntasse onde fica a zona das voltas ao passado, para onde você apontaria?
+Mas, se existem, são um lugar extremo de verdade. Bem o tipo de lugar que a gente estava procurando.
 
-[Som: um único tique de relógio, e silêncio]
+E aí entra o estudo novo.
 
-## Bloco 5 — A fronteira e a volta ao contrário
+Ele é de um físico de Guadalajara, no México, chamado Jaime Mendoza Hernández. Outros físicos já tinham pensado em usar corda cósmica para voltar no tempo. Ele resolveu olhar para outro momento. Ele quis saber o que acontece enquanto a corda está nascendo.
 
-[Som: vento baixo, quase nada]
+Imagina a cena. O universo bebê, aquela confusão toda. Uma região comprida, cheia de energia, começa a desabar para dentro dela mesma. Ela vai afinando, vai virando fio. E, enquanto desaba, ela gira.
 
-Então chega mais perto desse cilindro comigo. Ele está girando, e o espaço em volta é puxado junto, como os fios em volta do garfo.
+Ela gira muito.
 
-Agora eu quero que você ande. Devagar, para longe dele.
+E, nas contas dele, enquanto está girando, essa fissura é uma máquina do tempo.
 
-A intuição diz que o perigo mora perto. Uma coisa densíssima, girando depressa, e você pensa que o lugar estranho deve ser ali, colado na superfície. Eu também pensaria assim. E a culpa é um pouco minha, porque no prato de espaguete a beirada era o lugar calmo.
+## Bloco 6 — O garfo no espaguete
 
-Só que nesse modelo é o contrário. Perto do eixo, o tempo se comporta. Você dá uma volta, chega ao ponto de partida e o relógio de lá avançou, como manda o figurino.
+Como é que uma coisa que gira faz o tempo voltar?
 
-O lugar estranho fica longe.
+Vamos almoçar, que eu te explico.
 
-Existe uma distância, a partir do eixo, em que a coisa vira. Imagine um círculo riscado no chão, com o cilindro no centro. Do lado de dentro, vida normal. Do lado de fora, uma volta pode terminar antes de ter começado.
+[Som: talher no prato]
 
-Muita gente conta essa história invertida, então eu repito. A zona das voltas ao passado fica do lado de fora do círculo.
+Você está com um prato de espaguete na frente. Enfia o garfo bem no meio e começa a girar. O que acontece com o macarrão? Ele vai junto. O garfo puxa, e o prato inteiro começa a rodar em volta dele.
 
-No artigo, quem decide onde esse círculo começa é uma letra, o "a". Ela diz o quanto o giro do cilindro torce o espaço em volta. Giro que torce mais, círculo mais perto do eixo. Giro que torce menos, círculo mais longe.
+Quem usou essa comparação foi a jornalista Michelle Starr, no site ScienceAlert, e eu achei perfeita.
 
-Quantos quilômetros são? Eu não sei, e o artigo não diz. Ele não dá um número para "a". É uma conta de formas, feita com letras.
+Porque o espaço-tempo é o macarrão. Quando uma coisa muito pesada gira, ela puxa o espaço e o tempo em volta dela, que nem o garfo.
+
+E a Terra faz isso agora, debaixo do seu pé. Ela gira, e o espaço em volta dela vai junto, um tiquinho. É tão pouco que a NASA precisou mandar uma sonda, com uns piões perfeitos lá dentro, só para conseguir medir. Mediu. Está lá. O Einstein estava certo de novo.
+
+Só que a Terra é um garfo muito fraco. Ela mal mexe no molho.
+
+Agora troca a Terra pela nossa fissura. Uma coluna de energia que não acaba mais, espremida, girando feito louca, com o universo ainda pelando de quente em volta.
+
+Esse garfo não puxa só o macarrão. Ele leva o prato, a mesa e a toalha.
+
+O puxão ali seria tão forte que entortaria o tempo. O futuro, que normalmente fica lá na frente, começaria a tombar para o lado. Tomba mais um pouco, faz a curva, e vai dar no passado.
 
 [Pausa curta]
 
-E por que longe? Aqui o prato de espaguete para de servir. Esse cilindro não tem fim, e no modelo a torção não morre com a distância. Então troca o prato por um carrossel. Quem está perto do eixo anda pouquinho a cada volta. Quem está na borda percorre um círculo enorme no mesmo tempo.
+Essa conta, aliás, tem história. Em 1974, um físico chamado Frank Tipler já tinha imaginado um cilindro gigantesco girando no espaço, e viu que dava para voltar no tempo em volta dele. Durante cinquenta anos, isso ficou como uma curiosidade, porque quem é que vai construir um cilindro daqueles?
 
-A comparação é imperfeita, mas ajuda. No modelo, o efeito da torção se acumula ao longo do caminho, e o caminho cresce com a distância. A partir de certo ponto, esse acúmulo vence.
+O estudo novo responde que talvez ninguém precise. A fissura seria o cilindro. O universo teria construído sozinho, sem querer, quando era um bebê.
 
-[Som: passos lentos em chão de pedra]
+Uma máquina do tempo natural. Do mesmo jeito que existe ponte natural, de pedra, que ninguém fez.
 
-Agora vem o detalhe do sentido.
+## Bloco 7 — A viagem
 
-Vamos dar uma volta juntos, os dois do lado de fora do círculo. Primeiro a favor do giro, na mesma direção do cilindro. Você completa a volta e chega depois de ter saído. Nada de mais.
+Então vamos nela.
 
-Então a gente se vira e vai contra o giro.
+[Som: porta de nave se fechando; um zumbido baixo]
 
-É essa a volta que funciona. No modelo, só quem vai no sentido contrário ao do cilindro consegue chegar antes de ter partido.
+Fecha os olhos, se você não estiver dirigindo.
 
-E a passeio não dá. A conta do artigo é para alguém quase tão rápido quanto a luz. Quando eu falo em caminhar, é só para a gente enxergar o caminho.
+Você está numa nave. Lá na frente tem um risco de luz, comprido, que vem de cima e some lá embaixo. É a fissura. Ela está girando tão rápido que parece parada.
 
-Dá para fazer a conta do começo, quando o cilindro ainda gira com força total. Exatamente em cima da fronteira, mesmo no limite da velocidade da luz, a volta não muda nada. Você sai e chega na mesma hora, pelo relógio de fora.
+Você não vai chegar perto. O tempo só dá a volta a partir de uma certa distância, então você fica de longe. E aqui tem um segredo. Se você for no mesmo sentido do giro, não acontece nada. Você tem que ir contra. Na contramão, quase na velocidade da luz.
 
-Um passo além, e a volta passa a render uma mudança negativa. Você chega um pouco antes. Mais longe, chega bem antes. E a mudança cresce depressa com a distância.
+Você vira a nave e acelera.
 
-Uma conta nossa, da redação, só para dar o gosto. Se você estiver ao dobro da distância da fronteira, e for praticamente à velocidade da luz, cada volta recua cerca de doze unidades e meia. É o máximo que dá para ganhar ali. Unidades de quê? Uma unidade é o tempo que a luz levaria para cobrir a distância do eixo até a fronteira, no começo. Como o artigo não diz quanto essa distância mede, ninguém traduz isso em horas ou em anos.
+Olha para o seu pulso. O relógio está normal. Tique, taque. O seu café está esfriando, e não esquentando. O seu cabelo não está encolhendo. Você não está ficando mais jovem. Você só está dando uma volta.
 
-[Pausa]
+O risco de luz passa pela janela. Você vai contornando, vai contornando. E a volta termina. Você está de novo no lugar de onde saiu.
 
-E o que você sentiria?
+Aí você olha pela janela.
 
-No relógio, nada de estranho. Foi o que o autor contou ao ScienceAlert sobre o viajante: "O relógio de pulso dele continuaria andando para a frente, de modo completamente normal, do ponto de vista dele."
+Tem uma nave ali. É igual à sua. Ela está parada, com as luzes acendendo, se preparando para sair. E tem alguém lá dentro, ajeitando o cinto, olhando para o relógio de pulso.
 
-Pensa no que isso quer dizer. O seu coração bate no ritmo de sempre. A barba cresce. O café na garrafa térmica esfria. Você envelhece durante a volta, um minuto por minuto.
-
-Quem vê a esquisitice é quem não fez a volta e ficou só olhando. Para essa pessoa, ele tem outra frase: "Para um observador externo, a uma distância segura, o viajante pareceria chegar antes de ter partido."
-
-[Som: uma porta se abre, devagar]
-
-Traz isso para a sua casa. Alguém bate à porta. Você abre. A pessoa está com o casaco molhado da caminhada. E pela janela, lá atrás, você vê a mesma pessoa vestindo o casaco para sair.
-
-Esse seria o efeito de uma volta do lado de fora do círculo. Se um cilindro assim existisse.
-
-E aí a pergunta aperta. Se a relatividade geral permite escrever uma coisa dessas, o que impede o universo de estar cheio de gente chegando antes de sair?
-
-## Bloco 6 — O freio e a descarga cósmica
-
-[Som: um pião girando sobre madeira]
-
-Você já ficou olhando um pião até o fim?
-
-No começo ele parece parado, de tão rápido. Fica em pé, firme, zumbindo baixinho. Depois o zumbido muda. Ele começa a balançar. E uma hora deita.
-
-É isso que Mendoza Hernández faz com o cilindro. Ele manda o giro morrer.
-
-Na matemática, é um gesto pequeno. Ele multiplica o giro por um fator que diminui com o tempo. É o mesmo tipo de queda de uma xícara de café esfriando na mesa. Cai depressa no início, depois cada vez mais devagar, e nunca chega a zero exato. Só fica tão perto de zero que não faz mais diferença.
-
-A freada pode ser brusca ou longa. O artigo não dá esse número, deixa em aberto.
-
-É o freio posto à mão, aquele que eu te contei. Agora a gente solta a conta e olha.
-
-[Pausa]
-
-O que acontece, então, quando o cilindro freia?
-
-Lembra do círculo riscado no chão? Ele começa a crescer.
-
-E ele não se afasta em passo constante. Ele cresce de forma exponencial. Dobra de tamanho, e depois de um certo intervalo dobra de novo, e depois do mesmo intervalo dobra outra vez. Depois de dez dobras, está mais de mil vezes mais longe do que no começo.
-
-[Som: água girando num ralo, bem ao fundo]
-
-Agora se coloca lá. Você montou acampamento do lado de fora do círculo, na zona das voltas. Escolheu um lugar, fincou a barraca. Ali, uma volta contra o giro, quase à velocidade da luz, traz você de volta mais cedo.
-
-Você não sai do lugar. Mas a linha está vindo na sua direção.
-
-Uma hora ela passa por baixo da barraca. Você não ouve nada, não há parede nem clarão no modelo. Só que agora você está do lado de dentro. A mesma volta, no mesmo caminho, termina depois de ter começado.
-
-A máquina do tempo foi embora, e você ficou.
-
-E isso vale para qualquer barraca, em qualquer lugar. Escolha a distância que quiser. Pode ser enorme. Se você esperar o bastante, a fronteira chega e passa.
-
-Mendoza Hernández tem uma imagem para isso. Ele disse ao ScienceAlert: "Dá para pensar nisso como um mecanismo cósmico de descarga."
-
-Descarga, isso mesmo, a do banheiro. Com uma diferença, porque aqui nada desce pelo meio. O que incomoda é empurrado para longe, em todas as direções em volta do eixo. A zona das voltas foge para o infinito e, com o tempo, qualquer região finita do espaço fica limpa.
+É você.
 
 [Pausa longa]
 
-Agora volta comigo ao palpite do Hawking, a proteção cronológica.
+Você chegou antes de ter saído.
 
-Para ele, quando uma máquina do tempo estivesse prestes a nascer, alguma coisa a destruiria. O principal suspeito vinha da física quântica, a física das coisas muito pequenas. Ela diz que nem o vazio fica quieto, ele treme um pouquinho. Na hora de a máquina abrir, esse tremor se somaria a si mesmo, como a microfonia de um microfone perto da caixa de som, até estragar tudo.
+O autor do estudo falou exatamente disso para o ScienceAlert. Abre aspas. “Para um observador externo, a uma distância segura, o viajante pareceria chegar antes de ter partido.” Fecha aspas.
 
-Com Hawking, a festa nem começa. Com o físico de Guadalajara, ela começa e a casa se esvazia sozinha.
+E, sobre o seu relógio, ele disse que ele “continuaria andando para a frente, de modo completamente normal”.
 
-Na entrevista ao ScienceAlert, ele disse assim. Vou ler devagar.
+É a porta da sua casa de novo. É você, de chave na mão. O nó voltou.
 
-"Isso sugere uma mudança sutil na forma de pensar a proteção cronológica: em vez de a natureza proibir estritamente o surgimento de curvas fechadas do tipo tempo, as violações de causalidade poderiam ser uma fase breve, que apaga a si mesma, no universo primitivo."
+E agora? Você bate no vidro? Você avisa?
 
-Violação de causalidade é quando o efeito vem antes da causa. A xícara aparece quebrada no chão, e só depois cai da mesa. E universo primitivo é o universo bem jovem, logo depois do Big Bang.
+Bom, antes de você decidir, o painel apita. Alguma coisa está acontecendo com a fissura.
 
-Repara no "poderiam". Ele está falando de uma possibilidade. E o "breve" é proposta dele, porque o artigo não calcula quanto tempo isso duraria.
+Ela está ficando mais devagar.
 
-E o autor afirma que, no caso dele, a limpeza acontece sem chamar a física quântica. Bastaria a relatividade geral, com o freio que ele colocou.
+## Bloco 8 — O universo puxa a descarga
 
-Na mesma entrevista, ele resume: "A natureza, na prática, limpa o paradoxo antes que ele possa desestabilizar o Universo."
+[Som: um ventilador que foi desligado, perdendo força até parar]
 
-É uma frase bonita. E tem ali um "na prática", que deixa a promessa mais cautelosa. É a leitura do autor sobre as próprias equações.
+Sabe quando você desliga o ventilador da tomada? Ele não para na hora. Ainda roda, vai ficando preguiçoso, dá para contar as pás, e para.
 
-## Bloco 7 — O preço e o fio que sobra
+Com a fissura, no modelo desse físico, é assim. Ela nasce girando, e o giro vai acabando.
 
-[Som: moeda rolando e parando sobre uma mesa]
+E lembra que era o giro que fazia tudo. Era ele que puxava o macarrão. Se o garfo vai parando, o macarrão vai assentando.
 
-Toda máquina tem uma conta de luz. A dessa é esquisita.
+O lugar em que dava para voltar no tempo começa a se afastar da fissura. Primeiro um pouco. Depois mais. Depois muito mais, cada vez mais rápido. Ele passa pela sua nave, vai embora e não para mais de ir. Some no infinito.
 
-Quando o autor calcula o que precisa existir na zona das voltas para o espaço se curvar daquele jeito, ele encontra energia negativa.
+Você pode acelerar o quanto quiser. Aquela estrada fechou. Você dá a volta, e agora chega depois de ter saído, como todo mundo.
 
-Pega um metro cúbico de qualquer coisa que você conhece. Ar, água, pedra, luz do Sol. Se você somar a energia que tem ali, dá um número maior que zero. Tire tudo, faça vácuo, e o número cai para perto de zero.
+O autor usou uma comparação bem caseira para isso. Ele falou que dá para pensar “como um mecanismo cósmico de descarga”. É isso mesmo que você entendeu. O universo puxa a descarga, e a viagem no tempo vai embora pelo cano.
 
-Aqui a conta pede menos do que isso. Pede uma região que deva energia, como uma conta no vermelho.
+[Pausa curta]
 
-Os físicos têm uma regra para matéria bem-comportada. Ela diz que nenhum observador deveria medir densidade de energia abaixo de zero. Chama-se condição de energia fraca. A zona das voltas quebra essa regra.
+E o que sobra?
 
-Para sustentar uma coisa assim, seria preciso matéria exótica. É o nome educado para uma matéria que ninguém sabe juntar nem fabricar na quantidade necessária.
+Sobra o fio. Quieto, parado, fininho. A corda cósmica pronta. Em volta dela, o tempo anda direito. Ontem é ontem, amanhã é amanhã.
 
-No modelo, a descarga também cuida disso. Conforme a fronteira foge, ela empurra a energia negativa junto, para fora de qualquer região que você escolha olhar.
+Então presta atenção, que essa é a virada da história. A corda cósmica pronta não é a máquina do tempo. Ela é o que sobrou da máquina. É a cicatriz. Se um dia alguém encontrar uma, pode estar olhando para um lugar onde, há muito, muito tempo, teria dado para voltar ao passado.
+
+E, com isso, o universo escapa do nó. Aquele nó da porta, do recado, do café. Ele deixa a máquina nascer e depois limpa tudo. Nas palavras do autor, “a natureza, na prática, limpa o paradoxo antes que ele possa desestabilizar o Universo”.
+
+O Hawking achava que a natureza era um segurança na porta da festa. Máquina do tempo não entra.
+
+Nessa ideia nova, ela é mais o pessoal da limpeza. A festa até acontece. Só que, quando você chega, já está tudo arrumado, e ninguém te conta que teve festa.
+
+## Bloco 9 — Tá, Sérgio, mas isso é verdade?
+
+Agora vamos conversar sério um pouquinho.
+
+Eu te contei uma história bonita, e eu gosto dela. Mas eu preciso te dizer o que ela é.
+
+É uma conta. São sete páginas de matemática, feitas por um físico sozinho. O trabalho está na internet, aberto para quem quiser ler, e ainda não passou pela revisão de outros cientistas. Pode ser que alguém leia, ache um erro, e a história acabe. Nas reportagens que eu li, nenhum cientista de fora deu opinião. Então eu não tenho uma segunda opinião para te trazer.
+
+Ninguém achou máquina do tempo. Ninguém achou corda cósmica.
+
+E a conta tem uns pontos fracos. Eu separei três.
+
+O primeiro é que a fissura, na matemática, tem comprimento infinito. Infinito não existe na prateleira. Se ela tivesse começo e fim, talvez virasse um buraco negro em vez de virar um fio.
+
+O segundo é que ela precisaria de uma coisa chamada energia negativa. É como se você tivesse uma caixa vazia, e conseguisse tirar mais alguma coisa de dentro dela. A gente nunca viu isso na quantidade que essa máquina pede.
+
+E o terceiro é o freio. Lembra do ventilador? Alguém tirou da tomada. Na conta, quem tirou foi o autor. Ele escreveu que o giro diminui, e foi ver o que acontecia. O que faria uma fissura de verdade perder o giro, o estudo não explica.
+
+Então, se aparecer aí no seu grupo da família que descobriram máquinas do tempo espalhadas pelo universo, você já pode responder. Não descobriram. Alguém fez uma conta e perguntou “e se?”.
+
+E eu acho que essa pergunta vale. Buraco negro também começou assim, como uma conta esquisita que muita gente achava que não existia. Hoje a gente tem foto. Com a máquina do tempo pode não acontecer nada disso. A maioria das contas esquisitas não dá em nada. Mas é fazendo a pergunta que se descobre.
+
+## Bloco 10 — Procurando a cicatriz
+
+[Som: um murmúrio grave, bem baixo, como o mar de longe]
+
+E daria para descobrir?
+
+Talvez. Escutando.
+
+Quando uma coisa muito pesada se mexe, o espaço-tempo treme, e esse tremor sai viajando pelo universo. São as ondas gravitacionais. É como jogar uma pedra num lago. A pedra já afundou, e a ondinha continua indo.
+
+O autor acha que essas fissuras, quando frearam, podem ter jogado as pedrinhas delas. E que a ondinha ainda pode estar por aí. Como ela seria, ele ainda não calculou.
+
+O que a gente sabe é que existe um tremor de fundo. Em 2023, um projeto chamado NANOGrav apresentou sinais dele. É um murmúrio que vem de todo lado. A explicação mais aceita é que são buracos negros gigantes, girando aos pares. Não precisa de máquina do tempo para explicar.
+
+Na próxima década, a agência espacial europeia quer lançar uma missão chamada LISA. São três naves voando em formação, feitas para escutar esse tipo de tremor lá do espaço. Vai ser um ouvido muito melhor do que o que a gente tem hoje.
+
+Pode ser que ela não escute fissura nenhuma. Mas, se existe uma cicatriz, é um dos jeitos de procurar.
+
+[O murmúrio some. Volta o burburinho de copos, muito baixo, e depois o silêncio]
+
+Eu queria terminar voltando para aquela sala. A sala do Hawking. Os balões, as taças cheias, a porta fechada.
+
+Pode ser que ninguém tenha entrado porque não dá mesmo. O passado passou, e pronto.
+
+Mas pode ter outra explicação. Pode ser que a estrada tenha existido, num universo recém-nascido, sem estrela, sem planeta, sem ninguém para usar. E que ela tenha fechado bilhões de anos antes de alguém pensar em fazer uma festa.
+
+Aí não adiantava mandar convite. A gente já nasceu tarde.
 
 [Pausa]
 
-E o que fica no centro, depois que tudo isso foi embora?
+E aquele almoço de domingo na casa da sua avó? Continua lá, no lugar dele. A gente só não sabe o caminho.
 
-Fica um fio.
+Para o outro lado, o caminho a gente conhece. É ligar para quem ainda está aqui e marcar o próximo.
 
-O cilindro praticamente parou e, no modelo, também encolheu na direção do eixo. O espaço em volta quase não é mais arrastado. As voltas ao passado foram empurradas para longe. No lugar da máquina sobra uma linha reta, parada, com largura quase zero.
+Eu sou o Sérgio Sacani, este foi o podcast do Space Today. Se você gostou, manda para alguém que escolheria o passado. A reportagem completa está na nossa newsletter.
 
-Para cordas cósmicas em geral, o autor fala em algo da ordem do comprimento de Planck, a menor escala que a física atual consegue discutir com algum sentido. O ScienceAlert diz que elas podem ser mais finas que um próton.
+A gente se encontra no futuro. Falta só o tempo de chegar lá.
 
-É esse o nome que o autor dá ao fio. Na frase dele, a máquina do tempo dinâmica se transformou formalmente numa corda cósmica estática, em repouso.
-
-[Som: gelo estalando num lago]
-
-Para entender o que é uma corda cósmica, eu preciso levar você a um lago congelando.
-
-A água esfria. O gelo não começa num ponto só. Ele começa aqui, e ali, e lá na outra margem. Cada pedaço cresce por conta própria, com os cristais apontados para um lado qualquer. Uma hora os pedaços se encontram, e não combinam.
-
-Onde eles se encontram, fica uma linha. Uma emenda, uma cicatriz no gelo.
-
-Em 1976, o físico Tom Kibble propôs que o universo jovem podia ter passado por algo parecido. O cosmo nasceu quentíssimo e foi esfriando. Em certos momentos desse esfriamento, os campos que preenchem o espaço, invisíveis como o de um ímã, teriam mudado de estado, como a água que vira gelo.
-
-Regiões distantes não tinham como combinar entre si para que lado mudar. Nem a luz havia tido tempo de levar o recado. Nas emendas, poderiam ter sobrado defeitos. Alguns em forma de linha, finíssimos e muito compridos.
-
-São as cordas cósmicas. Pronto, é o segundo palavrão do título, e a promessa está paga. Só deixa eu desfazer uma confusão comum. Elas têm nome parecido com o das cordas da teoria das cordas, mas a ideia de Kibble nasceu em outro lugar, no estudo dessas mudanças de fase.
-
-Cordas cósmicas já tinham aparecido em histórias de viagem no tempo. Em 1991, o astrofísico Richard Gott mostrou no papel que duas delas, passando uma pela outra em altíssima velocidade, também abririam um caminho para o passado.
-
-[Pausa]
-
-Tem uma escolha escondida nesse final. Dependendo dos números que você põe no começo, o fio que sobra pode ter massa positiva, como a de qualquer objeto, ou massa negativa, que é outra vez matéria exótica. As equações aceitam os dois finais. O artigo não diz qual deles a natureza escolheria.
-
-E tem um fato que a gente não pode deixar passar. Ninguém jamais detectou uma corda cósmica. Astrônomos procuram há décadas. Kibble deu uma boa razão para elas existirem, e o céu, até agora, não confirmou.
-
-## Bloco 8 — O que falta
-
-[Som: uma cadeira sendo puxada para perto]
-
-Puxa a cadeira. Agora a gente confere o que sustenta essa história.
-
-Uma parte você já sabe. É um autor só, sem revisão por pares até aqui, sem observação do céu e sem uma segunda opinião nas reportagens que eu li. O cilindro é infinito, e um de verdade, com começo e fim, poderia virar um buraco negro giratório em vez de deixar uma corda cósmica.
-
-Falta falar mais do freio, que é o ponto que mais me interessa. A história inteira depende dele. A fronteira só foge porque o giro diminui, e o giro só diminui porque o autor escreveu assim.
-
-O que faria isso no universo jovem? O artigo diz que o sistema irradia o giro para fora, mas não mostra que mecanismo faria isso. Na entrevista, o autor imagina regiões alongadas e densas que teriam desabado girando, logo depois da inflação cósmica, aquele esticão violento do universo recém-nascido. É uma proposta. O artigo não demonstra que cilindros desse tipo tenham se formado. É uma lacuna que alguém vai ter de preencher, ele ou outra pessoa, com um mecanismo físico de verdade.
-
-[Pausa]
-
-Por isso, se você cruzar por aí com uma manchete dizendo que há restos de máquinas do tempo espalhados pelo universo, respire. O artigo não achou nada disso. O que ele diz é que, se um objeto assim tivesse existido, e se tivesse freado desse jeito, o fim da história seria um fio.
-
-[Som: pulsos graves e espaçados, como um metrônomo distante]
-
-Dá para testar?
-
-Talvez, um dia, de lado. Na entrevista, o autor aponta para as ondas gravitacionais, aquelas ondulações do próprio espaço que Einstein previu.
-
-Imagina uma praia à noite. Você não enxerga onda nenhuma. Só ouve o barulho do mar, a soma de todas elas, vindas de todo lado. O universo também teria um murmúrio desses, feito de ondas gravitacionais misturadas. O nome é fundo estocástico.
-
-Para ouvir uma coisa tão grave, os astrônomos usam pulsares. São restos de estrelas mortas que giram com uma regularidade de relógio e mandam um pulso de rádio a cada volta. Se uma onda gravitacional passa entre nós e eles, o tique-taque atrasa ou adianta um nadinha.
-
-Em junho de 2023, a colaboração NANOGrav, que vigia dezenas desses relógios há muitos anos, anunciou ter encontrado evidência desse murmúrio.
-
-De onde ele vem? A explicação favorita são pares de buracos negros gigantes, um rodando em volta do outro no centro de galáxias. Mas o som do mar é uma mistura, e há quem procure ali dentro sinais do universo primitivo.
-
-A esperança do autor é que um processo como o dele tenha deixado uma marca nesse fundo. No futuro, a busca ganha outro ouvido, a LISA, um observatório da Agência Espacial Europeia que vai para o espaço, com lançamento previsto para meados da década de 2030.
-
-E mesmo aqui eu preciso segurar a sua mão. O artigo não calcula que marca seria essa. Não há uma curva, um tom, um "procure por isto". Sem essa previsão, ninguém sabe o que ouvir. É o próximo passo que eu gostaria de ver.
-
-[Pausa longa]
-
-Aí você pode me perguntar por que gastar uma noite com uma ideia que ainda tem tanto buraco.
-
-A minha resposta é que perguntas assim testam as nossas ferramentas. Gödel, quando deu a Einstein aquele universo giratório, não estava vendendo passagem para ontem. Ele estava mostrando que a teoria do amigo permitia uma coisa que ninguém tinha pedido.
-
-De lá para cá, muita gente tentou fechar essa porta. Se ela tem tranca, ninguém provou.
-
-[Som: burburinho distante de festa que vai sumindo, até restar o tique-taque de um relógio]
-
-Vamos voltar para aquela sala.
-
-Cambridge. Os balões, as taças cheias. Hawking olha para a porta, e a porta não abre.
-
-Para ele, a brincadeira era essa. Ninguém veio, então não dá para vir.
-
-Mas agora você conhece outra maneira de contar a mesma tarde. No modelo do físico de Guadalajara, se é que houve um caminho para trás, ele teria existido no começo de tudo, antes de haver Cambridge, antes de haver convite, antes de haver alguém para convidar. Se essa fase foi breve, como ele imagina, a fronteira já teria ido embora muito antes de a primeira pessoa aprender a esperar por uma visita.
-
-Isso vale para aquele cilindro. Sobre outras máquinas do tempo, a conta não diz nada.
-
-As duas histórias terminam na mesma sala vazia. Uma cadeira vaga não diz qual delas é a certa.
-
-[Som: o relógio continua por alguns segundos]
-
-Eu sou o Sérgio Sacani, e este foi o podcast do Space Today. Se esta conversa fez companhia a você, mande para alguém que também gosta de ficar pensando nessas coisas antes de dormir.
-
-E, se hoje alguém bater à sua porta de casaco molhado, dizendo que ainda nem saiu de casa, me escreve. Eu vou querer saber de que lado do círculo essa pessoa veio.
-
-[Som: três batidas numa porta. Silêncio.]
+[Som: o relógio do começo volta, tique-taque, e para]
