@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "HUBBLE",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "FREGGS",
+    "GLÓBULOS GASOSOS EM EVAPORAÇÃO",
+    "NEBULOSA ESCURA",
+    "NEBULOSA DE ABSORÇÃO",
+    "SACO DE CARVÃO DO NORTE",
+    "CONSTELAÇÃO DO CISNE",
+    "CYGNUS",
+    "CYGNUS OB2",
+    "FORMAÇÃO DE ESTRELAS",
+    "PROTOESTRELA",
+    "NUVEM MOLECULAR",
+    "HIDROGÊNIO IONIZADO",
+    "RADIAÇÃO ULTRAVIOLETA",
+    "VENTO ESTELAR",
+    "FOTOEVAPORAÇÃO",
+    "ESTRELA TIPO O",
+    "SUPERGIGANTE B",
+    "GRANDE FENDA",
+    "VIA LÁCTEA",
+    "PILARES DA CRIAÇÃO",
+    "NEBULOSA DA ÁGUIA",
+    "PROPLYD",
+    "RAGHVENDRA SAHAI",
+    "NASA",
+    "ESA",
+    "JAMES WEBB",
+    "IMAGEM DO MÊS",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🥚 Existem “ovos” flutuando no espaço, e pode haver estrelas crescendo dentro deles!",
+    "manchete": "🚨 HUBBLE MOSTRA DOIS “OVOS” DE GÁS QUE RESISTEM À RADIAÇÃO DE ESTRELAS GIGANTES NO CISNE 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra a última Imagem do Mês de 2026 da ESA/Hubble: dois frEGGs, glóbulos densos de gás e poeira que flutuam soltos na constelação do Cisne, dentro de uma nebulosa escura.",
+      "🔥 A radiação de estrelas de grande massa já dissolveu boa parte da nuvem em volta. Os dois resistem por serem mais densos, mas também evaporam aos poucos, e é isso que acende a borda vermelha.",
+      "🌟 O vídeo explica por que esses casulos podem abrigar estrelas em formação, o que as observações em infravermelho e rádio já indicaram e por que a distância até eles ainda é incerta."
+    ],
+    "hashtags": [
+      "#Hubble",
+      "#frEGGs",
+      "#NebulosaEscura",
+      "#Cisne",
+      "#FormaçãoDeEstrelas",
+      "#ESA",
+      "#NASA",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Nebulosa escura: Hubble mostra 'ovos' de gás que resistem à radiação",
+    "alternativos": [
+      "Hubble fotografa frEGGs, casulos de gás que podem abrigar novas estrelas",
+      "Constelação do Cisne: dois glóbulos de gás resistem a estrelas gigantes"
+    ],
+    "linha_fina": "Chamados de frEGGs, os dois glóbulos da constelação do Cisne são restos densos de uma nuvem quase dissolvida e podem abrigar estrelas em formação.",
+    "meta_descricao": "Nebulosa escura no Cisne tem dois frEGGs, glóbulos de gás que resistem à radiação e podem abrigar estrelas. Veja o que o Hubble mostrou.",
+    "slug": "nebulosa-escura-hubble-freggs-cisne",
+    "palavra_chave": "nebulosa escura",
+    "secundarias": [
+      "telescópio espacial Hubble",
+      "frEGGs",
+      "constelação do Cisne",
+      "formação de estrelas"
+    ],
+    "contagem_palavras": 801,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, dois glóbulos escuros de gás e poeira em forma de girino, com a borda da cabeça acesa em vermelho e a cauda esfiapada, flutuam diante de um campo de estrelas com véus tênues de gás, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a Via Láctea sobre uma paisagem rural escura, com uma longa faixa irregular de nuvens de poeira que divide ao meio o brilho das estrelas, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 6"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, corte de um glóbulo denso de gás e poeira que revela no interior uma protoestrela alaranjada cercada por um disco, enquanto a luz azulada de estrelas distantes desgasta a borda avermelhada, sem texto.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

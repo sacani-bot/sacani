@@ -1,0 +1,127 @@
+{
+ "cartola": "NEBULOSAS · HUBBLE",
+ "titulo": "Hubble mostra dois glóbulos de gás que resistem à radiação de estrelas massivas no Cisne",
+ "linha_fina": "Chamados de frEGGs, eles são restos densos de uma nuvem quase dissolvida e podem abrigar estrelas em formação",
+ "chamada_redes": "🥚 Ovos no espaço? O Hubble fotografou dois frEGGs, casulos de gás e poeira na constelação do Cisne.\n✨ A radiação de estrelas gigantes já varreu boa parte da nuvem em volta, mas eles resistem.\n🔭 E lá dentro pode haver estrelas nascendo.\n#Hubble #Astronomia #frEGGs #Nebulosa #Space",
+ "tags_blog": [
+  "HUBBLE",
+  "TELESCÓPIO ESPACIAL HUBBLE",
+  "FREGGS",
+  "GLÓBULOS GASOSOS EM EVAPORAÇÃO",
+  "NEBULOSA ESCURA",
+  "NEBULOSA DE ABSORÇÃO",
+  "SACO DE CARVÃO DO NORTE",
+  "CONSTELAÇÃO DO CISNE",
+  "CYGNUS",
+  "CYGNUS OB2",
+  "FORMAÇÃO DE ESTRELAS",
+  "PROTOESTRELA",
+  "NUVEM MOLECULAR",
+  "HIDROGÊNIO IONIZADO",
+  "RADIAÇÃO ULTRAVIOLETA",
+  "VENTO ESTELAR",
+  "FOTOEVAPORAÇÃO",
+  "ESTRELA TIPO O",
+  "SUPERGIGANTE B",
+  "GRANDE FENDA",
+  "VIA LÁCTEA",
+  "PILARES DA CRIAÇÃO",
+  "NEBULOSA DA ÁGUIA",
+  "PROPLYD",
+  "RAGHVENDRA SAHAI",
+  "NASA",
+  "ESA",
+  "JAMES WEBB",
+  "IMAGEM DO MÊS",
+  "ASTRONOMIA"
+ ],
+ "estimativa_palavras": 5125,
+ "nivel_tecnico": "Intermediário",
+ "fontes": [
+  {
+   "titulo": "The darker side of star formation (ESA/Hubble Picture of the Month, 15/12/2026)",
+   "url": "https://esahubble.org/images/potm2612a/",
+   "papel": "texto institucional que acompanha a imagem; fonte principal da reportagem e origem da foto de abertura"
+  },
+  {
+   "titulo": "Hubble Reveals the Darker Side of Star Formation (NASA, 15/12/2026)",
+   "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+   "papel": "versão da NASA do mesmo texto"
+  },
+  {
+   "titulo": "The Hubble Probes a Dark Nebula and Finds frEGGs (Universe Today, Evan Gough, 17/12/2026)",
+   "url": "https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs",
+   "papel": "ponto de partida da reportagem e contexto sobre os frEGGs"
+  },
+  {
+   "titulo": "Hubble Spots Dark Star-Hatching frEGGs (NASA, 08/11/2021)",
+   "url": "https://science.nasa.gov/missions/hubble/hubble-spots-dark-star-hatching-freggs/",
+   "papel": "divulgação anterior dos mesmos glóbulos e origem de uma imagem"
+  },
+  {
+   "titulo": "Photoevaporating Proplyd-like Objects in Cygnus OB2 (Wright et al., 2012)",
+   "url": "https://arxiv.org/abs/1201.2404",
+   "papel": "catálogo em que os dois glóbulos aparecem como objetos 3 e 4; tamanhos e origem de duas figuras"
+  },
+  {
+   "titulo": "Shocked and Scorched: The Tail of a Tadpole in an Interstellar Pond (Sahai, Morris e Claussen, 2012)",
+   "url": "https://arxiv.org/abs/1201.5067",
+   "papel": "dados do Girino e explicação para os glóbulos soltos"
+  },
+  {
+   "titulo": "Are Large, Cometary-Shaped Proplyds really (free-floating) EGGs? (Sahai, Güsten e Morris, 2012)",
+   "url": "https://arxiv.org/abs/1211.0345",
+   "papel": "dados do Carina-frEGG1, diferença entre frEGG e proplyd e origem de uma figura"
+  },
+  {
+   "titulo": "Radio observations of evaporating objects in the Cygnus OB2 region (Isequilla et al., 2019)",
+   "url": "https://arxiv.org/abs/1904.08317",
+   "papel": "medidas em rádio dos dois glóbulos e fontes de ionização"
+  },
+  {
+   "titulo": "The Eagle's EGGs: fertile or sterile? (McCaughrean e Andersen, 2002)",
+   "url": "https://arxiv.org/abs/astro-ph/0202025",
+   "papel": "procura de estrelas nos 73 glóbulos da Nebulosa da Águia"
+  },
+  {
+   "titulo": "New massive members of Cygnus OB2 (Berlanas et al., 2018)",
+   "url": "https://arxiv.org/abs/1711.06945",
+   "papel": "temperatura e luminosidade das duas estrelas brilhantes"
+  },
+  {
+   "titulo": "Disentangling the spatial substructure of Cygnus OB2 from Gaia DR2 (Berlanas et al., 2019)",
+   "url": "https://arxiv.org/abs/1901.02959",
+   "papel": "distâncias dos grupos da Cygnus OB2"
+  },
+  {
+   "titulo": "Festive and Free-Floating (ESA/Hubble, 19/12/2022)",
+   "url": "https://esahubble.org/images/potw2251a/",
+   "papel": "definição de frEGG e imagem do glóbulo da Westerhout 5"
+  },
+  {
+   "titulo": "A frEGGS-plosion of Star Formation (ESA/Hubble, 12/10/2020)",
+   "url": "https://esahubble.org/images/potw2041a/",
+   "papel": "imagem e descrição do glóbulo de Cassiopeia"
+  },
+  {
+   "titulo": "Hubble Sees a Cosmic Caterpillar (NASA, 29/08/2013)",
+   "url": "https://science.nasa.gov/asset/hubble/hubble-sees-a-cosmic-caterpillar/",
+   "papel": "distância e futuro do Girino e origem de uma imagem"
+  },
+  {
+   "titulo": "2012: Shadow of the Dark Rift (NASA, 21/12/2011)",
+   "url": "https://www.nasa.gov/universe/2012-shadow-of-the-dark-rift/",
+   "papel": "extensão da Grande Fenda e origem de uma imagem"
+  },
+  {
+   "titulo": "A Nearby Stellar Cradle (NASA, PIA16438, 07/11/2012)",
+   "url": "https://science.nasa.gov/photojournal/a-nearby-stellar-cradle/",
+   "papel": "distância da Cygnus OB2 e origem de uma imagem"
+  },
+  {
+   "titulo": "Pillars of Creation (ESA/Hubble, 1995)",
+   "url": "https://esahubble.org/images/opo9544a/",
+   "papel": "origem dos EGGs e crédito da imagem de 1995"
+  }
+ ]
+}
