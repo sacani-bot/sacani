@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig04.png",
+    "legenda": "Concepção artística de um objeto interestelar perto do Sistema Solar interno, com as órbitas de Mercúrio a Marte. O desenho, fora de escala, não representa o meteoro de 2014, cuja origem interestelar é contestada.",
+    "credito": "Crédito: NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA/J. daSilva/M. Zamani (2023) · ilustração, CC BY 4.0, via Universe Today",
+    "alt": "Ilustração do Sol brilhante no centro de quatro órbitas elípticas com os nomes dos planetas em inglês e, no alto à direita, um corpo rochoso alongado e claro com uma cauda tênue, sobre fundo estrelado.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "Projeto do trenó magnético arrastado pelo fundo do Pacífico em 2023, em perspectiva e de lado. Os ímãs recolhem grãos com ferro de qualquer origem.",
+    "credito": "Crédito: Loeb et al. (2024), Chemical Geology 670, 122415 · CC BY 4.0",
+    "alt": "Desenho técnico de um trenó metálico comprido com três painéis pretos cheios de pontos, preso por duas hastes a uma peça menor de reboque; à direita, o mesmo trenó de perfil.",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "imagens/fig03.png",
+    "legenda": "A IS17M-15, uma das duas esferas com excesso de estrôncio-84, ao microscópio eletrônico. A barra branca mede 100 micrômetros, um décimo de milímetro.",
+    "credito": "Crédito: Hyung, Jacobsen e Loeb (2026), arXiv:2612.19344 · CC BY-NC-ND 4.0",
+    "alt": "Micrografia em tons de cinza de uma partícula arredondada e irregular sobre fundo preto, com duas cavidades escuras no centro, poros menores nas bordas e uma barra de escala branca de 100 micrômetros no canto inferior direito.",
+    "antes_do_paragrafo": 9
+  },
+  {
+    "arquivo": "imagens/fig11.png",
+    "legenda": "O sismômetro da ilha Manus em 8 de janeiro de 2014. A linha verde marca a hora da bola de fogo; a roxa, o tremor atribuído ao meteoro pelo grupo de Loeb e a um veículo pela equipe de Fernando.",
+    "credito": "Crédito: Fernando et al. (2024), Geophysical Journal International 238, 1027-1039 · CC BY 4.0",
+    "alt": "Três gráficos empilhados de linhas azuis oscilantes, cada um com dois trechos de maior amplitude, uma linha tracejada verde no início do primeiro e uma roxa no início do segundo.",
+    "antes_do_paragrafo": 13
+  }
+]

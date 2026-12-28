@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "IM1",
+    "CNEOS 2014-01-08",
+    "METEORO INTERESTELAR",
+    "ESTRÔNCIO-84",
+    "ANOMALIA ISOTÓPICA",
+    "ESFERAS DO PACÍFICO",
+    "BELAU",
+    "AVI LOEB",
+    "EUGENIA HYUNG",
+    "STEIN JACOBSEN",
+    "UNIVERSIDADE HARVARD",
+    "GALILEO PROJECT",
+    "PAPUA-NOVA GUINÉ",
+    "ILHA MANUS",
+    "OCEANO PACÍFICO",
+    "BÓLIDO",
+    "CNEOS",
+    "NASA",
+    "ISÓTOPOS",
+    "COSMOQUÍMICA",
+    "ESPECTROMETRIA DE MASSA",
+    "GRÃOS PRÉ-SOLARES",
+    "METEORITO MURCHISON",
+    "MICROTECTITOS",
+    "LATERITA",
+    "INFRASSOM",
+    "OBJETOS INTERESTELARES",
+    "ʻOUMUAMUA",
+    "THE ASTROPHYSICAL JOURNAL LETTERS",
+    "COMET INTERCEPTOR"
+  ],
+  "meta_texto": {
+    "chamada": "🌊 Dois grãos minúsculos do fundo do Pacífico têm um sinal químico fora do comum, e a origem deles virou uma bela briga científica! ☄️",
+    "manchete": "🚨 ESFERAS DO FUNDO DO PACÍFICO PODEM TER VINDO DE FORA DO SISTEMA SOLAR, MAS ELO COM METEORO É CONTESTADO 🚨",
+    "paragrafos": [
+      "🔬 O vídeo mostra como pesquisadores de Harvard mediram, em duas esferas menores que um milímetro, um excesso de estrôncio-84 cerca de dez vezes maior que o recorde dos materiais formados no Sistema Solar.",
+      "🧲 Você vai ver como um trenó com ímãs recolheu os grãos em 2023, perto do local atribuído à queda do meteoro IM1, de 2014. Nada prova que as esferas vieram dele. ☄️",
+      "🤔 O vídeo também apresenta as críticas. Há quem aponte erro no local da queda, quem veja rocha da própria Terra e quem duvide da velocidade do meteoro. Falta repetir a medida em outro laboratório. 🌍"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#IM1",
+      "#Meteoro",
+      "#ObjetosInterestelares",
+      "#AviLoeb",
+      "#Cosmoquímica",
+      "#Astronomia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Meteoro interestelar? Esferas do Pacífico têm anomalia; elo é contestado",
+    "alternativos": [
+      "Meteoro IM1: origem de esferas achadas no Pacífico divide cientistas",
+      "Esferas do Pacífico têm possível origem extrassolar, aponta estudo"
+    ],
+    "linha_fina": "Grupo de Harvard mede excesso de estrôncio-84 em dois grãos do fundo do mar e sugere origem fora do Sistema Solar, mas a ligação com o suposto meteoro interestelar de 2014 não foi provada.",
+    "meta_descricao": "Meteoro interestelar? Duas esferas do Pacífico têm até 0,37% a mais de estrôncio-84, mas a ligação com a bola de fogo de 2014 é contestada.",
+    "slug": "meteoro-interestelar-im1-esferas-estroncio",
+    "palavra_chave": "meteoro interestelar",
+    "secundarias": [
+      "esferas do Pacífico",
+      "estrôncio-84",
+      "meteoro IM1",
+      "origem extrassolar"
+    ],
+    "contagem_palavras": 798,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma bola de fogo brilhante se fragmenta em três clarões no céu da madrugada sobre o oceano Pacífico, com o reflexo na água e a silhueta distante de uma ilha tropical montanhosa, sem pessoas e sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um trenó metálico retangular coberto de ímãs desliza sobre o leito escuro e lamacento do oceano, puxado por um cabo, com grãos esféricos minúsculos presos à superfície, sem pessoas, sem logotipos e sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, close de esferas escuras submilimétricas, algumas lisas e outras porosas e coladas entre si, pousadas sobre sedimento marinho claro e iluminadas de lado como sob um microscópio, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}
