@@ -1,0 +1,147 @@
+{
+  "cartola": "VÊNUS · ASTROBIOLOGIA",
+  "titulo": "NASA financia estudo de conceito para trazer à Terra amostras das nuvens ácidas de Vênus",
+  "linha_fina": "Com até US$ 750 mil em dois anos, equipe vai avaliar balão gigante e foguete disparado em pleno ar; não há missão aprovada",
+  "chamada_redes": "☁️ Um balão nas nuvens de ácido de Vênus, um foguete solto em pleno ar e uma cápsula de volta à Terra.\n🔬 A NASA vai pagar um estudo para saber se o plano é viável. Ainda não é uma missão aprovada.\n🎈 Entenda os números e os obstáculos da proposta.\n#Vênus #Venus #NASA #Astrobiologia #Space",
+  "tags_blog": [
+    "VÊNUS",
+    "NUVENS DE VÊNUS",
+    "ATMOSFERA DE VÊNUS",
+    "ÁCIDO SULFÚRICO",
+    "RETORNO DE AMOSTRAS",
+    "NASA",
+    "NIAC",
+    "ASTROBIOLOGIA",
+    "VIDA EM VÊNUS",
+    "VIDA FORA DA TERRA",
+    "CHRISTOPHER CARR",
+    "SARA SEAGER",
+    "GEORGIA TECH",
+    "MIT",
+    "VEÍCULO DE ASCENSÃO DE VÊNUS",
+    "BALÃO EM VÊNUS",
+    "SONDAS VEGA",
+    "DAVINCI",
+    "VERITAS",
+    "VENUS LIFE FINDER",
+    "MISSÕES MORNING STAR",
+    "MARS SAMPLE RETURN",
+    "OSIRIS-REX",
+    "FOSFINA",
+    "ABSORVEDOR DE ULTRAVIOLETA",
+    "MOLÉCULAS ORGÂNICAS",
+    "HARPA DE NEBLINA",
+    "PROTEÇÃO PLANETÁRIA",
+    "EXPLORAÇÃO ESPACIAL",
+    "SISTEMA SOLAR"
+  ],
+  "estimativa_palavras": 5262,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology (Fase II, 2026)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+      "papel": "fonte principal, texto integral lido para a reportagem e origem da imagem de abertura"
+    },
+    {
+      "titulo": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "papel": "valor, prazo e lista dos projetos selecionados em 2026"
+    },
+    {
+      "titulo": "Relatório final da Fase I do NIAC (NTRS 20250005767)",
+      "url": "https://ntrs.nasa.gov/citations/20250005767",
+      "papel": "números do conceito, falas da equipe da primeira fase e origem de quatro figuras"
+    },
+    {
+      "titulo": "NASA Just Funded a Bold Plan to Scoop Up Venus’s Acid Clouds and Bring Them Back to Earth, Universe Today",
+      "url": "https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth",
+      "papel": "texto que originou a reportagem e contexto da série Morning Star"
+    },
+    {
+      "titulo": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology (Fase I, 2022)",
+      "url": "https://www.nasa.gov/science-research/planetary-science/planetary-environments-atmospheres/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology/",
+      "papel": "proposta original da primeira fase"
+    },
+    {
+      "titulo": "NASA Selects Futuristic Space Technology Concepts for Early Study",
+      "url": "https://www.nasa.gov/news-release/nasa-selects-futuristic-space-technology-concepts-for-early-study/",
+      "papel": "valores das bolsas de 2022 e ressalva sobre missões oficiais"
+    },
+    {
+      "titulo": "Venus Life Finder Mission Study",
+      "url": "https://arxiv.org/abs/2112.05153",
+      "papel": "origem da série de missões às nuvens de Vênus"
+    },
+    {
+      "titulo": "Mars Sample Return, NASA",
+      "url": "https://science.nasa.gov/mission/mars-sample-return/",
+      "papel": "confirmação do cancelamento do programa"
+    },
+    {
+      "titulo": "Venus: Facts, NASA",
+      "url": "https://science.nasa.gov/venus/venus-facts/",
+      "papel": "temperatura e pressão na superfície e na altura das nuvens"
+    },
+    {
+      "titulo": "Venus from Mariner 10, NASA/JPL-Caltech",
+      "url": "https://science.nasa.gov/photojournal/venus-from-mariner-10/",
+      "papel": "absorvedor de ultravioleta, rotação das nuvens e origem de figura"
+    },
+    {
+      "titulo": "Venus in Ultraviolet Light From NASA’s Pioneer Venus Orbiter",
+      "url": "https://science.nasa.gov/image-detail/amf-82ef2ba2-6cb9-4ce7-853a-4494d8fa7974/",
+      "papel": "origem de figura"
+    },
+    {
+      "titulo": "DAVINCI, NASA",
+      "url": "https://science.nasa.gov/mission/davinci/",
+      "papel": "contexto das próximas missões e origem de figura"
+    },
+    {
+      "titulo": "VERITAS, NASA",
+      "url": "https://science.nasa.gov/mission/veritas/overview",
+      "papel": "previsão de lançamento"
+    },
+    {
+      "titulo": "OSIRIS-REx, NASA",
+      "url": "https://science.nasa.gov/mission/osiris-rex/",
+      "papel": "data da entrega das amostras de Bennu"
+    },
+    {
+      "titulo": "Estabilidade das bases dos ácidos nucleicos em ácido sulfúrico concentrado, Seager et al. (2023)",
+      "url": "https://arxiv.org/abs/2306.17182",
+      "papel": "resumo consultado sobre química orgânica no ácido"
+    },
+    {
+      "titulo": "Estabilidade de 20 aminoácidos em ácido sulfúrico concentrado, M. Seager et al.",
+      "url": "https://arxiv.org/abs/2401.01441",
+      "papel": "resumo consultado sobre química orgânica no ácido"
+    },
+    {
+      "titulo": "Fosfina nas nuvens de Vênus, Greaves et al. (2020)",
+      "url": "https://arxiv.org/abs/2009.06593",
+      "papel": "resumo consultado sobre o relato de fosfina"
+    },
+    {
+      "titulo": "Reanálise dos dados do ALMA sobre a fosfina, Snellen et al. (2020)",
+      "url": "https://arxiv.org/abs/2010.09761",
+      "papel": "resumo consultado sobre a contestação do sinal"
+    },
+    {
+      "titulo": "Cosmic Dust Identified as the Source of Venus’ Enigmatic Lower Haze",
+      "url": "https://astrobiology.com/2026/04/17/cosmic-dust-identified-as-the-source-of-venus-enigmatic-lower-haze/",
+      "papel": "origem proposta para a névoa inferior"
+    },
+    {
+      "titulo": "Balões da missão Vega (NTRS 19860018820)",
+      "url": "https://ntrs.nasa.gov/citations/19860018820",
+      "papel": "dados dos balões soviéticos de 1985"
+    },
+    {
+      "titulo": "Variação de longo prazo do albedo de Vênus em 365 nm, Lee et al. (2019)",
+      "url": "https://arxiv.org/abs/1907.09683",
+      "papel": "trecho consultado sobre a luz refletida pelas nuvens e a parcela retida pelo absorvedor"
+    }
+  ]
+}

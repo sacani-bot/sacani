@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "EXOPLANETAS",
+    "EXOLUAS",
+    "EXOANÉIS",
+    "EXOMOONS",
+    "EXORINGS",
+    "HABITABLE WORLDS OBSERVATORY",
+    "OBSERVATÓRIO DE MUNDOS HABITÁVEIS",
+    "HWO",
+    "NASA",
+    "ANÉIS DE SATURNO",
+    "SATURNO",
+    "NETUNO",
+    "TRITÃO",
+    "TITÃ",
+    "LUAS GELADAS",
+    "INFRAVERMELHO PRÓXIMO",
+    "METANO",
+    "ALBEDO",
+    "LUZ REFLETIDA",
+    "IMAGEM DIRETA DE EXOPLANETAS",
+    "CORONÓGRAFO",
+    "BIOASSINATURAS",
+    "TELESCÓPIO JAMES WEBB",
+    "TELESCÓPIO HUBBLE",
+    "SONDA CASSINI",
+    "VOYAGER 2",
+    "UNIVERSIDADE DE MICHIGAN",
+    "THE ASTRONOMICAL JOURNAL",
+    "TERRA BOLA DE NEVE",
+    "SISTEMA SOLAR"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 E se aquele pontinho de luz ao lado de outra estrela não for um planeta?",
+    "manchete": "🚨 LUAS GELADAS E ANÉIS PODEM BRILHAR MAIS QUE SEUS PLANETAS E CONFUNDIR FUTURO TELESCÓPIO DA NASA 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra um estudo que imaginou o Sistema Solar visto de longe, em certas cores do infravermelho. No lugar de Saturno, quem mais brilha são os anéis. No de Netuno, a lua Tritão.",
+      "❄️ O segredo está no gelo, que reflete muita luz, e no metano, que escurece os planetas gigantes. Pelos cálculos, Tritão tem 3,71 vezes o brilho de Netuno em uma dessas cores.",
+      "🌌 O vídeo explica também como isso pode confundir o Habitable Worlds Observatory, telescópio que a NASA ainda estuda construir. Nenhuma lua ou anel desse tipo foi confirmado em torno de outra estrela: por enquanto, é cálculo."
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#Saturno",
+      "#Netuno",
+      "#Tritão",
+      "#Exoluas",
+      "#NASA",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Anéis de exoplanetas podem brilhar mais que o planeta, aponta estudo",
+    "alternativos": [
+      "Lua Tritão tem 3,71 vezes o brilho de Netuno em cor do infravermelho",
+      "Luas e anéis podem se passar por planetas em futuro telescópio da NASA"
+    ],
+    "linha_fina": "Cálculo com os anéis de Saturno e a lua Tritão indica que um ponto de luz junto a outra estrela pode não ser um planeta.",
+    "meta_descricao": "Anéis de exoplanetas podem superar o brilho do planeta: em Saturno, no infravermelho, um anel passa de 50 vezes. Isso pode confundir telescópios.",
+    "slug": "aneis-de-exoplanetas-brilho-luas-geladas",
+    "palavra_chave": "anéis de exoplanetas",
+    "secundarias": [
+      "luas geladas",
+      "anéis de Saturno",
+      "Tritão",
+      "Habitable Worlds Observatory"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um planeta gigante escuro, quase apagado, cercado por anéis de gelo muito brancos e inclinados, com uma pequena lua gelada e clara ao lado e uma estrela amarela distante ao fundo, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, Saturno visto no infravermelho, em tons de cinza, com o globo escurecido pela absorção do metano e os anéis largos brilhando em branco contra o espaço negro, sem texto.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um grande telescópio espacial conceitual de espelho segmentado, no espaço escuro, apontado para uma estrela distante com um pontinho de luz branca ao lado, sem texto nem logotipos.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

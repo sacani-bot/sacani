@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "PDS 70",
+    "PDS 70 B",
+    "PDS 70 C",
+    "PDS 70 D",
+    "SISTEMA SOLAR PRIMITIVO",
+    "PLANETAS ROCHOSOS",
+    "FORMAÇÃO PLANETÁRIA",
+    "DISCO PROTOPLANETÁRIO",
+    "POEIRA CÓSMICA",
+    "PLANETESIMAIS",
+    "PROTOPLANETAS",
+    "EXOPLANETAS",
+    "ALMA",
+    "VERY LARGE TELESCOPE",
+    "PDS 70 E",
+    "GAIA",
+    "JAMES WEBB",
+    "ESO",
+    "SWRI",
+    "NASA",
+    "ROGERIO DEIENNO",
+    "ALESSANDRO MORBIDELLI",
+    "ORIGEM DA TERRA",
+    "JÚPITER E SATURNO",
+    "SIMULAÇÃO DE N-CORPOS",
+    "METEORITOS",
+    "ESTRELA T TAURI",
+    "HL TAURI",
+    "CONSTELAÇÃO DO CENTAURO",
+    "PICO DOS DIAS"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 Como seria ver de longe o nascimento da Terra?",
+    "manchete": "🚨 ESTRELA A 367 ANOS-LUZ PODE MOSTRAR COMO ERA O SISTEMA SOLAR QUANDO A TERRA NASCIA 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra a estrela PDS 70, um bebê de 5,4 milhões de anos cercado por um disco de gás e poeira. Perto dela há uma mancha de pó que já deveria ter sumido.",
+      "💥 Cientistas rodaram 150 simulações do nascimento de Mercúrio, Vênus, Terra e Marte. Os choques entre corpos rochosos produziriam poeira sem parar, e o Sistema Solar jovem teria sido uma versão mais apagada de PDS 70.",
+      "⚠️ O vídeo explica também os limites da comparação. Nenhum planeta rochoso foi observado ali, parte do pó pode vir de fora e um terceiro planeta gigante, anunciado em dezembro, ainda não entrou na conta."
+    ],
+    "hashtags": [
+      "#PDS70",
+      "#SistemaSolar",
+      "#PlanetasRochosos",
+      "#Exoplanetas",
+      "#ALMA",
+      "#Terra",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "PDS 70 pode mostrar como era o Sistema Solar jovem, indicam simulações",
+    "alternativos": [
+      "PDS 70: poeira da estrela pode vir de planetas rochosos em formação",
+      "Choques que formaram a Terra cercariam o Sol de poeira, como em PDS 70"
+    ],
+    "linha_fina": "Em 150 simulações, choques entre os corpos que formaram a Terra e seus vizinhos mantêm poeira ao redor do Sol; em PDS 70, há pó, mas nenhum planeta rochoso foi visto.",
+    "meta_descricao": "PDS 70, a 367 anos-luz, tem um disco de poeira que pode lembrar o Sistema Solar jovem, indicam 150 simulações. Planetas rochosos não foram vistos.",
+    "slug": "pds-70-sistema-solar-jovem",
+    "palavra_chave": "PDS 70",
+    "secundarias": [
+      "Sistema Solar jovem",
+      "planetas rochosos",
+      "disco protoplanetário",
+      "formação planetária"
+    ],
+    "contagem_palavras": 827,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma estrela jovem alaranjada envolta por um disco interno tênue de poeira, um largo vão escuro com dois planetas gigantes e um anel externo brilhante, vistos em perspectiva inclinada, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, corpos rochosos irregulares colidem em órbita de um Sol jovem e se estilhaçam em nuvens de fragmentos e poeira, com um protoplaneta escuro coberto de crateras ao fundo, sem texto.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um planeta gigante gasoso em primeiro plano, dentro da cavidade escura de um disco protoplanetário, com o anel externo de poeira de um lado e a estrela alaranjada cercada de pó do outro, sem texto.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

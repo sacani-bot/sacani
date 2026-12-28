@@ -71,7 +71,7 @@ NOME = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 ENTREGAS = ("materia.md", "editorial.json", "fonte.json", "figuras.json", "kit.json", "post-blog.md")
 GERADAS = ("index.html", "kit.html")          # páginas da matéria refeitas pelo montador
 CACHES = shutil.ignore_patterns("__pycache__", "*.pyc")
-TIPOS = {"diaria": "diária", "avulsa": "avulsa", "especial": "especial"}
+TIPOS = {"diaria": "diária", "avulsa": "avulsa", "especial": "especial", "universe-today": "Universe Today"}
 
 
 def extenso(iso):

@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "VÊNUS",
+    "MISSÃO PHANTOM",
+    "VENUS PHANTOM",
+    "AERORROBÔ",
+    "AEROBOT",
+    "BALÃO EM VÊNUS",
+    "NUVENS DE VÊNUS",
+    "ATMOSFERA DE VÊNUS",
+    "ÁCIDO SULFÚRICO",
+    "PAUL BYRNE",
+    "NASA",
+    "JPL",
+    "NEW FRONTIERS",
+    "VENUS IN SITU EXPLORER",
+    "LPSC",
+    "DAVINCI",
+    "VERITAS",
+    "ENVISION",
+    "ESA",
+    "ROCKET LAB",
+    "VEGA 1",
+    "VEGA 2",
+    "VENERA",
+    "MAGELLAN",
+    "AKATSUKI",
+    "FOSFINA",
+    "HABITABILIDADE",
+    "SUPER-ROTAÇÃO",
+    "ASTROBIOLOGIA",
+    "EXPLORAÇÃO ESPACIAL"
+  ],
+  "meta_texto": {
+    "chamada": "🎈 E se um balão-robô passasse mais de 30 dias voando dentro das nuvens ácidas de Vênus?",
+    "manchete": "🚨 BALÃO-ROBÔ PARA AS NUVENS DE VÊNUS ESTÁ PARADO E ESPERA NOVA CHANCE NA NASA 🚨",
+    "paragrafos": [
+      "🎈 O vídeo mostra a Phantom, um conceito de missão que levaria um balão-robô às nuvens de Vênus por mais de 30 dias, entre 52 e 62 km de altitude, com um orbitador de apoio.",
+      "🌋 Na superfície, faz calor para derreter chumbo. A 55 km, a temperatura lembra a da Terra, mas há gotas de ácido sulfúrico. A equipe quer saber se essas nuvens são habitáveis. 🧪",
+      "🛰️ Você vê também o protótipo que voou em Nevada em 2022 e entende por que o projeto está parado há cerca de quatro anos, sem aprovação da NASA e à espera de outra disputa."
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Vênus",
+      "#NASA",
+      "#MissãoPhantom",
+      "#Astronomia",
+      "#Astrobiologia",
+      "#ExploraçãoEspacial",
+      "#Venus"
+    ]
+  },
+  "seo": {
+    "titulo": "Balão em Vênus: missão Phantom está parada e espera nova chance na NASA",
+    "alternativos": [
+      "Balão-robô para Vênus segue no papel após voo de protótipo em Nevada",
+      "Vênus: proposta Phantom quer saber se as nuvens do planeta são habitáveis"
+    ],
+    "linha_fina": "Conceito prevê mais de 30 dias de voo entre 52 e 62 km de altitude, teve protótipo do balão testado em Nevada em 2022 e está parado há cerca de quatro anos, sem aprovação da NASA.",
+    "meta_descricao": "Balão em Vênus voaria mais de 30 dias entre nuvens ácidas, mas a missão Phantom está parada há cerca de quatro anos e aguarda nova disputa na NASA.",
+    "slug": "balao-em-venus-missao-phantom",
+    "palavra_chave": "balão em Vênus",
+    "secundarias": [
+      "missão Phantom",
+      "balão-robô",
+      "nuvens de Vênus",
+      "Paul Byrne"
+    ],
+    "contagem_palavras": 834,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um balão prateado de formato arredondado, com uma pequena gôndola de instrumentos e painéis solares pendurada por um cabo longo, flutua entre camadas de nuvens amareladas de Vênus, sob luz solar difusa, sem o chão à vista e sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, close de uma gôndola metálica com sensores e entradas de ar, suspensa numa névoa amarelada de gotículas de ácido sulfúrico no interior das nuvens de Vênus, com pequenas gotas na carcaça, sem formas de vida e sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um balão prateado ainda parcialmente inflado desce pendurado sob um paraquedas na atmosfera amarelada de Vênus, com tanques de hélio e a gôndola presos abaixo dele, sobre um mar de nuvens espessas, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "Concepção artística da missão Phantom: o balão prateado leva uma gôndola de instrumentos na ponta do cabo, sobre as nuvens de Vênus, e um orbitador o acompanha do alto. A proposta nunca foi aprovada para voar.",
+    "credito": "Crédito: Byrne et al. (2023), LPSC 2023, resumo 3003, via Universe Today · reprodução jornalística com crédito",
+    "alt": "Ilustração de um balão prateado em forma de amendoim, com uma pequena gôndola pendurada, sobre nuvens amareladas; no alto, à direita, um satélite com painéis solares.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig06.png",
+    "legenda": "A superfície de Vênus sem as nuvens, em globo montado por computador com dados de radar da sonda Magellan. As cores são simuladas, com base em imagens feitas no solo pelas sondas Venera 13 e 14.",
+    "credito": "Crédito: NASA/JPL (1996) · domínio público",
+    "alt": "Globo alaranjado com manchas claras e escuras e uma longa faixa clara e rugosa na região equatorial.",
+    "antes_do_paragrafo": 6
+  },
+  {
+    "arquivo": "imagens/fig04.png",
+    "legenda": "O protótipo em um terço da escala sobre o deserto de Black Rock, em Nevada, em julho de 2022.",
+    "credito": "Crédito: Near Space Corporation (2022), em Byrne et al., LPSC 2023, resumo 3003 · reprodução jornalística com crédito",
+    "alt": "Pequeno balão prateado flutua sobre uma vasta planície desértica, com montanhas ao fundo e céu azul claro.",
+    "antes_do_paragrafo": 12
+  },
+  {
+    "arquivo": "imagens/fig05.png",
+    "legenda": "Balão do tipo usado nas missões soviéticas Vega, exposto em um museu do Instituto Smithsonian, nos Estados Unidos. Dois aparelhos assim flutuaram nas nuvens de Vênus em junho de 1985.",
+    "credito": "Crédito: Geoffrey A. Landis (2011), via Wikimedia Commons · CC BY-SA 4.0",
+    "alt": "Balão branco esférico pendurado em um museu, com um cone e caixas coloridas de instrumentos presos por um cabo.",
+    "antes_do_paragrafo": 15
+  }
+]

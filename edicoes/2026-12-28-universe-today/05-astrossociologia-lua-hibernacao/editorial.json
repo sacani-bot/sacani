@@ -1,0 +1,152 @@
+{
+  "cartola": "ASTROSSOCIOLOGIA · VIDA NA LUA",
+  "titulo": "Ensaios propõem medir o convívio de tripulações e testar a hibernação humana em bases simuladas na Terra",
+  "linha_fina": "Boletim de astrossociologia trata coesão como suporte de vida e pede voluntários para baixar o metabolismo; a técnica ainda não existe",
+  "chamada_redes": "🌙 Uma base na Lua precisa de medidor de oxigênio. E de medidor de convivência?\n🧊 E hibernar até Marte, dá? Hoje, não. Dois ensaios propõem usar bases simuladas na Terra para investigar as duas coisas.\n🔥 A história começa com uma fogueira sem fogo, num vulcão do Havaí.\n#Astrossociologia #Lua #Marte #Hibernation #SpaceExploration",
+  "tags_blog": [
+    "ASTROSSOCIOLOGIA",
+    "ASTROSOCIOLOGY",
+    "HIBERNAÇÃO HUMANA",
+    "TORPOR",
+    "HIPOMETABOLISMO",
+    "MISSÕES ANÁLOGAS",
+    "ASTRONAUTAS ANÁLOGOS",
+    "BASE LUNAR",
+    "VIDA NA LUA",
+    "ECONOMIA CISLUNAR",
+    "VIAGEM A MARTE",
+    "HERA",
+    "CHAPEA",
+    "HI-SEAS",
+    "LUNARES",
+    "ESTAÇÃO CONCORDIA",
+    "ANTÁRTIDA",
+    "NASA",
+    "ESA",
+    "SPACEWORKS",
+    "HIBERIA",
+    "ASTROSOCIOLOGY RESEARCH INSTITUTE",
+    "MEDICINA ESPACIAL",
+    "RADIAÇÃO ESPACIAL",
+    "PERDA ÓSSEA",
+    "ISOLAMENTO E CONFINAMENTO",
+    "PSICOLOGIA ESPACIAL",
+    "COESÃO DE EQUIPE",
+    "EFEITO DE VISÃO GERAL",
+    "EXPLORAÇÃO ESPACIAL"
+  ],
+  "estimativa_palavras": 5364,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Astrosociological Insights Forum, vol. 10, n. 1, primavera de 2026 (Astrosociology Research Institute): ensaios de Gayathri D (p. 36 a 38) e de Kostioukhina, Aquilino, Flickinger e Peri (p. 39 a 44)",
+      "url": "https://www.astrosociology.org/Library/PDF/Forum/Astrosociological-Insights-Forum_Volume-10_Issue-1_Spring2026.pdf",
+      "papel": "fonte principal: texto integral dos dois ensaios, nota de Jim Pass e relatos de Beth Mund e Ulyana Horodyskyj Peña"
+    },
+    {
+      "titulo": "Astrosociological Insights Forum, vol. 10, n. 2, outono de 2026",
+      "url": "https://astrosociology.org/Library/PDF/Forum/Astrosociological-Insights-Forum_Volume-10_Issue-2_Fall2026.pdf",
+      "papel": "apoio: citação da revisão de Bell, Brown e Mitchell (2019) sobre conflitos em equipes análogas"
+    },
+    {
+      "titulo": "The Rise of Sociology: Lessons for Lunar Living and Hibernation Research (Universe Today, Matthew Williams, 26 de dezembro de 2026)",
+      "url": "https://www.universetoday.com/articles/the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research",
+      "papel": "post que motivou a matéria, dados de apoio e origem de quatro imagens"
+    },
+    {
+      "titulo": "The Human Body in Space (NASA)",
+      "url": "https://www.nasa.gov/humans-in-space/the-human-body-in-space/",
+      "papel": "riscos RIDGE, perda óssea e atraso das comunicações"
+    },
+    {
+      "titulo": "5 Hazards of Human Spaceflight (NASA)",
+      "url": "https://www.nasa.gov/hrp/hazards/",
+      "papel": "duração de uma missão a Marte e interação entre os riscos"
+    },
+    {
+      "titulo": "HERA (NASA)",
+      "url": "https://www.nasa.gov/mission/hera/",
+      "papel": "características do habitat e fotografia do interior"
+    },
+    {
+      "titulo": "Analog Missions (NASA)",
+      "url": "https://www.nasa.gov/analog-missions/",
+      "papel": "contexto sobre missões análogas e fotografia externa da HERA"
+    },
+    {
+      "titulo": "CHAPEA (NASA)",
+      "url": "https://www.nasa.gov/humans-in-space/chapea/",
+      "papel": "características do habitat e das missões"
+    },
+    {
+      "titulo": "NASA Invites Media to Crew Completion of Yearlong Mars Simulation (NASA)",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-crew-completion-of-yearlong-mars-simulation/",
+      "papel": "datas e tripulação da segunda missão CHAPEA"
+    },
+    {
+      "titulo": "NASA's Simulated Mars Crew Marks One Year Inside Habitat (NASA)",
+      "url": "https://www.nasa.gov/humans-in-space/nasas-simulated-mars-crew-marks-one-year-inside-habitat/",
+      "papel": "fotografia da tripulação da CHAPEA"
+    },
+    {
+      "titulo": "Hibernating astronauts would need smaller spacecraft (ESA, 18 de novembro de 2019)",
+      "url": "https://www.esa.int/articles/hibernating-astronauts-would-need-smaller-spacecraft",
+      "papel": "projeto europeu de missão com hibernação e declaração de Jennifer Ngo-Anh"
+    },
+    {
+      "titulo": "Torpor Inducing Transfer Habitat For Human Stasis To Mars (NASA/SpaceWorks)",
+      "url": "https://www.nasa.gov/general/torpor-inducing-transfer-habitat-for-human-stasis-to-mars/",
+      "papel": "estimativas de massa e volume da proposta da SpaceWorks"
+    },
+    {
+      "titulo": "Concordia (ESA)",
+      "url": "https://www.esa.int/about-us/directorates/human-and-robotic-exploration/getting-ready-for-space/concordia",
+      "papel": "dados da estação antártica e da pesquisa médica no local"
+    },
+    {
+      "titulo": "Winter at Concordia (ESA)",
+      "url": "https://www.esa.int/media/winter-at-concordia",
+      "papel": "fotografia da estação no fim do inverno"
+    },
+    {
+      "titulo": "The Overview Effect: Astronaut Perspectives from 25 Years in Low Earth Orbit (NASA)",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/the-overview-effect-astronaut-perspectives-from-25-years-in-low-earth-orbit/",
+      "papel": "origem do termo efeito de visão geral e dados da cúpula"
+    },
+    {
+      "titulo": "Cahill et al. (2021), Cells 10, 906",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8071006/",
+      "papel": "resumo consultado: torpor e radiação em peixes-zebra"
+    },
+    {
+      "titulo": "Tinganelli et al. (2019), International Journal of Molecular Sciences 20, 352",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6359347/",
+      "papel": "resumo consultado: torpor sintético e radiação em ratos"
+    },
+    {
+      "titulo": "Regan et al. (2020), Journal of Applied Physiology 128, 637–647",
+      "url": "https://doi.org/10.1152/japplphysiol.00725.2019",
+      "papel": "resumo consultado: proposta de depressão metabólica rasa"
+    },
+    {
+      "titulo": "CHAPEA Mission 2 Crew Reflects After 378 Days on Simulated Mars (NASA)",
+      "url": "https://www.nasa.gov/missions/analog-field-testing/chapea/chapea-mission-2-crew-reflects-after-378-days-on-simulated-mars/",
+      "papel": "saída da tripulação em 31 de outubro de 2026, atraso das comunicações e declaração de Ellen Ellis"
+    },
+    {
+      "titulo": "Bell, Brown e Mitchell (2019), Frontiers in Psychology 10, 811",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6530432/",
+      "papel": "revisão sistemática sobre equipes em missões análogas: marca de 40% da missão ou 90 dias para o primeiro conflito"
+    },
+    {
+      "titulo": "Flickinger et al. (2025), PLoS One 20(4), e0321117",
+      "url": "https://doi.org/10.1371/journal.pone.0321117",
+      "papel": "resumo consultado: sedativo e resfriamento em 11 voluntários saudáveis"
+    },
+    {
+      "titulo": "Dankiewicz et al. (2021), New England Journal of Medicine 384, 2283–2294 (TTM2)",
+      "url": "https://doi.org/10.1056/NEJMoa2100591",
+      "papel": "resumo consultado: hipotermia comparada a normotermia depois de parada cardíaca"
+    }
+  ]
+}

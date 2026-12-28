@@ -1,0 +1,132 @@
+{
+  "cartola": "VÊNUS · CONCEITO DE MISSÃO",
+  "titulo": "Parada há cerca de quatro anos, missão com balão-robô para as nuvens de Vênus espera nova chance na NASA",
+  "linha_fina": "Protótipo voou em Nevada em 2022; a proposta Phantom prevê mais de 30 dias de voo, de 52 a 62 km do solo, em meio a gotas de ácido",
+  "chamada_redes": "🎈 Um balão-robô passaria mais de 30 dias dentro das nuvens de Vênus.\n🛰️ A missão Phantom é só um conceito, sem aprovação da NASA, e o JPL parou de trabalhar nela há cerca de quatro anos.\n🌋 Entenda o que ela investigaria e o que falta para voar.\n#Vênus #NASA #Astronomia #Venus #SpaceExploration",
+  "tags_blog": [
+    "VÊNUS",
+    "MISSÃO PHANTOM",
+    "VENUS PHANTOM",
+    "AERORROBÔ",
+    "AEROBOT",
+    "BALÃO EM VÊNUS",
+    "NUVENS DE VÊNUS",
+    "ATMOSFERA DE VÊNUS",
+    "ÁCIDO SULFÚRICO",
+    "PAUL BYRNE",
+    "NASA",
+    "JPL",
+    "NEW FRONTIERS",
+    "VENUS IN SITU EXPLORER",
+    "LPSC",
+    "DAVINCI",
+    "VERITAS",
+    "ENVISION",
+    "ESA",
+    "ROCKET LAB",
+    "VEGA 1",
+    "VEGA 2",
+    "VENERA",
+    "MAGELLAN",
+    "AKATSUKI",
+    "FOSFINA",
+    "HABITABILIDADE",
+    "SUPER-ROTAÇÃO",
+    "ASTROBIOLOGIA",
+    "EXPLORAÇÃO ESPACIAL"
+  ],
+  "estimativa_palavras": 5064,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Anatomy of a Mission Concept I: Venus Phantom (Laurence Tognetti, Universe Today, 27 dez. 2026)",
+      "url": "https://www.universetoday.com/articles/anatomy-of-a-mission-concept-i-venus-phantom",
+      "papel": "entrevista com Paul Byrne, origem das falas e de três figuras"
+    },
+    {
+      "titulo": "Phantom: An Aerobot Mission to the Skies of Venus (Byrne et al., LPSC 2023, resumo 3003)",
+      "url": "https://www.hou.usra.edu/meetings/lpsc2023/pdf/3003.pdf",
+      "papel": "descrição técnica do conceito, lida na íntegra, e origem de uma figura; resumo de congresso, sem revisão por pares"
+    },
+    {
+      "titulo": "Test Flights and Altitude Control Demonstration of a Prototype Venus Aerobot (Izraelevitz et al., LPSC 2023, resumo 2279)",
+      "url": "https://www.hou.usra.edu/meetings/lpsc2023/pdf/2279.pdf",
+      "papel": "dimensões do balão, condições de projeto e protótipos"
+    },
+    {
+      "titulo": "Flight Demonstration and Model Validation of a Prototype Variable-Altitude Venus Aerobot (Izraelevitz et al., Journal of Aircraft, 2025)",
+      "url": "https://arxiv.org/abs/2411.06643",
+      "papel": "artigo revisado por pares sobre os voos de 2022, a simulação e o que falta desenvolver"
+    },
+    {
+      "titulo": "Venus Variable Altitude Aerobots (pôster do JPL, 2022)",
+      "url": "https://science.nasa.gov/wp-content/uploads/2023/11/goel-aerobot.pdf",
+      "papel": "inflação em queda, testes de materiais e escuta de atividade sísmica"
+    },
+    {
+      "titulo": "Venus: Facts (NASA)",
+      "url": "https://science.nasa.gov/venus/venus-facts/",
+      "papel": "dados sobre superfície, rotação, ventos, campo magnético e sondas Venera"
+    },
+    {
+      "titulo": "Venus: Exploration (NASA)",
+      "url": "https://science.nasa.gov/venus/exploration/",
+      "papel": "datas das missões a Vênus"
+    },
+    {
+      "titulo": "VERITAS (NASA)",
+      "url": "https://science.nasa.gov/mission/veritas/",
+      "papel": "histórico das propostas da missão"
+    },
+    {
+      "titulo": "VERITAS: Overview (NASA)",
+      "url": "https://science.nasa.gov/mission/veritas/overview/",
+      "papel": "previsão de lançamento e origem de uma figura"
+    },
+    {
+      "titulo": "DAVINCI (NASA)",
+      "url": "https://science.nasa.gov/mission/davinci/",
+      "papel": "descrição da missão"
+    },
+    {
+      "titulo": "We're heading for Venus: ESA approves Envision (ESA)",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/We_re_heading_for_Venus_ESA_approves_EnVision",
+      "papel": "temperatura e pressão da superfície e radar de subsuperfície"
+    },
+    {
+      "titulo": "Envision factsheet (ESA)",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Envision_factsheet",
+      "papel": "previsão de lançamento"
+    },
+    {
+      "titulo": "NASA Moves New Frontiers 5 Call to No Earlier Than 2024 (NASA, 12 maio 2021)",
+      "url": "https://www.nasa.gov/solar-system/nasa-moves-new-frontiers-5-call-to-no-earlier-than-2024/",
+      "papel": "adiamento da quinta rodada do programa New Frontiers"
+    },
+    {
+      "titulo": "Proposed Science Themes for NASA's Fifth New Frontiers Mission (trechos do relatório das Academias Nacionais dos EUA, Astrobiology.com, 25 fev. 2025)",
+      "url": "https://astrobiology.com/2025/02/25/proposed-science-themes-for-nasas-fifth-new-frontiers-mission/",
+      "papel": "parecer sobre a ausência do tema Venus In Situ Explorer na próxima chamada do New Frontiers"
+    },
+    {
+      "titulo": "The Venus Balloon Project (Stelzried et al., 1986, NTRS 19860018820)",
+      "url": "https://ntrs.nasa.gov/citations/19860018820",
+      "papel": "balões Vega, rede de antenas e estação de Atibaia"
+    },
+    {
+      "titulo": "Venus Flagship Mission Concept: A Decadal Survey Study (NTRS 20220001557)",
+      "url": "https://ntrs.nasa.gov/citations/20220001557",
+      "papel": "resumo do conceito anterior com aerorrobô"
+    },
+    {
+      "titulo": "Venus - Computer Simulated Global View Centered at 180 Degrees East Longitude (NASA/JPL, PIA00104)",
+      "url": "https://science.nasa.gov/photojournal/venus-computer-simulated-global-view-centered-at-180-degrees-east-longitude/",
+      "papel": "origem de uma figura"
+    },
+    {
+      "titulo": "Balão Vega no Centro Udvar-Hazy (Geoffrey A. Landis, 2011, Wikimedia Commons)",
+      "url": "https://commons.wikimedia.org/wiki/File:Russian_%22Vega%22_balloon_mission_to_Venus_on_display_at_the_Udvar-Hazy_museum.jpg",
+      "papel": "origem de uma figura"
+    }
+  ]
+}

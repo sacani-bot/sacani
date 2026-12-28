@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ASTROSSOCIOLOGIA",
+    "ASTROSOCIOLOGY",
+    "HIBERNAÇÃO HUMANA",
+    "TORPOR",
+    "HIPOMETABOLISMO",
+    "MISSÕES ANÁLOGAS",
+    "ASTRONAUTAS ANÁLOGOS",
+    "BASE LUNAR",
+    "VIDA NA LUA",
+    "ECONOMIA CISLUNAR",
+    "VIAGEM A MARTE",
+    "HERA",
+    "CHAPEA",
+    "HI-SEAS",
+    "LUNARES",
+    "ESTAÇÃO CONCORDIA",
+    "ANTÁRTIDA",
+    "NASA",
+    "ESA",
+    "SPACEWORKS",
+    "HIBERIA",
+    "ASTROSOCIOLOGY RESEARCH INSTITUTE",
+    "MEDICINA ESPACIAL",
+    "RADIAÇÃO ESPACIAL",
+    "PERDA ÓSSEA",
+    "ISOLAMENTO E CONFINAMENTO",
+    "PSICOLOGIA ESPACIAL",
+    "COESÃO DE EQUIPE",
+    "EFEITO DE VISÃO GERAL",
+    "EXPLORAÇÃO ESPACIAL"
+  ],
+  "meta_texto": {
+    "chamada": "🧊 Dormir na Terra e acordar em Marte: o que falta para isso sair do cinema?",
+    "manchete": "🚨 HIBERNAÇÃO HUMANA AINDA NÃO EXISTE, MAS ENSAIO QUER TESTAR OS PRIMEIROS PASSOS EM BASES SIMULADAS NA TERRA 🚨",
+    "paragrafos": [
+      "🌙 O vídeo mostra dois ensaios de um boletim de astrossociologia, área que leva as ciências sociais ao espaço. O primeiro propõe acompanhar a convivência da tripulação com a mesma seriedade dedicada ao oxigênio.",
+      "🐻 O segundo quer testar em voluntários, dentro de habitats simulados, formas de reduzir o metabolismo. A ideia vem dos animais que hibernam e poderia poupar ar, comida e espaço na viagem a Marte.",
+      "⚠️ O vídeo explica também os limites: são textos de opinião, sem experimento novo, e os indícios de proteção contra a radiação vêm de animais. Nenhuma tripulação hibernou até hoje."
+    ],
+    "hashtags": [
+      "#Astrossociologia",
+      "#HibernaçãoHumana",
+      "#Lua",
+      "#Marte",
+      "#NASA",
+      "#ExploraçãoEspacial",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Hibernação humana em viagem a Marte: ensaio propõe testes na Terra",
+    "alternativos": [
+      "Astronautas podem hibernar até Marte? Hoje não, e o corpo é o obstáculo",
+      "Base lunar precisa de ‘medidor de convivência’, defende ensaio"
+    ],
+    "linha_fina": "Técnica ainda não existe; textos de opinião sugerem estudá-la com voluntários em habitats simulados e acompanhar a convivência das tripulações.",
+    "meta_descricao": "Hibernação humana ainda não existe. Ensaio propõe estudá-la em missões análogas na Terra para poupar ar, comida e espaço na viagem a Marte.",
+    "slug": "hibernacao-humana-viagem-marte-testes",
+    "palavra_chave": "hibernação humana",
+    "secundarias": [
+      "viagem a Marte",
+      "missões análogas",
+      "base lunar",
+      "astrossociologia"
+    ],
+    "contagem_palavras": 829,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um domo branco de habitat simulado na encosta de um vulcão, cercado por rocha de lava avermelhada ao anoitecer, com luz quente nas janelas redondas e céu estrelado, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, interior apertado de um habitat lunar imaginário, com quatro tripulantes de costas em volta de uma mesa de jantar e uma janela que mostra o solo cinzento da Lua, sem texto nem logotipos.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção de um módulo de sono em penumbra azulada, com cápsulas individuais fechadas, silhuetas indistintas em repouso e uma única pessoa acordada, de costas, diante de monitores, sem texto nem logotipos.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

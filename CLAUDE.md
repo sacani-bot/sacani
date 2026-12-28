@@ -5,6 +5,7 @@ Site estático com as newsletters diárias de astronomia e astrobiologia do Spac
 - Responda sempre em português do Brasil.
 - Quando o usuário colar um link do X do @astrobiology, mandar os links das matérias do dia do Astrobiology.com ou pedir a edição do dia, siga a skill `edicao-diaria` (`.claude/skills/edicao-diaria/SKILL.md`) do começo ao fim, sem pedir confirmações intermediárias. As paradas são: a edição do dia já existe (código 3 de `nova_edicao.py`) ou existe com outra pauta (código 4); a sessão abriu em outro ambiente de nuvem (troca com `switch_environment`) ou um host precisa ser liberado; a página única passa de 16 MiB; a aprovação de ferramentas que o próprio sistema pede. Artigo sem cópia aberta não para a edição: só aquela matéria fica parada, e o PDF é pedido no resumo final.
 - Quando o usuário mandar uma fonte primária (artigo, PDF, link, DOI, comunicado ou texto colado) pedindo a newsletter ou a matéria dela, ou pedir para juntar matérias numa newsletter só, siga a skill `materia-avulsa` (`.claude/skills/materia-avulsa/SKILL.md`) do começo ao fim, sem pedir confirmações intermediárias. As paradas são as da diária e mais uma: falta a fonte aberta (cópia aberta do artigo, endereço público do texto ou imagem real), pedida ao editor. Exceção: o PDF que a edição diária pediu para uma matéria parada não é avulsa; segue o passo b, item 4, da `edicao-diaria`, na própria edição.
+- Quando o usuário pedir as matérias do Universe Today, o próximo lote ou mandar links do universetoday.com, siga a skill `universe-today` (`.claude/skills/universe-today/SKILL.md`) do começo ao fim, do mesmo jeito: lote de seis matérias da fila do site, com no mínimo quatro imagens cada e a postagem do blog já ilustrada. Artigo fechado não para o lote.
 - Host recusado pelo proxy: chame `get_environment`; se a sessão não estiver no ambiente "Space Today newsletter (X, astrobiology.com, arXiv)", troque de ambiente (skill, passo a); se estiver, diga numa frase qual host exato falta e para quê e use `update_environment` com esse host. O usuário aprova num clique. Nunca contorne o proxy.
 - As etapas 2 e 3 do prompt 03 (distribuir as imagens e gerar o HTML do blog) esperam as imagens do usuário; quando ele as enviar, siga a seção "Imagens do briefing" da skill `edicao-diaria` (vale também para avulsas e especiais).
 - Sem ferramenta de documentos na sessão, as postagens curtas vão no chat e em arquivo, e `doc_url` fica vazio (skill, passo e).
@@ -20,8 +21,11 @@ Uma edição que já existe nunca é sobrescrita nem apagada. A edição nova va
 | `prompts/01..03` | pedidos editoriais do usuário; valem acima de tudo |
 | `.claude/skills/edicao-diaria/` | a rotina (`SKILL.md`) e o formato de cada arquivo (`formatos.md`) |
 | `.claude/skills/materia-avulsa/` | matéria avulsa a partir de uma fonte enviada pelo editor e junção numa edição especial (`SKILL.md`) |
+| `.claude/skills/universe-today/` | edição Universe Today: fila do site em lotes (`SKILL.md`) |
+| `tools/pauta_ut.py`, `pautas/universe-today.json` | fila do Universe Today (o que falta, o que já foi, posts pulados e o motivo) |
+| `tools/monta_postagem.py` | HTML do blog com as imagens da própria matéria |
 | `tools/rotina/` | roteiro de produção para a ferramenta Workflow (`producao.workflow.js`) e o `LEIAME.md` dele |
-| `.claude/agents/` | os especialistas do roteiro: `leitor-artigo-cientifico` (leitura da fonte e checagem) e `redator-newsletter` (redação, revisão, kit e postagem) |
+| `.claude/agents/` | os especialistas do roteiro: `leitor-artigo-cientifico` (leitura da fonte e checagem) e `redator-newsletter` (redação, revisão, kit e postagem); na edição Universe Today, também `editor-de-imagens` e `editor-seo` |
 | `tools/nova_edicao.py` | cria `edicoes/<pasta>/edicao.json` (diária ou, com `--tipo avulsa`, avulsa); recusa edição que já existe |
 | `tools/juntar.py` | junta matérias prontas, em cópia, numa edição especial nova; `--listar` mostra o que há |
 | `tools/validar.py`, `tools/figtool.py` | validador das matérias; extração de figuras de PDF |
@@ -55,6 +59,7 @@ git fetch origin main && git merge --ff-only origin/main && git push origin "$RA
 
 - Matéria avulsa: commit, título do pull request e do merge "Matéria avulsa de D de mês de AAAA: <rótulo>"; edição especial: "Edição especial de D de mês de AAAA: <rótulo>" (o merge acrescenta " (#N)"). Ramo novo, se a sessão estiver na `main`: `claude/edicao-<pasta>`.
 - Antes do commit final, `git status --short` não pode mostrar arquivo de edição anterior além das capas.
+- Edição Universe Today: "Edição Universe Today de D de mês de AAAA: N matérias (lote N)".
 - `mergeable_state` igual a `unknown` logo depois de abrir: consulte de novo em alguns segundos. Qualquer outro valor diferente de `clean` (`dirty`, `blocked`, `behind`, `unstable`…): não force nada; entregue o link do pull request e diga o que impediu o merge. Se `N` sair vazio, não siga: leia a resposta do `POST`.
 - No começo da sessão a skill roda `git fetch origin main && git merge --ff-only origin/main`. Se falhar, não force (nada de reset, rebase ou push forçado): siga no ramo como está e diga isso no resumo final.
 - `git push` recusado com 403: o usuário precisa conectar o GitHub e instalar o aplicativo do Claude no repositório; diga isso e mantenha os commits locais.

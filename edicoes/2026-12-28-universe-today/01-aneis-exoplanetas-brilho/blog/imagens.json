@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "Saturno em duas imagens do telescópio Hubble. Na luz azul (468 nanômetros), à esquerda, globo e anéis aparecem claros; em 889 nanômetros, à direita, o metano quase apaga o planeta e os anéis de gelo dominam a cena.",
+    "credito": "Crédito: Hopper, Limbach e Bowens-Rubin (2026), The Astronomical Journal 172, 349, DOI 10.3847/1538-3881/aeba7f, com imagem do Hubble adaptada de Simon et al. (2022), Remote Sensing 14, 1518 · CC BY 4.0",
+    "alt": "Duas imagens em preto e branco de Saturno inclinado sobre fundo preto; na da esquerda o globo é claro, na da direita é quase preto, com os anéis brancos.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig08.png",
+    "legenda": "Ilustração de um dos conceitos em estudo para o Habitable Worlds Observatory. A NASA avisa que este dificilmente será o desenho final do telescópio.",
+    "credito": "Crédito: NASA Goddard/Conceptual Image Lab (página da NASA atualizada em 2026; imagem sem data) · domínio público (NASA)",
+    "alt": "Ilustração de um telescópio espacial sobre fundo preto, com espelho de hexágonos claros dentro de um tubo facetado dourado e painéis abertos na base.",
+    "antes_do_paragrafo": 4
+  },
+  {
+    "arquivo": "imagens/fig02.png",
+    "legenda": "Tritão, o ponto azulado no alto, parece mais brilhante que Netuno nesta imagem do telescópio James Webb no infravermelho próximo. Os raios em volta da lua são um efeito óptico do próprio telescópio.",
+    "credito": "Crédito: Hopper, Limbach e Bowens-Rubin (2026), The Astronomical Journal 172, 349, DOI 10.3847/1538-3881/aeba7f; imagem do Webb: NASA, ESA, CSA e STScI · CC BY 4.0",
+    "alt": "Fundo escuro com um ponto azul-claro de seis pontas longas no alto, rotulado Triton, e um disco lilás com anéis finos abaixo, rotulado Neptune.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "imagens/fig06.png",
+    "legenda": "Quanto mais baixo no gráfico, mais fraco é o planeta diante do Sol; na horizontal, a distância entre os dois, em unidades astronômicas. Netuno fica abaixo da linha tracejada azul, o limite previsto para o HWO.",
+    "credito": "Crédito: Hopper, Limbach e Bowens-Rubin (2026), The Astronomical Journal 172, 349, DOI 10.3847/1538-3881/aeba7f · CC BY 4.0",
+    "alt": "Gráfico com eixo vertical logarítmico e pequenos desenhos dos oito planetas, Saturno em duas versões; uma curva marrom desce da esquerda para a direita e uma linha azul tracejada é horizontal.",
+    "antes_do_paragrafo": 12
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1",
+    "pagina": 1,
+    "legenda_original": "An artist's impression shows a crew of astronauts in a torpor-induced state (hibernation). Credit: SpaceWorks",
+    "legenda_pt": "Ilustração da empresa SpaceWorks imagina tripulantes em torpor induzido, presos por faixas em nichos inclinados e ligados a monitores, enquanto uma pessoa acordada flutua ao fundo. É concepção artística: nenhuma tripulação hibernou até hoje.",
+    "alt": "Ilustração do interior de uma nave com quatro tripulantes de capacete azul deitados em nichos laterais, com fios de monitoramento, e uma pessoa flutuando ao fundo",
+    "credito": "Crédito: SpaceWorks · ilustração, direitos reservados, reprodução para fins jornalísticos com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Foto 2",
+    "pagina": 1,
+    "legenda_original": "Artist's concept of lunar base. Credit - ESA / P. Carril",
+    "legenda_pt": "Concepção artística de uma base lunar, com cúpulas que abrigam plantas, módulos ligados entre si e campos de painéis solares, sob a Terra no céu escuro. Os ensaios do boletim perguntam como as pessoas conviveriam dentro de um lugar assim.",
+    "alt": "Ilustração de base na Lua com duas cúpulas verdes, módulos interligados, fileiras de painéis solares e a Terra no céu",
+    "credito": "Crédito: ESA / P. Carril (2019) · ilustração, licença padrão da ESA (uso editorial com crédito), via Universe Today",
+    "url_origem": "https://www.esa.int/media/artist-impression-of-a-moon-base-concept"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Foto 3",
+    "pagina": 1,
+    "legenda_original": "Artist's impression of an astronaut conducting an EVA on the lunar surface. Credit: NASA",
+    "legenda_pt": "Ilustração da NASA mostra um astronauta na escada de um módulo de pouso, na superfície da Lua, com um veículo de exploração à esquerda. A Terra aparece como um crescente fino acima do horizonte.",
+    "alt": "Ilustração de astronauta de traje branco na escada de um módulo de pouso lunar, com veículo de exploração ao lado",
+    "credito": "Crédito: NASA (2020) · ilustração, domínio público, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Foto 4",
+    "pagina": 1,
+    "legenda_original": "NASA astronaut Jessica Watkins is pictured looking out from the International Space Station's \"window to the world\" – the cupola. Credit: NASA",
+    "legenda_pt": "A astronauta Jessica Watkins, da NASA, acena de dentro da cúpula da Estação Espacial Internacional, o módulo de sete janelas de onde as tripulações observam a Terra. É ali que muitos astronautas relatam o chamado efeito de visão geral.",
+    "alt": "Vista externa da cúpula da Estação Espacial Internacional, com a astronauta Jessica Watkins acenando por uma das janelas",
+    "credito": "Crédito: NASA (2022) · domínio público, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/the-rise-of-sociology-lessons-for-lunar-living-and-hibernation-research"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Acervo da NASA (HERA)",
+    "pagina": 1,
+    "legenda_original": "HERA Photo Shoot Images for Human Research Program FY13 Annual Report. The Human Exploration Research Analog (HERA) at NASA’s Johnson Space Center.",
+    "legenda_pt": "O habitat HERA, no Centro Espacial Johnson, em Houston, tem 650 pés quadrados (cerca de 60 metros quadrados), divididos em dois pisos e um sótão. Voluntários se trancam ali para que a NASA estude o isolamento, o confinamento e as condições de lugares remotos.",
+    "alt": "Habitat HERA dentro de um galpão: módulo vertical branco com escadas, ligado a um cilindro com a inscrição Hygiene Module",
+    "credito": "Crédito: NASA (2013) · domínio público",
+    "url_origem": "https://www.nasa.gov/analog-missions/"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Acervo da NASA (CHAPEA)",
+    "pagina": 1,
+    "legenda_original": "Members of NASA’s CHAPEA (Crew Health and Performance Exploration Analog) Mission 2 crew stands in their workspace after spending a year in their isolated and confined habitat at NASA’s Johnson Space Center in Houston. (from left: James Spicer, Matthew Montgomery, Ellen Ellis, and Ross Elder). Credit: NASA",
+    "legenda_pt": "James Spicer, Matthew Montgomery, Ellen Ellis e Ross Elder (da esquerda para a direita) posam depois de um ano dentro do habitat da CHAPEA, a simulação da NASA de uma estadia em Marte. A segunda missão do programa terminou em 31 de outubro de 2026, depois de 378 dias.",
+    "alt": "Quatro tripulantes de macacão preto com emblemas da NASA diante de uma parede avermelhada impressa em 3D",
+    "credito": "Crédito: NASA (2026) · domínio público",
+    "url_origem": "https://www.nasa.gov/humans-in-space/nasas-simulated-mars-crew-marks-one-year-inside-habitat/"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Acervo da ESA (Concordia)",
+    "pagina": 1,
+    "legenda_original": "A view of the remote Antarctic base Concordia as the Sun returns after over 3 months of darkness. The base is 3200 m above sea level and temperatures drop to –80°C. No supplies can be delivered during the Antarctic winter and nobody can leave the base, no matter what emergency. The station is the closest thing on Earth to interplanetary exploration. Studying the effects of isolation there is preparing ESA for the real thing: a mission to Mars. Credits: ESA–V.Kaimakamis",
+    "legenda_pt": "A estação franco-italiana Concordia, na Antártida, quando o Sol volta depois de mais de três meses de escuridão. A base fica a 3.200 metros de altitude, e no inverno ninguém entra nem sai, seja qual for a emergência. A ESA estuda ali os efeitos do isolamento, para se preparar para uma missão a Marte.",
+    "alt": "Silhueta das duas torres da estação Concordia no horizonte de gelo, com fumaça, céu alaranjado de crepúsculo e a Lua em fase fina no alto",
+    "credito": "Crédito: ESA / V. Kaimakamis (2013) · licença padrão da ESA (uso editorial com crédito)",
+    "url_origem": "https://www.esa.int/media/winter-at-concordia"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Acervo da NASA (HERA, interior)",
+    "pagina": 1,
+    "legenda_original": "HERA crew member Monique Garcia watches her spacecraft “launch” on a monitor during a simulated mission to Mars.",
+    "legenda_pt": "Dentro da HERA, a tripulante Monique Garcia acompanha em um monitor o “lançamento” da própria nave, em uma missão simulada a Marte. O foguete é encenação, mas a equipe convive de verdade em espaço apertado, situação que interessa à NASA observar.",
+    "alt": "Tripulante sentada diante de computadores e de um monitor na parede, em um compartimento estreito com relógio digital e porta com placa de saída",
+    "credito": "Crédito: NASA (2021) · domínio público",
+    "url_origem": "https://www.nasa.gov/mission/hera/"
+  }
+]

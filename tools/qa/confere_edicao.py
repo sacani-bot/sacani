@@ -147,8 +147,27 @@ def confere_materia(d):
 
 
 PASTA_EDICAO = re.compile(r"^\d{4}-\d{2}-\d{2}(-[a-z0-9]+(-[a-z0-9]+)*)?$")
-TIPOS = {"diaria": "edição diária", "avulsa": "matéria avulsa", "especial": "edição especial"}
+TIPOS = {"diaria": "edição diária", "avulsa": "matéria avulsa", "especial": "edição especial", "universe-today": "edição Universe Today"}
 CAMPOS_ORIGEM = ("edicao", "materia", "tipo", "data")
+
+
+def confere_universe_today(p):
+    """Erros próprios da edição Universe Today: crédito do post (CC BY exige), no mínimo quatro figuras na newsletter e
+    a postagem do blog já ilustrada, em blog/postagem.html (as imagens dela são conferidas por confere_blog.js --min 4)."""
+    erros = []
+    try:
+        f = json.loads((p / "fonte.json").read_text(encoding="utf-8"))
+        n = len(json.loads((p / "figuras.json").read_text(encoding="utf-8")))
+    except (ValueError, OSError, TypeError):
+        return ["fonte.json ou figuras.json ilegível"]
+    for k in ("url_universetoday", "titulo_universetoday", "autor_universetoday"):
+        if not str(f.get(k) or "").strip():
+            erros.append("fonte.json sem %s (o crédito do post do Universe Today é obrigatório)" % k)
+    if n < 4:
+        erros.append("a newsletter tem %d figura(s); o mínimo desta edição é 4" % n)
+    if not (p / "blog" / "postagem.html").is_file():
+        erros.append("falta blog/postagem.html (a postagem curta já ilustrada)")
+    return erros
 
 
 def confere_origem(p):
@@ -164,7 +183,7 @@ def confere_origem(p):
     if faltam:
         erros.append("origem.json sem %s" % ", ".join(faltam))
     if o.get("tipo") and o.get("tipo") not in TIPOS:
-        erros.append('origem.json traz tipo "%s" (use diaria, avulsa ou especial)' % o.get("tipo"))
+        erros.append('origem.json traz tipo "%s" (use diaria, avulsa, especial ou universe-today)' % o.get("tipo"))
     if o.get("data") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(o.get("data"))):
         erros.append('origem.json traz data "%s" fora do formato AAAA-MM-DD' % o.get("data"))
     return erros
@@ -239,7 +258,7 @@ def main():
                 print('   ERRO : edicao.json traz data "%s", diferente da data do nome da pasta (%s)' % (cfg.get("data"), data))
             total_erros += 1
         if tipo not in TIPOS:
-            print('   ERRO : edicao.json traz tipo desconhecido "%s" (use diaria, avulsa ou especial; ausente quer dizer diária)' % tipo)
+            print('   ERRO : edicao.json traz tipo desconhecido "%s" (use diaria, avulsa, especial ou universe-today; ausente quer dizer diária)' % tipo)
             total_erros += 1
         elif tipo == "diaria" and pasta != data:
             print("   ERRO : a pasta de uma edição diária se chama só AAAA-MM-DD (com nome, ela é matéria avulsa ou edição especial e precisa do campo tipo)")
@@ -279,7 +298,7 @@ def main():
                 for p in subs:
                     if p.name not in listadas:
                         print("   AVISO: a pasta %s não está na lista origem de edicao.json" % p.name)
-        if tipo in ("diaria", "especial"):
+        if tipo in ("diaria", "especial", "universe-today"):
             sem_capa = [k for k in ("titulo_capa", "olho_capa") if not str(cfg.get(k, "")).strip()]
             if sem_capa and pasta != "2026-12-05":  # a de 5/12 é anterior aos campos; o texto dela está no montador
                 print("   AVISO: edicao.json sem %s (a capa sai com texto genérico)" % ", ".join(sem_capa))
@@ -321,6 +340,8 @@ def main():
                 origem_pauta = None
             if origem_pauta != "editor":
                 avisos.append('fonte.json sem "origem_pauta": "editor" (a pauta da matéria avulsa é a fonte enviada pelo editor)')
+        if tipo == "universe-today":
+            extra = extra + confere_universe_today(p)
         erros = erros + extra
         print("== %s\n   info : %s" % (p.name, resumo))
         for a in avisos:

@@ -1,0 +1,95 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Hubble photo of Saturn and its rings. While both the planet and rings are visible at 468 nm (left), only the rings are visible at 889 nm (right) due to the methane absorption in Saturn's atmosphere. This example illustrates how Saturn's rings can outshine the planet by orders of magnitudes in portions of the near-infrared. Image adapted from A. A. Simon et al. (2022).",
+    "legenda_pt": "Saturno em duas fotografias do telescópio espacial Hubble. À esquerda, na luz azul de 468 nanômetros, o globo e os anéis aparecem claros. À direita, em 889 nanômetros, no começo do infravermelho, o metano da atmosfera absorve a luz do Sol e o planeta quase se apaga, enquanto os anéis de gelo continuam brilhantes. É a versão mais próxima de nós do efeito estudado no artigo: em certas cores da luz, o companheiro domina a cena.",
+    "alt": "Duas imagens em preto e branco de Saturno inclinado sobre fundo preto; na da esquerda o globo é claro, na da direita é quase preto, com os anéis brancos.",
+    "credito": "Crédito: Hopper, Limbach e Bowens-Rubin (2026), The Astronomical Journal 172, 349, DOI 10.3847/1538-3881/aeba7f, com imagem do Hubble adaptada de Simon et al. (2022), Remote Sensing 14, 1518 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 2,
+    "legenda_original": "JWST NIRCam image of Neptune and its moons. Triton (bright blue point source in the upper left) outshines it's host planet Neptune in the near-infrared (JWST NIRcam; Image Credit: NASA, ESA, CSA, and STScI).",
+    "legenda_pt": "Netuno e Tritão vistos no infravermelho próximo pela câmera NIRCam, do telescópio espacial James Webb. O ponto azulado e cheio de raios, no alto, é Tritão, a maior lua do planeta; os raios são um efeito óptico do próprio telescópio. Netuno, com seus anéis finos, está abaixo e à direita. Embora muito menor, a lua coberta de gelo parece mais brilhante, porque o metano escurece o planeta nesses comprimentos de onda.",
+    "alt": "Fundo escuro com um ponto azul-claro de seis pontas longas no alto, rotulado Triton, e um disco lilás com anéis finos abaixo, rotulado Neptune.",
+    "credito": "Crédito: Hopper, Limbach e Bowens-Rubin (2026), The Astronomical Journal 172, 349, DOI 10.3847/1538-3881/aeba7f; imagem do Webb: NASA, ESA, CSA e STScI · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 3,
+    "legenda_original": "Comparison of Triton and Neptune Brightnesses. Left panel: The flux ratio of Triton compared to Neptune is shown in blue. The dashed line at Flux Ratio = 1 indicates equal brightness of Triton and Neptune. Right panel: The spectrum of Triton (light blue), spectrum of Neptune (blue), and their blended spectrum (black) are shown normalized to a peak value of 1. Gaps in the spectra are due to unreliability in the data due to atmospheric contamination from Earth. Triton outshines Neptune by a factor of roughly 1.3× at 1.16 μm, 3.71× at 1.71 μm and up to 80× beyond 2 μm despite Neptune having an emitting area 18 times greater than Triton.",
+    "legenda_pt": "Brilho de Tritão e de Netuno em função do comprimento de onda, em micrômetros. À esquerda, a razão entre os dois: acima da linha tracejada, a lua vence. À direita, os espectros de Netuno (azul), de Tritão (azul-claro) e a soma dos dois (preto), que é o que um telescópio incapaz de separá-los registraria. As escalas são logarítmicas, e as lacunas marcam trechos prejudicados pela atmosfera da Terra. No visível Netuno domina; além de 2 micrômetros, quem predomina é Tritão.",
+    "alt": "Dois gráficos de linhas com eixos verticais logarítmicos; o da esquerda tem uma curva azul irregular e interrompida, o da direita tem curvas azul, azul-clara e preta.",
+    "credito": "Crédito: Hopper, Limbach e Bowens-Rubin (2026), The Astronomical Journal 172, 349, DOI 10.3847/1538-3881/aeba7f · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 4,
+    "legenda_original": "Comparison of Saturn and its rings brightnesses. Left panel: the flux ratio of Saturn's B-ring relative to Saturn. The dashed line at Flux Ratio = 1 indicates equal brightness of B-ring and Saturn. Right panel: the spectrum of Saturn's B-ring (golden), spectrum of Saturn (brown), and their blended spectrum (black) are shown normalized to a peak value of 1. At a fraction of wavelengths, the B-ring outshines Saturn, reaching more than 50× brighter in certain regions of the spectrum.",
+    "legenda_pt": "A mesma comparação para Saturno e seu anel B, o único usado neste cálculo. À esquerda, valores acima da linha tracejada indicam comprimentos de onda em que o anel reflete mais luz que o planeta; os picos passam de 50 vezes e coincidem com faixas em que o metano de Saturno absorve a luz. À direita, os espectros do planeta (marrom), do anel (dourado) e da soma (preto). Em boa parte do visível, Saturno ainda fica à frente do anel.",
+    "alt": "Dois gráficos de linhas com eixos verticais logarítmicos; o da esquerda tem uma curva dourada com picos estreitos, o da direita tem curvas marrom, dourada e preta.",
+    "credito": "Crédito: Hopper, Limbach e Bowens-Rubin (2026), The Astronomical Journal 172, 349, DOI 10.3847/1538-3881/aeba7f · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 6,
+    "legenda_original": "Estimated SNR with HWO. The estimated SNR values for exomoon and exorings were calculated across a variety of ring/moon sizes, orbital separation (e.g., the distance from the star to the planet+moon or planet+ring), and system distances. The left column of three plots shows the SNR of exomoons of varying sizes from smallest (Titan radius) on the top to largest (Earth radius) on the bottom. The right column of three plots shows the SNR of exorings of varying sizes from smallest (B-ring radius) on the top to largest on the bottom (2× the radii of Saturn's A through D ring, or 2 × 1RSring). The middle panel corresponds to Saturn-sized rings. Rings comparable to or larger than Saturn's are detectable to 5 signal-to-noise ratio (S/N) across an impressively broad region of parameter space: they are detectable out to a = 5 au to distances of 100 pc, and at a = 25 au out to 20 pc. Additionally, Titan-sized moons with Triton-like geometric albedos are detectable at 5 S/N out to orbital separations of ∼2 au. Earth-sized moons with Triton-like geometric albedos are detectable out to ∼5.5 au for the closest systems.",
+    "legenda_pt": "Previsão da qualidade do sinal que o futuro observatório obteria de luas geladas (coluna azul) e de anéis (coluna marrom), com tamanhos crescentes de cima para baixo. O eixo horizontal dá a distância entre o planeta e sua estrela, em unidades astronômicas; o vertical, a distância do sistema até nós, em parsecs. Tons claros indicam sinal mais forte. As linhas brancas marcam valores iguais da relação sinal-ruído: a partir de 5, os autores consideram a detecção provável. As escalas de cor das duas colunas são diferentes.",
+    "alt": "Seis painéis em duas colunas, com degradês de azul à esquerda e de marrom a preto à direita, cruzados por linhas brancas curvas numeradas, e duas barras de cor ao lado.",
+    "credito": "Crédito: Hopper, Limbach e Bowens-Rubin (2026), The Astronomical Journal 172, 349, DOI 10.3847/1538-3881/aeba7f · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 7,
+    "legenda_original": "The instrument contrast required for detecting the solar system planets. The planets, rings (with ring inclination set to i = 45°), and moons are denoted by their representative drawings. The minimum required contrast to detect a ringed-Saturn at various orbital separations from the Sun is plotted as a brown solid line. Saturn is plotted twice to show its contrast with and without its rings. The minimum contrast for HWO (dotted blue line) is predicted to be around 2.5 × 10⁻¹¹ (C. K. Harada et al. 2024). Sources above the line would be detectable by HWO if between the inner and outer working angle and inside the field of view.",
+    "legenda_pt": "Contraste necessário para enxergar cada planeta do Sistema Solar ao lado do Sol, conforme a distância entre os dois, em unidades astronômicas. Quanto mais baixo no gráfico, mais fraco é o objeto diante da estrela. A linha tracejada azul marca o limite plausível do Habitable Worlds Observatory: Urano fica praticamente sobre ela e Netuno, abaixo. Saturno aparece com e sem anéis, e a curva marrom mostra como mudaria a exigência se o planeta anelado estivesse mais perto ou mais longe do Sol.",
+    "alt": "Gráfico com eixo vertical logarítmico e pequenos desenhos dos oito planetas, Saturno em duas versões; uma curva marrom desce da esquerda para a direita e uma linha azul tracejada é horizontal.",
+    "credito": "Crédito: Hopper, Limbach e Bowens-Rubin (2026), The Astronomical Journal 172, 349, DOI 10.3847/1538-3881/aeba7f · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Imagem do post do Universe Today",
+    "pagina": null,
+    "legenda_original": "Artist’s illustration depicting a large exomoon orbiting a distant exoplanet. (Credit: Columbia University/Helena Valenzuela Widerström)",
+    "legenda_pt": "Ilustração artística de uma grande exolua, a esfera azulada, em órbita de um exoplaneta distante. A cena é imaginada: até hoje há candidatos a lua fora do Sistema Solar, mas nenhuma confirmada.",
+    "alt": "Ilustração de um planeta gigante em tons de rosa e laranja, com um anel fino, ao lado de uma pequena esfera azul e de uma estrela branca brilhante.",
+    "credito": "Crédito: Columbia University/Helena Valenzuela Widerström (ilustração sem data na fonte), via Universe Today (2026) · reprodução com crédito",
+    "url_origem": "https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Imagem de acervo (NASA)",
+    "pagina": null,
+    "legenda_original": "EAC-1, an engineering concept of HWO. It is unlikely that this will be the telescope's final design. NASA Goddard/Conceptual Image Labs",
+    "legenda_pt": "Ilustração de um dos conceitos de engenharia do Habitable Worlds Observatory, chamado EAC-1, com o espelho principal formado por segmentos hexagonais dentro de uma proteção dourada. O telescópio ainda está em estudo, e a própria NASA avisa que este dificilmente será o desenho final.",
+    "alt": "Ilustração de um telescópio espacial sobre fundo preto, com espelho de hexágonos claros dentro de um tubo facetado dourado e painéis abertos na base.",
+    "credito": "Crédito: NASA Goddard/Conceptual Image Lab (página da NASA atualizada em 2026; imagem sem data) · domínio público (NASA)",
+    "url_origem": "https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Imagem de acervo (NASA, PIA00317)",
+    "pagina": null,
+    "legenda_original": "Global color mosaic of Triton, taken in 1989 by Voyager 2 during its flyby of the Neptune system. Color was synthesized by combining high-resolution images taken through orange, violet, and ultraviolet filters.",
+    "legenda_pt": "Tritão, a maior lua de Netuno, em mosaico de imagens feitas pela sonda Voyager 2 em 1989. As cores foram compostas com filtros laranja, violeta e ultravioleta, e não são as que o olho veria. O gelo claro da superfície ajuda a explicar por que uma lua tão pequena consegue superar o brilho do planeta em parte do infravermelho.",
+    "alt": "Mosaico de Tritão sobre fundo preto, com terreno rugoso esverdeado e cinza no alto e uma ampla região clara e rosada, com manchas escuras, embaixo.",
+    "credito": "Crédito: NASA/JPL/USGS, 1989 · domínio público (NASA)",
+    "url_origem": "https://science.nasa.gov/photojournal/global-color-mosaic-of-triton/"
+  }
+]

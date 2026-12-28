@@ -1,0 +1,86 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. The initial radial distribution of terrestrial planetesimals in the successful two-source model203 from D. Nesvorný et al. (2025). All of our simulations adopt this same initial planetesimal radial distribution.",
+    "legenda_pt": "O ponto de partida das simulações. O eixo horizontal mostra a distância ao Sol em unidades astronômicas (1 é a distância da Terra ao Sol), e a curva azul indica onde estão concentrados os planetesimais, os blocos de construção dos planetas. Há dois anéis separados: um estreito e denso, perto de 0,6, de onde saem sobretudo Mercúrio, Vênus e Terra, e outro mais largo e baixo, perto de 1,7, que dá origem a Marte. Entre eles, o modelo começa praticamente vazio.",
+    "alt": "Gráfico de linha azul com dois picos em forma de sino: um alto e estreito à esquerda e outro baixo e largo à direita, sobre fundo branco.",
+    "credito": "Crédito: Deienno, Morbidelli e Nesvorný (2026), The Astrophysical Journal Letters 1013, L7, DOI 10.3847/2041-8213/aebe26 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Figure 2. Representative case of one of our simulations. The initial distribution of planetesimals (Figure 1) is in blue with labels showing their initial Minner and Mouter masses. At T = 5 My (end of simulation), protoplanets (M > 0.01 M⊕) are represented by black (inner ring) and red (outer ring) symbols. Leftover planetesimal tracers are represented by multicolored symbols with masses scaled as mp = Mtr/np (Section 2), and np shown in the color bar. Point sizes are scaled to the mass of each object. Green squares demarcate the real terrestrial planets. q = 0 and D = 100 km assumed for the initial SFDs of inner and outer rings.",
+    "legenda_pt": "Um dos sistemas simulados, após 5 milhões de anos. A posição horizontal é a distância ao Sol e a vertical, a massa em relação à da Terra, em escala logarítmica. Em azul, embaixo, os dois anéis iniciais. Os círculos pretos são protoplanetas nascidos do anel interno; os vermelhos, do externo. Os quadrados verdes marcam Mercúrio, Vênus, Terra e Marte reais. Os pontos coloridos são planetesimais que sobraram, quase todos do anel externo, e a cor diz quantos corpos cada ponto representa.",
+    "alt": "Gráfico de dispersão com círculos pretos e vermelhos no alto, quadrados verdes vazados, uma nuvem de pontos coloridos à direita, duas faixas azuis embaixo e barra de cores do amarelo ao roxo.",
+    "credito": "Crédito: Deienno, Morbidelli e Nesvorný (2026), The Astrophysical Journal Letters 1013, L7, DOI 10.3847/2041-8213/aebe26 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Figure 3. Median of the total mass produced in dust for each Minner (top panels) and each Mouter (bottom panels). Note the differences in the y-axis limits. Error bars are limited by the maximum and minimum values of total mass produced in dust over all simulations for each (Minner, Mouter) disk combination. Different colors are for different initial SFD slopes (see legend). Each panel from left to right represents a different gas-disk decay. Shaded regions in yellow are just to visually separate between cases (different Mdisk, especially for the numerical values not shown in the x-axis). Symbols for the same Mdisk case are offset in M⊕ to avoid overlap, i.e., each group of green and blue symbols represents one Mdisk case.",
+    "legenda_pt": "Massa total de poeira gerada nas simulações, em massas da Terra, conforme a massa inicial de cada anel (eixo horizontal). Em cima, o anel interno; embaixo, o externo, com outra escala vertical. As colunas mudam o ritmo de dissipação do gás: 1, 2 e 3 milhões de anos. Em verde, todos os planetesimais começam com 100 quilômetros; em azul, os tamanhos variam, com muitos corpos pequenos. As barras vão do menor ao maior valor. Discos mais pesados e populações com mais corpos pequenos produzem mais poeira; o tempo do gás pesa pouco.",
+    "alt": "Seis gráficos em duas linhas e três colunas, com círculos verdes e triângulos azuis acompanhados de barras verticais, em sequência crescente da esquerda para a direita, sobre faixas brancas e amarelas.",
+    "credito": "Crédito: Deienno, Morbidelli e Nesvorný (2026), The Astrophysical Journal Letters 1013, L7, DOI 10.3847/2041-8213/aebe26 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 5,
+    "legenda_original": "Figure 4. Median of the total mass produced in dust over all Mdisk = Minner + Mouter runs shown in Figure 3 (top and bottom panels combined) for q = 0 (green; left panel) and q = 4.5 (blue; right panel) in every 1 My time interval. Shaded regions limit the corresponding maximum and minimum values of dust produced for each time interval.",
+    "legenda_pt": "Ritmo de produção de poeira ao longo de 5 milhões de anos, em massas da Terra por milhão de anos, em escala logarítmica. A linha é a mediana das simulações e a faixa colorida vai do menor ao maior valor. À esquerda, em verde, os planetesimais começam todos com 100 quilômetros; à direita, em azul, têm tamanhos variados. Nos dois casos a moagem é intensa no início, cai até os 2 milhões de anos e segue depois em nível muito mais baixo, sem cessar na maioria das simulações.",
+    "alt": "Dois gráficos lado a lado, um verde e um azul, cada um com uma linha que desce de forma acentuada à esquerda e depois quase se nivela, dentro de uma faixa sombreada larga.",
+    "credito": "Crédito: Deienno, Morbidelli e Nesvorný (2026), The Astrophysical Journal Letters 1013, L7, DOI 10.3847/2041-8213/aebe26 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Foto 1 (eso2111b)",
+    "pagina": 1,
+    "legenda_original": "The PDS 70 system as seen with ALMA. This image, taken with the Atacama Large Millimeter/submillimeter Array (ALMA), in which ESO is a partner, shows the PDS 70 system, located nearly 400 light-years away and still in the process of being formed. The system features a star at its centre and at least two planets orbiting it, PDS 70b (not visible in the image) and PDS 70c, surrounded by a circumplanetary disc (the dot to the right of the star). The planets have carved a cavity in the circumstellar disc (the ring-like structure that dominates the image) as they gobbled up material from the disc itself, growing in size. It was during this process that PDS 70c acquired its own circumplanetary disc, which contributes to the growth of the planet and where moons can form.",
+    "legenda_pt": "O sistema PDS 70 observado pelo ALMA, no Chile. O grande anel é o disco externo de poeira; a mancha tênue no centro é o disco interno, em volta da estrela, cuja origem o novo estudo discute. O ponto brilhante à direita dela é a poeira ao redor do planeta PDS 70 c. O planeta PDS 70 b não aparece nesta imagem, e nenhum planeta rochoso foi visto no sistema.",
+    "alt": "Anel elíptico alaranjado e brilhante sobre fundo escuro, com uma mancha tênue no centro e um pequeno ponto luminoso à direita dela.",
+    "credito": "Crédito: ALMA (ESO/NAOJ/NRAO)/Benisty et al. (2021), via ESO, imagem eso2111b · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso2111b/"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Foto 2 (eso1821a)",
+    "pagina": 1,
+    "legenda_original": "SPHERE image of the newborn planet PDS 70b. This spectacular image from the SPHERE instrument on ESO's Very Large Telescope is the first clear image of a planet caught in the very act of formation around the dwarf star PDS 70. The planet stands clearly out, visible as a bright point to the right of the centre of the image, which is blacked out by the coronagraph mask used to block the blinding light of the central star.",
+    "legenda_pt": "O planeta PDS 70 b, ponto brilhante à direita do centro, fotografado em infravermelho pelo instrumento SPHERE, do Very Large Telescope, no Chile, e divulgado em 2018. O círculo preto é a máscara que bloqueia a luz da estrela para que o planeta e o disco, muito mais fracos, possam aparecer.",
+    "alt": "Imagem em tons de laranja de um disco inclinado com um círculo preto no centro e um ponto branco-amarelado brilhante logo abaixo e à direita dele.",
+    "credito": "Crédito: ESO/A. Müller et al. (2018), imagem eso1821a · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso1821a/"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Foto 3 (eso1436a)",
+    "pagina": 1,
+    "legenda_original": "ALMA image of the protoplanetary disc around HL Tauri. This is the sharpest image ever taken by ALMA — sharper than is routinely achieved in visible light with the NASA/ESA Hubble Space Telescope. It shows the protoplanetary disc surrounding the young star HL Tauri. These new ALMA observations reveal substructures within the disc that have never been seen before and even show the possible positions of planets forming in the dark patches within the system.",
+    "legenda_pt": "O disco em torno da estrela jovem HL Tauri, em imagem do ALMA divulgada em novembro de 2014. Anéis claros de poeira se alternam com faixas escuras, possíveis posições de planetas em formação. Imagens desse tipo reforçaram a ideia de que os planetas nascem em reservatórios separados em vez de num disco uniforme.",
+    "alt": "Disco inclinado formado por anéis concêntricos amarelos, laranja e vermelhos, separados por faixas escuras, sobre fundo preto.",
+    "credito": "Crédito: ALMA (ESO/NAOJ/NRAO) (2014), via ESO, imagem eso1436a · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso1436a/"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Foto 4 (eso1312a)",
+    "pagina": 1,
+    "legenda_original": "ALMA array from the air. This image shows an aerial view of the Chajnantor Plateau, located at an altitude of 5000 meters in the Chilean Andes, where the array of ALMA antennas is located. The large antennas have a diameter of 12 metres, while 12 smaller antennas with a diameter of 7 metres make up the ALMA Compact Array (ACA). On the horizon, the main peaks from right to left are Cerro Chajnantor, Cerro Toco, and Juriques. This photo was taken in December 2012, four months prior to the ALMA inauguration.",
+    "legenda_pt": "As antenas do ALMA no planalto de Chajnantor, a 5.000 metros de altitude, nos Andes chilenos, em foto aérea de dezembro de 2012. Foi com essa rede, que capta o brilho da poeira fria em ondas milimétricas e submilimétricas, que os astrônomos registraram o anel externo e o disco interno de PDS 70. A foto é anterior a essas observações e ilustra o instrumento.",
+    "alt": "Vista aérea de dezenas de antenas parabólicas brancas espalhadas por um planalto desértico avermelhado, com montanhas e um vulcão nevado ao fundo sob céu azul.",
+    "credito": "Crédito: Clem & Adri Bacri-Normier (wingsforscience.com)/ESO (2012), imagem eso1312a · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso1312a/"
+  }
+]
