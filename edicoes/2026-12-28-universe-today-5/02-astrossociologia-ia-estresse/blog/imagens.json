@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig06.png",
+    "legenda": "Dois participantes de uma missão simulada caminham com traje no deserto. A paisagem lembra Marte, mas a gravidade e o ar são os da Terra.",
+    "credito": "Crédito: MDRS/Mars Society/Wilderness Medical Society, reprodução jornalística com crédito, via Universe Today",
+    "alt": "Duas pessoas vistas de costas, de macacão laranja e mochilas brancas com os números 3 e 6, andando em planície com arbustos baixos e um paredão rochoso ao fundo.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "Treino de manobras espaciais no fundo do mar durante a NEEMO 16, missão simulada da NASA, em 2012. A foto de acervo ilustra os habitats subaquáticos, avaliados no artigo junto com o mergulho de saturação.",
+    "credito": "Crédito: NASA (2012) · conteúdo da NASA, uso informativo com crédito",
+    "alt": "Mergulhador de capacete rígido e traje claro segura uma marreta vermelha perto do fundo arenoso, com um pequeno submersível de cúpula transparente e faróis acesos atrás dele e outro mergulhador ao longe.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "imagens/fig02.png",
+    "legenda": "Cada marcador é um tipo de ambiente: quanto mais à direita e no alto, maior a pontuação. As cavernas com água ficam no canto superior direito, e as bases em deserto (“desert-based”), no quadrante inferior esquerdo.",
+    "credito": "Crédito: Schlosser et al. (2025), Frontiers in Space Technologies 6:1391331, doi:10.3389/frspt.2025.1391331 · CC BY 4.0",
+    "alt": "Gráfico de dispersão em preto e branco com dois eixos em porcentagem, uma linha vertical e uma horizontal cruzadas e 17 marcadores rotulados em inglês.",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "imagens/fig03.png",
+    "legenda": "Na estação MDRS, em Utah, dois tripulantes tentam se orientar com informações que não combinam: um usa mapa e bússola, e o outro, um indicador digital de direção.",
+    "credito": "Crédito: MDRS/Mars Society, reprodução jornalística com crédito, via Universe Today",
+    "alt": "Duas pessoas de macacão laranja, capacete branco e mochila branca, de costas uma para a outra, em terreno árido com morros arredondados e céu carregado.",
+    "antes_do_paragrafo": 13
+  }
+]

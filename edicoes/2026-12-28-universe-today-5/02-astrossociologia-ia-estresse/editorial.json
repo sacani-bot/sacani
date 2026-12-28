@@ -1,0 +1,62 @@
+{
+  "cartola": "ASTROSSOCIOLOGIA · MISSÕES SIMULADAS",
+  "titulo": "Bases que imitam Marte no deserto têm nota baixa em escala de realismo; cavernas com água lideram",
+  "linha_fina": "Em relato de Utah, cocomandante descreve como a sobrecarga mental cala o rádio e propõe assistentes de IA, sem relatar testes na estação",
+  "chamada_redes": "🏜️ Viver em Marte sem sair da Terra: quanto cada ensaio se parece com o espaço?\n🤿 Numa escala de 128 pontos, cavernas com água somam 116 e bases em deserto, 39.\n🧠 Em Utah, um cocomandante relata o que acontece quando falta atenção para responder ao rádio.\n#Astronomia #Marte #ExploraçãoEspacial #SpaceExploration #MDRS",
+  "tags_blog": [
+    "ASTROSSOCIOLOGIA",
+    "MISSÕES ANÁLOGAS",
+    "MISSÃO SIMULADA EM MARTE",
+    "ASTRONAUTA ANÁLOGO",
+    "MDRS",
+    "MARS DESERT RESEARCH STATION",
+    "MARS SOCIETY",
+    "DESERTO DE UTAH",
+    "EFCSA",
+    "FIDELIDADE DE ANÁLOGOS",
+    "FATORES HUMANOS",
+    "SAÚDE MENTAL DE ASTRONAUTAS",
+    "SOBRECARGA COGNITIVA",
+    "CARGA MENTAL",
+    "INTELIGÊNCIA ARTIFICIAL NO ESPAÇO",
+    "ROBÔS E ASTRONAUTAS",
+    "ILARIA CINELLI",
+    "CHRISTOPHER O'HARA",
+    "KÁROLY SCHLOSSER",
+    "ASTROSOCIOLOGY RESEARCH INSTITUTE",
+    "CAVERNAS SUBMERSAS",
+    "MERGULHO DE SATURAÇÃO",
+    "INVERNADA POLAR",
+    "NEEMO",
+    "NASA",
+    "ESA",
+    "MARS500",
+    "FNIRS",
+    "VIAGEM A MARTE",
+    "EXPLORAÇÃO ESPACIAL"
+  ],
+  "estimativa_palavras": 5026,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Schlosser et al. (2025), Optimise behavioural health and human factors research for deep space missions by classifying analogue scenarios and fidelity, Frontiers in Space Technologies 6:1391331",
+      "url": "https://doi.org/10.3389/frspt.2025.1391331",
+      "papel": "texto integral lido para a reportagem e origem de duas figuras e das notas de cada ambiente"
+    },
+    {
+      "titulo": "Astrosociological Insights Forum, volume 10, número 1, primavera de 2026, ensaios de Christopher Aaron O'Hara e Ilaria Cinelli",
+      "url": "https://www.astrosociology.org/Library/PDF/Forum/Astrosociological-Insights-Forum_Volume-10_Issue-1_Spring2026.pdf",
+      "papel": "relato da missão simulada em Utah, proposta dos assistentes de IA e defesa do sistema de classificação"
+    },
+    {
+      "titulo": "The Rise of Astrosociology: The Human Condition and AI Stress Tools in Space, de Matthew Williams, Universe Today, 15 de dezembro de 2026",
+      "url": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-human-condition-and-ai-stress-tools-in-space",
+      "papel": "ponto de partida do assunto, dados biográficos e origem das quatro fotos da MDRS"
+    },
+    {
+      "titulo": "NASA, Astronauts in NEEMO 16 (2012) take Psychomotor Vigilance Task test",
+      "url": "https://www.nasa.gov/image-article/astronauts-neemo-16-2012-take-psychometer-vigilance-task-test/",
+      "papel": "imagem de acervo e informação sobre o teste de atenção da NEEMO 16"
+    }
+  ]
+}
