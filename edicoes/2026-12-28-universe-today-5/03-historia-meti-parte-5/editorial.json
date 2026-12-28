@@ -1,0 +1,167 @@
+{
+  "cartola": "HISTÓRIA · SETI E METI",
+  "titulo": "Como escrever a extraterrestres virou um campo de estudo, com cartas a caminho e nenhuma resposta conhecida",
+  "linha_fina": "De Arecibo a um festival de música, mensagens de rádio seguem rumo às estrelas; as próximas chegadas começam em 2029",
+  "chamada_redes": "📡 25.880 recados saíram da Austrália em 2009 e devem chegar à estrela Gliese 581 no fim de 2029.\n👽 Conheça o METI, o campo que propõe falar com extraterrestres em vez de só escutar, e quem já mandou mensagens às estrelas.\n⚖️ Até agora não há resposta conhecida nem acordo sobre transmitir.\n#METI #SETI #Astronomia #Space #Aliens",
+  "tags_blog": [
+    "METI",
+    "SETI",
+    "MENSAGENS INTERESTELARES",
+    "INTELIGÊNCIA EXTRATERRESTRE",
+    "VIDA EXTRATERRESTRE",
+    "ALIENÍGENAS",
+    "GRANDE SILÊNCIO",
+    "PARADOXO DE FERMI",
+    "PARADOXO DO SETI",
+    "TECNOASSINATURAS",
+    "RADIOASTRONOMIA",
+    "RADIOTELESCÓPIO",
+    "RADAR PLANETÁRIO",
+    "ALEXANDER ZAITSEV",
+    "FRANK DRAKE",
+    "DOUGLAS VAKOCH",
+    "METI INTERNATIONAL",
+    "MENSAGEM DE ARECIBO",
+    "RADIOTELESCÓPIO DE ARECIBO",
+    "EVPATORIA",
+    "COSMIC CALL",
+    "HELLO FROM EARTH",
+    "SINAL WOW!",
+    "LONE SIGNAL",
+    "ACROSS THE UNIVERSE",
+    "ESTRELA DE LUYTEN",
+    "GLIESE 581D",
+    "BEACON IN THE GALAXY",
+    "BREAKTHROUGH MESSAGE",
+    "NASA"
+  ],
+  "estimativa_palavras": 5071,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "A Brief-ish History of METI. Part V: METI as its Own Field of Study (Matthew Williams, Universe Today, 16/12/2026)",
+      "url": "https://www.universetoday.com/articles/a-brief-ish-history-of-meti-part-v-meti-as-its-own-field-of-study",
+      "papel": "texto que originou a reportagem, lido na íntegra, e origem de três imagens"
+    },
+    {
+      "titulo": "A Brief-ish History of METI. Part IV: Millennial METI Experiments (Matthew Williams, Universe Today, 24/11/2026)",
+      "url": "https://www.universetoday.com/articles/a-brief-ish-history-of-meti-part-iv-millennial-meti-experiments",
+      "papel": "mensagem a Altair e campanhas de Evpatoria"
+    },
+    {
+      "titulo": "Messaging to Extra-Terrestrial Intelligence (Alexander Zaitsev, arXiv, 2006)",
+      "url": "https://arxiv.org/abs/physics/0610031",
+      "papel": "as nove perguntas do METI, os radares e a tabela de envios e chegadas"
+    },
+    {
+      "titulo": "Rationale for METI (Alexander Zaitsev, arXiv, 2011)",
+      "url": "https://arxiv.org/abs/1105.0910",
+      "papel": "trecho de 2005 sobre a galáxia em que todos escutam"
+    },
+    {
+      "titulo": "A Beacon in the Galaxy: Updated Arecibo Message for Potential FAST and SETI Projects (Jiang et al., Galaxies, 2022)",
+      "url": "https://arxiv.org/abs/2203.04288",
+      "papel": "proposta de mensagem lida na íntegra e origem de seis figuras"
+    },
+    {
+      "titulo": "The Benefits and Harms of Transmitting Into Space (Haqq-Misra et al., Space Policy, 2013)",
+      "url": "https://arxiv.org/abs/1207.5540",
+      "papel": "alcance dos sinais e vazamento de rádio da Terra"
+    },
+    {
+      "titulo": "Reviewing METI: A Critical Analysis of the Arguments (John Gertz, JBIS, 2016)",
+      "url": "https://arxiv.org/abs/1605.05663",
+      "papel": "argumentos contrários ao METI e versão do crítico sobre a origem da METI International"
+    },
+    {
+      "titulo": "The Search for Directed Intelligence (Philip Lubin, 2016)",
+      "url": "https://arxiv.org/abs/1604.02108",
+      "papel": "busca de feixes de energia dirigida"
+    },
+    {
+      "titulo": "Alexander Zaitsev (1945-2021) (Paul Gilster, Centauri Dreams, 7/12/2021)",
+      "url": "https://www.centauri-dreams.org/2021/12/07/alexander-zaitzev-1945-2021/",
+      "papel": "debate de 2010, cálculo de alcance de Benford e Billingham e protocolo da IAA"
+    },
+    {
+      "titulo": "NASA and the Beatles Celebrate Anniversaries by Beaming Song ‘Across the Universe’ Into Deep Space (NASA/JPL, 31/1/2008)",
+      "url": "https://www.jpl.nasa.gov/news/nasa-and-the-beatles-celebrate-anniversaries-by-beaming-song-across-the-universe-into-deep-space/",
+      "papel": "transmissão da canção dos Beatles"
+    },
+    {
+      "titulo": "Earth sends 25,000 messages to aliens (Hindustan Times, 28/8/2009, reproduzido por Wilson da Silva)",
+      "url": "https://www.wilsondasilva.com/post/earth-sends-25-000-messages-to-aliens",
+      "papel": "dados do Hello from Earth"
+    },
+    {
+      "titulo": "A Brief History Of Gliese 581d and 581g, The Planets That May Not Be (Elizabeth Howell, Universe Today, 2014)",
+      "url": "https://www.universetoday.com/articles/a-brief-history-of-gliese-581d-and-581g-the-planets-that-may-not-be",
+      "papel": "contestação do planeta Gliese 581d"
+    },
+    {
+      "titulo": "Stellar Activity Masquerading as Planets in the Habitable Zone of the M dwarf Gliese 581 (Robertson et al., Science, 2014)",
+      "url": "https://arxiv.org/abs/1407.1049",
+      "papel": "resumo consultado sobre a origem estelar do sinal de Gliese 581d"
+    },
+    {
+      "titulo": "Humanity Responds to ‘Alien’ Wow Signal, 35 Years Later (Space.com, agosto de 2012)",
+      "url": "https://www.space.com/17151-alien-wow-signal-response.html",
+      "papel": "data e conteúdo da resposta ao sinal Wow!"
+    },
+    {
+      "titulo": "Lone Signal: First Continous Message Beacon to Find and Say Hello to an Extraterrestrial Civilization (Nancy Atkinson, Universe Today, 12/6/2013)",
+      "url": "https://www.universetoday.com/articles/lone-signal-first-continous-message-beacon-to-find-and-say-hello-to-an-extraterrestrial-civilization",
+      "papel": "anúncio do Lone Signal"
+    },
+    {
+      "titulo": "Spinning station (ESA, outubro de 2016)",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2016/10/Spinning_station",
+      "papel": "transmissão de Cebreros e origem de uma imagem"
+    },
+    {
+      "titulo": "Phoning E.T.: Message Sent to Nearby Planet That Could Host Life (Mike Wall, Space.com, 16/11/2017)",
+      "url": "https://www.space.com/38803-meti-signal-beamed-habitable-alien-planet.html",
+      "papel": "mensagem à estrela de Luyten e falas de Douglas Vakoch"
+    },
+    {
+      "titulo": "Language in the Cosmos II: Hello There GJ273b (Paul Patton, Universe Today, 5/6/2018)",
+      "url": "https://www.universetoday.com/articles/language-cosmos-hello-gj273b",
+      "papel": "conteúdo da mensagem à estrela de Luyten e simpósio de 2018"
+    },
+    {
+      "titulo": "Should Humanity Try to Contact Alien Civilizations? (Mike Wall, Space.com, 24/2/2015)",
+      "url": "https://www.space.com/28632-active-seti-search-alien-life.html",
+      "papel": "debate com Vakoch, Shostak e Brin"
+    },
+    {
+      "titulo": "This Is Why Sending Messages to Aliens Might Be a Good Idea (Nancy Atkinson, Space.com, 16/2/2017)",
+      "url": "https://www.space.com/35734-seti-messaging-aliens-extraterrestrial-intelligence-astronomy-science.html",
+      "papel": "argumentos a favor do METI e número aproximado de mensagens enviadas"
+    },
+    {
+      "titulo": "Breakthrough Message (Breakthrough Initiatives)",
+      "url": "https://breakthroughinitiatives.org/initiative/2",
+      "papel": "concurso de mensagens e compromisso de não transmitir"
+    },
+    {
+      "titulo": "SETI Panel Revises Recommendations for Dealing With ‘Disclosure Day’ (Alan Boyle, Universe Today, 6/6/2026)",
+      "url": "https://www.universetoday.com/articles/seti-panel-revises-recommendations-for-dealing-with-disclosure-day",
+      "papel": "protocolo atualizado da Academia Internacional de Astronáutica"
+    },
+    {
+      "titulo": "Comment on ‘Stellar activity masquerading as planets...’ (Anglada-Escudé e Tuomi, Science, 2015)",
+      "url": "https://arxiv.org/abs/1503.01976",
+      "papel": "resumo consultado sobre a contestação do estudo de 2014"
+    },
+    {
+      "titulo": "Periodic Halpha variations in GL 581 (Hatzes, 2015)",
+      "url": "https://arxiv.org/abs/1512.00878",
+      "papel": "resumo consultado sobre a atividade da estrela Gliese 581"
+    },
+    {
+      "titulo": "Arecibo Wow! I: An Astrophysical Explanation for the Wow! Signal (Méndez et al., arXiv, 2024)",
+      "url": "https://arxiv.org/abs/2408.08513",
+      "papel": "resumo consultado sobre a hipótese da nuvem de hidrogênio"
+    }
+  ]
+}

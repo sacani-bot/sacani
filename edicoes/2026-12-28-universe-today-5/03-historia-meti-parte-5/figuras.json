@@ -1,0 +1,145 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1",
+    "pagina": 1,
+    "legenda_original": "The Very Large Array, a radio astronomy observatory in New Mexico and part of the National Radio Astronomy Observatory. Credit: NSF/NSF NRAO/AUI/B.Foott",
+    "legenda_pt": "Antenas do Very Large Array, radiotelescópio do estado americano do Novo México, sob a Via Láctea. O conjunto serve para receber ondas de rádio do cosmos e não transmitiu nenhuma das mensagens descritas na reportagem. A foto representa o lado da escuta, do qual o METI quis se separar.",
+    "alt": "Fileira de grandes antenas parabólicas brancas à noite, com a Via Láctea e nuvens arroxeadas ao fundo.",
+    "credito": "Crédito: NSF/NSF NRAO/AUI/B. Foott · direitos do autor, reprodução jornalística com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/a-brief-ish-history-of-meti-part-v-meti-as-its-own-field-of-study"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Foto 2",
+    "pagina": 1,
+    "legenda_original": "METI International's title page with its mission statement. Credit: METI International",
+    "legenda_pt": "Abertura do site da METI International. O texto, em inglês, diz que a organização não descarta a possibilidade de vida fora da Terra e assume como missão descobrir mais, educando outras pessoas pelo caminho. À esquerda, blocos claros lembram o visual das mensagens em código binário.",
+    "alt": "Página de site com fundo de céu estrelado, blocos claros à esquerda e, à direita, o título em inglês ‘hello, universe’ com um texto curto.",
+    "credito": "Crédito: METI International · direitos reservados, reprodução jornalística com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/a-brief-ish-history-of-meti-part-v-meti-as-its-own-field-of-study"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Foto 3",
+    "pagina": 1,
+    "legenda_original": "An artist's illustration of a light-sail powered by a radio beam (red) generated on the surface of a planet. The leakage from such beams as they sweep across the sky would appear as Fast Radio Bursts (FRBs). Credit: M. Weiss/CfA",
+    "legenda_pt": "Ilustração artística de uma vela de luz empurrada por um feixe de rádio (em vermelho) gerado na superfície de um planeta. A cena é hipotética e não mostra uma mensagem: segundo a legenda original, a sobra de um feixe assim, ao varrer o céu, apareceria como uma rajada rápida de rádio. A ideia de procurar vazamentos de feixes de propulsão pertence ao SETI, a escuta.",
+    "alt": "Ilustração de uma vela triangular avermelhada no espaço, iluminada por um cone de luz vermelha que sai de um planeta à direita.",
+    "credito": "Crédito: M. Weiss/CfA · direitos do autor, reprodução jornalística com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/a-brief-ish-history-of-meti-part-v-meti-as-its-own-field-of-study"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Arecibo message (Wikimedia Commons)",
+    "pagina": 1,
+    "legenda_original": "The Arecibo message as sent 1974 from the Arecibo Observatory.",
+    "legenda_pt": "A mensagem de Arecibo, de 1974, desenhada como figura. São 1.679 bits, dispostos em 73 linhas de 23 colunas; as cores foram acrescentadas para separar as partes e não fizeram parte da transmissão. No meio, em vermelho, está a figura humana, com o Sistema Solar em amarelo logo abaixo e o radiotelescópio em roxo no pé.",
+    "alt": "Desenho vertical em blocos coloridos sobre fundo preto, com números, dupla hélice, figura humana vermelha, Sistema Solar amarelo e antena roxa.",
+    "credito": "Crédito: Arne Nordmann/Wikimedia Commons (2005) · CC BY-SA 3.0",
+    "url_origem": "https://commons.wikimedia.org/wiki/File:Arecibo_message.svg"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "RT-70 Aleksandr Leonidovich Zaitsev (Wikimedia Commons)",
+    "pagina": 1,
+    "legenda_original": "Участники проекта «Cosmic Call 2003» на фоне 70-м Евпаторийской антенны и Чёрного моря. Слева направо: Геннадий Петров, начальник одного из отделов Национального Центра управления и испытания космических средств (НЦУИКС), Виктор Абросимов, заместитель руководителя НЦУИКС, Ричард Браастад (Braastad Richard, США), менеджер проекта, Александр Зайцев, научный руководитель проекта.",
+    "legenda_pt": "Participantes do Cosmic Call 2003 diante da antena de 70 metros de Evpatoria, na Crimeia, com o mar Negro ao fundo. Da esquerda para a direita, segundo a legenda original, estão Gennady Petrov, Viktor Abrosimov, o americano Richard Braastad, gerente do projeto, e Alexander Zaitsev, seu diretor científico. Dali saíram três das quatro mensagens que Zaitsev listou em 2006.",
+    "alt": "Quatro homens em pé, minúsculos diante de uma enorme antena parabólica inclinada, com mar e nuvens ao fundo.",
+    "credito": "Crédito: Rumlin/Wikimedia Commons (publicada em 2015) · CC BY-SA 3.0",
+    "url_origem": "https://commons.wikimedia.org/wiki/File:RT-70_Aleksandr_Leonidovich_Zaitsev.jpg"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Canberra Complex by Night (NASA)",
+    "pagina": 1,
+    "legenda_original": "The Canberra Deep Space Communications Complex (CDSCC) is one of three Deep Space Network (DSN) facilities. Each of the facilities is located approximately 120 degrees of longitude apart so that at least one station is able to downlink and uplink signals to spacecraft at all times. Pictured is Deep Space Station 43 (DSS-43), a 70-meter (230-foot) antenna, the largest antenna at CDSCC.",
+    "legenda_pt": "A antena DSS-43, de 70 metros, a maior do complexo de comunicação com o espaço profundo de Camberra, na Austrália, fotografada à noite. Segundo o Universe Today, foi ela que transmitiu, em agosto de 2009, as mensagens do projeto Hello from Earth. O trabalho de rotina do complexo é conversar com sondas espaciais.",
+    "alt": "Grande antena parabólica iluminada em tons alaranjados à noite, vista de lado, com um rastro luminoso no céu à esquerda.",
+    "credito": "Crédito: NASA (2012) · domínio público",
+    "url_origem": "https://www.nasa.gov/image-article/canberra-complex-by-night/"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 3.1",
+    "pagina": 15,
+    "legenda_original": "Figure 3.1: Pictural representation and explanation of the BITG message, page 1.",
+    "legenda_pt": "Primeira página da proposta Beacon in the Galaxy, com a tradução em inglês ao lado. Pontinhos ensinam os algarismos de 0 a 9 e a contagem de base dez; depois vem a lista de números primos de 2 a 89, sinal de que alguém inteligente escreveu aquilo. A última linha traz o maior primo conhecido na época do artigo.",
+    "alt": "À esquerda, quadro azul com símbolos amarelos em blocos; à direita, legenda em inglês com números binários, decimais e primos.",
+    "credito": "Crédito: Jiang et al. (2022), arXiv:2203.04288 · CC BY-NC-SA 4.0",
+    "url_origem": "https://arxiv.org/abs/2203.04288"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 3.6",
+    "pagina": 19,
+    "legenda_original": "Figure 3.6: Most common elements in the Message, Page 6.",
+    "legenda_pt": "A página 6 da proposta apresenta a química. As linhas do alto são saltos do elétron no átomo de hidrogênio, cada um com seu comprimento de onda e sua frequência. Embaixo, os elementos aparecem pelo número atômico: hidrogênio é 1, carbono é 6, oxigênio é 8.",
+    "alt": "Quadro azul com linhas e símbolos amarelos à esquerda e, à direita, tabela em inglês com o espectro do hidrogênio e uma lista de elementos.",
+    "credito": "Crédito: Jiang et al. (2022), arXiv:2203.04288 · CC BY-NC-SA 4.0",
+    "url_origem": "https://arxiv.org/abs/2203.04288"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 3.8",
+    "pagina": 20,
+    "legenda_original": "Figure 3.8: Pictural representation of humans and double helix in the Message, Page 8.",
+    "legenda_pt": "Página 8 da proposta: um homem e uma mulher com a mão erguida, desenhados em pontos, ao lado da dupla hélice do DNA. Os pontos em queda, à esquerda, mostram um objeto caindo e servem para indicar ao destinatário qual é o lado de baixo da figura.",
+    "alt": "Quadro azul com contornos amarelos de um homem e uma mulher acenando, uma dupla hélice à direita e pontos em queda à esquerda.",
+    "credito": "Crédito: Jiang et al. (2022), arXiv:2203.04288 · CC BY-NC-SA 4.0",
+    "url_origem": "https://arxiv.org/abs/2203.04288"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 3.9",
+    "pagina": 20,
+    "legenda_original": "Figure 3.9: Pictural representation of Solar System with indicator to Earth in the Message, Page 9.",
+    "legenda_pt": "Página 9 da proposta: o Sol, à esquerda, e os oito planetas em fila, fora de escala. Um símbolo sob o terceiro planeta aponta a Terra, o endereço do remetente dentro do sistema.",
+    "alt": "Quadro azul com um grande arco amarelo à esquerda, o Sol, e oito pequenos quadrados e círculos em fila à direita.",
+    "credito": "Crédito: Jiang et al. (2022), arXiv:2203.04288 · CC BY-NC-SA 4.0",
+    "url_origem": "https://arxiv.org/abs/2203.04288"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 3.12",
+    "pagina": 22,
+    "legenda_original": "Figure 3.12: Invitation to return a reply in the Message, Page 12.",
+    "legenda_pt": "Página 12 da proposta, o convite à resposta. Dois telescópios trocam uma onda de rádio, e a frequência escrita acima dela é de 2.380 megahertz, a mesma da mensagem de Arecibo. O telescópio da esquerda leva o símbolo da Terra.",
+    "alt": "Quadro azul com dois círculos amarelos ligados por uma linha ondulada e uma fileira de símbolos acima dela.",
+    "credito": "Crédito: Jiang et al. (2022), arXiv:2203.04288 · CC BY-NC-SA 4.0",
+    "url_origem": "https://arxiv.org/abs/2203.04288"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 3.13",
+    "pagina": 22,
+    "legenda_original": "Figure 3.13: A section of the message indicating the position of our Solar system using globular clusters coordinates in the Message, page 13.",
+    "legenda_pt": "Trecho da página 13 da proposta, o endereço galáctico do remetente. A posição do Sistema Solar é dada por coordenadas de aglomerados globulares, escritas em zeros e uns; embaixo, a transcrição dos bits. O símbolo à direita, no quarto bloco, representa o Sol.",
+    "alt": "Faixa amarela com quatro blocos azuis de bordas recortadas e, abaixo, sequências de zeros e uns e a palavra em inglês Sun.",
+    "credito": "Crédito: Jiang et al. (2022), arXiv:2203.04288 · CC BY-NC-SA 4.0",
+    "url_origem": "https://arxiv.org/abs/2203.04288"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Spinning station (ESA)",
+    "pagina": 1,
+    "legenda_original": "On 10 October, ESA’s deep-space radio dish in Cebreros, Spain, transmitted an 866 sec interstellar message towards the North Star as part of the international “A Simple Response” project. This 30 sec exposure was taken just as the 35 m-diameter dish completed rotating from pointing at the the North Star back to the vertical parked position.",
+    "legenda_pt": "A antena de 35 metros da ESA em Cebreros, na Espanha, na ocasião do envio da mensagem de 866 segundos rumo à Estrela Polar, em 10 de outubro de 2016. A foto, com 30 segundos de exposição, mostra a antena terminando de girar de volta à posição vertical de repouso; daí o aspecto borrado.",
+    "alt": "Grande antena parabólica clara, borrada pelo movimento e voltada para o alto, sob céu azul-escuro estrelado, com copas de árvores embaixo.",
+    "credito": "Crédito: ESA/JL Lopez (2016) · CC BY-SA 3.0 IGO",
+    "url_origem": "https://www.esa.int/ESA_Multimedia/Images/2016/10/Spinning_station"
+  }
+]

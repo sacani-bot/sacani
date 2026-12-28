@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "METI",
+    "SETI",
+    "MENSAGENS INTERESTELARES",
+    "INTELIGÊNCIA EXTRATERRESTRE",
+    "VIDA EXTRATERRESTRE",
+    "ALIENÍGENAS",
+    "GRANDE SILÊNCIO",
+    "PARADOXO DE FERMI",
+    "PARADOXO DO SETI",
+    "TECNOASSINATURAS",
+    "RADIOASTRONOMIA",
+    "RADIOTELESCÓPIO",
+    "RADAR PLANETÁRIO",
+    "ALEXANDER ZAITSEV",
+    "FRANK DRAKE",
+    "DOUGLAS VAKOCH",
+    "METI INTERNATIONAL",
+    "MENSAGEM DE ARECIBO",
+    "RADIOTELESCÓPIO DE ARECIBO",
+    "EVPATORIA",
+    "COSMIC CALL",
+    "HELLO FROM EARTH",
+    "SINAL WOW!",
+    "LONE SIGNAL",
+    "ACROSS THE UNIVERSE",
+    "ESTRELA DE LUYTEN",
+    "GLIESE 581D",
+    "BEACON IN THE GALAXY",
+    "BREAKTHROUGH MESSAGE",
+    "NASA"
+  ],
+  "meta_texto": {
+    "chamada": "📡 E se todo mundo no Universo estiver escutando e ninguém tiver coragem de falar primeiro?",
+    "manchete": "🚨 25.880 RECADOS DA TERRA DEVEM CHEGAR A OUTRA ESTRELA EM 2029, E NINGUÉM SABE SE HAVERÁ QUEM OS LEIA 🚨",
+    "paragrafos": [
+      "👽 O vídeo mostra como o envio de mensagens a extraterrestres, o METI, se separou da escuta do SETI e virou um campo de estudo próprio, com o russo Alexander Zaitsev à frente da ideia.",
+      "🎵 Você vai conhecer quem já escreveu para as estrelas: a mensagem de Arecibo em 1974, uma canção dos Beatles, 25.880 recados da Austrália e as músicas de um festival de Barcelona.",
+      "⚖️ O vídeo explica também por que não há resposta conhecida, quando os próximos sinais devem chegar e o que dizem os dois lados da discussão sobre os riscos de transmitir."
+    ],
+    "hashtags": [
+      "#METI",
+      "#SETI",
+      "#Extraterrestres",
+      "#Arecibo",
+      "#Radioastronomia",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Mensagens para alienígenas: 25.880 devem chegar a uma estrela em 2029",
+    "alternativos": [
+      "Mensagens para alienígenas: como o METI virou um campo de estudo próprio",
+      "METI: quem já escreveu para as estrelas e quando os sinais devem chegar"
+    ],
+    "linha_fina": "De Arecibo a um festival de música, o METI virou um campo próprio, com sinais de rádio a caminho das estrelas e nenhuma resposta conhecida",
+    "meta_descricao": "Mensagens para alienígenas: 25.880 recados devem chegar a uma estrela em 2029. Conheça o METI, quem já transmitiu e por que isso divide opiniões.",
+    "slug": "mensagens-para-alienigenas-meti-historia",
+    "palavra_chave": "mensagens para alienígenas",
+    "secundarias": [
+      "METI",
+      "SETI",
+      "mensagem de Arecibo",
+      "estrela de Luyten"
+    ],
+    "contagem_palavras": 826,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma grande antena parabólica vista de baixo, à noite, numa planície australiana, apontada para um céu estrelado em que se destaca, ao longe, uma pequena estrela avermelhada, sem texto na imagem.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma antena de radar planetário de 70 metros ao entardecer, num campo aberto perto do mar, com arcos translúcidos que representam as ondas de rádio saindo do prato em feixe estreito rumo às primeiras estrelas.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção de um feixe tênue de pulsos luminosos, que representa um sinal de rádio codificado, afastando-se da Terra pequena ao fundo e seguindo pela faixa da Via Láctea, sem letras nem números.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}
