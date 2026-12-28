@@ -601,6 +601,35 @@ confere( 'vivo: períodos, pessoas', array_column( $j['periodos'], 'pessoas', 'm
 confere( 'vivo: períodos, visualizações', array_column( $j['periodos'], 'vistas', 'min' ), array( 5 => 0, 30 => 3, 60 => 4, 240 => 5, 1440 => (int) um( 'SELECT COUNT(*) FROM ' . STC_Banco::t( 'vistas' ) . ' WHERE ts>' . ( $relogio - 86400 ) ) ) );
 confere( 'vivo: número grande igual ao do período', array( $j['janela'], $j['pessoas'], $j['vistas'], array_sum( array_column( $j['paginas'], 'n' ) ) ), array( 1440, $j['periodos'][4]['pessoas'], $j['periodos'][4]['vistas'], $j['periodos'][4]['pessoas'] ) );
 confere( 'vivo: período desconhecido vira 5', $h['janela'], 5 );
+/* Dias fechados: quinta 10/12 (instalação) a quarta 23/12/2026 */
+$guarda = array( get_option( 'stc_inicio' ), get_option( 'stc_fechado_ate' ) );
+$diario = STC_Banco::t( 'diario' );
+$wpdb->query( "CREATE TABLE copia_diario AS SELECT * FROM $diario" );
+$wpdb->query( "DELETE FROM $diario" );
+for ( $i = 0; $i < 14; $i++ ) {
+	$wpdb->query( "INSERT INTO $diario (dim,dia,item,vistas,visitantes,sessoes) VALUES (0,'" . STC_Banco::mais( '2026-12-10', $i ) . "',0," . ( 100 + 10 * $i ) . ',' . ( 50 + $i ) . ',60)' );
+}
+update_option( 'stc_inicio', '2026-12-10' );
+update_option( 'stc_fechado_ate', '2026-12-23' );
+em( '2026-12-24 02:00' );
+$f = STC_Fechados::dados();
+confere( 'fechados: ontem e comparações', array( $f['fim'], $f['eh_ontem'], $f['dia']['vistas'], $f['dia']['visitantes'], $f['dia']['vespera'], $f['dia']['semana'] ), array( '2026-12-23', true, 230, 63, 220, 160 ) );
+confere( 'fechados: todos os dias, hoje fora', array( count( $f['dias'] ), $f['dias'][0]['parcial'], $f['dias'][1]['parcial'], end( $f['dias'] )['de'] ), array( 14, true, false, '2026-12-23' ) );
+confere( 'fechados: semanas de segunda a domingo', array( array_column( $f['semanas'], 'vistas', 'de' ), array_column( $f['semanas'], 'aberto' ), array_column( $f['semanas'], 'parcial' ) ), array( array( '2026-12-07' => 460, '2026-12-14' => 1190, '2026-12-21' => 660 ), array( false, false, true ), array( true, false, false ) ) );
+confere( 'fechados: semana aberta contra os mesmos dias', array( $f['semanas'][2]['vistas_dia'], $f['semanas'][2]['antes_dia'], $f['semanas'][2]['melhor'] ), array( 220, 150, array( 'dia' => '2026-12-23', 'vistas' => 230 ) ) );
+confere( 'fechados: sem comparar com semana medida em parte', array( $f['semanas'][1]['antes_dia'], $f['semanas'][0]['vistas_dia'] ), array( null, 120 ) );
+confere( 'fechados: semanas e meses somam os dias', array( array_sum( array_column( $f['semanas'], 'vistas' ) ), array_column( $f['meses'], 'vistas' ) ), array( array_sum( array_column( $f['dias'], 'vistas' ) ), array( 2310 ) ) );
+confere( 'fechados: mês em andamento', array( $f['meses'][0]['de'], $f['meses'][0]['ate'], $f['meses'][0]['aberto'], $f['meses'][0]['dias'] ), array( '2026-12-01', '2026-12-31', true, 14 ) );
+confere( 'fechados: sem sessão não sai', $pede( null, '', array( 'dados' => 'dias' ) )['corpo'], '{"erro":"senha"}' );
+confere( 'fechados: com sessão sai', json_decode( $pede( null, $ck, array( 'dados' => 'dias' ) )['corpo'], true )['fim'], '2026-12-23' );
+update_option( 'stc_fechado_ate', '' );
+confere( 'fechados: nada fechado ainda', STC_Fechados::dados(), array( 'fim' => null ) );
+$wpdb->query( "DELETE FROM $diario" );
+$wpdb->query( "INSERT INTO $diario SELECT * FROM copia_diario" );
+$wpdb->query( 'DROP TABLE copia_diario' );
+update_option( 'stc_inicio', $guarda[0] );
+update_option( 'stc_fechado_ate', $guarda[1] );
+
 STC_Vivo::definir_senha( 'outra-senha-longa', 'outra-senha-longa' );
 confere( 'vivo: trocar a senha derruba', $pede( null, $ck, array( 'dados' => '1' ) )['status'], 401 );
 confere( 'vivo: sair apaga', $pede( array( 'sair' => '1' ), $ck )['cookie'], '' );

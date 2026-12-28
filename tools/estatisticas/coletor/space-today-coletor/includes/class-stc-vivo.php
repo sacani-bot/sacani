@@ -93,7 +93,7 @@ class STC_Vivo {
 			return self::entrar( $srv, isset( $post['senha'] ) && is_string( $post['senha'] ) ? $post['senha'] : '' );
 		}
 		if ( isset( $get['dados'] ) ) {
-			return self::json( $dentro, self::janela( isset( $get['janela'] ) ? $get['janela'] : '' ) );
+			return self::json( $dentro, 'dias' === $get['dados'] ? 0 : self::janela( isset( $get['janela'] ) ? $get['janela'] : '' ) );
 		}
 		return self::pagina( 200, $dentro, '' );
 	}
@@ -183,6 +183,7 @@ class STC_Vivo {
 		);
 	}
 
+	/** Janela 0: os dias fechados. */
 	private static function json( $dentro, $janela ) {
 		global $wpdb;
 		$status = 401;
@@ -190,7 +191,7 @@ class STC_Vivo {
 		if ( $dentro ) {
 			$antes = $wpdb->suppress_errors( true );
 			try {
-				$dados  = self::dados( $janela );
+				$dados  = $janela ? self::dados( $janela ) : STC_Fechados::dados();
 				$status = 200;
 			} catch ( Throwable $e ) {
 				unset( $e );

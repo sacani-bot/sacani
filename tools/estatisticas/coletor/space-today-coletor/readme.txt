@@ -3,7 +3,7 @@ Tags: statistics, analytics, privacy
 Requires at least: 5.5
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.3.0
+Stable tag: 1.4.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -49,6 +49,9 @@ Quem pode editar o site não é contado. Use uma janela anônima para testar.
 Desativar para a coleta e guarda tudo. Excluir apaga todas as estatísticas, de forma definitiva.
 
 == Changelog ==
+
+= 1.4.0 =
+* Página ao vivo mostra os dias fechados: ontem, dia a dia, semana e mês.
 
 = 1.3.0 =
 * Conta também as páginas da newsletter de astrobiologia, que são entregues fora do tema.

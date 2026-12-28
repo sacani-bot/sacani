@@ -268,9 +268,23 @@ class STC_Leitura {
 		);
 	}
 
+	/** Um dia encerrado: totais, páginas mais vistas e canais. */
+	public static function do_dia( $dia ) {
+		$i = array( $dia, $dia );
+		$t = self::totais( $i, 1 );
+		$r = array( 'vistas' => $t['vistas'], 'visitantes' => $t['visitantes_soma'], 'sessoes' => $t['sessoes'], 'tempo_s' => $t['tempo_s'], 'paginas' => array(), 'canais' => array() );
+		foreach ( array_slice( self::paginas( $i, null ), 0, 8 ) as $p ) {
+			$r['paginas'][] = array( 'titulo' => $p['titulo'], 'caminho' => $p['caminho'], 'n' => $p['vistas'] );
+		}
+		foreach ( array_slice( self::canais( $i, null ), 0, 8 ) as $c ) {
+			$r['canais'][] = array( 'canal' => $c['canal'], 'n' => $c['vistas'] );
+		}
+		return $r;
+	}
+
 	/* ---------- Séries e mapa de calor ---------- */
 
-	private static function por_dia( $dim, $colunas, array $i ) {
+	public static function por_dia( $dim, $colunas, array $i ) {
 		global $wpdb;
 		$r = array();
 		foreach ( STC_Banco::linhas( $wpdb->prepare( "SELECT dia,$colunas FROM " . STC_Banco::t( 'diario' ) . ' WHERE dim=%d AND dia BETWEEN %s AND %s GROUP BY dia', $dim, $i[0], $i[1] ) ) as $l ) {
