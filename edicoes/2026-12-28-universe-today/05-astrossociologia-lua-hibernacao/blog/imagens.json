@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "Concepção artística de tripulantes em torpor induzido, presos por faixas e ligados a monitores, enquanto uma pessoa acordada flutua ao fundo. Nenhuma tripulação hibernou até hoje.",
+    "credito": "Crédito: SpaceWorks · ilustração, direitos reservados, reprodução para fins jornalísticos com crédito, via Universe Today",
+    "alt": "Ilustração do interior de uma nave com quatro tripulantes de capacete azul deitados em nichos laterais, com fios de monitoramento, e uma pessoa flutuando ao fundo",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig05.png",
+    "legenda": "O habitat HERA, no Centro Espacial Johnson, em Houston, onde voluntários se trancam para que a NASA estude o isolamento e o confinamento.",
+    "credito": "Crédito: NASA (2013) · domínio público",
+    "alt": "Habitat HERA dentro de um galpão: módulo vertical branco com escadas, ligado a um cilindro com a inscrição Hygiene Module",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "imagens/fig02.png",
+    "legenda": "Concepção artística de uma base lunar, com cúpulas que abrigam plantas, módulos ligados entre si e painéis solares. Um dos ensaios trata da convivência em lugares assim.",
+    "credito": "Crédito: ESA / P. Carril (2019) · ilustração, licença padrão da ESA (uso editorial com crédito), via Universe Today",
+    "alt": "Ilustração de base na Lua com duas cúpulas verdes, módulos interligados, fileiras de painéis solares e a Terra no céu",
+    "antes_do_paragrafo": 8
+  },
+  {
+    "arquivo": "imagens/fig08.png",
+    "legenda": "Dentro da HERA, a tripulante Monique Garcia acompanha em um monitor o “lançamento” da própria nave, em uma missão simulada a Marte.",
+    "credito": "Crédito: NASA (2021) · domínio público",
+    "alt": "Tripulante sentada diante de computadores e de um monitor na parede, em um compartimento estreito com relógio digital e porta com placa de saída",
+    "antes_do_paragrafo": 15
+  }
+]
