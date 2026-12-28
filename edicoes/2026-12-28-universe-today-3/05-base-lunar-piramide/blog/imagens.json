@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig11.png",
+    "legenda": "Concepção artística de outro projeto de abrigo feito com solo lunar, divulgado pela Agência Espacial Europeia em 2013: uma cúpula inflável coberta por camadas impressas por um robô. A pirâmide do novo estudo usaria a mesma matéria-prima, em blocos que se travam.",
+    "credito": "Crédito: ESA/Foster + Partners (2013) · ESA Standard Licence, uso editorial com crédito",
+    "alt": "Ilustração de um abrigo em forma de monte de terra cinza na Lua, com porta cilíndrica metálica, um astronauta, um robô sobre esteiras e a Terra no céu preto.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig12.png",
+    "legenda": "Peça de solo lunar simulado, endurecida a 1.000 °C com luz solar concentrada, em teste da Agência Espacial Europeia divulgado em 2017.",
+    "credito": "Crédito: ESA–G. Porter (2017) · ESA Standard Licence, uso editorial com crédito",
+    "alt": "Mão segura uma peça triangular marrom-escura, de textura áspera, com um furo no meio.",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "imagens/fig06.png",
+    "legenda": "A pirâmide completa em duas vistas e, à direita, o corte com as medidas externas em metros. As linhas azul e vermelha marcam 1 e 2 metros acima do piso, com uma figura humana para dar escala.",
+    "credito": "Crédito: Schnelle et al. (2026), arXiv:2610.01770 · CC BY-NC-ND 4.0",
+    "alt": "Duas vistas de uma pirâmide cinza de blocos encaixados e um corte triangular com cotas de 8,6 m e 6,08 m, linhas azul e vermelha e um boneco verde de pé.",
+    "antes_do_paragrafo": 9
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "Quanto a pirâmide desce, em milímetros, quando está intacta (acima, à esquerda) e sem um bloco perto da base, à meia altura ou junto ao topo. O vermelho indica quase nenhum movimento; o verde, a maior descida na superfície visível.",
+    "credito": "Crédito: Schnelle et al. (2026), arXiv:2610.01770 · CC BY-NC-ND 4.0",
+    "alt": "Quatro pirâmides coloridas em faixas, vermelhas na base e verdes no topo, cada uma com escala de cores ao lado; três delas têm um buraco onde falta um bloco.",
+    "antes_do_paragrafo": 14
+  }
+]

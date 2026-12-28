@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "LUA",
+    "BASE LUNAR",
+    "ABRIGO LUNAR",
+    "HABITAT LUNAR",
+    "PIRÂMIDE NA LUA",
+    "REGOLITO LUNAR",
+    "SOLO LUNAR",
+    "SINTERIZAÇÃO",
+    "TRAVAMENTO TOPOLÓGICO",
+    "BLOCOS SEM ARGAMASSA",
+    "DOUBLE-STARFISH",
+    "ISRU",
+    "RECURSOS IN SITU",
+    "CONSTRUÇÃO NA LUA",
+    "CASA NA LUA",
+    "RWTH AACHEN",
+    "UNIVERSIDADE MONASH",
+    "LUKAS SCHNELLE",
+    "YURI ESTRIN",
+    "ALICE NIEMEYER",
+    "ELEMENTOS FINITOS",
+    "ENGENHARIA ESPACIAL",
+    "ARQUITETURA ESPACIAL",
+    "PROGRAMA ARTEMIS",
+    "NASA",
+    "ESA",
+    "APOLLO 11",
+    "RADIAÇÃO CÓSMICA",
+    "COLONIZAÇÃO DA LUA",
+    "EXPLORAÇÃO ESPACIAL"
+  ],
+  "meta_texto": {
+    "chamada": "🌙 Você moraria em uma pirâmide na Lua, feita de pó lunar e sem uma gota de cola?",
+    "manchete": "🚨 PIRÂMIDE DE 361 BLOCOS DE SOLO LUNAR FICA DE PÉ EM SIMULAÇÃO MESMO SEM UMA DAS PEÇAS 🚨",
+    "paragrafos": [
+      "🔺 O vídeo mostra o projeto de um abrigo lunar em forma de pirâmide, com seis metros de altura e 361 blocos de solo da Lua endurecido no calor, encaixados sem cola nem argamassa.",
+      "🧩 As peças se travam pela forma, como um quebra-cabeça em pé. Em simulação de computador, os pesquisadores retiraram um bloco por vez, e a estrutura desceu pouco mais de um milímetro e meio, sem desabar.",
+      "⚠️ O vídeo explica também o que falta: porta, vedação do ar e a espessura da cobertura de solo. Ainda não existe protótipo, e o estudo não passou por revisão por pares."
+    ],
+    "hashtags": [
+      "#Lua",
+      "#BaseLunar",
+      "#AbrigoLunar",
+      "#Regolito",
+      "#ExploraçãoEspacial",
+      "#Engenharia",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Casa na Lua em forma de pirâmide teria 361 blocos e nenhuma argamassa",
+    "alternativos": [
+      "Casa na Lua em pirâmide resiste à falta de um bloco em simulação",
+      "Solo lunar viraria “quebra-cabeça” de 361 blocos para abrigo na Lua"
+    ],
+    "linha_fina": "Projeto de abrigo com solo lunar endurecido no calor suportou, em simulação, a falta de uma peça; porta, vedação e espessura da cobertura seguem em aberto.",
+    "meta_descricao": "Casa na Lua em pirâmide teria 361 blocos de solo lunar travados sem argamassa. Em simulação, resistiu à falta de uma peça; não há protótipo.",
+    "slug": "casa-na-lua-piramide-361-blocos",
+    "palavra_chave": "casa na Lua",
+    "secundarias": [
+      "base na Lua",
+      "abrigo lunar",
+      "solo lunar",
+      "regolito"
+    ],
+    "contagem_palavras": 799,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma pirâmide cinzenta de seis metros, feita de blocos recortados de solo lunar, parcialmente coberta por regolito solto, em uma planície da Lua sob céu negro, com um pequeno robô ao lado para dar escala, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um braço robótico encaixa um bloco cinzento de três braços e laterais inclinadas entre peças idênticas de uma parede inclinada, com textura de cerâmica porosa e luz solar rasante, na superfície da Lua, sem texto nem logotipos.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, corte transversal de uma pirâmide de blocos enterrada sob um monte muito alto de regolito cinzento, com uma membrana clara e um ambiente iluminado e vazio por dentro, sob o céu negro da Lua, sem texto.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}
