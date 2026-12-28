@@ -1,0 +1,72 @@
+{
+  "cartola": "BURACOS NEGROS · CHANDRA",
+  "titulo": "Chandra confirma o par mais próximo de buracos negros supermassivos já visto no Universo jovem",
+  "linha_fina": "Separados por cerca de 570 anos-luz em projeção, os dois foram revelados por uma lente gravitacional e ainda não estão presos um ao outro",
+  "chamada_redes": "🕳️🕳️ Dois buracos negros gigantes a cerca de 570 anos-luz um do outro, no Universo de 2 bilhões de anos.\n🔭 Bastaram 306 fótons de raios X do Chandra e uma galáxia que serviu de lupa.\n⏳ A fusão pode vir, mas não é certa.\n#Astronomia #BuracosNegros #Chandra #BlackHoles #NASA",
+  "tags_blog": [
+    "MG B2016+112",
+    "BURACOS NEGROS",
+    "BURACO NEGRO SUPERMASSIVO",
+    "PAR DE BURACOS NEGROS",
+    "FUSÃO DE BURACOS NEGROS",
+    "NÚCLEO ATIVO DE GALÁXIA",
+    "AGN DUPLO",
+    "QUASAR",
+    "LENTE GRAVITACIONAL",
+    "CÁUSTICA",
+    "RAIOS X",
+    "OBSERVATÓRIO CHANDRA",
+    "NASA",
+    "TELESCÓPIO HUBBLE",
+    "MUSE",
+    "VERY LARGE TELESCOPE",
+    "ESO",
+    "VLBI",
+    "JATO RELATIVÍSTICO",
+    "TORO DE POEIRA",
+    "FUSÃO DE GALÁXIAS",
+    "UNIVERSO JOVEM",
+    "MEIO-DIA CÓSMICO",
+    "ONDAS GRAVITACIONAIS",
+    "ATRITO DINÂMICO",
+    "LIMITE DE EDDINGTON",
+    "CONSTELAÇÃO DO GOLFINHO",
+    "MISSÃO EUCLID",
+    "ASTROFÍSICA",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 5228,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Chandra X-Ray Spectral Evidence of the Dual Active Galactic Nucleus Nature of the Gravitational Lens MG B2016+112 at z = 3.273 with 175 pc Separation (Schwartz, Sisk-Reynés e Barnacka, The Astrophysical Journal, 2026)",
+      "url": "https://doi.org/10.3847/1538-4357/aeaed4",
+      "papel": "texto integral lido para a reportagem e origem das figuras de raios X"
+    },
+    {
+      "titulo": "MUSE Spectroscopy of the Compact Dual AGN in the z = 3.273 Radio-loud Gravitational Lens MG B2016+112 (Huyan, Sisk-Reynés e colegas, The Astrophysical Journal Letters, 2026)",
+      "url": "https://doi.org/10.3847/2041-8213/aec41d",
+      "papel": "texto integral lido para a reportagem e origem das figuras do MUSE"
+    },
+    {
+      "titulo": "NASA's Chandra Confirms Record-Breaking Black Hole Pair (Chandra, 9 de dezembro de 2026)",
+      "url": "https://chandra.harvard.edu/press/26_releases/press_120926.html",
+      "papel": "comunicado oficial, origem das falas e da estimativa de prazo para a fusão"
+    },
+    {
+      "titulo": "MG B2016+112 (página da imagem, Chandra, 9 de dezembro de 2026)",
+      "url": "https://chandra.harvard.edu/photo/2026/doubleagn/",
+      "papel": "ilustração, imagens em raios X e infravermelho e dados de escala"
+    },
+    {
+      "titulo": "These SMBH Are Really Close Together and Could Merge in 2 Billion Years (Evan Gough, Universe Today, 17 de dezembro de 2026)",
+      "url": "https://www.universetoday.com/articles/these-smbh-are-really-close-together-and-could-merge-in-2-billion-years",
+      "papel": "texto de apoio e origem da imagem de Holmberg 15A"
+    },
+    {
+      "titulo": "A revolutionary muse (Observatório Europeu do Sul, 2022)",
+      "url": "https://www.eso.org/public/images/potw2238a/",
+      "papel": "imagem de acervo do instrumento MUSE"
+    }
+  ]
+}

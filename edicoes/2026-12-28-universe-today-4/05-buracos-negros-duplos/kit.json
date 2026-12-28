@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "MG B2016+112",
+    "BURACOS NEGROS",
+    "BURACO NEGRO SUPERMASSIVO",
+    "PAR DE BURACOS NEGROS",
+    "FUSÃO DE BURACOS NEGROS",
+    "NÚCLEO ATIVO DE GALÁXIA",
+    "AGN DUPLO",
+    "QUASAR",
+    "LENTE GRAVITACIONAL",
+    "CÁUSTICA",
+    "RAIOS X",
+    "OBSERVATÓRIO CHANDRA",
+    "NASA",
+    "TELESCÓPIO HUBBLE",
+    "MUSE",
+    "VERY LARGE TELESCOPE",
+    "ESO",
+    "VLBI",
+    "JATO RELATIVÍSTICO",
+    "TORO DE POEIRA",
+    "FUSÃO DE GALÁXIAS",
+    "UNIVERSO JOVEM",
+    "MEIO-DIA CÓSMICO",
+    "ONDAS GRAVITACIONAIS",
+    "ATRITO DINÂMICO",
+    "LIMITE DE EDDINGTON",
+    "CONSTELAÇÃO DO GOLFINHO",
+    "MISSÃO EUCLID",
+    "ASTROFÍSICA",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🕳️🕳️ Uma neblina de gás acaba de denunciar um segundo buraco negro gigante no Universo jovem!",
+    "manchete": "🚨 DOIS BURACOS NEGROS GIGANTES FORMAM O PAR MAIS APERTADO JÁ CONFIRMADO NO UNIVERSO JOVEM 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como o telescópio Chandra, da NASA, confirmou dois buracos negros supermassivos a cerca de 570 anos-luz um do outro, vistos quando o Universo tinha perto de 2 bilhões de anos.",
+      "🔍 Uma galáxia no meio do caminho serviu de lupa, e bastaram 306 fótons de raios X. O gás em torno de um dos objetos derrubou a hipótese de que ele fosse só um pedaço de jato.",
+      "⏳ O vídeo explica também por que os dois ainda não estão presos um ao outro. A fusão pode acontecer em uns 2 bilhões de anos, mas só se eles continuarem a se aproximar."
+    ],
+    "hashtags": [
+      "#BuracosNegros",
+      "#Chandra",
+      "#NASA",
+      "#LenteGravitacional",
+      "#RaiosX",
+      "#Astronomia",
+      "#BlackHoles",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Buracos negros supermassivos: Chandra vê par recorde no Universo jovem",
+    "alternativos": [
+      "Fusão de buracos negros supermassivos pode levar 2 bilhões de anos",
+      "Lente gravitacional revela par de buracos negros no Universo jovem"
+    ],
+    "linha_fina": "Separados por cerca de 570 anos-luz em projeção, os dois foram confirmados pelo Chandra com a ajuda de uma lente gravitacional e ainda não estão presos um ao outro.",
+    "meta_descricao": "Buracos negros supermassivos a cerca de 570 anos-luz um do outro são o par confirmado mais próximo entre si no Universo jovem. A fusão é incerta.",
+    "slug": "buracos-negros-supermassivos-par-recorde",
+    "palavra_chave": "buracos negros supermassivos",
+    "secundarias": [
+      "lente gravitacional",
+      "fusão de buracos negros",
+      "MG B2016+112",
+      "núcleo ativo de galáxia"
+    ],
+    "contagem_palavras": 816,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, dois buracos negros supermassivos com discos de gás brilhantes e jatos finos, bem afastados um do outro dentro de uma galáxia densa em estrelas e poeira, cada um cercado por um anel escuro de gás, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma grande galáxia elíptica dourada em primeiro plano curva a luz de um objeto muito distante, que aparece ao redor dela repetido em três pequenas manchas azuladas contra o céu escuro, sem texto.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, vista próxima de um buraco negro ativo encoberto por um anel espesso de gás e poeira, com o brilho do disco vazando pela névoa e um segundo ponto luminoso ao longe, entre estrelas, sem texto.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}
