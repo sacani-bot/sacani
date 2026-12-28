@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig12.png",
+    "legenda": "Concepção artística do grupo de COSMOS-1047519, a galáxia amarelada no centro, com as companheiras azuladas que ainda formam estrelas. A colisão com a vizinha mais próxima é interpretação do desenho e não foi observada.",
+    "credito": "Crédito: NAOJ (2026) · ilustração, uso com crédito",
+    "alt": "Ilustração de uma galáxia amarelada e difusa no centro, tocada por uma galáxia azulada com cauda curva, e três espirais azuladas ao redor, sobre fundo preto estrelado.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "A região real do grupo, em cores falsas. QG é a galáxia quiescente e SFG1 a SFG4 são as quatro galáxias ativas em volta dela; a SFG2 é a de distância incerta.",
+    "credito": "Crédito: Kakimoto et al. (2026), The Astrophysical Journal 1011, 221, doi:10.3847/1538-4357/aeaadf · CC BY 4.0",
+    "alt": "Campo de céu escuro com pontos coloridos e uma grande mancha branca no alto; cinco pontos pequenos circulados levam os rótulos QG, SFG1, SFG2, SFG3 e SFG4.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "imagens/fig14.png",
+    "legenda": "O campo COSMOS, na constelação do Sextante, em imagem infravermelha do telescópio VISTA divulgada em 2012. É nessa região do céu que ficam as galáxias do censo.",
+    "credito": "Crédito: ESO/UltraVISTA team. Agradecimento: TERAPIX/CNRS/INSU/CASU (2012) · CC BY 4.0",
+    "alt": "Campo de céu escuro coberto por milhares de pontos minúsculos, quase todos amarelados ou brancos, com dezenas de pontos azulados mais brilhantes espalhados.",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "imagens/fig05.png",
+    "legenda": "A proporção de galáxias quiescentes conforme a densidade da vizinhança, que cresce para a direita, medida até a terceira vizinha (à esquerda) e até a décima (à direita). Cada cor é uma época, do azul, a mais recente, ao roxo, a mais remota.",
+    "credito": "Crédito: Kakimoto et al. (2026), The Astrophysical Journal 1011, 221, doi:10.3847/1538-4357/aeaadf · CC BY 4.0",
+    "alt": "Dois gráficos lado a lado com cinco linhas traço-ponto coloridas, quase planas no centro; no da esquerda, várias sobem à direita, e a azul chega a 0,5.",
+    "antes_do_paragrafo": 13
+  }
+]

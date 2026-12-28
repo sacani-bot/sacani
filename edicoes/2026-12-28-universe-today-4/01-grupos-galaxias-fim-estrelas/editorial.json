@@ -1,0 +1,72 @@
+{
+  "cartola": "EVOLUÇÃO DE GALÁXIAS",
+  "titulo": "Galáxias de grande massa param de formar estrelas com mais frequência quando vivem em grupo",
+  "linha_fina": "Subaru confirma três vizinhas de uma galáxia quase apagada há 12,5 bilhões de anos, e censo indica o peso do ambiente próximo",
+  "chamada_redes": "🌌 Viver em grupo pode apressar o fim da formação de estrelas em uma galáxia.\n🔭 O telescópio Subaru confirmou três vizinhas de uma galáxia quase apagada, vista há 12,5 bilhões de anos.\n📊 Em cerca de 51 mil galáxias, as “aposentadas” são mais comuns em lugares cheios. A causa é hipótese.\n#Astronomia #Galáxias #Subaru #Galaxies #Space",
+  "tags_blog": [
+    "GALÁXIAS QUIESCENTES",
+    "GRUPOS DE GALÁXIAS",
+    "FORMAÇÃO DE ESTRELAS",
+    "EVOLUÇÃO DE GALÁXIAS",
+    "COSMOS-1047519",
+    "TELESCÓPIO SUBARU",
+    "NAOJ",
+    "SOKENDAI",
+    "FOCAS",
+    "CAMPO COSMOS",
+    "COSMOS2020",
+    "TAKUMI KAKIMOTO",
+    "GALÁXIAS ELÍPTICAS",
+    "PROTOAGLOMERADOS",
+    "AGLOMERADOS DE GALÁXIAS",
+    "FUSÃO DE GALÁXIAS",
+    "COLISÃO DE GALÁXIAS",
+    "BURACO NEGRO SUPERMASSIVO",
+    "UNIVERSO JOVEM",
+    "DESVIO PARA O VERMELHO",
+    "QUEBRA DE LYMAN",
+    "ESPECTROSCOPIA",
+    "APAGAMENTO GALÁCTICO",
+    "SOBREDENSIDADE",
+    "DOWNSIZING",
+    "MAUNAKEA",
+    "THE ASTROPHYSICAL JOURNAL",
+    "ASTROFÍSICA EXTRAGALÁCTICA",
+    "ASTRONOMIA",
+    "COSMOLOGIA"
+  ],
+  "estimativa_palavras": 4862,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Kakimoto et al. (2026), The Role of Small-scale Environments in the Quenching of Massive Galaxies at 1 < z < 5, The Astrophysical Journal 1011, 221",
+      "url": "https://doi.org/10.3847/1538-4357/aeaadf",
+      "papel": "texto integral lido para a reportagem e origem das figuras"
+    },
+    {
+      "titulo": "Kakimoto et al. (2024), A Massive Quiescent Galaxy in a Group Environment at z = 4.53, The Astrophysical Journal 963, 49",
+      "url": "https://doi.org/10.3847/1538-4357/ad1ff1",
+      "papel": "dados sobre a galáxia COSMOS-1047519"
+    },
+    {
+      "titulo": "NAOJ, Galaxy Groups Hasten End of Star Formation (8/12/2026)",
+      "url": "https://www.nao.ac.jp/en/news/science/2026/20261208-subaru.html",
+      "papel": "declarações de Takumi Kakimoto e concepção artística do grupo"
+    },
+    {
+      "titulo": "Evan Gough, Galaxy Groups Seem to Hasten the End of Star Formation, Universe Today (18/12/2026)",
+      "url": "https://www.universetoday.com/articles/galaxy-groups-seem-to-hasten-the-end-of-star-formation",
+      "papel": "ponto de partida da reportagem e origem da ilustração em três épocas"
+    },
+    {
+      "titulo": "ESO, VISTA stares deep into the cosmos",
+      "url": "https://www.eso.org/public/images/eso1213a/",
+      "papel": "imagem do campo COSMOS"
+    },
+    {
+      "titulo": "NASA, Stephan’s Quintet (NIRCam and MIRI Composite Image)",
+      "url": "https://science.nasa.gov/asset/webb/stephans-quintet-nircam-and-miri-composite-image/",
+      "papel": "imagem do Quinteto de Stephan"
+    }
+  ]
+}

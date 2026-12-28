@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "GALÁXIAS QUIESCENTES",
+    "GRUPOS DE GALÁXIAS",
+    "FORMAÇÃO DE ESTRELAS",
+    "EVOLUÇÃO DE GALÁXIAS",
+    "COSMOS-1047519",
+    "TELESCÓPIO SUBARU",
+    "NAOJ",
+    "SOKENDAI",
+    "FOCAS",
+    "CAMPO COSMOS",
+    "COSMOS2020",
+    "TAKUMI KAKIMOTO",
+    "GALÁXIAS ELÍPTICAS",
+    "PROTOAGLOMERADOS",
+    "AGLOMERADOS DE GALÁXIAS",
+    "FUSÃO DE GALÁXIAS",
+    "COLISÃO DE GALÁXIAS",
+    "BURACO NEGRO SUPERMASSIVO",
+    "UNIVERSO JOVEM",
+    "DESVIO PARA O VERMELHO",
+    "QUEBRA DE LYMAN",
+    "ESPECTROSCOPIA",
+    "APAGAMENTO GALÁCTICO",
+    "SOBREDENSIDADE",
+    "DOWNSIZING",
+    "MAUNAKEA",
+    "THE ASTROPHYSICAL JOURNAL",
+    "ASTROFÍSICA EXTRAGALÁCTICA",
+    "ASTRONOMIA",
+    "COSMOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🌌 Viver cercada de vizinhas pode apressar a aposentadoria de uma galáxia!",
+    "manchete": "🚨 GALÁXIAS QUE VIVEM EM GRUPO PODEM PARAR DE FORMAR ESTRELAS MAIS CEDO, SUGERE ESTUDO 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como o telescópio Subaru, no Havaí, confirmou três vizinhas de uma galáxia que já quase não formava estrelas, vista como era há 12,5 bilhões de anos.",
+      "📊 Você entende como um censo de quase 51 mil galáxias de grande massa indicou que as que pararam de formar estrelas são mais frequentes em lugares apinhados. No Universo jovem, conta a vizinhança imediata, e não o bairro inteiro. 🏘️",
+      "💥 O vídeo explica por que colisões e fusões são a hipótese dos cientistas, ainda sem comprovação, e por que a tendência não aparece com força na época mais remota do censo. ✨"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Galáxias",
+      "#TelescópioSubaru",
+      "#FormaçãoDeEstrelas",
+      "#Astronomia",
+      "#Astrofísica",
+      "#Universo",
+      "#Cosmologia"
+    ]
+  },
+  "seo": {
+    "titulo": "Grupos de galáxias podem apressar o fim da formação de estrelas",
+    "alternativos": [
+      "Por que galáxias param de formar estrelas? Vizinhas podem pesar",
+      "Galáxia quiescente no Universo jovem tinha ao menos três vizinhas"
+    ],
+    "linha_fina": "Subaru confirma três vizinhas de uma galáxia quase apagada, e censo de quase 51 mil galáxias de grande massa indica que as que pararam de formar estrelas são mais comuns em ambientes apinhados.",
+    "meta_descricao": "Em censo de quase 51 mil galáxias, as que pararam de formar estrelas são mais comuns em grupos de galáxias cheios. A causa ainda é hipótese.",
+    "slug": "grupos-de-galaxias-fim-formacao-estrelas",
+    "palavra_chave": "grupos de galáxias",
+    "secundarias": [
+      "formação de estrelas",
+      "galáxia quiescente",
+      "telescópio Subaru",
+      "evolução de galáxias"
+    ],
+    "contagem_palavras": 826,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma grande galáxia elíptica avermelhada e lisa no centro de um grupo compacto, cercada por quatro galáxias menores e irregulares, azuladas e cheias de estrelas novas, contra o fundo escuro do Universo jovem, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a cúpula metálica cilíndrica de um grande observatório aberta à noite no topo de uma montanha vulcânica do Havaí, acima de um mar de nuvens, sob céu muito estrelado, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, duas galáxias jovens em aproximação, deformadas pela gravidade, com caudas tênues de gás e estrelas entre elas e um surto de estrelas azuis brilhando no centro de uma delas, sem texto.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

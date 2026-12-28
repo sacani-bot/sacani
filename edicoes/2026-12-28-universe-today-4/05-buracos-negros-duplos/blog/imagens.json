@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig09.png",
+    "legenda": "Concepção artística do par de MG B2016+112. Cada buraco negro fica no centro de um anel espesso de gás e poeira e lança dois jatos opostos de matéria.",
+    "credito": "Crédito: NASA/CXC/SAO/M. Weiss (2026) · ilustração, material da NASA, uso com crédito",
+    "alt": "Ilustração de dois discos espessos de gás vermelho, um grande em primeiro plano e outro menor ao fundo, cada um atravessado por dois jatos brancos, sobre um fundo escuro com estrelas.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig10.png",
+    "legenda": "O sistema em raios X do Chandra (roxo) e no infravermelho do Hubble (laranja). As manchas do alto e da direita são o mesmo objeto, duplicado pela lente gravitacional; a de baixo é o outro, e o ponto amarelado entre elas é a galáxia que desvia a luz.",
+    "credito": "Crédito: raios X: NASA/CXC/SAO/D. Schwartz et al.; infravermelho: NASA/ESA/STScI/Univ. of Arizona; processamento: NASA/CXC/SAO/N. Wolk (2026) · material da NASA, uso com crédito",
+    "alt": "Três manchas roxas difusas sobre fundo preto, com pequenos pontos alaranjados espalhados e um ponto amarelado entre as manchas.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "Os raios X somados das dez sessões do Chandra: quanto mais escuro o quadradinho, mais fótons naquele ponto. O círculo C marca a fonte duvidosa (“source 1”); A e B são duas imagens da outra (“source 2”).",
+    "credito": "Crédito: Schwartz et al. (2026), The Astrophysical Journal 1013, 132, doi:10.3847/1538-4357/aeaed4 · CC BY 4.0",
+    "alt": "Mapa de pequenos quadrados laranja e marrons sobre fundo branco, concentrados em três círculos pretos rotulados A, B e C, com cruzes em azul-claro no centro de cada um.",
+    "antes_do_paragrafo": 11
+  },
+  {
+    "arquivo": "imagens/fig14.png",
+    "legenda": "O MUSE, instrumento do Very Large Telescope, no Chile, que forneceu os dados do segundo trabalho. Foto de acervo, divulgada em 2022.",
+    "credito": "Crédito: Zdeněk Bardon/ESO (2022) · CC BY 4.0",
+    "alt": "Fotografia em grande angular de uma máquina coberta de cabos e mangueiras dentro da cúpula de um telescópio, com uma placa amarela de perigo em primeiro plano.",
+    "antes_do_paragrafo": 14
+  }
+]

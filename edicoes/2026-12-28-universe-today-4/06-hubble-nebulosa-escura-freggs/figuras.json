@@ -1,0 +1,134 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "potm2612a (ESA/Hubble Picture of the Month)",
+  "pagina": 1,
+  "legenda_original": "The final ESA/Hubble Picture of the Month of 2026 is here, and it features a rarely seen site of star formation first identified in images from the Hubble Space Telescope. This dark and dusty scene is in the constellation Cygnus (The Swan), and it’s inhabited by two remarkable concentrations of gas and dust above and to the right of the two bright stars in this image. [Image Description: Two dense clumps of gas float in outer space. Each clump has a bulbous head and an extended thin tail. Their heads are outlined in evaporating, glowing red gas: ionised hydrogen atoms that are emitting light. Two large, bright stars and a few smaller stars are scattered around the clumps. The dark background is covered by thin, misty gas clouds and tiny faraway stars.]",
+  "legenda_pt": "Os dois glóbulos de gás e poeira fotografados pelo Hubble na constelação do Cisne: um acima e outro à direita do par de estrelas brilhantes. A borda avermelhada é hidrogênio ionizado pela radiação ultravioleta, que brilha enquanto se desprende dos glóbulos. Das duas estrelas, a menor na imagem é do tipo O, e a maior, uma supergigante do tipo B.",
+  "alt": "Campo de estrelas sobre fundo escuro, com dois glóbulos de contorno rosa avermelhado e cauda para baixo e à esquerda; embaixo, à esquerda do centro, duas estrelas muito brilhantes com raios em cruz.",
+  "credito": "Crédito: ESA/Hubble & NASA, R. Sahai (2026) · CC BY 4.0",
+  "url_origem": "https://esahubble.org/images/potm2612a/"
+ },
+ {
+  "id": "fig02",
+  "arquivo": "imagens/fig02.png",
+  "rotulo_original": "Foto 2 do post (Dark_Rift_2012)",
+  "pagina": 1,
+  "legenda_original": "This image shows the Great Rift, a vast expanse of dark dust clouds that spans much of the Milky Way. By NASA - http://www.nasa.gov/topics/earth/features/2012-alignment.html, Public Domain, https://commons.wikimedia.org/wiki/Special:Redirect/page/21113163",
+  "legenda_pt": "A Grande Fenda, sequência de nuvens escuras de poeira que parece rachar a Via Láctea ao meio. Não faltam estrelas nessa faixa: a poeira, mais próxima de nós, bloqueia a luz das que estão atrás. Segundo a NASA, a faixa mais evidente vai da constelação do Cisne à de Sagitário.",
+  "alt": "Fotografia de campo largo da Via Láctea atravessando a imagem na horizontal, com uma faixa escura irregular no meio e o brilho amarelado do centro da galáxia à direita.",
+  "credito": "Crédito: A. Fujii, via NASA (2011) · material distribuído pela NASA, reprodução jornalística com crédito, via Universe Today",
+  "url_origem": "https://www.nasa.gov/universe/2012-shadow-of-the-dark-rift/"
+ },
+ {
+  "id": "fig03",
+  "arquivo": "imagens/fig03.png",
+  "rotulo_original": "potw2251a (ESA/Hubble Picture of the Week)",
+  "pagina": 1,
+  "legenda_original": "This Hubble image shows a frEGG in the Westerhout 5, which is about 7000 light-years from Earth. The frEGG in this image is known as [KAG2008] globule 13 or J025838.6+604259. The background orange/red light is from hydrogen ionized by nearby stars. Image Credit: ESA/Hubble & NASA, R. Sahai",
+  "legenda_pt": "Outro frEGG, na nebulosa Westerhout 5, a cerca de 7 mil anos-luz: é a pequena mancha escura em forma de girino, acima e à esquerda do centro. Aqui o glóbulo surge em silhueta contra o vermelho do hidrogênio ionizado. A imagem foi divulgada em dezembro de 2022.",
+  "alt": "Fundo laranja e vermelho com estrelas azuladas; uma mancha escura em forma de girino, com cabeça em cima e cauda para baixo, e nuvens escuras no canto inferior direito.",
+  "credito": "Crédito: ESA/Hubble & NASA, R. Sahai (2022) · CC BY 4.0, via Universe Today",
+  "url_origem": "https://esahubble.org/images/potw2251a/"
+ },
+ {
+  "id": "fig04",
+  "arquivo": "imagens/fig04.png",
+  "rotulo_original": "potw2041a (ESA/Hubble Picture of the Week)",
+  "pagina": 1,
+  "legenda_original": "This Hubble image shows another frEGG named J025157.5+600606. The purple/blue edges in this image are the boundaries between the frEGG and the hot gas bubble blown by a newly-formed star. Inside the frEGG, sheltered from the stellar wind and radiation, a new star may also be forming. This image was the Picture of the Week for October 12, 2020. Image Credit: ESA/Hubble & NASA, R. Sahai",
+  "legenda_pt": "O frEGG J025157.5+600606, na constelação de Cassiopeia, em imagem do Hubble divulgada em outubro de 2020. As bordas em roxo e azul marcam a fronteira entre o glóbulo frio e poeirento e a bolha de gás quente que o cerca.",
+  "alt": "Coluna de gás marrom e escura, de topo arredondado e contornos roxos e azulados, sobre um fundo negro com muitas estrelas brilhantes.",
+  "credito": "Crédito: ESA/Hubble & NASA, R. Sahai (2020) · CC BY 4.0, via Universe Today",
+  "url_origem": "https://esahubble.org/images/potw2041a/"
+ },
+ {
+  "id": "fig05",
+  "arquivo": "imagens/fig05.png",
+  "rotulo_original": "Pillars of Creation (NIRCam and MIRI Composite Image)",
+  "pagina": 1,
+  "legenda_original": "This is the famous Pillars of Creation in the Eagle Nebula, as imaged by the JWST. It's a dramatic view of thousands of young stars forming in the cold gas that makes up the Pillars. EGGs are visible on the tips of some of the finger-like structures, and some of these will likely become frEGGs in the future. Image Credit: NASA, ESA, CSA, STScI; Image Processing: Joseph DePasquale (STScI), Alyssa Pagan (STScI), Anton Koekemoer (STScI)",
+  "legenda_pt": "Os Pilares da Criação, na Nebulosa da Águia, a 6.500 anos-luz, vistos em infravermelho pelo telescópio James Webb. Foi nessas colunas que os glóbulos gasosos em evaporação, os EGGs, foram identificados nos anos 1990, em imagens do Hubble. Eles continuam presos aos pilares; os frEGGs são os que já se soltaram.",
+  "alt": "Três colunas de gás e poeira acinzentadas subindo para a direita, com pontas avermelhadas, sobre um céu estrelado azul embaixo e alaranjado em cima.",
+  "credito": "Crédito: NASA, ESA, CSA, STScI, J. DePasquale (STScI), A. Pagan (STScI), A. M. Koekemoer (STScI), 2022 · uso livre com crédito (NASA), via Universe Today",
+  "url_origem": "https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-and-miri-composite-image/"
+ },
+ {
+  "id": "fig06",
+  "arquivo": "imagens/fig06.png",
+  "rotulo_original": "Figure 1",
+  "pagina": 12,
+  "legenda_original": "Fig. 1.— IPHAS Hα image of the Cygnus OB2 region displayed using a logarithmic intensity scale. The image is 1° × 1° (∼24 × 24 pc at 1.40 kpc) and centered on (R.A., Dec) = (20:33:20, +41:05:00) with north up and east to the left. The locations of the ten objects are indicated and numbered, with arrows showing the direction of their semi-major axes and ionization fronts. The positions of all known O-type stars are shown as red stars. DR 15 is approximately 20′ south of this image.",
+  "legenda_pt": "Mapa publicado em 2012 com dez glóbulos em forma de girino nos arredores da associação estelar Cygnus OB2. Pelas coordenadas, os números 3 e 4, embaixo e à esquerda, são os dois glóbulos da nova imagem do Hubble. As setas mostram para onde apontam as cabeças: em direção às estrelas do tipo O (em vermelho), concentradas no alto.",
+  "alt": "Imagem em tons de cinza de um campo estelar com dez quadrados brancos numerados, cada um com uma seta, e dezenas de estrelas vermelhas marcadas sobretudo na metade superior.",
+  "credito": "Crédito: Wright et al. (2012), The Astrophysical Journal Letters 746, L21 (figura da versão do arXiv, arXiv:1201.2404) · licença não exclusiva do arXiv; reprodução para fins jornalísticos",
+  "url_origem": "https://arxiv.org/abs/1201.2404"
+ },
+ {
+  "id": "fig07",
+  "arquivo": "imagens/fig07.png",
+  "rotulo_original": "Figure 2",
+  "pagina": 13,
+  "legenda_original": "Fig. 2.— Images of objects #1–4 at different wavelengths. Top: Object #1, from left to right: IPHAS Hα, UKIDSS K-band, IRAC 8 µm, MIPS 24 µm. Middle: Objects #2–4 in IPHAS Hα (left) and UKIDSS K-band (right). Bottom: Objects #2–4 in IRAC 8 µm (left) and MIPS 24 µm. All images are shown with north up and east to the left and with axes in arcseconds offset from the center of each image. At a distance of 1.40 kpc, 10″ ∼ 1.4 × 10⁴ AU ∼ 0.07 pc.",
+  "legenda_pt": "A mesma cena antes da nova imagem do Hubble. Nos quatro painéis maiores aparecem, da esquerda para a direita, os objetos 2, 3 e 4 do catálogo de 2012; os dois últimos são os da imagem de 2026, com o par de estrelas abaixo do objeto 3. No alto à esquerda, luz do hidrogênio; nos demais, infravermelho. Em 24 micrômetros (embaixo, à direita), a cabeça do objeto 3 é a fonte mais brilhante do campo, sinal de poeira aquecida, e o par de estrelas quase some. A fileira de cima mostra o objeto 1.",
+  "alt": "Oito painéis em preto e branco com eixos em segundos de arco; nos quatro maiores, glóbulos em forma de girino com a cabeça para cima e à direita e um par de estrelas abaixo do centro, brilhante em três painéis e quase apagado no quarto.",
+  "credito": "Crédito: Wright et al. (2012), The Astrophysical Journal Letters 746, L21 (figura da versão do arXiv, arXiv:1201.2404) · licença não exclusiva do arXiv; reprodução para fins jornalísticos",
+  "url_origem": "https://arxiv.org/abs/1201.2404"
+ },
+ {
+  "id": "fig08",
+  "arquivo": "imagens/fig08.png",
+  "rotulo_original": "Compass and Scale Image for Protostar IRAS 20324+4057",
+  "pagina": 1,
+  "legenda_original": "Compass and Scale Image for Protostar IRAS 20324+4057. This light-year-long knot of interstellar gas and dust resembles a caterpillar on its way to a feast. But the meat of the story is not only what this cosmic caterpillar eats for lunch, but also what's eating it. Harsh winds from extremely bright stars are blasting ultraviolet radiation at this 'wanna-be' star and sculpting the gas and dust into its long shape.",
+  "legenda_pt": "O Girino, ou IRAS 20324+4057, objeto 7 do mesmo catálogo de 2012, em imagem que une dados do Hubble e do telescópio Isaac Newton. A barra branca equivale a 1 ano-luz. Dentro da cabeça há uma protoestrela, que ainda junta gás enquanto a radiação da Cygnus OB2 desgasta o casulo.",
+  "alt": "Nuvem alongada azulada em forma de girino, com a cabeça à direita e um núcleo alaranjado, sobre fundo escuro; há uma barra de escala de 1 ano-luz e uma rosa dos ventos com norte e leste.",
+  "credito": "Crédito: NASA, ESA, the Hubble Heritage Team (STScI/AURA), and IPHAS (2013) · uso livre com crédito (NASA)",
+  "url_origem": "https://science.nasa.gov/asset/hubble/hubble-sees-a-cosmic-caterpillar/"
+ },
+ {
+  "id": "fig09",
+  "arquivo": "imagens/fig09.png",
+  "rotulo_original": "Figure 1",
+  "pagina": 16,
+  "legenda_original": "Fig. 1.— Images of Carina-frEGG1 at different wavelengths (a) Spitzer IRAC 8µm, (b) HST F658N narrow-band (F658N filter: Hα+[NII]), and (c) VLT/NACO Ks (2µm). The panels are 14.6″ × 24.4″, with North up (as shown). Inset at right-middle shows a schematic of the hourglass-shaped central nebula (two possible curves are shown for the southern lobe’s poorly-defined western periphery); inset at bottom-left corner shows an enlarged view (1.89″ × 1.96″) of the central source.",
+  "legenda_pt": "O Carina-frEGG1 visto por três telescópios: Spitzer, em infravermelho (a); Hubble, no brilho do hidrogênio e do nitrogênio (b); e VLT, em infravermelho próximo (c). No painel do Hubble, um jato fino sai do topo do glóbulo escuro. No do VLT, surge uma nebulosa em forma de ampulheta no centro, indício de uma estrela jovem encoberta pela poeira.",
+  "alt": "Três painéis em tons de vermelho e amarelo do mesmo objeto: um borrão alongado, um glóbulo escuro de borda brilhante com um jato fino no topo e uma mancha central com detalhe ampliado.",
+  "credito": "Crédito: Sahai, Güsten e Morris (2012), The Astrophysical Journal Letters 761, L21 (figura da versão do arXiv, arXiv:1211.0345) · licença não exclusiva do arXiv; reprodução para fins jornalísticos",
+  "url_origem": "https://arxiv.org/abs/1211.0345"
+ },
+ {
+  "id": "fig10",
+  "arquivo": "imagens/fig10.png",
+  "rotulo_original": "Hubble Spots Dark Star-Hatching frEGGs (imagem de localização)",
+  "pagina": 1,
+  "legenda_original": "This Digitized Sky Survey image shows the location of the cold, dark frEGGs imaged by Hubble. [Alt: The lower-left Digitized Sky Survey image illustrates the location of Free-floating Evaporating Gaseous Globules (frEGGs) shown in the upper-right Hubble image.]",
+  "legenda_pt": "Os mesmos dois glóbulos numa versão divulgada pela NASA em novembro de 2021, com outras cores e girada em relação à imagem de 2026. À esquerda, uma foto de campo amplo do levantamento DSS mostra o trecho de céu que o Hubble ampliou. O nome no alto, J203441.7+405216, vem das coordenadas.",
+  "alt": "Montagem em fundo preto: embaixo, à esquerda, um campo estelar alaranjado com um pequeno quadrado marcado; linhas o ligam a um quadro maior, à direita, com dois glóbulos de borda clara e duas estrelas rosadas muito brilhantes.",
+  "credito": "Crédito: NASA, ESA, R. Sahai (Jet Propulsion Laboratory) e DSS; processamento: Gladys Kober (NASA/Catholic University of America), 2021 · uso livre com crédito (NASA)",
+  "url_origem": "https://science.nasa.gov/missions/hubble/hubble-spots-dark-star-hatching-freggs/"
+ },
+ {
+  "id": "fig11",
+  "arquivo": "imagens/fig11.png",
+  "rotulo_original": "1995 Hubble WFPC2 Image of M16",
+  "pagina": 1,
+  "legenda_original": "1995 Hubble WFPC2 Image of M16",
+  "legenda_pt": "Os Pilares da Criação na imagem original do Hubble, feita em 1995. Segundo a NASA, foi nela que esse tipo de glóbulo apareceu pela primeira vez: as saliências pequenas nas bordas e nas pontas das colunas. O recorte em degraus no canto é da câmera usada na época.",
+  "alt": "Três colunas escuras de gás e poeira, de bordas amareladas, sobre fundo verde-azulado com estrelas rosadas; o canto superior direito é preto, em forma de degraus.",
+  "credito": "Crédito: Jeff Hester e Paul Scowen (Arizona State University) e NASA/ESA (1995) · CC BY 4.0 (ESA/Hubble)",
+  "url_origem": "https://science.nasa.gov/asset/hubble/1995-hubble-wfpc2-image-of-m16/"
+ },
+ {
+  "id": "fig12",
+  "arquivo": "imagens/fig12.png",
+  "rotulo_original": "PIA16438: A Nearby Stellar Cradle",
+  "pagina": 1,
+  "legenda_original": "The star cluster Cygnus OB2 contains more than 60 O-type stars and about a thousand B-type stars. [...] In this image, X-rays from Chandra (blue) have been combined with infrared data from NASA's Spitzer Space Telescope (red) and optical data from the Isaac Newton Telescope (orange).",
+  "legenda_pt": "A Cygnus OB2, associação de estrelas jovens à qual estudos anteriores ligam os dois glóbulos. A NASA conta ali mais de 60 estrelas do tipo O e cerca de mil do tipo B. A composição, de 2012, junta raios X do Chandra (azul), infravermelho do Spitzer (vermelho) e luz visível do telescópio Isaac Newton (laranja).",
+  "alt": "Campo de estrelas com nuvens amareladas e avermelhadas nas bordas e uma área mais escura no centro, salpicada de pontos azulados brilhantes.",
+  "credito": "Crédito: raios X: NASA/CXC/SAO/J. Drake et al.; visível: Univ. of Hertfordshire/INT/IPHAS; infravermelho: NASA/JPL-Caltech (2012) · uso livre com crédito (NASA)",
+  "url_origem": "https://science.nasa.gov/photojournal/a-nearby-stellar-cradle/"
+ }
+]

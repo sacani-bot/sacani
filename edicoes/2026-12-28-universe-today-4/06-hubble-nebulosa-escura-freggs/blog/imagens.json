@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "Os dois glóbulos fotografados pelo Hubble na constelação do Cisne, um acima e outro à direita do par de estrelas brilhantes. A borda avermelhada é hidrogênio ionizado pela radiação ultravioleta.",
+    "credito": "Crédito: ESA/Hubble & NASA, R. Sahai (2026) · CC BY 4.0",
+    "alt": "Campo de estrelas sobre fundo escuro, com dois glóbulos de contorno rosa avermelhado e cauda para baixo e à esquerda; embaixo, à esquerda do centro, duas estrelas muito brilhantes com raios em cruz.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.png",
+    "legenda": "A Grande Fenda, faixa de nuvens escuras que parece dividir a Via Láctea. Não faltam estrelas ali: a poeira bloqueia a luz das que estão atrás.",
+    "credito": "Crédito: A. Fujii, via NASA (2011) · material distribuído pela NASA, reprodução jornalística com crédito, via Universe Today",
+    "alt": "Fotografia de campo largo da Via Láctea atravessando a imagem na horizontal, com uma faixa escura irregular no meio e o brilho amarelado do centro da galáxia à direita.",
+    "antes_do_paragrafo": 6
+  },
+  {
+    "arquivo": "imagens/fig11.png",
+    "legenda": "Os Pilares da Criação, na Nebulosa da Águia, na imagem que o Hubble fez em 1995. Os EGGs são as saliências pequenas nas bordas e nas pontas das colunas.",
+    "credito": "Crédito: Jeff Hester e Paul Scowen (Arizona State University) e NASA/ESA (1995) · CC BY 4.0 (ESA/Hubble)",
+    "alt": "Três colunas escuras de gás e poeira, de bordas amareladas, sobre fundo verde-azulado com estrelas rosadas; o canto superior direito é preto, em forma de degraus.",
+    "antes_do_paragrafo": 12
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "Nos quatro painéis maiores, os dois glóbulos da nova foto aparecem no centro e à direita, com o par de estrelas abaixo do primeiro, em imagens publicadas em 2012. O primeiro desses painéis mostra a luz do hidrogênio; os outros três, o infravermelho, e no último o par quase some.",
+    "credito": "Crédito: Wright et al. (2012), The Astrophysical Journal Letters 746, L21 (figura da versão do arXiv, arXiv:1201.2404) · licença não exclusiva do arXiv; reprodução para fins jornalísticos",
+    "alt": "Oito painéis em preto e branco com eixos em segundos de arco; nos quatro maiores, glóbulos em forma de girino com a cabeça para cima e à direita e um par de estrelas abaixo do centro, brilhante em três painéis e quase apagado no quarto.",
+    "antes_do_paragrafo": 15
+  }
+]

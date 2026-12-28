@@ -1,0 +1,167 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. A pseudocolor image of the area around the QG (COSMOS-1047519) at zspec = 4.53 (red, VIRCAM/Ks band; green, VIRCAM/H band; blue, HSC/i band; H. J. McCracken et al. 2012; H. Aihara et al. 2022).",
+    "legenda_pt": "O entorno da galáxia quiescente COSMOS-1047519 (QG, no centro, avermelhada), em cores falsas que combinam luz infravermelha e visível. Os círculos marcam as quatro galáxias formadoras de estrelas candidatas ao grupo (SFG1 a SFG4). As escalas de baixo e da esquerda estão em segundos de arco; as de cima e da direita, em quiloparsecs físicos, válidos só para a distância do grupo. A mancha branca no alto e os outros pontos sem rótulo não foram apontados como membros. A SFG2 é a vizinha de distância incerta.",
+    "alt": "Campo de céu escuro com pontos coloridos e uma grande mancha branca no alto; cinco pontos pequenos circulados levam os rótulos QG, SFG1, SFG2, SFG3 e SFG4.",
+    "credito": "Crédito: Kakimoto et al. (2026), The Astrophysical Journal 1011, 221, doi:10.3847/1538-4357/aeaadf · CC BY 4.0",
+    "url_origem": "https://doi.org/10.3847/1538-4357/aeaadf"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 4,
+    "legenda_original": "Figure 2. Observed spectra of group members with Subaru/FOCAS (the blue line), spectral uncertainty (the yellow line), best-fitted SED from prospector (the red line), and photometry from COSMOS2020 (the black points). The spatial pixels (vertical axes) of 2D spectra on the upper panels are rescaled with the factor of 2. The right panels show the probability distribution of photometric redshift (the black line) and spectrophotometric redshift inferred from prospector (the red line).",
+    "legenda_pt": "A luz das quatro vizinhas, decomposta pelo telescópio Subaru. Em cada quadro, o eixo horizontal traz o comprimento de onda e o vertical, o brilho: em azul, o espectro medido; em amarelo, a incerteza; em vermelho, o modelo; em preto, as medidas do catálogo. O degrau perto de 6.700 angstroms é a quebra de Lyman, que indica a distância. Nos painéis estreitos, a curva preta é a estimativa de desvio para o vermelho só com imagens; a vermelha, com o espectro incluído, fica bem mais concentrada.",
+    "alt": "Quatro conjuntos de gráficos, cada um com uma faixa alaranjada granulada no alto, um espectro azul ruidoso com linha vermelha em degrau e pontos pretos, e um painel estreito com um pico vermelho.",
+    "credito": "Crédito: Kakimoto et al. (2026), The Astrophysical Journal 1011, 221, doi:10.3847/1538-4357/aeaadf · CC BY 4.0",
+    "url_origem": "https://doi.org/10.3847/1538-4357/aeaadf"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 6,
+    "legenda_original": "Figure 3. The stellar mass 70% completeness in COSMOS2020 (all galaxies, the pink line; QGs, the orange line; J. R. Weaver et al. 2023). The sky blue line shows the selected completeness limit for each redshift bin (Section 3.1). The dark color map shows the galaxy numbers at each redshift and stellar mass.",
+    "legenda_pt": "Quais galáxias entraram na conta. O eixo horizontal é o desvio para o vermelho (mais à direita, mais longe no passado) e o vertical, a massa em estrelas, em massas solares; quanto mais escuro o tom, mais galáxias. As curvas rosa e laranja marcam a massa a partir da qual o catálogo registra 70% de todas as galáxias e das quiescentes. A escada azul é o corte adotado pela equipe: acima dela, a amostra é considerada completa o bastante.",
+    "alt": "Mapa de hexágonos em tons de cinza com três linhas sobrepostas: uma tracejada rosa, uma traço-ponto laranja e uma azul em degraus que sobem da esquerda para a direita.",
+    "credito": "Crédito: Kakimoto et al. (2026), The Astrophysical Journal 1011, 221, doi:10.3847/1538-4357/aeaadf · CC BY 4.0",
+    "url_origem": "https://doi.org/10.3847/1538-4357/aeaadf"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 6,
+    "legenda_original": "Figure 4. The redshift evolution of overdensity values for massive QGs and SFGs (M* > 10^10 M⊙). Top panel: the significance of overdensity value for QGs against the average overdensity of SFGs according to the bins defined in Table 3. Here, σ = [δ(QG) − δ(SFG)]/√(σδ(QG)² + σδ(SFG)²) where σδ is a standard deviation of δ. Bottom panel: the average and the standard deviation of overdensity values at 1 < z < 5.",
+    "legenda_pt": "A vizinhança das galáxias quiescentes comparada com a das que formam estrelas, em cinco épocas; a mais antiga fica à direita. Embaixo, o eixo vertical mede o excesso de galáxias ao redor, em escala logarítmica, na qual zero é a média do campo: os círculos vermelhos (quiescentes) ficam sempre acima dos losangos azuis (formadoras de estrelas). Em cima, a significância estatística dessa diferença cai de mais de 4 sigmas para cerca de 2 sigmas na época mais remota.",
+    "alt": "Dois gráficos empilhados: no de cima, cinco quadrados pretos em sequência descendente; no de baixo, cinco círculos vermelhos acima de cinco losangos azuis, com barras de erro.",
+    "credito": "Crédito: Kakimoto et al. (2026), The Astrophysical Journal 1011, 221, doi:10.3847/1538-4357/aeaadf · CC BY 4.0",
+    "url_origem": "https://doi.org/10.3847/1538-4357/aeaadf"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 7,
+    "legenda_original": "Figure 5. Left panel: the fraction of QGs in overdensity bins (third nearest neighbor method). The uncertainty of the quiescent fraction is computed from (Bayesian) binomial confidence intervals (E. Cameron 2011). The fraction is shown only if there are more than four galaxies at each density bin. Right panel: the fraction of QGs in overdensity bins (10th nearest neighbor method).",
+    "legenda_pt": "A parcela de galáxias quiescentes conforme a densidade da vizinhança, que cresce para a direita. Cada cor é uma época, do azul (a mais recente) ao roxo (a mais remota). À esquerda, a densidade foi medida até a terceira vizinha mais próxima, escala de um grupo pequeno; à direita, até a décima, escala de um protoaglomerado. No gráfico da esquerda, a fração sobe nas regiões densas. No da direita, só as duas épocas mais recentes mostram aumento claro. As barras verticais, longas nas pontas, indicam poucas galáxias.",
+    "alt": "Dois gráficos lado a lado com cinco linhas traço-ponto coloridas, quase planas no centro; no da esquerda, várias sobem à direita, e a azul chega a 0,5.",
+    "credito": "Crédito: Kakimoto et al. (2026), The Astrophysical Journal 1011, 221, doi:10.3847/1538-4357/aeaadf · CC BY 4.0",
+    "url_origem": "https://doi.org/10.3847/1538-4357/aeaadf"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 8,
+    "legenda_original": "Figure 6. The fraction of QGs in stellar mass bins. The uncertainty is as in Figure 5.",
+    "legenda_pt": "A parcela de galáxias quiescentes conforme a massa em estrelas, em escala logarítmica: 10 equivale a 10 bilhões de sóis e 11, a 100 bilhões. Cada cor é uma época, do azul, a mais recente, ao roxo, a mais remota. Em geral, quanto maior a massa da galáxia, maior a chance de já ter parado de formar estrelas. Entre as mais leves, a fração é quase nula no passado distante e cresce nas épocas recentes.",
+    "alt": "Gráfico com cinco linhas traço-ponto coloridas que partem de perto de zero à esquerda e sobem para a direita; a azul é a mais alta e a roxa, a mais baixa.",
+    "credito": "Crédito: Kakimoto et al. (2026), The Astrophysical Journal 1011, 221, doi:10.3847/1538-4357/aeaadf · CC BY 4.0",
+    "url_origem": "https://doi.org/10.3847/1538-4357/aeaadf"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 9,
+    "legenda_original": "Figure 7. A QG fraction as functions of stellar mass and environment at 1 < z < 5. Environment is defined by three types (group, log(1 + δ) > 1; overdensity, 0 < log(1 + δ) < 1; and underdensity, log(1 + δ) < 0). The rainbow color shows the quiescent fraction at each stellar mass bin and density bin. The gray region represents no galaxies due to our sample selection (Section 3.1).",
+    "legenda_pt": "Massa e ambiente em um só quadro, com cinco épocas, da mais recente (no alto) à mais remota (embaixo). Em cada painel, a massa em estrelas cresce para a direita; as linhas separam, de cima para baixo, grupos, regiões densas e regiões rarefeitas. A cor vai do roxo, quase nenhuma galáxia quiescente, ao vermelho-escuro, cerca de 60%. O cinza marca massas fora da amostra. Nas duas épocas mais antigas, o contraste entre grupo e região rarefeita só é nítido nas galáxias de maior massa.",
+    "alt": "Cinco painéis empilhados de quadrados coloridos em três linhas, do roxo-escuro à esquerda ao verde, laranja e vermelho à direita, com barra de cores lateral e áreas cinza.",
+    "credito": "Crédito: Kakimoto et al. (2026), The Astrophysical Journal 1011, 221, doi:10.3847/1538-4357/aeaadf · CC BY 4.0",
+    "url_origem": "https://doi.org/10.3847/1538-4357/aeaadf"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 9,
+    "legenda_original": "Figure 8. The environmental quenching efficiency of galaxies as a function of stellar mass.",
+    "legenda_pt": "Quanto a vida em grupo aumenta a chance de uma galáxia ter parado de formar estrelas, em relação às que vivem em regiões rarefeitas de mesma massa e época. O eixo horizontal é a massa em estrelas; a linha tracejada em zero significa nenhum efeito. As cores são as cinco épocas. Os valores mais altos aparecem entre as galáxias de maior massa, em azul e vermelho, mas as barras de erro são longas, e a série laranja fica em torno de zero nessa faixa.",
+    "alt": "Gráfico com cinco linhas traço-ponto coloridas perto de zero à esquerda; à direita, a azul sobe até quase 0,5 e a vermelha, até cerca de 0,4, com barras de erro longas.",
+    "credito": "Crédito: Kakimoto et al. (2026), The Astrophysical Journal 1011, 221, doi:10.3847/1538-4357/aeaadf · CC BY 4.0",
+    "url_origem": "https://doi.org/10.3847/1538-4357/aeaadf"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 9,
+    "legenda_original": "Figure 9. Partial regression coefficients from a logistic regression analysis for mass quenching (â1) and environmental quenching (â2) as a function of redshift (the galaxy number density is from the third NN method). Both stellar mass and environment have positive coefficients, which indicates that QGs tend to be more massive and located in denser environment. A filled circle indicates that the coefficients are positive at more than 95% significance level, while the open circle means less than it.",
+    "legenda_pt": "O peso da massa (losangos vermelhos) e o do ambiente (círculos azuis) na chance de uma galáxia estar quiescente, calculados ao mesmo tempo para que um não se confunda com o outro. O eixo horizontal é o desvio para o vermelho; o vertical, em escala logarítmica, é o coeficiente estatístico. A massa pesa mais em todas as épocas. O ambiente tem efeito positivo nas quatro primeiras; na mais remota, o círculo vazio avisa que o resultado não alcança 95% de significância.",
+    "alt": "Gráfico com uma linha de losangos vermelhos no alto e outra de círculos azuis com barras de erro embaixo; o último círculo, à direita, é vazado e tem a barra mais longa.",
+    "credito": "Crédito: Kakimoto et al. (2026), The Astrophysical Journal 1011, 221, doi:10.3847/1538-4357/aeaadf · CC BY 4.0",
+    "url_origem": "https://doi.org/10.3847/1538-4357/aeaadf"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 12,
+    "legenda_original": "Figure A1. An sSFR distribution of galaxies at 1 < z < 5. The color selection methods are from UVJ (the orange histogram) and NUVrJ (the purple histogram). In the sSFR selection (the red histogram), we utilize the criteria of 1 dex below from the SFMS (P. Popesso et al. 2023). All galaxies (the black histogram) are from our sample selection (Section 3.1).",
+    "legenda_pt": "Três maneiras de decidir quem é quiescente, em cinco épocas. O eixo horizontal é a taxa de formação de estrelas dividida pela massa da galáxia: quanto mais à esquerda, mais parada ela está. O vertical conta galáxias, em escala logarítmica. Em cinza, a amostra toda; em laranja e roxo, as escolhidas por duas combinações de cores; em vermelho, as do critério adotado no estudo, baseado na taxa. As seleções se sobrepõem em boa parte, e a equipe afirma que as conclusões não mudam.",
+    "alt": "Cinco histogramas com áreas cinza e contornos hachurados em laranja, roxo e vermelho; o pico cinza fica à direita e os hachurados, no centro e à esquerda.",
+    "credito": "Crédito: Kakimoto et al. (2026), The Astrophysical Journal 1011, 221, doi:10.3847/1538-4357/aeaadf · CC BY 4.0",
+    "url_origem": "https://doi.org/10.3847/1538-4357/aeaadf"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure B1",
+    "pagina": 13,
+    "legenda_original": "Figure B1. A distribution of galaxies in groups at 1 < z < 5. The gray contours show the galaxy overdensity value (log(1 + δ)). The filled circles and crosses indicate the positions of QGs and SFGs, respectively, color coded by their photometric redshifts and with sizes scaled by their stellar masses. The sky-blue markers indicate galaxies with M* < 10^10 M⊙ that satisfy the mass completeness limit defined in Section 3.1 (i.e., galaxies not used for the environment measurement). Panel (J) corresponds to the group described in Section 2, and panel (F) is located within the protocluster at z = 2.47 (C. M. Casey et al. 2015).",
+    "legenda_pt": "Dez exemplos de grupos de galáxias, do mais recente (A) ao mais remoto (J), que é o de COSMOS-1047519. Pela legenda interna do gráfico, círculos são galáxias que formam estrelas e cruzes, quiescentes. A cor indica o desvio para o vermelho e o tamanho, a massa; em azul-claro, as de menor massa. As curvas cinza ligam pontos de mesma densidade, como em um mapa de relevo. Em (J), a galáxia central aparece como círculo porque só o espectro permitiu classificá-la como quiescente.",
+    "alt": "Dez mapas quadrados com curvas de nível cinza em torno do centro, círculos e cruzes coloridos e, abaixo de cada um, uma barra de cores do azul-escuro ao amarelo.",
+    "credito": "Crédito: Kakimoto et al. (2026), The Astrophysical Journal 1011, 221, doi:10.3847/1538-4357/aeaadf · CC BY 4.0",
+    "url_origem": "https://doi.org/10.3847/1538-4357/aeaadf"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Imagem do comunicado do NAOJ",
+    "pagina": 1,
+    "legenda_original": "An artist’s impression of the galaxy group discovered in this study, which contains a quiescent galaxy in the early Universe around 12.5 billion years ago. (Credit: NAOJ)",
+    "legenda_pt": "Concepção artística do grupo de COSMOS-1047519, há cerca de 12,5 bilhões de anos. A galáxia amarelada no centro é a quiescente; as azuladas, ainda formando estrelas, são as companheiras. A mais próxima aparece ligada a ela por uma cauda de estrelas, sinal de colisão que os artistas acrescentaram: o artigo não apresenta observação dessa interação. A cena é uma ilustração.",
+    "alt": "Ilustração de uma galáxia amarelada e difusa no centro, tocada por uma galáxia azulada com cauda curva, e três espirais azuladas ao redor, sobre fundo preto estrelado.",
+    "credito": "Crédito: NAOJ (2026) · ilustração, uso com crédito",
+    "url_origem": "https://www.nao.ac.jp/en/news/science/2026/20261208-subaru.html"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Imagem do post do Universe Today",
+    "pagina": 1,
+    "legenda_original": "These illustrations help explain what the researchers found in their work. The yellow galaxies represent galaxies that have stopped forming stars, and the other galaxies represent galaxies in the same group. Massive quiescent galaxies were found in galaxy groups between 11.8 and 12.6 billion years ago. They were more prevalent between 8 and 11.8 billion years ago, and even more common 8 billion years ago. Image Credit: NAOJ, Image created by S. Iwashita.",
+    "legenda_pt": "Ilustração dos grupos de galáxias em três épocas: entre 11,8 e 12,6 bilhões de anos atrás, entre 8 e 11,8 bilhões e há 8 bilhões de anos (BYA é a sigla inglesa para “bilhões de anos atrás”). As galáxias amareladas pararam de formar estrelas; as azuladas continuam ativas. Com o tempo, as amarelas ganham espaço. O desenho resume a tendência estatística e não acompanha um mesmo grupo ao longo da história.",
+    "alt": "Três quadros lado a lado com galáxias amareladas e azuladas sobre fundo estrelado; as amareladas aumentam de uma para cinco, da esquerda para a direita, com datas em inglês embaixo.",
+    "credito": "Crédito: NAOJ, S. Iwashita (2026) · ilustração, uso com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/galaxy-groups-seem-to-hasten-the-end-of-star-formation"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Imagem de acervo (ESO)",
+    "pagina": 1,
+    "legenda_original": "VISTA stares deep into the cosmos. This view shows a section of the widest deep view of the sky ever taken using infrared light, with a total effective exposure time of 55 hours. It was created by combining more than 6000 individual images from the VISTA survey telescope at ESO’s Paranal Observatory in Chile. This picture shows a region of the sky known as the COSMOS field in the constellation of Sextans (The Sextant). More than 200 000 galaxies have been identified in this picture. Credit: ESO/UltraVISTA team. Acknowledgement: TERAPIX/CNRS/INSU/CASU",
+    "legenda_pt": "O campo COSMOS, na constelação do Sextante, visto em infravermelho pelo telescópio VISTA, do ESO, no Chile. É a região do céu em que a equipe procurou os grupos, e o levantamento UltraVISTA, de onde vem esta imagem, é um dos que alimentam o catálogo do estudo. A foto, divulgada em 2012, soma 55 horas de exposição e reúne mais de 200 mil galáxias identificadas.",
+    "alt": "Campo de céu escuro coberto por milhares de pontos minúsculos, quase todos amarelados ou brancos, com dezenas de pontos azulados mais brilhantes espalhados.",
+    "credito": "Crédito: ESO/UltraVISTA team. Agradecimento: TERAPIX/CNRS/INSU/CASU (2012) · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso1213a/"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Imagem de acervo (NASA/ESA/CSA)",
+    "pagina": 1,
+    "legenda_original": "Stephan’s Quintet (NIRCam and MIRI Composite Image). Stephan’s Quintet is a visual grouping of five galaxies located in the constellation Pegasus. Together, they are also known as the Hickson Compact Group 92 (HCG 92). Although called a “quintet,” only four of the galaxies are truly close together and caught up in a cosmic dance. Image Credit: NASA, ESA, CSA, STScI",
+    "legenda_pt": "O Quinteto de Stephan, visto pelo telescópio espacial James Webb, em um exemplo de grupo próximo que não faz parte do estudo. Quatro das cinco galáxias, a cerca de 290 milhões de anos-luz, interagem e perdem caudas de gás, poeira e estrelas; a da esquerda está bem mais perto de nós e só parece vizinha. A imagem ilustra o que pode ocorrer dentro de um grupo, não o que foi observado no de COSMOS-1047519.",
+    "alt": "Cinco galáxias em fundo escuro pontilhado de estrelas e galáxias distantes; duas quase se fundem no centro, junto a nuvens avermelhadas, e uma cauda tênue se estende para o alto à esquerda.",
+    "credito": "Crédito: NASA, ESA, CSA, STScI (2022) · domínio público (conteúdo NASA)",
+    "url_origem": "https://science.nasa.gov/asset/webb/stephans-quintet-nircam-and-miri-composite-image/"
+  }
+]

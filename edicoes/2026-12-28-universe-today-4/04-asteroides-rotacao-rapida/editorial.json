@@ -1,0 +1,77 @@
+{
+  "cartola": "ASTEROIDES · ROTAÇÃO",
+  "titulo": "A maioria dos pequenos asteroides próximos da Terra gira rápido demais para ser só entulho solto",
+  "linha_fina": "Levantamento em Tenerife mediu 161 rotações: 156 duram menos de 2,2 horas, e a mais veloz leva 5,44 segundos",
+  "chamada_redes": "🪨 Um asteroide do tamanho de um carro dá uma volta a cada 5,44 segundos.\n🔭 De 161 pequenos vizinhos da Terra com rotação medida em Tenerife, 156 giram em menos de 2,2 horas.\n🌀 Sem alguma coesão, eles se desfariam.\n#Asteroides #Astronomia #Asteroids #NEA #Space",
+  "tags_blog": [
+    "ASTEROIDES",
+    "ASTEROIDES PRÓXIMOS DA TERRA",
+    "NEA",
+    "ROTAÇÃO DE ASTEROIDES",
+    "ASTEROIDES RÁPIDOS",
+    "2025 WR7",
+    "2024 BX1",
+    "2024 QS1",
+    "2025 OW",
+    "1998 KY26",
+    "BENNU",
+    "PILHA DE ENTULHO",
+    "BARREIRA DE ROTAÇÃO",
+    "COESÃO",
+    "FORÇAS DE VAN DER WAALS",
+    "EFEITO YORP",
+    "CURVA DE LUZ",
+    "FOTOMETRIA",
+    "MAGNITUDE ABSOLUTA",
+    "ALBEDO",
+    "TWO-METER TWIN TELESCOPE",
+    "OBSERVATÓRIO DO TEIDE",
+    "INSTITUTO DE ASTROFÍSICA DE CANARIAS",
+    "TENERIFE",
+    "OBSERVATÓRIO VERA RUBIN",
+    "RADAR DE GOLDSTONE",
+    "HAYABUSA2",
+    "DEFESA PLANETÁRIA",
+    "SISTEMA SOLAR",
+    "ASTRONOMY & ASTROPHYSICS"
+  ],
+  "estimativa_palavras": 5416,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Alarcon, Licandro & Serra-Ricart (2026), A dedicated survey of fast-rotating near-Earth asteroids with the Two-meter Twin Telescope. I. Observational strategy and first results, Astronomy & Astrophysics",
+      "url": "https://arxiv.org/abs/2602.18562",
+      "papel": "versão aceita, texto integral lido para a reportagem e origem das figuras do artigo"
+    },
+    {
+      "titulo": "Alarcon et al. (2026), A dedicated survey of fast-rotating near-Earth asteroids with the Two-meter Twin Telescope. II. Tumblers (preprint)",
+      "url": "https://arxiv.org/abs/2611.31871",
+      "papel": "continuação do estudo, sobre os asteroides que cambaleiam; preprint submetido"
+    },
+    {
+      "titulo": "Most Small Near-Earth Asteroids Are Spinning Wildly Fast, Universe Today (Andy Tomaswick, 17/12/2026)",
+      "url": "https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast",
+      "papel": "texto de apoio e referência à defesa planetária"
+    },
+    {
+      "titulo": "NASA's Goldstone Planetary Radar Observes Fast-Spinning Asteroid (PIA26587)",
+      "url": "https://science.nasa.gov/photojournal/nasas-goldstone-planetary-radar-observes-fast-spinning-asteroid",
+      "papel": "dados e imagem de radar do asteroide 2025 OW"
+    },
+    {
+      "titulo": "Bennu Mosaic, NASA",
+      "url": "https://science.nasa.gov/resource/bennu-mosaic/",
+      "papel": "imagem do asteroide Bennu"
+    },
+    {
+      "titulo": "Artist's impression of Hayabusa2 touching down on asteroid 1998 KY26, ESO (eso2515a)",
+      "url": "https://www.eso.org/public/images/eso2515a/",
+      "papel": "ilustração e dados do asteroide 1998 KY26"
+    },
+    {
+      "titulo": "Spurný et al. (2024), sobre a queda do 2024 BX1 e os meteoritos Ribbeck",
+      "url": "https://arxiv.org/abs/2403.00634",
+      "papel": "contexto sobre a queda e o tamanho do 2024 BX1"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Figure 1. The image plane merged data of the 165 ks live time observation of MG B2016+112. The box shows a 7″ × 7″ region around the lensed images. The circles around each image have a 0.″90 radius, approximately the 80% encircled counts radius over the 0.5–7 keV band, as determined by an SAOTrace (D. H. Jerius et al. 2004) plus Marx (J. E. Davis et al. 2012) simulation of the individual measured image spectra (A–C) over this band. The ACIS-S3 0.5–7 keV data is binned into 1/4 CCD pixels, 0.″123 on a side, where orange (black) pixels show 1 (6) counts per bin. White space has zero counts. Background is approximately 0.0025 counts per 1/4 pixel bin. The cyan crosses show where the Chandra aspect solution gives the ICRS coordinates of the VLBI components (cf. C. Spingola et al. 2019). These offsets from the X-ray centroids are consistent with the absolute celestial location accuracy of Chandra.",
+    "legenda_pt": "A colheita de raios X do Chandra, somadas as dez observações. Cada quadradinho laranja é um único fóton detectado; quanto mais escuro, mais fótons no mesmo ponto, até seis. Os círculos A e B marcam duas imagens do mesmo objeto (“source 2”, a fonte 2); o círculo C reúne duas imagens fundidas do outro (“source 1”, a fonte 1). As cruzes em azul-claro mostram as posições medidas por redes de radiotelescópios. A barra equivale a um segundo de arco.",
+    "alt": "Mapa de pequenos quadrados laranja e marrons sobre fundo branco, concentrados em três círculos pretos rotulados A, B e C, com cruzes em azul-claro no centro de cada um.",
+    "credito": "Crédito: Schwartz et al. (2026), The Astrophysical Journal 1013, 132, doi:10.3847/1538-4357/aeaed4 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Figure 2. Light curve of all Chandra observations of each of the two X-ray sources of MG B2016+112. Observations are grouped as indicated in column (5) of Table 1. Blue “X” points are source 1, image C. Red “X” points are source 2, the sum of images A and B. Error bars are 1 σ derived from the square root of the number of counts. We plot the measured 0.5–7 keV flux, i.e., the magnified flux from 2.1–30 keV in the quasar rest frame, in units of 10⁻¹⁴ erg cm⁻² s⁻¹. Time is measured positively from 2023 December 23. The points plotted at −9 Ms were measured in the archival 7.8 ks observation on 2000 April 12. The black triangles sum the measured counts from all images, as is necessary to compare to observations by any other X-ray telescope.",
+    "legenda_pt": "O brilho em raios X das duas fontes ao longo do tempo, já ampliado pela lente. Em azul, a fonte 1; em vermelho, a fonte 2; os triângulos pretos são a soma. O eixo horizontal conta milhões de segundos desde dezembro de 2023, e os pontos na borda esquerda são da observação de abril de 2000, colocados ali só para caber no gráfico. As barras indicam a incerteza de um sigma. Segundo os autores, nenhuma das duas fontes variou de modo significativo.",
+    "alt": "Gráfico de pontos com barras de erro em azul, vermelho e preto, distribuídos em cinco momentos ao longo de um eixo de tempo em milhões de segundos.",
+    "credito": "Crédito: Schwartz et al. (2026), The Astrophysical Journal 1013, 132, doi:10.3847/1538-4357/aeaed4 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 4,
+    "legenda_original": "Figure 3. The orange histograms show the models of a power law with absorption in our galaxy, modified by intrinsic absorption local to the source at the redshift 3.273, folded through the expected mirror and detector response. The x-axis shows the observed energy. For the purpose of display only, the data have been binned into groups of 16 counts per energy channel. The error bars are 1σ derived from the square root of the number of counts. The orange histogram shows the predicted counts per keV in each bin for the best-fit photon power-law index Γ and intrinsic absorption n_H, and gives the width in energy for each point. Left panel: source 1 with Γ = 2.54 ± 0.21 and n_H = 72 × 10²² H-atom cm⁻². Right panel: source 2 with Γ = 1.46 ± 0.18 and n_H = 19 × 10²² H-atom cm⁻².",
+    "legenda_pt": "Os espectros de raios X que decidiram a questão. O eixo horizontal traz a energia observada, em quiloelétrons-volt, e o vertical, a taxa de fótons detectados. Os pontos azuis são os dados, com a incerteza de um sigma; a linha laranja em degraus é o modelo que inclui gás absorvente junto de cada fonte. À esquerda, a fonte 1, para a qual esse gás é necessário; à direita, a fonte 2, em que os dados também aceitam um modelo sem ele.",
+    "alt": "Dois gráficos lado a lado com pontos azuis, barras de erro e uma linha laranja em degraus, rotulados Source 1, em azul, e Source 2, em vermelho.",
+    "credito": "Crédito: Schwartz et al. (2026), The Astrophysical Journal 1013, 132, doi:10.3847/1538-4357/aeaed4 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 5,
+    "legenda_original": "Figure 4. The left panel shows source 1 and the right panel shows source 2. The contour plots show allowed combinations of the correlated parameters of intrinsic absorption and photon power-law index. The contours from innermost to outermost delineate regions of 1σ, 2σ, and 3σ probability that the data could arise from such a pair of parameters, when marginalized over the uninteresting parameters of photon index and the normalization. The central dots show the best parameters from the spectra in Figure 3. The shaded blue region is indicative of the location of most quasars. The purple down arrow indicates the allowed region for jets, with the bar at the n_H = 1.3 × 10²¹ galactic column density that would allow no excess over the galactic column in this direction.",
+    "legenda_pt": "O teste entre buraco negro e jato. O eixo vertical, em escala logarítmica, mede a quantidade de gás absorvente junto da fonte; o horizontal, a inclinação do espectro. As curvas cercam as combinações aceitas pelos dados com um, dois e três sigmas. A faixa azul-clara é a região típica dos quasares, e a seta roxa aponta para onde cairiam os jatos. As curvas da fonte 1, à esquerda, ficam inteiramente longe da zona dos jatos; as da fonte 2, à direita, descem até ela.",
+    "alt": "Dois gráficos com faixa vertical azul-clara: à esquerda, curvas azuis fechadas na parte de cima; à direita, curvas vermelhas alongadas que descem até a base. Uma seta roxa rotulada JETS aponta para baixo em ambos.",
+    "credito": "Crédito: Schwartz et al. (2026), The Astrophysical Journal 1013, 132, doi:10.3847/1538-4357/aeaed4 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 1 (Huyan et al. 2026)",
+    "pagina": 2,
+    "legenda_original": "Figure 1. Composite HST/NICMOS (left) and MUSE/X-IFU (right) FOV views of MG B2016+112. Both panels are oriented following the standard convention where up corresponds to north and left to east. Both panels are centered approximately at J2000 R.A. 29h19m18.s25 and decl. +11°27′17.″04 (the light centroid of the lensing galaxy), and represent ≈5.″0 × 5.″0 and ≈20.″0 × 20.″0 cutouts, respectively. The left panel marks the image-plane configuration: the three optical lensed images (A–C) and the main lensing galaxy D are spatially resolved by MUSE. The magenta contours on image C are taken from the 1.7 GHz VLBA image presented by C. Spingola et al. (2019a), accessed via Vizier (C. Spingola et al. 2019b). The inset into image C shows its subcomponents (C11-C12 and C21-C22), and is taken directly from Figure 1 of C. Spingola et al. (2019a). The legend indicates the dual AGN lens model favored by C. Spingola et al. (2019a): images A and B arise from source 2 (doubly lensed), whereas C arises from source 1 (quadruply lensed). The MUSE FOV (right) shows the galaxy G1, whose spectra we used to correct for z ∼ 0 absorption prior to extracting emission-line spectra for images A–C (see Section 3).",
+    "legenda_pt": "A anatomia do sistema. À esquerda, em infravermelho pelo Hubble, as imagens A, B e C e, entre elas, a galáxia D, que faz o papel de lente; o quadro escuro amplia a imagem C em ondas de rádio e revela quatro componentes. As inscrições coloridas resumem o modelo: fonte 2 com imagem dupla, ampliada cerca de 2 vezes, e fonte 1 com imagem quádrupla, cerca de 350 vezes. À direita, a mesma região vista pelo instrumento MUSE; a galáxia G1 serviu de referência para a calibração.",
+    "alt": "Montagem com imagem em negativo do céu e um recorte ampliado que rotula as imagens A, B, C e a galáxia D, um detalhe em rádio com quatro manchas e, à direita, um quadro pixelado com círculos tracejados.",
+    "credito": "Crédito: Huyan et al. (2026), The Astrophysical Journal Letters 1013, L8, doi:10.3847/2041-8213/aec41d · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 2 (Huyan et al. 2026)",
+    "pagina": 4,
+    "legenda_original": "Figure 2. MUSE/X-IFU FOV views of MG B2016+112, showing the five-pixel apertures in radius we integrated across to obtain the individual spectra of images A (left), B (center), and C (right). The three panels are oriented following the standard convention where up is north and left is east. The three panels are centered approximately at J2000 R.A. 29h19m18.s25 and decl. +11°27′17.″04 (the light centroid of the lensing galaxy), and represent ≈15.″0 × 15.″0 cutouts. The lensing galaxy (D in Figure 1) is well resolved and the north-most object is G1 (see Section 3 for details).",
+    "legenda_pt": "De onde saiu a luz de cada espectro. Os três quadros mostram o mesmo pedaço de céu registrado pelo instrumento MUSE, no Very Large Telescope, com o norte para cima e o leste à esquerda. O disco colorido marca a área, de cinco pixels de raio, em que a equipe somou a luz da imagem A, da B e da C. A mancha ao lado de B é a galáxia que atua como lente, e o objeto escuro no alto é a galáxia usada como referência.",
+    "alt": "Três quadros pixelados quase idênticos do céu em negativo, com as imagens A, B e C rotuladas; um disco avermelhado cobre uma imagem diferente em cada quadro.",
+    "credito": "Crédito: Huyan et al. (2026), The Astrophysical Journal Letters 1013, L8, doi:10.3847/2041-8213/aec41d · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 3 (Huyan et al. 2026)",
+    "pagina": 5,
+    "legenda_original": "Figure 3. Wavelength-aligned MUSE spectra of lensed images A–C (navy: image A, top; orange: image B, center; pink: image C, bottom). The 3σ flux thresholds in all three panels are plotted in dashed green lines. The red vertical dotted lines across images A–C show the emission lines detected at a rest-frame redshift z = 3.2641. Lyα, N V, C IV, He II, and C III] emission lines are all detected in images A, B, and C. The inset panels display zoom-in views of the Lyα, C IV, He II, and C III] emission-line regions. The shaded gray areas in the Lyα and C IV insets mark regions affected by the proximate absorbers (described in Section 3).",
+    "legenda_pt": "As impressões digitais das três imagens em luz visível, separadas por comprimento de onda: A em azul, B em laranja, C em rosa. As linhas pontilhadas vermelhas indicam a luz emitida por hidrogênio (Lya), nitrogênio (NV), carbono (CIV e CIII]) e hélio (HeII), e os quadros menores ampliam quatro delas. As faixas cinza marcam trechos apagados por gás próximo da fonte. A proporção entre hélio e carbono (CIII]) coincide em A e B e muda em C, sinal de que C tem outra origem.",
+    "alt": "Três gráficos empilhados de espectros, em azul-escuro, laranja e rosa, cada um com um pico alto à esquerda e quatro quadros ampliados de linhas de emissão.",
+    "credito": "Crédito: Huyan et al. (2026), The Astrophysical Journal Letters 1013, L8, doi:10.3847/2041-8213/aec41d · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 4 (Huyan et al. 2026)",
+    "pagina": 6,
+    "legenda_original": "Figure 4. Gaussian fits of the Lyα and C IV emission lines from MUSE across in images A (top), B (center), and C (bottom). All Gaussian fits were multicomponent, requiring both a narrow (blue) and broad (orange) components. The best-fit parameters are summarized in Table 2. Table 2 also shows the lower SMBH mass limits estimated from the broad C IV component in images A–C. The regions of absorption due to proximate absorbers (marked by the gray shaded regions in all panels) are masked during the fitting, as described in Section 4.1.",
+    "legenda_pt": "Como a largura de uma linha vira pista de massa. À esquerda, a linha do hidrogênio; à direita, a do carbono, para as imagens A, B e C, de cima para baixo. Os dados estão em preto e o ajuste total, em vermelho, soma uma parte estreita (azul) e uma larga (laranja). Quanto mais larga a linha, mais rápido se move o gás. Da parte larga do carbono saíram os limites mínimos de massa. As faixas cinza, com luz absorvida no caminho, ficaram fora do ajuste.",
+    "alt": "Seis gráficos em três linhas e duas colunas, cada um com um pico preto em degraus coberto por curva vermelha, área laranja larga, curva azul estreita e faixas verticais cinza.",
+    "credito": "Crédito: Huyan et al. (2026), The Astrophysical Journal Letters 1013, L8, doi:10.3847/2041-8213/aec41d · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Illustration of MG B2016+112 (Chandra)",
+    "pagina": 1,
+    "legenda_original": "Illustration of MG B2016+112. The artist’s concept depicts the system called MG B2016+112 that contains two supermassive black holes separated by only 570 light-years. This is the tightest confirmed separation of any pair of supermassive black holes when the universe was only about two billion years old.",
+    "legenda_pt": "Concepção artística do par de buracos negros de MG B2016+112. Cada um aparece no centro de um anel espesso de gás e poeira, em vermelho, e lança dois jatos opostos de matéria, em branco. Nenhum telescópio vê a cena assim: o desenho traduz em imagem o que os dados em raios X, rádio e luz visível indicam. A separação estimada, em projeção no céu, é de cerca de 570 anos-luz.",
+    "alt": "Ilustração de dois discos espessos de gás vermelho, um grande em primeiro plano e outro menor ao fundo, cada um atravessado por dois jatos brancos, sobre um fundo escuro com estrelas.",
+    "credito": "Crédito: NASA/CXC/SAO/M. Weiss (2026) · ilustração, material da NASA, uso com crédito"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "X-ray & Infrared Images of MG B2016+112 (Chandra)",
+    "pagina": 1,
+    "legenda_original": "X-ray & Infrared Images of MG B2016+112. Chandra data (purple) along with infrared data from NASA’s Hubble Space Telescope (orange), revealing the black holes in MG B2016+112. Light from one of the black holes is split into two detected sources, explaining why there are three sources in the Chandra image from two black holes. The intervening galaxy responsible for the gravitational lensing is near the center of the image.",
+    "legenda_pt": "O sistema real, com os raios X do Chandra em roxo sobre o infravermelho do Hubble em tons alaranjados. São três manchas roxas para dois buracos negros: a do alto e a da direita são imagens do mesmo objeto, duplicado pela lente gravitacional; a de baixo pertence ao outro. O ponto amarelado entre elas é a galáxia que está no meio do caminho e desvia a luz.",
+    "alt": "Três manchas roxas difusas sobre fundo preto, com pequenos pontos alaranjados espalhados e um ponto amarelado entre as manchas.",
+    "credito": "Crédito: raios X: NASA/CXC/SAO/D. Schwartz et al.; infravermelho: NASA/ESA/STScI/Univ. of Arizona; processamento: NASA/CXC/SAO/N. Wolk (2026) · material da NASA, uso com crédito"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "X-ray Image of MG B2016+112 (Chandra)",
+    "pagina": 1,
+    "legenda_original": "X-ray Image of MG B2016+112. Chandra data (purple).",
+    "legenda_pt": "Só os raios X do Chandra, em roxo, numa versão suavizada para divulgação. As três manchas são as imagens que o telescópio consegue separar. A galáxia que serve de lente não aparece aqui: o brilho nesta faixa vem do gás aquecido ao redor dos buracos negros distantes. Foi a separação entre as manchas que permitiu analisar cada fonte por conta própria.",
+    "alt": "Três manchas roxas difusas sobre fundo preto, uma isolada no alto à esquerda e duas quase encostadas à direita e abaixo.",
+    "credito": "Crédito: raios X: NASA/CXC/SAO/D. Schwartz et al.; processamento: NASA/CXC/SAO/N. Wolk (2026) · material da NASA, uso com crédito"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Infrared Image of MG B2016+112 (Chandra/Hubble)",
+    "pagina": 1,
+    "legenda_original": "Infrared Image of MG B2016+112. Infrared data from NASA’s Hubble Space Telescope (orange).",
+    "legenda_pt": "A mesma área no infravermelho do Hubble. O ponto maior e amarelado, perto do centro, é a galáxia elíptica que atua como lente. Os dois pontos pequenos, acima à esquerda e logo à direita dela, são as duas imagens de um dos objetos; o risco avermelhado abaixo é a imagem esticada do outro, o mais ampliado. Os demais pontos são outros astros no campo.",
+    "alt": "Pequenos pontos amarelos e alaranjados sobre fundo preto, com um ponto maior perto do centro e um traço avermelhado curto logo abaixo dele.",
+    "credito": "Crédito: infravermelho: NASA/ESA/STScI/Univ. of Arizona; processamento: NASA/CXC/SAO/N. Wolk (2026) · material da NASA, uso com crédito"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Holmberg 15A (Universe Today)",
+    "pagina": 1,
+    "legenda_original": "This image shows Holmberg 15A (not a part of this research) in X-rays observed by the Chandra X-ray Observatory. It's black hole has a whopping 20 billion solar masses, maybe more. It seems like only galaxy/SMBH mergers can explain SMBH this massive. In fact, Holmberg 15a may have an unusually diffuse core, which astronomers say is consistent with binary SMBH from a past merger that has ejected stars from the galaxy center.",
+    "legenda_pt": "Holmberg 15A, que não faz parte dos estudos desta matéria, é a galáxia no centro do clarão. O roxo é gás muito quente do aglomerado Abell 85, a cerca de 740 milhões de anos-luz, registrado em raios X pelo Chandra; as demais galáxias vêm de uma imagem em luz visível. Segundo o Universe Today, ela abriga um buraco negro de cerca de 20 bilhões de massas solares, porte que fusões ajudariam a explicar.",
+    "alt": "Grande clarão roxo difuso, mais brilhante perto do centro, sobre um campo escuro cheio de pequenas galáxias e estrelas.",
+    "credito": "Crédito: raios X: NASA/CXC/SAO/A. Vikhlinin et al.; luz visível: SDSS (2008) · CC0 no Wikimedia Commons, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/these-smbh-are-really-close-together-and-could-merge-in-2-billion-years"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "A revolutionary muse (ESO, potw2238a)",
+    "pagina": 1,
+    "legenda_original": "Is this tangle of cords and hoses a machine from the movie The Matrix? You can stay calm: even though the sign says “danger”, what may look like a threatening machine is actually the Multi Unit Spectroscopic Explorer (MUSE) instrument on ESO’s Very Large Telescope (VLT) at Paranal Observatory. MUSE is one of the largest instruments at the VLT and is connected to one of its four 8.2 m telescopes, Yepun.",
+    "legenda_pt": "O MUSE, instrumento do Very Large Telescope, no Chile, que forneceu os espectros usados no segundo estudo. Ele reúne 24 espectrógrafos e registra, de uma vez, a imagem de um pedaço do céu e o espectro de cada ponto dela. Foto de acervo, divulgada em 2022; os dados do par de buracos negros são de 2018.",
+    "alt": "Fotografia em grande angular de uma máquina coberta de cabos e mangueiras dentro da cúpula de um telescópio, com uma placa amarela de perigo em primeiro plano.",
+    "credito": "Crédito: Zdeněk Bardon/ESO (2022) · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/potw2238a/"
+  }
+]

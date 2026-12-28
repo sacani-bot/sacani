@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "COMUNICAÇÃO ÓPTICA",
+    "LASER ESPACIAL",
+    "ESPAÇO PROFUNDO",
+    "MISSÃO PSYCHE",
+    "DSOC",
+    "NASA",
+    "ESA",
+    "JPL",
+    "UNIVERSIDADE DE VARSÓVIA",
+    "COMBINAÇÃO COERENTE DE FEIXES",
+    "FÓTON ÚNICO",
+    "DETECTOR DE FÓTONS",
+    "INTERFERÊNCIA DA LUZ",
+    "CONJUNTO DE TELESCÓPIOS",
+    "TELESCÓPIO ARISTARCHOS",
+    "OBSERVATÓRIO DE HELMOS",
+    "TELESCÓPIO HALE",
+    "OBSERVATÓRIO PALOMAR",
+    "TURBULÊNCIA ATMOSFÉRICA",
+    "PARÂMETRO DE FRIED",
+    "ÓPTICA ADAPTATIVA",
+    "MODULAÇÃO POR POSIÇÃO DE PULSO",
+    "RELAÇÃO SINAL-RUÍDO",
+    "INFRAVERMELHO PRÓXIMO",
+    "ÓPTICA QUÂNTICA",
+    "SIMULAÇÃO COMPUTACIONAL",
+    "INTERNET NO ESPAÇO",
+    "EXPLORAÇÃO ESPACIAL",
+    "ASTRONOMIA",
+    "TECNOLOGIA ESPACIAL"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Dá para trocar um telescópio grande por 128 pequenos e ouvir uma nave a milhões de quilômetros em plena luz do dia?",
+    "manchete": "🚨 128 TELESCÓPIOS PEQUENOS PODEM RECEBER LASERS DO ESPAÇO PROFUNDO EM PLENO DIA, INDICA SIMULAÇÃO 🚨",
+    "paragrafos": [
+      "📡 O vídeo mostra a proposta de pesquisadores da Universidade de Varsóvia: usar 128 telescópios de 20 centímetros no lugar de um de 2,28 metros para receber lasers de naves distantes, como a Psyche, da NASA.",
+      "☀️ De dia, juntar os feixes descarta parte da luz do Sol e melhora a recepção até cerca de 120 milhões de quilômetros. 🌙 À noite, a combinação atrapalha, e cada telescópio trabalha melhor sozinho.",
+      "💻 Você entende como a luz é somada no mesmo compasso e quais são os limites da ideia. Tudo foi feito em simulação: nada foi construído, e o estudo ainda não tem revisão por pares registrada."
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#EspaçoProfundo",
+      "#Laser",
+      "#Psyche",
+      "#NASA",
+      "#Telescópios",
+      "#ComunicaçãoÓptica",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "Comunicação a laser no espaço: simulação usa 128 telescópios pequenos",
+    "alternativos": [
+      "Laser do espaço profundo: 128 telescópios ajudam só de dia, diz estudo",
+      "Telescópio grande ou 128 pequenos? Estudo simula receptor de laser"
+    ],
+    "linha_fina": "Em simulação polonesa, somar os feixes melhora a recepção sob a luz do Sol até 0,8 unidade astronômica; à noite, o melhor é cada telescópio detectar a luz sozinho.",
+    "meta_descricao": "Comunicação a laser no espaço: em simulação, 128 telescópios de 20 cm recebem mais dados de dia, até 0,8 UA. À noite, somar os feixes atrapalha.",
+    "slug": "comunicacao-a-laser-espaco-128-telescopios",
+    "palavra_chave": "comunicação a laser",
+    "secundarias": [
+      "espaço profundo",
+      "comunicação óptica",
+      "missão Psyche",
+      "telescópio Aristarchos"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, dezenas de pequenos telescópios idênticos, dispostos em fileiras regulares no topo de uma montanha seca, apontam para o mesmo ponto de um céu azul de meio-dia, com o Sol forte fora do eixo dos tubos, sem feixe visível, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, bancada óptica escura em que dois feixes finos, em vermelho ilustrativo, se cruzam num pequeno cubo divisor de vidro; um feixe brilhante sai por um lado e, no outro, quase apagado, há um detector metálico, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, o mesmo tipo de conjunto de pequenos telescópios à noite, sob céu estrelado e límpido, cada um apontado para a mesma direção, com uma luz fraca e separada na base de cada unidade, sem feixes no céu, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}
