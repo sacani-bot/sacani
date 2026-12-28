@@ -112,4 +112,6 @@ As 13 imagens foram abertas e comparadas com a legenda original e com a legenda 
 - Alterado por último, sem nova conferência independente: a frase do § 3 e o título SEO.
 - Acréscimos da edição Universe Today: endereço, título e autor do post presentes em fonte.json; três imagens do post entre as 13 figuras, todas com marcador, crédito e licença ou condição de uso. Nenhuma fala da reportagem foi apresentada como entrevista ao Universe Today. O HTML do blog foi remontado depois da última mudança e aprovado na conferência, com 4 imagens.
 
+- **Revisão final da edição:** quatro lentes de conferência independentes, sem erro confirmado nesta matéria.
+
 Estado final: reportagem com 5071 palavras, 48 parágrafos e 13 figuras; postagem com 826 palavras em 18 parágrafos no corpo e 837 contando tudo; os seis validadores (fonte, figuras, matéria, editorial, kit e postagem) aprovados, sem erros nem avisos.

@@ -117,4 +117,6 @@ Confiança média:
 - Alterado por último, sem nova conferência independente: as duas frases da postagem e a chamada do kit citadas acima.
 - HTML da postagem remontado depois dessas mudanças e aprovado na conferência, com quatro figuras e um aviso, o da largura da ilustração (pendência 10).
 
+- **Revisão final da edição:** quatro lentes de conferência independentes, sem erro confirmado nesta matéria.
+
 Estado final: reportagem com 4.960 palavras, 43 parágrafos e 15 figuras; corpo da postagem com 794 palavras em 18 parágrafos, 811 palavras contando tudo; seis validadores aprovados, sem erros nem avisos.

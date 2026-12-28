@@ -155,4 +155,6 @@ Confiança média, contexto da redação:
 - Postagem ilustrada: montada de novo e aprovada na conferência em navegador, com quatro imagens carregadas.
 - Alterado por último, sem nova conferência independente: a frase do penúltimo parágrafo da matéria citada acima.
 
+- **Revisão final da edição:** quatro lentes de conferência independentes, sem erro confirmado nesta matéria.
+
 Estado final: reportagem com 5.026 palavras, 42 parágrafos e 7 figuras; corpo da postagem com 828 palavras e 18 parágrafos, 847 palavras contando tudo; os seis validadores (fonte, figuras, matéria, editorial, kit e postagem) aprovados, sem erros nem avisos.

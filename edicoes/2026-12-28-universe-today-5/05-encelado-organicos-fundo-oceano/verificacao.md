@@ -128,4 +128,6 @@ Título SEO, meta-descrição e slug estão de acordo com a fonte. As 30 tags s�
 
 **Alterado por último, sem nova conferência independente:** os itens 1 a 4 acima, conferidos só por quem os fez.
 
+- **Revisão final da edição:** quatro lentes de conferência independentes, sem erro confirmado nesta matéria.
+
 Estado final: reportagem com 4.817 palavras, 44 parágrafos e 10 figuras; corpo da postagem com 826 palavras em 18 parágrafos, 843 contando tudo; os seis validadores aprovados, sem erros nem avisos; HTML do blog remontado e aprovado, com 4 imagens.

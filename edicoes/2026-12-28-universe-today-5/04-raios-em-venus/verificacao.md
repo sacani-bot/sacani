@@ -123,4 +123,6 @@ As falas vêm dos comunicados da universidade e da página da ESA, e não de ent
 
 **Alterado por último, sem nova conferência independente:** as três correções acima (§ 22, segunda citação da postagem e meta-descrição), feitas e conferidas pela própria auditoria. O HTML da postagem foi montado de novo depois delas.
 
+- **Revisão final da edição:** quatro lentes de conferência independentes, sem erro confirmado nesta matéria.
+
 Estado final: reportagem com 2.835 palavras, 27 parágrafos e 8 figuras; corpo da postagem com 828 palavras e 18 parágrafos, 850 palavras contando tudo; seis validadores aprovados, sem erros nem avisos; HTML da postagem aprovado com 4 imagens e três avisos de largura.
