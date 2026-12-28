@@ -48,20 +48,20 @@ Checagem feita em 28 de dezembro de 2026 contra o artigo da PNAS (3 páginas), o
 - Queda do NO₂ em 2020, vista por satélites de órbita baixa; TVA como companhia federal; Itaipu com unidades de 700 MW e 14 GW no total (conhecimento consolidado).
 
 **Confiança média**
-- Decisão judicial de 30 de outubro de 2026: vários veículos concordam, mas só em resumo de busca.
-- Resposta da empresa: resumo de busca de um site, sem a nota original.
+- Decisão judicial de 30 de outubro de 2026: data e resultado lidos no Bloomberg Law; detalhes em resumo de busca.
+- Resposta da empresa: lida na página de um site, sem a nota original.
 - Demora das ligações à rede elétrica: tendência geral, sem número.
 
 ## 4. Pendências para o editor humano
 
-1. **Decisão judicial (§ 37).** Confirmada só por resumos de busca (Mississippi Today, Bloomberg Law e outros). As páginas não abriram. Conferir a decisão e se houve recurso ou liminar depois dela.
-2. **Resposta da empresa (§ 38).** Vem de resumo de busca do Tesla North, de 9 de dezembro de 2026. Conferir a nota original antes de publicar.
+1. **Decisão judicial (§ 37).** Confirmada na abertura da reportagem do Bloomberg Law (30 de outubro de 2026; o resto é para assinantes). O nome da juíza e o argumento das fontes móveis vêm de resumos de busca do Mississippi Today e de outros veículos. Conferir se houve recurso ou liminar depois dela.
+2. **Resposta da empresa (§ 38) e licença mantida em 10 de novembro (§ 37).** Lidas em duas páginas do Tesla North (9 de dezembro e 11 de novembro de 2026). A nota original da empresa não foi localizada.
 3. **Turbinas temporárias (§ 36 e § 44).** Resumos de busca indicam que a ordem estadual, de 30 de julho de 2026, fixa a retirada das temporárias até julho de 2027. Não entrou na matéria; a reportagem não leu a ordem.
 4. **Leituras de gráfico (§ 30 e § 31).** São aproximadas: 400 megawatts no fim de agosto de 2025, os dois quadros mais fracos depois da detecção e o salto de capacidade entre março e maio de 2026.
 5. **Inconsistências da fonte.** O MIT trata os 870 quilos por hora como média de todo o período; o artigo, como média posterior a fevereiro de 2026 (vale o artigo). O MIT cita resolução de cerca de 4 km²; o artigo, 2 × 4,5 km. O artigo situa a chegada das turbinas no fim de 2025, mas o gráfico mostra capacidade instalada desde agosto; a matéria agora aponta essa diferença (§ 6 e § 31), e a postagem diz só que as turbinas operam desde o fim de 2025. A figura de calibração traz um ponto na borda, perto de 1.600 quilos por hora, acima do corte declarado de 1.500.
 6. **Inferências da redação.** Emissão por energia de fato produzida possivelmente maior que 0,93 grama por quilowatt-hora (§ 32); desvantagem da órbita baixa (§ 42); pluma que encolheria até sumir com as turbinas permanentes (§ 44), deduzida da frase dos autores sobre o limite de detecção.
 7. **Direitos das figuras.** fig05 é CC BY-NC-ND, com elementos da Getty Images: usar inteira e sem alteração. fig06 é da NEOM, com direitos reservados. As demais são CC BY 4.0 ou da NASA.
-8. **Endereços que não abriram:** news.bloomberglaw.com, earthjustice.org e mississippitoday.org.
+8. **Endereços que não abriram:** earthjustice.org e mississippitoday.org; o Bloomberg Law só mostra o começo do texto.
 9. **Versão conferida:** artigo publicado em 8 de dezembro de 2026, PNAS 123(51), e2629795123. A versão 6 do arXiv, de 9 de dezembro, traz os mesmos números.
 
 ## 5. Contas refeitas
@@ -101,6 +101,6 @@ Checagem feita em 28 de dezembro de 2026 contra o artigo da PNAS (3 páginas), o
 - **Postagem.** Números, nomes, datas e a citação conferem com a fonte. Corrigido: turbinas "foram instaladas a partir do fim de 2025" passou a "operam desde o fim de 2025", pelo mesmo motivo.
 - **Kit.** Na manchete, "flagra" virou "mede", porque o estudo não aponta infração. No primeiro título alternativo, "poluentes" virou "poluente", porque os 870 quilos são só de óxidos de nitrogênio. Título SEO, meta-descrição, linha fina e slug conferem com a fonte. Contagens atualizadas.
 - **Universe Today.** Endereço, título e autor do post estão em fonte.json. Nenhum parágrafo é tradução corrida do post. As falas de Varon e Gauld vêm do comunicado do MIT e estão atribuídas a ele; não há fala dada ao site. As imagens do post estão presentes: a ilustração do TEMPO, a do Oxagon e o mapa do artigo, este na versão maior.
-- **Sem nova conferência independente:** os ajustes listados acima, feitos por último e conferidos só por quem os fez. A decisão judicial e a resposta da empresa continuam apoiadas em resumos de busca (seção 4, itens 1 e 2).
+- **Sem nova conferência independente:** os ajustes listados acima, feitos por último e conferidos só por quem os fez. A decisão judicial e a resposta da empresa foram depois conferidas nas páginas de origem (seção 4, itens 1 e 2).
 
-Estado final: reportagem com 4.715 palavras, 45 parágrafos e 8 figuras; corpo da postagem com 825 palavras e 18 parágrafos, 848 palavras contando intertítulo, linha da revista e "Saiba mais"; os seis validadores (fonte, figuras, matéria, editorial, kit e postagem) APROVADOS, sem erros nem avisos.
+Estado final: reportagem com 4.773 palavras, 45 parágrafos e 8 figuras; corpo da postagem com 825 palavras e 18 parágrafos, 848 palavras contando intertítulo, linha da revista e "Saiba mais"; os seis validadores (fonte, figuras, matéria, editorial, kit e postagem) APROVADOS, sem erros nem avisos.
