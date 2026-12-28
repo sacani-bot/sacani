@@ -5,7 +5,7 @@
     "rotulo_original": "Figure 1",
     "pagina": 4,
     "legenda_original": "Figure 1: Procedure for generating a Starfish block: (a) Schematic view of the deformation of the equilateral triangle F as a fundamental domain with the red lines representing the modified configuration. The grey dots are the vertices spanning F as well as the newly introduced ones during deformation (b) The resulting tiling of the initial and modified fundamental domains. From [33, Fig. 1].",
-    "legenda_pt": "De um triângulo comum nasce a peça que se trava. À esquerda, cada lado do triângulo preto ganha dois pontos, a um quarto e a três quartos do comprimento; um é empurrado para dentro e o outro para fora pela mesma distância, d, e o contorno passa a ser o vermelho tracejado. À direita, seis cópias giradas mostram que a forma recortada continua a cobrir o plano inteiro, sem buracos nem sobreposição.",
+    "legenda_pt": "De um triângulo comum nasce a peça que se trava. À esquerda, cada lado do triângulo preto ganha dois pontos, a um quarto e a três quartos do comprimento; um é empurrado para dentro e o outro para fora pela mesma distância, d, e o contorno passa a ser o vermelho tracejado. À direita, seis cópias giradas mostram que a forma recortada continua a cobrir o plano inteiro, sem buracos nem sobreposição. O desenho vem de um trabalho anterior do grupo (Schnelle, Weiß, Akpanya, Schröder e Niemeyer, Procedia CIRP, 2026).",
     "alt": "Diagrama de um triângulo preto com contorno vermelho tracejado em zigue-zague e pontos cinza numerados de 1 a 9; uma seta leva a um hexágono feito de seis triângulos com o mesmo contorno.",
     "credito": "Crédito: Schnelle et al. (2026), arXiv:2610.01770 · CC BY-NC-ND 4.0",
     "url_origem": "https://arxiv.org/abs/2610.01770"

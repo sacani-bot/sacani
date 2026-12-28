@@ -121,3 +121,7 @@ Nenhum marcador foi movido.
 **Pendências.** Nenhuma nova; valem as 12 da seção 4. A cláusula sem uso comercial (item 7) alcança também as duas figuras do artigo usadas na postagem do blog.
 
 Estado final: reportagem com 5.112 palavras, 46 parágrafos e 13 figuras; corpo da postagem com 799 palavras e 18 parágrafos, 826 palavras contando intertítulo, linha da revista e "Saiba mais"; seis validadores aprovados, sem erros nem avisos.
+
+Revisão final da edição: a legenda da fig01 passou a informar que o desenho vem de um trabalho anterior do grupo (Schnelle, Weiß, Akpanya, Schröder e Niemeyer, Procedia CIRP, 2026), como diz a legenda original.
+
+Estado final: reportagem com 5.112 palavras, 46 parágrafos e 13 figuras; corpo da postagem com 799 palavras e 18 parágrafos, 826 palavras contando intertítulo, linha da revista e "Saiba mais"; seis validadores aprovados, sem erros nem avisos.

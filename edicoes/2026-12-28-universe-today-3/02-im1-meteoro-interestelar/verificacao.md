@@ -118,3 +118,7 @@ Nenhum marcador precisou ser movido.
 - Alterado por último, sem nova conferência independente: as três frases corrigidas acima. O HTML da postagem foi montado de novo depois delas.
 
 Estado final: reportagem com 4.994 palavras, 44 parágrafos e 11 figuras; postagem com 798 palavras e 18 parágrafos no corpo, 828 palavras contando tudo. Os seis validadores (fonte, figuras, matéria, editorial, kit e postagem) aprovaram sem erros nem avisos; a conferência do HTML da postagem aprovou as 4 imagens, com um aviso sobre a largura de fig03.
+
+Revisão final da edição: o crédito das duas figuras de Fernando et al. (fig10 e fig11) passou a dizer que elas saíram da versão do arXiv, de licença não exclusiva; a CC BY 4.0 é só da versão da revista. A figura fig11 também está na postagem do blog.
+
+Estado final: reportagem com 4.994 palavras, 44 parágrafos e 11 figuras; postagem com 798 palavras e 18 parágrafos no corpo, 828 palavras contando tudo. Os seis validadores (fonte, figuras, matéria, editorial, kit e postagem) aprovaram sem erros nem avisos; a conferência do HTML da postagem aprovou as 4 imagens, com um aviso sobre a largura de fig03.

@@ -103,7 +103,7 @@
     "legenda_original": "Figure 1. Map of seismic (blue) and infrasound (brown) stations used in this study. The two reported bolide locations are shown as green crosses (CNEOS bolide detection notification location is westernmost, the CNEOS catalogue location is easternmost). The approximate trajectory of the meteor is shown as a pink arrow; note that the arrow's length is illustrative only and is not representative of travel distance or any other physical quantity because only an instantaneous meteor velocity is reported by CNEOS. Figure produced using Cartopy.",
     "legenda_pt": "Onde o meteoro foi procurado nos registros de som e de tremor. As cruzes verdes marcam as duas posições informadas pelo CNEOS ao norte da Papua-Nova Guiné, e a seta rosa, a direção aproximada do movimento, com comprimento apenas ilustrativo. Os pontos azuis são sismômetros, entre eles o da ilha Manus (AU.MANU), e os marrons, estações de infrassom.",
     "alt": "Mapa da Austrália, da Nova Guiné e de parte da Indonésia, com três pontos azuis, três pontos marrons, cruzes verdes sobrepostas e uma pequena seta rosa ao norte da Nova Guiné.",
-    "credito": "Crédito: Fernando et al. (2024), Geophysical Journal International 238, 1027-1039 · CC BY 4.0",
+    "credito": "Crédito: Fernando et al. (2024), Geophysical Journal International 238, 1027-1039 (figura da versão do arXiv, arXiv:2403.03966) · licença não exclusiva do arXiv; reprodução para fins jornalísticos",
     "url_origem": "https://doi.org/10.1093/gji/ggae202"
   },
   {
@@ -114,7 +114,7 @@
     "legenda_original": "Figure 3. Data from the AU.MANU station. The arrival time as picked by Siraj & Loeb (2023) is shown as a dashed vertical purple line, whilst the fireball origin time is marked with a dashed green vertical line.",
     "legenda_pt": "O registro do sismômetro da ilha Manus em 8 de janeiro de 2014, nas direções vertical, norte e leste. A linha verde marca a hora da bola de fogo; a roxa, o início do tremor que Siraj e Loeb atribuíram ao meteoro. Minutos antes há outro tremor parecido. Para Fernando e colegas, os dois combinam com um veículo que foi e voltou pela estrada ao lado da estação.",
     "alt": "Três gráficos empilhados de linhas azuis oscilantes, cada um com dois trechos de maior amplitude, uma linha tracejada verde no início do primeiro e uma roxa no início do segundo.",
-    "credito": "Crédito: Fernando et al. (2024), Geophysical Journal International 238, 1027-1039 · CC BY 4.0",
+    "credito": "Crédito: Fernando et al. (2024), Geophysical Journal International 238, 1027-1039 (figura da versão do arXiv, arXiv:2403.03966) · licença não exclusiva do arXiv; reprodução para fins jornalísticos",
     "url_origem": "https://doi.org/10.1093/gji/ggae202"
   }
 ]
