@@ -793,9 +793,9 @@ def render_newsletter(m, unico=False, ultima=None, seguinte=None):
 </{tag}>"""
     rodape = '<footer class="rodape-site"><p>Space Today · newsletter de astronomia e exploração espacial de Sérgio Sacani. Texto original em português a partir da fonte indicada acima; figuras reproduzidas com crédito aos autores.</p></footer>'
     if unico:
-        return f'<article class="vista" id="v-materia-{m.ordem}" data-titulo="{esc(simples(m.titulo))}" hidden>\n{miolo}\n{rodape}\n</article>'
+        return f'<article class="vista" id="v-materia-{m.ordem}" data-titulo="{esc(simples(aspas(m.titulo)))}" hidden>\n{miolo}\n{rodape}\n</article>'
     corpo = '<div id="progresso"></div>\n' + miolo + "\n" + ZOOM_HTML + "\n" + rodape
-    return pagina(simples(m.titulo), CSS_NEWS, corpo, JS_NEWS, simples(e.get("linha_fina", "")))
+    return pagina(simples(aspas(m.titulo)), CSS_NEWS, corpo, JS_NEWS, simples(e.get("linha_fina", "")))
 
 
 def md_leve(txt):
@@ -997,8 +997,8 @@ def render_kit(m, unico=False):
 </{tag}>
 <footer class="rodape-site"><p>Space Today · {data_extenso(m.data)}</p></footer>"""
     if unico:
-        return f'<section class="vista" id="v-kit-{m.ordem}" data-titulo="Kit — {esc(simples(m.titulo))}" hidden>\n{corpo}\n</section>'
-    return pagina("Kit — " + simples(m.titulo), CSS_KIT, corpo, JS_KIT)
+        return f'<section class="vista" id="v-kit-{m.ordem}" data-titulo="Kit — {esc(simples(aspas(m.titulo)))}" hidden>\n{corpo}\n</section>'
+    return pagina("Kit — " + simples(aspas(m.titulo)), CSS_KIT, corpo, JS_KIT)
 
 
 def tipo_edicao(cfg):
@@ -1113,8 +1113,8 @@ def item_sumario(m, prefixo, unico=False):
     e = m.editorial
     href = f"#materia-{m.ordem}" if unico else f"{prefixo}{m.slug}/index.html"
     href_kit = f"#kit-{m.ordem}" if unico else f"{prefixo}{m.slug}/kit.html"
-    dl = "" if unico else f' data-leitor="materia-{m.ordem}" data-titulo="{esc(simples(m.titulo))}"'
-    dl_kit = "" if unico else f' data-leitor="kit-{m.ordem}" data-titulo="Kit — {esc(simples(m.titulo))}"'
+    dl = "" if unico else f' data-leitor="materia-{m.ordem}" data-titulo="{esc(simples(aspas(m.titulo)))}"'
+    dl_kit = "" if unico else f' data-leitor="kit-{m.ordem}" data-titulo="Kit — {esc(simples(aspas(m.titulo)))}"'
     mini = ""
     if m.figuras:
         im = m.imagem(m.figuras[0])
@@ -1381,7 +1381,7 @@ def textos_capa(ed, cfg, materias):
     linha fina da matéria (matéria avulsa, sem aviso) ou um genérico."""
     if tipo_edicao(cfg) == "avulsa":
         m = materias[0]
-        return ((cfg.get("titulo_capa") or "").strip() or simples(m.titulo),
+        return ((cfg.get("titulo_capa") or "").strip() or simples(aspas(m.titulo)),
                 (cfg.get("olho_capa") or "").strip() or simples(m.editorial.get("linha_fina", "")))
     n = len(materias)
     num = NUMEROS.get(n, str(n)).capitalize()

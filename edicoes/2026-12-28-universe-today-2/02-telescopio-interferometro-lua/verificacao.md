@@ -125,3 +125,7 @@ Nenhum marcador precisou mudar de lugar.
 - Pendências: nenhuma nova; vale a lista da seção 4.
 
 Estado final: reportagem com 5.158 palavras, 46 parágrafos e 15 figuras; postagem com 825 palavras e 18 parágrafos no corpo, 835 palavras contando intertítulo e "Saiba mais" (sem linha da revista); os seis validadores (fonte, figuras, matéria, editorial, kit e postagem) aprovados, sem erros nem avisos; HTML do blog aprovado com 4 figuras, com um aviso: a imagem de abertura tem 1.186 pixels de largura, o tamanho do original.
+
+Revisão final da edição: a faixa de temperatura da superfície lunar (238 °C negativos a 127 °C) passou a ser atribuída ao relatório, porque a matéria 05 traz, da NASA, 150 °C no equador ao meio-dia.
+
+Estado final: reportagem com 5.161 palavras, 46 parágrafos e 15 figuras; postagem com 825 palavras e 18 parágrafos no corpo, 835 palavras contando intertítulo e "Saiba mais" (sem linha da revista); os seis validadores (fonte, figuras, matéria, editorial, kit e postagem) aprovados, sem erros nem avisos; HTML do blog aprovado com 4 figuras, com um aviso: a imagem de abertura tem 1.186 pixels de largura, o tamanho do original.

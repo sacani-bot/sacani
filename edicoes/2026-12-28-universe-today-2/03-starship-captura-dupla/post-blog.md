@@ -18,7 +18,7 @@ Na reentrada, o ar comprimido à frente da nave esquentou até virar plasma, gá
 
 A nave desceu de barriga, como quem erra o salto na piscina, para que o ar fizesse quase toda a frenagem. A um quilômetro do chão, acendeu os motores e ficou de pé até a captura. “Não poderia ter sido mais perfeito”, disse a comentarista Kate Tice na transmissão.
 
-Elon Musk, fundador da empresa, escreveu na rede social X que foi “a primeira vez na história em que um foguete orbital foi recuperado por inteiro”. O ônibus espacial da Nasa, a agência espacial americana, também voltava para casa, mas perdia o enorme tanque externo em cada missão.
+Elon Musk, fundador da empresa, escreveu na rede social X que foi “a primeira vez na história em que um foguete orbital foi recuperado por inteiro”. O ônibus espacial da NASA, a agência espacial americana, também voltava para casa, mas perdia o enorme tanque externo em cada missão.
 
 Antes da captura dupla, a SpaceX tinha conseguido cada metade em separado. Três propulsores foram apanhados entre outubro de 2024 e março de 2025, e a nave 42 voltou à torre em 14 de novembro de 2026. Naquele voo, o propulsor foi desviado para o mar por segurança.
 
@@ -28,7 +28,7 @@ Recuperar é trazer a máquina de volta, e reutilizar é fazê-la voar outra vez
 
 O exame preliminar da SpaceX indica que só duas das quase 19 mil placas do escudo se soltaram, uma em cada 9.500. O divulgador espanhol Daniel Marín, do blog Eureka, relata que um motor do propulsor falhou durante o pouso e que outro compensou a perda.
 
-A Nasa acompanha de perto. Na missão Artemis III, marcada para 2027, astronautas na cápsula Orion vão se acoplar a uma Starship de teste em órbita da Terra, sem entrar nela. Se tudo correr bem, a nave poderá levar pessoas ao solo da Lua já em 2028.
+A NASA acompanha de perto. Na missão Artemis III, marcada para 2027, astronautas na cápsula Orion vão se acoplar a uma Starship de teste em órbita da Terra, sem entrar nela. Se tudo correr bem, a nave poderá levar pessoas ao solo da Lua já em 2028.
 
 A vaga, porém, tem outro candidato, o módulo Blue Moon, da concorrente Blue Origin. E a Starship precisa encher os tanques no espaço antes de seguir para a Lua, tarefa que pode exigir de 10 a 15 voos de abastecimento por missão, segundo as estimativas disponíveis.
 

@@ -108,3 +108,7 @@ As dez imagens foram abertas e comparadas com as legendas.
 - Alterado por último, sem nova conferência independente: os seis ajustes da reportagem, o da postagem e o do kit listados acima.
 
 Estado final: reportagem com 4.625 palavras, 45 parágrafos e 10 figuras; postagem com 828 palavras e 18 parágrafos no corpo, 838 palavras contando intertítulo e "Saiba mais" (sem linha da revista); seis validadores aprovados, sem erros nem avisos; HTML do blog remontado com 4 imagens e aprovado na conferência (um aviso: a foto do tanque externo tem 1.264 px de largura, abaixo dos 1.400 px pedidos, por ser vertical).
+
+Revisão final da edição: a sigla da agência passou a "NASA" em toda a matéria, nas legendas, no kit e na postagem, como no resto do lote.
+
+Estado final: reportagem com 4.625 palavras, 45 parágrafos e 10 figuras; postagem com 828 palavras e 18 parágrafos no corpo, 838 palavras contando intertítulo e "Saiba mais" (sem linha da revista); seis validadores aprovados, sem erros nem avisos; HTML do blog remontado com 4 imagens e aprovado na conferência (um aviso: a foto do tanque externo tem 1.264 px de largura, abaixo dos 1.400 px pedidos, por ser vertical).
