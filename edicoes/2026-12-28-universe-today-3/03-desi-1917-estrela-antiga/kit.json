@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "DESI 1917",
+    "ESTRELA ANTIGA",
+    "PRIMEIRAS ESTRELAS",
+    "POPULAÇÃO III",
+    "ESTRELAS POBRES EM METAIS",
+    "FERRO",
+    "ESTRÔNCIO",
+    "BÁRIO",
+    "CARBONO",
+    "CAPTURA DE NÊUTRONS",
+    "PROCESSO I",
+    "PROCESSO R",
+    "PROCESSO S",
+    "SUPERNOVA",
+    "NUCLEOSSÍNTESE",
+    "ESPECTROSCOPIA",
+    "DESI",
+    "TELESCÓPIO MAYALL",
+    "VERY LARGE TELESCOPE",
+    "UVES",
+    "GRAN TELESCOPIO CANARIAS",
+    "ESO",
+    "INSTITUTO DE ASTROFÍSICA DE CANARIAS",
+    "OBSERVATÓRIO NACIONAL",
+    "VIA LÁCTEA",
+    "AURORA",
+    "ARQUEOLOGIA GALÁCTICA",
+    "CONSTELAÇÃO DE PEIXES",
+    "UNIVERSO PRIMITIVO",
+    "ORIGEM DOS ELEMENTOS QUÍMICOS"
+  ],
+  "meta_texto": {
+    "chamada": "⭐ Uma estrela em que ninguém conseguiu detectar ferro guarda um enigma sobre as primeiras estrelas do Universo! 🔭",
+    "manchete": "🚨 ESTRELA QUASE SEM FERRO TEM UMA QUÍMICA QUE OS MODELOS DAS PRIMEIRAS SUPERNOVAS NÃO EXPLICAM SOZINHOS 🚨",
+    "paragrafos": [
+      "⭐ O vídeo mostra DESI 1917, estrela a uns 14 mil anos-luz da Terra em que nenhuma linha de ferro foi detectada. O teor é de, no máximo, 2,5 milionésimos do solar.",
+      "🔬 Mesmo assim, ela tem estrôncio e bário demais em relação ao ferro. Uma supernova fraca explica os elementos leves, mas não os pesados, e a origem deles continua em aberto. 💥",
+      "🇧🇷 Você vai ver como a estrela, usada para calibrar um instrumento no Arizona, foi analisada com o VLT, no Chile, em estudo com dois autores ligados ao Observatório Nacional, no Rio. 🔭"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#DESI1917",
+      "#Astronomia",
+      "#Estrelas",
+      "#PrimeirasEstrelas",
+      "#VLT",
+      "#ObservatórioNacional",
+      "#Astronomy"
+    ]
+  },
+  "seo": {
+    "titulo": "Estrela quase sem ferro, DESI 1917 dá pistas das primeiras estrelas",
+    "alternativos": [
+      "Estrela quase sem ferro tem estrôncio e bário em excesso, diz estudo",
+      "Estrela quase sem ferro pode ter mais de 13 bilhões de anos, diz autor"
+    ],
+    "linha_fina": "A uns 14 mil anos-luz, astro tem estrôncio e bário em excesso em relação ao ferro, e a origem desses elementos pesados segue em aberto.",
+    "meta_descricao": "Estrela quase sem ferro a uns 14 mil anos-luz, DESI 1917 tem bário em excesso frente a ele, algo que modelos de supernova sozinhos não explicam.",
+    "slug": "estrela-quase-sem-ferro-desi-1917",
+    "palavra_chave": "estrela quase sem ferro",
+    "secundarias": [
+      "DESI 1917",
+      "primeiras estrelas",
+      "estrôncio e bário",
+      "Observatório Nacional"
+    ],
+    "contagem_palavras": 803,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma estrela solitária quase branca, com leve tom amarelado e superfície granulada, brilha no halo da Via Láctea, com o disco espiral da galáxia visível ao longe, inclinado e tênue, sem planetas, sem textos e sem logotipos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a luz de uma estrela distante atravessa uma rede de difração num laboratório escuro e se abre num leque contínuo de cores, do violeta ao vermelho, cortado por poucas linhas escuras e finas, sem textos, números nem logotipos.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma estrela gigante vermelha inchada perde gás para o espaço, e parte desse material cai sobre uma estrela muito menor, quase branca, bem afastada dela, num dos cenários propostos para a origem do bário, sem textos nem logotipos.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

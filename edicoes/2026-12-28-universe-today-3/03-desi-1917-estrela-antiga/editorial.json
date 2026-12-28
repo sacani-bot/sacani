@@ -1,0 +1,67 @@
+{
+  "cartola": "ESTRELAS · UNIVERSO PRIMITIVO",
+  "titulo": "Estrela quase sem ferro tem estrôncio e bário que modelos das primeiras supernovas não explicam sozinhos",
+  "linha_fina": "A uns 14 mil anos-luz, DESI 1917 pode ter mais de 13 bilhões de anos, e a origem de seus elementos pesados segue em aberto",
+  "chamada_redes": "⭐ Uma estrela em que ninguém conseguiu detectar ferro, mas com estrôncio e bário demais em relação a ele.\n🔭 DESI 1917 pode ter mais de 13 bilhões de anos e guardar restos das primeiras estrelas do Universo.\n🇧🇷 O estudo tem autores do Observatório Nacional, no Rio.\n#Astronomia #Estrelas #DESI1917 #VLT #Astronomy",
+  "tags_blog": [
+    "DESI 1917",
+    "ESTRELA ANTIGA",
+    "PRIMEIRAS ESTRELAS",
+    "POPULAÇÃO III",
+    "ESTRELAS POBRES EM METAIS",
+    "FERRO",
+    "ESTRÔNCIO",
+    "BÁRIO",
+    "CARBONO",
+    "CAPTURA DE NÊUTRONS",
+    "PROCESSO I",
+    "PROCESSO R",
+    "PROCESSO S",
+    "SUPERNOVA",
+    "NUCLEOSSÍNTESE",
+    "ESPECTROSCOPIA",
+    "DESI",
+    "TELESCÓPIO MAYALL",
+    "VERY LARGE TELESCOPE",
+    "UVES",
+    "GRAN TELESCOPIO CANARIAS",
+    "ESO",
+    "INSTITUTO DE ASTROFÍSICA DE CANARIAS",
+    "OBSERVATÓRIO NACIONAL",
+    "VIA LÁCTEA",
+    "AURORA",
+    "ARQUEOLOGIA GALÁCTICA",
+    "CONSTELAÇÃO DE PEIXES",
+    "UNIVERSO PRIMITIVO",
+    "ORIGEM DOS ELEMENTOS QUÍMICOS"
+  ],
+  "estimativa_palavras": 5322,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Aguado, D.; Allende Prieto, C.; Koposov, S. E. et al. (2026). DESI 1917: A Stellar Messenger from the Early Universe. The Astrophysical Journal Letters, 1013, L48",
+      "url": "https://doi.org/10.3847/2041-8213/aec841",
+      "papel": "texto integral lido para a reportagem e origem das figuras científicas"
+    },
+    {
+      "titulo": "ESO (18 de dezembro de 2026). Ancient star with unique chemistry gives clues about first stars in the Universe, comunicado eso2616",
+      "url": "https://www.eso.org/public/news/eso2616/",
+      "papel": "falas de David Aguado, Carlos Allende Prieto, Sergey Koposov e Francesca Primas e imagens da estrela"
+    },
+    {
+      "titulo": "Gough, E. (19 de dezembro de 2026). An Ancient Star With Puzzling Chemical Fingerprints. Universe Today",
+      "url": "https://www.universetoday.com/articles/an-ancient-star-with-puzzling-chemical-fingerprints",
+      "papel": "texto que indicou o assunto e fonte de apoio"
+    },
+    {
+      "titulo": "NOIRLab, acervo de imagens: telescópio Nicholas U. Mayall",
+      "url": "https://noirlab.edu/public/images/DESI-004-2-11-24-CC/",
+      "papel": "foto de arquivo do telescópio que abriga o DESI"
+    },
+    {
+      "titulo": "ESO, acervo de imagens: espectrógrafo UVES (eso9951e)",
+      "url": "https://www.eso.org/public/images/eso9951e/",
+      "papel": "foto de arquivo do espectrógrafo"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig10.png",
+    "legenda": "Concepção artística de DESI 1917, quase branca, com leve tom amarelado. As manchas e os arcos de gás são criação do ilustrador: nenhum telescópio enxerga a superfície de uma estrela tão distante.",
+    "credito": "Crédito: ESO/M. Kornmesser (2026), eso2616b · ilustração, CC BY 4.0",
+    "alt": "Ilustração de uma esfera clara e amarelada, de superfície granulada com manchas escuras e arcos de gás na borda, sobre fundo marrom-escuro.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig14.png",
+    "legenda": "O telescópio Mayall, de 4 metros, em Kitt Peak, no Arizona, onde está montado o DESI, instrumento que registrou a estrela. Foto de arquivo.",
+    "credito": "Crédito: KPNO/NOIRLab/NSF/AURA/M. Sargent (Berkeley Lab) (2025) · CC BY 4.0",
+    "alt": "Interior de uma cúpula metálica clara com um grande telescópio inclinado, de base azul e tubo preto no alto, cercado por passarelas e equipamentos laranja e amarelos.",
+    "antes_do_paragrafo": 4
+  },
+  {
+    "arquivo": "imagens/fig15.png",
+    "legenda": "O UVES com a tampa erguida, em foto divulgada em 1999. O retângulo de reflexos coloridos, no centro, é a peça que espalha a luz da estrela em suas cores.",
+    "credito": "Crédito: ESO/H. Zodet (1999), eso9951e · CC BY 4.0",
+    "alt": "Pessoa de macacão branco mexe em um grande instrumento metálico claro, com a cobertura suspensa e lentes à mostra; no centro do aparelho, um retângulo com reflexos coloridos.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "imagens/fig04.png",
+    "legenda": "A química de DESI 1917 (estrelas roxas) em relação à do Sol, comparada no alto à de outras estrelas e embaixo a três modelos. A supernova com processo i (linha azul) é a que mais se aproxima do estrôncio (Sr) e do bário (Ba); só a supernova (cinza) fica muito abaixo.",
+    "credito": "Crédito: Aguado et al. (2026), The Astrophysical Journal Letters 1013, L48, DOI 10.3847/2041-8213/aec841 · CC BY 4.0",
+    "alt": "Dois gráficos com fundo dividido em faixas rosa, lilás e azul-clara; estrelas roxas com setas formam um ziguezague que cai no centro e sobe à direita, ao lado de linhas de outras cores.",
+    "antes_do_paragrafo": 13
+  }
+]
