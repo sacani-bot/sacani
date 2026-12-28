@@ -1,0 +1,172 @@
+{
+  "cartola": "BASE LUNAR · NASA",
+  "titulo": "NASA contrata empresa para levar à Lua um teste de sobrevivência à escuridão do polo sul",
+  "linha_fina": "Contrato com a Voyager Technologies, de cerca de US$ 160 milhões com duas opções, prevê entregar a LID-1 até 2029 para preparar a futura base",
+  "chamada_redes": "🌑 Antes de morar na Lua, é preciso aguentar dias seguidos sem Sol.\n🚀 A NASA contratou a Voyager Technologies (a empresa, sem relação com as sondas!) para levar até 2029 um teste de infraestrutura ao polo sul lunar.\n🔋 O contrato vale cerca de US$ 160 milhões.\n#BaseLunar #Lua #NASA #MoonBase #Artemis",
+  "tags_blog": [
+    "BASE LUNAR",
+    "MOON BASE",
+    "NASA",
+    "VOYAGER TECHNOLOGIES",
+    "VOYAGER LUNAR SYSTEMS",
+    "LID-1",
+    "NORTHROP GRUMMAN",
+    "CLPS",
+    "GRIFFIN-1",
+    "ASTROBOTIC",
+    "POLO SUL DA LUA",
+    "NOITE LUNAR",
+    "MONS MOUTON",
+    "CRATERA NOBILE",
+    "HALO",
+    "GATEWAY",
+    "PROGRAMA ARTEMIS",
+    "ASTROLAB",
+    "JIPE FLIP",
+    "MAX SPACE",
+    "VAST",
+    "ACOPLAMENTO DE SUPERFÍCIE",
+    "ENERGIA NA LUA",
+    "AVIÔNICA",
+    "REGOLITO",
+    "REATOR NUCLEAR LUNAR",
+    "MÓDULO DE POUSO",
+    "JPL",
+    "LUA",
+    "EXPLORAÇÃO ESPACIAL"
+  ],
+  "estimativa_palavras": 5315,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA Awards Contracts to Expand Moon Base Development (NASA, 21 de dezembro de 2026)",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+      "papel": "fonte principal: contrato da LID-1 e estudos de acoplamento de superfície"
+    },
+    {
+      "titulo": "NASA Selects Voyager Technologies To Deliver Technology Demonstrator For Their Moon Base (Universe Today, Matthew Williams, 22 de dezembro de 2026)",
+      "url": "https://www.universetoday.com/articles/nasa-selects-voyager-technologies-to-deliver-technology-demonstrator-for-their-moon-base",
+      "papel": "texto que motivou a reportagem e fonte de apoio"
+    },
+    {
+      "titulo": "NASA Provides Updates on Moon Base Cargo Landers, Tech Demonstrations (NASA, 4 de agosto de 2026)",
+      "url": "https://www.nasa.gov/missions/moon-base/nasa-provides-updates-on-moon-base-cargo-landers-tech-demonstrations/",
+      "papel": "origem dos equipamentos no HALO, ritmo de pousos e situação da Griffin-1"
+    },
+    {
+      "titulo": "Moon Base Phases (NASA)",
+      "url": "https://www.nasa.gov/moonbase-phases/",
+      "papel": "fases da base, cargas da Griffin-1, reator, jipe pressurizado e ilustrações"
+    },
+    {
+      "titulo": "Moon Base Systems (NASA)",
+      "url": "https://www.nasa.gov/moonbase-systems/",
+      "papel": "energia, armazenamento e distribuição na superfície; mosaico do polo sul"
+    },
+    {
+      "titulo": "Moon Base FAQs (NASA)",
+      "url": "https://www.nasa.gov/moon-base-frequently-asked-questions/",
+      "papel": "situação da escolha do local da base"
+    },
+    {
+      "titulo": "NASA JPL Testing Readies Voyager Technologies Lander for Moon Mission (NASA/JPL, 13 de outubro de 2026)",
+      "url": "https://www.nasa.gov/missions/moon-base/nasa-jpl-testing-readies-voyager-technologies-lander-for-moon-mission/",
+      "papel": "testes da Griffin-1 e declaração de John Thornton"
+    },
+    {
+      "titulo": "Griffin-1, galeria de imagens (NASA/JPL-Caltech)",
+      "url": "https://www.nasa.gov/gallery/moonbase-griffin-1/",
+      "papel": "datas dos testes e origem das fotografias"
+    },
+    {
+      "titulo": "Addressing the Environmental Challenges and Infrastructure Needs of the Lunar South Pole (NASA, Congresso Internacional de Astronáutica de 2026)",
+      "url": "https://ntrs.nasa.gov/citations/20260008640",
+      "papel": "iluminação, temperatura, poeira e gravidade no polo sul lunar"
+    },
+    {
+      "titulo": "Lunar Surface Technology (NASA)",
+      "url": "https://www.nasa.gov/lunar-surface-technology/",
+      "papel": "temperaturas na região equatorial da Lua"
+    },
+    {
+      "titulo": "Commercial Lunar Payload Services (NASA)",
+      "url": "https://www.nasa.gov/commercial-lunar-payload-services/",
+      "papel": "funcionamento, números e riscos do programa CLPS"
+    },
+    {
+      "titulo": "NASA Unveils Initiatives to Achieve America’s National Space Policy (NASA, 24 de março de 2026)",
+      "url": "https://www.nasa.gov/news-release/nasa-unveils-initiatives-to-achieve-americas-national-space-policy/",
+      "papel": "anúncio da base e pausa da Gateway"
+    },
+    {
+      "titulo": "NASA, contratos de entregas científicas à Lua (30 de junho de 2026)",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-more-moon-base-science-previews-new-opportunities/",
+      "papel": "valores das entregas previstas para o fim de 2028"
+    },
+    {
+      "titulo": "NASA, transporte, tecnologia e ciência para a base lunar (7 de novembro de 2026)",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
+      "papel": "CLPS 2, jipe PROMISE e torre miniCAST"
+    },
+    {
+      "titulo": "NASA e Agência Espacial Italiana, acordo do módulo habitacional (8 de dezembro de 2026)",
+      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "papel": "módulo de habitação multiuso"
+    },
+    {
+      "titulo": "NASA’s Golden Age: Historic 2026 from Moon to Mars (NASA, 22 de dezembro de 2026)",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "papel": "metas de pouso tripulado e de primeiros elementos da base"
+    },
+    {
+      "titulo": "NASA, contrato do módulo HALO (9 de julho de 2021)",
+      "url": "https://www.nasa.gov/news-release/nasa-northrop-grumman-finalize-moon-outpost-living-quarters-contract/",
+      "papel": "valor e previsão original de lançamento do HALO"
+    },
+    {
+      "titulo": "NASA, chegada do HALO aos Estados Unidos (4 de abril de 2025)",
+      "url": "https://www.nasa.gov/missions/artemis/nasa-welcomes-gateway-lunar-space-stations-halo-module-to-us/",
+      "papel": "funções e transporte do HALO; fotografia"
+    },
+    {
+      "titulo": "NASA, contratação da Astrobotic para levar o VIPER (11 de junho de 2020)",
+      "url": "https://www.nasa.gov/news-release/nasa-selects-astrobotic-to-fly-water-hunting-rover-to-the-moon/",
+      "papel": "contrato original do módulo Griffin"
+    },
+    {
+      "titulo": "NASA, anúncio de encerramento do VIPER (17 de julho de 2024)",
+      "url": "https://www.nasa.gov/news-release/nasa-ends-viper-project-continues-moon-exploration/",
+      "papel": "histórico de adiamentos da Griffin"
+    },
+    {
+      "titulo": "NASA, fim da missão Peregrine (19 de janeiro de 2024)",
+      "url": "https://www.nasa.gov/news-release/nasa-science-astrobotic-peregrine-mission-one-concludes/",
+      "papel": "retrospecto da empresa"
+    },
+    {
+      "titulo": "NASA, fim da missão Blue Ghost 1 (18 de março de 2025)",
+      "url": "https://www.nasa.gov/news-release/nasa-science-continues-after-fireflys-first-moon-mission-concludes/",
+      "papel": "duração da missão e entrada na noite lunar"
+    },
+    {
+      "titulo": "NASA, fim da missão IM-2 (7 de março de 2025)",
+      "url": "https://www.nasa.gov/news-release/nasa-receives-some-data-before-intuitive-machines-ends-lunar-mission/",
+      "papel": "pouso tombado em Mons Mouton"
+    },
+    {
+      "titulo": "NASA, pouso da Odysseus (23 de fevereiro de 2024)",
+      "url": "https://www.nasa.gov/news-release/nasa-tech-contributes-to-soft-moon-landing-agency-science-underway/",
+      "papel": "primeiro pouso comercial na Lua"
+    },
+    {
+      "titulo": "Mons Mouton: a newly named lunar mountain (NASA Scientific Visualization Studio)",
+      "url": "https://science.nasa.gov/svs/mons-mouton-a-newly-named-lunar-mountain/",
+      "papel": "dimensões, nome e mapa de relevo de Mons Mouton"
+    },
+    {
+      "titulo": "Lunar South Pole Illumination with Earth and Sun (NASA Scientific Visualization Studio, 2024)",
+      "url": "https://science.nasa.gov/svs/lunar-south-pole-illumination-with-earth-and-sun/",
+      "papel": "movimento do Sol e das sombras no polo sul lunar; visualização"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig02.png",
+    "legenda": "Ilustração da NASA para a primeira fase da base lunar, prevista até 2029, com astronautas, jipes e robôs no polo sul. É nessa etapa que a LID-1 deve chegar à Lua.",
+    "credito": "Crédito: NASA (2026) · ilustração, domínio público",
+    "alt": "Ilustração da superfície lunar com dois astronautas, jipe branco, robôs amarelos, foguetes pousados ao fundo e a Terra no céu negro",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig12.png",
+    "legenda": "Quadro de uma animação da NASA, feita em computador, que mostra a luz rasante e as sombras compridas perto do polo sul da Lua. O ponto vermelho só marca o horizonte.",
+    "credito": "Crédito: NASA’s Scientific Visualization Studio/Ernie Wright (2024) · visualização, domínio público",
+    "alt": "Paisagem lunar simulada com crateras cheias de sombra negra e a Terra azul e branca no céu escuro",
+    "antes_do_paragrafo": 6
+  },
+  {
+    "arquivo": "imagens/fig03.png",
+    "legenda": "O módulo HALO chega ao Arizona em 2025, dentro do contêiner de transporte da Northrop Grumman. Equipamentos desenvolvidos para ele servem de base aos testes LID.",
+    "credito": "Crédito: NASA/Josh Valcarcel (2025) · domínio público",
+    "alt": "Grande contêiner branco com as marcas Northrop Grumman e Artemis sai do nariz aberto de um avião cargueiro",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "imagens/fig08.png",
+    "legenda": "Um guindaste posiciona a Griffin-1 na câmara de simulação espacial do JPL, em 31 de agosto de 2026. Ali o módulo enfrentou vácuo, calor e frio.",
+    "credito": "Crédito: NASA/JPL-Caltech (2026) · domínio público",
+    "alt": "Módulo lunar suspenso por guindaste amarelo na porta de uma grande câmara cilíndrica, com técnicos em volta",
+    "antes_do_paragrafo": 14
+  }
+]

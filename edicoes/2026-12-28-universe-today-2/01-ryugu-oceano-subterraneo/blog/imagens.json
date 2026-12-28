@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig09.png",
+    "legenda": "A superfície pedregosa do asteroide Ryugu, fotografada pela sonda japonesa Hayabusa2 a 6 quilômetros de altitude, em 20 de julho de 2018. A água existiu antes dele, no corpo maior que lhe deu origem.",
+    "credito": "Crédito: JAXA, Universidade de Tóquio e colaboradores (2018), via União Astronômica Internacional (IAU, ann19006a) · CC BY 4.0",
+    "alt": "Vista aproximada, em preto e branco, de um asteroide cinza coberto de pedras, que ocupa quase todo o quadro, com o fundo preto do espaço nos cantos.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig11.png",
+    "legenda": "Recipiente com fragmentos de Ryugu trazidos pela Hayabusa2 e entregues pela agência espacial japonesa, a JAXA, à NASA em 30 de novembro de 2021.",
+    "credito": "Crédito: NASA/Robert Markowitz (2021) · domínio público",
+    "alt": "Mão com luva branca segura um cilindro metálico com janela de vidro no topo, iluminado sob a lente de um microscópio.",
+    "antes_do_paragrafo": 4
+  },
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "Uma das duas amostras do estudo, a C0120, cortada, polida e vista ao microscópio eletrônico. A massa cinzenta é formada sobretudo por argilas; os pontos claros são minerais com átomos mais pesados, como a magnetita.",
+    "credito": "Crédito: Kawai et al. (2026), Nature Communications 17, 10743, DOI 10.1038/s41467-026-78348-5 · CC BY-NC-ND 4.0",
+    "alt": "Duas micrografias em tons de cinza de um fragmento de rocha com pontos brancos espalhados e fissuras escuras; à direita, ampliação com cruzes vermelhas numeradas e um retângulo azul.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "A história da água proposta pelos autores, em desenho sem escala: (1) gelo e rocha se juntam; (2) o calor interno derrete parte do gelo, e o hidrogênio fica retido sob a capa gelada; (3) tudo congela; (4) o gelo vira vapor e deixa uma rocha porosa.",
+    "credito": "Crédito: Kawai et al. (2026), Nature Communications 17, 10743, DOI 10.1038/s41467-026-78348-5 · CC BY-NC-ND 4.0",
+    "alt": "Quatro quadros numerados, com textos em inglês, mostram blocos cinza, verdes e amarelos cercados de gelo, depois de água, de gelo outra vez e, no fim, de espaço vazio; embaixo, três equações químicas.",
+    "antes_do_paragrafo": 13
+  }
+]

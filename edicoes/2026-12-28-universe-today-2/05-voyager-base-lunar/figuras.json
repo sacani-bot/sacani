@@ -1,0 +1,145 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1",
+    "pagina": 1,
+    "legenda_original": "Voyager Technologies’ Griffin-1 completing environmental testing at NASA's Jet Propulsion Laboratory. Credit: NASA/JPL-Caltech [Universe Today]. This image shows Griffin-1 on July 29 in an anechoic chamber for electromagnetic interference and electromagnetic compatibility testing, which ensures signals from the spacecraft’s electronic components don’t interfere with one another. Long foam spikes line the chamber walls to absorb sound waves and electromagnetic waves. [NASA]",
+    "legenda_pt": "O módulo Griffin-1, da empresa Voyager Technologies, na câmara anecoica do JPL em 29 de julho de 2026. As pontas de espuma nas paredes absorvem som e ondas eletromagnéticas, para que os engenheiros verifiquem se os componentes eletrônicos da nave não interferem uns nos outros.",
+    "alt": "Módulo lunar com painel solar avermelhado e pernas metálicas em câmara escura forrada de pontas de espuma azul",
+    "credito": "Crédito: NASA/JPL-Caltech (2026) · domínio público",
+    "url_origem": "https://www.nasa.gov/image-detail/pia26708-figb/"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Foto 2",
+    "pagina": 1,
+    "legenda_original": "Artist’s rendering of conceptual Phase 1 Moon Base activities near the lunar South Pole showing astronauts, rovers, robotic systems, a lunar lander, and surface operations spread across the rugged lunar terrain, with Earth visible above the horizon and communications satellites orbiting overhead.",
+    "legenda_pt": "Ilustração da NASA para a primeira fase da base lunar, prevista até 2029: astronautas, jipes, robôs e módulos de pouso espalhados pelo terreno do polo sul. É nessa etapa que a LID-1 deve ser entregue.",
+    "alt": "Ilustração da superfície lunar com dois astronautas, jipe branco, robôs amarelos, foguetes pousados ao fundo e a Terra no céu negro",
+    "credito": "Crédito: NASA (2026) · ilustração, domínio público",
+    "url_origem": "https://www.nasa.gov/moonbase-phases/"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Foto 3",
+    "pagina": 1,
+    "legenda_original": "Gateway’s HALO (Habitation and Logistics Outpost) arrives in Mesa, Arizona, after traveling from Italy, where Thales Alenia Space fabricated its primary structure. Delivered by cargo aircraft to Phoenix-Mesa Gateway Airport, HALO will be transported to Northrop Grumman’s facility in Gilbert for final outfitting. NASA/Josh Valcarcel",
+    "legenda_pt": "O módulo HALO, dentro do contêiner de transporte da Northrop Grumman, chega ao Arizona em 2025, vindo da Itália. Ele seria parte da estação orbital Gateway, pausada em 2026; a eletrônica e os equipamentos de energia desenvolvidos para ele servem de base aos testes LID.",
+    "alt": "Grande contêiner branco com as marcas Northrop Grumman e Artemis sai do nariz aberto de um avião cargueiro",
+    "credito": "Crédito: NASA/Josh Valcarcel (2025) · domínio público",
+    "url_origem": "https://www.nasa.gov/missions/artemis/nasa-welcomes-gateway-lunar-space-stations-halo-module-to-us/"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Foto 4",
+    "pagina": 1,
+    "legenda_original": "This mosaic of the Moon’s South Pole was created using images captured by the Lunar Reconnaissance Orbiter Camera (LROC). As the spacecraft passed over the lunar pole every two hours, images were collected over the course of a month to build a complete view of the region from 80° south latitude to the pole. The mosaic contains 288 images, and subtle changes in lighting can be seen where the month-long imaging period began and ended. NASA/GSFC/Arizona State University",
+    "legenda_pt": "O polo sul da Lua, da latitude de 80 graus até o polo, num mosaico de 288 imagens feitas ao longo de um mês pela câmera da sonda LRO. O Sol rente ao horizonte deixa crateras inteiras no escuro, o ambiente que os sistemas da LID-1 terão de suportar.",
+    "alt": "Mosaico circular em tons de cinza do polo sul lunar, cheio de crateras com interiores negros",
+    "credito": "Crédito: NASA/GSFC/Arizona State University · uso livre com crédito",
+    "url_origem": "https://www.nasa.gov/moonbase-systems/"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Foto 5",
+    "pagina": 1,
+    "legenda_original": "Taken on July 20, Griffin-1 rotates rapidly on a special table to measure its mass properties, enabling engineers to look for any unexpected wobbles as they assess how the vehicle will move through space — vital information for determining the spacecraft’s readiness for flight and surface operations. NASA/JPL-Caltech",
+    "legenda_pt": "A Griffin-1 vira um borrão ao girar numa mesa especial do JPL, em 20 de julho de 2026. O teste mede as propriedades de massa da nave e revela oscilações inesperadas, informação necessária para prever como ela se moverá no espaço.",
+    "alt": "Módulo lunar borrado pelo movimento gira sobre suporte metálico enquanto técnicos de branco observam ao lado",
+    "credito": "Crédito: NASA/JPL-Caltech (2026) · domínio público",
+    "url_origem": "https://www.nasa.gov/image-detail/pia26708-figc/"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Foto 6",
+    "pagina": 1,
+    "legenda_original": "Microphones are arrayed around Griffin-1 on Aug. 12 during acoustic testing that mimics the intense roar of launch. Giant horns powered by compressed gaseous nitrogen blast the spacecraft with up to 153 decibels inside a sealed acoustic chamber at JPL. NASA/JPL-Caltech",
+    "legenda_pt": "Microfones cercam a Griffin-1 na câmara acústica do JPL, em 12 de agosto de 2026. Cornetas movidas a nitrogênio comprimido submeteram o módulo a até 153 decibéis, para imitar o rugido do lançamento.",
+    "alt": "Módulo lunar prateado sobre suporte, cercado de microfones em hastes, numa sala branca, com um técnico à direita",
+    "credito": "Crédito: NASA/JPL-Caltech (2026) · domínio público",
+    "url_origem": "https://www.nasa.gov/missions/moon-base/nasa-jpl-testing-readies-voyager-technologies-lander-for-moon-mission/"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Foto 7",
+    "pagina": 1,
+    "legenda_original": "The testing team moves Voyager Technologies’ Griffin-1 through a hallway to the 25-Foot Space Simulator at JPL. The corridor features photos of the historic spacecraft that have been tested in the facility since the 1960s, from the Ranger program to NASA’s Europa Clipper. NASA/JPL-Caltech",
+    "legenda_pt": "A equipe conduz a Griffin-1 à câmara de simulação espacial do JPL, por um corredor com fotos de naves testadas ali desde os anos 1960. A caixa listrada no topo representa, no ensaio, o jipe FLIP, da Astrolab, que será instalado depois.",
+    "alt": "Técnicos de jaleco branco movem módulo lunar com caixa listrada de amarelo por corredor com fotografias emolduradas",
+    "credito": "Crédito: NASA/JPL-Caltech (2026) · domínio público",
+    "url_origem": "https://www.nasa.gov/image-detail/pia26708-figa/"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Foto 8",
+    "pagina": 1,
+    "legenda_original": "Engineers and technicians use a crane to position Voyager Technologies’ Griffin-1 lunar lander within the 25-Foot Space Simulator at NASA’s Jet Propulsion Laboratory on Aug. 31. The spacecraft recently completed a series of rigorous environmental tests at JPL ahead of launch to the Moon later this year. NASA/JPL-Caltech",
+    "legenda_pt": "Um guindaste posiciona a Griffin-1 na câmara de simulação espacial do JPL, em 31 de agosto de 2026. Ali, no vácuo, o módulo foi aquecido a até 75 °C e resfriado a até 100 °C negativos.",
+    "alt": "Módulo lunar suspenso por guindaste amarelo na porta de uma grande câmara cilíndrica, com técnicos em volta",
+    "credito": "Crédito: NASA/JPL-Caltech (2026) · domínio público",
+    "url_origem": "https://www.nasa.gov/image-detail/pia26708/"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Foto 9",
+    "pagina": 1,
+    "legenda_original": "An overhead view of Mons Mouton, beginning with a natural color from a distance and changing to color-coded elevation as the camera comes closer. Includes a color key and animated scale bar. NASA’s Scientific Visualization Studio",
+    "legenda_pt": "Mons Mouton visto de cima, com as cores indicando a altitude, de 8 quilômetros negativos (roxo) a 8 quilômetros (branco). O planalto, ao centro, é o destino da Griffin-1; o ponto de pouso da LID-1 não foi divulgado.",
+    "alt": "Mapa colorido de relevo lunar com planalto claro ao centro, terreno azul em volta, escala de elevação e barra de 20 quilômetros",
+    "credito": "Crédito: NASA’s Scientific Visualization Studio/Ernie Wright (2023) · domínio público",
+    "url_origem": "https://science.nasa.gov/svs/mons-mouton-a-newly-named-lunar-mountain/"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Foto 10",
+    "pagina": 1,
+    "legenda_original": "[Imagem da seção Phase Three (2032-Beyond): Live and Work on the Moon; a página não publica legenda.]",
+    "legenda_pt": "Ilustração da NASA para a terceira fase da base, de 2032 em diante, com módulos habitáveis unidos entre si, painéis solares verticais e cabos estendidos no chão. Ligar peças entregues em separado é o problema que Astrolab, Max Space e Vast vão estudar.",
+    "alt": "Ilustração de base lunar com dois grupos de módulos cilíndricos conectados, jipe pressurizado, astronautas, painéis solares e cabos",
+    "credito": "Crédito: NASA (2026) · ilustração, domínio público",
+    "url_origem": "https://www.nasa.gov/moonbase-phases/"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Foto 11",
+    "pagina": 1,
+    "legenda_original": "Artist’s concept of Multi-Purpose Habitation on the lunar surface. The habitat is being designed and developed by the Italian Space Agency in partnership with NASA. NASA",
+    "legenda_pt": "Concepção artística do módulo habitacional que a Agência Espacial Italiana vai desenvolver para a base, sobre rodas e com um painel solar vertical. O acordo com a NASA, assinado em 8 de dezembro de 2026, prevê estadias de até 30 dias.",
+    "alt": "Ilustração de módulo cilíndrico sobre rodas na superfície lunar, com radiadores laterais e um alto painel solar",
+    "credito": "Crédito: NASA (2026) · ilustração, domínio público",
+    "url_origem": "https://www.nasa.gov/moonbase-phases/"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Foto 12",
+    "pagina": 1,
+    "legenda_original": "An animated view of the Earth and Sun as seen from near the Moon's South Pole. This visualization shows the unusual motions of the Earth and Sun as viewed from a location near the South Pole of the Moon. The Sun glides around the horizon, never more than a few degrees above or below it, while the Earth bobs up and down, never veering far from 0° longitude. The Earth appears to be upside-down and rotating backwards. The perpetually low Sun angle produces extremely long shadows that rotate across the rugged lunar terrain. The animation compresses six months into two and a half minutes. The periodic darkness of the terrain isn't always because the Sun is below the horizon. Sometimes, the Sun is directly in front of the viewer, and at those times, we're seeing the shadows cast by distant elevations. [...] The red dot is provided as a focal point and a horizon marker, helpful when the terrain is deeply shadowed.",
+    "legenda_pt": "Quadro de uma animação da NASA, feita em computador, que resume seis meses de luz e sombra perto do polo sul lunar. O Sol fica sempre a poucos graus do horizonte, e o relevo distante pode lançar sombra mesmo antes do pôr do sol, o tipo de escuridão que a LID-1 terá de atravessar. O ponto vermelho só marca o horizonte.",
+    "alt": "Paisagem lunar simulada com crateras cheias de sombra negra e a Terra azul e branca no céu escuro",
+    "credito": "Crédito: NASA’s Scientific Visualization Studio/Ernie Wright (2024) · visualização, domínio público",
+    "url_origem": "https://science.nasa.gov/svs/lunar-south-pole-illumination-with-earth-and-sun/"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Foto 13",
+    "pagina": 1,
+    "legenda_original": "[Lunar South Pole region visualization; a página não publica legenda.]",
+    "legenda_pt": "Visualização da NASA com os nomes das principais crateras e montanhas do polo sul da Lua, em cores que acompanham o relevo. Mons Mouton, destino da Griffin-1, aparece embaixo, à esquerda, ao lado da cratera Nobile. A NASA ainda não informou em que ponto da região a LID-1 vai pousar.",
+    "alt": "Vista em perspectiva do polo sul lunar em cores, com etiquetas como Mons Mouton, Nobile, Shackleton, Haworth e Cabeus",
+    "credito": "Crédito: NASA (2026) · visualização, domínio público",
+    "url_origem": "https://www.nasa.gov/moonbase-systems/"
+  }
+]

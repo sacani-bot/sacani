@@ -1,0 +1,167 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem principal do post",
+    "pagina": 1,
+    "legenda_original": "Artist's impression of the AeSI system. Credit - Kenneth Carpenter/NASA",
+    "legenda_pt": "Concepção artística do AeSI: carrinhos robóticos com espelhos de cerca de um metro captam a luz de uma mesma estrela, representada pelos feixes azuis, e a enviam a uma central. É um estudo de conceito, sem missão aprovada.",
+    "alt": "Ilustração de veículos com rodas, painéis solares e telescópios espalhados pelo solo cinzento da Lua, com feixes azuis de luz descendo do céu preto.",
+    "credito": "Crédito: Kenneth Carpenter/NASA (2026), via Universe Today · reprodução com crédito",
+    "url_origem": "https://www.universetoday.com/article_images/AeSI_20261223_151135.webp"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 1.1",
+    "pagina": 11,
+    "legenda_original": "Figure 1.1 Simulations of AeSI observations.",
+    "legenda_pt": "Simulações do que o AeSI veria, ao lado dos modelos usados como ponto de partida. No quadro de cima, à esquerda, a mesma estrela do tipo solar ganha detalhes quando a distância entre os espelhos passa de 125 para 250 e 500 metros; os outros mostram uma supergigante, um ambiente de formação de planetas e núcleos ativos de galáxias. Nenhuma é observação real.",
+    "alt": "Quatro quadros com rótulos em inglês comparam modelos e imagens simuladas de uma estrela do tipo solar, de uma supergigante, de um disco de formação de planetas e do núcleo de galáxias ativas.",
+    "credito": "Crédito: NASA/GSFC, relatório AeSI (Carpenter et al., 2025), NTRS 20250002164 · uso público permitido",
+    "url_origem": "https://ntrs.nasa.gov/citations/20250002164"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Acervo ESO: paranal-3ats",
+    "pagina": 1,
+    "legenda_original": "At the foot of one of the massive Unit Telescopes (UTs) at the Paranal Observatory sits a mobile Auxiliary Telescope (AT). Two of its brethren loom in the distance. The tracks that allow for optimal placement of the ATs during an observational event are seen here as well.",
+    "legenda_pt": "Telescópio auxiliar do VLTI, o interferômetro do Observatório Europeu do Sul no Chile, com outros dois ao fundo. Os trilhos no piso permitem mudar os telescópios de lugar; na Lua, o projeto de base do AeSI troca os trilhos por carrinhos.",
+    "alt": "Cúpula branca e arredondada de um telescópio móvel sobre uma plataforma com trilhos, ao anoitecer, com duas cúpulas iguais ao longe.",
+    "credito": "Crédito: ESO (2009) · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/paranal-3ats/"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Acervo ESO: eso1741a",
+    "pagina": 1,
+    "legenda_original": "Astronomers using ESO’s Very Large Telescope have directly observed granulation patterns on the surface of a star outside the Solar System — the ageing red giant π1 Gruis. This remarkable new image from the PIONIER instrument reveals the convective cells that make up the surface of this huge star. Each cell covers more than a quarter of the star’s diameter and measures about 120 million kilometres across.",
+    "legenda_pt": "A gigante vermelha π1 Gruis, observada com o instrumento PIONIER, que combina a luz dos telescópios do VLTI, no Chile. As manchas são células de gás em convecção, cada uma com cerca de 120 milhões de quilômetros. O AeSI pretende levar esse tipo de retrato a estrelas parecidas com o Sol, muito menores no céu.",
+    "alt": "Disco avermelhado de contorno irregular sobre fundo preto, com grandes manchas claras, quase brancas, separadas por faixas alaranjadas.",
+    "credito": "Crédito: ESO (2017) · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso1741a/"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 1.2",
+    "pagina": 12,
+    "legenda_original": "Figure 1.2 Artist’s concept of the free-flying Stellar Imager (SI) Vision Mission, developed as part of the NASA Space Science Vision Mission Studies in 2004-2005.",
+    "legenda_pt": "Antecessor do AeSI, o Stellar Imager, estudado pela NASA em meados dos anos 2000, teria 30 pequenas naves com espelhos voando em formação e enviando a luz a uma nave central. O círculo mostra como seria a imagem de uma estrela.",
+    "alt": "Ilustração com pequenas naves em anéis no espaço, linhas azuis e vermelhas que levam a luz de uma estrela a uma nave central, a Terra abaixo e um círculo com a superfície manchada da estrela.",
+    "credito": "Crédito: NASA/GSFC, relatório AeSI (Carpenter et al., 2025), NTRS 20250002164 · uso público permitido",
+    "url_origem": "https://ntrs.nasa.gov/citations/20250002164"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 1.3",
+    "pagina": 14,
+    "legenda_original": "Figure 1.3 The pre-Phase I concept (top line) vs. the Phase I Baseline design (bottom line) for the Artemis-enabled Stellar Imager (AeSI). Artist illustrations: Britt Griswold",
+    "legenda_pt": "Antes e depois da Fase I. Em cima, a ideia inicial, com seis espelhos e um segundo veículo ao lado de cada um para igualar o caminho da luz. Embaixo, o projeto de base: 15 espelhos em formação alongada, sem os veículos auxiliares.",
+    "alt": "Quatro ilustrações da superfície lunar: na linha de cima, poucos veículos acompanhados de carrinhos auxiliares; na de baixo, vários veículos com feixes azuis e a vista aérea do conjunto.",
+    "credito": "Crédito: ilustrações de Britt Griswold; NASA/GSFC, relatório AeSI (Carpenter et al., 2025), NTRS 20250002164 · uso público permitido",
+    "url_origem": "https://ntrs.nasa.gov/citations/20250002164"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 3.2",
+    "pagina": 34,
+    "legenda_original": "Figure 3.2 Artist rendition of one of the primary mirror elements directing a beam to the central hub. (image credit: Britt Griswold)",
+    "legenda_pt": "Um dos carrinhos, em primeiro plano, recolhe a luz da estrela com seu telescópio e a devolve em um feixe estreito, de poucos centímetros, para a central, ao fundo. Os painéis solares cobrem as laterais dos dois.",
+    "alt": "Ilustração de um veículo de rodas largas com telescópio apontado para o alto; um feixe azul largo entra nele e outro, fino, segue para uma estrutura com antena ao fundo.",
+    "credito": "Crédito: ilustração de Britt Griswold; NASA/GSFC, relatório AeSI (Carpenter et al., 2025), NTRS 20250002164 · uso público permitido",
+    "url_origem": "https://ntrs.nasa.gov/citations/20250002164"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 3.3",
+    "pagina": 35,
+    "legenda_original": "Figure 3.3 Artist rendition of the AeSI array in an elliptical configuration. Each of the primary mirror elements collects light and relays it to the central hub. (image credit: Britt Griswold)",
+    "legenda_pt": "O arranjo visto do alto: os carrinhos formam uma elipse e a central fica fora do meio, perto de uma das pontas. A assimetria faz a luz de todos os espelhos chegar quase ao mesmo tempo quando a estrela não está bem acima do observatório.",
+    "alt": "Vista aérea do solo lunar com veículos dispostos em elipse; linhas azuis descem do céu até cada um e seguem para um ponto deslocado do centro.",
+    "credito": "Crédito: ilustração de Britt Griswold; NASA/GSFC, relatório AeSI (Carpenter et al., 2025), NTRS 20250002164 · uso público permitido",
+    "url_origem": "https://ntrs.nasa.gov/citations/20250002164"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 3.11",
+    "pagina": 52,
+    "legenda_original": "Figure 3.11 Top Row: Equalized optical paths (left) and elliptical cart and hub arrangement (right) for detecting a wavefront off the zenith by 20 degrees. Bottom Row left: The wavefront from a target off the zenith reaches one telescope before the other. The telescopes can be placed asymmetrically around the beam combiner (located at the blue rectangle). When A+B=C, the wavefront arrives at the combiner from both telescopes at the same time and no delay compensation is needed. Bottom Row right: The same technique works in two dimensions. The telescopes are placed on an ellipse formed by the intersection of a paraboloid aimed at the target and the surface of the Moon. The ellipse shown is for a 200-meter baseline observing 40 degrees off the zenith.",
+    "legenda_pt": "A geometria que dispensa os veículos auxiliares. No esquema de baixo, à esquerda, a luz percorre A+B por um lado e C pelo outro; se os dois percursos são iguais, ela chega ao mesmo tempo à central, o retângulo azul. À direita, a elipse calculada para uma linha de base de 200 metros e um alvo a 40 graus do zênite.",
+    "alt": "Quatro diagramas: telescópios em fila e em elipse recebendo raios azuis; triângulo com os trechos A, B e C; e gráfico de uma elipse com pontos vermelhos e a central fora do centro.",
+    "credito": "Crédito: NASA/GSFC, relatório AeSI (Carpenter et al., 2025), NTRS 20250002164 · uso público permitido",
+    "url_origem": "https://ntrs.nasa.gov/citations/20250002164"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 3.12",
+    "pagina": 54,
+    "legenda_original": "Figure 3.12 The telescope is on a cart allowing it to be moved between observations. Our current optical design has 7 optical surfaces. M1 and M2 form a traditional, off-axis afocal telescope. Mirror M3 directs the beam into a delay line (M4 and M5). M6 and M7 are needed to transport the beam to the hub.",
+    "legenda_pt": "O caminho da luz dentro de cada carrinho, em verde, por sete espelhos. M1 e M2 formam o telescópio; M4 e M5 deslizam juntos na linha de atraso, que corrige o percurso enquanto a Lua gira; M6 e M7 mandam o feixe à central. As escalas estão em milímetros.",
+    "alt": "Diagrama técnico com linhas verdes que ligam os espelhos M1 a M7, uma seta dupla na linha de atraso e a indicação, em inglês, da direção da central.",
+    "credito": "Crédito: NASA/GSFC, relatório AeSI (Carpenter et al., 2025), NTRS 20250002164 · uso público permitido",
+    "url_origem": "https://ntrs.nasa.gov/citations/20250002164"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 3.4",
+    "pagina": 36,
+    "legenda_original": "Figure 3.4 Artist rendering of the hub, where the optical assembly is located well above the lunar dust levitation layer (~30 cm).",
+    "legenda_pt": "A central que combina os feixes teria cerca de 4,5 metros de altura e 4,3 metros de lado. O conjunto óptico fica no alto da estrutura, bem acima da camada de cerca de 30 centímetros em que a poeira lunar pode levitar.",
+    "alt": "Ilustração de uma estrutura facetada coberta de painéis solares, com antena parabólica no topo e setas que marcam 4,5 metros de altura e 4,3 metros de largura e profundidade.",
+    "credito": "Crédito: NASA/GSFC, relatório AeSI (Carpenter et al., 2025), NTRS 20250002164 · uso público permitido",
+    "url_origem": "https://ntrs.nasa.gov/citations/20250002164"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 3.6",
+    "pagina": 41,
+    "legenda_original": "Figure 3.6 Illustrative candidate locations for AeSI, near some of the original Artemis candidate base locations. (image credit: NASA)",
+    "legenda_pt": "Regiões próximas ao polo sul da Lua, em azul-esverdeado, entre as primeiras candidatas a receber missões Artemis. O estudo da Fase I supôs o observatório perto de Connecting Ridge, ao lado do polo; nenhum lugar foi escolhido.",
+    "alt": "Mapa em relevo do polo sul lunar, com crateras em sombra e retângulos azul-esverdeados com nomes em inglês, como Connecting Ridge, Haworth e Malapert Massif.",
+    "credito": "Crédito: NASA, em relatório AeSI (Carpenter et al., 2025), NTRS 20250002164 · uso público permitido",
+    "url_origem": "https://ntrs.nasa.gov/citations/20250002164"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 3.43",
+    "pagina": 95,
+    "legenda_original": "Figure 3.43 Science operational time assuming an electrical power system required to survive 15 days of lunar night.",
+    "legenda_pt": "Quanto da carga científica as baterias sustentam conforme a duração da noite lunar, para a central (à esquerda) e para um carrinho (à direita). A curva cai a zero em 15 dias, porque numa noite tão longa a energia só basta para manter os equipamentos vivos.",
+    "alt": "Dois gráficos de linha com porcentagem da carga científica no eixo vertical e dias sem Sol no horizontal; as curvas ficam em 100% nas noites curtas e caem a zero aos 15 dias.",
+    "credito": "Crédito: NASA/GSFC, relatório AeSI (Carpenter et al., 2025), NTRS 20250002164 · uso público permitido",
+    "url_origem": "https://ntrs.nasa.gov/citations/20250002164"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 4.2",
+    "pagina": 105,
+    "legenda_original": "Figure 4.2 Dispersion of targets described in Section 4.2 by latitude.",
+    "legenda_pt": "Número de estrelas que o AeSI poderia fotografar, por faixa de latitude eclíptica, medida em relação ao plano da órbita da Terra. De um observatório polar só as do sul, em vermelho, ficariam ao alcance; as do norte, em azul, somam cerca de metade da lista.",
+    "alt": "Gráfico de barras com o número de estrelas por latitude eclíptica: barras vermelhas para o céu do sul e azuis para o do norte.",
+    "credito": "Crédito: NASA/GSFC, relatório AeSI (Carpenter et al., 2025), NTRS 20250002164 · uso público permitido",
+    "url_origem": "https://ntrs.nasa.gov/citations/20250002164"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Acervo ESO: eso2109a",
+    "pagina": 1,
+    "legenda_original": "These images, taken with the SPHERE instrument on ESO’s Very Large Telescope, show the surface of the red supergiant star Betelgeuse during its unprecedented dimming, which happened in late 2019 and early 2020. The image on the far left, taken in January 2019, shows the star at its normal brightness, while the remaining images, from December 2019, January 2020 and March 2020, were all taken when the star’s brightness had noticeably dropped, especially in its southern region. The brightness returned to normal in April 2020.",
+    "legenda_pt": "A supergigante Betelgeuse em janeiro de 2019, com o brilho normal, e em dezembro de 2019, janeiro e março de 2020, durante o escurecimento que chamou a atenção dos astrônomos. As imagens são do instrumento SPHERE, no VLT, e não de um interferômetro. Supergigantes como ela estão entre os alvos do AeSI.",
+    "alt": "Quatro quadros lado a lado, sobre fundo preto, com o disco borrado e alaranjado de uma estrela; no segundo e no terceiro, a parte de baixo aparece mais escura.",
+    "credito": "Crédito: ESO/M. Montargès et al. (2021) · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso2109a/"
+  }
+]

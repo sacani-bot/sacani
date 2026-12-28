@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "STARSHIP",
+    "SPACEX",
+    "SUPER HEAVY",
+    "CAPTURA DUPLA",
+    "MECHAZILLA",
+    "STARBASE",
+    "ELON MUSK",
+    "FOGUETE REUTILIZÁVEL",
+    "REUTILIZAÇÃO DE FOGUETES",
+    "VOO 16 DA STARSHIP",
+    "NAVE 43",
+    "MOTOR RAPTOR",
+    "ESCUDO TÉRMICO",
+    "REENTRADA ATMOSFÉRICA",
+    "PLASMA",
+    "STARLINK V3",
+    "STARMIND",
+    "NASA",
+    "ARTEMIS III",
+    "ARTEMIS IV",
+    "CÁPSULA ORION",
+    "BLUE MOON",
+    "BLUE ORIGIN",
+    "CENTRO ESPACIAL KENNEDY",
+    "ÔNIBUS ESPACIAL",
+    "FALCON 9",
+    "REABASTECIMENTO EM ÓRBITA",
+    "MEGACONSTELAÇÕES DE SATÉLITES",
+    "VOLTA À LUA",
+    "MISSÃO A MARTE"
+  ],
+  "meta_texto": {
+    "chamada": "🚀 O propulsor voltou em minutos, a nave chegou no dia seguinte, e a mesma torre apanhou os dois!",
+    "manchete": "🚨 SPACEX RECUPERA OS DOIS ESTÁGIOS DA STARSHIP NO MESMO VOO PELA PRIMEIRA VEZ 🚨",
+    "paragrafos": [
+      "🦾 O vídeo mostra como a SpaceX apanhou na torre do Texas o propulsor Super Heavy e, 22 horas e meia depois da decolagem, a nave da Starship. Foi a primeira captura dupla em um mesmo voo.",
+      "🔥 Você acompanha o caminho da nave 43: a órbita, a entrega de 24 satélites Starlink, a reentrada a até 1.425 graus Celsius e a descida de barriga antes de os motores a colocarem de pé.",
+      "🌕 O vídeo mostra também o que falta. Recuperar ainda não é reutilizar, o reabastecimento em órbita não foi demonstrado e os prazos de Elon Musk para a Lua e Marte seguem como promessas."
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Starship",
+      "#SpaceX",
+      "#SuperHeavy",
+      "#Artemis",
+      "#NASA",
+      "#Foguetes",
+      "#ExploraçãoEspacial"
+    ]
+  },
+  "seo": {
+    "titulo": "Starship: SpaceX recupera os dois estágios no mesmo voo pela 1ª vez",
+    "alternativos": [
+      "Starship volta inteira: torre no Texas captura propulsor e nave num voo",
+      "Captura dupla da Starship: o que a SpaceX conseguiu e o que ainda falta"
+    ],
+    "linha_fina": "Propulsor e nave voltaram à mesma torre no Texas em menos de um dia, mas voar de novo com eles e reabastecer em órbita ainda são etapas por cumprir.",
+    "meta_descricao": "Starship teve os dois estágios capturados pela torre no mesmo voo, feito inédito da SpaceX. Falta reutilizá-los e reabastecer a nave em órbita.",
+    "slug": "starship-dois-estagios-mesmo-voo",
+    "palavra_chave": "Starship",
+    "secundarias": [
+      "captura dupla",
+      "Super Heavy",
+      "foguete reutilizável",
+      "Artemis III"
+    ],
+    "contagem_palavras": 828,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma nave cilíndrica de aço com placas térmicas escuras desce na vertical, com motores acesos, entre dois braços mecânicos abertos de uma torre treliçada, sobre uma planície costeira alagada no começo da tarde, sem pessoas, logotipos nem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma nave de ponta afilada, com quatro aletas e a barriga coberta de placas escuras, atravessa a alta atmosfera envolta em plasma alaranjado e rosado, com a curvatura da Terra ao fundo, sem logotipos nem texto.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um observatório no alto de uma montanha desértica, com a cúpula aberta sob a Via Láctea, enquanto dezenas de satélites deixam riscos finos e luminosos no céu, como em uma foto de longa exposição, sem pessoas nem texto.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

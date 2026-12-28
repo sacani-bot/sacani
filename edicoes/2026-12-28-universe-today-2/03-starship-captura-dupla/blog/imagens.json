@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "A nave 43 entre os braços da torre de Starbase, no Texas, em 22 de dezembro de 2026, cerca de 22 horas e meia depois da decolagem.",
+    "credito": "Crédito: SpaceX via X (2026), direitos reservados, reprodução jornalística com crédito, via Universe Today",
+    "alt": "Nave cilíndrica escura, de ponta afilada, presa por braços metálicos perto do topo de uma torre treliçada, com uma chama alaranjada logo abaixo; ao fundo, planície alagada e céu azul.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.png",
+    "legenda": "O propulsor Super Heavy pendurado na mesma torre em 21 de dezembro, aos 7 minutos e 36 segundos de voo. A velocidade e a altitude exibidas na tela só podem ser da nave, que ainda subia.",
+    "credito": "Crédito: SpaceX via X (2026), direitos reservados, reprodução jornalística com crédito, via Universe Today",
+    "alt": "Grande cilindro metálico suspenso por braços ligados a uma torre treliçada, em meio a fumaça clara; na parte inferior, mostradores da transmissão com velocidade, altitude e tempo de voo.",
+    "antes_do_paragrafo": 6
+  },
+  {
+    "arquivo": "imagens/fig09.png",
+    "legenda": "O tanque externo do ônibus espacial Endeavour cai em direção à Terra depois de descartado, em junho de 1993. A foto de acervo mostra a peça que aquele sistema perdia a cada missão.",
+    "credito": "Crédito: NASA (1993) · domínio público",
+    "alt": "Grande tanque alaranjado de ponta afilada, com manchas escuras de queima, flutuando inclinado contra o azul da atmosfera e o preto do espaço.",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "Concepção artística do acoplamento previsto para a Artemis III, com a cápsula Orion, de painéis solares abertos, presa ao nariz da Starship de teste.",
+    "credito": "Crédito: SpaceX (2026), via NASA · ilustração oficial, reprodução jornalística com crédito",
+    "alt": "Ilustração de uma nave longa e escura, vista de lado sobre o horizonte azul da Terra, com uma cápsula menor, de quatro painéis solares, acoplada à ponta.",
+    "antes_do_paragrafo": 14
+  }
+]

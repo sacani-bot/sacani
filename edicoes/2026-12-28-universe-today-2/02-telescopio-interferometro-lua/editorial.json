@@ -1,0 +1,132 @@
+{
+  "cartola": "ASTRONOMIA · LUA",
+  "titulo": "NASA financia nova etapa do estudo de um telescópio lunar com 15 espelhos espalhados por até um quilômetro",
+  "linha_fina": "Projeto AeSI quer fotografar a superfície de outras estrelas e terá até US$ 750 mil por dois anos de trabalho, sem missão aprovada",
+  "chamada_redes": "🌙 Quinze carrinhos com espelhos na Lua, trabalhando juntos para fotografar a superfície de outras estrelas.\n🔭 A NASA vai pagar mais dois anos de estudo. Ainda não é uma missão aprovada.\n⭐ Entenda como funciona e o que falta resolver.\n#Lua #Moon #NASA #Astronomia #Space",
+  "tags_blog": [
+    "AESI",
+    "ARTEMIS-ENABLED STELLAR IMAGER",
+    "TELESCÓPIO NA LUA",
+    "INTERFEROMETRIA",
+    "INTERFERÔMETRO ÓPTICO",
+    "ULTRAVIOLETA",
+    "NASA",
+    "NIAC",
+    "KENNETH CARPENTER",
+    "GIOIA RAU",
+    "CENTRO GODDARD",
+    "PROGRAMA ARTEMIS",
+    "POLO SUL DA LUA",
+    "CONNECTING RIDGE",
+    "POEIRA LUNAR",
+    "NOITE LUNAR",
+    "REATOR NUCLEAR NA LUA",
+    "STELLAR IMAGER",
+    "TELESCÓPIO HUBBLE",
+    "VLTI",
+    "CHARA",
+    "ESO",
+    "SUPERFÍCIE DAS ESTRELAS",
+    "MANCHAS ESTELARES",
+    "DÍNAMO SOLAR",
+    "ASTROSSISMOLOGIA",
+    "ALFA CENTAURI",
+    "BETELGEUSE",
+    "PI1 GRUIS",
+    "EXPLORAÇÃO DA LUA"
+  ],
+  "estimativa_palavras": 5161,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon, Universe Today",
+      "url": "https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon",
+      "papel": "texto que originou a reportagem e origem da imagem de abertura"
+    },
+    {
+      "titulo": "A Lunar Long-Baseline Optical Imaging Interferometer: Artemis-enabled Stellar Imager (AeSI), NASA (Fase II, 2026)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/a-lunar-long-baseline-optical-imaging-interferometer-artemis-enabled-stellar-imager-aesi/",
+      "papel": "objetivos da segunda fase e tempo de coerência"
+    },
+    {
+      "titulo": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "papel": "valor, prazo e número de projetos selecionados"
+    },
+    {
+      "titulo": "Relatório final da Fase I do AeSI, Carpenter et al. (2025), arXiv:2503.02105",
+      "url": "https://arxiv.org/abs/2503.02105",
+      "papel": "texto integral lido para a reportagem; números do projeto"
+    },
+    {
+      "titulo": "Relatório final da Fase I do AeSI (NTRS 20250002164)",
+      "url": "https://ntrs.nasa.gov/citations/20250002164",
+      "papel": "condições de uso e origem de 11 figuras"
+    },
+    {
+      "titulo": "Space and Lunar Interferometry: Emerging Concepts and Pathways, Gioia Rau (2026)",
+      "url": "https://arxiv.org/abs/2607.07746",
+      "papel": "revisão da área: interferômetros atuais, telescópio da Chang'e-3 e MoonLITE"
+    },
+    {
+      "titulo": "Artigo de conferência sobre o AeSI, Rau et al. (2024)",
+      "url": "https://arxiv.org/abs/2408.04699",
+      "papel": "início da primeira fase e desenho anterior do projeto"
+    },
+    {
+      "titulo": "Artemis Missions Could Put the most Powerful imaging Telescope on the Moon, Universe Today (2024)",
+      "url": "https://www.universetoday.com/168511/artemis-missions-could-put-the-most-powerful-imaging-telescope-on-the-moon/",
+      "papel": "entrevista de Gioia Rau"
+    },
+    {
+      "titulo": "Very Large Telescope Interferometer, ESO",
+      "url": "https://www.eso.org/public/teles-instr/paranal-observatory/vlt/vlti/",
+      "papel": "dados do interferômetro do ESO no Chile"
+    },
+    {
+      "titulo": "Imagem de Antares, ESO (2017)",
+      "url": "https://www.eso.org/public/news/eso1726/",
+      "papel": "retrato da superfície de Antares"
+    },
+    {
+      "titulo": "Giant Bubbles on Red Giant Star’s Surface, ESO (2017)",
+      "url": "https://www.eso.org/public/news/eso1741/",
+      "papel": "dados de π1 Gruis e comparação com o Sol"
+    },
+    {
+      "titulo": "Superfície de π1 Gruis, imagem do ESO",
+      "url": "https://www.eso.org/public/images/eso1741a/",
+      "papel": "origem de figura"
+    },
+    {
+      "titulo": "Telescópio auxiliar em Paranal, imagem do ESO",
+      "url": "https://www.eso.org/public/images/paranal-3ats/",
+      "papel": "origem de figura"
+    },
+    {
+      "titulo": "Betelgeuse durante o escurecimento, imagem do ESO",
+      "url": "https://www.eso.org/public/images/eso2109a/",
+      "papel": "origem de figura"
+    },
+    {
+      "titulo": "Resultados do experimento RAC sobre poeira lunar, NASA Langley (2025)",
+      "url": "https://ntrs.nasa.gov/citations/20250010853",
+      "papel": "acúmulo de poeira medido no módulo Blue Ghost"
+    },
+    {
+      "titulo": "NASA, Department of Energy to Develop Lunar Surface Reactor by 2030",
+      "url": "https://www.nasa.gov/news-release/nasa-department-of-energy-to-develop-lunar-surface-reactor-by-2030",
+      "papel": "acordo para o reator lunar"
+    },
+    {
+      "titulo": "NASA Shares Artemis Acceleration Plans for Moon Missions",
+      "url": "https://www.nasa.gov/blogs/missions/2026/10/23/nasa-shares-artemis-acceleration-plans-for-moon-missions/",
+      "papel": "calendário da Artemis III e da Artemis IV"
+    },
+    {
+      "titulo": "MoonLITE, van Belle et al. (2024)",
+      "url": "https://arxiv.org/abs/2408.01392",
+      "papel": "proposta de interferômetro lunar de dois telescópios"
+    }
+  ]
+}

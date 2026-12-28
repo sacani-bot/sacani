@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "RYUGU",
+    "ASTEROIDE RYUGU",
+    "HAYABUSA2",
+    "JAXA",
+    "BENNU",
+    "OSIRIS-REX",
+    "NASA",
+    "UNIVERSIDADE DE TÓQUIO",
+    "UNIVERSIDADE DE KANAZAWA",
+    "NATURE COMMUNICATIONS",
+    "ASTEROIDES",
+    "ASTEROIDE TIPO C",
+    "CORPO PROGENITOR",
+    "ALTERAÇÃO AQUOSA",
+    "ÁGUA EM ASTEROIDES",
+    "ÁGUA ALCALINA",
+    "PH",
+    "SALINIDADE",
+    "SAPONITA",
+    "LIZARDITA",
+    "ARGILAS",
+    "RAIOS X",
+    "LUZ SÍNCROTRON",
+    "XANES",
+    "AMÔNIA",
+    "SUBLIMAÇÃO",
+    "QUÍMICA PREBIÓTICA",
+    "ORIGEM DA VIDA",
+    "ASTROBIOLOGIA",
+    "ORIGEM DA ÁGUA DA TERRA"
+  ],
+  "meta_texto": {
+    "chamada": "☄️ O sal de cozinha quase não aparece nas amostras de Ryugu, e o paradeiro do sódio e do cloro dá pistas de uma água muito antiga!",
+    "manchete": "🚨 ASTEROIDE RYUGU VEIO DE UM CORPO COM ÁGUA ALCALINA E POUCO SALGADA SOB O GELO, INDICA ESTUDO 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como duas amostras milimétricas de Ryugu, trazidas pela sonda japonesa Hayabusa2, ajudaram a calcular a água que existiu no corpo maior que deu origem ao asteroide.",
+      "🧪 O sódio está preso numa argila, e o cloro, em outro mineral. Daí sai o retrato de uma água com pH de 10,3 a 11,5 e cerca de cem vezes menos salgada que o mar. 🌊",
+      "🧊 Você entende por que os cientistas propõem uma capa de gelo sobre essa água e o que a diferencia da de Bennu. O ambiente favorece a química que antecede a vida, mas não indica vida. 🔬"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Ryugu",
+      "#Hayabusa2",
+      "#JAXA",
+      "#Bennu",
+      "#Asteroides",
+      "#Astrobiologia",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "Asteroide Ryugu guarda pista de água cem vezes menos salgada que o mar",
+    "alternativos": [
+      "Asteroide Ryugu veio de corpo com água alcalina sob gelo, diz estudo",
+      "Asteroide Ryugu: água do corpo original favorecia química prebiótica"
+    ],
+    "linha_fina": "Raios X mostram onde estão o sódio e o cloro das amostras da Hayabusa2 e permitem calcular como era a água do corpo progenitor: muito alcalina, sob uma capa de gelo e favorável à química prebiótica.",
+    "meta_descricao": "Asteroide Ryugu: amostras indicam que o corpo de origem teve água alcalina, sob gelo e cem vezes menos salgada que a do mar. Entenda o cálculo.",
+    "slug": "asteroide-ryugu-agua-pouco-salgada",
+    "palavra_chave": "asteroide Ryugu",
+    "secundarias": [
+      "amostras de Ryugu",
+      "corpo progenitor",
+      "química prebiótica",
+      "Hayabusa2"
+    ],
+    "contagem_palavras": 829,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, corte de um corpo rochoso escuro e arredondado no espaço, com uma casca de gelo claro na superfície e água azulada preenchendo os vãos entre blocos de rocha no interior, com o Sol jovem distante ao fundo, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um fragmento de rocha quase preta, de poucos milímetros, preso num suporte metálico dentro de uma câmara de laboratório, atingido por um feixe fino de raios X representado em azul, sem pessoas, sem logotipos e sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a superfície congelada e escura de um pequeno corpo rochoso solta véus tênues de vapor para o espaço, iluminada de lado pelo Sol, enquanto o gelo recua e deixa à mostra uma rocha porosa, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

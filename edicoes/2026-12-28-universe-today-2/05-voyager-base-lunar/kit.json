@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "BASE LUNAR",
+    "MOON BASE",
+    "NASA",
+    "VOYAGER TECHNOLOGIES",
+    "VOYAGER LUNAR SYSTEMS",
+    "LID-1",
+    "NORTHROP GRUMMAN",
+    "CLPS",
+    "GRIFFIN-1",
+    "ASTROBOTIC",
+    "POLO SUL DA LUA",
+    "NOITE LUNAR",
+    "MONS MOUTON",
+    "CRATERA NOBILE",
+    "HALO",
+    "GATEWAY",
+    "PROGRAMA ARTEMIS",
+    "ASTROLAB",
+    "JIPE FLIP",
+    "MAX SPACE",
+    "VAST",
+    "ACOPLAMENTO DE SUPERFÍCIE",
+    "ENERGIA NA LUA",
+    "AVIÔNICA",
+    "REGOLITO",
+    "REATOR NUCLEAR LUNAR",
+    "MÓDULO DE POUSO",
+    "JPL",
+    "LUA",
+    "EXPLORAÇÃO ESPACIAL"
+  ],
+  "meta_texto": {
+    "chamada": "🌑 Antes de morar na Lua, é preciso sobreviver a dias seguidos sem Sol!",
+    "manchete": "🚨 NASA CONTRATA TESTE PARA ENFRENTAR A ESCURIDÃO DO POLO SUL DA LUA 🚨",
+    "paragrafos": [
+      "🚀 O vídeo mostra o contrato de cerca de US$ 160 milhões da NASA com a Voyager Technologies, empresa sem relação com as sondas Voyager, para levar a carga LID-1 à Lua até 2029.",
+      "🔋 Você vai entender por que a sombra no polo sul lunar ameaça baterias e circuitos, e como a LID-1 deve testar sistemas feitos para suportar vários dias sem luz e com frio extremo.",
+      "🌕 O vídeo também apresenta a Griffin-1, módulo de pouso previsto para voar no início de 2027, os planos da base lunar e o que a NASA ainda não contou sobre o teste."
+    ],
+    "hashtags": [
+      "#BaseLunar",
+      "#Lua",
+      "#NASA",
+      "#VoyagerTechnologies",
+      "#LID1",
+      "#Griffin1",
+      "#MoonBase",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Base lunar da NASA: teste no polo sul deve enfrentar dias sem Sol",
+    "alternativos": [
+      "Base lunar da NASA: contrato de US$ 160 milhões prevê teste até 2029",
+      "Voyager Technologies levará à Lua teste para a futura base da NASA"
+    ],
+    "linha_fina": "Contrato de cerca de US$ 160 milhões com a Voyager Technologies prevê levar a LID-1 à região do polo sul da Lua até 2029, para testar sistemas que suportem dias de sombra",
+    "meta_descricao": "Base lunar da NASA: contrato de cerca de US$ 160 milhões prevê levar ao polo sul da Lua, até 2029, um teste contra dias seguidos sem Sol.",
+    "slug": "base-lunar-nasa-teste-polo-sul",
+    "palavra_chave": "base lunar da NASA",
+    "secundarias": [
+      "base na Lua",
+      "Voyager Technologies",
+      "polo sul da Lua",
+      "noite lunar"
+    ],
+    "contagem_palavras": 832,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um módulo de pouso robótico genérico, sem logotipos, repousa no polo sul da Lua enquanto a sombra comprida de uma montanha avança sobre ele, com o Sol rente ao horizonte e o céu totalmente preto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, equipamentos lunares ligados por cabos no solo cinzento, com painéis solares verticais apagados na sombra e uma única luz de sinalização acesa, diante de uma crista distante ainda iluminada pelo Sol.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, dois módulos cilíndricos sobre rodas se alinham para um encaixe no terreno irregular e empoeirado da Lua, com um robô de apoio ao lado, luz rasante e sombras longas, sem astronautas nem logotipos.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

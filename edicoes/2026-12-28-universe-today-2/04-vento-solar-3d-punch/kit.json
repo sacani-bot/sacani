@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "VENTO SOLAR",
+    "PUNCH",
+    "NASA",
+    "SOL",
+    "COROA SOLAR",
+    "HELIOSFERA",
+    "HELIOFÍSICA",
+    "LUZ POLARIZADA",
+    "POLARIZAÇÃO",
+    "POLARÍMETRO",
+    "ESPALHAMENTO THOMSON",
+    "SUPERFÍCIE DE THOMSON",
+    "EJEÇÃO DE MASSA CORONAL",
+    "CLIMA ESPACIAL",
+    "TEMPESTADE SOLAR",
+    "AURORAS",
+    "SOUTHWEST RESEARCH INSTITUTE",
+    "SWRI",
+    "CRAIG DEFOREST",
+    "SARAH GIBSON",
+    "CORONÓGRAFO",
+    "LUZ ZODIACAL",
+    "SUPERFÍCIE DE ALFVÉN",
+    "PARKER SOLAR PROBE",
+    "STEREO",
+    "SOHO",
+    "EUGENE PARKER",
+    "IMAGENS 3D",
+    "SISTEMA SOLAR",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "☀️ E se você pudesse ver o vento que sopra do Sol, com espinhos para todos os lados, como um ouriço-do-mar?",
+    "manchete": "🚨 MISSÃO DA NASA FILMA O VENTO SOLAR EM LUZ POLARIZADA E DÁ PISTAS DE SUA FORMA EM 3D 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra o primeiro filme do vento solar em luz polarizada, feito pelos quatro satélites da missão PUNCH, da NASA, durante 40 dias de setembro e outubro de 2025.",
+      "🎨 As cores são um código: azul indica luz muito polarizada, e laranja, pouco. Com isso, os cientistas buscam pistas de quais jatos saem de lado e quais seguem inclinados em relação à Terra. 🌍",
+      "⚡ Você entende como a equipe separou 0,3% da luz do resto do céu e como isso pode ajudar a prever tempestades solares. A análise ainda está em andamento, sem artigo revisado sobre o filme. 🔭"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#VentoSolar",
+      "#PUNCH",
+      "#NASA",
+      "#Sol",
+      "#ClimaEspacial",
+      "#Heliofísica",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "Vento solar em 3D: filme de 40 dias da NASA dá pistas da forma dos jatos",
+    "alternativos": [
+      "Missão PUNCH descarta 99,7% da luz do céu para revelar o vento solar",
+      "Vento solar ganha primeiro filme em luz polarizada, diz equipe da PUNCH"
+    ],
+    "linha_fina": "Quatro satélites da missão PUNCH usam a polarização da luz para indicar a profundidade dos jatos que saem do Sol; a análise científica ainda está em andamento.",
+    "meta_descricao": "Vento solar em 3D: 40 dias de imagens da missão PUNCH, da NASA, em luz polarizada dão pistas da forma dos jatos do Sol. Entenda o método e os limites.",
+    "slug": "vento-solar-em-3d-missao-punch",
+    "palavra_chave": "vento solar em 3D",
+    "secundarias": [
+      "missão PUNCH",
+      "luz polarizada",
+      "coroa solar",
+      "clima espacial"
+    ],
+    "contagem_palavras": 828,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, o Sol coberto por um disco escuro no centro de um céu estrelado, com jatos finos e largos de gás tênue, em azul-turquesa e laranja, abrindo-se em todas as direções como os espinhos de um ouriço-do-mar, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, quatro satélites compactos, do tamanho de malas de viagem, com painéis solares abertos, espaçados ao longo da órbita sobre a linha que separa o dia da noite na Terra, com o Sol ao fundo, sem logotipos e sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma nuvem de gás magnetizado com filamentos torcidos avança do Sol pelo espaço interplanetário escuro, com tons entre laranja e turquesa, e a Terra aparece pequena e distante no lado oposto, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}
