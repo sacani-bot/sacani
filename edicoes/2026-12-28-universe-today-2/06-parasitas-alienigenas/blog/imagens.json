@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig08.png",
+    "legenda": "Vespa-esmeralda (*Ampulex compressa*) fotografada na Índia. É a espécie que ferroa a cabeça da barata e a leva pela antena até a toca.",
+    "credito": "Crédito: Sharadpunita (2011), via Wikimedia Commons · CC BY-SA 3.0",
+    "alt": "Vespa de corpo verde e azul metálico, patas com partes vermelhas e olhos escuros, vista de lado contra um fundo cinza desfocado.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig03.png",
+    "legenda": "O caminho da ferroada: em A, o traço vermelho marca a trajetória presumida do ferrão até o sistema nervoso da barata, em amarelo. Em B, a cabeça em corte, com o cérebro (Br) e o gânglio subesofágico (SEG).",
+    "credito": "Crédito: Gal et al. (2014), PLoS ONE, doi:10.1371/journal.pone.0089683 · CC BY 4.0",
+    "alt": "Fotografia de uma vespa verde metálica sobre uma barata, diagrama do ferrão entrando na cabeça, ilustração da cabeça da barata em corte e micrografia do mesmo corte.",
+    "antes_do_paragrafo": 6
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "Reconstituição de uma fêmea de *Xenomorphia resurrecta*, vespa fóssil de nome inspirado em “Alien”, pondo um ovo em uma pupa de mosca. As formas vêm de tomografias dos fósseis; as cores são imaginárias.",
+    "credito": "Crédito: van de Kamp et al. (2018), Nature Communications, doi:10.1038/s41467-018-05654-y · ilustração, CC BY 4.0",
+    "alt": "Ilustração de uma vespa escura de pernas e antenas amareladas sobre uma pupa avermelhada, com o ovipositor apoiado na superfície.",
+    "antes_do_paragrafo": 13
+  },
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "Concepção artística do Kepler-186f, planeta de tamanho comparável ao da Terra na zona habitável de outra estrela. Ninguém fotografou o planeta nem sabe se há vida nele.",
+    "credito": "Crédito: NASA/Ames/SETI Institute/JPL-Caltech (2014) · ilustração, domínio público, via Universe Today",
+    "alt": "Ilustração de um planeta com nuvens, terras acastanhadas e áreas escuras, iluminado por uma pequena estrela alaranjada ao fundo.",
+    "antes_do_paragrafo": 17
+  }
+]

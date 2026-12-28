@@ -1,0 +1,157 @@
+{
+  "cartola": "ASTROBIOLOGIA · PARASITOIDES",
+  "titulo": "O que as vespas parasitoides da Terra ensinam sobre os monstros de \"Alien\" e a vida em outros mundos",
+  "linha_fina": "Coluna do Universe Today pergunta se um xenomorfo poderia evoluir, e a biologia mostra venenos precisos, vírus domesticados e limites ecológicos",
+  "chamada_redes": "🐝 Uma vespa ferroa o cérebro da barata e a conduz pela antena até a toca.\n👾 Um \"Alien\" poderia evoluir em outro mundo? Ninguém encontrou vida fora da Terra, mas a biologia daqui dá pistas.\n🔬 Vírus domesticados, lagartas-guardiãs e um fóssil chamado Xenomorphia.\n#Astrobiologia #Alien #Vespas #Astrobiology #Space",
+  "tags_blog": [
+    "VESPAS PARASITOIDES",
+    "PARASITOIDE",
+    "PARASITISMO",
+    "XENOMORFO",
+    "ALIEN",
+    "ALIEN O OITAVO PASSAGEIRO",
+    "VIDA EXTRATERRESTRE",
+    "ASTROBIOLOGIA",
+    "VESPA-ESMERALDA",
+    "AMPULEX COMPRESSA",
+    "BARATA-AMERICANA",
+    "BARATA ZUMBI",
+    "VENENO DE VESPA",
+    "HIPOCINESIA",
+    "NEUROPEPTÍDEOS",
+    "BRACONÍDEOS",
+    "POLIDNAVÍRUS",
+    "BRACOVÍRUS",
+    "MANIPULAÇÃO DO HOSPEDEIRO",
+    "LAGARTA GUARDA-COSTAS",
+    "UNIVERSIDADE FEDERAL DE VIÇOSA",
+    "OPHIOCORDYCEPS",
+    "FUNGO ZUMBI",
+    "XENOMORPHIA RESURRECTA",
+    "EVOLUÇÃO CONVERGENTE",
+    "KEPLER-186F",
+    "PARADOXO DE FERMI",
+    "HIPÓTESE BERSERKER",
+    "SONDAS DE VON NEUMANN",
+    "UNIVERSE TODAY"
+  ],
+  "estimativa_palavras": 5153,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Dorminey, B. (2026). Why Parasitic Space Aliens Could Be The Real Grinches. Universe Today",
+      "url": "https://www.universetoday.com/articles/why-parasitic-space-aliens-could-be-the-real-grinches",
+      "papel": "texto integral lido para a reportagem; coluna de opinião que deu origem à matéria e às duas primeiras imagens"
+    },
+    {
+      "titulo": "Arvidson et al. (2019). Parasitoid Jewel Wasp Mounts Multipronged Neurochemical Attack to Hijack a Host Brain. Molecular & Cellular Proteomics",
+      "url": "https://doi.org/10.1074/mcp.RA118.000908",
+      "papel": "resumo e destaques lidos; composição do veneno da vespa-esmeralda"
+    },
+    {
+      "titulo": "Gal e Libersat (2010). A Wasp Manipulates Neuronal Activity in the Sub-Esophageal Ganglion. PLoS ONE",
+      "url": "https://doi.org/10.1371/journal.pone.0010019",
+      "papel": "duração das ferroadas, alvo do veneno e comportamento da barata"
+    },
+    {
+      "titulo": "Gal et al. (2014). Sensory Arsenal on the Stinger of the Parasitoid Jewel Wasp. PLoS ONE",
+      "url": "https://doi.org/10.1371/journal.pone.0089683",
+      "papel": "sensores do ferrão e figura da ferroada"
+    },
+    {
+      "titulo": "Borbor, Nordio e Libersat (2025). Behavioral recovery profiling of cockroaches stung by Ampulex compressa. Journal of Experimental Biology",
+      "url": "https://doi.org/10.1242/jeb.249768",
+      "papel": "recuperação das baratas um mês após a picada"
+    },
+    {
+      "titulo": "Miroliubov et al. (2026). Transcriptomic and Metabolomic Remodeling of the Cockroach Brain. Toxins",
+      "url": "https://doi.org/10.3390/toxins18110499",
+      "papel": "resumo e introdução lidos; expressão gênica 24 horas após a picada"
+    },
+    {
+      "titulo": "Muller et al. (2021). Genome-Wide Patterns of Bracovirus Chromosomal Integration. Journal of Virology",
+      "url": "https://doi.org/10.1128/JVI.00684-21",
+      "papel": "resumo e introdução lidos; origem dos bracovírus e inserção no DNA da lagarta"
+    },
+    {
+      "titulo": "Jancek et al. (2013). Adaptive Selection on Bracovirus Genomes. PLoS ONE",
+      "url": "https://doi.org/10.1371/journal.pone.0064432",
+      "papel": "resumo e introdução lidos; datação e número de genes dos bracovírus"
+    },
+    {
+      "titulo": "Wang et al. (2026). Per os infectivity factors are essential for bracovirus infection and wasp parasitism. PNAS",
+      "url": "https://doi.org/10.1073/pnas.2609861123",
+      "papel": "resumo lido; entrada do bracovírus nas células"
+    },
+    {
+      "titulo": "Matrougui et al. (2026). Horizontal transfers of polydnavirus segments. Molecular Biology and Evolution",
+      "url": "https://doi.org/10.1093/molbev/msag145",
+      "papel": "resumo e introdução lidos; marcas de polidnavírus em genomas de insetos"
+    },
+    {
+      "titulo": "Tan et al. (2018). Symbiotic polydnavirus of a parasite manipulates caterpillar and plant immunity. PNAS",
+      "url": "https://doi.org/10.1073/pnas.1717934115",
+      "papel": "resumo e introdução lidos; efeito do vírus nas defesas do tomateiro"
+    },
+    {
+      "titulo": "Grosman et al. (2008). Parasitoid Increases Survival of Its Pupae by Inducing Hosts to Fight Predators. PLoS ONE",
+      "url": "https://doi.org/10.1371/journal.pone.0002276",
+      "papel": "estudo de Viçosa sobre a lagarta guarda-costas e origem da figura"
+    },
+    {
+      "titulo": "Pontoppidan et al. (2009). Graveyards on the Move. PLoS ONE",
+      "url": "https://doi.org/10.1371/journal.pone.0004835",
+      "papel": "resumo e introdução lidos; formigas infectadas por fungo e origem da figura"
+    },
+    {
+      "titulo": "de Bekker et al. (2017). Ant-infecting Ophiocordyceps genomes. Scientific Reports",
+      "url": "https://doi.org/10.1038/s41598-017-12863-w",
+      "papel": "resumo lido; evolução dos métodos de manipulação"
+    },
+    {
+      "titulo": "van de Kamp et al. (2018). Parasitoid biology preserved in mineralized fossils. Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-018-05654-y",
+      "papel": "fósseis de Xenomorphia, estimativas sobre parasitismo e origem de duas figuras"
+    },
+    {
+      "titulo": "Dobson et al. (2008). Homage to Linnaeus: How many parasites? How many hosts? PNAS",
+      "url": "https://doi.org/10.1073/pnas.0803232105",
+      "papel": "resumo lido; frequência do parasitismo"
+    },
+    {
+      "titulo": "Forbes et al. (2018). Quantifying the unquantifiable. BMC Ecology",
+      "url": "https://doi.org/10.1186/s12898-018-0176-x",
+      "papel": "estimativa da riqueza de espécies de vespas"
+    },
+    {
+      "titulo": "Kun et al. (2023). Do pathogens always evolve to be less virulent? Biologia Futura",
+      "url": "https://doi.org/10.1007/s42977-023-00159-2",
+      "papel": "resumo e introdução lidos; evolução da virulência"
+    },
+    {
+      "titulo": "Broad et al. (2026). The genome sequence of the Common Mummy Wasp, Aleiodes similis. Wellcome Open Research",
+      "url": "https://doi.org/10.12688/wellcomeopenres.26127.1",
+      "papel": "ciclo de vida das vespas do gênero Aleiodes"
+    },
+    {
+      "titulo": "Forgan (2019). Predator-Prey Behaviour in Self-Replicating Interstellar Probes",
+      "url": "https://arxiv.org/abs/1903.00770",
+      "papel": "resumo, introdução e conclusões lidos; simulação de sondas autorreplicantes"
+    },
+    {
+      "titulo": "van de Weygaert (2016). Voids and the Cosmic Web",
+      "url": "https://arxiv.org/abs/1611.01222",
+      "papel": "fração do volume e da massa nos vazios cósmicos"
+    },
+    {
+      "titulo": "Williams, M. (2020). Beyond \"Fermi's Paradox\" VI: What is the Berserker Hypothesis? Universe Today",
+      "url": "https://www.universetoday.com/articles/beyond-fermis-paradox-vi-the-berserker-hypothesis",
+      "papel": "origem da hipótese berserker e citação de David Brin"
+    },
+    {
+      "titulo": "NASA (2014). NASA's Kepler Telescope Discovers First Earth-Size Planet in Habitable Zone",
+      "url": "https://www.nasa.gov/news-release/nasas-kepler-telescope-discovers-first-earth-size-planet-in-habitable-zone/",
+      "papel": "dados do Kepler-186f e fala de Thomas Barclay"
+    }
+  ]
+}

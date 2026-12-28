@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1",
+    "pagina": 1,
+    "legenda_original": "This artist's concept depicts Kepler-186f, the first validated Earth-size planet to orbit a distant star in the habitable zone -- a range of distance from a star where liquid water might pool on the planet's surface. Credit: Credits: NASA/Ames/SETI Institute/JPL-Caltech",
+    "legenda_pt": "Concepção artística do Kepler-186f, o primeiro planeta de tamanho comparável ao da Terra validado na zona habitável de outra estrela, a faixa de distâncias em que a água líquida poderia se acumular na superfície. É uma ilustração: ninguém fotografou o planeta, e nada se sabe sobre a existência de vida nele.",
+    "alt": "Ilustração de um planeta com nuvens, terras acastanhadas e áreas escuras, iluminado por uma pequena estrela alaranjada ao fundo.",
+    "credito": "Crédito: NASA/Ames/SETI Institute/JPL-Caltech (2014) · ilustração, domínio público, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/why-parasitic-space-aliens-could-be-the-real-grinches"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Foto 2",
+    "pagina": 1,
+    "legenda_original": "Braconid parasitoid wasp Aleiodes indiscretus laying eggs into a caterpillar. Credit: Wikipedia",
+    "legenda_pt": "Uma vespa parasitoide da espécie Aleiodes indiscretus, da família Braconidae, põe ovos em uma lagarta. A larva da vespa se desenvolve dentro do hospedeiro, e nas vespas desse gênero a lagarta termina endurecida como uma múmia, que serve de abrigo à pupa.",
+    "alt": "Vespa alaranjada de antenas longas pousada sobre uma lagarta escura e peluda, com o abdome curvado contra o corpo dela, sobre uma folha verde.",
+    "credito": "Crédito: Scott Bauer/USDA Agricultural Research Service (s.d.), via Wikipedia · domínio público, via Universe Today",
+    "url_origem": "https://commons.wikimedia.org/wiki/File:Aleiodes_indiscretus_wasp_parasitizing_gypsy_moth_caterpillar.jpg"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 1 (Gal et al., 2014)",
+    "pagina": 1,
+    "legenda_original": "The jewel wasp stings a cockroach into the brain. (A) A photograph and a diagram showing the presumable trajectory of the wasp's stinger (red) inside the head of its cockroach host. The wasp holds the cockroach by the pronotum while bending the abdomen towards the cockroach's head, inserting the stinger through the soft neck cuticle. The central nervous system of the cockroach is depicted in yellow. Br: Brain, SEG: subesophageal ganglion, NC: neck connectives. (B) Left: a lateral view of the cockroach head demonstrating the central nervous system (brain (Br) and SEG), the esophagus (Es) and the internal head skeleton (tentorium; Tnt). Right: light micrograph of a cross section of the head (taken from the plane shown as a dashed rectangle on the left), showing the brain, SEG, internal skeleton, trachea (t) and muscles (m). Different possible points of entry of the stinger through the soft neck cuticle are illustrated by arrowheads.",
+    "legenda_pt": "A ferroada da vespa-esmeralda. Em A, a vespa segura a barata e curva o abdome até a cabeça dela; no diagrama, o traço vermelho indica a trajetória presumida do ferrão, e o amarelo marca o sistema nervoso central da barata. Em B, a anatomia da cabeça: o cérebro (Br), o gânglio subesofágico (SEG), o esôfago (Es) e o esqueleto interno (Tnt), com um corte ao microscópio em que as pontas de seta mostram possíveis pontos de entrada pelo pescoço.",
+    "alt": "Fotografia de uma vespa verde metálica sobre uma barata, diagrama do ferrão entrando na cabeça, ilustração da cabeça da barata em corte e micrografia do mesmo corte.",
+    "credito": "Crédito: Gal et al. (2014), PLoS ONE, doi:10.1371/journal.pone.0089683 · CC BY 4.0",
+    "url_origem": "https://doi.org/10.1371/journal.pone.0089683"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 1 (Grosman et al., 2008)",
+    "pagina": 1,
+    "legenda_original": "A caterpillar of the geometrid moth Thyrinteina leucocerae with pupae of the Braconid parasitoid wasp Glyptapanteles sp. Full-grown larvae of the parasitoid egress from the caterpillar and spin cocoons close by their host. The host remains alive, stops feeding and moving, spins silk over the pupae, and responds to disturbance with violent head-swings (supporting information). The caterpillar dies soon after the adult parasitoids emerge from the pupae. Photograph by Prof. José Lino-Neto.",
+    "legenda_pt": "Uma lagarta da mariposa Thyrinteina leucocerae ao lado dos casulos de vespas Glyptapanteles que se desenvolveram dentro dela, em estudo feito em Viçosa, Minas Gerais. Depois da saída das larvas, a lagarta para de comer e de andar, fica junto dos casulos e reage a perturbações com golpes de cabeça. Ela morre pouco depois de as vespas adultas emergirem.",
+    "alt": "Lagarta acastanhada, presa pela parte de trás a um ramo e com o corpo arqueado, abaixo de um grupo de casulos claros e alongados.",
+    "credito": "Crédito: José Lino-Neto, em Grosman et al. (2008), PLoS ONE, doi:10.1371/journal.pone.0002276 · CC BY 4.0",
+    "url_origem": "https://doi.org/10.1371/journal.pone.0002276"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 1 (Pontoppidan et al., 2009)",
+    "pagina": 1,
+    "legenda_original": "Dead ants infected with Ophiocordyceps unilateralis. Ants biting the underside of leaves as a result of infection by O. unilateralis. The top panel shows the whole leaf with the dense surrounding vegetation in the background and the lower panel shows a close up view of dead ant attached to a leaf vein. The stroma of the fungus emerges from the back of the ant's head and the perithecia, from which spores are produced, grows from one side of this stroma, hence the species epithet. The photograph has been rotated 180 degrees to aid visualization.",
+    "legenda_pt": "Formigas mortas pelo fungo Ophiocordyceps unilateralis, presas pela mordida à face inferior de folhas. A haste que sai de trás da cabeça pertence ao fungo, e dela partem os esporos que caem no chão da mata. A imagem foi girada em 180 graus pelos autores do estudo para facilitar a visualização.",
+    "alt": "Duas fotografias: no alto, uma formiga presa sob uma folha, com uma haste fina; embaixo, a formiga em detalhe, com a haste do fungo saindo da cabeça.",
+    "credito": "Crédito: Pontoppidan et al. (2009), PLoS ONE, doi:10.1371/journal.pone.0004835 · CC BY 4.0",
+    "url_origem": "https://doi.org/10.1371/journal.pone.0004835"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Fig. 1 (van de Kamp et al., 2018)",
+    "pagina": 1,
+    "legenda_original": "X-ray tomography of fossils. a Host fly puparium (NRM-PZ Ar65720). b Volume rendering of a. c Longitudinal section of b. d Parasitoid wasp inside host (perspective view; Supplementary Movie 1). e Xenomorphia resurrecta, male (NRM-PZ Ar65720) in symmetric posture with folded wings. f X. resurrecta, female (NMB F2875) in asymmetric posture with unfolded wings. g–i Transverse sections of tomogram as indicated in b. j Host fly puparium (NRM-PZ Ar65810). k Volume rendering of j. l Longitudinal section of k. m Volume rendering of host fly (perspective view). n–o Transverse sections of tomogram as indicated in k. Scale bars: a–c, e, f, j–l = 1 mm; g–i, n, o = 250 µm",
+    "legenda_pt": "Fósseis de pupas de mosca da França, vistos por fora e por dentro com tomografia de raios X. Em d, uma vespa parasitoide (azul) dentro da pupa em que se desenvolveu; em e e f, um macho e uma fêmea da espécie Xenomorphia resurrecta, cujo gênero foi batizado em referência ao xenomorfo de \"Alien\". Os painéis j a o mostram outra pupa, com restos da própria mosca.",
+    "alt": "Painel com pupas fósseis ovais em tons de marrom, reconstruções tridimensionais de vespas em azul e cortes de tomografia em cinza.",
+    "credito": "Crédito: van de Kamp et al. (2018), Nature Communications, doi:10.1038/s41467-018-05654-y · CC BY 4.0",
+    "url_origem": "https://doi.org/10.1038/s41467-018-05654-y"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Fig. 3 (van de Kamp et al., 2018)",
+    "pagina": 1,
+    "legenda_original": "Illustration of a female Xenomorphia resurrecta ovipositing into a puparium. The picture is directly based on tomography data of NMB F2875 (wasp; Figs. 1f, 2, 4a–m, Supplementary Figs. 1e, 2e, and 5b) and NRM-PZ Ar65767 (puparium; Supplementary Fig. 1aj). Colors and parts of pilosity are imaginary. Supplementary Movie 2 shows how the illustration was derived from original tomography data",
+    "legenda_pt": "Reconstituição de uma fêmea de Xenomorphia resurrecta pondo um ovo em uma pupa de mosca. A forma dos animais vem diretamente das tomografias dos fósseis; as cores e parte dos pelos são imaginárias, segundo os autores.",
+    "alt": "Ilustração de uma vespa escura de pernas e antenas amareladas sobre uma pupa avermelhada, com o ovipositor apoiado na superfície.",
+    "credito": "Crédito: van de Kamp et al. (2018), Nature Communications, doi:10.1038/s41467-018-05654-y · ilustração, CC BY 4.0",
+    "url_origem": "https://doi.org/10.1038/s41467-018-05654-y"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Imagem de acervo 1",
+    "pagina": 1,
+    "legenda_original": "Order: Hymenoptera. Family: Ampulicidae. Genus: Ampulex. Common name: Emerald Cockroach Wasp. Picture taken in India",
+    "legenda_pt": "Uma vespa-esmeralda (Ampulex compressa) fotografada na Índia, com o corpo verde e azul metálico e as coxas vermelhas. É a espécie que ferroa a cabeça da barata e a conduz até a toca onde vai pôr o ovo. Imagem de acervo: o animal não é dos experimentos citados no texto.",
+    "alt": "Vespa de corpo verde e azul metálico, patas com partes vermelhas e olhos escuros, vista de lado contra um fundo cinza desfocado.",
+    "credito": "Crédito: Sharadpunita (2011), via Wikimedia Commons · CC BY-SA 3.0",
+    "url_origem": "https://commons.wikimedia.org/wiki/File:Emerald_Cockroach_Wasp.JPG"
+  }
+]

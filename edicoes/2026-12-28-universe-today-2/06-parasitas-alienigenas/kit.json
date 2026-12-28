@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "VESPAS PARASITOIDES",
+    "PARASITOIDE",
+    "PARASITISMO",
+    "XENOMORFO",
+    "ALIEN",
+    "ALIEN O OITAVO PASSAGEIRO",
+    "VIDA EXTRATERRESTRE",
+    "ASTROBIOLOGIA",
+    "VESPA-ESMERALDA",
+    "AMPULEX COMPRESSA",
+    "BARATA-AMERICANA",
+    "BARATA ZUMBI",
+    "VENENO DE VESPA",
+    "HIPOCINESIA",
+    "NEUROPEPTÍDEOS",
+    "BRACONÍDEOS",
+    "POLIDNAVÍRUS",
+    "BRACOVÍRUS",
+    "MANIPULAÇÃO DO HOSPEDEIRO",
+    "LAGARTA GUARDA-COSTAS",
+    "UNIVERSIDADE FEDERAL DE VIÇOSA",
+    "OPHIOCORDYCEPS",
+    "FUNGO ZUMBI",
+    "XENOMORPHIA RESURRECTA",
+    "EVOLUÇÃO CONVERGENTE",
+    "KEPLER-186F",
+    "PARADOXO DE FERMI",
+    "HIPÓTESE BERSERKER",
+    "SONDAS DE VON NEUMANN",
+    "UNIVERSE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "👾 E se um monstro como o de “Alien” pudesse evoluir de verdade em outro planeta?",
+    "manchete": "🚨 VESPAS QUE CONTROLAM BARATAS DÃO PISTAS SOBRE OS LIMITES DE UM “ALIEN” DE VERDADE 🚨",
+    "paragrafos": [
+      "🐝 O vídeo mostra como a vespa-esmeralda ferroa a cabeça da barata, tira dela a iniciativa de fugir e a leva pela antena até a toca, onde a larva vai se alimentar.",
+      "🐛 Tem também vespas que injetam vírus fabricados por elas mesmas, lagartas que montam guarda para o parasita em Viçosa, Minas Gerais, e um fóssil batizado em referência ao Xenomorfo do cinema.",
+      "🪐 Nenhuma vida foi encontrada fora da Terra. O vídeo parte de uma coluna de opinião do Universe Today e explica por que um matador sem freio ficaria logo sem presas."
+    ],
+    "hashtags": [
+      "#Alien",
+      "#Xenomorfo",
+      "#Vespas",
+      "#Parasitoides",
+      "#Astrobiologia",
+      "#VidaExtraterrestre",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Vespas parasitoides e ‘Alien’: um xenomorfo poderia evoluir de verdade?",
+    "alternativos": [
+      "Vespa-esmeralda controla baratas e inspira debate sobre um ‘Alien’ real",
+      "Lagarta guarda-costas de Viçosa e os limites de um ‘Alien’ de verdade"
+    ],
+    "linha_fina": "Coluna do Universe Today parte de vespas parasitoides que controlam baratas e lagartas para discutir se um monstro de cinema poderia surgir em outro mundo.",
+    "meta_descricao": "Vespas parasitoides como a esmeralda, com 264 proteínas no veneno, ajudam a pensar se um xenomorfo de ‘Alien’ poderia evoluir em outro mundo.",
+    "slug": "vespas-parasitoides-alien-xenomorfo",
+    "palavra_chave": "vespas parasitoides",
+    "secundarias": [
+      "vespa-esmeralda",
+      "xenomorfo",
+      "bracovírus",
+      "vida fora da Terra"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma vespa de corpo verde metálico e pernas com trechos avermelhados puxa pela antena uma barata castanho-avermelhada bem maior, que caminha sobre as próprias pernas no chão de uma mata, sob um céu noturno estrelado, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma pequena vespa de antenas longas pousada sobre uma lagarta em uma folha verde, com o abdome curvado para depositar ovos, em luz natural e fundo desfocado de floresta, sem sangue e sem texto.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um planeta rochoso imaginário com nuvens e oceanos escuros, iluminado por uma pequena estrela alaranjada ao longe, com o lado noturno sem luzes nem sinais de civilização, contra o espaço negro, sem texto.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}
