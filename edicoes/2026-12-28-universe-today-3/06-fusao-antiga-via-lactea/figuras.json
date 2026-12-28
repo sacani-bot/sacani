@@ -1,0 +1,123 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. Left panel: Age–metallicity relation for the VandenBerg et al. (2013) GCs. Large hexagons and stars correspond to MW-branch GCs while pentagons highlight the most metal-rich GCs associated with the GSE. White pentagons represent other GSE-related candidate GCs identified in the vicinity of the GSE debris of (Belokurov et al. 2020). Other inner-MW GCs with E ≤ −1.5 × 10^5 km2 s2 are highlighted as large filled grey circles while outer GCs (E > −1.5 × 10^5 km2 s2) are represented by smaller filled ones. The cluster sitting at 9 Gyr is Pal 12 which is associated to the Sagittarius dwarf galaxy (Ibata et al. 1994). Age–metallicity relations for the MW and GSE are shown as the thick green and red bands respectively, these are meant to guide the eye on the two sequences. NGC 6121 is highlighted in gold-yellow because its chemistry is consistent with it being in-situ. We will argue that it is most likely a MW-branch GC in section 4. Mean ages of stellar populations of different metallicity bins in the nuclear star cluster ωCentauri (ωCen) from Clontz et al. (2024) are shown as blue stars. Middle panel: Energy versus angular momentum plane. The background density map corresponds to the distribution of subgiants from Xiang & Rix (2022). Despite being a survey in the Northern hemisphere, LAMOST has numerous stars with guiding radii satisfying 0 < Rg < 5, enabling it to probe the formation of the inner MW. MW-branch GCs colour-coded by their ages are mostly confined to the inner MW (Rg < 5 kpc), with the exception of NGC 104 which has a guiding radius of Rg ∼ 8 kpc. The most metal-rich GSE GCs cluster are not surprisingly in the region where the GSE is most prominent in Gaia DR3 (see Belokurov et al. 2020; Orkney & Laporte 2025). We also highlight the other GSE-related GCs as pentagons. ωCen’s location is E − Lz is also highlighted. Right panel: Same as the middle panel, except that the GCs are colour-coded according to their metallicity.",
+    "legenda_pt": "À esquerda, idade (eixo horizontal, em bilhões de anos) e teor de ferro dos aglomerados globulares. Estrelas brancas numeradas são o grupo Tainá; hexágonos, aglomerados mais antigos da Via Láctea; pentágonos, os da galáxia engolida. As faixas verde e vermelha guiam o olhar pelas duas famílias, e as estrelinhas azuis são populações de Ômega Centauri, que acompanham a vermelha. Os outros painéis trazem energia e momento angular das órbitas, com cores para idade (centro) e ferro (direita); a letra ômega marca Ômega Centauri, abaixo dos contornos dos destroços.",
+    "alt": "Três gráficos lado a lado: o primeiro com símbolos numerados sobre uma faixa verde e outra vermelha; os outros dois com símbolos coloridos sobre uma mancha laranja e roxa, contornos cinza e a letra ômega.",
+    "credito": "Crédito: Laporte e Orkney (2026), arXiv:2604.14502 · CC BY 4.0",
+    "url_origem": "https://arxiv.org/abs/2604.14502"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 4,
+    "legenda_original": "Figure 2. Circularity versus metallicity diagram for stars and GCs in the MW. The solid black line marks the median curve for the stars. As expected, the curve flattens to η ∼ 0 at the metal-poor end (−2.5 < [Fe/H] < −1.5), consistent with a velocity dispersion dominated system. Around [Fe/H] ∼ −1.4 we notice a sharp inflection point where the curve abruptly rises and reaches η = 0.5 at a metallicity of [Fe/H]spinup = −1.2, which marks the spinup. This eventually plateaus about η ∼ 1 by [Fe/H] = −0.5, at which point the system is fully rotationally supported. The 4 GSE most metal-rich GCs are as expected clustered around η ∼ 0. The starburst MW GCs span a wide range of circularities as expected from galaxy formation models (Orkney & Laporte 2025). The proto-MW GCs with ages τ > 11 Gyr have circularities ranging 0 < η < 0.8. Such a distribution clearly testifies that prior to the GSE merger the MW was already a rotationally supported system.",
+    "legenda_pt": "Como a Via Láctea aprendeu a girar. O eixo horizontal traz o teor de ferro das estrelas; o vertical, a circularidade da órbita: perto de 1, círculos no sentido da rotação; perto de zero, idas e vindas sem giro organizado. A linha preta, a mediana das estrelas, fica rente ao zero e sobe de repente. Os símbolos são aglomerados, com a idade em cores, do roxo (mais jovens) ao verde (mais velhos). O grupo Tainá, em estrelas numeradas, espalha-se de zero a quase 1; vários hexágonos, mais antigos que a fusão, já giravam com o disco.",
+    "alt": "Mapa de pequenos hexágonos do bege ao roxo, com uma linha preta que sobe em degrau, símbolos numerados em forma de estrela, hexágono e pentágono e uma barra de cores roxa e verde à direita.",
+    "credito": "Crédito: Laporte e Orkney (2026), arXiv:2604.14502 · CC BY 4.0",
+    "url_origem": "https://arxiv.org/abs/2604.14502"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Figure 3. Age–metallicity relations for the MW. Left panel: Age–metallicity relation for a sample of stars (background hexabinned data) and GCs (symbols similar to Fig. 1) with halo kinematics defined as −0.3 < η < 0.3. The horizontal dashed line marks the spinup metallicity [Fe/H] = −1.2. The thick green line is the median of the relation and its intersection with the spinup metallicity marks the time of the pericentric passage of the last significant merger (i.e. the GSE) at τperi ∼ 11 Gyr. This time coincides also with the age of the starburst GCs and 4 of the most metal-rich GCs in the GSE (including the age of the most metal-rich populations of ωCen). Right panel: Age–metallicity relation of a sample of disc stars and GCs defined as 0.5 < η < 1. Again, about half the starburst GCs have large circularities suggesting that these were already forming in a rotationally supported system. This is further corroborated by the fact that the pre-starburst GCs also have large circularities suggesting that the high-alpha disc was already in the process of formation at z ≥ 4.",
+    "legenda_pt": "O relógio da fusão. O eixo horizontal conta bilhões de anos para trás, com o passado à esquerda; o vertical é o teor de ferro. As cores indicam o número de estrelas, com órbitas de halo à esquerda e de disco à direita. A linha azul grossa, a mediana das estrelas do halo, cruza a tracejada cinza, a metalicidade em que a rotação se impõe, por volta de 11 bilhões de anos, época marcada pela tracejada azul vertical. Em torno dela se alinham as estrelas numeradas, os aglomerados do grupo Tainá, presentes nos dois painéis.",
+    "alt": "Dois mapas de hexágonos coloridos com linhas de contorno pretas, uma linha tracejada azul vertical em cada um, uma linha azul grossa no da esquerda e símbolos numerados sobrepostos.",
+    "credito": "Crédito: Laporte e Orkney (2026), arXiv:2604.14502 · CC BY 4.0",
+    "url_origem": "https://arxiv.org/abs/2604.14502"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 6,
+    "legenda_original": "Figure 4. Top panel: [Mg/Fe] versus [Fe/H] abundance diagram for APOGEE stars with energies E < −1.5 ⋅ 10^5 km2 s−2 and individual cluster abundances for NGC 6121, NGC 6838 and NGC 304 in red, orange and yellow respectively. Bottom panel: [Al/Fe] versus [Fe/H] abundance diagram for APOGEE stars with energies E < −1.5 ⋅ 10^5 km2 s−2 and individual cluster abundances for NGC 6121, NGC 6838 and NGC 304. All three clusters have abundances consistent with them being being in-situ according to the diagnostics from Hawkins et al. (2015); Belokurov & Kravtsov (2022)",
+    "legenda_pt": "A química como certidão de nascimento. Cada ponto cinza é uma estrela do levantamento APOGEE presa à região interna da Galáxia, com o teor de ferro na horizontal e, na vertical, a proporção de magnésio (em cima) e de alumínio (embaixo) em relação ao ferro. Os círculos coloridos, com barras de erro, são médias de três aglomerados: NGC 6121, o M4, em vermelho, NGC 6838 em laranja e NGC 6304 em amarelo. Para os autores, os três têm composição de objetos nascidos na própria Via Láctea, inclusive o M4, cuja origem é disputada e que se destaca pelo alumínio alto.",
+    "alt": "Dois gráficos empilhados com nuvens de pontos cinza em arco e três círculos, vermelho, laranja e amarelo, com barras de erro pretas.",
+    "credito": "Crédito: Laporte e Orkney (2026), arXiv:2604.14502 · CC BY 4.0",
+    "url_origem": "https://arxiv.org/abs/2604.14502"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 7,
+    "legenda_original": "Figure 5. E−Lz plane some with density contours for the GSE where it is most prominently identified in the Gaia data (Belokurov et al. 2023) and location of ωCen (star). Top panel: Logarithmic star counts. Bottom panel: Same plane colour coded by metallicity [M/H]. The core of the GSE is more metal-rich than its surrounding by ≈ 0.25 dex. A diagonal metal-poor ridge connecting back to the GSE debris centroid bound by two more metal-rich regions can be seen with striking qualitative similarity with the prediction of bar driven resonance imprints on stellar halos in Tomlinson et al. (2026). This may be tentative evidence for a bar driven resonance in the stellar halo which may have affected ωCen’s past orbit.",
+    "legenda_pt": "Este mapa organiza órbitas, sem relação com posições no céu: na horizontal, o momento angular, negativo para quem gira na contramão da Galáxia; na vertical, a energia, menor quanto mais presa ao centro está a estrela. Em cima, o número de estrelas; embaixo, o teor de metais, com tons escuros para as mais pobres. Os contornos cercam os destroços da galáxia engolida, e a estrela branca é Ômega Centauri. A seta aponta a crista pobre em metais que ligaria os dois, indício que os autores tratam como preliminar da ação da barra da Via Láctea.",
+    "alt": "Dois gráficos empilhados em forma de cunha com a ponta para baixo, o de cima em cinza com contornos vermelhos e o de baixo em tons de laranja e marrom com contornos claros, uma estrela branca e uma seta preta.",
+    "credito": "Crédito: Laporte e Orkney (2026), arXiv:2604.14502 · CC BY 4.0",
+    "url_origem": "https://arxiv.org/abs/2604.14502"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 10,
+    "legenda_original": "Figure A1. Top panels: a 2D stellar mass-weighted histogram of the stars in each Auriga galaxy. The top axis includes the normalised 1D star formation rate in bins of 50 Myrs. The black lines shows the running median, determined as the stellar mass-weighted median of ±5 histogram columns (i.e. ±250 Myrs). The black-white dashed lines mark the pericentre time of the last significant merger in each simulation. The red lines mark the characteristic metallicity for which stars have a median orbital circularity of η(z = 0) = 0.5, which we define to be the spin-up. Bottom panels: These panels show the same, but for a limited sample of stars on halo-like orbits −0.3 < η(z = 0) < 0.3 and outside the disc plane Rz > 3 kpc. This selection contains both in- and ex-situ stars, and the ex-situ portion hosts a high fraction of stars that came from the last significant merger (49% for Au-18 and 36% for Au-24, where we would expect ∼ 50% for the MW).",
+    "legenda_pt": "O teste do método em duas galáxias simuladas do projeto Auriga. O eixo horizontal conta bilhões de anos para trás, e o vertical traz o teor de ferro: em cima, de todas as estrelas; embaixo, só das que têm órbitas de halo. A silhueta cinza no topo é o ritmo de formação estelar, com um pico logo depois da linha tracejada, o momento de maior aproximação da galáxia que se funde. A linha preta é a mediana e a vermelha, a metalicidade em que a rotação se impõe; segundo os autores, nas estrelas do halo elas se encontram perto dessa época.",
+    "alt": "Quatro gráficos em grade com manchas azuis e verdes, uma linha preta ondulada, uma linha vermelha horizontal e uma tracejada vertical em cada um; no alto, duas silhuetas cinza com picos.",
+    "credito": "Crédito: Laporte e Orkney (2026), arXiv:2604.14502 · CC BY 4.0",
+    "url_origem": "https://arxiv.org/abs/2604.14502"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure B1",
+    "pagina": 11,
+    "legenda_original": "Figure B1. An illustration of the last significant merger in Au-18. The black-and-white image shows the progression of the gas across a series of simulation snapshots, where the movement of the merger takes place from left-to-right. The simulation frame has been aligned on the orbital trajectory of the merger, such that any deviations above/below the x–y plane are minimised. The final snapshot on the right-side of the image shows the colliding gas between the merger and host galaxies. The full merger path is indicated by the trail of black chevrons, for which the inter-chevron spacing gives an idea of the merger velocity. There are a series of circular zoom-in panels which show the star-forming gas within a 30 kpc window in both the merger (top) and host (bottom) galaxies at a selection of lookback times. Instances where there is an elevated star formation rate are highlighted with an orange sunburst graphic. The peak gas densities achieved, in units of M⊙ kpc−3, are as follows: a) 3.0 × 10^7, b) 6.3 × 10^7, c) 1.4 × 10^8, d) 8.0 × 10^8, e) 3.8 × 10^9, f) 1.8 × 10^9. This demonstrates how the merging galaxy undergoes a starburst during its final approach towards its orbital pericentre, whereas the host galaxy undergoes a much more intense starburst immediately after the merger pericentre.",
+    "legenda_pt": "Uma fusão simulada em computador, passo a passo. Na faixa cinza, a galáxia menor avança da esquerda para a direita; quanto mais espaçadas as setinhas, mais rápido ela vai. Os círculos ampliam o gás que forma estrelas, das cores escuras (rarefeito) às claras (denso): em cima, na galáxia que chega; embaixo, na que a recebe. O contorno laranja em forma de sol marca as explosões de formação estelar, primeiro na menor, durante a aproximação final, e depois, muito mais forte, na maior. As idades indicadas pertencem à simulação.",
+    "alt": "Faixa horizontal em tons de cinza com uma trilha de setas e círculos, ligada por linhas a seis discos coloridos de fundo preto, dois deles com borda laranja recortada, e duas barras de cores.",
+    "credito": "Crédito: Laporte e Orkney (2026), arXiv:2604.14502 · CC BY 4.0",
+    "url_origem": "https://arxiv.org/abs/2604.14502"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Imagem do comunicado da RAS",
+    "pagina": 0,
+    "legenda_original": "A simulated image of what the merger between the infant Milky Way and the Gaia-Sausage-Enceladus galaxy - hosting ωCen at its centre - might have looked like, triggering a central star formation burst in the proto-Milky Way (shown by 8 bright compact globular clusters). The images were constructed using simulations run on the Nyx supercomputer at the University of Barcelona. The image creation was achieved with assistance from the ArtPop tool. The image of ωCen is a real image, and it comes from ESA. Their credits are listed as: NASA, ESA and the Hubble Heritage Team (STScI/AURA) Acknowledgement: A. Cool (San Francisco State Univ.) and J. Anderson (STScI).",
+    "legenda_pt": "Como pode ter sido a colisão, em imagem construída a partir de simulações feitas no supercomputador Nyx, da Universidade de Barcelona. À esquerda, a jovem Via Láctea, com oito pontos brilhantes no centro alaranjado, que representam aglomerados globulares recém-formados; no alto, à direita, a galáxia Gaia-Salsicha-Encélado, com Ômega Centauri no núcleo. O círculo ampliado é a única parte fotográfica: um retrato real de Ômega Centauri feito pelo telescópio Hubble. A tabela da versão preliminar do estudo lista nove aglomerados no grupo, um a mais que a ilustração.",
+    "alt": "Duas galáxias em interação, uma maior de centro alaranjado e outra menor e difusa, sobre fundo escuro com estrelas; um círculo ampliado mostra um campo denso de estrelas com o rótulo ωCen.",
+    "credito": "Crédito: Matthew Orkney (ICCUB) e Chervin Laporte (CNRS), via Royal Astronomical Society (2026) · CC BY 4.0; detalhe de Ômega Centauri: NASA, ESA e Hubble Heritage Team (STScI/AURA), agradecimento a A. Cool e J. Anderson",
+    "url_origem": "https://www.ras.ac.uk/news-and-press/research-highlights/clearest-evidence-yet-milky-ways-last-galactic-firework"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Acervo ESO: eso0844a",
+    "pagina": 0,
+    "legenda_original": "The globular cluster Omega Centauri — with as many as ten million stars — is seen in all its splendour in this image captured with the WFI camera from ESO's La Silla Observatory. The image shows only the central part of the cluster — about the size of the full moon on the sky (half a degree).",
+    "legenda_pt": "Ômega Centauri, a cerca de 17 mil anos-luz, com até dez milhões de estrelas, em fotografia feita no Observatório de La Silla, no Chile. A imagem mostra só a parte central, do tamanho aparente da Lua cheia. Para os autores do estudo, este é o núcleo que sobrou da galáxia Gaia-Salsicha-Encélado; a origem ainda é debatida.",
+    "alt": "Aglomerado de estrelas muito denso e levemente achatado, branco no centro, que se desfaz em pontos espalhados sobre o fundo preto.",
+    "credito": "Crédito: ESO (2008) · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso0844a/"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Acervo ESA/Hubble: potw2331a",
+    "pagina": 0,
+    "legenda_original": "The glittering, glitzy contents of the globular cluster NGC 6652 sparkle in this star-studded image from the NASA/ESA Hubble Space Telescope. NGC 6652 lies in our own Milky Way galaxy in the constellation Sagittarius, just under 30 000 light-years from Earth and only 6500 light-years from the Galactic centre.",
+    "legenda_pt": "Um integrante do grupo Tainá em fotografia: o aglomerado globular NGC 6652, visto pelo telescópio Hubble na constelação de Sagitário. Ele fica a pouco menos de 30 mil anos-luz da Terra e a apenas 6.500 anos-luz do centro da Galáxia. Nos gráficos do estudo, é a estrela de número 7.",
+    "alt": "Aglomerado esférico de estrelas azuladas e brancas, compacto no centro, com estrelas alaranjadas e azuis maiores em volta, cercadas por raios em cruz.",
+    "credito": "Crédito: ESA/Hubble & NASA, A. Sarajedini, G. Piotto (2023) · CC BY 4.0",
+    "url_origem": "https://esahubble.org/images/potw2331a/"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Acervo da ESA: Gaia’s sky in colour",
+    "pagina": 0,
+    "legenda_original": "Gaia’s all-sky view of our Milky Way Galaxy and neighbouring galaxies, based on measurements of nearly 1.7 billion stars. In the middle of the image, the Galactic centre appears vivid and teeming with stars.",
+    "legenda_pt": "O céu inteiro medido pelo satélite Gaia, em mapa de 2018 feito com dados de quase 1,7 bilhão de estrelas. A faixa clara é o disco da Via Láctea, com o centro no meio e nuvens escuras de poeira; as duas manchas embaixo, à direita, são as Nuvens de Magalhães. Foi nos dados do Gaia que os destroços da galáxia engolida apareceram com mais nitidez.",
+    "alt": "Mapa oval do céu sobre fundo preto, com uma faixa horizontal brilhante cortada por nuvens escuras e duas pequenas manchas claras abaixo, à direita.",
+    "credito": "Crédito: ESA/Gaia/DPAC (2018); agradecimento a A. Moitinho, A. F. Silva, M. Barros, C. Barata (Universidade de Lisboa) e H. Savietto (Fork Research) · CC BY-SA 3.0 IGO",
+    "url_origem": "https://www.esa.int/ESA_Multimedia/Images/2018/04/Gaia_s_sky_in_colour2"
+  }
+]
