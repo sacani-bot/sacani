@@ -117,3 +117,7 @@ Nenhum.
 - Alterado por último, sem nova conferência independente: as mudanças listadas nesta seção.
 
 Estado final: reportagem com 5.155 palavras, 46 parágrafos e 9 figuras; postagem com 825 palavras e 18 parágrafos no corpo, 847 palavras contando intertítulo, linha da revista e "Saiba mais"; os seis validadores (fonte, figuras, matéria, editorial, kit e postagem) aprovados, sem erros nem avisos.
+
+Revisão final da edição: créditos das figuras 7 e 8 passaram a dizer que as imagens não têm data na fonte; postagem ilustrada montada de novo.
+
+Estado final: reportagem com 5.155 palavras, 46 parágrafos e 9 figuras; postagem com 825 palavras e 18 parágrafos no corpo, 847 palavras contando intertítulo, linha da revista e "Saiba mais"; os seis validadores (fonte, figuras, matéria, editorial, kit e postagem) aprovados, sem erros nem avisos.

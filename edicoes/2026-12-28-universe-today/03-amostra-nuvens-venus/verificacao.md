@@ -119,3 +119,7 @@ Nenhum marcador precisou ser movido. Créditos mantidos no formato da ficha.
 - HTML do blog remontado depois da última mudança e aprovado, com 4 figuras. Três delas têm menos de 1.400 px de largura (1.370, 1.244 e 1.193), que é o tamanho da imagem disponível.
 
 Estado final: reportagem com 5.262 palavras, 45 parágrafos e 8 figuras; corpo da postagem com 831 palavras e 18 parágrafos; total de 841 palavras contando intertítulo e "Saiba mais" (não há linha da revista); os seis validadores aprovados, sem erros nem avisos.
+
+Revisão final da edição: na postagem, "missão anterior" virou "missão precursora", porque a missão ainda é proposta; um título alternativo deixou de disputar a palavra-chave da matéria 04; postagem ilustrada montada de novo.
+
+Estado final: reportagem com 5.262 palavras, 45 parágrafos e 8 figuras; corpo da postagem com 831 palavras e 18 parágrafos; total de 841 palavras contando intertítulo e "Saiba mais" (não há linha da revista); os seis validadores aprovados, sem erros nem avisos.

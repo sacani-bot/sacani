@@ -35,7 +35,7 @@
     "ASTROBIOLOGIA",
     "EXPLORAÇÃO ESPACIAL"
   ],
-  "estimativa_palavras": 5023,
+  "estimativa_palavras": 5064,
   "nivel_tecnico": "Intermediário",
   "fontes": [
     {
@@ -102,6 +102,11 @@
       "titulo": "NASA Moves New Frontiers 5 Call to No Earlier Than 2024 (NASA, 12 maio 2021)",
       "url": "https://www.nasa.gov/solar-system/nasa-moves-new-frontiers-5-call-to-no-earlier-than-2024/",
       "papel": "adiamento da quinta rodada do programa New Frontiers"
+    },
+    {
+      "titulo": "Proposed Science Themes for NASA's Fifth New Frontiers Mission (trechos do relatório das Academias Nacionais dos EUA, Astrobiology.com, 25 fev. 2025)",
+      "url": "https://astrobiology.com/2025/02/25/proposed-science-themes-for-nasas-fifth-new-frontiers-mission/",
+      "papel": "parecer sobre a ausência do tema Venus In Situ Explorer na próxima chamada do New Frontiers"
     },
     {
       "titulo": "The Venus Balloon Project (Stelzried et al., 1986, NTRS 19860018820)",

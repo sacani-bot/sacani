@@ -34,7 +34,7 @@ Depois viria a parte mais ousada. Um foguete de 1.840 quilos, massa parecida com
 
 Esse foguete teria dificuldade para saber onde está. Vênus não gera campo magnético próprio, o que inutiliza a bússola, e as nuvens escondem o Sol e as estrelas. A saída em estudo é usar como farol o sinal de rádio da nave que espera em órbita.
 
-Algumas peças já existem em versão de teste. A NASA informa que o grupo demonstrou um coletor de partículas em laboratório e em campo. Também testou em voo protótipos de balão e de paraquedas, feitos para uma missão anterior, dedicada a investigar se as nuvens são habitáveis.
+Algumas peças já existem em versão de teste. A NASA informa que o grupo demonstrou um coletor de partículas em laboratório e em campo. Também testou em voo protótipos de balão e de paraquedas, feitos para uma missão precursora, dedicada a investigar se as nuvens são habitáveis.
 
 Falta saber se o conjunto funciona. A navegação do foguete recebeu a nota mais baixa na escala de maturidade tecnológica da NASA, e na primeira fase a malha foi testada só com água, sem ácido. O relatório não apresenta custo total, e a página não informa os resultados dos testes recentes.
 

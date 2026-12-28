@@ -53,8 +53,8 @@ Checagem feita em 28 de dezembro de 2026 contra o post do Universe Today (27/12/
 
 1. **Um terço ou meia escala.** Os três documentos da equipe dizem que o voo de julho de 2022 usou protótipo de um terço. A legenda da foto do post diz meia escala, sem data. A busca não esclareceu; a matéria registra a divergência, e "provavelmente balões diferentes" é inferência da redação.
 2. **Parada do projeto.** "Há cerca de quatro anos" é relato indireto do post atribuído a Byrne, sem confirmação do JPL. O resumo do início de 2023 ainda dizia "em desenvolvimento".
-3. **Chamada do New Frontiers.** A situação atual não foi confirmada. Relatório das Academias Nacionais de 2025, visto só em resumo de busca, recomenda deixar o tema Venus In Situ Explorer fora da próxima chamada e fala em abertura não antes de 2026. Isso afeta a chance da Phantom e não está na matéria.
-4. **Inconsistência da NASA.** O comunicado de maio de 2021 tem "No Earlier Than 2024" no título e "no later than fall of 2024" no texto. A matéria diz apenas que a abertura foi empurrada para 2024. "Prazo que também não se cumpriu" apoia-se no resumo de busca do item 3.
+3. **Chamada do New Frontiers.** A situação atual não foi confirmada. O relatório das Academias Nacionais de 2025, que considera justificada a ausência do tema Venus In Situ Explorer na próxima chamada (então esperada para não antes de 2026) e o mantém como prioridade alta para as seguintes, foi conferido em trechos reproduzidos pelo Astrobiology.com em 25 de fevereiro de 2025 e entrou na matéria (parágrafo 37). O relatório completo não foi aberto.
+4. **Inconsistência da NASA.** O comunicado de maio de 2021 tem "No Earlier Than 2024" no título e "no later than fall of 2024" no texto. A matéria diz apenas que a abertura foi empurrada para 2024. "Prazo que também não se cumpriu" apoia-se na página do item 3, que fala em abertura não antes de 2026.
 5. **Datas atribuídas ao Universe Today.** Conceito da Psyche em 2011 e seleção em 2017 não foram confirmados em outra fonte. A aprovação do James Webb em 2008, também no post, não foi confirmada e ficou fora.
 6. **Estágio de publicação.** A missão só está descrita em resumo de congresso, sem revisão por pares. O artigo de 2025, revisado, trata do balão; foi lida a versão aceita no arXiv, não a da revista.
 7. **Orçamento.** O destino de DAVINCI e VERITAS no orçamento de 2027 da NASA não foi confirmado e não está na matéria.
@@ -104,3 +104,7 @@ Nenhum marcador foi movido.
 - **Pendências.** Nenhuma nova; valem as dez da seção 4.
 
 Estado final: reportagem com 5.023 palavras, 43 parágrafos e 7 figuras; corpo da postagem com 834 palavras e 18 parágrafos, 846 palavras contando intertítulo e "Saiba mais" (sem linha da revista). Os seis validadores (fonte, figuras, matéria, editorial, kit e postagem) aprovados, sem erros nem avisos; postagem ilustrada com quatro imagens montada de novo e conferida.
+
+Revisão final da edição: entrou no parágrafo 37 o parecer das Academias Nacionais sobre a próxima chamada do New Frontiers, com a fonte na lista; a postagem passou a usar os números da NASA para a superfície de Vênus (467 °C e 93 vezes), como a matéria 03; postagem ilustrada montada de novo.
+
+Estado final: reportagem com 5.064 palavras, 43 parágrafos e 7 figuras; corpo da postagem com 834 palavras e 18 parágrafos, 846 palavras contando intertítulo e "Saiba mais" (sem linha da revista). Os seis validadores (fonte, figuras, matéria, editorial, kit e postagem) aprovados, sem erros nem avisos; postagem ilustrada com quatro imagens montada de novo e conferida.

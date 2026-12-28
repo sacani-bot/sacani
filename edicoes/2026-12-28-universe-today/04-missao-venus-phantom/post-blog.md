@@ -8,7 +8,7 @@ Quem conta a história é Paul Byrne, professor da Universidade Washington em St
 
 Phantom quer dizer fantasma em inglês. O projeto foi desenhado para o New Frontiers, programa em que equipes de cientistas disputam missões da ordem de US$ 1 bilhão. O balão levaria cerca de 25 quilos de instrumentos, e um orbitador o acompanharia, repassando os dados à Terra.
 
-A superfície do planeta explica a escolha das nuvens. Lá embaixo faz cerca de 464 °C, calor que derrete chumbo, sob pressão 92 vezes maior que a do nível do mar na Terra. A sonda mais resistente a pousar ali, da série soviética Venera, funcionou por duas horas.
+A superfície do planeta explica a escolha das nuvens. Lá embaixo faz cerca de 467 °C, calor que derrete chumbo, sob pressão 93 vezes maior que a do nível do mar na Terra. A sonda mais resistente a pousar ali, da série soviética Venera, funcionou por duas horas.
 
 Mais acima, o cenário muda. A 55 quilômetros do chão, a atmosfera de referência indica 29 °C, como numa tarde comum no litoral brasileiro. “A temperatura e a pressão são parecidas com as da Terra”, disse Byrne ao Universe Today sobre essa faixa de altitude.
 
