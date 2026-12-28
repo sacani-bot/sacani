@@ -1,0 +1,31 @@
+{
+  "titulo_original": "Quantifying AI data center nitrogen oxide (NOx) emissions from space",
+  "autores": [
+    "Kevin D. Gauld",
+    "Daniel J. Varon",
+    "Nicholas Balasus",
+    "Daniel H. Cusworth"
+  ],
+  "instituicoes": [
+    "Massachusetts Institute of Technology (MIT), Departamento de Aeronáutica e Astronáutica, EUA",
+    "MIT, Instituto de Dados, Sistemas e Sociedade, EUA",
+    "Carbon Mapper, Pasadena, EUA"
+  ],
+  "veiculo": "Proceedings of the National Academy of Sciences (PNAS), publicado em 8 de dezembro de 2026",
+  "veiculo_curto": "PNAS",
+  "ano": 2026,
+  "volume_paginas": "123(51), e2629795123",
+  "doi": "10.1073/pnas.2629795123",
+  "arxiv": "2608.22153",
+  "url_principal": "https://doi.org/10.1073/pnas.2629795123",
+  "origem_pauta": "editor",
+  "url_universetoday": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space",
+  "titulo_universetoday": "Satellites Can Detect AI Data Center Pollution From Space",
+  "autor_universetoday": "Evan Gough",
+  "licenca": "Artigo de acesso aberto sob licença Creative Commons Atribuição 4.0 (CC BY 4.0); as imagens complementares seguem o crédito de cada legenda",
+  "licenca_curta": "CC BY 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Gauld, K. D.; Varon, D. J.; Balasus, N.; Cusworth, D. H. (2026). Quantifying AI data center nitrogen oxide (NOx) emissions from space. Proceedings of the National Academy of Sciences, 123(51), e2629795123. https://doi.org/10.1073/pnas.2629795123. arXiv:2608.22153",
+  "n_paginas": 3,
+  "n_figuras": 8
+}

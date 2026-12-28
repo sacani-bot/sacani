@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Fig. 1. Oversampled TEMPO NO2 columns within 20 km of the Colossus 2 power plant (−90.0398°E, 34.9809°N) for the periods (A) April–July 2025, before operations began, and (B) April–July 2026, after operations began. The cyan arrows are period-average, PBL-average wind vectors. Urban/built-up areas are shaded in gray.",
+    "legenda_pt": "O dióxido de nitrogênio (NO2) num raio de 20 km da usina que alimenta o Colossus 2, marcada pela estrela, em abril a julho de 2025 (A), antes da operação, e nos mesmos meses de 2026 (B). Quanto mais escuro o vermelho, mais gás na coluna de ar. A seta dá a direção e a velocidade médias do vento, e os contornos cinza delimitam a área construída. Em 2025, o máximo ficava a nordeste, sobre Memphis; em 2026, aparece logo ao norte da usina.",
+    "alt": "Dois mapas quadriculados, um acima do outro, em tons de amarelo a vermelho-escuro, com estrela ciano no centro, seta de vento e contornos cinza.",
+    "credito": "Crédito: Gauld et al. (2026), PNAS 123(51), e2629795123, doi:10.1073/pnas.2629795123 · CC BY 4.0",
+    "url_origem": "https://doi.org/10.1073/pnas.2629795123"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 2,
+    "legenda_original": "Fig. 2. Calibration of two-week-average TEMPO source-rate estimates against CEMS data from seven US power plants from December 2024 through June 2026, for two-week periods with mean CEMS rates <1,500 kg h−1. Gray shading represents uncertainty in the best-fit slope (SI Appendix).",
+    "legenda_pt": "O teste do método em usinas com medidores próprios. Cada ponto é a média de duas semanas numa de sete usinas americanas, identificadas pela cor. Na horizontal, a emissão de NOx medida por sensores na chaminé; na vertical, a estimada com o TEMPO, em quilos por hora. A linha tracejada seria a concordância perfeita. A linha cheia, ajustada aos dados, passa abaixo dela: o satélite enxerga em média 56% do valor medido, e essa diferença serve para corrigir as estimativas do Colossus 2.",
+    "alt": "Gráfico de dispersão com pontos de sete cores, uma linha tracejada em diagonal e uma linha preta cheia, menos inclinada, com faixa cinza.",
+    "credito": "Crédito: Gauld et al. (2026), PNAS 123(51), e2629795123, doi:10.1073/pnas.2629795123 · CC BY 4.0",
+    "url_origem": "https://doi.org/10.1073/pnas.2629795123"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 3,
+    "legenda_original": "Fig. 3. Two-week average NO2 plumes and NOx source rates from the Colossus 2 power plant from 15 August 2025 to 15 August 2026. (A) Wind-rotated NO2 enhancements above background, with plumes delineated in green, labeled by period start date. Red stars mark the power plant. (B) Two-week-average NOx source rates inferred from (A) plotted at period mid-point, alongside reported values for the turbines’ total and SCR-equipped nameplate capacity (4).",
+    "legenda_pt": "Um ano de vigilância em 24 quadros quinzenais (A), girados para que o vento sopre sempre da esquerda para a direita. O vermelho indica NO2 acima do fundo; o azul, abaixo dele. O contorno verde delimita a pluma, que surge no quadro iniciado em 15 de dezembro de 2025. Embaixo (B), a emissão estimada de NOx em azul, com a faixa de incerteza, a capacidade total das turbinas em vermelho e, em verde, a das que têm controle catalítico.",
+    "alt": "Vinte e quatro mapas circulares em azul e vermelho, em três fileiras, com contornos verdes nas duas últimas; abaixo, gráfico de linhas azul, vermelha e verde ao longo do tempo.",
+    "credito": "Crédito: Gauld et al. (2026), PNAS 123(51), e2629795123, doi:10.1073/pnas.2629795123 · CC BY 4.0",
+    "url_origem": "https://doi.org/10.1073/pnas.2629795123"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Ilustração (NASA)",
+    "pagina": 1,
+    "legenda_original": "This illustration shows the geostationary communications satellite that hosts the Tropospheric Emissions: Monitoring of Pollution (TEMPO) instrument. TEMPO continuously monitors pollution across North America on an hourly basis. Researchers successfully demonstrated that it can be used to track nitrogen oxide pollution from AI data centers. Image Credit: NASA.",
+    "legenda_pt": "Ilustração do satélite geoestacionário de comunicações que leva o TEMPO como passageiro. Da órbita, o instrumento mede a poluição do ar sobre a América do Norte de hora em hora, durante o dia.",
+    "alt": "Ilustração de satélite com dois longos painéis solares azulados e antenas em forma de prato, sobre fundo estrelado.",
+    "credito": "Crédito: NASA · ilustração, uso com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Imagem do comunicado do MIT",
+    "pagina": 1,
+    "legenda_original": "“We’ve shown that satellites are a tool for monitoring air pollution from hyperscale AI data centers,” says Daniel Varon. Credit: MIT News; Getty Images",
+    "legenda_pt": "Ilustração do comunicado do MIT: fileiras de servidores cercadas por moléculas de nitrogênio e oxigênio, os elementos que formam os óxidos de nitrogênio. É uma composição artística, não um retrato do Colossus 2.",
+    "alt": "Ilustração com fileiras de gabinetes de servidores verdes sobre fundo magenta, cercados por nuvens e esferas marcadas com as letras N e O.",
+    "credito": "Crédito: MIT News; Getty Images (2026) · CC BY-NC-ND",
+    "url_origem": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Imagem do post do Universe Today",
+    "pagina": 1,
+    "legenda_original": "This is an artist's illustration of the envisioned Oxagon hub to be built on Saudi Arabia's Red Sea coast. It's the site of the planned Humain/NEOM AI data center. Image Credit: NEOM.",
+    "legenda_pt": "Concepção artística do Oxagon, polo planejado para a costa saudita do Mar Vermelho, onde se prevê um centro de dados de inteligência artificial. O projeto não faz parte do estudo e não tem relação com o Colossus 2. A imagem ilustra a expansão dessas instalações fora dos Estados Unidos.",
+    "alt": "Ilustração aérea de uma cidade de contorno poligonal à beira-mar, com deserto e montanhas ao fundo, sob sol baixo.",
+    "credito": "Crédito: NEOM · ilustração, direitos reservados, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Imagem de acervo (NASA), 7:05 a.m.",
+    "pagina": 1,
+    "legenda_original": "TEMPO detected high concentrations of nitrogen dioxide during the morning commute at 7:05 a.m. local time on May 18, 2026 (left), along the New York-Washington corridor. The instrument detected lower levels of the gas at 3:05 p.m. (right), after chemical reactions involving nitrogen dioxide had contributed to elevated ozone concentrations in the afternoon.",
+    "legenda_pt": "Mapa do TEMPO com o dióxido de nitrogênio entre Nova York e Washington às 7h05 de 18 de maio de 2026, na hora do trânsito da manhã. Os tons de laranja e marrom marcam as maiores quantidades do gás na coluna de ar. A NASA avisa que os dados são provisórios. A cena não faz parte do estudo sobre o Colossus 2.",
+    "alt": "Mapa da costa nordeste dos Estados Unidos em azul-claro, com larga faixa laranja e um núcleo marrom-escuro na região de Nova York.",
+    "credito": "Crédito: NASA Earth Observatory/Michala Garrison (2026) · domínio público (conteúdo NASA)",
+    "url_origem": "https://science.nasa.gov/earth/earth-observatory/air-pollutions-daily-pulse-over-the-northeast/"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Imagem de acervo (NASA), 3:05 p.m.",
+    "pagina": 1,
+    "legenda_original": "TEMPO detected high concentrations of nitrogen dioxide during the morning commute at 7:05 a.m. local time on May 18, 2026 (left), along the New York-Washington corridor. The instrument detected lower levels of the gas at 3:05 p.m. (right), after chemical reactions involving nitrogen dioxide had contributed to elevated ozone concentrations in the afternoon.",
+    "legenda_pt": "A mesma região às 15h05 do mesmo dia. Os níveis de dióxido de nitrogênio eram mais baixos, depois de reações químicas que contribuem para formar ozônio. Acompanhar essa mudança ao longo do dia é o que a órbita geoestacionária permite. Os dados também são provisórios.",
+    "alt": "Mapa da costa nordeste dos Estados Unidos em azul-claro, com manchas laranja menores, concentradas perto de Nova York e de Washington.",
+    "credito": "Crédito: NASA Earth Observatory/Michala Garrison (2026) · domínio público (conteúdo NASA)",
+    "url_origem": "https://science.nasa.gov/earth/earth-observatory/air-pollutions-daily-pulse-over-the-northeast/"
+  }
+]
