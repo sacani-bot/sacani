@@ -1,0 +1,79 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1 (LPSC 2023); primeira imagem do post",
+    "pagina": 1,
+    "legenda_original": "Artist's illustration of the proposed Venus Phantom mission. (Credit: Byrne et al. (LPSC 2023)) | Legenda no resumo da LPSC: Figure 1. The two elements of the Phantom mission concept. A variable-altitude balloon able to traverse a ~10 km-altitude range carries an instrument-equipped gondola, and is accompanied by an orbiter with its own science payload.",
+    "legenda_pt": "Os dois elementos do conceito Phantom, em ilustração da equipe: o balão metalizado, capaz de variar a altitude numa faixa de cerca de 10 quilômetros, leva na ponta do cabo uma gôndola com instrumentos, e um orbitador o acompanha do alto. A missão é uma proposta e nunca foi aprovada para voar.",
+    "alt": "Ilustração de um balão prateado em forma de amendoim, com uma pequena gôndola pendurada, sobre nuvens amareladas; no alto, à direita, um satélite com painéis solares.",
+    "credito": "Crédito: Byrne et al. (2023), LPSC 2023, resumo 3003, via Universe Today · reprodução jornalística com crédito",
+    "url_origem": "https://www.universetoday.com/articles/anatomy-of-a-mission-concept-i-venus-phantom"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Segunda imagem do post",
+    "pagina": 1,
+    "legenda_original": "Image of a post-flight half-scale balloon and its team members: Jacob Izraelevits, Blair Emanuel, Siddharth Krishnamoothy, Tonya Beatty, Hayro Sandoval, and Daniel Laugen. (Credit: JPL-Caltech/Aerostar)",
+    "legenda_pt": "Balão em meia escala depois de um voo, cuja data a fonte não informa, com integrantes da equipe. A legenda original cita Jacob Izraelevitz, Blair Emanuel, Siddharth Krishnamoorthy, Tonya Beatty, Hayro Sandoval e Daniel Laugen. Ao lado das pessoas, vê-se o porte do aeróstato, ainda na metade da escala.",
+    "alt": "Seis pessoas em pé, em um galpão, sob um grande balão prateado e enrugado suspenso por um guindaste amarelo.",
+    "credito": "Crédito: JPL-Caltech/Aerostar, via Universe Today · reprodução jornalística com crédito",
+    "url_origem": "https://www.universetoday.com/articles/anatomy-of-a-mission-concept-i-venus-phantom"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Terceira imagem do post",
+    "pagina": 1,
+    "legenda_original": "Image of Venus taken by the JAXA Akatsuki spacecraft on May 23 2018. (Credit: JAXA/ISAS/DARTS/Kevin M. Gill)",
+    "legenda_pt": "Vênus registrado pela sonda japonesa Akatsuki em 23 de maio de 2018, em imagem processada por Kevin M. Gill. A imagem mostra só o topo das nuvens, que cobrem o planeta inteiro. A Phantom trabalharia dentro dessa cobertura.",
+    "alt": "Globo de Vênus parcialmente iluminado, com faixas de nuvens em tons de bege, cinza e branco, sobre fundo preto.",
+    "credito": "Crédito: JAXA/ISAS/DARTS/Kevin M. Gill (2018), via Universe Today · reprodução jornalística com crédito",
+    "url_origem": "https://www.universetoday.com/articles/anatomy-of-a-mission-concept-i-venus-phantom"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 2 (LPSC 2023)",
+    "pagina": 2,
+    "legenda_original": "Figure 2. In July 2022, JPL and the Near Space Corporation successfully flight tested a one-third-scale, variable-altitude aerobot prototype. The aerobot ascended more than 1 km above the Black Rock Desert, where pressure and temperature are comparable to the conditions about 55 km above the Venus surface. Credit: Near Space Corporation.",
+    "legenda_pt": "Protótipo em um terço da escala sobre o deserto de Black Rock, em Nevada, em julho de 2022. O aerorrobô subiu mais de um quilômetro acima do solo, até uma faixa em que pressão e temperatura são comparáveis às encontradas a cerca de 55 quilômetros da superfície de Vênus.",
+    "alt": "Pequeno balão prateado flutua sobre uma vasta planície desértica, com montanhas ao fundo e céu azul claro.",
+    "credito": "Crédito: Near Space Corporation (2022), em Byrne et al., LPSC 2023, resumo 3003 · reprodução jornalística com crédito",
+    "url_origem": "https://www.hou.usra.edu/meetings/lpsc2023/pdf/3003.pdf"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Imagem de acervo: balão Vega",
+    "pagina": 1,
+    "legenda_original": "Russian \"Vega\" balloon mission to the atmosphere of Venus on display at the Steven F. Udvar-Hazy Center of the Smithsonian Institution. Photo by Geoffrey A. Landis, 2011.",
+    "legenda_pt": "Balão do tipo usado nas missões soviéticas Vega, exposto no Centro Steven F. Udvar-Hazy, do Instituto Smithsonian, nos Estados Unidos. Em junho de 1985, dois aeróstatos desse tipo flutuaram cerca de 46 horas nas nuvens de Vênus, a uns 54 quilômetros de altitude. São o precedente direto do conceito Phantom.",
+    "alt": "Balão branco esférico pendurado em um museu, com um cone e caixas coloridas de instrumentos presos por um cabo.",
+    "credito": "Crédito: Geoffrey A. Landis (2011), via Wikimedia Commons · CC BY-SA 4.0",
+    "url_origem": "https://commons.wikimedia.org/wiki/File:Russian_%22Vega%22_balloon_mission_to_Venus_on_display_at_the_Udvar-Hazy_museum.jpg"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Imagem de acervo: PIA00104",
+    "pagina": 1,
+    "legenda_original": "This global view from NASA's Magellan spacecraft is of the surface of Venus is centered at 180 degrees east longitude.",
+    "legenda_pt": "A superfície de Vênus sem as nuvens, em globo montado por computador com os dados de radar da sonda Magellan, da NASA, e centrado na longitude 180 graus leste. As lacunas foram preenchidas com dados da Pioneer Venus ou com um tom uniforme. As cores são simuladas, com base nas imagens feitas no solo pelas sondas soviéticas Venera 13 e 14.",
+    "alt": "Globo alaranjado com manchas claras e escuras e uma longa faixa clara e rugosa na região equatorial.",
+    "credito": "Crédito: NASA/JPL (1996) · domínio público",
+    "url_origem": "https://science.nasa.gov/photojournal/venus-computer-simulated-global-view-centered-at-180-degrees-east-longitude/"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Imagem de acervo: VERITAS spacecraft - labeled",
+    "pagina": 1,
+    "legenda_original": "VERITAS spacecraft - labeled",
+    "legenda_pt": "Ilustração da VERITAS, orbitador da NASA que usará radar para mapear a superfície de Vênus, com as partes identificadas em inglês: a asa de painéis solares, a antena de alto ganho, o instrumento VEM, a antena do radar VISAR e a aba de arrasto para a frenagem na atmosfera. A Phantom foi pensada para vir depois dela.",
+    "alt": "Ilustração de uma sonda com duas longas asas de painéis solares sobre um planeta escuro, com setas e nomes em inglês apontando as partes.",
+    "credito": "Crédito: NASA (2024), página da missão VERITAS · domínio público, conforme as regras de uso de imagens da NASA",
+    "url_origem": "https://science.nasa.gov/mission/veritas/overview/"
+  }
+]
