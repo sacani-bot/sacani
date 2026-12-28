@@ -1,0 +1,92 @@
+{
+  "cartola": "COMUNICAÇÃO ESPACIAL · LASER",
+  "titulo": "Simulação troca telescópio grande por 128 pequenos para receber, de dia, lasers do espaço profundo",
+  "linha_fina": "Proposta polonesa rende mais sob a luz do Sol até 0,8 unidade astronômica; à noite, o melhor é não combinar os feixes.",
+  "chamada_redes": "🔭 Dá para trocar um telescópio de 2,28 m por 128 de apenas 20 cm?\n☀️ Em simulação, somar os feixes melhora a recepção de lasers do espaço profundo de dia, até 0,8 UA.\n🌙 À noite, o melhor é não combinar nada.\n#EspaçoProfundo #Laser #Psyche #NASA #DeepSpace",
+  "tags_blog": [
+    "COMUNICAÇÃO ÓPTICA",
+    "LASER ESPACIAL",
+    "ESPAÇO PROFUNDO",
+    "MISSÃO PSYCHE",
+    "DSOC",
+    "NASA",
+    "ESA",
+    "JPL",
+    "UNIVERSIDADE DE VARSÓVIA",
+    "COMBINAÇÃO COERENTE DE FEIXES",
+    "FÓTON ÚNICO",
+    "DETECTOR DE FÓTONS",
+    "INTERFERÊNCIA DA LUZ",
+    "CONJUNTO DE TELESCÓPIOS",
+    "TELESCÓPIO ARISTARCHOS",
+    "OBSERVATÓRIO DE HELMOS",
+    "TELESCÓPIO HALE",
+    "OBSERVATÓRIO PALOMAR",
+    "TURBULÊNCIA ATMOSFÉRICA",
+    "PARÂMETRO DE FRIED",
+    "ÓPTICA ADAPTATIVA",
+    "MODULAÇÃO POR POSIÇÃO DE PULSO",
+    "RELAÇÃO SINAL-RUÍDO",
+    "INFRAVERMELHO PRÓXIMO",
+    "ÓPTICA QUÂNTICA",
+    "SIMULAÇÃO COMPUTACIONAL",
+    "INTERNET NO ESPAÇO",
+    "EXPLORAÇÃO ESPACIAL",
+    "ASTRONOMIA",
+    "TECNOLOGIA ESPACIAL"
+  ],
+  "estimativa_palavras": 4940,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Deep-Space Optical Communication Receiver Based on Single Photon Coherent Beam Combination (Mikos-Nuszkiewicz et al., 2025, preprint)",
+      "url": "https://arxiv.org/abs/2512.05897",
+      "papel": "texto integral lido para a reportagem e origem das figuras do estudo"
+    },
+    {
+      "titulo": "Swapping Giant Telescopes for Tiny Arrays Could Supercharge Deep-Space Lasers (Andy Tomaswick, Universe Today, 18 de dezembro de 2026)",
+      "url": "https://www.universetoday.com/articles/swapping-giant-telescopes-for-tiny-arrays-could-supercharge-deep-space-lasers",
+      "papel": "texto que chamou a atenção para o estudo; fonte de apoio"
+    },
+    {
+      "titulo": "Deep Space Optical Communications (DSOC), página da missão (NASA)",
+      "url": "https://www.nasa.gov/mission/deep-space-optical-communications-dsoc",
+      "papel": "datas, distâncias e taxas da demonstração a bordo da Psyche"
+    },
+    {
+      "titulo": "NASA's Deep Space Communications Demo Exceeds Project Expectations (NASA, setembro de 2025)",
+      "url": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/deep-space-optical-communications-dsoc/nasas-deep-space-communications-demo-exceeds-project-expectations/",
+      "papel": "última sessão, recorde de distância, total de dados e teste com a antena de Goldstone"
+    },
+    {
+      "titulo": "NASA's Laser Comms Demo Makes Deep Space Record, Completes First Phase (NASA, outubro de 2024)",
+      "url": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/deep-space-optical-communications-dsoc/nasas-laser-comms-demo-makes-deep-space-record-completes-first-phase/",
+      "papel": "taxas de transmissão obtidas em 2024"
+    },
+    {
+      "titulo": "Europe's first deep-space optical communication link (ESA, julho de 2025)",
+      "url": "https://www.esa.int/articles/about-us/directorates/operations/europe-s-first-deep-space-optical-communication-link",
+      "papel": "enlace da ESA com a Psyche na Grécia e declaração de Andrea Di Mira"
+    },
+    {
+      "titulo": "Fotografia PIA24570 (NASA/JPL-Caltech)",
+      "url": "https://science.nasa.gov/photojournal/dsoc-flight-laser-transceiver-integrated-with-nasas-psyche-spacecraft/",
+      "papel": "origem de fotografia e de sua descrição"
+    },
+    {
+      "titulo": "Fotografia PIA25840 (NASA/JPL-Caltech)",
+      "url": "https://science.nasa.gov/photojournal/dsocs-downlink-detector-prototype/",
+      "papel": "origem de fotografia e de sua descrição"
+    },
+    {
+      "titulo": "Fotografia PIA26662 (NASA/JPL-Caltech)",
+      "url": "https://science.nasa.gov/photojournal/dsocs-table-mountain-facility-uplink-laser-infrared-vs-visible-light/",
+      "papel": "origem de fotografia e de sua descrição"
+    },
+    {
+      "titulo": "Fotografia PIA26148 (NASA/JPL-Caltech)",
+      "url": "https://science.nasa.gov/photojournal/dsns-experimental-hybrid-antenna-tracks-dsocs-laser-downlink/",
+      "papel": "origem de fotografia e de sua descrição"
+    }
+  ]
+}

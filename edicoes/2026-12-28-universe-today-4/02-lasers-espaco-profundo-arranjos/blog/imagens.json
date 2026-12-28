@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig10.png",
+    "legenda": "O laser-guia que parte da estação de Table Mountain, na Califórnia, rumo à nave Psyche, em fotografia no infravermelho. A olho nu, o feixe seria invisível.",
+    "credito": "Crédito: NASA/JPL-Caltech (2025) · domínio público",
+    "alt": "Cúpula de observatório entre árvores escuras sob céu noturno azul e roxo, com um feixe tênue que sobe em diagonal até o alto da imagem.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig08.png",
+    "legenda": "A nave Psyche em uma sala limpa da NASA, em dezembro de 2021. O tubo prateado na lateral é o para-sol do DSOC, o terminal que envia dados à Terra por laser.",
+    "credito": "Crédito: NASA/JPL-Caltech (2021) · domínio público",
+    "alt": "Nave coberta por mantas prateadas e pretas em um galpão branco, com um grande tubo prateado na lateral e duas pessoas de jaleco, touca e máscara ao lado.",
+    "antes_do_paragrafo": 4
+  },
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "O encontro de dois feixes: a luz dos telescópios se cruza no divisor (B-S) e sai pela porta clara (Bright port). Os fótons que escapam pela porta escura (Dark port) orientam a correção do passo das ondas.",
+    "credito": "Crédito: Mikos-Nuszkiewicz et al. (2025), arXiv:2512.05897 · CC BY-NC-ND 4.0",
+    "alt": "Esquema com ondas vermelhas, uma nuvem, dois telescópios em cúpulas, linhas vermelhas que se cruzam em um retângulo azul, um detector e um computador portátil ligado por uma linha lilás.",
+    "antes_do_paragrafo": 8
+  },
+  {
+    "arquivo": "imagens/fig09.png",
+    "legenda": "Protótipo do detector de fótons isolados desenvolvido pela NASA para o projeto DSOC. O receptor simulado no estudo depende de sensores com essa capacidade, mas esta peça não é dos autores.",
+    "credito": "Crédito: NASA/JPL-Caltech (2023) · domínio público",
+    "alt": "Placa eletrônica verde, com conectores pretos nas bordas e um chip quadrado no centro, sobre uma superfície iluminada em rosa e laranja.",
+    "antes_do_paragrafo": 16
+  }
+]

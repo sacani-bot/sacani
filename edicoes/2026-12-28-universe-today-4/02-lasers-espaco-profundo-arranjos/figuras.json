@@ -1,0 +1,116 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Fig. 1. Binary coherent beam combination in the photon-starved regime. The optical signal is received by two separate apertures resulting in two light beams that are then interfered on a 50:50 beam splitter, whose dark port is monitored by a photodetector. To ensure maximum amount of light leaving the scheme through the bright port, discrete detected photocounts are used to reduce the phase difference between the input beams — which may result, for instance, from turbulent propagation in the atmosphere — through a feedback loop.",
+    "legenda_pt": "O módulo básico do receptor proposto. O sinal atravessa a atmosfera e chega a dois telescópios; os dois feixes, em vermelho, encontram-se em um divisor de feixe (B-S). Se as ondas estão em fase, a luz sai pela porta clara (Bright port). A que escapa pela porta escura (Dark port) pode acionar um detector de fótons, e cada clique ajuda um computador a estimar a defasagem e a corrigi-la em um dos braços, por meio de um circuito de realimentação (Feedback loop).",
+    "alt": "Esquema com ondas vermelhas, uma nuvem, dois telescópios em cúpulas, linhas vermelhas que se cruzam em um retângulo azul, um detector e um computador portátil ligado por uma linha lilás.",
+    "credito": "Crédito: Mikos-Nuszkiewicz et al. (2025), arXiv:2512.05897 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 4,
+    "legenda_original": "Fig. 2. Scheme of the proposed deep-space optical communication reception based on a pulse position modulation format (a) received by an exemplary array of 4 telescopes with coherently combined beams in the cascaded scheme (b).",
+    "legenda_pt": "À esquerda, o código usado para transmitir: em cada quadro de tempo dividido em oito casas, a nave acende um único pulso, e a posição dele representa três bits, de 000 a 111. À direita, quatro telescópios recebem o sinal, prejudicado pela difração, pela atmosfera e pela luz espúria. Os feixes são combinados dois a dois, em duas etapas, até restar um só, com relação sinal-ruído maior. É um exemplo reduzido: a simulação principal usa 128 aberturas e quadros de 128 casas.",
+    "alt": "Esquema com um satélite, oito linhas de tempo com um pulso vermelho em posições diferentes e quatro telescópios ligados por linhas vermelhas que se unem em pares até formar uma única seta.",
+    "credito": "Crédito: Mikos-Nuszkiewicz et al. (2025), arXiv:2512.05897 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 6,
+    "legenda_original": "Fig. 3. Schematic representation of k-stage CBC defined in Sec. III-C3, where despite performing full cascaded CBC, information decoding is optimized by the choice of a threshold stage k. Dark port clicks that happen after stage k of cascaded CBC are treated as a detection of the signal. In the depicted example, 8 beams are combined and (no)-detection events that happened in the given communication slot are annotated next to their respective detectors. If 1-stage CBC is assumed, the slot is counted as occupied by the signal because of the detection in a dark port in stage 2 and despite a lack of detection in the final detector. On the other hand, if 2-stage CBC is assumed, the slot is considered empty as no detections happened from stage 3 onwards. The choice of the optimal k for information decoding can be made in post-processing if one saves the information on individual slot-by-slot detector clicks.",
+    "legenda_pt": "Oito feixes passam por três etapas de combinação. As estrelas amarelas marcam detectores que registraram um fóton; os círculos tracejados, os que ficaram em silêncio. É preciso escolher a partir de que etapa um clique na porta escura também conta como sinal. Com o limite na primeira etapa, este instante é lido como pulso; com o limite na segunda, como vazio. O equipamento é o mesmo nos dois casos, e a decisão pode ser tomada depois, no processamento dos dados.",
+    "alt": "Diagrama em árvore com oito telescópios à esquerda, linhas vermelhas que se unem em três etapas, detectores lilás, estrelas amarelas, círculos tracejados e setas cinza e laranja acima e abaixo.",
+    "credito": "Crédito: Mikos-Nuszkiewicz et al. (2025), arXiv:2512.05897 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 7,
+    "legenda_original": "Fig. 4. Single photon coherent beam combination efficiency for (a) 2 and (b) 16 input beams for I_0^in = 5 [photons/ms], D_I = 0, ∆t = 0.05 ms as a function of phase diffusion parameter D_p and the ratio of the the background noise and the total input intensity I_noise/I_0^in. (c), (d) Fraction of time steps for which final output intensity drops below 5% of total initial value for respective cases.",
+    "legenda_pt": "Mapas da simulação para dois feixes (à esquerda) e 16 feixes (à direita). O eixo horizontal indica a rapidez com que a fase se embaralha; o vertical, a razão entre ruído de fundo e sinal. No alto, a cor mostra a eficiência da combinação: amarelo é melhor, roxo é pior. Embaixo, a fração do tempo em que a saída cai a menos de 5% do valor inicial. As escalas de cor diferem entre os painéis. O desempenho piora quando o ruído se aproxima do sinal e quando a fase varia depressa.",
+    "alt": "Quatro mapas de calor quadriculados em tons de roxo, laranja e amarelo, com eixos logarítmicos e uma barra de cores ao lado de cada um.",
+    "credito": "Crédito: Mikos-Nuszkiewicz et al. (2025), arXiv:2512.05897 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 8,
+    "legenda_original": "Fig. 5. (a) Diameter d_eff of an effective single large aperture that collects the same optical power as the output of a CBC scheme with a given total collection area represented by its equivalent diameter d_tot for different individual CBC apertures sizes d_CBC. Number of apertures N is indicated by the number of CBC stages n = log_2 N above respective points and lines are drawn only to guide the eye. (b) Efficiency η_tot of cascaded coherent beam combination as a function of the number of apertures for different diameters.",
+    "legenda_pt": "No alto, o diâmetro do telescópio único que entregaria a mesma luz que o conjunto combinado, em função da área total coletora, expressa como diâmetro equivalente. A reta preta seria a combinação perfeita; as cores separam aberturas de 28, 20, 14 e 10 centímetros, e os números indicam quantas são. Embaixo, a eficiência total cai a cada duplicação do número de aberturas. Quanto menor o telescópio, maior a perda: com 128 unidades de 10 centímetros, sobra menos da metade do sinal.",
+    "alt": "Dois gráficos de linhas empilhados: no de cima, curvas coloridas sobem abaixo de uma reta preta; no de baixo, quatro curvas coloridas descem da esquerda para a direita.",
+    "credito": "Crédito: Mikos-Nuszkiewicz et al. (2025), arXiv:2512.05897 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 9,
+    "legenda_original": "Fig. 6. Maximum communication rate for PPM and CBC of 64 beams with parameters listed in Table I as a function of the ratio between the background noise I_noise and the signal intensity I_0^in. The curves correspond to different choices of the threshold combination stage after which all photons detected in the dark ports of the subsequent stages are included in the message decoding. The blue line corresponds to the scenario with one large aperture with area equal to the total area of all 64 beams.",
+    "legenda_pt": "Taxa máxima de informação em função da razão entre ruído de fundo e sinal, para 64 feixes simulados. A curva azul é a de um único telescópio com a mesma área total; as demais correspondem a uma a seis etapas de combinação antes de contar os fótons. Sem ruído, o telescópio único fica ligeiramente à frente. Basta um pouco de ruído para a ordem se inverter: todas as taxas diminuem, mas a do telescópio único cai antes. A vantagem da combinação volta a encolher quando o ruído alcança e ultrapassa o sinal.",
+    "alt": "Gráfico de linhas com sete curvas coloridas descendentes; a azul fica abaixo das outras em quase todo o eixo horizontal, e a legenda está no canto inferior esquerdo.",
+    "credito": "Crédito: Mikos-Nuszkiewicz et al. (2025), arXiv:2512.05897 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 10,
+    "legenda_original": "Fig. 7. SCPPM simulated bitrates for downlink transmission in (a) daytime and (b) nighttime conditions, depicted as a function of distance from the mission to the Earth-based receiver. Additionally, the total received signal photon fluxes and background noise are depicted. 0-stage indicates a direct detection of each individual beam at the receiving aperture's input. In daytime conditions, running the cascaded CBC scheme for an optimized number of stages is advantageous on distances up to 0.8 AU. In nighttime conditions, already one stage of CBC deteriorates the transmssion rate, indicating that direct detection at the input of each receiving aperture is optimal in conditions of negligible noise.",
+    "legenda_pt": "Taxa de transmissão simulada em função da distância entre a nave e a Terra. Os losangos laranja representam a detecção direta em cada um dos 128 telescópios, sem combinar os feixes. De dia, no alto, a combinação com número ideal de etapas (azul) rende mais até cerca de 0,8 unidade astronômica; depois, as curvas se juntam. À noite, embaixo, uma única etapa de combinação (magenta) já reduz um pouco a taxa na maioria dos pontos. A linha laranja contínua é o limite teórico da detecção direta.",
+    "alt": "Dois gráficos de linhas empilhados, com curvas laranja, azul e magenta que descem da esquerda para a direita, marcadores em losango e em círculo e uma escala adicional no topo de cada um.",
+    "credito": "Crédito: Mikos-Nuszkiewicz et al. (2025), arXiv:2512.05897 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "PIA24570",
+    "pagina": null,
+    "legenda_original": "The Deep Space Optical Communications (DSOC) technology demonstration's flight laser transceiver can be easily identified on NASA's Psyche spacecraft, seen in this December 2021 photograph inside a clean room at the agency's Jet Propulsion Laboratory in Southern California. DSOC's tube-like gray/silver sunshade can be seen protruding from the side of the spacecraft.",
+    "legenda_pt": "A nave Psyche em uma sala limpa do Laboratório de Propulsão a Jato da NASA, na Califórnia, em dezembro de 2021. O tubo prateado na lateral é o para-sol do terminal a laser DSOC, que envia dados à Terra em infravermelho próximo. O receptor simulado no estudo foi pensado para um transmissor como esse.",
+    "alt": "Nave coberta por mantas prateadas e pretas em um galpão branco, com um grande tubo prateado na lateral e duas pessoas de jaleco, touca e máscara ao lado.",
+    "credito": "Crédito: NASA/JPL-Caltech (2021) · domínio público",
+    "url_origem": "https://science.nasa.gov/photojournal/dsoc-flight-laser-transceiver-integrated-with-nasas-psyche-spacecraft/"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "PIA25840",
+    "pagina": null,
+    "legenda_original": "Shown here is a prototype of the Deep Space Optical Communications, or DSOC, ground receiver detector built by the Microdevices Laboratory at NASA's Jet Propulsion Laboratory in Southern California. The prototype superconducting nanowire single-photon detector was used by JPL technologists to help develop the detector that – from a station on Earth – will receive near-infrared laser signals from the DSOC flight transceiver traveling with NASA's Psyche mission in deep space.",
+    "legenda_pt": "Protótipo do detector de fótons isolados que a NASA desenvolveu para receber, em solo, o laser da Psyche. A luz é captada pela pequena área no centro do quadrado interno. Detectores sensíveis a um único fóton são a base do receptor proposto no estudo, mas esta peça é do projeto DSOC, não dos autores.",
+    "alt": "Placa eletrônica verde, com conectores pretos nas bordas e um chip quadrado no centro, sobre uma superfície iluminada em rosa e laranja.",
+    "credito": "Crédito: NASA/JPL-Caltech (2023) · domínio público",
+    "url_origem": "https://science.nasa.gov/photojournal/dsocs-downlink-detector-prototype/"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "PIA26662",
+    "pagina": null,
+    "legenda_original": "This infrared photograph shows the uplink laser beacon for NASA's Deep Space Optical Communications (DSOC) experiment beaming into the night sky from the Optical Communications Telescope Laboratory (OCTL) at NASA Jet Propulsion Laboratory's Table Mountain Facility near Wrightwood, California.",
+    "legenda_pt": "Fotografia em infravermelho do laser-guia que parte da estação de Table Mountain, na Califórnia, rumo à nave Psyche. O feixe só aparece com filtro infravermelho; a olho nu, seria invisível. O telescópio da estação tem 1 metro de abertura e também pode receber o sinal da nave.",
+    "alt": "Cúpula de observatório entre árvores escuras sob céu noturno azul e roxo, com um feixe tênue que sobe em diagonal até o alto da imagem.",
+    "credito": "Crédito: NASA/JPL-Caltech (2025) · domínio público",
+    "url_origem": "https://science.nasa.gov/photojournal/dsocs-table-mountain-facility-uplink-laser-infrared-vs-visible-light/"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "PIA26148",
+    "pagina": null,
+    "legenda_original": "Deep Space Station 13 (DSS-13) at NASA's Goldstone Deep Space Communications Complex near Barstow, California – part of the agency's Deep Space Network – is a 34-meter (112-foot) experimental antenna that has been retrofitted with an optical terminal (the boxy instrument below the center of the antenna's dish).",
+    "legenda_pt": "A antena experimental de 34 metros de Goldstone, na Califórnia. A caixa branca perto do centro do prato é um terminal óptico com sete espelhos hexagonais, que recebeu o laser da Psyche enquanto a antena captava o sinal de rádio. É um antecedente do uso de vários espelhos pequenos, sem relação com a técnica simulada no estudo.",
+    "alt": "Grande antena parabólica branca vista de frente sob céu azul, com uma caixa clara de janela escura perto do centro do prato e uma encosta seca ao fundo.",
+    "credito": "Crédito: NASA/JPL-Caltech (2024) · domínio público",
+    "url_origem": "https://science.nasa.gov/photojournal/dsns-experimental-hybrid-antenna-tracks-dsocs-laser-downlink/"
+  }
+]
