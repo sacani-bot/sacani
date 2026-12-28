@@ -1,0 +1,38 @@
+{
+  "titulo_original": "V3101 Cyg as a Cataclysmic Variable Born with a Brown Dwarf Donor",
+  "autores": [
+    "Sergio H. Ramírez",
+    "Boris T. Gänsicke",
+    "Snehalata Sahu",
+    "Diogo Belloni",
+    "Anna F. Pala",
+    "Detlev Koester",
+    "Odette Toloza",
+    "Felipe Lagos-Vilches"
+  ],
+  "instituicoes": [
+    "Departamento de Física, Universidade de Warwick, Coventry, Reino Unido",
+    "Centro Internacional de Supernovas (ICESUN), Observatórios de Yunnan, Academia Chinesa de Ciências, Kunming, China",
+    "Observatório Europeu do Sul (ESO), Garching, Alemanha",
+    "Instituto de Física Teórica e Astrofísica, Universidade de Kiel, Alemanha",
+    "Departamento de Física, Universidade Técnica Federico Santa María, Valparaíso, Chile"
+  ],
+  "veiculo": "Nature Astronomy (publicado em 11 de dezembro de 2026); texto lido na versão dos autores, arXiv:2612.25316v1, de 15 de dezembro de 2026",
+  "veiculo_curto": "Nature Astronomy",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.1038/s41550-026-03028-9",
+  "doi_arxiv": "10.48550/arXiv.2612.25316",
+  "arxiv": "2612.25316",
+  "url_principal": "https://doi.org/10.1038/s41550-026-03028-9",
+  "origem_pauta": "editor",
+  "url_universetoday": "https://www.universetoday.com/articles/a-dead-white-dwarf-and-a-failed-brown-dwarf-make-an-unlikely-pair",
+  "titulo_universetoday": "A Dead White Dwarf and a Failed Brown Dwarf Make an Unlikely Pair",
+  "autor_universetoday": "Evan Gough",
+  "licenca": "Artigo e figuras, na versão do arXiv, sob Creative Commons Atribuição 4.0 Internacional (CC BY 4.0); a ilustração de Snehalata Sahu (Universidade de Warwick) é reproduzida com crédito",
+  "licenca_curta": "CC BY 4.0 (versão do arXiv)",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Ramírez, S. H., Gänsicke, B. T., Sahu, S., Belloni, D., Pala, A. F., Koester, D., Toloza, O., & Lagos-Vilches, F. (2026). V3101 Cyg as a Cataclysmic Variable Born with a Brown Dwarf Donor. Nature Astronomy. https://doi.org/10.1038/s41550-026-03028-9. arXiv:2612.25316",
+  "n_paginas": 40,
+  "n_figuras": 15
+}

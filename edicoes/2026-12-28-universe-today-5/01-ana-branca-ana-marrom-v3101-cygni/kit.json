@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "V3101 CYGNI",
+    "V3101 CYG",
+    "VARIÁVEL CATACLÍSMICA",
+    "ANÃ BRANCA",
+    "ANÃ MARROM",
+    "ESTRELA FRACASSADA",
+    "SISTEMA BINÁRIO",
+    "ESTRELAS BINÁRIAS",
+    "NOVA ANÃ",
+    "DISCO DE ACREÇÃO",
+    "PERÍODO ORBITAL MÍNIMO",
+    "PERIOD BOUNCER",
+    "ENVELOPE COMUM",
+    "LÓBULO DE ROCHE",
+    "EVOLUÇÃO ESTELAR",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "ESPECTRÓGRAFO COS",
+    "ULTRAVIOLETA DISTANTE",
+    "SIMULAÇÕES MESA",
+    "GAIA",
+    "IPHAS",
+    "HIDEO NISHIMURA",
+    "ASTRONOMIA AMADORA",
+    "SERGIO RAMÍREZ",
+    "BORIS GÄNSICKE",
+    "UNIVERSIDADE DE WARWICK",
+    "NATURE ASTRONOMY",
+    "CONSTELAÇÃO DO CISNE",
+    "ASTROFÍSICA ESTELAR",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "💥 Um clarão no Cisne revelou o candidato mais forte a um tipo de dupla previsto havia décadas!",
+    "manchete": "🚨 ESTRELA MORTA E “ESTRELA FRACASSADA” GIRAM JUNTAS A CADA 77 MINUTOS, E O PAR PODE TER NASCIDO ASSIM 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra V3101 Cygni, um sistema a 353 anos-luz da Terra. Nele, uma anã branca, o caroço de uma estrela morta, arranca gás de uma anã marrom com 43 vezes a massa de Júpiter.",
+      "💥 Em 2019, um astrônomo amador japonês flagrou uma erupção que deixou o ponto umas 6.300 vezes mais brilhante. Depois disso, o Hubble observou o par no ultravioleta e ajudou a pesar os dois astros.",
+      "💻 O vídeo explica por que as simulações favorecem uma companheira que já nasceu anã marrom, em vez de uma estrela que emagreceu. É o candidato mais forte até agora, e ainda falta achar outros parecidos."
+    ],
+    "hashtags": [
+      "#AnãMarrom",
+      "#AnãBranca",
+      "#V3101Cygni",
+      "#Hubble",
+      "#Estrelas",
+      "#Astronomia",
+      "#BrownDwarf",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Anã branca e anã marrom: par seria o 1º de um tipo previsto há décadas",
+    "alternativos": [
+      "V3101 Cygni: companheira de estrela morta já teria nascido anã marrom",
+      "Estrela morta arranca gás de anã marrom em par que gira em 77 minutos"
+    ],
+    "linha_fina": "Medidas do Hubble e simulações fazem de V3101 Cygni, a 353 anos-luz, o candidato mais forte até agora a par em que a companheira já nasceu anã marrom.",
+    "meta_descricao": "Anã branca e anã marrom giram em 77 minutos a 353 anos-luz. Hubble e simulações indicam que a companheira já nasceu anã marrom. Entenda.",
+    "slug": "ana-branca-ana-marrom-v3101-cygni",
+    "palavra_chave": "anã branca e anã marrom",
+    "secundarias": [
+      "V3101 Cygni",
+      "variável cataclísmica",
+      "telescópio Hubble",
+      "disco de acreção"
+    ],
+    "contagem_palavras": 794,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma pequena anã branca azulada e brilhante, cercada por um disco de gás alaranjado, recebe um filete de matéria de uma anã marrom escura e avermelhada, bem maior que ela, contra o fundo estrelado da Via Láctea, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um telescópio espacial genérico em órbita da Terra aponta para um par distante de astros, visto como um único ponto azulado, com um leve brilho violeta sugerindo a luz ultravioleta, sem texto.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, imagem dividida ao meio com dois pares de astros: à esquerda, uma anã branca muito quente e uma companheira vermelha inchada; à direita, uma anã branca mais fria e uma anã marrom menor e escura, sem texto.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}
