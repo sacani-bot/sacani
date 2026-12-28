@@ -1,0 +1,137 @@
+{
+  "cartola": "FORMAÇÃO PLANETÁRIA · PDS 70",
+  "titulo": "Disco de poeira da estrela PDS 70 pode repetir, em escala maior, o Sistema Solar jovem, sugerem simulações",
+  "linha_fina": "Choques entre os corpos que formaram a Terra e seus vizinhos manteriam poeira ao redor do Sol; em PDS 70, há pó, mas nenhum planeta rochoso foi visto",
+  "chamada_redes": "🪐 Como seria ver de longe o nascimento da Terra?\n💥 150 simulações indicam que os choques entre corpos rochosos deixariam um disco de poeira ao redor do Sol.\n🔭 A estrela PDS 70, a 367 anos-luz, exibe uma cena parecida e mais intensa.\n#Astronomia #SistemaSolar #PDS70 #ALMA #Exoplanets",
+  "tags_blog": [
+    "PDS 70",
+    "PDS 70 B",
+    "PDS 70 C",
+    "PDS 70 D",
+    "SISTEMA SOLAR PRIMITIVO",
+    "PLANETAS ROCHOSOS",
+    "FORMAÇÃO PLANETÁRIA",
+    "DISCO PROTOPLANETÁRIO",
+    "POEIRA CÓSMICA",
+    "PLANETESIMAIS",
+    "PROTOPLANETAS",
+    "EXOPLANETAS",
+    "ALMA",
+    "VERY LARGE TELESCOPE",
+    "PDS 70 E",
+    "GAIA",
+    "JAMES WEBB",
+    "ESO",
+    "SWRI",
+    "NASA",
+    "ROGERIO DEIENNO",
+    "ALESSANDRO MORBIDELLI",
+    "ORIGEM DA TERRA",
+    "JÚPITER E SATURNO",
+    "SIMULAÇÃO DE N-CORPOS",
+    "METEORITOS",
+    "ESTRELA T TAURI",
+    "HL TAURI",
+    "CONSTELAÇÃO DO CENTAURO",
+    "PICO DOS DIAS"
+  ],
+  "estimativa_palavras": 5674,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "PDS70: A Scaled Version of the Early Solar System (Deienno, Morbidelli e Nesvorný, 2026, The Astrophysical Journal Letters 1013, L7)",
+      "url": "https://doi.org/10.3847/2041-8213/aebe26",
+      "papel": "texto integral lido para a reportagem e origem das figuras"
+    },
+    {
+      "titulo": "SwRI study details similarities between a distant solar system and our own (SwRI, 7/12/2026)",
+      "url": "https://www.swri.org/newsroom/press-releases/swri-study-details-similarities-between-distant-solar-system-our-own",
+      "papel": "comunicado; origem das declarações de Rogerio Deienno e da comparação com Urano e Netuno"
+    },
+    {
+      "titulo": "Young Star System PDS 70 Mirrors Our Early Solar System (Universe Today, Laurence Tognetti, 27/12/2026)",
+      "url": "https://www.universetoday.com/articles/young-star-system-pds-70-mirrors-our-early-solar-system",
+      "papel": "texto que motivou a reportagem"
+    },
+    {
+      "titulo": "ESO, eso1821: primeira imagem confirmada de um planeta em formação (2018)",
+      "url": "https://www.eso.org/public/news/eso1821/",
+      "papel": "descoberta e propriedades de PDS 70 b; imagem"
+    },
+    {
+      "titulo": "ESO, eso2111: disco em torno do exoplaneta PDS 70 c (2021)",
+      "url": "https://www.eso.org/public/news/eso2111/",
+      "papel": "imagem do ALMA e planos de observação com o ELT"
+    },
+    {
+      "titulo": "ESO, eso1436a: o disco de HL Tauri pelo ALMA (2014)",
+      "url": "https://www.eso.org/public/images/eso1436a/",
+      "papel": "imagem e contexto sobre anéis em discos"
+    },
+    {
+      "titulo": "ESO, eso1312a: vista aérea do ALMA (2012)",
+      "url": "https://www.eso.org/public/images/eso1312a/",
+      "papel": "imagem e dados do observatório"
+    },
+    {
+      "titulo": "Discovery of a planetary-mass companion within the gap of the transition disk around PDS 70 (Keppler et al., 2018)",
+      "url": "https://arxiv.org/abs/1806.11568",
+      "papel": "histórico da descoberta de PDS 70 b e do estudo da estrela"
+    },
+    {
+      "titulo": "Two accreting protoplanets around the young star PDS 70 (Haffert et al., 2019)",
+      "url": "https://arxiv.org/abs/1906.01486",
+      "papel": "descoberta de PDS 70 c"
+    },
+    {
+      "titulo": "A Circumplanetary Disk Around PDS70c (Benisty et al., 2021)",
+      "url": "https://arxiv.org/abs/2108.07123",
+      "papel": "resumo consultado; origem alternativa da poeira interna"
+    },
+    {
+      "titulo": "Massas dinâmicas de PDS 70 b e c com o VLTI/GRAVITY (Trevascus et al., 2025)",
+      "url": "https://arxiv.org/abs/2504.11210",
+      "papel": "limites para as massas dos dois planetas"
+    },
+    {
+      "titulo": "Massa de poeira no disco interno de PDS 70 com dados do ALMA (Fasano et al., 2025)",
+      "url": "https://arxiv.org/abs/2506.11709",
+      "papel": "resumo consultado; origem da massa de poeira usada na comparação"
+    },
+    {
+      "titulo": "Observações de PDS 70 com o ALMA na banda 9 (Sierra et al., 2025)",
+      "url": "https://arxiv.org/abs/2507.09402",
+      "papel": "resumo consultado; indício de passagem de sólidos pela cavidade"
+    },
+    {
+      "titulo": "Water in the terrestrial planet-forming zone of the PDS 70 disk (Perotti et al., 2023)",
+      "url": "https://arxiv.org/abs/2307.12040",
+      "papel": "resumo consultado; vapor d'água no disco interno"
+    },
+    {
+      "titulo": "Aglomerados de poeira no disco interno de PDS 70 (Balsalobre-Ruza et al., 2026)",
+      "url": "https://arxiv.org/abs/2606.26381",
+      "papel": "possível gigante adicional interno a PDS 70 b"
+    },
+    {
+      "titulo": "Artigo de 2014 com participação de Rogerio Deienno",
+      "url": "https://arxiv.org/abs/1405.1880",
+      "papel": "vínculo do pesquisador com o INPE à época"
+    },
+    {
+      "titulo": "Gaia Data Release 4: Exploring the brown-dwarf desert and the architectures of multiple systems (Gaia Collaboration, Ségransan et al., 2026, aceito na Astronomy & Astrophysics)",
+      "url": "https://arxiv.org/abs/2612.06171",
+      "papel": "descoberta e propriedades do terceiro planeta, PDS 70 e"
+    },
+    {
+      "titulo": "ESA, Gaia DR4: exoplanetas (2/12/2026)",
+      "url": "https://www.cosmos.esa.int/web/gaia/dr4-exoplanets",
+      "papel": "anúncio do planeta PDS 70 e"
+    },
+    {
+      "titulo": "Using VLTI/GRAVITY+ to determine the identity of a third planet candidate in the PDS 70 system (2026)",
+      "url": "https://arxiv.org/abs/2606.26249",
+      "papel": "resumo consultado; natureza do candidato PDS 70 d"
+    }
+  ]
+}

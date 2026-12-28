@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig05.png",
+    "legenda": "O sistema PDS 70 visto pela rede de antenas ALMA, no Chile. A mancha tênue no centro é o disco interno de poeira que o estudo tenta explicar; o ponto à direita dela é a poeira ao redor do planeta gigante PDS 70 c.",
+    "credito": "Crédito: ALMA (ESO/NAOJ/NRAO)/Benisty et al. (2021), via ESO, imagem eso2111b · CC BY 4.0",
+    "alt": "Anel elíptico alaranjado e brilhante sobre fundo escuro, com uma mancha tênue no centro e um pequeno ponto luminoso à direita dela.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig06.png",
+    "legenda": "O planeta PDS 70 b é o ponto brilhante à direita do centro nesta imagem em infravermelho do Very Large Telescope, divulgada em 2018. O círculo preto é a máscara que bloqueia a luz da estrela.",
+    "credito": "Crédito: ESO/A. Müller et al. (2018), imagem eso1821a · CC BY 4.0",
+    "alt": "Imagem em tons de laranja de um disco inclinado com um círculo preto no centro e um ponto branco-amarelado brilhante logo abaixo e à direita dele.",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "imagens/fig04.png",
+    "legenda": "Produção de poeira nas simulações, em massas da Terra por milhão de anos, ao longo de 5 milhões de anos. A linha é a mediana e a faixa vai do menor ao maior valor, com planetesimais de início todos iguais (verde) ou de tamanhos variados (azul).",
+    "credito": "Crédito: Deienno, Morbidelli e Nesvorný (2026), The Astrophysical Journal Letters 1013, L7, DOI 10.3847/2041-8213/aebe26 · CC BY 4.0",
+    "alt": "Dois gráficos lado a lado, um verde e um azul, cada um com uma linha que desce de forma acentuada à esquerda e depois quase se nivela, dentro de uma faixa sombreada larga.",
+    "antes_do_paragrafo": 9
+  },
+  {
+    "arquivo": "imagens/fig08.png",
+    "legenda": "Antenas do ALMA no planalto de Chajnantor, a 5.000 metros de altitude, nos Andes chilenos, em foto de dezembro de 2012. A rede capta o brilho da poeira fria em discos como o de PDS 70.",
+    "credito": "Crédito: Clem & Adri Bacri-Normier (wingsforscience.com)/ESO (2012), imagem eso1312a · CC BY 4.0",
+    "alt": "Vista aérea de dezenas de antenas parabólicas brancas espalhadas por um planalto desértico avermelhado, com montanhas e um vulcão nevado ao fundo sob céu azul.",
+    "antes_do_paragrafo": 15
+  }
+]

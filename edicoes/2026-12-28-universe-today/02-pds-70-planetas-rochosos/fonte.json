@@ -1,0 +1,30 @@
+{
+  "titulo_original": "PDS70: A Scaled Version of the Early Solar System",
+  "autores": [
+    "Rogerio Deienno",
+    "Alessandro Morbidelli",
+    "David Nesvorný"
+  ],
+  "instituicoes": [
+    "Solar System Science & Exploration Division, Southwest Research Institute (Boulder, Colorado, EUA)",
+    "Collège de France, CNRS, PSL Univ., Sorbonne Univ. (Paris, França)",
+    "Département Lagrange, University of Nice-Sophia Antipolis, CNRS, Observatoire de la Côte d'Azur (Nice, França)"
+  ],
+  "veiculo": "The Astrophysical Journal Letters (publicado em 7 de dezembro de 2026)",
+  "veiculo_curto": "The Astrophysical Journal Letters",
+  "ano": 2026,
+  "volume_paginas": "1013, L7 (7 p.)",
+  "doi": "10.3847/2041-8213/aebe26",
+  "arxiv": "2612.13102",
+  "url_principal": "https://doi.org/10.3847/2041-8213/aebe26",
+  "origem_pauta": "editor",
+  "url_universetoday": "https://www.universetoday.com/articles/young-star-system-pds-70-mirrors-our-early-solar-system",
+  "titulo_universetoday": "Young Star System PDS 70 Mirrors Our Early Solar System",
+  "autor_universetoday": "Laurence Tognetti, MSc",
+  "licenca": "Artigo e figuras sob Creative Commons Atribuição 4.0 Internacional (CC BY 4.0); imagens do ESO e do ALMA também sob CC BY 4.0, com o crédito indicado em cada legenda",
+  "licenca_curta": "CC BY 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Deienno, R., Morbidelli, A., & Nesvorný, D. (2026). PDS70: A Scaled Version of the Early Solar System. The Astrophysical Journal Letters, 1013, L7. https://doi.org/10.3847/2041-8213/aebe26 (arXiv:2612.13102)",
+  "n_paginas": 7,
+  "n_figuras": 8
+}
