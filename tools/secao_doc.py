@@ -181,7 +181,9 @@ def como_usar(secoes, artefato_url, tipo="diaria", artefatos_partes=None, partes
         "- O intertítulo aparece aqui como título de nível 3; no blog, ele é o único H2 da postagem.",
         "- As marcas [IMAGEM 1], [IMAGEM 2] e [IMAGEM 3] indicam onde entram as três imagens do briefing.",
         "- Abaixo de cada texto ficam o bloco de SEO e o briefing das três imagens em 16:9.",
-        "- As etapas 2 e 3 (distribuir as imagens e gerar o HTML do blog) ficam para quando as imagens chegarem.",
+        ("- As etapas 2 e 3 já estão feitas: a postagem ilustrada de cada matéria, com imagens da própria reportagem, está em blog/postagem.html, na pasta da matéria no repositório."
+         if tipo == "universe-today" else
+         "- As etapas 2 e 3 (distribuir as imagens e gerar o HTML do blog) ficam para quando as imagens chegarem."),
         "", fim])
 
 
