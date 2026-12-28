@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig13.png",
+    "legenda": "Concepção artística dos quatro satélites da PUNCH em fila acima da borda da Terra, com o Sol ao fundo. Tamanhos e distâncias não estão em escala.",
+    "credito": "Crédito: NASA (sem data) · ilustração oficial, uso livre com crédito, segundo as normas da NASA",
+    "alt": "Ilustração da Terra à noite, com luzes de cidades, quatro pequenos satélites em fila acima do horizonte e o Sol brilhante à direita.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "Quadro do filme, de 23 de setembro de 2025. O azul marca a luz muito polarizada e o laranja, a pouco polarizada; o Sol, encoberto, é o ponto amarelo no centro.",
+    "credito": "Crédito: NASA/SwRI (2026) · reprodução com crédito, via Universe Today",
+    "alt": "Disco escuro com raios azuis e alaranjados saindo de um círculo preto central, linhas de constelações e uma escala de polarização de 0% a 100%.",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "imagens/fig04.png",
+    "legenda": "O triângulo que dá a profundidade, com o Sol à esquerda, o observador à direita e o jato no ponto vermelho. O arco reúne os lugares em que a luz dobra em ângulo reto e a polarização é máxima.",
+    "credito": "Crédito: PUNCH/SwRI/NASA (sem data) · reprodução com crédito",
+    "alt": "Diagrama em fundo preto com o Sol à esquerda, o olho do observador à direita, um ponto vermelho entre eles e um semicírculo rotulado Thomson surface.",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "imagens/fig10.png",
+    "legenda": "Uma ejeção de massa coronal, em forma de lâmpada, sobe acima do Sol encoberto em 3 de junho de 2025. A imagem é preliminar e mostra uma ejeção diferente da de maio, citada a seguir.",
+    "credito": "Crédito: NASA/SwRI (2025) · uso livre com crédito, segundo as normas da NASA",
+    "alt": "Imagem circular em tons de ocre com uma ejeção em forma de lâmpada acima do disco preto central, onde um ponto amarelo indica o Sol.",
+    "antes_do_paragrafo": 15
+  }
+]

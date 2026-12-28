@@ -1,0 +1,145 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem 1 (Universe Today e nota da missão)",
+    "pagina": 1,
+    "legenda_original": "The solar wind (in polarized light) as seen by the PUNCH mission reveals a 3-D structure throughout the heliosphere. The Sun and several constellations are drawn to scale. Credit: SwRI",
+    "legenda_pt": "O vento solar em luz polarizada, em um quadro de 23 de setembro de 2025 com 90 graus de campo. O azul marca luz muito polarizada, de material próximo à superfície de Thomson; o laranja marca luz pouco polarizada, de material longe dela ou de astros como Vênus e a Lua. As cores são um código, não a cor real, e o ponto amarelo no centro indica o Sol.",
+    "alt": "Disco escuro com raios azuis e alaranjados saindo de um círculo preto central, linhas de constelações e uma escala de polarização de 0% a 100%.",
+    "credito": "Crédito: NASA/SwRI (2026) · reprodução com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/scientists-release-first-3d-images-of-solar-wind"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Imagem do comunicado do SwRI",
+    "pagina": 1,
+    "legenda_original": "SwRI scientists recently released novel data from NASA’s PUNCH mission. Orange and turquoise coloring highlights the polarized solar wind over a 40-day period beginning in September of 2025 — the first polarized-light movie ever made of the solar wind. Turquoise solar wind features are highly polarized and are near the 2D image plane. Orange features are less polarized and extend in front of the image, in 3D. Both static “spiky” jets of solar wind and curly coronal mass ejections are revealed leaving the Sun in all directions.",
+    "legenda_pt": "Outro quadro do mesmo filme, de 18 de setembro de 2025, distribuído com o comunicado do SwRI. Os jatos em forma de espinhos saem do Sol em todas as direções, e a mancha laranja à direita é a Lua, cuja luz não é polarizada como a do vento solar.",
+    "alt": "Quadro circular com raios azulados e alaranjados em torno do Sol encoberto e uma mancha laranja brilhante, a Lua, na borda direita.",
+    "credito": "Crédito: NASA/SwRI (2026) · reprodução com crédito",
+    "url_origem": "https://www.swri.org/newsroom/press-releases/swri-scientists-release-first-3d-images-of-the-solar-wind-nasas-punch-mission"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "A Rainbow of Zodiacal Light (blog da NASA)",
+    "pagina": 1,
+    "legenda_original": "On April 18, 2025, the WFI-2 instrument (which captured its first light on April 14) took images through all three of its polarizers in succession for the first time to create this view. The image is colorized to show the polarization (or angle) of the zodiacal light, a faint glow from dust orbiting the Sun. Hue indicates direction, and saturation indicates degree of polarization. For example, a pastel green feature would be slightly polarized in the horizontal direction, while a deep blue feature would be strongly polarized in a diagonal direction. The Sun’s location is marked with a star symbol.",
+    "legenda_pt": "O primeiro “arco-íris” da PUNCH, obtido em 18 de abril de 2025 com os três polarizadores de uma das câmeras de campo largo. Aqui a cor indica a direção da polarização da luz zodiacal, o brilho da poeira que orbita o Sol, e não a do vento solar. A estrela amarela embaixo mostra onde está o Sol.",
+    "alt": "Céu escuro com um leque de cores do vermelho ao azul que se abre a partir da posição do Sol, marcada por uma estrela amarela.",
+    "credito": "Crédito: NASA/SwRI (2025) · uso livre com crédito, segundo as normas da NASA",
+    "url_origem": "https://science.nasa.gov/blogs/punch/2025/05/12/nasas-punch-catches-first-rainbow-and-other-new-images/"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Diagrama \"Extracting 3D from Polarization\" (site da missão)",
+    "pagina": 1,
+    "legenda_original": "Punch uses polarization to measure 3d location of bright features. When PUNCH observes light from a feature in the corona or solar wind, it can measure how polarized that feature appears. It also measures the angle between the object and the Sun (“ε” on the diagram above). Polarimetry from PUNCH measures the angle χ directly. PUNCH-supplied analysis software automatically solves the triangle in the diagram, determining the location of each visible feature in three dimensions.",
+    "legenda_pt": "A geometria que transforma polarização em profundidade. O arco é a superfície de Thomson, que passa pelo Sol e pelo observador; conhecidos o ângulo do objeto no céu (ε) e o ângulo de espalhamento da luz (χ), o triângulo entre Sol, objeto e observador fica determinado.",
+    "alt": "Diagrama em fundo preto com o Sol à esquerda, o olho do observador à direita, um ponto vermelho entre eles e um semicírculo rotulado Thomson surface.",
+    "credito": "Crédito: PUNCH/SwRI/NASA (sem data) · reprodução com crédito",
+    "url_origem": "https://punch.space.swri.edu/punch_science_howpunchworks.php"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 14 (Gibson et al. 2026)",
+    "pagina": 1,
+    "legenda_original": "Two distinct trajectories arise from time series of polarization data. The solid purple line shows the true trajectory of a CME leading edge as it moves toward the observer, while the dashed purple curve shows a “ghost” trajectory as described in the text. The red, green and blue lines of sight intersect the TS at the positions indicated by colored squares, and the x = 0 plane as indicated by the colored ∗. The distance from the TS determined from PR, i.e., τpol, is indicated by orange dots in front of the TS (front solution), and purple circles behind the TS (back solution). Figure adapted from DeForest, Howard, and Tappin (2013b).",
+    "legenda_pt": "Por que uma imagem só não basta: a polarização admite duas posições, uma à frente e outra atrás da superfície de Thomson. Ao longo do tempo, a posição verdadeira de uma ejeção traça uma reta que sai do Sol (roxo contínuo), enquanto a “fantasma” faz uma curva sem sentido físico (roxo tracejado).",
+    "alt": "Esquema com três linhas de visada coloridas, o arco pontilhado da superfície de Thomson, uma trajetória reta e outra curva, tracejada.",
+    "credito": "Crédito: Gibson et al. (2026), Solar Physics, 301, 33, versão do arXiv · CC BY 4.0",
+    "url_origem": "https://arxiv.org/abs/2511.00714"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Quadro da animação \"PUNCH's Trefoil Images\" (galeria da missão)",
+    "pagina": 1,
+    "legenda_original": "Four satellites are necessary because PUNCH views the entire inner solar system continuously, and Earth blocks approximately half the view from any one location in orbit. The lone Narrow Field Imager (NFI) acquires an annular field of view (FOV) around the Sun. Three Wide Field Imagers (WFIs) acquire data in a trefoil on the sky. As the spacecraft orbit, the trefoil rotates on the sky and builds up the full 90° circular PUNCH FOV.",
+    "legenda_pt": "Como quatro câmeras viram uma. O imageador de campo estreito (NFI) cobre o centro, em volta do Sol, e os três de campo largo (WFI) formam um trevo no céu; o trevo gira enquanto os satélites orbitam a Terra e preenche o campo circular de 90 graus. É uma simulação da observação, não um dado da missão.",
+    "alt": "Mapa do céu com três áreas coloridas em forma de trevo, WFI-1, WFI-2 e WFI-3, em torno de um círculo central rotulado NFI.",
+    "credito": "Crédito: PUNCH/NASA (2020) · reprodução com crédito",
+    "url_origem": "https://punch.space.swri.edu/punch_science_gallery.php"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "KSC-20250119-PH-ATR01_0476",
+    "pagina": 1,
+    "legenda_original": "Technicians conduct testing operations on NASA's PUNCH (Polarimeter to Unify the Corona and Heliosphere) spacecraft onto a work stand for testing operations at the Astrotech Processing Facility on Vandenberg Space Force Base in California on Sunday, Jan. 19, 2025. Credit: USSF 30th Space Wing/Antonio Ramos",
+    "legenda_pt": "Técnicos trabalham com satélites da PUNCH, ainda protegidos por embalagens, na base de Vandenberg, na Califórnia, em 19 de janeiro de 2025. Ao lado das pessoas se vê a escala: a NASA compara cada satélite a uma mala de viagem.",
+    "alt": "Técnicos de macacão branco e capacete em torno de satélites embalados em plástico metálico sobre bancadas de uma sala limpa.",
+    "credito": "Crédito: USSF 30th Space Wing/Antonio Ramos, via NASA (2025) · domínio público",
+    "url_origem": "https://svs.gsfc.nasa.gov/14770"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "VSFB-20250311-PH-SPX01_0004",
+    "pagina": 1,
+    "legenda_original": "A SpaceX Falcon 9 rocket, carrying NASA's SPHEREx (Spectro-Photometer for the History of the Universe, Epoch of Reionization and Ices Explorer) observatory and PUNCH (Polarimeter to Unify the Corona and Heliosphere) satellites, launches from Space Launch Complex 4 East at Vandenberg Space Force Base in California on Tuesday, March 11, 2025. Credit: NASA/SpaceX",
+    "legenda_pt": "O foguete Falcon 9 decola da base de Vandenberg na noite de 11 de março de 2025, no horário local, com o observatório SPHEREx e os quatro satélites da PUNCH a bordo.",
+    "alt": "Foguete sobe à noite sobre uma coluna de fogo, com nuvens de fumaça iluminadas em volta da plataforma.",
+    "credito": "Crédito: NASA/SpaceX (2025) · reprodução com crédito",
+    "url_origem": "https://svs.gsfc.nasa.gov/14803"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Diagrama \"Subtracting the Deep Background\" (site da missão)",
+    "pagina": 1,
+    "legenda_original": "Signal is as little as 0.1% of star field. After images are photometrically calibrated and aligned, the NFI and three WFI images are merged into mosaics of positive-definite radial (RP) and tangential (TP) polarizer brightnesses. Background F corona (dust) and starfield are removed, resulting in Level 3 background-subtracted Brightness (B) and polarized Brightness (pB) mosaics of scattered sunlight from the electrons in the corona (“Thomson-scattered” light from the “K-corona”).",
+    "legenda_pt": "As etapas da limpeza, da esquerda para a direita: o mosaico em forma de trevo, a retirada do brilho da poeira (coroa F), a retirada das estrelas e o produto final, com o brilho total e o brilho polarizado do vento solar. Embaixo, os recortes do imageador de campo estreito. É um esquema da missão, não uma observação.",
+    "alt": "Quatro mosaicos em forma de trevo em sequência, ligados por setas, cada vez mais escuros e nítidos, com recortes quadrados embaixo.",
+    "credito": "Crédito: PUNCH/SwRI/NASA (sem data) · reprodução com crédito",
+    "url_origem": "https://punch.space.swri.edu/punch_science_howpunchworks.php"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "NFI-CME (blog da NASA)",
+    "pagina": 1,
+    "legenda_original": "The Narrow Field Imager (NFI) camera, mounted on one of the four spacecraft of NASA’s PUNCH mission, imaged a large coronal mass ejection (CME) in exquisite detail on June 3, 2025. The CME can be seen rising in the center of the image, above the blocked-out Sun. This preliminary image includes artifacts of early processing but reveals NFI’s ability to image the Sun’s outer corona in great detail, in conjunction with the rest of PUNCH.",
+    "legenda_pt": "Uma grande ejeção de massa coronal vista pelo imageador de campo estreito em 3 de junho de 2025: a bolha em forma de lâmpada sobe acima do disco preto que encobre o Sol, indicado em amarelo. A imagem é preliminar e traz artefatos do processamento.",
+    "alt": "Imagem circular em tons de ocre com uma ejeção em forma de lâmpada acima do disco preto central, onde um ponto amarelo indica o Sol.",
+    "credito": "Crédito: NASA/SwRI (2025) · uso livre com crédito, segundo as normas da NASA",
+    "url_origem": "https://science.nasa.gov/blogs/punch/2025/06/10/nasas-punch-releases-its-first-images-of-huge-eruptions-from-sun/"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "PUNCH follows solar wind turbulence out to 50 solar radii (galeria da missão)",
+    "pagina": 1,
+    "legenda_original": "The first science-ready images from PUNCH show that the typical size of turbulent structures in the solar wind, its correlation length, keeps growing steadily with distance from the Sun out to 50 solar radii. Until now, this quantity had been measured remotely only close to the solar surface, or in situ along the narrow track of a single spacecraft. PUNCH's Wide Field Imager was combined with STEREO/COR2 to connect low-corona observations to the inner heliosphere in one continuous picture. These observations line up with independent estimates near the solar surface and extend the test of theoretical models from about 1 to 50 solar radii.",
+    "legenda_pt": "Círculos coloridos em torno do Sol encoberto, sobre uma imagem da PUNCH, na ilustração de um estudo de 2026 sobre a turbulência do vento solar. O trabalho mostrou que o tamanho típico das estruturas turbulentas cresce com a distância, até 50 raios solares.",
+    "alt": "Imagem em tons de cinza da região em torno do Sol, encoberto por um disco escuro, com anéis concêntricos do vermelho ao violeta.",
+    "credito": "Crédito: Francesco Pecora/missão PUNCH (2026) · reprodução com crédito",
+    "url_origem": "https://punch.space.swri.edu/punch_news.php?story=2026-11-30_punch_news_punch-follows-solar-wind-turbulence"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "August 12, 2026 Eclipse (galeria da missão)",
+    "pagina": 1,
+    "legenda_original": "Composite image created by Stefano Ivan Stinga using PUNCH data. It joins ESA's Proba-3/ASPIICS view of the 12 August 2026 \"double eclipse\" (08:40 UTC) with SOHO/LASCO and PUNCH Level 3 PAM mosaic (v0l, 08:33-09:04 UTC, doi:10.48322/nnv7-bn21), so the corona runs from the Moon's edge out to Venus, with Jupiter, Mercury and Regulus along the ecliptic.",
+    "legenda_pt": "Composição de Stefano Ivan Stinga para o eclipse de 12 de agosto de 2026, com dados da Proba-3, do SOHO e da PUNCH. A coroa aparece contínua desde a borda da Lua até a região de Vênus, o tipo de ligação entre o Sol e o espaço interplanetário que a missão procura.",
+    "alt": "Coroa solar com longos jatos claros em torno de um disco preto, em céu escuro com planetas e estrelas.",
+    "credito": "Crédito: Stefano Ivan Stinga (2026), com dados de ESA/Proba-3, SOHO e PUNCH · CC BY-SA 4.0",
+    "url_origem": "https://punch.space.swri.edu/punch_science_gallery.php"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "PUNCH Mission Still (página da missão na NASA)",
+    "pagina": 1,
+    "legenda_original": "The Earth fills the left side of the image. Above it, four satellites in a line can be seen. In the background, the bright Sun shines.",
+    "legenda_pt": "Ilustração dos quatro satélites da PUNCH em órbita baixa, em fila acima da borda da Terra, com o Sol ao fundo. Na prática, eles ficam distribuídos ao longo da órbita e funcionam como um só instrumento; tamanhos e distâncias não estão em escala.",
+    "alt": "Ilustração da Terra à noite, com luzes de cidades, quatro pequenos satélites em fila acima do horizonte e o Sol brilhante à direita.",
+    "credito": "Crédito: NASA (sem data) · ilustração oficial, uso livre com crédito, segundo as normas da NASA",
+    "url_origem": "https://science.nasa.gov/mission/punch/"
+  }
+]

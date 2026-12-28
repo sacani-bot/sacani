@@ -1,0 +1,177 @@
+{
+  "cartola": "HELIOFÍSICA · PUNCH",
+  "titulo": "Missão PUNCH, da NASA, filma o vento solar em luz polarizada e dá pistas de sua forma em 3D",
+  "linha_fina": "Filme de 40 dias feito por quatro satélites usa cores para indicar a profundidade dos jatos; a análise científica está em andamento",
+  "chamada_redes": "☀️ O vento solar visto como um ouriço-do-mar, com espinhos em todas as direções.\n🛰️ Quatro satélites da NASA fizeram o primeiro filme desse fluxo em luz polarizada, e as cores dão pistas de profundidade.\n🔭 A equipe ainda analisa os dados.\n#VentoSolar #PUNCH #NASA #SolarWind #Astronomia",
+  "tags_blog": [
+    "VENTO SOLAR",
+    "PUNCH",
+    "NASA",
+    "SOL",
+    "COROA SOLAR",
+    "HELIOSFERA",
+    "HELIOFÍSICA",
+    "LUZ POLARIZADA",
+    "POLARIZAÇÃO",
+    "POLARÍMETRO",
+    "ESPALHAMENTO THOMSON",
+    "SUPERFÍCIE DE THOMSON",
+    "EJEÇÃO DE MASSA CORONAL",
+    "CLIMA ESPACIAL",
+    "TEMPESTADE SOLAR",
+    "AURORAS",
+    "SOUTHWEST RESEARCH INSTITUTE",
+    "SWRI",
+    "CRAIG DEFOREST",
+    "SARAH GIBSON",
+    "CORONÓGRAFO",
+    "LUZ ZODIACAL",
+    "SUPERFÍCIE DE ALFVÉN",
+    "PARKER SOLAR PROBE",
+    "STEREO",
+    "SOHO",
+    "EUGENE PARKER",
+    "IMAGENS 3D",
+    "SISTEMA SOLAR",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 4887,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Williams, M. (2026). Scientists Release First 3D Images of Solar Wind Taken By The PUNCH Mission. Universe Today, 22 de dezembro de 2026",
+      "url": "https://www.universetoday.com/articles/scientists-release-first-3d-images-of-solar-wind",
+      "papel": "ponto de partida da reportagem, texto integral lido, e origem de uma das imagens"
+    },
+    {
+      "titulo": "Southwest Research Institute: SwRI Scientists Release First 3D Images of The Solar Wind From NASA's PUNCH Mission, 9 de dezembro de 2026",
+      "url": "https://www.swri.org/newsroom/press-releases/swri-scientists-release-first-3d-images-of-the-solar-wind-nasas-punch-mission",
+      "papel": "comunicado do anúncio, origem das falas de Craig DeForest e Sarah Gibson e de uma das imagens"
+    },
+    {
+      "titulo": "DeForest, C. (2026). Polarized Images of the Solar Wind. Nota da missão PUNCH, 15 de dezembro de 2026",
+      "url": "https://punch.space.swri.edu/punch_news.php?story=2026-12-15_punch_news_polarized-images-of-solar-wind",
+      "papel": "explicação técnica do filme, do código de cores e da versão dos dados"
+    },
+    {
+      "titulo": "Missão PUNCH: From Observations to Science",
+      "url": "https://punch.space.swri.edu/punch_science_howpunchworks.php",
+      "papel": "funcionamento do método e origem de dois diagramas"
+    },
+    {
+      "titulo": "Missão PUNCH: The Mission",
+      "url": "https://punch.space.swri.edu/punch_about_mission.php",
+      "papel": "dados dos satélites, da equipe e do histórico do projeto"
+    },
+    {
+      "titulo": "Missão PUNCH: galeria de imagens",
+      "url": "https://punch.space.swri.edu/punch_science_gallery.php",
+      "papel": "ruído de fundo das versões dos dados e origem de imagens"
+    },
+    {
+      "titulo": "DeForest, C. (2026). Stunning New Views of the Solar Wind with PUNCH V0m data. Nota da missão, 23 de novembro de 2026",
+      "url": "https://punch.space.swri.edu/punch_news.php?story=2026-11-23_punch_news_new-views-of-solar-wind",
+      "papel": "histórico das versões dos dados"
+    },
+    {
+      "titulo": "DeForest, C. (2026). A Year of the Solar Corona, from PUNCH/NFI. Nota da missão, 18 de setembro de 2026",
+      "url": "https://punch.space.swri.edu/punch_news.php?story=2026-09-18_punch_news_a-year-of-nfi",
+      "papel": "tratamento da luz parasita na câmera de campo estreito"
+    },
+    {
+      "titulo": "Pecora, F. (2026). PUNCH Follows Solar Wind Turbulence Out to 50 Solar Radii. Nota da missão, 30 de novembro de 2026",
+      "url": "https://punch.space.swri.edu/punch_news.php?story=2026-11-30_punch_news_punch-follows-solar-wind-turbulence",
+      "papel": "resultado sobre a turbulência e origem de uma das imagens"
+    },
+    {
+      "titulo": "Pecora et al. (2026), estudo da turbulência do vento solar com a PUNCH, arXiv:2611.03328",
+      "url": "https://arxiv.org/abs/2611.03328",
+      "papel": "alcance das medidas de turbulência"
+    },
+    {
+      "titulo": "Cranmer, S. (2025). The Sun's Alfvén surface. Nota da missão, 7 de julho de 2025",
+      "url": "https://punch.space.swri.edu/punch_news.php?story=2025-07-07_punch_news_the-suns-alfven-surface",
+      "papel": "explicação da superfície de Alfvén"
+    },
+    {
+      "titulo": "DeForest et al. (2026). Polarimeter to Unify the Corona and Heliosphere (PUNCH). Solar Physics, 301, 16 (lido na versão do arXiv)",
+      "url": "https://arxiv.org/abs/2509.15131",
+      "papel": "descrição técnica da missão, da órbita, das câmeras e do método"
+    },
+    {
+      "titulo": "Gibson et al. (2026). Polarization Diagnostics Applied to Coronal Mass Ejections and the Background Solar Wind. Solar Physics, 301, 33 (lido na versão do arXiv)",
+      "url": "https://arxiv.org/abs/2511.00714",
+      "papel": "limites do método, histórico e origem de uma das figuras"
+    },
+    {
+      "titulo": "DeForest et al. (2026). Geometric tracking of a halo CME using full-circle wide-field views from PUNCH. Aceito em Space Weather (lido na versão do arXiv)",
+      "url": "https://arxiv.org/abs/2611.20290",
+      "papel": "teste de previsão com a ejeção de 31 de maio de 2025"
+    },
+    {
+      "titulo": "DeForest, de Koning e Elliott (2017). 3D Polarized Imaging of Coronal Mass Ejections: Chirality of a CME. The Astrophysical Journal, 850, 130",
+      "url": "https://doi.org/10.3847/1538-4357/aa94ca",
+      "papel": "antecedente do método, conhecido pelo resumo e pela descrição em Gibson et al. (2026)"
+    },
+    {
+      "titulo": "DeForest, Seaton e West (2022). Three-polarizer Treatment of Linear Polarization in Coronagraphs and Heliospheric Imagers. The Astrophysical Journal, 927, 98",
+      "url": "https://arxiv.org/abs/2112.11504",
+      "papel": "histórico da observação da coroa em luz polarizada (resumo)"
+    },
+    {
+      "titulo": "NASA: página da missão PUNCH",
+      "url": "https://science.nasa.gov/mission/punch/",
+      "papel": "apresentação da missão e origem de uma ilustração"
+    },
+    {
+      "titulo": "NASA: comunicado do lançamento de SPHEREx e PUNCH",
+      "url": "https://www.nasa.gov/news-release/nasa-launches-missions-to-study-sun-universes-beginning",
+      "papel": "dados do lançamento e fala de Craig DeForest de março de 2025"
+    },
+    {
+      "titulo": "NASA: NASA's PUNCH Sharpens Solar Storm Forecasting in First Test, 4 de agosto de 2026",
+      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-punch-sharpens-solar-storm-forecasting-in-first-test/",
+      "papel": "alcance do rastreamento das ejeções antes da PUNCH"
+    },
+    {
+      "titulo": "NASA: primeiras imagens da PUNCH, 17 de abril de 2025",
+      "url": "https://science.nasa.gov/blogs/punch/2025/04/17/nasas-punch-mission-captures-first-images-of-sun-space/",
+      "papel": "datas das primeiras imagens"
+    },
+    {
+      "titulo": "NASA: primeiro teste com os três polarizadores, 12 de maio de 2025",
+      "url": "https://science.nasa.gov/blogs/punch/2025/05/12/nasas-punch-catches-first-rainbow-and-other-new-images/",
+      "papel": "teste de polarização e origem de uma das imagens"
+    },
+    {
+      "titulo": "NASA: primeiras imagens de grandes erupções, 10 de junho de 2025",
+      "url": "https://science.nasa.gov/blogs/punch/2025/06/10/nasas-punch-releases-its-first-images-of-huge-eruptions-from-sun/",
+      "papel": "ejeção de 3 de junho de 2025 e origem de uma das imagens"
+    },
+    {
+      "titulo": "NASA: imagens refinadas de erupções solares, 18 de dezembro de 2025",
+      "url": "https://science.nasa.gov/blogs/punch/2025/12/18/nasas-punch-releases-refined-images-of-eruptions-from-the-sun/",
+      "papel": "tempestade de novembro de 2025 e uso do QuickPUNCH"
+    },
+    {
+      "titulo": "NASA: What Is the Solar Wind?",
+      "url": "https://science.nasa.gov/sun/what-is-the-solar-wind/",
+      "papel": "definição e história do vento solar"
+    },
+    {
+      "titulo": "NASA: Sun Facts",
+      "url": "https://science.nasa.gov/sun/facts/",
+      "papel": "dados gerais sobre o Sol"
+    },
+    {
+      "titulo": "NASA: galeria dos satélites da PUNCH em Vandenberg",
+      "url": "https://svs.gsfc.nasa.gov/14770",
+      "papel": "origem da fotografia dos satélites"
+    },
+    {
+      "titulo": "NASA: galeria do lançamento de SPHEREx e PUNCH",
+      "url": "https://svs.gsfc.nasa.gov/14803",
+      "papel": "origem da fotografia do lançamento"
+    }
+  ]
+}
