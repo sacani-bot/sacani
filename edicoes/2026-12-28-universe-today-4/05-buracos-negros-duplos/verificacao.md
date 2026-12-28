@@ -121,4 +121,6 @@ As 14 imagens foram abertas e comparadas com as legendas; nenhuma precisou de co
 - Alterado por último: as frases da postagem listadas acima, conferidas contra as fontes pelo próprio auditor, sem segunda conferência independente.
 - Pendências: nenhuma nova; valem as da seção 4.
 
-Estado final: reportagem com 5.228 palavras, 45 parágrafos e 14 figuras; corpo da postagem com 816 palavras e 18 parágrafos, 841 no total contando intertítulo, linha da revista e "Saiba mais"; seis validadores aprovados (fonte, figuras, matéria, editorial, kit e postagem), sem erros nem avisos; HTML da postagem remontado e aprovado, com 4 imagens e um aviso: o mapa de fótons tem 1.014 pixels de largura, abaixo dos 1.400 recomendados.
+Revisão final da edição: o auge do crescimento dos buracos negros passou a "entre 10,5 e 11,7 bilhões de anos atrás" (z de 2 a 3), porque a faixa arredondada contradizia a frase seguinte; os 175 da distância da fonte 1 ganharam a unidade, parsecs.
+
+Estado final: reportagem com 5.229 palavras, 45 parágrafos e 14 figuras; corpo da postagem com 816 palavras e 18 parágrafos, 841 no total contando intertítulo, linha da revista e "Saiba mais"; seis validadores aprovados (fonte, figuras, matéria, editorial, kit e postagem), sem erros nem avisos; HTML da postagem remontado e aprovado, com 4 imagens e um aviso: o mapa de fótons tem 1.014 pixels de largura, abaixo dos 1.400 recomendados.

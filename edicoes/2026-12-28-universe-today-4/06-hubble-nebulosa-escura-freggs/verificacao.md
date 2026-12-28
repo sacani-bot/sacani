@@ -97,4 +97,6 @@ As doze imagens foram abertas e comparadas com as legendas; créditos com autore
 - Alterado por último, sem nova conferência independente: só os trechos do item anterior, comparados pelo próprio auditor com as fontes e com a imagem.
 - Pendências: nenhuma nova; valem as onze da seção 4.
 
-Estado final: reportagem com 5.125 palavras, 45 parágrafos e 12 figuras; corpo da postagem com 801 palavras e 18 parágrafos, 811 contando intertítulo e "Saiba mais" (não há linha de revista); seis validadores aprovados (fonte, figuras, matéria, editorial, kit e postagem), sem erros nem avisos; HTML do blog remontado e aprovado com 4 imagens.
+Revisão final da edição: a posição do par de estrelas na fig07 foi corrigida no texto, na legenda e na postagem: ele fica abaixo de um glóbulo e à esquerda do outro, não entre os dois.
+
+Estado final: reportagem com 5.128 palavras, 45 parágrafos e 12 figuras; corpo da postagem com 801 palavras e 18 parágrafos, 811 contando intertítulo e "Saiba mais" (não há linha de revista); seis validadores aprovados (fonte, figuras, matéria, editorial, kit e postagem), sem erros nem avisos; HTML do blog remontado e aprovado com 4 imagens.

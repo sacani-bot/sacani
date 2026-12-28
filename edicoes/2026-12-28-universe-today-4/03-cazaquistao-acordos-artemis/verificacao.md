@@ -117,7 +117,6 @@ Os números de parágrafo e as contagens das seções anteriores são os da vers
 - Figuras: o crédito da ilustração (fig02) ganhou o ano, 2020, em figuras.json e na postagem ilustrada.
 - Alterado por último, sem nova conferência independente: a atribuição e os cortes da postagem e o ano no crédito da fig02.
 
-Estado final: reportagem com 4.942 palavras, 43 parágrafos e 10 figuras; corpo da postagem com 800 palavras e 18 parágrafos, 815 palavras contando intertítulo e "Saiba mais" (sem linha de revista); os seis validadores (fonte, figuras, materia, editorial, kit e post-blog) aprovados, sem erro nem aviso; postagem ilustrada aprovada, com 4 imagens e um aviso de largura na fig02.
 
 
 ## 8. Páginas originais abertas depois da auditoria
@@ -129,4 +128,8 @@ Sete fatos que vinham de resumos de busca foram conferidos nas páginas de TASS,
 - "Críticos temem", nas zonas de segurança, virou dúvida da própria reportagem.
 - Segue só por busca: a declaração do ministério cazaque de que os Acordos não são vinculantes nem limitam outras parcerias.
 
-Os números de parágrafo das seções anteriores não mudaram. O estado final acima vale com essas alterações.
+Os números de parágrafo das seções anteriores não mudaram.
+
+Revisão final da edição: os fatos vistos só em busca foram conferidos nas páginas originais (seção 8); as quatro lentes da revisão não acharam erro nesta matéria.
+
+Estado final: reportagem com 4.938 palavras, 43 parágrafos e 10 figuras; corpo da postagem com 800 palavras e 18 parágrafos, 815 palavras contando intertítulo e "Saiba mais" (sem linha de revista); os seis validadores (fonte, figuras, materia, editorial, kit e post-blog) aprovados, sem erro nem aviso; postagem ilustrada aprovada, com 4 imagens e um aviso de largura na fig02.

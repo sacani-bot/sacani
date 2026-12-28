@@ -58,7 +58,7 @@ O Girino não estava sozinho. No mesmo ano, a equipe de Nicholas Wright, então 
 
 [[FIGURA:fig06]]
 
-Os números 3 e 4 daquele mapa interessam em particular. A reportagem comparou as posições publicadas em 2012 com o centro, o campo e a orientação que a ESA/Hubble informa para a nova fotografia. O objeto 3 cai sobre o glóbulo de cima, e o 4, sobre o da direita. O artigo de Wright trazia inclusive um retrato mais modesto da mesma paisagem, tirado do solo, em que se reconhecem os dois girinos com o par de estrelas entre eles. Essa identificação é um cruzamento feito pela redação e não consta do texto da agência. As classes das duas estrelas catalogadas nas posições do par coincidem com as descritas pela ESA/Hubble, o que a reforça.
+Os números 3 e 4 daquele mapa interessam em particular. A reportagem comparou as posições publicadas em 2012 com o centro, o campo e a orientação que a ESA/Hubble informa para a nova fotografia. O objeto 3 cai sobre o glóbulo de cima, e o 4, sobre o da direita. O artigo de Wright trazia inclusive um retrato mais modesto da mesma paisagem, tirado do solo, em que se reconhecem os dois girinos, um acima e outro à direita do par de estrelas. Essa identificação é um cruzamento feito pela redação e não consta do texto da agência. As classes das duas estrelas catalogadas nas posições do par coincidem com as descritas pela ESA/Hubble, o que a reforça.
 
 [[FIGURA:fig07]]
 
