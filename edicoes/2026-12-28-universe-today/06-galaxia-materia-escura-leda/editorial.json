@@ -1,0 +1,77 @@
+{
+  "cartola": "GALÁXIAS · MATÉRIA ESCURA",
+  "titulo": "Galáxia anã rica em matéria escura surge na mesma trilha de três vizinhas que quase não a têm",
+  "linha_fina": "LEDA 4014647 pode ter sobrevivido à colisão que teria criado a fila ou estar ali por acaso, e os dados do Observatório Keck não decidem",
+  "chamada_redes": "🌌 Numa fila de galáxias, três quase não têm matéria escura. Outra, perto da ponta, tem de sobra: cerca de 70% da massa em sua região interna.\n🔭 Ela pode ser sobrevivente de uma colisão de 8 bilhões de anos atrás ou mera coincidência de alinhamento.\n❓ Os dados ainda não decidem.\n#MatériaEscura #Galáxias #Astronomia #DarkMatter",
+  "tags_blog": [
+    "LEDA 4014647",
+    "MATÉRIA ESCURA",
+    "GALÁXIA ANÃ",
+    "GALÁXIAS SEM MATÉRIA ESCURA",
+    "NGC 1052",
+    "NGC 1052-DF2",
+    "NGC 1052-DF4",
+    "NGC 1052-DF9",
+    "GALÁXIAS ULTRADIFUSAS",
+    "COLISÃO DE GALÁXIAS",
+    "ANÃ-BALA",
+    "BULLET DWARF",
+    "AGLOMERADO DA BALA",
+    "HALO DE MATÉRIA ESCURA",
+    "DISPERSÃO DE VELOCIDADES",
+    "ESPECTROSCOPIA",
+    "KCWI",
+    "KECK II",
+    "OBSERVATÓRIO KECK",
+    "MAUNAKEA",
+    "TELESCÓPIO HUBBLE",
+    "UNIVERSIDADE DE SWINBURNE",
+    "DANIEL VAZ",
+    "MONTHLY NOTICES",
+    "DARK MATTER",
+    "CONSTELAÇÃO DA BALEIA",
+    "FORMAÇÃO DE GALÁXIAS",
+    "COSMOLOGIA",
+    "AGLOMERADOS GLOBULARES",
+    "GALÁXIAS"
+  ],
+  "estimativa_palavras": 4997,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Vaz, D., et al. (2026). The Rogue One: A Dark Matter-Dominated Dwarf in the Trail of Dark Matter-Deficient Galaxies. Monthly Notices of the Royal Astronomical Society, 552(4), stag1895",
+      "url": "https://doi.org/10.1093/mnras/stag1895",
+      "papel": "fonte principal, publicada em 7 de outubro de 2026"
+    },
+    {
+      "titulo": "Versão aceita do artigo no arXiv (2610.07467)",
+      "url": "https://arxiv.org/abs/2610.07467",
+      "papel": "texto integral lido para a reportagem e origem das figuras"
+    },
+    {
+      "titulo": "Astronomers Discover Dark Matter-Dominated Galaxy at the End of an Unusual Galactic Trail (W. M. Keck Observatory, 10 de dezembro de 2026)",
+      "url": "https://keckobservatory.org/leda4014647/",
+      "papel": "falas de Daniel Vaz, Duncan Forbes e Jean Brodie, dados do instrumento e concepção artística"
+    },
+    {
+      "titulo": "Keim, M. A., et al. (2026). A Third Galaxy Missing Dark Matter along a Trail of Galaxies in the NGC 1052 Field",
+      "url": "https://arxiv.org/abs/2603.15860",
+      "papel": "resumo consultado para os dados de DF9"
+    },
+    {
+      "titulo": "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None (Matthew Williams, Universe Today, 24 de dezembro de 2026)",
+      "url": "https://www.universetoday.com/articles/a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none",
+      "papel": "ponto de partida e fonte de apoio"
+    },
+    {
+      "titulo": "ESA/Hubble: imagens heic1806a, heic1806b e heic2019b",
+      "url": "https://esahubble.org/images/heic1806a/",
+      "papel": "imagens de NGC 1052-DF2, do céu ao redor e de NGC 1052-DF4"
+    },
+    {
+      "titulo": "NOIRLab: telescópios do Observatório Keck",
+      "url": "https://noirlab.edu/public/images/840A5793-CC/",
+      "papel": "foto de arquivo dos telescópios"
+    }
+  ]
+}

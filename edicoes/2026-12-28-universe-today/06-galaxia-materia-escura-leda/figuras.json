@@ -1,0 +1,137 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 4,
+    "legenda_original": "Figure 1. Map of the NGC 1052 galactic trail. The marker radius for each galaxy is scaled proportional to its physical effective radius (Re), coloured according to its mass-weighted age, and its opacity scales with surface brightness (⟨μg⟩e), using values compiled from Tang et al. (2025a) and Keim et al. (2025). The position and orientation of the massive elliptical galaxy NGC 1052 are indicated by an open ellipse, whose shape and position angle reflect the galaxy’s approximate morphology. LEDA is visually distinct as the oldest, most compact, and highest surface brightness object in the trail, situated at the western extremity near DF7. The dashed line shows a linear fit to the trail members to guide the eye. The zoom-out panel shows a grz colour composite image of LEDA from the Legacy Survey DR10 (Dey et al. 2019). The dashed rectangle outlines the 16.5″ × 20.4″ field of view of the KCWI (Medium slicer). The 10″ scale bar corresponds to a physical distance of 860 pc at the adopted distance. North is up and East is to the left.",
+    "legenda_pt": "A trilha de NGC 1052 no céu, com a ascensão reta na horizontal e a declinação na vertical. O tamanho de cada círculo acompanha o raio efetivo da galáxia, a cor indica a idade das estrelas (do azul, mais jovem, ao vermelho, mais velha) e a opacidade, o brilho superficial. O contorno preto marca DF2, DF4 e DF9, as três que os autores dão como deficientes em matéria escura, e a elipse vazia é a galáxia gigante NGC 1052. No destaque, LEDA 4014647 em imagem do Legacy Survey; o retângulo tracejado é o campo observado pelo KCWI. A barra de 10 segundos de arco equivale a 860 parsecs.",
+    "alt": "Mapa de pontos coloridos alinhados em diagonal, com elipse vazia no centro e, acima, recorte do céu com uma mancha clara difusa cortada por retângulo tracejado ciano.",
+    "credito": "Crédito: Vaz et al. (2026), MNRAS 552, stag1895, DOI 10.1093/mnras/stag1895 · CC BY 4.0 (figura da versão aceita, arXiv:2610.07467)"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2. pPXF fit to the KCWI blue-side spectrum of LEDA extracted within the half-light radius Re. Upper panel: Observed spectrum (black) and best-fit pPXF model (red). Dashed blue vertical lines mark key stellar absorption features: Hβ λ4861, Fe I λ5015, and the Mg b triplet (λ5167, 5173, 5184 Å). Lower panel: Fit residuals (observed minus model). Green points mark the fitted pixels; blue segments indicate spectral regions excluded from the fit.",
+    "legenda_pt": "O espectro de LEDA 4014647 dentro do raio que contém metade da luz da galáxia. No alto, a luz observada pelo KCWI (preto) e o modelo que melhor a reproduz (vermelho), em função do comprimento de onda, em angstroms; as linhas azuis tracejadas marcam absorções do hidrogênio, do ferro e do magnésio nas atmosferas das estrelas. Embaixo, a diferença entre dado e modelo: em verde, os pontos usados no ajuste; em azul, os trechos descartados, nas faixas cinzentas. O alargamento das absorções revela a agitação das estrelas.",
+    "alt": "Gráfico de linha preta ruidosa com curva vermelha sobreposta e linhas verticais azuis tracejadas; abaixo, painel estreito com pontos verdes e trechos azuis em torno do zero.",
+    "credito": "Crédito: Vaz et al. (2026), MNRAS 552, stag1895, DOI 10.1093/mnras/stag1895 · CC BY 4.0 (figura da versão aceita, arXiv:2610.07467)"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 6,
+    "legenda_original": "Figure 3. Cumulative mass-weighted star formation history of LEDA, recovered from the pPXF fit to the Re-aperture KCWI blue-side spectrum using E-MILES SSP templates. The solid blue line shows the median cumulative star formation history from Nboot = 100,000 wild bootstrap realisations; the shaded blue region indicates the 68 per cent HDI centred on the mode. The dash-dot orange vertical line marks the lookback time at which 50 per cent of the stellar mass had formed (t50), with the shaded orange band indicating its bootstrap uncertainty. The dotted grey line marks the lookback time at which 90 per cent of the stellar mass had formed (t90). The x-axis is oriented so that lookback time decreases to the right, placing older stellar populations on the left.",
+    "legenda_pt": "Como LEDA 4014647 acumulou suas estrelas. O eixo horizontal mostra o tempo olhando para trás, em bilhões de anos, com o passado à esquerda e o presente à direita; o vertical, a fração da massa estelar já formada. A linha azul é a mediana de 100 mil repetições da análise e a faixa azul, a incerteza de 68%. Metade das estrelas já existia há 13,2 bilhões de anos (linha laranja) e 90% há 7,9 bilhões (linha pontilhada), época próxima à da colisão proposta, embora a faixa de incerteza seja larga.",
+    "alt": "Curva azul que sobe da esquerda para a direita até o valor 1, envolta por faixa azul-clara, com faixa laranja vertical à esquerda e linhas tracejadas e pontilhadas de referência.",
+    "credito": "Crédito: Vaz et al. (2026), MNRAS 552, stag1895, DOI 10.1093/mnras/stag1895 · CC BY 4.0 (figura da versão aceita, arXiv:2610.07467)"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 8,
+    "legenda_original": "Figure 4. Comparison of the observed velocity dispersions of LEDA and the three trail DMDGs (DF2, DF4, and DF9) against dynamical models assuming either a stars-only (DM-free) mass budget or a full DM halo following a NFW profile (Navarro et al. 1997), with halo masses drawn from the SMHM relation of Moster et al. (2013) via Monte Carlo sampling. The left panel shows the predictions for LEDA under both the interloper (z ∼ 0) and progenitor (z ∼ 1) scenarios, with the measured velocity dispersion indicated as an orange dashed line with yellow shading denoting the 1σ uncertainty. The right panel shows the equivalent analysis for the three trail DMDGs, serving as a comparison baseline, with their observed velocity dispersions similarly shown as dashed lines with shaded 1σ bands. In both panels, stars-only (triangles) and NFW halo (squares) predictions are shown as points, with thick and thin bars encompassing the 68% (1σ) and 95% (2σ) Monte Carlo confidence intervals, respectively, and the marker indicating the median. The two panels reveal a striking contrast: whereas the stars-only model reproduces the kinematics of DF2, DF4, and DF9, confirming their DM-deficient nature, it fails entirely for LEDA, which requires a DM halo to account for its observed velocity dispersion, unambiguously establishing it as a DM-dominated system. LEDA’s measured velocity dispersion is consistent with both the z ∼ 0 and z ∼ 1 NFW predictions at the 1σ level, reflecting the large degeneracies in NFW concentration at higher redshifts (Dutton & Macciò 2014).",
+    "legenda_pt": "O teste que separa LEDA 4014647 das vizinhas. O eixo vertical é a dispersão de velocidades das estrelas, em quilômetros por segundo. Triângulos mostram o valor previsto se só houvesse estrelas; quadrados, o previsto com um halo de matéria escura. À esquerda, o valor medido em LEDA (faixa amarela) fica acima dos triângulos e combina com o halo, tanto no cenário da galáxia intrusa quanto no da progenitora. À direita, os valores medidos em DF2, DF4 e DF9 (faixas lilases) coincidem com os triângulos: as estrelas bastam.",
+    "alt": "Dois painéis lado a lado com quadrados e triângulos dotados de barras verticais; à esquerda, faixa amarela horizontal e barras vermelhas; à direita, três faixas lilases e barras azuis.",
+    "credito": "Crédito: Vaz et al. (2026), MNRAS 552, stag1895, DOI 10.1093/mnras/stag1895 · CC BY 4.0 (figura da versão aceita, arXiv:2610.07467)"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 13,
+    "legenda_original": "Figure A1. Marginalised bootstrap distributions of the pPXF kinematic parameters (V, σ) for LEDA, based on Nboot = 100,000 wild bootstrap realisations of the Re-aperture spectrum. Diagonal panels show the marginal distributions; the off-diagonal panel shows the joint (V, σ) distribution. Bold vertical lines indicate the bootstrap median; dashed red lines mark the 16th and 84th percentiles. Contours enclose 39.3%, 86.5%, and 98.9% of the realisations (equivalent to 1, 2, and 3 σ of a 2D Gaussian).",
+    "legenda_pt": "A margem de erro das duas medidas de movimento, obtida ao refazer a análise 100 mil vezes com o ruído embaralhado. Os histogramas mostram a velocidade da galáxia como um todo (V) e a dispersão das velocidades internas (σ), ambas em quilômetros por segundo; a linha preta é a mediana e as vermelhas tracejadas delimitam os 68% centrais. As manchas azuis reúnem 39,3%, 86,5% e 98,9% dos resultados. O formato quase circular indica que as duas medidas praticamente não interferem uma na outra.",
+    "alt": "Três painéis em L: dois histogramas azuis em forma de sino e, no canto inferior esquerdo, três manchas azuis concêntricas quase circulares.",
+    "credito": "Crédito: Vaz et al. (2026), MNRAS 552, stag1895, DOI 10.1093/mnras/stag1895 · CC BY 4.0 (figura da versão aceita, arXiv:2610.07467)"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure A2",
+    "pagina": 13,
+    "legenda_original": "Figure A2. Marginalised bootstrap distributions of the mass-weighted mean age and metallicity of LEDA, based on Nboot = 100,000 wild bootstrap realisations of the Re-aperture spectrum fitted with E-MILES SSP templates. Diagonal panels show the marginal distributions; the off-diagonal panel shows the joint distribution. Bold vertical lines indicate the mode of each distribution, estimated via kernel density estimation; dashed red lines mark the bounds of the 68 per cent HDI. Contours enclose 39.3% and 86.5% of the realisations (equivalent to 1 and 2 σ of a 2D Gaussian). The broad distributions reflect the limited stellar population discriminating power of the available spectral range at SNR ≈ 15 per pixel.",
+    "legenda_pt": "Idade e composição química das estrelas de LEDA 4014647 em 100 mil repetições da análise. No alto, a idade média, em bilhões de anos; à direita, a metalicidade, que mede a abundância de elementos mais pesados que o hélio em escala logarítmica, na qual zero é o valor do Sol. A linha preta marca o resultado mais provável e as vermelhas, o intervalo de 68%. As manchas laranja cruzam as duas grandezas. A cauda longa para idades menores mostra quanto a medida ainda é incerta.",
+    "alt": "Três painéis em L: histograma laranja que cresce até um pico à direita, histograma laranja em forma de sino e, no canto inferior esquerdo, duas manchas laranja cortadas na borda direita.",
+    "credito": "Crédito: Vaz et al. (2026), MNRAS 552, stag1895, DOI 10.1093/mnras/stag1895 · CC BY 4.0 (figura da versão aceita, arXiv:2610.07467)"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure A3",
+    "pagina": 13,
+    "legenda_original": "Figure A3. Violin plots showing the bootstrap posterior distributions of the lookback times at which 10, 50, and 90 per cent of the stellar mass was assembled (t10, t50, and t90). While the distributions are heavily skewed towards the oldest available templates (with kernel density modes at 14.0, 13.7, and 12.8 Gyr), the tails toward younger ages reflect a subset of fits that favour a secondary star formation episode around ∼ 8 Gyr ago.",
+    "legenda_pt": "Há quanto tempo LEDA 4014647 havia formado 10%, 50% e 90% de suas estrelas, em bilhões de anos. A largura de cada figura laranja mostra quantas das 100 mil repetições da análise caíram naquela época, e o círculo branco marca o valor mais frequente: 14,0, 13,7 e 12,8 bilhões de anos, perto do limite de idade dos modelos usados, que é de 14 bilhões. A terceira forma tem um segundo alargamento perto de 8 bilhões de anos, sinal de que parte dos ajustes admite uma formação estelar mais prolongada.",
+    "alt": "Três formas laranja verticais do tipo violino, a primeira finíssima, a segunda larga no topo e a terceira com várias ondulações, cada uma com um círculo branco perto do alto.",
+    "credito": "Crédito: Vaz et al. (2026), MNRAS 552, stag1895, DOI 10.1093/mnras/stag1895 · CC BY 4.0 (figura da versão aceita, arXiv:2610.07467)"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure A4",
+    "pagina": 14,
+    "legenda_original": "Figure A4. Bootstrap probability distributions for the four pPXF output parameters of LEDA: (a) systemic velocity V, (b) velocity dispersion σ, (c) mass-weighted mean age, and (d) mean metallicity [M/H], based on Nboot = 100,000 wild bootstrap realisations of the Re-aperture spectrum. Solid vertical lines indicate the mode of each distribution; dashed lines mark the bounds of the 68 per cent Highest Density Interval, quoted as subtitles above each panel. Blue and orange histograms show the kinematic and stellar population parameters, respectively.",
+    "legenda_pt": "Resumo das quatro grandezas extraídas do espectro de LEDA 4014647, cada uma com sua distribuição de probabilidade: velocidade de afastamento (a) e dispersão das velocidades das estrelas (b), em azul; idade média (c) e metalicidade (d), em laranja. A linha cheia marca o valor mais provável e as tracejadas, o intervalo de 68%. As medidas de movimento formam sinos simétricos e estreitos. A idade tem pico em 13,2 bilhões de anos e uma cauda que se estende para valores menores, a parte menos segura do resultado.",
+    "alt": "Quatro histogramas em grade de dois por dois, os de cima azuis e os de baixo laranja, com linhas verticais cheias e tracejadas; o da idade é assimétrico.",
+    "credito": "Crédito: Vaz et al. (2026), MNRAS 552, stag1895, DOI 10.1093/mnras/stag1895 · CC BY 4.0 (figura da versão aceita, arXiv:2610.07467)"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Foto 1",
+    "pagina": 1,
+    "legenda_original": "Artist’s animation depicting LEDA 4014647 as one of the original galaxies involved in the proposed collision in a trail of predominantly dark matter deficient galaxies. Dark matter and stars pass through while gas collides, cools and forms new dark matter deficient galaxies. Credit: W. M. Keck Observatory / Adam Makarenko",
+    "legenda_pt": "Concepção artística da colisão proposta para explicar a trilha, no cenário em que LEDA 4014647 seria uma das galáxias originais. As duas anãs já se atravessaram: levam consigo as estrelas, em tom claro, e os halos de matéria escura, representados em azul e violeta. No meio do caminho ficou o gás, que se chocou, esfriou e começou a formar novas galáxias, os grumos brilhantes entre as duas. Na realidade, a matéria escura não emite luz, e este é apenas um dos dois cenários em aberto.",
+    "alt": "Ilustração de duas grandes manchas ovais com centro claro e halo azul-violeta sobre fundo estrelado, com nuvem acinzentada e grumos brancos entre elas.",
+    "credito": "Crédito: W. M. Keck Observatory/Adam Makarenko (2026), concepção artística · direitos reservados, reprodução jornalística com crédito",
+    "url_origem": "https://keckobservatory.org/leda4014647/"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Foto 2",
+    "pagina": 1,
+    "legenda_original": "The galaxy known as NGC 1052-DF2 is an ultra-diffuse galaxy that appears to have little or no dark matter. Credit: NASA, ESA, and P. van Dokkum (Yale University)",
+    "legenda_pt": "NGC 1052-DF2, a primeira galáxia da trilha apontada como deficiente em matéria escura, fotografada pelo Telescópio Espacial Hubble em 16 de novembro de 2017 com a câmera ACS. É uma galáxia ultradifusa: suas estrelas estão tão espalhadas que a mancha azulada no centro deixa ver, através dela, outras galáxias muito mais distantes, algumas em espiral. As estrelas de DF2 se movem devagar demais para que haja ali a quantidade de matéria escura habitual, resultado que alimentou anos de debate sobre a distância da galáxia.",
+    "alt": "Fotografia do espaço com mancha azulada difusa e quase transparente no centro, cercada por pequenas galáxias alaranjadas e brancas e por pontos brilhantes.",
+    "credito": "Crédito: NASA, ESA e P. van Dokkum (Universidade Yale), 2018, via ESA/Hubble (heic1806a) · CC BY 4.0",
+    "url_origem": "https://esahubble.org/images/heic1806a/"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Foto 3",
+    "pagina": 1,
+    "legenda_original": "This image shows the sky around the ultra diffuse galaxies NGC 1052-DF4 and NGC 1052-DF2. It was created from images forming part of the Digitized Sky Survey 2. NGC 1052-DF2 is basically invisible in this image. Credit: ESA/Hubble, NASA, Digitized Sky Survey 2. Acknowledgement: Davide de Martin",
+    "legenda_pt": "O céu em torno de NGC 1052-DF2 e NGC 1052-DF4, em imagem montada com o Digitized Sky Survey 2, levantamento feito com telescópios em solo. As galáxias comuns do campo aparecem como manchas brilhantes, mas DF2 é praticamente invisível aqui: seu brilho é tão espalhado que se perde no fundo do céu.",
+    "alt": "Campo de céu escuro salpicado de estrelas, com uma galáxia oval clara no centro, uma espiral logo abaixo dela e estrelas azuis e alaranjadas com raios em cruz.",
+    "credito": "Crédito: ESA/Hubble, NASA, Digitized Sky Survey 2; agradecimento: Davide de Martin (2018) · CC BY 4.0",
+    "url_origem": "https://esahubble.org/images/heic1806b/"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Foto 4",
+    "pagina": 1,
+    "legenda_original": "This image presents the region around the galaxy NGC 1052-DF4, taken by the IAC80 telescope at the Teide Observatory in Tenerife. The figure highlights the main galaxies in the field-of-view, including NGC 1052-DF4 (center of the image), and its neighbor NGC 1035 (center left). Credit: M. Montes et al.",
+    "legenda_pt": "NGC 1052-DF4, a mancha arredondada no centro, e a galáxia NGC 1035, à esquerda, registradas pelo telescópio IAC80, no Observatório do Teide, em Tenerife. O fundo granulado em preto e branco é o ruído do céu, realçado para revelar a luz mais tênue. DF4 é uma das três galáxias da trilha apontadas como deficientes em matéria escura.",
+    "alt": "Imagem quadrada com fundo granulado preto e branco, mancha redonda acinzentada no centro, galáxia alongada e brilhante à esquerda e estrelas com raios.",
+    "credito": "Crédito: M. Montes et al. (2020), via ESA/Hubble (heic2019b) · CC BY 4.0",
+    "url_origem": "https://esahubble.org/images/heic2019b/"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Foto 5",
+    "pagina": 1,
+    "legenda_original": "The W. M. Keck Observatory telescopes near the summit of Maunakea in Hawai‘i. Credit: International Gemini Observatory/NOIRLab/NSF/AURA",
+    "legenda_pt": "As cúpulas dos dois telescópios do Observatório W. M. Keck, perto do cume do Maunakea, no Havaí. O instrumento KCWI, que mediu o movimento das estrelas de LEDA 4014647, fica no Keck II, um dos dois. A foto é de arquivo e não foi feita durante a observação.",
+    "alt": "Duas grandes cúpulas brancas ligadas por um prédio baixo com painéis no telhado, sobre encosta de terra avermelhada com uma faixa de neve, diante de céu claro.",
+    "credito": "Crédito: International Gemini Observatory/NOIRLab/NSF/AURA (2022) · CC BY 4.0",
+    "url_origem": "https://noirlab.edu/public/images/840A5793-CC/"
+  }
+]

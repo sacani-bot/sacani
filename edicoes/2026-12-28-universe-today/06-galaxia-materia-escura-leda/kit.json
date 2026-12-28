@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "LEDA 4014647",
+    "MATÉRIA ESCURA",
+    "GALÁXIA ANÃ",
+    "GALÁXIAS SEM MATÉRIA ESCURA",
+    "NGC 1052",
+    "NGC 1052-DF2",
+    "NGC 1052-DF4",
+    "NGC 1052-DF9",
+    "GALÁXIAS ULTRADIFUSAS",
+    "COLISÃO DE GALÁXIAS",
+    "ANÃ-BALA",
+    "BULLET DWARF",
+    "AGLOMERADO DA BALA",
+    "HALO DE MATÉRIA ESCURA",
+    "DISPERSÃO DE VELOCIDADES",
+    "ESPECTROSCOPIA",
+    "KCWI",
+    "KECK II",
+    "OBSERVATÓRIO KECK",
+    "MAUNAKEA",
+    "TELESCÓPIO HUBBLE",
+    "UNIVERSIDADE DE SWINBURNE",
+    "DANIEL VAZ",
+    "MONTHLY NOTICES",
+    "DARK MATTER",
+    "CONSTELAÇÃO DA BALEIA",
+    "FORMAÇÃO DE GALÁXIAS",
+    "COSMOLOGIA",
+    "AGLOMERADOS GLOBULARES",
+    "GALÁXIAS"
+  ],
+  "meta_texto": {
+    "chamada": "🌌 Três galáxias da fila quase não têm matéria escura. Por que justo esta tem de sobra?",
+    "manchete": "🚨 GALÁXIA RICA EM MATÉRIA ESCURA APARECE NA FILA DAS QUE QUASE NÃO A TÊM E INTRIGA ASTRÔNOMOS 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra o que o telescópio Keck II, no Havaí, revelou sobre a galáxia anã LEDA 4014647: na região interna, cerca de 70% da massa é matéria escura. Três vizinhas de fila quase não têm esse ingrediente.",
+      "💥 Uma hipótese diz que a fila nasceu da colisão de duas galáxias há uns 8 bilhões de anos. A anã pode ser uma sobrevivente desse choque ou estar alinhada com as outras por puro acaso.",
+      "🐝 O vídeo explica como a agitação das estrelas permite pesar uma galáxia e por que os cientistas ainda não conseguem escolher entre as duas respostas. A própria colisão continua sem confirmação."
+    ],
+    "hashtags": [
+      "#MatériaEscura",
+      "#Galáxias",
+      "#LEDA4014647",
+      "#ObservatórioKeck",
+      "#Cosmologia",
+      "#Astronomia",
+      "#DarkMatter",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Galáxias sem matéria escura têm vizinha dominada por ela, aponta estudo",
+    "alternativos": [
+      "LEDA 4014647: a galáxia anã com 70% de matéria escura na região interna",
+      "Galáxia anã pode ter sobrevivido a uma colisão há 8 bilhões de anos"
+    ],
+    "linha_fina": "Anã LEDA 4014647 pode ter sobrevivido a uma colisão de 8 bilhões de anos atrás ou estar na fila por acaso, e os dados ainda não decidem.",
+    "meta_descricao": "Galáxias sem matéria escura têm como vizinha uma anã com cerca de 70% da massa interna nesse ingrediente. Sobrevivente de colisão ou acaso?",
+    "slug": "galaxias-sem-materia-escura-vizinha",
+    "palavra_chave": "galáxias sem matéria escura",
+    "secundarias": [
+      "matéria escura",
+      "galáxia anã",
+      "LEDA 4014647",
+      "colisão de galáxias"
+    ],
+    "contagem_palavras": 824,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma pequena galáxia anã compacta, quase redonda e avermelhada, envolta por um halo azulado e translúcido que sugere a matéria escura, com três galáxias pálidas e difusas em fila ao fundo, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, duas galáxias anãs que acabam de se atravessar e se afastam para lados opostos, com nuvens de gás rosado comprimidas entre elas e aglomerados de estrelas jovens nascendo em linha nesse gás, sem texto.",
+      "paragrafo": "antes do parágrafo 6"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma grande galáxia elíptica dourada cercada por uma fila diagonal de galáxias pequenas e pálidas, com uma única anã compacta e avermelhada perto de uma das pontas, contra o céu escuro, sem texto.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

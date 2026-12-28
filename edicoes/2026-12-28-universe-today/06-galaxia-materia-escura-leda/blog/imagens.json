@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig09.png",
+    "legenda": "Concepção artística da colisão proposta, no cenário em que LEDA 4014647 seria uma das duas anãs originais. As estrelas e a matéria escura, em azul e violeta, seguem adiante, e o gás que ficou no meio forma novas galáxias.",
+    "credito": "Crédito: W. M. Keck Observatory/Adam Makarenko (2026), concepção artística · direitos reservados, reprodução jornalística com crédito",
+    "alt": "Ilustração de duas grandes manchas ovais com centro claro e halo azul-violeta sobre fundo estrelado, com nuvem acinzentada e grumos brancos entre elas.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig10.png",
+    "legenda": "A galáxia DF2, fotografada pelo Telescópio Espacial Hubble, tem estrelas tão espalhadas que deixa ver outras galáxias muito mais distantes através dela.",
+    "credito": "Crédito: NASA, ESA e P. van Dokkum (Universidade Yale), 2018, via ESA/Hubble (heic1806a) · CC BY 4.0",
+    "alt": "Fotografia do espaço com mancha azulada difusa e quase transparente no centro, cercada por pequenas galáxias alaranjadas e brancas e por pontos brilhantes.",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "imagens/fig13.png",
+    "legenda": "As cúpulas gêmeas do Observatório Keck, perto do cume do Maunakea, no Havaí, em foto de arquivo. O instrumento KCWI fica no Keck II, um dos dois telescópios.",
+    "credito": "Crédito: International Gemini Observatory/NOIRLab/NSF/AURA (2022) · CC BY 4.0",
+    "alt": "Duas grandes cúpulas brancas ligadas por um prédio baixo com painéis no telhado, sobre encosta de terra avermelhada com uma faixa de neve, diante de céu claro.",
+    "antes_do_paragrafo": 8
+  },
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "A trilha de galáxias em torno de NGC 1052, com LEDA 4014647 (LEDA) no destaque, perto da ponta oeste, à direita. As cores vão do azul, para estrelas mais jovens, ao vermelho, para as mais velhas, e o contorno preto marca DF2, DF4 e DF9.",
+    "credito": "Crédito: Vaz et al. (2026), MNRAS 552, stag1895, DOI 10.1093/mnras/stag1895 · CC BY 4.0 (figura da versão aceita, arXiv:2610.07467)",
+    "alt": "Mapa de pontos coloridos alinhados em diagonal, com elipse vazia no centro e, acima, recorte do céu com uma mancha clara difusa cortada por retângulo tracejado ciano.",
+    "antes_do_paragrafo": 13
+  }
+]
