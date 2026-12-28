@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "VÊNUS",
+    "RAIOS EM VÊNUS",
+    "RELÂMPAGOS",
+    "LIGHTNING ON VENUS",
+    "PARKER SOLAR PROBE",
+    "SONDA PARKER",
+    "NASA",
+    "ONDAS EM MODO ASSOBIO",
+    "WHISTLERS",
+    "ONDAS DE PLASMA",
+    "PLASMA ESPACIAL",
+    "MAGNETOSFERA INDUZIDA",
+    "CAUDA MAGNÉTICA",
+    "RECONEXÃO MAGNÉTICA",
+    "VENTO SOLAR",
+    "FLUXO DE POYNTING",
+    "IONOSFERA",
+    "PIONEER VENUS",
+    "VENUS EXPRESS",
+    "AKATSUKI",
+    "SONDA GALILEO",
+    "SONDA CASSINI",
+    "ATMOSFERA DE VÊNUS",
+    "NUVENS DE ÁCIDO SULFÚRICO",
+    "ÓXIDO NÍTRICO",
+    "VULCANISMO EM VÊNUS",
+    "UNIVERSIDADE DO COLORADO",
+    "DAVID MALASPINA",
+    "SISTEMA SOLAR",
+    "EXPLORAÇÃO ESPACIAL"
+  ],
+  "meta_texto": {
+    "chamada": "⚡ Será que caem raios em Vênus? Uma das pistas mais fortes acaba de perder força!",
+    "manchete": "🚨 SONDA SOLAR OUVE “ASSOBIOS” QUE DESCEM PARA VÊNUS E ENFRAQUECE UMA DAS PRINCIPAIS PISTAS DE RAIOS NO PLANETA 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como a sonda Parker, feita para estudar o Sol, passou por Vênus em 2021 e 2024 e registrou ondas de plasma parecidas com as que os raios produzem na Terra.",
+      "🔎 As ondas iam em direção ao planeta, o contrário do esperado se nascessem de tempestades nas nuvens. O resultado combina com uma origem no envoltório magnético que o vento solar forma em torno de Vênus.",
+      "🌋 O vídeo explica também por que a questão continua aberta. Pode haver raios mais perto da superfície, sob as nuvens de ácido sulfúrico, e talvez seja preciso descer até lá para descobrir."
+    ],
+    "hashtags": [
+      "#Vênus",
+      "#RaiosEmVênus",
+      "#ParkerSolarProbe",
+      "#NASA",
+      "#SistemaSolar",
+      "#Astronomia",
+      "#Venus",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Raios em Vênus: sonda Parker enfraquece uma das pistas mais fortes",
+    "alternativos": [
+      "Relâmpagos em Vênus: por que a dúvida continua após quase 50 anos",
+      "Sonda Parker mede ondas em Vênus que descem e não parecem vir de raios"
+    ],
+    "linha_fina": "Medidas da sonda Parker em 2021 e 2024 sugerem origem magnética para ondas antes atribuídas a relâmpagos, sem excluir que eles existam.",
+    "meta_descricao": "Raios em Vênus: a cerca de 400 km do planeta, a sonda Parker mediu ondas que descem em vez de subir. Isso enfraquece uma pista de quase 50 anos.",
+    "slug": "raios-em-venus-sonda-parker",
+    "palavra_chave": "raios em Vênus",
+    "secundarias": [
+      "relâmpagos em Vênus",
+      "sonda Parker",
+      "ondas em modo assobio",
+      "magnetosfera induzida"
+    ],
+    "contagem_palavras": 828,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma sonda com escudo térmico claro passa perto do lado noturno de Vênus, coberto de nuvens contínuas e com um fino arco iluminado na borda, enquanto ondas azuladas translúcidas descem do espaço rumo ao planeta, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração em corte da atmosfera de Vênus com uma pequena sonda no alto: de um lado, ondas alaranjadas sobem de um clarão nas nuvens; do outro, ondas azuis chegam à sonda vindas de cima, sem texto.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, planície rochosa e escura de Vênus sob um teto contínuo de nuvens amareladas, com um vulcão ao longe e um relâmpago hipotético iluminando a pluma por dentro, em luz alaranjada e difusa, sem texto.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}

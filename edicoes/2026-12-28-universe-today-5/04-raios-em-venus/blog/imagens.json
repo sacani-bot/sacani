@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "Ilustração da Parker Solar Probe, sonda da NASA feita para estudar o Sol, ao passar por Vênus. As hastes finas são antenas elétricas, e o mastro comprido carrega sensores magnéticos.",
+    "credito": "Crédito: Johns Hopkins APL/Ben Smith · direitos reservados, reprodução jornalística com crédito, via Universe Today",
+    "alt": "Ilustração de sonda espacial escura com antenas finas, mastro longo e painéis solares; à esquerda, Vênus amarelado meio iluminado; à direita, o Sol pequeno e brilhante.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig03.png",
+    "legenda": "Concepção artística de um raio sobre a superfície de Vênus. A cena é imaginada: a existência de raios no planeta está em debate desde a década de 1970.",
+    "credito": "Crédito: J. Whatmore/ESA (2007) · direitos reservados, reprodução jornalística com crédito, via Universe Today",
+    "alt": "Ilustração de planície rochosa sob céu amarelo e enevoado, com um raio descendo até um morro no horizonte e o Sol aparecendo entre as nuvens.",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "imagens/fig06.png",
+    "legenda": "As sete passagens da Parker por Vênus, vistas de cima (a) e de lado (b), com o Sol à direita; em azul, a de fevereiro de 2021, e em cinza, a de novembro de 2024, ainda como trajetória planejada. A figura é de outro estudo, publicado em 2024.",
+    "credito": "Crédito: George et al. (2024), Astronomy & Astrophysics 689, A214, doi:10.1051/0004-6361/202450244 · CC BY 4.0",
+    "alt": "Gráfico com sete retas coloridas que cruzam as proximidades de Vênus, no centro, com setas de direção e legenda com as datas de 2018 a 2024; abaixo, a mesma cena vista de lado.",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "imagens/fig04.png",
+    "legenda": "Diagrama do encontro entre o vento solar e Vênus, feito com dados da missão Pioneer Venus. O vento chega pela esquerda, contorna o planeta e se estende para a direita até a cauda magnética (magnetotail).",
+    "credito": "Crédito: NASA Ames · domínio público, via Universe Today",
+    "alt": "Diagrama colorido com Vênus dividido em dia e noite, setas do vento solar à esquerda, camadas curvas em volta do planeta e uma cauda de filamentos à direita, com rótulos em inglês.",
+    "antes_do_paragrafo": 13
+  }
+]
