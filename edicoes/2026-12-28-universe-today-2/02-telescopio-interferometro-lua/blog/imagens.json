@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "Concepção artística do AeSI: carrinhos robóticos com espelhos captam a luz de uma mesma estrela, representada pelos feixes azuis. É um estudo de conceito, sem missão aprovada.",
+    "credito": "Crédito: Kenneth Carpenter/NASA (2026), via Universe Today · reprodução com crédito",
+    "alt": "Ilustração de veículos com rodas, painéis solares e telescópios espalhados pelo solo cinzento da Lua, com feixes azuis de luz descendo do céu preto.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.png",
+    "legenda": "Simulações do que o AeSI veria, ao lado dos modelos de partida; nenhuma é observação real. No alto, à esquerda, uma estrela do tipo solar ganha detalhes quando a distância entre os espelhos passa de 125 para 250 e 500 metros.",
+    "credito": "Crédito: NASA/GSFC, relatório AeSI (Carpenter et al., 2025), NTRS 20250002164 · uso público permitido",
+    "alt": "Quatro quadros com rótulos em inglês comparam modelos e imagens simuladas de uma estrela do tipo solar, de uma supergigante, de um disco de formação de planetas e do núcleo de galáxias ativas.",
+    "antes_do_paragrafo": 9
+  },
+  {
+    "arquivo": "imagens/fig03.png",
+    "legenda": "Telescópio auxiliar do VLTI, o interferômetro do ESO no Chile, com outros dois ao fundo. Os trilhos no piso permitem mudá-los de lugar; na Lua, carrinhos fariam esse papel.",
+    "credito": "Crédito: ESO (2009) · CC BY 4.0",
+    "alt": "Cúpula branca e arredondada de um telescópio móvel sobre uma plataforma com trilhos, ao anoitecer, com duas cúpulas iguais ao longe.",
+    "antes_do_paragrafo": 12
+  },
+  {
+    "arquivo": "imagens/fig12.png",
+    "legenda": "Regiões perto do polo sul da Lua, em azul-esverdeado, entre as primeiras candidatas a receber missões Artemis. O lugar do AeSI ainda não foi escolhido.",
+    "credito": "Crédito: NASA, em relatório AeSI (Carpenter et al., 2025), NTRS 20250002164 · uso público permitido",
+    "alt": "Mapa em relevo do polo sul lunar, com crateras em sombra e retângulos azul-esverdeados com nomes em inglês, como Connecting Ridge, Haworth e Malapert Massif.",
+    "antes_do_paragrafo": 16
+  }
+]

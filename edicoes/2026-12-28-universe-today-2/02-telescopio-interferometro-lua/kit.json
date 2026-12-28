@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "AESI",
+    "ARTEMIS-ENABLED STELLAR IMAGER",
+    "TELESCÓPIO NA LUA",
+    "INTERFEROMETRIA",
+    "INTERFERÔMETRO ÓPTICO",
+    "ULTRAVIOLETA",
+    "NASA",
+    "NIAC",
+    "KENNETH CARPENTER",
+    "GIOIA RAU",
+    "CENTRO GODDARD",
+    "PROGRAMA ARTEMIS",
+    "POLO SUL DA LUA",
+    "CONNECTING RIDGE",
+    "POEIRA LUNAR",
+    "NOITE LUNAR",
+    "REATOR NUCLEAR NA LUA",
+    "STELLAR IMAGER",
+    "TELESCÓPIO HUBBLE",
+    "VLTI",
+    "CHARA",
+    "ESO",
+    "SUPERFÍCIE DAS ESTRELAS",
+    "MANCHAS ESTELARES",
+    "DÍNAMO SOLAR",
+    "ASTROSSISMOLOGIA",
+    "ALFA CENTAURI",
+    "BETELGEUSE",
+    "PI1 GRUIS",
+    "EXPLORAÇÃO DA LUA"
+  ],
+  "meta_texto": {
+    "chamada": "🌙 E se a Lua virasse o endereço de um telescópio capaz de mostrar a cara de outras estrelas?",
+    "manchete": "🚨 NASA BANCA NOVA ETAPA DO ESTUDO DE UM TELESCÓPIO NA LUA COM 15 ESPELHOS ESPALHADOS POR ATÉ UM QUILÔMETRO 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra o AeSI, projeto que quer espalhar 15 carrinhos com espelhos pela Lua e juntar a luz de todos para fotografar a superfície de outras estrelas.",
+      "💡 O segredo é a interferometria: vários espelhos pequenos e distantes alcançam a nitidez de um gigante. A meta é enxergar detalhes cem vezes mais finos que os do Hubble, sem o ar da Terra atrapalhando.",
+      "⚠️ O vídeo explica também os obstáculos: poeira, noites longas e luz perdida no caminho. São até US$ 750 mil para dois anos de estudo. Ainda não existe missão aprovada nem data de lançamento."
+    ],
+    "hashtags": [
+      "#Lua",
+      "#NASA",
+      "#AeSI",
+      "#Telescópio",
+      "#Artemis",
+      "#Estrelas",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Telescópio na Lua: NASA estuda 15 espelhos para fotografar estrelas",
+    "alternativos": [
+      "Telescópio na Lua mira nitidez cem vezes maior que a do Hubble",
+      "Telescópio na Lua: poeira e noites longas desafiam projeto da NASA"
+    ],
+    "linha_fina": "Projeto AeSI terá até US$ 750 mil e dois anos para amadurecer um observatório de até um quilômetro de extensão, ainda sem missão aprovada.",
+    "meta_descricao": "Telescópio na Lua teria 15 espelhos em até um quilômetro para ver a superfície de estrelas. NASA paga mais dois anos de estudo, sem missão aprovada.",
+    "slug": "telescopio-na-lua-nasa-15-espelhos",
+    "palavra_chave": "telescópio na Lua",
+    "secundarias": [
+      "AeSI",
+      "interferometria",
+      "polo sul da Lua",
+      "poeira lunar"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, quinze pequenos carrinhos robóticos com telescópios de cerca de um metro, espalhados em elipse pelo solo cinzento da Lua, apontados para a mesma estrela no céu negro, com uma central facetada perto de uma das pontas, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma estrela amarela parecida com o Sol vista de perto, com manchas escuras agrupadas em duas faixas, regiões brilhantes e um arco de plasma na borda, contra o espaço negro, sem texto.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um carrinho robótico com telescópio e painéis solares em uma crista do polo sul da Lua, com o Sol rente ao horizonte, sombras compridas e um pouco de poeira junto às rodas, sem texto nem logotipos.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}
