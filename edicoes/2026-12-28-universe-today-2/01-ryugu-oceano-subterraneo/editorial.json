@@ -1,0 +1,15 @@
+{
+  "cartola": "ASTROQUÍMICA · RYUGU",
+  "titulo": "Água do corpo que originou Ryugu era muito alcalina e pouco salgada, indicam amostras do asteroide",
+  "linha_fina": "Com quase cem vezes menos sais que o mar, o líquido teria ficado sob uma capa de gelo, em meio favorável à química que antecede a vida",
+  "chamada_redes": "☄️ Onde foi parar o sal de Ryugu? O sódio está preso numa argila, e o cloro, em outro mineral.\n💧 Daí cientistas calcularam como era a água do corpo que originou o asteroide: muito alcalina, pouco salgada e sob uma capa de gelo.\n🔬 O ambiente favorece reações orgânicas, mas não indica vida.\n#Ryugu #Hayabusa2 #Astrobiologia #Asteroids",
+  "tags_blog": ["RYUGU","ASTEROIDE RYUGU","HAYABUSA2","JAXA","BENNU","OSIRIS-REX","NASA","UNIVERSIDADE DE TÓQUIO","UNIVERSIDADE DE KANAZAWA","NATURE COMMUNICATIONS","ASTEROIDES","ASTEROIDE TIPO C","CORPO PROGENITOR","ALTERAÇÃO AQUOSA","ÁGUA EM ASTEROIDES","ÁGUA ALCALINA","PH","SALINIDADE","SAPONITA","LIZARDITA","ARGILAS","RAIOS X","LUZ SÍNCROTRON","XANES","AMÔNIA","SUBLIMAÇÃO","QUÍMICA PREBIÓTICA","ORIGEM DA VIDA","ASTROBIOLOGIA","ORIGEM DA ÁGUA DA TERRA"],
+  "estimativa_palavras": 5148,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {"titulo": "Reconstructing the aqueous environment of the Ryugu parent body through the speciation of multiple elements (Kawai et al., Nature Communications 17, 10743, 16 de outubro de 2026)", "url": "https://doi.org/10.1038/s41467-026-78348-5", "papel": "fonte primária: texto integral lido para a reportagem, com a informação suplementar e os pareceres públicos; origem dos dados, das citações traduzidas e de sete figuras"},
+    {"titulo": "The sodium and chlorine on Ryugu exist in an adsorbed state, not as salt (Universidade de Tóquio, 19 de outubro de 2026)", "url": "https://www.eps.s.u-tokyo.ac.jp/en/focus20261019en/", "papel": "comunicado da universidade, usado para a data de divulgação e a apresentação dos pesquisadores"},
+    {"titulo": "Asteroid Ryugu Once Harbored an Underground, Almost-Freshwater Ocean Perfect for Prebiotic Chemistry (Andy Tomaswick, Universe Today, 23 de dezembro de 2026)", "url": "https://www.universetoday.com/articles/asteroid-ryugu-once-harbored-an-underground-almost-freshwater-ocean-perfect-for-prebiotic-chemistry", "papel": "texto que trouxe o assunto para a edição; origem da expressão “quase doce” e de uma imagem"},
+    {"titulo": "Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu (Glavin et al., Nature Astronomy, 2025)", "url": "https://doi.org/10.1038/s41550-024-02472-9", "papel": "artigo consultado para conferir a comparação da amônia em Bennu e em Ryugu"}
+  ]
+}

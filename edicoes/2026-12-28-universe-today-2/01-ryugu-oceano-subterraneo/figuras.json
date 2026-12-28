@@ -1,0 +1,134 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Fig. 1 BSE image of the polished surface of Ryugu C0120 embedded in epoxy resin. a Overall BSE image of Ryugu C0120. There were no less-altered or least-altered regions in this sample. Major minerals were indicated (Po: pyrrhotite; Do: dolomite; Mag: magnetite; Phys: phyllosilicate). b The enlarged image of the coarse-grained phyllosilicate region is shown. The fibrous and bright portions correspond to coarse-grained phyllosilicates. The numbered areas in the figure indicate the locations where the chemical compositions of the phyllosilicates were analyzed. More than 100 points were measured, and the compositions were calculated after excluding regions enriched in impurities such as pyrrhotite, magnetite, and carbonates (Table 7). A blue rectangle area in Fig. 1b was used to prepare a focused ion beam this section for high-resolution transmission electron microscopy (HR-TEM) observation, and the image is shown in Supplementary Fig. 2.",
+    "legenda_pt": "O grão C0120 de Ryugu, cortado, polido e visto ao microscópio eletrônico, em tons de cinza: quanto mais claro o ponto, mais pesados os átomos ali. Em (a), a seção inteira, com pirrotita (Po), magnetita (Mag), dolomita (Do) e a massa cinzenta de filossilicatos (Phys), a família das argilas. Em (b), a ampliação de uma área de argila de grão grosso, de textura fibrosa. As cruzes numeradas são pontos de análise química; o retângulo azul marca de onde saiu uma lâmina ultrafina. Não há fragmentos pouco alterados pela água.",
+    "alt": "Duas micrografias em tons de cinza de um fragmento de rocha com pontos brancos espalhados e fissuras escuras; à direita, ampliação com cruzes vermelhas numeradas e um retângulo azul.",
+    "credito": "Crédito: Kawai et al. (2026), Nature Communications 17, 10743, DOI 10.1038/s41467-026-78348-5 · CC BY-NC-ND 4.0",
+    "url_origem": "https://doi.org/10.1038/s41467-026-78348-5"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Fig. 2 Na K-edge XANES of Ryugu and standard samples. (Sap: Saponite) a, b Linear combination fitting (LCF) of Na K-edge XANES of Ryugu C0120 and A0477. c Na K-edge XANES of reference materials. d K K-edge XANES of reference materials. e, f LCF of K K-edge XANES of Ryugu C0120 and A0477, indicating that most of K in the sample is adsorbed on saponite with less than 10% of chloride.",
+    "legenda_pt": "Como o sódio e o potássio de Ryugu absorvem raios X. O eixo horizontal traz a energia dos raios, em elétron-volts, e o vertical, a absorção. Nos painéis (c) e (d), os espectros das amostras A0477 e C0120, em preto, acompanham o da saponita com sódio ou potássio adsorvido, em azul, e destoam dos picos agudos dos sais NaCl e KCl, em laranja. Nos demais, os círculos são as medidas e a linha vermelha é a mistura de padrões que melhor as reproduz, dominada pela saponita.",
+    "alt": "Seis gráficos de linhas coloridas com picos de absorção de raios X; os centrais empilham várias curvas rotuladas e os laterais sobrepõem círculos e linhas de ajuste.",
+    "credito": "Crédito: Kawai et al. (2026), Nature Communications 17, 10743, DOI 10.1038/s41467-026-78348-5 · CC BY-NC-ND 4.0",
+    "url_origem": "https://doi.org/10.1038/s41467-026-78348-5"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 4,
+    "legenda_original": "Fig. 3 Ca K-edge XANES of Ryugu and reference materials. a, b LCF of Ca K-edge XANES of Ryugu C0120 and A0477. For C0120, relative ratios of dolomite, apatite, Ca-saponite, and calcite were 0.65, 0.21, and 0.15, respectively; for C0477, those of dolomite and Ca-saponite were 0.78 and 0.22, respectively. c Ca K-edge XANES for reference materials. d Coarse phyllosilicate region from which the FIB thin section was extracted. The yellow box is the region of interest for the Ryugu sample spectrum. e Ca L3,2-edge XANES of standards and Ryugu C0120.",
+    "legenda_pt": "O cálcio está repartido entre minerais. Em (a) e (b), a curva medida nas duas amostras é reproduzida sobretudo por dolomita, em azul, com uma parcela de cálcio adsorvido em saponita, em laranja, e, no C0120, de apatita, em roxo. O painel (c) mostra os padrões de comparação. Em (d), a retirada de uma lâmina ultrafina da argila de grão grosso, com a dolomita em verde. Em (e), o espectro dessa região, na linha laranja inferior, se parece com o da saponita que contém cálcio.",
+    "alt": "Gráficos de linhas coloridas com picos de absorção, ao lado de micrografias em cinza ligadas por setas e de três mapas em vermelho e verde com um contorno amarelo.",
+    "credito": "Crédito: Kawai et al. (2026), Nature Communications 17, 10743, DOI 10.1038/s41467-026-78348-5 · CC BY-NC-ND 4.0",
+    "url_origem": "https://doi.org/10.1038/s41467-026-78348-5"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 5,
+    "legenda_original": "Fig. 4 Al K-edge XANES of Ryugu and standard samples. a, b LCF of Al K-edge XANES of Ryugu C0120 and A0477. Ryugu spectra do not have the peak derived from Al in the octahedral site. c Reference spectra for Al K-edge XANES. Even the saponite, which does not have octahedral Al, has a small octahedral peak in 1569 eV. Lizardite and other octahedral Al in various minerals have a strong peak at 1569 eV. Kunipia-F and SWy-2: montmorillonite; NAu-2: nontronite.",
+    "legenda_pt": "A posição do alumínio dentro da argila, lida por raios X. Em (a) e (b), os círculos das medidas das amostras C0120 e A0477 quase coincidem com a curva de uma saponita sintética, e a contribuição da lizardita, em azul-claro, fica em zero. Em (c), os dois espectros de Ryugu aparecem acima dos padrões: neles falta o pico forte perto de 1.569 elétron-volts, típico do alumínio cercado por seis vizinhos. Essa leitura permite calcular quanta carga elétrica a argila tem para segurar sódio, potássio, cálcio e magnésio.",
+    "alt": "Dois gráficos pequenos com círculos e linhas sobrepostas, à esquerda, e um gráfico alto com dez curvas coloridas empilhadas, à direita.",
+    "credito": "Crédito: Kawai et al. (2026), Nature Communications 17, 10743, DOI 10.1038/s41467-026-78348-5 · CC BY-NC-ND 4.0",
+    "url_origem": "https://doi.org/10.1038/s41467-026-78348-5"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 6,
+    "legenda_original": "Fig. 5 Cl K-edge XANES of Ryugu and reference materials. a LCF of Cl K-edge XANES of Ryugu A0477 measured in electron yield mode, indicating that most of Cl exists in lizardite. b Cl K-edge XANES of reference materials. PVC polyvinyl chloride; PVDC polyvinylidene chloride. The structure of Cl XANES of the Ryugu sample is similar to that of Cl-Lizardite, but not to NaCl. XANES of Cl-Lizardite is similar to that of Cl bound to magnesium hydroxide due to the similar chemical environment between the two species.",
+    "legenda_pt": "Onde está o cloro de Ryugu. Em (a), os círculos são as medidas da amostra A0477 e a linha vermelha, o melhor ajuste: a maior parte vem do cloro preso na lizardita, em azul, e uma fração pequena, do sal NaCl, em laranja. Em (b), o espectro de Ryugu, em preto, embaixo, é comparado com os de vários materiais com cloro, de sais a plásticos como o PVC. Ele se parece com o da lizardita que incorporou cloro, logo acima, e não com o do sal de cozinha.",
+    "alt": "Gráfico com círculos e linhas vermelha, azul, laranja e verde, à esquerda, e gráfico com treze curvas coloridas empilhadas e rotuladas, à direita.",
+    "credito": "Crédito: Kawai et al. (2026), Nature Communications 17, 10743, DOI 10.1038/s41467-026-78348-5 · CC BY-NC-ND 4.0",
+    "url_origem": "https://doi.org/10.1038/s41467-026-78348-5"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 7,
+    "legenda_original": "Fig. 6 Eh-pH diagram of estimated aqueous environment calculated from GWB SpecE8. Each point in the same line indicates the fixed activity of SiO2(aq), common logarithms of the activity of SiO2(aq) are −4.5, −5.5 and −6.5, from left to right, respectively. a Conditions under which 10% of chlorine in Ryugu is soluble (=NaCl), and water-rock ratios (v/v) are 1 (= RCl = 0.1). Each line indicates the fixed activity of ferrous ions (Fe2+) in Ryugu water. “Siderite” means the condition in which ferrous ions are at equilibrium with siderites. b Conditions under which ferrous iron is at equilibrium with siderite. Each line indicates the salt concentration parameter, RCl (= defined as the ratio of soluble chlorine to the water-rock ratio (v/v) in Ryugu).",
+    "legenda_pt": "O retrato químico da água calculado pela equipe. O eixo horizontal é o pH e o vertical, o potencial redox (Eh), em volts: quanto mais baixo, mais redutor o meio. O quadro menor situa a região ampliada; abaixo da linha tracejada inferior, a própria água tende a liberar hidrogênio. Em (a), cada reta supõe uma quantidade de ferro dissolvido; em (b), uma proporção diferente entre cloro solúvel e água, dada pelo parâmetro RCl. Mais cloro solúvel ou menos água levam a um pH menor.",
+    "alt": "Três gráficos de pH na horizontal e Eh na vertical, com retas coloridas inclinadas para baixo, linhas tracejadas e setas azuis.",
+    "credito": "Crédito: Kawai et al. (2026), Nature Communications 17, 10743, DOI 10.1038/s41467-026-78348-5 · CC BY-NC-ND 4.0",
+    "url_origem": "https://doi.org/10.1038/s41467-026-78348-5"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 9,
+    "legenda_original": "Fig. 7 Schematic of the sublimation process of water ice in Ryugu suggested from the present study. Estimated results of Ryugu seawater (− 0.8 <Eh/V <− 0.5, pH: 10.3 ~ 11.5) show that the formation of evaporites (as on the Earth) is not the main process for the major elements in water, but adsorption on phyllosilicates is important for Na, K, Ca, and Cl. Low Eh value indicates the highly reducing and alkaline conditions of Ryugu with a H2-rich environment by reactions (i)–(iii), which may be created by the surface ice layer in the parent body of Ryugu (Shibuya et al., 2024).",
+    "legenda_pt": "Esquema proposto para a história da água no corpo que deu origem a Ryugu. Em (1), gelo, gelo seco e silicatos se juntam. Em (2), o calor de elementos radioativos derrete o gelo por dentro; reações com a rocha geram hidrogênio, retido sob a capa de gelo, e formam argilas com sódio (Na-Sap) e lizardita com cloro (Cl-Liz). Em (3), tudo volta a congelar. Em (4), o gelo passa direto a vapor e deixa uma rocha porosa. No quadro, as reações que produzem hidrogênio. O desenho é ilustrativo, sem escala.",
+    "alt": "Quatro quadros com blocos irregulares cinza, verdes e amarelos sobre fundo azul ou branco, acompanhados de textos em inglês, bolhas, uma seta de hidrogênio e três equações químicas.",
+    "credito": "Crédito: Kawai et al. (2026), Nature Communications 17, 10743, DOI 10.1038/s41467-026-78348-5 · CC BY-NC-ND 4.0",
+    "url_origem": "https://doi.org/10.1038/s41467-026-78348-5"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Imagem do post do Universe Today",
+    "pagina": 1,
+    "legenda_original": "Image of Ryugu as taken by Hayabusa. Credit: ISAS / JAXA",
+    "legenda_pt": "O asteroide Ryugu visto pela câmera telescópica ONC-T da sonda japonesa Hayabusa2 em 12 de julho de 2018, em composição colorida feita com três filtros. O corpo atual, com menos de um quilômetro, é um amontoado de fragmentos de um objeto maior e mais antigo; foi nesse corpo progenitor que a água líquida existiu.",
+    "alt": "Asteroide cinza em forma de losango, com a superfície coberta de pedras, sobre fundo preto.",
+    "credito": "Crédito: ISAS/JAXA (2018), dados da Hayabusa2 sob CC BY 4.0; composição em cores de Meli thev (2020), Wikimedia Commons, CC BY-SA 4.0, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/asteroid-ryugu-once-harbored-an-underground-almost-freshwater-ocean-perfect-for-prebiotic-chemistry"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Imagem de acervo (IAU, ann19006a)",
+    "pagina": 1,
+    "legenda_original": "This Hayabusa 2 image was captured with the Optical Navigation Camera on 20 July 2018 from an altitude of 6 kilometres.",
+    "legenda_pt": "A superfície de Ryugu fotografada pela câmera de navegação da Hayabusa2 em 20 de julho de 2018, a 6 quilômetros de altitude. O terreno coberto de blocos mostra a estrutura do asteroide, um aglomerado de detritos reunidos depois da destruição do corpo progenitor.",
+    "alt": "Vista aproximada, em preto e branco, de um terreno cinza e pedregoso que ocupa quase todo o quadro, com o fundo preto nos cantos.",
+    "credito": "Crédito: JAXA, Universidade de Tóquio e colaboradores (2018), via União Astronômica Internacional (IAU, ann19006a) · CC BY 4.0",
+    "url_origem": "https://commons.wikimedia.org/wiki/File:Asteroid_Ryugu_(ann19006a).jpg"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Imagem de acervo (NASA, jsc2021e022434)",
+    "pagina": 1,
+    "legenda_original": "In June 2021, NASA received its first sample of asteroid Ryugu, which was returned to Earth in December 2020 by the Japan Aerospace Exploration Agency's (JAXA) Hayabusa2 spacecraft. This is one of the first samples to leave Japan for preliminary investigation.",
+    "legenda_pt": "Manuseio da primeira amostra de Ryugu recebida pela NASA, em junho de 2021, no Centro Espacial Johnson, em Houston. A foto dá a escala do material: a peça minúscula é segurada com uma pinça. Não é uma das duas amostras do estudo de Kawai e colegas.",
+    "alt": "Mãos com luvas azuis, uma com uma pinça que segura uma peça minúscula e redonda, a outra com um pequeno suporte preto, sob um equipamento escuro desfocado.",
+    "credito": "Crédito: NASA (2021) · domínio público",
+    "url_origem": "https://www.nasa.gov/image-article/sample-of-asteroid-ryugu/"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Imagem de acervo (NASA, jsc2021e062389)",
+    "pagina": 1,
+    "legenda_original": "In this image, a Hayabusa2 sample canister containing sample fragments of the asteroid Ryugu was transferred from JAXA, the Japan Aerospace Exploration Agency, to NASA on Nov. 30, 2021. Image Credit: NASA/Robert Markowitz",
+    "legenda_pt": "Recipiente metálico com fragmentos de Ryugu, entregue pela agência espacial japonesa, a JAXA, à NASA em 30 de novembro de 2021. O lote tinha 23 grãos de tamanho milimétrico e quatro recipientes de material mais fino, cerca de 10% do total coletado pela Hayabusa2.",
+    "alt": "Mão com luva branca segura um cilindro metálico com janela de vidro no topo, iluminado sob a lente de um microscópio.",
+    "credito": "Crédito: NASA/Robert Markowitz (2021) · domínio público",
+    "url_origem": "https://www.nasa.gov/image-article/cosmic-delivery-nasa-receives-samples-of-asteroid-ryugu/"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Imagem de acervo (NASA Goddard, Glavin Graphic 1)",
+    "pagina": 1,
+    "legenda_original": "GLAVIN GRAPHIC 1 A hot water extract from an asteroid Bennu sample (left, “Bennu tea”) was found to contain a surprising abundance of ammonia, indicating that the material likely formed in a cold region of the solar system beyond Jupiter’s orbit. Credit: NASA Goddard/OSIRIS-REx",
+    "legenda_pt": "Montagem da NASA sobre o asteroide Bennu, usado como comparação: à esquerda, o extrato em água quente de uma amostra; à direita, grãos vistos de perto; no centro, ilustração da molécula de amônia (NH₃), com o nitrogênio em azul. A amônia é abundante em Bennu e quase ausente em Ryugu, diferença que Kawai e colegas associam ao pH da água.",
+    "alt": "Ampola de vidro com líquido escuro, à esquerda, modelo de molécula com uma esfera azul e três cinzentas, no centro, e grãos escuros de rocha em um campo circular, à direita.",
+    "credito": "Crédito: NASA Goddard/OSIRIS-REx (2025) · domínio público",
+    "url_origem": "https://science.nasa.gov/svs/discoveries-from-asteroid-bennu-media-briefing-graphics/"
+  }
+]
