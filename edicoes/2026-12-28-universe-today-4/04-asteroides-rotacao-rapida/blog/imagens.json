@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig09.png",
+    "legenda": "Ilustração da sonda japonesa Hayabusa2 tocando o asteroide 1998 KY26, com os tamanhos dos dois em proporção. Ele tem cerca de 11 metros e dá uma volta a cada cinco minutos, mas não faz parte do levantamento de Tenerife.",
+    "credito": "Crédito: ESO/M. Kornmesser (2025). Asteroide: T. Santana-Ros et al. Modelo da Hayabusa2: SuperTKG (CC BY-SA) · CC BY 4.0",
+    "alt": "Ilustração de uma sonda com painéis solares azuis tocando o topo de um asteroide cinzento e irregular, apenas algumas vezes maior que ela, no espaço escuro.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig08.png",
+    "legenda": "O asteroide Bennu, uma pilha de entulho coberta de blocos soltos, em mosaico de 12 imagens da sonda OSIRIS-REx, de dezembro de 2018. É bem maior que os alvos do estudo e serve aqui de comparação.",
+    "credito": "Crédito: NASA/Goddard/University of Arizona (2018) · uso conforme a política de imagens da NASA",
+    "alt": "Asteroide cinzento em forma de pião, coberto de pedras e blocos de vários tamanhos, com o lado direito na sombra, sobre fundo preto.",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "O asteroide 2025 OW em imagens de radar da antena de Goldstone, da NASA, em 28 de julho de 2025; os números marcam os segundos desde a primeira. Ele também está no levantamento de Tenerife, que mediu uma volta a cada 97 segundos.",
+    "credito": "Crédito: NASA/JPL-Caltech (2025), PIA26587, via Universe Today · uso conforme a política de imagens da NASA/JPL",
+    "alt": "Mosaico em preto e branco com 41 quadros granulados de radar, cada um com uma pequena mancha clara em forma de arco e o tempo em segundos embaixo.",
+    "antes_do_paragrafo": 9
+  },
+  {
+    "arquivo": "imagens/fig02.png",
+    "legenda": "Tamanho na horizontal e tempo de rotação na vertical, com os giros mais rápidos no alto; os triângulos azuis são os asteroides medidos agora. As curvas mostram o giro máximo previsto para entulho pouco coeso (rubble-pile), material como o solo lunar (lunar regolith) e rocha monolítica (monolithic).",
+    "credito": "Crédito: Alarcon et al. (2026), Astronomy & Astrophysics (figura da versão do arXiv, arXiv:2602.18562) · licença não exclusiva do arXiv; reprodução para fins jornalísticos",
+    "alt": "Dois gráficos de dispersão com pontos cinza e laranja e triângulos azuis, cruzados por três curvas pretas tracejadas e pontilhadas que descem da esquerda para a direita.",
+    "antes_do_paragrafo": 13
+  }
+]

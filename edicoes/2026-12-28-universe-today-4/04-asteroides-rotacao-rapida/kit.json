@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ASTEROIDES",
+    "ASTEROIDES PRÓXIMOS DA TERRA",
+    "NEA",
+    "ROTAÇÃO DE ASTEROIDES",
+    "ASTEROIDES RÁPIDOS",
+    "2025 WR7",
+    "2024 BX1",
+    "2024 QS1",
+    "2025 OW",
+    "1998 KY26",
+    "BENNU",
+    "PILHA DE ENTULHO",
+    "BARREIRA DE ROTAÇÃO",
+    "COESÃO",
+    "FORÇAS DE VAN DER WAALS",
+    "EFEITO YORP",
+    "CURVA DE LUZ",
+    "FOTOMETRIA",
+    "MAGNITUDE ABSOLUTA",
+    "ALBEDO",
+    "TWO-METER TWIN TELESCOPE",
+    "OBSERVATÓRIO DO TEIDE",
+    "INSTITUTO DE ASTROFÍSICA DE CANARIAS",
+    "TENERIFE",
+    "OBSERVATÓRIO VERA RUBIN",
+    "RADAR DE GOLDSTONE",
+    "HAYABUSA2",
+    "DEFESA PLANETÁRIA",
+    "SISTEMA SOLAR",
+    "ASTRONOMY & ASTROPHYSICS"
+  ],
+  "meta_texto": {
+    "chamada": "🪨 Conte cinco segundos: nesse tempo, um asteroide do tamanho de um carro compacto quase completa uma volta em torno de si mesmo!",
+    "manchete": "🚨 A MAIORIA DOS PEQUENOS ASTEROIDES PRÓXIMOS DA TERRA GIRA RÁPIDO DEMAIS PARA SER SÓ ENTULHO SOLTO 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como três astrônomos observaram 249 pequenos asteroides com telescópios em Tenerife e mediram a rotação de 161. Desses, 156 dão uma volta em menos de 2,2 horas. ⏱️",
+      "🌀 Acima desse ritmo, a gravidade sozinha não segura um monte de pedras soltas. Você entende o que pode manter esses corpos inteiros, da fraca aderência entre grãos de poeira ao bloco compacto de rocha. 🪨",
+      "☀️ O vídeo explica também como a luz do Sol pode acelerar o giro e por que alguns asteroides cambaleiam. O estudo não aponta risco de impacto para nenhum deles. 🌍"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Asteroides",
+      "#2025WR7",
+      "#Tenerife",
+      "#DefesaPlanetaria",
+      "#SistemaSolar",
+      "#Astronomia",
+      "#Ciencia"
+    ]
+  },
+  "seo": {
+    "titulo": "Asteroides próximos da Terra: maioria dos pequenos gira rápido demais",
+    "alternativos": [
+      "Asteroides próximos da Terra: um deles dá uma volta em 5,44 segundos",
+      "Asteroides próximos da Terra: o que segura os que giram em segundos?"
+    ],
+    "linha_fina": "Levantamento em Tenerife mediu a rotação de 161 pequenos asteroides: 156 dão a volta em menos de 2,2 horas, e o mais veloz leva 5,44 segundos.",
+    "meta_descricao": "Asteroides próximos da Terra: de 161 pequenos com giro medido, 156 dão a volta em menos de 2,2 horas. Veja o que pode mantê-los inteiros.",
+    "slug": "asteroides-proximos-da-terra-rotacao-rapida",
+    "palavra_chave": "asteroides próximos da Terra",
+    "secundarias": [
+      "barreira de rotação",
+      "pilha de entulho",
+      "2025 WR7",
+      "Observatório do Teide"
+    ],
+    "contagem_palavras": 810,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um pequeno asteroide rochoso, alongado e irregular gira no espaço escuro iluminado de lado pelo Sol, com leve borrão de movimento nas pontas e a Terra e a Lua pequenas e distantes ao fundo, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, cúpulas brancas de telescópios abertas à noite num terreno vulcânico de alta montanha, sob céu estrelado, com um ponto de luz discreto entre as estrelas representando o asteroide observado, sem pessoas e sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, close da superfície de um pequeno asteroide em rotação, com blocos de rocha unidos por poeira fina e algumas pedrinhas soltas se afastando em linha reta pelo espaço, sob luz solar rasante, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

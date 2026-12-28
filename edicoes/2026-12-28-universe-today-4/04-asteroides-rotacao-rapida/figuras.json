@@ -1,0 +1,95 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Fig. 1: Distributions of observational parameters for the targets in our survey. The panels show (from left to right and top to bottom) geocentric distance ∆, phase angle α, absolute magnitude H, apparent V magnitude, sky-plane motion rate, and exposure time. Data obtained with the 0.8 m telescopes (TTT1/2, orange) and the 2 m TTT3 (dark blue) are shown separately.",
+    "legenda_pt": "Retrato da amostra em seis histogramas: distância à Terra (em unidades astronômicas), ângulo de fase, magnitude absoluta H, brilho aparente V, velocidade no céu (em segundos de arco por minuto) e tempo de exposição. Em laranja, os alvos dos telescópios de 0,80 metro; em azul-escuro, os do telescópio de 2 metros. O instrumento maior ficou com a maioria dos objetos de H alto, que são os menores, e boa parte das exposições durou menos de dez segundos.",
+    "alt": "Seis histogramas em degraus, em três linhas e duas colunas, com contornos laranja e azul-escuros sobre fundo branco.",
+    "credito": "Crédito: Alarcon et al. (2026), Astronomy & Astrophysics (figura da versão do arXiv, arXiv:2602.18562) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 4,
+    "legenda_original": "Fig. 2: Rotation period as a function of diameter for the objects in this work. The left panel shows the full distribution, with asteroids from the Lightcurve Database (LCDB) and SsODNet with U ≥ 2 in grey and near-Earth asteroids (NEAs) in orange. The 161 new NEAs with rotation periods derived in this paper are plotted in dark blue. Diameters were estimated from absolute magnitudes assuming a geometric albedo pV = 0.15. Cohesive spin limits for weak rubble-pile material (C ∼ 10 Pa), lunar-like regolith (C ∼ 1 kPa), and a size-dependent monolithic strength (C ∝ D−0.5) are overplotted for reference. The right panel provides a zoomed-in image of the sub-140 m size range, where our survey is primarily focused.",
+    "legenda_pt": "Tamanho na horizontal, período de rotação na vertical, com os giros mais rápidos no alto. À esquerda, os asteroides catalogados (cinza), os próximos da Terra já conhecidos (laranja) e os medidos agora (triângulos azuis); à direita, a ampliação dos pequenos. Os grandes param perto de 2,2 horas; os menores passam desse limite. As curvas marcam o giro máximo previsto para um monte de entulho pouco coeso, para um material como o solo lunar e para rocha monolítica. Os diâmetros supõem albedo de 0,15.",
+    "alt": "Dois gráficos de dispersão com pontos cinza e laranja e triângulos azuis, cruzados por três curvas pretas tracejadas e pontilhadas que descem da esquerda para a direita.",
+    "credito": "Crédito: Alarcon et al. (2026), Astronomy & Astrophysics (figura da versão do arXiv, arXiv:2602.18562) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Fig. 3: Representative examples of light curves without confirmed rotation periods, illustrating the types of partial or S/N-limited data included in the prevalence analysis.",
+    "legenda_pt": "Quatro casos em que não foi possível confirmar o período; cada ponto é uma medida de brilho ao longo do tempo, em minutos. O 2025 DE varia devagar e foi tratado como provável não rápido. O 2025 HL5 muda em poucos minutos e entrou como rápido provável, assim como o 2023 LS, de dados ruidosos. No 2025 DG2 a variação é tão pequena que ele ficou como desconhecido. Casos assim explicam por que a proporção de asteroides rápidos aparece como intervalo.",
+    "alt": "Quatro gráficos empilhados de magnitude contra tempo com pontos azuis; os dois de cima formam curvas suaves e os dois de baixo, nuvens de pontos com barras de erro.",
+    "credito": "Crédito: Alarcon et al. (2026), Astronomy & Astrophysics (figura da versão do arXiv, arXiv:2602.18562) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 6,
+    "legenda_original": "Fig. 4: Histogram showing how the objects in our survey distribute by rotational classification as a function of absolute magnitude H. The blue bars indicate confirmed or tentative fast rotators, the orange bars show non-fast rotators, and the grey bars represent objects with insufficient information to determine their rotation state. The bottom horizontal axis displays the number of targets observed in each magnitude bin, whereas the top axis provides the corresponding diameter scale computed assuming an albedo of 0.15. The black line shows the fast-rotator fractions obtained from the LCDB and SsODNet (U ≥ 2), allowing a direct comparison with our sample.",
+    "legenda_pt": "Cada coluna reúne os asteroides de uma faixa de magnitude absoluta H; quanto mais à direita, menores eles são, como indica a escala de diâmetro no alto. O azul é a fração que gira rápido (cheio, confirmada; hachurado, provável), o laranja é a dos lentos e o cinza, a dos indefinidos. A linha preta traz a proporção dos catálogos anteriores. O azul cresce, no geral, para os tamanhos menores, mas as duas últimas colunas têm só um e três objetos.",
+    "alt": "Gráfico de barras empilhadas em azul, cinza e laranja, com hachuras e uma linha preta grossa ascendente; abaixo, a contagem de objetos de cada coluna.",
+    "credito": "Crédito: Alarcon et al. (2026), Astronomy & Astrophysics (figura da versão do arXiv, arXiv:2602.18562) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 7,
+    "legenda_original": "Fig. 5: Synthetic light curve models in the g, r, i, and z bands are shown for three representative fast-rotating near-Earth asteroids. The left panel shows the per filter rotational models with an example of multi-filter observing cycle, supposing an inter-image overhead of 5 s; the exposure windows in rotational phase are indicated at the top of the panel by two vertical markers delimiting the start and end of each exposure, connected by a dashed line, while the circles mark the phase centres. The right panel shows the distribution of the colour bias (magX − magY)meas − (magX − magY)true for 5000 random realisations of this sequence. The underlying true colours are assumed to be (g − r) = 0.45, (r − i) = 0.18, and (i − z) = 0.12; these values are illustrative and only set the absolute colour scale, without affecting the shape of the bias distributions. The histograms are plotted with arbitrary normalisation since only the shape of the distributions are relevant.",
+    "legenda_pt": "Simulação de como o giro rápido engana a medida de cor. À esquerda, o brilho modelado de três asteroides em quatro filtros, um para cada cor de linha; os círculos mostram em que ponto da rotação cada foto seria feita. À direita, o erro de cor em 5.000 sorteios. No 2025 HC, que gira em cerca de 31 segundos, o erro passa de meia magnitude. No 2025 WR7, a exposição cobre quase três quartos da volta, a variação se dilui e o erro encolhe.",
+    "alt": "Três linhas de gráficos: à esquerda, quatro curvas onduladas em verde, vermelho-escuro, laranja e roxo; à direita, histogramas em degraus com uma linha tracejada no zero.",
+    "credito": "Crédito: Alarcon et al. (2026), Astronomy & Astrophysics (figura da versão do arXiv, arXiv:2602.18562) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure B.1",
+    "pagina": 12,
+    "legenda_original": "Fig. B.1: Phase-folded light curves of the confirmed principal axis rotators.",
+    "legenda_pt": "As curvas de luz dos 126 asteroides com período confirmado e giro em torno de um só eixo, em ordem crescente de período: do 2025 WR7, com 5,44 segundos, ao 2020 UQ3, com 197,8 minutos. Em cada quadro, as medidas foram dobradas sobre uma única rotação (de 0 a 1 na horizontal) e o brilho, ajustado pela distância, está na vertical. A linha preta é o modelo. Muitos quadros mostram dois máximos por volta, o padrão esperado de um corpo alongado.",
+    "alt": "Painel alto com 126 pequenos gráficos em cinco colunas, cada um com pontos azuis em forma de onda, uma linha preta ajustada e o nome do asteroide.",
+    "credito": "Crédito: Alarcon et al. (2026), Astronomy & Astrophysics (figura da versão do arXiv, arXiv:2602.18562) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Foto 1 (post do Universe Today; PIA26587)",
+    "pagina": 1,
+    "legenda_original": "Images from NASA's Goldstone Radar of a fast-spinning asteroid. Credit: NASA / JPL",
+    "legenda_pt": "O asteroide 2025 OW em 41 imagens de radar feitas pela antena de Goldstone, da NASA, em 28 de julho de 2025; os números marcam os segundos desde a primeira. A sequência indicou um corpo irregular de cerca de 60 metros, que dá uma volta a cada 1,5 a 3 minutos. Ele também está no levantamento feito em Tenerife: quatro noites antes, o telescópio de 0,80 metro mediu para ele um período de 1,617 minuto, ou 97 segundos.",
+    "alt": "Mosaico em preto e branco com 41 quadros granulados de radar, cada um com uma pequena mancha clara em forma de arco e o tempo em segundos embaixo.",
+    "credito": "Crédito: NASA/JPL-Caltech (2025), PIA26587, via Universe Today · uso conforme a política de imagens da NASA/JPL",
+    "url_origem": "https://science.nasa.gov/photojournal/nasas-goldstone-planetary-radar-observes-fast-spinning-asteroid"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Bennu Mosaic (NASA)",
+    "pagina": 1,
+    "legenda_original": "This mosaic image of asteroid Bennu is composed of 12 PolyCam images collected on Dec. 2 by the OSIRIS-REx spacecraft from a range of 15 miles (24 kilometers). The image was obtained at a 50° phase angle between the spacecraft, asteroid and the Sun, and in it, Bennu spans approximately 1,500 pixels in the camera's field of view.",
+    "legenda_pt": "O asteroide Bennu, um monte de entulho visitado de perto, em mosaico de 12 imagens feitas pela sonda OSIRIS-REx em 2 de dezembro de 2018, a 24 quilômetros de distância. Ele é bem maior que os alvos do levantamento de Tenerife e não faz parte dele; aparece aqui como exemplo de corpo coberto de blocos soltos.",
+    "alt": "Asteroide cinzento em forma de pião, coberto de pedras e blocos de vários tamanhos, com o lado direito na sombra, sobre fundo preto.",
+    "credito": "Crédito: NASA/Goddard/University of Arizona (2018) · uso conforme a política de imagens da NASA",
+    "url_origem": "https://science.nasa.gov/resource/bennu-mosaic/"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "eso2515a (ESO)",
+    "pagina": 1,
+    "legenda_original": "Artist's impression of Hayabusa2 touching down on asteroid 1998 KY26. An artist's impression of Japan's Hayabusa2 space mission touching down on the surface of the asteroid 1998 KY26. New observations with ESO's Very Large Telescope (VLT) have revealed that 1998 KY26 is just 11 m wide, almost three times smaller than previously thought, and is spinning once every 5 minutes, which is much faster than expected. The image above shows an updated size comparison between the asteroid and spacecraft.",
+    "legenda_pt": "Ilustração da sonda japonesa Hayabusa2 tocando o asteroide 1998 KY26, com os tamanhos dos dois em proporção. Medidas do Very Large Telescope, do ESO, divulgadas em 2025, indicaram um corpo de apenas 11 metros que dá uma volta a cada cinco minutos. É um exemplo de asteroide pequeno e rápido estudado por outra equipe, fora do levantamento de Tenerife.",
+    "alt": "Ilustração de uma sonda com painéis solares azuis tocando o topo de um asteroide cinzento e irregular, apenas algumas vezes maior que ela, no espaço escuro.",
+    "credito": "Crédito: ESO/M. Kornmesser (2025). Asteroide: T. Santana-Ros et al. Modelo da Hayabusa2: SuperTKG (CC BY-SA) · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso2515a/"
+  }
+]
