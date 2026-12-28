@@ -1,0 +1,67 @@
+{
+  "cartola": "CLIMA ESPACIAL · PUNCH",
+  "titulo": "Teste feito depois do fato acerta, com erro de cerca de 30 minutos, a chegada de tempestade solar de 2025",
+  "linha_fina": "Conta com imagens da missão PUNCH, da NASA, estabilizou-se oito horas antes do impacto, mas vale para um só caso e ainda precisa de teste ao vivo",
+  "chamada_redes": "☀️ Uma nuvem do Sol levou 30 horas para chegar à Terra em 2025.\n🍦 Depois do fato, cientistas refizeram a conta com imagens da PUNCH e um modelo em forma de casquinha de sorvete: erro de cerca de meia hora.\n🛰️ É um só caso, e falta o teste ao vivo.\n#TempestadeSolar #PUNCH #NASA #SpaceWeather #Astronomia",
+  "tags_blog": [
+    "PUNCH",
+    "NASA",
+    "TEMPESTADE SOLAR",
+    "EJEÇÃO DE MASSA CORONAL",
+    "CME",
+    "CLIMA ESPACIAL",
+    "PREVISÃO DO CLIMA ESPACIAL",
+    "SOL",
+    "VENTO SOLAR",
+    "COROA SOLAR",
+    "HELIOFÍSICA",
+    "TEMPESTADE GEOMAGNÉTICA",
+    "ERUPÇÃO SOLAR",
+    "CORONÓGRAFO",
+    "SOHO",
+    "LASCO",
+    "SONDA ACE",
+    "PONTO DE LAGRANGE L1",
+    "CRAIG DEFOREST",
+    "KIERAN RUSSELL",
+    "SOUTHWEST RESEARCH INSTITUTE",
+    "SPACE WEATHER",
+    "CME SCOREBOARD",
+    "QUICKPUNCH",
+    "NOAA",
+    "ROTOSCOPIA",
+    "ESPALHAMENTO THOMSON",
+    "ÍNDICE KP",
+    "SATÉLITES",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 5005,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "DeForest et al. (2026). Geometric tracking of a halo CME using full-circle wide-field views from PUNCH. Aceito em Space Weather (lido na versão do arXiv)",
+      "url": "https://arxiv.org/abs/2611.20290",
+      "papel": "texto integral lido para a reportagem e origem de 13 figuras"
+    },
+    {
+      "titulo": "Tomaswick, A. (2026). NASA's New Sun-Watching Quartet Just Nailed a Solar Storm Arrival Time to Within 30 Minutes. Universe Today, 19 de dezembro de 2026",
+      "url": "https://www.universetoday.com/articles/nasas-new-sun-watching-quartet-just-nailed-a-solar-storm-arrival-time-to-within-30-minutes",
+      "papel": "ponto de partida da reportagem, classe da erupção, situação do QuickPUNCH e origem de uma das imagens"
+    },
+    {
+      "titulo": "NASA: NASA's PUNCH Sharpens Solar Storm Forecasting in First Test, 4 de agosto de 2026",
+      "url": "https://science.nasa.gov/science-research/heliophysics/nasas-punch-sharpens-solar-storm-forecasting-in-first-test/",
+      "papel": "fala de Craig DeForest, apresentação do resultado no COSPAR e origem de uma das imagens"
+    },
+    {
+      "titulo": "DeForest et al. (2026). Polarimeter to Unify the Corona and Heliosphere (PUNCH). Solar Physics (lido na versão do arXiv)",
+      "url": "https://arxiv.org/abs/2509.15131",
+      "papel": "descrição do QuickPUNCH como fluxo de dados de baixa espera"
+    },
+    {
+      "titulo": "NASA: página da missão ACE",
+      "url": "https://science.nasa.gov/mission/ace/",
+      "papel": "posição da sonda e origem de uma ilustração"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "PUNCH",
+    "NASA",
+    "TEMPESTADE SOLAR",
+    "EJEÇÃO DE MASSA CORONAL",
+    "CME",
+    "CLIMA ESPACIAL",
+    "PREVISÃO DO CLIMA ESPACIAL",
+    "SOL",
+    "VENTO SOLAR",
+    "COROA SOLAR",
+    "HELIOFÍSICA",
+    "TEMPESTADE GEOMAGNÉTICA",
+    "ERUPÇÃO SOLAR",
+    "CORONÓGRAFO",
+    "SOHO",
+    "LASCO",
+    "SONDA ACE",
+    "PONTO DE LAGRANGE L1",
+    "CRAIG DEFOREST",
+    "KIERAN RUSSELL",
+    "SOUTHWEST RESEARCH INSTITUTE",
+    "SPACE WEATHER",
+    "CME SCOREBOARD",
+    "QUICKPUNCH",
+    "NOAA",
+    "ROTOSCOPIA",
+    "ESPALHAMENTO THOMSON",
+    "ÍNDICE KP",
+    "SATÉLITES",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "☀️ Dá para saber a que horas uma tempestade solar vai bater na Terra?",
+    "manchete": "🚨 TESTE FEITO DEPOIS DO FATO ACERTA CHEGADA DE TEMPESTADE SOLAR COM ERRO DE CERCA DE 30 MINUTOS 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como cientistas usaram imagens da missão PUNCH, da NASA, para refazer a conta da chegada de uma tempestade solar que atingiu a Terra em 1º de junho de 2025.",
+      "🍦 A equipe marcou a borda da nuvem à mão e usou um modelo em forma de casquinha de sorvete. Oito horas antes do impacto, no relógio simulado, a conta se estabilizou. ⏱️",
+      "⚠️ É um caso só, analisado depois do fato, e a PUNCH não funciona como serviço de alerta. Você entende por que prever a hora é tão difícil e o que falta para um teste ao vivo. 🌍"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#TempestadeSolar",
+      "#PUNCH",
+      "#NASA",
+      "#Sol",
+      "#ClimaEspacial",
+      "#Heliofísica",
+      "#Astronomia"
+    ]
+  },
+  "seo": {
+    "titulo": "Tempestade solar: teste retroativo acerta chegada com erro de 30 minutos",
+    "alternativos": [
+      "Tempestade solar: ‘casquinha de sorvete’ recalcula chegada, diz estudo",
+      "Previsão de tempestade solar: o que falta para acertar a hora da chegada"
+    ],
+    "linha_fina": "Com imagens da missão PUNCH, da NASA, cientistas refizeram a conta da chegada de uma tempestade de 2025; o resultado vale para um só caso e ainda precisa de teste ao vivo.",
+    "meta_descricao": "Tempestade solar de 2025 teve a chegada recalculada, depois do fato, com erro de cerca de 30 minutos. Entenda o teste da missão PUNCH e seus limites.",
+    "slug": "tempestade-solar-chegada-missao-punch",
+    "palavra_chave": "tempestade solar",
+    "secundarias": [
+      "missão PUNCH",
+      "ejeção de massa coronal",
+      "clima espacial",
+      "tempestade geomagnética"
+    ],
+    "contagem_palavras": 828,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma nuvem de gás tênue em forma de anel irregular se expande em torno do Sol e avança pelo espaço escuro em direção à Terra, pequena em primeiro plano, com o lado noturno voltado para o observador, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, mãos de uma pessoa não identificável usam um mouse diante de um monitor, em sala escura, e marcam com pontos luminosos a borda de um halo pálido em torno de um Sol encoberto por um disco preto, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a frente de uma nuvem solar comprime o campo magnético da Terra, desenhado como linhas azuis tênues, enquanto auroras verdes brilham em anel ao redor do polo no lado noturno do planeta, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

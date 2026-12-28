@@ -1,0 +1,165 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 6,
+    "legenda_original": "Figure 1. Composite images from SOHO/LASCO C2 and C3 show the early progress of the 2025-May-31 CME, associated with the flare of 2025 May 30 23:30. The first panel shows less than 1/2 hour of progress; subsequent panels are at approximately 1-hour intervals. The CME crossed the C2 field of view in under one hour, and the C3 field of view in five hours. (Images: Helioviewer Project)",
+    "legenda_pt": "As primeiras horas da ejeção de massa coronal, vistas pelos coronógrafos C2 (em vermelho) e C3 (em azul) do observatório SOHO, entre 0h36 e 4h54 de 31 de maio de 2025, no horário universal. O disco preto esconde o Sol; no centro foi colocada uma imagem da própria estrela. A nuvem clara se espalha em torno do disco e some do quadro em cerca de cinco horas, com a maior parte da viagem até a Terra ainda pela frente.",
+    "alt": "Seis quadros com fundo azul e um quadrado vermelho no centro, com raios claros em volta de um disco preto; uma nuvem branca aparece à esquerda e se espalha de um quadro para o outro.",
+    "credito": "Crédito: DeForest et al. (2026), Space Weather (aceito), arXiv:2611.20290 (imagens SOHO/LASCO, via Helioviewer Project) · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 7,
+    "legenda_original": "Figure 2. Six full-field PUNCH mosaics from the sample data and after preliminary processing, described in Section 2.1, demonstrate the appearance of the halo CME in the early PUNCH data. The field of view is over 90° on the sky. For scale, the constellation Orion is visible at lower left; and the NFI field of view (matching the LASCO C-3 field rendered in Figure 1) is marked with a dashed circle. Because the boundary can be difficult to pick out in the individual frames, the rough location of the CME front is marked with a green arc. The actual leading edge is inside the green arc in all cases. The front may be easier to see in the accompanying movie (in the supporting information to this article).",
+    "legenda_pt": "A travessia da nuvem em seis mosaicos da PUNCH, a cada quatro horas, das 2h40 às 22h40 de 31 de maio de 2025 (horário universal). Cada disco cobre mais de 90 graus do céu, com o Sol no centro. O traço verde indica só a posição aproximada da frente, que fica um pouco para dentro dele. O círculo tracejado equivale ao campo do coronógrafo C3 do SOHO: a comparação mostra quanto a região vigiada aumentou.",
+    "alt": "Seis discos dourados granulados com linhas de constelações e um círculo verde que cresce de um quadro para o outro até sair pela borda.",
+    "credito": "Crédito: DeForest et al. (2026), Space Weather (aceito), arXiv:2611.20290 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 9,
+    "legenda_original": "Figure 3. GOES scientific X-ray flux plot (Woods et al., 2024) shows the onset time of the CME-associated flare to be 2025 May 30, 23:30 UTC.",
+    "legenda_pt": "O clarão que acompanhou a ejeção, medido em raios X pelos satélites GOES entre 30 de maio e 2 de junho de 2025. A escala vertical é logarítmica: cada linha vale dez vezes a de baixo, e as letras à direita são as classes das erupções solares. A subida que marca o início do evento começa às 23h30 de 30 de maio, no horário universal. O máximo cai na parte alta da classe M, e o brilho leva muitas horas para diminuir.",
+    "alt": "Gráfico com curvas vermelha e azul cheias de picos; o maior deles sobe bruscamente perto da marca de 31 de maio e desce devagar.",
+    "credito": "Crédito: DeForest et al. (2026), Space Weather (aceito), arXiv:2611.20290 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 10,
+    "legenda_original": "Figure 4. In situ observations of the halo CME observed by PUNCH on 2025 May 31 show: (a) the CME was running into an inward polarity high speed stream; (b) it was moving fast enough to form an interplanetary shock, which arrived at Earth at 2025 June 1 05:40 UTC (grey vertical line); (c) the event included typical features including an energetic storm particle (ESP) event, a magnetic cloud, and a low density central cavity. Top to bottom are time series of: OMNI solar wind proton speed; ACE EPAM solar energetic proton energy-time intensity spectrogram; time profiles of the SEP intensity for three selected energy passbands; the OMNI solar wind proton density; solar wind proton temperature; and the IMF field strength (black) and GSM Bz (blue).",
+    "legenda_pt": "A chegada da tempestade medida por sondas entre o Sol e a Terra. De cima para baixo: velocidade do vento solar, energia e quantidade de prótons acelerados, densidade, temperatura e campo magnético. A linha cinza marca o choque, às 5h40 de 1º de junho de 2025 (horário universal), quando quase todas as medidas saltam. A linha azul, às 12h30, fecha a camada comprimida, a parte da nuvem que mais aparece nas imagens. A faixa colorida indica o nível da tempestade geomagnética.",
+    "alt": "Seis gráficos empilhados com o mesmo eixo de datas, de 29 de maio a 4 de junho; uma linha vertical cinza atravessa todos no ponto em que as curvas dão um salto.",
+    "credito": "Crédito: DeForest et al. (2026), Space Weather (aceito), arXiv:2611.20290 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 12,
+    "legenda_original": "Figure 5. A single full-PUNCH-mosaic frame from 2025 May 31 reveals a halo CME propagating from Sun to Earth, using preliminary processing to eliminate F corona and reduce the brightness of the starfield. Left: original image from 2025-05-31 12:48 UT. Right: difference image from 2025-05-31 12:46 UT, with Gaussian blurring applied, highlights the front more than does the original image. Points on the CME front are marked using the rotoscoping tool described in Section 3.1. The field of view subtends 94° of arc. Note that, in the southeast quadrant, the event includes two identifiable “leading edge” features, the second of which (marked) overtakes the first as the event propagates.",
+    "legenda_pt": "A marcação manual da frente da nuvem, em 31 de maio de 2025. À esquerda, o mosaico tratado de modo preliminar; à direita, a diferença entre dois instantes, com leve desfoque, recurso que apaga o que quase não muda e realça a borda em movimento. Cada círculo colorido é um ponto que os pesquisadores acompanharam de quadro em quadro. No canto inferior esquerdo, a sudeste, a tempestade tinha duas frentes, e a segunda alcançou a primeira.",
+    "alt": "Dois discos lado a lado, um dourado e outro em tons de cinza, com pequenos círculos coloridos numerados dispostos em anel ao redor do centro.",
+    "credito": "Crédito: DeForest et al. (2026), Space Weather (aceito), arXiv:2611.20290 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 15,
+    "legenda_original": "Figure 6. Cartoon diagram shows angles and geometry of PUNCH observation of a halo CME, along with relevant geometric quantities for the simplified ice-cream cone model described in the text. The 3-D space between Sun and PUNCH is represented with the RTN coordinate system in which X extends from Sun to PUNCH, Y is the cross product of solar North with X, and Z is the cross product of X with Y (upper left). PUNCH images are Sun-centered azimuthal equidistant projections of the celestial sphere as seen from PUNCH, such that radius is proportional to elongation angle ε and solar position angle α is preserved (upper right). The CME “leading edge”seen from PUNCH is the locus of tangency between the CME front surface and lines of sight extending from PUNCH to the celesial sphere (bottom). Labeled quantities are more fully described in the main text.",
+    "legenda_pt": "A geometria do modelo apelidado de “casquinha de sorvete absurda”. Embaixo, a nuvem vista de lado: um cone com a ponta no Sol e uma bola encaixada na abertura, avançando na direção da PUNCH, desenhada como um olho. Os trechos grossos em cinza são os pontos em que a linha de visão apenas tangencia a bola; é ali que a câmera enxerga a borda da nuvem. Em cima, o anel resultante, um pouco descentrado em relação ao Sol, no espaço e na imagem.",
+    "alt": "Desenho em preto, branco e cinza: dois anéis em volta de uma estrela com a palavra Sun e, abaixo, um cone que termina em uma bola, apontado para um olho.",
+    "credito": "Crédito: DeForest et al. (2026), Space Weather (aceito), arXiv:2611.20290 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 17,
+    "legenda_original": "Figure 7. Sample model propagation curves show the behavior of notional CMEs with the ice-cream cone model of Figure 6. The left column (warm colors) shows behavior of an ensemble of halo CMEs, launched slightly off center (i.e., with fixed θCME = 13°), with varying η angle (half-cone width). The right column (cool colors) shows behavior of a similar ensemble, with fixed η and varying impact angle θCME. One case (θCME = 13°, η = 45°) appears in both columns. The η–v measurement degeneracy is broken by the varying curvature of the different traces at high solar elongation (ε > 20°), as is seen in the varying degree of curvature as η increases. In both columns, the top plot shows elongation angle ε vs time, with solid lines showing εmax in the direction of CME offset (α = α0) and dashed lines showing εmin in the opposite direction (α = α0 + π). Also in both cases, the bottom plot shows distance from the CME impacting front, to Earth, over the same time range. The area outside the PUNCH FOV is shaded light red in the top plots.",
+    "legenda_pt": "Como nuvens hipotéticas a 1.000 quilômetros por segundo apareceriam para a PUNCH. Em cima, a distância aparente ao Sol, em graus, ao longo das horas; embaixo, a distância que falta até a Terra, em raios solares. À esquerda varia a direção do disparo; à direita, a largura da nuvem. As curvas quase se confundem perto do Sol e se separam quando se dobram para cima, longe dele. Na faixa rosada, a nuvem já saiu do campo de visão.",
+    "alt": "Quatro gráficos: os dois de cima têm leques de curvas que sobem cada vez mais inclinadas; os dois de baixo, feixes de retas que descem até zero, com quadrados e círculos.",
+    "credito": "Crédito: DeForest et al. (2026), Space Weather (aceito), arXiv:2611.20290 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 20,
+    "legenda_original": "Figure 8. Evolution of the CME front in the PUNCH field of view, as captured with our rotoscoping tool, shows slight asymmetry (also visible in Figure 5), with faster image-plane propagation in the northwest and slower in the southeast. The CME completely left the field of view approximately 27 hours after the flare onset time of 2025 May 30 23:30. Marked points indicate individual tracked points around the front, and are spline-interpolated in time from the individual rotoscoped locations and frames to the uniform cadence in the figure. The curves are spline-interpolated between the tracked points, to approximate the overall front. The black circle represents ε = 45° from the Sun, the edge of the nominal WFI field of view. The Sun’s position is marked with a “+” at the origin. The figure is oriented so that solar north is up. Data were available to approximately 47°.",
+    "legenda_pt": "O contorno da tempestade desenhado ao longo da viagem. O Sol é a cruz no centro, o norte solar fica para cima e os eixos dão a distância aparente em graus. A cor indica o tempo desde a origem, do amarelo, nas primeiras horas, ao azul-escuro, depois de um dia. As linhas mais espaçadas no alto e à direita mostram que a frente parecia avançar mais depressa a noroeste. O círculo escuro marca 45 graus, limite nominal das câmeras.",
+    "alt": "Linhas onduladas e fechadas em torno de uma cruz, como curvas de nível, do amarelo no centro ao roxo e ao azul-escuro nas bordas.",
+    "credito": "Crédito: DeForest et al. (2026), Space Weather (aceito), arXiv:2611.20290 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 21,
+    "legenda_original": "Figure 9. Time plots of each point show how ε of the front varies with time, for all samples. The points are most consistent with a calculated start time of 2025-05-30 21:16 UT based on constant-velocity extrapolation of the trajectory plots using all points with ε < 15°; this is moderately consistent with the observed flare time of 2025-05-30 23:30 UT. Note the general trend of increasing angular speed at high elongations (also visible in Figure 8 as wider spacing of the front curves at higher elongations, and consistent with Figure 7). Placement error is roughly ±1° in ε and ±16 min in ∆t.",
+    "legenda_pt": "Cada linha segue um dos pontos marcados na borda da nuvem. O eixo vertical dá a distância aparente ao Sol, em graus; o horizontal, as horas desde a origem estimada, 21h16 de 30 de maio de 2025 (horário universal), obtida ao prolongar as trajetórias para trás. A estrela preta marca esse instante. A abertura do leque mostra que partes diferentes da mesma tempestade avançavam em ritmos diferentes, e várias linhas sobem mais depressa no fim.",
+    "alt": "Dezenas de linhas coloridas com pontos que partem do canto inferior esquerdo e se abrem em leque para cima e para a direita.",
+    "credito": "Crédito: DeForest et al. (2026), Space Weather (aceito), arXiv:2611.20290 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 24,
+    "legenda_original": "Figure 10. Contours of the fitted CME front, together with the best-fit ice-cream-cone model, show that the fit captures the off-axis nature of the CME and the gradual acceleration of apparent motion in ε across the expansion of the CME. Fit residuals are dominated by two identifiable sources that are visible in the figure: (1) the shape of the CME is more complex than a sphere; (2) the actual velocity is not constant, leading to a systematic trend across time in the offset between data points and simultaneous fitted contours, despite a zeroth-order correction via forced t0.",
+    "legenda_pt": "O modelo diante da realidade. As linhas cheias são os contornos observados da nuvem, a cada quatro horas; as tracejadas da mesma cor, os círculos previstos pelo cone com bola. O conjunto acerta o tamanho geral e o leve desvio em relação ao Sol, mas não as saliências e reentrâncias da frente. Nos instantes intermediários, os círculos ficam menores que a nuvem. Os autores reconhecem essas falhas e atribuem parte delas à velocidade fixa do modelo.",
+    "alt": "Contornos coloridos irregulares em torno de uma cruz, comparados com círculos tracejados das mesmas cores.",
+    "credito": "Crédito: DeForest et al. (2026), Space Weather (aceito), arXiv:2611.20290 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 26,
+    "legenda_original": "Figure 11. Retroforecast results using the ice-cream cone model show that even a crude analytic model can converge to create an accurate arrival-time forecast. Half-hourly arrival-time forecasts using three-parameter, constant-velocity ice-cream cone models as in Figure 10, fitted using only data received before each forecast, diverge early in the CME propagation interval. As the CME approaches, forecast arrival time converges to within 30 ± 15 minutes of the actual time of impact, shown in Figure 4; the final forecast value is just 20 minutes off. Refining the forecast using multi-fit extrapolation yields stable forecasts within 30 ± 15 minutes of the actual impact time. The lower panel shows the maximum (α = α0), minimum (α = α0 + π), and modeled intermediate (α = α0 + π/2) elongations of the tracked halo front. See text for discussion.",
+    "legenda_pt": "O teste central do estudo. Em cima, o erro de cada estimativa, refeita a cada meia hora só com dados anteriores a ela: acima de zero, a chegada foi calculada cedo demais; abaixo, tarde demais. O cálculo direto (azul) chega a errar cerca de seis horas e melhora aos poucos. O refinado (lilás) despenca e, a partir de oito horas antes do impacto, permanece a menos de uma hora do valor real. Embaixo, a distância aparente da nuvem ao Sol.",
+    "alt": "Dois gráficos sobrepostos: no de cima, uma curva azul em arco e outra lilás que desce até perto da linha tracejada do zero; no de baixo, três curvas que sobem sobre fundo azul-claro.",
+    "credito": "Crédito: DeForest et al. (2026), Space Weather (aceito), arXiv:2611.20290 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 29,
+    "legenda_original": "Figure 12. Ensemble forecasts of the same 2025 May 31 CME, with t0 held fixed and η varying between forecasts, show that the refined forecasts are moderately insensitive to the forced η (half-cone) angle. The arbitrary selection of 60° for the primary forecast series in Figure 11 does affect the arrival-time prediction, but only weakly. The entire ensemble of refined predictions remains within ±1.5 hours of the actual arrival time, beginning 8 hours before impact.",
+    "legenda_pt": "O que acontece quando se muda a largura do cone, parâmetro que os autores escolheram à mão. Cada cor corresponde a uma meia-abertura entre 40 e 80 graus; as linhas claras são o cálculo direto, e as fortes, o refinado. As estimativas começam muito afastadas e se juntam perto de oito horas antes do impacto. Dali em diante, todas as versões refinadas ficam a no máximo uma hora e meia da chegada real, marcada pela linha vermelha à direita.",
+    "alt": "Gráfico com cinco curvas claras em arco e cinco curvas fortes que descem da esquerda para a direita até se juntarem perto da linha tracejada do zero.",
+    "credito": "Crédito: DeForest et al. (2026), Space Weather (aceito), arXiv:2611.20290 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 30,
+    "legenda_original": "Figure 13. Ensemble forecasts of the same 2025 May 31 CME, with η held fixed and t0 varying between forecasts, show that the refined forecasts are moderately insensitive to the forced t0 (pre-eruption to account for braking) time. The arbitrary selection of 8 hours pre-flare for t0 in the primary forecast series in Figure 11 does affect the arrival-time prediction, but only weakly. The entire ensemble of refined predictions remains within ±1.5 hours of the actual arrival time, beginning 8 hours before impact.",
+    "legenda_pt": "O mesmo exame com o outro parâmetro escolhido à mão, a hora de partida da nuvem. As cores representam inícios fictícios de seis a dez horas antes da erupção, artifício usado para compensar a freada da tempestade no caminho. No começo, as contas discordam por muitas horas. A oito horas do impacto, as linhas fortes, do cálculo refinado, convergem e permanecem dentro de uma hora e meia da chegada real, seja qual for o valor adotado.",
+    "alt": "Gráfico com cinco curvas claras em arco e cinco curvas fortes que descem quase juntas e se nivelam logo abaixo da linha tracejada do zero.",
+    "credito": "Crédito: DeForest et al. (2026), Space Weather (aceito), arXiv:2611.20290 · reprodução para fins jornalísticos, direitos reservados aos autores"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Imagem do post (Universe Today)",
+    "pagina": 1,
+    "legenda_original": "Image from PUNCH's Wide Field Imagers. Credit: NASA / SwRI",
+    "legenda_pt": "Mosaico da PUNCH das 3h04 de 3 de junho de 2025, no horário universal, dois dias depois da chegada da tempestade analisada no estudo. A imagem, da fase de testes da missão, mostra o mesmo tipo de material usado na análise, com emendas entre as câmeras e reflexos ainda visíveis. O ponto amarelo marca o Sol, e o círculo tracejado, o campo do coronógrafo C3 do SOHO.",
+    "alt": "Disco dourado granulado sobre fundo preto, com raios claros em torno de um pequeno círculo preto central, um círculo tracejado branco e uma faixa branca brilhante na borda direita.",
+    "credito": "Crédito: NASA/SwRI (2025) · reprodução com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/nasas-new-sun-watching-quartet-just-nailed-a-solar-storm-arrival-time-to-within-30-minutes"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Quadro de vídeo da NASA",
+    "pagina": 1,
+    "legenda_original": "This video created from PUNCH images shows the May 31, 2025 coronal mass ejection (CME) streaming out from the Sun. The yellow line shows the leading edge of the CME. By tracking a CME across the inner solar system, scientists are now able to predict when a solar storm will reach Earth better than ever before. NASA/PUNCH/SwRI",
+    "legenda_pt": "A tempestade do estudo a caminho da Terra, às 13h52 de 31 de maio de 2025 (horário universal), em um quadro do vídeo que a NASA divulgou com o resultado. A linha amarela marca a borda da nuvem, e os pontos vermelhos se distribuem ao longo dela. O contorno irregular mostra por que nenhum círculo perfeito a descreve bem.",
+    "alt": "Disco dourado granulado sobre fundo preto, com o Sol encoberto no centro e uma linha amarela ondulada, com pontos vermelhos, que forma um grande contorno irregular ao redor dele.",
+    "credito": "Crédito: NASA/PUNCH/SwRI (2026) · uso livre com crédito, segundo as normas da NASA",
+    "url_origem": "https://science.nasa.gov/science-research/heliophysics/nasas-punch-sharpens-solar-storm-forecasting-in-first-test/"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Imagem de acervo (NASA)",
+    "pagina": 1,
+    "legenda_original": "Advanced Composition Explorer (ACE)",
+    "legenda_pt": "Ilustração da sonda ACE, da NASA, entre o Sol e a Terra, sem escala. Ela fica a cerca de 1,5 milhão de quilômetros do nosso planeta, na direção do Sol, e registrou as partículas aceleradas pela tempestade de 1º de junho de 2025. Medidas feitas ali confirmam a chegada, mas só quando a nuvem já está quase em cima da Terra.",
+    "alt": "Desenho de uma sonda cilíndrica com quatro painéis solares azuis e duas hastes, com o Sol alaranjado no alto à esquerda e parte da Terra embaixo à direita.",
+    "credito": "Crédito: NASA (sem data) · ilustração oficial, uso livre com crédito, segundo as normas da NASA",
+    "url_origem": "https://science.nasa.gov/mission/ace/"
+  }
+]
