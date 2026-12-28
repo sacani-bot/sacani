@@ -1,0 +1,26 @@
+<!doctype html><meta charset=utf-8><title>Cena 03</title><body><script src="lib.js"></script><script>
+const DURATION=22,EX=560,EY=460,ER=215,TILT=-.32;
+function orb(a){const u=Math.cos(a)*455,v=Math.sin(a)*150;return[EX+u*Math.cos(TILT)-v*Math.sin(TILT),EY+u*Math.sin(TILT)+v*Math.cos(TILT)]}
+function arc(c,a0,a1,al){c.strokeStyle=`rgba(159,208,255,${al})`;c.lineWidth=3;c.beginPath();for(let i=0;i<=60;i++)c.lineTo(...orb(lerp(a0,a1,i/60)));c.stroke()}
+function sat(c,x,y,s){glow(c,x,y,90*s,'rgba(242,184,75,.7)',.6);c.save();c.translate(x,y);c.rotate(-.25);c.scale(s,s);c.fillStyle='#2F6FB0';c.strokeStyle='#BFE0FF';c.lineWidth=2;for(const d of[-1,1])for(let i=0;i<3;i++){const X=d>0?24+i*20:-44-i*20;c.fillRect(X,-14,20,28);c.strokeRect(X,-14,20,28)}c.fillStyle='#E9D9A8';c.fillRect(-19,-22,38,44);c.fillStyle='#fff';c.beginPath();c.arc(0,28,9,0,TAU);c.fill();c.restore()}
+function draw(c,t){sky(c,t);
+ const a=2.5-t*.3,front=Math.sin(a)>0,[sx,sy]=orb(a),s=1+.22*Math.sin(a),gx=EX-50+t*ER*.03,gy=EY-60;
+ arc(c,Math.PI,TAU,.3);if(!front)sat(c,sx,sy,s);
+ earth(c,EX,EY,ER,t);arc(c,0,Math.PI,.75);if(front)sat(c,sx,sy,s);
+ const kc=ease(seg(t,3,4.4)),dy=40*(1-kc);
+ // ponto no solo
+ c.save();c.globalAlpha=kc;c.fillStyle=P.blue;c.strokeStyle='#fff';c.lineWidth=4;c.beginPath();c.arc(gx,gy,13,0,TAU);c.fill();c.stroke();
+ c.lineWidth=3;for(let i=0;i<2;i++){const q=(t*.6+i/2)%1;c.globalAlpha=kc*(1-q);c.strokeStyle='#BFE0FF';c.beginPath();c.arc(gx,gy,13+q*42,0,TAU);c.stroke()}c.restore();
+ // relógios: o do satélite adianta (exagerado)
+ const h=1+t*.22,d=.36*ease(seg(t,5.5,19));
+ c.save();c.globalAlpha=kc;c.translate(0,dy);
+ clock(c,1290,330,145,h+d,{col:P.gold});clock(c,1660,330,145,h);
+ // setor da diferença, no ponteiro dos minutos do relógio do satélite
+ const m=(h%1)*TAU-Math.PI/2;c.fillStyle='rgba(242,184,75,.28)';c.beginPath();c.moveTo(1290,330);c.arc(1290,330,118,m,m+d*TAU);c.fill();
+ txt(c,'No satélite',1290,545,{size:42,align:'center',col:P.gold});txt(c,'No solo',1660,545,{size:42,align:'center'});c.restore();
+ const k2=ease(seg(t,8.5,9.5));if(k2>0){c.save();c.globalAlpha=k2;const n=Math.round(38*ease(seg(t,8.8,12)));
+ txt(c,'+'+n,1475,770,{size:170,w:800,align:'center',col:P.gold});txt(c,'microssegundos por dia',1475,838,{size:50,align:'center'});
+ txt(c,'diferença exagerada nos relógios',1475,905,{size:34,w:500,align:'center',col:'#D3DAE8',a:seg(t,12,13)});c.restore()}
+ lower(c,t,.7,6.5,'Todo mundo viaja no tempo','Relógios em órbita não marcam a mesma hora que os do chão');
+ lower(c,t,13.5,21,'O GPS corrige isso','Sem o ajuste, a posição no mapa sairia errada')}
+</script>

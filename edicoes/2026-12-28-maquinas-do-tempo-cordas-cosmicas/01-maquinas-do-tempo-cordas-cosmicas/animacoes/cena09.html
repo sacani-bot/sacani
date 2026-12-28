@@ -1,0 +1,30 @@
+<!doctype html><meta charset=utf-8><title>Cena 09</title><body><script src="lib.js"></script><script>
+const DURATION=22,VX=-2.3,HX=2.3;
+function hv(x,z,t){const v=ease(seg(t,1.5,5.5)),m=ease(seg(t,6.5,10.5)),br=1+.04*Math.sin(t*1.6);
+ return{v:-1.0*v*br*Math.exp(-((x-VX)**2+z*z)/2.1),m:1.75*m*br*Math.exp(-((x-HX)**2+z*z)/1.5)}}
+function draw(c,t){sky(c,t);
+ const mv=ease(seg(t,11,13.5)),cx=lerp(960,560,mv),cy=lerp(560,570,mv),S=lerp(1,.6,mv),yaw=-.16+.014*t,cs=Math.cos(yaw),sn=Math.sin(yaw);
+ const pr=(x,y,z)=>{const X=x*cs-z*sn,Z=x*sn+z*cs,d=11/(11+Z);return[cx+X*165*d*S,cy+(-y*140-Z*62)*d*S]};
+ // malha: de trás para a frente
+ const N=52,M=30,A=5.2,B=3,pts=[];for(let j=0;j<=M;j++){pts[j]=[];for(let i=0;i<=N;i++){const x=-A+2*A*i/N,z=B-2*B*j/M,h=hv(x,z,t);pts[j][i]={p:pr(x,h.v+h.m,z),v:-h.v,m:h.m/1.75}}}
+ glow(c,...pr(HX,.7,0),420*S,'rgba(229,56,59,.6)',.75*ease(seg(t,6.5,10.5)));
+ for(let j=0;j<M;j++)for(let i=0;i<N;i++){const a=pts[j][i],b=pts[j][i+1],d=pts[j+1][i+1],e=pts[j+1][i],v=clamp(a.v),m=clamp(a.m);
+  c.beginPath();[a,b,d,e].forEach(q=>c.lineTo(q.p[0],q.p[1]));c.closePath();
+  c.fillStyle=`rgb(${11+150*m|0},${24+60*v+4*m|0},${52+100*v-15*m|0})`;c.fill();
+  c.strokeStyle=`rgba(${110+140*m-30*v|0},${165+40*v-70*m|0},${225+20*v-115*m|0},${.45+.4*Math.max(v,m)})`;c.lineWidth=1.5;c.stroke()}
+ // estrela comum afunda o vale
+ const sk=seg(t,1,2);if(sk>0){const h=hv(VX,0,t),p=pr(VX,h.v+.28+1.2*(1-ease(sk)),0);c.save();c.globalAlpha=sk;glow(c,p[0],p[1],120*S,'rgba(242,184,75,.9)',sk);c.fillStyle='#FFE9B8';c.beginPath();c.arc(p[0],p[1],34*S,0,TAU);c.fill();c.restore()}
+ // rótulos presos à malha
+ const L=pr(VX,0,0),R=pr(HX,1.75,0),f1=fade(t,4,99),f2=fade(t,9,99);
+ txt(c,'Energia positiva',L[0],L[1]-190*S,{size:42,align:'center',col:'#9FD6F7',a:f1});
+ txt(c,'Energia negativa',R[0],R[1]-46,{size:42,align:'center',col:'#FF8A8C',a:f2});
+ // balança
+ const b=ease(seg(t,12.5,13.8));if(b>0){c.save();c.globalAlpha=b;const x=1450,y=360,zy=600,L=205,ti=ease(seg(t,14.3,17)),an=-(.40*ti+.03*ti*Math.sin((t-17)*2)*Math.exp(-Math.max(0,t-17)*.35));
+  c.strokeStyle='#C9D2E3';c.lineCap='round';c.lineWidth=12;c.beginPath();c.moveTo(x,y);c.lineTo(x,820);c.moveTo(x-90,820);c.lineTo(x+90,820);c.stroke();
+  const dx=Math.cos(an)*L,dy=Math.sin(an)*L;c.lineWidth=10;c.beginPath();c.moveTo(x-dx,y-dy);c.lineTo(x+dx,y+dy);c.stroke();c.fillStyle=P.gold;c.beginPath();c.arc(x,y,16,0,TAU);c.fill();
+  [[x-dx,y-dy,0],[x+dx,y+dy,1]].forEach(([X,Y,n])=>{const py=Y+(zy-y);c.strokeStyle='rgba(201,210,227,.8)';c.lineWidth=3;c.beginPath();c.moveTo(X-80,py);c.lineTo(X,Y);c.lineTo(X+80,py);c.stroke();c.fillStyle='#8A95AC';c.beginPath();c.moveTo(X-92,py);c.quadraticCurveTo(X,py+56,X+92,py);c.fill();
+   const a=n?seg(t,13.8,14.6):1;c.globalAlpha=b*a;glow(c,X,py-34,110,n?'rgba(229,56,59,.9)':'rgba(242,184,75,.7)',.8*a*b);c.fillStyle=n?P.red:'#FFE9B8';c.beginPath();c.arc(X,py-32-(n?60*(1-ease(a)):0),32,0,TAU);c.fill();c.globalAlpha=b});
+  txt(c,'peso negativo',x+dx,zy-Math.sin(.4)*L+92,{size:38,align:'center',col:'#FF8A8C',a:seg(t,16.3,17.1)});c.restore()}
+ const k=ease(seg(t,17.3,18.3));txt(c,'Matéria exótica: nunca vista nessa escala',W/2,150-20*(1-k),{size:58,w:800,align:'center',a:k});
+ lower(c,t,.7,6,'O preço','a conta pede energia negativa')}
+</script>

@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf-8><title>Cena 06</title><body><script src="lib.js"></script><script>
+const DURATION=22,X0=960,Y0=490,RF=300;
+// a nave gira CONTRA o cilindro e sai: cruza a fronteira perto de 9,8 s
+const pos=t=>{const r=lerp(185,430,ease(seg(t,6,14))),a=3-.28*t;return[X0+Math.cos(a)*r,Y0+Math.sin(a)*r,r]};
+const TC=(()=>{for(let t=6;t<14;t+=.01)if(pos(t)[2]>=RF)return t})();
+function draw(c,t){sky(c,t);
+ topview(c,X0,Y0,75,t*1.6,1.1+.1*Math.sin(t*.4),{R:1250,grid:.26});
+ const f=ease(seg(t,1.5,3.5));frontier(c,X0,Y0,RF+60*(1-f),{a:f});
+ const p=seg(t,TC,TC+2.2);if(p>0&&p<1){const[x,y]=pos(TC);c.save();c.globalAlpha=(1-p)*.9;c.strokeStyle='#FF9A9B';c.lineWidth=5;c.beginPath();c.arc(x,y,20+170*easeOut(p),0,TAU);c.stroke();c.restore();glow(c,x,y,240,'rgba(229,56,59,.9)',Math.sin(p*Math.PI)*.8)}
+ // rastro
+ for(let i=70;i>0;i--){const s=t-i*.07;if(s<0)continue;const[x,y,r]=pos(s);c.globalAlpha=.8*(1-i/71);c.fillStyle=r>RF?'#FF8A8C':P.gold;c.beginPath();c.arc(x,y,5*(1-i/90),0,TAU);c.fill()}c.globalAlpha=1;
+ const[x,y]=pos(t),[x2,y2]=pos(t+.02);traveler(c,x,y,1.15,Math.atan2(y2-y,x2-x),{t,a:seg(t,.3,1.2)});
+ txt(c,'tempo normal',X0,Y0-150,{size:36,align:'center',a:seg(t,3.5,4.3)});
+ const o=seg(t,5.5,6.5);txt(c,'voltas ao passado',1440,190,{size:44,w:800,col:'#FF8A8C',a:o});txt(c,'possíveis',1440,246,{size:44,w:800,col:'#FF8A8C',a:o});
+ callout(c,Math.min(seg(t,3,4.2),1-seg(t,12,13)),X0-RF*Math.cos(.5),Y0-RF*Math.sin(.5),480,220,'a fronteira');
+ lower(c,t,.7,6.5,'A fronteira','O cilindro visto de cima')}
+</script>

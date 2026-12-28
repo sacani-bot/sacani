@@ -1,0 +1,102 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Infográfico 1",
+    "pagina": 1,
+    "legenda_original": "Esquema do modelo. O cilindro azul gira e arrasta o espaço-tempo ao redor. A linha tracejada marca a fronteira. A zona em que uma volta poderia terminar antes da partida, em vermelho, fica do lado de fora dela, longe do eixo. A nave precisa circular no sentido contrário ao do giro. É um modelo matemático: ninguém observou um objeto assim, e o desenho está fora de escala.",
+    "legenda_pt": "Esquema do modelo. O cilindro azul gira e arrasta o espaço-tempo ao redor. A linha tracejada marca a fronteira. A zona em que uma volta poderia terminar antes da partida, em vermelho, fica do lado de fora dela, longe do eixo. A nave precisa circular no sentido contrário ao do giro. É um modelo matemático: ninguém observou um objeto assim, e o desenho está fora de escala.",
+    "alt": "Infográfico com um cilindro azul girando no centro, uma fronteira tracejada ao redor, a zona das voltas em vermelho do lado de fora e uma nave dourada circulando no sentido contrário ao do cilindro.",
+    "credito": "Crédito: Space Today (2026), a partir de Mendoza Hernández (2026), arXiv:2612.10509"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Infográfico 2",
+    "pagina": 1,
+    "legenda_original": "O cone de luz reúne todos os futuros possíveis de um viajante. Onde o arrasto é quase nulo, ele fica em pé. Onde o arrasto cresce, o cone se inclina para o lado contrário ao giro. Além da fronteira, um dos lados do cone passa por baixo da linha do “agora”. Naquela direção, seguir para o próprio futuro seria recuar na hora marcada por quem está de fora.",
+    "legenda_pt": "O cone de luz reúne todos os futuros possíveis de um viajante. Onde o arrasto é quase nulo, ele fica em pé. Onde o arrasto cresce, o cone se inclina para o lado contrário ao giro. Além da fronteira, um dos lados do cone passa por baixo da linha do “agora”. Naquela direção, seguir para o próprio futuro seria recuar na hora marcada por quem está de fora.",
+    "alt": "Infográfico com três cones de luz dourados: em pé com arrasto quase nulo, inclinado com arrasto forte e deitado além da fronteira, onde um lado passa abaixo da linha do agora.",
+    "credito": "Crédito: Space Today (2026), a partir de Mendoza Hernández (2026), arXiv:2612.10509"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Infográfico 3",
+    "pagina": 1,
+    "legenda_original": "A linha branca mostra a que distância do eixo começa a zona das voltas ao passado. No início ela vale 1, na unidade usada pelo artigo. Cada vez que o eixo de baixo avança 1,39, a distância dobra. Um viajante parado na distância 5, em dourado, começa dentro da zona vermelha e depois fica fora dela. É uma conta da redação com a fórmula do artigo, sem valores reais.",
+    "legenda_pt": "A linha branca mostra a que distância do eixo começa a zona das voltas ao passado. No início ela vale 1, na unidade usada pelo artigo. Cada vez que o eixo de baixo avança 1,39, a distância dobra. Um viajante parado na distância 5, em dourado, começa dentro da zona vermelha e depois fica fora dela. É uma conta da redação com a fórmula do artigo, sem valores reais.",
+    "alt": "Gráfico em que a fronteira das voltas ao passado sobe de 1 para cerca de 20 unidades. A zona vermelha, acima da curva, encolhe, e a linha dourada do viajante sai dela.",
+    "credito": "Crédito: Space Today (2026), a partir de Mendoza Hernández (2026), arXiv:2612.10509"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Infográfico 4",
+    "pagina": 1,
+    "legenda_original": "A curva dourada mostra quanto muda a hora marcada fora do cilindro quando alguém dá uma volta contra o giro, no início. Antes da distância 1, a volta termina depois da partida. Além dela, termina antes, e o recuo aumenta com a distância. O relógio de pulso do viajante segue sempre para a frente. É uma conta da redação com a fórmula do artigo, sem valores reais.",
+    "legenda_pt": "A curva dourada mostra quanto muda a hora marcada fora do cilindro quando alguém dá uma volta contra o giro, no início. Antes da distância 1, a volta termina depois da partida. Além dela, termina antes, e o recuo aumenta com a distância. O relógio de pulso do viajante segue sempre para a frente. É uma conta da redação com a fórmula do artigo, sem valores reais.",
+    "alt": "Gráfico da mudança de hora por volta conforme a distância ao eixo: levemente positiva até a distância 1, zero na fronteira e cada vez mais negativa na zona vermelha além dela.",
+    "credito": "Crédito: Space Today (2026), a partir de Mendoza Hernández (2026), arXiv:2612.10509"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Infográfico 5",
+    "pagina": 1,
+    "legenda_original": "A história do modelo em quatro quadros. O cilindro gira e existe uma zona das voltas do lado de fora da fronteira. O giro perde força, por um freio que o autor incluiu na equação. A fronteira se afasta e leva a zona para cada vez mais longe. No fim, sobra um fio reto e parado, a corda cósmica, sem voltas ao passado. Nenhuma corda cósmica foi detectada até hoje.",
+    "legenda_pt": "A história do modelo em quatro quadros. O cilindro gira e existe uma zona das voltas do lado de fora da fronteira. O giro perde força, por um freio que o autor incluiu na equação. A fronteira se afasta e leva a zona para cada vez mais longe. No fim, sobra um fio reto e parado, a corda cósmica, sem voltas ao passado. Nenhuma corda cósmica foi detectada até hoje.",
+    "alt": "Infográfico em quatro quadros: cilindro girando com a zona das voltas em vermelho; cilindro freando; fronteira se afastando; e, no fim, apenas um fio fino e reto, a corda cósmica.",
+    "credito": "Crédito: Space Today (2026), a partir de Mendoza Hernández (2026), arXiv:2612.10509"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Imagem de acervo",
+    "pagina": 1,
+    "legenda_original": "Grab Kurt Gödels in Princeton",
+    "legenda_pt": "O túmulo de Kurt Gödel e da esposa, Adele, em Princeton, nos Estados Unidos. Em 1949, o lógico publicou uma solução das equações de Einstein, seu amigo na cidade, que descreve um universo em rotação. Nele, certos caminhos voltam ao próprio passado. É um antecedente das curvas fechadas do tipo tempo estudadas no novo artigo.",
+    "alt": "Lápide cinza com o nome Gödel e, abaixo, Adele T. e Kurt F., cercada de folhagens verdes, em um cemitério gramado com árvores e outras lápides.",
+    "credito": "Crédito: FerdiBf (2009), via Wikimedia Commons · domínio público"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Imagem de acervo",
+    "pagina": 1,
+    "legenda_original": "Noted physicist Stephen Hawking (center) enjoys zero gravity during a flight aboard a modified Boeing 727 aircraft owned by Zero Gravity Corp. (Zero G). Hawking, who suffered from amyotrophic lateral sclerosis (also known as Lou Gehrig's disease) is being rotated in air by (right) Peter Diamandis, founder of the Zero G Corp., and (left) Byron Lichtenberg, former shuttle payload specialist and now president of Zero G. Kneeling below Hawking is Nicola O'Brien, a nurse practitioner who was Hawking's aide. At the celebration of his 65th birthday on January 8, 2007, Hawking announced his plans for a zero-gravity flight to prepare for a sub-orbital space flight in 2009 on Virgin Galactic's space service.",
+    "legenda_pt": "Stephen Hawking, ao centro, flutua em um voo de gravidade zero em abril de 2007, amparado por Byron Lichtenberg, à esquerda, e Peter Diamandis, à direita. Em 1992, o físico propôs a conjectura de proteção cronológica: as leis da natureza impediriam máquinas do tempo. O novo modelo sugere outra saída, em que elas poderiam surgir e se apagar sozinhas.",
+    "alt": "Stephen Hawking, de macacão azul-escuro, flutua na horizontal dentro de um avião de cabine clara, com dois homens apoiando seu corpo e uma mulher ajoelhada atrás.",
+    "credito": "Crédito: Jim Campbell/Aero-News Network (2007), via NASA e Wikimedia Commons · CC BY 3.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Imagem de acervo",
+    "pagina": 1,
+    "legenda_original": "Planck CMB",
+    "legenda_pt": "O céu inteiro visto pelo satélite Planck, da Agência Espacial Europeia, no mapa divulgado em 2013. As cores mostram diferenças minúsculas de temperatura na radiação cósmica de fundo, a luz mais antiga que conseguimos captar. Se cordas cósmicas pesadas e numerosas existissem, deixariam marcas em mapas como este. Até hoje, nenhuma foi encontrada.",
+    "alt": "Mapa oval do céu coberto por manchas granuladas em tons de azul, bege e laranja, sobre fundo branco.",
+    "credito": "Crédito: ESA e Colaboração Planck (2013) · CC BY-SA 3.0 IGO"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Imagem de acervo",
+    "pagina": 1,
+    "legenda_original": "Artist concept of Gravity Probe B orbiting the Earth to measure space-time, a four-dimensional description of the universe including height, width, length, and time.",
+    "legenda_pt": "Concepção artística da sonda Gravity Probe B em órbita da Terra, com o espaço-tempo desenhado como uma malha deformada pelo planeta. A missão da NASA usou giroscópios para medir quanto a rotação da Terra arrasta o espaço-tempo. O resultado saiu em 2011 e concorda com a previsão da relatividade geral.",
+    "alt": "Ilustração da Terra apoiada sobre uma malha azul-esverdeada que afunda sob o planeta, com uma sonda dourada de painéis azuis e uma longa haste à esquerda, contra o fundo estrelado.",
+    "credito": "Crédito: NASA (concepção artística) · uso livre com crédito, conforme as diretrizes da NASA"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Imagem de acervo",
+    "pagina": 1,
+    "legenda_original": "Telescope Engineering Development Unit. In May 2024, the full-scale LISA engineering development unit telescope, still in its shipping frame, was moved within a clean room at NASA Goddard.",
+    "legenda_pt": "Protótipo em tamanho real de um dos telescópios da missão LISA, movido por técnicos numa sala limpa do Centro Goddard, da NASA, em maio de 2024. As três naves da missão, liderada pela Agência Espacial Europeia, usarão telescópios como este para trocar feixes de laser e perceber a passagem de ondas gravitacionais.",
+    "alt": "Técnicos de macacão branco, touca e luvas azuis ao redor de uma plataforma com rodízios que leva o telescópio, visto de frente como um disco amarelo numa armação preta, numa sala limpa de paredes verdes.",
+    "credito": "Crédito: NASA/Dennis Henry (2024) · uso livre com crédito, conforme as diretrizes da NASA"
+  }
+]

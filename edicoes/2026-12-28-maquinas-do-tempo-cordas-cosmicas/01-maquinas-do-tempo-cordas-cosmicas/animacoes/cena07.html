@@ -1,0 +1,20 @@
+<!doctype html><meta charset=utf-8><title>Cena 07</title><body><script src="lib.js"></script><script>
+const DURATION=22,X0=720,Y0=480,RF=250,RN=370,T0=4,T1=18;
+// uma volta completa CONTRA o giro (o cilindro gira no sentido horário; a nave, no anti-horário)
+const lap=t=>{const k=seg(t,T0,T1);return lerp(k,ease(k),.6)};
+const pos=t=>{const a=-Math.PI/2-TAU*lap(t);return[X0+Math.cos(a)*RN,Y0+Math.sin(a)*RN,a]};
+function spin(c,ph,a){c.save();c.globalAlpha*=a;c.translate(X0,Y0);c.rotate(ph);c.strokeStyle=c.fillStyle=P.blue;c.lineWidth=6;for(let i=0;i<2;i++){c.rotate(Math.PI);c.beginPath();c.arc(0,0,118,0,1.5);c.stroke();c.save();c.rotate(1.5);c.translate(118,0);c.beginPath();c.moveTo(0,24);c.lineTo(-15,-3);c.lineTo(15,-3);c.fill();c.restore()}c.restore()}
+function draw(c,t){sky(c,t);
+ topview(c,X0,Y0,75,t*1.6,1.1+.1*Math.sin(t*.4),{R:1450,grid:.24});frontier(c,X0,Y0,RF);spin(c,t*.9,seg(t,.8,1.8));
+ const L=lap(t),[x,y,a]=pos(t),f=seg(t,1,2);
+ c.save();c.globalAlpha=.35*f;c.strokeStyle=P.ink;c.lineWidth=2;c.setLineDash([4,14]);c.beginPath();c.arc(X0,Y0,RN,0,TAU);c.stroke();c.restore();
+ if(L>0){c.save();c.strokeStyle=P.gold;c.lineWidth=7;c.globalAlpha=.85;c.beginPath();c.arc(X0,Y0,RN,-Math.PI/2,a,true);c.stroke();c.restore()}
+ const p=seg(t,T1-.1,T1+2);if(p>0&&p<1){c.save();c.globalAlpha=1-p;c.strokeStyle=P.gold;c.lineWidth=5;c.beginPath();c.arc(X0,Y0-RN,20+80*easeOut(p),0,TAU);c.stroke();c.restore()}
+ c.save();c.globalAlpha=f;c.fillStyle=P.ink;c.beginPath();c.arc(X0,Y0-RN,11,0,TAU);c.fill();c.restore();
+ traveler(c,x,y,1.2,a-Math.PI/2,{t,a:seg(t,.4,1.2)});
+ const k1=seg(t,2,3),k2=seg(t,2.6,3.6),X=1540;
+ c.save();c.globalAlpha=k1;clock(c,X,220,125,12+2.5*L,{col:P.gold});txt(c,'relógio de pulso',X,410,{size:42,align:'center'});txt(c,'avança',X,460,{size:38,align:'center',col:P.gold,a:seg(t,5,6)});c.restore();
+ c.save();c.globalAlpha=k2;clock(c,X,630,125,12-2.5*L,{col:'#FF8A8C'});txt(c,'hora de fora, ao fim da volta',X,820,{size:42,align:'center'});txt(c,'recua',X,870,{size:38,align:'center',col:'#FF8A8C',a:seg(t,5,6)});c.restore();
+ txt(c,'ilustração, sem valores reais',X,1000,{size:32,w:500,align:'center',col:'#C9D2E3',a:k2});
+ lower(c,t,.7,6.5,'Uma volta ao contrário','A nave vai contra o giro do cilindro')}
+</script>

@@ -1,0 +1,57 @@
+{
+  "cartola": "FÍSICA TEÓRICA · COSMOLOGIA",
+  "titulo": "Máquina do tempo cósmica se apagaria sozinha e deixaria um fio no espaço, propõe modelo",
+  "linha_fina": "Em preprint sem revisão por pares, físico descreve um cilindro giratório que freia, perde as voltas ao passado e termina como corda cósmica",
+  "chamada_redes": "🌌 E se o universo apagasse as próprias máquinas do tempo?\n🌀 Em um modelo teórico, um cilindro giratório freia, a zona de volta ao passado foge para o infinito e sobra uma corda cósmica.\n📄 É um preprint de um só autor, ainda sem revisão por pares.\n#MáquinaDoTempo #CordasCósmicas #Física #SpaceToday",
+  "tags_blog": [
+    "MÁQUINA DO TEMPO",
+    "CORDAS CÓSMICAS",
+    "VIAGEM NO TEMPO",
+    "RELATIVIDADE GERAL",
+    "CILINDRO DE TIPLER",
+    "CURVAS FECHADAS DO TIPO TEMPO",
+    "ESPAÇO-TEMPO",
+    "ARRASTO DE REFERENCIAIS",
+    "PROTEÇÃO CRONOLÓGICA",
+    "STEPHEN HAWKING",
+    "ALBERT EINSTEIN",
+    "KURT GÖDEL",
+    "FRANK TIPLER",
+    "JAIME MENDOZA HERNÁNDEZ",
+    "UNIVERSIDADE DE GUADALAJARA",
+    "UNIVERSO PRIMITIVO",
+    "ENERGIA NEGATIVA",
+    "MATÉRIA EXÓTICA",
+    "CONDIÇÃO DE ENERGIA FRACA",
+    "CAUSALIDADE",
+    "PARADOXO TEMPORAL",
+    "CONES DE LUZ",
+    "ONDAS GRAVITACIONAIS",
+    "NANOGRAV",
+    "LISA",
+    "GRAVITY PROBE B",
+    "FÍSICA TEÓRICA",
+    "COSMOLOGIA",
+    "PREPRINT NO ARXIV",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4715,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Mendoza Hernández, J. (2026). CTCs from cosmic string formation. arXiv:2612.10509v2 [gr-qc], preprint sem revisão por pares",
+      "url": "https://arxiv.org/abs/2612.10509",
+      "papel": "fonte primária: texto integral lido para a reportagem"
+    },
+    {
+      "titulo": "Starr, M. (21/12/2026). Wild New Theory Suggests The Universe Once Created Its Own Time Machines. ScienceAlert",
+      "url": "https://www.sciencealert.com/ancient-time-machines-may-once-have-littered-the-universe-physicist-proposes",
+      "papel": "entrevista com o autor: origem das falas e da sugestão de teste com ondas gravitacionais"
+    },
+    {
+      "titulo": "Landymore, F. (27/12/2026). Physicist Says the Universe May Have Created Natural Time Machines. Futurism",
+      "url": "https://futurism.com/space/physicist-says-the-universe-may-have-created-natural-time-machines",
+      "papel": "repercussão; repete falas dadas ao ScienceAlert"
+    }
+  ]
+}
