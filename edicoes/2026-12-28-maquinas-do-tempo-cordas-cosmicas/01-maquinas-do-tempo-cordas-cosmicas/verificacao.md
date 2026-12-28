@@ -79,3 +79,9 @@ Leitura cruzada da reportagem, do roteiro de vídeo e do roteiro de podcast, em 
 - Reportagem, pelo validador: 4715 palavras, 41 parágrafos, 10 figuras.
 
 Estado final: reportagem com 4715 palavras em 41 parágrafos e 10 figuras; postagem com 828 palavras em 18 parágrafos; todos os validadores aprovados. Seguem abertas as pendências da seção 4.
+
+## 8. Roteiros refeitos a pedido do editor
+
+Em 28 de dezembro de 2026, o roteiro de vídeo foi reescrito: começa pela viagem ao futuro e ao passado e põe as cordas cósmicas, as fissuras do espaço-tempo, no centro. As notas anteriores sobre o roteiro de vídeo valem para a primeira versão. No modelo, a volta ao passado existe enquanto a corda se forma girando; a corda pronta não é máquina do tempo, e o roteiro diz isso. Entrou a animação `cena13.html`.
+
+No mesmo dia, o roteiro de podcast foi reescrito na mesma linha (3.498 palavras faladas, cerca de 25 minutos a 140 por minuto). As notas anteriores sobre ele também valem para a primeira versão. São de conhecimento geral, sem conferência em fonte nova: a estada de Scott Kelly na Estação Espacial (2015 a 2016) e a diferença de tempo para o irmão gêmeo, menor que um centésimo de segundo.

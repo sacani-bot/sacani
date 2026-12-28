@@ -14,6 +14,8 @@ Mantenha a interrogação. É um modelo matemático, em preprint sem revisão po
 
 ## Imagens de apoio por cena
 
+Os números abaixo são os dos clipes (`cena01` a `cena12`), não a ordem do roteiro. A ordem está em `guia-edicao-video.md`. O clipe `cena13` (as fissuras no espaço-tempo) pede como apoio `fig08` e, em acervo livre, "cracks in ice".
+
 As figuras `fig01` a `fig10` são as da newsletter, na pasta `imagens/` (procure o arquivo pelo prefixo). As buscas são sugestões: o material ainda precisa ser localizado e ter a licença conferida.
 
 | Cena | Figura da newsletter | Busca sugerida em acervo livre |
