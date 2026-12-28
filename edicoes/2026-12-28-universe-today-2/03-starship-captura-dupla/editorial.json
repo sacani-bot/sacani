@@ -1,0 +1,167 @@
+{
+  "cartola": "FOGUETES · STARSHIP",
+  "titulo": "SpaceX recupera os dois estágios da Starship no mesmo voo pela primeira vez",
+  "linha_fina": "Propulsor e nave voltaram à torre no Texas em menos de um dia; voar de novo com eles e reabastecer em órbita ainda são etapas por cumprir",
+  "chamada_redes": "🚀 O propulsor voltou em minutos; a nave, 22 horas e meia depois da decolagem.\n🦾 Pela primeira vez, a SpaceX apanhou na torre os dois estágios da Starship no mesmo voo.\n🌕 Recuperar ainda não é reutilizar. Veja o que falta para a Lua.\n#Starship #SpaceX #Artemis #Foguetes #Space",
+  "tags_blog": [
+    "STARSHIP",
+    "SPACEX",
+    "SUPER HEAVY",
+    "CAPTURA DUPLA",
+    "MECHAZILLA",
+    "STARBASE",
+    "ELON MUSK",
+    "FOGUETE REUTILIZÁVEL",
+    "REUTILIZAÇÃO DE FOGUETES",
+    "VOO 16 DA STARSHIP",
+    "NAVE 43",
+    "MOTOR RAPTOR",
+    "ESCUDO TÉRMICO",
+    "REENTRADA ATMOSFÉRICA",
+    "PLASMA",
+    "STARLINK V3",
+    "STARMIND",
+    "NASA",
+    "ARTEMIS III",
+    "ARTEMIS IV",
+    "CÁPSULA ORION",
+    "BLUE MOON",
+    "BLUE ORIGIN",
+    "CENTRO ESPACIAL KENNEDY",
+    "ÔNIBUS ESPACIAL",
+    "FALCON 9",
+    "REABASTECIMENTO EM ÓRBITA",
+    "MEGACONSTELAÇÕES DE SATÉLITES",
+    "VOLTA À LUA",
+    "MISSÃO A MARTE"
+  ],
+  "estimativa_palavras": 4625,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability (Alan Boyle, Universe Today, 22/12/2026)",
+      "url": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability",
+      "papel": "fonte principal: texto integral lido para a reportagem e origem da foto da nave 43"
+    },
+    {
+      "titulo": "SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone (Alan Boyle, Universe Today, 21/12/2026)",
+      "url": "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone",
+      "papel": "decolagem do voo 16 e captura do propulsor; origem de uma imagem"
+    },
+    {
+      "titulo": "Baby, She's Back! SpaceX Catches a Starship From Orbit for First Time (Alan Boyle, Universe Today, 14/11/2026)",
+      "url": "https://www.universetoday.com/articles/baby-shes-back-spacex-catches-a-starship-from-orbit-for-first-time",
+      "papel": "captura da nave 42; origem de uma imagem"
+    },
+    {
+      "titulo": "SpaceX Launches Starship But Passes Up Booster Catch for Safety's Sake (Alan Boyle, Universe Today, 13/11/2026)",
+      "url": "https://www.universetoday.com/articles/spacex-launches-starship-but-passes-up-booster-catch-for-safetys-sake",
+      "papel": "voo 15 e desvio do propulsor; origem de uma imagem"
+    },
+    {
+      "titulo": "NASA Updates Artemis Program, Adding a Mission and Delaying Lunar Landing (Universe Today, 2026)",
+      "url": "https://www.universetoday.com/articles/nasa-updates-artemis-program-adding-a-mission-and-delaying-lunar-landing",
+      "papel": "mudança do programa Artemis, atrasos e estimativa de voos de abastecimento"
+    },
+    {
+      "titulo": "16º vuelo de la Starship (Daniel Marín, Eureka, 23/12/2026)",
+      "url": "https://danielmarin.naukas.com/2026/12/23/16o-vuelo-de-la-starship-primera-vez-en-la-historia-que-se-capturan-las-dos-etapas-de-un-sistema-de-lanzamiento-orbital/",
+      "papel": "cronologia e dados técnicos do voo 16"
+    },
+    {
+      "titulo": "15º vuelo de la Starship (Daniel Marín, Eureka, 15/11/2026)",
+      "url": "https://danielmarin.naukas.com/2026/11/15/15o-vuelo-de-la-starship-primera-captura-de-una-segunda-etapa-por-la-torre-de-lanzamiento/",
+      "papel": "dados técnicos do voo 15, escudo térmico e alerta ambiental"
+    },
+    {
+      "titulo": "14º vuelo de la Starship (Daniel Marín, Eureka, 28/09/2026)",
+      "url": "https://danielmarin.naukas.com/2026/09/28/14o-vuelo-de-la-starship-el-sistema-alcanza-la-orbita-por-primera-vez/",
+      "papel": "carga de 52 toneladas do voo 14"
+    },
+    {
+      "titulo": "Noveno vuelo de la Starship (Daniel Marín, Eureka, 29/05/2025)",
+      "url": "https://danielmarin.naukas.com/2025/05/29/noveno-vuelo-de-la-starship-amarga-repeticion-del-tercer-vuelo/",
+      "papel": "primeira reutilização de um propulsor Super Heavy"
+    },
+    {
+      "titulo": "Los módulos lunares descafeinados de Artemisa III (Daniel Marín, Eureka, 01/08/2026)",
+      "url": "https://danielmarin.naukas.com/2026/08/01/los-modulos-lunares-descafeinados-de-artemisa-iii-starship-y-blue-moon-mark-2/",
+      "papel": "contrato do módulo lunar e crítica ao teste de acoplamento"
+    },
+    {
+      "titulo": "Starship drops off satellites during its first orbital flight (Alan Boyle, Cosmic Log, 28/09/2026)",
+      "url": "https://cosmiclog.com/2026/09/28/starship-drops-off-satellites-during-its-first-orbital-flight/",
+      "papel": "voo 14, o primeiro orbital"
+    },
+    {
+      "titulo": "Lucky 13: Starship sends out satellites and stays intact (Alan Boyle, Cosmic Log, 24/07/2026)",
+      "url": "https://cosmiclog.com/2026/07/24/lucky-13-starship-sends-out-satellites-and-stays-intact/",
+      "papel": "voo 13"
+    },
+    {
+      "titulo": "Next-gen Starship passes its first flight test despite snags (Alan Boyle, Cosmic Log, 22/05/2026)",
+      "url": "https://cosmiclog.com/2026/05/22/next-gen-starship-passes-its-first-flight-test-despite-snags/",
+      "papel": "estreia da versão 3 e dados dos motores"
+    },
+    {
+      "titulo": "SpaceX flies Starship to get ready for the next generation (Alan Boyle, Cosmic Log, 13/10/2025)",
+      "url": "https://cosmiclog.com/2025/10/13/spacex-flies-starship-to-get-ready-for-the-next-generation/",
+      "papel": "segundo propulsor reutilizado e prazos da época"
+    },
+    {
+      "titulo": "SpaceX catches a Starship booster on the first try (Alan Boyle, Cosmic Log, 13/10/2024)",
+      "url": "https://cosmiclog.com/2024/10/13/spacex-catches-a-starship-booster-on-the-first-try/",
+      "papel": "primeira captura de um propulsor e prazos da época"
+    },
+    {
+      "titulo": "SpaceX cleared to launch a million data center satellites (Alan Boyle, Cosmic Log, 25/11/2026)",
+      "url": "https://cosmiclog.com/2026/11/25/spacex-cleared-to-launch-a-million-data-center-satellites/",
+      "papel": "autorização da rede Starmind"
+    },
+    {
+      "titulo": "NASA's Artemis III Mission to Test Future Moon Lander Operations (NASA, 23/10/2026)",
+      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/",
+      "papel": "roteiro da Artemis III; origem de imagens"
+    },
+    {
+      "titulo": "NASA Shares Plans to Accelerate Artemis Return to Moon (NASA, 23/10/2026)",
+      "url": "https://www.nasa.gov/missions/artemis/nasa-shares-plans-to-accelerate-artemis-return-to-moon/",
+      "papel": "planos da Artemis IV"
+    },
+    {
+      "titulo": "SpaceX Super Heavy Booster Heads to Launch Pad (NASA, 21/12/2026)",
+      "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+      "papel": "propulsor 24 na Flórida; origem de uma imagem"
+    },
+    {
+      "titulo": "NASA, SpaceX Advance Wind Tunnel Tests for Starship Rocket (NASA, 2026)",
+      "url": "https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/nasa-spacex-advance-wind-tunnel-tests-for-starship-rocket/",
+      "papel": "ensaios em túnel de vento; origem de uma imagem"
+    },
+    {
+      "titulo": "Human Landing Systems (NASA)",
+      "url": "https://www.nasa.gov/reference/human-landing-systems/",
+      "papel": "exigência de demonstração sem tripulação"
+    },
+    {
+      "titulo": "The Space Shuttle (NASA)",
+      "url": "https://www.nasa.gov/reference/the-space-shuttle/",
+      "papel": "componentes reutilizados e tanque externo do ônibus espacial"
+    },
+    {
+      "titulo": "STS057-03-017 (NASA, 1993)",
+      "url": "https://www.nasa.gov/image-detail/amf-sts057-03-017/",
+      "papel": "origem da foto do tanque externo"
+    },
+    {
+      "titulo": "ESO statement on approval of launch of one million space data centres (ESO, 26/11/2026)",
+      "url": "https://www.eso.org/public/news/eso2614/",
+      "papel": "posição do observatório sobre a constelação autorizada"
+    },
+    {
+      "titulo": "\"Beyond the limit\": one million satellites and mirrors in space pose grave threat to the night sky (ESO, 01/07/2026)",
+      "url": "https://www.eso.org/public/news/eso2607/",
+      "papel": "resultados do estudo sobre o impacto de satélites na astronomia"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto do post",
+    "pagina": 1,
+    "legenda_original": "The last flames flicker from the rocket engines of the Starship upper stage as it settles between mechanical arms on SpaceX's launch tower in Texas. (Credit: SpaceX via X)",
+    "legenda_pt": "A nave 43 entre os braços mecânicos da torre de Starbase, no Texas, em 22 de dezembro de 2026, com as últimas chamas ainda visíveis junto à estrutura. O relógio da transmissão marca 22 horas, 31 minutos e 25 segundos desde a decolagem. Com o propulsor apanhado na véspera, a cena completou a primeira recuperação dos dois estágios no mesmo voo.",
+    "alt": "Nave cilíndrica escura, de ponta afilada, presa por braços metálicos perto do topo de uma torre treliçada, com uma chama alaranjada logo abaixo; ao fundo, planície alagada e céu azul.",
+    "credito": "Crédito: SpaceX via X (2026), direitos reservados, reprodução jornalística com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Foto do post de 21 de dezembro",
+    "pagina": 1,
+    "legenda_original": "The Starship launch system's Super Heavy booster hangs from mechanical arms at SpaceX's Texas launch site after a dramatic midair catch. (Credit: SpaceX via X)",
+    "legenda_pt": "O propulsor Super Heavy, de 72 metros, pendurado nos braços da torre em 21 de dezembro de 2026, com a fumaça do pouso ainda no ar. O cronômetro marca 7 minutos e 36 segundos de voo. A velocidade e a altitude exibidas nos cantos, 22.668 km/h e 154 km, só podem ser da nave, que naquele instante ainda acelerava rumo à órbita.",
+    "alt": "Grande cilindro metálico suspenso por braços ligados a uma torre treliçada, em meio a fumaça clara; na parte inferior, mostradores da transmissão com velocidade, altitude e tempo de voo.",
+    "credito": "Crédito: SpaceX via X (2026), direitos reservados, reprodução jornalística com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Foto do post de 13 de novembro",
+    "pagina": 1,
+    "legenda_original": "SpaceX's Starship rocket rises from its Texas launch pad. (Credit: SpaceX via X)",
+    "legenda_pt": "A decolagem do voo 15, em 13 de novembro de 2026, quinze segundos depois de deixar a plataforma. A nave escura ocupa o topo e o propulsor claro forma a base do conjunto de 124 metros. Naquele teste, o propulsor foi desviado para o mar e só a nave voltou à torre.",
+    "alt": "Foguete alto e fino, com a parte superior escura e a inferior clara, subindo sobre chamas rosadas; ao fundo, lagoas costeiras, uma faixa de terra e o mar.",
+    "credito": "Crédito: SpaceX via X (2026), direitos reservados, reprodução jornalística com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/spacex-launches-starship-but-passes-up-booster-catch-for-safetys-sake"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Foto do post de 14 de novembro",
+    "pagina": 1,
+    "legenda_original": "The Starship rocket's second stage, known as Ship 42, hangs from a set of giant mechanical arms on the launch tower at SpaceX's Starbase launch pad in Texas. (Credit: SpaceX via X)",
+    "legenda_pt": "A nave 42 suspensa na torre de Starbase em 14 de novembro de 2026, poucos minutos depois da captura. Foi a primeira vez que o sistema de braços apanhou um segundo estágio vindo da órbita, pouco mais de um mês antes da recuperação dupla.",
+    "alt": "Nave escura de ponta afilada pendurada em braços metálicos ao lado de uma torre treliçada, sob céu cinzento carregado; no canto superior esquerdo, o relógio da transmissão ao vivo.",
+    "credito": "Crédito: SpaceX via X (2026), direitos reservados, reprodução jornalística com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/baby-shes-back-spacex-catches-a-starship-from-orbit-for-first-time"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "SpaceX Super Heavy Booster Heads to Launch Pad",
+    "pagina": 1,
+    "legenda_original": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s Artemis program, including the Artemis III demonstration mission in low Earth orbit and future crewed lunar landings. Image credit: NASA/John Kraus",
+    "legenda_pt": "O propulsor Super Heavy 24 a caminho do Complexo de Lançamento 39A, no Centro Espacial Kennedy, na Flórida, em 17 de dezembro de 2026. É o primeiro Super Heavy a chegar ao estado, para testes que antecedem a estreia da Starship em Kennedy. Ao fundo, o Edifício de Montagem de Veículos da Nasa.",
+    "alt": "Fotografia noturna em preto e branco de um enorme cilindro de foguete em pé numa via iluminada; ao fundo, à esquerda, um edifício gigante com a bandeira dos Estados Unidos e o emblema da Nasa.",
+    "credito": "Crédito: NASA/John Kraus (2026) · domínio público",
+    "url_origem": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Artemis III Operations Concept",
+    "pagina": 1,
+    "legenda_original": "This graphic shows NASA’s concept of operations for Artemis III. The mission will send four astronauts to low Earth orbit next year to test critical systems needed for future lunar landings. NASA",
+    "legenda_pt": "O roteiro da missão Artemis III, prevista para 2027, segundo a Nasa. São três lançamentos: o módulo de teste Blue Moon, a cápsula Orion com quatro astronautas e, por último, a Starship. A Orion se acopla primeiro a um módulo e depois ao outro, sem sair da órbita baixa da Terra, e volta com pouso no mar.",
+    "alt": "Infográfico em inglês com três foguetes sobre a curva da Terra e, acima deles, uma sequência da esquerda para a direita de naves isoladas e acopladas, terminando na reentrada e no pouso de uma cápsula com paraquedas.",
+    "credito": "Crédito: NASA (2026) · domínio público",
+    "url_origem": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-mission-to-test-future-moon-lander-operations/"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Artist's concept, Starship docking demonstration (vista lateral)",
+    "pagina": 1,
+    "legenda_original": "These artist’s concepts depict NASA’s Orion spacecraft and SpaceX’s Starship human landing system test article during docking operations as part of NASA’s upcoming Artemis III demonstration mission in low Earth orbit. SpaceX",
+    "legenda_pt": "Concepção artística do acoplamento previsto para a Artemis III: a cápsula Orion, com os painéis solares abertos em X, presa ao nariz da Starship de teste em órbita da Terra. O ensaio deve durar até duas horas e, segundo a Nasa, a tripulação não entrará na Starship.",
+    "alt": "Ilustração de uma nave longa e escura, vista de lado sobre o horizonte azul da Terra, com uma cápsula menor, de quatro painéis solares, acoplada à ponta.",
+    "credito": "Crédito: SpaceX (2026), via NASA · ilustração oficial, reprodução jornalística com crédito",
+    "url_origem": "https://www.nasa.gov/image-detail/07-06-26-artemis3-composite/"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Artist's concept, Starship docking demonstration (vista traseira)",
+    "pagina": 1,
+    "legenda_original": "These artist’s concepts depict NASA’s Orion spacecraft and SpaceX’s Starship human landing system test article during docking operations as part of NASA’s upcoming Artemis III demonstration mission in low Earth orbit. SpaceX",
+    "legenda_pt": "A mesma manobra em outra concepção artística, vista por trás da Starship, com a Orion na ponta oposta e a Terra ao fundo. A diferença de tamanho entre os dois veículos fica evidente deste ângulo.",
+    "alt": "Ilustração de uma nave cilíndrica escura vista por trás, com aletas na base e no nariz, sobre nuvens e oceano; uma cápsula pequena com painéis solares azulados está presa à ponta.",
+    "credito": "Crédito: SpaceX (2026), via NASA · ilustração oficial, reprodução jornalística com crédito",
+    "url_origem": "https://www.nasa.gov/image-detail/07-06-26-artemis3-02-composite/"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "STS057-03-017",
+    "pagina": 1,
+    "legenda_original": "STS057-03-017 (21 June 1993) — The external fuel tank falls toward Earth after being jettisoned from the Space Shuttle Endeavour as the spacecraft headed toward its ten-day stay in Earth orbit. A 35mm camera was used to record the ET jettison.",
+    "legenda_pt": "O tanque externo do ônibus espacial Endeavour cai em direção à Terra depois de descartado, em 21 de junho de 1993. A nave e os propulsores laterais voltavam a voar, e o tanque era a única parte do sistema que não se reaproveitava. É uma foto de acervo, de outro veículo, para comparação com a Starship.",
+    "alt": "Grande tanque alaranjado de ponta afilada, com manchas escuras de queima, flutuando inclinado contra o azul da atmosfera e o preto do espaço.",
+    "credito": "Crédito: NASA (1993) · domínio público",
+    "url_origem": "https://www.nasa.gov/image-detail/amf-sts057-03-017/"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "T11-0476 SpaceX Super Heavy booster model in the Unitary Plan Wind Tunnel",
+    "pagina": 1,
+    "legenda_original": "Engineers at NASA Ames conduct transonic and supersonic wind testing on a 1.2% scale model of the Super Heavy Version 3 rocket that will launch the Starship human landing system. Credits: NASA",
+    "legenda_pt": "Modelo do Super Heavy da versão 3, em escala de 1,2%, no túnel de vento do Centro de Pesquisa Ames, da Nasa, na Califórnia. Na base aparecem os bocais que representam os 33 motores do propulsor. Os ensaios, divulgados em julho de 2026, mediram as forças do ar sobre o foguete na volta à Terra.",
+    "alt": "Maquete metálica cilíndrica presa por uma haste dentro de um túnel de vento iluminado de azul, com a base voltada para a câmera e dezenas de pequenos bocais circulares.",
+    "credito": "Crédito: NASA/Brandon Torres (2026) · domínio público",
+    "url_origem": "https://www.nasa.gov/directorates/esdmd/artemis-campaign-development-division/human-landing-system-program/nasa-spacex-advance-wind-tunnel-tests-for-starship-rocket/"
+  }
+]
