@@ -1,0 +1,32 @@
+<!doctype html><meta charset=utf-8><title>Cena 04</title><body><script src="lib.js"></script><script>
+// Malha em vista oblíqua, de cima. Sentido do giro: a parte da frente anda para a direita (igual à textura da Terra).
+const DURATION=24,CX=960,CY=490,K=.5,R=640,N=12,ER=170;
+const mix=(a,b,k)=>`rgb(${a.map((v,i)=>Math.round(lerp(v,b[i],k))).join(',')})`;
+function mesh(c,tw,wid,k,frontOnly,al){c.save();c.globalAlpha*=al;c.lineCap=frontOnly?'butt':'round';c.lineJoin='round';
+ const paths=[];for(let v=0;v<2;v++)for(let i=-N;i<=N;i++){const o=i/N*R*.97,L=Math.sqrt(R*R-o*o),p=new Path2D();let on=false;
+  for(let j=0;j<=110;j++){const s=lerp(-L,L,j/110),w=(1-k)*9*Math.sin(s*.02+i*1.7+v*2),x=v?o+w:s,y=v?s:o+w,r=Math.hypot(x,y),a=tw*Math.exp(-Math.pow(r/wid,1.5)),X=x*Math.cos(a)-y*Math.sin(a),Y=x*Math.sin(a)+y*Math.cos(a);
+   if(frontOnly&&(Y<0||r<ER)){on=false;continue}on?p.lineTo(CX+X,CY+Y*K):p.moveTo(CX+X,CY+Y*K);on=true}paths.push(p)}
+ for(const p of paths){if(k<1){c.strokeStyle=`rgba(96,58,14,${.75*(1-k)})`;c.lineWidth=lerp(13,3,k);c.stroke(p)}c.strokeStyle=mix([244,206,122],[110,175,235],k);c.lineWidth=lerp(8,2.4,k);c.stroke(p)}c.restore()}
+function fork(c,ph,lift,ball){const y=CY+14-lift,co=Math.cos(ph),si=Math.sin(ph);
+ c.save();c.lineCap='round';c.lineJoin='round';const g=c.createLinearGradient(CX-60,0,CX+60,0);g.addColorStop(0,'#7D8798');g.addColorStop(.45,'#FFFFFF');g.addColorStop(1,'#8A94A6');
+ const ln=(w,f)=>{c.lineWidth=w+7;c.strokeStyle='rgba(12,16,30,.75)';c.beginPath();f();c.stroke();c.lineWidth=w;c.strokeStyle=g;c.beginPath();f();c.stroke()};
+ ln(26,()=>{c.moveTo(CX,y-250);c.lineTo(CX+.1,-60-lift)});
+ const T=[-1.5,-.5,.5,1.5].map(q=>[q*36*co,q*36*si*K]).sort((a,b)=>a[1]-b[1]);
+ for(const[x,d]of T)ln(12,()=>{c.moveTo(CX+x,y+d);c.lineTo(CX+x,y+d-140);c.quadraticCurveTo(CX+x,y+d-195,CX,y-250)});
+ // novelo enrolado
+ if(ball>0)for(let i=0;i<13;i++){const q=i/12,b=clamp(ball*13-i);if(b<=0)continue;const w=(46+48*Math.sin(Math.PI*(.12+q*.76)))*(.6+.4*b),yy=y+6-q*105,rr=.1*Math.sin(i*2.1-ph);for(const[lw,col]of[[15,`rgba(96,58,14,${b})`],[10,`rgba(244,206,122,${b})`]]){c.lineWidth=lw;c.strokeStyle=col;c.beginPath();c.ellipse(CX,yy,w,w*.32,rr,-.15,Math.PI+.15);c.stroke()}}
+ c.restore()}
+function sat(c,x,y,s,al){glow(c,x,y,80*s,'rgba(242,184,75,.8)',.7*al);c.save();c.translate(x,y);c.scale(s,s);c.fillStyle='#2F6FB0';c.strokeStyle='#BFE0FF';c.lineWidth=2;for(const d of[-1,1]){c.save();c.rotate(.5*d);c.fillRect(d>0?14:-60,-9,46,18);c.strokeRect(d>0?14:-60,-9,46,18);c.restore()}c.fillStyle='#F3EBD2';c.beginPath();c.moveTo(-11,-26);c.lineTo(11,-26);c.lineTo(16,24);c.lineTo(-16,24);c.fill();c.restore()}
+function draw(c,t){sky(c,t);
+ const k=ease(seg(t,9.8,12.6)),g=seg(t,1.2,9.6),turn=g*g*(1.6-.6*g); // giro acelera e assenta
+ const tw=lerp(-4.6*turn,-.12-.5*seg(t,11,24),k),wid=lerp(250,330,k);
+ if(k<1){c.save();c.globalAlpha=1-k;c.fillStyle='#8892A5';c.beginPath();c.ellipse(CX,CY+16,R+75,(R+75)*K,0,0,TAU);c.fill();c.fillStyle='#E6EAF1';c.beginPath();c.ellipse(CX,CY,R+75,(R+75)*K,0,0,TAU);c.fill();c.fillStyle='#B9C1CF';c.beginPath();c.ellipse(CX,CY+4,R+18,(R+18)*K,0,0,TAU);c.fill();c.restore()}
+ mesh(c,tw,wid,k,false,1);
+ const kf=easeIn(seg(t,9.4,11.2));if(kf<1)fork(c,.5-turn*17,900*kf,ease(seg(t,2.5,9.4)));
+ const ke=ease(seg(t,11,12.8));if(ke>0){const a=2.2+t*.75,x=CX+Math.sin(a)*120,y=CY-Math.cos(a)*265,back=Math.sin(a)<0,ks=ease(seg(t,14,15));
+  const oa=(b)=>{c.save();c.globalAlpha=ks*(b?.35:.85);c.strokeStyle=P.gold;c.lineWidth=3;c.beginPath();for(let i=0;i<=50;i++){const q=(b?Math.PI:0)+i/50*Math.PI;c.lineTo(CX+Math.sin(q)*120,CY-Math.cos(q)*265)}c.stroke();if(b===back){c.globalAlpha=ks;sat(c,x,y,b?.8:1,ks)}c.restore()};
+  oa(true);c.save();c.globalAlpha=ke;earth(c,CX,CY,ER*(.7+.3*ke),t*1.5);c.restore();mesh(c,tw,wid,1,true,ke);oa(false)}
+ const kt=ease(seg(t,14.6,15.6));if(kt>0){c.save();c.globalAlpha=kt;txt(c,'Gravity Probe B, NASA',1810,92,{size:52,w:800,align:'right',col:P.gold});txt(c,'efeito medido, resultado em 2011',1810,144,{size:38,w:500,align:'right'});txt(c,'torção exagerada no desenho',1700,960,{size:36,w:500,align:'right'});c.restore()}
+ lower(c,t,.7,6.5,'O garfo no espaguete','Ele gira, e os fios em volta vão junto');
+ lower(c,t,13,22.5,'A Terra faz o mesmo','Ao girar, arrasta de leve o espaço-tempo')}
+</script>

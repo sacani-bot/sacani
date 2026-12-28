@@ -1,0 +1,23 @@
+<!doctype html><meta charset=utf-8><title>Cena 02</title><body><script src="lib.js"></script><script>
+const DURATION=22,PW=440,PH=622,N=7,SL=22;
+const EQ=['ds² = −dt² + …','r = e^(αt/2) / a','Δt = −2πr(ar − 1)','g(φφ) < 0','e^(−αt) → 0','T(00) < 0','t → ∞'];
+const page=i=>cached('p'+i,PW,PH,g=>{const q=rng(40+i);g.fillStyle='#F4F1E8';g.fillRect(0,0,PW,PH);g.strokeStyle='#B9B4A4';g.lineWidth=4;g.strokeRect(2,2,PW-4,PH-4);
+ let y=46;const ln=n=>{for(let j=0;j<n;j++){g.fillStyle='#8D93A3';g.fillRect(40,y,j==n-1?150+q()*150:360,7);y+=21}};
+ if(i==0){g.fillStyle='#1B2745';g.fillRect(70,y,300,17);g.fillRect(120,y+30,200,17);g.fillStyle=P.red;g.fillRect(160,y+66,120,8);y+=104}
+ ln(i==0?4:5+i%3);y+=54;g.fillStyle='#14306B';g.font='700 42px Inter';g.textAlign='center';g.fillText(EQ[i],PW/2,y,370);y+=38;ln(5);
+ y+=48;g.fillText(EQ[(i+3)%7],PW/2,y,370);y+=34;
+ while(y<PH-45)ln(1)});
+function giro(t){const a=9.5,d=4.5,w=.95;return t<a?0:t<a+d?w*(t-a)**2/(2*d):w*(d/2+t-a-d)}
+function draw(c,t){sky(c,t);const kg=ease(seg(t,9,13.5)),cx=W/2,cy=450,sp=giro(t),out=[];
+ glow(c,cx,cy,760,'rgba(78,168,222,.6)',.15+.6*kg);
+ for(let i=0;i<N;i++){const e=easeOut(seg(t,.2+i*.22,2.4+i*.22)),k=ease(seg(t,8.6+Math.abs(i-3)*.25,12.8+Math.abs(i-3)*.25)),s0=.5,s1=.8,s=lerp(s0,s1,k),R=PW*s1*N/TAU;
+  const fx=cx+(i-3)*256,fy=(i%2?545:345)+16*Math.sin(t*.8+i*1.7)+(1-e)*-900,th=(.09*Math.sin(t*.55+i*2.1)+(i%2?.05:-.05))*(1-k);
+  const pt=u=>{const a=(i-3)*TAU/N+u*s1/R+sp,z=Math.cos(a);return[lerp(fx+u*s0*Math.cos(th),cx+Math.sin(a)*R,k),lerp(fy+u*s0*Math.sin(th),cy+z*34,k),z]};
+  const sw=PW/SL;for(let j=0;j<SL;j++){const u=-PW/2+j*sw,A=pt(u),B=pt(u+sw);out.push({i,j,sw,A,B,s,th,k,z:(A[2]+B[2])/2*k+(1-k)*i*.001})}}
+ out.sort((a,b)=>a.z-b.z);
+ for(const o of out){const{A,B,s,th,k,sw}=o,back=B[0]<A[0];c.save();c.transform((B[0]-A[0])/sw,(B[1]-A[1])/sw,-Math.sin(th)*s,Math.cos(th)*s,A[0],A[1]);
+  const w=Math.min(sw+1.2,PW-o.j*sw);c.drawImage(page(o.i),o.j*sw,0,w,PH,0,-PH/2,w,PH);
+  const sh=back?.78:k*.62*(1-Math.max(0,o.z/Math.max(k,.01)));if(sh>0){c.fillStyle=`rgba(8,24,58,${sh})`;c.fillRect(0,-PH/2,w,PH)}c.restore()}
+ lower(c,t,.7,7.6,'Um físico, sete páginas','Jaime Mendoza Hernández, Universidade de Guadalajara');
+ txt(c,'Preprint · 1 autor · 7 páginas · sem revisão por pares',W/2,930,{size:50,align:'center',a:fade(t,13,21.5,.8)})}
+</script>

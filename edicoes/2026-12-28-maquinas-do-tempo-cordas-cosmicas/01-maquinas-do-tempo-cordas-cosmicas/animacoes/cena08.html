@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf-8><title>Cena 08</title><body><script src="lib.js"></script><script>
+const DURATION=22,X0=960,Y0=490,RF=230,K=.24,RN=400;
+// u: tempo de freio (entra suave entre 3 e 5 s). giro ∝ e^(-Ku); fronteira ∝ e^(Ku/2), como no artigo
+const u=t=>t<3?0:t<5?(t-3)**2/4:t-4,E=t=>Math.exp(-K*u(t));
+const PH=(()=>{const a=[0];for(let i=1;i<=2300;i++)a.push(a[i-1]+.01*1.9*E((i-.5)*.01));return a})();
+const ph=t=>{const i=Math.min(2298,Math.floor(t*100));return lerp(PH[i],PH[i+1],t*100-i)};
+const pos=t=>{const a=-.15-.17*t;return[X0+Math.cos(a)*RN,Y0+Math.sin(a)*RN,a]};
+function draw(c,t){sky(c,t);
+ const R=RF*Math.exp(K*u(t)/2);
+ topview(c,X0,Y0,75,ph(t),1.15*E(t),{R:1250,grid:.28});frontier(c,X0,Y0,R);
+ // setas para fora, presas à fronteira
+ const sa=fade(t,4.5,19,1.2);if(sa>0){c.save();c.globalAlpha=sa;c.strokeStyle='#FF8A8C';c.lineWidth=7;c.lineCap='round';c.lineJoin='round';for(let i=0;i<8;i++){const d=R+34+12*Math.sin(t*3);c.save();c.translate(X0,Y0);c.rotate((i+.5)/8*TAU);c.beginPath();c.moveTo(d,-18);c.lineTo(d+18,0);c.lineTo(d,18);c.stroke();c.restore()}c.restore()}
+ for(let i=70;i>0;i--){const s=t-i*.09;if(s<0)continue;const[x,y]=pos(s);c.globalAlpha=.75*(1-i/71);c.fillStyle=RF*Math.exp(K*u(s)/2)<RN?'#FF8A8C':P.gold;c.beginPath();c.arc(x,y,5*(1-i/90),0,TAU);c.fill()}c.globalAlpha=1;
+ const[x,y,a]=pos(t);traveler(c,x,y,1.15,a-Math.PI/2,{t,a:seg(t,.3,1.2)});
+ const T=(s,a,b,col)=>txt(c,s,X0,Y0+170,{size:44,w:800,align:'center',col,a:Math.max(0,fade(t,a,b))});
+ T('o giro freia',4.5,9);T('a fronteira foge',9.3,16.3,'#FF8A8C');T('aqui, só tempo normal',17,22.5);
+ lower(c,t,.7,6.5,'O freio','O giro perde força com o tempo')}
+</script>
