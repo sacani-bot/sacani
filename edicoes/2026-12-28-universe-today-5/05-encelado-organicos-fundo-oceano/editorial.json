@@ -1,0 +1,62 @@
+{
+  "cartola": "LUAS GELADAS · ENCÉLADO",
+  "titulo": "Matéria orgânica pode transformar rochas no fundo do oceano de Encélado, sugere experimento",
+  "linha_fina": "Imitação de asteroide passou 89,5 horas a 150 °C num síncrotron, e o carbono teria ajudado a desfazer argila e pirita",
+  "chamada_redes": "🪐 O que o carbono faz com as rochas no fundo do mar de Encélado?\n🔬 Num tubo de 0,6 mm, água e rocha artificial ficaram 89,5 horas a 150 °C sob raios X, e vários minerais deram lugar a outros.\n🌊 É laboratório, com material parecido, e não prova de vida.\n#Encélado #Astrobiologia #LuasGeladas #Enceladus #IcyMoons",
+  "tags_blog": [
+    "ENCÉLADO",
+    "SATURNO",
+    "LUAS GELADAS",
+    "MUNDOS OCEÂNICOS",
+    "OCEANO SUBTERRÂNEO",
+    "FONTES HIDROTERMAIS",
+    "MATÉRIA ORGÂNICA",
+    "ASTROBIOLOGIA",
+    "ORIGEM DA VIDA",
+    "VIDA FORA DA TERRA",
+    "ASTROMINERALOGIA",
+    "CONDRITO CARBONÁCEO",
+    "METEORITO MURCHISON",
+    "ASTEROIDES CARBONÁCEOS",
+    "DIFRAÇÃO DE RAIOS X",
+    "SÍNCROTRON",
+    "DIAMOND LIGHT SOURCE",
+    "UNIVERSIDADE DE GLASGOW",
+    "SCIENCE ADVANCES",
+    "SONDA CASSINI",
+    "NASA",
+    "ESA",
+    "JATOS DE ENCÉLADO",
+    "MELANOFLOGITA",
+    "PIRROTITA",
+    "PIRITA",
+    "ESMECTITA",
+    "SERPENTINA",
+    "LINHITO",
+    "ORBILANDER"
+  ],
+  "estimativa_palavras": 4817,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Jenkins, L. E., Thompson, S. P., Connolly, E. T., Beck, C., Day, S. J., Saunders, L. K. (2026). The importance of organics in hydrothermal environments: A synchrotron laboratory study. Science Advances, 12(47), eaei7801",
+      "url": "https://doi.org/10.1126/sciadv.aei7801",
+      "papel": "texto integral e material suplementar lidos para a reportagem; origem dos dados, das citações traduzidas e das figuras, sob licença CC BY 4.0"
+    },
+    {
+      "titulo": "Andy Tomaswick, Universe Today (15 de dezembro de 2026). Carbon-Rich Molecules Write the Rules of Enceladus’s Ocean Floor",
+      "url": "https://www.universetoday.com/articles/carbon-rich-molecules-write-the-rules-of-enceladuss-ocean-floor",
+      "papel": "texto que levou ao artigo; apoio de contexto sobre as missões futuras e origem da ilustração do interior de Encélado"
+    },
+    {
+      "titulo": "NASA/JPL/Space Science Institute. PIA06254: Zooming In On Enceladus Mosaic (2005)",
+      "url": "https://photojournal.jpl.nasa.gov/catalog/PIA06254",
+      "papel": "imagem de Encélado feita pela sonda Cassini"
+    },
+    {
+      "titulo": "NASA/JPL/Space Science Institute. PIA11688: Bursting at the Seams: the Geyser Basin of Enceladus (2010)",
+      "url": "https://photojournal.jpl.nasa.gov/catalog/PIA11688",
+      "papel": "imagem dos jatos do polo sul de Encélado"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Fig. 1. XRD pattern of the simulant water-rock mixture at ambient conditions before pressurization and heating. Phases making up the simulant are labeled as follows: alkali feldspar (Afs), olivine (Ol), magnetite (Mag), smectite (Sme), quartz (Qz), calcite (Cal), orthopyroxene (Opx), pyrite (Py), and siderite (Sd).",
+    "legenda_pt": "O retrato de partida da mistura de rocha artificial e água, antes da pressão e do calor. O eixo horizontal traz o ângulo de difração dos raios X (2θ, em graus) e o vertical, a intensidade do sinal. Cada mineral desvia os raios em ângulos próprios, e por isso os picos funcionam como impressões digitais. As siglas indicam feldspato alcalino (Afs), olivina (Ol), magnetita (Mag), esmectita (Sme), quartzo (Qz), calcita (Cal), ortopiroxênio (Opx), pirita (Py) e siderita (Sd).",
+    "alt": "Gráfico de linha preta com dezenas de picos estreitos de alturas variadas, marcados por siglas e setas, sobre fundo claro.",
+    "credito": "Crédito: Jenkins et al. (2026), Science Advances 12, eaei7801, doi:10.1126/sciadv.aei7801 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 4,
+    "legenda_original": "Fig. 2. XRD patterns of the pressurized simulant water-rock mixture during heating showing mineral changes. Between room temperature (blue) and 55°C (red), peaks associated with smectite (Sme), alkali feldspars (Afs), olivine (Ol), and orthopyroxene (Opx) weakened, while peaks associated with mutinaite (Mut), katoite (Kto), and an unknown phase with a peak at d = 1.91 Å (24.8° 2θ) had peaks appear and grow. As heating progressed toward 71°C (green), peaks associated with pyrite (Py) and magnetite (Mag) weakened. Between 135°C (black) and 0.3 hours (h) after 150°C was reached (purple), peaks associated with Mg-siderite (Mg-Sd) and pyrrhotite 5C (Pyh) appeared and grew alongside peaks associated with siderite (Sd) and quartz (Qtz).",
+    "legenda_pt": "A mistura a 108 bar durante o aquecimento. De baixo para cima, temperatura ambiente (azul), 55 °C (vermelho), 71 °C (verde), 135 °C (preto) e 150 °C mantidos por 0,3 hora (roxo); o eixo horizontal é o ângulo de difração. Os sinais de esmectita (Sme), feldspatos (Afs), olivina (Ol) e ortopiroxênio (Opx) perdem força, enquanto surgem mutinaíta (Mut) e katoíta (Kto). Perto do pico de temperatura aparecem a siderita com magnésio (Mg-Sd) e a pirrotita (Pyh).",
+    "alt": "Cinco curvas coloridas empilhadas, em azul, vermelho, verde, preto e roxo, com muitos picos estreitos marcados por siglas e setas.",
+    "credito": "Crédito: Jenkins et al. (2026), Science Advances 12, eaei7801, doi:10.1126/sciadv.aei7801 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Fig. 3. XRD patterns of the pressurized simulant water-rock mixture held at 150°C for 0.3 hours (orange), 1.3 hours (blue), 3.3 hours (green), and 4.5 hours (black). Qz peaks grew until t = 1.3 hours and then started to weaken at t = 3.3 hours. The d = 1.91 Å (24.8° 2θ) peak started to weaken at t = 4.5 hours.",
+    "legenda_pt": "As primeiras horas a 150 °C e 108 bar: 0,3 hora (laranja), 1,3 hora (azul), 3,3 horas (verde) e 4,5 horas (preto) depois de atingida a temperatura máxima. O eixo horizontal é o ângulo de difração e o vertical, a intensidade. Os picos do quartzo (Qz) crescem até 1,3 hora e depois recuam. À direita, o pico em d = 1,91 Å, de uma fase não identificada que os autores atribuem provavelmente a um carbonato com magnésio, começa a enfraquecer às 4,5 horas.",
+    "alt": "Quatro curvas empilhadas, em laranja, azul, verde e preto, com picos estreitos; o mais alto, em verde e preto, fica na extremidade direita.",
+    "credito": "Crédito: Jenkins et al. (2026), Science Advances 12, eaei7801, doi:10.1126/sciadv.aei7801 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 6,
+    "legenda_original": "Fig. 4. XRD patterns of the pressurized simulant water-rock mixture held at 150°C for 7.3 hours (green) and 11.3 hours (purple). Mutinaite peaks (Mut) disappeared and melanophlogite (Mp) peaks grew.",
+    "legenda_pt": "A troca de um mineral por outro, em dois momentos do experimento a 150 °C e 108 bar: 7,3 horas (verde) e 11,3 horas (roxo) após a temperatura máxima. O eixo horizontal é o ângulo de difração e o vertical, a intensidade. Os picos da mutinaíta (Mut), presentes na curva verde, somem na roxa, em que crescem os da melanoflogita (Mp), um cristal de sílica cuja estrutura forma gaiolas capazes de aprisionar moléculas de gás.",
+    "alt": "Duas curvas ruidosas, uma verde embaixo e uma roxa em cima, com picos marcados pelas siglas Mp e Mut.",
+    "credito": "Crédito: Jenkins et al. (2026), Science Advances 12, eaei7801, doi:10.1126/sciadv.aei7801 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 7,
+    "legenda_original": "Fig. 5. XRD patterns of the simulant water-rock mixture before pressurization and heating (black), after pressurization but before heating (red), pressurized and heated to 150°C for 0 hours (green), and pressurized and heated to 150°C for 89.5 hours (blue). Minerals that grew throughout the experiment are labeled as follows: melanophlogite (Mp), katoite (Kt), quartz (Qz), mutinaite (Mut), Mg-siderite (Mg-Sd), pyrrhotite 5C (Pyh), and siderite (Sd). The peak at d = 1.91 Å (24.8° 2θ) which grew and then shrank throughout the experiment is also labeled. Phases that decomposed throughout the experiment but were still present in the final XRD pattern are labeled and are as follows: calcite (Cal), alkali feldspar (Afs), quartz (Qz), smectite (Sme), pyrite (Py), and magnetite (Mag). Olivine (Ol) and orthopyroxene (Opx) whose peaks weakened and then disappeared throughout heating are also labeled.",
+    "legenda_pt": "O antes e o depois do experimento. De baixo para cima, a mistura em condições ambientes (preto), já pressurizada a 108 bar e ainda fria (vermelho), no instante em que chega a 150 °C (verde) e após 89,5 horas nessa temperatura (azul). Na curva final aparecem melanoflogita (Mp), katoíta (Kto), pirrotita (Pyh) e siderita com magnésio (Mg-Sd). A olivina (Ol) e o ortopiroxênio (Opx) desapareceram, e os sinais de esmectita, feldspatos, pirita e magnetita ficaram mais fracos.",
+    "alt": "Quatro curvas empilhadas, em preto, vermelho, verde e azul, com picos altos e estreitos identificados por siglas, setas e chaves.",
+    "credito": "Crédito: Jenkins et al. (2026), Science Advances 12, eaei7801, doi:10.1126/sciadv.aei7801 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 7,
+    "legenda_original": "Fig. 6. Summary of mineral changes throughout the experiment. (A) Mineral changes that happened during heating. (B) Mineral changes that happened over time after 150°C was reached.",
+    "legenda_pt": "A linha do tempo dos minerais. Em A, o que ocorre enquanto a temperatura sobe até 150 °C; em B, o que ocorre nas 89,5 horas seguintes, com um corte no eixo depois de 24 horas. Barras pretas indicam mineral estável, hachuras diagonais, decomposição, e bolinhas, crescimento. A esmectita, os feldspatos e a olivina começam a se desfazer perto de 44 °C. A melanoflogita, no alto, só surge 9,3 horas depois de atingida a temperatura máxima, quando a mutinaíta começa a sumir.",
+    "alt": "Dois painéis de barras horizontais em preto e branco, com nomes de minerais à esquerda; o primeiro tem eixo de temperatura e o segundo, de horas.",
+    "credito": "Crédito: Jenkins et al. (2026), Science Advances 12, eaei7801, doi:10.1126/sciadv.aei7801 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Universe Today, imagem 1 (PIA21442, versão sem escala)",
+    "pagina": 1,
+    "legenda_original": "A Graphic showing the ocean floor of Enceladus. Credit: NASA / JPL",
+    "legenda_pt": "Ilustração, fora de escala, de como cientistas da missão Cassini imaginam o interior de Encélado: casca de gelo, oceano e núcleo rochoso, onde a água circula, esquenta, reage com a rocha e volta ao mar por chaminés hidrotermais. Os quadros de baixo mostram reações entre água e rocha, uma chaminé e os jatos da superfície. As fontes no fundo são inferidas a partir da composição dos jatos; nenhuma câmera as viu.",
+    "alt": "Ilustração em corte de um mundo gelado, com casca branca, oceano azul, três chaminés claras no fundo e jatos no alto; Saturno e seus anéis aparecem ao fundo.",
+    "credito": "Crédito: NASA/JPL-Caltech/Southwest Research Institute (2017), via Universe Today · uso livre com crédito, conforme as diretrizes de mídia da NASA",
+    "url_origem": "https://www.universetoday.com/articles/carbon-rich-molecules-write-the-rules-of-enceladuss-ocean-floor"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "PIA11688 (NASA/JPL)",
+    "pagina": 1,
+    "legenda_original": "Bursting at the Seams: the Geyser Basin of Enceladus. NASA Cassini spacecraft captured dramatic plumes, both large and small, spray water ice out from many locations along the famed tiger stripes near the south pole of Saturn moon Enceladus.",
+    "legenda_pt": "Jatos de gelo de água escapam de vários pontos das fraturas conhecidas como listras de tigre, perto do polo sul de Encélado, em imagem da sonda Cassini divulgada em fevereiro de 2010. O material vem do oceano escondido sob o gelo, e foi atravessando essa pluma que a nave recolheu as pistas sobre a química lá de baixo. O experimento em laboratório tenta reproduzir o que acontece no outro extremo do caminho, onde a água encontra a rocha.",
+    "alt": "Imagem em preto e branco da borda curva e iluminada de uma lua gelada, com vários jatos claros subindo contra o céu preto.",
+    "credito": "Crédito: NASA/JPL/Space Science Institute (2010), PIA11688 · uso livre com crédito, conforme as diretrizes de mídia da NASA",
+    "url_origem": "https://photojournal.jpl.nasa.gov/catalog/PIA11688"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "PIA06254 (NASA/JPL)",
+    "pagina": 1,
+    "legenda_original": "Zooming In On Enceladus Mosaic",
+    "legenda_pt": "Encélado em mosaico de imagens da sonda Cassini, divulgado em julho de 2005. As crateras se concentram na parte de cima, enquanto a de baixo, em torno do polo sul, é cortada por fraturas longas e quase paralelas, realçadas em azul-esverdeado: as listras de tigre, de onde saem os jatos. A lua tem cerca de 500 quilômetros de diâmetro e guarda, sob essa crosta, um oceano de água líquida em contato com um núcleo de rocha.",
+    "alt": "Lua clara vista quase inteira contra fundo preto, com crateras na metade superior e fraturas azuladas quase paralelas na inferior.",
+    "credito": "Crédito: NASA/JPL/Space Science Institute (2005), PIA06254 · uso livre com crédito, conforme as diretrizes de mídia da NASA",
+    "url_origem": "https://photojournal.jpl.nasa.gov/catalog/PIA06254"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure S3 (material suplementar)",
+    "pagina": 5,
+    "legenda_original": "Figure S3. Experimental set-up. a) Hydrothermally altered simulant at ambient conditions after the experiment. The sample has been depressurized, so some shifting into the phase separator and expansion of gas and water has occurred. b) Sample set-up showing the hot air blower and position sensitive detector. Image is of a separate sample for an experiment with an identical set-up. c) Hand-pump used to pressurize the sample.",
+    "legenda_pt": "A montagem do experimento, em fotos do material suplementar. Em A, o tubo de 0,6 milímetro de diâmetro com a rocha artificial já alterada, depois do fim do teste, com o conteúdo um pouco deslocado pela despressurização. Em B, o soprador de ar quente e o detector de raios X, fotografados com outra amostra em montagem idêntica. Em C, a bomba manual que pressurizou a mistura.",
+    "alt": "Três fotos de laboratório: um tubo fino e transparente preso a uma peça metálica sextavada, um conjunto de detectores em leque com cabos e uma bomba manual amarela sobre bancada.",
+    "credito": "Crédito: Jenkins et al. (2026), Science Advances 12, eaei7801, doi:10.1126/sciadv.aei7801 · CC BY 4.0",
+    "url_origem": "https://doi.org/10.1126/sciadv.aei7801"
+  }
+]
