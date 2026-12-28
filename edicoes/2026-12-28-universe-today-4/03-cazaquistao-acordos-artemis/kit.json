@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ACORDOS ARTEMIS",
+    "CAZAQUISTÃO",
+    "BAIKONUR",
+    "NASA",
+    "PROGRAMA ARTEMIS",
+    "ROSCOSMOS",
+    "JARED ISAACMAN",
+    "ZHASLAN MADIYEV",
+    "KASSYM-JOMART TOKAYEV",
+    "SOYUZ MS-29",
+    "ANIL MENON",
+    "NORMAN THAGARD",
+    "ESTAÇÃO ESPACIAL INTERNACIONAL",
+    "ESTAÇÃO INTERNACIONAL DE PESQUISA LUNAR",
+    "ILRS",
+    "TRATADO DO ESPAÇO EXTERIOR",
+    "ACORDO DA LUA",
+    "DIREITO ESPACIAL",
+    "DIPLOMACIA ESPACIAL",
+    "GEOPOLÍTICA ESPACIAL",
+    "G20",
+    "RECURSOS LUNARES",
+    "ZONAS DE SEGURANÇA",
+    "BASE LUNAR",
+    "EXPLORAÇÃO DA LUA",
+    "BAITEREK",
+    "MARCOS PONTES",
+    "BRASIL NOS ACORDOS ARTEMIS",
+    "YURI GAGARIN",
+    "ÁSIA CENTRAL"
+  ],
+  "meta_texto": {
+    "chamada": "🚀 O país de onde partiram o Sputnik e Gagarin acaba de aderir aos Acordos Artemis!",
+    "manchete": "🚨 CAZAQUISTÃO, A TERRA DE BAIKONUR, ASSINA OS ACORDOS ARTEMIS E MANTÉM UM PÉ NO PROJETO LUNAR DE CHINA E RÚSSIA 🚨",
+    "paragrafos": [
+      "🖊️ O vídeo mostra como o Cazaquistão se tornou, em 13 de dezembro de 2026, o 79º país a assinar os Acordos Artemis. Foi a 20ª adesão do ano, um recorde, segundo a NASA.",
+      "🛰️ Você conhece a história de Baikonur, o cosmódromo alugado pela Rússia de onde saíram o Sputnik, Gagarin, astronautas da NASA e o brasileiro Marcos Pontes. Foi ali que a conversa sobre os Acordos começou.",
+      "🌕 O vídeo mostra também o que a assinatura não faz. Ela não tem força de lei, não garante vaga em missão e não tira o país do projeto de base lunar de China e Rússia."
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#AcordosArtemis",
+      "#Artemis",
+      "#Cazaquistão",
+      "#Baikonur",
+      "#NASA",
+      "#Lua",
+      "#ExploraçãoEspacial"
+    ]
+  },
+  "seo": {
+    "titulo": "Cazaquistão nos Acordos Artemis: país de Baikonur é o 79º signatário",
+    "alternativos": [
+      "Cazaquistão assina Acordos Artemis e segue no projeto lunar da China",
+      "Acordos Artemis: o que são e o que muda com a adesão do Cazaquistão"
+    ],
+    "linha_fina": "País que aluga Baikonur à Rússia aderiu aos princípios liderados pelos Estados Unidos sem deixar o projeto lunar de China e Rússia; a assinatura não tem força de lei nem garante vaga em missão.",
+    "meta_descricao": "Cazaquistão nos Acordos Artemis: país que aluga Baikonur à Rússia é o 79º signatário. Veja o que a adesão muda e por que não garante vaga em missão.",
+    "slug": "cazaquistao-acordos-artemis-79-signatario",
+    "palavra_chave": "Cazaquistão nos Acordos Artemis",
+    "secundarias": [
+      "cosmódromo de Baikonur",
+      "79º signatário",
+      "programa Artemis",
+      "Tratado do Espaço Exterior"
+    ],
+    "contagem_palavras": 800,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um foguete genérico de porte médio, na vertical sobre uma plataforma com torres treliçadas, no meio de uma estepe seca e plana ao amanhecer, com a Lua crescente no céu alaranjado, sem pessoas, bandeiras, logotipos nem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma locomotiva puxa um foguete deitado sobre vagões por trilhos que cruzam a estepe coberta de geada, rumo a uma plataforma de lançamento distante, sob luz fria de inverno, sem pessoas, bandeiras, logotipos nem texto.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, dois módulos de pouso de desenhos diferentes, bem afastados um do outro no solo cinzento do polo sul da Lua, com sombras longas, crateras escuras e a Terra baixa no horizonte, sob céu negro, sem pessoas, bandeiras nem texto.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

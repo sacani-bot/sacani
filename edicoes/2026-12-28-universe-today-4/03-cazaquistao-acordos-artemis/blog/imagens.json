@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "Foguete Soyuz ao amanhecer na plataforma 1 do cosmódromo de Baikonur, no Cazaquistão, em 14 de março de 2019. Dali partiu Yuri Gagarin, em 1961.",
+    "credito": "Crédito: NASA/Bill Ingalls (2019) · domínio público",
+    "alt": "Silhueta de um foguete na plataforma, entre torres de iluminação, sob céu alaranjado de amanhecer; em primeiro plano, trilhos de trem que brilham.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "Delegações do Cazaquistão, à esquerda, e dos Estados Unidos, à direita, na reunião de 13 de dezembro de 2026, em Miami Beach. A cena é posterior à assinatura dos Acordos Artemis.",
+    "credito": "Crédito: NASA/Joel Kowsky (2026) · domínio público",
+    "alt": "Duas delegações sentadas frente a frente numa mesa branca comprida com arranjos de flores e microfones; atrás, bandeiras dos Estados Unidos e do Cazaquistão e cinegrafistas.",
+    "antes_do_paragrafo": 4
+  },
+  {
+    "arquivo": "imagens/fig04.png",
+    "legenda": "A Soyuz MS-29 decola de Baikonur em 14 de julho de 2026, com Anil Menon, Pyotr Dubrov e Anna Kikina. O administrador da NASA, Jared Isaacman, foi ver o lançamento.",
+    "credito": "Crédito: NASA/Bill Ingalls (2026) · domínio público",
+    "alt": "Foguete Soyuz sobe com chamas alaranjadas entre torres metálicas, com nuvem de poeira e fumaça sobre a estepe.",
+    "antes_do_paragrafo": 9
+  },
+  {
+    "arquivo": "imagens/fig02.png",
+    "legenda": "Concepção artística de um astronauta do programa Artemis descendo ao solo da Lua. O primeiro pouso tripulado do programa está previsto pela NASA para 2028.",
+    "credito": "Crédito: NASA (2020) · domínio público",
+    "alt": "Ilustração de um astronauta em traje branco descendo a escada de um módulo de pouso no solo cinzento da Lua, com um veículo à esquerda e a Terra em fase crescente no céu negro.",
+    "antes_do_paragrafo": 12
+  }
+]
