@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "MÁQUINA DO TEMPO",
+    "CORDAS CÓSMICAS",
+    "VIAGEM NO TEMPO",
+    "RELATIVIDADE GERAL",
+    "CILINDRO DE TIPLER",
+    "CURVAS FECHADAS DO TIPO TEMPO",
+    "ESPAÇO-TEMPO",
+    "ARRASTO DE REFERENCIAIS",
+    "PROTEÇÃO CRONOLÓGICA",
+    "STEPHEN HAWKING",
+    "ALBERT EINSTEIN",
+    "KURT GÖDEL",
+    "FRANK TIPLER",
+    "JAIME MENDOZA HERNÁNDEZ",
+    "UNIVERSIDADE DE GUADALAJARA",
+    "UNIVERSO PRIMITIVO",
+    "ENERGIA NEGATIVA",
+    "MATÉRIA EXÓTICA",
+    "CONDIÇÃO DE ENERGIA FRACA",
+    "CAUSALIDADE",
+    "PARADOXO TEMPORAL",
+    "CONES DE LUZ",
+    "ONDAS GRAVITACIONAIS",
+    "NANOGRAV",
+    "LISA",
+    "GRAVITY PROBE B",
+    "FÍSICA TEÓRICA",
+    "COSMOLOGIA",
+    "PREPRINT NO ARXIV",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🌌 E se o universo jovem criasse máquinas do tempo e depois as apagasse? Um físico do México pôs essa ideia em equações.",
+    "manchete": "🚨 MÁQUINA DO TEMPO SE APAGARIA SOZINHA E VIRARIA CORDA CÓSMICA, PROPÕE MODELO TEÓRICO 🚨",
+    "paragrafos": [
+      "🌀 O vídeo mostra como um cilindro infinito e densíssimo, girando rápido, arrastaria o espaço-tempo. Longe do eixo, uma volta contra o giro levaria o viajante ao próprio passado.",
+      "🧵 Você vai ver o que muda quando o cilindro freia: a fronteira da viagem no tempo foge para o infinito e, no modelo, sobra só um fio reto e parado, uma corda cósmica.",
+      "🔎 O vídeo também explica os limites da ideia: é um preprint de um único autor, sem revisão por pares, o freio foi posto à mão na equação e nenhuma corda cósmica foi detectada até hoje."
+    ],
+    "hashtags": [
+      "#MáquinaDoTempo",
+      "#CordasCósmicas",
+      "#ViagemNoTempo",
+      "#Relatividade",
+      "#Hawking",
+      "#Física",
+      "#Cosmologia",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Máquina do tempo viraria corda cósmica ao frear, propõe modelo teórico",
+    "alternativos": [
+      "Máquina do tempo teórica se apagaria sozinha, sugere modelo de físico",
+      "Viagem no tempo: modelo descreve cilindro que freia e vira corda cósmica"
+    ],
+    "linha_fina": "Preprint de um físico da Universidade de Guadalajara descreve um cilindro giratório que permitiria voltar ao passado só até perder o giro.",
+    "meta_descricao": "Máquina do tempo que se apagaria: em modelo de 7 páginas, sem revisão por pares, um cilindro giratório freia e vira corda cósmica. Entenda a ideia.",
+    "slug": "maquina-do-tempo-corda-cosmica",
+    "palavra_chave": "máquina do tempo",
+    "secundarias": [
+      "corda cósmica",
+      "viagem no tempo",
+      "cilindro de Tipler",
+      "Stephen Hawking"
+    ],
+    "contagem_palavras": 828,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de um cilindro escuro e densíssimo, muito longo, que sai do quadro em cima e embaixo, girando no espaço profundo. Em volta dele, uma malha luminosa que representa o espaço-tempo se torce no sentido do giro. Longe do eixo, um anel tênue marca a fronteira. Tons de azul e âmbar, sem texto e sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, concepção artística de um viajante de traje espacial, visto de costas e sem rosto visível, percorrendo um caminho circular de luz bem longe de um cilindro giratório, fora de um anel brilhante que marca a fronteira e no sentido contrário ao do giro. Perto do ponto de partida, uma segunda silhueta idêntica e translúcida já chegou. Fundo de estrelas, sem texto.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção artística de uma corda cósmica hipotética: um fio luminoso reto, parado e finíssimo que atravessa o quadro na diagonal, diante de galáxias distantes. A malha do espaço-tempo em volta aparece calma, sem torção, e um anel muito apagado some nas bordas da imagem. Sem texto e sem pessoas.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

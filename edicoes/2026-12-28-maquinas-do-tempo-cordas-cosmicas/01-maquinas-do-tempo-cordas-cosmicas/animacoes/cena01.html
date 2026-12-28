@@ -1,0 +1,22 @@
+<!doctype html><meta charset=utf-8><title>Cena 01</title><body><script src="lib.js"></script><script>
+const DURATION=22,PX=960,PY=500,TA=5,TP=15;
+function ship(c,x,y,s,t,a=1){if(a<=0||s<=0)return;traveler(c,x,y,s,Math.PI,{t,a});c.save();c.globalAlpha=a;c.translate(x,y);c.scale(-s,s);c.fillStyle=P.gold;c.beginPath();c.moveTo(36,0);c.lineTo(-20,-17);c.lineTo(-11,0);c.lineTo(-20,17);c.fill();c.fillStyle='#FFE9B8';c.beginPath();c.moveTo(36,0);c.lineTo(-20,-17);c.lineTo(-11,0);c.fill();c.restore()}
+function portal(c,t){const k=ease(seg(t,.3,2.6))*(1-ease(seg(t,18.6,21.3)));if(k<=0)return;
+ const p=Math.exp(-Math.pow((t-TA)/.5,2))+Math.exp(-Math.pow((t-TP)/.5,2)),rx=150*k*(1+.08*p),ry=300*(.15+.85*k)*(1+.04*p);
+ glow(c,PX,PY,560,'rgba(78,168,222,.75)',k*(.6+.4*p));
+ c.save();c.translate(PX,PY);c.beginPath();c.ellipse(0,0,rx,ry,0,0,TAU);const g=c.createRadialGradient(0,0,0,0,0,300);g.addColorStop(0,'#EAF7FF');g.addColorStop(.25,'#5FB6EA');g.addColorStop(1,'#0B1C48');c.fillStyle=g;c.fill();
+ c.save();c.clip();for(let i=0;i<7;i++){c.beginPath();for(let q=0;q<=1;q+=.02){const a=i/7*TAU+q*4.5-t*1.3;c.lineTo(Math.cos(a)*q*rx,Math.sin(a)*q*ry)}c.strokeStyle='rgba(225,245,255,.4)';c.lineWidth=4;c.stroke()}c.restore();
+ c.globalCompositeOperation='lighter';for(const[w,a]of[[30,.16],[14,.4],[5,1]]){c.beginPath();c.ellipse(0,0,rx,ry,0,0,TAU);c.lineWidth=w;c.strokeStyle=`rgba(170,225,255,${a*Math.min(1,k*3)})`;c.stroke()}
+ const q=rng(4);for(let i=0;i<70;i++){const u=(q()+t*(.12+q()*.12))%1,a=q()*TAU+t*.5,m=1.05+(1-u)*.8;c.globalAlpha=k*Math.sin(u*Math.PI)*.8;c.fillStyle='#CDEBFF';c.beginPath();c.arc(Math.cos(a)*rx*m,Math.sin(a)*ry*m,1.5+q()*2.5,0,TAU);c.fill()}c.restore()}
+function relogio(c,t,x,T,label,feito){const a=ease(seg(t,1.8,2.8)),h=1+Math.min(t,T)*.22,on=seg(t,T,T+.5),pul=on*(1-seg(t,T+.5,T+1.4));if(a<=0)return;
+ c.save();c.globalAlpha=a;if(on)glow(c,x,215,230,'rgba(242,184,75,.6)',on*.5+pul*.5);c.globalAlpha=a;clock(c,x,215,110*(1+.08*pul),h,{col:on>0?P.gold:P.ink});
+ txt(c,label,x,390,{size:40,align:'center',a:a*(1-on)});txt(c,feito,x,390,{size:40,w:800,align:'center',a:a*on,col:P.gold});c.restore()}
+function draw(c,t){sky(c,t);portal(c,t);
+ // chegada: sai do portal, à esquerda, e fica à espera
+ if(t>TA){const k=easeOut(seg(t,TA,TA+4)),x=lerp(PX,430,k)-6*(t-TA),y=PY+90+12*Math.sin((t-TA)*.9)*k;ship(c,x,y,lerp(.5,2.6,easeOut(seg(t,TA,TA+1.8))),t,seg(t,TA,TA+.35))}
+ // partida: a mesma nave vem da direita e entra no portal
+ if(t>9&&t<TP+.35){const k=seg(t,9,TP),x=lerp(2060,PX,ease(k)*.35+k*.65),y=PY+90*(1-ease(seg(t,13,TP)));ship(c,x,y,lerp(2.6,.5,easeIn(seg(t,13,TP))),t,1-seg(t,TP-.1,TP+.3))}
+ relogio(c,t,430,TA,'Chegada','Chegou');relogio(c,t,1490,TP,'Partida','Partiu');
+ lower(c,t,.7,6.5,'O viajante que chega antes de sair','Ilustração de um modelo matemático');
+ txt(c,'Para quem visse de fora, a chegada viria antes da partida',W/2,950,{size:46,align:'center',a:fade(t,16,21.4,.7)})}
+</script>

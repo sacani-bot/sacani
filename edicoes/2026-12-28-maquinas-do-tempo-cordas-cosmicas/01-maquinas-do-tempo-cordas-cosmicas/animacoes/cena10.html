@@ -1,0 +1,21 @@
+<!doctype html><meta charset=utf-8><title>Cena 10</title><body><script src="lib.js"></script><script>
+const DURATION=22,X0=960,T0=8.5;
+function draw(c,t){sky(c,t,{vx:3});
+ const u=1-seg(t,0,T0),ph=2.8*T0/3*(1-u*u*u),sp=u*u;            // giro integrado: freia até parar
+ const w=230*Math.pow(.009,ease(seg(t,7,14.5))),S=ease(seg(t,12.8,15));
+ // arrasto em volta: anéis que perdem força junto com o giro
+ const ring=front=>{const q=rng(4);for(let n=0;n<9;n++){const y=70+n*118;for(let i=0;i<9;i++){const R=310+q()*560,a=q()*TAU+ph*1.5*Math.pow(300/R,.7),z=Math.cos(a);if((z>0)!==front)continue;const len=.08+.75*sp;c.strokeStyle=`rgba(130,200,245,${(.12+.5*(z+1)/2)*(.0+Math.min(1,sp*1.6))})`;c.lineWidth=2+1.8*(z+1);c.lineCap='round';c.beginPath();for(let k=0;k<=10;k++){const A=a-len*k/10;c.lineTo(X0+Math.sin(A)*R,y+Math.cos(A)*R*.13)}c.stroke()}}};
+ ring(false);
+ if(S<1){c.save();c.globalAlpha=1-S;cylinder(c,X0,w,ph,{k:1-S});c.restore()}
+ // viajante passa em linha reta, por trás da corda: nada mais o puxa de volta
+ const v=seg(t,14.5,22);if(v>0)traveler(c,lerp(-120,1980,v),800,1.1,0,{t});
+ if(S>0)cstring(c,X0,{a:S});
+ ring(true);
+ // brilho calmo que percorre a corda formada
+ if(t>14.5){const a=seg(t,14.5,16);glow(c,X0,H/2,260+30*Math.sin((t-14.5)*1.3),'rgba(255,226,160,.4)',a*.7)}
+ txt(c,'O giro para',1290,300,{size:48,a:fade(t,6.6,11)});
+ const k=ease(seg(t,15.3,16.3));
+ txt(c,'Corda cósmica',1050-20*(1-k),420,{size:84,w:800,a:k});
+ txt(c,'hipotética, nunca detectada',1050,492,{size:46,w:500,col:'#FFE2A0',a:ease(seg(t,16.3,17.3))});
+ lower(c,t,.7,6,'O fio que sobra','o cilindro freia, para e afina')}
+</script>
