@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem principal",
+    "pagina": 1,
+    "legenda_original": "Artist illustration depicting a futuristic concept of Venus Atmosphere and Cloud Particle Sample Return for Astrobiology. Christopher Carr",
+    "legenda_pt": "Concepção artística do momento mais delicado do plano: o foguete de subida aparece em dois instantes: primeiro inclinado e pendurado no balão; depois solto, com o motor aceso, a caminho do orbitador que espera acima das nuvens de Vênus. No canto, os três tipos de coletor previstos, para partículas sólidas, líquido e gás. O conceito ainda está em estudo, sem missão aprovada.",
+    "alt": "Ilustração de um grande balão sobre nuvens amareladas, com um foguete pendurado por um cabo, outro foguete com o motor aceso e um satélite no céu escuro; no canto inferior direito, três coletores rotulados em inglês.",
+    "credito": "Crédito: Christopher Carr/NASA (2026), via Universe Today · reprodução com crédito",
+    "url_origem": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Venus in Ultraviolet Light From NASA's Pioneer Venus Orbiter",
+    "pagina": 1,
+    "legenda_original": "This ultraviolet image of Venus' clouds was taken by NASA's Pioneer Venus Orbiter on Feb. 5, 1979. The spacecraft, also called Pioneer Venus 1, was the first American spacecraft to enter orbit around Venus. Launched on May 20, 1978, the spacecraft burned up in the Venus atmosphere in October 1992 after a successful 14-year mission that was planned to last only eight months. Image Credit: NASA",
+    "legenda_pt": "As nuvens de Vênus em luz ultravioleta, registradas em 5 de fevereiro de 1979 pela sonda Pioneer Venus Orbiter, a primeira nave americana a entrar em órbita do planeta. No ultravioleta, a cobertura de nuvens mostra faixas claras e escuras.",
+    "alt": "Disco de Vênus quase cheio em tons de marrom e bege, com faixas claras e escuras onduladas sobre fundo preto.",
+    "credito": "Crédito: NASA (1979) · domínio público",
+    "url_origem": "https://science.nasa.gov/image-detail/amf-82ef2ba2-6cb9-4ce7-853a-4494d8fa7974/"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "PIA23791, Figure B (contrast-enhanced version)",
+    "pagina": 1,
+    "legenda_original": "Venus from Mariner 10. As it sped away from Venus, NASA's Mariner 10 spacecraft captured this seemingly peaceful view of a planet the size of Earth, wrapped in a dense, global cloud layer. [...] A contrast-enhanced version of this view, also provided here, makes features in the planet's thick cloud cover visible in greater detail. [...] These cloud particles are mostly white in appearance; however, patches of red-tinted clouds also can be seen. This is due to the presence of a mysterious material that absorbs light at blue and ultraviolet wavelengths. [...] This view is a false color composite created by combining images taken using orange and ultraviolet spectral filters on the spacecraft's imaging camera. [...] The images used to create this view were acquired by Mariner 10 on Feb. 7 and 8, 1974 [...]. Credits: NASA/JPL-Caltech",
+    "legenda_pt": "Vênus vista pela Mariner 10 em 7 e 8 de fevereiro de 1974, em versão com contraste realçado. As manchas avermelhadas denunciam o material misterioso que absorve luz azul e ultravioleta e que continua sem identificação consensual. As cores são falsas: a imagem combina registros feitos com filtros laranja e ultravioleta.",
+    "alt": "Globo de Vênus coberto por nuvens brancas e acinzentadas em faixas curvas, com manchas alaranjadas perto do centro e da borda esquerda, sobre fundo preto.",
+    "credito": "Crédito: NASA/JPL-Caltech (imagens de 1974, processamento de 2020) · domínio público",
+    "url_origem": "https://science.nasa.gov/photojournal/venus-from-mariner-10/"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 8,
+    "legenda_original": "Figure 2. Schematic of the mission architecture for the Venus atmosphere sample return. After launch and cruise, the flight system separates into two components, the entry probe and the orbiter. The entry probe consists of a variable-altitude balloon operating between 48-60 km altitude above the surface. The balloon’s gondola contains the sample capture hardware, as well as the Venus ascent vehicle. The aerial platform spends a week capturing samples while rising from 48 to 60 km altitude, after which the Venus Ascent Vehicle will launch and rendezvous with the orbiter. The orbiter serves as the return vehicle to Earth, and delivers the sample to Earth for recovery.",
+    "legenda_pt": "O roteiro da missão imaginado na primeira fase do estudo, em 13 passos: lançamento e viagem (1 e 2), separação das naves, entrada na atmosfera e chegada do orbitador à órbita de Vênus (3 a 5), balão e disparo do foguete (6 e 7), encontro em órbita e volta para casa (8 e 9), reentrada e recuperação da cápsula (10 a 12) e análise nos laboratórios (13). A segunda fase vai revisar esse desenho.",
+    "alt": "Diagrama com Vênus no alto e a Terra embaixo, ligados por setas que passam por foguete, sonda, balão, foguete de subida, orbitador, cápsula e laboratório, com 13 etapas numeradas em inglês.",
+    "credito": "Crédito: Seager et al. (2025), relatório final da Fase I do NIAC/NASA, NTRS 20250005767 · reprodução para fins jornalísticos, com crédito",
+    "url_origem": "https://ntrs.nasa.gov/citations/20250005767"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 22",
+    "pagina": 31,
+    "legenda_original": "Figure 22. Aerosol collector prototypes. Wire mesh design (left) and kirigami design (right). Each prototype is approximately 6x6 inches in size. A humidifier was used to send water vapor droplets to the aerosol collector. The water droplets were shed by gravity down to the trough then a tube into the collection bottle. Wire mesh collection rate is approximately 10 mL/h and kirigami is 3-4 mL/h under the conditions tested.",
+    "legenda_pt": "Os dois protótipos de coletor de gotículas construídos na primeira fase, cada um com cerca de 15 centímetros de lado: a malha de arame, à esquerda, e a chapa recortada em estilo kirigami, à direita. No teste, um umidificador soprou gotículas de água; a malha recolheu cerca de 10 mililitros por hora, e a chapa, de 3 a 4.",
+    "alt": "Duas fotos lado a lado: uma tela metálica em moldura azul sobre um tripé, ligada por um tubo a um frasco de vidro, e uma chapa metálica com recortes em losango em moldura azul.",
+    "credito": "Crédito: Seager et al. (2025), relatório final da Fase I do NIAC/NASA, NTRS 20250005767 · reprodução para fins jornalísticos, com crédito",
+    "url_origem": "https://ntrs.nasa.gov/citations/20250005767"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 30",
+    "pagina": 44,
+    "legenda_original": "Figure 30. Balloon type down-select. Clockwise from top left: Single Envelope: Conventional gore-based (Vega Venus balloon); Single Envelope: Thin Red Line UHPV Venus prototype; Motorized: Thin Red Line Mechanical Compression Altitude Control; Motorized: Pumped Helium Altitude Control; “Light Bulb” Thin Red Line Hybrid Single Envelope/Mechanical Compression.",
+    "legenda_pt": "Os balões comparados pela equipe. No alto, à esquerda, o da missão soviética Vega, do único tipo que já voou em Vênus; ao lado, o protótipo metálico da empresa Thin Red Line, de invólucro único, o desenho escolhido. À direita, a coluna de gomos de compressão mecânica; embaixo, o modelo híbrido em forma de lâmpada e o esquema do balão com bombeamento de hélio.",
+    "alt": "Montagem com quatro fotos e um esquema de balões: um branco esférico com instrumentos pendurados, um prateado e achatado, uma coluna de gomos transparentes diante de montanhas, um em forma de lâmpada e o desenho de uma esfera dentro de outra.",
+    "credito": "Crédito: Seager et al. (2025), relatório final da Fase I do NIAC/NASA, NTRS 20250005767 · reprodução para fins jornalísticos, com crédito",
+    "url_origem": "https://ntrs.nasa.gov/citations/20250005767"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 16,
+    "legenda_original": "Figure 9. Notional schematic of the Venus Ascent Vehicle indicating major subsystems.",
+    "legenda_pt": "Esquema do veículo de ascensão de Vênus na versão da primeira fase: dois estágios de combustível sólido, em vermelho e azul, com a eletrônica de bordo, o tanque do sistema de controle e o adaptador da carga na ponta. O foguete teria 4,7 metros de comprimento e 1.840 quilos para pôr em órbita um recipiente de 10 quilos.",
+    "alt": "Desenho em corte de um foguete inclinado, com o primeiro estágio vermelho, o segundo azul e a ponta laranja, e rótulos em inglês para cada parte.",
+    "credito": "Crédito: Seager et al. (2025), relatório final da Fase I do NIAC/NASA, NTRS 20250005767 · reprodução para fins jornalísticos, com crédito",
+    "url_origem": "https://ntrs.nasa.gov/citations/20250005767"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "DAVINCI probe descending",
+    "pagina": 1,
+    "legenda_original": "Round probe descending to Venus with hazy yellowish sky and mountains in background",
+    "legenda_pt": "Ilustração da sonda da missão DAVINCI, da NASA, já abaixo das nuvens, a caminho da superfície de Vênus. É um projeto diferente do estudo de retorno de amostras. A DAVINCI vai medir a atmosfera durante a descida e não trará nada de volta à Terra.",
+    "alt": "Ilustração de uma sonda metálica esférica com pequenas aletas ao redor, descendo em um céu amarelado e enevoado sobre montanhas marrons.",
+    "credito": "Crédito: NASA (2023), ilustração da missão DAVINCI · domínio público, conforme as regras de uso de imagens da NASA",
+    "url_origem": "https://science.nasa.gov/mission/davinci/"
+  }
+]

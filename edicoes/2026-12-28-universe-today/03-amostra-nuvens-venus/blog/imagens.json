@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "Concepção artística do plano: o foguete aparece primeiro pendurado no balão e depois já solto, com o motor aceso, a caminho da nave em órbita de Vênus. No canto, os coletores para sólidos, líquido e gás.",
+    "credito": "Crédito: Christopher Carr/NASA (2026), via Universe Today · reprodução com crédito",
+    "alt": "Ilustração de um grande balão sobre nuvens amareladas, com um foguete pendurado por um cabo, outro foguete com o motor aceso e um satélite no céu escuro; no canto inferior direito, três coletores rotulados em inglês.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.png",
+    "legenda": "As nuvens de Vênus em luz ultravioleta, fotografadas pela sonda Pioneer Venus Orbiter em 5 de fevereiro de 1979. As faixas claras e escuras se destacam nesse tipo de luz.",
+    "credito": "Crédito: NASA (1979) · domínio público",
+    "alt": "Disco de Vênus quase cheio em tons de marrom e bege, com faixas claras e escuras onduladas sobre fundo preto.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "imagens/fig04.png",
+    "legenda": "O roteiro da missão imaginado na primeira fase do estudo, em 13 passos: do lançamento (1) ao balão e ao foguete em Vênus (6 e 7), até a análise das amostras na Terra (13). O desenho ainda será revisto.",
+    "credito": "Crédito: Seager et al. (2025), relatório final da Fase I do NIAC/NASA, NTRS 20250005767 · reprodução para fins jornalísticos, com crédito",
+    "alt": "Diagrama com Vênus no alto e a Terra embaixo, ligados por setas que passam por foguete, sonda, balão, foguete de subida, orbitador, cápsula e laboratório, com 13 etapas numeradas em inglês.",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "imagens/fig05.png",
+    "legenda": "Os dois protótipos de coletor testados com gotículas de água na primeira fase: a malha de arame, à esquerda, e uma chapa metálica recortada, à direita. Cada um tem cerca de 15 centímetros de lado.",
+    "credito": "Crédito: Seager et al. (2025), relatório final da Fase I do NIAC/NASA, NTRS 20250005767 · reprodução para fins jornalísticos, com crédito",
+    "alt": "Duas fotos lado a lado: uma tela metálica em moldura azul sobre um tripé, ligada por um tubo a um frasco de vidro, e uma chapa metálica com recortes em losango em moldura azul.",
+    "antes_do_paragrafo": 13
+  }
+]

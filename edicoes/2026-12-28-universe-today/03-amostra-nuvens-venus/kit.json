@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "VÊNUS",
+    "NUVENS DE VÊNUS",
+    "ATMOSFERA DE VÊNUS",
+    "ÁCIDO SULFÚRICO",
+    "RETORNO DE AMOSTRAS",
+    "NASA",
+    "NIAC",
+    "ASTROBIOLOGIA",
+    "VIDA EM VÊNUS",
+    "VIDA FORA DA TERRA",
+    "CHRISTOPHER CARR",
+    "SARA SEAGER",
+    "GEORGIA TECH",
+    "MIT",
+    "VEÍCULO DE ASCENSÃO DE VÊNUS",
+    "BALÃO EM VÊNUS",
+    "SONDAS VEGA",
+    "DAVINCI",
+    "VERITAS",
+    "VENUS LIFE FINDER",
+    "MISSÕES MORNING STAR",
+    "MARS SAMPLE RETURN",
+    "OSIRIS-REX",
+    "FOSFINA",
+    "ABSORVEDOR DE ULTRAVIOLETA",
+    "MOLÉCULAS ORGÂNICAS",
+    "HARPA DE NEBLINA",
+    "PROTEÇÃO PLANETÁRIA",
+    "EXPLORAÇÃO ESPACIAL",
+    "SISTEMA SOLAR"
+  ],
+  "meta_texto": {
+    "chamada": "☁️ Dá para trazer um pouco das nuvens ácidas de Vênus para a Terra? A NASA vai pagar para descobrir!",
+    "manchete": "🚨 NASA FINANCIA ESTUDO DE CONCEITO PARA BUSCAR AMOSTRAS DAS NUVENS ÁCIDAS DE VÊNUS 🚨",
+    "paragrafos": [
+      "🎈 O vídeo mostra o plano para recolher gás e gotículas de ácido sulfúrico das nuvens de Vênus com um balão de 27 metros de largura e trazer tudo para laboratórios na Terra.",
+      "🚀 A parte mais difícil é a saída: um foguete de quase duas toneladas se soltaria do balão e acenderia o motor em pleno ar, sem bússola e sem enxergar o Sol ou as estrelas.",
+      "🔬 Por enquanto, é um estudo de conceito, com até US$ 750 mil em dois anos. Não há missão aprovada, e a própria equipe considera baixa a probabilidade de encontrar vida por lá."
+    ],
+    "hashtags": [
+      "#Vênus",
+      "#NASA",
+      "#NIAC",
+      "#Astrobiologia",
+      "#NuvensDeVênus",
+      "#ExploraçãoEspacial",
+      "#SistemaSolar",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Nuvens de Vênus: NASA financia estudo de conceito para trazer amostras",
+    "alternativos": [
+      "Vida em Vênus: NASA banca estudo de conceito sobre amostras das nuvens",
+      "Balão em Vênus soltaria foguete para trazer amostras, propõe estudo"
+    ],
+    "linha_fina": "Projeto receberá até US$ 750 mil em dois anos para avaliar um balão e um foguete disparado em pleno ar; não há missão aprovada.",
+    "meta_descricao": "Nuvens de Vênus: NASA paga até US$ 750 mil por estudo de conceito para trazer amostras de ácido sulfúrico à Terra. Não há missão aprovada.",
+    "slug": "nuvens-de-venus-amostras-nasa",
+    "palavra_chave": "nuvens de Vênus",
+    "secundarias": [
+      "retorno de amostras",
+      "ácido sulfúrico",
+      "estudo de conceito",
+      "balão em Vênus"
+    ],
+    "contagem_palavras": 831,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um grande balão claro e achatado flutua entre nuvens amareladas de Vênus, com uma gôndola pendurada e um pequeno foguete preso a ela por um cabo, sob luz difusa e sem o solo visível e sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, o globo de Vênus visto do espaço em cores que representam o ultravioleta, com faixas e manchas escuras em forma de V deitado nas nuvens, contra o fundo negro, sem texto.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um foguete delgado de dois estágios, com o motor aceso, sobe inclinado acima do topo das nuvens amareladas de Vênus, enquanto o balão que o soltou aparece pequeno e distante, mais abaixo, sem texto.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}
