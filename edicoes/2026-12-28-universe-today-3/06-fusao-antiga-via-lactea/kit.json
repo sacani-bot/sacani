@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "VIA LÁCTEA",
+    "GAIA-SALSICHA-ENCÉLADO",
+    "GAIA-SAUSAGE-ENCELADUS",
+    "TAINÁ",
+    "ÔMEGA CENTAURI",
+    "OMEGA CENTAURI",
+    "AGLOMERADOS GLOBULARES",
+    "FUSÃO DE GALÁXIAS",
+    "COLISÃO DE GALÁXIAS",
+    "FORMAÇÃO ESTELAR",
+    "STARBURST",
+    "ARQUEOLOGIA GALÁCTICA",
+    "SATÉLITE GAIA",
+    "ESA",
+    "LAMOST",
+    "APOGEE",
+    "4MOST",
+    "SIMULAÇÕES AURIGA",
+    "BARRA DA VIA LÁCTEA",
+    "DISCO GALÁCTICO",
+    "HALO ESTELAR",
+    "NGC 6652",
+    "M4",
+    "KRAKEN",
+    "CHERVIN LAPORTE",
+    "MATTHEW ORKNEY",
+    "UNIVERSIDADE DE BARCELONA",
+    "OBSERVATÓRIO DE PARIS",
+    "ROYAL ASTRONOMICAL SOCIETY",
+    "ANDRÔMEDA"
+  ],
+  "meta_texto": {
+    "chamada": "🌌 Uma galáxia caiu sobre a nossa, e o que sobrou dela talvez ainda possa ser visto a olho nu!",
+    "manchete": "🚨 VIA LÁCTEA ENGOLIU UMA GALÁXIA HÁ CERCA DE 11 BILHÕES DE ANOS, E ÔMEGA CENTAURI PODE SER O QUE SOBROU DELA 🚨",
+    "paragrafos": [
+      "💥 O vídeo mostra como a queda da galáxia Gaia-Salsicha-Encélado sobre a Via Láctea, há cerca de 11 bilhões de anos, teria provocado um surto de nascimento de estrelas, segundo um novo estudo.",
+      "⭐ Você conhece Tainá, grupo de nove aglomerados com idades quase iguais. Os autores deram a ele um nome de origem tupi-guarani que, segundo eles, significa “estrela” ou “estrela da manhã”.",
+      "🔭 O vídeo mostra também por que os pesquisadores defendem que Ômega Centauri é o núcleo da galáxia engolida, e o que ainda falta para confirmar essa ideia, que tem hipóteses rivais."
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#ViaLáctea",
+      "#Tainá",
+      "#ÔmegaCentauri",
+      "#Astronomia",
+      "#Galáxias",
+      "#Gaia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Fusão da Via Láctea há 11 bilhões de anos teria gerado surto de estrelas",
+    "alternativos": [
+      "Via Láctea engoliu galáxia, e Ômega Centauri pode ser o que sobrou dela",
+      "Tainá: nove aglomerados ajudam a datar última grande fusão da Via Láctea"
+    ],
+    "linha_fina": "Nove aglomerados batizados de Tainá guardariam a marca da última grande fusão da nossa galáxia, e Ômega Centauri seria o núcleo da vizinha engolida, segundo os autores.",
+    "meta_descricao": "Fusão da Via Láctea com outra galáxia, há cerca de 11 bilhões de anos, teria gerado um surto de estrelas. Ômega Centauri pode ser o que restou.",
+    "slug": "fusao-via-lactea-surto-estrelas",
+    "palavra_chave": "fusão da Via Láctea",
+    "secundarias": [
+      "Ômega Centauri",
+      "aglomerados globulares",
+      "Gaia-Salsicha-Encélado",
+      "fusão de galáxias"
+    ],
+    "contagem_palavras": 822,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma galáxia espiral jovem e turbulenta, rica em gás, é atingida por uma galáxia menor já esticada pela gravidade, com focos azulados e rosados de formação de estrelas concentrados perto do centro da maior, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, nove aglomerados globulares, esferas densas de estrelas amareladas e avermelhadas, aparecem em distâncias variadas ao redor da região central brilhante da Via Láctea, cortada por faixas escuras de poeira, sem linhas, números nem texto.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a Via Láctea vista de cima, com uma barra alongada de estrelas no centro e braços espirais, e um aglomerado globular denso em primeiro plano, acima do disco, acompanhado de um rastro muito tênue de estrelas, sem texto.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

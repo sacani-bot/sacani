@@ -1,0 +1,87 @@
+{
+  "cartola": "METEOROS · COSMOQUÍMICA",
+  "titulo": "Estrôncio de duas esferas do Pacífico sugere origem extrassolar, mas elo com meteoro é contestado",
+  "linha_fina": "Análise de Harvard mediu grãos com menos de 1 milímetro; críticos questionam o local da queda do bólido de 2014 e veem material terrestre",
+  "chamada_redes": "🌊 Duas esferas minúsculas do fundo do Pacífico têm estrôncio fora do comum, e um grupo de Harvard sugere origem fora do Sistema Solar.\n☄️ Só que ninguém provou que elas vieram do meteoro de 2014, e outros cientistas contestam até o local da queda.\n🔬 Entenda a disputa.\n#Meteoro #Astronomia #ObjetosInterestelares #IM1 #InterstellarMeteor",
+  "tags_blog": [
+    "IM1",
+    "CNEOS 2014-01-08",
+    "METEORO INTERESTELAR",
+    "ESTRÔNCIO-84",
+    "ANOMALIA ISOTÓPICA",
+    "ESFERAS DO PACÍFICO",
+    "BELAU",
+    "AVI LOEB",
+    "EUGENIA HYUNG",
+    "STEIN JACOBSEN",
+    "UNIVERSIDADE HARVARD",
+    "GALILEO PROJECT",
+    "PAPUA-NOVA GUINÉ",
+    "ILHA MANUS",
+    "OCEANO PACÍFICO",
+    "BÓLIDO",
+    "CNEOS",
+    "NASA",
+    "ISÓTOPOS",
+    "COSMOQUÍMICA",
+    "ESPECTROMETRIA DE MASSA",
+    "GRÃOS PRÉ-SOLARES",
+    "METEORITO MURCHISON",
+    "MICROTECTITOS",
+    "LATERITA",
+    "INFRASSOM",
+    "OBJETOS INTERESTELARES",
+    "ʻOUMUAMUA",
+    "THE ASTROPHYSICAL JOURNAL LETTERS",
+    "COMET INTERCEPTOR"
+  ],
+  "estimativa_palavras": 4994,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Unusually Large Strontium-84 Anomalies in Differentiated Spherules as a Possible Signature of Extrasolar Materials (Hyung, Jacobsen e Loeb, aceito pela The Astrophysical Journal Letters, arXiv:2612.19344, 11 de dezembro de 2026)",
+      "url": "https://arxiv.org/abs/2612.19344",
+      "papel": "fonte primária: texto integral lido para a reportagem; origem das medidas, das citações do artigo e de três figuras"
+    },
+    {
+      "titulo": "Samples Suggest that Meteorite IM1 was Part of an Interstellar Object (Matthew Williams, Universe Today, 21 de dezembro de 2026)",
+      "url": "https://www.universetoday.com/articles/samples-suggest-that-meteorite-im1-was-part-of-an-interstellar-object",
+      "papel": "ponto de partida da reportagem; origem das falas de Loeb, dadas por e-mail ao site, e de três imagens"
+    },
+    {
+      "titulo": "Chemical classification of spherules recovered from the Pacific Ocean site of the CNEOS 2014-01-08 (IM1) bolide (Loeb et al., Chemical Geology 670, 122415, 2024)",
+      "url": "https://doi.org/10.1016/j.chemgeo.2024.122415",
+      "papel": "relato da expedição de 2023 e classificação das esferas; origem de três figuras"
+    },
+    {
+      "titulo": "Seismic and acoustic signals from the 2014 'interstellar meteor' (Fernando et al., Geophysical Journal International 238, 1027-1039, 2024)",
+      "url": "https://doi.org/10.1093/gji/ggae202",
+      "papel": "contestação do local da queda, lida na versão do arXiv (2403.03966); origem de duas figuras"
+    },
+    {
+      "titulo": "Be,La,U-rich spherules as microtektites of terrestrial laterites: What goes up must come down (Steve Desch, preprint, 2024)",
+      "url": "https://arxiv.org/abs/2403.05161",
+      "papel": "hipótese de origem terrestre das esferas BeLaU e discussão dos isótopos de ferro"
+    },
+    {
+      "titulo": "Comparison of Australasian tektites with Australasian microtektites and BeLaU spherules recovered from the ocean (Hyung et al., Research Notes of the AAS 9, 283, 2025)",
+      "url": "https://arxiv.org/abs/2510.24743",
+      "papel": "resposta do grupo de Harvard à hipótese dos microtectitos"
+    },
+    {
+      "titulo": "How likely is the interstellar origin of CNEOS14? (Héctor Socas-Navarro, arXiv:2405.17219, 2024)",
+      "url": "https://arxiv.org/abs/2405.17219",
+      "papel": "estimativa de 94,1% de probabilidade de origem interestelar do bólido"
+    },
+    {
+      "titulo": "Calibration of CNEOS Fireball Velocities and the Robustness of Nominally Hyperbolic Events (Duran e Loeb, aceito pela New Astronomy, arXiv:2609.06745, 2026)",
+      "url": "https://arxiv.org/abs/2609.06745",
+      "papel": "margens de velocidade e direção do IM1, limites do catálogo e dados de infrassom"
+    },
+    {
+      "titulo": "Comet Interceptor (Agência Espacial Europeia)",
+      "url": "https://www.esa.int/missions/about-us/directorates/science/comet-interceptor/comet-interceptor",
+      "papel": "situação e data prevista de lançamento da missão"
+    }
+  ]
+}

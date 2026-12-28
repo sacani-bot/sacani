@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig11.png",
+    "legenda": "Mais de 20 mil galáxias num só campo do telescópio espacial James Webb. O ponto rosado no centro é o quasar J0100+2802, usado por outra equipe para examinar o gás perto do fim da reionização.",
+    "credito": "Crédito: NASA, ESA, CSA, Simon Lilly (ETH Zurich), Daichi Kashino (Nagoya University), Jorryt Matthee (ETH Zurich), Christina Eilers (MIT), Rob Simcoe (MIT), Rongmon Bordoloi (NCSU), Ruari Mackenzie (ETH Zurich); processamento: Alyssa Pagan (STScI), Ruari Mackenzie (ETH Zurich), 2023 · uso livre com crédito (NASA)",
+    "alt": "Campo escuro repleto de galáxias pequenas, alaranjadas, brancas e azuladas, com algumas estrelas brilhantes de seis pontas e um ponto rosado perto do centro.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig09.png",
+    "legenda": "Ilustração da reionização em quatro etapas, da esquerda para a direita: as primeiras estrelas e galáxias se formam, a luz delas abre bolhas no gás neutro, as bolhas se fundem e o cosmo fica transparente.",
+    "credito": "Crédito: NASA, ESA, CSA, Joyce Kang (STScI), 2023 · uso livre com crédito (NASA), via Universe Today",
+    "alt": "Quatro quadros lado a lado sobre fundo azul e roxo: pontos pequenos, bolhas separadas com galáxias dentro, bolhas maiores que se sobrepõem e, por último, galáxias num fundo escuro sem bolhas.",
+    "antes_do_paragrafo": 4
+  },
+  {
+    "arquivo": "imagens/fig10.png",
+    "legenda": "Simulação da teia cósmica, a rede de filamentos em que a matéria escura se organiza em grande escala. A imagem ilustra o conceito e não vem do novo estudo.",
+    "credito": "Crédito: NASA (sem data na fonte) · reprodução com crédito, via Universe Today",
+    "alt": "Cubo de arestas brancas em fundo preto, preenchido por filamentos verdes que se cruzam em nós amarelados, com muitos pontos avermelhados e regiões vazias entre eles.",
+    "antes_do_paragrafo": 8
+  },
+  {
+    "arquivo": "imagens/fig03.png",
+    "legenda": "Seis testes aplicados aos mesmos nove modelos de matéria escura: círculo verde é modelo permitido, e cruz vermelha, modelo que seria excluído. Só o último quadro, uma previsão otimista para mil horas do SKA-Low por apontamento, descarta parte deles: seis dos nove.",
+    "credito": "Crédito: Wang e Shan (2026), The Astrophysical Journal Letters 1012, L3, DOI 10.3847/2041-8213/ae990b · CC BY 4.0",
+    "alt": "Seis quadros em duas fileiras, cinco com fundo verde-claro e nove círculos verdes cada um, e o último com fundo rosado, três círculos verdes e seis cruzes vermelhas separados por uma linha vertical.",
+    "antes_do_paragrafo": 16
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "cartola": "EXPLORAÇÃO ESPACIAL · LUA",
+  "titulo": "Projeto de abrigo lunar em pirâmide usa 361 blocos de solo da Lua encaixados sem argamassa",
+  "linha_fina": "Em simulação, a estrutura resistiu à falta de uma peça; vedação, porta e espessura da cobertura de solo seguem em aberto",
+  "chamada_redes": "🌙 Uma casa na Lua em forma de pirâmide, feita de 361 blocos de solo lunar, sem cola nem argamassa.\n🧩 Na simulação, ela ficou de pé mesmo sem um dos blocos. Ainda não há protótipo, e o estudo não passou por revisão por pares.\n🔺 Entenda como as peças se travam e o que falta resolver.\n#Lua #Moon #BaseLunar #Astronomia #Space",
+  "tags_blog": [
+    "LUA",
+    "BASE LUNAR",
+    "ABRIGO LUNAR",
+    "HABITAT LUNAR",
+    "PIRÂMIDE NA LUA",
+    "REGOLITO LUNAR",
+    "SOLO LUNAR",
+    "SINTERIZAÇÃO",
+    "TRAVAMENTO TOPOLÓGICO",
+    "BLOCOS SEM ARGAMASSA",
+    "DOUBLE-STARFISH",
+    "ISRU",
+    "RECURSOS IN SITU",
+    "CONSTRUÇÃO NA LUA",
+    "CASA NA LUA",
+    "RWTH AACHEN",
+    "UNIVERSIDADE MONASH",
+    "LUKAS SCHNELLE",
+    "YURI ESTRIN",
+    "ALICE NIEMEYER",
+    "ELEMENTOS FINITOS",
+    "ENGENHARIA ESPACIAL",
+    "ARQUITETURA ESPACIAL",
+    "PROGRAMA ARTEMIS",
+    "NASA",
+    "ESA",
+    "APOLLO 11",
+    "RADIAÇÃO CÓSMICA",
+    "COLONIZAÇÃO DA LUA",
+    "EXPLORAÇÃO ESPACIAL"
+  ],
+  "estimativa_palavras": 5112,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "A pyramidal ISRU lunar habitat design based on topological interlocking of sintered regolith blocks, Schnelle et al. (2026), arXiv:2610.01770",
+      "url": "https://arxiv.org/abs/2610.01770",
+      "papel": "texto integral lido para a reportagem e origem das nove figuras do projeto"
+    },
+    {
+      "titulo": "Future Moon Bases Could Look Like Ancient Pyramids, Andy Tomaswick, Universe Today (2026)",
+      "url": "https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids",
+      "papel": "texto que originou a reportagem; comparação do espaço interno e origem da imagem de 1989"
+    },
+    {
+      "titulo": "Printing bricks from moondust using the Sun's heat, ESA (2017)",
+      "url": "https://www.esa.int/articles/printing-bricks-from-moondust-using-the-sun-s-heat",
+      "papel": "dados do tijolo de solo lunar simulado e origem de figura"
+    },
+    {
+      "titulo": "Lunar base made with 3D printing, ESA/Foster + Partners (2013)",
+      "url": "https://www.esa.int/media/lunar-base-made-with-3d-printing",
+      "papel": "conceito de abrigo impresso com solo lunar e origem de figura"
+    },
+    {
+      "titulo": "Concepção de base lunar da NASA, S89-26097 (1989), Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Artistic_depiction_of_a_NASA_lunar_base.jpg",
+      "papel": "data, origem e condição de uso da imagem de 1989"
+    },
+    {
+      "titulo": "Pegada na Lua, Apollo 11, AS11-40-5878, NASA (1969)",
+      "url": "https://images-assets.nasa.gov/image/as11-40-5878/as11-40-5878~large.jpg",
+      "papel": "origem de figura"
+    },
+    {
+      "titulo": "Relatório final da Fase I do AeSI, Carpenter et al. (2025), arXiv:2503.02105",
+      "url": "https://arxiv.org/abs/2503.02105",
+      "papel": "faixa de temperatura da superfície lunar"
+    },
+    {
+      "titulo": "Archway for Radiation and Micrometeorite Occurrence Resistance, NASA (NTRS 20130009378)",
+      "url": "https://ntrs.nasa.gov/citations/20130009378",
+      "papel": "espessura de regolito considerada suficiente contra a radiação (resumo)"
+    }
+  ]
+}

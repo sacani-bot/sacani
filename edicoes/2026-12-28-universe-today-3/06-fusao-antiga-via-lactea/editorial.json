@@ -1,0 +1,97 @@
+{
+  "cartola": "GALÁXIAS · VIA LÁCTEA",
+  "titulo": "Aglomerados Tainá ajudam a datar a última grande fusão da Via Láctea, há cerca de 11 bilhões de anos",
+  "linha_fina": "Dupla liga o surto de estrelas à queda de uma galáxia vizinha e argumenta que Ômega Centauri é o núcleo que sobrou dela",
+  "chamada_redes": "🌌 Há cerca de 11 bilhões de anos, outra galáxia caiu sobre a Via Láctea e teria acendido um surto de estrelas.\n⭐ Os aglomerados ligados a ele ganharam um nome de origem tupi-guarani: Tainá.\n🔭 E Ômega Centauri pode ser o caroço da galáxia engolida.\n#ViaLáctea #Tainá #Astronomia #MilkyWay #OmegaCentauri",
+  "tags_blog": [
+    "VIA LÁCTEA",
+    "GAIA-SALSICHA-ENCÉLADO",
+    "GAIA-SAUSAGE-ENCELADUS",
+    "TAINÁ",
+    "ÔMEGA CENTAURI",
+    "OMEGA CENTAURI",
+    "AGLOMERADOS GLOBULARES",
+    "FUSÃO DE GALÁXIAS",
+    "COLISÃO DE GALÁXIAS",
+    "FORMAÇÃO ESTELAR",
+    "STARBURST",
+    "ARQUEOLOGIA GALÁCTICA",
+    "SATÉLITE GAIA",
+    "ESA",
+    "LAMOST",
+    "APOGEE",
+    "4MOST",
+    "SIMULAÇÕES AURIGA",
+    "BARRA DA VIA LÁCTEA",
+    "DISCO GALÁCTICO",
+    "HALO ESTELAR",
+    "NGC 6652",
+    "M4",
+    "KRAKEN",
+    "CHERVIN LAPORTE",
+    "MATTHEW ORKNEY",
+    "UNIVERSIDADE DE BARCELONA",
+    "OBSERVATÓRIO DE PARIS",
+    "ROYAL ASTRONOMICAL SOCIETY",
+    "ANDRÔMEDA"
+  ],
+  "estimativa_palavras": 5621,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Laporte, C. F. P., & Orkney, M. D. A. (2026). The last Galactic firework: timing the last significant merger and its starburst with stars, globular clusters, and ωCentauri. Monthly Notices of the Royal Astronomical Society, 554(2), stag2079",
+      "url": "https://doi.org/10.1093/mnras/stag2079",
+      "papel": "fonte principal, publicada em dezembro de 2026; resumo da versão final consultado"
+    },
+    {
+      "titulo": "Versão preliminar do artigo no arXiv (2604.14502)",
+      "url": "https://arxiv.org/abs/2604.14502",
+      "papel": "texto integral lido para a reportagem e origem das figuras"
+    },
+    {
+      "titulo": "Clearest evidence yet of Milky Way’s last ‘Galactic firework’ (Royal Astronomical Society, 16 de dezembro de 2026)",
+      "url": "https://www.ras.ac.uk/news-and-press/research-highlights/clearest-evidence-yet-milky-ways-last-galactic-firework",
+      "papel": "falas de Chervin Laporte e Matthew Orkney e ilustração da colisão"
+    },
+    {
+      "titulo": "Here’s What Happened the Last Time a Massive Galaxy Collided with the Milky Way (Universe Today, Scott Johnston, 19 de dezembro de 2026)",
+      "url": "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way",
+      "papel": "ponto de partida e apoio"
+    },
+    {
+      "titulo": "Sawala, T., et al. Estudo sobre o futuro da Via Láctea e de Andrômeda (arXiv:2408.00064)",
+      "url": "https://arxiv.org/abs/2408.00064",
+      "papel": "contexto: probabilidade de fusão com Andrômeda"
+    },
+    {
+      "titulo": "Massari, D., et al. (2026), arXiv:2601.18896",
+      "url": "https://arxiv.org/abs/2601.18896",
+      "papel": "contexto: resumo consultado sobre as três sequências de aglomerados e a hipótese de Kraken"
+    },
+    {
+      "titulo": "Helmi, A., et al. (2018). The merger that led to the formation of the Milky Way’s inner stellar halo and thick disk (arXiv:1806.06038)",
+      "url": "https://arxiv.org/abs/1806.06038",
+      "papel": "contexto: resumo consultado sobre a proporção de massas na fusão"
+    },
+    {
+      "titulo": "Orkney, M. D. A., & Laporte, C. F. P. (2025). Build-up and survival of the disc: From numerical models of galaxy formation to the Milky Way (arXiv:2509.09576)",
+      "url": "https://arxiv.org/abs/2509.09576",
+      "papel": "contexto: trabalho anterior da dupla, resumo consultado"
+    },
+    {
+      "titulo": "Omega Centauri, imagem eso0844a (ESO)",
+      "url": "https://www.eso.org/public/images/eso0844a/",
+      "papel": "imagem e dados de Ômega Centauri"
+    },
+    {
+      "titulo": "NGC 6652, imagem potw2331a (ESA/Hubble)",
+      "url": "https://esahubble.org/images/potw2331a/",
+      "papel": "imagem e distâncias de NGC 6652"
+    },
+    {
+      "titulo": "Gaia’s sky in colour (ESA)",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2018/04/Gaia_s_sky_in_colour2",
+      "papel": "mapa do céu do satélite Gaia"
+    }
+  ]
+}

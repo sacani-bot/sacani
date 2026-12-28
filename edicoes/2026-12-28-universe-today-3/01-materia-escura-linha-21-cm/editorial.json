@@ -1,0 +1,16 @@
+{
+  "cartola": "COSMOLOGIA · REIONIZAÇÃO",
+  "titulo": "Matéria escura pode se esconder na história da reionização, e a pista estaria na forma das bolhas de gás",
+  "linha_fina": "Com 230 simulações, estudo indica que as medidas usuais quase não separam modelos rivais e aposta em ondas de rádio do hidrogênio",
+  "chamada_redes": "🌌 A matéria escura pode estar escondida na história das primeiras galáxias.\n🔭 Um estudo teórico indica que as medidas de hoje quase não distinguem os modelos.\n📡 A pista estaria no desenho das bolhas de gás, que o SKA-Low poderia mapear.\n#Astronomia #MatériaEscura #Cosmologia #DarkMatter #SKA",
+  "tags_blog": ["MATÉRIA ESCURA", "REIONIZAÇÃO", "LINHA DE 21 CM", "HIDROGÊNIO NEUTRO", "SKA-LOW", "SQUARE KILOMETRE ARRAY", "MATÉRIA ESCURA AUTOINTERAGENTE", "MATÉRIA ESCURA FRIA", "COSMOLOGIA", "UNIVERSO PRIMITIVO", "PRIMEIRAS GALÁXIAS", "PRIMEIRAS ESTRELAS", "TELESCÓPIO JAMES WEBB", "SATÉLITE PLANCK", "RADIAÇÃO CÓSMICA DE FUNDO", "FRAÇÃO DE ESCAPE", "FORMAÇÃO DE ESTRELAS", "HALOS DE MATÉRIA ESCURA", "SIMULAÇÕES NUMÉRICAS", "RADIOASTRONOMIA", "RADIOTELESCÓPIO", "BOLHAS IONIZADAS", "TOPOLOGIA", "ESPECTRO DE POTÊNCIA", "BIG BANG", "UNIVERSIDADE DE OXFORD", "OBSERVATÓRIO ASTRONÔMICO DE XANGAI", "ACADEMIA CHINESA DE CIÊNCIAS", "ASTROFÍSICA", "ASTRONOMIA"],
+  "estimativa_palavras": 5282,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {"titulo": "A Structural Degeneracy Explains Reionization Tensions and Limits Dark Matter Constraints (Wang e Shan, The Astrophysical Journal Letters, 2026)", "url": "https://doi.org/10.3847/2041-8213/ae990b", "papel": "texto integral lido para a reportagem e origem das figuras"},
+    {"titulo": "New Study Maps How Dark Matter Could Hide in Cosmic Reionization (Academia Chinesa de Ciências, 1º de dezembro de 2026)", "url": "https://english.cas.cn/newsroom/research-news/202612/t20261201_1223711.shtml", "papel": "comunicado oficial, origem da fala de Zihan Wang"},
+    {"titulo": "New Study Suggests Looking for Dark Matter in the Very Early Universe (Matthew Williams, Universe Today, 22 de dezembro de 2026)", "url": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe", "papel": "texto de apoio e origem de três imagens"},
+    {"titulo": "Quasar J0100+2802, imagem da câmera NIRCam (NASA)", "url": "https://science.nasa.gov/asset/webb/quasar-j01002802-nircam-image/", "papel": "imagem de acervo e dados da legenda"},
+    {"titulo": "Planck CMB (Agência Espacial Europeia)", "url": "https://www.esa.int/ESA_Multimedia/Images/2013/03/Planck_CMB", "papel": "imagem de acervo e dados da legenda"}
+  ]
+}

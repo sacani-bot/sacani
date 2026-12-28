@@ -1,0 +1,145 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 4,
+    "legenda_original": "Figure 1: Procedure for generating a Starfish block: (a) Schematic view of the deformation of the equilateral triangle F as a fundamental domain with the red lines representing the modified configuration. The grey dots are the vertices spanning F as well as the newly introduced ones during deformation (b) The resulting tiling of the initial and modified fundamental domains. From [33, Fig. 1].",
+    "legenda_pt": "De um triângulo comum nasce a peça que se trava. À esquerda, cada lado do triângulo preto ganha dois pontos, a um quarto e a três quartos do comprimento; um é empurrado para dentro e o outro para fora pela mesma distância, d, e o contorno passa a ser o vermelho tracejado. À direita, seis cópias giradas mostram que a forma recortada continua a cobrir o plano inteiro, sem buracos nem sobreposição. O desenho vem de um trabalho anterior do grupo (Schnelle, Weiß, Akpanya, Schröder e Niemeyer, Procedia CIRP, 2026).",
+    "alt": "Diagrama de um triângulo preto com contorno vermelho tracejado em zigue-zague e pontos cinza numerados de 1 a 9; uma seta leva a um hexágono feito de seis triângulos com o mesmo contorno.",
+    "credito": "Crédito: Schnelle et al. (2026), arXiv:2610.01770 · CC BY-NC-ND 4.0",
+    "url_origem": "https://arxiv.org/abs/2610.01770"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2: Different views of the individual double-Starfish block",
+    "legenda_pt": "O bloco básico da pirâmide, chamado pelos autores de double-Starfish (“estrela-do-mar dupla”), visto de três ângulos. O travamento vem das faces inclinadas dos três braços: cada peça se apoia nas vizinhas e fica impedida de sair do lugar. No projeto, o bloco tem 40 centímetros de espessura e no máximo 1 metro em qualquer direção. A imagem é um modelo de computador; nenhum exemplar em tamanho real foi fabricado no estudo.",
+    "alt": "Três vistas de um mesmo bloco cinza de três braços, com faces planas e inclinadas, sobre fundo branco.",
+    "credito": "Crédito: Schnelle et al. (2026), arXiv:2610.01770 · CC BY-NC-ND 4.0",
+    "url_origem": "https://arxiv.org/abs/2610.01770"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Figure 3: Two views of the blocks arranged to form the upper half of an octahedron",
+    "legenda_pt": "As quatro faces da pirâmide antes do acabamento. Cada uma é um triângulo de lados iguais montado com 81 blocos idênticos, nove deles na fileira da base. Como as placas são espessas, foi preciso afastá-las para que não se atravessassem, e o afastamento deixa vãos abertos nas quinas, bem visíveis na vista da direita. É para fechar esses vãos que entram as peças especiais de aresta.",
+    "alt": "Duas vistas de uma pirâmide cinza formada por blocos encaixados de três braços, com vãos abertos ao longo das arestas entre as faces.",
+    "credito": "Crédito: Schnelle et al. (2026), arXiv:2610.01770 · CC BY-NC-ND 4.0",
+    "url_origem": "https://arxiv.org/abs/2610.01770"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 6,
+    "legenda_original": "Figure 4: (a, b) Different views of a single edge block. (c) an edge block joining neighbouring blocks belonging to the two adjacent faces of the pyramid.",
+    "legenda_pt": "O segundo tipo de peça, usado nas quinas. As duas primeiras imagens mostram o bloco de aresta isolado, de ângulos diferentes; a terceira, o mesmo bloco unindo peças de duas faces vizinhas da pirâmide. O projeto pede 36 deles. O desenho tem simetria de rotação, o que dá mais liberdade na montagem, e as juntas foram deslocadas para não coincidir com as juntas das faces ao lado.",
+    "alt": "Duas vistas de um bloco cinza alongado e facetado e, à direita, um bloco semelhante encaixado entre peças de duas faces inclinadas.",
+    "credito": "Crédito: Schnelle et al. (2026), arXiv:2610.01770 · CC BY-NC-ND 4.0",
+    "url_origem": "https://arxiv.org/abs/2610.01770"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 6,
+    "legenda_original": "Figure 5: Different views of the apex block",
+    "legenda_pt": "A peça única que fecha o topo da pirâmide, vista de dois ângulos. O lado de fora é liso e termina em ponta; o de dentro tem recortes complexos, porque precisa preencher o espaço em que as quatro fileiras de arestas se encontram, sem invadir nenhuma vizinha. Com ela, o projeto chega a três tipos de bloco e a um total de 361 peças.",
+    "alt": "Duas vistas de um bloco cinza em forma de ponta de pirâmide: uma com faces lisas e recortes na base, outra com muitas facetas internas irregulares.",
+    "credito": "Crédito: Schnelle et al. (2026), arXiv:2610.01770 · CC BY-NC-ND 4.0",
+    "url_origem": "https://arxiv.org/abs/2610.01770"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 7,
+    "legenda_original": "Figure 6: Different views of the fully assembled pyramid (a, b), and cross section with lines for 1 m and 2 m markers.",
+    "legenda_pt": "A pirâmide completa em duas vistas e, à direita, o corte com as medidas externas: 8,6 metros de base e 6,08 metros de altura. As linhas azul e vermelha marcam 1 e 2 metros acima do piso, com uma figura humana para dar escala. Como as paredes são inclinadas, a área em que se pode andar de pé encolhe depressa com a altura, e por isso só parte do piso conta como espaço de uso pleno.",
+    "alt": "Duas vistas de uma pirâmide cinza de blocos encaixados e um corte triangular com cotas de 8,6 m e 6,08 m, linhas azul e vermelha e um boneco verde de pé.",
+    "credito": "Crédito: Schnelle et al. (2026), arXiv:2610.01770 · CC BY-NC-ND 4.0",
+    "url_origem": "https://arxiv.org/abs/2610.01770"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 9,
+    "legenda_original": "Figure 7: The total deformation for the four tested habitat variants: (a) no missing blocks, (b) a missing block near the bottom, (c) a missing block at mid-height, and (d) a missing block near the apex. All displacements are shown using a uniform scale in millimetres.",
+    "legenda_pt": "Quanto a pirâmide cede na vertical, em milímetros, nas quatro simulações: intacta (acima, à esquerda), sem um bloco perto da base (acima, à direita), sem um bloco à meia altura (abaixo, à esquerda) e sem um bloco perto do topo (abaixo, à direita). O vermelho indica quase nenhum movimento; do laranja ao verde, a descida aumenta. A escala é a mesma nos quatro quadros e termina em 1,7 milímetro. O topo é a parte que mais desce na superfície visível.",
+    "alt": "Quatro pirâmides coloridas em faixas, vermelhas na base e verdes no topo, cada uma com escala de cores ao lado; três delas têm um buraco onde falta um bloco.",
+    "credito": "Crédito: Schnelle et al. (2026), arXiv:2610.01770 · CC BY-NC-ND 4.0",
+    "url_origem": "https://arxiv.org/abs/2610.01770"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 10,
+    "legenda_original": "Figure 8: PEEQ values for the four tested habitat variants: (a) no missing blocks, (b) a missing block near the bottom, (c) a missing block at mid-height, and (d) a missing block near the apex.",
+    "legenda_pt": "O mapa do dano permanente nas mesmas quatro simulações, na mesma ordem: intacta, sem um bloco perto da base, à meia altura e perto do topo. A cor representa a deformação plástica, aquela que não volta atrás e que os autores tratam como material quebrado. O azul dominante está na faixa mais baixa da escala. Cada quadro tem escala própria, e por isso as cores não podem ser comparadas de um para outro.",
+    "alt": "Quatro pirâmides quase inteiramente azuis, cada uma com escala de cores própria ao lado; três delas têm um buraco onde falta um bloco.",
+    "credito": "Crédito: Schnelle et al. (2026), arXiv:2610.01770 · CC BY-NC-ND 4.0",
+    "url_origem": "https://arxiv.org/abs/2610.01770"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 11,
+    "legenda_original": "Figure 9: Side views of the mapped PEEQ values for all double-Starfish blocks in the four tested variants: (a) no missing blocks, (b) a missing block near the bottom, (c) a missing block at mid-height, and (d) a missing block near the apex.",
+    "legenda_pt": "Onde os blocos sofrem. Os danos de todas as peças de três braços foram reunidos no contorno de uma só, vista de lado, para cada simulação: intacta, sem um bloco perto da base, à meia altura e perto do topo. As manchas ficam em três planos, os das duas superfícies e o do meio da peça, e crescem quando falta um bloco; o miolo cinza permanece inteiro. As escalas de cor diferem de um quadro para outro.",
+    "alt": "Quatro contornos inclinados de um bloco visto de lado, em cinza com arestas pretas, com pequenas manchas coloridas nas bordas e no centro e uma barra de cores ao lado de cada um.",
+    "credito": "Crédito: Schnelle et al. (2026), arXiv:2610.01770 · CC BY-NC-ND 4.0",
+    "url_origem": "https://arxiv.org/abs/2610.01770"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Imagem principal do post",
+    "pagina": 1,
+    "legenda_original": "Artist's depiction of a lunar base from 1989. Credit: NASA",
+    "legenda_pt": "Como a NASA imaginava uma base lunar em março de 1989: um habitat inflável em forma de cúpula, ligado por um túnel a um abrigo de obras, com sacos de solo lunar empilhados para barrar a radiação. A concepção saiu de um estudo feito entre 1986 e 1988 no Centro Espacial Johnson. A ideia de se proteger com o material do próprio terreno já estava ali.",
+    "alt": "Ilustração de uma base na Lua com grande cúpula alaranjada, módulo branco com a bandeira dos Estados Unidos, painéis solares azuis e astronautas de traje laranja.",
+    "credito": "Crédito: NASA/Johnson Space Center (1989), S89-26097 · domínio público, via Universe Today",
+    "url_origem": "https://commons.wikimedia.org/wiki/File:Artistic_depiction_of_a_NASA_lunar_base.jpg"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Acervo ESA: Lunar base made with 3D printing",
+    "pagina": 1,
+    "legenda_original": "Setting up a future lunar base could be made much simpler by using a 3D printer to build it from local materials. Industrial partners including renowned architects Foster+Partners joined ESA to test the feasibility of 3D printing using lunar soil. The base is first unfolded from a tubular module that can be easily transported by rocket. An inflatable dome then extends from one end of this cylinder to provide a support structure for construction. Layers of regolith are then built up over the dome by a robot-operated 3D printer (right) to create a protective shell.",
+    "legenda_pt": "Outra resposta ao mesmo problema, divulgada pela Agência Espacial Europeia em 2013 com o escritório Foster + Partners: de um módulo cilíndrico levado da Terra sai uma cúpula inflável, e um robô, à direita, imprime camadas de solo lunar por cima dela até formar uma casca protetora. É concepção artística. A pirâmide também usa o solo da Lua, mas em blocos soltos que se travam uns nos outros.",
+    "alt": "Ilustração de um abrigo em forma de monte de terra cinza na Lua, com porta cilíndrica metálica, um astronauta, um robô sobre esteiras e a Terra no céu preto.",
+    "credito": "Crédito: ESA/Foster + Partners (2013) · ESA Standard Licence, uso editorial com crédito",
+    "url_origem": "https://www.esa.int/media/lunar-base-made-with-3d-printing"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Acervo ESA: Brick 3D printed from moondust using focused sunlight",
+    "pagina": 1,
+    "legenda_original": "Brick 3D printed from moondust using focused sunlight",
+    "legenda_pt": "Peça feita com solo lunar simulado, de origem vulcânica terrestre, aquecido a 1.000 °C com luz solar concentrada, em teste da Agência Espacial Europeia divulgado em 2017. O material foi assado em camadas de 0,1 milímetro, sem aglutinante. Segundo a agência, um tijolo de 20 por 10 por 3 centímetros levava cerca de cinco horas e tinha resistência equivalente à do gesso.",
+    "alt": "Mão segura uma peça triangular marrom-escura, de textura áspera, com um furo no meio.",
+    "credito": "Crédito: ESA–G. Porter (2017) · ESA Standard Licence, uso editorial com crédito",
+    "url_origem": "https://www.esa.int/articles/printing-bricks-from-moondust-using-the-sun-s-heat"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Acervo NASA: AS11-40-5878",
+    "pagina": 1,
+    "legenda_original": "AS11-40-5878 (20 July 1969) --- A close-up view of an astronaut's bootprint in the lunar soil, photographed with a 70mm lunar surface camera during the Apollo 11 extravehicular activity (EVA) on the moon. While astronauts Neil A. Armstrong, commander, and Edwin E. Aldrin Jr., lunar module pilot, descended in the Lunar Module (LM) \"Eagle\" to explore the Sea of Tranquility region of the moon, astronaut Michael Collins, command module pilot, remained with the Command and Service Modules (CSM) \"Columbia\" in lunar orbit.",
+    "legenda_pt": "A matéria-prima do projeto, fotografada em 20 de julho de 1969 durante a caminhada da Apollo 11 no Mar da Tranquilidade. O solo lunar, chamado de regolito, é um pó fino, com grãos angulosos que se prendem uns aos outros; por isso a pegada guarda o relevo da sola com tanta nitidez. Aquecido até os grãos se soldarem, esse pó vira um sólido parecido com cerâmica porosa.",
+    "alt": "Fotografia em preto e branco de uma pegada de bota com sulcos paralelos no solo fino e cinzento da Lua, com pequenas pedras ao redor.",
+    "credito": "Crédito: NASA (1969), Apollo 11, AS11-40-5878 · domínio público",
+    "url_origem": "https://images-assets.nasa.gov/image/as11-40-5878/as11-40-5878~large.jpg"
+  }
+]

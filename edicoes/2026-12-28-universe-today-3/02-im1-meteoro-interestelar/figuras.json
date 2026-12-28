@@ -1,0 +1,120 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 7,
+    "legenda_original": "Figure 1. a. Measurements of the NIST SRM 987 Sr standard across three measurement sessions, giving both the 2 standard deviation of the distribution (2σSD) and the standard error of the mean (2σSE), the uncertainty of the mean value. b. Measurements of a terrestrial trachyandesite K1714, and BCR-2, a geo-standard and compared with results for two D-type spherules (S10 and IS17M-15) collected near the IM1 site, across the same three measurement sessions. The error bars represent the ±2σSE internal errors for the individual measurements, except for the measurements of S10 (n=3) and IS17M-15 (n=1) where the ±2σSD external errors of their corresponding sessions (numbered) are applied. The bands represent the ±2σSD for each of the sessions. The ±2σSD external error for session 3 is applied to the average of the S10 sample measurements. Solid lines represent 2σSD deviations from 0, and dashed lines represent 2σSE deviations from 0.",
+    "legenda_pt": "O desvio do estrôncio-84 em relação ao padrão terrestre, em partes por milhão. No alto, as medidas repetidas do padrão de laboratório SRM 987 (pontos pretos) oscilam em torno de zero nas três sessões. Embaixo, duas rochas da Terra (losangos laranja e hexágonos verdes) fazem o mesmo, enquanto a esfera S10 (quadrados rosa, três medidas e a média de 3.692 ppm) e a IS17M-15 (quadrado azul, uma única medida) aparecem bem acima. As barras verticais mostram a incerteza, de milhares de ppm em muitas medidas.",
+    "alt": "Dois gráficos de pontos empilhados, com barras de erro verticais e eixo de menos 8.000 a 8.000. No de cima, pontos pretos em três blocos; no de baixo, losangos laranja e hexágonos verdes perto da linha do zero e quadrados rosa e azul acima dela, à direita.",
+    "credito": "Crédito: Hyung, Jacobsen e Loeb (2026), arXiv:2612.19344 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 8,
+    "legenda_original": "Figure 2. (Left) Negative μ84Sr values detected in Murchison meteorite leachates (Yokoyama et al. 2015) and presolar SiC grains (Podosek et al. 2004), depicted in log-scale (in negative μ–units). (Right) Comparison of μ84Sr isotope measurements of presolar graphite grains (Pal et al. 2025), a range of μ84Sr signatures observed in Allende CAIs (Charlier et al. 2019), bulk measurements of carbonaceous (CI, CR, CM), enstatite (EC), and ordinary (OC) chondrites, Al-rich chondrules (Masuda et al. 2026) and a range of differentiated planetary materials from within the solar system (Schneider et al. 2023), plotted alongside D-type spherules from the IM1-site (Loeb et al. 2024, Hyung et al. 2025a) that exhibit μ84Sr isotope deviations from other solar system materials. The μ84Sr values for the presolar graphite grains have been recalculated to be consistent with internally normalized data. The 2σ error bars are indicated for the Murchison presolar graphite grains and samples S10 and IS17M-15 and are plotted equidistantly on either side of the data points, but are distorted due to the log-scale.",
+    "legenda_pt": "As duas esferas (faixa azul, no alto) comparadas com outros materiais, em escala logarítmica, em que cada divisão vale dez vezes a anterior. À direita da linha central estão os excessos de estrôncio-84 e, à esquerda, as deficiências. Os corpos rochosos do Sistema Solar interno ficam na faixa verde, e meteoritos primitivos e suas inclusões, na amarela, até cerca de 300 ppm. Embaixo, grãos pré-solares extraídos do meteorito Murchison têm desvios que chegam a ser centenas de vezes maiores que os das esferas. A comparação dos autores separa materiais diferenciados, como as esferas, dos não diferenciados.",
+    "alt": "Diagrama de fundo lilás dividido em cinco faixas horizontais, com pontos pretos espalhados dos dois lados de uma linha vertical central, faixas verticais azul, verde e amarela e eixo horizontal em potências de dez.",
+    "credito": "Crédito: Hyung, Jacobsen e Loeb (2026), arXiv:2612.19344 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 15,
+    "legenda_original": "Figure 3. Backscattered electron image of IS17M-15, classified to be a scoriaceous D-type spherule (Hyung et al., 2025a).",
+    "legenda_pt": "A partícula IS17M-15 vista ao microscópio eletrônico, com um detector de elétrons retroespalhados, técnica em que áreas mais claras costumam indicar elementos mais pesados. A barra branca mede 100 micrômetros, um décimo de milímetro. A superfície irregular e cheia de cavidades explica a classificação de escoriácea, com aspecto de escória porosa. É a única das duas esferas anômalas com imagem, porque a outra, a S10, foi dissolvida para análise antes de ser fotografada.",
+    "alt": "Micrografia em tons de cinza de uma partícula arredondada e irregular sobre fundo preto, com duas cavidades escuras no centro, poros menores nas bordas e uma barra de escala branca de 100 micrômetros no canto inferior direito.",
+    "credito": "Crédito: Hyung, Jacobsen e Loeb (2026), arXiv:2612.19344 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Imagem 1 do post do Universe Today",
+    "pagina": 1,
+    "legenda_original": "Illustration of an interstellar object approaching our solar system. Credit: Rubin Observatory/NOIRLab/NSF/AURA/J. daSilva",
+    "legenda_pt": "Concepção artística de um objeto interestelar que se aproxima do Sistema Solar interno. As elipses azul-esverdeadas são as órbitas de Mercúrio, Vênus, Terra e Marte em torno do Sol. O desenho não está em escala nem representa o meteoro de 2014. Mostra o tipo de visitante, vindo de fora e sem ligação gravitacional com o Sol, a que alguns pesquisadores atribuem aquele clarão sobre o Pacífico.",
+    "alt": "Ilustração do Sol brilhante no centro de quatro órbitas elípticas com os nomes dos planetas em inglês e, no alto à direita, um corpo rochoso alongado e claro com uma cauda tênue, sobre fundo estrelado.",
+    "credito": "Crédito: NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA/J. daSilva/M. Zamani (2023) · ilustração, CC BY 4.0, via Universe Today",
+    "url_origem": "https://noirlab.edu/public/images/noirlab2322a/"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Imagem 2 do post do Universe Today",
+    "pagina": 1,
+    "legenda_original": "Artist's impression of the interstellar object 'Oumuamua experiencing outgassing as it leaves our Solar System. Credit: ESA/Hubble, NASA, ESO, M. Kornmesser",
+    "legenda_pt": "Concepção artística de 1I/ʻOumuamua, descoberto em 2017, o primeiro objeto interestelar identificado no Sistema Solar. O desenho mostra gás e poeira escapando da superfície aquecida pelo Sol, explicação proposta em 2018 para a pequena aceleração extra medida na saída do objeto. Nenhum telescópio registrou a forma dele em detalhe, e a imagem é uma interpretação. Ao contrário do meteoro de 2014, ʻOumuamua teve a trajetória acompanhada por telescópios.",
+    "alt": "Ilustração de um corpo rochoso escuro e alongado, em diagonal, com jatos tênues de névoa cinza saindo das bordas e o Sol amarelado ao fundo, à direita.",
+    "credito": "Crédito: ESA/Hubble, NASA, ESO, M. Kornmesser (2018) · ilustração, CC BY 4.0, via Universe Today",
+    "url_origem": "https://www.eso.org/public/images/eso1820a/"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Imagem 3 do post do Universe Today",
+    "pagina": 1,
+    "legenda_original": "Map displaying location and energy of meteor explosions detected by CNEOS. Credit: NASA/CNEOS",
+    "legenda_pt": "Bolas de fogo registradas por sensores do governo dos Estados Unidos entre 15 de abril de 1988 e 19 de março de 2019, no catálogo do CNEOS, o centro da NASA que estuda objetos próximos da Terra. Cada círculo é um evento; o tamanho e a cor indicam a energia do impacto, em escala logarítmica de quilotons, do azul ao vermelho. O meteoro de janeiro de 2014 saiu desse mesmo catálogo, mas o mapa não o identifica.",
+    "alt": "Mapa-múndi em cinza-claro coberto por centenas de círculos, a maioria pequenos e azuis, alguns amarelos e laranja e dois grandes avermelhados no norte, com barra de cores à direita.",
+    "credito": "Crédito: Alan B. Chamberlin (JPL/Caltech), NASA/CNEOS (2019) · imagem da NASA, uso com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/samples-suggest-that-meteorite-im1-was-part-of-an-interstellar-object"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figura 1 de Loeb et al. (2024)",
+    "pagina": 2,
+    "legenda_original": "Fig. 1. Magnetic sled design. Left: Isometric view of the magnetic sled design, Right: Side view of the sled when placed on the ocean floor. The 250-kg, 1-by-2-m sled was covered with an array of 300 neodymium magnets on both sides and equipped with video cameras in the metal tow-halter ahead of it, which was anchored by a synthetic cable to a winch on the ship, the M/V Silver Star.",
+    "legenda_pt": "Projeto do trenó magnético arrastado pelo fundo do Pacífico em junho de 2023, visto em perspectiva (à esquerda) e de lado, como ficaria apoiado no leito (à direita). A estrutura, de 1 metro por 2, levava 300 ímãs de neodímio e câmeras de vídeo na peça da frente, presa ao navio por um cabo. Os ímãs recolhem grãos com ferro de qualquer origem, não só os que teriam vindo do meteoro.",
+    "alt": "Desenho técnico de um trenó metálico comprido com três painéis pretos cheios de pontos, preso por duas hastes a uma peça menor de reboque; à direita, o mesmo trenó de perfil.",
+    "credito": "Crédito: Loeb et al. (2024), Chemical Geology 670, 122415 · CC BY 4.0",
+    "url_origem": "https://doi.org/10.1016/j.chemgeo.2024.122415"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figura 2 de Loeb et al. (2024)",
+    "pagina": 2,
+    "legenda_original": "Fig. 2. List of ship track numbers around the expected path of IM1 based on seismometer data (Siraj and Loeb, 2023) from Manus Island (orange strip). Left: Tracks within the Department of Defense error box (in red). Right: Full map including runs 22 and 17. Background colors indicate ocean depth (with scale on the right). Latitude and longitude are marked in degrees and decimal minutes. At one degree south latitude, one minute of latitude or longitude equals one nautical mile which is 1.852 km. The red box, measuring 11.112 km on a side, marks the uncertainty in the Department of Defense (DoD) localization of IM1's fireball, and the green box marks twice that size.",
+    "legenda_pt": "Os caminhos percorridos pelo navio (linhas amarelas) na busca de 2023; as cores do fundo indicam a profundidade do mar. O quadrado vermelho, de 11 quilômetros de lado, é a margem de incerteza da posição informada pelo Departamento de Defesa dos Estados Unidos. A faixa laranja é a trajetória que o grupo estimou com dados do sismômetro da ilha Manus, sinal que outros pesquisadores atribuem a um veículo.",
+    "alt": "Dois mapas coloridos do fundo do mar, em azul, verde e roxo, com linhas amarelas irregulares, uma faixa laranja em diagonal e um quadrado de contorno vermelho; o da direita mostra uma área maior, com um quadrado verde.",
+    "credito": "Crédito: Loeb et al. (2024), Chemical Geology 670, 122415 · CC BY 4.0",
+    "url_origem": "https://doi.org/10.1016/j.chemgeo.2024.122415"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figura 4 de Loeb et al. (2024)",
+    "pagina": 5,
+    "legenda_original": "Fig. 4. BSE images of differentiated spherules from each of the differentiated (D-type) spherule classifications: a) D-type low Sr, high Si (IS11M2–2; porphyritic) b) D-type high Sr, high Si (IS19M-14) c) D-type, high Si (17NMAG-5; vitric) d) D-type, low Sr, low Si (IS21–4; cryptocrystalline) e) D-type high Sr, low Si (IS14M-2; cryptocrystalline) and f) D-type, low Si (S21 or IS14-SPH1; vitric) groups. The images c) and f) are also classified as \"BeLaU\"-type spherules. The scale bar is 100 μm. See the text for the criteria for the different classifications of the spherules.",
+    "legenda_pt": "Seis esferas do tipo D, o das diferenciadas, recolhidas na expedição de 2023 e vistas ao microscópio eletrônico; cada barra branca mede 100 micrômetros. As das letras c e f pertencem ao grupo que os autores batizaram de BeLaU, rico em berílio, lantânio e urânio. Nenhuma delas é uma das duas esferas com excesso de estrôncio-84 do novo estudo.",
+    "alt": "Seis micrografias em tons de cinza, em duas fileiras, com esferas de superfície rugosa ou lisa; as de letras b e f são formadas por corpos arredondados unidos.",
+    "credito": "Crédito: Loeb et al. (2024), Chemical Geology 670, 122415 · CC BY 4.0",
+    "url_origem": "https://doi.org/10.1016/j.chemgeo.2024.122415"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figura 1 de Fernando et al. (2024)",
+    "pagina": 7,
+    "legenda_original": "Figure 1. Map of seismic (blue) and infrasound (brown) stations used in this study. The two reported bolide locations are shown as green crosses (CNEOS bolide detection notification location is westernmost, the CNEOS catalogue location is easternmost). The approximate trajectory of the meteor is shown as a pink arrow; note that the arrow's length is illustrative only and is not representative of travel distance or any other physical quantity because only an instantaneous meteor velocity is reported by CNEOS. Figure produced using Cartopy.",
+    "legenda_pt": "Onde o meteoro foi procurado nos registros de som e de tremor. As cruzes verdes marcam as duas posições informadas pelo CNEOS ao norte da Papua-Nova Guiné, e a seta rosa, a direção aproximada do movimento, com comprimento apenas ilustrativo. Os pontos azuis são sismômetros, entre eles o da ilha Manus (AU.MANU), e os marrons, estações de infrassom.",
+    "alt": "Mapa da Austrália, da Nova Guiné e de parte da Indonésia, com três pontos azuis, três pontos marrons, cruzes verdes sobrepostas e uma pequena seta rosa ao norte da Nova Guiné.",
+    "credito": "Crédito: Fernando et al. (2024), Geophysical Journal International 238, 1027-1039 (figura da versão do arXiv, arXiv:2403.03966) · licença não exclusiva do arXiv; reprodução para fins jornalísticos",
+    "url_origem": "https://doi.org/10.1093/gji/ggae202"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figura 3 de Fernando et al. (2024)",
+    "pagina": 10,
+    "legenda_original": "Figure 3. Data from the AU.MANU station. The arrival time as picked by Siraj & Loeb (2023) is shown as a dashed vertical purple line, whilst the fireball origin time is marked with a dashed green vertical line.",
+    "legenda_pt": "O registro do sismômetro da ilha Manus em 8 de janeiro de 2014, nas direções vertical, norte e leste. A linha verde marca a hora da bola de fogo; a roxa, o início do tremor que Siraj e Loeb atribuíram ao meteoro. Minutos antes há outro tremor parecido. Para Fernando e colegas, os dois combinam com um veículo que foi e voltou pela estrada ao lado da estação.",
+    "alt": "Três gráficos empilhados de linhas azuis oscilantes, cada um com dois trechos de maior amplitude, uma linha tracejada verde no início do primeiro e uma roxa no início do segundo.",
+    "credito": "Crédito: Fernando et al. (2024), Geophysical Journal International 238, 1027-1039 (figura da versão do arXiv, arXiv:2403.03966) · licença não exclusiva do arXiv; reprodução para fins jornalísticos",
+    "url_origem": "https://doi.org/10.1093/gji/ggae202"
+  }
+]

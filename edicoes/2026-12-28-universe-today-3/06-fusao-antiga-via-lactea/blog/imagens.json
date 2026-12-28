@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig08.png",
+    "legenda": "Concepção artística da colisão, feita a partir de simulações: a jovem Via Láctea, à esquerda, e a galáxia Gaia-Salsicha-Encélado, no alto, à direita. No círculo, uma foto real de Ômega Centauri, que os autores apontam como núcleo da galáxia engolida.",
+    "credito": "Crédito: Matthew Orkney (ICCUB) e Chervin Laporte (CNRS), via Royal Astronomical Society (2026) · CC BY 4.0; detalhe de Ômega Centauri: NASA, ESA e Hubble Heritage Team (STScI/AURA), agradecimento a A. Cool e J. Anderson",
+    "alt": "Duas galáxias em interação, uma maior de centro alaranjado e outra menor e difusa, sobre fundo escuro com estrelas; um círculo ampliado mostra um campo denso de estrelas com o rótulo ωCen.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig10.png",
+    "legenda": "O aglomerado globular NGC 6652, um dos nove do grupo Tainá, visto pelo telescópio Hubble na constelação de Sagitário.",
+    "credito": "Crédito: ESA/Hubble & NASA, A. Sarajedini, G. Piotto (2023) · CC BY 4.0",
+    "alt": "Aglomerado esférico de estrelas azuladas e brancas, compacto no centro, com estrelas alaranjadas e azuis maiores em volta, cercadas por raios em cruz.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "Uma fusão simulada em computador: na faixa cinza, a galáxia menor avança da esquerda para a direita até encontrar a maior. Os círculos mostram o gás que forma estrelas em cada uma, e o contorno laranja marca os surtos; as idades indicadas são da simulação.",
+    "credito": "Crédito: Laporte e Orkney (2026), arXiv:2604.14502 · CC BY 4.0",
+    "alt": "Faixa horizontal em tons de cinza com uma trilha de setas e círculos, ligada por linhas a seis discos coloridos de fundo preto, dois deles com borda laranja recortada, e duas barras de cores.",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "imagens/fig09.png",
+    "legenda": "A parte central de Ômega Centauri, fotografada no Observatório de La Silla, no Chile. Para os autores, é o núcleo que sobrou da galáxia engolida; a origem ainda é debatida.",
+    "credito": "Crédito: ESO (2008) · CC BY 4.0",
+    "alt": "Aglomerado de estrelas muito denso e levemente achatado, branco no centro, que se desfaz em pontos espalhados sobre o fundo preto.",
+    "antes_do_paragrafo": 13
+  }
+]

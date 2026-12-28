@@ -1,0 +1,159 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 4,
+    "legenda_original": "Figure 1. Photometric and spectroscopic data for DESI 1917. From top to bottom, the first three panels show the J-PLUS filters and photometry, the low-resolution DESIdark spectrum, and the OSIRIS spectrum, with the latter compared to its best-fitting synthetic spectrum (cyan). The bottom panels show selected UVES regions used for the abundance analysis and the adopted synple synthetic spectrum based on an ATLAS9 model atmosphere. For Fe I 4045 Å, models with [Fe/H] = −5.5 and −5.0 are also shown. The spectra reveal the extreme iron deficiency of DESI 1917, together with strong CNO and detectable neutron-capture features, particularly Sr and Ba.",
+    "legenda_pt": "A luz da estrela vista com detalhe crescente. No alto, brilho medido por 12 filtros do levantamento J-PLUS; depois, os espectros do DESI e do OSIRIS. Nos quadros coloridos, trechos do espectro do UVES (preto) e modelos (linhas coloridas). Nas posições das linhas do ferro, em 3.820 e 4.045 ângströms, só há ruído: os vales previstos para teores maiores não aparecem. Já o estrôncio (Sr II) e o bário (Ba II) deixam sulcos nítidos. ISM marca absorção do gás interestelar.",
+    "alt": "Conjunto de gráficos empilhados: curvas coloridas de filtros com pontos no alto, dois espectros largos no meio e onze pequenos quadros coloridos embaixo, com linhas pretas irregulares e curvas lisas sobrepostas.",
+    "credito": "Crédito: Aguado et al. (2026), The Astrophysical Journal Letters 1013, L48, DOI 10.3847/2041-8213/aec841 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2. Upper panel: comparison of theoretical 3D NLTE Hα profiles for DESI 1917 using the grid of A. M. Amarsi et al. (2018). The observed UVES profile (black steps) is compared with the Teff = 6300 K template (red line), while the shaded regions indicate the ranges spanned by models within ± 200 K and ± 400 K of this value. Lower panel: zoom in of the red wing of Hα, illustrating that the observed broadening is best matched by a template near Teff ≈ 6300 K.",
+    "legenda_pt": "O termômetro da estrela é a linha Hα, sulco que o hidrogênio abre no vermelho. O eixo horizontal traz o comprimento de onda, em ângströms; o vertical, o fluxo de luz normalizado. O espectro observado no VLT (cinza-escuro) acompanha o modelo de 6.300 kelvins (vermelho); as faixas claras mostram o que se esperaria de estrelas até 200 ou 400 kelvins mais quentes ou mais frias. Embaixo, uma ampliação das abas do sulco, a parte que mais denuncia a temperatura.",
+    "alt": "Dois gráficos de linha com um vale profundo e simétrico no centro; uma curva vermelha lisa passa sobre a linha cinza ruidosa, cercada por faixas em tons de rosa.",
+    "credito": "Crédito: Aguado et al. (2026), The Astrophysical Journal Letters 1013, L48, DOI 10.3847/2041-8213/aec841 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 7,
+    "legenda_original": "Figure 3. Top: 1D-LTE [C/Fe] versus [Fe/H] for metal-poor stars from the updated JINAbase compilation, color-coded by [Ba/Fe]. Middle: same as the top panel, but for [O/Fe]. Bottom: [Ba/Sr] versus [Ba/Fe] for stars with measured Ba, Sr, Fe, and C abundances. DESI 1917 and HE 1327−2326 are highlighted in all panels using the abundances adopted in this work. In the bottom panel, the comparison sample is divided at [C/Fe] = 1.0.",
+    "legenda_pt": "DESI 1917 (estrela roxa) diante de outras estrelas pobres em metais. Nos dois primeiros painéis, quanto mais à esquerda, menos ferro; quanto mais alto, mais carbono ou oxigênio em relação ao ferro, e a cor indica o bário. As setas marcam limites, não medidas exatas. Embaixo, a razão entre bário e estrôncio contra a razão entre bário e ferro: a estrela fica isolada à direita, com o maior valor de bário por ferro do gráfico (um limite inferior, como mostra a seta). As escalas são logarítmicas.",
+    "alt": "Três gráficos de dispersão empilhados, com centenas de pontos amarelos, laranja, roxos, azuis e vermelhos; uma estrela roxa com setas, rotulada DESI1917, aparece afastada das nuvens de pontos.",
+    "credito": "Crédito: Aguado et al. (2026), The Astrophysical Journal Letters 1013, L48, DOI 10.3847/2041-8213/aec841 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 7,
+    "legenda_original": "Figure 4. Top: [X/H] versus atomic number for DESI 1917 (purple star) and four ultra-metal-poor stars: HE 1327−2326 (magenta circle), HE 0107−5240 (blue square), J0815+4729 (green triangle), and J1029+1729 (gray diamond). Measurements and upper limits are distinguished, with additional Sr and Ba upper limits for the comparison stars. Lower: DESI 1917 abundances compared with the best single-component StarFit solutions and two-component models combining a Pop III supernova (A. Heger & S. E. Woosley 2010) with either an r-process component (M.-R. Wu et al. 2019) or an i-process model (O. Clarkson et al. 2018).",
+    "legenda_pt": "A receita química, elemento por elemento, comparada à do Sol (zero no eixo vertical, em escala logarítmica). No alto, DESI 1917 (estrelas roxas) e quatro estrelas também paupérrimas em ferro. Embaixo, os mesmos dados diante de três modelos: só uma supernova fraca (cinza), que falha por muito nos elementos pesados; supernova mais processo r (verde); e supernova mais processo i (azul), a que melhor se aproxima do estrôncio e do bário. Setas indicam limites superiores.",
+    "alt": "Dois gráficos com fundo dividido em faixas rosa, lilás e azul-clara; estrelas roxas com setas formam um ziguezague que cai no centro e sobe à direita, ao lado de linhas de outras cores.",
+    "credito": "Crédito: Aguado et al. (2026), The Astrophysical Journal Letters 1013, L48, DOI 10.3847/2041-8213/aec841 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 10,
+    "legenda_original": "Figure A1. Radial velocity measurements of DESI 1917 as a function of time (MJD−60000). Data points correspond to DESI discovery spectra (blue circles), GTC/OSIRIS observations (red), and high-resolution VLT/UVES epochs (green). Shaded regions demarcate the distinct observing seasons. While the 62 days UVES baseline exhibits a highly stable profile (σ = 0.43 km s−1), the full multiyear baseline remains consistent with a constant velocity within 2σ uncertainties. Given the expected long periods and small semiamplitudes of mass-transfer binaries, long-term binarity cannot be excluded without further high-resolution monitoring.",
+    "legenda_pt": "À procura de uma companheira. Cada ponto é uma medida da velocidade da estrela na nossa direção, em quilômetros por segundo, ao longo de quase três anos; as barras verticais são as incertezas. Azul: DESI; vermelho: OSIRIS; verde: UVES. Uma companheira próxima faria a velocidade oscilar, e isso não se vê. Uma órbita larga, de período longo e oscilação pequena, ainda passaria despercebida nesses dados.",
+    "alt": "Gráfico com fundo em faixas verdes e amarelas e poucos pontos azuis, vermelhos e verdes com barras de erro verticais; os pontos verdes formam um grupo compacto à direita.",
+    "credito": "Crédito: Aguado et al. (2026), The Astrophysical Journal Letters 1013, L48, DOI 10.3847/2041-8213/aec841 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure C1",
+    "pagina": 12,
+    "legenda_original": "Figure C1. Posterior probability density for [Fe/H] and A(C) derived from our MCMC analysis of DESI 1917. Contours indicate the 1σ, 2σ, and 3σ confidence regions. The MCMC analysis yields [Fe/H] = −6.08 (+0.20/−0.36) and A(C) = 7.43 (+0.02/−0.03).",
+    "legenda_pt": "O que o espectro permite dizer sobre o ferro (eixo horizontal) e o carbono (vertical). O azul mais escuro reúne as combinações mais prováveis, e a estrela vermelha marca o pico. O carbono fica bem preso a uma faixa estreita. O ferro, não: os contornos externos se estendem até a borda esquerda, sinal de que os dados fixam um teto para o elemento, mas não um valor mínimo.",
+    "alt": "Mapa de contornos em tons de azul, alongado na horizontal, com uma estrela vermelha no centro; acima e à direita, curvas em forma de sino com linhas vermelhas tracejadas e pontilhadas.",
+    "credito": "Crédito: Aguado et al. (2026), The Astrophysical Journal Letters 1013, L48, DOI 10.3847/2041-8213/aec841 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure D1",
+    "pagina": 12,
+    "legenda_original": "Figure D1. Representative orbit of DESI 1917 integrated in MilkyWayPotential2022, shown in X–Y, X–Z, and Y–Z Galactocentric projections. The red circle marks the current position of the star, the yellow star marks the Galactic center, and the open black circle marks the Sun. The figure illustrates the global morphology of the orbit in a fixed Milky Way potential and is not intended to represent the full uncertainty envelope.",
+    "legenda_pt": "O caminho calculado da estrela pela Via Láctea durante o próximo bilhão de anos, visto por três ângulos; as distâncias estão em quiloparsecs (1 quiloparsec equivale a cerca de 3.260 anos-luz). O círculo vermelho é a posição atual, a estrela alaranjada é o centro da galáxia e o círculo com cruz é o Sol. A cor da linha indica a passagem do tempo. O segundo e o terceiro quadros mostram como ela sobe e desce muito além do plano do disco.",
+    "alt": "Três gráficos lado a lado com laços ovais sobrepostos que vão do azul-escuro ao amarelo em torno de uma pequena estrela laranja, com uma barra de cores vertical à direita.",
+    "credito": "Crédito: Aguado et al. (2026), The Astrophysical Journal Letters 1013, L48, DOI 10.3847/2041-8213/aec841 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure D2",
+    "pagina": 13,
+    "legenda_original": "Figure D2. Corner diagram for DESI 1917 showing the distributions of eccentricity, pericenter, apocenter, maximum vertical excursion, vertical angular momentum, and total orbital energy obtained from 2000 Monte Carlo realizations in the adopted static, axisymmetric Galactic potential. The orbital extrema and eccentricity were derived from integrations over 5 Gyr, while the energy and angular momentum were evaluated at the initial phase-space coordinates. The diagonal panels show the marginalized 1D distributions, with dashed lines marking the 16th, 50th, and 84th percentiles; the titles give the medians and the corresponding asymmetric uncertainties. The off-diagonal panels show smoothed joint distributions, with filled contours enclosing 39.3% and 86.5% of the probability.",
+    "legenda_pt": "Quão bem se conhece a órbita. A equipe refez o cálculo 2 mil vezes, variando distância, movimento e velocidade dentro das incertezas. Na diagonal, os histogramas mostram os valores obtidos para excentricidade, menor e maior distância ao centro da galáxia, altura máxima sobre o plano, momento angular vertical e energia; as linhas tracejadas marcam a mediana e o intervalo central de 68%. As manchas verdes revelam como cada par de grandezas varia em conjunto.",
+    "alt": "Painel triangular de pequenos gráficos em verde: histogramas em degraus na diagonal e manchas ovais inclinadas, em dois tons, abaixo dela.",
+    "credito": "Crédito: Aguado et al. (2026), The Astrophysical Journal Letters 1013, L48, DOI 10.3847/2041-8213/aec841 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "eso2616a",
+    "pagina": 1,
+    "legenda_original": "This image shows DESI 1917, a star with a unique chemical composition. It has less than one-millionth of the Sun’s iron, making it one of the most iron-poor stars ever observed. But it also has unusually high levels of heavy elements like strontium and barium. DESI 1917 is thought to have formed out material expelled by the first stars in the universe, but current models struggle to explain its high abundance of heavy elements. The star is located about 14000 light-years away from Earth. The image was taken with the Dark Energy Spectroscopic Instrument (DESI), mounted on NOIRLab’s Nicholas U. Mayall 4-meter Telescope at Kitt Peak National Observatory in the US. Follow-up observations, including with ESO’s Very Large Telescope (VLT) in Chile, unveiled the star’s unique chemical pattern. Credit: DESI",
+    "legenda_pt": "DESI 1917 é o ponto branco-azulado indicado no centro, a cerca de 14 mil anos-luz da Terra segundo o ESO. Nada na aparência a distingue das vizinhas: a estranheza só surge quando a luz é decomposta em um espectro. Vários dos borrões alongados ao redor são galáxias, muito mais distantes do que ela.",
+    "alt": "Campo de céu escuro com centenas de pontos brancos, amarelos, laranja e azulados e alguns borrões ovais; no centro, um ponto claro ligado por uma linha ao nome DESI 1917.",
+    "credito": "Crédito: DESI (2026), via ESO, eso2616a · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso2616a/"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "eso2616b",
+    "pagina": 1,
+    "legenda_original": "This illustration shows how the star DESI 1917 may appear up close. Its surface temperature is about 6000 ºC, somewhat hotter than the Sun; it would appear almost white with a yellow tint. Credit: ESO/M. Kornmesser",
+    "legenda_pt": "Concepção artística de DESI 1917 vista de perto. A temperatura da superfície, de cerca de 6 mil graus Celsius, é um pouco maior que a do Sol, e por isso ela apareceria quase branca, com leve tom amarelado. Manchas e arcos de gás são criação do ilustrador: nenhum telescópio resolve a superfície de uma estrela tão distante.",
+    "alt": "Ilustração de uma esfera clara e amarelada, de superfície granulada com manchas escuras e arcos de gás na borda, sobre fundo marrom-escuro.",
+    "credito": "Crédito: ESO/M. Kornmesser (2026), eso2616b · ilustração, CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso2616b/"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "eso2616c",
+    "pagina": 1,
+    "legenda_original": "This diagram shows an illustration of the star DESI 1917, together with its chemical composition, measured with the UVES instrument on ESO’s Very Large Telescope (VLT). UVES is a spectrograph: it decomposes the light of astronomical objects into its constituent colours or wavelengths. Different chemical elements absorb light at very specific wavelengths, leaving a characteristic fingerprint in the spectrum. The UVES spectrum of DESI 1917 shows no clear signs of iron, indicating that the star must contain less than one-millionth of the Sun’s iron. It does have, however, significantly more strontium and barium than the Sun, –– a very unique composition. Here, the abundance of each element is expressed relative to the abundance of a different element. The iron content is quoted relative to the amount of hydrogen (the most common chemical element in stars and the Universe), whereas the abundance of strontium and barium is expressed relative to that of iron. Credit: ESO/M. Kornmesser",
+    "legenda_pt": "Resumo da composição em relação ao Sol: 1 milhão de vezes menos ferro por hidrogênio, 360 vezes mais estrôncio por ferro e 1.600 vezes mais bário por ferro. Os números partem do valor de referência adotado para o ferro, que não foi detectado. Os excessos valem na comparação com o ferro: em relação ao hidrogênio, DESI 1917 tem menos estrôncio e menos bário que o Sol.",
+    "alt": "Ilustração de uma esfera amarelada à esquerda e, à direita, três rótulos em inglês com setas: um triângulo azul para baixo e dois triângulos laranja para cima.",
+    "credito": "Crédito: ESO/M. Kornmesser (2026), eso2616c · ilustração, CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso2616c/"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "eso2616d",
+    "pagina": 1,
+    "legenda_original": "This image shows a wide-field view of the region of the sky around DESI 1917, a star with a unique chemical composition. The image was taken with the Dark Energy Spectroscopic Instrument (DESI), mounted on NOIRLab’s Nicholas U. Mayall 4-meter Telescope at Kitt Peak National Observatory in the US. The star is located at the centre. Credit: DESI",
+    "legenda_pt": "A vizinhança de DESI 1917 no céu, em campo amplo. A estrela está no centro da imagem, mas é tão discreta que se perde entre as demais: os pontos brilhantes que chamam a atenção são outras estrelas.",
+    "alt": "Campo quadrado de céu escuro salpicado por milhares de pontos minúsculos; alguns poucos, vermelhos, alaranjados e azulados, brilham mais e têm raios em cruz.",
+    "credito": "Crédito: DESI (2026), via ESO, eso2616d · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso2616d/"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "eso2616e",
+    "pagina": 1,
+    "legenda_original": "This chart shows the location of the star DESI 1917 in the constellation Pisces. This map shows most of the stars visible to the unaided eye under good conditions. The location of the star is marked with a red circle. Credit: ESO, IAU and Sky & Telescope",
+    "legenda_pt": "Onde fica DESI 1917: o círculo vermelho marca a posição da estrela na constelação de Peixes (área branca), perto da divisa com Baleia e Áries. O mapa traz a maioria das estrelas visíveis a olho nu em boas condições; DESI 1917 não é uma delas, por ser fraca demais.",
+    "alt": "Mapa celeste em cinza com a constelação de Peixes em branco, linhas verdes ligando estrelas, uma linha azul da eclíptica e um círculo vermelho na ponta esquerda da constelação.",
+    "credito": "Crédito: ESO, IAU e Sky & Telescope (2026), eso2616e · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso2616e/"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Mayall Interior (DESI-004-2-11-24-CC)",
+    "pagina": 1,
+    "legenda_original": "The interior of the U.S. National Science Foundation Nicholas U. Mayall 4-meter Telescope at Kitt Peak National Observatory, a Program of NSF NOIRLab, on which DESI is mounted. Credit: KPNO/NOIRLab/NSF/AURA/M. Sargent (Berkeley Lab)",
+    "legenda_pt": "O telescópio Nicholas U. Mayall, de 4 metros, dentro da cúpula no observatório de Kitt Peak, nos Estados Unidos. É nele que está montado o DESI, o instrumento que encontrou a estrela. Foto de arquivo, sem relação direta com as observações de DESI 1917.",
+    "alt": "Interior de uma cúpula metálica clara com um grande telescópio inclinado, de base azul e tubo preto no alto, cercado por passarelas e equipamentos laranja e amarelos.",
+    "credito": "Crédito: KPNO/NOIRLab/NSF/AURA/M. Sargent (Berkeley Lab) (2025) · CC BY 4.0",
+    "url_origem": "https://noirlab.edu/public/images/DESI-004-2-11-24-CC/"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "eso9951e",
+    "pagina": 1,
+    "legenda_original": "UVES, the high-resolution spectrograph for the VLT, was installed at one of the two Nasmyth foci of KUEYEN in September 1999. The first observations have been very promising (ESO Press Release eso9944). In this view, the cover has been raised and some of the optical elements are visible, e.g. a large grating that serves to disperse the light. Credit: ESO/H.Zodet",
+    "legenda_pt": "O UVES com a tampa erguida, em foto divulgada em 1999, ano em que foi instalado no Kueyen, um dos telescópios do VLT, no Chile. O retângulo de reflexos coloridos, no centro, é uma rede de difração, a peça que espalha a luz em suas cores. Foi com esse espectrógrafo que a equipe mediu a composição de DESI 1917.",
+    "alt": "Pessoa de macacão branco mexe em um grande instrumento metálico claro, com a cobertura suspensa e lentes à mostra; no centro do aparelho, um retângulo com reflexos coloridos.",
+    "credito": "Crédito: ESO/H. Zodet (1999), eso9951e · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso9951e/"
+  }
+]

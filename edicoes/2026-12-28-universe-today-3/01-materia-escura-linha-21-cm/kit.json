@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "MATÉRIA ESCURA",
+    "REIONIZAÇÃO",
+    "LINHA DE 21 CM",
+    "HIDROGÊNIO NEUTRO",
+    "SKA-LOW",
+    "SQUARE KILOMETRE ARRAY",
+    "MATÉRIA ESCURA AUTOINTERAGENTE",
+    "MATÉRIA ESCURA FRIA",
+    "COSMOLOGIA",
+    "UNIVERSO PRIMITIVO",
+    "PRIMEIRAS GALÁXIAS",
+    "PRIMEIRAS ESTRELAS",
+    "TELESCÓPIO JAMES WEBB",
+    "SATÉLITE PLANCK",
+    "RADIAÇÃO CÓSMICA DE FUNDO",
+    "FRAÇÃO DE ESCAPE",
+    "FORMAÇÃO DE ESTRELAS",
+    "HALOS DE MATÉRIA ESCURA",
+    "SIMULAÇÕES NUMÉRICAS",
+    "RADIOASTRONOMIA",
+    "RADIOTELESCÓPIO",
+    "BOLHAS IONIZADAS",
+    "TOPOLOGIA",
+    "ESPECTRO DE POTÊNCIA",
+    "BIG BANG",
+    "UNIVERSIDADE DE OXFORD",
+    "OBSERVATÓRIO ASTRONÔMICO DE XANGAI",
+    "ACADEMIA CHINESA DE CIÊNCIAS",
+    "ASTROFÍSICA",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🌌 A matéria escura pode estar se escondendo na história das primeiras galáxias, e a pista pode estar no desenho de bolhas de gás!",
+    "manchete": "🚨 MATÉRIA ESCURA PODE ESTAR ESCONDIDA NA INFÂNCIA DO UNIVERSO, E BOLHAS DE GÁS PODEM DENUNCIÁ-LA, INDICA ESTUDO 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra por que as medidas usuais da reionização, quando a luz das primeiras galáxias transformou o gás do cosmo, quase não distinguem um tipo de matéria escura de outro.",
+      "💻 Com 230 simulações, dois pesquisadores indicam que galáxias mais eficientes em formar estrelas disfarçam o efeito da matéria escura. Nenhum sinal dela foi detectado: o trabalho é teórico. 🧩",
+      "📡 Você entende como a onda de rádio de 21 centímetros do hidrogênio pode revelar a forma das bolhas de gás, e por que a previsão para o radiotelescópio SKA-Low ainda depende de condições otimistas. ✨"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#MatériaEscura",
+      "#Reionização",
+      "#SKA",
+      "#JamesWebb",
+      "#Cosmologia",
+      "#Astronomia",
+      "#Universo"
+    ]
+  },
+  "seo": {
+    "titulo": "Matéria escura no Universo primitivo: bolhas de gás podem dar pista",
+    "alternativos": [
+      "Matéria escura pode se esconder na reionização do cosmo, aponta estudo",
+      "Matéria escura: SKA-Low pode buscar pista no hidrogênio, sugere estudo"
+    ],
+    "linha_fina": "Simulações indicam que as medidas usuais da reionização quase não separam modelos rivais, e os autores apostam num mapa de rádio do hidrogênio neutro, que o SKA-Low poderia fazer.",
+    "meta_descricao": "Matéria escura no Universo primitivo: 230 simulações indicam que as medidas usuais quase não a denunciam. A forma de bolhas de gás seria a pista.",
+    "slug": "materia-escura-universo-primitivo-bolhas-gas",
+    "palavra_chave": "matéria escura no Universo primitivo",
+    "secundarias": [
+      "reionização",
+      "primeiras galáxias",
+      "hidrogênio neutro",
+      "SKA-Low"
+    ],
+    "contagem_palavras": 826,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, o Universo jovem visto de longe, com um nevoeiro de hidrogênio em tons de âmbar escuro perfurado por bolhas transparentes de tamanhos variados, cada uma em torno de pequenas galáxias azuladas, algumas bolhas já se fundindo, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma galáxia jovem, pequena e irregular, com aglomerados de estrelas azuis envoltos em gás e poeira, deixando escapar feixes de luz ultravioleta por poucas aberturas, enquanto o restante da luz é absorvido no interior, sem texto.",
+      "paragrafo": "antes do parágrafo 6"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, centenas de antenas de rádio metálicas em forma de árvore espalhadas pelo solo avermelhado do deserto australiano, à noite, sob a faixa brilhante da Via Láctea, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

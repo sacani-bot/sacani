@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig15.png",
+    "legenda": "A tempestade do estudo a caminho da Terra, em imagem da PUNCH de 31 de maio de 2025, às 10h52 de Brasília (13h52 no horário universal, usado no carimbo). A linha amarela marca a borda da nuvem; o Sol está encoberto no centro.",
+    "credito": "Crédito: NASA/PUNCH/SwRI (2026) · uso livre com crédito, segundo as normas da NASA",
+    "alt": "Disco dourado granulado sobre fundo preto, com o Sol encoberto no centro e uma linha amarela ondulada, com pontos vermelhos, que forma um grande contorno irregular ao redor dele.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "As primeiras horas da nuvem, vistas pelo LASCO, do observatório SOHO, com carimbos no horário universal. Ela se espalha em volta do disco que esconde o Sol e some do quadro em cerca de cinco horas.",
+    "credito": "Crédito: DeForest et al. (2026), Space Weather (aceito), arXiv:2611.20290 (imagens SOHO/LASCO, via Helioviewer Project) · reprodução para fins jornalísticos, direitos reservados aos autores",
+    "alt": "Seis quadros com fundo azul e um quadrado vermelho no centro, com raios claros em volta de um disco preto; uma nuvem branca aparece à esquerda e se espalha de um quadro para o outro.",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "imagens/fig05.png",
+    "legenda": "A borda da nuvem marcada à mão: cada círculo colorido é um ponto seguido de quadro em quadro. À direita, a diferença entre dois instantes realça o que se moveu.",
+    "credito": "Crédito: DeForest et al. (2026), Space Weather (aceito), arXiv:2611.20290 · reprodução para fins jornalísticos, direitos reservados aos autores",
+    "alt": "Dois discos lado a lado, um dourado e outro em tons de cinza, com pequenos círculos coloridos numerados dispostos em anel ao redor do centro.",
+    "antes_do_paragrafo": 9
+  },
+  {
+    "arquivo": "imagens/fig11.png",
+    "legenda": "No alto, o erro de cada estimativa, em horas (zero é a chegada real): o cálculo direto (azul) melhora devagar, e o refinado (lilás) se estabiliza perto do zero oito horas antes do impacto. Embaixo, a distância aparente da nuvem ao Sol.",
+    "credito": "Crédito: DeForest et al. (2026), Space Weather (aceito), arXiv:2611.20290 · reprodução para fins jornalísticos, direitos reservados aos autores",
+    "alt": "Dois gráficos sobrepostos: no de cima, uma curva azul em arco e outra lilás que desce até perto da linha tracejada do zero; no de baixo, três curvas que sobem sobre fundo azul-claro.",
+    "antes_do_paragrafo": 13
+  }
+]

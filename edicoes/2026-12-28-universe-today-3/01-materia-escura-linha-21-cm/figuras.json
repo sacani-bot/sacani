@@ -1,0 +1,127 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Figure 1. The escape fraction degeneracy: empirical evidence, mechanism, and resolution. (a) Published values of f_esc and f⋆,0 from reionization studies (f_esc here denotes population-averaged escape fractions, not the model normalization f_esc,0). Budget models (red circles: S. L. Finkelstein et al. 2019; B. E. Robertson 2021; S. L. Finkelstein et al. 2022; R. P. Naidu et al. 2022), direct Ly measurements (blue squares: A. Saldana-Lopez et al. 2022; S. Mascia et al. 2023; R. Begley et al. 2025; A. J. Pahl et al. 2025), and simulations (green diamonds: X. Ma et al. 2020; J. Rosdahl et al. 2022; J. Y. C. Yeh et al. 2023). The dashed line shows f_esc × f⋆,0 = (2.5 ± 0.8) × 10⁻³, the product required to match Planck τ under our fiducial CDM calibration ρ_UV ∝ f⋆,0 (Appendix C); what τ pins directly is f_esc ξ_ion ρ_UV, and published analyses adopting different faint-end limits and ξ_ion scatter along, rather than across, the hyperbola. (b) Two-step optimizer trajectory: SIDM (σ/m = 10 cm² g⁻¹, η = 0.5) raises f⋆,0 by ∼81% to restore the observed UVLF (Step 1); the ionizing emissivity is simultaneously restored to within a few percent, and f_esc absorbs the residual (Step 2), yielding Δχ² ≤ 0.6 near the shifted hyperbola f_esc f⋆,0 ⟨1 − ηΔ_bind⟩_ion = const. (c) Betti number β₀ versus x̄_HI for CDM and two SIDM cross sections. The topology signal is structurally independent of f_esc × f⋆,0; the morphological separation at x̄_HI = 0.5 is detectable through the 21 cm power spectrum at >5σ with 1000 hr per pointing of SKA1-Low for σ/m ≳ 2 cm² g⁻¹ and through a field-level β₀ measurement at 2.0σ (σ/m = 10 cm² g⁻¹, 1000 hr), reaching 4.1σ at 5000h (σ/m = 5: 2.9σ) (Z. Wang 2026) (Appendix F). The plotted intrinsic β₀(x̄_HI) curves illustrate the morphological difference; the quoted field-level significances are obtained from a separate threshold-curve estimator at 256³ (Appendix F).",
+    "legenda_pt": "O argumento do artigo em três quadros. No alto, onze estimativas publicadas da eficiência com que as galáxias formam estrelas (horizontal) e da fração de luz ionizante que escapa delas (vertical): quase todas caem perto da linha tracejada, em que o produto das duas é constante. Embaixo, à esquerda, um modelo de matéria escura autointeragente (estrela) imita o padrão (ponto preto) ao trocar um fator pelo outro. À direita, a contagem de regiões ionizadas separa os modelos, sobretudo quando resta pouco hidrogênio neutro. As curvas vêm de simulações.",
+    "alt": "Três painéis: no alto, pontos coloridos com barras de erro ao longo de uma linha tracejada descendente; embaixo, linhas diagonais com uma seta vermelha e um gráfico de curvas preta, azul e vermelha que sobem.",
+    "credito": "Crédito: Wang e Shan (2026), The Astrophysical Journal Letters 1012, L3, DOI 10.3847/2041-8213/ae990b · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Figure 2. Calibration of the SIDM-induced binding energy change from 230 GIZMO simulations. (a) Dark matter density profiles for an M = 10¹⁰ M⊙ halo at z = 7 with σ/m = 0 (CDM, solid black curve) and σ/m = 1, 5, 10 cm² g⁻¹ (dashed colored curves). SIDM thermalizes the inner halo, replacing the NFW cusp with an isothermal core. (b) Scale dependence of Δ_bind(<R) = 1 − W_g^SIDM/W_g^CDM for the same halo. The central reduction (24%–72% at R < 0.5 kpc) transitions to enhanced binding at R ≳ 2 kpc where mass redistribution dominates. This reconciles our framework with reports of conserved total binding energy (Y.-Y. Wang et al. 2026). (c) The Δ_bind(σ/m) relation saturates above σ/m ∼ 5 cm² g⁻¹, well described by Δ_bind = A tanh(σ/m/σ_crit). (d) Mass dependence at σ/m = 10 cm² g⁻¹. The slope d log Δ_bind/d log M ≈ +0.37 at z = 7 means the SIDM modification is strongest in the comparatively massive halos that dominate both the observed UVLF and, in our calibrated model, the ionizing emissivity.",
+    "legenda_pt": "O que a autointeração faz com um halo simulado de matéria escura. Em (a), a densidade do centro para fora: a curva preta, do modelo padrão, sobe em pico, e as tracejadas se achatam num miolo uniforme. Os outros quadros mostram quanto a gravidade central afrouxa: o efeito some a uns 2 mil parsecs (b), estabiliza quando as colisões ficam frequentes (c) e cresce com a massa do halo (d). Atenção ao quadro (b): pelas tabelas do próprio artigo, as cores da legenda estão trocadas, e a curva mais alta, em vermelho, é a da interação mais forte.",
+    "alt": "Quatro gráficos em grade de dois por dois: curvas de densidade que descem, com patamares tracejados, e três painéis de pontos coloridos ligados por linhas, um descendente e dois ascendentes.",
+    "credito": "Crédito: Wang e Shan (2026), The Astrophysical Journal Letters 1012, L3, DOI 10.3847/2041-8213/ae990b · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Figure 3. Probe-by-probe sensitivity to SIDM in the (σ/m, η) plane. Each panel shows the constraint from a single observable. Green circles: consistent with data; red crosses: exclusion at 95% confidence. (a) UVLF: no exclusion (Δχ² < 0.21; Z. Wang & H. Shan 2026a). (b) Planck τ: f_esc absorbs the shift. (c) JWST x̄_HI(z): a single profiled f_esc absorbs most of the timeline shift. (d) Lyα LF: inherits the same product degeneracy (illustrative; no separate Lyα likelihood is fitted). (e) LyC measurements + blowout correlation (σ_fesc = 0.03, α_esc = 0.3) does not break the degeneracy; once f_esc is profiled, 0/9 points are excluded. (f) 21 cm power spectrum with SKA1-Low: structurally immune to the product degeneracy; the six points with σ/m ≥ 2 cm² g⁻¹ are excluded at >5σ with 1000 hr per pointing under optimistic foregrounds (Appendix F). A field-level forecast for the topology statistic β₀ itself gives 2.0σ at σ/m = 10 cm² g⁻¹ (1000 hr) and 4.1σ at 5000 hr (σ/m = 5: 2.9σ).",
+    "legenda_pt": "Seis testes aplicados aos mesmos nove modelos de matéria escura autointeragente. Na horizontal, a intensidade das colisões entre as partículas; na vertical, o quanto elas afetam a formação de estrelas. Círculo verde é modelo permitido; cruz vermelha, modelo que seria excluído. Os cinco primeiros quadros não eliminam nenhum, e o das galáxias Lyman-alfa (d) é só ilustrativo, sem ajuste próprio. O último descarta seis dos nove, mas é uma previsão: supõe mil horas do SKA-Low por apontamento e uma remoção otimista das emissões que ficam na frente do sinal.",
+    "alt": "Seis quadros em duas fileiras, cinco com fundo verde-claro e nove círculos verdes cada um, e o último com fundo rosado, três círculos verdes e seis cruzes vermelhas separados por uma linha vertical.",
+    "credito": "Crédito: Wang e Shan (2026), The Astrophysical Journal Letters 1012, L3, DOI 10.3847/2041-8213/ae990b · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 5,
+    "legenda_original": "Figure 4. Joint constraints on SIDM in the (σ/m, η) plane with SKA1-Low forecast. Blue shading: UVLF+SMF exclusion (Z. Wang & H. Shan 2026a). Purple shading: η range from FIRE-2 (T. A. Gutcke et al. 2026). Green lines: SKA1-Low 21 cm power-spectrum 5σ thresholds at 1000 and 5000 hr per pointing (optimistic foregrounds; Appendix F); the field-level β₀ forecast is annotated. The τ + x̄_HI likelihood with the LyC prior and blowout correlation excludes no grid point once f_esc is profiled and is therefore not shown. Most of the gap between reionization-era constraints (σ/m ≲ 2 cm² g⁻¹) becomes accessible with deep SKA1-Low integration.",
+    "legenda_pt": "O que já se descarta e o que o SKA-Low poderia alcançar. Na horizontal, a intensidade das colisões entre partículas de matéria escura; na vertical, o peso delas sobre a formação de estrelas. A área azul foi excluída em trabalho anterior dos autores, que somou ao brilho das galáxias a contagem de suas massas em estrelas. A faixa lilás é o intervalo sugerido por simulações detalhadas de galáxias. À direita das linhas verdes, a distinção passaria de cinco sigmas com mil horas (cheia) ou 5 mil horas (tracejada) por apontamento, no cenário otimista.",
+    "alt": "Gráfico com grande área azul no alto e à direita, limitada por curva descendente, faixa horizontal lilás na parte de baixo e duas linhas verticais verdes, uma cheia e uma tracejada.",
+    "credito": "Crédito: Wang e Shan (2026), The Astrophysical Journal Letters 1012, L3, DOI 10.3847/2041-8213/ae990b · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure B1",
+    "pagina": 7,
+    "legenda_original": "Figure B1. Scale-dependent binding energy across the redshift. Δ_bind(<R) as a function of integration radius R at M = 10¹⁰ M⊙ for z = 4 (left) and z = 7 (right).",
+    "legenda_pt": "Até onde chega o efeito das colisões dentro de um halo de 10 bilhões de massas solares, em duas épocas: cerca de 1,5 bilhão de anos (à esquerda) e 760 milhões de anos (à direita) depois do Big Bang. Na horizontal, a distância ao centro, em milhares de parsecs; na vertical, quanto a gravidade afrouxou em relação ao modelo padrão. As cores indicam a intensidade da interação. O efeito se concentra no miolo e quase some por volta de 2 mil parsecs; abaixo de zero, a ligação fica ligeiramente mais forte. Os pontos são os resultados das simulações.",
+    "alt": "Dois gráficos lado a lado com pontos azuis, laranja e vermelhos ligados por linhas que caem até a linha do zero, além de curvas finas e onduladas ao fundo.",
+    "credito": "Crédito: Wang e Shan (2026), The Astrophysical Journal Letters 1012, L3, DOI 10.3847/2041-8213/ae990b · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure B2",
+    "pagina": 7,
+    "legenda_original": "Figure B2. Cross-section saturation at multiple radii. Δ_bind versus σ/m at M = 10¹⁰ M⊙, R < 0.3 kpc and R < 0.5 kpc, at three redshifts.",
+    "legenda_pt": "O efeito das colisões tem teto. Na horizontal, a intensidade da interação entre as partículas de matéria escura; na vertical, a perda de ligação gravitacional nos 500 parsecs centrais (à esquerda) e nos 300 parsecs centrais (à direita) de um halo simulado. Cada cor é uma época do cosmo, do redshift 4, em azul, ao 10, em verde. Os pontos sobem e depois se acomodam num patamar: quando o miolo já foi todo homogeneizado, colisões mais frequentes quase não mudam o resultado.",
+    "alt": "Dois gráficos lado a lado com símbolos azuis, laranja e verdes e curvas das mesmas cores, que sobem da esquerda para a direita e se achatam num patamar.",
+    "credito": "Crédito: Wang e Shan (2026), The Astrophysical Journal Letters 1012, L3, DOI 10.3847/2041-8213/ae990b · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure B3",
+    "pagina": 7,
+    "legenda_original": "Figure B3. Velocity-dependent SIDM mapping. Comparison of Yukawa-like vdSIDM with constant-σ results at M = 10¹⁰ M⊙. When w > v_circ, vdSIDM converges to the constant-σ₀ case.",
+    "legenda_pt": "Teste com uma versão mais elaborada da hipótese, em que as partículas colidem menos quando passam depressa umas pelas outras. A linha preta é o caso simples, de interação constante; os símbolos coloridos usam três velocidades de transição. Com 200 km/s (losangos verdes), o resultado quase coincide com a linha preta. Com 50 km/s (triângulos vermelhos), abaixo da velocidade típica de rotação do halo, o efeito das colisões encolhe muito. À esquerda, o redshift 4; à direita, o 7.",
+    "alt": "Dois gráficos lado a lado com uma linha preta ascendente e, sobre ela ou abaixo dela, losangos verdes, quadrados laranja e triângulos vermelhos.",
+    "credito": "Crédito: Wang e Shan (2026), The Astrophysical Journal Letters 1012, L3, DOI 10.3847/2041-8213/ae990b · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Universe Today, imagem 1",
+    "pagina": null,
+    "legenda_original": "Timeline of the Big Bang, emphasizing the early Universe and Epoch of Reionization. Credit: Big Think/Ben Gibson/NASA/Pablo Carlos Budassi",
+    "legenda_pt": "Ilustração, fora de escala, da história do cosmo, do Big Bang (à esquerda) até hoje: os primeiros átomos, aos 380 mil anos, as primeiras estrelas e as primeiras galáxias. Atenção a um rótulo: a faixa “Re-ionization” aparece esticada quase até o presente, mas a reionização terminou por volta de 1 bilhão de anos depois do Big Bang.",
+    "alt": "Diagrama em fundo preto com contorno branco em forma de sino deitado, que se abre para a direita; dentro dele, uma malha, pequenas moléculas, uma nuvem azul e um campo de galáxias, com datas embaixo.",
+    "credito": "Crédito: Big Think/Ben Gibson/NASA/Pablo Carlos Budassi (sem data na fonte) · reprodução jornalística com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Universe Today, imagem 2",
+    "pagina": null,
+    "legenda_original": "An artist's conception of activity in the early Universe, just after the Epoch of Reionization, when light from the first stars reached out through the cosmos. Credit: NASA, ESA, CSA, Joyce Kang (STScI)",
+    "legenda_pt": "A reionização em quatro etapas, numa ilustração. Estrelas e galáxias se formam em meio ao gás neutro; a luz delas ioniza o gás ao redor e abre bolhas; as bolhas crescem e se fundem; no fim, o cosmo fica transparente. A forma e a distribuição dessas bolhas, segundo o estudo, poderiam guardar a marca da matéria escura.",
+    "alt": "Quatro quadros lado a lado sobre fundo azul e roxo: pontos pequenos, bolhas separadas com galáxias dentro, bolhas maiores que se sobrepõem e, por último, galáxias num fundo escuro sem bolhas.",
+    "credito": "Crédito: NASA, ESA, CSA, Joyce Kang (STScI), 2023 · uso livre com crédito (NASA), via Universe Today",
+    "url_origem": "https://science.nasa.gov/asset/webb/conditions-during-the-era-of-reionization-illustration/"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Universe Today, imagem 3",
+    "pagina": null,
+    "legenda_original": "Simulation of dark matter and its place in the cosmic web. Credit: NASA",
+    "legenda_pt": "Simulação da teia cósmica, a rede de filamentos em que a matéria escura se organiza em grande escala. Os nós mais densos são os lugares onde se formam galáxias e aglomerados. A imagem ilustra o conceito e não vem do estudo: as 230 simulações do artigo acompanham halos isolados, um de cada vez.",
+    "alt": "Cubo de arestas brancas em fundo preto, preenchido por filamentos verdes que se cruzam em nós amarelados, com muitos pontos avermelhados e regiões vazias entre eles.",
+    "credito": "Crédito: NASA (sem data na fonte) · reprodução com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Quasar J0100+2802 (NIRCam Image)",
+    "pagina": null,
+    "legenda_original": "There are more than 20,000 galaxies in this field. This James Webb Space Telescope view is found between the Pisces and Andromeda constellations. Researchers using Webb anchored their observations on quasar J0100+2802, an active supermassive black hole that acts like a beacon. It is at the center of the image above, and appears tiny and pink with six prominent diffraction spikes.",
+    "legenda_pt": "Mais de 20 mil galáxias num só campo do telescópio espacial James Webb. O pontinho rosado no centro é o quasar J0100+2802, usado como farol para examinar o gás perto do fim da reionização: outra equipe analisou aqui 117 galáxias que existiam cerca de 900 milhões de anos depois do Big Bang. A imagem mostra o tipo de observação que alimenta o debate e não faz parte do novo estudo.",
+    "alt": "Campo escuro repleto de galáxias pequenas, alaranjadas, brancas e azuladas, com algumas estrelas brilhantes de seis pontas e um ponto rosado perto do centro.",
+    "credito": "Crédito: NASA, ESA, CSA, Simon Lilly (ETH Zurich), Daichi Kashino (Nagoya University), Jorryt Matthee (ETH Zurich), Christina Eilers (MIT), Rob Simcoe (MIT), Rongmon Bordoloi (NCSU), Ruari Mackenzie (ETH Zurich); processamento: Alyssa Pagan (STScI), Ruari Mackenzie (ETH Zurich), 2023 · uso livre com crédito (NASA)",
+    "url_origem": "https://science.nasa.gov/asset/webb/quasar-j01002802-nircam-image/"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Planck CMB",
+    "pagina": null,
+    "legenda_original": "The anisotropies of the Cosmic microwave background (CMB) as observed by Planck. The CMB is a snapshot of the oldest light in our Universe, imprinted on the sky when the Universe was just 380 000 years old. It shows tiny temperature fluctuations that correspond to regions of slightly different densities, representing the seeds of all future structure: the stars and galaxies of today.",
+    "legenda_pt": "O céu inteiro na luz mais antiga do cosmo, emitida 380 mil anos depois do Big Bang e registrada pelo satélite Planck, da ESA. As cores são variações minúsculas de temperatura, sementes das estrelas e galáxias de hoje. A mesma missão estimou quanto dessa luz foi espalhada por elétrons soltos na reionização, uma das medidas que o estudo reexamina; esse número não se lê diretamente no mapa.",
+    "alt": "Mapa oval do céu sobre fundo branco, salpicado de manchas finas em azul, bege e laranja.",
+    "credito": "Crédito: ESA and the Planck Collaboration, 2013 · CC BY-SA 3.0 IGO",
+    "url_origem": "https://www.esa.int/ESA_Multimedia/Images/2013/03/Planck_CMB"
+  }
+]
