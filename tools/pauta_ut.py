@@ -62,7 +62,9 @@ def limpa(t):
 
 def ids_artigo(texto):
     t = unquote(texto)
-    ids = {m.lower().rstrip(".,;)") for m in re.findall(r"10\.\d{4,9}/[^\s\"'<>?#&]+", t)}
+    # o endereço da página costuma acrescentar um sufixo ao DOI (…/full, …/pdf)
+    ids = {re.sub(r"/(full|pdf|abstract|meta|epub|full-text)$", "", m.lower().rstrip(".,;)/"))
+           for m in re.findall(r"10\.\d{4,9}/[^\s\"'<>?#&]+", t)}
     ids |= {f"arxiv:{a}" for a in re.findall(r"arxiv[^\s\"']{0,8}?(\d{4}\.\d{4,5})", t, flags=re.I)}
     m = re.search(r"iopscience\.iop\.org/article/(10\.\d+/[^/\s]+(?:/[^/\s]+)?)", t)
     if m:
