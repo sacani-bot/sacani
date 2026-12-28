@@ -118,3 +118,15 @@ Os números de parágrafo e as contagens das seções anteriores são os da vers
 - Alterado por último, sem nova conferência independente: a atribuição e os cortes da postagem e o ano no crédito da fig02.
 
 Estado final: reportagem com 4.942 palavras, 43 parágrafos e 10 figuras; corpo da postagem com 800 palavras e 18 parágrafos, 815 palavras contando intertítulo e "Saiba mais" (sem linha de revista); os seis validadores (fonte, figuras, materia, editorial, kit e post-blog) aprovados, sem erro nem aviso; postagem ilustrada aprovada, com 4 imagens e um aviso de largura na fig02.
+
+
+## 8. Páginas originais abertas depois da auditoria
+
+Sete fatos que vinham de resumos de busca foram conferidos nas páginas de TASS, SpacePolicyOnline, The Times of Central Asia, The Astana Times, The Moscow Times e Radio Free Europe.
+
+- Confirmados: memorando de 10 de dezembro (TASS), primeiro voo do Soyuz-5 em 30 de abril de 2026, dano de 27 de novembro de 2025, adesão à ILRS em 3 de julho de 2024, Senegal, Sérvia e Tailândia nas duas iniciativas, aluguel de US$ 115 milhões por ano até 2050. As atribuições passaram para as páginas lidas.
+- Retirados: a duração de 20 anos do contrato de 1994 (a Radio Free Europe fala em 50), a data de janeiro de 2004 da extensão e a visita de um chefe da NASA em 2018, sem página aberta que os sustente.
+- "Críticos temem", nas zonas de segurança, virou dúvida da própria reportagem.
+- Segue só por busca: a declaração do ministério cazaque de que os Acordos não são vinculantes nem limitam outras parcerias.
+
+Os números de parágrafo das seções anteriores não mudaram. O estado final acima vale com essas alterações.
