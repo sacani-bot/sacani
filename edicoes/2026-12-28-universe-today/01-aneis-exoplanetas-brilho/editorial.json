@@ -1,0 +1,102 @@
+{
+  "cartola": "EXOPLANETAS · LUAS E ANÉIS",
+  "titulo": "Luas geladas e anéis podem brilhar mais que seus planetas e confundir futuro telescópio da NASA",
+  "linha_fina": "Cálculo baseado em Tritão e nos anéis de Saturno indica que um ponto de luz junto a outra estrela pode não ser um planeta",
+  "chamada_redes": "🪐 Visto de longe, em certas cores do infravermelho, o Sistema Solar pregaria uma peça: no lugar de Saturno, brilham os anéis; no de Netuno, a lua Tritão.\n🔭 Estudo calcula como isso pode confundir o futuro observatório HWO, da NASA.\n❄️ O segredo está no gelo.\n#Exoplanetas #Saturno #Exomoons #Astronomia #NASA",
+  "tags_blog": [
+    "EXOPLANETAS",
+    "EXOLUAS",
+    "EXOANÉIS",
+    "EXOMOONS",
+    "EXORINGS",
+    "HABITABLE WORLDS OBSERVATORY",
+    "OBSERVATÓRIO DE MUNDOS HABITÁVEIS",
+    "HWO",
+    "NASA",
+    "ANÉIS DE SATURNO",
+    "SATURNO",
+    "NETUNO",
+    "TRITÃO",
+    "TITÃ",
+    "LUAS GELADAS",
+    "INFRAVERMELHO PRÓXIMO",
+    "METANO",
+    "ALBEDO",
+    "LUZ REFLETIDA",
+    "IMAGEM DIRETA DE EXOPLANETAS",
+    "CORONÓGRAFO",
+    "BIOASSINATURAS",
+    "TELESCÓPIO JAMES WEBB",
+    "TELESCÓPIO HUBBLE",
+    "SONDA CASSINI",
+    "VOYAGER 2",
+    "UNIVERSIDADE DE MICHIGAN",
+    "THE ASTRONOMICAL JOURNAL",
+    "TERRA BOLA DE NEVE",
+    "SISTEMA SOLAR"
+  ],
+  "estimativa_palavras": 5155,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Hopper, S., Limbach, M. A., & Bowens-Rubin, R. (2026). Exomoons and Exorings with the Habitable Worlds Observatory. III. Icy Moons and Rings Often Outshine their Planets. The Astronomical Journal 172, 349 (CC BY 4.0)",
+      "url": "https://doi.org/10.3847/1538-3881/aeba7f",
+      "papel": "fonte principal: texto integral lido para a reportagem e origem das seis figuras científicas"
+    },
+    {
+      "titulo": "Alien Rings Could Be Brighter Than Their Own Planets (Universe Today, Laurence Tognetti, 28 de dezembro de 2026)",
+      "url": "https://www.universetoday.com/articles/alien-rings-could-be-brighter-than-their-own-planets",
+      "papel": "post que motivou a matéria, previsão de lançamento do HWO e origem da ilustração da exolua"
+    },
+    {
+      "titulo": "Habitable Worlds Observatory (NASA)",
+      "url": "https://science.nasa.gov/astrophysics/programs/habitable-worlds-observatory/",
+      "papel": "situação e objetivos do observatório e ilustração do conceito EAC-1"
+    },
+    {
+      "titulo": "Triton (NASA)",
+      "url": "https://science.nasa.gov/neptune/moons/triton/",
+      "papel": "descoberta, órbita, temperatura e refletividade de Tritão"
+    },
+    {
+      "titulo": "New Webb Image Captures Clearest View of Neptune’s Rings in Decades (NASA, 21 de setembro de 2022)",
+      "url": "https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/",
+      "papel": "contexto da imagem de Netuno e Tritão feita pelo James Webb"
+    },
+    {
+      "titulo": "Global Color Mosaic of Triton (NASA/JPL/USGS, PIA00317)",
+      "url": "https://science.nasa.gov/photojournal/global-color-mosaic-of-triton/",
+      "papel": "imagem de Tritão feita pela Voyager 2"
+    },
+    {
+      "titulo": "Limbach, M. A. et al. (2024). Exomoons and Exorings with the Habitable Worlds Observatory. I. The Astronomical Journal 168, 57",
+      "url": "https://doi.org/10.3847/1538-3881/ad4a75",
+      "papel": "antecedente: primeiro artigo da série, sobre sombras e eclipses"
+    },
+    {
+      "titulo": "Exomoons and Exorings with the Habitable Worlds Observatory. II. Finding “Endor” with Lunar Eclipses (2026). The Astronomical Journal",
+      "url": "https://doi.org/10.3847/1538-3881/ae3f20",
+      "papel": "antecedente: segundo artigo da série, sobre eclipses lunares em luz refletida"
+    },
+    {
+      "titulo": "Reanálise dos candidatos a exolua Kepler-1625 b e Kepler-1708 b (arXiv, dezembro de 2023)",
+      "url": "https://arxiv.org/abs/2312.03786",
+      "papel": "situação dos candidatos a exolua"
+    },
+    {
+      "titulo": "Estudo sobre o sódio em WASP-49 b (arXiv, 2024)",
+      "url": "https://arxiv.org/abs/2409.19844",
+      "papel": "hipótese da lua vulcânica"
+    },
+    {
+      "titulo": "Estudo sobre possíveis anéis em HIP 41378 f (arXiv, 2020)",
+      "url": "https://arxiv.org/abs/2002.11422",
+      "papel": "situação do candidato a exoanel"
+    },
+    {
+      "titulo": "Kenworthy, M. A., & Mamajek, E. E. (2015). Modeling giant extrasolar ring systems in eclipse and the case of J1407b: sculpting by exomoons? The Astrophysical Journal 800, 126",
+      "url": "https://arxiv.org/abs/1501.05652",
+      "papel": "situação do candidato a exoanel J1407b"
+    }
+  ]
+}

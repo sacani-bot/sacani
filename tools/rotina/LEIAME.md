@@ -132,6 +132,10 @@ Exemplo ilustrativo (os caminhos são marcadores):
 
 O padrão de `pasta` é `data`, que é a pasta da diária daquele dia: na avulsa, `pasta` e `pauta` vão sempre. O roteiro recusa `pauta: "editor"` sem `pasta` com nome (`AAAA-MM-DD-<nome>`), para a avulsa não cair na pasta da diária, e recusa `pasta` com nome sem `pauta: "editor"`, para a avulsa não receber as tarefas da diária.
 
+### Edição Universe Today (`pauta: "universetoday"`)
+
+Vale tudo o que vale para `"editor"`, com `pasta: "AAAA-MM-DD-universe-today"` (ou `-universe-today-2`…), `original_editor.txt` gravado por `tools/pauta_ut.py baixar` e três etapas a mais, na mesma cadeia: **imagens** (1b, `editor-de-imagens`: completa as da fonte com as do post e do acervo, no mínimo quatro), **SEO** (5b, `editor-seo`) e **postagem ilustrada** (5c, `editor-de-imagens`: `blog/imagens.json` e `blog/postagem.html`). São nove agentes por matéria, e `fonte.json` leva também `url_universetoday`, `titulo_universetoday` e `autor_universetoday`. O passo a passo está em `.claude/skills/universe-today/SKILL.md`.
+
 ## A ficha de apuração
 
 Todo agente lê `<tmp>/fichas/<slug>.md` antes de qualquer outra coisa, e o que a ficha diz sobre figuras, créditos, estágio de publicação e atribuição de falas prevalece sobre as instruções gerais do roteiro. Sem a ficha, a matéria sai com erros de crédito e de estágio de publicação. O modelo:

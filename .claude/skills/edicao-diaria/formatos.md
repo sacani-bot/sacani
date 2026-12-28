@@ -439,6 +439,7 @@ O que nenhum subcomando confere fica com `python3 tools/qa/confere_edicao.py edi
 |---|---|---|---|---|
 | diária | `AAAA-MM-DD` | a das notícias | as do dia no Astrobiology.com | `nova_edicao.py --data … --pauta-url …` (skill `edicao-diaria`) |
 | avulsa | `AAAA-MM-DD-<nome>` | o dia em que o editor mandou a fonte | uma só, `01-<assunto>` | `nova_edicao.py --tipo avulsa --data … --nome … --fonte …` (skill `materia-avulsa`) |
+| universe-today | `AAAA-MM-DD-universe-today` (`-2`, `-3`… no mesmo dia) | o dia da produção | lote da fila do Universe Today; `fonte.json` com `url_universetoday`, `titulo_universetoday` e `autor_universetoday`; no mínimo quatro figuras e `blog/postagem.html` | `nova_edicao.py --tipo universe-today --data …` (skill `universe-today`) |
 | especial | `AAAA-MM-DD-<nome>` | o dia da junção | cópias, renumeradas `01-…`, `02-…` | `juntar.py --data … --nome … MATERIA …` (skill `materia-avulsa`) |
 
 - `<nome>` tem duas a quatro palavras sem acento, em minúsculas, com hífens: `2026-12-09-gelo-de-europa`, `2026-12-15-especial-marte`.
