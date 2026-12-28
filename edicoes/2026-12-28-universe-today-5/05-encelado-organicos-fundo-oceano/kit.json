@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ENCÉLADO",
+    "SATURNO",
+    "LUAS GELADAS",
+    "MUNDOS OCEÂNICOS",
+    "OCEANO SUBTERRÂNEO",
+    "FONTES HIDROTERMAIS",
+    "MATÉRIA ORGÂNICA",
+    "ASTROBIOLOGIA",
+    "ORIGEM DA VIDA",
+    "VIDA FORA DA TERRA",
+    "ASTROMINERALOGIA",
+    "CONDRITO CARBONÁCEO",
+    "METEORITO MURCHISON",
+    "ASTEROIDES CARBONÁCEOS",
+    "DIFRAÇÃO DE RAIOS X",
+    "SÍNCROTRON",
+    "DIAMOND LIGHT SOURCE",
+    "UNIVERSIDADE DE GLASGOW",
+    "SCIENCE ADVANCES",
+    "SONDA CASSINI",
+    "NASA",
+    "ESA",
+    "JATOS DE ENCÉLADO",
+    "MELANOFLOGITA",
+    "PIRROTITA",
+    "PIRITA",
+    "ESMECTITA",
+    "SERPENTINA",
+    "LINHITO",
+    "ORBILANDER"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 O que o carbono faz com as rochas no fundo de um oceano que ninguém jamais viu?",
+    "manchete": "🚨 CARVÃO NUM TUBO DE SAFIRA SUGERE COMO A MATÉRIA ORGÂNICA PODE MUDAR O FUNDO DO MAR DE ENCÉLADO 🚨",
+    "paragrafos": [
+      "🔬 O vídeo mostra um experimento britânico que manteve água e uma imitação de asteroide por 89,5 horas a 150 °C, sob alta pressão, enquanto raios X acompanhavam a troca de minerais.",
+      "🪨 Argila e pirita, o ouro de tolo, começaram a se desfazer, e outros cristais nasceram no lugar. Os autores atribuem várias dessas mudanças à matéria orgânica, representada ali por um carvão jovem.",
+      "🌊 Você entende o que isso sugere sobre as fontes hidrotermais de Encélado, lua de Saturno, e quais são os limites do teste. É laboratório, com material parecido, e não indica vida por lá. 🧪"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Encélado",
+      "#Saturno",
+      "#LuasGeladas",
+      "#Cassini",
+      "#Astrobiologia",
+      "#Astronomia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Oceano de Encélado: matéria orgânica pode mudar rochas, sugere teste",
+    "alternativos": [
+      "Oceano de Encélado: cristal de gaiolas pode existir no fundo, diz estudo",
+      "Oceano de Encélado ganha ‘versão de bolso’ em tubo de safira de 0,6 mm"
+    ],
+    "linha_fina": "Imitação de asteroide passou 89,5 horas a 150 °C sob raios X, e os autores atribuem à matéria orgânica parte da troca de minerais, em teste de laboratório que não usou amostras da lua de Saturno.",
+    "meta_descricao": "Oceano de Encélado: rocha artificial ficou 89,5 horas a 150 °C, e a matéria orgânica pode ter mudado seus minerais. Veja os limites do teste.",
+    "slug": "oceano-de-encelado-materia-organica-rochas",
+    "palavra_chave": "oceano de Encélado",
+    "secundarias": [
+      "matéria orgânica",
+      "fontes hidrotermais",
+      "lua de Saturno",
+      "sonda Cassini"
+    ],
+    "contagem_palavras": 826,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, fundo escuro de um oceano sob gelo, com um leito de blocos rochosos cinzentos e uma fonte hidrotermal soltando água turva e grãos claros, iluminados por uma luz azulada suave, sem seres vivos e sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, close de um tubo de safira transparente e finíssimo, cheio de lama escura, preso a um suporte metálico numa bancada de síncrotron, com um bico de ar quente próximo e um feixe tênue estilizado atravessando a amostra, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, visão microscópica artística de um cristal de sílica transparente formado por gaiolas geométricas interligadas, cada uma com uma pequena molécula de gás presa no interior, sobre fundo de rocha escura e água, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

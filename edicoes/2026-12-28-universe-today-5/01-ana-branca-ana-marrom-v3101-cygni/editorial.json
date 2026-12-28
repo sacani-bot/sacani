@@ -1,0 +1,67 @@
+{
+  "cartola": "ESTRELAS BINÁRIAS · HUBBLE",
+  "titulo": "Companheira de estrela morta já teria nascido anã marrom, indicam Hubble e simulações",
+  "linha_fina": "V3101 Cygni, a 353 anos-luz, é o candidato mais forte até agora a um tipo de par previsto há décadas pelos teóricos",
+  "chamada_redes": "💥 Em 2019, um ponto apagado no Cisne ficou milhares de vezes mais brilhante.\n🔭 O Hubble pesou o par: uma estrela morta e uma anã marrom, que dão uma volta a cada 77 minutos.\n💻 Simulações indicam que a companheira já nasceu anã marrom, em vez de emagrecer até virar uma.\n#AnãMarrom #AnãBranca #Hubble #WhiteDwarf #Astronomy",
+  "tags_blog": [
+    "V3101 CYGNI",
+    "V3101 CYG",
+    "VARIÁVEL CATACLÍSMICA",
+    "ANÃ BRANCA",
+    "ANÃ MARROM",
+    "ESTRELA FRACASSADA",
+    "SISTEMA BINÁRIO",
+    "ESTRELAS BINÁRIAS",
+    "NOVA ANÃ",
+    "DISCO DE ACREÇÃO",
+    "PERÍODO ORBITAL MÍNIMO",
+    "PERIOD BOUNCER",
+    "ENVELOPE COMUM",
+    "LÓBULO DE ROCHE",
+    "EVOLUÇÃO ESTELAR",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "ESPECTRÓGRAFO COS",
+    "ULTRAVIOLETA DISTANTE",
+    "SIMULAÇÕES MESA",
+    "GAIA",
+    "IPHAS",
+    "HIDEO NISHIMURA",
+    "ASTRONOMIA AMADORA",
+    "SERGIO RAMÍREZ",
+    "BORIS GÄNSICKE",
+    "UNIVERSIDADE DE WARWICK",
+    "NATURE ASTRONOMY",
+    "CONSTELAÇÃO DO CISNE",
+    "ASTROFÍSICA ESTELAR",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 4960,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Ramírez, S. H. et al. (2026). V3101 Cyg as a Cataclysmic Variable Born with a Brown Dwarf Donor. Versão dos autores, arXiv:2612.25316v1, 15 de dezembro de 2026",
+      "url": "https://arxiv.org/abs/2612.25316",
+      "papel": "texto integral lido para a reportagem, com métodos e suplemento, e origem de 13 figuras"
+    },
+    {
+      "titulo": "V3101 Cyg as a Cataclysmic Variable Born with a Brown Dwarf Donor (Nature Astronomy, 11 de dezembro de 2026)",
+      "url": "https://doi.org/10.1038/s41550-026-03028-9",
+      "papel": "referência da publicação na revista; o texto lido foi o da versão dos autores"
+    },
+    {
+      "titulo": "Dead star and failed star found born together in rare cosmic pairing (Universidade de Warwick, 11 de dezembro de 2026)",
+      "url": "https://warwick.ac.uk/news/pressreleases/dead-star-and-failed-star-born-together/",
+      "papel": "falas de Sergio Ramírez e Boris Gänsicke e origem da ilustração de Snehalata Sahu"
+    },
+    {
+      "titulo": "A Dead White Dwarf and a Failed Brown Dwarf Make an Unlikely Pair (Evan Gough, Universe Today, 16 de dezembro de 2026)",
+      "url": "https://www.universetoday.com/articles/a-dead-white-dwarf-and-a-failed-brown-dwarf-make-an-unlikely-pair",
+      "papel": "texto que levou ao estudo e fonte de apoio"
+    },
+    {
+      "titulo": "Imagem heic0908b, o Hubble na Missão de Manutenção 4 (NASA, via ESA/Hubble)",
+      "url": "https://esahubble.org/images/heic0908b/",
+      "papel": "foto de acervo do telescópio"
+    }
+  ]
+}

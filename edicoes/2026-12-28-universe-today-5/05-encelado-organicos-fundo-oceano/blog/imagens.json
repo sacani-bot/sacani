@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig08.png",
+    "legenda": "Jatos de gelo de água escapam de fraturas perto do polo sul de Encélado, em imagem da sonda Cassini divulgada em 2010. O material vem do oceano escondido sob a casca de gelo.",
+    "credito": "Crédito: NASA/JPL/Space Science Institute (2010), PIA11688 · uso livre com crédito, conforme as diretrizes de mídia da NASA",
+    "alt": "Imagem em preto e branco da borda curva e iluminada de uma lua gelada, com vários jatos claros subindo contra o céu preto.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "Ilustração, fora de escala, do interior de Encélado, com casca de gelo (ice shell), oceano (ocean) e núcleo rochoso (rocky core). As chaminés do fundo são deduzidas da composição dos jatos; nenhuma câmera as viu.",
+    "credito": "Crédito: NASA/JPL-Caltech/Southwest Research Institute (2017), via Universe Today · uso livre com crédito, conforme as diretrizes de mídia da NASA",
+    "alt": "Ilustração em corte de um mundo gelado, com casca branca, oceano azul, três chaminés claras no fundo e jatos no alto; Saturno e seus anéis aparecem ao fundo.",
+    "antes_do_paragrafo": 4
+  },
+  {
+    "arquivo": "imagens/fig10.png",
+    "legenda": "A montagem do experimento: o tubo de 0,6 milímetro com a amostra já alterada (a), o soprador de ar quente e o detector de raios X, fotografados com outra amostra (b), e a bomba manual que deu a pressão (c).",
+    "credito": "Crédito: Jenkins et al. (2026), Science Advances 12, eaei7801, doi:10.1126/sciadv.aei7801 · CC BY 4.0",
+    "alt": "Três fotos de laboratório: um tubo fino e transparente preso a uma peça metálica sextavada, um conjunto de detectores em leque com cabos e uma bomba manual amarela sobre bancada.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "imagens/fig06.png",
+    "legenda": "A linha do tempo dos minerais, durante o aquecimento (A) e nas 89,5 horas a 150 °C (B): barra preta é mineral estável, hachura é decomposição e bolinhas são crescimento. A melanoflogita, na primeira linha, só surge às 9,3 horas.",
+    "credito": "Crédito: Jenkins et al. (2026), Science Advances 12, eaei7801, doi:10.1126/sciadv.aei7801 · CC BY 4.0",
+    "alt": "Dois painéis de barras horizontais em preto e branco, com nomes de minerais em inglês à esquerda; o primeiro tem eixo de temperatura e o segundo, de horas.",
+    "antes_do_paragrafo": 12
+  }
+]

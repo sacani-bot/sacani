@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig14.png",
+    "legenda": "Concepção artística de V3101 Cygni. A anã marrom, à direita, perde gás, que escorre em um fio até o disco em torno da anã branca, a esfera azulada à esquerda.",
+    "credito": "Crédito: Dr Snehalata Sahu/University of Warwick (2026) · ilustração do comunicado da Universidade de Warwick, uso com crédito, via Universe Today",
+    "alt": "Ilustração de uma esfera branco-azulada no centro de um disco amarelo e alaranjado, ligada por um fio brilhante de gás a um globo maior, vermelho-escuro, com faixas, sobre fundo preto estrelado.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "O brilho do sistema ao longo dos anos, em magnitudes; quanto menor o número, mais brilhante. O pico é a erupção de julho de 2019, os dois traços pretos marcam as visitas do Hubble, e a linha rosa projeta a volta ao repouso, por volta de 2034.",
+    "credito": "Crédito: Ramírez et al. (2026), arXiv:2612.25316 · CC BY 4.0",
+    "alt": "Gráfico de brilho no tempo com pontos de várias cores: uma faixa baixa e quase plana à esquerda, um pico vertical estreito no centro e uma cauda descendente prolongada por uma linha até a direita; há um quadro interno ampliado.",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "imagens/fig15.png",
+    "legenda": "O telescópio espacial Hubble em maio de 2009, fotografado do ônibus espacial Atlantis. É uma foto de acervo, da missão que instalou o COS, o espectrógrafo usado para observar V3101 Cygni.",
+    "credito": "Crédito: NASA (2009), via ESA/Hubble · CC BY 4.0",
+    "alt": "Telescópio Hubble visto de perto em órbita, com o corpo cilíndrico prateado à direita e um painel solar retangular aberto à esquerda, diante do azul da Terra coberto de nuvens esparsas.",
+    "antes_do_paragrafo": 8
+  },
+  {
+    "arquivo": "imagens/fig04.png",
+    "legenda": "As duas histórias simuladas: “period bouncer” parte de uma estrela comum, e “BD+WD” já começa com uma anã marrom. V3101 Cygni, o símbolo de estrela, cai sobre a segunda trilha; as cores indicam a temperatura da anã branca, à esquerda, e a da companheira, à direita.",
+    "credito": "Crédito: Ramírez et al. (2026), arXiv:2612.25316 · CC BY 4.0",
+    "alt": "Dois gráficos lado a lado com trilhas multicoloridas e barras de cores à direita de cada um; em ambos, um símbolo de estrela com barras de erro está sobre a trilha marcada BD+WD, abaixo da trilha marcada period bouncer.",
+    "antes_do_paragrafo": 14
+  }
+]

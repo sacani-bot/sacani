@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "POLUIÇÃO DO AR",
+    "TEMPO",
+    "NASA",
+    "SATÉLITE",
+    "INTELIGÊNCIA ARTIFICIAL",
+    "CENTRO DE DADOS",
+    "DATA CENTER",
+    "COLOSSUS 2",
+    "SPACEXAI",
+    "XAI",
+    "MEMPHIS",
+    "SOUTHAVEN",
+    "MISSISSIPPI",
+    "ÓXIDOS DE NITROGÊNIO",
+    "NOX",
+    "DIÓXIDO DE NITROGÊNIO",
+    "NO2",
+    "TURBINAS A GÁS",
+    "GÁS NATURAL",
+    "REDUÇÃO CATALÍTICA SELETIVA",
+    "ÓRBITA GEOESTACIONÁRIA",
+    "SENSORIAMENTO REMOTO",
+    "MONITORAMENTO AMBIENTAL",
+    "LICENÇA AMBIENTAL",
+    "MIT",
+    "CARBON MAPPER",
+    "PNAS",
+    "QUALIDADE DO AR",
+    "CONSUMO DE ENERGIA DA IA",
+    "OZÔNIO"
+  ],
+  "meta_texto": {
+    "chamada": "🛰️ Dá para ver do espaço a poluição da usina que mantém uma inteligência artificial ligada!",
+    "manchete": "🚨 SATÉLITE MEDE DO ESPAÇO A POLUIÇÃO DA USINA A GÁS QUE ALIMENTA UM GIGANTE DA IA 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como o TEMPO, instrumento da NASA, detectou a poluição da usina a gás em Southaven, no Mississippi, que alimenta o Colossus 2, centro de dados de inteligência artificial em Memphis.",
+      "🏭 A emissão média estimada foi de 870 kg de óxidos de nitrogênio por hora depois de fevereiro de 2026. É 19 vezes o previsto na licença das 41 turbinas permanentes, que ainda estavam em obras.",
+      "🔍 Você vai entender como os cientistas alinharam o vento e somaram imagens para revelar a pluma, por que a comparação com a licença não prova infração e quais são os limites do método."
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#InteligênciaArtificial",
+      "#DataCenter",
+      "#Colossus2",
+      "#NASA",
+      "#TEMPO",
+      "#Poluição",
+      "#Satélite"
+    ]
+  },
+  "seo": {
+    "titulo": "Data center de IA: satélite mede a poluição da usina a gás nos EUA",
+    "alternativos": [
+      "Colossus 2: usina a gás emite 870 kg de poluente por hora, diz estudo",
+      "Data center de IA nos EUA tem poluição de usina a gás vista do espaço"
+    ],
+    "linha_fina": "Instrumento TEMPO, da NASA, estima em 870 quilos por hora a emissão média de óxidos de nitrogênio da usina a gás do Colossus 2, data center nos Estados Unidos, 19 vezes o previsto na licença das turbinas permanentes, ainda em obras.",
+    "meta_descricao": "Data center de IA nos EUA: satélite mede a poluição da usina a gás, com média de 870 kg de óxidos de nitrogênio por hora. Veja o que o dado prova.",
+    "slug": "data-center-de-ia-poluicao-satelite",
+    "palavra_chave": "data center de IA",
+    "secundarias": [
+      "óxidos de nitrogênio",
+      "turbinas a gás",
+      "Colossus 2",
+      "centros de dados de IA"
+    ],
+    "contagem_palavras": 825,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um satélite geoestacionário visto de perto, com a Terra inteira ao fundo e a América do Norte iluminada pelo Sol, e uma tênue pluma alaranjada, em cor artificial, partindo de um ponto do sul dos Estados Unidos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista aérea de um terreno com fileiras de turbinas a gás sobre reboques, chaminés curtas e ar quente tremulando, com um grande centro de dados ao longe, sem logotipos nem pessoas.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, paisagem vista do alto dividida entre área urbana e usina, com uma pluma translúcida em cores artificiais, do amarelo ao vermelho, alongada na direção do vento sobre uma grade de quadrados, sem texto.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

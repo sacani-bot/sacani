@@ -1,0 +1,112 @@
+{
+  "cartola": "VÊNUS · RAIOS",
+  "titulo": "Ondas que descem para Vênus enfraquecem uma das principais pistas de raios no planeta",
+  "linha_fina": "Medições da sonda solar Parker em 2021 e 2024 sugerem origem magnética para os sinais, sem excluir a existência de relâmpagos",
+  "chamada_redes": "⚡ Há raios em Vênus? Uma das pistas mais fortes acaba de perder força.\n🛰️ A sonda Parker mediu ondas que vão em direção ao planeta, o contrário do esperado se nascessem de tempestades.\n🔎 A busca continua: pode haver raios mais perto da superfície.\n#Vênus #Venus #ParkerSolarProbe #Astronomia #NASA",
+  "tags_blog": [
+    "VÊNUS",
+    "RAIOS EM VÊNUS",
+    "RELÂMPAGOS",
+    "LIGHTNING ON VENUS",
+    "PARKER SOLAR PROBE",
+    "SONDA PARKER",
+    "NASA",
+    "ONDAS EM MODO ASSOBIO",
+    "WHISTLERS",
+    "ONDAS DE PLASMA",
+    "PLASMA ESPACIAL",
+    "MAGNETOSFERA INDUZIDA",
+    "CAUDA MAGNÉTICA",
+    "RECONEXÃO MAGNÉTICA",
+    "VENTO SOLAR",
+    "FLUXO DE POYNTING",
+    "IONOSFERA",
+    "PIONEER VENUS",
+    "VENUS EXPRESS",
+    "AKATSUKI",
+    "SONDA GALILEO",
+    "SONDA CASSINI",
+    "ATMOSFERA DE VÊNUS",
+    "NUVENS DE ÁCIDO SULFÚRICO",
+    "ÓXIDO NÍTRICO",
+    "VULCANISMO EM VÊNUS",
+    "UNIVERSIDADE DO COLORADO",
+    "DAVID MALASPINA",
+    "SISTEMA SOLAR",
+    "EXPLORAÇÃO ESPACIAL"
+  ],
+  "estimativa_palavras": 2835,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Malaspina, D. M., Kernan, K. D., Goodrich, K. A., Ma, Y. & Curry, S. M. (2026). A Magnetospheric Source for Near-Planet Whistler-Mode Waves at Venus. Journal of Geophysical Research: Space Physics 131(9), e2026JA035680",
+      "url": "https://doi.org/10.1029/2026JA035680",
+      "papel": "fonte principal; consultado apenas o resumo, porque o texto completo não pôde ser lido"
+    },
+    {
+      "titulo": "Does hellish Venus have lightning? Scientists zap a 50-year-old theory (Universidade do Colorado em Boulder, 7 de dezembro de 2026)",
+      "url": "https://www.colorado.edu/today/2026/12/07/does-hellish-venus-have-lightning-scientists-zap-50-year-old-theory",
+      "papel": "comunicado da instituição: falas, altitude do sobrevoo de 2024, mecanismo proposto e imagem de Vênus"
+    },
+    {
+      "titulo": "Lightning on Venus? Good Question (Universe Today, Carolyn Collins Petersen, 15 de dezembro de 2026)",
+      "url": "https://www.universetoday.com/articles/lightning-on-venus-good-question",
+      "papel": "post que motivou a matéria e origem de três ilustrações"
+    },
+    {
+      "titulo": "George, H. et al. (2024). Plasma wave survey from Parker Solar Probe observations during Venus gravity assists. Astronomy & Astrophysics 689, A214 (CC BY 4.0)",
+      "url": "https://doi.org/10.1051/0004-6361/202450244",
+      "papel": "texto integral lido para contexto sobre instrumentos, sobrevoos e missões anteriores; origem de três gráficos"
+    },
+    {
+      "titulo": "Does lightning strike on Venus? Maybe not, study suggests (Universidade do Colorado em Boulder, via EurekAlert!, 2023)",
+      "url": "https://www.eurekalert.org/news-releases/1003366",
+      "papel": "comunicado sobre o resultado do sobrevoo de 2021 e fala de Malaspina"
+    },
+    {
+      "titulo": "George, H. et al. (2023). Non-Lightning-Generated Whistler Waves in Near-Venus Space. Geophysical Research Letters 50(19)",
+      "url": "https://doi.org/10.1029/2023GL105426",
+      "papel": "resumo consultado: resultado do sobrevoo de 2021"
+    },
+    {
+      "titulo": "Lorenz, R. D. et al. (2019). Constraints on Venus Lightning From Akatsuki's First 3 Years in Orbit. Geophysical Research Letters 46(14)",
+      "url": "https://doi.org/10.1029/2019GL083311",
+      "papel": "resumo consultado: busca de clarões pela Akatsuki"
+    },
+    {
+      "titulo": "Blaske, C. H. et al. (2023). Meteors May Masquerade as Lightning in the Atmosphere of Venus. Journal of Geophysical Research: Planets 128",
+      "url": "https://doi.org/10.1029/2023JE007914",
+      "papel": "resumo consultado: meteoroides como explicação dos clarões e avaliação de risco"
+    },
+    {
+      "titulo": "Constantinou, T., Shorttle, O. & Rimmer, P. B. (2025). Powerful Lightning on Venus Constrained by Atmospheric NO. The Planetary Science Journal 6(10), 246 (versão aberta no arXiv)",
+      "url": "https://arxiv.org/abs/2510.00973",
+      "papel": "argumento químico a favor de raios e reinterpretação dos impulsos registrados pela Galileo; resumo e introdução consultados"
+    },
+    {
+      "titulo": "Climate and Evolution, Venus Express (ESA, 28 de novembro de 2007)",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Venus_Express/Climate_and_Evolution",
+      "papel": "fala de Christopher Russell e resultado da Venus Express"
+    },
+    {
+      "titulo": "Venus: Facts (NASA)",
+      "url": "https://science.nasa.gov/venus/venus-facts/",
+      "papel": "atmosfera, pressão e magnetosfera induzida"
+    },
+    {
+      "titulo": "NASA’s Sun-Bound Parker Solar Probe Swings Through Final Venus Flyby (Johns Hopkins APL, novembro de 2024)",
+      "url": "https://www.jhuapl.edu/news/news-releases/241108-venus-gravity-assist-7",
+      "papel": "data e caráter final do sobrevoo de 2024"
+    },
+    {
+      "titulo": "Parker Solar Probe Offers Stunning View of Venus (NASA)",
+      "url": "https://www.nasa.gov/missions/parker-solar-probe/parker-solar-probe-offers-stunning-view-of-venus/",
+      "papel": "imagem do lado noturno de Vênus feita em 2020"
+    },
+    {
+      "titulo": "Pulupa, M. et al. (2021). Non-detection of lightning during the second Parker Solar Probe Venus gravity assist (preprint)",
+      "url": "https://doi.org/10.1002/essoar.10504816.2",
+      "papel": "resumo consultado: busca por sinais de rádio de raios em dezembro de 2019"
+    }
+  ]
+}

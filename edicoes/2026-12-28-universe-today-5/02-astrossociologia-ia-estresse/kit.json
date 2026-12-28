@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ASTROSSOCIOLOGIA",
+    "MISSÕES ANÁLOGAS",
+    "MISSÃO SIMULADA EM MARTE",
+    "ASTRONAUTA ANÁLOGO",
+    "MDRS",
+    "MARS DESERT RESEARCH STATION",
+    "MARS SOCIETY",
+    "DESERTO DE UTAH",
+    "EFCSA",
+    "FIDELIDADE DE ANÁLOGOS",
+    "FATORES HUMANOS",
+    "SAÚDE MENTAL DE ASTRONAUTAS",
+    "SOBRECARGA COGNITIVA",
+    "CARGA MENTAL",
+    "INTELIGÊNCIA ARTIFICIAL NO ESPAÇO",
+    "ROBÔS E ASTRONAUTAS",
+    "ILARIA CINELLI",
+    "CHRISTOPHER O'HARA",
+    "KÁROLY SCHLOSSER",
+    "ASTROSOCIOLOGY RESEARCH INSTITUTE",
+    "CAVERNAS SUBMERSAS",
+    "MERGULHO DE SATURAÇÃO",
+    "INVERNADA POLAR",
+    "NEEMO",
+    "NASA",
+    "ESA",
+    "MARS500",
+    "FNIRS",
+    "VIAGEM A MARTE",
+    "EXPLORAÇÃO ESPACIAL"
+  ],
+  "meta_texto": {
+    "chamada": "🏜️ Que lugar da Terra mais se parece com uma missão espacial? Numa escala de 128 pontos, a liderança fica debaixo d’água!",
+    "manchete": "🚨 BASES QUE IMITAM MARTE NO DESERTO TÊM NOTA BAIXA EM REALISMO, E CAVERNAS INUNDADAS LIDERAM 🚨",
+    "paragrafos": [
+      "🤿 O vídeo mostra um sistema que dá notas aos ambientes usados para simular missões espaciais. Cavernas com água somaram 116 de 128 pontos. As bases em deserto ficaram com 39.",
+      "🧠 O vídeo conta também o relato de um cocomandante em Utah, nos Estados Unidos. Com tarefas demais dentro do traje, a comunicação falha primeiro, e a tensão volta com a equipe para o abrigo.",
+      "🤖 Ele propõe assistentes de inteligência artificial para aliviar a carga, mas não relata testes na estação. As notas são preliminares, dadas pelos próprios autores, e o deserto continua útil para várias pesquisas."
+    ],
+    "hashtags": [
+      "#MissõesAnálogas",
+      "#Marte",
+      "#MDRS",
+      "#Astronautas",
+      "#InteligênciaArtificial",
+      "#ExploraçãoEspacial",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Simulação de Marte: bases em deserto têm nota baixa, aponta estudo",
+    "alternativos": [
+      "Missões análogas: cavernas com água superam deserto em realismo",
+      "Astronautas análogos: relato mostra como a sobrecarga cala o rádio"
+    ],
+    "linha_fina": "Escala de 128 pontos dá 116 às cavernas com água e 39 às bases em deserto; em Utah, cocomandante relata como o excesso de tarefas derruba a comunicação.",
+    "meta_descricao": "Simulação de Marte: numa escala de realismo, bases em deserto somam 39 de 128 pontos, e cavernas com água, 116. Entenda o que a nota diz.",
+    "slug": "simulacao-marte-deserto-nota-baixa",
+    "palavra_chave": "simulação de Marte",
+    "secundarias": [
+      "missões análogas",
+      "astronautas análogos",
+      "sobrecarga mental",
+      "bases em deserto"
+    ],
+    "contagem_palavras": 828,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, dois mergulhadores vistos de costas, com lanternas e cilindros, avançam por uma caverna inundada de água azul transparente sob um teto contínuo de rocha, sem rostos visíveis, texto nem logotipos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma pequena base simulada imaginária, branca e cilíndrica, isolada num deserto terrestre de rochas avermelhadas sob céu azul, com duas pessoas de traje simulado caminhando ao longe, sem texto nem logotipos.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, concepção de um astronauta de visor espelhado caminhando em terreno pedregoso de Marte ao lado de um pequeno robô sobre rodas, com o abrigo ao fundo e céu alaranjado, sem texto nem logotipos.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

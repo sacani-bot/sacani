@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig06.png",
+    "legenda": "A antena DSS-43, de 70 metros, em Camberra, na Austrália. Segundo o Universe Today, foi ela que transmitiu, em agosto de 2009, as mensagens do projeto Hello from Earth.",
+    "credito": "Crédito: NASA (2012) · domínio público",
+    "alt": "Grande antena parabólica iluminada em tons alaranjados à noite, vista de lado, com um rastro luminoso no céu à esquerda.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig05.png",
+    "legenda": "Equipe do Cosmic Call 2003 diante da antena de 70 metros de Evpatoria, na Crimeia. Alexander Zaitsev, diretor científico do projeto, é o primeiro à direita, segundo a legenda original.",
+    "credito": "Crédito: Rumlin/Wikimedia Commons (publicada em 2015) · CC BY-SA 3.0",
+    "alt": "Quatro homens em pé, minúsculos diante de uma enorme antena parabólica inclinada, com mar e nuvens ao fundo.",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "imagens/fig02.png",
+    "legenda": "Abertura do site da METI International. O texto, em inglês, diz que a organização não descarta a vida fora da Terra e tem como missão descobrir mais.",
+    "credito": "Crédito: METI International · direitos reservados, reprodução jornalística com crédito, via Universe Today",
+    "alt": "Página de site com fundo de céu estrelado, blocos claros à esquerda e, à direita, o título em inglês ‘hello, universe’ com um texto curto.",
+    "antes_do_paragrafo": 12
+  },
+  {
+    "arquivo": "imagens/fig09.png",
+    "legenda": "Página 8 da proposta Beacon in the Galaxy, com a explicação em inglês ao lado: um homem e uma mulher acenam perto da dupla hélice do DNA. Os pontos à esquerda mostram um objeto em queda e indicam o lado de baixo.",
+    "credito": "Crédito: Jiang et al. (2022), arXiv:2203.04288 · CC BY-NC-SA 4.0",
+    "alt": "Quadro azul com contornos amarelos de um homem e uma mulher acenando, uma dupla hélice à direita e pontos em queda à esquerda.",
+    "antes_do_paragrafo": 15
+  }
+]

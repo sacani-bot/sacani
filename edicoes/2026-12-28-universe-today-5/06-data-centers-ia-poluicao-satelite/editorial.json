@@ -1,0 +1,67 @@
+{
+  "cartola": "POLUIÇÃO DO AR · SATÉLITES",
+  "titulo": "Satélite mede a poluição da usina a gás que alimenta um centro de dados de IA nos Estados Unidos",
+  "linha_fina": "Instrumento TEMPO, da NASA, aponta média de 870 kg de óxidos de nitrogênio por hora, 19 vezes o previsto na licença para as turbinas definitivas",
+  "chamada_redes": "🛰️ Um instrumento da NASA viu do espaço a poluição da usina a gás que alimenta o Colossus 2, centro de dados de IA em Memphis.\n🏭 São 870 kg de óxidos de nitrogênio por hora, em média. A licença das turbinas permanentes, ainda em obras, prevê cerca de 47.\n#Poluição #InteligênciaArtificial #TEMPO #NASA #DataCenters",
+  "tags_blog": [
+    "POLUIÇÃO DO AR",
+    "TEMPO",
+    "NASA",
+    "SATÉLITE",
+    "INTELIGÊNCIA ARTIFICIAL",
+    "CENTRO DE DADOS",
+    "DATA CENTER",
+    "COLOSSUS 2",
+    "SPACEXAI",
+    "XAI",
+    "MEMPHIS",
+    "SOUTHAVEN",
+    "MISSISSIPPI",
+    "ÓXIDOS DE NITROGÊNIO",
+    "NOX",
+    "DIÓXIDO DE NITROGÊNIO",
+    "NO2",
+    "TURBINAS A GÁS",
+    "GÁS NATURAL",
+    "REDUÇÃO CATALÍTICA SELETIVA",
+    "ÓRBITA GEOESTACIONÁRIA",
+    "SENSORIAMENTO REMOTO",
+    "MONITORAMENTO AMBIENTAL",
+    "LICENÇA AMBIENTAL",
+    "MIT",
+    "CARBON MAPPER",
+    "PNAS",
+    "QUALIDADE DO AR",
+    "CONSUMO DE ENERGIA DA IA",
+    "OZÔNIO"
+  ],
+  "estimativa_palavras": 4772,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Gauld, K. D.; Varon, D. J.; Balasus, N.; Cusworth, D. H. (2026). Quantifying AI data center nitrogen oxide (NOx) emissions from space. PNAS, 123(51), e2629795123",
+      "url": "https://doi.org/10.1073/pnas.2629795123",
+      "papel": "texto integral e material suplementar lidos para a reportagem; origem dos dados e de três figuras"
+    },
+    {
+      "titulo": "Versão do mesmo artigo no arXiv (2608.22153)",
+      "url": "https://arxiv.org/abs/2608.22153",
+      "papel": "conferência dos números e das figuras"
+    },
+    {
+      "titulo": "MIT News (8/12/2026). Data centers can produce pollution that is detectable from space, MIT study finds",
+      "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "papel": "falas de Daniel Varon e Kevin Gauld, contexto do projeto e uma ilustração"
+    },
+    {
+      "titulo": "Evan Gough, Universe Today (15/12/2026). Satellites Can Detect AI Data Center Pollution From Space",
+      "url": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space",
+      "papel": "texto de apoio, dados da Cleanview, panorama internacional e duas ilustrações"
+    },
+    {
+      "titulo": "NASA Earth Observatory (2026). Air Pollution’s Daily Pulse Over the Northeast",
+      "url": "https://science.nasa.gov/earth/earth-observatory/air-pollutions-daily-pulse-over-the-northeast/",
+      "papel": "mapas de dióxido de nitrogênio medido pelo TEMPO entre Nova York e Washington"
+    }
+  ]
+}

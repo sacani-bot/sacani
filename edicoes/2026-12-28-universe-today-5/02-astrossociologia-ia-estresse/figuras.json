@@ -1,0 +1,77 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 11,
+    "legenda_original": "Analogue scenarios.",
+    "legenda_pt": "Os 17 tipos de ambiente e atividade avaliados no artigo, repartidos em cinco famílias: mergulho, cavernas molhadas e secas, atividades ao ar livre, voo e habitats. As bases em deserto ficam na última coluna, ao lado da invernada polar, dos habitats artificiais fechados e dos submarinos. Os autores avaliaram categorias genéricas, sem citar instalações pelo nome, e avisam que a lista não esgota as possibilidades.",
+    "alt": "Organograma em preto e branco com uma caixa no topo ligada a cinco colunas de caixas com textos em inglês.",
+    "credito": "Crédito: Schlosser et al. (2025), Frontiers in Space Technologies 6:1391331, doi:10.3389/frspt.2025.1391331 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 16,
+    "legenda_original": "Analogue scenarios mapped on quadrants of human factors features and contextual features.",
+    "legenda_pt": "Cada marcador é um tipo de ambiente. O eixo horizontal traz a pontuação das características de contexto, como isolamento e falta de resgate; o vertical, a dos fatores humanos, como perícia e cooperação. Os dois vão de 0% a 100% do máximo possível, e as linhas finas dividem o gráfico em quadrantes. As cavernas molhadas e submersas ocupam o canto superior direito. As bases em deserto, com 31% e 30%, caem no quadrante inferior esquerdo, onde nenhum dos dois conjuntos domina.",
+    "alt": "Gráfico de dispersão em preto e branco com dois eixos em porcentagem, uma linha vertical e uma horizontal cruzadas e 17 marcadores rotulados em inglês.",
+    "credito": "Crédito: Schlosser et al. (2025), Frontiers in Space Technologies 6:1391331, doi:10.3389/frspt.2025.1391331 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Foto 1",
+    "pagina": 1,
+    "legenda_original": "Two crew members of an MDRS analog crew navigate on EVA under conflicting information. One crew member (left) holds a map and compass, while the other (right) holds a digital heading indicator. Credit: MDRS/Mars Society",
+    "legenda_pt": "Dois tripulantes de uma missão simulada na estação MDRS, no deserto de Utah, tentam se orientar com informações que não combinam. Quem está à esquerda usa mapa e bússola, e quem está à direita consulta um indicador digital de direção. A cena faz parte de uma saída com traje, a versão terrestre da caminhada espacial, em que navegar é só uma das tarefas simultâneas.",
+    "alt": "Duas pessoas de macacão laranja, capacete branco e mochila branca, de costas uma para a outra, em terreno árido com morros arredondados e céu carregado.",
+    "credito": "Crédito: MDRS/Mars Society, reprodução jornalística com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-human-condition-and-ai-stress-tools-in-space"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Foto 2",
+    "pagina": 1,
+    "legenda_original": "Ilaria Cinelli poses in her EVA suit at the MDRS, where she commanded an analog mission. Credit: MDRS/Mars Society",
+    "legenda_pt": "A engenheira biomédica Ilaria Cinelli com o traje de atividade externa usado na MDRS, estação em que comandou uma missão simulada, segundo o Universe Today. Ela é coautora do sistema de classificação publicado em 2025, também chamado de classificação de Cinelli e Schlosser. Nele, as bases em deserto, tomadas como categoria, ficam na faixa de baixa fidelidade.",
+    "alt": "Mulher sorridente de cabelos escuros, com capacete transparente em forma de bolha e macacão laranja, fotografada contra um chão rachado e cinzento.",
+    "credito": "Crédito: MDRS/Mars Society, reprodução jornalística com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-human-condition-and-ai-stress-tools-in-space"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Foto 3",
+    "pagina": 1,
+    "legenda_original": "Members of a crew rotation outside the MDRS habitat prior to the mission start. Credit: MDRS/Mars Society",
+    "legenda_pt": "Seis tripulantes posam na escada do habitat cilíndrico da MDRS, a estação da Mars Society no deserto de Utah, antes do começo da missão. O boletim do Astrosociology Research Institute publica imagem da mesma cena e identifica o grupo como a tripulação 324, da qual Christopher Aaron O'Hara foi cocomandante.",
+    "alt": "Seis pessoas de macacão laranja, em duas fileiras, nos degraus de uma construção branca cilíndrica com janela redonda e o letreiro Mars Society Desert Research Station.",
+    "credito": "Crédito: MDRS/Mars Society, reprodução jornalística com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-human-condition-and-ai-stress-tools-in-space"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Foto 4",
+    "pagina": 1,
+    "legenda_original": "Two members of the Martian Medical Analog and Research Simulation (2MARS) on an EVA. Credit: MDRS/Mars Society/Wildnerness Medical Society",
+    "legenda_pt": "Dois participantes da 2MARS, simulação voltada à medicina em ambiente marciano, caminham durante uma saída com traje. O deserto lembra Marte na paisagem, mas mantém a gravidade e o ar da Terra. Na avaliação publicada em 2025, bases em deserto receberam zero em microgravidade e a nota máxima em isolamento e confinamento.",
+    "alt": "Duas pessoas vistas de costas, de macacão laranja e mochilas brancas com os números 3 e 6, andando em planície com arbustos baixos e um paredão rochoso ao fundo.",
+    "credito": "Crédito: MDRS/Mars Society/Wilderness Medical Society, reprodução jornalística com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-human-condition-and-ai-stress-tools-in-space"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Imagem de acervo 1",
+    "pagina": 0,
+    "legenda_original": "NASA astronauts practice simulated space maneuvers on the ocean floor during NASA Extreme Environment Mission Operations (NEEMO) 16 in 2012. They took a 3-minute Psychomotor Vigilance Task (PVT) test to help refine the test’s algorithm for use in orbit. Pulsar Informatics Inc. has commercialized the PVT and sells it to government and businesses, which use it to monitor behavioral alertness.",
+    "legenda_pt": "Treino de manobras espaciais no fundo do mar durante a NEEMO 16, missão simulada da NASA, em 2012. Segundo a agência, os participantes fizeram também um teste de atenção de três minutos, para aperfeiçoar a versão destinada ao uso em órbita. A foto de acervo ilustra a categoria dos habitats subaquáticos, de alta fidelidade no artigo de 2025, e não faz parte daquele estudo.",
+    "alt": "Mergulhador de capacete rígido e traje claro segura uma marreta vermelha perto do fundo arenoso, com um pequeno submersível de cúpula transparente e faróis acesos atrás dele e outro mergulhador ao longe.",
+    "credito": "Crédito: NASA (2012) · conteúdo da NASA, uso informativo com crédito",
+    "url_origem": "https://www.nasa.gov/image-article/astronauts-neemo-16-2012-take-psychometer-vigilance-task-test/"
+  }
+]

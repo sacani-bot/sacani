@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig04.png",
+    "legenda": "Ilustração do satélite geoestacionário de comunicações que leva o TEMPO, instrumento da NASA que mede a poluição do ar sobre a América do Norte.",
+    "credito": "Crédito: NASA · ilustração, uso com crédito, via Universe Today",
+    "alt": "Ilustração de satélite com dois longos painéis solares azulados e antenas em forma de prato, sobre fundo estrelado.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "Exemplo do que o TEMPO enxerga: dióxido de nitrogênio entre Nova York e Washington às 7h05 de 18 de maio de 2026, em dados provisórios. A cena não faz parte do estudo sobre o Colossus 2.",
+    "credito": "Crédito: NASA Earth Observatory/Michala Garrison (2026) · domínio público (conteúdo NASA)",
+    "alt": "Mapa da costa nordeste dos Estados Unidos em azul-claro, com larga faixa laranja e um núcleo marrom-escuro na região de Nova York.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "imagens/fig03.png",
+    "legenda": "Um ano de observações da usina em quadros de duas semanas, girados para alinhar o vento: o contorno verde marca a pluma, que surge na quinzena iniciada em 15 de dezembro de 2025. Embaixo, a emissão estimada (azul), a capacidade total das turbinas (vermelho) e a das que têm controle catalítico (verde).",
+    "credito": "Crédito: Gauld et al. (2026), PNAS 123(51), e2629795123, doi:10.1073/pnas.2629795123 · CC BY 4.0",
+    "alt": "Vinte e quatro mapas circulares em azul e vermelho, em três fileiras, com contornos verdes nas duas últimas; abaixo, gráfico de linhas azul, vermelha e verde ao longo do tempo.",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "Dióxido de nitrogênio em torno da usina, marcada pela estrela, de abril a julho de 2025 (A), antes da operação, e nos mesmos meses de 2026 (B). Quanto mais escuro o vermelho, mais gás na coluna de ar.",
+    "credito": "Crédito: Gauld et al. (2026), PNAS 123(51), e2629795123, doi:10.1073/pnas.2629795123 · CC BY 4.0",
+    "alt": "Dois mapas quadriculados, um acima do outro, em tons de amarelo a vermelho-escuro, com estrela ciano no centro, seta de vento e contornos cinza.",
+    "antes_do_paragrafo": 15
+  }
+]

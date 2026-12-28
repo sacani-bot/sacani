@@ -1,0 +1,90 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1",
+    "pagina": 1,
+    "legenda_original": "Data from the Parker Solar Probe's 2024 flyby of Venus suggests another source for signals that mimic lightning in the Venusian atmosphere. Credit: Johns Hopkins APL/Ben Smith",
+    "legenda_pt": "Ilustração da Parker Solar Probe, sonda da NASA cujos dados embasam o estudo, ao passar por Vênus, com o Sol ao fundo. As hastes finas que saem do escudo térmico são antenas elétricas, e o mastro comprido carrega sensores magnéticos; juntos, eles permitem medir ondas de plasma perto do planeta.",
+    "alt": "Ilustração de sonda espacial escura com antenas finas, mastro longo e painéis solares; à esquerda, Vênus amarelado meio iluminado; à direita, o Sol pequeno e brilhante.",
+    "credito": "Crédito: Johns Hopkins APL/Ben Smith · direitos reservados, reprodução jornalística com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/lightning-on-venus-good-question"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Foto 2",
+    "pagina": 1,
+    "legenda_original": "This colorized picture of Venus was taken on February 14th, 1990, from a distance of almost 1.7 million miles. It has been colorized to a bluish hue to emphasize subtle contrasts in the cloud markings and to indicate that it was taken through a violet filter. (Credit: NASA)",
+    "legenda_pt": "Vênus fotografado em 14 de fevereiro de 1990 pela sonda Galileo, a quase 2,7 milhões de quilômetros de distância. O azul é artificial: foi aplicado para realçar contrastes sutis nas nuvens, registradas com filtro violeta. Essa cobertura contínua esconde o que acontece mais embaixo, inclusive eventuais raios.",
+    "alt": "Disco de Vênus parcialmente iluminado, colorido de azul, com faixas claras e escuras de nuvens sobre fundo preto.",
+    "credito": "Crédito: NASA/JPL (1990) · domínio público",
+    "url_origem": "https://www.colorado.edu/today/2026/12/07/does-hellish-venus-have-lightning-scientists-zap-50-year-old-theory"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Foto 3",
+    "pagina": 1,
+    "legenda_original": "Artist concept of Venus's surface and suggested lightning. Credit: NASA)",
+    "legenda_pt": "Concepção artística de um raio sobre a superfície de Vênus. A cena é imaginada, pois a existência de raios no planeta está em debate desde a década de 1970.",
+    "alt": "Ilustração de planície rochosa sob céu amarelo e enevoado, com um raio descendo até um morro no horizonte e o Sol aparecendo entre as nuvens.",
+    "credito": "Crédito: J. Whatmore/ESA (2007) · direitos reservados, reprodução jornalística com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/lightning-on-venus-good-question"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Foto 4",
+    "pagina": 1,
+    "legenda_original": "A diagram of how the solar wind interacts with Venus's atmosphere, with the bow shock and ionosphere, as determined by Pioneer Venus experiments (1978). Credit: NASA Ames",
+    "legenda_pt": "Diagrama da interação entre o vento solar e Vênus, montado com dados da missão Pioneer Venus, que chegou ao planeta em 1978. O vento solar vem da esquerda, perde velocidade no choque de proa (bow shock), contorna o planeta e se estende para a direita, no lado noturno, até a cauda magnética (magnetotail).",
+    "alt": "Diagrama colorido com Vênus dividido em dia e noite, setas do vento solar à esquerda, camadas curvas em volta do planeta e uma cauda de filamentos à direita, com rótulos em inglês.",
+    "credito": "Crédito: NASA Ames · domínio público, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/lightning-on-venus-good-question"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Fig. 7",
+    "pagina": 11,
+    "legenda_original": "Fig. 7. Distribution of whistler-mode waves throughout near-Venus space, in the same format as Figure 2.",
+    "legenda_pt": "Onde a Parker encontrou ondas em modo assobio nos cinco primeiros sobrevoos de Vênus, de 2018 a 2021. As linhas azuis são as trajetórias; os trechos vermelhos marcam as ondas; a curva preta é o modelo do choque de proa, com o Sol à direita. O painel de baixo amplia a vizinhança do planeta. O mapa vem de outro estudo, de 2024, e não inclui o sobrevoo de novembro daquele ano.",
+    "alt": "Dois gráficos com linhas azuis cruzando a região de Vênus e trechos vermelhos concentrados perto do planeta; uma curva preta envolve o disco, metade preto e metade branco.",
+    "credito": "Crédito: George et al. (2024), Astronomy & Astrophysics 689, A214, doi:10.1051/0004-6361/202450244 · CC BY 4.0",
+    "url_origem": "https://doi.org/10.1051/0004-6361/202450244"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Fig. B.1",
+    "pagina": 17,
+    "legenda_original": "Fig. B.1. Overview of the Parker Solar Probe trajectories during the Venus gravity assists in the VSO coordinate frame. Subplot a shows the trajectories in the VSO XY plane and subplot b shows these in the VSO XZ plane; the Sun is to the right in both subplots and the black line represents the conic bow shock model from Martinecz et al. (2009).",
+    "legenda_pt": "As sete passagens da Parker por Vênus, vistas de cima (a) e de lado (b), com o Sol à direita e distâncias em múltiplos do raio do planeta. Em azul está o sobrevoo de 20 de fevereiro de 2021; em cinza, o de 6 de novembro de 2024, ainda como trajetória planejada. São os dois em que as ondas foram vistas descendo. A figura é de outro estudo, publicado em 2024, antes da última passagem.",
+    "alt": "Gráfico com sete retas coloridas que cruzam as proximidades de Vênus, no centro, com setas de direção e legenda com as datas de 2018 a 2024; abaixo, a mesma cena vista de lado.",
+    "credito": "Crédito: George et al. (2024), Astronomy & Astrophysics 689, A214, doi:10.1051/0004-6361/202450244 · CC BY 4.0",
+    "url_origem": "https://doi.org/10.1051/0004-6361/202450244"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Fig. C.1",
+    "pagina": 19,
+    "legenda_original": "Fig. C.1. Plasma wave activity throughout the magnetosheath during the inbound portion of VGA4, which includes Langmuir, ion acoustic and whistler-mode waves. Subplot a shows the on board AC electric field spectra across the V12 voltage probe pair, subplot b shows the high frequency window of the SCM magnetic field data, c shows the FFT of the total differential voltage timeseries data, and subplot d shows the FFT of the total SCM timeseries data.",
+    "legenda_pt": "Pouco mais de sete minutos de medições da Parker na chegada a Vênus em 20 de fevereiro de 2021. O tempo corre na horizontal, a frequência na vertical, e as cores quentes indicam ondas mais intensas; à esquerda está o campo elétrico e, à direita, o magnético. As ondas em modo assobio (whistler-mode waves) aparecem nos dois, nos painéis de baixo. O trecho cobre sobretudo a zona em que o vento solar é desviado, antes da cauda magnética, onde a equipe viu as ondas que desciam. O gráfico é de outro estudo, de 2024.",
+    "alt": "Quatro painéis coloridos de frequência ao longo do tempo, em azul, verde e vermelho, com rótulos em inglês apontando ondas de Langmuir, ondas acústicas de íons e ondas em modo assobio.",
+    "credito": "Crédito: George et al. (2024), Astronomy & Astrophysics 689, A214, doi:10.1051/0004-6361/202450244 · CC BY 4.0",
+    "url_origem": "https://doi.org/10.1051/0004-6361/202450244"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Foto 5",
+    "pagina": 1,
+    "legenda_original": "When flying past Venus in July 2020, Parker Solar Probe’s WISPR instrument, short for Wide-field Imager for Parker Solar Probe, detected a bright rim around the edge of the planet that may be nightglow — light emitted by oxygen atoms high in the atmosphere that recombine into molecules in the nightside. The prominent dark feature in the center of the image is Aphrodite Terra, the largest highland region on the Venusian surface. Credits: NASA/Johns Hopkins APL/Naval Research Laboratory/Guillermo Stenborg and Brendan Gallagher",
+    "legenda_pt": "O lado noturno de Vênus fotografado pela própria Parker em 11 de julho de 2020, a cerca de 12,4 mil quilômetros, em um sobrevoo anterior aos dois do estudo. A mancha escura é Aphrodite Terra, a maior região de terras altas do planeta. Os riscos claros não são raios: em geral vêm de raios cósmicos, de grãos de poeira iluminados pelo Sol e de partículas soltas da própria sonda.",
+    "alt": "Foto em preto e branco de parte do disco de Vênus à esquerda, com borda brilhante, mancha escura no centro e riscos claros finos, diante de um fundo preto cheio de estrelas.",
+    "credito": "Crédito: NASA/Johns Hopkins APL/Naval Research Laboratory/Guillermo Stenborg e Brendan Gallagher (2020) · uso livre com crédito, conforme as diretrizes da NASA",
+    "url_origem": "https://www.nasa.gov/missions/parker-solar-probe/parker-solar-probe-offers-stunning-view-of-venus/"
+  }
+]

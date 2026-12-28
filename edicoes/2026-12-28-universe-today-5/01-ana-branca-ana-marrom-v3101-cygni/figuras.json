@@ -1,0 +1,154 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 5,
+    "legenda_original": "Figure 1. Long term light curve of V3101 Cyg. The photometric data from the AAVSO V and CV filters (light blue), ZTF g and r-band (grey and red, respectively), Pan-STARRS (orange) and Gaia g-band (yellow) trace the evolution of the system from deep quiescence through the outburst and the re-brightenings into the fading back to quiescence. The dashed blue line indicates the quiescent magnitude of V3101 Cyg calculated from the weighted average of the LINEAR observations (blue), prior to the slow brightening that led to the 2019 July 12 super-outburst. The times of the two HST observations are indicated by vertical black lines. Synthetic V-band magnitudes computed from the best-fit white dwarf models (green stars) match the observations well. The white dwarf cooled by ≃ 500 K within 70 days between the HST observations (see inset). A power law fit (red dashed-dotted line) to the post-outburst light curve (excluding the re-brightenings) intersects the quiescent brightness in 2034 February, corresponding to a white dwarf quiescent temperature of Teff,wd,q = 6,954 ± 654 K (pink circle).",
+    "legenda_pt": "O brilho de V3101 Cygni ao longo de décadas, em magnitudes (quanto menor o número, mais brilhante; por isso a escala cresce para baixo). O tempo aparece em dias julianos modificados, contagem corrida usada em astronomia. As cores separam os levantamentos. Depois de anos perto da magnitude 18, o sistema clareia devagar e dispara em julho de 2019. Os traços pretos marcam as duas visitas do Hubble, ampliadas no quadro interno. A linha tracejada e pontilhada é a extrapolação que leva o brilho de volta ao repouso em fevereiro de 2034.",
+    "alt": "Gráfico de brilho no tempo com pontos de várias cores: uma faixa baixa e quase plana à esquerda, um pico vertical estreito no centro e uma cauda descendente prolongada por uma linha até a direita; há um quadro interno ampliado.",
+    "credito": "Crédito: Ramírez et al. (2026), arXiv:2612.25316 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 6,
+    "legenda_original": "Figure 2. Average spectra of V3101 Cyg. The average COS spectrum of each of the two HST visits is shown in black with the best-fit white dwarf model atmosphere combined with a constant flux in red. The spectral regions masked during the fitting are shown in grey. The broad Lyman α absorption feature confirms the hydrogen dominant atmosphere of the white dwarf. The best-fit Teff and log g with 1σ errors of individual visits are labelled in the figure, where the temperature difference between the two visits reflects the cool-down of the white dwarf. The inset plot shows the N V doublet emission lines at 1,238.82 Å and 1,242.80 Å used to derive the radial velocities and compare with those from photospheric lines.",
+    "legenda_pt": "A luz ultravioleta do sistema separada por comprimento de onda, em ångströms, nas visitas do Hubble de 12 de setembro (alto) e 21 de novembro de 2020 (embaixo). Em preto, os dados; em vermelho, o modelo da anã branca; em cinza, trechos excluídos do ajuste. O vale largo no centro é a marca do hidrogênio na atmosfera da estrela. O modelo dá 15.560 kelvins na primeira visita e 15.082 na segunda, sinal de que ela esfriava. Os quadros internos ampliam duas linhas de emissão do nitrogênio.",
+    "alt": "Dois painéis empilhados com espectros em preto, cheios de linhas finas, e curva vermelha sobreposta; ambos têm um vale largo no centro, faixas verticais cinza e um pequeno quadro interno.",
+    "credito": "Crédito: Ramírez et al. (2026), arXiv:2612.25316 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 7,
+    "legenda_original": "Figure 3. Spectral Energy Distribution. Three components contribute to the flux of V3101 Cyg: the white dwarf (blue), accretion disc (green), and brown dwarf (red). The black dashed line represents the best-fit combined model. The observed photometry (colour-coded squares) corresponds to the long dormant state, taken before the 2019 outburst. The synthetic photometry is plotted as dark gray circles.",
+    "legenda_pt": "Como a luz do sistema em repouso, antes da erupção de 2019, se divide entre três fontes. Na horizontal, o comprimento de onda, do visível ao infravermelho; na vertical, o fluxo, em escala logarítmica. Os quadrados são medidas de levantamentos do céu, e a linha tracejada é a soma dos modelos da anã branca (azul), do disco de gás (verde) e da anã marrom (vermelho). A anã branca domina quase todo o gráfico; a companheira fria só ganha peso no infravermelho.",
+    "alt": "Gráfico com três curvas, azul, verde com picos estreitos e vermelha irregular, e uma linha tracejada acima delas, que passa por pontos quadrados e circulares; as curvas azul e verde caem para a direita e a vermelha sobe.",
+    "credito": "Crédito: Ramírez et al. (2026), arXiv:2612.25316 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 8,
+    "legenda_original": "Figure 4. Comparison between observed and predicted properties with MESA. Evolution of the donor-star mass and white-dwarf effective temperature with the orbital period (a). Evolution of the donor-star effective temperature with the donor-star radius-mass relation (b). At the observed orbital period, the period bouncer channel predicts a donor brown dwarf that is more massive, hotter, and larger than observed as well as a white dwarf that is hotter than observed. On the other hand, all properties predicted by the brown dwarf plus white dwarf channel are in excellent agreement with the observed.",
+    "legenda_pt": "Duas histórias simuladas para o mesmo sistema. À esquerda, a massa da estrela doadora conforme o período orbital, com a cor indicando a temperatura da anã branca; à direita, o raio da doadora conforme a massa, com a cor indicando a temperatura dela. A trilha “period bouncer” parte de uma estrela comum que emagrece até virar anã marrom; a “BD+WD” já começa com uma anã marrom. A estrela com barras de erro é V3101 Cygni, que cai sobre a segunda trilha, com temperaturas próximas das previstas.",
+    "alt": "Dois gráficos lado a lado com trilhas multicoloridas e barras de cores à direita de cada um; em ambos, um símbolo de estrela com barras de erro está sobre a trilha marcada BD+WD, abaixo da trilha marcada period bouncer.",
+    "credito": "Crédito: Ramírez et al. (2026), arXiv:2612.25316 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Supplementary Figure 1",
+    "pagina": 22,
+    "legenda_original": "Supplementary Figure 1. IPHAS colour-colour diagram, showing a distribution of strong Hα emitter candidates. The star symbol represents the position of V3101 Cyg. Each source’s position on the colour–colour diagram is determined by its Hα equivalent width and the shape of its continuum spectral energy distribution. The contrast scale on the right side indicates the number of emitters in each grid square. The expected locations of unreddened main-sequence stars and the reddening track of an early A star are also shown in solid red lines. The unreddened main-sequence track represents the upper bound of the main sequence locus, over which the Hα emitters were selected. The dashed lines show the constant Hα equivalent width (in Å) for early-type stars. These were taken from the literature, whereby they were calculated by computing power-law SEDs with Fλ ∝ λ^−2.3 (for an optically thick accretion disc), adding Hα lines with the corresponding equivalent width, and then calculating the reddening tracks of the resulting model spectra. The solid vertical lines indicate increasing Hα emission for the model SED at fixed reddenings (specified across the top as E(B−V)).",
+    "legenda_pt": "Um mapa de cores de fontes que emitem luz do hidrogênio, a linha H-alfa, no levantamento IPHAS do plano da Via Láctea. O eixo horizontal compara o brilho no vermelho e no infravermelho próximo; o vertical mede o excesso de H-alfa, maior para cima. O azul mais escuro indica mais fontes por quadrado, e as linhas vermelhas são referências de estrelas comuns. V3101 Cygni, a estrela laranja, fica bem acima delas. Esse excesso já existia antes da erupção e indica um caminho para achar sistemas adormecidos.",
+    "alt": "Diagrama com nuvem de quadradinhos azuis na diagonal, grade de curvas pretas cheias e tracejadas, duas linhas vermelhas e uma estrela laranja isolada à esquerda da nuvem; à direita, barra de tons de azul.",
+    "credito": "Crédito: Ramírez et al. (2026), arXiv:2612.25316 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Supplementary Figure 2",
+    "pagina": 23,
+    "legenda_original": "Supplementary Figure 2. Elemental Abundances from COS spectra: COS spectra (Visit 1 for example) are shown in black while the white dwarf synthetic spectra for a hydrogen-dominant atmosphere corresponding to the best-fit abundances (Supplementary Table 2) are shown in red. The strong absorption features of Si II, O I and C I are indicated by the solid black lines above the spectra, while those arising from the interstellar medium are indicated by solid green lines below the spectra.",
+    "legenda_pt": "Impressões digitais químicas na superfície da anã branca. Os três painéis ampliam trechos do espectro ultravioleta da primeira visita do Hubble: em preto, os dados; em vermelho, o modelo com as abundâncias que melhor se ajustam. Os vales marcados no alto são luz absorvida por silício (Si), oxigênio (O) e carbono (C), gás que veio da companheira. Os traços verdes embaixo indicam absorção causada pelo meio interestelar, no caminho até nós. As proporções entre esses elementos concordam com as do Sol dentro de duas vezes a margem de erro.",
+    "alt": "Três painéis lado a lado com linha preta serrilhada e curva vermelha lisa que descem em vales; rótulos de elementos químicos no alto e pequenos traços verdes na base.",
+    "credito": "Crédito: Ramírez et al. (2026), arXiv:2612.25316 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Supplementary Figure 3",
+    "pagina": 23,
+    "legenda_original": "Supplementary Figure 3. Lomb-Scargle periodograms of the radial velocities. The measured radial velocities (in blue) obtained from the white dwarf fit of the first (a) and second visit (b) show a clear peak at a period consistent with the expected orbital period. The N V periodograms (c and d for the first and second visit, respectively) do not show any significant signal. The periodograms re-computed after pre-whitening the orbital period 77.07 ± 0.02 min (in dashed red) do not show any signal exceeding the 99 percent significance threshold (horizontal dotted black line).",
+    "legenda_pt": "À procura do ritmo da órbita. Cada painel mostra a força de possíveis repetições nas velocidades medidas, conforme a frequência em ciclos por dia. No alto, com as linhas da superfície da anã branca, um pico passa do limite de 99% de significância (linha pontilhada) nas duas visitas do Hubble, em 76,85 e 76,04 minutos. Embaixo, com as linhas do nitrogênio, nenhum sinal é significativo. As curvas vermelhas mostram o que sobra depois de retirado o sinal da órbita.",
+    "alt": "Quatro painéis com curvas azuis cheias e vermelhas tracejadas em forma de picos; nos dois de cima, um pico azul ultrapassa uma linha pontilhada horizontal; nos dois de baixo, nenhum ultrapassa.",
+    "credito": "Crédito: Ramírez et al. (2026), arXiv:2612.25316 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Supplementary Figure 4",
+    "pagina": 24,
+    "legenda_original": "Supplementary Figure 4. Orbital Fit The radial velocities obtained from the best fit to white dwarf for the first (a) and second (b) visit show a clear sinusoidal behaviour when folded by the 77.07 ± 0.02 min period. Those obtained from the N V emission show more scatter (c and d for the first and second visit, respectively), but folding by the 77.07 ± 0.02 min period yields consistent orbital parameters to those of the white dwarf. The data were repeated for a second orbital cycle for visualisation purposes.",
+    "legenda_pt": "O vaivém da anã branca puxada pela companheira. Na vertical, a velocidade ao longo da nossa linha de visada, em quilômetros por segundo; na horizontal, a fase da órbita de 77,07 minutos, repetida duas vezes para facilitar a leitura. No alto, as linhas da superfície da estrela seguem de perto a curva azul nas duas visitas do Hubble. Embaixo, as linhas do nitrogênio espalham-se mais, mas dão um movimento compatível. As faixas estreitas mostram a diferença entre dados e curva.",
+    "alt": "Quatro painéis com pontos pretos e barras de erro em torno de uma curva azul ondulada, cada um acompanhado de uma faixa estreita com pontos em torno de uma linha tracejada; os pontos dos painéis inferiores são mais dispersos.",
+    "credito": "Crédito: Ramírez et al. (2026), arXiv:2612.25316 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Supplementary Figure 5",
+    "pagina": 25,
+    "legenda_original": "Supplementary Figure 5. Far Ultraviolet Lightcurve of V3101 Cyg. It was computed from the HST observations taken on TIME-TAG mode. Overall, the lightcurve shows a weak sinusoidal modulation consistent with the orbital period (black). The photometric variability at the orbital period plus the window function is plotted in red. The lightcurve of each COS exposure is numbered as in Supplementary Table 1 and plotted in different colours for visual aid. Note that the scale of the time axis is different for each visit. It can be observed that the flux decreased for the second visit, as expected from the progressive cooling of the white dwarf.",
+    "legenda_pt": "O brilho no ultravioleta distante durante as duas visitas do Hubble. Cada ponto soma cinco segundos de observação, e cada cor é uma das dez exposições numeradas; os vazios são intervalos sem dados. A linha preta é a ondulação fraca no ritmo da órbita, em vermelho nos trechos observados. O tempo está em frações de dia, com escala diferente em cada painel. Na segunda visita, embaixo, o brilho médio é menor, como se espera de uma anã branca que esfria.",
+    "alt": "Dois painéis com grupos separados de pontos coloridos numerados de 1 a 10, atravessados por uma curva ondulada preta que fica vermelha onde há pontos.",
+    "credito": "Crédito: Ramírez et al. (2026), arXiv:2612.25316 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Supplementary Figure 6",
+    "pagina": 26,
+    "legenda_original": "Supplementary Figure 6. Lomb-Scargle periodogram of the Lightcurve. The lightcurve periodogram (solid blue) shows a complex structure, which overlaps with the periodogram of an interpolated sine wave (solid red) having the true orbital period (77.07 ± 0.02 min). The periodogram of the pre-whitened lightcurve (dashed blue), after subtracting a signal corresponding to the orbital period, shows no additional signals. The power spectra were normalised for comparison.",
+    "legenda_pt": "Busca por outros ritmos no brilho ultravioleta. Em azul, a força de cada frequência, em ciclos por dia, nos dados das duas visitas do Hubble; em vermelho, o que se esperaria de uma simples onda no período da órbita, observada com as mesmas interrupções. As curvas se parecem, e a tracejada, que mostra os dados sem o sinal da órbita, fica perto de zero. Para os autores, isso descarta pulsações ou manchas quentes que atrapalhariam a medida da anã branca.",
+    "alt": "Dois painéis empilhados com curvas azul e vermelha de vários picos, o maior perto de 19 ciclos por dia, e uma linha azul tracejada quase plana junto à base.",
+    "credito": "Crédito: Ramírez et al. (2026), arXiv:2612.25316 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Supplementary Figure 7",
+    "pagina": 27,
+    "legenda_original": "Supplementary Figure 7. Inclination constraint from the mass function. Solving the mass function – assuming the measured white dwarf mass of 0.47 ± 0.01 M⊙ (gray region) and the range of mass ratio values reported in the literature – constrains the inclination range between 33° for q = 0.1 (red), and 60° for q = 0.062 (black). Our selected mass ratio q = 0.088 ± 0.013 (blue) results in an inclination of 38 ± 8°. The dark gray shaded region shows the mass parameter space allowed by the inclination and mass constraints.",
+    "legenda_pt": "A inclinação da órbita em relação a nós. O gráfico cruza a massa da anã branca (horizontal) com a da anã marrom (vertical), em massas do Sol. A faixa cinza vertical é a massa medida da anã branca; as faixas horizontais correspondem a três valores da razão de massas, e as retas, às inclinações que combinam com eles: 33, 38 e 60 graus. O valor adotado pela equipe é o azul. Mesmo no extremo de cima, a companheira continua abaixo de 0,05 massa solar.",
+    "alt": "Gráfico com três retas ascendentes, vermelha, azul e preta, cada uma cruzando uma faixa horizontal da mesma cor, e uma faixa vertical cinza no meio.",
+    "credito": "Crédito: Ramírez et al. (2026), arXiv:2612.25316 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Supplementary Figure 8",
+    "pagina": 28,
+    "legenda_original": "Supplementary Figure 8. Model of the C III emission line. The C III emission line observed in the COS spectrum of V3101 Cyg (gray) can be reproduced by the sum (blue) of the best-fit white dwarf model plus the “second component” detected in the core of Lyα (red), a broad emission line arising from the accretion disc (orange), and a narrow emission line originating on the white dwarf (green), analogous to the sharp N V emission lines. This model suggests an inclination of i = 42.5 ± 2.5°.",
+    "legenda_pt": "A linha do carbono que ajuda a medir a inclinação do disco. Em cinza, o espectro ultravioleta do Hubble; em azul, a soma de três ingredientes: a anã branca com um fluxo constante (vermelho), o disco de gás (laranja) e uma emissão estreita junto à estrela (verde). O perfil de dois picos do disco nasce da rotação, com um lado se aproximando e o outro se afastando de nós. A largura dele indica uma inclinação de 42,5 graus, com incerteza de 2,5.",
+    "alt": "Espectro cinza ruidoso com curva azul sobreposta que desce para a direita e forma uma corcova no centro; na base, uma curva laranja de dois picos e uma verde estreita.",
+    "credito": "Crédito: Ramírez et al. (2026), arXiv:2612.25316 · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Supplementary Figure 9",
+    "pagina": 29,
+    "legenda_original": "Supplementary Figure 9. Comparison of brown dwarf models. Evolution with time of the radius (a) and effective temperature (b) of a brown dwarf of mass 0.05 M⊙. We compare a model obtained with the MESA code with a published model. Predicted properties of both models agree reasonably well, except at ages shorter than ∼ 100 Myr.",
+    "legenda_pt": "Uma anã marrom envelhecendo no computador. Os painéis mostram como o raio (alto, em raios do Sol) e a temperatura (embaixo, em milhares de kelvins) mudam em 10 bilhões de anos para um objeto de 0,05 massa solar, com o tempo em escala logarítmica. A linha azul é o cálculo da equipe, com o código MESA; a de traço e ponto, um modelo publicado em 2020. Os dois concordam, exceto antes de uns 100 milhões de anos. Sem fusão que a sustente, ela encolhe e esfria.",
+    "alt": "Dois painéis empilhados, cada um com uma curva azul cheia e outra cor de salmão, de traço e ponto, ambas descendentes; as curvas se separam à esquerda e quase coincidem à direita.",
+    "credito": "Crédito: Ramírez et al. (2026), arXiv:2612.25316 · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Ilustração do comunicado da Universidade de Warwick",
+    "pagina": 1,
+    "legenda_original": "This illustration shows a cataclysmic variable star. The primary star, a white dwarf draws material from its low-mass companion. The material gathers in an accretion ring, and occasional triggers a massive flare. The companion star in this case is a brown dwarf. This is the first cataclysmic variable where the companion star formed as a brown dwarf, rather than being shaped into one by mass loss. Image Credit: Dr Snehalata Sahu/University of Warwick",
+    "legenda_pt": "Concepção artística de V3101 Cygni. A anã marrom, à direita, é deformada pela gravidade da vizinha e perde gás, que escorre em um fio até o disco em torno da anã branca, a esfera azulada à esquerda. O ponto brilhante marca onde o fluxo atinge a borda do disco. É uma ilustração: nenhum telescópio separa os dois corpos, conhecidos pela luz combinada. A autora, Snehalata Sahu, também assina o estudo.",
+    "alt": "Ilustração de uma esfera branco-azulada no centro de um disco amarelo e alaranjado, ligada por um fio brilhante de gás a um globo maior, vermelho-escuro, com faixas, sobre fundo preto estrelado.",
+    "credito": "Crédito: Dr Snehalata Sahu/University of Warwick (2026) · ilustração do comunicado da Universidade de Warwick, uso com crédito, via Universe Today",
+    "url_origem": "https://warwick.ac.uk/news/pressreleases/dead-star-and-failed-star-born-together/"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Imagem de acervo (ESA/Hubble, heic0908b)",
+    "pagina": 1,
+    "legenda_original": "The NASA/ESA Hubble Space Telescope during Servicing Mission 4. This image was taken from the Space Shuttle Atlantis just after the Hubble Space Telescope was intercepted by the Shuttle’s robotic arm during Servicing Mission 4. Credit: NASA",
+    "legenda_pt": "O telescópio espacial Hubble fotografado do ônibus espacial Atlantis em maio de 2009, logo depois de ser capturado pelo braço robótico da nave, na última missão de manutenção. O espectrógrafo COS, instalado naquela missão, é o instrumento com que a equipe observou V3101 Cygni no ultravioleta em setembro e novembro de 2020. É uma foto de acervo, anterior ao estudo.",
+    "alt": "Telescópio Hubble visto de perto em órbita, com o corpo cilíndrico prateado à direita e um painel solar retangular aberto à esquerda, diante do azul da Terra coberto de nuvens esparsas.",
+    "credito": "Crédito: NASA (2009), via ESA/Hubble · CC BY 4.0",
+    "url_origem": "https://esahubble.org/images/heic0908b/"
+  }
+]
