@@ -3,10 +3,13 @@ export const meta = {
   description: 'Produz as matérias de uma edição da newsletter Space Today: dossiê e figuras, redação de 4000+ palavras (até 3000 no tipo resumo), checagem de fatos, revisão de texto, pacote de divulgação e auditoria final',
   phases: [
     { title: 'Dossiê e figuras', detail: 'leitura integral da fonte, inventário de dados e extração de todas as figuras' },
+    { title: 'Imagens', detail: 'só na pauta universetoday: imagens do post e do acervo, no mínimo quatro por matéria' },
     { title: 'Redação', detail: 'reportagem de 4000+ palavras (até 3000 no tipo resumo) e metadados editoriais' },
     { title: 'Checagem de fatos', detail: 'conferência adversarial de cada dado contra a fonte' },
     { title: 'Revisão de texto', detail: 'copidesque em português e conformidade com as regras editoriais' },
     { title: 'Pacote de divulgação', detail: '30 tags, meta-texto, bloco SEO e postagem curta' },
+    { title: 'SEO', detail: 'só na pauta universetoday: nome da postagem, palavra-chave, slug e meta-descrição' },
+    { title: 'Postagem ilustrada', detail: 'só na pauta universetoday: HTML do blog com quatro imagens' },
     { title: 'Auditoria final', detail: 'postagem e kit conferidos contra a matéria e a fonte, validadores e fechamento do relatório' },
   ],
 }
@@ -20,6 +23,8 @@ export const meta = {
 //   pauta    (opcional) de onde veio a pauta: 'astrobiology' (padrão: edição diária, a partir do post do
 //            Astrobiology.com) ou 'editor' (matéria avulsa, a partir de uma fonte primária enviada pelo editor;
 //            exige pasta com nome, AAAA-MM-DD-nome, e a fonte de texto fica em <tmp>/src/<slug>/original_editor.txt)
+//            ou 'universetoday' (lote da fila do Universe Today, tools/pauta_ut.py): vale tudo o que vale para 'editor' e
+//            entram três etapas: imagens (no mínimo quatro), SEO e postagem do blog já ilustrada
 //   tmp      pasta de trabalho fora do repositório, com:
 //              <tmp>/src/<slug>/     fontes baixadas (paper.pdf, astrobiology_post.txt, post.html, fotos/ …;
 //                                    com pauta 'editor', original_editor.txt no lugar de astrobiology_post.txt e post.html)
@@ -47,9 +52,11 @@ const PASTA = A.pasta === undefined || A.pasta === null ? DATA : String(A.pasta)
 if (!/^\d{4}-\d{2}-\d{2}(-[a-z0-9]+(-[a-z0-9]+)*)?$/.test(PASTA)) throw new Error('args.pasta deve ser AAAA-MM-DD ou AAAA-MM-DD-nome (nome em minúsculas sem acento, com hífens)')
 if (PASTA.slice(0, 10) !== DATA) throw new Error(`args.pasta deve começar pela data da edição (${DATA})`)
 const PAUTA = A.pauta === undefined || A.pauta === null ? 'astrobiology' : A.pauta
-if (PAUTA !== 'astrobiology' && PAUTA !== 'editor') throw new Error(`args.pauta deve ser 'astrobiology' ou 'editor', e não ${JSON.stringify(PAUTA)}`)
+if (!['astrobiology', 'editor', 'universetoday'].includes(PAUTA)) throw new Error(`args.pauta deve ser 'astrobiology', 'editor' ou 'universetoday', e não ${JSON.stringify(PAUTA)}`)
 // pauta do editor = matéria avulsa: a pasta leva nome e não se confunde com a da edição diária da mesma data
-const EDITOR = PAUTA === 'editor'
+const UT = PAUTA === 'universetoday'
+const EDITOR = PAUTA === 'editor' || UT
+if (UT && !/^\d{4}-\d{2}-\d{2}-universe-today(-\d+)?$/.test(PASTA)) throw new Error('com pauta universetoday, args.pasta é AAAA-MM-DD-universe-today (ou -universe-today-2…)')
 if (EDITOR && PASTA === DATA) throw new Error(`com pauta 'editor', args.pasta é a pasta da matéria avulsa: AAAA-MM-DD-nome, e não ${DATA}, que é a da edição diária`)
 if (!EDITOR && PASTA !== DATA) throw new Error(`args.pasta ${PASTA} tem nome: é a pasta de uma matéria avulsa, que exige pauta: 'editor' (a edição diária usa a pasta ${DATA})`)
 
@@ -60,8 +67,8 @@ const REDE = A.rede || (EDITOR ? 'arxiv.org, doi.org e poucos outros' : 'astrobi
 const SKILL = `${REPO}/prompts/01-jornalismo-espacial-ptbr.md`
 // especialistas (.claude/agents/): o leitor científico lê a fonte e confere os fatos; o redator escreve, revisa e
 // monta o pacote de divulgação; a auditoria final fica com o agente comum
-const PERFIS = { 1: 'leitor-artigo-cientifico', 2: 'redator-newsletter', 3: 'leitor-artigo-cientifico', 4: 'redator-newsletter', 5: 'redator-newsletter' }
-const NOME_PERFIL = { 'leitor-artigo-cientifico': 'o leitor científico da redação', 'redator-newsletter': 'o redator sênior da newsletter' }
+const PERFIS = { 1: 'leitor-artigo-cientifico', 2: 'redator-newsletter', 3: 'leitor-artigo-cientifico', 4: 'redator-newsletter', 5: 'redator-newsletter', imagens: 'editor-de-imagens', seo: 'editor-seo', postagem: 'editor-de-imagens' }
+const NOME_PERFIL = { 'leitor-artigo-cientifico': 'o leitor científico da redação', 'redator-newsletter': 'o redator sênior da newsletter', 'editor-de-imagens': 'o editor de imagens da redação', 'editor-seo': 'o editor de SEO da redação' }
 const TIPOS = A.tipos_de_agente === true
 function perfil(n) {
   const p = PERFIS[n]
@@ -93,7 +100,9 @@ function textoOrigem(s, comHtml) {
 
 function cabecalho(s) {
   const { OUT, SRC, TMP, FICHA } = ctx(s)
-  const contexto = EDITOR
+  const contexto = UT
+    ? `CONTEXTO: você trabalha na redação do Space Today, do divulgador científico Sérgio Sacani, produzindo a edição Universe Today de ${DATA_EXT} da newsletter: matérias próprias, em português, sobre assuntos pautados por posts do site Universe Today (CC BY 4.0). O post é a pauta e uma fonte de apoio (${SRC}/original_editor.txt; onde estas instruções disserem "texto enviado pelo editor", é ele); a fonte principal é a primária a que ele leva: artigo, comunicado, página da missão. A matéria não traduz nem parafraseia o post frase a frase. Fala dada ao Universe Today é atribuída a quem falou "em entrevista ao Universe Today". Não há post do Astrobiology.com nesta pauta. Esta tarefa cuida de UMA matéria.`
+    : EDITOR
     ? `CONTEXTO: você trabalha na redação do Space Today, do divulgador científico Sérgio Sacani, produzindo uma matéria avulsa da newsletter, de ${DATA_EXT}, a partir de uma fonte primária enviada pelo próprio Sérgio (artigo científico, link ou texto). Não há post do Astrobiology.com nesta pauta. Esta tarefa cuida de UMA matéria.`
     : `CONTEXTO: você trabalha na redação do Space Today, do divulgador científico Sérgio Sacani, produzindo a edição de ${DATA_EXT} da newsletter diária — uma matéria para cada item publicado nesse dia pelo site Astrobiology.com (perfil @astrobiology no X). Esta tarefa cuida de UMA matéria.`
   const vizinhas = EDITOR
@@ -138,7 +147,7 @@ DOSSIÊ — escreva ${OUT}/dossie.md. Ele é a única ponte entre a fonte e as e
 Nada de dados inventados. Se algo não está na fonte, diga que não está. Inconsistência interna da fonte (dois números diferentes para a mesma coisa) deve ser registrada, não resolvida em silêncio.
 `
   const fonteJson = `
-FONTE — escreva ${OUT}/fonte.json com as chaves: titulo_original, autores (lista com os nomes completos como na fonte), instituicoes (lista resumida das afiliações), veiculo (periódico ou site; se for preprint, descreva o status exatamente como consta, por exemplo "Astronomy & Astrophysics (aceito para publicação, segundo o registro do arXiv)" ou "preprint no arXiv, ainda sem revisão por pares"), veiculo_curto (o mesmo em até 60 caracteres, para a ficha da página, por exemplo "arXiv (preprint, sem revisão por pares)"), ano (número), volume_paginas (ou ""), doi (só o identificador 10.xxxx/…: o DOI do periódico; trabalho que só existe no arXiv pode levar o DOI do arXiv, 10.48550/arXiv.<número>; ou ""), doi_arxiv (opcional: DOI do arXiv de artigo aceito ou no prelo ainda sem DOI de periódico), arxiv (identificador ou ""), url_principal, ${EDITOR ? 'origem_pauta (sempre "editor": a pauta é uma fonte enviada pelo editor, e por isso o arquivo não leva a chave url_astrobiology)' : 'url_astrobiology'}, licenca (texto curto e publicável, sem anotações de trabalho), licenca_curta (até 80 caracteres), licenca_url (ou ""), citacao_completa (uma linha: Autores (ano). Título. Veículo, volume, páginas. DOI/arXiv), n_paginas, n_figuras.
+FONTE — escreva ${OUT}/fonte.json com as chaves: titulo_original, autores (lista com os nomes completos como na fonte), instituicoes (lista resumida das afiliações), veiculo (periódico ou site; se for preprint, descreva o status exatamente como consta, por exemplo "Astronomy & Astrophysics (aceito para publicação, segundo o registro do arXiv)" ou "preprint no arXiv, ainda sem revisão por pares"), veiculo_curto (o mesmo em até 60 caracteres, para a ficha da página, por exemplo "arXiv (preprint, sem revisão por pares)"), ano (número), volume_paginas (ou ""), doi (só o identificador 10.xxxx/…: o DOI do periódico; trabalho que só existe no arXiv pode levar o DOI do arXiv, 10.48550/arXiv.<número>; ou ""), doi_arxiv (opcional: DOI do arXiv de artigo aceito ou no prelo ainda sem DOI de periódico), arxiv (identificador ou ""), url_principal, ${EDITOR ? 'origem_pauta (sempre "editor": a pauta é uma fonte enviada pelo editor, e por isso o arquivo não leva a chave url_astrobiology)' + (UT ? ', url_universetoday (o LINK de original_editor.txt), titulo_universetoday (o TÍTULO, no original), autor_universetoday (o AUTOR)' : '') : 'url_astrobiology'}, licenca (texto curto e publicável, sem anotações de trabalho), licenca_curta (até 80 caracteres), licenca_url (ou ""), citacao_completa (uma linha: Autores (ano). Título. Veículo, volume, páginas. DOI/arXiv), n_paginas, n_figuras.
 `
   const legendas = `legenda_pt (legenda própria em português do Brasil, explicativa e fiel, de 40 a 100 palavras: o que os eixos, cores e símbolos representam e qual é a leitura principal; escrita com as suas palavras, sem traduzir ao pé da letra; NUNCA cite outra figura pelo número do artigo — a página renumera as figuras —, diga "a figura anterior" ou descreva o conteúdo), alt (texto alternativo curto: descreve o que se vê — tipo de gráfico, formas, cores — sem interpretar o resultado), credito (começa por "Crédito:" e segue o formato "Crédito: Autores (ano), veículo e estágio, identificador · licença" — veja a ficha de apuração; a licença citada é a da versão de onde a imagem saiu)`
   if (!ehArtigo(s)) {
@@ -273,7 +282,7 @@ Leia a matéria (${OUT}/materia.md), o dossiê (${OUT}/dossie.md), as legendas (
    python3 ${REPO}/tools/validar.py editorial ${OUT}
    python3 ${REPO}/tools/validar.py figuras ${OUT}
 6. Escreva ${OUT}/verificacao.md, publicável (sem caminhos desta máquina), com este desenho fixo:
-   # VERIFICAÇÃO — matéria ${s.slug.slice(0, 2)} (assunto em poucas palavras) · ${EDITOR ? 'matéria avulsa' : 'edição'} de ${DATA_EXT}
+   # VERIFICAÇÃO — matéria ${s.slug.slice(0, 2)} (assunto em poucas palavras) · ${UT ? 'edição Universe Today' : EDITOR ? 'matéria avulsa' : 'edição'} de ${DATA_EXT}
    (uma linha de abertura: quando a checagem foi feita e contra que material; o que significa "p. N")
    ## 1. Quanto foi conferido — total aproximado de afirmações por arquivo, saldo de erros, suavizações e acréscimos, resultado dos validadores
    ## 2. Correções (como estava → como ficou) — itens numerados com parágrafo, "Estava:", "Ficou:", "Motivo:" e a página da fonte, agrupados em: Erros e imprecisões; Suavização; Completude; Contexto externo acrescentado; Metadados
@@ -381,6 +390,56 @@ Você é o auditor que fecha a matéria antes da publicação. Você não escrev
 DEVOLVA os campos pedidos: contagens finais, se os validadores passaram, cada correção feita e as pendências para o editor.`
 }
 
+// etapas da pauta universetoday
+function pImagens(s) {
+  const { OUT, SRC, TMP } = ctx(s)
+  return `${cabecalho(s)}
+ETAPA DE IMAGENS (entre o dossiê e a redação)
+
+O leitor científico já gravou ${OUT}/figuras.json e ${OUT}/imagens/ com as imagens da fonte. Leia ${OUT}/dossie.md, ${OUT}/figuras.json e ${SRC}/fotos/LEIAME.txt.
+1. Confira as que já estão lá: abra cada PNG; refaça o recorte ruim com ${REPO}/tools/figtool.py; troque cópia pequena pela maior da mesma imagem, se a página de origem a oferecer. Falta alguma figura do artigo? Extraia.
+2. Acrescente TODAS as imagens do post do Universe Today que estão em ${SRC}/fotos/ (ut01, ut02…) e ainda não entraram. Fica de fora só a que repete outra já presente, e você diz qual. O crédito é o da legenda original, com o ano quando conhecido, e termina com ", via Universe Today".
+3. A matéria precisa de NO MÍNIMO QUATRO imagens; mire em cinco ou seis quando a fonte tiver poucas. Complete com imagens reais do assunto em acervos oficiais, com curl, nos hosts liberados: a API do Wikimedia Commons (https://commons.wikimedia.org/w/api.php, action=query&list=search&srnamespace=6 e prop=imageinfo&iiprop=url|size|extmetadata) traz licença, autor e endereço; também www.nasa.gov, science.nasa.gov, www.esa.int, www.eso.org, esahubble.org, esawebb.org e noirlab.edu. No Wikimedia, use um User-Agent genérico (space-newsletter-fetch/1.0) e poucas requisições. Salve o original em ${TMP}/acervo/, abra e confira.
+4. Grave em ${OUT}/imagens/figNN.png (RGB, sem ampliar; reduza para 2400 px de largura o que passar disso), continuando a numeração, e acrescente cada uma a ${OUT}/figuras.json com as mesmas chaves das demais (id, arquivo, rotulo_original, pagina, legenda_original, legenda_pt, alt, credito começando por "Crédito:" com autor ou instituição, ano e licença) e mais url_origem (a página da imagem). A legenda_pt de imagem de acervo tem de uma a três frases e diz que é ilustração, quando for.
+5. Atualize n_figuras em ${OUT}/fonte.json com o total e acrescente ao fim de ${OUT}/dossie.md a seção "## 9. Imagens acrescentadas", com origem, licença e o assunto do texto ao lado do qual cada uma rende mais.
+6. Rode até aprovar: python3 ${REPO}/tools/validar.py figuras ${OUT} && python3 ${REPO}/tools/validar.py fonte ${OUT}
+
+DEVOLVA (texto curto): total de imagens, quantas da fonte, quantas do post e quantas de acervo, com a licença de cada uma do acervo, e o que ficou de fora e por quê.`
+}
+
+function pSeo(s) {
+  const { OUT } = ctx(s)
+  return `${cabecalho(s)}
+ETAPA DE SEO (depois do pacote de divulgação)
+
+Leia ${OUT}/materia.md, ${OUT}/post-blog.md, ${OUT}/kit.json, ${OUT}/editorial.json e o bloco de SEO do prompt ${REPO}/prompts/03-postagem-universe-today-space.md.
+1. Pesquise: com a ferramenta WebSearch (procure com ToolSearch), veja como o assunto aparece em português e que termos se repetem nos títulos e nas perguntas. Veja também o que o Space Today já publicou sobre ele: grep nos editorial.json e kit.json de ${REPO}/edicoes/ (só leitura).
+2. Escreva cinco títulos candidatos em rascunho, compare pelo que se busca, pela clareza e pela fidelidade à fonte, e fique com o melhor. Regrave em kit.json, no objeto seo: titulo (60 a 72 caracteres contados, palavra-chave no começo), alternativos (2, com ângulos diferentes entre si), linha_fina, meta_descricao (até 150 caracteres), slug (3 a 6 palavras), palavra_chave, secundarias (4).
+3. Ajuste post-blog.md só no necessário para que a palavra-chave apareça no primeiro parágrafo e no intertítulo ou perto dele, em frase natural, e ao menos duas secundárias no texto. Não mude números, nomes nem citações, e não passe dos limites de tamanho.
+4. Título e linha fina da newsletter (${OUT}/editorial.json) continuam os da redação; se o título não disser do que se trata a quem só vê a lista do site, corrija-o (até 110 caracteres). As tags continuam idênticas nos dois arquivos.
+5. Rode até aprovar: python3 ${REPO}/tools/validar.py kit ${OUT}; python3 ${REPO}/tools/validar.py post ${OUT} ${flagP(s)}; python3 ${REPO}/tools/validar.py editorial ${OUT}. Regrave contagem_palavras e contagem_paragrafos em seo com os números do validador.
+
+DEVOLVA (texto curto): título escolhido, palavra-chave, slug, o que a pesquisa mostrou e o que você mudou.`
+}
+
+function pPostagem(s) {
+  const { OUT } = ctx(s)
+  return `${cabecalho(s)}
+ETAPA DA POSTAGEM ILUSTRADA (depois do SEO)
+
+O editor decidiu que, nesta edição, a postagem curta sai com quatro imagens da própria matéria, sem esperar as imagens do briefing (que continua em kit.json para quem quiser gerar outras). Leia as etapas 2 e 3 de ${REPO}/prompts/03-postagem-universe-today-space.md, ${OUT}/post-blog.md, ${OUT}/kit.json e ${OUT}/figuras.json.
+1. Abra as imagens de ${OUT}/imagens/ e escolha exatamente QUATRO: a de abertura é a que mais atrai e se entende sem explicação (foto ou ilustração, de preferência horizontal, não um gráfico denso); as outras três, espalhadas pelo corpo ao lado do parágrafo de que tratam, com ao menos uma figura do artigo quando houver artigo.
+2. mkdir -p ${OUT}/blog e grave ${OUT}/blog/imagens.json, no formato que a ajuda de ${REPO}/tools/monta_postagem.py descreve: legenda de uma ou duas frases, mais curta que a da newsletter; credito igual ao de figuras.json; alt descritivo; antes_do_paragrafo (1 na de abertura; as outras com três parágrafos ou mais de distância entre si).
+3. Rode: python3 ${REPO}/tools/monta_postagem.py ${OUT} && node ${REPO}/tools/qa/confere_blog.js ${OUT}/blog/postagem.html --min 4
+4. Tire uma captura da página no Chromium (Playwright, deviceScaleFactor 1, para a pasta de rascunhos), abra e olhe: ordem, legendas, corte, texto. Corrija e monte de novo se preciso.
+
+DEVOLVA (texto curto): as quatro imagens, onde entraram e o resultado da conferência.`
+}
+
+const AUDITORIA_UT = s => UT ? `
+
+ACRÉSCIMO DESTA EDIÇÃO (Universe Today): confira também (a) fonte.json com url_universetoday, titulo_universetoday e autor_universetoday; (b) no mínimo quatro figuras, todas com marcador no texto, com crédito e licença, e as imagens do post presentes; (c) que nenhum parágrafo da matéria ou da postagem é tradução corrida do post de origem (reescreva o que for) e que as falas dadas ao site dizem isso; (d) título SEO, meta-descrição e slug contra a fonte; (e) ${ctx(s).OUT}/blog/postagem.html: depois da última mudança em post-blog.md, kit.json ou blog/imagens.json, rode de novo python3 ${REPO}/tools/monta_postagem.py ${ctx(s).OUT} e node ${REPO}/tools/qa/confere_blog.js ${ctx(s).OUT}/blog/postagem.html --min 4. Deixe tudo aprovado; validadores_ok só é verdadeiro se esta conferência também passou.` : ''
+
 function exige(prev, etapa) {
   if (prev === null || prev === undefined) throw new Error(`etapa anterior a "${etapa}" falhou`)
 }
@@ -388,11 +447,27 @@ function exige(prev, etapa) {
 const results = await pipeline(
   stories,
   s => agent(perfil(1) + p1(s), comPerfil(1, { label: `dossie:${s.slug}`, phase: 'Dossiê e figuras' })),
+  async (prev, s) => {
+    if (!UT) return prev
+    exige(prev, 'Imagens')
+    const r = await agent(perfil('imagens') + pImagens(s), comPerfil('imagens', { label: `imagens:${s.slug}`, phase: 'Imagens' }))
+    exige(r, 'Redação')
+    return `${prev}\n\nIMAGENS: ${r}`
+  },
   (prev, s) => { exige(prev, 'Redação'); return agent(perfil(2) + p2(s), comPerfil(2, { label: `redacao:${s.slug}`, phase: 'Redação' })).then(r => ({ dossie: prev, redacao: r })) },
   (prev, s) => { exige(prev.redacao, 'Checagem'); return agent(perfil(3) + p3(s), comPerfil(3, { label: `checagem:${s.slug}`, phase: 'Checagem de fatos' })).then(r => ({ ...prev, checagem: r })) },
   (prev, s) => { exige(prev.checagem, 'Revisão'); return agent(perfil(4) + p4(s), comPerfil(4, { label: `revisao:${s.slug}`, phase: 'Revisão de texto' })).then(r => ({ ...prev, revisao: r })) },
   (prev, s) => { exige(prev.revisao, 'Pacote'); return agent(perfil(5) + p5(s), comPerfil(5, { label: `kit:${s.slug}`, phase: 'Pacote de divulgação' })).then(r => ({ ...prev, kit: r })) },
-  (prev, s) => { exige(prev.kit, 'Auditoria'); return agent(p6(s), { label: `auditoria:${s.slug}`, phase: 'Auditoria final', schema: FECHO }).then(r => ({ ...prev, auditoria: r })) },
+  async (prev, s) => {
+    if (!UT) return prev
+    exige(prev.kit, 'SEO')
+    const seo = await agent(perfil('seo') + pSeo(s), comPerfil('seo', { label: `seo:${s.slug}`, phase: 'SEO' }))
+    exige(seo, 'Postagem ilustrada')
+    const postagem = await agent(perfil('postagem') + pPostagem(s), comPerfil('postagem', { label: `postagem:${s.slug}`, phase: 'Postagem ilustrada' }))
+    exige(postagem, 'Auditoria')
+    return { ...prev, seo, postagem }
+  },
+  (prev, s) => { exige(prev.kit, 'Auditoria'); return agent(p6(s) + AUDITORIA_UT(s), { label: `auditoria:${s.slug}`, phase: 'Auditoria final', schema: FECHO }).then(r => ({ ...prev, auditoria: r })) },
 )
 
 return stories.map((s, i) => ({ slug: s.slug, ok: !!(results[i] && results[i].auditoria && results[i].auditoria.validadores_ok), etapas: results[i] }))

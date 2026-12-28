@@ -22,7 +22,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ROTEIRO = path.join(__dirname, '..', 'rotina', 'producao.workflow.js');
-const ETAPA = { dossie: 1, redacao: 2, checagem: 3, revisao: 4, kit: 5, auditoria: 6 };
+const ETAPA = { dossie: 1, redacao: 2, checagem: 3, revisao: 4, kit: 5, auditoria: 6, imagens: '1b', seo: '5b', postagem: '5c' };
 const cli = process.argv.slice(2);
 if (cli.length === 1 || cli.length > 2) {
   console.error('uso: node tools/qa/textos_tarefa.js [ARGS.json SAIDA]');
@@ -71,7 +71,8 @@ async function montar(a) {
 
 // confere (e, com SAIDA, grava) os textos de uma rodada; imprime o bloco da rodada e devolve o número de problemas
 function conferir(a, textos) {
-  const editor = a.pauta === 'editor';
+  const editor = a.pauta === 'editor' || a.pauta === 'universetoday';
+  const esperados = a.pauta === 'universetoday' ? 9 : 6;
   const pastaEd = '/edicoes/' + (a.pasta || a.data) + '/';
   let problemas = 0;
   for (const m of a.materias || []) {
@@ -82,7 +83,7 @@ function conferir(a, textos) {
     }
     const meus = textos.filter((t) => t.label.slice(t.label.indexOf(':') + 1) === m.slug);
     console.log('== ' + m.slug + ' (' + m.tipo + '): ' + meus.length + ' texto(s) de tarefa');
-    if (meus.length !== 6) { console.error('   ERRO : eram esperados 6'); problemas++; }
+    if (meus.length !== esperados) { console.error('   ERRO : eram esperados ' + esperados); problemas++; }
     for (const t of meus) {
       const n = ETAPA[t.label.split(':')[0]];
       const defeitos = [];
@@ -109,6 +110,10 @@ function conferir(a, textos) {
     console.log('');
     console.log('modo matéria avulsa (pasta ' + argsEditor.pasta + ', pauta ' + argsEditor.pauta + '):');
     problemas += conferir(argsEditor, await montar(argsEditor));
+    const argsUT = { ...args, pasta: '2026-01-01-universe-today', pauta: 'universetoday' };
+    console.log('');
+    console.log('modo Universe Today (pasta ' + argsUT.pasta + ', pauta ' + argsUT.pauta + '):');
+    problemas += conferir(argsUT, await montar(argsUT));
   }
   process.exit(problemas ? 1 : 0);
 })().catch((e) => {

@@ -53,7 +53,7 @@ import sys
 import tempfile
 
 PASTA_EDICAO = re.compile(r"^\d{4}-\d{2}-\d{2}(-[a-z0-9]+(-[a-z0-9]+)*)?$")
-TIPOS = ("diaria", "avulsa", "especial")
+TIPOS = ("diaria", "avulsa", "especial", "universe-today")
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
          "setembro", "outubro", "novembro", "dezembro"]
 
@@ -164,7 +164,7 @@ def como_usar(secoes, artefato_url, tipo="diaria", artefatos_partes=None, partes
             "- Abaixo do texto ficam o bloco de SEO e o briefing das três imagens em 16:9.",
             "- As etapas 2 e 3 (distribuir as imagens e gerar o HTML do blog) ficam para quando as imagens chegarem.",
             "", fim])
-    origem = "newsletter correspondente" if tipo == "especial" else "newsletter do dia"
+    origem = "newsletter correspondente" if tipo in ("especial", "universe-today") else "newsletter do dia"
     fim = f"O texto integral de cada matéria, com as figuras originais, está na newsletter correspondente do {site}."
     sem = [s["num"] for s in secoes if not s["com_artigo"]]
     if len(sem) == 1:
@@ -226,7 +226,7 @@ def main():
             cfg = json.load(fh)
     tipo = cfg.get("tipo", "diaria")
     if tipo not in TIPOS:
-        ap.error(f"edicao.json traz tipo desconhecido: {tipo!r} (use diaria, avulsa ou especial)")
+        ap.error(f"edicao.json traz tipo desconhecido: {tipo!r} (use diaria, avulsa, especial ou universe-today)")
     if tipo == "avulsa" and len(secoes) > 1:
         print(f"AVISO: a matéria avulsa tem {len(secoes)} matérias com postagem; o título e o \"Como usar\" do doc estão no singular",
               file=sys.stderr)
@@ -251,6 +251,10 @@ def main():
         rotulo = simples(cfg.get("rotulo")) or simples(cfg.get("titulo_capa"))
         titulo = f"Postagens curtas para o blog — edição especial de {data_ext}" + (f": {rotulo}" if rotulo else "")
         descricao = f"das postagens curtas da edição especial de {data_ext}"
+    elif tipo == "universe-today":
+        rotulo = simples(cfg.get("rotulo"))
+        titulo = f"Postagens curtas para o blog — edição Universe Today de {data_ext}" + (f": {rotulo}" if rotulo else "")
+        descricao = f"das postagens curtas da edição Universe Today de {data_ext}"
     else:
         titulo = f"Postagens curtas para o blog — edição de {data_ext}"
         descricao = f"das postagens curtas da edição de {data_ext}"

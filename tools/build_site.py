@@ -41,7 +41,7 @@ DIAS = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-
 FIG_RE = re.compile(r"^\[\[FIGURA:([a-z0-9_-]+)\]\]$")
 # pasta de edição: AAAA-MM-DD (diária) ou AAAA-MM-DD-nome (avulsa ou especial)
 PASTA_RE = re.compile(r"^\d{4}-\d{2}-\d{2}(-[a-z0-9]+(-[a-z0-9]+)*)?$")
-TIPOS = ("diaria", "avulsa", "especial")
+TIPOS = ("diaria", "avulsa", "especial", "universe-today")
 
 SUB = {"₀": "0", "₁": "1", "₂": "2", "₃": "3", "₄": "4", "₅": "5", "₆": "6", "₇": "7", "₈": "8", "₉": "9", "₊": "+", "₋": "−",
        "ₐ": "a", "ₑ": "e", "ₒ": "o", "ₓ": "x", "ₕ": "h", "ₖ": "k", "ₗ": "l", "ₘ": "m", "ₙ": "n", "ₚ": "p", "ₛ": "s", "ₜ": "t", "ᵢ": "i", "ⱼ": "j"}
@@ -742,8 +742,15 @@ def render_newsletter(m, unico=False, ultima=None, seguinte=None):
     tit_pauta = str(f.get("titulo_astrobiology") or f.get("titulo_original", "")).strip()
     fim_pauta = "" if tit_pauta.endswith(("?", "!", ".")) else "."   # título com interrogação não ganha ponto a mais
     pauta = f'<p>Pauta: <a href="{esc(f.get("url_astrobiology", "#"))}">Astrobiology.com</a>, edição de {data_extenso(data_linha)} — <em>{esc(tit_pauta)}</em>{fim_pauta}</p>' if f.get("url_astrobiology") else ""
+    if f.get("url_universetoday"):
+        # edição feita da fila do Universe Today (CC BY 4.0): o crédito ao post e a quem o assina é obrigatório
+        tit_ut = str(f.get("titulo_universetoday") or f.get("titulo_original", "")).strip()
+        autor_ut = str(f.get("autor_universetoday") or "").strip()
+        pauta += (f'<p>Pauta: <a href="{esc(f["url_universetoday"])}">Universe Today</a>{", texto de " + esc(autor_ut) if autor_ut else ""} — '
+                  f'<em>{esc(tit_ut)}</em>{"" if tit_ut.endswith(("?", "!", ".")) else "."} Conteúdo do site sob '
+                  '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>')
     if m.origem:
-        onde = {"avulsa": "como matéria avulsa em ", "especial": "na edição especial de "}.get(o.get("tipo"), "na edição de ")
+        onde = {"avulsa": "como matéria avulsa em ", "especial": "na edição especial de ", "universe-today": "na edição Universe Today de "}.get(o.get("tipo"), "na edição de ")
         pauta += f"<p>Publicada antes {onde}{data_extenso(data_pauta)}.</p>"
     lic_txt = str(f.get("licenca_curta") or f.get("licenca") or "").rstrip(". ")
     if lic_txt and f.get("licenca_url"):
@@ -1015,6 +1022,9 @@ def titulo_pagina(ed, cfg, materias, parte=None):
     if tipo == "especial":
         return (f"Space Today — edição especial de {data}{suf}",
                 f"Newsletter Space Today, edição especial de {data}{suf}: {n} de astronomia e astrobiologia.")
+    if tipo == "universe-today":
+        return (f"Space Today — edição Universe Today de {data}{suf}",
+                f"Newsletter Space Today, edição Universe Today de {data}{suf}: {n} de astronomia e exploração espacial.")
     return f"Space Today — edição de {data}{suf}", f"Newsletter Space Today de {data}{suf}: {n} de astronomia e astrobiologia."
 
 
@@ -1027,7 +1037,7 @@ def busca_artefato(ed, cfg, materias, parte=None):
         o_que = f"Newsletter Space Today em português, matéria avulsa de {data}: reportagem de astronomia ou astrobiologia em texto integral, com as figuras originais da fonte, legendas, créditos e o kit de divulgação."
     else:
         n = plural(len(materias), "matéria", "matérias")
-        nome = "edição especial" if tipo == "especial" else "edição"
+        nome = {"especial": "edição especial", "universe-today": "edição Universe Today"}.get(tipo, "edição")
         o_que = f"Newsletter Space Today em português, {nome} de {data}{suf}: {n} de astronomia e astrobiologia em texto integral, cada uma com as figuras originais da fonte, legendas, créditos e o kit de divulgação."
     t = (o_que + " O leitor escolhe a matéria no sumário da capa, lê a reportagem, abre as figuras em tamanho real e copia os textos do kit."
          " Página de leitura longa, como a edição digital de uma revista de divulgação científica.")
@@ -1041,6 +1051,8 @@ def rotulo_edicao(ed, cfg, materias):
         return f"{data}: {simples(cfg.get('rotulo') or '') or simples(materias[0].titulo)}"
     if tipo == "especial":
         return f"{data}: {simples(cfg.get('rotulo') or '') or simples(cfg.get('titulo_capa') or '') or 'edição especial'}"
+    if tipo == "universe-today":
+        return f"{data}: {simples(cfg.get('rotulo') or '') or 'edição Universe Today'}"
     return data
 
 
@@ -1073,6 +1085,10 @@ def pauta_capa(ed, cfg, n, materias=()):
                     'Ela mantém o texto, as figuras e o kit de divulgação da publicação original; a origem está indicada ao pé da newsletter.</p>')
         return (f'<p>Esta edição especial reúne {NUMEROS.get(n, str(n))} matérias publicadas antes pelo Space Today, como matérias avulsas ou em edições diárias. '
                 'Cada uma mantém o texto, as figuras e o kit de divulgação da publicação original; a origem está indicada ao pé de cada newsletter.</p>')
+    if tipo == "universe-today":
+        return ('<p>Pauta: posts do <a href="https://www.universetoday.com/">Universe Today</a>, site de notícias de espaço e astronomia que publica sob '
+                'licença <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Cada matéria foi escrita a partir da fonte original a que o post leva '
+                '(artigo científico, comunicado ou entrevista), citada ao pé da respectiva newsletter junto com o post e quem o assina.</p>')
     pauta_url = cfg.get("pauta_url", "")
     if pauta_url and host_de(pauta_url) not in ("x.com", "twitter.com"):
         # sem resumo único no X: pauta_url é o arquivo do dia do site; os links vieram do editor ou, quando pauta_descricao começa com "Arquivo do dia", do próprio arquivo
@@ -1088,8 +1104,8 @@ def pauta_capa(ed, cfg, n, materias=()):
 
 
 # rótulo da barra e cartola da capa, por tipo de edição ({d} é a data por extenso)
-BARRA_CAPA = {"diaria": "Newsletter diária", "avulsa": "Matéria avulsa", "especial": "Edição especial"}
-CARTOLA_CAPA = {"diaria": "Edição de {d}", "avulsa": "Matéria avulsa · {d}", "especial": "Edição especial · {d}"}
+BARRA_CAPA = {"diaria": "Newsletter diária", "avulsa": "Matéria avulsa", "especial": "Edição especial", "universe-today": "Edição Universe Today"}
+CARTOLA_CAPA = {"diaria": "Edição de {d}", "avulsa": "Matéria avulsa · {d}", "especial": "Edição especial · {d}", "universe-today": "Edição Universe Today · {d}"}
 
 
 def item_sumario(m, prefixo, unico=False):
@@ -1400,7 +1416,7 @@ def main():
         if len(d) > 10 and tipo_edicao(ler_json(os.path.join(pasta_ed, "edicao.json"), {})) == "diaria":
             # pasta com nome além da data é avulsa ou especial; sem o tipo (ou sem edicao.json, como a que um juntar
             # interrompido deixa) não é montada, para não virar capa como se fosse uma edição diária
-            print(f"AVISO: edição {d}: pasta com nome além da data sem tipo avulsa ou especial em edicao.json; ficou fora da montagem")
+            print(f"AVISO: edição {d}: pasta com nome além da data sem tipo avulsa, especial ou universe-today em edicao.json; ficou fora da montagem")
             continue
         subs = sorted(x for x in os.listdir(pasta_ed) if os.path.isdir(os.path.join(pasta_ed, x)) and re.match(r"\d{2}-", x))
         ok = [x for x in subs if all(os.path.isfile(os.path.join(pasta_ed, x, a)) for a in ENTREGAS)]

@@ -29,7 +29,8 @@ O que NÃO faz:
 Opções:
   --data AAAA-MM-DD      diária: o dia das notícias, não o dia em que se produz;
                          matéria avulsa: o dia em que o editor mandou a fonte
-  --tipo TIPO            diaria (padrão) ou avulsa
+  --tipo TIPO            diaria (padrão), avulsa ou universe-today (lote da fila do Universe Today, tools/pauta_ut.py:
+                         a pasta é AAAA-MM-DD-universe-today, ou -universe-today-2, -3… com --nome; só --data e --rotulo)
   --pauta-url URL        diária: o link colado pelo editor (o post do X com o resumo do dia);
                          obrigatório na diária, não se usa na matéria avulsa
   --pauta-descricao TXT  diária: uma linha dizendo o que é o link; se faltar, é montada a partir da data
@@ -86,7 +87,7 @@ def materias_existentes(pasta):
 def main():
     ap = argparse.ArgumentParser(description="Cria a pasta de uma edição nova (diária ou matéria avulsa), sem sobrescrever nada.")
     ap.add_argument("--data", required=True, metavar="AAAA-MM-DD")
-    ap.add_argument("--tipo", choices=("diaria", "avulsa"), default="diaria")
+    ap.add_argument("--tipo", choices=("diaria", "avulsa", "universe-today"), default="diaria")
     ap.add_argument("--pauta-url", default=None, metavar="URL")
     ap.add_argument("--pauta-descricao", default="", metavar="TEXTO")
     ap.add_argument("--nome", default=None, metavar="NOME")
@@ -105,7 +106,18 @@ def main():
     except ValueError:
         ap.error(f"--data não é uma data válida: {args.data}")
     avulsa = args.tipo == "avulsa"
-    if avulsa:
+    ut = args.tipo == "universe-today"
+    if ut:
+        if any(v is not None for v in (args.pauta_url, args.fonte, args.fonte_url)) or args.pauta_descricao:
+            ap.error("na edição universe-today a pauta é a fila do site: use só --data, --rotulo e, no segundo lote do dia, --nome")
+        nome = args.nome or "universe-today"
+        if not re.fullmatch(r"universe-today(-[2-9]|-[1-9]\d+)?", nome):
+            ap.error("--nome da edição universe-today é universe-today, universe-today-2, universe-today-3…")
+        rotulo = " ".join((args.rotulo or "").split())
+        if len(rotulo) > 60:
+            ap.error(f"--rotulo tem {len(rotulo)} caracteres (o máximo é 60)")
+        nome_pasta, url = f"{args.data}-{nome}", "https://www.universetoday.com/"
+    elif avulsa:
         if args.pauta_url is not None or args.pauta_descricao:
             ap.error("--pauta-url e --pauta-descricao são da edição diária; na matéria avulsa a pauta é a fonte "
                      "enviada pelo editor (--fonte e --fonte-url)")
@@ -147,6 +159,11 @@ def main():
         if rotulo:
             dados["rotulo"] = rotulo
         desc = f"matéria avulsa de {extenso} ({nome_pasta})"
+    elif ut:
+        dados = {"data": args.data, "tipo": "universe-today", "pauta_url": url}
+        if rotulo:
+            dados["rotulo"] = rotulo
+        desc = f"edição Universe Today de {extenso} ({nome_pasta})"
     else:
         dados = {
             "data": args.data,
@@ -198,7 +215,7 @@ def main():
                     print(f"atenção: o rótulo gravado ({atual.get('rotulo', '')!r}) difere do pedido ({rotulo!r}); nada foi alterado.")
             else:
                 if (atual.get("data", args.data) != args.data or atual.get("pauta_url") != url
-                        or atual.get("tipo", "diaria") != "diaria"):
+                        or atual.get("tipo", "diaria") != args.tipo):
                     print(f"RECUSADO: {arq} já existe com outra pauta.", file=sys.stderr)
                     print(f"  gravado: data={atual.get('data')!r} pauta_url={atual.get('pauta_url')!r}", file=sys.stderr)
                     print(f"  pedido:  data={args.data!r} pauta_url={url!r}", file=sys.stderr)

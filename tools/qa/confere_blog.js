@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // confere_blog — confere o HTML do blog das etapas 2 e 3 de prompts/03-postagem-universe-today-space.md.
 //
-// Uso: node tools/qa/confere_blog.js ARQUIVO.html
+// Uso: node tools/qa/confere_blog.js ARQUIVO.html [--min N]      (--min: mínimo de figuras; o padrão é 1)
 //
 // Abre o arquivo no Chromium sem interface (Playwright já instalado; não instala nada) e confere:
 //   - as marcas <!-- INÍCIO DO POST --> e <!-- FIM DO POST -->, nessa ordem, com comentários antes delas;
@@ -16,8 +16,10 @@ const path = require('path');
 const { chromium } = require('playwright');
 
 const arq = process.argv[2];
-if (process.argv.length !== 3 || !fs.existsSync(arq)) {
-  console.error('uso: node tools/qa/confere_blog.js ARQUIVO.html');
+const comMin = process.argv.length === 5 && process.argv[3] === '--min' && /^[1-4]$/.test(process.argv[4]);
+const MIN = comMin ? Number(process.argv[4]) : 1;
+if ((process.argv.length !== 3 && !comMin) || !fs.existsSync(arq)) {
+  console.error('uso: node tools/qa/confere_blog.js ARQUIVO.html [--min N]');
   process.exit(2);
 }
 const html = fs.readFileSync(arq, 'utf8');
@@ -32,7 +34,7 @@ const conta = (re) => (post.match(re) || []).length;
 if (conta(/<h1[\s>]/g) !== 1) erros.push('o trecho a copiar deve ter exatamente um <h1> (tem ' + conta(/<h1[\s>]/g) + ')');
 if (conta(/<h2[\s>]/g) !== 1) avisos.push('o trecho a copiar tem ' + conta(/<h2[\s>]/g) + ' <h2> (a postagem tem um intertítulo)');
 const figs = post.match(/<figure[^>]*class="[^"]*wp-block-image[^"]*"[^>]*>[\s\S]*?<\/figure>/g) || [];
-if (figs.length < 1 || figs.length > 4) erros.push('o trecho a copiar deve ter de 1 a 4 <figure class="wp-block-image"> (tem ' + figs.length + ')');
+if (figs.length < MIN || figs.length > 4) erros.push('o trecho a copiar deve ter de ' + MIN + ' a 4 <figure class="wp-block-image"> (tem ' + figs.length + ')');
 figs.forEach((f, i) => {
   const img = (f.match(/<img\b[^>]*>/) || [''])[0];
   if (!/<figcaption[\s>]/.test(f)) erros.push('figura ' + (i + 1) + ' sem <figcaption>');
