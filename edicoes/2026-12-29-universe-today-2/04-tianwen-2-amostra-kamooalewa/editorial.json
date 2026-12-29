@@ -1,0 +1,132 @@
+{
+  "cartola": "ASTEROIDES · TIANWEN-2",
+  "titulo": "Sonda chinesa toca o asteroide Kamoʻoalewa e colhe material que pode revelar sua origem",
+  "linha_fina": "Tianwen-2 igualou o giro de 28 minutos da rocha de cerca de 20 metros, mas a cápsula só deve chegar à Terra em novembro de 2027",
+  "chamada_redes": "🛰️ A 20 milhões de km daqui, a sonda chinesa Tianwen-2 girou junto com uma rocha de cerca de 20 metros e recolheu material.\n🌕 Pedaço da Lua ou asteroide do cinturão? Os dados recentes pesam contra a Lua, mas não encerram a questão.\n📦 A cápsula deve chegar em novembro de 2027.\n#Tianwen2 #Kamooalewa #Asteroides #Space",
+  "tags_blog": [
+    "TIANWEN-2",
+    "KAMOʻOALEWA",
+    "2016 HO3",
+    "ASTEROIDES",
+    "AMOSTRA DE ASTEROIDE",
+    "RETORNO DE AMOSTRAS",
+    "QUASE SATÉLITE",
+    "QUASE LUA",
+    "CNSA",
+    "CHINA",
+    "PROGRAMA ESPACIAL CHINÊS",
+    "SONDA ESPACIAL",
+    "LUA",
+    "CRATERA GIORDANO BRUNO",
+    "ORIGEM LUNAR",
+    "CINTURÃO DE ASTEROIDES",
+    "TELESCÓPIO JAMES WEBB",
+    "NIRSPEC",
+    "AUBRITO",
+    "ENSTATITA",
+    "OLDHAMITA",
+    "EFEITO YARKOVSKY",
+    "PILHA DE ENTULHO",
+    "311P/PANSTARRS",
+    "HAYABUSA2",
+    "OSIRIS-REX",
+    "BENNU",
+    "ASTROFORGE",
+    "MINERAÇÃO DE ASTEROIDES",
+    "EXPLORAÇÃO ESPACIAL"
+  ],
+  "estimativa_palavras": 4924,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "China's Tianwen 2 probe retrieves samples from asteroid (CNSA, 5 de dezembro de 2026)",
+      "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10820726/content.html",
+      "papel": "fonte principal: anúncio da coleta, lido na íntegra"
+    },
+    {
+      "titulo": "Nota da CNSA em chinês sobre a primeira coleta (5 de dezembro de 2026)",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10820602/content.html",
+      "papel": "horário da operação a 30 metros e sentido da data de abril de 2027"
+    },
+    {
+      "titulo": "Nota da CNSA em chinês sobre a chegada ao asteroide (6 de julho de 2026)",
+      "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10760422/content.html",
+      "papel": "cronologia da aproximação e origem da foto do asteroide a 20 quilômetros"
+    },
+    {
+      "titulo": "Chinese Probe Collects Sample From Rocky Asteroid — So What's Next? (Alan Boyle, Universe Today, 12 de dezembro de 2026)",
+      "url": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next",
+      "papel": "ponto de partida da reportagem, fala da AstroForge, próximos passos e origem da imagem da coleta"
+    },
+    {
+      "titulo": "Tianwen-2 has collected a sample from the asteroid Kamo'oalewa (Kate Howells, The Planetary Society, 8 de dezembro de 2026)",
+      "url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa",
+      "papel": "tamanho pelas imagens da sonda, segunda tentativa de coleta e dados do 311P"
+    },
+    {
+      "titulo": "China's Tianwen-2 mission has (probably) arrived at a quasi-moon of Earth (The Planetary Society, 24 de junho de 2026)",
+      "url": "https://www.planetary.org/articles/chinas-tianwen-2-mission-has-probably-arrived-at-a-quasi-moon-of-earth",
+      "papel": "entrevista com o jornalista Andrew Jones, origem das falas dele"
+    },
+    {
+      "titulo": "Tianwen-2: China's Near-Earth asteroid and comet double-header (Andrew Jones, The Planetary Society, 19 de janeiro de 2023)",
+      "url": "https://www.planetary.org/articles/tianwen-2-chinas-near-earth-asteroid-and-comet-double-header",
+      "papel": "velocidades de reentrada e plano da missão"
+    },
+    {
+      "titulo": "Sharkey, B. N. L. et al. (2026). JWST Characterization of Earth Quasi-Satellite (469219) Kamo‘oalewa. The Astrophysical Journal Letters, 1010, L31",
+      "url": "https://arxiv.org/abs/2606.24017",
+      "papel": "texto lido para a reportagem: espectro, tamanho, rotação e coesão; origem de três figuras"
+    },
+    {
+      "titulo": "Bonamico, R., Hanuš, J. e Delbo, M. (2026). Shape and spin axis determination of the Tianwen-2 target asteroid (469219) Kamo'oalewa from lightcurve inversion. Astronomy & Astrophysics, 710, L35",
+      "url": "https://arxiv.org/abs/2604.26734",
+      "papel": "texto lido para a reportagem: forma e eixo de rotação; origem do modelo de forma"
+    },
+    {
+      "titulo": "Izawa, M. R. M. et al. (2026). Tianwen-2 target (469219) Kamoʻoalewa is most consistent with an enstatite achondrite. Preprint sem revisão por pares",
+      "url": "https://arxiv.org/abs/2612.40250",
+      "papel": "texto lido para a reportagem: comparação com meteoritos e amostras lunares; origem de uma figura"
+    },
+    {
+      "titulo": "Wang, Y. et al. (2026). Dynamical Origin of (469219) Kamo‘oalewa of Tianwen-2 Mission from the Main-Belt. Research in Astronomy and Astrophysics, 26, 041001",
+      "url": "https://arxiv.org/abs/2601.13585",
+      "papel": "texto lido para a reportagem: simulações a partir do cinturão principal; origem de uma figura"
+    },
+    {
+      "titulo": "Fenucci, M. et al. (2026). Origin of asteroid (469219) Kamo‘oalewa: the main asteroid belt or the Giordano Bruno crater on the Moon? Astronomy & Astrophysics, 706, A276",
+      "url": "https://arxiv.org/abs/2601.08923",
+      "papel": "resumo, introdução e conclusões consultados: comparação numérica entre as duas origens"
+    },
+    {
+      "titulo": "Jiao, Y. et al. (2024). Asteroid Kamo‘oalewa's Journey from the Lunar Giordano Bruno Crater to Earth 1:1 Resonance. Nature Astronomy, 8, 819",
+      "url": "https://arxiv.org/abs/2405.20411",
+      "papel": "trechos consultados: hipótese da cratera Giordano Bruno; origem de uma figura"
+    },
+    {
+      "titulo": "2016 HO3: A Quasi-moon for Earth (NASA, 2016)",
+      "url": "https://www.nasa.gov/wp-content/uploads/2019/03/2016_ho3-a-quasi-moon-for-earth.pdf",
+      "papel": "período e distâncias da órbita; origem dos dois diagramas"
+    },
+    {
+      "titulo": "When is a comet not a comet? (ESA/Hubble, 7 de novembro de 2013)",
+      "url": "https://esahubble.org/news/heic1320/",
+      "papel": "caudas de poeira do 311P e origem da imagem do Hubble"
+    },
+    {
+      "titulo": "OSIRIS-APEX (NASA)",
+      "url": "https://science.nasa.gov/mission/osiris-apex/",
+      "papel": "dados da missão estendida ao Apophis"
+    },
+    {
+      "titulo": "Asteroide Bennu visto pela OSIRIS-REx (NASA/Goddard/University of Arizona)",
+      "url": "https://science.nasa.gov/image-detail/amf-2ba4d18e-25d8-4cea-9390-483c00b8a531/",
+      "papel": "origem da imagem do Bennu"
+    },
+    {
+      "titulo": "Cápsula da OSIRIS-REx em Utah (NASA/Keegan Barber)",
+      "url": "https://www.nasa.gov/image-detail/osiris-rex-sample-return-3/",
+      "papel": "origem da imagem da cápsula"
+    }
+  ]
+}

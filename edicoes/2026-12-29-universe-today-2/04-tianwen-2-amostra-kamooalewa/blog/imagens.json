@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "O coletor da Tianwen-2 se afasta da superfície do Kamoʻoalewa em 5 de dezembro de 2026, fotografado por uma câmera da própria sonda. A sombra do braço aparece no chão irregular do asteroide.",
+    "credito": "Crédito: CNSA (2026), via Universe Today · direitos reservados, reprodução jornalística com crédito",
+    "alt": "Haste metálica envolta em cabos, com uma cabeça quadrada na ponta, acima de um terreno rochoso claro onde se projeta a sua sombra; ao fundo, céu preto.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig04.png",
+    "legenda": "O caminho do Kamoʻoalewa entre 1960 e 2020, visto por quem acompanha a Terra (“Earth”, no centro). Ele parece dar laços em volta do planeta, mas gira em torno do Sol; a barra vermelha vale 50 milhões de quilômetros.",
+    "credito": "Crédito: NASA (2016), documento “2016 HO3: A Quasi-moon for Earth” · uso jornalístico com crédito",
+    "alt": "Dezenas de laços ovais azuis em torno de um ponto marcado Earth, com barra vermelha de escala de 50 milhões de quilômetros.",
+    "antes_do_paragrafo": 6
+  },
+  {
+    "arquivo": "imagens/fig11.png",
+    "legenda": "Os pontos de partida dos asteroides simulados, segundo a distância média ao Sol (eixo horizontal) e a inclinação da órbita (vertical). Em vermelho, os que chegaram a órbitas parecidas com a do Kamoʻoalewa.",
+    "credito": "Crédito: Wang et al. (2026), Research in Astronomy and Astrophysics, 26, 041001 (figura da versão do arXiv, arXiv:2601.13585) · licença não exclusiva do arXiv; reprodução para fins jornalísticos",
+    "alt": "Gráfico com uma faixa curva azul, uma mancha azul-clara e duas colunas verdes de pontos, salpicadas de símbolos vermelhos vazados.",
+    "antes_do_paragrafo": 14
+  },
+  {
+    "arquivo": "imagens/fig12.png",
+    "legenda": "O 311P/PanSTARRS, próximo destino da Tianwen-2, visto pelo telescópio Hubble em 10 e em 23 de setembro de 2013. As caudas de poeira mudaram de aspecto em 13 dias.",
+    "credito": "Crédito: NASA, ESA, D. Jewitt (University of California, Los Angeles), J. Agarwal (Max Planck Institute for Solar System Research), H. Weaver (Johns Hopkins University Applied Physics Laboratory), M. Mutchler (STScI) e S. Larson (University of Arizona) (2013) · CC BY 4.0, via ESA/Hubble",
+    "alt": "Duas imagens azuladas lado a lado de um ponto brilhante com caudas difusas de poeira em direções diferentes, datadas de 10 e 23 de setembro de 2013.",
+    "antes_do_paragrafo": 17
+  }
+]

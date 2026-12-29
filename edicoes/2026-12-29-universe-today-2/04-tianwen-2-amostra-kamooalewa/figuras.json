@@ -1,0 +1,146 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1",
+    "pagina": 1,
+    "legenda_original": "An image captured by a camera aboard China's Tianwen-2 spacecraft shows the probe's sampling device withdrawing from an asteroid called Kamoʻoalewa with material harvested from the surface. (Credit: CNSA)",
+    "legenda_pt": "O dispositivo de coleta da Tianwen-2 se afasta da superfície do Kamoʻoalewa em 5 de dezembro de 2026, em imagem de uma câmera da própria sonda. A sombra do braço aparece no chão claro, irregular e salpicado de fragmentos. A massa recolhida não foi informada pela agência chinesa.",
+    "alt": "Haste metálica envolta em cabos, com uma cabeça quadrada na ponta, acima de um terreno rochoso claro onde se projeta a sua sombra; ao fundo, céu preto.",
+    "credito": "Crédito: CNSA (2026), via Universe Today · direitos reservados, reprodução jornalística com crédito",
+    "url_origem": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Foto da notícia de 6 de julho de 2026",
+    "pagina": 1,
+    "legenda_original": "2026年7月2日，天问二号探测器在距离小行星2016HO3约20千米处，拍摄的小行星图像。",
+    "legenda_pt": "O Kamoʻoalewa fotografado pela Tianwen-2 em 2 de julho de 2026, a cerca de 20 quilômetros de distância. A barra branca representa 10 metros: o asteroide tem contorno anguloso e alongado e cabe na escala de um prédio.",
+    "alt": "Rocha cinzenta de contorno anguloso e alongado sobre fundo preto, com uma barra de escala de 10 metros e os emblemas da agência chinesa.",
+    "credito": "Crédito: CNSA (2026) · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Diagrama 1",
+    "pagina": 1,
+    "legenda_original": "While looking from the Earth, it appears to orbit the planet, it actually is in a co-orbit with Earth about the Sun.",
+    "legenda_pt": "As órbitas de Mercúrio, Vênus, Terra e Marte e, em azul, a do 2016 HO3, o Kamoʻoalewa, na data da descoberta, 27 de abril de 2016. O asteroide dá a volta no Sol por um caminho quase igual ao da Terra; naquele dia estava a 0,134 unidade astronômica do planeta.",
+    "alt": "Diagrama de órbitas quase circulares em torno do Sol, com uma órbita azul que cruza e acompanha a da Terra.",
+    "credito": "Crédito: NASA (2016), documento “2016 HO3: A Quasi-moon for Earth” · uso jornalístico com crédito"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Diagrama 2",
+    "pagina": 1,
+    "legenda_original": "Plot of the librating orbit of 2016 HO3 over 60 years (1960-2020) relative to the Earth, presented in a rotating frame centered on the Earth and projected onto the ecliptic plane. From this perspective, this near-Earth asteroid appears to orbit the Earth; however, it actually orbits the Sun on a path very close to the Earth’s.",
+    "legenda_pt": "O mesmo movimento visto por quem acompanha a Terra, entre 1960 e 2020. Nesse referencial giratório, o asteroide parece traçar laços em volta do planeta, mas o que ele orbita é o Sol. A barra vermelha equivale a 50 milhões de quilômetros.",
+    "alt": "Dezenas de laços ovais azuis em torno de um ponto marcado Earth, com barra vermelha de escala de 50 milhões de quilômetros.",
+    "credito": "Crédito: NASA (2016), documento “2016 HO3: A Quasi-moon for Earth” · uso jornalístico com crédito"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 10,
+    "legenda_original": "Figure 2. Top: Kamo‘oalewa’s lightcurve, phased to best-fit P = 27.900+0.002−0.003 minutes. The JWST observations display asymmetric minima, consistent with prior ground-based results. Outliers excluded from period fits are marked with ’X’ symbols.",
+    "legenda_pt": "O brilho do Kamoʻoalewa ao longo de uma rotação, medido pelo telescópio James Webb em fevereiro de 2026. Cada cor é uma sessão de observação, e a curva preta é o ajuste com período de 27,900 minutos. Os dois altos e baixos desiguais por volta são compatíveis com um corpo alongado e irregular; os pontos marcados com X ficaram fora do ajuste.",
+    "alt": "Gráfico do brilho relativo pela fase de rotação, com pontos coloridos seguindo uma curva preta de dois máximos e dois mínimos desiguais.",
+    "credito": "Crédito: Sharkey et al. (2026), The Astrophysical Journal Letters (figura da versão do arXiv, arXiv:2606.24017) · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Fig. 3",
+    "pagina": 4,
+    "legenda_original": "Fig. 3: Convex shape model (Solution 1 for the 0.465 h period).",
+    "legenda_pt": "O modelo de forma preferido pelos autores, calculado a partir das variações de brilho vistas da Terra entre 2016 e 2018, antes da chegada da sonda. O corpo aparece alongado e achatado, visto dos dois polos e de dois ângulos do equador. O método só produz formas convexas, sem reentrâncias, e outras soluções também se ajustam aos dados.",
+    "alt": "Quatro vistas em tons de cinza de um corpo facetado e alongado sobre fundo preto, com rótulos em inglês dos polos e do equador.",
+    "credito": "Crédito: Bonamico, Hanuš & Delbo (2026), Astronomy & Astrophysics, 710, L35 (figura da versão do arXiv, arXiv:2604.26734) · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 12,
+    "legenda_original": "Figure 4. NEATM model fits, including distributions of Bond albedo A, visible geometric albedo pV, and diameter D. Model fits were performed on the averaged irradiance spectrum after scaling each visit to the overall flux of the final set of observations (Feb. 15).",
+    "legenda_pt": "Como o Webb mediu o tamanho do asteroide. No alto, o calor que ele emite no infravermelho (pontos) e o modelo térmico ajustado (linha azul). Embaixo, as combinações possíveis de brilho da superfície e diâmetro; o histograma à direita resume o resultado, 18 ± 2 metros. O valor depende das premissas do modelo.",
+    "alt": "Gráfico de fluxo térmico crescente com curva azul e, abaixo, dois mapas de contorno e um histograma de diâmetro centrado em 18 metros.",
+    "credito": "Crédito: Sharkey et al. (2026), The Astrophysical Journal Letters (figura da versão do arXiv, arXiv:2606.24017) · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Fig. 1",
+    "pagina": 18,
+    "legenda_original": "Fig. 1. Kamo‘oalewa’s observed reflectance spectrum compared with typical asteroid taxonomies, lunar samples and the lunar meteorite Yamato-791197,72. For Kamo‘oalewa, the error bars represent the photometric uncertainties and the zJHK color ratio measurements. For other spectra, the mean spectrum (solid lines for asteroid types and dashed lines for lunar materials) and standard deviation (shaded area) are plotted, where the statistics are based on 371 asteroid samples and the specified lunar materials measurements. All spectra have been firstly normalized to unity at 0.7 µm, and then shifted vertically for clarity, as indicated by the short horizontal lines. The grey area indicates Kamo‘oalewa’s mean slope of 89%/µm. See Extended Data Fig. 1 for slopes comparison, Extended Data Fig. 2 for classifications using the Mixture of Common Factor Analysers (MCFA) model.",
+    "legenda_pt": "A base da hipótese lunar, com os dados que existiam em 2024. Os pontos pretos são o espectro do Kamoʻoalewa medido da Terra; as linhas tracejadas, material da Lua (missões Luna 24 e Apollo 14 e um meteorito lunar); as contínuas, tipos comuns de asteroide. A subida acentuada para a direita, o avermelhamento, parecia aproximá-lo da Lua. O Webb não a confirmou.",
+    "alt": "Gráfico com curvas de refletância empilhadas: três tracejadas avermelhadas no alto, pontos pretos com barras de erro no meio e cinco curvas contínuas embaixo.",
+    "credito": "Crédito: Jiao et al. (2024), Nature Astronomy, 8, 819 (figura da versão do arXiv, arXiv:2405.20411) · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 11,
+    "legenda_original": "Figure 3. Top: NIRSpec reflectance spectrum, including fluxes corrected for thermal emission (blue) and the original uncorrected spectrum (gray). The thermal correction was taken by subtracting the best-fit NEATM model from the grand-averaged SED. The overall spectrum is mildly red from 0.7-2.5µm, and is blue at wavelengths greater than 2.5µm. Middle: Comparison of JWST and LBT near-infrared measurements. The 2021 observations have higher reflectance values at J and H than the JWST spectrum, demonstrating a clear discrepancy between JWST and previous ground-based infrared colors. Follow-up zJ measurements in 2026, conducted with the same experimental setup as in 2021, finds good agreement with JWST but with limited SNR due to observing conditions. Bottom: We identify an absorption feature near 0.9µm which we associate with pyroxenes. The continuum model is displayed as a red polynomial fit to the spectrum outside of the band. The band fit is plotted in black, with resulting band center of 0.93 ± 0.01µm.",
+    "legenda_pt": "O espectro do Webb. No alto, a luz refletida pelo asteroide, antes (cinza) e depois (azul) de descontado o calor próprio. No meio, a comparação com telescópios em terra: as cores de 2021 (verde e amarelo) ficam acima da curva azul; a medida de 2026 (laranja) concorda com ela, com barras de erro grandes. Embaixo, a tênue absorção perto de 0,93 micrômetro.",
+    "alt": "Três níveis de gráficos de refletância por comprimento de onda, com pontos azuis do Webb, pontos coloridos de telescópios terrestres e um ajuste em vermelho e preto.",
+    "credito": "Crédito: Sharkey et al. (2026), The Astrophysical Journal Letters (figura da versão do arXiv, arXiv:2606.24017) · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 24,
+    "legenda_original": "Figure 2. Root-mean-square (rms) difference from the spectrum of (469219) Kamoʻoalewa over 0.38–2.5 µm against laboratory reflectance at 0.56 µm, for every spectrum with a reflectance. The shaded band runs from 0.318 to 0.548, the laboratory reflectances taken to correspond to the lower limit (0.36) and the best fit (0.59), not an upper limit, of the modeled geometric albedo of Kamoʻoalewa (Sharkey et al., 2026; Methods). A laboratory reflectance is not a geometric albedo. “Aubrite suite: separates and fractions” holds separates and opaque-depleted fractions of aubrites; “Non-aubrite meteorites and terrestrial enstatite” holds, besides terrestrial enstatite, a chondritic inclusion of the Cumberland Falls aubrite, ungrouped enstatite achondrites and Al Haggounia 001; and “Other”, troilite and alabandite. The three spectra of Extended Data Table 1 that are bright enough reflect 0.39–0.53 at 0.56 µm. The Happy Canyon spectra, at 0.44–0.49, are of opaque-free separates of an enstatite-chondrite impact melt. The mixture of 95 wt% enstatite and 5 wt% oldhamite (Burbine et al., 2002) lies at 0.46 (rms 0.064), and the other laboratory mixture, of opaque-free Norton County aubrite, 45–90 µm, with 10 wt% synthetic troilite finer than 45 µm (Burbine et al., 2002; RELAB c1ea05), at 0.40 (rms 0.105).",
+    "legenda_pt": "Rochas e pós de laboratório comparados ao Kamoʻoalewa. Quanto mais baixo o ponto, mais parecida a forma do espectro; quanto mais à direita, mais clara a amostra. A faixa bege vai do limite inferior ao melhor ajuste do brilho do asteroide segundo o Webb. Vários aubritos (azul) caem na parte baixa da faixa, mas há também amostras lunares (rosa) por perto. O estudo é um preprint, sem revisão por pares.",
+    "alt": "Diagrama de dispersão com centenas de símbolos coloridos e uma faixa vertical bege no centro; pontos azuis aparecem na parte inferior da faixa.",
+    "credito": "Crédito: Izawa et al. (2026), arXiv:2612.40250 (preprint) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Fig. 1",
+    "pagina": 6,
+    "legenda_original": "Fig. 1: Initial distribution of simulated particles in the a–i plane. Blue circles, cyan squares, and green plus symbols denote particles initially located near the ν6, the Flora family, and the 3:1J MMR, respectively. Red open symbols indicate particles from the candidate sources that eventually evolve onto Kamo‘oalewa-like orbits during the integrations. For particles initially associated with the 3:1J MMR, red open plus and cross symbols represent those evolving onto Kamo‘oalewa-like orbits via the ν6 and 3:1J MMR, respectively, while red star symbols denote particles that first cross the 3:1J MMR and subsequently evolve via the ν6.",
+    "legenda_pt": "Pontos de partida de uma simulação feita com as órbitas de 42.825 asteroides reais do cinturão principal, segundo a distância média ao Sol (eixo horizontal) e a inclinação da órbita (vertical). Os símbolos vermelhos marcam os que, ao longo de 100 milhões de anos simulados, chegaram a órbitas parecidas com a do Kamoʻoalewa: 672 no total, vindos das três regiões testadas.",
+    "alt": "Gráfico com uma faixa curva azul, uma mancha azul-clara e duas colunas verdes de pontos, salpicadas de símbolos vermelhos vazados.",
+    "credito": "Crédito: Wang et al. (2026), Research in Astronomy and Astrophysics, 26, 041001 (figura da versão do arXiv, arXiv:2601.13585) · licença não exclusiva do arXiv; reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "heic1320a",
+    "pagina": 1,
+    "legenda_original": "These NASA/ESA Hubble Space Telescope images reveal a never-before seen set of six comet-like tails radiating from a body in the asteroid belt and designated P/2013 P5. The asteroid was discovered as an unusually fuzzy looking object by astronomers using the Pan-STARRS survey telescope in Hawaii. The multiple tails were discovered in Hubble images taken on 10 September 2013. When Hubble returned to the asteroid on 23 September its appearance had totally changed — it looked as if the entire structure had swung around. One interpretation is that the asteroid's rotation rate has increased to the point where dust is falling off the surface and escaping into space, where it is swept out into tails by the pressure of sunlight. According to this theory, the asteroid's spin has been accelerated by the gentle push of sunlight. Based on an analysis of the tail structure, the object has ejected dust for at least five months. These visible-light images were taken with Hubble's Wide Field Camera 3. P/2013 P5 is seen on the left as viewed on 10 September 2013, and on the right as seen on 23 September 2013.",
+    "legenda_pt": "O segundo destino da Tianwen-2, o 311P/PanSTARRS (também chamado P/2013 P5), visto pelo Hubble em 10 e em 23 de setembro de 2013. As caudas de poeira mudaram de aspecto em 13 dias. Uma interpretação é que o asteroide gire tão depressa que perde material da superfície.",
+    "alt": "Duas imagens azuladas lado a lado de um ponto brilhante com caudas difusas de poeira em direções diferentes, datadas de 10 e 23 de setembro de 2013.",
+    "credito": "Crédito: NASA, ESA, D. Jewitt (University of California, Los Angeles), J. Agarwal (Max Planck Institute for Solar System Research), H. Weaver (Johns Hopkins University Applied Physics Laboratory), M. Mutchler (STScI) e S. Larson (University of Arizona) (2013) · CC BY 4.0, via ESA/Hubble",
+    "url_origem": "https://esahubble.org/images/heic1320a/"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Acervo 1",
+    "pagina": 1,
+    "legenda_original": "Asteroid 101955 Bennu rotating. This rotating mosaic of asteroid Bennu is composed of 40 images captured by the PolyCam imager onboard NASA’s OSIRIS-REx spacecraft over a four-hour period on December 2, 2018. During the observation period, the spacecraft’s range to the center of the asteroid decreased from about 15.3 to 14.6 miles (24.6 to 23.5 km). Credit: NASA/Goddard/University of Arizona",
+    "legenda_pt": "O asteroide Bennu, mostrado aqui para comparação com o Kamoʻoalewa, visto pela sonda americana OSIRIS-REx em 2 de dezembro de 2018. Com cerca de 500 metros de diâmetro e coberto de blocos, ele é uma pilha de entulho, como os outros dois asteroides de que já chegaram amostras à Terra, o Itokawa e o Ryugu.",
+    "alt": "Asteroide cinzento em forma de pião, coberto de pedras e blocos de vários tamanhos, com o lado direito na sombra, sobre fundo preto.",
+    "credito": "Crédito: NASA/Goddard/University of Arizona (2018) · domínio público (NASA)",
+    "url_origem": "https://science.nasa.gov/image-detail/amf-2ba4d18e-25d8-4cea-9390-483c00b8a531/"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Acervo 2",
+    "pagina": 1,
+    "legenda_original": "A capsule with a sample of asteroid Bennu inside, delivered to Earth on Sept. 24, 2023, by NASA’s OSIRIS-REx mission, is seen shortly after touching down on the Department of Defense’s Utah Test and Training Range. Credit: NASA/Keegan Barber.",
+    "legenda_pt": "A cápsula da missão americana OSIRIS-REx, com material do Bennu, logo depois de pousar no deserto de Utah, nos Estados Unidos, em 24 de setembro de 2023. É a etapa que ainda falta à Tianwen-2: a chegada da cápsula chinesa está prevista para novembro de 2027.",
+    "alt": "Cápsula escura em forma de cone pousada na areia de um deserto com arbustos; atrás dela, à esquerda, um paraquedas laranja e branco caído.",
+    "credito": "Crédito: NASA/Keegan Barber (2023) · domínio público (NASA)",
+    "url_origem": "https://www.nasa.gov/image-detail/osiris-rex-sample-return-3/"
+  }
+]
