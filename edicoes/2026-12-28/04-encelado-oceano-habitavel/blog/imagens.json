@@ -1,0 +1,30 @@
+[
+ {
+  "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+  "legenda": "Concepção artística de Encélado, lua gelada de Saturno, soprando pelo polo sul jatos de vapor e grãos de gelo, a pluma que, ao que tudo indica, traz ao espaço material do oceano sob o gelo. Saturno e os anéis ao fundo; os tamanhos seguem a perspectiva, não a escala.",
+  "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+  "alt": "Lua branca e rachada, metade iluminada pela esquerda, com jatos brancos saindo da parte de baixo, diante de Saturno amarelado e de seus anéis inclinados, sobre fundo preto.",
+  "antes_do_paragrafo": 1
+ },
+ {
+  "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+  "legenda": "Concepção artística de uma listra de tigre, fenda do polo sul de Encélado, soltando os jatos de vapor e gelo que formam a pluma. Saturno, que de lá mede uns 28 graus no céu, aparece com os anéis de perfil; a forma da fenda é escolha do desenho.",
+  "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+  "alt": "Fenda funda e curva no gelo branco-azulado, com paredes recortadas e sombra à direita; ao fundo, jatos de vapor sobem para o céu preto e Saturno amarelado, enorme, ocupa o alto do quadro, cortado pela linha fina dos anéis.",
+  "antes_do_paragrafo": 4
+ },
+ {
+  "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+  "legenda": "Concepção artística de um bloco recortado do interior de Encélado, fora de escala e sob luz inventada: casca de gelo no alto, oceano escuro no meio e, no fundo rochoso e poroso, possíveis fontes hidrotermais soltando minerais. Nenhum ser vivo aparece: a revisão não afirma que haja vida.",
+  "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+  "alt": "Bloco recortado sobre fundo cinza: no alto, uma camada grossa de gelo branco rachado; embaixo, água escura onde colunas de fumaça cinza e alaranjada sobem de chaminés num leito de rocha cheia de buracos.",
+  "antes_do_paragrafo": 11
+ },
+ {
+  "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+  "legenda": "Concepção artística de uma sonda robótica genérica, inspirada em conceitos como o Orbilander, cruzando a pluma do polo sul de Encélado bem mais devagar que a Cassini, para coletar grãos de gelo, com Saturno no horizonte. O desenho da nave é imaginado, não o de uma missão aprovada.",
+  "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+  "alt": "Sonda dourada com antena parabólica branca, dois geradores cilíndricos e pernas de pouso, voando entre jatos de vapor e gelo acima de uma superfície branca rachada; ao fundo, Saturno amarelado com os anéis vistos de perfil.",
+  "antes_do_paragrafo": 17
+ }
+]

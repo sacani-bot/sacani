@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+    "legenda": "Concepção artística do sistema de Beta Pictoris: a estrela branca atravessada pelo disco de poeira visto quase de perfil e, em primeiro plano, o gigante Beta Pictoris b, ainda quente da formação. Cores, tamanhos, distâncias e o disco, mais estreito e nítido que o real, são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Estrela branco-azulada brilhante cortada por um anel fino e longo de poeira, visto quase de lado, que atravessa a imagem na diagonal; à direita, um planeta gigante alaranjado com faixas de nuvens, iluminado na borda esquerda e com fragmentos escuros do disco à sua frente, sobre fundo preto com poucas estrelas.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+    "legenda": "Concepção artística do satélite Gaia, da ESA, que encerrou as observações em 2025, com o Sol escondido sob o para-sol circular, acendendo só a borda; os detalhes dos telescópios são simplificados. Cinco anos e meio de suas medidas de posição revelam o vaivém de Beta Pictoris.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Satélite com um abrigo cilíndrico escuro e facetado, de topo em ponta baixa, com duas aberturas laterais que deixam ver peças redondas, sobre uma base envolta em folha dourada e um grande para-sol plano e escuro, de muitos painéis, com toda a borda acesa por uma luz vinda de baixo, contra o céu preto com poucas estrelas fracas.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+    "legenda": "Concepção artística de Beta Pictoris, que gira a cerca de 124 km/s e por isso é um pouco achatada nos polos, com a faixa do disco de poeira de perfil. As ondulações representam as pulsações, invisíveis a olho nu; o achatamento, as cores e a textura são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Estrela branca levemente achatada, com a superfície marcada por ondulações tênues em anéis, polos azulados e bordas amareladas no equador, cortada ao meio por uma linha fina e escura de poeira que se estende para os dois lados sobre o fundo preto.",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+    "legenda": "Concepção artística de exocometas mergulhando rumo a uma estrela branca, com as caudas voltadas para longe dela, e de um planeta gigante que representa Beta Pictoris c. Simulações indicam que a órbita alongada de c ajuda a lançá-los; número de cometas, cores e escala são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Estrela branco-azulada no alto à esquerda, com uma faixa de poeira passando por ela; vários cometas com caudas azuladas apontadas para longe da estrela seguem em sua direção, e à direita um grande planeta castanho, com faixas de nuvens, aparece meio iluminado.",
+    "antes_do_paragrafo": 14
+  }
+]
