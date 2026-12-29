@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+    "legenda": "Concepção artística de antenas como as do ALMA, de 7 e 12 metros, no planalto de Chajnantor, a 5.000 metros, no Atacama, sob a Via Láctea. Nas faixas escuras de poeira ficam nuvens frias como G328 e G333, que o ALMA capta em ondas submilimétricas, invisíveis ao olho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Dezenas de antenas parabólicas brancas, umas menores e outras maiores, sobre solo desértico avermelhado, com vulcões ao fundo e a faixa da Via Láctea, cortada por nuvens escuras de poeira, no céu noturno estrelado.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+    "legenda": "Concepção artística de um aglomerado molecular frio, nuvem densa de gás e poeira que esconde as estrelas de fundo; forma e cores são do desenho. De longe parece um bloco único, como nos mapas de baixa resolução; são as antenas de 12 metros do ALMA que revelam os núcleos.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Nuvem escura e opaca, de contorno irregular e com filamentos finos de poeira, recortada contra um campo denso de estrelas brancas e alaranjadas e uma névoa avermelhada tênue.",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+    "legenda": "Concepção artística de uma nuvem fria que se parte em núcleos compactos ao longo de um filamento, como o ALMA viu em G328. Forma, número e brilho avermelhado dos caroços são do desenho: a poeira fria brilha em ondas submilimétricas, invisíveis ao olho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Filamento escuro de gás e poeira atravessando na diagonal um campo de estrelas, partido em cinco caroços compactos em redemoinho, com centro avermelhado, o maior no meio, ligados por fios tênues de gás.",
+    "antes_do_paragrafo": 9
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+    "legenda": "Concepção artística de duas protoestrelas vizinhas, como as que os autores associam aos núcleos G333-mm1 e G333-mm2, com jatos que abrem lóbulos opostos de gás. Azul para o gás que se aproxima e vermelho para o que se afasta é convenção do efeito Doppler; posições e brilho são do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Duas protoestrelas lado a lado, cada uma um ponto alaranjado no meio de um disco escuro de poeira visto de perfil, com jatos brancos finos e retos para cima e para baixo; os lóbulos de gás acima são azulados e os de baixo, avermelhados, dentro de uma nuvem escura.",
+    "antes_do_paragrafo": 12
+  }
+]

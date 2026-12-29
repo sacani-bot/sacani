@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+    "legenda": "Concepção artística de uma salina costeira do Mediterrâneo vista do alto ao entardecer, inspirada nas de Santa Pola, onde a arqueia foi isolada. O rosa dos tanques mais salgados vem de pigmentos de micro-organismos como as haloarqueias; formato dos tanques e tons são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Vista aérea ao entardecer de uma salina à beira-mar, com tanques retangulares separados por diques de terra, uns verde-azulados e outros rosa intenso, montes brancos de sal e o mar azul ao fundo.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+    "legenda": "Concepção artística de uma lâmina de microarranjo, técnica que o artigo indica: cada ponto corresponde a um gene, e o brilho mostra quanto ele está ativo. Lâminas reais têm milhares de pontos, cujas cores só surgem na imagem do leitor a laser; frasco e luz são do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Lâmina de vidro sobre bancada escura, com uma grade de centenas de pontos luminosos verdes, vermelhos e amarelos, cortada por um feixe de luz; ao fundo, um frasco de vidro com líquido rosado.",
+    "antes_do_paragrafo": 8
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+    "legenda": "Concepção artística de células de Haloferax mediterranei, a arqueia que ajusta seus genes à fonte de nitrogênio, muito ampliadas sobre um cristal de sal, em placas achatadas e angulosas. As reais medem de 1 a 3 micrômetros e têm contornos menos regulares; cor, brilho e luz são do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Placas translúcidas cor de pêssego, achatadas e angulosas, em forma de triângulo, quadrado e taça rasa, espalhadas sobre a face em degraus de um cristal de sal transparente com pequenas bolhas, contra fundo preto à esquerda.",
+    "antes_do_paragrafo": 12
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+    "legenda": "Concepção artística de uma depressão marciana imaginada, coberta por depósitos claros de sal, sob céu amarelo-acastanhado. É só contexto: o artigo não fala de Marte, mas ambientes salgados fora da Terra são um dos motivos do interesse da astrobiologia por micróbios de salmoura.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Depressão rasa coberta por uma crosta branca de sal rachada em polígonos, cercada de poeira avermelhada, rochas escuras e morros baixos, sob céu amarelo-acastanhado com o Sol pequeno.",
+    "antes_do_paragrafo": 16
+  }
+]
