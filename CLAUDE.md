@@ -26,6 +26,7 @@ Uma edição que já existe nunca é sobrescrita nem apagada. A edição nova va
 | `.claude/skills/universe-today/` | edição Universe Today: fila do site em lotes (`SKILL.md`) |
 | `.claude/skills/astronomy-daily/`, `tools/episodio.py`, `tools/rotina/episodio.workflow.js`, `tools/rotina/podcast.workflow.js`, `tools/roteiro/podcast_docx.py` | edição Astronomy Daily: a rotina, o baixador do episódio, a produção por notícia, o roteiro do podcast e a conferência dele; cada edição guarda também `decupagem.md` e `roteiro-podcast.md` |
 | `.claude/skills/roteiro-artigo/`, `tools/roteiro/` | artigo científico em roteiros de vídeo e podcast, PDF grifado e animações (`grifar.py`, `roteiro_docx.py`, `render_anim.js`) |
+| `leitor-artigos/` | aplicativo local à parte (não é edição da newsletter): lê um PDF e entrega grifos, história, mapa mental, roteiros, animações e slides; `LEIAME.md` explica. `dados/` e `.venv/` nunca vão para o repositório |
 | `tools/pauta_ut.py`, `pautas/universe-today.json` | fila do Universe Today (o que falta, o que já foi, posts pulados e o motivo) |
 | `tools/monta_postagem.py`, `tools/publica_blog.py` | HTML do blog com as imagens da própria matéria; publicação dele no WordPress do spacetoday.com.br (grava `blog/publicado.json`) |
 | `tools/rotina/rapida.workflow.js` | modo rápido da edição (padrão): dossiê com ilustrações em paralelo, reportagem e kit lado a lado, fechamento com o HTML do blog |
