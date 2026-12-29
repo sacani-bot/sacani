@@ -1,0 +1,142 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Fig. 1",
+    "pagina": 3,
+    "legenda_original": "Fig. 1.— Screenshot of GUIBRUSHR, illustrating the tab-based structure of the interface (top bar), which guides the user through the full analysis pipeline in order: General configuration, for setting up the tool itself (paths, default settings); Run Retrievals, where a new atmospheric retrieval is configured from scratch and launched; Retrieval Analysis and Cross Correlation, shown here, for inspecting the results of previously run or ongoing retrievals (posterior distributions, best-fit spectra, pressure-temperature profiles, and likelihood diagnostics); Telluric Removal, for configuring and running the designed algorithm for removing telluric and stellar contamination from ground-based HR data; Forward Model, for manually computing and visualizing a model spectrum for a given set of atmospheric parameters, independent of any retrieval; Cross Correlation Night-Forward, for running cross-correlation analysis of a given observing night against forward models; Create simulated HR data, for generating synthetic HR observations; and DB and Data Interactions, for managing the targets, instruments, and other entries stored in the underlying database.",
+    "legenda_pt": "A cara do GUIBRUSHR durante uma análise do Júpiter quente WASP-77Ab. A barra de abas no alto conduz o usuário pela cadeia inteira, da configuração geral à criação de dados simulados e ao banco de dados. A aba aberta, de análise das recuperações, mostra a lista de rodadas já feitas, um gráfico de canto com as abundâncias de CO, CO2 e água, o perfil de temperatura por pressão com faixas de incerteza e o espectro de baixa resolução do JWST com o modelo sobreposto e os resíduos.",
+    "alt": "Captura de tela de um programa com fundo amarelo, barra de abas no topo, uma tabela de rodadas e quatro janelas sobrepostas: um gráfico de canto, um perfil de temperatura em faixas roxas e um espectro com pontos vermelhos.",
+    "credito": "Crédito: Amadori et al. (2026), Open Journal of Astrophysics, arXiv:2612.40685 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Fig. 2",
+    "pagina": 3,
+    "legenda_original": "Fig. 2.— Flowchart of the GUIBRUSHR pipeline: from telluric removal and forward atmospheric modeling, through cross-correlation (CC) for molecular detection, to Bayesian atmospheric retrievals supporting multi-instrument HR and LR data analysis. Lines are colored differently just to make the path easier to follow. For the reduction of HR datasets, we use the Data Reduction Tool (Amadori & Giacobbe 2026a), originally developed for Giano-b and later extended to other HR instruments.",
+    "legenda_pt": "O fluxograma da ferramenta. Cada caixa amarela é um módulo: remoção das linhas telúricas dos dados de alta resolução obtidos em solo (por análise de componentes principais), modelagem direta da atmosfera, correlação cruzada para detectar moléculas, recuperação atmosférica bayesiana com vários instrumentos e com dados de alta e baixa resolução, análise dos resultados e geração de dados sintéticos. As linhas tracejadas mostram como o produto de um módulo alimenta outro; as cores diferentes servem apenas para facilitar a leitura.",
+    "alt": "Fluxograma com uma faixa laranja de título e nove caixas amarelas de texto ligadas por linhas tracejadas de várias cores, com dois pontos amarelos de junção.",
+    "credito": "Crédito: Amadori et al. (2026), Open Journal of Astrophysics, arXiv:2612.40685 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Fig. 3",
+    "pagina": 5,
+    "legenda_original": "Fig. 3.— Telluric removal procedure for order 40 (shown here as a representative example) from IGRINS observations on 2020-12-14 of target WASP-77Ab. The same procedure is applied independently to each spectral order selected by the user for the analysis. Left: Masking procedures. The top panel shows the mean spectrum following throughput correction with fitted continuum and threshold for line evaluation; the middle panel displays the continuum-normalized spectrum with the telluric cutoff threshold (Fcutoff = 0.8, the value used in Sect. 8); the bottom panel indicates spectral channels excluded through the masking process. Right: Telluric correction steps. Each panel displays wavelength in nanometers along the horizontal axis and orbital phases along the vertical axis, showing the progression from initial data through masking, logarithmic transformation, normalization, and PCA reconstruction. The 760 masked spectral channels of this order (out of 1848) are shown in gray.",
+    "legenda_pt": "A limpeza da contaminação da atmosfera terrestre numa fatia do espectro (a ordem 40, perto de 1,5 micrômetro) observada pelo IGRINS em 14 de dezembro de 2020. À esquerda, o espectro médio com o contínuo ajustado e os limiares que decidem quais canais são descartados (cruzes vermelhas e verdes). À direita, de cima para baixo, os dados por fase orbital e comprimento de onda: brutos, depois do mascaramento e do logaritmo, a reconstrução por componentes principais e o resíduo, onde o sinal do planeta fica enterrado no ruído. Em cinza, 760 dos 1.848 canais.",
+    "alt": "À esquerda, três gráficos de linha azul com um arco laranja e linhas tracejadas horizontais, o último com cruzes vermelhas; à direita, quatro mapas retangulares em tons de amarelo, laranja e roxo, três deles com faixas cinzentas verticais.",
+    "credito": "Crédito: Amadori et al. (2026), Open Journal of Astrophysics, arXiv:2612.40685 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Fig. 4",
+    "pagina": 14,
+    "legenda_original": "Fig. 4.— Trail maps (top panels) and Vrest − Kp maps. Left: Model 1 including only H2O (VMR = 9.529 × 10−5). Center: Model 2 including only CO (VMR = 1.530 × 10−4). Right: Model 3 including both species at their respective abundances.",
+    "legenda_pt": "A assinatura de água e monóxido de carbono no lado diurno do WASP-77Ab, por correlação cruzada com modelos montados de antemão. Em cima, a correlação por velocidade radial (horizontal) e fase orbital (vertical): o planeta é a trilha inclinada que acompanha a linha laranja da velocidade prevista; no painel do meio, uma faixa perto de zero foi mascarada. Embaixo, mapas de razão sinal-ruído em função da semiamplitude orbital Kp e do desvio da velocidade sistêmica, com picos de 9,4 (só água), 7,8 (só CO) e 9,5 (os dois).",
+    "alt": "Seis painéis em duas fileiras: em cima, três mapas granulados em azul, roxo e vermelho com uma linha laranja inclinada; embaixo, três mapas com faixas diagonais e um ponto marcado no cruzamento de linhas brancas tracejadas, rotulado S/N.",
+    "credito": "Crédito: Amadori et al. (2026), Open Journal of Astrophysics, arXiv:2612.40685 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Fig. 5",
+    "pagina": 16,
+    "legenda_original": "Fig. 5.— Posterior distributions for the main retrieved parameters for HR only: Kp, RV correction, spectral scale factor, metallicity, C/O ratio, and the abundances of the molecules detected in the HR spectra. Dashed lines indicate the 16th, 50th, and 84th percentiles of the posterior distributions; the magenta dashed lines mark the MAP values; blue lines represent values from the database. Metallicity and C/O are derived from the retrieved abundances and are not fitted parameters. Their panels are framed in green. They are shown to display their correlations with the fitted parameters.",
+    "legenda_pt": "O resultado da recuperação feita só com os dados de alta resolução do IGRINS. Cada histograma da diagonal mostra a distribuição de probabilidade de um parâmetro (velocidade orbital Kp, correção de velocidade, fator de escala, abundâncias de metano, CO, água, sulfeto de hidrogênio, cianeto de hidrogênio e amônia, razão C/O e metalicidade); os mapas coloridos mostram como os pares se correlacionam. CO e água têm picos bem definidos; para as outras moléculas o artigo dá só limites superiores. Quadros verdes marcam grandezas derivadas, não ajustadas.",
+    "alt": "Gráfico de canto triangular com histogramas cor de salmão na diagonal e mapas de densidade em preto, roxo e amarelo abaixo dela; as duas últimas fileiras têm molduras verdes.",
+    "credito": "Crédito: Amadori et al. (2026), Open Journal of Astrophysics, arXiv:2612.40685 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Fig. 6",
+    "pagina": 18,
+    "legenda_original": "Fig. 6.— Posterior distributions for the main retrieved parameters for LR only: metallicity, C/O ratio, and the abundances of the primary molecules detected in the LR spectra. See Fig.5 for the legend description.",
+    "legenda_pt": "A recuperação feita só com o espectro de emissão de baixa resolução do JWST. Os histogramas trazem as distribuições de probabilidade das abundâncias de CO, dióxido de carbono e água e das grandezas derivadas C/O e metalicidade; os mapas de cores, as correlações entre cada par. Os quadros verdes marcam C/O e metalicidade, calculadas a partir das abundâncias e por isso muito correlacionadas com elas. Para o dióxido de carbono, apesar do histograma estreito, o artigo adota apenas um limite superior.",
+    "alt": "Gráfico de canto triangular com cinco histogramas cor de salmão na diagonal e mapas de densidade alongados em preto, roxo e amarelo; as duas últimas fileiras têm molduras verdes.",
+    "credito": "Crédito: Amadori et al. (2026), Open Journal of Astrophysics, arXiv:2612.40685 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Fig. 7",
+    "pagina": 19,
+    "legenda_original": "Fig. 7.— Best-fit (MAP) models of the LR-only retrieval (orange, solid) and of the combined HR+LR retrieval (blue, dashed) overplotted on JWST datapoints (August et al. 2023; Smith et al. 2024). Thin lines show the models at the native resolution and thick lines the models binned to the data. The residuals of both fits are shown in the bottom panel, with a small horizontal offset between the two sets for readability.",
+    "legenda_pt": "O espectro de emissão do lado diurno do WASP-77Ab medido pelo NIRSpec, do JWST, entre cerca de 2,7 e 5,2 micrômetros (pontos pretos com barras de erro); o eixo vertical é 1 mais a contribuição relativa do planeta ao brilho do sistema. A linha laranja é o melhor modelo da recuperação só com esses dados; a azul tracejada, o da recuperação combinada com o IGRINS; as linhas finas, os modelos em resolução nativa. A lacuna perto de 3,8 micrômetros separa os dois detectores. Embaixo, os resíduos, em partes por milhão.",
+    "alt": "Gráfico com pontos pretos e barras de erro que sobem da esquerda para a direita e se achatam, com uma linha laranja e uma azul tracejada sobrepostas; abaixo, um painel de resíduos com barras laranja e azuis em torno de zero.",
+    "credito": "Crédito: Amadori et al. (2026), Open Journal of Astrophysics, arXiv:2612.40685 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Fig. 8",
+    "pagina": 19,
+    "legenda_original": "Fig. 8.— Comparison of the pressure-temperature profiles retrieved from the three retrieval setups. Red: high-resolution only; orange: low-resolution only; blue: combined resolutions. Solid lines show the median profiles, while the darker and lighter shaded areas mark the 1σ and 2σ confidence intervals, respectively.",
+    "legenda_pt": "Como a temperatura da atmosfera do WASP-77Ab muda com a altura nas três configurações: só alta resolução (vermelho), só baixa resolução (laranja) e as duas combinadas (azul). A pressão cresce para baixo, de um décimo de milionésimo de bar a cerca de 100 bar. Nas três, a temperatura cai com a altitude, de algo como 2.000 a 2.300 kelvin nas camadas profundas para 1.300 a 1.450 kelvin no alto (valores lidos no gráfico). Linhas cheias são medianas; faixas escuras e claras, intervalos de 1σ e 2σ.",
+    "alt": "Gráfico de pressão, em escala logarítmica invertida, contra temperatura, com três curvas que descem da esquerda para a direita, em vermelho, laranja e azul, cercadas por faixas sombreadas rosadas, alaranjadas e acinzentadas.",
+    "credito": "Crédito: Amadori et al. (2026), Open Journal of Astrophysics, arXiv:2612.40685 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Fig. 9",
+    "pagina": 20,
+    "legenda_original": "Fig. 9.— Posterior distributions for the main retrieved parameters for combined resolution: Kp, radial velocity correction, spectral scale factor, metallicity, C/O ratio, and the abundances of the primary molecules detected. See Fig. 5 for the legend description.",
+    "legenda_pt": "As distribuições de probabilidade da recuperação que junta os dados do IGRINS e do JWST: velocidade orbital Kp, correção de velocidade radial, fator de escala espectral, abundâncias de CO, dióxido de carbono e água e, nos quadros verdes, C/O e metalicidade derivadas. Comparados aos das análises separadas, os picos de CO, água e C/O ficam mais estreitos. No canto superior esquerdo, a elipse fina e inclinada mostra a forte correlação negativa entre Kp e a correção de velocidade.",
+    "alt": "Gráfico de canto triangular com oito histogramas cor de salmão na diagonal e mapas de densidade arredondados em preto, roxo e amarelo; uma elipse estreita e inclinada no canto superior esquerdo; molduras verdes nas duas últimas fileiras.",
+    "credito": "Crédito: Amadori et al. (2026), Open Journal of Astrophysics, arXiv:2612.40685 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Fig. A.1",
+    "pagina": 23,
+    "legenda_original": "Fig. A.1.— Complete posterior distributions for the retrieved parameters at HR only.",
+    "legenda_pt": "A versão completa da recuperação só com alta resolução, com os 16 parâmetros livres. Além das velocidades, do fator de escala e das seis abundâncias, entram o fator de correção do ruído βHR e os seis parâmetros do perfil de temperatura (T0, três pressões e duas inclinações). As convenções são as da versão resumida: percentis 16, 50 e 84 tracejados, valores de máxima probabilidade em magenta e quadros verdes para grandezas derivadas. Vários parâmetros do perfil térmico têm distribuições largas, e alguns se acumulam junto aos limites permitidos.",
+    "alt": "Gráfico de canto triangular grande, com dezoito colunas de mapas de densidade em preto, roxo e amarelo, histogramas cor de salmão na diagonal e molduras verdes nas duas últimas fileiras.",
+    "credito": "Crédito: Amadori et al. (2026), Open Journal of Astrophysics, arXiv:2612.40685 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Fig. A.2",
+    "pagina": 24,
+    "legenda_original": "Fig. A.2.— Complete posterior distributions for the retrieved parameters at LR only.",
+    "legenda_pt": "A versão completa da recuperação só com o espectro do JWST, calculada linha a linha, com 11 parâmetros livres: o fator de ruído βLR, o raio do planeta, os seis parâmetros do perfil de temperatura e as abundâncias de CO, dióxido de carbono e água, mais C/O e metalicidade derivadas nos quadros verdes. O raio recuperado, de 1,31 raio de Júpiter, fica perto do limite superior permitido na rodada (1,331) e acima do valor de 1,21 adotado nas rodadas com raio fixo.",
+    "alt": "Gráfico de canto triangular com treze colunas de mapas de densidade em preto, roxo e amarelo, histogramas cor de salmão na diagonal e molduras verdes nas duas últimas fileiras.",
+    "credito": "Crédito: Amadori et al. (2026), Open Journal of Astrophysics, arXiv:2612.40685 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Fig. A.3",
+    "pagina": 25,
+    "legenda_original": "Fig. A.3.— Complete posterior distributions for the retrieved parameters at LR only using the correlated-k.",
+    "legenda_pt": "A mesma recuperação só com o JWST, agora com o método das distribuições k correlacionadas, que agrupa as opacidades de cada faixa do espectro para poupar cálculo, à resolução de 2.000, e com o raio do planeta fixo (10 parâmetros livres). As convenções são as das demais distribuições. A razão C/O derivada, de 0,43, fica abaixo da obtida no cálculo linha a linha (0,64), e os parâmetros de pressão do perfil térmico assumem outros valores.",
+    "alt": "Gráfico de canto triangular com doze colunas de mapas de densidade em preto, roxo e amarelo, histogramas cor de salmão na diagonal e molduras verdes nas duas últimas fileiras.",
+    "credito": "Crédito: Amadori et al. (2026), Open Journal of Astrophysics, arXiv:2612.40685 · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Fig. A.4",
+    "pagina": 26,
+    "legenda_original": "Fig. A.4.— Complete posterior distributions for the retrieved parameters at combined resolution.",
+    "legenda_pt": "A versão completa da recuperação combinada IGRINS mais JWST, calculada linha a linha, com 15 parâmetros livres: velocidades, fator de escala, fatores de ruído βHR e βLR, raio do planeta, os seis parâmetros do perfil de temperatura e as abundâncias de CO, dióxido de carbono e água, com C/O e metalicidade derivadas nos quadros verdes. As convenções são as das demais distribuições: percentis 16, 50 e 84 tracejados e valores de máxima probabilidade a posteriori em magenta.",
+    "alt": "Gráfico de canto triangular com dezessete colunas de mapas de densidade em preto, roxo e amarelo, histogramas cor de salmão na diagonal e molduras verdes nas duas últimas fileiras.",
+    "credito": "Crédito: Amadori et al. (2026), Open Journal of Astrophysics, arXiv:2612.40685 · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Fig. A.5",
+    "pagina": 27,
+    "legenda_original": "Fig. A.5.— Complete posterior distributions for the retrieved parameters at combined resolution using the correlated-K for the LR dataset.",
+    "legenda_pt": "A recuperação combinada IGRINS mais JWST refeita com o método das distribuições k correlacionadas para os dados do JWST e com o raio do planeta fixo (14 parâmetros livres). Os valores principais ficam próximos aos da versão linha a linha: Kp de 193,01 km/s, logaritmo da abundância de água de −3,89, C/O de 0,58 e metalicidade de −0,43, em escala logarítmica relativa ao Sol. Os quadros verdes marcam as grandezas derivadas.",
+    "alt": "Gráfico de canto triangular com dezesseis colunas de mapas de densidade em preto, roxo e amarelo, histogramas cor de salmão na diagonal e molduras verdes nas duas últimas fileiras.",
+    "credito": "Crédito: Amadori et al. (2026), Open Journal of Astrophysics, arXiv:2612.40685 · CC BY 4.0"
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "cartola": "EXOPLANETAS · GAIA",
+  "titulo": "Com o Gaia, astrônomos pesam Beta Pictoris b em 12,6 massas de Júpiter, perto da fronteira com as anãs marrons",
+  "linha_fina": "Preprint do Observatório de Lund soma Hipparcos, imagens e 22 anos de espectros do HARPS e acha órbita mais alongada para Beta Pictoris c",
+  "chamada_redes": "🪐 Beta Pictoris b tem 12,59 massas de Júpiter, logo abaixo da linha de 13 que separa planetas de anãs marrons, segundo um preprint de astrônomos de Lund.\n🛰️ A medida junta o Gaia, o Hipparcos, imagens diretas e 22 anos de espectros do HARPS.\n#BetaPictoris #Gaia #Exoplanetas #Exoplanets #Astronomia",
+  "tags_blog": [
+    "BETA PICTORIS",
+    "BETA PICTORIS B",
+    "BETA PICTORIS C",
+    "BETA PICTORIS D",
+    "GAIA",
+    "GAIA DR4",
+    "HIPPARCOS",
+    "ESA",
+    "ASTROMETRIA",
+    "VELOCIDADE RADIAL",
+    "HARPS",
+    "ESO",
+    "OBSERVATÓRIO DE LUND",
+    "EXOPLANETAS",
+    "PLANETAS GIGANTES",
+    "ANÃ MARROM",
+    "LIMITE DE DEUTÉRIO",
+    "MASSA DE JÚPITER",
+    "EXOCOMETAS",
+    "DISCO DE DETRITOS",
+    "DELTA SCUTI",
+    "PROCESSO GAUSSIANO",
+    "INTERESPECTRO DE FOURIER",
+    "ASTEP400",
+    "EXCENTRICIDADE ORBITAL",
+    "IMAGEM DIRETA",
+    "TERCEIRA LEI DE KEPLER",
+    "EXOLUAS",
+    "MNRAS",
+    "ARXIV"
+  ],
+  "estimativa_palavras": 6223,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Jaworska, K. P.; Hoeijmakers, H. J.; Hobbs, D.; Siebold, P.; Simonnin, A.; Novais, A.; Thorsbro, B.; Johansen, A. (2026). Gaia time-series astrometry of the β Pictoris system. arXiv:2612.31651 [astro-ph.EP], preprint submetido à MNRAS em 18 de dezembro de 2026, sem revisão por pares. DOI 10.48550/arXiv.2612.31651 (CC BY-NC-ND 4.0)",
+      "url": "https://arxiv.org/abs/2612.31651",
+      "papel": "texto integral lido para a reportagem (métodos, resultados, apêndices, declarações dos autores) e origem das 25 figuras"
+    },
+    {
+      "titulo": "Gaia Time-series Astrometry Of The Beta Pictoris System (Astrobiology.com, 28 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/28/gaia-time-series-astrometry-of-the-beta-pictoris-system/",
+      "papel": "post de origem da matéria, que reproduz o resumo do artigo e o link para o arXiv"
+    },
+    {
+      "titulo": "Space Today (14 de dezembro de 2026). Gaia DR4 traz 2,8 bilhões de fontes e, pela primeira vez, todas as medidas individuais por trás delas",
+      "url": "https://claude.ai/artifact/5WLdYv9MhVugh9d5CUnfj2",
+      "papel": "reportagem anterior da newsletter, lida para manter coerentes os números do DR4 (66 meses de dados, de julho de 2014 a janeiro de 2020, cerca de 2,8 bilhões de fontes) e a data de divulgação atribuída ao arquivo de exoplanetas da NASA"
+    },
+    {
+      "titulo": "Space Today (7 de dezembro de 2026). Gaia mede o bamboleio de 150 mil estrelas, e cerca de 1% das órbitas é compatível com planetas gigantes",
+      "url": "https://claude.ai/artifact/MdXpT7y4UHHEMaVqSZdb5R",
+      "papel": "reportagem anterior da newsletter, lida para manter coerentes nomes e explicações da astrometria do DR4 e a órbita de Beta Pictoris c recuperada por Sahlmann e colegas"
+    }
+  ]
+}

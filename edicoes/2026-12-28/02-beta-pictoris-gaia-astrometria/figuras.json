@@ -1,0 +1,252 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. The Gaia DR4 astrometric motion of β Pictoris in sky-plane coordinates, shown in four stages. Top-left panel: The modeled proper motion and parallax of the β Pic star. The model shown is the posterior median. Top-right panel: The residual astrometric positions after subtraction of the modeled proper motion and parallax motion. An orbital model with the contributions of the two planets (b and c) is shown in pink. Bottom-left panel: The residual astrometric positions after further subtraction of the modeled orbital motion of β Pic c, a model of the motion of β Pic b is shown in blue. Bottom-right panel: The residual astrometric positions after additional subtraction of the modeled orbital motion of β Pic b.",
+    "legenda_pt": "O caminho de beta Pictoris no céu medido pelo Gaia, em quatro etapas, com eixos em milissegundos de arco. No alto, à esquerda, a espiral formada pelo movimento próprio somado à paralaxe, com as épocas de observação em pontos. À direita, o que sobra depois de retirar essa espiral: um desvio de cerca de 2 milissegundos de arco ao longo de uma linha, explicado pelos dois planetas (linha rosa). Embaixo, à esquerda, sobra o efeito do planeta b (linha azul); à direita, o resíduo final, espalhado em torno de zero.",
+    "alt": "Quatro gráficos de posição no céu: uma espiral vinaca com pontos, duas nuvens alongadas de pontos pretos com barras de erro cortadas por uma faixa rosa e por uma azul, e um leque de pontos em torno do centro.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2. RV’s measured for group #15 (MJD 55170) using the Fourier interspectrum method, with parameters kmin, kmax and α set to 200 km/s, 750 km/s and 0.5 respectively. 500 posterior Gaussian-Process realizations and their mean are overplot in red. The group velocity is 41.5 (+20.0/−20.7) m/s, shown in green. The extent of the vertical scale is identical to that of Fig. 5 in Vandal et al. (2020) to allow for straightforward comparison.",
+    "legenda_pt": "As pulsações de beta Pictoris numa única noite de 2009 (grupo 15, pouco menos de uma hora e meia de observação). Cada ponto é uma velocidade radial medida pelo HARPS, que oscila centenas de metros por segundo em poucas dezenas de minutos por causa das pulsações do tipo delta Scuti. A curva vermelha é o modelo de processo gaussiano (500 realizações e a média); a faixa verde marca a velocidade média do grupo, 41,5 m/s, o valor que interessa para medir os planetas. Embaixo, os resíduos do ajuste.",
+    "alt": "Gráfico de pontos verde-azulados com barras de erro seguindo uma curva vermelha ondulada com três picos, uma faixa horizontal verde perto do zero e, abaixo, um painel de resíduos espalhados em torno de zero.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 7,
+    "legenda_original": "Figure 3. Joint posterior distributions of the orbital parameters and masses of β Pic b and the star, through fitting of the Gaia DR4 astrometric time-series together with HCI relative astrometry. The blue posteriors correspond to a fit that included only Gaia DR4 and HCI astrometry, while the posteriors shown in pink from a fit additionally containing Hipparcos IAD. The mass of planet β Pic b and the proper motion are constrained significantly more precisely due to the longer baseline obtained by the inclusion of Hipparcos IAD. The mass estimates presented here are astrometric masses as explained in Section 2.4.",
+    "legenda_pt": "Gráfico de canto com as distribuições de probabilidade dos parâmetros da órbita de beta Pictoris b, da massa do planeta, da massa da estrela e do movimento próprio. Em azul, o ajuste com Gaia DR4 e imagens diretas; em vinho, com os dados do Hipparcos somados. A massa de b passa de 12,6 (+3,2/−2,1) para 12,69 (+0,56/−0,57) massas de Júpiter, e o movimento próprio também se estreita: a base de cerca de 26 anos entre o Hipparcos e o Gaia ancora o movimento da estrela.",
+    "alt": "Matriz triangular de gráficos: histogramas na diagonal e contornos ovais em azul e em vinho abaixo dela, com valores numéricos sobre cada coluna e um título grande no canto superior direito.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 9,
+    "legenda_original": "Figure 4. Marginalized posteriors of the stellar mass and the masses of β Pic c and b, shown for different cases. Note that the stellar mass presented here was derived from the astrometric measurements of β Pic b and the mass of β Pic c was calculated by sampling from the posterior distribution of the stellar mass derived from β Pic b. Case 1 (purple): Including only Gaia DR4 together with HCI relative astrometry. Case 2 (pink): Including Hipparcos IAD. Case 3 (green): Additionally including RV measurements shown in Figure 5.",
+    "legenda_pt": "As massas do sistema em três combinações de dados: Gaia DR4 com imagens diretas (roxo), mais Hipparcos (rosa) e mais velocidades radiais (verde-azulado). A massa da estrela fica em torno de 1,76 massa solar e a do planeta c em torno de 8,3 a 8,5 massas de Júpiter nos três casos. A diferença está no planeta b: só com o Gaia a distribuição se espalha de 8 a mais de 20 massas de Júpiter; com o Hipparcos ela se concentra num pico estreito perto de 12,6.",
+    "alt": "Três painéis de histogramas em degrau, com curvas roxa, rosa e verde-azulada; no terceiro, uma curva roxa larga e duas curvas estreitas e altas perto do valor 12,5.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 10,
+    "legenda_original": "Figure 5. The median fit and 68% credible posterior interval for the RV measurements of β Pic, obtained using the Fourier interspectrum method and after correction of pulsations (see Section 2.2). The errors are squared addition of the measurement uncertainty and the fitted jitter term (σjitter). Time is given in days relative to J2017.5, the reference epoch of Gaia DR4. The fit shown here was performed using Gaia DR4 time-series astrometry, Hipparcos IAD, HCI relative astrometry and stellar RVs extracted with Fourier interspectrum parameters kmin = 200 km/s, kmax = 750 km/s and α = 0.5. A comparison with RV measurements obtained using a different parameter combination is shown in Fig. D4, while fit results using a spread of parameters is provided in Table 3.",
+    "legenda_pt": "Vinte e dois anos de velocidades radiais de beta Pictoris medidas pelo HARPS (2003 a 2025), já sem as pulsações, em dias contados a partir da época de referência do Gaia DR4 (meados de 2017). Cada ponto é a média de um grupo de espectros. A curva é o modelo conjunto dos dois planetas: os dentes de serra que se repetem a cada cerca de 1.234 dias são o planeta c, de órbita excêntrica, e a lenta deriva de fundo vem do planeta b, de órbita de cerca de 23,6 anos.",
+    "alt": "Gráfico de pontos pretos com barras de erro cinza ao longo de oito mil dias e uma curva verde-azulada em forma de dentes de serra, com faixa clara em volta.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 11,
+    "legenda_original": "Figure 6. Marginalized posteriors of the period and eccentricity of β Pic c (top panels) and β Pic b (bottom panels). Including the Hipparcos data narrows the posterior distribution of the period and eccentricity of planet c, while the addition of RV data narrows the eccentricity of planet c further.",
+    "legenda_pt": "Períodos e excentricidades dos dois planetas nas três combinações de dados: Gaia DR4 com imagens diretas (roxo), mais Hipparcos (rosa) e mais velocidades radiais (verde-azulado). No alto, o planeta c: o período se estreita em torno de 1.235 dias e a excentricidade, centrada perto de 0,45, perde a cauda de valores altos quando entram as velocidades radiais. Embaixo, o planeta b, com período em torno de 8.600 dias e excentricidade perto de 0,10, quase igual nos três casos.",
+    "alt": "Quatro painéis de histogramas em degrau com curvas roxa, rosa e verde-azulada; no alto à esquerda, uma curva verde-azulada estreita e alta sobre uma roxa larga.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 14,
+    "legenda_original": "Figure A1. Construction of a master blaze, continuum and template. Stellar lines overlap with the edges of this spectral order, causing a discontinuity, motivating our use of a Tukey apodization window (see Fig. A2).",
+    "legenda_pt": "Como os espectros foram preparados, mostrado numa faixa estreita do espectro (de 444 a 449 nanômetros, a ordem 24 do HARPS). No painel de cima, o espectro bruto tem a forma de sino imposta pelo instrumento (linha bege); dividido por ela e corrigido pelo contínuo, ele fica achatado. Embaixo, o espectro normalizado coincide com o modelo médio construído a partir de todas as observações, com as linhas de absorção largas de uma estrela que gira depressa.",
+    "alt": "Dois painéis de espectro em função do comprimento de onda: em cima, uma curva em forma de sino, uma linha bege e uma linha quase horizontal com losangos vermelhos; embaixo, duas curvas sobrepostas com vales largos.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure A2",
+    "pagina": 14,
+    "legenda_original": "Figure A2. Edge-clipping and apodization of a single exposure and the template for a Tukey window width of α = 0.5. Tukey windows with various widths are shown for comparison.",
+    "legenda_pt": "O truque para evitar que as bordas cortadas do espectro contaminem a análise. O espectro de uma exposição (verde) e o modelo médio (rosa) são multiplicados por uma janela que vai a zero suavemente nas pontas, a janela de Tukey. As curvas pretas, lidas no eixo da direita, mostram janelas de larguras diferentes, controladas pelo parâmetro alfa (0,2; 0,5; 0,8 e 1,0); o trabalho adotou alfa igual a 0,5.",
+    "alt": "Gráfico de espectro com curvas verde e rosa sobrepostas e quatro curvas pretas em forma de U de larguras diferentes, rotuladas com valores de alfa, sobre um espectro cinza-claro.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure A3",
+    "pagina": 15,
+    "legenda_original": "Figure A3. The discrete Fourier interspectrum of the spectrum and the template shown in Fig. A2 (top panel) as well as the phase of each Fourier mode (bottom panel). Vertical lines indicate the typical range of feature scales within which we minimize the imaginary part by phase-shifting (kmin = 200 km/s and kmax = 750 km/s), while Fourier modes exterior to this region are discarded. The complex phase of a Fourier mode is related to the radial velocity shift as indicated by the labeled dashed red lines. In this example, Fourier modes at feature scales of a few times 10² to 10³ km/s are seen to cluster at phases consistent with negative radial velocities of a few times 100 m/s. This clustering constitutes the RV measurement. Note that this example is computed for only one order of one exposure individually, and the RV constraint is consequently poor. The RV estimate becomes robust by summing the χ²(δ) of many spectral orders.",
+    "legenda_pt": "O coração do método de interespectro de Fourier. O espectro é decomposto em ondas de várias escalas (eixo horizontal, em km/s). Em cima, a força de cada componente; embaixo, a fase. Um deslocamento Doppler gira a fase de cada componente de modo previsível (curvas tracejadas, de −2 a +2 km/s). Só as escalas entre as linhas verticais, de 200 a 750 km/s, são usadas. Neste exemplo de uma única ordem e uma única exposição, os pontos se agrupam numa velocidade negativa de algumas centenas de m/s.",
+    "alt": "Dois painéis com eixo horizontal logarítmico: em cima, nuvem de pontos verde-azulados que cai da esquerda para a direita; embaixo, pontos espalhados em torno de zero com curvas rosa tracejadas abrindo em leque e duas linhas verticais bege.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure A4",
+    "pagina": 16,
+    "legenda_original": "Figure A4. Injection-recovery tests for variations of the parameters α, kmin and kmax of the Fourier interspectrum estimator. For the variation in α (top panel), kmin is fixed to 100 km/s and kmax to 1000 km/s. For the variation in kmin (middle panel), α is fixed to 0.5 and kmax to 1000 km/s. For the variation in kmax (bottom panel), α is fixed to 0.5 and kmin is fixed to 100 km/s. For most parameter combinations, the estimator is unbiased, although steep edge tapers (low α) can result in RV under-estimates of up to 14%.",
+    "legenda_pt": "Teste do método com deslocamentos conhecidos. A equipe aplicou a um espectro simulado desvios Doppler de −1.000 a +1.000 m/s (eixo horizontal) e verificou quanto o método recuperava (eixo vertical). Linhas sobre a diagonal indicam acerto. Nos painéis do meio e de baixo, variando os cortes de escala, todas as linhas coincidem. No de cima, a janela muito abrupta (alfa igual a zero) subestima o deslocamento em até 14%.",
+    "alt": "Três painéis com linhas retas diagonais coloridas sobrepostas; no painel de cima, uma linha verde-azulada com inclinação menor que as demais.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure A5",
+    "pagina": 17,
+    "legenda_original": "Figure A5. RV scatter realized for a range of signal-to-noise ratios of the model spectrum as normalized to the SNR in order 25, as a function of the maximum feature scale kmax. The distribution of SNR ratio’s of the entire HARPS dataset is shown in gray, indicating that we typically expect to realize exposure-to-exposure photon-noise uncertainties better than 100 m/s. We interpret the increased scatter for smaller values of kmax as evidence that significant RV information is contained in Fourier modes at scales greater than 250 km/s. The uncertainty converges for kmax ∼ 750 km/s, which implies that most RV information is contained up to Fourier modes at that scale. While varying kmax, α is fixed to 0.5 and kmin to 100 km/s.",
+    "legenda_pt": "Quanto ruído o método produz conforme a qualidade do espectro (razão sinal-ruído, eixo horizontal) e o corte de escala máximo usado. As curvas mostram a dispersão das velocidades em m/s; o histograma cinza, a qualidade das exposições reais do HARPS, a maioria perto de 200, onde a incerteza fica abaixo de 100 m/s. Com o corte em 250 km/s a dispersão quase dobra; a partir de cerca de 750 km/s as curvas convergem. Embaixo, a diferença de cada curva para a média.",
+    "alt": "Gráfico de linhas coloridas que descem da esquerda para a direita sobre um histograma cinza em forma de sino, com painel inferior de linhas quase horizontais; uma linha verde-azulada fica bem acima das outras.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure A6",
+    "pagina": 17,
+    "legenda_original": "Figure A6. Same as Fig. A5, for varying kmin. An increase in the minimum cutoff progressively removes relevant RV information. While varying kmin, α is fixed to 0.5 and kmax to 1000 km/s.",
+    "legenda_pt": "Mesmo teste de ruído da figura anterior, agora variando o corte de escala mínimo, de 40 a 340 km/s. As curvas mostram a dispersão das velocidades medidas em função da razão sinal-ruído do espectro; quanto maior o corte, maior o ruído, porque informação útil sobre a velocidade vai sendo descartada. No painel de baixo, a diferença de cada curva para a média, em porcentagem: o corte de 340 km/s fica cerca de 20% acima.",
+    "alt": "Gráfico de linhas coloridas que caem da esquerda para a direita, com linha preta tracejada da média, e painel inferior com linhas que oscilam em torno de zero.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure A7",
+    "pagina": 17,
+    "legenda_original": "Figure A7. Same as Fig. A5, for varying α. α does not significantly impact the theoretical precision of the RV estimator, meaning that SNR ratio is not useful a motivator for the choice of α in this method. While varying α, kmax is fixed 1000 km/s and kmin to 100 km/s.",
+    "legenda_pt": "Mesmo teste de ruído, agora variando a largura da janela de suavização das bordas (alfa, de 0 a 1). As curvas de dispersão das velocidades praticamente se sobrepõem em todas as razões sinal-ruído, e as diferenças para a média ficam na faixa de 10%, para mais ou para menos. A precisão teórica não ajuda a escolher alfa; a escolha teve de se apoiar em outros testes, como o de deslocamentos conhecidos.",
+    "alt": "Gráfico de linhas coloridas quase sobrepostas que caem da esquerda para a direita, com linha preta tracejada, e painel inferior de linhas em zigue-zague em torno de zero.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure A8",
+    "pagina": 18,
+    "legenda_original": "Figure A8. Injection-recovery test using a Keplerian signal corresponding to the expected long-period signal of β Pictoris b, matching its period and phase, for a range of semi-amplitudes from 100 m/s to 300 m/s (coloured lines). The signal is injected into the dataset by Doppler-shifting the wavelength axis of each spectrum, and compared to the RV obtained for the same spectra without shift. This test uses values of 150 km/s, 750 km/s and 1.0 for the Fourier interspectrum parameters kmin, kmax and α. The median relative discrepancy between the injected model and the measured RVs is 1.2%.",
+    "legenda_pt": "Um planeta falso inserido nos dados reais. A equipe deslocou o comprimento de onda de cada espectro do HARPS para imitar o sinal lento de beta Pictoris b, com amplitudes de 100 a 300 m/s (curvas coloridas, ao longo de mais de duas décadas, em data juliana modificada), e mediu as velocidades de novo. Os pontos recuperados caem sobre as curvas injetadas: a discrepância mediana foi de 1,2%, sinal de que o método não apaga nem infla variações de longo período.",
+    "alt": "Cinco curvas senoidais coloridas de amplitudes diferentes, do verde ao vermelho, com pontos sobre elas e rótulos de 100 a 300 m/s.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure B1",
+    "pagina": 18,
+    "legenda_original": "Figure B1. Processing steps of the ASTEP photometry. Top panel: Light-curve as obtained from Kenworthy et al. (2025), selected in a window ±7 days surrounding the interval studied by Vandal et al. (2020). Second panel: Phase-folding to the solar day reveals strong correlation, caused by an increase in the sky background near highest solar elevation. A running-median filter is applied to decorrelate the photometry. Third panel: Residual after sky-background detrending, with 8σ outlier rejection and a polynomial fit of degree 3 to remove additional slow continuum variation. Fourth panel: Final detrended light-curve after a repeated 8σ outlier rejection step.",
+    "legenda_pt": "O tratamento das medidas de brilho de beta Pictoris feitas em 2017 pelo telescópio ASTEP, na Antártida. No alto, a curva de luz bruta, com a janela de sete dias usada em estudo anterior em verde-claro. No segundo painel, as medidas dobradas sobre um dia solar revelam uma queda ligada ao brilho do céu, retirada por uma mediana móvel. No terceiro, um polinômio remove a variação lenta e pontos aberrantes (cruzes) são descartados. No último, a curva final.",
+    "alt": "Quatro painéis de pontos de brilho em função do tempo: nuvens de pontos verde-azulados e verde-claros, uma linha vinho curva e cruzes vinho marcando pontos isolados.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure B2",
+    "pagina": 19,
+    "legenda_original": "Figure B2. The entire de-trended photometric time-series in the 7-day window of Vandal et al. (2020), sliced and offset for clarity. This dataproduct (without slicing) is the input of our GP fitting function, and the posterior distribution of GP models is shown in red. Several regions of slow variability not corrected by our polynomial detrending are successfully captured by the slow SHO component.",
+    "legenda_pt": "Sete dias de brilho de beta Pictoris, cortados em fatias de cerca de 0,7 dia e empilhadas para caber na figura. As oscilações rápidas, de alguns milésimos no brilho, são as pulsações delta Scuti da estrela. Os pontos são as medidas do ASTEP; as curvas vermelho-claras, o modelo de processo gaussiano ajustado, que aprende o ritmo das pulsações e serve depois para limpá-las das velocidades radiais.",
+    "alt": "Dez faixas horizontais de pontos verde-azulados empilhadas, cada uma com uma curva rosa ondulada fina sobreposta.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure B3",
+    "pagina": 19,
+    "legenda_original": "Figure B3. Lomb-Scargle periodogram of the ASTEP photometry before and after our detrending process. The strongest p-mode at 47.44 d−1 is indicated. The detrending steps have strongly reduced the diurnal variability.",
+    "legenda_pt": "O espectro de frequências do brilho de beta Pictoris (periodograma de Lomb-Scargle). Antes da limpeza (verde-azulado), dominam picos em 1, 2 e 3 ciclos por dia, efeito do ciclo dia-noite na Antártida. Depois (rosa), esses picos caem e se destacam as pulsações reais da estrela, acima de 40 ciclos por dia; a mais forte tem frequência de 47,44 ciclos por dia, um período de cerca de meia hora.",
+    "alt": "Gráfico de linhas com eixo horizontal logarítmico: picos altos verde-azulados à esquerda e picos estreitos rosa à direita, um deles rotulado 47,44.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure B4",
+    "pagina": 19,
+    "legenda_original": "Figure B4. Posterior distributions of the GP hyperparameters and noise terms as fit to the ASTEP photometry. To be compared with Fig. 3 of Vandal et al. (2020).",
+    "legenda_pt": "Os parâmetros do modelo estatístico das pulsações, ajustados ao brilho medido pelo ASTEP: fator de qualidade das oscilações, amplitude, frequência característica, parâmetros de um segundo componente lento e dois termos de ruído. Cada histograma da diagonal mostra o valor mais provável e a incerteza; os contornos abaixo, como os parâmetros se correlacionam. Esses valores viraram a regra para limpar as pulsações das velocidades radiais.",
+    "alt": "Matriz triangular de gráficos rosa: histogramas na diagonal com números acima e contornos ovais concêntricos abaixo.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Figure C1",
+    "pagina": 21,
+    "legenda_original": "Figure C1. Posteriors constraining the orbit and mass estimations of β Pic c through fitting of the Gaia DR4 astrometric time-series and HCI relative astrometry, shown in green. In purple shown are the posteriors obtained from a second fit which combined Gaia DR4, HCI and additionally also Hipparcos IAD. Note that the masses of the planet and the star are astrometric masses, estimated from the astrometry alone, not including any RVs.",
+    "legenda_pt": "Gráfico de canto do planeta c: período, excentricidade, inclinação, orientação da órbita, massa do planeta, massa da estrela e movimento próprio. Em verde, Gaia DR4 com imagens diretas; em roxo, com o Hipparcos somado, que estreita sobretudo o período e o movimento próprio. As massas aqui saem só das imagens de c (cerca de 10 massas de Júpiter e 2,1 massas solares para a estrela) e são menos precisas; os autores preferem os valores ancorados no planeta b.",
+    "alt": "Matriz triangular de gráficos com histogramas na diagonal e contornos em verde e roxo, valores numéricos sobre as colunas e um título grande no canto superior direito.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig20",
+    "arquivo": "imagens/fig20.png",
+    "rotulo_original": "Figure D1",
+    "pagina": 22,
+    "legenda_original": "Figure D1. RV measurements in a set of example groups, varying the value of kmax, with kmin fixed to 100 km/s and α to 0.5. The RV measurements converge for a value of 1000 km/s or smaller. Larger values lead to biases on the order of 100 m/s in some groups (e.g. #27, #31 and #34).",
+    "legenda_pt": "Onze noites de observação do HARPS (cada painel, um grupo, com o tempo em data juliana modificada), medidas com quatro valores do corte de escala máximo, de 500 a 2.000 km/s. As velocidades oscilam centenas de m/s com as pulsações. Nos primeiros painéis as curvas se sobrepõem; nos últimos, a curva de 2.000 km/s se descola das outras por cerca de 100 m/s, o tipo de viés que levou a equipe a limitar o corte.",
+    "alt": "Doze painéis empilhados de curvas de velocidade com pontos, em quatro cores; nos painéis de baixo, uma curva verde-azulada fica deslocada para baixo em relação às demais.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig21",
+    "arquivo": "imagens/fig21.png",
+    "rotulo_original": "Figure D2",
+    "pagina": 23,
+    "legenda_original": "Figure D2. RV measurements in a set of example groups, varying the value of kmin, with kmax fixed to 750 km/s and α to 0.5. The RV measurements converge for a value of 150 km/s or higher. Smaller values can lead to qualitative changes in how the estimator senses the pulsation signal (e.g. groups #11 & #12).",
+    "legenda_pt": "Os mesmos onze grupos de observação da figura anterior, agora variando o corte de escala mínimo, de 75 a 300 km/s. Com cortes de 150 km/s ou mais, as curvas de pulsação coincidem; com 75 e 100 km/s, a forma das oscilações muda em alguns grupos, sobretudo nos dois primeiros painéis. Foi um dos critérios que levaram à escolha de 200 km/s.",
+    "alt": "Doze painéis empilhados de curvas de velocidade com pontos, em cinco cores; nos dois primeiros painéis, as curvas rosa e bege seguem formas diferentes das demais.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig22",
+    "arquivo": "imagens/fig22.png",
+    "rotulo_original": "Figure D3",
+    "pagina": 24,
+    "legenda_original": "Figure D3. RV measurements in a set of example groups, varying the value of α, with kmin fixed to 100 km/s and kmax to 750 km/s. The RV estimator is general insensitive for α equal to 0.5 or greater, while a value of 0.2 leads to biases of a few tens of m/s in some cases (e.g. group #27).",
+    "legenda_pt": "Os mesmos onze grupos, agora variando a largura da janela de suavização das bordas (alfa de 0,2 a 1,0). As curvas praticamente se sobrepõem para alfa igual ou maior que 0,5. Com 0,2, aparecem desvios de algumas dezenas de m/s em alguns grupos, como o do oitavo painel, em que a curva bege corre acima das outras.",
+    "alt": "Doze painéis empilhados de curvas de velocidade com pontos em quatro cores quase sobrepostas; no oitavo painel, uma curva bege corre acima das outras.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig23",
+    "arquivo": "imagens/fig23.png",
+    "rotulo_original": "Figure D4",
+    "pagina": 25,
+    "legenda_original": "Figure D4. Similar to Fig. 5. These fits compare the results obtained with Fourier interspectrum parameters: kmin = 100 km/s, kmax = 750 km/s, α = 0.5 (red) and kmin = 200 km/s, kmax = 750 km/s, α = 0.5 (green). Note that for the purpose of visualization, an artificial offset was added to the kmin = 100 km/s (red) RV set, the zero-reference level is indicated with a dotted line.",
+    "legenda_pt": "As duas versões das velocidades radiais de beta Pictoris, de 2003 a 2025, extraídas com cortes de escala mínimos diferentes: 100 km/s (vinho, deslocada para cima de propósito, para não se sobrepor) e 200 km/s (verde-azulado, a adotada). As linhas pontilhadas marcam o zero de cada série. Os pontos e os modelos têm o mesmo desenho de dentes de serra nas duas versões, sinal de que a escolha do parâmetro pouco muda o resultado.",
+    "alt": "Gráfico com duas séries de pontos e curvas em dentes de serra, uma vinho no alto e uma verde-azulada embaixo, cada uma com uma linha horizontal pontilhada.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig24",
+    "arquivo": "imagens/fig24.png",
+    "rotulo_original": "Figure D5",
+    "pagina": 25,
+    "legenda_original": "Figure D5. Marginalized posterior distributions of the stellar mass of β Pic and the planetary masses of β Pic c and β Pic b, shown for different set of RV measurements included in the fitting procedure. The different RV sets were produced using different sets of Fourier interspectrum parameters. All results shown here used kmax = 750 km/s. Note that the unit is km/s for values presented for kmin in the figure legend.",
+    "legenda_pt": "Como as massas mudam conforme os parâmetros usados para extrair as velocidades radiais (sete combinações de alfa e do corte de escala mínimo). A massa da estrela, em torno de 1,75 massa solar, quase não se move; a do planeta c varia entre cerca de 8,2 e 8,7 massas de Júpiter. No planeta b, as curvas se espalham entre cerca de 12,5 e 13,3; com alfa igual a 1,0 e corte de 100 km/s, a mediana passa de 13.",
+    "alt": "Três painéis de histogramas em degrau com sete curvas de cores do roxo ao verde, parcialmente deslocadas umas das outras no terceiro painel.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig25",
+    "arquivo": "imagens/fig25.png",
+    "rotulo_original": "Figure D6",
+    "pagina": 26,
+    "legenda_original": "Figure D6. Marginalized posterior distributions of the planetary periods and eccentricities of β Pic c (top row) and β Pic b (bottom row), shown for different set of RV measurements included in the fitting procedure. The different RV sets were produced using different sets of Fourier interspectrum parameters. All results shown here used kmax = 750 km/s.",
+    "legenda_pt": "Períodos e excentricidades dos dois planetas para sete conjuntos de velocidades radiais extraídos com parâmetros diferentes. Em cima, o planeta c: o período fica entre cerca de 1.225 e 1.240 dias e a excentricidade se distribui entre cerca de 0,3 e 0,55, com o pico mais baixo na combinação de alfa 0,5 e corte de 100 km/s. Embaixo, o planeta b, com período perto de 8.600 dias e excentricidade perto de 0,10, quase igual em todos os casos.",
+    "alt": "Quatro painéis de histogramas em degrau com sete curvas coloridas sobrepostas, do roxo ao verde, e legenda no alto.",
+    "credito": "Crédito: Jaworska et al. (2026), arXiv:2612.31651 (preprint submetido à MNRAS) · CC BY-NC-ND 4.0"
+  }
+]

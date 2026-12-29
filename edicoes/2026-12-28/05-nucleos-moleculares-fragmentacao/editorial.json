@@ -1,0 +1,62 @@
+{
+  "cartola": "ASTROQUÍMICA · FORMAÇÃO ESTELAR",
+  "titulo": "Dados do ALMA mostram dois berçários de estrelas de grande massa partidos em núcleos de poucas massas solares",
+  "linha_fina": "Reanálise de astrônomos argentinos, aceita para publicação, identifica também fluxos de gás e moléculas precursoras da química complexa",
+  "chamada_redes": "🔭 De longe, uma nuvem com a massa de 158 sóis parece uma mancha lisa. Vista pelas antenas maiores do ALMA, ela se parte em caroços de poucas massas solares.\n🧪 Astrônomos argentinos acharam ainda fluxos de gás e moléculas com enxofre que antecedem a química complexa.\n#ALMA #FormaçãoEstelar #Astroquímica #StarFormation #Astrochemistry",
+  "tags_blog": [
+    "ALMA",
+    "FORMAÇÃO ESTELAR",
+    "ESTRELAS DE GRANDE MASSA",
+    "ASTROQUÍMICA",
+    "NUVENS MOLECULARES",
+    "FRAGMENTAÇÃO DE NUVENS",
+    "NÚCLEOS MOLECULARES",
+    "AGLOMERADOS MOLECULARES",
+    "NÚCLEOS MOLECULARES QUENTES",
+    "PROTOESTRELAS",
+    "FLUXOS MOLECULARES",
+    "QUÍMICA DO ENXOFRE",
+    "ISOTOPÓLOGOS",
+    "MONÓXIDO DE CARBONO",
+    "ÍON FORMÍLIO",
+    "CIANETO DE HIDROGÊNIO",
+    "MONÓXIDO DE SILÍCIO",
+    "REGIÕES HII",
+    "MEIO INTERESTELAR",
+    "VIA LÁCTEA",
+    "BANDA 7",
+    "ATACAMA COMPACT ARRAY",
+    "ATLASGAL",
+    "OBJETOS VERDES ESTENDIDOS",
+    "G328.8087+0.6328",
+    "G333.4659-0.1641",
+    "IAFE",
+    "CONICET",
+    "RADIOASTRONOMIA",
+    "DESERTO DO ATACAMA"
+  ],
+  "estimativa_palavras": 5489,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Kebroth, G.; Cladera, L.; Paron, S.; Ortega, M. E. (2026). Tracing fragmentation and precursors of chemical complexity in two molecular cores. Boletín de la Asociación Argentina de Astronomía (aceito para publicação). arXiv:2612.37474 [astro-ph.GA], enviado em 22 de dezembro de 2026",
+      "url": "https://arxiv.org/abs/2612.37474",
+      "papel": "texto integral (PDF de cinco páginas) lido para a reportagem e origem das cinco figuras: dados, massas, velocidades, moléculas identificadas, citações e ressalvas"
+    },
+    {
+      "titulo": "ESO. ALMA: Atacama Large Millimeter/submillimeter Array",
+      "url": "https://www.eso.org/public/teles-instr/alma/",
+      "papel": "contexto sobre o observatório: 66 antenas, planalto de Chajnantor a 5.000 m, distância de San Pedro de Atacama, arranjo principal de 50 antenas e arranjo compacto, configurações de 150 m a 16 km, faixa de 0,32 a 3,6 mm, parceiros, inauguração em 2013 e altitude em relação a Mauna Kea"
+    },
+    {
+      "titulo": "ESO. ALMA Receiver Bands",
+      "url": "https://www.eso.org/public/teles-instr/alma/receiver-bands/",
+      "papel": "faixa da Banda 7 (0,8 a 1,1 mm; 275 a 373 GHz), receptores fornecidos pelo IRAM e menção à nova geração do ALMA prevista para 2030"
+    },
+    {
+      "titulo": "Astrobiology.com (28 de dezembro de 2026). Tracing Fragmentation and Precursors of Chemical Complexity in Two Molecular Cores",
+      "url": "https://astrobiology.com/2026/12/28/tracing-fragmentation-and-precursors-of-chemical-complexity-in-two-molecular-cores/",
+      "papel": "post de origem da pauta, que reproduz o resumo do artigo; lido pela coordenação da edição, sem dados próprios usados no texto"
+    }
+  ]
+}

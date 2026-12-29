@@ -1,0 +1,52 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Fig. 1. Continuum emission at 0.87 mm toward G328 in both ALMA configurations. The black contours, with levels of 1.0, 1.5, and 2.5 Jy beam−1, correspond to the 7 m configuration. The grayscale map with red contours (levels of 0.01, 0.02, and 0.03 Jy beam−1) corresponds to the 12 m configuration. The first contour in each case represents the 5σ rms noise level. At the top left corner, the dashed circle and the small circle right indicate the beams for both observations, respectively.",
+    "legenda_pt": "O aglomerado G328 visto pelo ALMA em duas escalas, na luz da poeira em 0,87 milímetro. Os contornos pretos, largos e ovais, vêm das antenas de 7 metros (resolução de 3,4 segundos de arco), que enxergam o aglomerado como uma única mancha. Por baixo, em cinza com contornos vermelhos, a imagem das antenas de 12 metros (0,14 segundo de arco) revela vários fragmentos compactos enfileirados numa estrutura filamentar, com o núcleo mais brilhante, core-G328, perto do centro. Os círculos no alto, à esquerda, mostram o tamanho do feixe de cada arranjo.",
+    "alt": "Mapa astronômico em tons de cinza com manchas escuras contornadas em vermelho dispostas em arco, envolvidas por três contornos pretos ovais concêntricos; no canto superior esquerdo, um círculo tracejado grande e um círculo minúsculo; uma linha aponta a mancha mais escura, rotulada core-G328.",
+    "credito": "Crédito: Kebroth et al. (2026), Boletín de la Asociación Argentina de Astronomía (aceito), arXiv:2612.37474 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 2,
+    "legenda_original": "Fig. 2. Continuum emission at 0.87 mm toward G333 in both ALMA configurations. The black contours, with levels of 0.4, 1.0, and 1.4 Jy beam−1, correspond to the 7 m configuration. The grayscale map with red contours (levels of 0.01, 0.02, 0.04, and 0.06 Jy beam−1) corresponds to the 12 m configuration. The first contour in each case represents the 5σ rms noise level. At the top right corner, the dashed circle and the small circle below indicate the beams for both observations, respectively.",
+    "legenda_pt": "O aglomerado G333 nas mesmas duas escalas e no mesmo comprimento de onda, 0,87 milímetro. Os contornos pretos das antenas de 7 metros desenham uma condensação arredondada e sem detalhes; a imagem das antenas de 12 metros, em cinza com contornos vermelhos, mostra no centro dois núcleos quase colados, G333-mm1 e G333-mm2, de cerca de 4 massas solares cada, além de fragmentos menores ao redor. O primeiro contorno de cada mapa marca cinco vezes o nível de ruído; os círculos no alto, à direita, indicam os feixes.",
+    "alt": "Mapa astronômico com três contornos pretos aproximadamente circulares e concêntricos; no centro, duas manchas escuras alongadas e contíguas contornadas em vermelho, rotuladas G333-mm1 e G333-mm2, e pequenas manchas vermelhas espalhadas; no canto superior direito, um círculo tracejado grande e um círculo minúsculo.",
+    "credito": "Crédito: Kebroth et al. (2026), Boletín de la Asociación Argentina de Astronomía (aceito), arXiv:2612.37474 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 3,
+    "legenda_original": "Fig. 3. ¹²CO 3-2 line integrated between −48 and −88 km s−1 (blue) and −15 and −40 km s−1 (red) toward G333. The systemic velocity of the cores is −45 km s−1. The levels of the contours are 1.4, 2.8, and 4.1 Jy beam−1 km s−1 (red), and 0.8, 1.4, and 2.5 Jy beam−1 km s−1 (blue). The rms noise level of the blue- and red-shifted emissions are 0.2 and 0.4 Jy beam−1 km s−1, respectively. White contours are the same as presented in Fig. 2, showing the cores uncovered in the region. The box at the upper left corner shows the beam of the observations.",
+    "legenda_pt": "Fluxos de gás em torno dos núcleos de G333, mapeados pela linha do monóxido de carbono (¹²CO J=3–2) com as antenas de 12 metros. Azul é o gás que se aproxima de nós (velocidades de −48 a −88 km/s) e vermelho o que se afasta (de −15 a −40 km/s), em relação à velocidade dos próprios núcleos, −45 km/s. Os contornos brancos marcam os núcleos vistos na poeira. Lóbulos azuis e vermelhos se alinham na direção norte–sul (o norte está para cima), mas a origem exata desses fluxos ainda está em aberto.",
+    "alt": "Mapa vertical e estreito com fundo preto, manchas difusas azuis no alto e embaixo e uma mancha vermelha alongada no centro e na metade inferior, todas com contornos da mesma cor; contornos brancos concentrados um pouco acima do centro; pequeno quadrado com um círculo verde no canto superior esquerdo.",
+    "credito": "Crédito: Kebroth et al. (2026), Boletín de la Asociación Argentina de Astronomía (aceito), arXiv:2612.37474 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 4,
+    "legenda_original": "Fig. 4. Spectra obtained from a beam-sized region toward the peak of the continuum emission in the 7 m configuration of G328. Molecular lines are identified and Gaussian fits are included (colored curves).",
+    "legenda_pt": "A impressão digital química do aglomerado G328, medida pelas antenas de 7 metros no pico da emissão da poeira. Cada painel cobre uma das quatro janelas espectrais, entre cerca de 333,4 e 349,2 GHz (eixo horizontal); o eixo vertical é a intensidade, em janskys por feixe. Os picos rotulados, com ajustes gaussianos coloridos, são moléculas identificadas: compostos com enxofre (SO, SO₂, ³⁴SO, SO⁺, H₂CS, H₂¹³CS e HDCS), H¹³CN, HN¹³C, H¹³CO⁺, HC₃N, SiO, C¹⁷O e a linha de recombinação do hidrogênio H-beta. Os picos pretos ficaram sem rótulo.",
+    "alt": "Quatro gráficos de espectro empilhados, cada um com picos pretos estreitos sobre uma linha de base plana e alguns picos destacados por linhas coloridas com nomes de moléculas acima; eixo horizontal em gigahertz e eixo vertical em janskys por feixe.",
+    "credito": "Crédito: Kebroth et al. (2026), Boletín de la Asociación Argentina de Astronomía (aceito), arXiv:2612.37474 · reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 4,
+    "legenda_original": "Fig. 5. Spectra obtained from a beam-sized region toward the peak of the continuum emission in the 7 m configuration of G333. Molecular lines are identified and Gaussian fits are included (colored curves).",
+    "legenda_pt": "O mesmo levantamento químico para o aglomerado G333, também com as antenas de 7 metros e nas mesmas quatro janelas de frequência. As intensidades são em geral menores que as de G328 (repare nas escalas verticais), mas boa parte das moléculas se repete: SO, SO₂, ³⁴SO, SO⁺, H₂CS, H₂¹³CS, H¹³CN, HN¹³C, H¹³CO⁺, HC₃N, SiO e C¹⁷O. Aqui aparece rotulado o HC¹⁷O⁺, que não está marcado no espectro de G328; HDCS e a linha H-beta, por sua vez, não estão marcados neste.",
+    "alt": "Quatro gráficos de espectro empilhados, com picos pretos estreitos sobre uma linha de base ruidosa e picos destacados por linhas coloridas com nomes de moléculas acima; eixo horizontal em gigahertz e eixo vertical em janskys por feixe.",
+    "credito": "Crédito: Kebroth et al. (2026), Boletín de la Asociación Argentina de Astronomía (aceito), arXiv:2612.37474 · reprodução para fins jornalísticos"
+  }
+]

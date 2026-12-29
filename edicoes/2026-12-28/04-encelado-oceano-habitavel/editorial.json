@@ -1,0 +1,62 @@
+{
+  "cartola": "ASTROBIOLOGIA · ENCÉLADO",
+  "titulo": "Oceano de Encélado parece cumprir os requisitos de habitabilidade, mas a origem dos orgânicos segue em aberto",
+  "linha_fina": "Revisão de oito cientistas na revista Geosciences reúne o que a Cassini viu na pluma da lua de Saturno e o que as próximas missões terão de medir",
+  "chamada_redes": "🌊 Sob o gelo de Encélado, lua de Saturno, um oceano salgado lança ao espaço jatos de vapor e grãos de gelo com sal e moléculas orgânicas.\n🧪 Uma revisão na revista Geosciences conclui que ele parece cumprir os requisitos de habitabilidade, mas a origem dos orgânicos segue em aberto.\n#Encélado #Astrobiologia #Enceladus #OceanWorlds",
+  "tags_blog": [
+    "ENCÉLADO",
+    "LUA DE SATURNO",
+    "SATURNO",
+    "OCEANO SUBTERRÂNEO",
+    "PLUMA DE ENCÉLADO",
+    "LISTRAS DE TIGRE",
+    "SONDA CASSINI",
+    "ASTROBIOLOGIA",
+    "HABITABILIDADE",
+    "MUNDOS OCEÂNICOS",
+    "MATÉRIA ORGÂNICA",
+    "MOLÉCULAS ORGÂNICAS",
+    "FONTES HIDROTERMAIS",
+    "SERPENTINIZAÇÃO",
+    "HIDROGÊNIO MOLECULAR",
+    "METANOGÊNESE",
+    "FOSFATOS",
+    "GRÃOS DE GELO",
+    "ANEL E",
+    "BIOASSINATURAS",
+    "BUSCA POR VIDA",
+    "AMINOÁCIDOS",
+    "ORBILANDER",
+    "PROTEÇÃO PLANETÁRIA",
+    "NASA",
+    "ESA",
+    "REVISTA GEOSCIENCES",
+    "ALFONSO DAVILA",
+    "MARC NEVEU",
+    "ESPECTROMETRIA DE MASSA"
+  ],
+  "estimativa_palavras": 6135,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Davila, A.; Neveu, M.; Kang, W.; Hoehler, T.; MacKenzie, S.; German, C. R.; Hurford, T. A.; Eigenbrode, J. L. (2026). Enceladus: Exploring a Habitable Ocean Beyond Earth. Geosciences 16(10), 405. DOI 10.3390/geosciences16100405 (CC BY 4.0)",
+      "url": "https://www.mdpi.com/2076-3263/16/10/405",
+      "papel": "artigo de revisão publicado em 6 de outubro de 2026, revisado por pares; texto integral lido para a reportagem e origem das cinco figuras"
+    },
+    {
+      "titulo": "Astrobiology.com (28 de dezembro de 2026). Enceladus: Exploring A Habitable Ocean Beyond Earth",
+      "url": "https://astrobiology.com/2026/12/28/enceladus-exploring-a-habitable-ocean-beyond-earth/",
+      "papel": "divulgação da revisão que pautou a matéria"
+    },
+    {
+      "titulo": "NASA Science. Enceladus (página da missão Cassini)",
+      "url": "https://science.nasa.gov/mission/cassini/science/enceladus/",
+      "papel": "contexto histórico: papel do magnetômetro da Cassini na decisão de examinar a lua de perto"
+    },
+    {
+      "titulo": "NASA Science. Enceladus (página da lua de Saturno)",
+      "url": "https://science.nasa.gov/saturn/moons/enceladus/",
+      "papel": "data da descoberta por William Herschel (28 de agosto de 1789), imagens das sondas Voyager nos anos 1980 e superfície mais refletiva do Sistema Solar"
+    }
+  ]
+}

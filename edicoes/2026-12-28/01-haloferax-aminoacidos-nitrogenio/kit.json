@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "HALOFERAX MEDITERRANEI",
+    "ARQUEIAS",
+    "HALOARQUEIAS",
+    "EXTREMÓFILOS",
+    "HALÓFILOS",
+    "METABOLISMO DO NITROGÊNIO",
+    "NITROGÊNIO",
+    "AMINOÁCIDOS",
+    "GLUTAMATO",
+    "GLUTAMINA",
+    "ASPARTATO",
+    "ASPARAGINA",
+    "NITRATO",
+    "AMÔNIO",
+    "TRANSCRIPTOMA",
+    "MICROARRANJOS",
+    "EXPRESSÃO GÊNICA",
+    "VIA GS-GOGAT",
+    "GLUTAMINA SINTETASE",
+    "EXOPOLISSACARÍDEOS",
+    "SALINAS DE SANTA POLA",
+    "UNIVERSIDADE DE ALICANTE",
+    "BIOCHIMIE",
+    "BIOQUÍMICA",
+    "MICROBIOLOGIA",
+    "ASTROBIOLOGIA",
+    "VIDA EM AMBIENTES EXTREMOS",
+    "BIOTECNOLOGIA",
+    "BIORREMEDIAÇÃO",
+    "SALMOURAS"
+  ],
+  "meta_texto": {
+    "chamada": "🧂 Uma arqueia das salinas espanholas muda a atividade de seus genes a cada fonte de nitrogênio que recebe, do nitrato a um único aminoácido!",
+    "manchete": "🚨 MICRÓBIO DAS SALINAS ESPANHOLAS AJUSTA SEUS GENES A CADA FONTE DE NITROGÊNIO, APONTA ESTUDO 🚨",
+    "paragrafos": [
+      "🧂 O vídeo mostra a Haloferax mediterranei, arqueia isolada nas salinas de Santa Pola, na Espanha, que vive em salmouras e precisa tirar nitrogênio de nitrato, de amônio ou de aminoácidos.",
+      "🧬 Você vai ver como a equipe da Universidade de Alicante leu os genes ativos da arqueia em nitrato, amônio, falta de nitrogênio e quatro aminoácidos, e quais ajustes os perfis indicaram.",
+      "🔬 E vai entender o mapa da célula, com os genes de transporte e da via do nitrato em alta, e por que micróbios de salmoura interessam à biotecnologia e à astrobiologia. 🪐"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Astrobiologia",
+      "#Arqueias",
+      "#Extremófilos",
+      "#Halófilos",
+      "#Microbiologia",
+      "#Bioquímica",
+      "#Nitrogênio",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Haloferax mediterranei ajusta seus genes ao 'cardápio' de nitrogênio",
+    "alternativos": [
+      "Arqueia das salinas de Alicante ajusta genes à fonte de nitrogênio",
+      "Arqueia de salmoura ajusta o metabolismo do nitrogênio a nitrato e aminoácidos"
+    ],
+    "linha_fina": "Na revista Biochimie, equipe da Universidade de Alicante compara a atividade dos genes da arqueia Haloferax mediterranei com nitrato, amônio, falta de nitrogênio e quatro aminoácidos como fontes únicas.",
+    "meta_descricao": "Haloferax mediterranei, arqueia das salinas de Alicante, ajusta a atividade dos genes ao nitrogênio de nitrato, amônio ou aminoácidos, diz estudo.",
+    "slug": "haloferax-mediterranei-arqueia-genes-fonte-de-nitrogenio",
+    "palavra_chave": "Haloferax mediterranei",
+    "secundarias": [
+      "arqueia",
+      "metabolismo do nitrogênio",
+      "aminoácidos",
+      "salinas de Santa Pola"
+    ],
+    "contagem_palavras": 830,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, vista aérea ao entardecer de uma salina costeira do Mediterrâneo, com tanques rasos retangulares separados por diques de terra, a água passando do verde-azulado ao rosa intenso à medida que evapora, crostas brancas de sal nas bordas e o mar calmo ao fundo, sem pessoas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, close de uma lâmina de vidro de microarranjo sobre uma bancada escura de laboratório, coberta por uma grade de milhares de pontos minúsculos que brilham em verde, vermelho e amarelo sob a luz do leitor, com um frasco de cultura de tom rosado desfocado ao fundo.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, paisagem de Marte com uma depressão rasa coberta por depósitos claros de sal, cercada de rochas e poeira avermelhadas sob um céu amarelo-acastanhado, com o Sol pequeno e baixo no horizonte.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

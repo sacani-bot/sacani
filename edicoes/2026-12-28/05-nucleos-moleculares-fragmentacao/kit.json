@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "ALMA",
+    "FORMAÇÃO ESTELAR",
+    "ESTRELAS DE GRANDE MASSA",
+    "ASTROQUÍMICA",
+    "NUVENS MOLECULARES",
+    "FRAGMENTAÇÃO DE NUVENS",
+    "NÚCLEOS MOLECULARES",
+    "AGLOMERADOS MOLECULARES",
+    "NÚCLEOS MOLECULARES QUENTES",
+    "PROTOESTRELAS",
+    "FLUXOS MOLECULARES",
+    "QUÍMICA DO ENXOFRE",
+    "ISOTOPÓLOGOS",
+    "MONÓXIDO DE CARBONO",
+    "ÍON FORMÍLIO",
+    "CIANETO DE HIDROGÊNIO",
+    "MONÓXIDO DE SILÍCIO",
+    "REGIÕES HII",
+    "MEIO INTERESTELAR",
+    "VIA LÁCTEA",
+    "BANDA 7",
+    "ATACAMA COMPACT ARRAY",
+    "ATLASGAL",
+    "OBJETOS VERDES ESTENDIDOS",
+    "G328.8087+0.6328",
+    "G333.4659-0.1641",
+    "IAFE",
+    "CONICET",
+    "RADIOASTRONOMIA",
+    "DESERTO DO ATACAMA"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 De longe, uma nuvem com a massa de 158 sóis parece uma mancha lisa; vista de perto pelo ALMA, ela se desfaz numa fileira de caroços compactos!",
+    "manchete": "🚨 DOIS BERÇOS DE ESTRELAS DE GRANDE MASSA APARECEM PARTIDOS EM NÚCLEOS PEQUENOS NOS DADOS DO ALMA 🚨",
+    "paragrafos": [
+      "📡 O vídeo mostra como quatro astrônomos argentinos reanalisaram dados de arquivo do ALMA, no deserto do Atacama, e viram duas nuvens frias, de 158 e 120 massas solares, se desfazerem em vários núcleos compactos.",
+      "⚖️ Você vai ver que os núcleos principais têm só 3,4 a 4,8 massas solares e que, numa das nuvens, fluxos de gás alinhados na direção norte–sul aparecem associados aos dois núcleos centrais. 💨",
+      "🧪 E vai conhecer as moléculas simples que antecedem a química complexa, de versões raras do íon formílio a compostos com enxofre, com a ressalva de que são resultados preliminares, de 2 das 10 nuvens da amostra."
+    ],
+    "hashtags": [
+      "#ALMA",
+      "#FormaçãoEstelar",
+      "#EstrelasDeGrandeMassa",
+      "#Astroquímica",
+      "#NuvensMoleculares",
+      "#ViaLáctea",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Estrelas de grande massa: ALMA vê dois berços partidos em 'pãezinhos'",
+    "alternativos": [
+      "Dados do ALMA mostram dois berços estelares partidos em núcleos pequenos",
+      "Nuvens de 158 e 120 massas solares aparecem partidas em núcleos pequenos"
+    ],
+    "linha_fina": "Reanálise de dados de arquivo do ALMA, aceita pelo Boletín de la Asociación Argentina de Astronomía, mostra dois aglomerados frios partidos em núcleos de 3,4 a 4,8 massas solares, com fluxos de gás num deles e moléculas com enxofre nos dois.",
+    "meta_descricao": "Estrelas de grande massa: dados do ALMA mostram duas nuvens de 158 e 120 sóis partidas em núcleos de 3,4 a 4,8 massas solares, aponta artigo aceito.",
+    "slug": "estrelas-de-grande-massa-alma-fragmentacao-nucleos-moleculares",
+    "palavra_chave": "estrelas de grande massa",
+    "secundarias": [
+      "ALMA",
+      "formação estelar",
+      "fluxos moleculares",
+      "química do enxofre"
+    ],
+    "contagem_palavras": 822,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, antenas parabólicas brancas de radiotelescópio espalhadas num planalto desértico de alta montanha sob um céu noturno límpido, com a faixa da Via Láctea ao fundo recortada por nuvens escuras de poeira, sem pessoas e sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, ilustração de uma nuvem escura e fria de gás e poeira sobre fundo estrelado que, vista de perto, se desfaz numa fileira de caroços densos e compactos ao longo de um filamento, com brilho tênue e avermelhado nos caroços, sem rótulos nem texto.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, duas protoestrelas muito próximas, envoltas em gás e poeira no interior de uma nuvem escura, com jatos finos que saem dos polos e abrem lóbulos opostos de gás, um em tons azulados e outro em tons avermelhados, sem rótulos nem texto.",
+      "paragrafo": "antes do parágrafo 12"
+    }
+  ]
+}

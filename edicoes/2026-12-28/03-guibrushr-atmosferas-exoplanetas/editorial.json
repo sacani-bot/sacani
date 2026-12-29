@@ -1,0 +1,57 @@
+{
+  "cartola": "EXOPLANETAS · ESPECTROSCOPIA",
+  "titulo": "Novo programa junta dados de telescópios no solo e do James Webb para ler atmosferas de exoplanetas",
+  "linha_fina": "Testado com o Júpiter quente WASP-77Ab, o GUIBRUSHR chegou a valores de água, monóxido de carbono e razão C/O compatíveis com os já publicados",
+  "chamada_redes": "🔭 Do chão, telescópios leem cada linha do espectro; o James Webb mede o brilho total. Juntar os dois costuma exigir vários programas.\n🪐 O GUIBRUSHR, do INAF de Turim, faz tudo numa só interface e chegou a valores de água e CO compatíveis com os publicados para o planeta WASP-77Ab.\n#Exoplanetas #JWST #Astronomia #Exoplanets #Spectroscopy",
+  "tags_blog": [
+    "EXOPLANETAS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "GUIBRUSHR",
+    "WASP-77AB",
+    "JÚPITER QUENTE",
+    "ESPECTROSCOPIA",
+    "ESPECTROSCOPIA DE ALTA RESOLUÇÃO",
+    "ESPECTROSCOPIA DE BAIXA RESOLUÇÃO",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NIRSPEC",
+    "IGRINS",
+    "GEMINI SOUTH",
+    "RECUPERAÇÃO ATMOSFÉRICA",
+    "INFERÊNCIA BAYESIANA",
+    "CORRELAÇÃO CRUZADA",
+    "LINHAS TELÚRICAS",
+    "ANÁLISE DE COMPONENTES PRINCIPAIS",
+    "VAPOR DE ÁGUA",
+    "MONÓXIDO DE CARBONO",
+    "RAZÃO CARBONO/OXIGÊNIO",
+    "METALICIDADE",
+    "PETITRADTRANS",
+    "PYTHON",
+    "SOFTWARE LIVRE",
+    "INAF",
+    "OBSERVATÓRIO ASTROFÍSICO DE TURIM",
+    "OPEN JOURNAL OF ASTROPHYSICS",
+    "ELT",
+    "ARIEL"
+  ],
+  "estimativa_palavras": 6412,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Amadori, F.; Giacobbe, P.; Brogi, M.; et al. (16 autores) (2026). GUIBRUSHR - A comprehensive tool to characterize exoplanet atmospheres at different spectroscopic resolutions and with a multi-instrument approach. Open Journal of Astrophysics (publicado, segundo o registro do arXiv). arXiv:2612.40685 [astro-ph.EP]",
+      "url": "https://arxiv.org/abs/2612.40685",
+      "papel": "texto integral lido para a reportagem (versão do arXiv, enviada em 24 de dezembro de 2026) e origem das 14 figuras"
+    },
+    {
+      "titulo": "Registro do arXiv 2612.40685, com a nota “Published in the Open Journal of Astrophysics” e licença CC BY 4.0",
+      "url": "https://doi.org/10.48550/arXiv.2612.40685",
+      "papel": "estágio de publicação, data de envio, licença das figuras e DOI usado na citação"
+    },
+    {
+      "titulo": "Astrobiology.com (28 de dezembro de 2026). GUIBRUSHR - A Comprehensive Tool To Characterize Exoplanet Atmospheres At Different Spectroscopic Resolutions And With A Multi-instrument Approach",
+      "url": "https://astrobiology.com/2026/12/28/guibrushr-a-comprehensive-tool-to-characterize-exoplanet-atmospheres-at-different-spectroscopic-resolutions-and-with-a-multi-instrument-approach/",
+      "papel": "post de origem que indicou o artigo"
+    }
+  ]
+}

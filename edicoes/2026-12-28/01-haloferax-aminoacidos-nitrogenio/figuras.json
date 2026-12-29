@@ -1,0 +1,12 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Graphical abstract",
+    "pagina": 1,
+    "legenda_original": "Graphical abstract -- Biochimie",
+    "legenda_pt": "O resumo gráfico do estudo desenha a célula de Haloferax mediterranei como um mapa das vias do nitrogênio: a entrada de nitrato, amônio, molibdênio, aminoácidos e peptídeos pela membrana, a redução do nitrato a nitrito e a amônio, a incorporação do amônio no glutamato e na glutamina e, a partir deles, a síntese de arginina, ureia, aspartato, nucleotídeos, NAD⁺ e outros compostos nitrogenados. Ao lado de cada proteína vem a variação de expressão do gene correspondente em escala logarítmica de base 2 (log₂FC), com a margem de variação: os números em verde indicam genes mais expressos e os em vermelho ou laranja, menos expressos, na comparação feita pelos autores. Transportadores, a via do nitrato e a captação de molibdênio aparecem em alta; várias enzimas de síntese de aminoácidos, de NAD⁺ e de nucleotídeos, em baixa.",
+    "alt": "Diagrama de uma célula arredondada, delimitada por uma membrana pontilhada azul, com dezenas de elipses que nomeiam proteínas e trazem números com sinal de mais ou menos, ligadas por setas coloridas entre moléculas como NO3−, NO2−, NH4+, Glu, Gln, Asp, Arg e ureia; à direita, uma legenda com oito cores de setas para as vias e quatro faixas de cor para os valores de log2FC.",
+    "credito": "Crédito: Zafrilla et al. (2026), Biochimie 245, 99–107, DOI 10.1016/j.biochi.2026.03.001 · CC BY-NC 4.0 (imagem reproduzida pelo Astrobiology.com)"
+  }
+]
