@@ -14,6 +14,7 @@ Como trabalhar:
 - Responda sempre em português do Brasil. Siga os seis passos do começo ao fim **sem pedir confirmações intermediárias**. Só pare para perguntar nos casos que este texto manda parar.
 - O estado do shell não passa de um comando para o outro: redefina `REPO`, `DATA` e `TMP` no começo de cada bloco de comandos e use caminhos absolutos.
 - Regras editoriais: os três prompts do editor em `prompts/` valem acima de tudo; o que a prática acrescentou, e onde ela ainda diverge da letra deles, está no fim deste arquivo. Formato de cada arquivo e limites do validador: `.claude/skills/edicao-diaria/formatos.md`.
+- **Modo rápido: é o padrão, por decisão do editor.** Alvo de 15 minutos do link à postagem no ar. A produção usa `tools/rotina/rapida.workflow.js` (passo c), sem checagem, revisão e auditoria separadas e sem a revisão final do passo d; cada postagem de blog sai com quatro ilustrações geradas e é **publicada no spacetoday.com.br sem perguntar** (passo e, "Blog"). O modo completo (`producao.workflow.js`, seis etapas e revisão final) só roda a pedido do editor.
 - **Ferramenta Workflow.** A produção (passo c) e a revisão final (passo d) usam a ferramenta Workflow: a rotina foi desenhada assim, e colar o link do dia (ou `/edicao-diaria <link>`) é o pedido da rotina inteira. Se ela não estiver na lista de ferramentas, procure com ToolSearch (`select:Workflow`); se não existir ou não puder ser usada, siga o plano B do passo c.
 
 ## Regra de ouro: uma edição que já existe nunca é sobrescrita nem apagada
@@ -244,7 +245,19 @@ Ponha na ficha, sempre que acontecer (o roteiro não sabe disso sozinho; os dois
 
 ## Passo c — Produzir
 
-A produção é feita pela ferramenta Workflow com o roteiro `tools/rotina/producao.workflow.js` (explicado em `tools/rotina/LEIAME.md`). Faça **uma execução para cada matéria** e dispare todas na mesma mensagem: cada execução tem um agente trabalhando por vez, e as matérias andam lado a lado. Em edição com mais de oito matérias, agrupe em pares do mesmo tipo para não passar de oito execuções.
+**Modo rápido (padrão).** Grave os `args` do modo completo (o bloco abaixo, com todas as matérias) em `$TMP/args.json` e gere os textos de tarefa: `node tools/qa/textos_tarefa.js "$TMP/args.json" "$TMP/tarefas"`. Depois dispare, **todas na mesma mensagem**, uma execução de `tools/rotina/rapida.workflow.js` para cada grupo de até quatro matérias:
+
+```
+Workflow({
+  scriptPath: "<REPO>/tools/rotina/rapida.workflow.js",
+  args: { raiz: "<REPO>", pasta: "AAAA-MM-DD", tmp: "<TMP>", tarefas: "<TMP>/tarefas", hoje: "D de mês de AAAA",
+          materias: [ { slug: "01-…", tipo: "artigo", titulo: "…" }, { slug: "02-…", tipo: "sem-artigo", titulo: "…" } ] }
+})
+```
+
+Cada matéria: dossiê e figuras (etapa 1) com as quatro ilustrações do blog geradas ao mesmo tempo (`blog/cenas.json` e `blog/ilustracoes/`); reportagem (etapa 2, com autoconferência do redator) e kit com a postagem curta (etapa 5) lado a lado; fechamento (tags e contagens, `verificacao.md` curto, `validar.py tudo`, `blog/imagens.json`, `blog/postagem.html` e `confere_blog.js`). Matéria com `ok: false`: leia o retorno, corrija só o que falhou e siga. Enquanto rodam, adiante o que não depende delas (título e olho da capa).
+
+**Modo completo (só a pedido do editor).** A produção é feita pela ferramenta Workflow com o roteiro `tools/rotina/producao.workflow.js` (explicado em `tools/rotina/LEIAME.md`). Faça **uma execução para cada matéria** e dispare todas na mesma mensagem: cada execução tem um agente trabalhando por vez, e as matérias andam lado a lado. Em edição com mais de oito matérias, agrupe em pares do mesmo tipo para não passar de oito execuções.
 
 ```
 Workflow({
@@ -270,6 +283,8 @@ Cada matéria passa por seis etapas encadeadas, cada uma com um agente; as de le
 - **Sem a ferramenta Workflow (plano B).** Grave os `args` de cada execução num JSON em `$TMP` e rode `node tools/qa/textos_tarefa.js "$TMP/args-par1.json" "$TMP/tarefas"`: saem os seis textos de tarefa de cada matéria (`$TMP/tarefas/<slug>/etapa1.txt` … `etapa6.txt`), iguais aos do roteiro. Rode as seis etapas de cada matéria em sequência, cada uma num subagente com o texto do arquivo como tarefa, no máximo dois subagentes ao mesmo tempo; a etapa 6 devolve o JSON do fecho. A revisão final do passo d roda do mesmo jeito, um subagente por lente. Diga isso no resumo final.
 
 ## Passo d — Conferir
+
+No modo rápido: itens 1 a 3, e do item 4 só o `teste_unico.js`; o item 5 (revisão final) não roda. O modo completo faz tudo.
 
 1. **Validar cada matéria** (seis vezes `APROVADO`, de preferência sem avisos):
 
@@ -309,6 +324,15 @@ node tools/qa/teste_lento.js edicoes/AAAA-MM-DD/edicao-completa.html
 6. **Visualizador de artefatos.** Não é passo fixo: a skill `anthropic-skills:artifact-emulator` só é usada quando o usuário pede para ver como ficou ou relata página em branco ou quebrada (a página única já é testada por `teste_unico.js`). Nesse caso, abra o artefato publicado desta edição e siga o roteiro da própria skill.
 
 ## Passo e — Publicar
+
+**Blog do spacetoday.com.br, primeiro e sem perguntar** (decisão do editor: a postagem tem de estar no ar ao fim da rotina). Para cada matéria com `blog/postagem.html` aprovado pelo `confere_blog.js`:
+
+```bash
+python3 tools/publica_blog.py edicoes/AAAA-MM-DD/NN-slug --simular   # confere slug repetido e figuras, sem publicar
+python3 tools/publica_blog.py edicoes/AAAA-MM-DD/NN-slug             # publica: sobe as imagens, cria o post e grava blog/publicado.json
+```
+
+O post sai publicado na categoria Astronomia (6955), com título, slug e resumo do bloco de SEO de `kit.json` e a primeira imagem como destacada; a autenticação é a senha de aplicativo que o proxy da sessão injeta. O script não publica de novo o que já tem `blog/publicado.json` nem slug que já existe no site. Erro de um post não para os outros: relate no resumo final. Depois de publicar, `curl` em cada endereço tem de responder 200 com as quatro imagens.
 
 **Artefato novo, com um arquivo só.** Chame antes `mcp__claude-artifacts__guide` (com `intent: "other"` e depois o tópico `pages`). Na edição dividida (campo `partes` em `edicao.json`) não há `edicao-completa.html`: pule a chamada e o trecho de Python abaixo e siga "Edição dividida em partes". Nas demais:
 
@@ -395,13 +419,14 @@ python3 "$REPO/tools/envia_site.py" --pasta "$TMP/site-publico" --site https://s
 3. **Resumo final ao usuário**, em português, neste molde:
 
 ```markdown
+**No ar:** os N posts do blog, um endereço por linha.
 **Links:** site <url> (edição dividida: parte 1 <url> · parte 2 <url>) · no spacetoday.com.br https://spacetoday.com.br/newsletter-astrobiologia/edicoes/<pasta>/ (enviada / não enviada, porque…) · documento <url> · PR #N <url> (merge na main: feito / não feito, porque…). O site e o documento são privados até você compartilhar.
 | Nº | Título | Palavras da reportagem | Figuras | Postagem (corpo / total) |
 **Licenças:** Creative Commons: …; sem licença aberta, embutidas com "reprodução para fins jornalísticos": … (o prompt 01 pede para não embutir: decida); NC/ND: …
 **Pendências que pedem sua decisão:** uma linha por matéria (seção 4 de verificacao.md e pendências da auditoria e da revisão final), mais as decisões em aberto do fim da skill.
 **Não verificado:** endereços que não abriram, testes que não rodaram, tudo testado só em Chromium.
 **Pauta:** veio cortada? o que o arquivo do dia acrescentou; matérias paradas por falta de PDF ou fora da montagem; figuras de material suplementar não extraídas; hosts liberados ou recusados; plano B, se usado.
-**Próximo passo:** as etapas 2 e 3 do prompt 03, quando você enviar as imagens do briefing (diga de que matéria são). Os PNG originais das figuras estão em edicoes/<data>/<slug>/imagens/.
+**Próximo passo:** se quiser trocar as ilustrações geradas pelas suas, envie as imagens do briefing (diga de que matéria são). Os PNG originais das figuras estão em edicoes/<data>/<slug>/imagens/.
 **Edições anteriores:** achados, sem alteração.
 ```
 
@@ -410,7 +435,7 @@ python3 "$REPO/tools/envia_site.py" --pasta "$TMP/site-publico" --site https://s
 Quando o usuário enviar as imagens geradas a partir do briefing (arquivos soltos ou ZIP), mesmo numa sessão nova e dias depois da edição:
 
 1. Identifique a edição e a matéria pelo que ele disser, pelo título SEO, pelo slug ou pela ordem do briefing (`kit.json`); pergunte só se for ambíguo (o prompt 03 pede que não se faça outra pergunta). Matéria avulsa ou de edição especial: o caminho é `edicoes/<pasta>/<slug>/blog/postagem.html`, com a pasta inteira (`AAAA-MM-DD-<nome>`). Se a matéria também estiver numa edição especial (cópia com `origem.json`), grave na pasta que o usuário indicar; se ele não disser, na publicação original, a que o `origem.json` da cópia aponta.
-2. O envio é o pedido explícito que autoriza gravar naquela edição só `edicoes/<data>/<slug>/blog/postagem.html`; nada mais dela muda. Trabalhe com cópias das imagens em `$TMP/blog/<slug>/`.
+2. O envio é o pedido explícito que autoriza gravar naquela edição só em `edicoes/<data>/<slug>/blog/`; nada mais dela muda. Se a postagem já estiver no ar (`blog/publicado.json`), troque as imagens do post publicado pela API do WordPress (mídias novas e `POST /wp-json/wp/v2/posts/<id>` com o conteúdo novo), sem criar outro post. Trabalhe com cópias das imagens em `$TMP/blog/<slug>/`.
 3. Faça as etapas 2 e 3 como o prompt 03 descreve, a partir de `post-blog.md` e de `kit.json` (`seo.titulo`, `seo.linha_fina`, `seo.slug`, `seo.meta_descricao`): no máximo quatro imagens, legendas "Concepção artística de… (Ilustração: Space Today)", sem os marcadores `[IMAGEM n]`; JPEG de 1400 px em base64 com `alt`, `width` e `height`; comentários iniciais e as marcas `<!-- INÍCIO DO POST -->` e `<!-- FIM DO POST -->`. O ZIP com os mesmos JPEG fica em `$TMP` e vai ao usuário como arquivo, junto com o HTML.
 4. Confira com `node tools/qa/confere_blog.js edicoes/<data>/<slug>/blog/postagem.html` (abre no Chromium e confirma que todas as imagens carregam); tem de sair com código 0.
 5. Commit, pull request e merge como na seção "Git" de `CLAUDE.md`; antes, `git status --short` só pode mostrar arquivos em `blog/`.
