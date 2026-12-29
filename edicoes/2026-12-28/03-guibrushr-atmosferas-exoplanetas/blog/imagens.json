@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+    "legenda": "Concepção artística de WASP-77Ab, Júpiter quente travado por maré: o lado diurno, a cerca de 1.700 K, fica sempre voltado para a estrela amarela, e é a luz dele que os telescópios analisam. Ao fundo, a companheira alaranjada. Cores, nuvens e proporções são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Planeta gigante alaranjado e enevoado, iluminado pela metade, ao lado de uma enorme estrela amarela que ocupa a borda esquerda; à direita, uma pequena estrela laranja no fundo negro.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+    "legenda": "Concepção artística de um experimento de espectroscopia: a luz branca atravessa uma rede de difração, abre-se em leque e forma na tela uma faixa colorida cortada por finas linhas escuras, marcas das moléculas que o programa procura. O IGRINS trabalha no infravermelho, invisível; cores, linhas e bancada são ilustrativas.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Bancada escura de laboratório: um feixe de luz branca sai de uma fonte à esquerda, atravessa uma rede de difração presa num suporte e se abre num leque de raios coloridos; numa tela branca, à direita, aparece uma faixa do violeta ao vermelho cortada por linhas escuras.",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+    "legenda": "Concepção artística de um telescópio como o Gemini South, de cúpula prateada nos Andes chilenos, sob a Via Láctea e uma mancha clara como a Grande Nuvem de Magalhães, do céu austral. O IGRINS, no Gemini South, registrou 79 espectros do WASP-77Ab. Prédio e paisagem são ilustrativos.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Observatório de cúpula prateada aberta, com a estrutura branca do telescópio à mostra, no alto de uma montanha árida, sob a Via Láctea e uma nuvem clara e difusa à direita; uma cúpula menor na encosta ao fundo.",
+    "antes_do_paragrafo": 8
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+    "legenda": "Concepção artística de um telescópio espacial, o James Webb, com espelho dourado de 18 segmentos hexagonais sobre o escudo térmico de cinco camadas, iluminado pelo Sol por baixo. Seu espectrógrafo NIRSpec mediu o brilho do WASP-77Ab em relação à estrela. Ângulo e iluminação são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Telescópio espacial visto de baixo contra o fundo negro, sem estrelas: espelho dourado em favo de mel de segmentos hexagonais, com o espelho secundário na ponta de três hastes, sobre um largo escudo térmico prateado e lilás em camadas, fortemente iluminado por baixo.",
+    "antes_do_paragrafo": 15
+  }
+]
