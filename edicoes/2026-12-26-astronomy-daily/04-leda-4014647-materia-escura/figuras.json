@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de LEDA 4014647 em primeiro plano, compacta e dourada pelas estrelas velhas, com galáxias pálidas e difusas enfileiradas ao fundo. O contraste resume o caso: ela aparece alinhada às vizinhas, mas não se parece com elas. Distâncias, tamanhos, cores e brilhos foram ajustados para caber no quadro.",
+    "legenda_pt": "Concepção artística de LEDA 4014647 em primeiro plano, compacta e dourada pelas estrelas velhas, com galáxias pálidas e difusas enfileiradas ao fundo. O contraste resume o caso: ela aparece alinhada às vizinhas, mas não se parece com elas. Distâncias, tamanhos, cores e brilhos foram ajustados para caber no quadro.",
+    "alt": "Galáxia anã compacta e dourada em primeiro plano, com uma fila de galáxias pálidas e difusas ao fundo, no espaço escuro.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística da anã envolta por seu halo de matéria escura, desenhado como névoa azulada. A névoa é recurso visual, porque a matéria escura é invisível. Dentro do raio que contém metade da luz, ela responde por cerca de 70% da massa, conta feita a partir do movimento das estrelas.",
+    "legenda_pt": "Concepção artística da anã envolta por seu halo de matéria escura, desenhado como névoa azulada. A névoa é recurso visual, porque a matéria escura é invisível. Dentro do raio que contém metade da luz, ela responde por cerca de 70% da massa, conta feita a partir do movimento das estrelas.",
+    "alt": "Pequena galáxia dourada no centro de uma grande névoa azulada translúcida que representa o halo de matéria escura.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística da colisão proposta para cerca de 8 bilhões de anos atrás: duas galáxias anãs já se atravessaram e se afastam, enquanto o gás comprimido fica para trás, entre elas. O episódio é hipótese ainda sem confirmação, e LEDA 4014647 pode ser, ou não, uma das sobreviventes.",
+    "legenda_pt": "Concepção artística da colisão proposta para cerca de 8 bilhões de anos atrás: duas galáxias anãs já se atravessaram e se afastam, enquanto o gás comprimido fica para trás, entre elas. O episódio é hipótese ainda sem confirmação, e LEDA 4014647 pode ser, ou não, uma das sobreviventes.",
+    "alt": "Duas pequenas galáxias douradas se afastam em lados opostos, com uma faixa de gás rosa e azul, com aglomerados de estrelas azuis, entre elas.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um grande observatório no alto de um vulcão, em noite de luar, com a cúpula aberta e o espelho segmentado à vista. Foi do Maunakea, no Havaí, que saiu a medida das estrelas da anã; espectros mais profundos são um dos caminhos apontados para decidir sua origem. O prédio é genérico, não um retrato do Keck.",
+    "legenda_pt": "Concepção artística de um grande observatório no alto de um vulcão, em noite de luar, com a cúpula aberta e o espelho segmentado à vista. Foi do Maunakea, no Havaí, que saiu a medida das estrelas da anã; espectros mais profundos são um dos caminhos apontados para decidir sua origem. O prédio é genérico, não um retrato do Keck.",
+    "alt": "Cúpula de observatório aberta no cume de uma montanha vulcânica, com espelho de hexágonos à vista, acima de um mar de nuvens e sob céu estrelado.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]

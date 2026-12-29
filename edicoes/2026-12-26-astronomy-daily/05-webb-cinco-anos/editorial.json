@@ -1,0 +1,167 @@
+{
+  "cartola": "TELESCÓPIO ESPACIAL · JAMES WEBB",
+  "titulo": "Cinco anos do James Webb, o telescópio que tinha 344 maneiras de falhar",
+  "linha_fina": "Aberto no espaço sem chance de conserto, o observatório já viu galáxias do início do Universo e tem combustível estimado em cerca de 20 anos",
+  "chamada_redes": "🔭 O James Webb fez cinco anos no espaço. Para funcionar, precisou se abrir sozinho, com 344 itens que não podiam falhar.\n🌌 Veja o susto na véspera do Ano-Novo de 2021, o que o telescópio já descobriu e quanto ainda pode durar.\n#JamesWebb #NASA #Astronomia #Webb #Space",
+  "tags_blog": [
+    "JAMES WEBB",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NASA",
+    "ESA",
+    "CINCO ANOS DO WEBB",
+    "344 PONTOS DE FALHA",
+    "ENGENHARIA ESPACIAL",
+    "ESCUDO SOLAR",
+    "KAPTON",
+    "ESPELHO DE BERÍLIO",
+    "ESPELHO SEGMENTADO",
+    "INFRAVERMELHO",
+    "PONTO L2",
+    "MOM-Z14",
+    "GALÁXIAS DISTANTES",
+    "UNIVERSO PRIMITIVO",
+    "BIG BANG",
+    "HEBE",
+    "PRIMEIRAS ESTRELAS",
+    "POPULAÇÃO III",
+    "WASP-39 B",
+    "EXOPLANETAS",
+    "DIÓXIDO DE CARBONO",
+    "NGC 602",
+    "FORMAÇÃO DE ESTRELAS",
+    "MICROMETEOROIDES",
+    "TELESCÓPIOS ESPACIAIS",
+    "ASTRONOMIA",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4380,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA (21/12/2026). Webb: 5 Years Since Launch",
+      "url": "https://science.nasa.gov/asset/webb/webb-5-years-since-launch/",
+      "papel": "nota e vídeo do aniversário, fonte principal"
+    },
+    {
+      "titulo": "Kalia, Evans, Menzel e Kilic (2023). Managing Risk for the James Webb Space Telescope Deployment Mechanisms: Enabling First Light",
+      "url": "https://ntrs.nasa.gov/citations/20220011964",
+      "papel": "os 344 itens críticos, as 178 travas e a confiabilidade"
+    },
+    {
+      "titulo": "Parrish e Starr (2022). Launching and Deploying the James Webb Space Telescope",
+      "url": "https://ntrs.nasa.gov/citations/20220013198",
+      "papel": "a abertura dia a dia e o susto de 31 de dezembro de 2021"
+    },
+    {
+      "titulo": "Leitner e Hyde (2022). How NASA decided Webb was ready. Aerospace America",
+      "url": "https://ntrs.nasa.gov/citations/20210026736",
+      "papel": "a decisão de encerrar os testes"
+    },
+    {
+      "titulo": "NASA (29/12/2021). NASA Says Webb's Excess Fuel Likely to Extend its Lifetime Expectations",
+      "url": "https://science.nasa.gov/blogs/webb/2021/12/29/nasa-says-webbs-excess-fuel-likely-to-extend-its-lifetime-expectations/",
+      "papel": "combustível e duração"
+    },
+    {
+      "titulo": "NASA (04/01/2022). Sunshield Successfully Deploys on NASA's Next Flagship Telescope",
+      "url": "https://www.nasa.gov/news-release/sunshield-successfully-deploys-on-nasas-next-flagship-telescope/",
+      "papel": "abertura do escudo solar"
+    },
+    {
+      "titulo": "NASA (05/01/2022). Secondary Mirror Deployment Confirmed",
+      "url": "https://science.nasa.gov/blogs/webb/2022/01/05/secondary-mirror-deployment-confirmed/",
+      "papel": "espelho secundário"
+    },
+    {
+      "titulo": "NASA (08/01/2022). NASA's Webb Telescope Reaches Major Milestone as Mirror Unfolds",
+      "url": "https://www.nasa.gov/news-release/nasas-webb-telescope-reaches-major-milestone-as-mirror-unfolds/",
+      "papel": "espelho principal"
+    },
+    {
+      "titulo": "NASA (24/01/2022). Orbital Insertion Burn a Success, Webb Arrives at L2",
+      "url": "https://science.nasa.gov/blogs/webb/2022/01/24/orbital-insertion-burn-a-success-webb-arrives-at-l2/",
+      "papel": "chegada ao L2"
+    },
+    {
+      "titulo": "NASA (28/04/2022). NASA's Webb In Full Focus, Ready for Instrument Commissioning",
+      "url": "https://science.nasa.gov/blogs/webb/2022/04/28/nasas-webb-in-full-focus-ready-for-instrument-commissioning/",
+      "papel": "alinhamento dos espelhos"
+    },
+    {
+      "titulo": "NASA (08/06/2022). Webb: Engineered to Endure Micrometeoroid Impacts",
+      "url": "https://science.nasa.gov/blogs/webb/2022/06/08/webb-engineered-to-endure-micrometeoroid-impacts/",
+      "papel": "impacto no segmento C3"
+    },
+    {
+      "titulo": "NASA (12/07/2022). NASA Reveals Webb Telescope's First Images of Unseen Universe",
+      "url": "https://www.nasa.gov/news-release/nasa-reveals-webb-telescopes-first-images-of-unseen-universe/",
+      "papel": "primeiras imagens"
+    },
+    {
+      "titulo": "NASA. Webb's Mirrors",
+      "url": "https://science.nasa.gov/mission/webb/webbs-mirrors/",
+      "papel": "dados do espelho"
+    },
+    {
+      "titulo": "NASA. Webb's Sunshield",
+      "url": "https://science.nasa.gov/mission/webb/webbs-sunshield/",
+      "papel": "dados do escudo solar e das temperaturas"
+    },
+    {
+      "titulo": "NASA. Deployment",
+      "url": "https://science.nasa.gov/mission/webb/deployment/",
+      "papel": "dimensões e sequência de abertura"
+    },
+    {
+      "titulo": "ESA/Webb. Fact Sheet",
+      "url": "https://esawebb.org/about/general/fact-sheet/",
+      "papel": "massa e duração prevista"
+    },
+    {
+      "titulo": "NASA (25/08/2022). NASA's Webb Detects Carbon Dioxide in Exoplanet Atmosphere",
+      "url": "https://science.nasa.gov/missions/webb/nasas-webb-detects-carbon-dioxide-in-exoplanet-atmosphere/",
+      "papel": "WASP-39 b"
+    },
+    {
+      "titulo": "NASA (28/01/2026). NASA Webb Pushes Boundaries of Observable Universe Closer to Big Bang",
+      "url": "https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/",
+      "papel": "galáxia MoM-z14"
+    },
+    {
+      "titulo": "NASA (18/12/2026). Evidence Stacks Up: NASA's Webb Details Some of First Stars to Form",
+      "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+      "papel": "galáxia Hebe e as primeiras estrelas"
+    },
+    {
+      "titulo": "ESA/Webb (12/2026). Bringing hidden stars to light",
+      "url": "https://esawebb.org/images/potm2612a/",
+      "papel": "aglomerado NGC 602"
+    },
+    {
+      "titulo": "NASA (2026). NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "papel": "telescópio Roman"
+    },
+    {
+      "titulo": "Space.com (11/2021). There are over 300 ways that the new James Webb Space Telescope could fail, NASA says",
+      "url": "https://www.space.com/james-webb-space-telescope-deployment-points-of-failure",
+      "papel": "falas de Mike Menzel"
+    },
+    {
+      "titulo": "Space.com (01/2022). James Webb Space Telescope should have fuel for about 20 years of science",
+      "url": "https://www.space.com/james-webb-space-telescope-fuel-20-years",
+      "papel": "fala de Bill Ochs"
+    },
+    {
+      "titulo": "Space.com (25/12/2026). Balanço dos cinco anos do telescópio",
+      "url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
+      "papel": "pequenos pontos vermelhos e possíveis exoluas"
+    },
+    {
+      "titulo": "Astronomy Daily (26/12/2026). Space News: A Star Stealing a Planet’s Air, Starship Caught Twice, and Juice’s Europa U-turn",
+      "url": "https://www.astronomydaily.io/episodes/space-news-a-star-stealing-a-planets-air-starship-caught-twice-and-juices-europa-u-turn/",
+      "papel": "podcast que levou à notícia"
+    }
+  ]
+}

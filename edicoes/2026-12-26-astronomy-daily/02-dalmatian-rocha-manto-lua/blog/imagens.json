@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística do módulo japonês SLIM pousado de nariz para baixo, com a rocha manchada Dalmatian em primeiro plano. A forma, o tamanho aparente da rocha e o terreno são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Módulo espacial dourado tombado de nariz no solo cinzento da Lua, com os motores para cima, e uma rocha clara com manchas escuras em primeiro plano.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística da Lua em corte, com material denso e escuro que afunda e rocha rica em olivina, em verde, que sobe. Cores e proporções são ilustrativas.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Lua em corte sobre fundo preto, com crosta cinzenta fina, interior verde com plumas claras que sobem, blocos escuros no fundo e um núcleo avermelhado.",
+    "antes_do_paragrafo": 8
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística da Dalmatian em detalhe, com fragmentos de olivina embutidos em material cinzento. O número, o tamanho e as cores dos fragmentos são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Rocha cinzenta angulosa sobre o solo lunar, com dezenas de fragmentos de cristal amarelo-esverdeado, sob luz rasante e céu preto.",
+    "antes_do_paragrafo": 13
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística de um cenário hipotético, com um astronauta que recolhe um fragmento de rocha na Lua. Ninguém coletou material da Dalmatian até agora.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Astronauta de traje branco e visor dourado espelhado segura com uma pinça longa um fragmento esverdeado de rocha, à beira de uma cratera pequena na Lua.",
+    "antes_do_paragrafo": 17
+  }
+]

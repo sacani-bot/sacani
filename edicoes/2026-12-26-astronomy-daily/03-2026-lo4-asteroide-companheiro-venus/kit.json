@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "2026 LO4",
+    "ASTEROIDE",
+    "VÊNUS",
+    "CO-ORBITAL",
+    "QUASE-SATÉLITE",
+    "ÓRBITA EM FERRADURA",
+    "ASTEROIDE ATIRA",
+    "ASTEROIDES DE VÊNUS",
+    "RESSONÂNCIA ORBITAL",
+    "MECÂNICA CELESTE",
+    "SISTEMA SOLAR",
+    "SISTEMA SOLAR INTERNO",
+    "CREPÚSCULO",
+    "DARK ENERGY CAMERA",
+    "DECAM",
+    "TELESCÓPIO BLANCO",
+    "TELESCÓPIOS MAGELLAN",
+    "CHILE",
+    "SCOTT SHEPPARD",
+    "CARNEGIE SCIENCE",
+    "MERCÚRIO",
+    "TERRA",
+    "ALBEDO",
+    "SIMULAÇÃO NUMÉRICA",
+    "2024 YM5",
+    "2026 EO",
+    "ASTROPHYSICAL JOURNAL LETTERS",
+    "ASTRONOMIA",
+    "CIÊNCIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🪨 Vênus não tem lua conhecida, mas tem um asteroide que dá a volta ao Sol no mesmo ritmo dela e estava escondido no brilho do crepúsculo.",
+    "manchete": "🚨 ASTEROIDE ACOMPANHA O RITMO DE VÊNUS SEM CRUZAR A ÓRBITA DA TERRA NEM A DE MERCÚRIO 🚨",
+    "paragrafos": [
+      "🔭 O vídeo apresenta o 2026 LO4, asteroide de cerca de 600 metros estimados, visto pela primeira vez em 7 de junho de 2026 por uma câmera no Chile, nos minutos escuros do crepúsculo.",
+      "🌕 Ele não é uma lua de Vênus: gira em torno do Sol em cerca de 224 dias, quase como o planeta, e faz em relação a ele um vaivém de 350 anos.",
+      "💻 O vídeo também mostra as simulações com mil versões virtuais do asteroide, em que mais de 70% seguem na região de Vênus após 1 milhão de anos, e o que falta saber sobre o tamanho dele."
+    ],
+    "hashtags": [
+      "#2026LO4",
+      "#Vênus",
+      "#Asteroide",
+      "#SistemaSolar",
+      "#Astronomia",
+      "#Telescópio",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "2026 LO4: asteroide é 'parceiro de pista' de Vênus, aponta estudo",
+    "alternativos": [
+      "2026 LO4, o asteroide que acompanha Vênus sem cruzar a órbita da Terra",
+      "2026 LO4: asteroide achado no crepúsculo segue o ritmo de Vênus"
+    ],
+    "linha_fina": "Achado no crepúsculo do Chile, o objeto gira em torno do Sol na mesma cadência do planeta e, nas simulações, permanece nessa região por centenas de milhares de anos.",
+    "meta_descricao": "2026 LO4 é o primeiro co-orbital de Vênus conhecido que não cruza as órbitas da Terra e de Mercúrio. Entenda o asteroide achado no crepúsculo.",
+    "slug": "2026-lo4-asteroide-co-orbital-venus",
+    "palavra_chave": "2026 LO4",
+    "secundarias": [
+      "asteroide",
+      "co-orbital de Vênus",
+      "quase-satélite",
+      "Dark Energy Camera"
+    ],
+    "contagem_palavras": 790,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um asteroide rochoso cinzento e irregular em primeiro plano, iluminado de lado pelo Sol, com Vênus como um disco claro e pequeno ao longe, sem nenhuma linha que ligue os dois.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, o Sol no centro de duas órbitas luminosas: uma dourada, quase circular, com Vênus à esquerda, e uma azul, mais oval e inclinada, com o asteroide à direita.",
+      "paragrafo": "antes do parágrafo 4"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a cúpula aberta de um observatório nos Andes chilenos no fim do crepúsculo, com montanhas em silhueta, faixa alaranjada no horizonte e Vênus como ponto brilhante no céu.",
+      "paragrafo": "antes do parágrafo 11"
+    }
+  ]
+}

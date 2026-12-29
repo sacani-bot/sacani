@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do módulo japonês SLIM pousado de nariz para baixo, com os motores voltados para o alto, perto da cratera Shioli. Em primeiro plano, a rocha manchada apelidada de Dalmatian, que ele observou de sete a dez metros de distância, conforme a fonte. A forma da rocha, o tamanho aparente dela e o terreno são escolhas do desenho.",
+    "legenda_pt": "Concepção artística do módulo japonês SLIM pousado de nariz para baixo, com os motores voltados para o alto, perto da cratera Shioli. Em primeiro plano, a rocha manchada apelidada de Dalmatian, que ele observou de sete a dez metros de distância, conforme a fonte. A forma da rocha, o tamanho aparente dela e o terreno são escolhas do desenho.",
+    "alt": "Módulo espacial dourado tombado de nariz no solo cinzento da Lua, com os motores para cima, e uma rocha clara com manchas escuras em primeiro plano.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística da Lua em corte, que não existiria a olho nu. Ela ilustra a hipótese da inversão do manto: material denso e escuro, rico em ferro, afunda, enquanto rocha rica em olivina, em verde, sobe em direção à crosta. Cores, proporções e a superfície atual da Lua são escolhas do desenho.",
+    "legenda_pt": "Concepção artística da Lua em corte, que não existiria a olho nu. Ela ilustra a hipótese da inversão do manto: material denso e escuro, rico em ferro, afunda, enquanto rocha rica em olivina, em verde, sobe em direção à crosta. Cores, proporções e a superfície atual da Lua são escolhas do desenho.",
+    "alt": "Lua em corte sobre fundo preto, com crosta cinzenta fina, interior verde com plumas claras que sobem, blocos escuros no fundo e um núcleo avermelhado.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística da rocha Dalmatian em detalhe, com fragmentos de olivina embutidos em material cinzento. Os blocos reais têm de três a quatro centímetros, segundo a cobertura; aqui, o número, o tamanho e as cores são escolhas do desenho. O módulo SLIM estudou a rocha só por imagens, a metros de distância.",
+    "legenda_pt": "Concepção artística da rocha Dalmatian em detalhe, com fragmentos de olivina embutidos em material cinzento. Os blocos reais têm de três a quatro centímetros, segundo a cobertura; aqui, o número, o tamanho e as cores são escolhas do desenho. O módulo SLIM estudou a rocha só por imagens, a metros de distância.",
+    "alt": "Rocha cinzenta angulosa sobre o solo lunar, com dezenas de fragmentos de cristal amarelo-esverdeado, sob luz rasante e céu preto.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um cenário hipotético: um astronauta recolhe com uma pinça um fragmento de rocha na Lua. Ninguém coletou material da Dalmatian até agora, e só uma amostra analisada em laboratório poderia confirmar se a olivina dela veio mesmo do manto.",
+    "legenda_pt": "Concepção artística de um cenário hipotético: um astronauta recolhe com uma pinça um fragmento de rocha na Lua. Ninguém coletou material da Dalmatian até agora, e só uma amostra analisada em laboratório poderia confirmar se a olivina dela veio mesmo do manto.",
+    "alt": "Astronauta de traje branco e visor dourado espelhado segura com uma pinça longa um fragmento esverdeado de rocha, à beira de uma cratera pequena na Lua.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]
