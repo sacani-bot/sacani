@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "HIBERNAÇÃO",
+    "TORPOR",
+    "TORPOR SINTÉTICO",
+    "HIBERNAÇÃO HUMANA",
+    "HIBERNAÇÃO NO ESPAÇO",
+    "STASH",
+    "RESPYRS",
+    "SABL",
+    "NIAC",
+    "NASA",
+    "FAUNA BIO",
+    "RYAN SPRENGER",
+    "BIOSERVE",
+    "ESTAÇÃO ESPACIAL INTERNACIONAL",
+    "MICROGRAVIDADE",
+    "TROMBOSE",
+    "PERDA ÓSSEA",
+    "ATROFIA MUSCULAR",
+    "RADIAÇÃO ESPACIAL",
+    "RAIOS CÓSMICOS",
+    "MEDICINA ESPACIAL",
+    "SAÚDE DE ASTRONAUTAS",
+    "ESQUILO-TERRESTRE",
+    "METABOLISMO",
+    "CALORIMETRIA INDIRETA",
+    "MIOSINA",
+    "VIAGEM A MARTE",
+    "MISSÃO TRIPULADA A MARTE",
+    "SPACEWORKS",
+    "EXPLORAÇÃO ESPACIAL"
+  ],
+  "meta_texto": {
+    "chamada": "🐿️ Será que um esquilo consegue hibernar sem gravidade? Ninguém sabe, e a NASA vai apoiar quem quer descobrir!",
+    "manchete": "🚨 NASA BANCA PROJETO QUE QUER LEVAR ANIMAIS EM HIBERNAÇÃO À ESTAÇÃO ESPACIAL 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra o projeto STASH, escolhido para a segunda fase do NIAC, programa da NASA para ideias em estágio inicial. A verba é de até US$ 750 mil em dois anos.",
+      "🩸 A equipe quer construir uma câmara para saber se o torpor acontece em microgravidade e se ali protege contra trombose e perda de osso e músculo. O candidato a passageiro é um esquilo.",
+      "🚀 O vídeo também explica o que isso tem a ver com Marte e por que é preciso cautela: nada voou ainda, não há data de lançamento e ninguém demonstrou torpor prolongado em humanos."
+    ],
+    "hashtags": [
+      "#Hibernação",
+      "#NASA",
+      "#STASH",
+      "#Torpor",
+      "#EstaçãoEspacial",
+      "#Marte",
+      "#MedicinaEspacial",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Hibernação no espaço: NASA apoia projeto para testar animais em órbita",
+    "alternativos": [
+      "Esquilos podem hibernar em órbita? Projeto apoiado pela NASA quer saber",
+      "Projeto STASH: a câmara que pretende medir o torpor em microgravidade"
+    ],
+    "linha_fina": "Projeto STASH pode receber até US$ 750 mil para desenvolver equipamento que pretende investigar se animais hibernam sem peso e se isso os protege de trombose e perda de osso e músculo.",
+    "meta_descricao": "Hibernação no espaço: projeto STASH, com até US$ 750 mil da NASA, quer saber se animais entram em torpor sem peso. Ainda não há data de voo.",
+    "slug": "hibernacao-no-espaco-nasa-stash",
+    "palavra_chave": "hibernação no espaço",
+    "secundarias": [
+      "torpor",
+      "microgravidade",
+      "projeto STASH",
+      "Estação Espacial Internacional"
+    ],
+    "contagem_palavras": 822,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, interior de um laboratório de estação espacial em órbita, com uma pequena câmara cilíndrica de alumínio e janela, onde um esquilo-terrestre listrado está enrolado em torpor, e a curva da Terra visível por uma escotilha ao fundo, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, corte de uma toca subterrânea na pradaria norte-americana no inverno, com um esquilo-terrestre-de-treze-listras enrolado em hibernação num ninho de capim seco e a neve cobrindo o solo acima, em luz fria e suave, sem texto.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, nave conceitual a caminho de Marte, com um módulo cilíndrico compacto em corte que deixa ver cápsulas individuais com silhuetas humanas não identificáveis em repouso, e o planeta vermelho pequeno ao longe, sem texto.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

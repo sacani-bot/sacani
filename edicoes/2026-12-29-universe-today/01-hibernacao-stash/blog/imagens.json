@@ -1,0 +1,30 @@
+[
+ {
+  "arquivo": "imagens/fig02.png",
+  "legenda": "Esquilo-terrestre-de-treze-listras, a espécie que o projeto STASH pretende estudar primeiro, fotografado acordado num refúgio de vida selvagem em Minnesota, nos Estados Unidos.",
+  "credito": "Crédito: Jasper Shide/Wikimedia Commons (2023) · CC0 1.0, domínio público",
+  "alt": "Esquilo pequeno, pardo, de pé sobre as patas traseiras na beira de um gramado, com listras e pintas no dorso e capim alto ao fundo.",
+  "antes_do_paragrafo": 1
+ },
+ {
+  "arquivo": "imagens/fig05.png",
+  "legenda": "O RESPYRS, de alumínio, entra numa unidade da incubadora SABL durante um teste em solo. A eletrônica fica na frente, e o cilindro da câmara vai para o fundo.",
+  "credito": "Crédito: Ryan Sprenger/NASA (2025) · imagem publicada pela NASA, reprodução com crédito",
+  "alt": "Módulo de alumínio com placas eletrônicas e mangueiras sendo inserido numa caixa metálica com conectores no painel frontal.",
+  "antes_do_paragrafo": 8
+ },
+ {
+  "arquivo": "imagens/fig03.png",
+  "legenda": "Esquilo-terrestre em hibernação dentro da câmara do RESPYRS, em imagem de infravermelho feita em laboratório, na Terra.",
+  "credito": "Crédito: Ashley Hermans e Ryan Sprenger/NASA (2025) · imagem publicada pela NASA, reprodução com crédito",
+  "alt": "Imagem em preto e branco do interior de um cilindro metálico; embaixo, um esquilo listrado enrolado; ao fundo, um disco com furos.",
+  "antes_do_paragrafo": 11
+ },
+ {
+  "arquivo": "imagens/fig10.png",
+  "legenda": "Ilustração do estudo de 2014: à esquerda, o módulo de referência da NASA para seis pessoas; à direita, a versão menor, para uma tripulação em torpor. Os dois são projetos no papel.",
+  "credito": "Crédito: SpaceWorks Enterprises (2014), relatório final da Fase I do NIAC/NASA · reprodução jornalística com crédito",
+  "alt": "Dois módulos cilíndricos prateados com logotipo da NASA e cotas em metros; o da direita, para tripulação em torpor, é bem menor.",
+  "antes_do_paragrafo": 15
+ }
+]

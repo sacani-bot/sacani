@@ -1,0 +1,162 @@
+{
+ "cartola": "HIBERNAÇÃO ESPACIAL · NIAC",
+ "titulo": "NASA banca nova fase de câmara para estudar animais em hibernação na estação espacial",
+ "linha_fina": "Projeto STASH quer saber se o torpor ocorre em microgravidade e se ali protege contra trombose e perda de osso e músculo",
+ "chamada_redes": "🐿️ Um esquilo consegue hibernar sem gravidade? Ninguém sabe.\n🛰️ A NASA vai apoiar por dois anos o STASH, câmara que quer levar essa pergunta à estação espacial.\n🩸 Na mira: trombose, ossos e músculos. Ainda não há data de voo.\n#Hibernação #NASA #Astronomia #SpaceMedicine #Mars",
+ "tags_blog": [
+  "HIBERNAÇÃO",
+  "TORPOR",
+  "TORPOR SINTÉTICO",
+  "HIBERNAÇÃO HUMANA",
+  "HIBERNAÇÃO NO ESPAÇO",
+  "STASH",
+  "RESPYRS",
+  "SABL",
+  "NIAC",
+  "NASA",
+  "FAUNA BIO",
+  "RYAN SPRENGER",
+  "BIOSERVE",
+  "ESTAÇÃO ESPACIAL INTERNACIONAL",
+  "MICROGRAVIDADE",
+  "TROMBOSE",
+  "PERDA ÓSSEA",
+  "ATROFIA MUSCULAR",
+  "RADIAÇÃO ESPACIAL",
+  "RAIOS CÓSMICOS",
+  "MEDICINA ESPACIAL",
+  "SAÚDE DE ASTRONAUTAS",
+  "ESQUILO-TERRESTRE",
+  "METABOLISMO",
+  "CALORIMETRIA INDIRETA",
+  "MIOSINA",
+  "VIAGEM A MARTE",
+  "MISSÃO TRIPULADA A MARTE",
+  "SPACEWORKS",
+  "EXPLORAÇÃO ESPACIAL"
+ ],
+ "estimativa_palavras": 5234,
+ "nivel_tecnico": "Intermediário",
+ "fontes": [
+  {
+   "titulo": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH] (NASA/NIAC, Fase II, 2026)",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+   "papel": "fonte principal: texto integral lido para a reportagem e origem do desenho técnico"
+  },
+  {
+   "titulo": "Página da Fase I do STASH (NASA/NIAC, 2024, atualizada em 2025)",
+   "url": "https://www.nasa.gov/general/studying-torpor-in-animals-for-space-health-in-humans/",
+   "papel": "objetivos da primeira fase, testes em solo e origem das fotos do equipamento"
+  },
+  {
+   "titulo": "NASA Announces New Awards for 11 Innovative Aerospace Concepts (NASA, 2026)",
+   "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+   "papel": "valores, prazo e fases do programa NIAC"
+  },
+  {
+   "titulo": "Seleção da Fase I do NIAC em 2024 (NASA)",
+   "url": "https://www.nasa.gov/news-release/funding-future-tech-nasa-names-2024-innovative-concept-studies/",
+   "papel": "número de conceitos e teto da verba da Fase I"
+  },
+  {
+   "titulo": "The STASH Hibernation Experiment Enters Phase II Development (Matthew Williams, Universe Today, 2026)",
+   "url": "https://www.universetoday.com/articles/the-stash-hibernation-experiment-enters-phase-ii-development",
+   "papel": "notícia de apoio, CC BY 4.0"
+  },
+  {
+   "titulo": "Entrevista de Ryan Sprenger ao podcast Planetary Radio (Planetary Society, 2024)",
+   "url": "https://www.planetary.org/planetary-radio/2024-niac-part-1",
+   "papel": "falas do pesquisador e plano dos primeiros experimentos"
+  },
+  {
+   "titulo": "Site da Fauna Bio",
+   "url": "https://www.faunabio.com/",
+   "papel": "descrição da empresa, acordo com a Eli Lilly e programa RADIANCE"
+  },
+  {
+   "titulo": "Reportagem de Lauren Leffer sobre hibernação (Popular Science)",
+   "url": "https://www.popsci.com/science/hibernation-science-squirrels/",
+   "papel": "fisiologia do esquilo e falas de Elena Gracheva e Ni Feng"
+  },
+  {
+   "titulo": "Marshall-Goebel et al. (2019), JAMA Network Open",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2019.15011",
+   "papel": "resumo lido: fluxo e trombose na veia jugular em voo"
+  },
+  {
+   "titulo": "Puspitasari et al. (2021), Life",
+   "url": "https://doi.org/10.3390/life11010054",
+   "papel": "revisão sobre hibernação e radiação; origem do esquema reproduzido"
+  },
+  {
+   "titulo": "Puspitasari et al. (2022), Scientific Reports",
+   "url": "https://doi.org/10.1038/s41598-022-20382-6",
+   "papel": "experimento com ratos e íons de carbono; origem dos gráficos"
+  },
+  {
+   "titulo": "Lewis et al. (2024), eLife",
+   "url": "https://doi.org/10.7554/eLife.94616",
+   "papel": "miosina no músculo de hibernadores"
+  },
+  {
+   "titulo": "Drew et al. (2025), Annals of the New York Academy of Sciences",
+   "url": "https://doi.org/10.1111/nyas.70013",
+   "papel": "revisão sobre hibernação, músculo e temperatura corporal"
+  },
+  {
+   "titulo": "Cahill et al. (2025), Life",
+   "url": "https://doi.org/10.3390/life15050706",
+   "papel": "revisão sistemática sobre sedativos e torpor"
+  },
+  {
+   "titulo": "Utz et al. (2009), Journal of Experimental Biology",
+   "url": "https://doi.org/10.1242/jeb.032854",
+   "papel": "resumo lido: força dos ossos após a hibernação"
+  },
+  {
+   "titulo": "McGee-Lawrence et al. (2011), Journal of Experimental Biology",
+   "url": "https://doi.org/10.1242/jeb053520",
+   "papel": "resumo lido: osso do esquilo-de-treze-listras na hibernação"
+  },
+  {
+   "titulo": "Wojda et al. (2016), Physiological and Biochemical Zoology",
+   "url": "https://doi.org/10.1086/684619",
+   "papel": "resumo lido: perda óssea microscópica em hibernadores pequenos"
+  },
+  {
+   "titulo": "Rittenberger et al. (2019), Aerospace Medicine and Human Performance",
+   "url": "https://doi.org/10.3357/AMHP.5284.2019",
+   "papel": "resumo lido: resfriamento de voluntários por três horas"
+  },
+  {
+   "titulo": "Rittenberger et al. (2025), Therapeutic Hypothermia and Temperature Management",
+   "url": "https://doi.org/10.1089/ther.2023.0085",
+   "papel": "resumo lido: sedação, frio e desempenho cognitivo em seis voluntários"
+  },
+  {
+   "titulo": "Timmins et al. (2026), International Review of Psychiatry",
+   "url": "https://doi.org/10.1080/09540261.2026.2764716",
+   "papel": "resumo lido: cinco dias de sono frio em voluntários"
+  },
+  {
+   "titulo": "SpaceWorks, relatório final da Fase I do NIAC (2014)",
+   "url": "https://www.nasa.gov/wp-content/uploads/2016/04/Bradford_2013_PhI_Torpor.pdf",
+   "papel": "massas, volumes e desenhos dos módulos"
+  },
+  {
+   "titulo": "SpaceWorks, relatório final da Fase II do NIAC (2018)",
+   "url": "https://ntrs.nasa.gov/citations/20180007195",
+   "papel": "ciclos de torpor, massas e desenho da cápsula"
+  },
+  {
+   "titulo": "Risco dos campos de gravidade (NASA)",
+   "url": "https://www.nasa.gov/hrp/hazard-gravity-fields/",
+   "papel": "taxa de perda óssea em voo"
+  },
+  {
+   "titulo": "Mars: Opposition and Equinox (NASA Photojournal)",
+   "url": "https://science.nasa.gov/photojournal/mars-opposition-and-equinox/",
+   "papel": "intervalo entre as oposições de Marte"
+  }
+ ]
+}
