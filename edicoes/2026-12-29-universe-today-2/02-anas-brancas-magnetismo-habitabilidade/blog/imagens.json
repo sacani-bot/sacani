@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig10.png",
+    "legenda": "Concepção artística de WD 0816-310, uma anã branca magnética real, com as linhas do campo em arco e destroços de corpos planetários ao redor. Ela não entrou nos cálculos do novo estudo.",
+    "credito": "Crédito: ESO/L. Calçada (2024) · CC BY 4.0",
+    "alt": "Ilustração de uma esfera branca brilhante com linhas de campo em arco, sobre fundo azul, e uma faixa diagonal de fragmentos rochosos escuros em primeiro plano.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig11.png",
+    "legenda": "Concepção artística do disco de destroços da anã branca J1328−1450, onde dois pequenos corpos rochosos, os pontos com rastros, podem ter sobrevivido à morte da estrela. O sistema não faz parte do novo estudo.",
+    "credito": "Crédito: ESO/L. Calçada (2026) · CC BY 4.0",
+    "alt": "Ilustração de um ponto branco-azulado muito brilhante no centro de um disco avermelhado com uma faixa escura e dois pontos claros que deixam rastros.",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "imagens/fig04.png",
+    "legenda": "O calor elétrico (curva rosa) e a luz da estrela em três idades (tracejadas), conforme a distância. O vale profundo é a órbita em que o planeta acompanha o giro da estrela e o gerador para.",
+    "credito": "Crédito: Wang et al. (2026), The Astrophysical Journal 1013:224, doi 10.3847/1538-4357/aec689 · CC BY 4.0",
+    "alt": "Gráfico logarítmico com uma curva rosa que tem um vale estreito e profundo, três retas tracejadas descendentes, duas linhas pontilhadas horizontais e círculos coloridos.",
+    "antes_do_paragrafo": 12
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "A temperatura (em cima) e a distância à estrela (embaixo) dos três planetas simulados; nas linhas desbotadas, o modelo já saiu do limite de validade. No quadro interno, as barras marrons dão o período ameno só com a luz, e as laranja cheias, com o calor elétrico somado.",
+    "credito": "Crédito: Wang et al. (2026), The Astrophysical Journal 1013:224, doi 10.3847/1538-4357/aec689 · CC BY 4.0",
+    "alt": "Dois gráficos empilhados: três curvas vermelhas descendentes sobre faixa rosada, em cima; três curvas azuladas ascendentes, embaixo, com um quadro interno de barras horizontais marrons e laranja.",
+    "antes_do_paragrafo": 15
+  }
+]

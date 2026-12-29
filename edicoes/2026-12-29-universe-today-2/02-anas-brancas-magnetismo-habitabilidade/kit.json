@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ANÃS BRANCAS",
+    "ANÃ BRANCA MAGNÉTICA",
+    "CAMPO MAGNÉTICO",
+    "INDUÇÃO UNIPOLAR",
+    "AQUECIMENTO POR INDUÇÃO",
+    "DISSIPAÇÃO ÔHMICA",
+    "ZONA HABITÁVEL",
+    "HABITABILIDADE PLANETÁRIA",
+    "EXOPLANETAS",
+    "PLANETAS ROCHOSOS",
+    "ÁGUA LÍQUIDA",
+    "EVOLUÇÃO ESTELAR",
+    "MORTE DAS ESTRELAS",
+    "RESFRIAMENTO ESTELAR",
+    "INTERAÇÃO ESTRELA-PLANETA",
+    "ONDAS DE ALFVÉN",
+    "LIMITE DE ROCHE",
+    "MIGRAÇÃO ORBITAL",
+    "ATMOSFERA DE EXOPLANETAS",
+    "IO E JÚPITER",
+    "WD 1856 B",
+    "WD 0816-310",
+    "J1328−1450",
+    "TELESCÓPIO JAMES WEBB",
+    "VERY LARGE TELESCOPE",
+    "UNIVERSIDADE SUN YAT-SEN",
+    "THE ASTROPHYSICAL JOURNAL",
+    "ASTROBIOLOGIA",
+    "VIDA FORA DA TERRA",
+    "FUTURO DO SOL"
+  ],
+  "meta_texto": {
+    "chamada": "🧲 E se uma estrela morta ainda pudesse aquecer um planeta do porte da Terra?",
+    "manchete": "🚨 ESTRELA MORTA E MAGNÉTICA PODERIA AQUECER UM PLANETA ROCHOSO POR BILHÕES DE ANOS, INDICA MODELO 🚨",
+    "paragrafos": [
+      "⚡ O vídeo mostra como uma anã branca, o que sobra de uma estrela como o Sol, poderia funcionar como um dínamo e gerar correntes elétricas capazes de aquecer um planeta rochoso vizinho.",
+      "🌡️ Nas simulações, três planetas ficaram entre 0 °C e 100 °C por 1,64 a 2,98 bilhões de anos. Só com a luz da estrela, o período seria de 0,56 a 0,67 bilhão de anos.",
+      "🔭 O vídeo também explica os limites da conta: ela supõe que todo o calor aqueça a superfície, e nenhum planeta assim foi observado. O estudo saiu na revista The Astrophysical Journal."
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Astronomia",
+      "#AnãsBrancas",
+      "#Exoplanetas",
+      "#ZonaHabitável",
+      "#CampoMagnético",
+      "#Astrobiologia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Anã branca magnética: estrela morta poderia aquecer planeta rochoso",
+    "alternativos": [
+      "‘Dínamo’ de anã branca manteria planeta ameno por até 2,98 bilhões de anos",
+      "Zona habitável de estrela morta poderia durar mais com magnetismo"
+    ],
+    "linha_fina": "Modelo calcula que correntes elétricas ajudariam a manter um planeta do porte da Terra entre 0 °C e 100 °C por até 2,98 bilhões de anos, no cenário mais favorável.",
+    "meta_descricao": "Modelo indica que uma anã branca magnética manteria um planeta rochoso entre 0 °C e 100 °C por até 2,98 bilhões de anos, no melhor cenário.",
+    "slug": "ana-branca-magnetica-planeta-rochoso",
+    "palavra_chave": "anã branca magnética",
+    "secundarias": [
+      "estrela morta",
+      "zona habitável",
+      "planeta rochoso",
+      "campo magnético"
+    ],
+    "contagem_palavras": 818,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um planeta rochoso com oceanos e atmosfera em primeiro plano, iluminado por uma pequena anã branca ao longe, com linhas de campo magnético tênues e azuladas ligando os dois astros sobre um fundo de estrelas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a borda da atmosfera espessa de um planeta rochoso visto do espaço, com correntes elétricas representadas por filamentos luminosos difusos no alto do ar e uma anã branca pequena e brilhante no horizonte.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um telescópio espacial genérico de espelho segmentado, em silhueta, apontado para uma anã branca distante, com um planeta rochoso quase do mesmo tamanho prestes a passar por trás da estrela.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}

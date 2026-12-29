@@ -1,0 +1,115 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. Schematic overview of the computational framework used in this work. The upper branch describes the radiative heating channel based on white dwarf (WD) cooling tracks, while the lower branch represents the magnetic unipolar-induction process that generates induction heating through relative spin–orbit motion. These two energy contributions are combined to compute the total planetary surface flux and determine the habitable zone (HZ) evolution. The resulting model is then applied to parameter surveys and the construction of habitability maps and evolutionary trajectories.",
+    "legenda_pt": "O roteiro do cálculo. Na faixa rosa, a luz: a anã branca esfria, perde brilho e ilumina cada vez menos o planeta. Na faixa azul, lida da direita para a esquerda, o magnetismo: a rotação da estrela e a órbita do planeta geram movimento relativo, que induz tensão elétrica, corrente e, por fim, calor. As duas parcelas se somam no bloco verde, que procura onde a temperatura fica entre 273 e 373 kelvins (0 °C a 100 °C). Os blocos bege são os resultados.",
+    "alt": "Fluxograma com caixas rosas no alto, azuis embaixo, verdes no centro e beges à direita, ligadas por setas tracejadas.",
+    "credito": "Crédito: Wang et al. (2026), The Astrophysical Journal 1013:224, doi 10.3847/1538-4357/aec689 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Figure 2. Luminosity evolution of a 0.61 M⊙ carbon-oxygen white dwarf with a hydrogen atmosphere for two progenitor metallicities, Z = 0.01 and Z = 0.02, based on the cooling tracks of M. Salaris et al. (2021).",
+    "legenda_pt": "O apagar de uma anã branca de 0,61 massa solar. O eixo horizontal traz o tempo de resfriamento, em anos; o vertical, a luminosidade, em watts, ambos em escala logarítmica. A curva despenca de cerca de 6 × 10²⁷ watts, nos primeiros milhões de anos, para menos de 10²² watts no fim do cálculo. As linhas cheia e pontilhada representam estrelas de origem com teores diferentes de elementos pesados, e praticamente coincidem. É essa queda que torna passageira a zona habitável sustentada só pela luz.",
+    "alt": "Gráfico de linha com curva vermelha descendente e pontos rosados sobrepostos a ela, em eixos logarítmicos.",
+    "credito": "Crédito: Wang et al. (2026), The Astrophysical Journal 1013:224, doi 10.3847/1538-4357/aec689 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 8,
+    "legenda_original": "Figure 3. Surface-temperature evolution as a function of orbital radius and cooling time. The upper-left panel shows irradiation only; the other panels include the upper-limit planetary ohmic heating for B⋆ = 30, 50, and 100 MG, respectively, with Pspin = 12 hr. The contours mark the 273–373 K interval used here as a temperate-flux proxy.",
+    "legenda_pt": "Onde e quando a temperatura calculada permite água líquida. Na horizontal, a distância à estrela; na vertical, o tempo de resfriamento; as cores de fundo dão a temperatura. A faixa cinza, entre as linhas brancas, vai de 273 a 373 kelvins. Só com a luz, no alto à esquerda, ela é uma diagonal que escorrega para perto da estrela. Com campos de 30, 50 e 100 milhões de gauss e rotação de 12 horas, partes da faixa ficam quase verticais: a condição persiste no mesmo lugar. É um limite superior.",
+    "alt": "Quatro mapas escuros com tons de roxo à esquerda, cada um cortado por faixas cinzas de contorno branco; barra de cores à direita.",
+    "credito": "Crédito: Wang et al. (2026), The Astrophysical Journal 1013:224, doi 10.3847/1538-4357/aec689 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 8,
+    "legenda_original": "Figure 4. Stellar and induction heating fluxes as a function of orbital radius for three white dwarf cooling ages. Intersections between the total flux and the 273 and 373 K reference levels (colored markers) identify the evolving boundaries.",
+    "legenda_pt": "A disputa entre luz e indução. A curva rosa mostra o calor de origem elétrica por metro quadrado, conforme a distância à estrela, para rotação de 12 horas; as tracejadas, a luz recebida aos 100 milhões, 1 bilhão e 10 bilhões de anos de resfriamento. As linhas pontilhadas marcam os fluxos equivalentes a 273 e 373 kelvins, e os círculos, os limites da faixa temperada. A queda abrupta da curva rosa ocorre onde o planeta gira junto com a estrela: sem movimento relativo, não há aquecimento.",
+    "alt": "Gráfico logarítmico com uma curva rosa que tem um vale estreito e profundo, três retas tracejadas descendentes, duas linhas pontilhadas horizontais e círculos coloridos.",
+    "credito": "Crédito: Wang et al. (2026), The Astrophysical Journal 1013:224, doi 10.3847/1538-4357/aec689 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 9,
+    "legenda_original": "Figure 5. Dependence of temperate-zone evolution on stellar spin period and magnetic field strength in the fdep = 1 upper-limit calculation. Panel (a) compares spin periods of Pspin = 7.2, 9.6, and 14.4 hr at a fixed surface magnetic field normalization of B⋆ = 100 MG. Panel (b) compares surface magnetic field normalizations of B⋆ = 30, 50, and 100 MG at a fixed spin period of Pspin = 12.0 hr. Solid curves denote the 373 K boundary and dashed curves denote the 273 K boundary.",
+    "legenda_pt": "Como a faixa temperada muda com a rotação e com o campo. O tempo corre na horizontal e a distância à estrela, na vertical; linhas cheias marcam 373 kelvins e tracejadas, 273. Em cima, o campo é fixo, de 100 milhões de gauss, e a estrela gira em 7,2, 9,6 ou 14,4 horas: quanto mais rápida, mais longe fica a faixa externa. Embaixo, a rotação é fixa, de 12 horas, e o campo varia: o mais forte sustenta a faixa em órbitas maiores. As faixas estreitas perto da estrela só aparecem depois de cerca de 1 bilhão de anos.",
+    "alt": "Dois gráficos empilhados com curvas cheias e tracejadas em tons de vermelho, rosa e laranja que descem da esquerda e se achatam à direita, com áreas sombreadas entre elas.",
+    "credito": "Crédito: Wang et al. (2026), The Astrophysical Journal 1013:224, doi 10.3847/1538-4357/aec689 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 10,
+    "legenda_original": "Figure 6. Two-dimensional map of cumulative temperate time as a function of orbital radius and white dwarf spin period. The stellar surface magnetic field is fixed at B⋆ = 100 MG. The shaded region denotes the parameter combinations that do not meet the communication constraint for a steady DC circuit, τA ⩾ τcross.",
+    "legenda_pt": "O mapa em forma de asa. Na horizontal, a distância à estrela; na vertical, o período de rotação da anã branca, em horas. Quanto mais clara a cor, mais bilhões de anos o planeta passaria entre 273 e 373 kelvins, com campo de 100 milhões de gauss e órbita fixa. O ramo da esquerda reúne órbitas próximas; o da direita, órbitas mais largas em torno de estrelas de rotação rápida. Na área hachurada, o circuito elétrico estável suposto pelo modelo deixa de valer. A linha tracejada marca 12 horas.",
+    "alt": "Mapa de cores com fundo preto e dois ramos amarelos curvos que se encontram embaixo à esquerda; área cinza hachurada à direita e barra de cores.",
+    "credito": "Crédito: Wang et al. (2026), The Astrophysical Journal 1013:224, doi 10.3847/1538-4357/aec689 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 11,
+    "legenda_original": "Figure 7. Coupled orbital and thermal evolution of three representative planets in the fdep = 1 calculation. The adopted stellar magnetic field strength and spin period are B⋆ = 100 MG and Pspin = 12 hr, respectively. Dark red lines (left axis, upper panel) denote the planetary surface temperatures, while blue-gray lines (right axis, lower panel) track the corresponding orbital expansion. Different line styles (solid, dashed, and dotted) correspond to planets with initial orbital radii of a0 = 0.011, 0.015, and 0.020 au, respectively. The light gray shaded band marks the liquid-water temperature range (273–373 K). Faded curves show formal DC extrapolations beyond the communication limit. The inset compares temperate intervals without and with ohmic heating along the same migrating orbits; solid and dashed segments lie within and beyond the communication limit, respectively. Labels give cumulative durations, and the horizontal axis shows the cooling age.",
+    "legenda_pt": "Três planetas simulados que se afastam da estrela, empurrados pela força magnética. Em cima, a temperatura ao longo de bilhões de anos, com a faixa de 273 a 373 kelvins sombreada; embaixo, a distância à estrela. As linhas desbotadas indicam trechos em que o modelo já saiu do seu limite de validade. No quadro interno, as barras marrons dão a duração da fase temperada só com a luz, de 0,56 a 0,67 bilhão de anos; as laranja cheias, com o aquecimento elétrico, de 1,64 a 2,98 bilhões.",
+    "alt": "Dois gráficos empilhados: três curvas vermelhas descendentes sobre faixa rosada, em cima; três curvas azuladas ascendentes, embaixo, com um quadro interno de barras horizontais marrons e laranja.",
+    "credito": "Crédito: Wang et al. (2026), The Astrophysical Journal 1013:224, doi 10.3847/1538-4357/aec689 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 11,
+    "legenda_original": "Figure 8. Cumulative temperate duration as a function of orbital radius a (horizontal axis, in au) and the stellar footpoint resistance growth factor fR = R⋆(3000 K)/R⋆(10⁴ K) (vertical axis, logarithmic scale). The values fR = 1, 3, 10, and 100 are marked on the vertical axis. The color bar represents the cumulative duration (Gyr) for which the planetary surface temperature remains between 273 and 373 K. The calculations adopt B⋆ = 100 MG, Pspin = 12 hr, and fdep = 1. Each map cell is evaluated over the full white dwarf cooling track.",
+    "legenda_pt": "Um teste de resistência, no sentido literal. O eixo vertical mostra quantas vezes a resistência elétrica da superfície da estrela aumentaria enquanto ela esfria de 10 mil para 3 mil kelvins; o horizontal, a distância do planeta. Cores claras indicam mais bilhões de anos na faixa de 273 a 373 kelvins. Com aumento de até umas dez vezes, ainda sobram intervalos de bilhões de anos; perto de cem vezes, a grande região clara da direita praticamente some.",
+    "alt": "Mapa de cores com uma faixa amarela e laranja estreita e quase vertical à esquerda e uma grande mancha amarela arredondada à direita, que escurece para o alto.",
+    "credito": "Crédito: Wang et al. (2026), The Astrophysical Journal 1013:224, doi 10.3847/1538-4357/aec689 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Imagem do post do Universe Today",
+    "pagina": 1,
+    "legenda_original": "Artistic rendition of the magnetic field of a white dwarf. (Credit: ESO/L. Calçada)",
+    "legenda_pt": "Concepção artística apresentada pelo Universe Today como o campo magnético de uma anã branca, o caroço compacto que resta quando uma estrela parecida com o Sol esgota o combustível. As linhas luminosas representam o campo, que sai de um polo e volta pelo outro. No estudo, um planeta rochoso atravessa um campo assim em órbita muito próxima, e esse movimento geraria corrente elétrica e calor.",
+    "alt": "Ilustração de uma esfera azul-clara de superfície manchada, com linhas luminosas em arco que saem do alto e da base, sobre fundo azul-escuro com estrelas.",
+    "credito": "Crédito: ESO/L. Calçada, via Universe Today (post sob CC BY 4.0)",
+    "url_origem": "https://www.universetoday.com/articles/how-white-dwarf-magnetism-could-power-alien-habitability"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Imagem de acervo (ESO, eso2403a)",
+    "pagina": 1,
+    "legenda_original": "This artist’s impression shows the magnetic white dwarf WD 0816-310, where astronomers have found a scar imprinted on its surface as a result of having ingested planetary debris.",
+    "legenda_pt": "Ilustração de WD 0816-310, uma anã branca magnética real, cercada por destroços de corpos planetários. Com o Very Large Telescope, do ESO, astrônomos encontraram na superfície dela uma mancha de metais, sinal de que o campo canalizou esse material para os polos. A estrela não faz parte dos cálculos do novo estudo.",
+    "alt": "Ilustração de uma esfera branca brilhante com linhas de campo em arco, sobre fundo azul, e uma faixa diagonal de fragmentos rochosos escuros em primeiro plano.",
+    "credito": "Crédito: ESO/L. Calçada (2024) · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso2403a/"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Imagem de acervo (ESO, eso2613a)",
+    "pagina": 1,
+    "legenda_original": "This illustration shows a debris disc around the white dwarf J1328−1450 –– the dead core of a star similar to our Sun that expelled its outer layers at the end of its lifetime.",
+    "legenda_pt": "Ilustração do disco de destroços em torno da anã branca J1328−1450. O gás ali se divide em dois anéis, e a explicação mais provável, segundo o ESO, é a presença de dois pequenos corpos rochosos que sobreviveram à morte da estrela, representados pelos pontos com rastros luminosos. O sistema não foi analisado no novo estudo.",
+    "alt": "Ilustração de um ponto branco-azulado muito brilhante no centro de um disco avermelhado com uma faixa escura e dois pontos claros que deixam rastros.",
+    "credito": "Crédito: ESO/L. Calçada (2026) · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso2613a/"
+  }
+]
