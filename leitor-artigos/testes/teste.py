@@ -10,7 +10,7 @@ os.environ["LEITOR_DADOS"] = tempfile.mkdtemp(prefix="leitor-teste-")
 import pymupdf
 from PIL import Image
 
-from leitor import claude, config, etapas, exporta, navegador, pdf, projeto, prompts, slides
+from leitor import claude, conexao, config, etapas, exporta, navegador, pdf, projeto, prompts, slides
 from leitor.projeto import grava_json, le_json
 
 FRASE = "We detect a clear signal with a mass of twelve kilo-\ngrams and a period of three days in the archive"
@@ -157,6 +157,39 @@ class Testes(unittest.TestCase):
         finally:
             imagens_ia.httpx.post = original
             config.gravar({"imagens": "nenhum"})
+
+    @unittest.skipIf(os.name == "nt", "usa um Claude Code de mentira em bash")
+    def test_conexao(self):
+        """Máquina sem Claude Code: instala, pede login, recusa código errado e conecta com o certo."""
+        d = Path(tempfile.mkdtemp())
+        falso = d / "claude"
+        corpo = f"""#!/bin/bash
+if [ "$2" = status ]; then [ -f {d}/ok ] && echo '{{"loggedIn": true}}' || {{ echo '{{"loggedIn": false}}'; exit 1; }}; exit; fi
+printf 'visit:\nhttps://claude.ai/oauth/authorize?x=1\nPaste code here if prompted > '
+read c; [ "$c" = certo ] && touch {d}/ok || {{ echo "codigo recusado"; exit 1; }}
+"""
+        (d / "molde").write_text(corpo)
+        originais = claude.achar_cli, conexao._instalador
+        espera = lambda f: [time.sleep(.05) for _ in range(200) if not (conexao.ESTADO["fase"] == f and (f != "entrando" or conexao.ESTADO["link"]))]
+        try:
+            claude.achar_cli = lambda: str(falso) if falso.exists() else None
+            conexao._instalador = lambda: ["bash", "-c", "echo sem rede; exit 1"]
+            config.gravar({"motor": "auto"})
+            self.assertFalse(conexao.conectado())
+            conexao.comeca(); espera("erro")
+            self.assertIn("sem rede", conexao.ESTADO["texto"])
+            conexao._instalador = lambda: ["bash", "-c", f"cp {d}/molde {falso}; chmod +x {falso}"]
+            conexao.comeca(); espera("entrando")
+            self.assertEqual(conexao.ESTADO["link"], "https://claude.ai/oauth/authorize?x=1")
+            conexao.codigo("errado"); espera("erro")
+            self.assertIn("codigo recusado", conexao.ESTADO["texto"])
+            conexao.comeca(); espera("entrando")
+            conexao.codigo("certo"); espera("pronto")
+            self.assertTrue(conexao.conectado())
+        finally:
+            claude.achar_cli, conexao._instalador = originais
+            conexao.cancela()
+            config.gravar({"motor": "auto"})
 
     def test_chaves(self):
         config.gravar({"chave_gemini": "segredo", "paralelo": "99"})

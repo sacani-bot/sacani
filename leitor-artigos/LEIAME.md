@@ -16,20 +16,21 @@ As partes rodam ao mesmo tempo sempre que dá. Enquanto umas rodam, você já l�
 
 ## Abrir
 
-Precisa do [Python 3.10 ou mais novo](https://www.python.org/downloads/) e, de preferência, do Google Chrome.
+Não precisa instalar nada antes. Se faltar o Python, o aplicativo baixa uma cópia só para ele.
 
 - **Mac:** dois cliques em `iniciar.command`. Se o Mac bloquear na primeira vez: Ajustes do Sistema, Privacidade e Segurança, Abrir Mesmo Assim.
-- **Windows:** dois cliques em `iniciar.bat`.
+- **Windows:** dois cliques em `iniciar.bat`. Se aparecer um aviso azul: Mais informações, Executar assim mesmo.
 - **Linux:** `./iniciar.sh`
 
-A primeira abertura instala os componentes e demora alguns minutos. Depois o aplicativo abre no navegador, em http://localhost:8765.
+A primeira abertura demora alguns minutos. Depois o aplicativo abre no navegador, em http://localhost:8765.
 
-## Conectar (botão Ajustes)
+## Entrar
 
-- **Claude, obrigatório.** Com o [Claude Code](https://code.claude.com) instalado e com login feito, não precisa de mais nada: o aplicativo usa a sua assinatura e o limite dela. A alternativa é uma chave da API da Anthropic, cobrada por uso.
-- **Imagens ultrarrealistas, opcional.** O Claude não gera fotografias. Escolha Google Gemini ou OpenAI e cole a sua chave. Sem isso, cada slide traz a descrição pronta da foto, para você gerar onde quiser e enviar pelo botão "Enviar a minha".
+Clique em **Entrar com a minha conta Claude** e faça o login na página que abrir. É a conta do claude.ai, em um plano pago; o uso sai do limite da assinatura. Não precisa de chave. Se faltar o Claude Code, o aplicativo instala.
 
-"Salvar e testar" confere o Claude e o navegador. Os nomes dos modelos de imagem mudam com o tempo; se um for recusado, troque o nome em Ajustes.
+**Fotos ultrarrealistas, opcional.** O Claude não gera fotografias. Em Ajustes dá para colar uma chave do Google Gemini ou da OpenAI. Sem isso, cada slide sai com um fundo de cor e a descrição pronta da foto, para você gerar onde quiser e enviar pelo botão "Enviar a minha".
+
+Quem preferir a API da Anthropic, paga por uso, põe a chave em Ajustes, Avançado.
 
 ## Bom saber
 
@@ -40,6 +41,6 @@ A primeira abertura instala os componentes e demora alguns minutos. Depois o apl
 
 ## Para quem for mexer no código
 
-`servidor.py` (rotas) · `leitor/projeto.py` (estado e ordem das etapas) · `leitor/etapas.py` (os agentes de cada etapa) · `leitor/prompts.py` (o que se pede a cada um) · `leitor/claude.py` (assinatura ou API) · `leitor/pdf.py` · `leitor/slides.py` · `leitor/navegador.py` (PDF, mapa e vídeo) · `web/` (interface, mapa, slides e animações).
+`servidor.py` (rotas) · `leitor/projeto.py` (estado e ordem das etapas) · `leitor/etapas.py` (os agentes de cada etapa) · `leitor/prompts.py` (o que se pede a cada um) · `leitor/claude.py` (assinatura ou API) · `leitor/conexao.py` (login) · `leitor/pdf.py` · `leitor/slides.py` · `leitor/navegador.py` (PDF, mapa e vídeo) · `web/` (interface, mapa, slides e animações).
 
 Testes, sem IA e sem custo: `.venv/bin/python testes/teste.py`

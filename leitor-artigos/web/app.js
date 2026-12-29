@@ -3,7 +3,7 @@ const $ = (s, e = document) => e.querySelector(s), app = $('#app');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const CAT = { contexto: 'Contexto', metodo: 'Método', resultado: 'Resultado', discussao: 'Discussão', limite: 'Limite' };
 const COR = { grifos: '--contexto', figuras: '--metodo', historia: '--resultado', mapa: '--discussao', podcast: '--limite', storyboard: '--contexto', video: '--metodo', animacoes: '--resultado', slides: '--discussao' };
-let P = null, etapa = 'grifos', relogio = null, desenhada = '', pid = null, manual = false;
+let P = null, etapa = 'grifos', relogio = null, desenhada = '', pid = null, manual = false, conectado = true, guardado = null;
 
 function avisa(t) { $('#aviso').textContent = t; clearTimeout(avisa.t); avisa.t = setTimeout(() => $('#aviso').textContent = '', 6000); }
 async function api(url, op) {
@@ -19,15 +19,16 @@ const tenta = fn => async (...a) => { try { await fn(...a); } catch (e) { avisa(
 async function entrada() {
   clearTimeout(relogio); P = null; pid = null; document.title = 'Leitor de Artigos';
   const [cfg, ps] = await Promise.all([api('/api/config'), api('/api/projetos')]);
-  const semMotor = cfg.motor_em_uso === 'assinatura' ? !cfg.tem_claude_code : !cfg.tem_chave_anthropic;
+  conectado = cfg.conectado;
   app.innerHTML = `<main class="entrada"><header><div class="marca"><span>Leitor de Artigos</span></div><button data-a="ajustes">Ajustes</button></header>
-  ${semMotor ? '<div class="pendencia"><span>Falta conectar o Claude: use o Claude Code desta máquina ou uma chave de API.</span><button data-a="ajustes">Conectar</button></div>' : ''}
+${conectado ? '' : '<div class="pendencia"><div><b>Falta só entrar com a sua conta Claude</b><p>É a mesma conta do claude.ai, em um plano pago. Não precisa de chave: o aplicativo instala o Claude Code, se faltar, e abre a página de login.</p></div><button class="forte" data-a="conectar">Entrar com a minha conta Claude</button></div>'}
   <button class="solta" data-a="escolher"><h1>Solte um artigo científico e <mark>receba a leitura pronta</mark></h1>
   <p>Os agentes grifam o PDF, contam a história, montam o mapa mental, os roteiros, as animações e a apresentação. Cada parte aparece assim que fica pronta.</p><span class="botao">Escolher PDF</span></button>
   ${ps.length ? `<section class="lista"><h2>Artigos lidos</h2><ul>${ps.map(p => `<li><a href="#${p.id}"><b>${esc(p.titulo || p.nome)}</b><small>${p.paginas} páginas · ${new Date(p.criado * 1000).toLocaleDateString('pt-BR')} · ${p.rodando ? 'em leitura, ' : ''}${p.feitas} de ${p.total} partes prontas</small></a><button data-a="apagar" data-id="${p.id}" aria-label="Apagar ${esc(p.titulo || p.nome)}">Apagar</button></li>`).join('')}</ul></section>` : ''}</main>`;
 }
 async function envia(f) {
   if (!f) return; if (!/\.pdf$/i.test(f.name)) return avisa('Envie um arquivo PDF.');
+  if (!conectado) { guardado = f; return conectar(); }
   const d = new FormData(); d.append('arquivo', f); avisa('Abrindo o artigo…');
   const r = await api('/api/projetos', { method: 'POST', body: d }); $('#aviso').textContent = ''; location.hash = r.id;
 }
@@ -35,6 +36,27 @@ $('#arquivo').onchange = tenta(async e => { const f = e.target.files[0]; e.targe
 addEventListener('dragover', e => { e.preventDefault(); $('.solta')?.classList.add('sobre'); });
 addEventListener('dragleave', e => { if (!e.relatedTarget) $('.solta')?.classList.remove('sobre'); });
 addEventListener('drop', tenta(async e => { e.preventDefault(); $('.solta')?.classList.remove('sobre'); await envia(e.dataTransfer.files[0]); }));
+
+/* ---------- conta Claude ---------- */
+async function conectar() {
+  const d = $('#ajustes'); d.onclose = null; if (d.open) d.close();
+  d.innerHTML = `<form><h2>Conectar a conta Claude</h2><p class="passo" role="status">Verificando…</p>
+  <div class="ajuda" hidden><p>A página não abriu? <a target="_blank" rel="noopener">Abrir a página de login</a></p><label>Se a página mostrar um código, cole aqui<input type="text" autocomplete="off"></label><button>Enviar código</button></div>
+  <div class="fim"><button type="button" data-f>Cancelar</button><button type="button" class="forte" data-r hidden>Tentar de novo</button></div></form>`;
+  let vivo = true; const passo = $('.passo', d), ajuda = $('.ajuda', d);
+  $('form', d).onsubmit = tenta(async e => { e.preventDefault(); const i = $('input', d); await manda('/api/conectar/codigo', { codigo: i.value }); i.value = ''; passo.textContent = 'Conferindo o código…'; });
+  $('[data-f]', d).onclick = () => d.close(); $('[data-r]', d).onclick = tenta(conectar);
+  d.onclose = () => { if (d.open) return; d.onclose = null; if (vivo) { vivo = false; guardado = null; api('/api/conectar', { method: 'DELETE' }).catch(() => {}); } };
+  d.showModal(); await manda('/api/conectar'); let antes = '';
+  while (vivo) {
+    let s; try { s = await api('/api/conectar'); } catch (e) { s = { fase: 'erro', texto: e.message, link: '' }; } if (!vivo) return;
+    if (s.fase + s.texto !== antes) { antes = s.fase + s.texto; passo.textContent = s.texto; passo.className = 'passo ' + s.fase; }
+    ajuda.hidden = !s.link; if (s.link) $('a', ajuda).href = s.link; $('[data-r]', d).hidden = s.fase !== 'erro';
+    if (s.fase === 'erro') { d.onclose = () => { if (d.open) return; d.onclose = null; guardado = null; }; return; }
+    if (s.fase === 'pronto') { vivo = false; d.close(); conectado = true; avisa(s.texto); const f = guardado; guardado = null; if (f) return envia(f); return pid ? atualiza() : entrada(); }
+    await new Promise(r => setTimeout(r, 1000));
+  }
+}
 
 /* ---------- mesa ---------- */
 async function abre(id) {
@@ -163,7 +185,7 @@ function apresenta(ss, url, i, volta) {
 /* ---------- ações ---------- */
 function acende(g, rola) { document.querySelectorAll('.on').forEach(x => x.classList.remove('on')); document.querySelectorAll(`[data-g="${g}"]`).forEach(x => x.classList.add('on')); (rola === 'nota' ? $(`.nota[data-g="${g}"]`) : $(`.gr[data-g="${g}"]`))?.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
 const ACOES = {
-  ajustes, escolher: () => $('#arquivo').click(), inicio: () => location.hash = '',
+  ajustes, conectar, escolher: () => $('#arquivo').click(), inicio: () => location.hash = '',
   apagar: async b => { if (confirm('Apagar este artigo e tudo o que foi feito a partir dele?')) { await api('/api/projetos/' + b.dataset.id, { method: 'DELETE' }); await entrada(); } },
   etapa: async b => { etapa = b.dataset.e; trilho(); await palco(); },
   pausar: async () => { await manda(`/api/projetos/${pid}/pausar`); avisa('Pausando os agentes…'); await atualiza(); },
@@ -181,14 +203,17 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-a]')
 
 async function ajustes() {
   const c = await api('/api/config'), d = $('#ajustes'), sel = (n, ops) => `<select name="${n}">${ops.map(([v, t]) => `<option value="${v}" ${c[n] === v ? 'selected' : ''}>${t}</option>`).join('')}</select>`, chave = (n, r) => `<label>${r}<input type="password" name="${n}" autocomplete="off" placeholder="${c['tem_' + n] ? 'guardada nesta máquina' : 'cole a chave aqui'}"></label>`;
-  d.innerHTML = `<form><h2>Ajustes</h2><small>As chaves ficam só nesta máquina, na pasta dados do aplicativo.</small>
-  <fieldset><legend>Claude, que lê e escreve</legend><label>Conexão${sel('motor', [['auto', 'Automática'], ['assinatura', 'Claude Code desta máquina (usa a sua assinatura)'], ['api', 'Chave de API da Anthropic (paga por uso)']])}</label>
-  <small>${c.tem_claude_code ? 'O Claude Code foi encontrado nesta máquina.' : 'O Claude Code não foi encontrado nesta máquina.'}</small>${chave('chave_anthropic', 'Chave da API da Anthropic')}
-  <label>Modelo${sel('modelo', [...new Map([['claude-opus-5-6', 'Opus 5.6 (recomendado)'], ['claude-sonnet-5-6', 'Sonnet 5.6 (mais barato)'], ['claude-fable-5-2', 'Fable 5.2 (mais capaz, mais caro)'], ...(['claude-opus-5-6', 'claude-sonnet-5-6', 'claude-fable-5-2'].includes(c.modelo) ? [] : [[c.modelo, c.modelo]])])])}</label></fieldset>
-  <fieldset><legend>Imagens ultrarrealistas da apresentação</legend><label>Gerador${sel('imagens', [['nenhum', 'Nenhum (eu envio as imagens)'], ['gemini', 'Google Gemini'], ['openai', 'OpenAI']])}</label>
-  <div class="dois">${chave('chave_gemini', 'Chave do Gemini')}<label>Modelo do Gemini<input type="text" name="modelo_gemini" value="${esc(c.modelo_gemini)}"></label>${chave('chave_openai', 'Chave da OpenAI')}<label>Modelo da OpenAI<input type="text" name="modelo_openai" value="${esc(c.modelo_openai)}"></label></div></fieldset>
-  <fieldset><legend>Preferências</legend><div class="dois"><label>Palavras em cada roteiro<input type="number" name="palavras_roteiro" min="400" max="6000" step="50" value="${c.palavras_roteiro}"></label><label>Slides com imagem de IA<input type="number" name="imagens_ia" min="4" max="24" value="${c.imagens_ia}"></label><label>Agentes ao mesmo tempo<input type="number" name="paralelo" min="1" max="12" value="${c.paralelo}"></label></div></fieldset>
+  d.innerHTML = `<form><h2>Ajustes</h2>
+  <div class="conta"><span>${c.conectado ? (c.motor_em_uso === 'api' ? 'Claude conectado por chave de API.' : 'Conta Claude conectada. Não falta nada.') : 'A conta Claude ainda não está conectada.'}</span>${c.conectado ? '' : '<button type="button" class="forte" data-a="conectar">Entrar com a minha conta Claude</button>'}</div>
+  <label>Palavras em cada roteiro<input type="number" name="palavras_roteiro" min="400" max="6000" step="50" value="${c.palavras_roteiro}"></label>
+  <details><summary>Opcional: fotos geradas por IA nos slides</summary><small>O Claude não gera fotografias. Sem isto, o slide sai com um fundo de cor e você pode enviar a sua imagem.</small>
+  <label>Gerador${sel('imagens', [['nenhum', 'Nenhum (eu envio as imagens)'], ['gemini', 'Google Gemini'], ['openai', 'OpenAI']])}</label>
+  ${chave('chave_gemini', 'Chave do Gemini')}${chave('chave_openai', 'Chave da OpenAI')}<label>Slides com imagem de IA<input type="number" name="imagens_ia" min="4" max="24" value="${c.imagens_ia}"></label></details>
+  <details><summary>Avançado: não precisa mexer</summary><div class="dois"><label>Modelo do Claude${sel('modelo', [['claude-opus-5-6', 'Opus 5.6 (recomendado)'], ['claude-sonnet-5-6', 'Sonnet 5.6 (mais barato)'], ['claude-fable-5-2', 'Fable 5.2 (mais capaz, mais caro)'], ...(['claude-opus-5-6', 'claude-sonnet-5-6', 'claude-fable-5-2'].includes(c.modelo) ? [] : [[c.modelo, c.modelo]])])}</label><label>Agentes ao mesmo tempo<input type="number" name="paralelo" min="1" max="12" value="${c.paralelo}"></label>
+  <label>Conexão com o Claude${sel('motor', [['auto', 'Automática'], ['assinatura', 'Minha conta Claude'], ['api', 'Chave de API (paga por uso)']])}</label>${chave('chave_anthropic', 'Chave da API da Anthropic')}
+  <label>Modelo do Gemini<input type="text" name="modelo_gemini" value="${esc(c.modelo_gemini)}"></label><label>Modelo da OpenAI<input type="text" name="modelo_openai" value="${esc(c.modelo_openai)}"></label></div><small>As chaves ficam só nesta máquina.</small></details>
   <ul class="res"></ul><div class="fim"><button type="button" data-t>Salvar e testar</button><button type="button" data-f>Fechar</button><button class="forte">Salvar</button></div></form>`;
+  for (const g of ['gemini', 'openai']) $(`[name=chave_${g}]`, d).oninput = e => { if (e.target.value) $('[name=imagens]', d).value = g; };
   const f = $('form', d), salva = () => manda('/api/config', Object.fromEntries(new FormData(f)));
   f.onsubmit = tenta(async e => { e.preventDefault(); await salva(); d.close(); avisa('Ajustes salvos.'); if (!pid) await entrada(); });
   $('[data-f]', d).onclick = () => d.close();

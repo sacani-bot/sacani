@@ -1,3 +1,4 @@
 dados/
 .venv/
 __pycache__/
+.uv/
