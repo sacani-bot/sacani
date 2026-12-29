@@ -1,0 +1,152 @@
+{
+  "cartola": "BASE LUNAR · NASA",
+  "titulo": "NASA contrata engenheiros para conferir as naves comerciais que vão abastecer a base lunar",
+  "linha_fina": "Acordo de até US$ 45,8 milhões paga análise independente de projetos e testes, sem comprar foguete nem módulo de pouso",
+  "chamada_redes": "🌕 Quem confere as naves que vão levar a base lunar em pedaços até a Lua?\n🔍 A NASA contratou engenheiros para revisar projetos e testes das empresas de transporte.\n💰 O contrato pode chegar a US$ 45,8 milhões e não compra nenhum foguete.\n#BaseLunar #NASA #Artemis #MoonBase #Space",
+  "tags_blog": [
+    "NASA",
+    "BASE LUNAR",
+    "MOON BASE",
+    "TENS",
+    "CONTRATO DA NASA",
+    "A.I. SOLUTIONS",
+    "CENTRO ESPACIAL KENNEDY",
+    "PROGRAMA ARTEMIS",
+    "ARTEMIS III",
+    "ARTEMIS IV",
+    "LUA",
+    "POLO SUL DA LUA",
+    "CLPS",
+    "VADR",
+    "GRIFFIN-1",
+    "BLUE GHOST",
+    "FIREFLY AEROSPACE",
+    "BLUE ORIGIN",
+    "SPACEX",
+    "VOYAGER TECHNOLOGIES",
+    "INTUITIVE MACHINES",
+    "MÓDULO DE POUSO LUNAR",
+    "CARGA LUNAR",
+    "TESTES DE NAVES ESPACIAIS",
+    "JPL",
+    "MOONFALL",
+    "JIPE PROMISE",
+    "AGÊNCIA ESPACIAL ITALIANA",
+    "EXPLORAÇÃO ESPACIAL",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4844,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA: NASA Awards Moon Base Transportation Engineering Support Contract, 9/12/2026",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
+      "papel": "comunicado do contrato, fonte principal da reportagem"
+    },
+    {
+      "titulo": "Universe Today: NASA Awards Contract for the Moon Base's Transportation System, de Matthew Williams, 11/12/2026",
+      "url": "https://www.universetoday.com/articles/nasa-awards-contract-for-the-moon-bases-transportation-system",
+      "papel": "texto de apoio e ponto de partida do assunto"
+    },
+    {
+      "titulo": "a.i. solutions: comunicado sobre o contrato TENS, 10/12/2026",
+      "url": "https://ai-solutions.com/newsroom/a-i-solutions-awarded-nasa-ksc-moon-base-tens-contract/",
+      "papel": "versão da empresa e fala de Bob Sperling"
+    },
+    {
+      "titulo": "a.i. solutions: The End of an Era: ELVIS 3, 30/9/2026",
+      "url": "https://ai-solutions.com/newsroom/the-end-of-an-era-elvis3/",
+      "papel": "história dos contratos ELVIS contada pela empresa"
+    },
+    {
+      "titulo": "a.i. solutions: página inicial",
+      "url": "https://ai-solutions.com/",
+      "papel": "descrição do software FreeFlyer pela fabricante"
+    },
+    {
+      "titulo": "NASA: contrato de apoio ao Programa de Serviços de Lançamento (ELVIS 3), 7/12/2016",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-launch-services-program-support-contract/",
+      "papel": "valor e duração do contrato anterior"
+    },
+    {
+      "titulo": "NASA: opção do contrato ELVIS 2, 16/8/2013",
+      "url": "https://www.nasa.gov/news-release/nasa-exercises-expendable-launch-vehicle-contract-option-2/",
+      "papel": "início e valor do ELVIS 2"
+    },
+    {
+      "titulo": "NASA: NASA Awards Moon Base Transportation, Technology, Science Projects, 7/11/2026",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects/",
+      "papel": "contratos CLPS 2 e VADR, jipe PROMISE e fala de Jared Isaacman"
+    },
+    {
+      "titulo": "NASA: atualização sobre jipes, módulos e missões da base, 26/5/2026",
+      "url": "https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/",
+      "papel": "valores dos jipes e origem da foto das maquetes"
+    },
+    {
+      "titulo": "NASA: NASA Awards Contracts to Expand Moon Base Development, 21/12/2026",
+      "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+      "papel": "entrega da LID-1 e sistemas de acoplamento"
+    },
+    {
+      "titulo": "NASA: página do evento Ignition, com o guia, a ficha e a apresentação da base",
+      "url": "https://www.nasa.gov/ignition/",
+      "papel": "fases, metas de carga e limitações do plano"
+    },
+    {
+      "titulo": "NASA: Moon Base Systems",
+      "url": "https://www.nasa.gov/moonbase-systems/",
+      "papel": "sistemas da base e origem de várias imagens"
+    },
+    {
+      "titulo": "NASA: acordo com a Agência Espacial Italiana, 8/12/2026",
+      "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "papel": "módulo italiano de habitação"
+    },
+    {
+      "titulo": "NASA: atualização da arquitetura de exploração, 17/12/2026",
+      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "papel": "situação dos documentos de planejamento"
+    },
+    {
+      "titulo": "NASA: página da missão Artemis III",
+      "url": "https://www.nasa.gov/mission/artemis-iii/",
+      "papel": "objetivo e calendário da missão"
+    },
+    {
+      "titulo": "NASA: balanço de 2026",
+      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "papel": "tripulação da Artemis III e metas do programa"
+    },
+    {
+      "titulo": "NASA/JPL: testes da Griffin-1, 13/10/2026",
+      "url": "https://www.nasa.gov/missions/moon-base/nasa-jpl-testing-readies-voyager-technologies-lander-for-moon-mission/",
+      "papel": "descrição dos ensaios e origem das fotos"
+    },
+    {
+      "titulo": "NASA/JPL: drones MoonFall, 23/12/2026",
+      "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+      "papel": "dados e ilustração dos drones"
+    },
+    {
+      "titulo": "NASA: Commercial Lunar Payload Services",
+      "url": "https://www.nasa.gov/commercial-lunar-payload-services/",
+      "papel": "funcionamento do programa e risco aceito pela agência"
+    },
+    {
+      "titulo": "SpacePolicyOnline: progresso e contratos da base lunar, de Marcia Smith, 9/11/2026",
+      "url": "https://spacepolicyonline.com/news/nasa-shares-moon-base-progress-contract-awards/",
+      "papel": "balanço das missões CLPS e atrasos"
+    },
+    {
+      "titulo": "SpacePolicyOnline: projeto de autorização da NASA no Senado, de Marcia Smith, 4/3/2026",
+      "url": "https://spacepolicyonline.com/news/senate-committee-clears-new-nasa-authorization-bill-calls-for-moon-base/",
+      "papel": "situação política do plano em março"
+    },
+    {
+      "titulo": "NASA: página da Mars Climate Orbiter",
+      "url": "https://science.nasa.gov/mission/mars-climate-orbiter/",
+      "papel": "causa da perda da sonda em 1999, contexto da reportagem"
+    }
+  ]
+}
