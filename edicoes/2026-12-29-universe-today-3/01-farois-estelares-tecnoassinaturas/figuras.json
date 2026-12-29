@@ -1,0 +1,101 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Imagem de acervo: Achernar DSS",
+    "pagina": 0,
+    "legenda_original": "Achernar in Eridanus. Image created using the Aladin Sky Atlas software from the Strasbourg Astronomical Data Center and DSS (Digitized Sky Survey) data.",
+    "legenda_pt": "Achernar, na constelação de Erídano, em imagem montada com dados do levantamento Digitized Sky Survey. É uma estrela quente do tipo B e entra aqui só para ilustrar essa classe: gira muito depressa, ao contrário da estrela B quieta e lenta que o estudo imagina como farol. Ninguém encontrou tecnécio artificial nela nem em outra estrela. O halo azulado vem do excesso de brilho na chapa fotográfica, e não do tamanho real do astro.",
+    "alt": "Estrela muito brilhante, de centro branco e halo azul, em fundo escuro com muitas estrelas pequenas alaranjadas.",
+    "credito": "Crédito: Roberto Mura (2022), Wikimedia Commons, com dados do Digitized Sky Survey/STScI e Aladin/CDS · CC BY-SA 4.0, via Universe Today",
+    "url_origem": "https://commons.wikimedia.org/wiki/File:Achernar_DSS.png"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 5,
+    "legenda_original": "Figure 1: Equivalent widths of 130 isolated solar Fe I lines with laboratory oscillator strengths: measured in the Kitt Peak flux atlas [42] against computed with our code in the ATLAS9 solar model at log ε_Fe = 7.50. Color gives the excitation energy of the lower level. Top: the gray line is equality. Bottom: logarithmic residuals; the dashed line is the mean, +0.06 dex, and the short bars are the means for lower levels below 3 eV, from 3 to 4 eV and above 4 eV.",
+    "legenda_pt": "O teste do programa de cálculo no Sol. Cada ponto é uma das 130 linhas de ferro do espectro solar: na horizontal, a intensidade calculada; na vertical, a medida. Se a conta fosse perfeita, todos cairiam sobre a reta cinza. A cor indica a energia do nível de onde parte a linha. O painel de baixo mostra a diferença entre medida e cálculo: em média, as linhas reais são cerca de 15% mais fortes que as do modelo.",
+    "alt": "Dois gráficos de pontos coloridos do roxo ao amarelo: em cima, pontos ao longo de uma reta diagonal; embaixo, pontos espalhados perto de uma linha horizontal.",
+    "credito": "Crédito: Guillochon (2026), preprint, arXiv:2612.32630 · CC BY 4.0",
+    "url_origem": "https://arxiv.org/abs/2612.32630"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 6,
+    "legenda_original": "Figure 2: Top: inventory of 99Tc and 147Pm that brings each host to a 5σ detection. Circles: Tc I resonance lines from the ground (8.2 m, R = 140,000); triangles: Tc II near-ultraviolet lines from the ground (8.2 m, R = 80,000, A stars only); diamonds: Tc II ultraviolet lines from space (2.4 m, R = 114,000, A stars only); squares: Pm II from the ground. Filled symbols are for S/N = 300 per pixel, open symbols for S/N = 1000. Error bars span the adopted range of mixed mass; for the A stars it covers five orders of magnitude, and the late-B star has none. Bottom: upkeep power of Equation (2) for nuclides bred by neutron capture (99Tc from 98Mo, 145Pm from 144Sm), with its Sagan type K on the right axis. The dashed line is the sunlight intercepted by the Earth, 1.7 × 10^17 W [35]. Below it lie the Tc II beacons of the Am and late-B stars, that of the A0 star read from space, and the Tc I beacon of the late-B star.",
+    "legenda_pt": "O preço do farol em sete tipos de estrela, das frias (à esquerda) às quentes. Em cima, a massa do elemento radioativo necessária para a detecção; embaixo, a potência para manter o sinal, com o número da escala de Kardashev à direita. Azul, rosa e verde são tecnécio lido de modos diferentes; laranja é promécio. A linha tracejada marca a luz solar que a Terra intercepta. O verde da estrela B, o mais barato, supõe que o tecnécio fique preso na atmosfera.",
+    "alt": "Dois gráficos com círculos azuis, triângulos rosa, losangos verdes e quadrados laranja distribuídos por sete tipos de estrela, com escalas verticais em potências de dez.",
+    "credito": "Crédito: Guillochon (2026), preprint, arXiv:2612.32630 · CC BY 4.0",
+    "url_origem": "https://arxiv.org/abs/2612.32630"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Imagem de acervo: GSFC_20171208_Archive_e002151",
+    "pagina": 0,
+    "legenda_original": "The Hubble Space Telescope in a picture snapped by a Servicing Mission 4 crewmember just after the Space Shuttle Atlantis captured Hubble with its robotic arm on May 13, 2009, beginning the mission to upgrade and repair the telescope.",
+    "legenda_pt": "O telescópio espacial Hubble, fotografado por um tripulante do ônibus espacial Atlantis em 13 de maio de 2009, logo depois de ser capturado pelo braço robótico para reparos. Com espelho de 2,4 metros e instrumentos sensíveis ao ultravioleta, faixa que a atmosfera da Terra bloqueia em grande parte, ele forneceu parte dos espectros de arquivo do estudo. O receptor ideal descrito pelo autor teria 6 metros e ainda não existe.",
+    "alt": "Telescópio espacial cilíndrico, revestido de material metálico, com um grande painel solar à esquerda, visto de perto com a Terra azul e nuvens ao fundo.",
+    "credito": "Crédito: NASA/GSFC (2009), GSFC_20171208_Archive_e002151 · uso livre com crédito, segundo as diretrizes de mídia da NASA",
+    "url_origem": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002151"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 9,
+    "legenda_original": "Figure 3: The beacon in a real spectrum. Top: the HST STIS E230H spectrum of the HgMn star HD 175640 near three Tc II lines (black), and the same spectrum with Tc added at ten times the 5σ threshold abundance of the late-B host read from space, log ε = 1.9 (orange). Line profiles are computed in the star’s own model atmosphere. Bottom: the change in flux, in percent of the continuum, at the threshold (blue) and at ten times the threshold (orange), and the per-pixel noise of the spectrum (gray band). Dotted lines mark the Tc lines; only the line at 2647 Å lies on clean continuum. The threshold is set by all the lines together, so each line at threshold lies below the per-pixel noise.",
+    "legenda_pt": "Como o farol apareceria num espectro real. Em preto, a luz ultravioleta da estrela HD 175640, registrada pelo Hubble; em laranja, o mesmo espectro com tecnécio acrescentado no computador, em dose dez vezes maior que a mínima detectável. Os painéis de baixo ampliam a diferença; o azul é a dose mínima e a faixa cinza, o ruído. Só a linha da direita cai num trecho limpo: nas outras, os elementos da própria estrela atrapalham a leitura.",
+    "alt": "Seis painéis em duas fileiras: em cima, curvas preta e laranja quase sobrepostas, com vales profundos; embaixo, vales laranja e azul sobre uma faixa cinza.",
+    "credito": "Crédito: Guillochon (2026), preprint, arXiv:2612.32630 · CC BY 4.0",
+    "url_origem": "https://arxiv.org/abs/2612.32630"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Imagem de acervo: eso1432a",
+    "pagina": 0,
+    "legenda_original": "This artist’s impression shows exocomets orbiting the star Beta Pictoris. Astronomers analysing observations of nearly 500 individual comets made with the HARPS instrument at ESO’s La Silla Observatory have discovered two families of exocomets around this nearby young star.",
+    "legenda_pt": "Ilustração de cometas em órbita da jovem estrela Beta Pictoris. Quando um deles passa diante da estrela, o gás que evapora absorve parte da luz e deixa marcas passageiras no espectro. O estudo calcula o que aconteceria se uma civilização misturasse tecnécio a um cometa assim ou soltasse uma nuvem do elemento na frente da própria estrela. É concepção artística: os cometas naturais existem, mas nenhum com tecnécio foi visto.",
+    "alt": "Ilustração de uma estrela azulada muito brilhante, com faixa de poeira avermelhada e vários cometas de caudas claras.",
+    "credito": "Crédito: ESO/L. Calçada (2014), eso1432a · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso1432a/"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Imagem de acervo: eso1024a",
+    "pagina": 0,
+    "legenda_original": "The above composite shows the reflected light on the dust disc in the outer part, as observed in 1996 with the ADONIS instrument on ESO's 3.6-metre telescope. In the central part, the observations of the planet obtained in 2003 and autumn 2009 with NACO are shown. The possible orbit of the planet is also indicated, albeit with the inclination angle exaggerated.",
+    "legenda_pt": "Beta Pictoris em composição de observações reais no infravermelho próximo, com cores artificiais. As faixas azuis e brancas são o disco de poeira visto quase de perfil; no círculo central, os dois pontos claros são o mesmo planeta, em 2003 e em 2009, e a elipse desenhada indica a órbita possível. Os cometas desse sistema serviram de modelo para o cálculo do cometa dopado com tecnécio.",
+    "alt": "Duas faixas azuis e brancas, à esquerda e à direita de um círculo escuro central, onde uma elipse fina liga dois pontos brancos.",
+    "credito": "Crédito: ESO/A.-M. Lagrange (2010), eso1024a · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso1024a/"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 12,
+    "legenda_original": "Figure 4: Sagan type of the largest 99Tc beacon that the archival spectra of each star allow, against its effective temperature. Circles: quiet late-B hosts, whose Tc stays in the atmosphere. Diamonds: Am and Ap stars, and other stars hotter than 6400 K, which mix a turbulent layer. Triangles: horizontal-branch stars, given the same layer. Squares: metal-poor and normal dwarfs, which mix their convection zone. Dashed lines: the threshold of the representative host of each class at S/N = 300, across the temperatures of the class. Rings: the stars of Table 5. Dotted line: humanity’s power today.",
+    "legenda_pt": "O que os arquivos já permitem descartar em 222 estrelas. Cada símbolo é uma estrela, com a temperatura na horizontal (mais quentes à esquerda) e, na vertical, o maior farol que poderia existir ali sem ter sido notado. Nenhuma mostra tecnécio. A linha pontilhada é a potência atual da humanidade; as tracejadas, o farol mínimo que um receptor ideal veria em cada classe. Quase todas as estrelas ficam acima da linha de sua classe: os limites ainda são fracos.",
+    "alt": "Gráfico com círculos azuis, losangos verdes, triângulos rosa e quadrados laranja, alguns circulados em preto, com linhas horizontais tracejadas e uma pontilhada.",
+    "credito": "Crédito: Guillochon (2026), preprint, arXiv:2612.32630 · CC BY 4.0",
+    "url_origem": "https://arxiv.org/abs/2612.32630"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 15,
+    "legenda_original": "Figure 5: Inventory detected at Z = 5 in a 10 h exposure as a function of distance, for a Sun-like host (top) and an Am host (bottom). Colors denote instruments, line styles species: solid, Tc I (99Tc); dashed, Pm II (147Pm); dotted, Tc II ultraviolet lines (99Tc). The signal-to-noise ratio is photon-limited and capped at 1000 per pixel to represent the systematic floor of a differential comparison; the flat parts of the curves are that floor. The Tc I beacon of the Am host needs more than 10^17 kg and is not shown.",
+    "legenda_pt": "Quanto elemento radioativo cada telescópio perceberia em dez horas de observação, conforme a distância da estrela em parsecs (um parsec equivale a 3,26 anos-luz). Em cima, uma estrela como o Sol; embaixo, uma estrela Am. As cores são telescópios de 2,4 a 39 metros; o tipo de traço indica o elemento e as linhas usadas. O trecho plano é o melhor que cada aparelho consegue; depois dele, a massa exigida cresce na proporção da distância.",
+    "alt": "Dois gráficos de linhas coloridas, contínuas, tracejadas e pontilhadas, planas à esquerda e subindo em diagonal à direita.",
+    "credito": "Crédito: Guillochon (2026), preprint, arXiv:2612.32630 · CC BY 4.0",
+    "url_origem": "https://arxiv.org/abs/2612.32630"
+  }
+]
