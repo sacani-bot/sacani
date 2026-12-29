@@ -3,7 +3,7 @@
 - assinatura: o programa `claude` (Claude Code) já conectado à conta do usuário;
 - api: SDK oficial da Anthropic, com chave ou com o login do `ant`.
 """
-import json, os, shutil, subprocess, tempfile, threading
+import json, os, re, shutil, subprocess, tempfile, threading
 from pathlib import Path
 
 from . import config
@@ -13,6 +13,9 @@ PRECO = {"fable": (8, 40, .2), "opus": (4, 20, .2), "sonnet": (2, 10, .1), "haik
 
 class ErroClaude(RuntimeError):
     pass
+
+
+SEM_CONTA = "A conta Claude não está conectada. Volte a Todos os artigos, clique em Entrar com a minha conta Claude e depois em Continuar a leitura."
 
 
 class Cancelado(RuntimeError):
@@ -68,9 +71,12 @@ def motor(cfg=None):
         return cfg["motor"]
     if cfg["chave_anthropic"]:
         return "api"
-    if achar_cli():
-        return "assinatura"
-    return "api"
+    return "assinatura"
+
+
+def ambiente():
+    """Ambiente do Claude Code sem chaves soltas: vale a conta da pessoa."""
+    return {k: v for k, v in os.environ.items() if k not in ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "CLAUDECODE")}
 
 
 def valida(valor, esquema, onde="resposta"):
@@ -141,7 +147,7 @@ def _instrucao_json(esquema):
 def _cli(cfg, sistema, blocos, esquema, esforco, cancelado, progresso, gasto):
     exe = achar_cli()
     if not exe:
-        raise ErroClaude("O Claude Code não foi encontrado nesta máquina. Instale-o ou use uma chave de API em Ajustes.")
+        raise ErroClaude(SEM_CONTA)
     em_lote = exe.lower().endswith((".cmd", ".bat"))     # no Windows, .cmd estraga aspas: sistema e esquema vão no texto
     blocos = [{k: v for k, v in b.items() if k != "cache_control"} for b in blocos]
     args = [exe, "-p", "--tools", "", "--strict-mcp-config", "--no-session-persistence", "--safe-mode",
@@ -156,7 +162,7 @@ def _cli(cfg, sistema, blocos, esquema, esforco, cancelado, progresso, gasto):
         if esquema:
             args += ["--json-schema", json.dumps(esquema)]
     entrada = json.dumps({"type": "user", "message": {"role": "user", "content": blocos}}) + "\n"
-    amb = {k: v for k, v in os.environ.items() if k not in ("ANTHROPIC_API_KEY", "CLAUDECODE")}
+    amb = ambiente()
     amb.setdefault("CLAUDE_CODE_MAX_OUTPUT_TOKENS", "64000")
     with tempfile.TemporaryDirectory(prefix="leitor-") as pasta, tempfile.TemporaryFile("w+", encoding="utf-8") as erros:
         p = subprocess.Popen(args, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=erros, cwd=pasta, env=amb,
@@ -203,6 +209,8 @@ def _cli(cfg, sistema, blocos, esquema, esforco, cancelado, progresso, gasto):
         raise ErroClaude("O Claude Code parou sem responder. " + (err[-400:] or "Abra um terminal, rode `claude` e confira o login."))
     gasto(res.get("total_cost_usd") or 0)
     if res.get("is_error") or res.get("subtype", "success") != "success":
+        if re.search(r"not logged in|/login|authenticat", str(res.get("result") or res.get("errors")), re.I):
+            raise ErroClaude(SEM_CONTA)
         raise ErroClaude("Claude Code: " + str(res.get("result") or res.get("errors") or res.get("subtype"))[:400])
     if esquema and res.get("structured_output") is not None:
         return res["structured_output"]

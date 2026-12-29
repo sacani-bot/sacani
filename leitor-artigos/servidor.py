@@ -7,7 +7,7 @@ from fastapi import Body, FastAPI, File, Form, Request, UploadFile
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 
-from leitor import claude, config, etapas, exporta, imagens_ia, navegador, projeto
+from leitor import claude, conexao, config, etapas, exporta, imagens_ia, navegador, projeto
 from leitor.projeto import DEPS, ETAPAS
 
 app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
@@ -40,13 +40,35 @@ def _nada(_, e): return JSONResponse({"erro": "Artigo não encontrado."}, 404)
 
 @app.get("/api/config")
 def le_config():
-    return config.publica() | {"motor_em_uso": claude.motor(), "tem_claude_code": bool(claude.achar_cli()), "imagens_prontas": imagens_ia.disponivel()}
+    return config.publica() | {"motor_em_uso": claude.motor(), "conectado": conexao.conectado(), "imagens_prontas": imagens_ia.disponivel()}
 
 
 @app.post("/api/config")
 def grava_config(novos: dict = Body(...)):
     config.gravar(novos)
     return le_config()
+
+
+@app.get("/api/conectar")
+def le_conexao(): return conexao.ESTADO
+
+
+@app.post("/api/conectar")
+def conecta():
+    conexao.comeca()
+    return conexao.ESTADO
+
+
+@app.delete("/api/conectar")
+def desiste():
+    conexao.cancela()
+    return {}
+
+
+@app.post("/api/conectar/codigo")
+def codigo(corpo: dict = Body(...)):
+    conexao.codigo(str(corpo.get("codigo", ""))[:2000])
+    return {}
 
 
 @app.post("/api/testar")

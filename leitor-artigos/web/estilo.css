@@ -29,6 +29,12 @@ a{color:var(--azul)}h1,h2,h3{font-family:var(--tit);line-height:1.15;margin:0;fo
 .lista li>a{flex:1;min-width:0;display:block;padding:13px 0;color:inherit;text-decoration:none}.lista li>a:hover b{text-decoration:underline}.lista b,.lista small{display:block}.lista small{color:var(--cinza)}
 .pendencia{background:var(--papel);border-left:6px solid var(--discussao);padding:13px 18px;margin-bottom:20px;display:flex;gap:16px;align-items:center;justify-content:space-between}
 
+.pendencia p{margin:4px 0 0;color:var(--cinza)}.pendencia .forte{flex:none;padding:12px 20px;font-weight:600}
+@media(max-width:640px){.pendencia{flex-direction:column;align-items:stretch}}
+.conta{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin:14px 0}
+dialog details{border-top:1px solid var(--linha);padding:12px 0}dialog summary{cursor:pointer;font-weight:600}
+.passo{font-size:17px;border-left:6px solid var(--amarelo);padding:4px 14px;overflow-wrap:anywhere}.passo.erro{border-color:var(--limite)}
+
 /* mesa de leitura */
 .mesa{display:grid;grid-template-columns:268px 1fr;height:100vh}
 .trilho{background:var(--papel);border-right:1px solid var(--linha);display:flex;flex-direction:column;overflow:auto;padding:18px 0 14px}
