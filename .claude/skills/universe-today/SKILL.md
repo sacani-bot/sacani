@@ -59,6 +59,15 @@ for m in edicoes/$PASTA/[0-9]*/; do node tools/qa/confere_blog.js $m/blog/postag
 
 ## Passo e — Publicar e gravar
 
+**Blog do spacetoday.com.br, sem perguntar** (decisão do editor, a partir do lote 8). Depois do passo d inteiro, com a revisão final aplicada, publique cada matéria com `blog/postagem.html` aprovado, primeiro com `--simular` e depois sem:
+
+```bash
+for m in edicoes/$PASTA/[0-9]*/; do python3 tools/publica_blog.py "${m%/}" --simular; done
+for m in edicoes/$PASTA/[0-9]*/; do python3 tools/publica_blog.py "${m%/}"; done
+```
+
+As imagens são as da própria matéria, com crédito (não as ilustrações geradas da diária), e a produção continua completa, não no modo rápido. Cada endereço tem de responder 200 com as quatro imagens. `blog/publicado.json` entra no commit da edição, e os endereços abrem o resumo final. Erro de um post não para os outros. As postagens de lotes anteriores só vão ao blog a pedido do editor.
+
 Passos e e f da diária: artefato "Space Today — edição Universe Today de D de mês de AAAA", documento das postagens, seção do site (é a seção Newsletter Astrobiologia), commit "Edição Universe Today de D de mês de AAAA: N matérias (lote N)", pull request e merge. `pautas/universe-today.json` entra no commit quando algo foi pulado.
 
 No resumo final, além do molde da diária: posts pulados e por quê, matérias sem artigo, quantos posts faltam na fila (`situacao`) e onde está cada `blog/postagem.html`.
