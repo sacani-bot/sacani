@@ -20,7 +20,7 @@ O que há de novo, segundo o autor: "até onde sabemos", ninguém havia calculad
 
 ### 1. Introdução (p. 1-2)
 - Farol: sinal feito para ser achado por quem não sabe de antemão onde nem como olhar (Wright 2021).
-- Outros usos da estrela como portadora: vazamento de luz de velas propelidas por feixe (Guillochon e Loeb 2015); códigos nas pulsações de Cefeidas e RR Lyrae (Learned et al. 2012).
+- Outros usos da estrela como portadora: vazamento do feixe que impulsiona velas de luz (Guillochon e Loeb 2015); códigos nas pulsações de Cefeidas e RR Lyrae (Learned et al. 2012).
 - Whitmire e Wright (1980): estrela como depósito de rejeitos de uma economia de fissão; hospedeiras A5 a F2; elementos a procurar: praseodímio, neodímio, tecnécio e plutônio.
 - Tecnécio (Z = 43) e promécio (Z = 61) não têm isótopo estável. Mais duradouros: 97Tc e 98Tc, cerca de 4 milhões de anos; 145Pm, 17,7 anos. Muito menos que a vida de qualquer estrela da sequência principal.
 - Em estrelas frias as linhas mais fortes caem no azul (visíveis do solo); nas quentes, com os elementos ionizados, no ultravioleta.

@@ -98,4 +98,6 @@ As nove imagens foram abertas (em folha de contato) e comparadas com as legendas
 - Post de origem: nenhum parágrafo da reportagem ou da postagem é tradução corrida dele, e as falas dadas ao site estão atribuídas ao site.
 - Alterado por último, sem nova conferência independente: as quatro mudanças citadas acima.
 
-Estado final: reportagem com 5482 palavras, 45 parágrafos e 9 figuras; postagem com 813 palavras e 18 parágrafos no corpo, 843 palavras contando intertítulo, linha da revista e "Saiba mais"; seis validadores aprovados, sem erros nem avisos; HTML do blog remontado e aprovado, com 4 imagens.
+Revisão final da edição: três lentes de leitura e um verificador cético. Corrigidos: o custo das estrelas B passou a condicional (parágrafo 3); o que vaza é a radiação do feixe, não luz das naves (Guillochon e Loeb, 2015); a legenda do espectro no blog informa que a curva laranja é dez vezes a dose mínima.
+
+Estado final: reportagem com 5484 palavras, 45 parágrafos e 9 figuras; postagem com 813 palavras e 18 parágrafos no corpo, 843 palavras contando intertítulo, linha da revista e "Saiba mais"; seis validadores aprovados, sem erros nem avisos; HTML do blog remontado e aprovado, com 4 imagens.
