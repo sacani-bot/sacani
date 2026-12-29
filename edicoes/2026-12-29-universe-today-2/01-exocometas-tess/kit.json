@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "EXOCOMETAS",
+    "COMETAS",
+    "EXOCOMETAS EM TRÂNSITO",
+    "TESS",
+    "NASA",
+    "WISE J045959.96-084136.7",
+    "TYC 8830-410-1",
+    "BETA PICTORIS",
+    "RZ PISCIUM",
+    "DISCO DE DETRITOS EXTREMO",
+    "DISCO DE DETRITOS",
+    "TRÂNSITO ASTRONÔMICO",
+    "CURVA DE LUZ",
+    "FOTOMETRIA",
+    "ESPECTROSCOPIA",
+    "COLISÕES CÓSMICAS",
+    "CASCATA COLISIONAL",
+    "PLANETESIMAIS",
+    "FORMAÇÃO DE PLANETAS",
+    "3I/ATLAS",
+    "2I/BORISOV",
+    "OUMUAMUA",
+    "OBJETOS INTERESTELARES",
+    "UNIVERSIDADE JOHNS HOPKINS",
+    "UNIVERSIDADE ESTADUAL DE MICHIGAN",
+    "TELESCÓPIO ROMAN",
+    "EXOPLANETAS",
+    "ORIGEM DA ÁGUA",
+    "ASTRONOMIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "☄️ Uma estrela, 106 dias de vigília e 76 sombras de cometas passando na frente dela!",
+    "manchete": "🚨 SATÉLITE DA NASA FLAGRA COMETAS PASSANDO NA FRENTE DE MAIS DUAS ESTRELAS E DOBRA A LISTA DE SISTEMAS VISTOS EM TRÂNSITO 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como o satélite TESS, da NASA, registrou cometas de outros sistemas passando na frente de mais duas estrelas. Pela contagem dos autores, a lista de sistemas vistos dessa forma foi de dois para quatro.",
+      "🦈 A pista é uma queda de luz em forma de barbatana de tubarão. Numa das estrelas foram 76 passagens em 106 dias. Na outra, três cometas e 29 eventos que podem ser só poeira.",
+      "⚠️ O vídeo explica também os limites. Os tamanhos dos cometas vêm de um modelo, parte das sombras pode ser de enxames, e o estudo ainda não passou por revisão por pares. 🔭"
+    ],
+    "hashtags": [
+      "#Exocometas",
+      "#TESS",
+      "#NASA",
+      "#Cometas",
+      "#BetaPictoris",
+      "#Astronomia",
+      "#Espaço",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Exocometas: satélite da NASA flagra cometas em mais duas estrelas",
+    "alternativos": [
+      "Exocometas: TESS vê ‘barbatanas’ na luz de duas estrelas, diz estudo",
+      "Exocometas: estrela tem 76 passagens em 106 dias, aponta estudo"
+    ],
+    "linha_fina": "O TESS registrou 76 passagens em 106 dias numa delas e elevou de dois para quatro os sistemas com cometas vistos em trânsito, segundo estudo ainda sem revisão por pares.",
+    "meta_descricao": "Exocometas em mais duas estrelas: satélite TESS registra 76 passagens em 106 dias numa delas, segundo estudo ainda sem revisão por pares.",
+    "slug": "exocometas-tess-nasa-duas-estrelas",
+    "palavra_chave": "exocometas",
+    "secundarias": [
+      "satélite TESS",
+      "disco de detritos",
+      "curva de luz",
+      "Beta Pictoris"
+    ],
+    "contagem_palavras": 801,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um cometa com coma densa e longa cauda de poeira passa perto de uma estrela alaranjada menor que o Sol, com a cauda apontada para longe dela e o fundo escuro salpicado de estrelas, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um largo disco de poeira e fragmentos rochosos em colisão envolve uma estrela alaranjada, visto quase de perfil, com nuvens de poeira recém-lançadas pelos choques e brilho avermelhado nos grãos, sem texto.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um enxame de pequenos cometas de caudas difusas passa junto diante do disco brilhante de uma estrela amarelada, com as sombras de poeira se sobrepondo em profundidades diferentes, sem texto.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "cartola": "EXOCOMETAS · TESS",
+  "titulo": "Satélite TESS flagra cometas em mais duas estrelas e dobra a lista de sistemas vistos em trânsito",
+  "linha_fina": "Uma delas teve 76 passagens em 106 dias, a maior taxa já registrada, segundo estudo ainda sem revisão por pares",
+  "chamada_redes": "☄️ 76 sombras de cometas em 106 dias, todas na mesma estrela!\n🛰️ O TESS achou exocometas em trânsito em mais dois sistemas, e a lista foi de 2 para 4.\n🦈 A pista é uma queda de luz em forma de barbatana de tubarão. Estudo ainda sem revisão por pares.\n#Exocometas #TESS #Astronomia #Exocomets #Space",
+  "tags_blog": [
+    "EXOCOMETAS",
+    "COMETAS",
+    "EXOCOMETAS EM TRÂNSITO",
+    "TESS",
+    "NASA",
+    "WISE J045959.96-084136.7",
+    "TYC 8830-410-1",
+    "BETA PICTORIS",
+    "RZ PISCIUM",
+    "DISCO DE DETRITOS EXTREMO",
+    "DISCO DE DETRITOS",
+    "TRÂNSITO ASTRONÔMICO",
+    "CURVA DE LUZ",
+    "FOTOMETRIA",
+    "ESPECTROSCOPIA",
+    "COLISÕES CÓSMICAS",
+    "CASCATA COLISIONAL",
+    "PLANETESIMAIS",
+    "FORMAÇÃO DE PLANETAS",
+    "3I/ATLAS",
+    "2I/BORISOV",
+    "OUMUAMUA",
+    "OBJETOS INTERESTELARES",
+    "UNIVERSIDADE JOHNS HOPKINS",
+    "UNIVERSIDADE ESTADUAL DE MICHIGAN",
+    "TELESCÓPIO ROMAN",
+    "EXOPLANETAS",
+    "ORIGEM DA ÁGUA",
+    "ASTRONOMIA",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4846,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Bell et al. (2026), Two New Transiting Exocomet Systems from TESS: A Complete Survey of Extreme Debris Disks, preprint",
+      "url": "https://arxiv.org/abs/2612.25147",
+      "papel": "texto integral lido para a reportagem e origem das figuras"
+    },
+    {
+      "titulo": "Universe Today: Astronomers Just Doubled the Number of Known Transiting Exocomet Systems, de Andy Tomaswick",
+      "url": "https://www.universetoday.com/articles/astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems",
+      "papel": "texto de apoio e ponto de partida do assunto"
+    },
+    {
+      "titulo": "ESO: Artist’s impression of exocomets around Beta Pictoris (eso1432a)",
+      "url": "https://www.eso.org/public/images/eso1432a/",
+      "papel": "origem da ilustração de Beta Pictoris e contexto sobre as famílias de exocometas"
+    },
+    {
+      "titulo": "NASA: missão TESS",
+      "url": "https://science.nasa.gov/mission/tess/",
+      "papel": "origem da ilustração do satélite"
+    },
+    {
+      "titulo": "NASA: mosaico do céu do TESS",
+      "url": "https://science.nasa.gov/missions/tess/nasas-planet-hunting-tess-reveals-dazzling-night-sky/",
+      "papel": "origem do mosaico de 96 setores"
+    },
+    {
+      "titulo": "Kiefer et al. (2023), Hint of an exocomet transit in the CHEOPS light curve of HD 172555",
+      "url": "https://arxiv.org/abs/2301.07418",
+      "papel": "contexto sobre o indício de trânsito em HD 172555 (resumo consultado)"
+    }
+  ]
+}

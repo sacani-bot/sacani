@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig09.png",
+    "legenda": "Concepção artística de exocometas em torno de Beta Pictoris, estrela que já tinha cometas vistos em trânsito antes deste estudo. As duas estrelas novas não aparecem aqui.",
+    "credito": "Crédito: ESO/L. Calçada (2014), eso1432a · CC BY 4.0",
+    "alt": "Ilustração de uma estrela branco-azulada brilhante atravessada por uma faixa inclinada de poeira alaranjada, com vários cometas de caudas claras ao redor, sobre fundo escuro estrelado.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig10.png",
+    "legenda": "Concepção artística do TESS, o satélite da NASA que registrou as quedas de brilho. As quatro câmeras ficam dentro do anteparo em forma de cone.",
+    "credito": "Crédito: NASA's Goddard Space Flight Center (data não informada) · uso livre segundo as diretrizes de mídia da NASA",
+    "alt": "Ilustração de um satélite prateado com dois painéis solares azuis, uma antena circular branca e quatro câmeras escuras dentro de um anteparo cônico, diante de um fundo de estrelas.",
+    "antes_do_paragrafo": 6
+  },
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "O brilho de J045959 nos três períodos de observação do TESS, à esquerda: cada mergulho é uma queda de luz. À direita, dois eventos ampliados, com os dados em preto e o modelo de cometa em ciano.",
+    "credito": "Crédito: Bell et al. (2026), preprint, arXiv:2612.25147 · CC BY-NC-ND 4.0",
+    "alt": "Cinco gráficos de pontos pretos: três séries longas com muitos mergulhos estreitos, à esquerda, e dois mergulhos ampliados com uma curva ciano sobreposta, à direita.",
+    "antes_do_paragrafo": 9
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "Três formatos de passagem: a barbatana clássica, a barbatana precedida por um leve aumento de brilho e a invertida, em que a luz cai aos poucos e volta depressa.",
+    "credito": "Crédito: Bell et al. (2026), preprint, arXiv:2612.25147 · CC BY-NC-ND 4.0",
+    "alt": "Três gráficos lado a lado, cada um com um mergulho de pontos pretos e uma curva ciano; nos dois primeiros a descida é mais íngreme e, no terceiro, a subida.",
+    "antes_do_paragrafo": 16
+  }
+]
