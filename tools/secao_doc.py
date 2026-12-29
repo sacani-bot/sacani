@@ -53,7 +53,7 @@ import sys
 import tempfile
 
 PASTA_EDICAO = re.compile(r"^\d{4}-\d{2}-\d{2}(-[a-z0-9]+(-[a-z0-9]+)*)?$")
-TIPOS = ("diaria", "avulsa", "especial", "universe-today")
+TIPOS = ("diaria", "avulsa", "especial", "universe-today", "astronomy-daily")
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto",
          "setembro", "outubro", "novembro", "dezembro"]
 
@@ -164,7 +164,7 @@ def como_usar(secoes, artefato_url, tipo="diaria", artefatos_partes=None, partes
             "- Abaixo do texto ficam o bloco de SEO e o briefing das três imagens em 16:9.",
             "- As etapas 2 e 3 (distribuir as imagens e gerar o HTML do blog) ficam para quando as imagens chegarem.",
             "", fim])
-    origem = "newsletter correspondente" if tipo in ("especial", "universe-today") else "newsletter do dia"
+    origem = "newsletter correspondente" if tipo in ("especial", "universe-today", "astronomy-daily") else "newsletter do dia"
     fim = f"O texto integral de cada matéria, com as figuras originais, está na newsletter correspondente do {site}."
     sem = [s["num"] for s in secoes if not s["com_artigo"]]
     if len(sem) == 1:
@@ -182,7 +182,7 @@ def como_usar(secoes, artefato_url, tipo="diaria", artefatos_partes=None, partes
         "- As marcas [IMAGEM 1], [IMAGEM 2] e [IMAGEM 3] indicam onde entram as três imagens do briefing.",
         "- Abaixo de cada texto ficam o bloco de SEO e o briefing das três imagens em 16:9.",
         ("- As etapas 2 e 3 já estão feitas: a postagem ilustrada de cada matéria, com imagens da própria reportagem, está em blog/postagem.html, na pasta da matéria no repositório."
-         if tipo == "universe-today" else
+         if tipo in ("universe-today", "astronomy-daily") else
          "- As etapas 2 e 3 (distribuir as imagens e gerar o HTML do blog) ficam para quando as imagens chegarem."),
         "", fim])
 
@@ -253,10 +253,10 @@ def main():
         rotulo = simples(cfg.get("rotulo")) or simples(cfg.get("titulo_capa"))
         titulo = f"Postagens curtas para o blog — edição especial de {data_ext}" + (f": {rotulo}" if rotulo else "")
         descricao = f"das postagens curtas da edição especial de {data_ext}"
-    elif tipo == "universe-today":
-        rotulo = simples(cfg.get("rotulo"))
-        titulo = f"Postagens curtas para o blog — edição Universe Today de {data_ext}" + (f": {rotulo}" if rotulo else "")
-        descricao = f"das postagens curtas da edição Universe Today de {data_ext}"
+    elif tipo in ("universe-today", "astronomy-daily"):
+        rotulo, nome_ed = simples(cfg.get("rotulo")), {"universe-today": "Universe Today", "astronomy-daily": "Astronomy Daily"}[tipo]
+        titulo = f"Postagens curtas para o blog — edição {nome_ed} de {data_ext}" + (f": {rotulo}" if rotulo else "")
+        descricao = f"das postagens curtas da edição {nome_ed} de {data_ext}"
     else:
         titulo = f"Postagens curtas para o blog — edição de {data_ext}"
         descricao = f"das postagens curtas da edição de {data_ext}"

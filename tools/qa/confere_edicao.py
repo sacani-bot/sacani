@@ -124,6 +124,8 @@ def confere_materia(d):
 
     for f in figuras if isinstance(figuras, list) else []:
         cred = str(f.get("credito", ""))
+        if "gerada por inteligência artificial" in cred:  # ilustração da casa (edição Astronomy Daily): sem ano nem identificador
+            continue
         if not re.search(r"\b(19|20)\d\d\b", cred) or " · " not in cred:
             avisos.append('%s: crédito fora do formato "Crédito: Autores (ano), veículo, identificador · licença"' % f.get("id"))
         if re.search(r"\b(Figura|Fig\.|Figure)\s*[A-Z]?\.?\d", str(f.get("legenda_pt", ""))):
@@ -147,11 +149,12 @@ def confere_materia(d):
 
 
 PASTA_EDICAO = re.compile(r"^\d{4}-\d{2}-\d{2}(-[a-z0-9]+(-[a-z0-9]+)*)?$")
-TIPOS = {"diaria": "edição diária", "avulsa": "matéria avulsa", "especial": "edição especial", "universe-today": "edição Universe Today"}
+TIPOS = {"diaria": "edição diária", "avulsa": "matéria avulsa", "especial": "edição especial", "universe-today": "edição Universe Today",
+         "astronomy-daily": "edição Astronomy Daily"}
 CAMPOS_ORIGEM = ("edicao", "materia", "tipo", "data")
 
 
-def confere_universe_today(p):
+def confere_universe_today(p, campos=("url_universetoday", "titulo_universetoday", "autor_universetoday")):
     """Erros próprios da edição Universe Today: crédito do post (CC BY exige), no mínimo quatro figuras na newsletter e
     a postagem do blog já ilustrada, em blog/postagem.html (as imagens dela são conferidas por confere_blog.js --min 4)."""
     erros = []
@@ -160,9 +163,9 @@ def confere_universe_today(p):
         n = len(json.loads((p / "figuras.json").read_text(encoding="utf-8")))
     except (ValueError, OSError, TypeError):
         return ["fonte.json ou figuras.json ilegível"]
-    for k in ("url_universetoday", "titulo_universetoday", "autor_universetoday"):
+    for k in campos:
         if not str(f.get(k) or "").strip():
-            erros.append("fonte.json sem %s (o crédito do post do Universe Today é obrigatório)" % k)
+            erros.append("fonte.json sem %s (o crédito da pauta é obrigatório)" % k)
     if n < 4:
         erros.append("a newsletter tem %d figura(s); o mínimo desta edição é 4" % n)
     if not (p / "blog" / "postagem.html").is_file():
@@ -298,7 +301,7 @@ def main():
                 for p in subs:
                     if p.name not in listadas:
                         print("   AVISO: a pasta %s não está na lista origem de edicao.json" % p.name)
-        if tipo in ("diaria", "especial", "universe-today"):
+        if tipo in ("diaria", "especial", "universe-today", "astronomy-daily"):
             sem_capa = [k for k in ("titulo_capa", "olho_capa") if not str(cfg.get(k, "")).strip()]
             if sem_capa and pasta != "2026-12-05":  # a de 5/12 é anterior aos campos; o texto dela está no montador
                 print("   AVISO: edicao.json sem %s (a capa sai com texto genérico)" % ", ".join(sem_capa))
@@ -342,6 +345,8 @@ def main():
                 avisos.append('fonte.json sem "origem_pauta": "editor" (a pauta da matéria avulsa é a fonte enviada pelo editor)')
         if tipo == "universe-today":
             extra = extra + confere_universe_today(p)
+        if tipo == "astronomy-daily":
+            extra = extra + confere_universe_today(p, ("url_episodio", "titulo_episodio"))
         erros = erros + extra
         print("== %s\n   info : %s" % (p.name, resumo))
         for a in avisos:

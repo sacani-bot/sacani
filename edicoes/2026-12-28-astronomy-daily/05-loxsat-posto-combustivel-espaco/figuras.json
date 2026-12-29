@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do LOXSAT em órbita baixa da Terra: a cúpula prateada, coberta de isolamento refletor, abriga o tanque de oxigênio líquido, e os painéis solares alimentam a plataforma. O desenho se inspira no satélite fotografado em solo; os detalhes são interpretação.",
+    "legenda_pt": "Concepção artística do LOXSAT em órbita baixa da Terra: a cúpula prateada, coberta de isolamento refletor, abriga o tanque de oxigênio líquido, e os painéis solares alimentam a plataforma. O desenho se inspira no satélite fotografado em solo; os detalhes são interpretação.",
+    "alt": "Satélite compacto com cúpula de manta prateada e painéis solares escuros sobre a curva azul da Terra, com céu negro ao fundo",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística, em corte, de um tanque criogênico: camadas de isolamento refletor envolvem o reservatório e o oxigênio líquido, azul-claro, forma um anel junto às paredes e flutua em glóbulos no centro, em microgravidade. A vista em corte não existe a olho nu e simplifica o equipamento real.",
+    "legenda_pt": "Concepção artística, em corte, de um tanque criogênico: camadas de isolamento refletor envolvem o reservatório e o oxigênio líquido, azul-claro, forma um anel junto às paredes e flutua em glóbulos no centro, em microgravidade. A vista em corte não existe a olho nu e simplifica o equipamento real.",
+    "alt": "Corte circular de um tanque com muitas camadas prateadas de isolamento, anel de líquido azul-claro junto às paredes e gotas flutuando no centro",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística da transferência de oxigênio líquido entre dois tanques, ligados por um tubo com uma pequena bomba. O LOXSAT vai testar três formas de mover o líquido: bomba mecânica, pressão de gás hélio e aquecimento do tanque. A vista em corte, as proporções e a posição da bomba são escolha do desenho.",
+    "legenda_pt": "Concepção artística da transferência de oxigênio líquido entre dois tanques, ligados por um tubo com uma pequena bomba. O LOXSAT vai testar três formas de mover o líquido: bomba mecânica, pressão de gás hélio e aquecimento do tanque. A vista em corte, as proporções e a posição da bomba são escolha do desenho.",
+    "alt": "Dois tanques redondos em corte, envoltos em manta prateada; o da esquerda tem mais líquido azul, e um tubo com bomba o liga ao da direita, quase vazio",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um futuro depósito de propelente em órbita da Terra, com um veículo sem tripulação acoplado para reabastecer antes de seguir para a Lua ou Marte. É o tipo de posto que testes como o do LOXSAT ajudam a preparar; o desenho é imaginado e não representa um projeto específico.",
+    "legenda_pt": "Concepção artística de um futuro depósito de propelente em órbita da Terra, com um veículo sem tripulação acoplado para reabastecer antes de seguir para a Lua ou Marte. É o tipo de posto que testes como o do LOXSAT ajudam a preparar; o desenho é imaginado e não representa um projeto específico.",
+    "alt": "Conjunto de tanques cilíndricos prateados presos a uma treliça, com painéis solares escuros e um veículo branco e dourado acoplado, sobre a Terra azul",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]

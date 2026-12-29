@@ -1,0 +1,62 @@
+{
+  "cartola": "GALÁXIAS · UNIVERSO JOVEM",
+  "titulo": "Webb flagra cinco galáxias do Universo jovem espremidas no espaço de uma Via Láctea",
+  "linha_fina": "Preprint descreve o Bazaar, provável núcleo de um aglomerado em formação; três das cinco galáxias têm distância confirmada",
+  "chamada_redes": "🌌 Cinco galáxias espremidas numa faixa do tamanho da Via Láctea, vistas 1,7 bilhão de anos depois do Big Bang.\n🔭 Um preprint com dados do Webb, ainda sem revisão por pares, descreve o Bazaar, provável núcleo de um futuro aglomerado.\n#JamesWebb #Galáxias #Astronomia #JWST #Space",
+  "tags_blog": [
+    "JAMES WEBB",
+    "TELESCÓPIO WEBB",
+    "BAZAAR",
+    "GALÁXIAS",
+    "AGLOMERADO DE GALÁXIAS",
+    "PROTOAGLOMERADO",
+    "FUSÃO DE GALÁXIAS",
+    "EVOLUÇÃO DE GALÁXIAS",
+    "UNIVERSO JOVEM",
+    "BURACO NEGRO",
+    "NÚCLEO ATIVO",
+    "FORMAÇÃO DE ESTRELAS",
+    "GALÁXIA ELÍPTICA",
+    "VIA LÁCTEA",
+    "ABELL S1063",
+    "LENTE GRAVITACIONAL",
+    "GLIMPSE-D",
+    "NIRSPEC",
+    "NIRCAM",
+    "ESPECTROSCOPIA",
+    "DESVIO PARA O VERMELHO",
+    "MARÉ GRAVITACIONAL",
+    "MATÉRIA ESCURA",
+    "COSMOLOGIA",
+    "ASTROFÍSICA",
+    "ASTRONOMIA",
+    "RICHARD PAN",
+    "UNIVERSIDADE TUFTS",
+    "ARXIV",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4389,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Pan, R. et al. (2026). GLIMPSE-D: Both internal and environmental processes form the “Bazaar” Proto-BCG at z = 3.74. arXiv:2612.13863v1, submetido ao ApJ",
+      "url": "https://arxiv.org/abs/2612.13863",
+      "papel": "preprint, fonte dos resultados e das citações"
+    },
+    {
+      "titulo": "ESO (2018). Comunicado eso1812, sobre o protoaglomerado SPT2349−56",
+      "url": "https://eso.org/public/news/eso1812/",
+      "papel": "contexto: época em que o SPT2349−56 é visto (consultado por resultado de busca)"
+    },
+    {
+      "titulo": "ESA (2025). Webb glimpses the distant past",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2025/05/Webb_glimpses_the_distant_past",
+      "papel": "contexto: aglomerado Abell S1063, na constelação do Grou (consultado por resultado de busca)"
+    },
+    {
+      "titulo": "Astronomy Daily (28 dez. 2026). Space News: Astronauts Fit a New Space Station Pump With an Allen Key, and Artemis III's Rocket Heads for the Pad",
+      "url": "https://www.astronomydaily.io/episodes/space-news-astronauts-fit-a-new-space-station-pump-with-an-allen-key-and-artemis-iiis-rocket-heads-for-the-pad/",
+      "papel": "podcast que levou à notícia"
+    }
+  ]
+}

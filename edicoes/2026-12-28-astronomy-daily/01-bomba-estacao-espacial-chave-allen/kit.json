@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ESTAÇÃO ESPACIAL INTERNACIONAL",
+    "ESTAÇÃO ESPACIAL",
+    "ISS",
+    "NASA",
+    "CAMINHADA ESPACIAL",
+    "ASTRONAUTAS",
+    "ANIL MENON",
+    "JOSHUA KUTRYK",
+    "AGÊNCIA ESPACIAL CANADENSE",
+    "CSA",
+    "BOMBA DE AMÔNIA",
+    "AMÔNIA",
+    "SISTEMA DE REFRIGERAÇÃO",
+    "CONTROLE TÉRMICO",
+    "RADIADORES",
+    "CHAVE ALLEN",
+    "CANADARM2",
+    "BRAÇO ROBÓTICO",
+    "EXPEDIÇÃO 75",
+    "CÂMARA QUEST",
+    "TRAJE ESPACIAL",
+    "REPARO NO ESPAÇO",
+    "MANUTENÇÃO ESPACIAL",
+    "ENGENHARIA ESPACIAL",
+    "ÓRBITA TERRESTRE",
+    "EXPLORAÇÃO ESPACIAL",
+    "VOO ESPACIAL TRIPULADO",
+    "CIÊNCIA",
+    "ASTRONOMIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🔧 A Estação Espacial recebeu uma bomba reserva depois que um engate de pouco mais de um centímetro travou o conserto por três dias.",
+    "manchete": "🚨 ASTRONAUTAS TROCAM BOMBA DA ESTAÇÃO ESPACIAL, MAS A REFRIGERAÇÃO AINDA ESPERA A TERCEIRA CAMINHADA 🚨",
+    "paragrafos": [
+      "🧑‍🚀 O vídeo mostra como Anil Menon, da NASA, e Joshua Kutryk, da Agência Espacial Canadense, retiraram a bomba de amônia que falhou em 21 de dezembro e parafusaram a reserva no lugar.",
+      "🔩 Um grampo preso parou o trabalho na véspera de Natal. A saída foi desmontar a alça do engate e, segundo o podcast Astronomy Daily, usar uma chave Allen como alavanca.",
+      "❄️ A bomba reserva já girou num teste curto, mas ainda não refrigera: faltam quatro linhas de amônia, trabalho previsto para uma terceira caminhada, não antes de 29 de dezembro."
+    ],
+    "hashtags": [
+      "#EstaçãoEspacial",
+      "#ISS",
+      "#NASA",
+      "#CaminhadaEspacial",
+      "#Astronautas",
+      "#Espaço",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Estação Espacial recebe bomba reserva com a ajuda de uma chave Allen",
+    "alternativos": [
+      "Estação Espacial troca bomba de amônia, mas ainda falta ligar as linhas",
+      "Astronautas instalam bomba reserva na Estação Espacial após engate travar"
+    ],
+    "linha_fina": "Anil Menon e Joshua Kutryk retiraram o módulo que falhou e parafusaram o substituto, que ainda depende de quatro linhas de amônia para voltar a refrigerar a estação.",
+    "meta_descricao": "Estação Espacial recebe bomba reserva em caminhada de 6 horas e 9 minutos; faltam quatro linhas de amônia para religar o segundo circuito.",
+    "slug": "estacao-espacial-bomba-reserva-amonia-chave-allen",
+    "palavra_chave": "Estação Espacial",
+    "secundarias": [
+      "bomba de amônia",
+      "caminhada espacial",
+      "chave Allen",
+      "Joshua Kutryk"
+    ],
+    "contagem_palavras": 832,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, astronauta de traje branco e visor espelhado, com os pés presos à ponta de um braço robótico, segura uma grande caixa revestida de manta térmica branca, com a Terra azul e nuvens ao fundo.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, detalhe da luva branca de um traje espacial segurando uma chave Allen encaixada numa conexão metálica entre duas mangueiras revestidas, com a treliça da estação e a Terra desfocadas ao fundo.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, vista ampla da Estação Espacial Internacional em órbita, com os radiadores brancos sanfonados estendidos no centro e os painéis solares alaranjados nas pontas, acima da curva da Terra.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}
