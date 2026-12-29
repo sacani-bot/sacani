@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística do telescópio James Webb aberto no espaço, com o espelho dourado acima do escudo solar. A luz do Sol chega por baixo, e o escudo mantém o espelho na sombra e no frio.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Ilustração do telescópio espacial James Webb aberto, com espelho dourado de segmentos hexagonais sobre um grande escudo solar prateado, iluminado por baixo, contra o fundo preto do espaço.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística da borda do escudo solar do James Webb, com cinco camadas finas separadas por vãos que deixam o calor escapar. A distância entre elas foi ampliada no desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Ilustração em detalhe de cinco películas metálicas finas, esticadas e separadas por vãos, iluminadas pelo Sol de um lado e em sombra do outro.",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística do espelho principal do James Webb em uma sala limpa, com três técnicos de costas. Os 18 segmentos dourados formam um espelho de 6,5 metros, feito para viajar dobrado; o desenho não segue a escala exata.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Ilustração de uma sala limpa com três técnicos de macacão branco, de costas, diante de um grande espelho formado por 18 segmentos hexagonais dourados.",
+    "antes_do_paragrafo": 11
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística de estrelas nascendo dentro de uma nuvem de gás e poeira. A cena é imaginada: não é imagem do telescópio nem retrata uma região específica do céu.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Ilustração de uma estrela jovem brilhando no centro de um disco de poeira, envolta por nuvens escuras e alaranjadas de gás, com três estrelas fracas ao fundo.",
+    "antes_do_paragrafo": 16
+  }
+]

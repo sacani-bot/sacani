@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística do asteroide 2026 LO4, com Vênus ao fundo. Ele não é uma lua do planeta; a forma é imaginada, e a distância entre os dois está muito encurtada.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Asteroide rochoso cinzento e irregular em primeiro plano, iluminado de lado, com o disco claro de Vênus pequeno ao fundo, no espaço negro.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística das órbitas de Vênus, em dourado, e do 2026 LO4, em azul, em torno do Sol. Formas, tamanhos e distâncias estão fora de escala, e os cruzamentos das linhas no desenho não indicam encontros.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Sol brilhante no centro de duas linhas ovais luminosas: a dourada leva o planeta Vênus, à esquerda, e a azul, inclinada, leva um pequeno asteroide, à direita.",
+    "antes_do_paragrafo": 4
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística de dois asteroides imaginados, sem escala: um pequeno e claro pode brilhar tanto quanto um maior e escuro. Por isso o tamanho do 2026 LO4 ainda é uma estimativa.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Dois asteroides lado a lado no espaço negro, um menor de superfície clara e outro bem maior de superfície escura.",
+    "antes_do_paragrafo": 8
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística de um observatório nos Andes chilenos no fim do crepúsculo, com Vênus desenhada maior do que se vê a olho nu. A cena é imaginada.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Cúpula metálica de observatório com a fenda aberta, ao anoitecer, diante de montanhas em silhueta, uma faixa alaranjada no horizonte e um ponto branco brilhante no céu.",
+    "antes_do_paragrafo": 11
+  }
+]

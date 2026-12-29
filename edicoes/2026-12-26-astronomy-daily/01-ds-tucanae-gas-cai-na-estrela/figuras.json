@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do planeta jovem DS Tucanae A b, em primeiro plano, com o hidrogênio que escapa da atmosfera indo em direção à estrela, ao fundo. O gás foi detectado pela luz ultravioleta que absorve; a forma e a cor da corrente são escolhas do desenho, e tamanhos e distâncias estão fora de escala.",
+    "legenda_pt": "Concepção artística do planeta jovem DS Tucanae A b, em primeiro plano, com o hidrogênio que escapa da atmosfera indo em direção à estrela, ao fundo. O gás foi detectado pela luz ultravioleta que absorve; a forma e a cor da corrente são escolhas do desenho, e tamanhos e distâncias estão fora de escala.",
+    "alt": "Planeta azulado, com o lado noturno escuro, à direita; do lado iluminado sai uma larga corrente rosada que se curva até a superfície de uma estrela amarela com manchas escuras, à esquerda.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do mecanismo proposto pelos modelos: o gás que deixa o planeta é freado e conduzido pelo campo magnético da estrela até cair nela. As linhas de campo são recurso explicativo, invisíveis a olho nu, e a cena está fora de escala.",
+    "legenda_pt": "Concepção artística do mecanismo proposto pelos modelos: o gás que deixa o planeta é freado e conduzido pelo campo magnético da estrela até cair nela. As linhas de campo são recurso explicativo, invisíveis a olho nu, e a cena está fora de escala.",
+    "alt": "Estrela amarela com manchas escuras à esquerda e planeta azul pequeno à direita, ligados por linhas azuis finas em arco; uma corrente rosada sai do planeta e termina num ponto brilhante na estrela, e um ramo mais curto se desfaz no caminho.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do trânsito: o planeta aparece como um pequeno disco escuro diante da estrela, com um véu tênue de hidrogênio à frente e atrás dele. Esse gás absorve parte da luz ultravioleta antes e logo depois da passagem. A olho nu ele não seria visível; cor e forma são escolhas do desenho.",
+    "legenda_pt": "Concepção artística do trânsito: o planeta aparece como um pequeno disco escuro diante da estrela, com um véu tênue de hidrogênio à frente e atrás dele. Esse gás absorve parte da luz ultravioleta antes e logo depois da passagem. A olho nu ele não seria visível; cor e forma são escolhas do desenho.",
+    "alt": "Parte do disco de uma estrela amarela, com manchas escuras; perto da borda, um pequeno disco preto e, dos dois lados dele, um véu avermelhado tênue que se estende para fora da estrela.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do Telescópio Espacial Hubble em órbita da Terra. Foi com ele que a equipe acompanhou passagens do planeta diante da estrela em 2020, 2022 e 2023: na primeira não apareceu gás caindo; nas outras duas, sim. Os detalhes do telescópio são aproximados.",
+    "legenda_pt": "Concepção artística do Telescópio Espacial Hubble em órbita da Terra. Foi com ele que a equipe acompanhou passagens do planeta diante da estrela em 2020, 2022 e 2023: na primeira não apareceu gás caindo; nas outras duas, sim. Os detalhes do telescópio são aproximados.",
+    "alt": "Telescópio espacial cilíndrico prateado, com a tampa aberta, painéis solares e antenas, sobre a Terra azul coberta de nuvens, contra o fundo preto do espaço.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]

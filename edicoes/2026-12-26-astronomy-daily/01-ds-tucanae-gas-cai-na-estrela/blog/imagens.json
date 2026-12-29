@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística do planeta jovem DS Tucanae A b, com o hidrogênio que escapa da atmosfera indo em direção à estrela. A forma e a cor da corrente são escolhas do desenho, fora de escala.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Planeta azulado, com o lado noturno escuro, à direita; do lado iluminado sai uma larga corrente rosada que se curva até a superfície de uma estrela amarela com manchas escuras, à esquerda.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística do trânsito: o planeta passa diante da estrela, com um véu tênue de hidrogênio à frente e atrás dele. O gás absorve luz ultravioleta e não seria visível a olho nu.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Parte do disco de uma estrela amarela, com manchas escuras; perto da borda, um pequeno disco preto e, dos dois lados dele, um véu avermelhado tênue que se estende para fora da estrela.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística do mecanismo proposto: o campo magnético da estrela conduz até ela o gás que deixa o planeta. As linhas de campo são recurso explicativo, invisíveis a olho nu, e a cena está fora de escala.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Estrela amarela com manchas escuras à esquerda e planeta azul pequeno à direita, ligados por linhas azuis finas em arco; uma corrente rosada sai do planeta e termina num ponto brilhante na estrela, e um ramo mais curto se desfaz no caminho.",
+    "antes_do_paragrafo": 11
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística do Telescópio Espacial Hubble em órbita da Terra. Ele acompanhou passagens do planeta diante da estrela em 2020, 2022 e 2023.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Telescópio espacial cilíndrico prateado, com a tampa aberta, painéis solares e antenas, sobre a Terra azul coberta de nuvens, contra o fundo preto do espaço.",
+    "antes_do_paragrafo": 15
+  }
+]

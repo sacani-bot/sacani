@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "JAMES WEBB",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NASA",
+    "ESA",
+    "CINCO ANOS DO WEBB",
+    "344 PONTOS DE FALHA",
+    "ENGENHARIA ESPACIAL",
+    "ESCUDO SOLAR",
+    "KAPTON",
+    "ESPELHO DE BERÍLIO",
+    "ESPELHO SEGMENTADO",
+    "INFRAVERMELHO",
+    "PONTO L2",
+    "MOM-Z14",
+    "GALÁXIAS DISTANTES",
+    "UNIVERSO PRIMITIVO",
+    "BIG BANG",
+    "HEBE",
+    "PRIMEIRAS ESTRELAS",
+    "POPULAÇÃO III",
+    "WASP-39 B",
+    "EXOPLANETAS",
+    "DIÓXIDO DE CARBONO",
+    "NGC 602",
+    "FORMAÇÃO DE ESTRELAS",
+    "MICROMETEOROIDES",
+    "TELESCÓPIOS ESPACIAIS",
+    "ASTRONOMIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Um telescópio largo demais para o foguete, dobrado como origami, tinha 344 itens que não podiam falhar. Cinco anos depois, ele continua trabalhando.",
+    "manchete": "🚨 CINCO ANOS DO JAMES WEBB: O TELESCÓPIO QUE TINHA 344 MANEIRAS DE FALHAR E MUDOU O QUE SABEMOS DO UNIVERSO JOVEM 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como o James Webb abriu no espaço um escudo de cinco camadas e um espelho de 6,5 metros, com 344 itens críticos sem substituto, a caminho de um ponto distante de qualquer conserto.",
+      "😰 Ele reconstitui o susto de 31 de dezembro de 2021, quando a confirmação de uma trava não chegou e a equipe encontrou a resposta em um sensor que havia esfriado de repente.",
+      "🌌 O vídeo percorre as descobertas, da galáxia MoM-z14 ao dióxido de carbono em WASP-39 b, e explica por que o combustível para cerca de 20 anos é estimativa, sem garantia de duração."
+    ],
+    "hashtags": [
+      "#JamesWebb",
+      "#JWST",
+      "#NASA",
+      "#ESA",
+      "#Galáxias",
+      "#Exoplanetas",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "James Webb faz 5 anos: o telescópio que venceu 344 'maneiras de falhar'",
+    "alternativos": [
+      "James Webb completa cinco anos: como ele se abriu no espaço e o que já viu",
+      "Telescópio James Webb: a abertura de 344 riscos e cinco anos de descobertas"
+    ],
+    "linha_fina": "Escudo e espelho precisaram se abrir longe de qualquer conserto; cinco anos depois, o telescópio acumula descobertas e tem combustível estimado para cerca de duas décadas desde o lançamento.",
+    "meta_descricao": "James Webb completa cinco anos no espaço: como o telescópio superou 344 itens críticos, o que descobriu e quanto tempo de combustível ainda deve ter.",
+    "slug": "james-webb-cinco-anos-344-maneiras-de-falhar",
+    "palavra_chave": "James Webb",
+    "secundarias": [
+      "telescópio espacial",
+      "escudo de cinco camadas",
+      "MoM-z14",
+      "infravermelho"
+    ],
+    "contagem_palavras": 808,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, o telescópio James Webb aberto no espaço negro, com o espelho dourado de 18 segmentos hexagonais acima do grande escudo prateado, iluminado por baixo pelo Sol.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, detalhe da borda do escudo solar, com cinco películas metálicas finas, esticadas e separadas por vãos, iluminadas pelo Sol de um lado e em sombra do outro.",
+      "paragrafo": "antes do parágrafo 5"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma estrela jovem brilha no centro de um disco de poeira, envolta por nuvens escuras e alaranjadas de gás, em cena imaginada que não imita imagem de telescópio.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

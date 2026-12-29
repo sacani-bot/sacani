@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística da sonda Juice em órbita de Ganimedes, com Júpiter ao fundo. É a fase final da missão, que a ESA quer proteger; a retirada dos sobrevoos de Europa ainda está em avaliação.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Sonda de corpo preto, antena branca e dois painéis solares em cruz sobre uma lua cinzenta de gelo, com crateras e faixas claras, e Júpiter ao fundo.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística, em corte, de um compartimento blindado de eletrônica em uma sonda. O desenho não reproduz o interior real da Juice, e a ESA não informa falha de peça em voo.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Caixa metálica cinzenta de paredes grossas aberta em corte, com placas de circuito verdes empilhadas, componentes pretos e feixes de fios no interior.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística de Europa, a menor, e Ganimedes, lado a lado. A proximidade entre as duas luas é recurso do desenho; a visita da Juice a Europa é plano em avaliação.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Duas luas sobre fundo preto: uma menor, clara, com riscos avermelhados, e outra maior, cinza-acastanhada, com crateras claras.",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística de Kallichore, com Júpiter ao longe. O sobrevoo é uma recomendação em avaliação, e a aparência é imaginada, já que a lua nunca foi vista de perto.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Pequeno corpo rochoso cinzento, irregular e com crateras, com Júpiter pequeno e distante ao fundo.",
+    "antes_do_paragrafo": 15
+  }
+]

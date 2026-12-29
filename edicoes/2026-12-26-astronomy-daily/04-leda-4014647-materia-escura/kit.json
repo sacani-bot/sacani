@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "LEDA 4014647",
+    "MATÉRIA ESCURA",
+    "GALÁXIA ANÃ",
+    "GALÁXIAS ANÃS",
+    "NGC 1052",
+    "DF2",
+    "DF4",
+    "DF7",
+    "DF9",
+    "GALÁXIAS ULTRADIFUSAS",
+    "COLISÃO DE GALÁXIAS",
+    "ANÃ-BALA",
+    "HALO DE MATÉRIA ESCURA",
+    "DISPERSÃO DE VELOCIDADES",
+    "MASSA DAS GALÁXIAS",
+    "IDADE DAS ESTRELAS",
+    "FORMAÇÃO ESTELAR",
+    "ESPECTROSCOPIA",
+    "KCWI",
+    "KECK II",
+    "OBSERVATÓRIO KECK",
+    "MAUNAKEA",
+    "DANIEL VAZ",
+    "UNIVERSIDADE DE SWINBURNE",
+    "MNRAS",
+    "EVOLUÇÃO DE GALÁXIAS",
+    "COSMOLOGIA",
+    "ASTROFÍSICA",
+    "ASTRONOMIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🔎 Uma galáxia anã aparece inteira perto da ponta de uma fila de supostos destroços de uma colisão cósmica. Ela estava na batida ou só parece estar no lugar errado?",
+    "manchete": "🚨 SOBREVIVENTE OU INTRUSA? GALÁXIA ANÃ COM MUITA MATÉRIA ESCURA DESAFIA OS DETETIVES DO COSMOS 🚨",
+    "paragrafos": [
+      "🌌 O vídeo apresenta LEDA 4014647, galáxia anã com cerca de 70% da massa de sua região interna em matéria escura. Ela aparece alinhada a três galáxias que quase não têm essa substância invisível.",
+      "⚖️ A pista veio do telescópio Keck II, no Havaí, que mediu a agitação das estrelas. O vídeo explica como esse movimento denuncia a massa escondida e por que ele derruba uma das três explicações possíveis.",
+      "💥 Restam duas: sobrevivente de uma colisão hipotética há cerca de 8 bilhões de anos ou alinhamento casual. Os autores não escolhem, e o vídeo mostra quais observações podem resolver o caso."
+    ],
+    "hashtags": [
+      "#MatériaEscura",
+      "#LEDA4014647",
+      "#GaláxiaAnã",
+      "#Galáxias",
+      "#Keck",
+      "#Cosmologia",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "LEDA 4014647 sobreviveu a uma colisão ou está na fila por acaso?",
+    "alternativos": [
+      "LEDA 4014647: o caso da anã que pode ter saído inteira de uma colisão",
+      "Matéria escura descarta uma das três origens de galáxia anã, diz estudo"
+    ],
+    "linha_fina": "Medida feita no Havaí encontra muita matéria escura no interior da galáxia anã e elimina uma das três origens possíveis, mas deixa duas em aberto.",
+    "meta_descricao": "LEDA 4014647 tem cerca de 70% de matéria escura na região interna. Estudo investiga se a anã sobreviveu a uma colisão ou se alinhou por acaso.",
+    "slug": "leda-4014647-sobrevivente-colisao-ou-acaso",
+    "palavra_chave": "LEDA 4014647",
+    "secundarias": [
+      "matéria escura",
+      "galáxia anã",
+      "NGC 1052",
+      "anã-bala"
+    ],
+    "contagem_palavras": 798,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma galáxia anã compacta, quase redonda e de brilho suave em primeiro plano, à direita, com cinco galáxias pálidas e difusas enfileiradas em diagonal ao fundo, contra o espaço escuro, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma pequena galáxia dourada e sem braços espirais no centro de uma grande névoa azulada e translúcida, recurso visual para o halo invisível de matéria escura, sem texto.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, a cúpula branca e aberta de um grande observatório genérico no cume avermelhado de um vulcão, à noite, acima de um mar de nuvens e sob o céu estrelado, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}
