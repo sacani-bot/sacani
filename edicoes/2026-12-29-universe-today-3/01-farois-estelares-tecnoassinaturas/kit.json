@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "TECNOASSINATURAS",
+    "TECNÉCIO",
+    "TECNÉCIO-99",
+    "PROMÉCIO",
+    "FAROL ESTELAR",
+    "SETI",
+    "VIDA EXTRATERRESTRE",
+    "CIVILIZAÇÕES EXTRATERRESTRES",
+    "INTELIGÊNCIA EXTRATERRESTRE",
+    "ESCALA DE KARDASHEV",
+    "JAMES GUILLOCHON",
+    "ESPECTROSCOPIA",
+    "LINHAS ESPECTRAIS",
+    "ULTRAVIOLETA",
+    "ESTRELAS DO TIPO B",
+    "ESTRELAS AM",
+    "ESTRELAS HGMN",
+    "ESTRELA DE PRZYBYLSKI",
+    "BETA PICTORIS",
+    "EXOCOMETAS",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "HARPS",
+    "FISSÃO NUCLEAR",
+    "CAPTURA DE NÊUTRONS",
+    "ELEMENTOS RADIOATIVOS",
+    "COMUNICAÇÃO A LASER",
+    "VIA LÁCTEA",
+    "ARXIV",
+    "ASTRONOMIA",
+    "UNIVERSE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "⭐ E se uma civilização usasse uma estrela inteira para dizer “estamos aqui”?",
+    "manchete": "🚨 QUANTO CUSTARIA TRANSFORMAR UMA ESTRELA EM FAROL PARA SER VISTO NA GALÁXIA? 🚨",
+    "paragrafos": [
+      "☢️ O vídeo mostra o cálculo de James Guillochon sobre quanto tecnécio, elemento radioativo sem versão estável, uma civilização teria de despejar numa estrela para que astrônomos distantes notassem algo estranho na luz dela.",
+      "⚡ Numa estrela como o Sol, o farol exigiria milhões de vezes a potência da humanidade. Numa estrela azul e quieta, sairia muito mais barato, e caberia na potência atual se um campo magnético, ainda não verificado, segurasse o material.",
+      "🔭 O vídeo mostra também a busca em registros de 222 estrelas, sem nenhum sinal de tecnécio, e explica quando o laser seria melhor. É um estudo teórico, ainda sem revisão por pares."
+    ],
+    "hashtags": [
+      "#Tecnoassinaturas",
+      "#SETI",
+      "#Tecnécio",
+      "#VidaExtraterrestre",
+      "#Estrelas",
+      "#ViaLáctea",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Civilização extraterrestre poderia usar estrela como farol, diz estudo",
+    "alternativos": [
+      "Farol estelar: quanto tecnécio denunciaria uma civilização na Galáxia?",
+      "Tecnoassinaturas: busca por tecnécio em 222 estrelas não acha sinal"
+    ],
+    "linha_fina": "Cálculo teórico, ainda sem revisão por pares, estima quanto tecnécio e quanta energia uma civilização gastaria para deixar um sinal na luz de uma estrela; nada foi detectado em 222 astros examinados",
+    "meta_descricao": "Civilização extraterrestre poderia usar uma estrela como farol? Cálculo teórico estima a energia; em 222 estrelas, nenhum sinal apareceu.",
+    "slug": "civilizacao-extraterrestre-estrela-farol-tecnecio",
+    "palavra_chave": "civilização extraterrestre",
+    "secundarias": [
+      "farol estelar",
+      "tecnoassinaturas",
+      "tecnécio",
+      "escala de Kardashev"
+    ],
+    "contagem_palavras": 813,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma estrela branco-azulada muito brilhante vista do espaço, com um fluxo tênue de partículas metálicas prateadas caindo em direção à superfície e a faixa da Via Láctea ao fundo, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a superfície de uma estrela amarela como o Sol em corte, com células de convecção borbulhantes que arrastam e diluem um filete prateado de material nas camadas externas, sem texto.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma nuvem tênue de gás prateado cruza o disco de uma estrela amarela, com uma pequena nave não tripulada em silhueta ao longe e o espaço escuro em volta, sem texto.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

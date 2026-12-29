@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "Achernar, estrela quente do tipo B, em imagem do levantamento Digitized Sky Survey. Ela só ilustra a classe: gira depressa demais para servir de farol como o do estudo, e nenhum sinal artificial foi visto ali.",
+    "credito": "Crédito: Roberto Mura (2022), Wikimedia Commons, com dados do Digitized Sky Survey/STScI e Aladin/CDS · CC BY-SA 4.0, via Universe Today",
+    "alt": "Estrela muito brilhante, de centro branco e halo azul, em fundo escuro com muitas estrelas pequenas alaranjadas.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig05.png",
+    "legenda": "A luz ultravioleta da estrela HD 175640, em preto, e a mesma luz com tecnécio acrescentado no computador, em laranja. Embaixo, a diferença ampliada: é esse pequeno vale que denunciaria o farol.",
+    "credito": "Crédito: Guillochon (2026), preprint, arXiv:2612.32630 · CC BY 4.0",
+    "alt": "Seis painéis em duas fileiras: em cima, curvas preta e laranja quase sobrepostas, com vales profundos; embaixo, vales laranja e azul sobre uma faixa cinza.",
+    "antes_do_paragrafo": 6
+  },
+  {
+    "arquivo": "imagens/fig03.png",
+    "legenda": "O preço do farol em sete tipos de estrela, das frias, à esquerda, às quentes: em cima, a massa do elemento radioativo; embaixo, a potência, com a escala de Kardashev à direita. Em verde, o tecnécio lido do espaço no ultravioleta; o valor mais baixo, na estrela B, supõe que ele fique preso na atmosfera.",
+    "credito": "Crédito: Guillochon (2026), preprint, arXiv:2612.32630 · CC BY 4.0",
+    "alt": "Dois gráficos com círculos azuis, triângulos rosa, losangos verdes e quadrados laranja distribuídos por sete tipos de estrela, com escalas verticais em potências de dez.",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "imagens/fig04.png",
+    "legenda": "O telescópio espacial Hubble, fotografado da nave Atlantis em maio de 2009. Vieram dele parte dos espectros de arquivo em que o autor procurou tecnécio, sem encontrar.",
+    "credito": "Crédito: NASA/GSFC (2009), GSFC_20171208_Archive_e002151 · uso livre com crédito, segundo as diretrizes de mídia da NASA",
+    "alt": "Telescópio espacial cilíndrico, revestido de material metálico, com um grande painel solar à esquerda, visto de perto com a Terra azul e nuvens ao fundo.",
+    "antes_do_paragrafo": 16
+  }
+]

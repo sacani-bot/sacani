@@ -1,0 +1,52 @@
+{
+  "cartola": "TECNOASSINATURAS · ESTRELAS",
+  "titulo": "Quanto custaria transformar uma estrela em farol para anunciar uma civilização à Galáxia",
+  "linha_fina": "Cálculo teórico estima a massa de tecnécio e a energia para deixar um sinal artificial na luz estelar; nada foi detectado em 222 estrelas",
+  "chamada_redes": "⭐ E se uma civilização usasse a própria estrela como farol?\n☢️ Um preprint calcula quanto tecnécio seria preciso e a conta de energia.\n🔭 Em 222 estrelas examinadas, nenhum sinal.\n#Astronomia #SETI #Tecnoassinaturas #Technosignatures #Space",
+  "tags_blog": [
+    "TECNOASSINATURAS",
+    "TECNÉCIO",
+    "TECNÉCIO-99",
+    "PROMÉCIO",
+    "FAROL ESTELAR",
+    "SETI",
+    "VIDA EXTRATERRESTRE",
+    "CIVILIZAÇÕES EXTRATERRESTRES",
+    "INTELIGÊNCIA EXTRATERRESTRE",
+    "ESCALA DE KARDASHEV",
+    "JAMES GUILLOCHON",
+    "ESPECTROSCOPIA",
+    "LINHAS ESPECTRAIS",
+    "ULTRAVIOLETA",
+    "ESTRELAS DO TIPO B",
+    "ESTRELAS AM",
+    "ESTRELAS HGMN",
+    "ESTRELA DE PRZYBYLSKI",
+    "BETA PICTORIS",
+    "EXOCOMETAS",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "HARPS",
+    "FISSÃO NUCLEAR",
+    "CAPTURA DE NÊUTRONS",
+    "ELEMENTOS RADIOATIVOS",
+    "COMUNICAÇÃO A LASER",
+    "VIA LÁCTEA",
+    "ARXIV",
+    "ASTRONOMIA",
+    "UNIVERSE TODAY"
+  ],
+  "estimativa_palavras": 5482,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Guillochon, J. (2026). How to Be Seen: Polluting Your Own Star as a Beacon to the Galaxy. Preprint, arXiv:2612.32630",
+      "url": "https://arxiv.org/abs/2612.32630",
+      "papel": "texto integral lido para a reportagem e origem de cinco das figuras"
+    },
+    {
+      "titulo": "Why E.T. Might Use Galactic Stellar Beacons To Attract Attention, de Bruce Dorminey (Universe Today, 29 de dezembro de 2026)",
+      "url": "https://www.universetoday.com/articles/why-et-might-use-galactic-stellar-beacons-to-attract-attention",
+      "papel": "fonte de apoio e origem das declarações do autor por e-mail"
+    }
+  ]
+}
