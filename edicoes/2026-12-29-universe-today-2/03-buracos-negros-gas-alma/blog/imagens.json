@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig12.png",
+    "legenda": "Concepção artística de um núcleo galáctico ativo: o gás espirala e brilha em torno do buraco negro, e um jato de partículas escapa do centro. A ilustração não retrata uma galáxia específica do estudo.",
+    "credito": "Crédito: NASA, ESA, CSA, Joseph Olmsted (STScI) (sem data na legenda) · ilustração, reprodução com crédito, via Universe Today",
+    "alt": "Ilustração de um disco alaranjado de gás em torno de uma pequena esfera preta, com um feixe branco subindo do centro.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig14.png",
+    "legenda": "Antenas do ALMA à noite no planalto de Chajnantor, no Chile. As manchas claras no céu são a Grande e a Pequena Nuvem de Magalhães, galáxias companheiras da Via Láctea.",
+    "credito": "Crédito: ESO/C. Malin (2013), imagem ann13016a · CC BY 4.0",
+    "alt": "Antenas parabólicas brancas num terreno plano à noite, sob céu estrelado com duas manchas claras.",
+    "antes_do_paragrafo": 6
+  },
+  {
+    "arquivo": "imagens/fig05.png",
+    "legenda": "Vinte das galáxias de núcleo ativo do estudo. À esquerda, em luz visível; à direita, na mesma ordem, o gás traçado pelo monóxido de carbono, do azul-escuro (fraco) ao amarelo (intenso).",
+    "credito": "Crédito: Wilkinson et al. (2026), Monthly Notices of the Royal Astronomical Society, doi:10.1093/mnras/stag1796; figura da versão arXiv:2609.25371 · licença não exclusiva do arXiv (artigo publicado: CC BY 4.0)",
+    "alt": "Mosaico com vinte fotos coloridas de galáxias à esquerda e vinte mapas em azul e amarelo sobre fundo branco à direita.",
+    "antes_do_paragrafo": 9
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "Quanto as galáxias ativas (rosa) diferem das parecidas de núcleo quieto; em cinza, a variação natural entre galáxias quietas. Da esquerda para a direita: densidade de gás no centro, fração de gás no centro e razão entre as frações do centro e da periferia; zero é nenhuma diferença.",
+    "credito": "Crédito: Wilkinson et al. (2026), Monthly Notices of the Royal Astronomical Society, doi:10.1093/mnras/stag1796; figura da versão arXiv:2609.25371 · licença não exclusiva do arXiv (artigo publicado: CC BY 4.0)",
+    "alt": "Três histogramas lado a lado com barras rosadas e cinzentas sobrepostas e linhas tracejadas verticais.",
+    "antes_do_paragrafo": 12
+  }
+]

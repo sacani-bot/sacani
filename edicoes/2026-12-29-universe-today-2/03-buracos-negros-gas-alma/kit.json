@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "BURACO NEGRO",
+    "BURACO NEGRO SUPERMASSIVO",
+    "NÚCLEO GALÁCTICO ATIVO",
+    "AGN",
+    "GALÁXIAS",
+    "EVOLUÇÃO DAS GALÁXIAS",
+    "FORMAÇÃO DE ESTRELAS",
+    "GÁS MOLECULAR",
+    "MONÓXIDO DE CARBONO",
+    "HIDROGÊNIO MOLECULAR",
+    "ALMA",
+    "ATACAMA",
+    "CHAJNANTOR",
+    "NRAO",
+    "ESO",
+    "SDSS",
+    "SALVAGE",
+    "SCOTT WILKINSON",
+    "SARA ELLISON",
+    "UNIVERSIDADE DE VICTORIA",
+    "QUEEN'S UNIVERSITY",
+    "MNRAS",
+    "RETROALIMENTAÇÃO DE BURACO NEGRO",
+    "JATOS RELATIVÍSTICOS",
+    "RADIOASTRONOMIA",
+    "DIAGRAMA WHAN",
+    "CID FERNANDES",
+    "RAIOS X",
+    "SIMULAÇÕES COSMOLÓGICAS",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🕳️ Buracos negros famintos varrem o gás do centro das galáxias? Um garimpo no arquivo do ALMA foi atrás do estrago.",
+    "manchete": "🚨 BURACO NEGRO ACESO, GÁS NO LUGAR: NO CONJUNTO DE 70 GALÁXIAS, O VAZIO QUE SE PROCURAVA NO CENTRO NÃO APARECEU 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como astrônomos usaram mais de 13 anos de dados do ALMA, no Chile, para comparar 70 galáxias próximas de buraco negro ativo com outras parecidas, de núcleo quieto.",
+      "📡 Nos milhares de anos-luz centrais, a fração de gás, matéria-prima das estrelas, é em média a mesma nos dois grupos. Dois subgrupos trazem indícios fracos de escassez, que não valem como detecção.",
+      "⏳ O vídeo explica também o que o estudo não diz. Os buracos negros seguem suspeitos de frear a formação de estrelas, e o vazio pode ser pequeno demais ou surgir quando o núcleo já se apagou."
+    ],
+    "hashtags": [
+      "#BuracoNegro",
+      "#Galáxias",
+      "#ALMA",
+      "#Astronomia",
+      "#Estrelas",
+      "#Astrofísica",
+      "#Universo",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Buraco negro ativo: ALMA não vê falta geral de gás em 70 galáxias",
+    "alternativos": [
+      "Centro de galáxias com buraco negro ativo não mostra falta geral de gás",
+      "Gás resiste no centro de galáxias com buraco negro ativo, diz estudo"
+    ],
+    "linha_fina": "Galáxias próximas de núcleo ativo têm, em média, tanto combustível para estrelas nos milhares de anos-luz centrais quanto as de núcleo quieto; o estudo não inocenta os buracos negros.",
+    "meta_descricao": "Galáxias com buraco negro ativo têm, em média, tanto gás no centro quanto as quietas, indica o ALMA. O estudo não descarta efeitos menores.",
+    "slug": "buraco-negro-ativo-gas-galaxias-alma",
+    "palavra_chave": "buraco negro ativo",
+    "secundarias": [
+      "gás molecular",
+      "núcleo galáctico ativo",
+      "formação de estrelas",
+      "observatório ALMA"
+    ],
+    "contagem_palavras": 808,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma galáxia espiral vista em ângulo, com braços azulados e nuvens de gás frio em tons de âmbar concentradas até o centro, onde brilha um núcleo compacto e intenso, sobre fundo escuro com poucas galáxias distantes, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, dezenas de antenas parabólicas brancas espalhadas por um planalto desértico e avermelhado de grande altitude, ao anoitecer, todas voltadas para a mesma direção do céu estrelado, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, close do centro de uma galáxia, com o disco luminoso em torno de um buraco negro, uma pequena clareira de gás ao redor dele e, bem mais longe, nuvens densas e frias ainda intactas, sem texto.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}
