@@ -2,6 +2,16 @@
 
 `tools/rotina/producao.workflow.js` é o roteiro que a ferramenta **Workflow** executa para produzir as matérias de uma edição. Ele não baixa fontes nem publica nada: recebe a lista de matérias já apuradas e, para cada uma, encadeia seis agentes, cada um com uma tarefa e um papel diferente. O passo a passo completo da rotina diária (da leitura da pauta à publicação) está em `.claude/skills/edicao-diaria/SKILL.md`, e o da matéria avulsa (fonte enviada pelo editor), em `.claude/skills/materia-avulsa/SKILL.md`; este arquivo explica só o roteiro.
 
+## Modo rápido (padrão): `rapida.workflow.js`
+
+Por decisão do editor, a edição sai no modo rápido, com alvo de 15 minutos. O roteiro usa os mesmos textos de tarefa do modo completo (gerados por `node tools/qa/textos_tarefa.js <args.json> <tarefas>`), só das etapas 1 (dossiê e figuras), 2 (reportagem) e 5 (kit e postagem curta), e acrescenta:
+
+- **ilustrações**, em paralelo com o dossiê: o agente `ilustrador` grava `blog/cenas.json` (as quatro cenas planejadas, com legenda e texto alternativo) e depois gera as imagens no Gamma, em `blog/ilustracoes/ilustracaoN.jpg`;
+- **reportagem e kit lado a lado**: o kit parte do dossiê e descreve no briefing as cenas de `blog/cenas.json`;
+- **fechamento**: concordância entre postagem, kit e reportagem, tags e contagens, `verificacao.md` curto, `validar.py tudo`, `blog/imagens.json`, `blog/postagem.html` (`monta_postagem.py`) e `confere_blog.js`.
+
+Argumentos: `{ raiz, pasta, tmp, tarefas, hoje, materias: [{ slug, tipo, titulo }] }`. Uma execução por grupo de até quatro matérias, todas na mesma mensagem. A publicação no blog (`tools/publica_blog.py`) fica com a coordenação, depois do fechamento.
+
 ## O que cada etapa entrega
 
 Todas as entregas ficam em `edicoes/<pasta>/<slug>/` (`<pasta>` é a data na diária e `AAAA-MM-DD-<nome>` na avulsa). Cada etapa só começa quando a anterior terminou, e as matérias avançam independentemente umas das outras.
