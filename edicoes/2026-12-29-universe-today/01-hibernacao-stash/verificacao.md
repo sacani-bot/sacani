@@ -116,4 +116,6 @@ As 13 imagens foram abertas e comparadas com as legendas. Nenhuma legenda precis
 - Alterado por último: as três frases acima, já comparadas com as fontes nesta auditoria, mas sem uma segunda conferência independente.
 - HTML do blog montado de novo depois da última mudança: 4 imagens, aprovado, com um aviso sobre a largura da primeira.
 
+- **Revisão final da edição:** quatro lentes de conferência independentes, sem erro confirmado nesta matéria.
+
 Estado final: reportagem com 5.234 palavras, 44 parágrafos e 13 figuras; corpo da postagem com 822 palavras e 18 parágrafos; total de 832 contando intertítulo e "Saiba mais" (não há linha de revista); os seis validadores aprovados, sem erros nem avisos.

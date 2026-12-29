@@ -18,7 +18,7 @@ Para estudar esse intervalo, é preciso saber como o par era no começo. A maior
 
 Um aglomerado resolve parte do problema porque funciona como uma turma de escola. Suas estrelas nasceram quase juntas, e basta saber o ano de matrícula para estimar a idade de todas. Vale até para a aluna que mudou muito de aparência, como a estrela que virou anã branca.
 
-A equipe observou o par com os telescópios Keck I e Gemini Norte, no Havaí, e Shane, na Califórnia, e com o satélite Swift, da Nasa. A luz separada em cores revelou a temperatura da anã branca e o movimento das duas estrelas.
+A equipe observou o par com os telescópios Keck I e Gemini Norte, no Havaí, e Shane, na Califórnia, e com o satélite Swift, da NASA. A luz separada em cores revelou a temperatura da anã branca e o movimento das duas estrelas.
 
 A anã branca tem 1,06 massa solar e está a 39.100 kelvins, quase sete vezes a temperatura da superfície do Sol. É a de maior massa num par desse tipo ligado a um aglomerado. A anã vermelha tem 0,37 massa solar.
 

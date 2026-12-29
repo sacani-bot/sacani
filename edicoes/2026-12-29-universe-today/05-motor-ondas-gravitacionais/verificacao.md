@@ -115,4 +115,6 @@ Nenhum marcador foi movido.
 
 - **Conferências da coordenação (29/12/2026):** o vínculo de Bobrick e Martire com o laboratório da Applied Physics foi lido na página 1 do arXiv:2102.06824v2, e a frase do parágrafo 37 passou a dizer só isso; a pendência está resolvida. O empuxo de cada motor do Falcon 9 (cerca de 840 mil newtons) sai dos mais de 1,7 milhão de libras-força do primeiro estágio, divididos por nove motores, e sustenta os "dois terços".
 
+- **Revisão final da edição:** a legenda da fig05 dava como certa a origem do deslocamento da galáxia 3C 186, que a equipe do Hubble considera a mais plausível; corrigida. Os nomes por extenso de LIGO e LISA foram igualados aos da matéria 02.
+
 Estado final: reportagem com 5.034 palavras, 43 parágrafos e 8 figuras; corpo da postagem com 807 palavras e 18 parágrafos, 837 contando intertítulo, linha da revista e "Saiba mais"; os seis validadores aprovados, sem erros nem avisos.

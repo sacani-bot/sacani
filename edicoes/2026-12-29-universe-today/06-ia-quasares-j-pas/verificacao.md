@@ -113,4 +113,6 @@ As 11 imagens foram abertas e comparadas com as legendas. Nenhum marcador precis
 - **Imagem.** fig02 foi extraída de novo do PDF em resolução maior, porque a anterior tinha 1.022 pixels de largura, abaixo do pedido para o blog. O conteúdo é o mesmo.
 - **Alterado por último, sem nova conferência independente.** A frase do F1 na postagem e a nova extração de fig02.
 
+- **Revisão final da edição:** quatro lentes de conferência independentes, sem erro confirmado nesta matéria.
+
 Estado final: reportagem com 4.642 palavras, 47 parágrafos e 11 figuras; postagem com 791 palavras e 18 parágrafos no corpo, 810 palavras contando intertítulo, linha da revista e "Saiba mais"; os seis validadores APROVADOS, sem erros nem avisos; HTML do blog APROVADO, com quatro imagens.

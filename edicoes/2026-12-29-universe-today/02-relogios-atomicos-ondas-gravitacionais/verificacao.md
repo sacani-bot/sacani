@@ -117,4 +117,6 @@ Confiança média: nenhum item.
 - Origem: nenhum parágrafo da matéria ou da postagem é tradução corrida do post do Universe Today. As falas foram dadas ao comunicado da UC Berkeley, e não ao site, e o texto diz isso.
 - Alterado por último e sem nova conferência independente: a frase da postagem, as duas legendas e a menção de licença acima.
 
+- **Revisão final da edição:** quatro lentes de conferência independentes, sem erro confirmado nesta matéria.
+
 Estado final: reportagem com 5.329 palavras, 48 parágrafos e 27 figuras; corpo da postagem com 827 palavras e 18 parágrafos; 848 palavras contando tudo. Os seis validadores (fonte, figuras, matéria, editorial, kit e postagem) terminaram APROVADOS, sem erros nem avisos; o HTML do blog, com 4 imagens, também foi aprovado.

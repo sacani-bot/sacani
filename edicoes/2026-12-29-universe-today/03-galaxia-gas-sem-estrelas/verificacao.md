@@ -133,4 +133,6 @@ As 14 legendas foram comparadas com as imagens e com as legendas originais. Cré
 - HTML do blog remontado depois da última mudança e aprovado, com quatro figuras.
 - Alterações por último, sem nova conferência independente: as duas frases citadas acima.
 
+- **Revisão final da edição:** um achado confirmado no título (faltava "conhecida", como diz o artigo) e um no crédito da fig13 (faltava o ano, 2022, confirmado em resultado de busca porque o site do NRAO estava fora do ar); os dois foram corrigidos.
+
 Estado final: reportagem com 4.840 palavras, 46 parágrafos e 14 figuras; corpo da postagem com 818 palavras e 18 parágrafos; 838 palavras contando tudo. Seis validadores aprovados, sem erros, com um aviso (palavra-chave no título SEO, explicado acima).
