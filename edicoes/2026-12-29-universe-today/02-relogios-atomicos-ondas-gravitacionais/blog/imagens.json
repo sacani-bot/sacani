@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig21.png",
+    "legenda": "Concepção artística de pares de satélites que trocam feixes de laser sobre uma malha que representa o espaço-tempo ondulado. O relógio na nave em primeiro plano simboliza os átomos aprisionados; nada disso foi construído.",
+    "credito": "Crédito: Dhruva Ganapathy/UC Berkeley (2026) · direitos reservados, reprodução jornalística com crédito",
+    "alt": "Desenho de satélites brancos com painéis solares, em pares unidos por feixes vermelhos, sobre uma malha azulada ondulada em fundo azul-escuro; um deles traz um mostrador de relógio.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig25.png",
+    "legenda": "Relógio atômico experimental de estrôncio do JILA, nos Estados Unidos, numa composição de várias fotos que realça os feixes de laser. Não é o equipamento de Berkeley, mas pertence à mesma família.",
+    "credito": "Crédito: Ye group and Baxley/JILA/NIST (2012) · domínio público, via Universe Today",
+    "alt": "Bancada de laboratório repleta de lentes, suportes metálicos e cabos, banhada por intensa luz roxa e vermelha de lasers.",
+    "antes_do_paragrafo": 8
+  },
+  {
+    "arquivo": "imagens/fig15.png",
+    "legenda": "Esquema, fora de escala, da rede simulada: três pares de satélites em órbita do Sol, a quatro vezes a distância entre a Terra e o Sol (4 AU). As setas vermelhas são os lasers trocados ao longo de 10 milhões de quilômetros.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0",
+    "alt": "Círculo preto com um disco amarelo no centro e, na borda direita, três pares de quadrados pretos ligados por setas vermelhas, com ângulos de 30 e 60 graus marcados.",
+    "antes_do_paragrafo": 12
+  },
+  {
+    "arquivo": "imagens/fig22.png",
+    "legenda": "Shimon Kolkowitz (à direita), Dhruva Ganapathy (ao centro) e Shuo Ma no laboratório de Berkeley onde constroem relógios ópticos. Ma integra o grupo, mas não assina o estudo.",
+    "credito": "Crédito: Charlotte Buchen Khadra/UC Berkeley (2026) · direitos reservados, reprodução jornalística com crédito",
+    "alt": "Três homens de pé numa sala escura, atrás de uma bancada coberta de componentes ópticos com brilho azul, vistos por entre dezenas de cabos pendurados.",
+    "antes_do_paragrafo": 16
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "titulo_original": "Gravitational-wave astronomy with a space-based optical clock network",
+  "autores": [
+    "Dhruva Ganapathy",
+    "Divya Singh",
+    "Sammith Singamsetty",
+    "Shimon Kolkowitz"
+  ],
+  "instituicoes": [
+    "Departamento de Física, Universidade da Califórnia em Berkeley, Estados Unidos"
+  ],
+  "veiculo": "Physical Review D (publicado em 9 de dezembro de 2026); texto lido na versão dos autores, arXiv:2606.01516v2, de 26 de agosto de 2026",
+  "veiculo_curto": "Physical Review D",
+  "ano": 2026,
+  "volume_paginas": "volume 114, número 12, artigo 122002",
+  "doi": "10.1103/xr78-l2zs",
+  "doi_arxiv": "10.48550/arXiv.2606.01516",
+  "arxiv": "2606.01516",
+  "url_principal": "https://doi.org/10.1103/xr78-l2zs",
+  "origem_pauta": "editor",
+  "url_universetoday": "https://www.universetoday.com/articles/hunting-hidden-black-holes-with-space-based-atomic-clocks",
+  "titulo_universetoday": "Hunting Hidden Black Holes With Space-Based Atomic Clocks",
+  "autor_universetoday": "Andy Tomaswick",
+  "licenca": "Artigo e figuras, na versão do arXiv, sob Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional (CC BY-NC-SA 4.0); imagens da UC Berkeley reproduzidas com crédito; foto do relógio de estrôncio (JILA/NIST) e fotos da NASA em domínio público",
+  "licenca_curta": "CC BY-NC-SA 4.0 (versão do arXiv)",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "citacao_completa": "Ganapathy, D., Singh, D., Singamsetty, S., & Kolkowitz, S. (2026). Gravitational-wave astronomy with a space-based optical clock network. Physical Review D, 114(12), 122002. https://doi.org/10.1103/xr78-l2zs. arXiv:2606.01516",
+  "n_paginas": 21,
+  "n_figuras": 27
+}
