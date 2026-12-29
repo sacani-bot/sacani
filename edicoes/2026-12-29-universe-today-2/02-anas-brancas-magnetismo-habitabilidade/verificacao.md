@@ -99,4 +99,6 @@ Nenhum.
 - Figuras: o crédito de fig09 passou a informar a licença do post. A página de origem continua não localizada (pendência 6).
 - Texto do Universe Today: nenhum parágrafo da matéria ou da postagem é tradução corrida do post, que não traz entrevista; as citações são do artigo e assim aparecem.
 - Alterado por último, sem nova conferência independente: as trocas da matéria, da postagem, do kit e do crédito de fig09 descritas acima.
+Revisão final da edição: quatro lentes de leitura e um verificador cético; nenhuma correção nesta matéria.
+
 - Estado final: reportagem com 4.802 palavras, 46 parágrafos e 11 figuras; corpo da postagem com 818 palavras e 18 parágrafos, 838 contando intertítulo, linha da revista e "Saiba mais"; os seis validadores (fonte, figuras, matéria, editorial, kit e postagem) aprovados, sem erros nem avisos; HTML do blog aprovado, com quatro imagens e dois avisos de largura (os gráficos fig04 e fig07 têm 989 e 999 pixels, abaixo dos 1.400 pedidos).

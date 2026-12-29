@@ -125,4 +125,6 @@ Os números de parágrafo e as contagens das seções anteriores são os da vers
 
 **Alterado por último.** Só os três trechos acima, relidos depois da mudança. O HTML do blog foi montado de novo com eles.
 
+Revisão final da edição: no crédito da figura 06, acrescentado "(data não informada)", porque a fonte não traz o ano.
+
 Estado final: reportagem com 4.844 palavras, 43 parágrafos e 17 figuras; corpo da postagem com 838 palavras e 18 parágrafos; total de 847 palavras contando intertítulo e "Saiba mais" (sem linha de revista, porque a fonte não é artigo). Os seis validadores terminaram aprovados, sem erros nem avisos, e o HTML do blog foi aprovado com quatro imagens.

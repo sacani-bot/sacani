@@ -124,4 +124,6 @@ As 14 legendas foram comparadas com as imagens e com as legendas originais; nenh
 - Comparação com o post do Universe Today: nenhum parágrafo é tradução corrida. As falas de Wilkinson vêm do comunicado do NRAO e estão atribuídas a ele; não há entrevista ao site.
 - Alterado por último, sem nova conferência independente: as cinco frases citadas acima, comparadas com a fonte apenas por quem as reescreveu, além das contagens de palavras em editorial.json e kit.json.
 
+Revisão final da edição: quatro lentes de leitura e um verificador cético; nenhuma correção nesta matéria.
+
 Estado final: reportagem com 4987 palavras, 46 parágrafos e 14 figuras; corpo da postagem com 808 palavras e 18 parágrafos; 830 palavras contando intertítulo, linha da revista e "Saiba mais". Os seis validadores foram aprovados, sem erros nem avisos; o HTML do blog foi aprovado com 4 imagens e um aviso, o da largura da imagem de abertura.

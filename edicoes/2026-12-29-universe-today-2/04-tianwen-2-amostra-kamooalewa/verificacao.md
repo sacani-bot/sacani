@@ -116,4 +116,6 @@ Nenhum marcador precisou mudar de lugar.
 - **HTML do blog.** Remontado depois das correções e aprovado na conferência, com quatro imagens e um aviso, o da largura da fig01 (pendência 11).
 - **Alterado por último.** As frases da postagem e o título SEO descritos acima, conferidos contra as fontes por quem os alterou, sem segunda leitura independente.
 
+Revisão final da edição: quatro lentes de leitura e um verificador cético; nenhuma correção nesta matéria.
+
 Estado final: reportagem com 4924 palavras, 43 parágrafos e 14 figuras; corpo da postagem com 832 palavras e 18 parágrafos; 847 palavras contando corpo, intertítulo e "Saiba mais" (não há linha de revista). Os seis validadores (fonte, figuras, matéria, editorial, kit e postagem) terminaram sem erros nem avisos.

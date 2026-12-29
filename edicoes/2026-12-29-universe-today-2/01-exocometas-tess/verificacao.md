@@ -110,4 +110,6 @@ As 11 imagens foram abertas e comparadas com as legendas. Todos os marcadores es
 - Alterado por último, sem nova conferência por outra pessoa: as frases corrigidas acima.
 - Pendências: nenhuma nova; vale a seção 4.
 
+Revisão final da edição: quatro lentes de leitura e um verificador cético; nenhuma correção nesta matéria.
+
 Estado final: reportagem com 4.846 palavras, 44 parágrafos e 11 figuras; corpo da postagem com 801 palavras e 18 parágrafos, 822 palavras contando tudo; os seis validadores aprovados, sem erros nem avisos; HTML da postagem aprovado, com 4 figuras.

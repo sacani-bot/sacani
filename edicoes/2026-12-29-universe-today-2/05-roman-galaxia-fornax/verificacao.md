@@ -122,4 +122,6 @@ Todas as 17 imagens foram abertas e comparadas com as legendas; só a da fig12 m
 - Postagem e kit: números, nomes, datas, a fala de Dominic Benford, título SEO, alternativos, linha fina, meta-descrição, slug, meta-texto e briefing foram conferidos com a matéria e as fontes. Nada precisou de correção. O link do "Saiba mais" é o de `fonte.json`, e as 30 tags são idênticas nos dois arquivos.
 - Post de origem: nenhum parágrafo é tradução corrida dele. As falas saíram da reportagem da NASA, não de entrevista ao Universe Today.
 - Alterado por último, sem nova conferência independente: as duas frases acima e o item 16 da seção 4.
+Revisão final da edição: no meta-texto do kit, "sem causa conhecida" passou a "excesso sem causa conhecida" (o que a NASA diz desconhecer é o motivo do excesso de supernovas).
+
 - Estado final: reportagem com 5.425 palavras, 46 parágrafos e 17 figuras; postagem com 819 palavras e 18 parágrafos no corpo, 832 palavras contando intertítulo e "Saiba mais" (não há linha de revista). Os seis validadores (fonte, figuras, matéria, editorial, kit e postagem) terminaram APROVADOS, com um aviso, o da largura da fig14; a conferência do HTML do blog também foi aprovada, com 4 figuras e um aviso, o da largura da fig07.
