@@ -1,10 +1,10 @@
-"""Preferências do aplicativo, guardadas só nesta máquina (dados/config.json)."""
+"""Preferências do aplicativo, guardadas só nesta máquina (pasta Leitor de Artigos, na pasta da pessoa)."""
 import json, os, threading
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 WEB = RAIZ / "web"
-DADOS = Path(os.environ.get("LEITOR_DADOS", RAIZ / "dados"))
+DADOS = Path(os.environ.get("LEITOR_DADOS", Path.home() / "Leitor de Artigos"))
 PROJETOS = DADOS / "projetos"
 ARQ = DADOS / "config.json"
 _trava = threading.Lock()
