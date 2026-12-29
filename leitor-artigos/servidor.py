@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Leitor de Artigos: servidor local. Uso: python servidor.py [--porta 8765] [--sem-abrir]"""
-import argparse, os, re, threading, webbrowser
+import argparse, hashlib, json, os, re, socket, threading, urllib.request, webbrowser
 
 import uvicorn
 from fastapi import Body, FastAPI, File, Form, Request, UploadFile
@@ -12,6 +12,38 @@ from leitor.projeto import DEPS, ETAPAS
 
 app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
 LOCAL = re.compile(r"(127\.0\.0\.1|localhost)(:\d+)?")
+
+
+def _marca():
+    """Identifica esta cópia do aplicativo: a pasta e o conteúdo do código."""
+    h = hashlib.sha256(str(config.DADOS.resolve()).encode())
+    for f in sorted([*config.RAIZ.glob("*.py"), *config.RAIZ.glob("leitor/*.py"), *config.WEB.glob("*.*")]):
+        h.update(f.read_bytes())
+    return h.hexdigest()[:16]
+
+
+MARCA = _marca()
+
+
+@app.get("/api/marca")
+def marca(): return {"marca": MARCA}
+
+
+def escolhe_porta(porta):
+    """Devolve (porta, já_aberto). Se outra versão ou outro programa ocupa a porta, usa a seguinte."""
+    sem_proxy = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    for p in range(porta, porta + 20):
+        with socket.socket() as s:
+            s.settimeout(1)
+            if s.connect_ex(("127.0.0.1", p)):
+                return p, False
+        try:
+            with sem_proxy.open(f"http://127.0.0.1:{p}/api/marca", timeout=3) as r:
+                if json.load(r).get("marca") == MARCA:
+                    return p, True
+        except (OSError, ValueError, AttributeError):
+            pass
+    raise SystemExit("Não achei um endereço livre. Reinicie o computador e abra de novo.")
 
 
 @app.middleware("http")
@@ -169,7 +201,13 @@ def main():
     ap.add_argument("--sem-abrir", action="store_true")
     a = ap.parse_args()
     config.PROJETOS.mkdir(parents=True, exist_ok=True)
+    a.porta, aberto = escolhe_porta(a.porta)
     url = f"http://localhost:{a.porta}"
+    if aberto:
+        print(f"\n  O aplicativo já estava aberto em {url}\n")
+        if not a.sem_abrir:
+            webbrowser.open(url)
+        return
     print(f"\n  Leitor de Artigos aberto em {url}\n  Deixe esta janela aberta enquanto usa. Para encerrar, feche-a ou aperte Ctrl+C.\n")
     if not a.sem_abrir:
         threading.Timer(1.2, lambda: webbrowser.open(url)).start()

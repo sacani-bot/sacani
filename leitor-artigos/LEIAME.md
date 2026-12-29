@@ -22,7 +22,7 @@ Não precisa instalar nada antes. Se faltar o Python, o aplicativo baixa uma có
 - **Windows:** dois cliques em `iniciar.bat`. Se aparecer um aviso azul: Mais informações, Executar assim mesmo.
 - **Linux:** `./iniciar.sh`
 
-A primeira abertura demora alguns minutos. Depois o aplicativo abre no navegador, em http://localhost:8765.
+A primeira abertura demora alguns minutos. Depois o aplicativo abre no navegador, em http://localhost:8765 (ou no número seguinte, se outra versão estiver aberta; o endereço certo aparece na janela).
 
 ## Entrar
 
