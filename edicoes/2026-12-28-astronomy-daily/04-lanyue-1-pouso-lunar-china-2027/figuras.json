@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do instante que o teste de 2027 precisa vencer: um módulo de pouso sem ninguém a bordo desce sobre quatro pernas, e os motores empurram a poeira lunar rente ao chão, em todas as direções. A aparência do veículo é aproximada, e o terreno é escolha do desenho.",
+    "legenda_pt": "Concepção artística do instante que o teste de 2027 precisa vencer: um módulo de pouso sem ninguém a bordo desce sobre quatro pernas, e os motores empurram a poeira lunar rente ao chão, em todas as direções. A aparência do veículo é aproximada, e o terreno é escolha do desenho.",
+    "alt": "Módulo lunar branco e prateado, com quatro pernas e dois painéis solares circulares, pairando pouco acima do solo cinzento da Lua enquanto lençóis de poeira se espalham sob ele, contra um céu preto.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística da separação durante a descida. O módulo de pouso, com as pernas abertas, afasta-se do módulo de propulsão, o cilindro que fez a freada. A manobra ocorre sem piloto, e depois dela o pouso depende só dos motores do próprio módulo. Distâncias e detalhes são escolha do desenho.",
+    "legenda_pt": "Concepção artística da separação durante a descida. O módulo de pouso, com as pernas abertas, afasta-se do módulo de propulsão, o cilindro que fez a freada. A manobra ocorre sem piloto, e depois dela o pouso depende só dos motores do próprio módulo. Distâncias e detalhes são escolha do desenho.",
+    "alt": "Módulo lunar com quatro pernas abertas e, a pouca distância, um cilindro metálico com um bocal de motor, os dois acima da superfície da Lua cheia de crateras.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística da decolagem vista do alto. O módulo inteiro sobe, pernas incluídas, e no chão ficam a poeira varrida pelos motores e quatro marcas redondas de apoio. Subir da superfície, e não apenas pousar nela, faz parte do que a agência chinesa quer examinar no teste.",
+    "legenda_pt": "Concepção artística da decolagem vista do alto. O módulo inteiro sobe, pernas incluídas, e no chão ficam a poeira varrida pelos motores e quatro marcas redondas de apoio. Subir da superfície, e não apenas pousar nela, faz parte do que a agência chinesa quer examinar no teste.",
+    "alt": "Vista aérea de um módulo lunar branco com pernas e dois painéis solares circulares sobre o solo da Lua, com sua sombra no chão, riscos claros de poeira varrida, quatro marcas redondas e crateras em volta.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do passo seguinte, caso os testes deem certo: dois astronautas caminham perto do módulo pousado, com um jipe lunar aberto por perto. As figuras humanas ajudam a imaginar a escala do veículo. A China declara a meta de levar pessoas à Lua antes de 2030; esta cena ainda não aconteceu.",
+    "legenda_pt": "Concepção artística do passo seguinte, caso os testes deem certo: dois astronautas caminham perto do módulo pousado, com um jipe lunar aberto por perto. As figuras humanas ajudam a imaginar a escala do veículo. A China declara a meta de levar pessoas à Lua antes de 2030; esta cena ainda não aconteceu.",
+    "alt": "Dois astronautas de traje branco e visor espelhado na superfície da Lua, diante de um módulo de pouso com pernas, escada e dois painéis circulares; à direita, um jipe aberto e os rastros de suas rodas, sob céu preto.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]

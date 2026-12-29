@@ -31,6 +31,8 @@ Opções:
                          matéria avulsa: o dia em que o editor mandou a fonte
   --tipo TIPO            diaria (padrão), avulsa ou universe-today (lote da fila do Universe Today, tools/pauta_ut.py:
                          a pasta é AAAA-MM-DD-universe-today, ou -universe-today-2, -3… com --nome; só --data e --rotulo)
+                         ou astronomy-daily (episódio do podcast Astronomy Daily: a pasta é AAAA-MM-DD-astronomy-daily,
+                         com a data do episódio; --pauta-url é o link do episódio; --rotulo opcional)
   --pauta-url URL        diária: o link colado pelo editor (o post do X com o resumo do dia);
                          obrigatório na diária, não se usa na matéria avulsa
   --pauta-descricao TXT  diária: uma linha dizendo o que é o link; se faltar, é montada a partir da data
@@ -87,7 +89,7 @@ def materias_existentes(pasta):
 def main():
     ap = argparse.ArgumentParser(description="Cria a pasta de uma edição nova (diária ou matéria avulsa), sem sobrescrever nada.")
     ap.add_argument("--data", required=True, metavar="AAAA-MM-DD")
-    ap.add_argument("--tipo", choices=("diaria", "avulsa", "universe-today"), default="diaria")
+    ap.add_argument("--tipo", choices=("diaria", "avulsa", "universe-today", "astronomy-daily"), default="diaria")
     ap.add_argument("--pauta-url", default=None, metavar="URL")
     ap.add_argument("--pauta-descricao", default="", metavar="TEXTO")
     ap.add_argument("--nome", default=None, metavar="NOME")
@@ -106,8 +108,20 @@ def main():
     except ValueError:
         ap.error(f"--data não é uma data válida: {args.data}")
     avulsa = args.tipo == "avulsa"
-    ut = args.tipo == "universe-today"
-    if ut:
+    ad = args.tipo == "astronomy-daily"
+    ut = args.tipo == "universe-today" or ad
+    if ad:
+        url = (args.pauta_url or "").strip()
+        if not re.match(r"https://www\.astronomydaily\.io/episodes/\S+$", url):
+            ap.error("--pauta-url é obrigatório: o link do episódio (https://www.astronomydaily.io/episodes/…)")
+        nome = args.nome or "astronomy-daily"
+        if not re.fullmatch(r"astronomy-daily(-[2-9])?", nome):
+            ap.error("--nome da edição astronomy-daily é astronomy-daily, astronomy-daily-2…")
+        rotulo = " ".join((args.rotulo or "").split())
+        if len(rotulo) > 60:
+            ap.error(f"--rotulo tem {len(rotulo)} caracteres (o máximo é 60)")
+        nome_pasta = f"{args.data}-{nome}"
+    elif ut:
         if any(v is not None for v in (args.pauta_url, args.fonte, args.fonte_url)) or args.pauta_descricao:
             ap.error("na edição universe-today a pauta é a fila do site: use só --data, --rotulo e, no segundo lote do dia, --nome")
         nome = args.nome or "universe-today"
@@ -160,10 +174,10 @@ def main():
             dados["rotulo"] = rotulo
         desc = f"matéria avulsa de {extenso} ({nome_pasta})"
     elif ut:
-        dados = {"data": args.data, "tipo": "universe-today", "pauta_url": url}
+        dados = {"data": args.data, "tipo": args.tipo, "pauta_url": url}
         if rotulo:
             dados["rotulo"] = rotulo
-        desc = f"edição Universe Today de {extenso} ({nome_pasta})"
+        desc = f"edição {'Astronomy Daily' if ad else 'Universe Today'} de {extenso} ({nome_pasta})"
     else:
         dados = {
             "data": args.data,

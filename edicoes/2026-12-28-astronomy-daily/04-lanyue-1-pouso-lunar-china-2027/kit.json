@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "LANYUE-1",
+    "LANYUE",
+    "POUSO LUNAR",
+    "MÓDULO LUNAR",
+    "LUA",
+    "CHINA",
+    "CMSA",
+    "PROGRAMA ESPACIAL CHINÊS",
+    "MISSÕES DE 2027",
+    "VOO SEM TRIPULAÇÃO",
+    "TESTE DE POUSO",
+    "DECOLAGEM NA LUA",
+    "EXPLORAÇÃO LUNAR",
+    "EXPLORAÇÃO ESPACIAL",
+    "ASTRONAUTAS",
+    "ESTAÇÃO ESPACIAL CHINESA",
+    "MENGZHOU",
+    "CHANG’E-7",
+    "LONGA MARCHA 10",
+    "TIANZHOU-11",
+    "SHENZHOU",
+    "POLO SUL LUNAR",
+    "HUAILAI",
+    "SURVEYOR 6",
+    "PROGRAMA APOLLO",
+    "PROGRAMA ARTEMIS",
+    "NASA",
+    "CORRIDA À LUA",
+    "ASTRONÁUTICA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🌕 A China quer pousar um módulo vazio na Lua em 2027 e fazê-lo decolar de lá, antes de confiar nele a vida de astronautas.",
+    "manchete": "🚨 CHINA PÕE NA LISTA DE 2027 UM POUSO NA LUA SEM NINGUÉM A BORDO 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra o que a agência chinesa de voos tripulados anunciou em 24 de dezembro: oito missões previstas para 2027, entre elas o teste do módulo Lanyue-1 na superfície da Lua.",
+      "🌑 O vídeo explica o que um voo sem tripulação precisa provar: frear sozinho, separar as duas partes na descida, pousar no automático, cortar os motores na hora certa e subir de novo.",
+      "📅 O vídeo conta por que a data intriga, já que um slide vazado falava em 2028, e o que ainda falta saber antes da meta chinesa de levar pessoas à Lua antes de 2030."
+    ],
+    "hashtags": [
+      "#Lanyue1",
+      "#Lua",
+      "#China",
+      "#PousoLunar",
+      "#ExploraçãoEspacial",
+      "#Astronáutica",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Pouso lunar sem tripulação entra na lista da China para 2027",
+    "alternativos": [
+      "Lanyue-1: China prevê para 2027 teste de pouso e decolagem na Lua",
+      "Pouso lunar vazio: o que o módulo chinês Lanyue-1 precisa provar em 2027"
+    ],
+    "linha_fina": "Agência chinesa de voos tripulados prevê que o módulo Lanyue-1 desça na Lua e decole de lá em 2027, mas não informa mês, local nem se o teste é o mesmo que um slide vazado situava em 2028.",
+    "meta_descricao": "Pouso lunar sem tripulação do módulo Lanyue-1 está na lista chinesa de 2027. Veja o que o teste precisa provar e o que a agência ainda não informou.",
+    "slug": "pouso-lunar-sem-tripulacao-lanyue-1-china-2027",
+    "palavra_chave": "pouso lunar",
+    "secundarias": [
+      "Lanyue-1",
+      "China",
+      "CMSA",
+      "Longa Marcha 10"
+    ],
+    "contagem_palavras": 841,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um módulo lunar branco e prateado, com quatro pernas e dois painéis solares circulares, paira pouco acima do solo cinzento da Lua. Os motores empurram lençóis de poeira rente ao chão. O céu é negro, a luz do Sol é rasante e não há ninguém na cena.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, acima de um terreno lunar cheio de crateras, um módulo de pouso de quatro pernas abertas se afasta do módulo de propulsão. Este é um cilindro metálico com um único bocal de motor, já apagado. O céu é negro e as sombras são duras.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, dois astronautas de traje branco e visor espelhado caminham perto de um módulo lunar com escada, quatro pernas e dois painéis solares circulares. À direita, há um jipe aberto e os rastros de suas rodas. A cena é uma projeção do futuro, sob céu negro.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

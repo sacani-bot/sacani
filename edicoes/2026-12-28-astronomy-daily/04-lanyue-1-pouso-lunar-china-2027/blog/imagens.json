@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística do instante que o teste de 2027 precisa vencer, com o módulo vazio descendo sobre quatro pernas e a poeira varrida rente ao chão. A aparência do veículo é aproximada.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Módulo lunar branco e prateado, com quatro pernas e dois painéis solares circulares, pairando pouco acima do solo cinzento da Lua enquanto lençóis de poeira se espalham sob ele, contra um céu preto.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística da separação durante a descida. O módulo de pouso, com as pernas abertas, afasta-se do cilindro de propulsão, que cairá na Lua.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Módulo lunar com quatro pernas abertas e, a pouca distância, um cilindro metálico com um bocal de motor, os dois acima da superfície da Lua cheia de crateras.",
+    "antes_do_paragrafo": 8
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística da decolagem vista do alto, com o módulo inteiro, pernas incluídas, subindo da superfície lunar. O voo é um plano para 2027 e ainda não aconteceu.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Vista aérea de um módulo lunar branco com pernas e dois painéis solares circulares sobre o solo da Lua, com sua sombra no chão, riscos claros de poeira varrida, quatro marcas redondas e crateras em volta.",
+    "antes_do_paragrafo": 11
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística do passo seguinte, caso os testes deem certo, com dois astronautas e um jipe perto do módulo pousado. A meta declarada pela China é levar pessoas à Lua antes de 2030.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Dois astronautas de traje branco e visor espelhado na superfície da Lua, diante de um módulo de pouso com pernas, escada e dois painéis circulares; à direita, um jipe aberto e os rastros de suas rodas, sob céu preto.",
+    "antes_do_paragrafo": 14
+  }
+]

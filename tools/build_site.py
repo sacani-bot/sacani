@@ -41,7 +41,7 @@ DIAS = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-
 FIG_RE = re.compile(r"^\[\[FIGURA:([a-z0-9_-]+)\]\]$")
 # pasta de edição: AAAA-MM-DD (diária) ou AAAA-MM-DD-nome (avulsa ou especial)
 PASTA_RE = re.compile(r"^\d{4}-\d{2}-\d{2}(-[a-z0-9]+(-[a-z0-9]+)*)?$")
-TIPOS = ("diaria", "avulsa", "especial", "universe-today")
+TIPOS = ("diaria", "avulsa", "especial", "universe-today", "astronomy-daily")
 
 SUB = {"₀": "0", "₁": "1", "₂": "2", "₃": "3", "₄": "4", "₅": "5", "₆": "6", "₇": "7", "₈": "8", "₉": "9", "₊": "+", "₋": "−",
        "ₐ": "a", "ₑ": "e", "ₒ": "o", "ₓ": "x", "ₕ": "h", "ₖ": "k", "ₗ": "l", "ₘ": "m", "ₙ": "n", "ₚ": "p", "ₛ": "s", "ₜ": "t", "ᵢ": "i", "ⱼ": "j"}
@@ -749,8 +749,13 @@ def render_newsletter(m, unico=False, ultima=None, seguinte=None):
         pauta += (f'<p>Pauta: <a href="{esc(f["url_universetoday"])}">Universe Today</a>{", texto de " + esc(autor_ut) if autor_ut else ""} — '
                   f'<em>{esc(tit_ut)}</em>{"" if tit_ut.endswith(("?", "!", ".")) else "."} Conteúdo do site sob '
                   '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>')
+    if f.get("url_episodio"):
+        # edição feita de um episódio do podcast Astronomy Daily: o crédito ao episódio é obrigatório
+        tit_ep = str(f.get("titulo_episodio") or "").strip()
+        pauta += (f'<p>Pauta: podcast <a href="{esc(f["url_episodio"])}">Astronomy Daily</a>, episódio '
+                  f'<em>{esc(tit_ep)}</em>{"" if tit_ep.endswith(("?", "!", ".")) else "."}</p>')
     if m.origem:
-        onde = {"avulsa": "como matéria avulsa em ", "especial": "na edição especial de ", "universe-today": "na edição Universe Today de "}.get(o.get("tipo"), "na edição de ")
+        onde = {"avulsa": "como matéria avulsa em ", "especial": "na edição especial de ", "universe-today": "na edição Universe Today de ", "astronomy-daily": "na edição Astronomy Daily de "}.get(o.get("tipo"), "na edição de ")
         pauta += f"<p>Publicada antes {onde}{data_extenso(data_pauta)}.</p>"
     lic_txt = str(f.get("licenca_curta") or f.get("licenca") or "").rstrip(". ")
     if lic_txt and f.get("licenca_url"):
@@ -1025,6 +1030,9 @@ def titulo_pagina(ed, cfg, materias, parte=None):
     if tipo == "universe-today":
         return (f"Space Today — edição Universe Today de {data}{suf}",
                 f"Newsletter Space Today, edição Universe Today de {data}{suf}: {n} de astronomia e exploração espacial.")
+    if tipo == "astronomy-daily":
+        return (f"Space Today — edição Astronomy Daily de {data}{suf}",
+                f"Newsletter Space Today, edição Astronomy Daily de {data}{suf}: {n} de astronomia e exploração espacial.")
     return f"Space Today — edição de {data}{suf}", f"Newsletter Space Today de {data}{suf}: {n} de astronomia e astrobiologia."
 
 
@@ -1037,8 +1045,9 @@ def busca_artefato(ed, cfg, materias, parte=None):
         o_que = f"Newsletter Space Today em português, matéria avulsa de {data}: reportagem de astronomia ou astrobiologia em texto integral, com as figuras originais da fonte, legendas, créditos e o kit de divulgação."
     else:
         n = plural(len(materias), "matéria", "matérias")
-        nome = {"especial": "edição especial", "universe-today": "edição Universe Today"}.get(tipo, "edição")
-        o_que = f"Newsletter Space Today em português, {nome} de {data}{suf}: {n} de astronomia e astrobiologia em texto integral, cada uma com as figuras originais da fonte, legendas, créditos e o kit de divulgação."
+        nome = {"especial": "edição especial", "universe-today": "edição Universe Today", "astronomy-daily": "edição Astronomy Daily"}.get(tipo, "edição")
+        figs = "ilustrações explicativas" if tipo == "astronomy-daily" else "as figuras originais da fonte"
+        o_que = f"Newsletter Space Today em português, {nome} de {data}{suf}: {n} de astronomia e astrobiologia em texto integral, cada uma com {figs}, legendas, créditos e o kit de divulgação."
     t = (o_que + " O leitor escolhe a matéria no sumário da capa, lê a reportagem, abre as figuras em tamanho real e copia os textos do kit."
          " Página de leitura longa, como a edição digital de uma revista de divulgação científica.")
     return t if len(t) < 600 else o_que
@@ -1053,6 +1062,8 @@ def rotulo_edicao(ed, cfg, materias):
         return f"{data}: {simples(cfg.get('rotulo') or '') or simples(cfg.get('titulo_capa') or '') or 'edição especial'}"
     if tipo == "universe-today":
         return f"{data}: {simples(cfg.get('rotulo') or '') or 'edição Universe Today'}"
+    if tipo == "astronomy-daily":
+        return f"{data}: {simples(cfg.get('rotulo') or '') or 'edição Astronomy Daily'}"
     return data
 
 
@@ -1089,6 +1100,10 @@ def pauta_capa(ed, cfg, n, materias=()):
         return ('<p>Pauta: posts do <a href="https://www.universetoday.com/">Universe Today</a>, site de notícias de espaço e astronomia que publica sob '
                 'licença <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Cada matéria foi escrita a partir da fonte original a que o post leva '
                 '(artigo científico, comunicado ou entrevista), citada ao pé da respectiva newsletter junto com o post e quem o assina.</p>')
+    if tipo == "astronomy-daily":
+        return (f'<p>Pauta: as notícias de um episódio do podcast <a href="{esc(cfg.get("pauta_url", ""))}">Astronomy Daily</a>, sem as de observação do céu '
+                'e as de lançamento de foguetes. Cada matéria foi apurada e escrita a partir das fontes originais (artigo científico, comunicado ou notícia), citadas ao pé '
+                'da respectiva newsletter. As imagens são concepções artísticas do Space Today geradas por inteligência artificial, e não fotografias.</p>')
     pauta_url = cfg.get("pauta_url", "")
     if pauta_url and host_de(pauta_url) not in ("x.com", "twitter.com"):
         # sem resumo único no X: pauta_url é o arquivo do dia do site; os links vieram do editor ou, quando pauta_descricao começa com "Arquivo do dia", do próprio arquivo
@@ -1104,8 +1119,8 @@ def pauta_capa(ed, cfg, n, materias=()):
 
 
 # rótulo da barra e cartola da capa, por tipo de edição ({d} é a data por extenso)
-BARRA_CAPA = {"diaria": "Newsletter diária", "avulsa": "Matéria avulsa", "especial": "Edição especial", "universe-today": "Edição Universe Today"}
-CARTOLA_CAPA = {"diaria": "Edição de {d}", "avulsa": "Matéria avulsa · {d}", "especial": "Edição especial · {d}", "universe-today": "Edição Universe Today · {d}"}
+BARRA_CAPA = {"diaria": "Newsletter diária", "avulsa": "Matéria avulsa", "especial": "Edição especial", "universe-today": "Edição Universe Today", "astronomy-daily": "Edição Astronomy Daily"}
+CARTOLA_CAPA = {"diaria": "Edição de {d}", "avulsa": "Matéria avulsa · {d}", "especial": "Edição especial · {d}", "universe-today": "Edição Universe Today · {d}", "astronomy-daily": "Edição Astronomy Daily · {d}"}
 
 
 def item_sumario(m, prefixo, unico=False):
@@ -1185,12 +1200,12 @@ def render_capa(ed, materias, prefixo, edicoes, cfg, unico=False, anteriores=(),
     total_fig = sum(len(m.figuras) for m in materias)
     # com uma matéria só (matéria avulsa), a linha de números vai para o singular e perde o "no total"
     numeros = (f'<span><b>{n}</b> {"matéria" if n == 1 else "matérias"}</span><span><b>{milhar(total_pal)}</b> palavras</span>'
-               f'<span><b>{total_fig}</b> {"figura original" if total_fig == 1 else "figuras originais"}</span>'
+               f'<span><b>{total_fig}</b> {"ilustrações" if tipo_edicao(cfg) == "astronomy-daily" else "figura original" if total_fig == 1 else "figuras originais"}</span>'
                f'<span><b>{sum(m.minutos for m in materias)}</b> min de leitura{" no total" if n > 1 else ""}</span>')
     if parte:
         # numa parte, os totais são os da parte, e a linha diz isso
         numeros = (f'<span>Nesta parte: <b>{n}</b> das {parte.total} matérias</span><span><b>{milhar(total_pal)}</b> palavras</span>'
-                   f'<span><b>{total_fig}</b> {"figura original" if total_fig == 1 else "figuras originais"}</span>'
+                   f'<span><b>{total_fig}</b> {"ilustrações" if tipo_edicao(cfg) == "astronomy-daily" else "figura original" if total_fig == 1 else "figuras originais"}</span>'
                    f'<span><b>{sum(m.minutos for m in materias)}</b> min de leitura</span>')
     outras = ""
     if unico and anteriores:

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do conjunto da Artemis III parado na plataforma 39B, no Centro Espacial Kennedy: só o estágio central laranja e os dois propulsores brancos, sem estágio superior nem cápsula Orion no topo. É nessa configuração que a NASA pretende testar o abastecimento. As proporções e o formato do topo são aproximados: os propulsores reais são mais altos em relação ao estágio.",
+    "legenda_pt": "Concepção artística do conjunto da Artemis III parado na plataforma 39B, no Centro Espacial Kennedy: só o estágio central laranja e os dois propulsores brancos, sem estágio superior nem cápsula Orion no topo. É nessa configuração que a NASA pretende testar o abastecimento. As proporções e o formato do topo são aproximados: os propulsores reais são mais altos em relação ao estágio.",
+    "alt": "Foguete com estágio central laranja, de topo sem cápsula, e dois propulsores brancos nas laterais, parado ao lado de uma torre de serviço metálica, com vapor branco junto à base e céu de crepúsculo.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística, em corte, de um engate rápido de hidrogênio líquido, a conexão que liga a linha do solo ao foguete e se solta na partida. O desenho é ilustrativo, não reproduz a peça da NASA: mostra por que a vedação entre as duas metades é o ponto crítico.",
+    "legenda_pt": "Concepção artística, em corte, de um engate rápido de hidrogênio líquido, a conexão que liga a linha do solo ao foguete e se solta na partida. O desenho é ilustrativo, não reproduz a peça da NASA: mostra por que a vedação entre as duas metades é o ponto crítico.",
+    "alt": "Corte de um tubo metálico de parede dupla encaixado num anel de aço preso a uma espuma laranja, com anéis de vedação escuros na junta, gelo no metal externo e um fio de vapor.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do transporte até a plataforma: o veículo de esteiras leva a torre móvel e o conjunto do foguete por uma pista de cascalho. Segundo a NASA, o trajeto de cerca de 6,4 quilômetros levou 10 horas, em 28 de dezembro de 2026. As proporções da torre e do foguete e o formato do topo são aproximados.",
+    "legenda_pt": "Concepção artística do transporte até a plataforma: o veículo de esteiras leva a torre móvel e o conjunto do foguete por uma pista de cascalho. Segundo a NASA, o trajeto de cerca de 6,4 quilômetros levou 10 horas, em 28 de dezembro de 2026. As proporções da torre e do foguete e o formato do topo são aproximados.",
+    "alt": "Vista aérea de um enorme veículo de esteiras que carrega uma torre metálica e um foguete laranja e branco sem cápsula por uma pista dupla de cascalho, com caminhonetes ao lado e áreas alagadas sob névoa.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do que a missão pretende ensaiar depois: uma cápsula tripulada se aproxima, em órbita da Terra, de um módulo de pouso comercial de teste. A Artemis III não vai pousar na Lua; o formato do módulo é escolha do desenho.",
+    "legenda_pt": "Concepção artística do que a missão pretende ensaiar depois: uma cápsula tripulada se aproxima, em órbita da Terra, de um módulo de pouso comercial de teste. A Artemis III não vai pousar na Lua; o formato do módulo é escolha do desenho.",
+    "alt": "Cápsula cônica prateada com módulo de serviço branco e quatro painéis solares em X, de frente para um módulo com pernas de pouso abertas, os dois no espaço, com a Terra azul e branca ao fundo.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]

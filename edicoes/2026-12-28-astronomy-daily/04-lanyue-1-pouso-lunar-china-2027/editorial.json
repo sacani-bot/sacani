@@ -1,0 +1,127 @@
+{
+  "cartola": "EXPLORAÇÃO LUNAR · CHINA",
+  "titulo": "China põe na lista de 2027 o pouso lunar sem tripulação do módulo Lanyue-1",
+  "linha_fina": "Plano oficial não traz mês nem local; o teste prevê descer e decolar da Lua, ensaio que um slide vazado situava em 2028",
+  "chamada_redes": "🌕 A China incluiu na lista de 2027 um teste de pouso e decolagem na Lua com o Lanyue-1, módulo feito para dois astronautas.\n🛰️ O plano é que ele vá vazio. Falta dizer o mês, o local e se é o ensaio antes citado para 2028.\n#Lanyue #Lua #China #Moon #SpaceToday",
+  "tags_blog": [
+    "LANYUE-1",
+    "LANYUE",
+    "POUSO LUNAR",
+    "MÓDULO LUNAR",
+    "LUA",
+    "CHINA",
+    "CMSA",
+    "PROGRAMA ESPACIAL CHINÊS",
+    "MISSÕES DE 2027",
+    "VOO SEM TRIPULAÇÃO",
+    "TESTE DE POUSO",
+    "DECOLAGEM NA LUA",
+    "EXPLORAÇÃO LUNAR",
+    "EXPLORAÇÃO ESPACIAL",
+    "ASTRONAUTAS",
+    "ESTAÇÃO ESPACIAL CHINESA",
+    "MENGZHOU",
+    "CHANG’E-7",
+    "LONGA MARCHA 10",
+    "TIANZHOU-11",
+    "SHENZHOU",
+    "POLO SUL LUNAR",
+    "HUAILAI",
+    "SURVEYOR 6",
+    "PROGRAMA APOLLO",
+    "PROGRAMA ARTEMIS",
+    "NASA",
+    "CORRIDA À LUA",
+    "ASTRONÁUTICA",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4351,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "CMSA (24/12/2026). Aviso do concurso de emblemas das missões tripuladas de 2027, com o Anexo 1",
+      "url": "https://www.cmse.gov.cn/xwzx/202612/t20261224_58017.html",
+      "papel": "documento oficial lido na íntegra; fonte principal"
+    },
+    {
+      "titulo": "Xinhua, no The Star (25/12/2026). China plans eight space missions in 2027, including crewed spacecraft and lunar lander tests",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/25/china-plans-eight-space-missions-in-2027-including-crewed-spacecraft-and-lunar-lander-tests",
+      "papel": "notícia em inglês sobre as oito missões"
+    },
+    {
+      "titulo": "CMSA (22/10/2026). Chamada de cargas para o voo do Lanyue sem tripulação",
+      "url": "https://www.cmse.gov.cn/xwzx/202610/t20261022_57822.html",
+      "papel": "intenção do voo sem tripulação, limites de massa e potência e prazo"
+    },
+    {
+      "titulo": "CMSA (31/10/2026). Sétimo congresso acadêmico de voos tripulados",
+      "url": "https://www.cmse.gov.cn/xwzx/202610/t20261031_57842.html",
+      "papel": "contexto da apresentação e integração do programa lunar"
+    },
+    {
+      "titulo": "CMSA (7/8/2025). Ensaio de pouso e decolagem em Huailai",
+      "url": "https://www.cmse.gov.cn/xwzx/202508/t20250807_56817.html",
+      "papel": "estrutura do módulo e resultado do ensaio em solo"
+    },
+    {
+      "titulo": "CMSA (27/2/2026). Balanço e plano de 2026",
+      "url": "https://www.cmse.gov.cn/xwzx/202602/t20260227_57278.html",
+      "papel": "meta de pouso antes de 2030"
+    },
+    {
+      "titulo": "CMSA (28/10/2025). Missões de 2026",
+      "url": "https://www.cmse.gov.cn/xwzx/202510/t20251028_56909.html",
+      "papel": "comparação com a lista do ano anterior"
+    },
+    {
+      "titulo": "CMSA (23/8/2026). Chang’e-7 fora da janela de 2026",
+      "url": "https://www.cmse.gov.cn/xwzx/202608/t20260823_57750.html",
+      "papel": "adiamento da sonda"
+    },
+    {
+      "titulo": "Space.com (5/11/2026). China lays out plans to land astronauts on the Moon before 2030",
+      "url": "https://www.space.com/astronomy/moon/china-lays-out-plans-to-land-astronauts-on-the-moon-before-2030-can-nasa-still-win-this-race",
+      "papel": "slide vazado que indicava 2028"
+    },
+    {
+      "titulo": "Space.com (agosto de 2025). China’s lunar lander aces touchdown and takeoff tests",
+      "url": "https://www.space.com/astronomy/moon/chinas-lunar-lander-aces-touchdown-and-takeoff-tests-ahead-of-planned-2030-crewed-moon-mission-video",
+      "papel": "falas de Huang Zhen"
+    },
+    {
+      "titulo": "Marín, D. (26/12/2026). El módulo lunar chino Lanyue 1 volará a la Luna en 2027 sin tripulación. Eureka/Naukas",
+      "url": "https://danielmarin.naukas.com/2026/12/26/el-modulo-lunar-chino-lanyue-1-volara-a-la-luna-en-2027-sin-tripulacion/",
+      "papel": "estimativas de massa e motores e análise da sequência de voo"
+    },
+    {
+      "titulo": "Universe Today (agosto de 2025). China’s crewed lunar lander passes key test milestone",
+      "url": "https://www.universetoday.com/articles/chinas-crewed-lunar-lander-passes-key-test-milestone",
+      "papel": "duração do ensaio de Huailai"
+    },
+    {
+      "titulo": "Nasa. Módulos para as missões lunares de 2028",
+      "url": "https://www.nasa.gov/missions/artemis/nasa-partners-accelerate-lander-development-for-2028-moon-missions/",
+      "papel": "exigência de demonstração sem tripulação nos EUA"
+    },
+    {
+      "titulo": "Nasa. Surveyor 6",
+      "url": "https://science.nasa.gov/mission/surveyor-6/",
+      "papel": "primeira decolagem da superfície lunar"
+    },
+    {
+      "titulo": "Nasa. Apollo 5",
+      "url": "https://www.nasa.gov/mission/apollo-5/",
+      "papel": "primeiro voo do módulo lunar americano"
+    },
+    {
+      "titulo": "Nasa. Apollo 10",
+      "url": "https://www.nasa.gov/history/50-years-ago-apollo-10-clears-the-way-for-the-first-moon-landing/",
+      "papel": "ensaio geral de maio de 1969"
+    },
+    {
+      "titulo": "Astronomy Daily. Space News: Astronauts Fit a New Space Station Pump With an Allen Key, and Artemis III's Rocket Heads for the Pad",
+      "url": "https://www.astronomydaily.io/episodes/space-news-astronauts-fit-a-new-space-station-pump-with-an-allen-key-and-artemis-iiis-rocket-heads-for-the-pad/",
+      "papel": "podcast que levou à notícia"
+    }
+  ]
+}

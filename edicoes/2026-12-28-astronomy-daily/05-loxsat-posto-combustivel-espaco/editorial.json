@@ -1,0 +1,122 @@
+{
+  "cartola": "TECNOLOGIA ESPACIAL · LOXSAT",
+  "titulo": "Em órbita, LOXSAT se prepara para ensaiar o posto de combustível do espaço",
+  "linha_fina": "Satélite da Eta Space, com apoio da NASA, vai tentar guardar e transferir oxigênio líquido sem peso durante nove meses",
+  "chamada_redes": "⛽ Como encher o tanque onde nada cai?\n🛰️ O LOXSAT já está em órbita e, depois das verificações, vai tentar guardar oxigênio líquido a -184 °C e passá-lo de um tanque a outro em microgravidade.\n#LOXSAT #NASA #EtaSpace #Espaço #SpaceTech",
+  "tags_blog": [
+    "LOXSAT",
+    "NASA",
+    "ETA SPACE",
+    "ROCKET LAB",
+    "OXIGÊNIO LÍQUIDO",
+    "POSTO DE COMBUSTÍVEL NO ESPAÇO",
+    "REABASTECIMENTO EM ÓRBITA",
+    "PROPELENTE",
+    "FLUIDOS CRIOGÊNICOS",
+    "CRIOGENIA",
+    "MICROGRAVIDADE",
+    "DEPÓSITO DE PROPELENTE",
+    "CRYO-DOCK",
+    "PHOTON",
+    "SATÉLITE",
+    "ÓRBITA BAIXA DA TERRA",
+    "CRIORREFRIGERADOR",
+    "ISOLAMENTO TÉRMICO",
+    "EVAPORAÇÃO",
+    "HÉLIO",
+    "TIPPING POINT",
+    "NASA MARSHALL",
+    "RRM3",
+    "STARSHIP",
+    "LUA",
+    "MARTE",
+    "EXPLORAÇÃO ESPACIAL",
+    "TECNOLOGIA ESPACIAL",
+    "ASTRONÁUTICA",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4521,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA (23 de dezembro de 2026). LOXSAT Launches to Advance Cryogenic Technologies in Space",
+      "url": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/",
+      "papel": "fonte principal: situação da missão e próximos passos"
+    },
+    {
+      "titulo": "NASA (18 de dezembro de 2026). NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+      "papel": "descrição do experimento e declarações de Sean Kenny e Travis Belcher"
+    },
+    {
+      "titulo": "NASA (14 de maio de 2026). Texto sobre a preparação da demonstração criogênica",
+      "url": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/cryogenic-fluid-management-cfm/nasa-industry-prepare-cryogenic-fuel-technology-demo/",
+      "papel": "as 11 tecnologias e os quatro problemas"
+    },
+    {
+      "titulo": "NASA. Liquid Oxygen Flight Demonstration",
+      "url": "https://www.nasa.gov/space-travel-technology/liquid-oxygen-flight-demonstration/",
+      "papel": "página do projeto e divisão de responsabilidades"
+    },
+    {
+      "titulo": "NASA (14 de outubro de 2020). 2020 NASA Tipping Point Selections",
+      "url": "https://www.nasa.gov/technology/2020-nasa-tipping-point-selections/",
+      "papel": "contratos e valores anunciados"
+    },
+    {
+      "titulo": "NASA (26 de junho de 2026). Texto sobre o teste do acoplador criogênico",
+      "url": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/cryogenic-fluid-management-cfm/nasa-tests-new-refuel-device-for-future-in-space-refueling-missions/",
+      "papel": "contexto do reabastecimento entre naves"
+    },
+    {
+      "titulo": "NASA (18 de julho de 2025). Texto sobre o resfriamento em dois estágios",
+      "url": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/cryogenic-fluid-management-cfm/stay-cool-nasa-tests-innovative-technique-for-super-cold-fuel-storage/",
+      "papel": "contexto da armazenagem criogênica"
+    },
+    {
+      "titulo": "NASA (25 de março de 2025). Texto sobre o medidor de propelente por radiofrequência",
+      "url": "https://www.nasa.gov/centers-and-facilities/glenn/nasa-propellant-tech-could-fuel-long-duration-missions/",
+      "papel": "contexto da medição de propelente"
+    },
+    {
+      "titulo": "NASA (6 de fevereiro de 2024). Texto sobre o medidor levado pelo módulo IM-1",
+      "url": "https://www.nasa.gov/centers-and-facilities/glenn/nasa-tests-new-spacecraft-propellant-gauge-on-lunar-lander/",
+      "papel": "declaração de Lauren Ameen"
+    },
+    {
+      "titulo": "NASA (4 de fevereiro de 2020). SHIIVER: Changing the Way NASA Keeps It Cool",
+      "url": "https://www.nasa.gov/missions/tech-demonstration/shiiver-changing-the-way-nasa-keeps-it-cool/",
+      "papel": "testes de isolamento em solo"
+    },
+    {
+      "titulo": "NASA (10 de março de 2026). Texto sobre o CryoFILL",
+      "url": "https://www.nasa.gov/general/nasa-tests-lander-refueling-tech/",
+      "papel": "liquefação de oxigênio e contexto do reabastecimento"
+    },
+    {
+      "titulo": "NASA (12 de abril de 2019). Robotic Refueling Mission 3 Update",
+      "url": "https://www.nasa.gov/technology/robotic-refueling-mission-3-update-april-12-2019/",
+      "papel": "precedente na Estação Espacial Internacional"
+    },
+    {
+      "titulo": "Bentley, Bolshinskiy, Koch, Notardonato e Hollibaugh (janeiro de 2023). Trabalho de conferência da AIAA",
+      "url": "https://ntrs.nasa.gov/citations/20220018686",
+      "papel": "projeto e simulações do controle de pressão"
+    },
+    {
+      "titulo": "Hines e colegas (2022). Resumo do trabalho sobre o LOXSAT",
+      "url": "https://ntrs.nasa.gov/citations/20220008696",
+      "papel": "objetivo declarado em 2022"
+    },
+    {
+      "titulo": "Creech e colegas (2025). Atualização do programa HLS, IAC-25,B3,1,7",
+      "url": "https://ntrs.nasa.gov/citations/20250008727",
+      "papel": "depósito em órbita no programa Artemis e transferência na Starship"
+    },
+    {
+      "titulo": "Astronomy Daily, S5E264. Space News: Astronauts Fit a New Space Station Pump With an Allen Key, and Artemis III's Rocket Heads for the Pad",
+      "url": "https://www.astronomydaily.io/episodes/space-news-astronauts-fit-a-new-space-station-pump-with-an-allen-key-and-artemis-iiis-rocket-heads-for-the-pad/",
+      "papel": "podcast que levou à notícia"
+    }
+  ]
+}
