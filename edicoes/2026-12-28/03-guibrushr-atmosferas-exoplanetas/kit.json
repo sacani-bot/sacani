@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "EXOPLANETAS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "GUIBRUSHR",
+    "WASP-77AB",
+    "JÚPITER QUENTE",
+    "ESPECTROSCOPIA",
+    "ESPECTROSCOPIA DE ALTA RESOLUÇÃO",
+    "ESPECTROSCOPIA DE BAIXA RESOLUÇÃO",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NIRSPEC",
+    "IGRINS",
+    "GEMINI SOUTH",
+    "RECUPERAÇÃO ATMOSFÉRICA",
+    "INFERÊNCIA BAYESIANA",
+    "CORRELAÇÃO CRUZADA",
+    "LINHAS TELÚRICAS",
+    "ANÁLISE DE COMPONENTES PRINCIPAIS",
+    "VAPOR DE ÁGUA",
+    "MONÓXIDO DE CARBONO",
+    "RAZÃO CARBONO/OXIGÊNIO",
+    "METALICIDADE",
+    "PETITRADTRANS",
+    "PYTHON",
+    "SOFTWARE LIVRE",
+    "INAF",
+    "OBSERVATÓRIO ASTROFÍSICO DE TURIM",
+    "OPEN JOURNAL OF ASTROPHYSICS",
+    "ELT",
+    "ARIEL"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 Um programa gratuito junta numa só janela os dados de telescópios no solo e do James Webb para ler a atmosfera de planetas de outras estrelas!",
+    "manchete": "🚨 PROGRAMA GRATUITO JUNTA DADOS DO SOLO E DO JAMES WEBB PARA LER ATMOSFERAS DE EXOPLANETAS 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como o GUIBRUSHR, do Observatório Astrofísico de Turim, na Itália, reúne numa só interface a limpeza da atmosfera terrestre, a busca de moléculas e a estimativa estatística da composição de exoplanetas.",
+      "🪐 Você vai ver o teste com o Júpiter quente WASP-77Ab, feito com 79 espectros do telescópio Gemini South, no Chile, e 6,4 horas de dados do Telescópio Espacial James Webb.",
+      "💧 E vai entender como os valores de água, monóxido de carbono e razão carbono/oxigênio ficaram compatíveis com os já publicados e por que juntar solo e espaço estreitou as margens de erro. ✅"
+    ],
+    "hashtags": [
+      "#Exoplanetas",
+      "#JamesWebb",
+      "#JWST",
+      "#Astronomia",
+      "#Astrofísica",
+      "#WASP77Ab",
+      "#Espectroscopia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Atmosferas de exoplanetas: programa junta solo e James Webb, diz estudo",
+    "alternativos": [
+      "Programa gratuito une solo e James Webb para ler atmosferas de exoplanetas",
+      "GUIBRUSHR reproduz valores de água e CO já publicados para o WASP-77Ab"
+    ],
+    "linha_fina": "Testado com o Júpiter quente WASP-77Ab, o GUIBRUSHR, do Observatório Astrofísico de Turim, chegou a valores de água, monóxido de carbono e razão carbono/oxigênio compatíveis com os já publicados.",
+    "meta_descricao": "Atmosferas de exoplanetas: o GUIBRUSHR junta dados do solo e do James Webb e, no WASP-77Ab, chega a valores compatíveis com os já publicados.",
+    "slug": "atmosferas-de-exoplanetas-guibrushr-wasp-77ab-james-webb",
+    "palavra_chave": "atmosferas de exoplanetas",
+    "secundarias": [
+      "GUIBRUSHR",
+      "WASP-77Ab",
+      "Telescópio Espacial James Webb",
+      "Júpiter quente"
+    ],
+    "contagem_palavras": 826,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um planeta gigante gasoso muito quente, com faixas de nuvens alaranjadas e o hemisfério voltado para a estrela incandescente, em órbita bem próxima de uma estrela amarela um pouco mais fria que o Sol, sobre um fundo escuro estrelado, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um grande telescópio com a cúpula aberta no alto de uma montanha andina seca, à noite, sob um céu limpo com a Via Láctea, e um feixe de luz estelar que se abre num leque de cores cortado por finas linhas escuras, sem texto nem pessoas.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um telescópio espacial com espelho dourado de segmentos hexagonais sobre um largo escudo térmico prateado em camadas, no espaço escuro, apontado para uma estrela distante com um pequeno planeta ao lado, sem texto.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

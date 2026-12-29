@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "BETA PICTORIS",
+    "BETA PICTORIS B",
+    "BETA PICTORIS C",
+    "BETA PICTORIS D",
+    "GAIA",
+    "GAIA DR4",
+    "HIPPARCOS",
+    "ESA",
+    "ASTROMETRIA",
+    "VELOCIDADE RADIAL",
+    "HARPS",
+    "ESO",
+    "OBSERVATÓRIO DE LUND",
+    "EXOPLANETAS",
+    "PLANETAS GIGANTES",
+    "ANÃ MARROM",
+    "LIMITE DE DEUTÉRIO",
+    "MASSA DE JÚPITER",
+    "EXOCOMETAS",
+    "DISCO DE DETRITOS",
+    "DELTA SCUTI",
+    "PROCESSO GAUSSIANO",
+    "INTERESPECTRO DE FOURIER",
+    "ASTEP400",
+    "EXCENTRICIDADE ORBITAL",
+    "IMAGEM DIRETA",
+    "TERCEIRA LEI DE KEPLER",
+    "EXOLUAS",
+    "MNRAS",
+    "ARXIV"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 Beta Pictoris b, um dos primeiros planetas fotografados fora do Sistema Solar, acaba de ser pesado, e o número caiu bem perto da fronteira das anãs marrons.",
+    "manchete": "🚨 PLANETA OU ANÃ MARROM? GAIA E HIPPARCOS PESAM BETA PICTORIS B EM 12,6 MASSAS DE JÚPITER 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como astrônomos de Lund, na Suécia, juntaram posições medidas pelos satélites Gaia e Hipparcos, imagens diretas e 22 anos de espectros do HARPS para pesar o planeta Beta Pictoris b.",
+      "⚖️ O resultado, 12,59 massas de Júpiter, fica logo abaixo da linha de 13 que separa planetas de anãs marrons, e no ajuste principal há uma chance em quatro de a massa passar dela.",
+      "☄️ O vídeo explica ainda por que a órbita um pouco mais alongada do vizinho Beta Pictoris c pesa nos cometas que caem na estrela, e lembra que o trabalho é um preprint sem revisão por pares."
+    ],
+    "hashtags": [
+      "#BetaPictoris",
+      "#Gaia",
+      "#Hipparcos",
+      "#Exoplanetas",
+      "#AnãMarrom",
+      "#Astronomia",
+      "#Astrofísica",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Beta Pictoris b, 'na corda bamba' entre planeta e anã marrom, diz estudo",
+    "alternativos": [
+      "Gaia e Hipparcos pesam Beta Pictoris b em 12,6 massas de Júpiter",
+      "Beta Pictoris b fica logo abaixo do limite das anãs marrons, diz estudo"
+    ],
+    "linha_fina": "Preprint de astrônomos de Lund soma Gaia, Hipparcos, imagens diretas e 22 anos de espectros e chega a 12,59 massas de Júpiter, logo abaixo de 13.",
+    "meta_descricao": "Beta Pictoris b tem 12,59 massas de Júpiter, logo abaixo da linha de 13 que separa planetas de anãs marrons, segundo preprint com dados do Gaia.",
+    "slug": "beta-pictoris-b-massa-gaia-hipparcos-ana-marrom",
+    "palavra_chave": "Beta Pictoris b",
+    "secundarias": [
+      "anã marrom",
+      "Gaia",
+      "Hipparcos",
+      "exocometas"
+    ],
+    "contagem_palavras": 813,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, a estrela Beta Pictoris, branca e brilhante, atravessada por um disco fino de poeira visto quase de perfil, com o planeta gigante Beta Pictoris b à direita, sobre a linha do disco, um globo alaranjado ainda quente da formação, num céu estrelado, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista próxima de uma estrela branca e quente, levemente achatada nos polos pela rotação rápida, com a superfície ondulando em pulsações e atravessada pela faixa fina de um disco de poeira visto de perfil, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 10"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, pequenos cometas com caudas brilhantes mergulhando rumo a uma estrela branca, enquanto um planeta gigante de tons acastanhados percorre uma órbita alongada, marcada por uma linha tênue, por dentro de um disco de poeira ao fundo, sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

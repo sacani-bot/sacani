@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "ENCÉLADO",
+    "LUA DE SATURNO",
+    "SATURNO",
+    "OCEANO SUBTERRÂNEO",
+    "PLUMA DE ENCÉLADO",
+    "LISTRAS DE TIGRE",
+    "SONDA CASSINI",
+    "ASTROBIOLOGIA",
+    "HABITABILIDADE",
+    "MUNDOS OCEÂNICOS",
+    "MATÉRIA ORGÂNICA",
+    "MOLÉCULAS ORGÂNICAS",
+    "FONTES HIDROTERMAIS",
+    "SERPENTINIZAÇÃO",
+    "HIDROGÊNIO MOLECULAR",
+    "METANOGÊNESE",
+    "FOSFATOS",
+    "GRÃOS DE GELO",
+    "ANEL E",
+    "BIOASSINATURAS",
+    "BUSCA POR VIDA",
+    "AMINOÁCIDOS",
+    "ORBILANDER",
+    "PROTEÇÃO PLANETÁRIA",
+    "NASA",
+    "ESA",
+    "REVISTA GEOSCIENCES",
+    "ALFONSO DAVILA",
+    "MARC NEVEU",
+    "ESPECTROMETRIA DE MASSA"
+  ],
+  "meta_texto": {
+    "chamada": "🌊 Sob o gelo de Encélado, uma pequena lua de Saturno, há um oceano salgado que parece reunir tudo de que a vida precisa, e ele lança amostras de si mesmo ao espaço.",
+    "manchete": "🚨 O OCEANO ESCONDIDO DE ENCÉLADO PARECE HABITÁVEL, MAS A ORIGEM DE SEUS ORGÂNICOS SEGUE EM ABERTO 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra o que a sonda Cassini descobriu entre 2004 e 2017 nos jatos de vapor e gelo que saem de quatro fendas no polo sul de Encélado, a lua de Saturno.",
+      "🧪 Você vai ver como uma revisão de oito cientistas na revista Geosciences junta sal, fosfatos, hidrogênio e moléculas orgânicas da pluma para concluir que esse oceano parece cumprir os requisitos de habitabilidade.",
+      "🔭 O vídeo também explica por que a busca por vida ali será difícil, com estimativas de menos de uma célula por mililitro, se ela existir, e missões que terão de separar biologia de química sem vida."
+    ],
+    "hashtags": [
+      "#Encélado",
+      "#Saturno",
+      "#Astrobiologia",
+      "#Cassini",
+      "#MundosOceânicos",
+      "#OceanWorlds",
+      "#NASA",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Encélado parece cumprir os requisitos de habitabilidade, aponta revisão",
+    "alternativos": [
+      "Oceano de Encélado parece habitável, mas origem dos orgânicos segue aberta",
+      "Revisão reúne o que a Cassini viu em Encélado e o que falta medir"
+    ],
+    "linha_fina": "Oito cientistas reúnem na revista Geosciences o que a sonda Cassini viu na pluma da lua de Saturno e o que as próximas missões terão de medir para separar vida de química.",
+    "meta_descricao": "Encélado: revisão na revista Geosciences conclui que o oceano da lua de Saturno parece habitável, mas a origem dos orgânicos segue em aberto.",
+    "slug": "encelado-oceano-habitavel-organicos-revisao",
+    "palavra_chave": "Encélado",
+    "secundarias": [
+      "lua de Saturno",
+      "oceano subterrâneo",
+      "habitabilidade",
+      "sonda Cassini"
+    ],
+    "contagem_palavras": 827,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, a pequena lua gelada Encélado em primeiro plano, iluminada por trás pelo Sol, com jatos finos de vapor e cristais de gelo subindo de quatro fendas paralelas no polo sul e Saturno com seus anéis ao fundo.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, corte de uma lua gelada com a casca de gelo branca no alto, um oceano escuro no meio e, no fundo rochoso, chaminés hidrotermais soltando nuvens de minerais, sem nenhum ser vivo visível.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma sonda robótica genérica em órbita baixa sobre o polo sul de Encélado, atravessando devagar uma pluma de vapor e grãos de gelo iluminada pelo Sol, com a superfície branca e rachada logo abaixo e Saturno no horizonte.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}

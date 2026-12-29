@@ -1,0 +1,33 @@
+{
+  "titulo_original": "Gaia time-series astrometry of the Beta Pictoris system",
+  "autores": [
+    "Klaudia P. Jaworska",
+    "H. Jens Hoeijmakers",
+    "David Hobbs",
+    "Philipp Siebold",
+    "Adrien Simonnin",
+    "Aline Novais",
+    "Brian Thorsbro",
+    "Anders Johansen"
+  ],
+  "instituicoes": [
+    "Observatório de Lund, Divisão de Astrofísica, Departamento de Física, Universidade de Lund (Suécia)",
+    "Instituto Argelander de Astronomia, Universidade de Bonn (Alemanha)",
+    "Laboratório Lagrange, Observatório da Côte d'Azur, Universidade Côte d'Azur, CNRS (França)",
+    "Centro de Formação de Estrelas e Planetas, Instituto Globe, Universidade de Copenhague (Dinamarca)"
+  ],
+  "veiculo": "preprint no arXiv (arXiv:2612.31651v1 [astro-ph.EP], enviado em 18 de dezembro de 2026), submetido à Monthly Notices of the Royal Astronomical Society; ainda sem revisão por pares",
+  "veiculo_curto": "arXiv (preprint submetido à MNRAS, sem revisão)",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.31651",
+  "arxiv": "2612.31651",
+  "url_principal": "https://arxiv.org/abs/2612.31651",
+  "url_astrobiology": "https://astrobiology.com/2026/12/28/gaia-time-series-astrometry-of-the-beta-pictoris-system/",
+  "licenca": "Creative Commons Atribuição-NãoComercial-SemDerivações 4.0 Internacional (CC BY-NC-ND 4.0), versão do arXiv; figuras reproduzidas inteiras, sem alteração",
+  "licenca_curta": "CC BY-NC-ND 4.0 (versão do arXiv)",
+  "licenca_url": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "citacao_completa": "Jaworska, K. P., Hoeijmakers, H. J., Hobbs, D., Siebold, P., Simonnin, A., Novais, A., Thorsbro, B., & Johansen, A. (2026). Gaia time-series astrometry of the Beta Pictoris system. Preprint no arXiv, arXiv:2612.31651v1 [astro-ph.EP], submetido à Monthly Notices of the Royal Astronomical Society. https://doi.org/10.48550/arXiv.2612.31651",
+  "n_paginas": 27,
+  "n_figuras": 25
+}

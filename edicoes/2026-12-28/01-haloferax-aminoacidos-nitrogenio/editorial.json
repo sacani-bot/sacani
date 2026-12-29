@@ -1,0 +1,107 @@
+{
+  "cartola": "EXTREMÓFILOS · BIOQUÍMICA",
+  "titulo": "Arqueia das salinas de Alicante ajusta a atividade de seus genes conforme a fonte de nitrogênio",
+  "linha_fina": "Estudo na revista Biochimie compara nitrato, amônio, falta de nitrogênio e quatro aminoácidos como fontes únicas para Haloferax mediterranei",
+  "chamada_redes": "🧂 De onde tirar nitrogênio numa salmoura? A arqueia Haloferax mediterranei, das salinas de Alicante, ajusta os genes a cada fonte.\n🧬 Estudo na Biochimie testou nitrato, amônio e quatro aminoácidos e viu transportadores de amônio ativados e genes de fabricar proteínas reprimidos.\n#Astrobiologia #Extremófilos #Arqueias #Archaea #Halophiles",
+  "tags_blog": [
+    "HALOFERAX MEDITERRANEI",
+    "ARQUEIAS",
+    "HALOARQUEIAS",
+    "EXTREMÓFILOS",
+    "HALÓFILOS",
+    "METABOLISMO DO NITROGÊNIO",
+    "NITROGÊNIO",
+    "AMINOÁCIDOS",
+    "GLUTAMATO",
+    "GLUTAMINA",
+    "ASPARTATO",
+    "ASPARAGINA",
+    "NITRATO",
+    "AMÔNIO",
+    "TRANSCRIPTOMA",
+    "MICROARRANJOS",
+    "EXPRESSÃO GÊNICA",
+    "VIA GS-GOGAT",
+    "GLUTAMINA SINTETASE",
+    "EXOPOLISSACARÍDEOS",
+    "SALINAS DE SANTA POLA",
+    "UNIVERSIDADE DE ALICANTE",
+    "BIOCHIMIE",
+    "BIOQUÍMICA",
+    "MICROBIOLOGIA",
+    "ASTROBIOLOGIA",
+    "VIDA EM AMBIENTES EXTREMOS",
+    "BIOTECNOLOGIA",
+    "BIORREMEDIAÇÃO",
+    "SALMOURAS"
+  ],
+  "estimativa_palavras": 2809,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Zafrilla, B.; Camacho, M.; Bautista, V.; Bonete, M. J.; Esclapez, J. (2026). Metabolic response of Haloferax mediterranei to different amino acids as a nitrogen source: from rich to limiting nitrogen conditions. Biochimie, 245, 99–107",
+      "url": "https://doi.org/10.1016/j.biochi.2026.03.001",
+      "papel": "artigo noticiado; só o resumo e o resumo gráfico foram lidos, porque o texto completo não pôde ser consultado"
+    },
+    {
+      "titulo": "Registro PubMed 41794384 do artigo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41794384/",
+      "papel": "resumo do artigo, palavras-chave, afiliação dos autores e datas de recebimento, revisão, aceite e publicação on-line"
+    },
+    {
+      "titulo": "Registro Crossref do DOI 10.1016/j.biochi.2026.03.001",
+      "url": "https://api.crossref.org/works/10.1016/j.biochi.2026.03.001",
+      "papel": "licença CC BY-NC 4.0, financiamento, volume e páginas e lista de referências do artigo"
+    },
+    {
+      "titulo": "Astrobiology.com: Metabolic Response Of Haloferax Mediterranei to Different Amino Acids As A Nitrogen Source: From Rich to Limiting Nitrogen Conditions (28 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/28/metabolic-response-of-haloferax-mediterranei-to-different-amino-acids-as-a-nitrogen-source-from-rich-to-limiting-nitrogen-conditions/",
+      "papel": "data de divulgação e origem do resumo gráfico reproduzido como figura"
+    },
+    {
+      "titulo": "Bonete, M. J. et al. (2008). Nitrogen metabolism in haloarchaea. Saline Systems, 4, 9",
+      "url": "https://doi.org/10.1186/1746-1448-4-9",
+      "papel": "contexto: isolamento em Santa Pola, vias do nitrato e do amônio, GS-GOGAT e GDH, tolerância a nitrato e nitrito e biorremediação"
+    },
+    {
+      "titulo": "Esclapez, J. et al. (2014). Effects of nitrogen sources on the nitrate assimilation in Haloferax mediterranei: growth kinetics and transcriptomic analysis. FEMS Microbiology Letters, 350, 168",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24188803/",
+      "papel": "contexto (resumo): crescimento com aminoácidos como única fonte de nitrogênio e regulação dos genes do nitrato"
+    },
+    {
+      "titulo": "Esclapez, J. et al. (2015). Transcriptional profiles of Haloferax mediterranei based on nitrogen availability. Journal of Biotechnology, 193, 100",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25435380/",
+      "papel": "contexto (resumo): transcriptoma anterior com microarranjos em amônio, nitrato e falta de nitrogênio"
+    },
+    {
+      "titulo": "Pire, C. et al. (2014). Ferredoxin-dependent glutamate synthase: involvement in ammonium assimilation in Haloferax mediterranei. Extremophiles",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24292444/",
+      "papel": "contexto (resumo): indução de GS e GOGAT sob restrição de amônio"
+    },
+    {
+      "titulo": "Rodríguez-Herrero, V. et al. (2020). Essentiality of the glnA gene in Haloferax mediterranei: gene conversion and transcriptional analysis. Extremophiles",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32296946/",
+      "papel": "contexto (resumo): gene da glutamina sintetase essencial"
+    },
+    {
+      "titulo": "Matarredona, L. et al. (2021). The Survival of Haloferax mediterranei under Stressful Conditions. Microorganisms, 9, 336",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33567751/",
+      "papel": "contexto: faixas de salinidade, temperatura e pH e tolerância a metais da linhagem R4"
+    },
+    {
+      "titulo": "Matarredona, L. et al. (2024). Understanding the tolerance of halophilic archaea to stress landscapes. Environmental Microbiology Reports",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39568122/",
+      "papel": "contexto: exigência de sal das haloarqueias e tolerância ao cloreto de lítio"
+    },
+    {
+      "titulo": "Pastor-Soler, S. et al. (2021). Towards the Elucidation of Assimilative nasABC Operon Transcriptional Regulation in Haloferax mediterranei. Genes, 12, 619",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33921943/",
+      "papel": "contexto: regulador da família Lrp/AsnC ligado ao óperon nasABC"
+    },
+    {
+      "titulo": "Stan-Lotter, H.; Fendrihan, S. (2015). Halophilic Archaea: Life with Desiccation, Radiation and Oligotrophy over Geological Times. Life, 5(3), 1487–1496",
+      "url": "https://doi.org/10.3390/life5031487",
+      "papel": "contexto astrobiológico: halita em meteoritos marcianos, salmouras de Europa e grãos salgados das plumas de Encélado"
+    }
+  ]
+}

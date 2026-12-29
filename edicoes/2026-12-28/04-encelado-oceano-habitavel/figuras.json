@@ -1,0 +1,52 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. Schematic representation of Enceladus’ interior structure, based on data obtained by the Cassini spacecraft.",
+    "legenda_pt": "Corte esquemático de Encélado montado com os dados da sonda Cassini. Na base, o núcleo rochoso (raio de cerca de 195 km), cortado por fraturas com água e coroado por chaminés hidrotermais; acima, o oceano global (30 a 40 km na régua do desenho) e a casca de gelo (5 a 30 km), com bolsões de água derretida e as fraturas chamadas listras de tigre. As setas amarelas marcam a flexão provocada pelas marés; no alto, a pluma de vapor e grãos de gelo, parte dos quais alimenta o anel E de Saturno.",
+    "alt": "Ilustração em corte de um setor de lua gelada: faixa marrom de rocha na base com veios azul-claros e pequenas chaminés soltando fumaça, uma camada larga azul-escura de oceano, uma casca azul-clara de gelo com fendas escuras e, no topo, colunas cinza-claras de vapor pontilhadas de grãos, com rótulos em inglês e setas amarelas duplas.",
+    "credito": "Crédito: Davila et al. (2026), Geosciences 16(10), 405, DOI 10.3390/geosciences16100405 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2. Current models linking the subsurface ocean to the plume, based on Cassini observations. Left. Volatile exsolution inside the tiger stripe fractures would help maintain ocean water (e.g., as foam) closer to the surface. Right. Boiling near the water table would imply a deeper, sharper, and likely more dynamic interface.",
+    "legenda_pt": "Os dois modelos em disputa para a ligação entre o oceano e a pluma. No centro, o corte de Encélado, com dois quadrados tracejados que apontam para as fraturas ampliadas nos lados. À esquerda, a subida é movida pela saída de gases dissolvidos na água, que mantém o líquido borbulhante, quase uma espuma, perto da superfície. À direita, a água ferve numa interface logo abaixo da superfície (traço vermelho), um contato mais profundo, mais abrupto e provavelmente mais instável entre líquido e vapor.",
+    "alt": "Ilustração com um corte de lua gelada ao centro e, de cada lado, o desenho ampliado de uma fenda vertical no gelo cheia de água azul que sobe e se desfaz em bolhas e pontos azuis; na fenda da direita, um trecho vermelho marca a transição entre a água e os pontos.",
+    "credito": "Crédito: Davila et al. (2026), Geosciences 16(10), 405, DOI 10.3390/geosciences16100405 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 11,
+    "legenda_original": "Figure 3. Left. Main chemical components of the plume detected by Cassini. Ice grains are subdivided in Type I (pure water), Type II (organic-bearing), and Type III (salt-bearing) populations. Plume gas is dominated by H2O vapor, with smaller quantities of CO2, CH4, NH3 and H2. Right. Plume ejection model that accounts for the formation of Type I-III grains. In this model, Type I grains form from condensation of H2O vapor inside the tiger stripe fractures. Type II grains containing small organic compounds form from condensation of VOCs onto the surface of Type I grains, as they ascend through the fractures. Type II grains containing HMOC and Type III grains represent frozen ocean spray. Type IIHMOC grains form in the presence of a thin film of insoluble macromolecular organic material near the water table (black line in the lower panel). Based on [36].",
+    "legenda_pt": "O que a Cassini encontrou na pluma e como cada tipo de grão de gelo pode nascer. À esquerda, os gases (água, gás carbônico, metano, amônia e hidrogênio) e as três famílias de grãos: tipo I, quase água pura; tipo II, com compostos orgânicos; tipo III, ricos em sais. À direita, três janelas de uma fratura: no fundo, uma película de orgânicos pesados sobre a água é lançada como spray congelado (grãos tipo II com orgânicos pesados e tipo III); mais acima, vapor condensa em grãos tipo I, onde orgânicos voláteis se fixam.",
+    "alt": "Ilustração em duas partes: à esquerda, corte de lua gelada com pluma cinza, três desenhos de grãos (azul-claro, roxo com moléculas, rosado) e a lista de fórmulas H2O, CO2, CH4, NH3 e H2; à direita, uma fenda vertical cheia de água e três quadros ampliados com círculos coloridos e formas difusas verdes e cinza, com legenda de símbolos em inglês.",
+    "credito": "Crédito: Davila et al. (2026), Geosciences 16(10), 405, DOI 10.3390/geosciences16100405, baseada em Postberg et al. (2018) · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 15,
+    "legenda_original": "Figure 4. Conditions for the formation of a long-lived, stratified upper ocean layer beneath Enceladus’ SPT. A thinner ice-shell in the polar region implies enhanced melting, introducing relatively warm, fresh water at the ice–ocean interface. A thicker ice shell toward the equator leads to colder and saltier water. The contrast in water density and salinity between these two regions results in a stratified ocean layer beneath the south pole that affects both vertical and horizontal transport. After [119,137].",
+    "legenda_pt": "Por que pode existir uma camada de oceano estratificada e duradoura sob o polo sul. Rumo ao equador, a casca de gelo é grossa (20 a 30 km, na régua à esquerda), a pressão sob ela é maior (setas laranja) e a água fica mais fria e salgada; no polo, onde a casca é fina, o derretimento solta água mais quente e doce. As faixas coloridas sob o polo representam as camadas estratificadas, cruzadas pela difusão de calor (seta vertical); nas laterais, setas curvas indicam o transporte de calor por redemoinhos e a circulação de grande escala.",
+    "alt": "Ilustração em corte de lua gelada com pluma no topo; sob a região polar, várias faixas curvas em vermelho, laranja, verde e azul empilhadas, uma seta vertical com o texto heat diffusion, setas laranja grossas nas bordas com o rótulo higher P e longas setas curvas azuis e marrons dentro do oceano.",
+    "credito": "Crédito: Davila et al. (2026), Geosciences 16(10), 405, DOI 10.3390/geosciences16100405, adaptada de Zhang, Kang & Marshall (2024) e Kang et al. (2022) · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 18,
+    "legenda_original": "Figure 5. Possible biotic and abiotic sources of organic matter in the Enceladus ocean. Biotic sources include chemolithotrophic microorganisms akin to methanogenic archaea or acetogenic bacteria on Earth. Abiotic sources include radiolysis of surface ice coupled with vertical transport in the ice shell, abiotic chemical reactions in hydrothermal environments at the ocean floor, water–rock reactions in the rocky core, and accretionary organic matter. Combined, these sources could result in a relatively large DOC pool that is altered over time due to long residence times.",
+    "legenda_pt": "De onde pode vir o carbono orgânico dissolvido no oceano de Encélado. À esquerda, setas convergem para a pergunta sobre um estoque alto desse carbono: orgânicos herdados da formação da lua, reações entre água e rocha no núcleo, radiólise do gelo da superfície (oxidantes como o peróxido de hidrogênio descem pela casca) e, talvez, uma vida de baixa produtividade. À direita, uma chaminé hidrotermal ampliada sobre uma fonte de calor: síntese orgânica sem vida, precipitação de minerais e, como hipótese, micróbios que fazem metano a partir de gás carbônico e hidrogênio.",
+    "alt": "Ilustração em duas partes: à esquerda, corte de lua gelada com setas pretas convergindo para uma caixa com o texto High DOC? e um raio amarelo na superfície; à direita, grande chaminé vulcânica azul sobre uma câmara vermelha, soltando fumaça cinza, com um micróbio desenhado e as fórmulas CO2, H2 e CH4.",
+    "credito": "Crédito: Davila et al. (2026), Geosciences 16(10), 405, DOI 10.3390/geosciences16100405 · CC BY 4.0"
+  }
+]

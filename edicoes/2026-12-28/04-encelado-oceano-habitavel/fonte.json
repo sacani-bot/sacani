@@ -1,0 +1,35 @@
+{
+  "titulo_original": "Enceladus: Exploring a Habitable Ocean Beyond Earth",
+  "autores": [
+    "Alfonso Davila",
+    "Marc Neveu",
+    "Wanying Kang",
+    "Tori Hoehler",
+    "Shannon MacKenzie",
+    "Christopher R. German",
+    "Terry A. Hurford",
+    "Jennifer L. Eigenbrode"
+  ],
+  "instituicoes": [
+    "NASA Ames Research Center (EUA)",
+    "Departamento de Astronomia, Universidade de Maryland (EUA)",
+    "NASA Goddard Space Flight Center (EUA)",
+    "Departamento de Ciências da Terra, Atmosféricas e Planetárias, Massachusetts Institute of Technology (EUA)",
+    "Laboratório de Física Aplicada da Universidade Johns Hopkins (EUA)",
+    "Departamento de Geologia e Geofísica, Instituição Oceanográfica Woods Hole (EUA)"
+  ],
+  "veiculo": "Geosciences (MDPI), artigo de revisão publicado em 6 de outubro de 2026 (recebido em 7 de maio, revisado em 22 de setembro e aceito em 30 de setembro de 2026), revisado por pares",
+  "veiculo_curto": "Geosciences (revisão publicada)",
+  "ano": 2026,
+  "volume_paginas": "16(10), 405",
+  "doi": "10.3390/geosciences16100405",
+  "arxiv": "",
+  "url_principal": "https://www.mdpi.com/2076-3263/16/10/405",
+  "url_astrobiology": "https://astrobiology.com/2026/12/28/enceladus-exploring-a-habitable-ocean-beyond-earth/",
+  "licenca": "Creative Commons Atribuição 4.0 Internacional (CC BY 4.0): © 2026 dos autores; licenciada pela MDPI, Basileia, Suíça",
+  "licenca_curta": "CC BY 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Davila, A., Neveu, M., Kang, W., Hoehler, T., MacKenzie, S., German, C. R., Hurford, T. A., & Eigenbrode, J. L. (2026). Enceladus: Exploring a Habitable Ocean Beyond Earth. Geosciences, 16(10), 405. https://doi.org/10.3390/geosciences16100405",
+  "n_paginas": 38,
+  "n_figuras": 5
+}
