@@ -59,12 +59,13 @@ for m in edicoes/$PASTA/[0-9]*/; do node tools/qa/confere_blog.js $m/blog/postag
 
 ## Passo e — Publicar e gravar
 
-**Blog do spacetoday.com.br, sem perguntar** (decisão do editor, a partir do lote 8). Depois do passo d inteiro, com a revisão final aplicada, publique cada matéria com `blog/postagem.html` aprovado, primeiro com `--simular` e depois sem:
+**Blog do spacetoday.com.br, sem perguntar, e só com assunto inédito** (decisão do editor). Outras rotinas publicam no mesmo blog, muitas vezes a partir do mesmo post: repetir assunto não pode. Depois do passo d inteiro, com a revisão final aplicada, publique cada matéria com `blog/postagem.html` aprovado, uma por vez, primeiro com `--simular` e depois sem:
 
 ```bash
-for m in edicoes/$PASTA/[0-9]*/; do python3 tools/publica_blog.py "${m%/}" --simular; done
-for m in edicoes/$PASTA/[0-9]*/; do python3 tools/publica_blog.py "${m%/}"; done
+python3 tools/publica_blog.py edicoes/$PASTA/NN-slug --so-inedito "termo 1; termo 2; termo 3" --simular
 ```
+
+Os termos são dois a quatro nomes próprios do assunto: objeto, missão, empresa, sigla ou sobrenome do autor, também na grafia em inglês; sigla curta ou palavra comum traz resultado demais. `MESMA FONTE`: a postagem não vai ao blog (a exceção é o post que só cita a fonte numa lista, como um balanço do ano); a newsletter sai na seção do mesmo jeito. `MESMO TERMO`: abra os posts listados; se algum tratar da mesma notícia, não publique; se todos forem de outro assunto, repita com `--conferidos "slug; slug"`. O resumo final lista as postagens que ficaram fora e o endereço do texto que já existia.
 
 As imagens são as da própria matéria, com crédito (não as ilustrações geradas da diária), e a produção continua completa, não no modo rápido. Cada endereço tem de responder 200 com as quatro imagens. `blog/publicado.json` entra no commit da edição, e os endereços abrem o resumo final. Erro de um post não para os outros. As postagens de lotes anteriores só vão ao blog a pedido do editor.
 
