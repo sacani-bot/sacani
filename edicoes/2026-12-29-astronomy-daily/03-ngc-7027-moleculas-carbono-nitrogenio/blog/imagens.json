@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística de uma nebulosa planetária compacta, com a estrela pequena e muito quente no centro. Cores e formas são escolha do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Ilustração de uma casca oval de gás laranja, rosa e verde-claro, com um pequeno ponto branco-azulado no centro, vista entre duas grandes nuvens escuras de poeira.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística de um hidrocarboneto aromático policíclico com um grupo de carbono e nitrogênio preso à borda. Cores, tamanhos e ligações dos átomos são convenção do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Ilustração de uma molécula plana de anéis hexagonais, com esferas escuras de carbono, esferas claras de hidrogênio na borda e um grupo com nitrogênio azul apontando para fora.",
+    "antes_do_paragrafo": 4
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística de um radiotelescópio sob nuvens escuras de poeira. Foi por ondas de rádio, em nuvens frias, que moléculas dessa família tinham sido detectadas até agora.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Ilustração de uma grande antena parabólica à noite, num campo de capim seco, sob um céu estrelado com faixas escuras de poeira e nuvens claras perto do horizonte.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística de grãos de fuligem cósmica levados para longe de uma estrela no fim da vida. Tamanhos e distâncias estão fora de escala.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Ilustração de grãos escuros e porosos, feitos de pequenas esferas agrupadas, em primeiro plano, com uma nebulosa laranja e verde-azulada desfocada ao fundo e um ponto branco no centro.",
+    "antes_do_paragrafo": 16
+  }
+]

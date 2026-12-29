@@ -1,0 +1,17 @@
+{
+  "cartola": "BURACOS NEGROS · JAMES WEBB",
+  "titulo": "Webb separa dois pequenos pontos vermelhos escondidos numa mesma galáxia do Universo jovem",
+  "linha_fina": "Ampliada por um aglomerado, a dupla está a uns 490 anos-luz de distância entre si; sem essa lente, a galáxia pareceria comum",
+  "chamada_redes": "🔴🔴 Dois pequenos pontos vermelhos, lado a lado, na mesma galáxia do Universo jovem.\n🔭 O Webb só separou os Olhos Vermelhos porque a gravidade de um aglomerado ampliou a imagem umas 11 vezes. Outros pares podem estar escondidos em galáxias comuns.\n#JamesWebb #BuracoNegro #LittleRedDots #Astronomia #JWST",
+  "tags_blog": ["PEQUENOS PONTOS VERMELHOS", "LITTLE RED DOTS", "OLHOS VERMELHOS", "RED EYES", "JAMES WEBB", "TELESCÓPIO ESPACIAL JAMES WEBB", "JWST", "NIRCAM", "LENTE GRAVITACIONAL", "AGLOMERADO DE GALÁXIAS", "PLCK G004.5-19.5", "PROGRAMA VENUS", "BURACOS NEGROS", "BURACO NEGRO DE MASSA INTERMEDIÁRIA", "BURACO NEGRO SUPERMASSIVO", "GALÁXIAS", "GALÁXIAS DISTANTES", "UNIVERSO JOVEM", "BIG BANG", "EVOLUÇÃO DE GALÁXIAS", "AGLOMERADOS DE ESTRELAS", "INFRAVERMELHO", "DESVIO PARA O VERMELHO", "UNIVERSIDADE DE TÓQUIO", "OBSERVATÓRIO DO VALONGO", "UFRJ", "COSMOLOGIA", "ASTROFÍSICA", "ASTRONOMIA", "SPACE TODAY"],
+  "estimativa_palavras": 4343,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {"titulo": "Yanagisawa, H.; Ouchi, M.; Golubchik, M. e outros (2026). VENUS: Two Faint Little Red Dots Separated by ∼150 pc Hidden in a Single Lensed Galaxy at z ∼ 7. The Astrophysical Journal, 1014(1), 4", "url": "https://doi.org/10.3847/1538-4357/aec2bc", "papel": "artigo publicado em 21 de dezembro de 2026; dados de publicação conferidos no registro do DOI"},
+    {"titulo": "arXiv:2601.06015, versão 2, de 18 de novembro de 2026", "url": "https://arxiv.org/abs/2601.06015v2", "papel": "texto integral lido para a reportagem"},
+    {"titulo": "arXiv:2601.06015, versão 1, de 9 de janeiro de 2026", "url": "https://arxiv.org/abs/2601.06015v1", "papel": "comparação dos valores que mudaram entre as versões"},
+    {"titulo": "arXiv:2611.33142, de 24 de novembro de 2026", "url": "https://arxiv.org/abs/2611.33142", "papel": "números do programa VENUS (resumo)"},
+    {"titulo": "arXiv:2512.02117", "url": "https://arxiv.org/abs/2512.02117", "papel": "candidato A383-LRD1, para comparação (resumo)"},
+    {"titulo": "Astronomy Daily, S5E265: Space News: The Double Cluster Is Drifting Apart, and Artemis III's Rocket Reaches the Pad", "url": "https://www.astronomydaily.io/episodes/space-news-the-double-cluster-is-drifting-apart-and-artemis-iiis-rocket-reaches-the-pad/", "papel": "podcast que levou à notícia"}
+  ]
+}

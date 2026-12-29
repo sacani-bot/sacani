@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística do Aglomerado Duplo de Perseu, com estrelas jovens e azuladas e algumas supergigantes vermelhas. Vizinhos e parecidos, os dois aglomerados não estão presos um ao outro pela gravidade, segundo o estudo.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Dois aglomerados densos de estrelas azuladas lado a lado no espaço escuro, com algumas estrelas alaranjadas espalhadas ao redor.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística de um aglomerado jovem em expansão. Os rastros de luz são um recurso do desenho para indicar o movimento das estrelas para fora do centro.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Aglomerado de estrelas azuladas com três estrelas alaranjadas e rastros finos de luz perto das bordas da imagem.",
+    "antes_do_paragrafo": 9
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística de dois aglomerados quase na mesma linha de visada, um mais perto e outro mais ao fundo. O alinhamento, exagerado no desenho, mostra como as bordas podem parecer misturadas sem que as estrelas estejam juntas.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Aglomerado de estrelas azuladas em primeiro plano, com um segundo aglomerado menor à direita, ao fundo, junto às bordas do primeiro.",
+    "antes_do_paragrafo": 14
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística de um futuro imaginado a partir das simulações, com os dois aglomerados já distantes um do outro no disco da Via Láctea. Tamanhos, brilhos, distância e os demais agrupamentos são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Disco de uma galáxia espiral visto em ângulo, com grupos brilhantes de estrelas azuladas à esquerda e à direita no braço externo.",
+    "antes_do_paragrafo": 16
+  }
+]
