@@ -142,4 +142,6 @@ Auditoria da postagem e do kit:
 
 As quatro frases acima foram as últimas alterações, conferidas contra a fonte por quem as fez, sem outra leitura independente.
 
+- **Conferência da coordenação (29/12/2026):** o começo do levantamento do Rubin em 29 e 30 de junho de 2026 foi confirmado em páginas de várias instituições participantes; a pendência está resolvida.
+
 Estado final: reportagem com 4.685 palavras, 45 parágrafos e 15 figuras; corpo da postagem com 793 palavras em 18 parágrafos; total da postagem, com intertítulo (6), linha da revista (9) e "Saiba mais" (3), de 811 palavras, dentro do teto de 850; validadores: fonte.json, figuras.json, materia.md, editorial.json, kit.json e post-blog.md aprovados, sem erros nem avisos; postagem ilustrada remontada com 4 imagens e aprovada na conferência.
