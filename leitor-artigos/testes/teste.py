@@ -137,6 +137,27 @@ class Testes(unittest.TestCase):
         with self.assertRaisesRegex(navegador.ErroNavegador, "erro no código"):
             navegador.rodar({"tipo": "video", "cena": {"codigo": "const DURACAO=;"}, "saida": str(d / "x.mp4")}, 30)
 
+    def test_gerador_de_imagens(self):
+        import base64, io
+        from types import SimpleNamespace as N
+        from leitor import imagens_ia
+        b = io.BytesIO()
+        Image.new("RGB", (160, 90), "navy").save(b, "PNG")
+        b64, original, d = base64.b64encode(b.getvalue()).decode(), imagens_ia.httpx.post, Path(tempfile.mkdtemp())
+        respostas = {"gemini": {"candidates": [{"content": {"parts": [{"text": "ok"}, {"inlineData": {"data": b64}}]}}]}, "openai": {"data": [{"b64_json": b64}]}}
+        try:
+            for nome, corpo in respostas.items():
+                config.gravar({"imagens": nome, "chave_" + nome: "k"})
+                imagens_ia.httpx.post = lambda *a, **k: N(status_code=200, json=lambda: corpo, text="")
+                imagens_ia.gerar("cena", d / f"{nome}.jpg")
+                self.assertTrue((d / f"{nome}.jpg").exists())
+                imagens_ia.httpx.post = lambda *a, **k: N(status_code=404, json=lambda: {"error": {"message": "model not found"}}, text="")
+                with self.assertRaisesRegex(imagens_ia.ErroImagem, "404: model not found"):
+                    imagens_ia.gerar("cena", d / "x.jpg")
+        finally:
+            imagens_ia.httpx.post = original
+            config.gravar({"imagens": "nenhum"})
+
     def test_chaves(self):
         config.gravar({"chave_gemini": "segredo", "paralelo": "99"})
         config.gravar({"chave_gemini": ""})
