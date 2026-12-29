@@ -1,0 +1,97 @@
+{
+  "cartola": "LUA · GEOLOGIA",
+  "titulo": "Dalmatian, a rocha manchada da Lua que pode ter vindo do manto",
+  "linha_fina": "Fotografada em 2024 pelo módulo japonês SLIM, ela tem blocos de olivina que os autores atribuem às profundezas; falta uma amostra para confirmar",
+  "chamada_redes": "🌕 Uma pedra manchada, do tamanho de um prato, pode guardar um pedaço do interior da Lua.\n🔬 O módulo japonês SLIM a fotografou em 2024, e a análise saiu agora na Science: a olivina dela provavelmente veio do manto. Ninguém ainda tem uma amostra.\n#Lua #SLIM #JAXA #Moon #Astronomia",
+  "tags_blog": [
+    "LUA",
+    "ROCHA LUNAR",
+    "DALMATIAN",
+    "MANTO LUNAR",
+    "OLIVINA",
+    "DUNITO",
+    "SLIM",
+    "JAXA",
+    "JAPÃO",
+    "MÓDULO LUNAR",
+    "POUSO LUNAR",
+    "CRATERA SHIOLI",
+    "MARE NECTARIS",
+    "THEOPHILUS",
+    "KAGUYA",
+    "CÂMERA MULTIBANDA",
+    "INFRAVERMELHO",
+    "NÚMERO DE MAGNÉSIO",
+    "OCEANO DE MAGMA",
+    "REVIRAVOLTA DO MANTO",
+    "CROSTA LUNAR",
+    "FORMAÇÃO DA LUA",
+    "GEOLOGIA LUNAR",
+    "CRATERAS DE IMPACTO",
+    "MAKIKO OHTAKE",
+    "KAZUTO SAIKI",
+    "EXPLORAÇÃO LUNAR",
+    "CIÊNCIA",
+    "ASTRONOMIA",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4394,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Ohtake, M. et al. (2026). Lander observations of a rock with centimeter-sized olivine clasts sourced from the lunar mantle. Science",
+      "url": "https://doi.org/10.1126/science.ads9600",
+      "papel": "fonte principal; lidos o resumo oficial e o registro bibliográfico, sem acesso ao texto integral"
+    },
+    {
+      "titulo": "Saiki, K. et al. (2026). Rock diversity revealed by pinpoint landing: Japan’s first lunar lander uncovers mantle-crust evolution at Mare Nectaris. Science Advances, 12(51)",
+      "url": "https://doi.org/10.1126/sciadv.aef2247",
+      "papel": "artigo complementar; lidos o resumo oficial e o registro bibliográfico, sem acesso ao texto integral"
+    },
+    {
+      "titulo": "Space News: A Star Stealing a Planet’s Air, Starship Caught Twice, and Juice’s Europa U-turn (Astronomy Daily)",
+      "url": "https://www.astronomydaily.io/episodes/space-news-a-star-stealing-a-planets-air-starship-caught-twice-and-juices-europa-u-turn/",
+      "papel": "podcast que levou à notícia"
+    },
+    {
+      "titulo": "Astronomy Daily, S05E258, 21 de dezembro de 2026",
+      "url": "https://www.astronomydaily.io/episodes/space-news-japans-nose-down-lander-finds-a-moon-rock-from-the-mantle-and-a-nearby-star-sends-a-one-off-radio-signal/",
+      "papel": "cobertura; detalhes da rocha, da câmera e do pouso"
+    },
+    {
+      "titulo": "NASA’s LRO Spots Japan’s Moon Lander",
+      "url": "https://www.nasa.gov/missions/lro/nasas-lro-spots-japans-moon-lander/",
+      "papel": "local e horário do pouso e imagem feita em órbita"
+    },
+    {
+      "titulo": "NASA Science: Moon Formation",
+      "url": "https://science.nasa.gov/moon/formation/",
+      "papel": "contexto sobre a origem da Lua e o oceano de magma"
+    },
+    {
+      "titulo": "Schmidt et al. (2022), JGR Planets",
+      "url": "https://doi.org/10.1029/2022JE007187",
+      "papel": "resumo; experimento sobre a cristalização do oceano de magma"
+    },
+    {
+      "titulo": "Li et al. (2019), JGR Planets",
+      "url": "https://doi.org/10.1029/2018je005905",
+      "papel": "resumo; simulações da reviravolta do manto"
+    },
+    {
+      "titulo": "Treiman, A.; Semprich, J. (2023), American Mineralogist",
+      "url": "https://doi.org/10.2138/am-2022-8911",
+      "papel": "resumo; fragmento do meteorito NWA 11421"
+    },
+    {
+      "titulo": "Sheng et al. (2025), Nature Communications",
+      "url": "https://doi.org/10.1038/s41467-025-58820-4",
+      "papel": "resumo; olivina no solo da Chang’e-6"
+    },
+    {
+      "titulo": "Yamamoto et al. (2023), JGR Planets",
+      "url": "https://doi.org/10.1029/2023JE007817",
+      "papel": "resumo; variação das rochas do manto entre bacias"
+    }
+  ]
+}

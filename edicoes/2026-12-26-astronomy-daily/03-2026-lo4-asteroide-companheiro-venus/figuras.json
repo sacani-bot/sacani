@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do asteroide 2026 LO4 iluminado pelo Sol, com Vênus ao fundo. O asteroide não é uma lua do planeta: os dois giram em torno do Sol na mesma cadência, de cerca de 224 dias. Forma e relevo são imaginados, e a distância entre os dois está muito encurtada.",
+    "legenda_pt": "Concepção artística do asteroide 2026 LO4 iluminado pelo Sol, com Vênus ao fundo. O asteroide não é uma lua do planeta: os dois giram em torno do Sol na mesma cadência, de cerca de 224 dias. Forma e relevo são imaginados, e a distância entre os dois está muito encurtada.",
+    "alt": "Asteroide rochoso cinzento e irregular em primeiro plano, iluminado de lado, com o disco claro de Vênus pequeno ao fundo, no espaço negro.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística das duas órbitas em torno do Sol: em dourado, a de Vênus, quase circular; em azul, a do 2026 LO4, mais alongada e inclinada cerca de 25 graus. As linhas não existem a olho nu, e seus cruzamentos no desenho não indicam encontros. Formas, tamanhos e distâncias estão fora de escala.",
+    "legenda_pt": "Concepção artística das duas órbitas em torno do Sol: em dourado, a de Vênus, quase circular; em azul, a do 2026 LO4, mais alongada e inclinada cerca de 25 graus. As linhas não existem a olho nu, e seus cruzamentos no desenho não indicam encontros. Formas, tamanhos e distâncias estão fora de escala.",
+    "alt": "Sol brilhante no centro de duas linhas ovais luminosas: a dourada leva o planeta Vênus, à esquerda, e a azul, inclinada, leva um pequeno asteroide, à direita.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística da incerteza de tamanho: um asteroide pequeno de superfície clara pode refletir tanta luz quanto um maior e escuro. Os cerca de 600 metros estimados para o 2026 LO4 supõem que ele reflita 10% da luz. Os dois corpos são exemplos imaginados, sem escala.",
+    "legenda_pt": "Concepção artística da incerteza de tamanho: um asteroide pequeno de superfície clara pode refletir tanta luz quanto um maior e escuro. Os cerca de 600 metros estimados para o 2026 LO4 supõem que ele reflita 10% da luz. Os dois corpos são exemplos imaginados, sem escala.",
+    "alt": "Dois asteroides lado a lado no espaço negro, um menor de superfície clara e outro bem maior de superfície escura.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um observatório nos Andes chilenos no fim do crepúsculo, com Vênus baixa no horizonte, desenhada maior do que se vê a olho nu. Foi numa janela curta como essa, depois do pôr do sol, que a busca por asteroides internos à órbita da Terra encontrou o 2026 LO4. A cena é imaginada.",
+    "legenda_pt": "Concepção artística de um observatório nos Andes chilenos no fim do crepúsculo, com Vênus baixa no horizonte, desenhada maior do que se vê a olho nu. Foi numa janela curta como essa, depois do pôr do sol, que a busca por asteroides internos à órbita da Terra encontrou o 2026 LO4. A cena é imaginada.",
+    "alt": "Cúpula metálica de observatório com a fenda aberta, ao anoitecer, diante de montanhas em silhueta, uma faixa alaranjada no horizonte e um ponto branco brilhante no céu.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]

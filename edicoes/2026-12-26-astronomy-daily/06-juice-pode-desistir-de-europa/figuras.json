@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística da sonda Juice sobre a superfície gelada de Ganimedes, com Júpiter ao fundo. A órbita em torno dessa lua é a fase final da missão, a que a ESA quer proteger ao avaliar a retirada dos dois sobrevoos de Europa. Nada está decidido.",
+    "legenda_pt": "Concepção artística da sonda Juice sobre a superfície gelada de Ganimedes, com Júpiter ao fundo. A órbita em torno dessa lua é a fase final da missão, a que a ESA quer proteger ao avaliar a retirada dos dois sobrevoos de Europa. Nada está decidido.",
+    "alt": "Sonda de corpo preto, antena branca e dois painéis solares em cruz sobre uma lua cinzenta de gelo, com crateras e faixas claras, e Júpiter ao fundo.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística, em corte, de um compartimento blindado de eletrônica em uma sonda. As paredes grossas de metal reduzem a radiação que chega às placas e aos transistores. O desenho é ilustrativo e não reproduz o interior real da Juice; a ESA não informa falha de componente em voo.",
+    "legenda_pt": "Concepção artística, em corte, de um compartimento blindado de eletrônica em uma sonda. As paredes grossas de metal reduzem a radiação que chega às placas e aos transistores. O desenho é ilustrativo e não reproduz o interior real da Juice; a ESA não informa falha de componente em voo.",
+    "alt": "Caixa metálica cinzenta de paredes grossas aberta em corte, com placas de circuito verdes empilhadas, componentes pretos e feixes de fios no interior.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística que põe lado a lado os dois mundos da escolha: Europa, menor, clara e riscada por fraturas avermelhadas, e Ganimedes, a maior lua do Sistema Solar, com terrenos escuros e claros. A proximidade entre as duas é recurso do desenho, para comparar aparência e tamanho relativo.",
+    "legenda_pt": "Concepção artística que põe lado a lado os dois mundos da escolha: Europa, menor, clara e riscada por fraturas avermelhadas, e Ganimedes, a maior lua do Sistema Solar, com terrenos escuros e claros. A proximidade entre as duas é recurso do desenho, para comparar aparência e tamanho relativo.",
+    "alt": "Duas luas sobre fundo preto: uma menor, clara, com riscos avermelhados, e outra maior, cinza-acastanhada, com crateras claras.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de Kallichore, pequena lua irregular de Júpiter, com o planeta visto ao longe. As equipes científicas da Juice recomendaram acrescentar um sobrevoo dela, plano ainda em avaliação. A forma e o relevo são imaginados: a lua nunca foi vista de perto.",
+    "legenda_pt": "Concepção artística de Kallichore, pequena lua irregular de Júpiter, com o planeta visto ao longe. As equipes científicas da Juice recomendaram acrescentar um sobrevoo dela, plano ainda em avaliação. A forma e o relevo são imaginados: a lua nunca foi vista de perto.",
+    "alt": "Pequeno corpo rochoso cinzento, irregular e com crateras, com Júpiter pequeno e distante ao fundo.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]

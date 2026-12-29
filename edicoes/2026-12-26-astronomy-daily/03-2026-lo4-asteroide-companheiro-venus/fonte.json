@@ -1,0 +1,21 @@
+{
+  "titulo_original": "Discovery of an Atira Class Venus Co-orbital Asteroid: 2026 LO4",
+  "autores": ["Scott S. Sheppard", "Marco Fenucci", "Marco Micheli", "Laura Faggioli", "David J. Tholen", "Audrey Thirouin", "Barry F. Madore", "Kayla Owens", "Toni Santana-Ros", "Arjun Dey", "David Schlegel", "Swayamtrupta Panda", "Konstantina Boutsia", "Anniek Gloudemans", "Alfredo Zenteno", "Olivier R. Hainaut"],
+  "instituicoes": ["Carnegie Science (EUA)", "Centro de Coordenação de Objetos Próximos da Terra da ESA (Itália)", "Universidade do Havaí (EUA)", "Observatório Lowell (EUA)", "Universidade de Chicago (EUA)", "Universidade de Alicante (Espanha)", "Universidade de Barcelona (Espanha)", "NSF NOIRLab (EUA e Chile)", "Laboratório Nacional Lawrence Berkeley (EUA)", "Observatório Europeu do Sul (Alemanha)"],
+  "veiculo": "The Astrophysical Journal Letters, volume 1013, L4 (publicado em 3 de dezembro de 2026); texto lido na versão aceita, disponível no arXiv (arXiv:2612.00135v1)",
+  "veiculo_curto": "The Astrophysical Journal Letters",
+  "ano": 2026,
+  "volume_paginas": "1013, L4",
+  "doi": "10.3847/2041-8213/aec1cc",
+  "arxiv": "2612.00135",
+  "url_principal": "https://arxiv.org/abs/2612.00135",
+  "origem_pauta": "editor",
+  "url_episodio": "https://www.astronomydaily.io/episodes/space-news-a-star-stealing-a-planets-air-starship-caught-twice-and-juices-europa-u-turn/",
+  "titulo_episodio": "Space News: A Star Stealing a Planet’s Air, Starship Caught Twice, and Juice’s Europa U-turn",
+  "licenca": "Ilustrações do Space Today geradas por inteligência artificial",
+  "licenca_curta": "ilustrações do Space Today geradas por inteligência artificial",
+  "licenca_url": "",
+  "citacao_completa": "Sheppard, S. S., Fenucci, M., Micheli, M., Faggioli, L., Tholen, D. J., Thirouin, A., Madore, B. F., Owens, K., Santana-Ros, T., Dey, A., Schlegel, D., Panda, S., Boutsia, K., Gloudemans, A., Zenteno, A., & Hainaut, O. R. (2026). Discovery of an Atira Class Venus Co-orbital Asteroid: 2026 LO4. The Astrophysical Journal Letters, 1013, L4. https://doi.org/10.3847/2041-8213/aec1cc. arXiv:2612.00135",
+  "n_paginas": 14,
+  "n_figuras": 5
+}

@@ -1,0 +1,57 @@
+{
+  "cartola": "EXOPLANETAS · HUBBLE",
+  "titulo": "Hubble vê gás que parece escapar de um planeta jovem cair em direção à própria estrela",
+  "linha_fina": "Hidrogênio avança a até 400 km/s em DS Tucanae A; autores propõem, com apoio de modelos, que o campo magnético da estrela conduz a queda",
+  "chamada_redes": "🪐 O gás de um planeta jovem deveria ser soprado para longe da estrela. O Hubble viu o contrário.\n🧲 Em DS Tucanae A b, o hidrogênio cai rumo à estrela a até 400 km/s, e o campo magnético é o principal suspeito.\n#Exoplanetas #Hubble #Astronomia #NASA #Exoplanets",
+  "tags_blog": [
+    "DS TUCANAE A B",
+    "DS TUCANAE",
+    "EXOPLANETA",
+    "EXOPLANETAS",
+    "PLANETA JOVEM",
+    "ESTRELA JOVEM",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "HUBBLE",
+    "NASA",
+    "TESS",
+    "CAMPO MAGNÉTICO",
+    "CAMPO MAGNÉTICO ESTELAR",
+    "ATMOSFERA",
+    "ESCAPE ATMOSFÉRICO",
+    "PERDA DE ATMOSFERA",
+    "HIDROGÊNIO",
+    "LYMAN-ALFA",
+    "ULTRAVIOLETA",
+    "ESPECTROSCOPIA",
+    "EFEITO DOPPLER",
+    "TRÂNSITO PLANETÁRIO",
+    "VENTO ESTELAR",
+    "INTERAÇÃO ESTRELA-PLANETA",
+    "ACREÇÃO MAGNETOSFÉRICA",
+    "EVOLUÇÃO PLANETÁRIA",
+    "NATURE ASTRONOMY",
+    "ASTROFÍSICA",
+    "ASTRONOMIA",
+    "CIÊNCIA",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4640,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Dos Santos, L. A.; Presa, A.; Owen, J. E. et al. (2026). Magnetic star-planet interaction in the young exoplanet system DS Tucanae Ab. Nature Astronomy; arXiv:2612.37208",
+      "url": "https://arxiv.org/abs/2612.37208",
+      "papel": "texto integral lido para a reportagem; artigo publicado na Nature Astronomy em 24/12/2026, DOI 10.1038/s41550-026-03038-7"
+    },
+    {
+      "titulo": "NASA (24/12/2026). NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "papel": "comunicado, origem das declarações de Leonardo dos Santos e Parke Loyd"
+    },
+    {
+      "titulo": "Astronomy Daily, S5E263",
+      "url": "https://www.astronomydaily.io/episodes/space-news-a-star-stealing-a-planets-air-starship-caught-twice-and-juices-europa-u-turn/",
+      "papel": "podcast que levou à notícia"
+    }
+  ]
+}

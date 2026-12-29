@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "LUA",
+    "ROCHA LUNAR",
+    "DALMATIAN",
+    "MANTO LUNAR",
+    "OLIVINA",
+    "DUNITO",
+    "SLIM",
+    "JAXA",
+    "JAPÃO",
+    "MÓDULO LUNAR",
+    "POUSO LUNAR",
+    "CRATERA SHIOLI",
+    "MARE NECTARIS",
+    "THEOPHILUS",
+    "KAGUYA",
+    "CÂMERA MULTIBANDA",
+    "INFRAVERMELHO",
+    "NÚMERO DE MAGNÉSIO",
+    "OCEANO DE MAGMA",
+    "REVIRAVOLTA DO MANTO",
+    "CROSTA LUNAR",
+    "FORMAÇÃO DA LUA",
+    "GEOLOGIA LUNAR",
+    "CRATERAS DE IMPACTO",
+    "MAKIKO OHTAKE",
+    "KAZUTO SAIKI",
+    "EXPLORAÇÃO LUNAR",
+    "CIÊNCIA",
+    "ASTRONOMIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🌕 Uma pedra manchada, vista por um módulo que pousou de nariz para baixo, pode guardar um pedaço do interior profundo da Lua.",
+    "manchete": "🚨 ROCHA PINTADA DA LUA PODE TER VINDO DO MANTO, CAMADA SEM AMOSTRA DIRETA CONHECIDA, DIZEM CIENTISTAS 🚨",
+    "paragrafos": [
+      "🪨 O vídeo apresenta a Dalmatian, rocha de cerca de 30 centímetros fotografada em 2024 pelo módulo japonês SLIM perto da cratera Shioli, com pedaços de olivina de escala centimétrica.",
+      "🔬 A mineralogia, o tamanho dos fragmentos e a proporção de magnésio indicam origem no manto, segundo o artigo publicado na revista Science. A reportagem leu os resumos oficiais e a cobertura.",
+      "☄️ O vídeo mostra também como três impactos podem ter trazido esse material para cima e por que falta uma amostra em laboratório para confirmar a história."
+    ],
+    "hashtags": [
+      "#Lua",
+      "#SLIM",
+      "#JAXA",
+      "#MantoLunar",
+      "#Olivina",
+      "#Geologia",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Rocha da Lua com manchas de 'dálmata' pode ter vindo do manto, diz estudo",
+    "alternativos": [
+      "Rocha da Lua vista pelo módulo SLIM tem provável origem no manto",
+      "Módulo japonês que pousou de nariz viu rocha que pode ser do manto da Lua"
+    ],
+    "linha_fina": "Imagens feitas em 2024 pelo módulo japonês SLIM indicam que a olivina da Dalmatian subiu das profundezas lunares, mas só uma amostra em laboratório poderia confirmar.",
+    "meta_descricao": "Rocha da Lua apelidada de Dalmatian, vista pelo módulo japonês SLIM, tem olivina de provável origem no manto, indica estudo na revista Science.",
+    "slug": "rocha-da-lua-dalmatian-manto-slim",
+    "palavra_chave": "rocha da Lua",
+    "secundarias": [
+      "manto lunar",
+      "módulo SLIM",
+      "olivina",
+      "cratera Shioli"
+    ],
+    "contagem_palavras": 820,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, módulo espacial dourado pousado de nariz para baixo no solo cinzento da Lua, com os motores voltados para o alto, e uma rocha clara com manchas em primeiro plano, sob céu preto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a Lua em corte sobre fundo preto, com crosta cinzenta fina, plumas esverdeadas de rocha rica em olivina subindo pelo manto e material escuro e denso afundando em direção ao núcleo.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, cenário hipotético em que um astronauta de traje branco e visor espelhado segura com uma pinça longa um fragmento esverdeado de rocha, à beira de uma pequena cratera na Lua.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}

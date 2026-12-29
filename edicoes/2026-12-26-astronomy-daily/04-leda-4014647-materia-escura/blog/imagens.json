@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística de LEDA 4014647 em primeiro plano, compacta e brilhante, com galáxias pálidas e difusas enfileiradas ao fundo. Distâncias, tamanhos e brilhos foram ajustados para caber no quadro.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Galáxia compacta e brilhante à direita, com uma fila diagonal de galáxias pálidas e difusas ao fundo, no espaço escuro.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística da colisão proposta, com duas galáxias anãs que já se atravessaram e o gás comprimido entre elas. O choque é uma hipótese ainda sem confirmação.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Duas pequenas galáxias douradas em lados opostos, com uma faixa de gás rosado e azul e estrelas brilhantes entre elas.",
+    "antes_do_paragrafo": 6
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística da galáxia anã dentro de seu halo de matéria escura. A névoa azulada é recurso visual, porque a matéria escura é invisível.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Pequena galáxia dourada no centro de uma grande névoa azulada e translúcida.",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística de um grande observatório no alto de um vulcão, à noite. O prédio é genérico e não retrata o Keck, usado na medida das estrelas da anã.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Cúpula branca de observatório, aberta, no cume avermelhado de uma montanha, acima das nuvens e sob o céu estrelado.",
+    "antes_do_paragrafo": 17
+  }
+]

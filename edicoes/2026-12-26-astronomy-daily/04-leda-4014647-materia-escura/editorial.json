@@ -1,0 +1,72 @@
+{
+  "cartola": "GALÁXIAS · MATÉRIA ESCURA",
+  "titulo": "O trabalho de detetive para saber se a galáxia anã LEDA 4014647 escapou de uma possível colisão",
+  "linha_fina": "Pesagem inédita acha muita matéria escura na região interna e descarta uma das três origens, mas não separa sobrevivente de vizinha casual",
+  "chamada_redes": "🔎 Uma fila de galáxias quase sem matéria escura e, perto da ponta, uma anã cheia dela.\n🌌 LEDA 4014647 pode ter sobrevivido a uma colisão hipotética de 8 bilhões de anos atrás ou só parecer vizinha das outras. Os astrônomos seguiram as pistas, e o caso continua aberto.\n#MatériaEscura #Galáxias #Astronomia #DarkMatter",
+  "tags_blog": [
+    "LEDA 4014647",
+    "MATÉRIA ESCURA",
+    "GALÁXIA ANÃ",
+    "GALÁXIAS ANÃS",
+    "NGC 1052",
+    "DF2",
+    "DF4",
+    "DF7",
+    "DF9",
+    "GALÁXIAS ULTRADIFUSAS",
+    "COLISÃO DE GALÁXIAS",
+    "ANÃ-BALA",
+    "HALO DE MATÉRIA ESCURA",
+    "DISPERSÃO DE VELOCIDADES",
+    "MASSA DAS GALÁXIAS",
+    "IDADE DAS ESTRELAS",
+    "FORMAÇÃO ESTELAR",
+    "ESPECTROSCOPIA",
+    "KCWI",
+    "KECK II",
+    "OBSERVATÓRIO KECK",
+    "MAUNAKEA",
+    "DANIEL VAZ",
+    "UNIVERSIDADE DE SWINBURNE",
+    "MNRAS",
+    "EVOLUÇÃO DE GALÁXIAS",
+    "COSMOLOGIA",
+    "ASTROFÍSICA",
+    "ASTRONOMIA",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4593,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Vaz, D., Levitskiy, A., Forbes, D., Romanowsky, A. J., Gannon, J., Brodie, J. P., Tang, Y., Bekki, K., & Couch, W. J. (2026). The Rogue One: A Dark Matter-Dominated Dwarf in the Trail of Dark Matter-Deficient Galaxies. Monthly Notices of the Royal Astronomical Society, 552(4), stag1895.",
+      "url": "https://doi.org/10.1093/mnras/stag1895",
+      "papel": "fonte principal, publicada em 7 de outubro de 2026"
+    },
+    {
+      "titulo": "Versão do artigo no arXiv (2610.07467)",
+      "url": "https://arxiv.org/abs/2610.07467",
+      "papel": "texto integral lido para a reportagem"
+    },
+    {
+      "titulo": "Astronomers Discover Dark Matter-Dominated Galaxy at the End of an Unusual Galactic Trail (W. M. Keck Observatory, 10 de dezembro de 2026)",
+      "url": "https://keckobservatory.org/leda4014647/",
+      "papel": "fala e cargo de Duncan Forbes, conferidos no comunicado"
+    },
+    {
+      "titulo": "Shin, E.-j., et al. (2020). Simulações da colisão de anãs ricas em gás",
+      "url": "https://arxiv.org/abs/2007.09889",
+      "papel": "resumo consultado para o contexto da hipótese da colisão"
+    },
+    {
+      "titulo": "Lee, J., Shin, E.-j., & Kim, J.-h. (2021). Simulação de alta resolução da colisão",
+      "url": "https://arxiv.org/abs/2108.01102",
+      "papel": "resumo consultado para os números da galáxia simulada"
+    },
+    {
+      "titulo": "Space News: A Star Stealing a Planet’s Air, Starship Caught Twice, and Juice’s Europa U-turn (Astronomy Daily, S5E263)",
+      "url": "https://www.astronomydaily.io/episodes/space-news-a-star-stealing-a-planets-air-starship-caught-twice-and-juices-europa-u-turn/",
+      "papel": "podcast que levou à notícia"
+    }
+  ]
+}
