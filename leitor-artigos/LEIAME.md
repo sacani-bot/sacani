@@ -24,6 +24,8 @@ Não precisa instalar nada antes. Se faltar o Python, o aplicativo baixa uma có
 
 A primeira abertura demora alguns minutos. Depois o aplicativo abre no navegador, em http://localhost:8765.
 
+**Versão nova:** descompacte e abra. Ela fecha a antiga, traz os artigos e os ajustes e apaga o programa velho que estava ligado ou na pasta ao lado. Arquivos seus que estejam lá não são apagados.
+
 ## Entrar
 
 Clique em **Entrar com a minha conta Claude** e faça o login na página que abrir. É a conta do claude.ai, em um plano pago; o uso sai do limite da assinatura. Não precisa de chave. Se faltar o Claude Code, o aplicativo instala.
@@ -35,12 +37,12 @@ Quem preferir a API da Anthropic, paga por uso, põe a chave em Ajustes, Avança
 ## Bom saber
 
 - O PDF precisa ter texto selecionável. Digitalização tem de passar por OCR antes.
-- Tudo fica na pasta `dados/`, só na sua máquina. Para trabalhar, o texto e as páginas do artigo são enviados ao Claude; as descrições das fotos, ao gerador de imagens escolhido.
+- Tudo fica na pasta `Leitor de Artigos`, dentro da sua pasta de usuário, só na sua máquina. Para trabalhar, o texto e as páginas do artigo são enviados ao Claude; as descrições das fotos, ao gerador de imagens escolhido.
 - "Refazer com um pedido" refaz uma parte com a sua orientação. Se o aplicativo for fechado no meio, abra o artigo e clique em "Continuar a leitura".
 - Confira os números antes de publicar. Os agentes revisam uns aos outros contra o artigo, mas podem errar. As figuras do artigo pertencem aos autores ou à revista: veja a licença.
 
 ## Para quem for mexer no código
 
-`servidor.py` (rotas) · `leitor/projeto.py` (estado e ordem das etapas) · `leitor/etapas.py` (os agentes de cada etapa) · `leitor/prompts.py` (o que se pede a cada um) · `leitor/claude.py` (assinatura ou API) · `leitor/conexao.py` (login) · `leitor/pdf.py` · `leitor/slides.py` · `leitor/navegador.py` (PDF, mapa e vídeo) · `web/` (interface, mapa, slides e animações).
+`servidor.py` (rotas) · `leitor/projeto.py` (estado e ordem das etapas) · `leitor/etapas.py` (os agentes de cada etapa) · `leitor/prompts.py` (o que se pede a cada um) · `leitor/claude.py` (assinatura ou API) · `leitor/conexao.py` (login) · `leitor/unica.py` (troca de versão; suba `VERSAO` a cada entrega) · `leitor/pdf.py` · `leitor/slides.py` · `leitor/navegador.py` (PDF, mapa e vídeo) · `web/` (interface, mapa, slides e animações).
 
 Testes, sem IA e sem custo: `.venv/bin/python testes/teste.py`

@@ -10,7 +10,7 @@ os.environ["LEITOR_DADOS"] = tempfile.mkdtemp(prefix="leitor-teste-")
 import pymupdf
 from PIL import Image
 
-from leitor import claude, conexao, config, etapas, exporta, navegador, pdf, projeto, prompts, slides
+from leitor import claude, conexao, config, etapas, exporta, navegador, pdf, projeto, prompts, slides, unica
 from leitor.projeto import grava_json, le_json
 
 FRASE = "We detect a clear signal with a mass of twelve kilo-\ngrams and a period of three days in the archive"
@@ -190,6 +190,27 @@ read c; [ "$c" = certo ] && touch {d}/ok || {{ echo "codigo recusado"; exit 1; }
             claude.achar_cli, conexao._instalador = originais
             conexao.cancela()
             config.gravar({"motor": "auto"})
+
+    def test_troca_de_versao(self):
+        d = Path(tempfile.mkdtemp()).resolve()
+        def monta(nome, versao):
+            r = d / nome
+            for f, t in {"servidor.py": f'"""{unica.SINAL}"""', "leitor/projeto.py": "", "leitor/unica.py": f"VERSAO = {versao}", ".venv/x": "", "dados/projetos/" + nome + "/projeto.json": "{}"}.items():
+                (r / f).parent.mkdir(parents=True, exist_ok=True)
+                (r / f).write_text(t, "utf-8")
+            return r
+        nova, velha, minha, futura = monta("leitor-artigos-9", unica.VERSAO), monta("leitor-artigos", 0), monta("leitor-artigos-2", 0), monta("leitor-artigos-f", 99)
+        (minha / "leitor/meu.txt").write_text("da pessoa")
+        (d / "leitor-artigos-fotos").mkdir()
+        fecha, unica.fecha_antigas = unica.fecha_antigas, set
+        try:
+            unica.assume(nova, d / "casa")
+        finally:
+            unica.fecha_antigas = fecha
+        self.assertEqual({p.name for p in (d / "casa/projetos").iterdir()}, {"leitor-artigos-9", "leitor-artigos", "leitor-artigos-2"})
+        self.assertFalse(velha.exists())
+        self.assertEqual([p.name for p in minha.rglob("*") if p.is_file()], ["meu.txt"])
+        self.assertTrue((futura / "servidor.py").exists() and (d / "leitor-artigos-fotos").exists() and (nova / "servidor.py").exists())
 
     def test_chaves(self):
         config.gravar({"chave_gemini": "segredo", "paralelo": "99"})

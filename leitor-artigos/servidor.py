@@ -7,11 +7,15 @@ from fastapi import Body, FastAPI, File, Form, Request, UploadFile
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 
-from leitor import claude, conexao, config, etapas, exporta, imagens_ia, navegador, projeto
+from leitor import claude, conexao, config, etapas, exporta, imagens_ia, navegador, projeto, unica
 from leitor.projeto import DEPS, ETAPAS
 
 app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
 LOCAL = re.compile(r"(127\.0\.0\.1|localhost)(:\d+)?")
+
+
+@app.get("/api/marca")
+def marca(): return {"versao": unica.VERSAO}
 
 
 @app.middleware("http")
@@ -168,6 +172,16 @@ def main():
     ap.add_argument("--porta", type=int, default=int(os.environ.get("LEITOR_PORTA", 8765)))
     ap.add_argument("--sem-abrir", action="store_true")
     a = ap.parse_args()
+    aberta = unica.ja_aberta(a.porta)
+    if aberta:
+        url = f"http://localhost:{aberta}"
+        print(f"\n  O aplicativo já estava aberto em {url}\n")
+        if not a.sem_abrir:
+            webbrowser.open(url)
+        return
+    if "LEITOR_DADOS" not in os.environ:
+        unica.assume()
+    a.porta = unica.porta_livre(a.porta)
     config.PROJETOS.mkdir(parents=True, exist_ok=True)
     url = f"http://localhost:{a.porta}"
     print(f"\n  Leitor de Artigos aberto em {url}\n  Deixe esta janela aberta enquanto usa. Para encerrar, feche-a ou aperte Ctrl+C.\n")
