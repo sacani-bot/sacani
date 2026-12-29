@@ -1,0 +1,67 @@
+{
+  "cartola": "QUASARES · INTELIGÊNCIA ARTIFICIAL",
+  "titulo": "Método liderado pela USP melhora a separação de quasares distantes em mapa do céu",
+  "linha_fina": "Rede neural treinada com simulações e ajustada com 15.597 objetos reais do J-PAS foi testada em astros de identidade já conhecida",
+  "chamada_redes": "🔭 Num mapa do céu, uma estrela vizinha e um quasar a bilhões de anos-luz podem parecer iguais.\n🧠 Um método liderado pela USP usa IA para separá-los: treina com simulações e se ajusta com poucos dados reais.\n📊 Ele ainda erra, mas suas listas de quasares distantes saem mais limpas.\n#Quasares #JPAS #USP #Astronomy #MachineLearning",
+  "tags_blog": [
+    "J-PAS",
+    "QUASARES",
+    "QUASARES DISTANTES",
+    "INTELIGÊNCIA ARTIFICIAL",
+    "APRENDIZADO DE MÁQUINA",
+    "REDE NEURAL",
+    "ADAPTAÇÃO DE DOMÍNIO",
+    "DOMAIN SHIFT",
+    "CLASSIFICAÇÃO DE GALÁXIAS",
+    "ESTRELAS",
+    "GALÁXIAS",
+    "BURACO NEGRO SUPERMASSIVO",
+    "DESVIO PARA O VERMELHO",
+    "REDSHIFT",
+    "FLORESTA DE LYMAN-ALFA",
+    "FOTOMETRIA",
+    "ESPECTROSCOPIA",
+    "DESI",
+    "WEAVE-QSO",
+    "TELESCÓPIO JST250",
+    "JPCAM",
+    "OBSERVATÓRIO DE JAVALAMBRE",
+    "USP",
+    "INSTITUTO DE FÍSICA DA USP",
+    "FAPESP",
+    "OBSERVATÓRIO NACIONAL",
+    "DANIEL LÓPEZ-CANO",
+    "RAUL ABRAMO",
+    "CIÊNCIA BRASILEIRA",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 4642,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "López-Cano, D., Abramo, L. R., Nakazono, L. et al. (2026). J-PAS: Semisupervised Sim-to-Obs Transfer for Robust Star–Galaxy–Quasar Classification. The Astrophysical Journal, 1008, 189",
+      "url": "https://doi.org/10.3847/1538-4357/ae915c",
+      "papel": "texto integral lido para a reportagem, com os apêndices, e origem de oito figuras"
+    },
+    {
+      "titulo": "Inteligência artificial aprimora identificação de estrelas, galáxias e quasares (José Tadeu Arantes, Agência FAPESP, 24 de novembro de 2026)",
+      "url": "https://agencia.fapesp.br/inteligencia-artificial-aprimora-identificacao-de-estrelas-galaxias-e-quasares/59671",
+      "papel": "falas de Daniel López-Cano e Raul Abramo, dados do observatório e do DESI, idade do Universo no desvio 2,1 e foto do telescópio JST250"
+    },
+    {
+      "titulo": "AI Spots Ancient Quasars Hidden in Deep-Sky Surveys (Laurence Tognetti, Universe Today, 13 de dezembro de 2026)",
+      "url": "https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys",
+      "papel": "post que indicou o assunto e fonte de apoio"
+    },
+    {
+      "titulo": "Ilustração do quasar ULAS J1120+0641 (ESO/M. Kornmesser)",
+      "url": "https://www.eso.org/public/images/eso1122a/",
+      "papel": "origem da ilustração do quasar"
+    },
+    {
+      "titulo": "DESI no telescópio Nicholas U. Mayall (KPNO/NOIRLab/NSF/AURA/P. Marenfeld)",
+      "url": "https://noirlab.edu/public/images/noirlab-mayall-desi-4/",
+      "papel": "origem da foto do instrumento DESI"
+    }
+  ]
+}
