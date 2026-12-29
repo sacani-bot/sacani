@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística do conjunto da Artemis III na plataforma 39B, só com o estágio central laranja e os dois propulsores brancos, sem cápsula no topo. As proporções e o formato do topo são aproximados.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Foguete com estágio central laranja, de topo sem cápsula, e dois propulsores brancos nas laterais, parado ao lado de uma torre de serviço metálica, com vapor branco junto à base e céu de crepúsculo.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística do transporte até a plataforma, com a torre móvel e o foguete sobre o veículo de esteiras. As proporções e o formato do topo são aproximados.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Vista aérea de um enorme veículo de esteiras que carrega uma torre metálica e um foguete laranja e branco sem cápsula por uma pista dupla de cascalho, com caminhonetes ao lado e áreas alagadas sob névoa.",
+    "antes_do_paragrafo": 4
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística, em corte, de um engate rápido de hidrogênio líquido, com a vedação entre a linha do solo e o foguete. O desenho é ilustrativo e não reproduz a peça da NASA.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Corte de um tubo metálico de parede dupla encaixado num anel de aço preso a uma espuma laranja, com anéis de vedação escuros na junta, gelo no metal externo e um fio de vapor.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística do ensaio planejado para a Artemis III, com uma cápsula tripulada que se aproxima de um módulo de pouso de teste em órbita da Terra. O formato do módulo é escolha do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Cápsula cônica prateada com módulo de serviço branco e quatro painéis solares em X, de frente para um módulo com pernas de pouso abertas, os dois no espaço, com a Terra azul e branca ao fundo.",
+    "antes_do_paragrafo": 15
+  }
+]

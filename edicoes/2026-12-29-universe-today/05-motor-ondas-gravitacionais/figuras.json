@@ -1,0 +1,88 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. Diagram of the first type of gravitational engine, analogous to black hole superkick configurations. Each spin vector is maintained tangent to the circular trajectory and anti-aligned to its partners. The gravitational emission becomes directional, with net orbit-averaged power preferentially emitted in the vertical direction, resulting in an equal thrust power in the opposite direction. a) A top-down view on the vertical axis shows the circular trajectory, spin orientations, and supporting rod structure. b) An offset view angle of the configuration shows the direction of the preferentially-emitted gravitational wave radiation along with the equal and opposite reactionary force.",
+    "legenda_pt": "Esquema do primeiro motor hipotético, visto de cima, em (a), e de lado, em (b). Duas esferas iguais, em azul, ficam presas por uma haste e percorrem a órbita tracejada. As setas laranja que saem delas indicam a rotação própria de cada uma, sempre em sentidos opostos e tangente à trajetória. Com esse arranjo, a emissão de ondas gravitacionais fica mais forte para cima, na linha ondulada, e o conjunto é empurrado para baixo, na seta preta.",
+    "alt": "Dois diagramas com duas esferas azuis ligadas por uma haste cinza sobre uma órbita tracejada; setas laranja saem das esferas e, à direita, uma linha ondulada aponta para cima e uma seta preta para baixo.",
+    "credito": "Crédito: Fell (2026), arXiv:2612.13617 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 16,
+    "legenda_original": "Figure 2. End-fire array of phase-locked engines. (a) Engines along the thrust axis, spaced by d, with the gravitational wave phase of engine n lagging by nδ. The array emits its radiation along +z and is pushed toward −z, like a rocket. (b) Emitted power per solid angle relative to its peak, on a decibel scale running from 0 dB at the outer ring to −40 dB at the center, with θ measured from the +z axis. The lower hemisphere, toward the direction of motion, still receives a small fraction of the power, which manifests as an inefficiency. The single engine of Sec. 2 at its optimal spin u = 1/2 radiates the pattern (1 + cos θ)⁴ with αc = 2/3, the quadrupole bound, and is displayed in blue for reference. The optimized 16-element array, displayed in orange, reaches αc = 0.92 even with non-spinning elements (u = 0).",
+    "legenda_pt": "O segundo motor hipotético. Em (a), sete pares de esferas empilhados num eixo, separados pela distância d e com atraso crescente de fase: as ondas saem para cima e a pilha avança para baixo. Em (b), a potência emitida em cada direção, em decibéis, de 0 no anel externo a −40 no centro. O lóbulo laranja, de 16 pares sem giro próprio, é bem mais estreito que a curva azul, de um único par no giro ideal, inatingível na prática. Os pequenos lóbulos inferiores são emissão no sentido errado, que reduz o empuxo.",
+    "alt": "À esquerda, pilha vertical de sete pares de pontos azuis em torno de uma haste, com seta laranja para cima e preta para baixo; à direita, diagrama polar com curva azul larga e lóbulo laranja estreito voltado para o alto, além de lóbulos menores.",
+    "credito": "Crédito: Fell (2026), arXiv:2612.13617 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Colliding neutron stars (ESA, via Universe Today)",
+    "pagina": null,
+    "legenda_original": "Artist's impression of colliding neutron stars creating gravitational waves. Credit: ESA",
+    "legenda_pt": "Concepção artística de duas estrelas de nêutrons em espiral, pouco antes de se chocarem, com as ondas gravitacionais representadas como ondulações roxas. A imagem não é do artigo: ilustra a fusão natural observada em 2017, e não o motor hipotético, em que uma haste manteria as duas esferas sempre à mesma distância.",
+    "alt": "Ilustração de duas esferas brancas brilhantes, próximas uma da outra, no centro de ondulações roxas em espiral sobre um fundo preto com estrelas.",
+    "credito": "Crédito: ESA (2017) · CC BY-SA 3.0 IGO, via Universe Today",
+    "url_origem": "https://www.esa.int/media/colliding-neutron-stars"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Simulação de buracos negros supermassivos (NASA)",
+    "pagina": null,
+    "legenda_original": "Still image from a simulation of glowing gas surrounding orbiting a supermassive black hole binary",
+    "legenda_pt": "Quadro de uma simulação de computador da NASA com dois buracos negros supermassivos em órbita um do outro, cercados de gás brilhante; as cores são artificiais. Pares assim emitem ondas gravitacionais e, dependendo dos giros, o buraco negro que resulta da fusão pode levar um coice. A imagem não é do artigo e serve de ilustração.",
+    "alt": "Simulação com dois anéis luminosos amarelos e rosados, um acima do outro, envoltos em gás rosa e arcos difusos sobre fundo azul-escuro.",
+    "credito": "Crédito: NASA’s Goddard Space Flight Center (2018) · domínio público",
+    "url_origem": "https://science.nasa.gov/mission/lisa/"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "heic1706a (ESA/Hubble)",
+    "pagina": null,
+    "legenda_original": "The galaxy 3C186, located about 8 billion years from Earth, is most likely the result of a merger of two galaxies. This is supported by arc-shaped tidal tails, usually produced by a gravitational tug between two colliding galaxies, identified by the scientists. The merger of the galaxies also led to a merger of the two supermassive black holes in their centres, and the resultant black hole was then kicked out of its parent galaxy by the gravitational waves created by the merger. The bright, star-like looking quasar can be seen in the centre of the image. Its former host galaxy is the faint, extended object behind it. Credit: NASA, ESA, and M. Chiaberge (STScI/ESA)",
+    "legenda_pt": "A galáxia 3C 186 vista pelo telescópio Hubble. O ponto brilhante é um quasar, alimentado por um buraco negro supermassivo, e a mancha tênue e deslocada atrás dele é a galáxia. Segundo a equipe que fez a observação, a explicação mais plausível para o deslocamento é um coice de ondas gravitacionais depois de uma fusão; a imagem não é do artigo sobre o motor.",
+    "alt": "Imagem do espaço com um ponto branco muito brilhante em cruz ao centro, uma mancha alaranjada difusa deslocada para o alto e à esquerda e pequenas galáxias alaranjadas sobre fundo preto.",
+    "credito": "Crédito: NASA, ESA, and M. Chiaberge (STScI/ESA), 2017 · CC BY 4.0",
+    "url_origem": "https://esahubble.org/images/heic1706a/"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "20200502 - Alte Fernsehantenne (Wikimedia Commons)",
+    "pagina": null,
+    "legenda_original": "Alte Yagi-Antenne für den terrestrischen Fernsehempfang. Aufgenommen in Stuttgart.",
+    "legenda_pt": "Antigas antenas de televisão do tipo Yagi em Stuttgart, na Alemanha: as varetas enfileiradas concentram o sinal na direção da própria fila. O segundo motor do artigo aplica um princípio dessa família às ondas gravitacionais. A foto não é do artigo e serve de comparação.",
+    "alt": "Mastro com duas antenas de televisão formadas por varetas paralelas presas a hastes horizontais e, no alto, uma antena vertical, em contraluz contra céu azul com nuvens.",
+    "credito": "Crédito: Zinnmann/Wikimedia Commons (2020) · CC BY-SA 3.0",
+    "url_origem": "https://commons.wikimedia.org/wiki/File:20200502_-_Alte_Fernsehantenne.jpg"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "LIGO Hanford aerial 05 (Wikimedia Commons)",
+    "pagina": null,
+    "legenda_original": "Aerial views of LIGO Hanford Observatory",
+    "legenda_pt": "Vista aérea do observatório LIGO em Hanford, nos Estados Unidos, com os dois braços perpendiculares, de 4 quilômetros cada, que saem do prédio principal. O autor do artigo sugere procurar em dados de detectores como este um sinal de frequência quase fixa; nenhuma busca foi feita. A foto não é do artigo.",
+    "alt": "Planície árida vista do alto, com um prédio branco e azul à direita de onde partem dois longos tubos claros, um para a esquerda e outro em diagonal até o meio da paisagem.",
+    "credito": "Crédito: LIGO Laboratory (2008) · domínio público",
+    "url_origem": "https://commons.wikimedia.org/wiki/File:LIGO_Hanford_aerial_05.jpg"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "gsfc-20240520-lisa-000535 (NASA)",
+    "pagina": null,
+    "legenda_original": "The prototype LISA telescope undergoes post-delivery inspection in a darkened NASA Goddard clean room on May 20. The entire telescope is made from an amber-colored glass-ceramic that resists changes in shape over a wide temperature range, and the mirror’s surface is coated in gold. Credit: NASA/Dennis Henry",
+    "legenda_pt": "Protótipo de telescópio da missão LISA em inspeção numa sala limpa do centro Goddard, da NASA, em maio de 2024; o espelho é revestido de ouro. A LISA, liderada pela ESA, será um detector de ondas gravitacionais no espaço e é um dos citados no artigo como possível caçador desse tipo de sinal. A foto não é do artigo.",
+    "alt": "Técnico de macacão branco, capuz, máscara e luvas azuis agachado ao lado de um telescópio com espelho dourado e estrutura âmbar iluminada, numa sala escura.",
+    "credito": "Crédito: NASA/Dennis Henry (2024) · domínio público",
+    "url_origem": "https://science.nasa.gov/missions/lisa/nasa-advances-lisa-mission-contributions-with-new-test-telescope/"
+  }
+]

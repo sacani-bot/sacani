@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística do LOXSAT em órbita baixa da Terra, com o tanque de oxigênio líquido sob a cúpula prateada de isolamento. Os detalhes são interpretação.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Satélite compacto com cúpula de manta prateada e painéis solares escuros sobre a curva azul da Terra, com céu negro ao fundo",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística, em corte, de um tanque criogênico em microgravidade: o oxigênio líquido, azul-claro, adere às paredes e flutua em glóbulos no centro. O desenho simplifica o equipamento real.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Corte circular de um tanque com muitas camadas prateadas de isolamento, anel de líquido azul-claro junto às paredes e gotas flutuando no centro",
+    "antes_do_paragrafo": 6
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística da transferência de oxigênio líquido entre dois tanques ligados por um tubo com bomba, um dos três métodos que o LOXSAT vai testar. Proporções e posição das peças são escolha do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Dois tanques redondos em corte, envoltos em manta prateada; o da esquerda tem mais líquido azul, e um tubo com bomba o liga ao da direita, quase vazio",
+    "antes_do_paragrafo": 11
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística de um futuro depósito de propelente em órbita da Terra, com um veículo sem tripulação acoplado. O desenho é imaginado e não representa o LOXSAT nem um projeto específico.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Conjunto de tanques cilíndricos prateados presos a uma treliça, com painéis solares escuros e um veículo branco e dourado acoplado, sobre a Terra azul",
+    "antes_do_paragrafo": 15
+  }
+]

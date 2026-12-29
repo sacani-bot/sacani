@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do telescópio James Webb já aberto no espaço, com o espelho dourado de 18 segmentos hexagonais acima do escudo solar. A luz do Sol chega por baixo, e o escudo mantém na sombra o espelho e os instrumentos, que precisam ficar muito frios para enxergar no infravermelho.",
+    "legenda_pt": "Concepção artística do telescópio James Webb já aberto no espaço, com o espelho dourado de 18 segmentos hexagonais acima do escudo solar. A luz do Sol chega por baixo, e o escudo mantém na sombra o espelho e os instrumentos, que precisam ficar muito frios para enxergar no infravermelho.",
+    "alt": "Ilustração do telescópio espacial James Webb aberto, com espelho dourado de segmentos hexagonais sobre um grande escudo solar prateado, iluminado por baixo, contra o fundo preto do espaço.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística, em detalhe, da borda do escudo solar do James Webb, com as cinco camadas finas separadas umas das outras. O vão entre elas deixa o calor escapar para o espaço. A distância entre as camadas foi ampliada no desenho para mostrar como a proteção funciona.",
+    "legenda_pt": "Concepção artística, em detalhe, da borda do escudo solar do James Webb, com as cinco camadas finas separadas umas das outras. O vão entre elas deixa o calor escapar para o espaço. A distância entre as camadas foi ampliada no desenho para mostrar como a proteção funciona.",
+    "alt": "Ilustração em detalhe de cinco películas metálicas finas, esticadas e separadas por vãos, iluminadas pelo Sol de um lado e em sombra do outro.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do espelho principal do James Webb já montado em uma sala limpa, com três técnicos vistos de costas em primeiro plano. Os 18 segmentos hexagonais dourados formam um espelho de 6,5 metros, grande demais para viajar aberto, e por isso ele foi feito para dobrar. O desenho não segue a escala exata.",
+    "legenda_pt": "Concepção artística do espelho principal do James Webb já montado em uma sala limpa, com três técnicos vistos de costas em primeiro plano. Os 18 segmentos hexagonais dourados formam um espelho de 6,5 metros, grande demais para viajar aberto, e por isso ele foi feito para dobrar. O desenho não segue a escala exata.",
+    "alt": "Ilustração de uma sala limpa com três técnicos de macacão branco, de costas, diante de um grande espelho formado por 18 segmentos hexagonais dourados.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de estrelas nascendo dentro de uma nuvem de gás e poeira, um dos ambientes que o James Webb investiga no infravermelho, luz que atravessa melhor a poeira. A cena é imaginada: não é uma imagem do telescópio nem retrata uma região específica do céu.",
+    "legenda_pt": "Concepção artística de estrelas nascendo dentro de uma nuvem de gás e poeira, um dos ambientes que o James Webb investiga no infravermelho, luz que atravessa melhor a poeira. A cena é imaginada: não é uma imagem do telescópio nem retrata uma região específica do céu.",
+    "alt": "Ilustração de uma estrela jovem brilhando no centro de um disco de poeira, envolta por nuvens escuras e alaranjadas de gás, com três estrelas fracas ao fundo.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]

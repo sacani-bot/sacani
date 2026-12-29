@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "J-PAS",
+    "QUASARES",
+    "QUASARES DISTANTES",
+    "INTELIGÊNCIA ARTIFICIAL",
+    "APRENDIZADO DE MÁQUINA",
+    "REDE NEURAL",
+    "ADAPTAÇÃO DE DOMÍNIO",
+    "DOMAIN SHIFT",
+    "CLASSIFICAÇÃO DE GALÁXIAS",
+    "ESTRELAS",
+    "GALÁXIAS",
+    "BURACO NEGRO SUPERMASSIVO",
+    "DESVIO PARA O VERMELHO",
+    "REDSHIFT",
+    "FLORESTA DE LYMAN-ALFA",
+    "FOTOMETRIA",
+    "ESPECTROSCOPIA",
+    "DESI",
+    "WEAVE-QSO",
+    "TELESCÓPIO JST250",
+    "JPCAM",
+    "OBSERVATÓRIO DE JAVALAMBRE",
+    "USP",
+    "INSTITUTO DE FÍSICA DA USP",
+    "FAPESP",
+    "OBSERVATÓRIO NACIONAL",
+    "DANIEL LÓPEZ-CANO",
+    "RAUL ABRAMO",
+    "CIÊNCIA BRASILEIRA",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 Estrela vizinha ou quasar a bilhões de anos-luz? No mapa do céu, os dois podem parecer o mesmo pontinho!",
+    "manchete": "🚨 IA TREINADA COM ASTROS SIMULADOS E AJUSTADA COM REAIS AJUDA A SEPARAR QUASARES DISTANTES DE ESTRELAS E GALÁXIAS 🚨",
+    "paragrafos": [
+      "🌌 O vídeo mostra como um método liderado pela USP usa inteligência artificial para separar estrelas, galáxias e quasares no J-PAS, levantamento que fotografa o céu a partir da Espanha com 54 filtros estreitos de cor.",
+      "🧠 A rede neural treina com objetos simulados e se ajusta com 15.597 reais. Na lista de quasares distantes, a parcela de candidatos certos sobe de 25,3% para 56,4% em relação ao treino só com simulações.",
+      "⚠️ O vídeo explica também os limites. O teste usou astros de identidade já conhecida, sem anunciar quasares novos, e o método ainda erra bastante. A meta é apontar os telescópios para os alvos certos. 🎯"
+    ],
+    "hashtags": [
+      "#Quasares",
+      "#JPAS",
+      "#InteligênciaArtificial",
+      "#USP",
+      "#CiênciaBrasileira",
+      "#Astronomia",
+      "#MachineLearning",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Quasares distantes: IA ajuda a separá-los de estrelas em estudo da USP",
+    "alternativos": [
+      "Quasares distantes: IA treina com simulações e se ajusta ao céu real",
+      "J-PAS: rede neural separa melhor quasares e estrelas, aponta estudo"
+    ],
+    "linha_fina": "Rede neural treinada com objetos simulados e ajustada com 15.597 reais do J-PAS fez listas mais limpas de quasares distantes, num teste com astros já identificados.",
+    "meta_descricao": "Quasares distantes parecem estrelas. Método liderado pela USP ajusta IA com dados reais e eleva de 25,3% para 56,4% o acerto na lista de candidatos.",
+    "slug": "quasares-distantes-inteligencia-artificial-usp",
+    "palavra_chave": "quasares distantes",
+    "secundarias": [
+      "inteligência artificial",
+      "J-PAS",
+      "rede neural",
+      "desvio para o vermelho"
+    ],
+    "contagem_palavras": 791,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, concepção artística de um quasar distante, com um disco de gás alaranjado e muito brilhante em torno de um buraco negro escuro e dois jatos finos saindo dos polos, contra um fundo de galáxias tênues, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, cúpula genérica de observatório aberta no alto de uma serra seca, à noite, sob céu estrelado, com uma fileira de filtros de vidro coloridos, do violeta ao vermelho, em primeiro plano, sem texto e sem pessoas.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, campo de pontos de luz quase idênticos que atravessa uma rede translúcida de nós luminosos e sai separado em três grupos, um de estrelas, um de galáxias e um pequeno de quasares avermelhados, sem texto.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

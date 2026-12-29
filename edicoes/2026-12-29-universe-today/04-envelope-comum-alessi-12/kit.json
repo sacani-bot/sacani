@@ -1,0 +1,92 @@
+{
+ "tags_maiusculas": [
+  "ENVELOPE COMUM",
+  "ESTRELAS BINÁRIAS",
+  "ANÃ BRANCA",
+  "ANÃ VERMELHA",
+  "ALESSI 12",
+  "ALESSI12-PCE",
+  "AGLOMERADO ABERTO",
+  "EVOLUÇÃO ESTELAR",
+  "GIGANTE VERMELHA",
+  "RAMO ASSINTÓTICO DAS GIGANTES",
+  "CONVECÇÃO ESTELAR",
+  "SUPERNOVA TIPO IA",
+  "ONDAS GRAVITACIONAIS",
+  "STEFFANI GRONDIN",
+  "UC SAN DIEGO",
+  "UNIVERSIDADE DE TORONTO",
+  "THE ASTROPHYSICAL JOURNAL",
+  "TELESCÓPIO KECK",
+  "GEMINI NORTE",
+  "OBSERVATÓRIO LICK",
+  "SATÉLITE SWIFT",
+  "MISSÃO GAIA",
+  "ZWICKY TRANSIENT FACILITY",
+  "OBSERVATÓRIO VERA RUBIN",
+  "V471 TAU",
+  "HÍADES",
+  "VELOCIDADE RADIAL",
+  "MORTE DAS ESTRELAS",
+  "ASTRONOMIA",
+  "ASTROFÍSICA"
+ ],
+ "meta_texto": {
+  "chamada": "🌟 Uma estrela engoliu a outra, e as duas sobraram para contar a história!",
+  "manchete": "🚨 ESTRELA GIGANTE ENGOLIU A VIZINHA, E A IDADE DE UM AGLOMERADO AJUDA A RECONSTRUIR O ENCONTRO 🚨",
+  "paragrafos": [
+   "🔭 O vídeo mostra o Alessi12-PCE, um par formado por uma anã branca e uma anã vermelha a cerca de 1.850 anos-luz da Terra. As duas completam uma volta a cada sete horas.",
+   "⏳ Há cerca de 22 milhões de anos, a estrela que virou anã branca inchou e engoliu a companheira. A idade do aglomerado Alessi 12 serviu de relógio para calcular como era o par antes disso.",
+   "💥 Ninguém viu a cena: ela foi reconstruída com modelos de computador. Eles apontam dois momentos possíveis para o encontro, e o vídeo explica por que ainda não dá para escolher entre eles. 🌌"
+  ],
+  "hashtags": [
+   "#Astronomia",
+   "#EstrelasBinárias",
+   "#AnãBranca",
+   "#AnãVermelha",
+   "#EnvelopeComum",
+   "#Alessi12",
+   "#Astrofísica",
+   "#SpaceToday"
+  ]
+ },
+ "seo": {
+  "titulo": "Estrela engoliu companheira há 22 milhões de anos, indicam modelos",
+  "alternativos": [
+   "Envelope comum: aglomerado é ‘relógio’ de estrela que engoliu outra",
+   "Anã branca e anã vermelha que giram em 7 horas já dividiram o mesmo gás"
+  ],
+  "linha_fina": "Idade do aglomerado Alessi 12 permitiu reconstruir, com modelos, como uma gigante engoliu a anã vermelha que hoje gira em torno de seu núcleo a cada sete horas.",
+  "meta_descricao": "Estrela engoliu companheira há 22 milhões de anos: idade do aglomerado Alessi 12 ajuda a reconstruir o envelope comum, com dois momentos possíveis.",
+  "slug": "estrela-engoliu-companheira-aglomerado-alessi-12",
+  "palavra_chave": "estrela engoliu companheira",
+  "secundarias": [
+   "envelope comum",
+   "anã branca",
+   "anã vermelha",
+   "estrelas binárias"
+  ],
+  "contagem_palavras": 793,
+  "contagem_paragrafos": 18
+ },
+ "briefing_imagens": [
+  {
+   "n": 1,
+   "posicao": "abertura",
+   "cena": "Em formato 16:9, uma pequena anã branca azulada e muito brilhante ilumina uma face da anã vermelha vizinha, bem maior que ela, com o lado oposto na penumbra e as estrelas esparsas de um aglomerado aberto ao fundo, sem texto.",
+   "paragrafo": "antes do parágrafo 1"
+  },
+  {
+   "n": 2,
+   "posicao": "meio",
+   "cena": "Em formato 16:9, um aglomerado aberto com algumas centenas de estrelas esparsas, em sua maioria brancas e amareladas, sobre o fundo escuro da Via Láctea, com um ponto azulado discreto entre elas, sem texto.",
+   "paragrafo": "antes do parágrafo 8"
+  },
+  {
+   "n": 3,
+   "posicao": "parte final",
+   "cena": "Em formato 16:9, visão em corte de uma estrela gigante avermelhada de gás rarefeito e borbulhante, com um núcleo minúsculo e brilhante no centro e uma pequena anã vermelha descendo em espiral pelo interior, sem texto.",
+   "paragrafo": "antes do parágrafo 16"
+  }
+ ]
+}

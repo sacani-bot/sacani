@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um astronauta com os pés presos ao braço robótico da Estação Espacial Internacional, segurando um módulo de bomba do sistema de refrigeração, com a Terra ao fundo. A cena ilustra a troca do equipamento em falha pela unidade reserva; proporções e detalhes são escolhas do desenho.",
+    "legenda_pt": "Concepção artística de um astronauta com os pés presos ao braço robótico da Estação Espacial Internacional, segurando um módulo de bomba do sistema de refrigeração, com a Terra ao fundo. A cena ilustra a troca do equipamento em falha pela unidade reserva; proporções e detalhes são escolhas do desenho.",
+    "alt": "Astronauta de traje branco e visor espelhado, de pé sobre um braço robótico, segura uma grande caixa revestida de manta branca, com a Terra azul abaixo.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística em detalhe da mão enluvada de um astronauta com uma chave Allen encaixada na conexão de uma linha de fluido. A imagem explica a ideia do conserto: retirada a alça que atrapalhava o trabalho, a chave serve de alavanca improvisada, segundo o podcast Astronomy Daily. O formato da conexão é aproximado.",
+    "legenda_pt": "Concepção artística em detalhe da mão enluvada de um astronauta com uma chave Allen encaixada na conexão de uma linha de fluido. A imagem explica a ideia do conserto: retirada a alça que atrapalhava o trabalho, a chave serve de alavanca improvisada, segundo o podcast Astronomy Daily. O formato da conexão é aproximado.",
+    "alt": "Luva branca de traje espacial segura uma chave Allen encaixada no orifício de uma conexão metálica entre duas mangueiras revestidas.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um módulo de bomba em corte, visão que não existiria a olho nu. Motor e bomba empurram a amônia pelas tubulações, e quatro linhas de fluido aparecem já conectadas, etapa ainda pendente na unidade reserva. A disposição das peças e o azul do líquido são ilustrativos.",
+    "legenda_pt": "Concepção artística de um módulo de bomba em corte, visão que não existiria a olho nu. Motor e bomba empurram a amônia pelas tubulações, e quatro linhas de fluido aparecem já conectadas, etapa ainda pendente na unidade reserva. A disposição das peças e o azul do líquido são ilustrativos.",
+    "alt": "Caixa revestida de manta branca, aberta em corte, mostra motor, bomba, tanque e tubos, com quatro mangueiras ligadas à lateral e a Terra ao fundo.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística da Estação Espacial Internacional em plano geral, com os radiadores brancos estendidos entre os painéis solares. É por eles que o calor levado pela amônia é lançado ao espaço, e ligar as quatro linhas de fluido é o passo que falta para a bomba reserva. Formas e quantidades são aproximadas.",
+    "legenda_pt": "Concepção artística da Estação Espacial Internacional em plano geral, com os radiadores brancos estendidos entre os painéis solares. É por eles que o calor levado pela amônia é lançado ao espaço, e ligar as quatro linhas de fluido é o passo que falta para a bomba reserva. Formas e quantidades são aproximadas.",
+    "alt": "Vista ampla da estação espacial em órbita, com radiadores brancos sanfonados no centro e painéis solares alaranjados nas pontas, acima da Terra.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "DS TUCANAE A B",
+    "DS TUCANAE",
+    "EXOPLANETA",
+    "EXOPLANETAS",
+    "PLANETA JOVEM",
+    "ESTRELA JOVEM",
+    "TELESCÓPIO ESPACIAL HUBBLE",
+    "HUBBLE",
+    "NASA",
+    "TESS",
+    "CAMPO MAGNÉTICO",
+    "CAMPO MAGNÉTICO ESTELAR",
+    "ATMOSFERA",
+    "ESCAPE ATMOSFÉRICO",
+    "PERDA DE ATMOSFERA",
+    "HIDROGÊNIO",
+    "LYMAN-ALFA",
+    "ULTRAVIOLETA",
+    "ESPECTROSCOPIA",
+    "EFEITO DOPPLER",
+    "TRÂNSITO PLANETÁRIO",
+    "VENTO ESTELAR",
+    "INTERAÇÃO ESTRELA-PLANETA",
+    "ACREÇÃO MAGNETOSFÉRICA",
+    "EVOLUÇÃO PLANETÁRIA",
+    "NATURE ASTRONOMY",
+    "ASTROFÍSICA",
+    "ASTRONOMIA",
+    "CIÊNCIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 O gás de um planeta jovem deveria ser soprado para longe, mas o Hubble o viu seguir na direção da estrela.",
+    "manchete": "🚨 HUBBLE VÊ GÁS DE UM PLANETA JOVEM INDO EM DIREÇÃO À PRÓPRIA ESTRELA 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como o Hubble registrou hidrogênio que parece sair do planeta DS Tucanae A b e vai em direção à estrela, a velocidades entre 100 e 400 quilômetros por segundo.",
+      "🧲 Vento e luz da estrela empurrariam esse gás para fora. Com apoio de modelos, os autores propõem que o campo magnético dela captura a corrente e a conduz até a queda.",
+      "⏳ O sinal não apareceu em 2020, mas surgiu em 2022 e 2023. O vídeo explica essa mudança, a massa que ninguém mediu e o que falta para confirmar a ideia."
+    ],
+    "hashtags": [
+      "#DSTucanae",
+      "#Exoplanetas",
+      "#Hubble",
+      "#NASA",
+      "#CampoMagnético",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "DS Tucanae A b: gás de planeta jovem vai em direção à estrela, diz estudo",
+    "alternativos": [
+      "Hubble vê gás de planeta jovem seguir rumo à estrela, e não para longe dela",
+      "Campo magnético de estrela pode estar puxando o gás de um planeta jovem"
+    ],
+    "linha_fina": "Hubble registrou hidrogênio a até 400 quilômetros por segundo no rumo da estrela em 2022 e 2023, e modelos sugerem que o campo magnético dela conduz a queda.",
+    "meta_descricao": "DS Tucanae A b: Hubble vê hidrogênio indo do planeta jovem para a estrela, e modelos sugerem que o campo magnético dela conduz o gás.",
+    "slug": "ds-tucanae-a-b-gas-planeta-jovem-estrela-hubble",
+    "palavra_chave": "DS Tucanae A b",
+    "secundarias": [
+      "Hubble",
+      "campo magnético",
+      "hidrogênio",
+      "planeta jovem"
+    ],
+    "contagem_palavras": 792,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, planeta azulado em primeiro plano à direita, com o lado noturno escuro, e uma larga corrente rosada de hidrogênio que sai do lado iluminado e se curva até a superfície de uma estrela amarela com manchas, à esquerda.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, estrela amarela com manchas à esquerda e planeta azul pequeno à direita, ligados por finas linhas azuis em arco que representam o campo magnético, com o gás rosado seguindo do planeta até um ponto brilhante na estrela.",
+      "paragrafo": "antes do parágrafo 11"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, o Telescópio Espacial Hubble, cilindro prateado com a tampa aberta e painéis solares, em órbita sobre a Terra azul coberta de nuvens, contra o fundo preto do espaço.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

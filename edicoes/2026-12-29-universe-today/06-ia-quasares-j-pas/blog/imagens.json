@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig09.png",
+    "legenda": "Concepção artística do quasar ULAS J1120+0641, com o disco de gás quente em volta do buraco negro e um jato que parte do centro. Ele não faz parte do teste; nas imagens de um levantamento, um quasar distante aparece só como um ponto de luz.",
+    "credito": "Crédito: ESO/M. Kornmesser (2011) · CC BY 4.0, via Universe Today",
+    "alt": "Ilustração de um disco espiralado em vermelho, laranja e amarelo, com centro branco brilhante de onde sai um jato fino e claro em diagonal, contra um fundo escuro com estrelas.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig10.png",
+    "legenda": "O telescópio JST250, com a câmera JPCam, no Observatório Astrofísico de Javalambre, na Espanha. É ele que fotografa o céu para o J-PAS.",
+    "credito": "Crédito: Centro de Estudios de Física del Cosmos de Aragón (CEFCA), via Agência FAPESP (2026) · direitos reservados",
+    "alt": "Telescópio de estrutura preta e prateada sobre suportes azuis com escadas, visto de baixo dentro de uma cúpula branca aberta para o céu com nuvens.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "imagens/fig02.png",
+    "legenda": "Quantos objetos de cada tipo há nos dados reais (linhas contínuas) e nas simulações (tracejadas), dos mais brilhantes, à esquerda, aos mais fracos. Os quasares distantes, em azul, são apenas 746 entre 52.016 fontes reais.",
+    "credito": "Crédito: López-Cano et al. (2026), The Astrophysical Journal 1008, 189, doi:10.3847/1538-4357/ae915c · CC BY 4.0",
+    "alt": "Gráfico de linhas contínuas e tracejadas em preto, verde, rosa, laranja e azul, em função da magnitude de 16 a 24, com caixas que mostram o número total de objetos de cada conjunto.",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "Seis medidas de desempenho para quasares distantes, quasares mais próximos, galáxias e estrelas, nessa ordem. No quadro F1, à esquerda, o método combinado (verde) chega a 0,680 nos quasares distantes, contra 0,542 só com dados reais (laranja) e 0,397 só com simulações (rosa); o azul é a prova feita dentro das próprias simulações.",
+    "credito": "Crédito: López-Cano et al. (2026), The Astrophysical Journal 1008, 189, doi:10.3847/1538-4357/ae915c · CC BY 4.0",
+    "alt": "Seis gráficos de barras em duas colunas, cada um com quatro grupos de barras nas cores laranja, azul, rosa e verde e valores numéricos impressos sobre elas.",
+    "antes_do_paragrafo": 14
+  }
+]

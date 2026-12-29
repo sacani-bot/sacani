@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "LOXSAT",
+    "NASA",
+    "ETA SPACE",
+    "ROCKET LAB",
+    "OXIGÊNIO LÍQUIDO",
+    "POSTO DE COMBUSTÍVEL NO ESPAÇO",
+    "REABASTECIMENTO EM ÓRBITA",
+    "PROPELENTE",
+    "FLUIDOS CRIOGÊNICOS",
+    "CRIOGENIA",
+    "MICROGRAVIDADE",
+    "DEPÓSITO DE PROPELENTE",
+    "CRYO-DOCK",
+    "PHOTON",
+    "SATÉLITE",
+    "ÓRBITA BAIXA DA TERRA",
+    "CRIORREFRIGERADOR",
+    "ISOLAMENTO TÉRMICO",
+    "EVAPORAÇÃO",
+    "HÉLIO",
+    "TIPPING POINT",
+    "NASA MARSHALL",
+    "RRM3",
+    "STARSHIP",
+    "LUA",
+    "MARTE",
+    "EXPLORAÇÃO ESPACIAL",
+    "TECNOLOGIA ESPACIAL",
+    "ASTRONÁUTICA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "⛽ Antes de abrir um posto de combustível no espaço, é preciso aprender a guardar um líquido que ferve a cerca de 183 graus abaixo de zero.",
+    "manchete": "🚨 POSTO DE COMBUSTÍVEL NO ESPAÇO: SATÉLITE LOXSAT VAI TESTAR EM ÓRBITA COMO GUARDAR E TRANSFERIR OXIGÊNIO LÍQUIDO 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo apresenta o LOXSAT, satélite da empresa Eta Space com apoio da NASA que está em órbita desde 23 de dezembro de 2026 para uma missão planejada de nove meses.",
+      "🧊 Ele mostra por que o oxigênio líquido ferve até no espaço, como isolamento e refrigeração tentam conter a perda e quais são os três métodos para passar o líquido de um tanque a outro sem gravidade.",
+      "🚀 O vídeo explica também o que ainda falta: nenhum resultado saiu até agora, o satélite não abastece outras naves e o depósito em escala real, o Cryo-Dock, continua sendo um plano da empresa."
+    ],
+    "hashtags": [
+      "#LOXSAT",
+      "#NASA",
+      "#EtaSpace",
+      "#OxigênioLíquido",
+      "#Criogenia",
+      "#Microgravidade",
+      "#ExploraçãoEspacial",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "LOXSAT vai testar em órbita o 'posto de combustível' do espaço",
+    "alternativos": [
+      "LOXSAT: o satélite que vai ensaiar o reabastecimento de naves no espaço",
+      "Oxigênio líquido em órbita: como o LOXSAT vai guardar e mover o propelente"
+    ],
+    "linha_fina": "Satélite da Eta Space, com apoio da NASA, tentará guardar oxigênio líquido com perda mínima e transferi-lo entre dois tanques em uma missão planejada de nove meses.",
+    "meta_descricao": "LOXSAT, satélite da Eta Space com apoio da NASA, vai testar em órbita como guardar e transferir oxigênio líquido, base do reabastecimento no espaço.",
+    "slug": "loxsat-posto-de-combustivel-espaco-oxigenio-liquido",
+    "palavra_chave": "LOXSAT",
+    "secundarias": [
+      "oxigênio líquido",
+      "posto de combustível do espaço",
+      "reabastecimento orbital",
+      "Eta Space"
+    ],
+    "contagem_palavras": 821,
+    "contagem_paragrafos": 17
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, um satélite compacto, com cúpula coberta de manta prateada e painéis solares escuros, voa sozinho sobre a curva azul da Terra, contra o céu negro.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um tanque criogênico em corte, envolto em camadas prateadas de isolamento, com oxigênio líquido azul-claro aderido às paredes e glóbulos flutuando no centro, em microgravidade.",
+      "paragrafo": "antes do parágrafo 6"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, um futuro depósito de propelente, com tanques cilíndricos prateados em uma treliça e painéis solares, recebe um veículo branco e dourado sem tripulação, acoplado sobre a Terra azul.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

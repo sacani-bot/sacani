@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ONDAS GRAVITACIONAIS",
+    "MOTOR GRAVITACIONAL",
+    "PROPULSÃO ESPACIAL",
+    "PROPULSÃO AVANÇADA",
+    "RELATIVIDADE GERAL",
+    "ESTRELAS DE NÊUTRONS",
+    "BURACOS NEGROS",
+    "FUSÃO DE BURACOS NEGROS",
+    "SUPERCHUTE",
+    "SUPERKICK",
+    "RECUO GRAVITACIONAL",
+    "MOMENTO LINEAR",
+    "FOGUETE DE FÓTONS",
+    "EMPUXO",
+    "QUADRUPOLO",
+    "MULTIPOLOS",
+    "ANTENA END-FIRE",
+    "ANTENA YAGI",
+    "INTERFERÊNCIA DE ONDAS",
+    "SHAUN FELL",
+    "APPLIED PHYSICS",
+    "ARXIV",
+    "LIGO",
+    "VIRGO",
+    "LISA",
+    "DECIGO",
+    "TECNOASSINATURAS",
+    "SETI",
+    "VIAGEM INTERESTELAR",
+    "ALBERT EINSTEIN"
+  ],
+  "meta_texto": {
+    "chamada": "🌌 E se uma máquina pudesse pegar impulso sacudindo o próprio espaço?",
+    "manchete": "🚨 MOTOR MOVIDO A ONDAS GRAVITACIONAIS É POSSÍVEL NO PAPEL, MAS NINGUÉM SABE CONSTRUIR 🚨",
+    "paragrafos": [
+      "🧮 O vídeo mostra as contas de um motor hipotético: duas estrelas de nêutrons presas por uma haste, girando e emitindo ondas gravitacionais mais para um lado, o que empurra o conjunto para o outro.",
+      "📡 Você vai entender por que esse primeiro motor aproveita menos de 1% do máximo teórico e como uma pilha de 16 pares, inspirada em antenas de rádio, chegaria a 92,3% do limite.",
+      "⚠️ É teoria pura, num preprint de um único autor, ainda sem revisão por pares. Não há protótipo, e nenhum material foi proposto para a haste, que sofreria uma compressão gigantesca. 🔩"
+    ],
+    "hashtags": [
+      "#OndasGravitacionais",
+      "#EstrelasDeNêutrons",
+      "#Relatividade",
+      "#BuracosNegros",
+      "#Propulsão",
+      "#Astronomia",
+      "#Física",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Motor de ondas gravitacionais dispensa propelente, mas só no papel",
+    "alternativos": [
+      "Motor de ondas gravitacionais: estudo calcula limite de ideia teórica",
+      "Estrelas de nêutrons numa haste: as contas de um motor que não existe"
+    ],
+    "linha_fina": "Preprint calcula o empuxo de pares de esferas ultradensas que recuariam ao emitir ondas gravitacionais mais para um lado, mas não há material nem tecnologia para construí-los.",
+    "meta_descricao": "Motor de ondas gravitacionais dispensaria propelente e aceleraria a 9,8 m/s², calcula preprint. É teoria: ninguém sabe construí-lo.",
+    "slug": "motor-ondas-gravitacionais-sem-propelente",
+    "palavra_chave": "motor de ondas gravitacionais",
+    "secundarias": [
+      "propulsão espacial",
+      "estrelas de nêutrons",
+      "foguete de fótons",
+      "tecnoassinaturas"
+    ],
+    "contagem_palavras": 807,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, duas esferas branco-azuladas idênticas, presas às pontas de uma haste escura e rígida, giram em torno do centro comum no espaço, com ondulações sutis do espaço-tempo mais intensas de um dos lados do plano da órbita, sobre fundo estrelado e sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, visão aproximada de uma esfera ultradensa, lisa e branco-azulada, no encaixe com uma haste maciça de material imaginário sob enorme compressão, com a segunda esfera menor ao longe, na outra ponta, sem naves, pessoas nem texto.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, dezesseis pares de esferas brilhantes empilhados ao longo de um mesmo eixo, cada par um pouco girado em relação ao anterior, formam uma longa espiral no espaço, com um feixe estreito de ondulações saindo de uma só ponta, sem texto.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "cartola": "EXPLORAÇÃO ESPACIAL · JÚPITER",
+  "titulo": "A sonda Juice pode desistir de Europa para proteger o encontro com Ganimedes",
+  "linha_fina": "ESA avalia retirar os dois sobrevoos da lua gelada para poupar a nave da radiação de Júpiter; decisão é esperada para o início de 2027",
+  "chamada_redes": "🛰️ Uma visita a Europa ou um ano em Ganimedes?\n🌕 A ESA avalia tirar do roteiro da sonda Juice os dois sobrevoos de Europa, para reduzir a radiação e proteger a fase final da missão. Nada está decidido: a resposta deve sair no início de 2027.\n#Juice #Europa #Ganimedes #Jupiter #ESA",
+  "tags_blog": [
+    "GANIMEDES",
+    "EUROPA",
+    "LUA EUROPA",
+    "CALISTO",
+    "KALLICHORE",
+    "SONDA JUICE",
+    "MISSÃO JUICE",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "EUROPA CLIPPER",
+    "NASA",
+    "JÚPITER",
+    "LUAS DE JÚPITER",
+    "LUAS GELADAS",
+    "LUAS IRREGULARES",
+    "OCEANO SUBTERRÂNEO",
+    "RADIAÇÃO",
+    "RADIAÇÃO DE JÚPITER",
+    "TRANSISTORES",
+    "MOSFET",
+    "ESTEC",
+    "SOBREVOO",
+    "TRAJETÓRIA ESPACIAL",
+    "SONDAS ESPACIAIS",
+    "EXPLORAÇÃO ESPACIAL",
+    "SISTEMA SOLAR",
+    "ASTROBIOLOGIA",
+    "ASTRONOMIA",
+    "CIÊNCIA",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4408,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Agência Espacial Europeia (2026). JUICE tour planning update - 3 December 2026",
+      "url": "https://www.cosmos.esa.int/web/juice",
+      "papel": "aviso que originou a reportagem e fonte das citações da ESA sobre a possível mudança de rota"
+    },
+    {
+      "titulo": "Agência Espacial Europeia. Juice, perfil de trajetória",
+      "url": "https://www.cosmos.esa.int/web/juice/trajectory-profile",
+      "papel": "datas, altitudes e velocidades do roteiro de referência"
+    },
+    {
+      "titulo": "Witasse, O. et al. (2026). The Jupiter ICy moons Explorer (JUICE) Mission: Post-Launch Status and Mission Overview. Space Science Reviews, 222, 85",
+      "url": "https://doi.org/10.1007/s11214-026-01336-0",
+      "papel": "artigo de panorama da missão: histórico, objetivos, calendário e encontro com a Europa Clipper"
+    },
+    {
+      "titulo": "Rizos, J. L. et al. (2026). Kilometre-scale Jovian moon characterized for a potential JUICE flyby. Nature Astronomy",
+      "url": "https://doi.org/10.1038/s41550-026-02929-z",
+      "papel": "dados de Kallichore e do sobrevoo em avaliação"
+    },
+    {
+      "titulo": "NASA (3/12/2026). NASA's Europa Clipper Successfully Completes Earth Gravity Assist",
+      "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+      "papel": "sobrevoo da Terra pela Europa Clipper"
+    },
+    {
+      "titulo": "NASA (25/11/2026). NASA's Europa Clipper Zooming by Earth on Way to Jupiter's Icy Moon",
+      "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+      "papel": "objetivos da Europa Clipper e citações de Robert Pappalardo e Kurt Retherford"
+    },
+    {
+      "titulo": "NASA. Europa Clipper, página da missão",
+      "url": "https://science.nasa.gov/mission/europa-clipper/",
+      "papel": "número de sobrevoos de Europa"
+    },
+    {
+      "titulo": "NASA. Callisto Facts",
+      "url": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/",
+      "papel": "dados de Calisto"
+    },
+    {
+      "titulo": "ESA (6/4/2023). Jupiter's radiation belts – and how to survive them",
+      "url": "https://www.esa.int/articles/jupiter-s-radiation-belts-and-how-to-survive-them",
+      "papel": "radiação em Júpiter, blindagem e fração da dose atribuída a Europa no plano de 2023"
+    },
+    {
+      "titulo": "Cochrane, C. J. et al. (2025). Stronger Evidence of a Subsurface Ocean Within Callisto From a Multifrequency Investigation of Its Induced Magnetic Field. AGU Advances",
+      "url": "https://doi.org/10.1029/2024AV001237",
+      "papel": "contexto sobre o possível oceano de Calisto, consultado por resumo"
+    },
+    {
+      "titulo": "ESA (4 de abril de 2023). How Juice was made ready for Jupiter",
+      "url": "https://www.esa.int/articles/how-juice-was-made-ready-for-jupiter",
+      "papel": "fração da dose de radiação atribuída a Europa no plano de 2023"
+    },
+    {
+      "titulo": "ESA (28 de setembro de 2026). Successful Earth flyby improves Juice’s course to Jupiter",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/juice/successful-earth-flyby-improves-juice-s-course-to-jupiter",
+      "papel": "sobrevoo da Terra de 28 de setembro de 2026"
+    },
+    {
+      "titulo": "ESA. Juice: Frequently Asked Questions (data na página: 14 de dezembro de 2022)",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/juice/frequently-asked-questions",
+      "papel": "citação de 2022 sobre a radiação em torno de Europa"
+    },
+    {
+      "titulo": "NASA, blog da Europa Clipper (28 de agosto de 2024). NASA’s Europa Clipper Mission Moving Toward October Launch Date",
+      "url": "https://science.nasa.gov/blogs/europa-clipper/2024/08/28/nasas-europa-clipper-mission-moving-toward-october-launch-date/",
+      "papel": "resultado dos testes dos transistores da Europa Clipper"
+    },
+    {
+      "titulo": "Astronomy Daily (2026). Space News: A Star Stealing a Planet’s Air, Starship Caught Twice, and Juice’s Europa U-turn",
+      "url": "https://www.astronomydaily.io/episodes/space-news-a-star-stealing-a-planets-air-starship-caught-twice-and-juices-europa-u-turn/",
+      "papel": "podcast que levou à notícia"
+    }
+  ]
+}

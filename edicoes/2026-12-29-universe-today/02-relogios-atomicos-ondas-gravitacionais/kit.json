@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ONDAS GRAVITACIONAIS",
+    "RELÓGIO ATÔMICO",
+    "RELÓGIO ÓPTICO",
+    "RELÓGIO ÓPTICO DE REDE",
+    "BURACOS NEGROS",
+    "BURACO NEGRO DE MASSA INTERMEDIÁRIA",
+    "FUSÃO DE BURACOS NEGROS",
+    "ESTRÔNCIO-87",
+    "LISA",
+    "LISA PATHFINDER",
+    "LIGO",
+    "VIRGO",
+    "KAGRA",
+    "ESA",
+    "NASA",
+    "UC BERKELEY",
+    "SHIMON KOLKOWITZ",
+    "DHRUVA GANAPATHY",
+    "PHYSICAL REVIEW D",
+    "DECI-HERTZ",
+    "EFEITO DOPPLER",
+    "ESPAÇO-TEMPO",
+    "RELATIVIDADE GERAL",
+    "ESTRELAS DE NÊUTRONS",
+    "QUILONOVA",
+    "SENSORES QUÂNTICOS",
+    "LASER",
+    "SATÉLITES",
+    "ASTROFÍSICA",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🕰️ E se um relógio no espaço pudesse ouvir buracos negros dias antes da colisão?",
+    "manchete": "🚨 RELÓGIOS ATÔMICOS EM SATÉLITES PODERIAM OUVIR BURACOS NEGROS FORA DO ALCANCE DOS DETECTORES ATUAIS 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra a proposta de físicos de Berkeley: pares de satélites com relógios atômicos, separados por 10 milhões de quilômetros, trocando feixes de laser para medir ondas gravitacionais.",
+      "🕳️ Você vai entender como um laser levemente fora do tom revelaria pares de buracos negros de massa intermediária, numa faixa entre a da futura missão LISA e a do LIGO.",
+      "⚠️ Tudo ainda está no papel. O estudo usa sinais simulados, exige tecnologia acima da que existe hoje para o espaço e faz parte de um projeto que pode levar décadas."
+    ],
+    "hashtags": [
+      "#OndasGravitacionais",
+      "#BuracosNegros",
+      "#RelógioAtômico",
+      "#LISA",
+      "#LIGO",
+      "#Astronomia",
+      "#Física",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Relógios atômicos no espaço poderiam captar ondas gravitacionais",
+    "alternativos": [
+      "Ondas gravitacionais: estudo propõe ‘ouvir’ buracos negros com satélites",
+      "Buracos negros de massa intermediária: a proposta de achá-los do espaço"
+    ],
+    "linha_fina": "Proposta teórica usa pares de satélites a 10 milhões de quilômetros um do outro para escutar a faixa entre a LISA e o LIGO, mas exige tecnologia que ainda não existe no espaço.",
+    "meta_descricao": "Relógios atômicos no espaço captariam ondas gravitacionais numa faixa que os detectores atuais não alcançam, indica estudo com sinais simulados.",
+    "slug": "relogios-atomicos-espaco-ondas-gravitacionais",
+    "palavra_chave": "relógios atômicos no espaço",
+    "secundarias": [
+      "ondas gravitacionais",
+      "buracos negros de massa intermediária",
+      "relógio óptico",
+      "LISA"
+    ],
+    "contagem_palavras": 827,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, dois satélites sem logotipos, um em primeiro plano e outro reduzido a um ponto distante, ligados por um fino feixe de laser vermelho no espaço escuro, com o Sol pequeno ao fundo e sem nenhum texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma pequena nuvem de átomos de estrôncio brilha em azul no centro de uma câmara de vácuo metálica, cercada de janelas de vidro e atravessada por feixes de laser vermelhos, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, três pares de satélites bem afastados entre si percorrem a mesma órbita ao redor do Sol, além do cinturão de asteroides, com um feixe vermelho unindo as duas naves de cada par, sem texto.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

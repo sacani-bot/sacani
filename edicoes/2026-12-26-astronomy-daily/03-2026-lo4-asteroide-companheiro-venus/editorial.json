@@ -1,0 +1,72 @@
+{
+  "cartola": "ASTEROIDES · VÊNUS",
+  "titulo": "O asteroide que acompanha Vênus ao redor do Sol sem cruzar a órbita da Terra",
+  "linha_fina": "Com cerca de 600 metros estimados, 2026 LO4 tem o mesmo ano do planeta e deve manter a sincronia por ao menos 250 mil anos, indicam simulações",
+  "chamada_redes": "☀️ Vênus não tem lua, mas tem companhia.\n🪨 O asteroide 2026 LO4 gira em torno do Sol no mesmo ritmo do planeta e é o primeiro parceiro conhecido que não cruza as órbitas da Terra nem de Mercúrio. Ficou escondido no brilho do Sol até junho.\n#Vênus #Asteroide #2026LO4 #Astronomia #Venus",
+  "tags_blog": [
+    "2026 LO4",
+    "ASTEROIDE",
+    "VÊNUS",
+    "CO-ORBITAL",
+    "QUASE-SATÉLITE",
+    "ÓRBITA EM FERRADURA",
+    "ASTEROIDE ATIRA",
+    "ASTEROIDES DE VÊNUS",
+    "RESSONÂNCIA ORBITAL",
+    "MECÂNICA CELESTE",
+    "SISTEMA SOLAR",
+    "SISTEMA SOLAR INTERNO",
+    "CREPÚSCULO",
+    "DARK ENERGY CAMERA",
+    "DECAM",
+    "TELESCÓPIO BLANCO",
+    "TELESCÓPIOS MAGELLAN",
+    "CHILE",
+    "SCOTT SHEPPARD",
+    "CARNEGIE SCIENCE",
+    "MERCÚRIO",
+    "TERRA",
+    "ALBEDO",
+    "SIMULAÇÃO NUMÉRICA",
+    "2024 YM5",
+    "2026 EO",
+    "ASTROPHYSICAL JOURNAL LETTERS",
+    "ASTRONOMIA",
+    "CIÊNCIA",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4459,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Sheppard, S. S. et al. (2026). Discovery of an Atira Class Venus Co-orbital Asteroid: 2026 LO4. The Astrophysical Journal Letters, 1013, L4",
+      "url": "https://arxiv.org/abs/2612.00135",
+      "papel": "artigo científico, lido na íntegra na versão aceita disponível no arXiv"
+    },
+    {
+      "titulo": "The Astrophysical Journal Letters, 1013, L4: registro da publicação",
+      "url": "https://doi.org/10.3847/2041-8213/aec1cc",
+      "papel": "confirmação da data e do volume da publicação"
+    },
+    {
+      "titulo": "Carruba, V.; Sfair, R.; Winter, O. (2026). Astronomy & Astrophysics, 706, L9",
+      "url": "https://arxiv.org/abs/2601.21554",
+      "papel": "contexto sobre 2025 TV10 e os co-orbitais de Vênus (resumo)"
+    },
+    {
+      "titulo": "EarthSky: Venus has a new quasi-moon, and it’s a big one (20 de dezembro de 2026)",
+      "url": "https://earthsky.org/space/venus-has-a-new-quasi-moon-2026-lo4/",
+      "papel": "cobertura jornalística consultada para comparação"
+    },
+    {
+      "titulo": "The Planetary Society: a história do nome Zoozve (12 de fevereiro de 2024)",
+      "url": "",
+      "papel": "contexto sobre o asteroide 2002 VE68"
+    },
+    {
+      "titulo": "Astronomy Daily, S5E263: Space News: A Star Stealing a Planet’s Air, Starship Caught Twice, and Juice’s Europa U-turn",
+      "url": "https://www.astronomydaily.io/episodes/space-news-a-star-stealing-a-planets-air-starship-caught-twice-and-juices-europa-u-turn/",
+      "papel": "podcast que levou à notícia"
+    }
+  ]
+}

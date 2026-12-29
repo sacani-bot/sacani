@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "GANIMEDES",
+    "EUROPA",
+    "LUA EUROPA",
+    "CALISTO",
+    "KALLICHORE",
+    "SONDA JUICE",
+    "MISSÃO JUICE",
+    "ESA",
+    "AGÊNCIA ESPACIAL EUROPEIA",
+    "EUROPA CLIPPER",
+    "NASA",
+    "JÚPITER",
+    "LUAS DE JÚPITER",
+    "LUAS GELADAS",
+    "LUAS IRREGULARES",
+    "OCEANO SUBTERRÂNEO",
+    "RADIAÇÃO",
+    "RADIAÇÃO DE JÚPITER",
+    "TRANSISTORES",
+    "MOSFET",
+    "ESTEC",
+    "SOBREVOO",
+    "TRAJETÓRIA ESPACIAL",
+    "SONDAS ESPACIAIS",
+    "EXPLORAÇÃO ESPACIAL",
+    "SISTEMA SOLAR",
+    "ASTROBIOLOGIA",
+    "ASTRONOMIA",
+    "CIÊNCIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🪐 Duas visitas rápidas a uma lua ou quase um ano inteiro em volta de outra? A missão Juice pode ter de escolher.",
+    "manchete": "🚨 EUROPA OU GANIMEDES: MISSÃO JUICE PODE SACRIFICAR UMA LUA PARA GARANTIR A OUTRA 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra por que a Agência Espacial Europeia avalia retirar os dois sobrevoos de Europa do roteiro da sonda Juice, que deve chegar a Júpiter em julho de 2031.",
+      "☢️ A radiação perto de Júpiter pode afetar transistores, e o corte ajudaria a proteger a fase final, de quase um ano em órbita de Ganimedes. A agência não informa falha de nenhuma peça em voo.",
+      "🌑 Calisto pode ganhar mais ciência, a pequena Kallichore pode entrar na rota, e a Europa Clipper, da NASA, segue com 49 sobrevoos de Europa no plano. A decisão é esperada para o começo de 2027."
+    ],
+    "hashtags": [
+      "#Juice",
+      "#Ganimedes",
+      "#Europa",
+      "#Júpiter",
+      "#ESA",
+      "#EuropaClipper",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Ganimedes ou Europa? Sonda Juice pode abrir mão de uma lua pela outra",
+    "alternativos": [
+      "Ganimedes em primeiro lugar: ESA avalia cortar visitas da Juice a Europa",
+      "Lua Europa pode virar 'escala cortada' na viagem da Juice a Ganimedes"
+    ],
+    "linha_fina": "A ESA avalia retirar os dois sobrevoos de Europa para poupar a sonda da radiação de Júpiter e deve decidir no começo de 2027.",
+    "meta_descricao": "Ganimedes é a prioridade: a ESA avalia tirar da missão Juice os dois sobrevoos de Europa para reduzir a radiação. Decisão é esperada para 2027.",
+    "slug": "ganimedes-ou-europa-a-escolha-da-missao-juice",
+    "palavra_chave": "Ganimedes",
+    "secundarias": [
+      "sonda europeia Juice",
+      "Europa Clipper",
+      "Kallichore",
+      "Calisto"
+    ],
+    "contagem_palavras": 833,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, sonda de corpo escuro em forma de caixa, com antena branca e dois conjuntos de painéis solares em cruz, sobre a superfície gelada e craterizada de Ganimedes, com Júpiter ao fundo.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, compartimento metálico de paredes grossas aberto em corte, com placas de circuito empilhadas, componentes pretos e feixes de fios intactos no interior, sem sinal de avaria.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, pequena lua rochosa, escura, irregular e com crateras em primeiro plano, iluminada de lado, com Júpiter minúsculo e distante no fundo negro.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

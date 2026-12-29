@@ -1,0 +1,82 @@
+{
+  "cartola": "GALÁXIAS · ALMA",
+  "titulo": "A mais distante galáxia de grande massa conhecida que parou de formar estrelas ainda está cercada de gás",
+  "linha_fina": "Observações com o ALMA indicam que a maior parte do material está fora da galáxia, vista cerca de 700 milhões de anos após o Big Bang",
+  "chamada_redes": "🌌 Ela parou de formar estrelas quando o Universo tinha 5% da idade atual. E ainda tem muito gás.\n📡 O ALMA achou um grande reservatório dentro e, sobretudo, em volta da galáxia.\n🕳️ Um buraco negro é suspeito, mas falta confirmar.\n#Astronomia #Galáxias #ALMA #JamesWebb #Space",
+  "tags_blog": [
+    "GALÁXIA QUIESCENTE",
+    "GALÁXIA MORTA",
+    "RUBIES-UDS-QG-Z7",
+    "ALMA",
+    "TELESCÓPIO JAMES WEBB",
+    "JWST",
+    "ESO",
+    "OBSERVATÓRIO EUROPEU DO SUL",
+    "DESERTO DO ATACAMA",
+    "CARBONO IONIZADO",
+    "GÁS FRIO",
+    "HIDROGÊNIO MOLECULAR",
+    "FORMAÇÃO DE ESTRELAS",
+    "EVOLUÇÃO DE GALÁXIAS",
+    "UNIVERSO JOVEM",
+    "AURORA CÓSMICA",
+    "BIG BANG",
+    "DESVIO PARA O VERMELHO",
+    "BURACO NEGRO SUPERMASSIVO",
+    "NÚCLEO ATIVO DE GALÁXIA",
+    "HALO CIRCUNGALÁCTICO",
+    "POEIRA CÓSMICA",
+    "RADIOASTRONOMIA",
+    "INTERFEROMETRIA",
+    "COSMIC DAWN CENTER",
+    "UNIVERSIDADE TÉCNICA DA DINAMARCA",
+    "FRANCESCO VALENTINO",
+    "ASTRONOMY & ASTROPHYSICS",
+    "GALÁXIAS DISTANTES",
+    "COSMOLOGIA"
+  ],
+  "estimativa_palavras": 4840,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Valentino, F., et al. (2026). Extended [CII] gas emission in and around a massive quiescent galaxy at z = 7.3. Astronomy & Astrophysics 717, A10 (CC BY 4.0)",
+      "url": "https://doi.org/10.1051/0004-6361/202661551",
+      "papel": "fonte principal: registro da publicação"
+    },
+    {
+      "titulo": "Valentino, F., et al. (2026). Versão dos autores, arXiv:2606.21361v1",
+      "url": "https://arxiv.org/abs/2606.21361",
+      "papel": "texto integral lido para a reportagem e origem das sete figuras científicas"
+    },
+    {
+      "titulo": "Gas found in youngest “dead” galaxy deepens cosmic mystery (ESO, eso2615, 10 de dezembro de 2026)",
+      "url": "https://www.eso.org/public/news/eso2615/",
+      "papel": "declarações dos pesquisadores e imagens da galáxia"
+    },
+    {
+      "titulo": "This Galaxy Has Lots of Gas, But Refuses to Form Stars (Universe Today, Evan Gough, 14 de dezembro de 2026)",
+      "url": "https://www.universetoday.com/articles/this-galaxy-has-lots-of-gas-but-refuses-to-form-stars",
+      "papel": "post que motivou a matéria, declarações adicionais de Valentino e Brammer e origem da ilustração do NRAO"
+    },
+    {
+      "titulo": "Valentino, F., et al. (2025). Gas outflows in two recently quenched galaxies at z = 4 and 7. Astronomy & Astrophysics 699, A358",
+      "url": "https://arxiv.org/abs/2503.01990",
+      "papel": "antecedente: indício anterior de saída de gás"
+    },
+    {
+      "titulo": "Weibel, A., et al. (2025). RUBIES Reveals a Massive Quiescent Galaxy at z = 7.3. The Astrophysical Journal 983, 11",
+      "url": "https://arxiv.org/abs/2409.03829",
+      "papel": "antecedente: descoberta e propriedades da galáxia"
+    },
+    {
+      "titulo": "Composição de Centaurus A (ESO, eso0903a)",
+      "url": "https://www.eso.org/public/images/eso0903a/",
+      "papel": "imagem de uma galáxia com núcleo ativo"
+    },
+    {
+      "titulo": "Vista aérea do ALMA (ESO, eso1312a)",
+      "url": "https://www.eso.org/public/images/eso1312a/",
+      "papel": "imagem de arquivo do conjunto de antenas"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do Bazaar: cinco galáxias do Universo jovem apertadas em cerca de 30 mil parsecs, uns 100 mil anos-luz de largura aparente, porte parecido com o da Via Láctea. A maior e mais brilhante fica no meio das vizinhas, uma delas lisa e avermelhada. As formas, as cores e as posições são escolha do desenho, e não o que o Webb registrou.",
+    "legenda_pt": "Concepção artística do Bazaar: cinco galáxias do Universo jovem apertadas em cerca de 30 mil parsecs, uns 100 mil anos-luz de largura aparente, porte parecido com o da Via Láctea. A maior e mais brilhante fica no meio das vizinhas, uma delas lisa e avermelhada. As formas, as cores e as posições são escolha do desenho, e não o que o Webb registrou.",
+    "alt": "Cinco galáxias próximas no espaço escuro: uma grande e azulada com manchas rosa, uma avermelhada e lisa, uma espiral perturbada de núcleo brilhante e duas pequenas.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do centro da GLIMPSE-12657, vizinha da galáxia central: gás gira em disco em torno de um buraco negro em crescimento, estimado em cerca de 18 milhões de massas solares, e parte dele parece ser soprada para fora. É uma aproximação que nenhum telescópio consegue mostrar.",
+    "legenda_pt": "Concepção artística do centro da GLIMPSE-12657, vizinha da galáxia central: gás gira em disco em torno de um buraco negro em crescimento, estimado em cerca de 18 milhões de massas solares, e parte dele parece ser soprada para fora. É uma aproximação que nenhum telescópio consegue mostrar.",
+    "alt": "Sombra negra de um buraco negro cercada por um disco brilhante de gás alaranjado, com véus azulados de gás e nuvens de poeira avermelhada.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística da maré gravitacional em ação: a galáxia maior, à direita, puxa a satélite pequena e estica dela duas faixas de estrelas. O artigo aponta uma possível cauda na GLIMPSE-12645; o comprimento, o brilho e o formato das faixas, aqui, são exagerados para mostrar o processo.",
+    "legenda_pt": "Concepção artística da maré gravitacional em ação: a galáxia maior, à direita, puxa a satélite pequena e estica dela duas faixas de estrelas. O artigo aponta uma possível cauda na GLIMPSE-12645; o comprimento, o brilho e o formato das faixas, aqui, são exagerados para mostrar o processo.",
+    "alt": "Galáxia pequena e azulada à esquerda, com duas longas faixas curvas de estrelas, uma delas estendida até uma galáxia grande que ocupa a direita do quadro.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do futuro que os autores projetam: as galáxias já fundidas em uma só, uma elíptica gigante e dourada no centro de um aglomerado, rodeada por dezenas de galáxias menores. É uma previsão apoiada na comparação com simulações, e não uma observação do Bazaar.",
+    "legenda_pt": "Concepção artística do futuro que os autores projetam: as galáxias já fundidas em uma só, uma elíptica gigante e dourada no centro de um aglomerado, rodeada por dezenas de galáxias menores. É uma previsão apoiada na comparação com simulações, e não uma observação do Bazaar.",
+    "alt": "Galáxia elíptica gigante e dourada, de brilho difuso, no centro de dezenas de galáxias menores, amareladas e azuladas, sobre fundo negro.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]

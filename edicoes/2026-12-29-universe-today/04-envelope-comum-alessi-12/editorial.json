@@ -1,0 +1,67 @@
+{
+ "cartola": "ESTRELAS BINÁRIAS",
+ "titulo": "Par de estrelas em aglomerado ajuda a reconstruir a fase em que uma estrela engole a outra",
+ "linha_fina": "Com a idade do Alessi 12 como relógio, equipe chega a dois momentos possíveis para o envelope comum que uniu uma anã branca e uma anã vermelha",
+ "chamada_redes": "🌟 Uma estrela gigante engoliu a vizinha, e as duas sobraram girando a cada 7 horas.\n⏳ A idade do aglomerado Alessi 12 serviu de relógio para reconstruir o antes e o depois.\n🔭 Os modelos apontam dois momentos possíveis para o encontro.\n#Astronomia #EstrelasBinárias #AnãBranca #WhiteDwarf #Astronomy",
+ "tags_blog": [
+  "ENVELOPE COMUM",
+  "ESTRELAS BINÁRIAS",
+  "ANÃ BRANCA",
+  "ANÃ VERMELHA",
+  "ALESSI 12",
+  "ALESSI12-PCE",
+  "AGLOMERADO ABERTO",
+  "EVOLUÇÃO ESTELAR",
+  "GIGANTE VERMELHA",
+  "RAMO ASSINTÓTICO DAS GIGANTES",
+  "CONVECÇÃO ESTELAR",
+  "SUPERNOVA TIPO IA",
+  "ONDAS GRAVITACIONAIS",
+  "STEFFANI GRONDIN",
+  "UC SAN DIEGO",
+  "UNIVERSIDADE DE TORONTO",
+  "THE ASTROPHYSICAL JOURNAL",
+  "TELESCÓPIO KECK",
+  "GEMINI NORTE",
+  "OBSERVATÓRIO LICK",
+  "SATÉLITE SWIFT",
+  "MISSÃO GAIA",
+  "ZWICKY TRANSIENT FACILITY",
+  "OBSERVATÓRIO VERA RUBIN",
+  "V471 TAU",
+  "HÍADES",
+  "VELOCIDADE RADIAL",
+  "MORTE DAS ESTRELAS",
+  "ASTRONOMIA",
+  "ASTROFÍSICA"
+ ],
+ "estimativa_palavras": 4685,
+ "nivel_tecnico": "Intermediário",
+ "fontes": [
+  {
+   "titulo": "Grondin et al. (2026), A Framework for Linking Pre- and Post-common Envelope Binary Properties with Star Clusters, The Astrophysical Journal 1013, 25",
+   "url": "https://doi.org/10.3847/1538-4357/aeac29",
+   "papel": "texto integral lido para a reportagem e origem das figuras científicas"
+  },
+  {
+   "titulo": "Researchers Develop Framework to Probe the Short-Lived Common Envelope Phase of Binary Stars (UC San Diego Today)",
+   "url": "https://today.ucsd.edu/story/probeing-short-lived-common-envelope-phase-binary-stars",
+   "papel": "declarações de Steffani Grondin, contexto e ilustração do sistema"
+  },
+  {
+   "titulo": "A New Framework to Probe Short-Lived Phase of Binary Stars (Universe Today, Matthew Williams)",
+   "url": "https://www.universetoday.com/articles/a-new-framework-to-probe-short-lived-phase-of-binary-stars",
+   "papel": "origem do assunto e de uma das ilustrações"
+  },
+  {
+   "titulo": "Supernova and Remnant Star Illustration (NASA/Hubble)",
+   "url": "https://science.nasa.gov/asset/hubble/supernova-and-remnant-star-illustration/",
+   "papel": "ilustração e informações sobre a supernova 2013ge"
+  },
+  {
+   "titulo": "Sunset and Shadow (NOIRLab)",
+   "url": "https://noirlab.edu/public/images/iotw2133a/",
+   "papel": "fotografia do telescópio Gemini Norte"
+  }
+ ]
+}

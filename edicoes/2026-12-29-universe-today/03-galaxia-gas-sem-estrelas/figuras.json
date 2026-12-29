@@ -1,0 +1,149 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Fig. 1: ALMA band 6 spectrum of RUBIES-UDS-QG-z7. The yellow and red colors show the total emission, including the spatially extended component, and the central beam extraction that we associate with the galaxy, respectively. The black line and gray shaded area indicate the best-fit Gaussian model to the total emission and its uncertainties. The residuals are shown in the bottom inset, with the gray shaded area indicating the noise RMS. The velocity axis refers to the [C II] line centroid of the total emission. The dotted gray vertical line indicates the redshift estimate based on JWST grating spectra (Valentino et al. 2025).",
+    "legenda_pt": "O sinal do carbono ionizado captado pelo ALMA. O eixo horizontal traz a frequência observada, em gigahertz (em cima, a velocidade correspondente), e o vertical, a intensidade. Em amarelo, toda a emissão, com o gás ao redor; em vermelho, só a do centro, associada à galáxia. A curva preta é o ajuste ao sinal total. A linha surge perto de 229,7 GHz, na posição esperada pela distância medida antes com o James Webb (linha pontilhada cinza). O quadro de baixo mostra o que sobra quando se subtrai o modelo.",
+    "alt": "Gráfico de barras finas amarelas e vermelhas que oscilam em torno de zero, com um pico largo à direita coberto por uma curva preta em forma de sino; embaixo, uma faixa cinza com os resíduos.",
+    "credito": "Crédito: Valentino et al. (2026), Astronomy & Astrophysics, doi:10.1051/0004-6361/202661551 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 4,
+    "legenda_original": "Fig. 2: Extended [C II] emission around RUBIES-UDS-QG-z7. Left panel: the [C II] emission is indicated by sets of contours: thick dashed yellow lines indicate the total moment-0 map within ±2σ ≈ ±390 km s−1 around the total [C II] line centroid, while solid red and blue lines indicate the emission redward ([0, 250] km s−1) and blueward ([−250, 0] km s−1) of the systemic redshift. The contours are spaced as multiples of the noise level, starting at ±3σ. Negative peaks are marked by dotted lines with the same color scheme. The beam size is shown in the bottom left corner of the cutout. The background image is from JWST/NIRCam with the F444W filter and the green square indicates the center of the stellar emission. The white box marks the pseudoslit used in the position-velocity diagram in the right panel. Right panel: position-velocity diagram. The gray contours are at ±2σ significance. The image was smoothed along the velocity axis using a uniform filter of width equal to 120 km s−1 (i.e., three channels of the datacube as shown in the bottom left corner). Velocity ranges for the red and blue map shown in the left panel are also highlighted.",
+    "legenda_pt": "À esquerda, os contornos do gás medidos pelo ALMA sobre a imagem do James Webb: em amarelo, a emissão total; em vermelho e em azul, o gás que se afasta e o que se aproxima de nós em relação à velocidade média do sinal. O quadrado verde marca o centro das estrelas: o componente vermelho coincide com ele, e o azul fica deslocado para nordeste. À direita, a emissão ao longo da faixa branca, com a posição na vertical e a velocidade na horizontal, mostra os dois componentes separados.",
+    "alt": "Dois painéis: à esquerda, fundo escuro granulado com contornos amarelos, vermelhos e azuis dentro de um retângulo branco inclinado; à direita, mapa de manchas claras com uma faixa vermelha e outra azul lado a lado.",
+    "credito": "Crédito: Valentino et al. (2026), Astronomy & Astrophysics, doi:10.1051/0004-6361/202661551 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Fig. 3: Morphological modeling of RUBIES-UDS-QG-z7 in the visibility domain. Top panel: The real part of the visibilities (black points) binned to 20 kλ (λ = 1.305 mm). The best-fit Gaussian model is shown in red. The reduced chi-squared value is reported in the bottom left corner. Bottom panel: Residual S/N after subtracting the best-fit model ([data−model]/error; black points). The orange curve shows the cumulative variance-weighted mean of the residuals. Dark and light gray shaded areas indicate 1− and 2σ levels.",
+    "legenda_pt": "Como a equipe mediu o tamanho da nuvem de gás direto nos sinais calibrados das antenas do ALMA, sem depender da imagem reconstruída. Na horizontal, a separação entre pares de antenas, em milhares de comprimentos de onda (em cima, a escala angular correspondente); na vertical, a intensidade do sinal. Os pontos pretos são as medidas, e a linha vermelha, o modelo. O sinal forte nas separações curtas, que cai nas longas, é a marca de uma fonte extensa. Embaixo, a diferença entre dados e modelo.",
+    "alt": "Gráfico com pontos pretos e barras de erro que crescem para a direita, atravessados por uma linha vermelha que desce até zero; abaixo, painel estreito com pontos espalhados sobre faixas cinza e uma curva laranja.",
+    "credito": "Crédito: Valentino et al. (2026), Astronomy & Astrophysics, doi:10.1051/0004-6361/202661551 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 6,
+    "legenda_original": "Fig. 4: Maps of the [C II] emission and best-fit model of RUBIES-UDS-QG-z7 in the image plane. From left to right: untapered and tapered (HWHMuv ≈ 114 kλ) moment-0 dirty maps (±390 km s−1), the best-fit Gaussian model, and residuals with data contours superimposed. White contours indicate ±[2 + n]σ levels, where σ is the noise RMS and n ≥ 0 is an integer. The synthesized beam FWHM is shown in the bottom left corner. The green square marks the peak of the stellar emission.",
+    "legenda_pt": "O gás em quatro mapas do mesmo pedaço de céu. Da esquerda para a direita: os dados na resolução original; os mesmos dados tratados para realçar a emissão difusa; o modelo, uma mancha oval simples; e o que resta quando o modelo é subtraído dos dados. Os contornos marcam a intensidade em relação ao ruído; no último quadro, são os dos dados, repetidos como referência. O quadrado verde indica o centro das estrelas e a elipse amarela, o menor detalhe que a observação distingue. Atrás desses contornos, quase nada sobra: para os autores, o modelo reproduz os dados de forma adequada.",
+    "alt": "Quatro quadros lado a lado em tons de roxo e laranja: um ruidoso, um com mancha alongada brilhante no centro, um com oval liso e um quase vazio com contornos tracejados.",
+    "credito": "Crédito: Valentino et al. (2026), Astronomy & Astrophysics, doi:10.1051/0004-6361/202661551 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 7,
+    "legenda_original": "Fig. 5: [C II], dust, and UV emission of high-redshift galaxies. Top panel: [C II] luminosity as a function of rest-frame UV magnitude. Bottom panel: ratio of [C II] luminosity to the underlying dust continuum at 160 µm rest-frame, as a function of rest-frame UV magnitude. In both panels, the filled and empty stars indicate the [C II] emission associated with the RUBIES-UDS-QG-z7 galaxy and the total emission including the extended halo, respectively; pentagons the QGs from D’Eugenio et al. (2026), circles and squares the SFGs from ALPINE and REBELS, hexagons the low-luminosity QSOs from SHELLQs, and downward triangles upper limits from ALPINE. Symbols are color-coded by redshift.",
+    "legenda_pt": "A galáxia comparada a outras do Universo jovem. Na horizontal, o brilho ultravioleta, mais fraco para a direita. Em cima, a luz do carbono ionizado; embaixo, a razão entre essa luz e a da poeira. A estrela cheia é a galáxia sozinha; a vazia, a soma com o halo. Círculos e quadrados são galáxias que formam estrelas; pentágonos, galáxias quiescentes; hexágonos, quasares, núcleos de galáxias muito brilhantes; triângulos, limites superiores; as cores indicam o desvio para o vermelho. A galáxia brilha pouco no ultravioleta para a quantidade de carbono que exibe, longe do grupo das que formam estrelas.",
+    "alt": "Dois gráficos de dispersão empilhados, com uma nuvem de símbolos coloridos no centro e, à direita, uma estrela vermelha cheia ligada por pontilhado a uma estrela vazada no painel de cima.",
+    "credito": "Crédito: Valentino et al. (2026), Astronomy & Astrophysics, doi:10.1051/0004-6361/202661551 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 7,
+    "legenda_original": "Fig. 6: L[CII]–total SFR relation. The gray line and shaded area show the L[CII]–SFR relation and its scatter from Schaerer et al. (2020). Large filled symbols indicate the SFR estimates for RUBIES-UDS-QG-z7: stars mark the values for SFR100 from the low- and high-Z solutions of the spectrophotometric modeling in Weibel et al. (2025); the leftward triangle shows the upper limit from rest-frame optical lines emission. L[CII] refers to the galaxy component only, excluding the extended emission. Remaining symbols are as in Figure 5, color-coded by redshift.",
+    "legenda_pt": "Nas galáxias ativas, quanto mais estrelas nascem por ano (na horizontal, em massas solares), mais intensa é a luz do carbono ionizado (na vertical): é a faixa cinza diagonal. As duas estrelas vermelhas mostram a mesma galáxia com a taxa média dos últimos 100 milhões de anos, calculada para composições pobre e rica em metais, os elementos mais pesados que o hélio; a incerteza é grande. O triângulo é o teto dado pelas linhas de emissão. O valor de carbono é só o da galáxia, sem o halo, e as cores indicam o desvio para o vermelho.",
+    "alt": "Gráfico com faixa cinza diagonal cercada de símbolos coloridos e duas estrelas vermelhas na mesma altura, uma à esquerda e outra à direita da faixa, com barra de cores ao lado.",
+    "credito": "Crédito: Valentino et al. (2026), Astronomy & Astrophysics, doi:10.1051/0004-6361/202661551 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 9,
+    "legenda_original": "Fig. 7: Gas fractions of quenched systems as a function of redshift. Purple, blue, and orange symbols indicate estimates based on [C II], CO, and dust, respectively; symbol shapes indicate the samples of QGs described in the legend. The gray solid line and shaded band show the locus of a main-sequence galaxy with stellar mass equal to that of RUBIES-UDS-QG-z7 (M⋆ = 10^10.2 M⊙) parameterized as in Liu et al. (2019); the dotted gray line shows the same trend for M⋆ = 10^11 M⊙ for a better comparison with more massive low-redshift quiescent galaxies. For RUBIES-UDS-QG-z7, the star marks Mgas = Mmol([CII]) calibrated as in Zanella et al. (2018); diamonds mark Mgas = MHI([CII]) following Heintz et al. (2021) for the two stellar metallicity solutions of Weibel et al. (2025); orange circles mark upper limits on Mgas(dust) for the same two solutions. Empty purple circles and hexagons indicate ALPINE and REBELS star-forming galaxies assuming Mgas = Mmol([CII]) as in Zanella et al. (2018). The compilation of molecular fgas in the literature for quiescent galaxies is from D’Eugenio et al. (2026) and references therein.",
+    "legenda_pt": "Quanto gás as galáxias guardam em relação à massa de estrelas (vertical, em escala logarítmica), ao longo da história cósmica: quanto mais à direita, mais antiga a época. As cores indicam o sinalizador usado para estimar o gás: carbono ionizado (roxo), monóxido de carbono (azul) e poeira (laranja). Os símbolos roxos vazios são galáxias que formam estrelas, e a faixa cinza mostra o esperado para uma galáxia de mesma massa que forma estrelas. À direita, a estrela e os losangos roxos são as estimativas para a galáxia do estudo, e os círculos laranja, os limites pela poeira: a estrela fica bem abaixo da faixa, cerca de dez vezes, segundo os autores.",
+    "alt": "Gráfico com muitos símbolos azuis e laranja na parte inferior esquerda, faixa cinza curva acima deles e uma grande estrela roxa isolada na borda direita, junto de losangos e círculos.",
+    "credito": "Crédito: Valentino et al. (2026), Astronomy & Astrophysics, doi:10.1051/0004-6361/202661551 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "eso2615a (ESO)",
+    "pagina": 1,
+    "legenda_original": "The RUBIES-UDS-QG-z7 galaxy and the region around it. This image shows RUBIES-UDS-QG-z7, the youngest “dead” galaxy yet found. It stopped creating new stars shortly after it formed, despite having a large reservoir of gas that was recently found with the Atacama Large Millimeter/submillimeter Array (ALMA). The background image was taken with the NASA/ESA/CSA James Webb Space Telescope (JWST), which first spotted the galaxy in 2024. The galaxy is located at the centre of the image, where the ALMA observations have been overlaid in blue, showing the huge reservoir of gas around the galaxy. The ALMA data show signs that this gas is moving away from the galaxy. Combined with previous JWST observations, astronomers suspect that a supermassive black hole at the centre of the galaxy might have blown the gas away.",
+    "legenda_pt": "A galáxia RUBIES-UDS-QG-z7, no centro, vista quando o Universo tinha cerca de 700 milhões de anos. O fundo é uma imagem do telescópio James Webb; a mancha azul sobreposta é o gás detectado pelo ALMA, no Chile, que se estende muito além das estrelas. As demais galáxias aparecem no mesmo campo de visão.",
+    "alt": "Campo de galáxias de várias formas e cores sobre fundo preto; no centro, uma mancha azul alongada com miolo alaranjado.",
+    "credito": "Crédito: ALMA(ESO/NAOJ/NRAO)/F. Valentino et al./NASA/ESA/CSA/J. Dunlop, A. Muzzin et al. (2026) · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso2615a/"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "eso2615b (ESO)",
+    "pagina": 1,
+    "legenda_original": "Closeup view of the RUBIES-UDS-QG-z7 galaxy. This image shows a closeup view of RUBIES-UDS-QG-z7, the youngest “dead” galaxy yet found. It stopped creating new stars shortly after it formed, despite having a large reservoir of gas, which was recently found with the Atacama Large Millimeter/submillimeter Array (ALMA). The red central region corresponds to already formed stars as seen by the NASA/ESA/CSA James Webb Space Telescope (JWST). The blue cloud around it shows the gas reservoir found by ALMA. To properly compare the spatial extent of stars and gas, the resolution of the JWST image has been matched to that of ALMA. The stars are concentrated within a radius of about 700 light-years, whereas the gas extends out to about 28 000 light-years.",
+    "legenda_pt": "Em vermelho, a luz das estrelas já formadas, vista pelo James Webb; em azul, o gás encontrado pelo ALMA. A imagem do Webb foi borrada de propósito, para ficar com a mesma resolução da do ALMA: na realidade, as estrelas cabem em um raio de cerca de 700 anos-luz, enquanto o gás chega a cerca de 28 mil anos-luz, segundo o ESO.",
+    "alt": "Mancha difusa azul alongada na diagonal, com um círculo rosado brilhante no centro, sobre fundo preto.",
+    "credito": "Crédito: ALMA(ESO/NAOJ/NRAO)/F. Valentino et al./NASA/ESA/CSA/J. Dunlop, A. Muzzin et al. (2026) · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso2615b/"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "eso2615c (ESO)",
+    "pagina": 1,
+    "legenda_original": "The area around the RUBIES-UDS-QG-z7 galaxy. This image shows a small area of the sky around the RUBIES-UDS-QG-z7 galaxy. The galaxy is the small red dot at the centre. The image combines observations through multiple infrared filters taken with the NASA/ESA/CSA James Webb Space Telescope, and it can be explored interactively with this online tool.",
+    "legenda_pt": "Uma pequena área do céu ao redor da galáxia, que é o pontinho vermelho no centro. A imagem combina vários filtros de infravermelho do James Webb e dá a medida da busca: um ponto entre muitas outras galáxias.",
+    "alt": "Céu escuro repleto de pequenas galáxias e pontos coloridos, com os raios de uma estrela brilhante no alto.",
+    "credito": "Crédito: NASA/ESA/CSA/J. Dunlop, A. Muzzin et al. (2026), via ESO · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso2615c/"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "eso2615d (ESO)",
+    "pagina": 1,
+    "legenda_original": "Large area around the RUBIES-UDS-QG-z7 galaxy. This image shows a large area of the sky around the RUBIES-UDS-QG-z7 galaxy. It was taken with the now-retired VIRCAM infrared camera, mounted on ESO’s VISTA telescope in Chile. The galaxy is located at the centre of the image, but it is too faint to be seen here.",
+    "legenda_pt": "Uma área maior do céu na direção da galáxia, registrada pela câmera infravermelha VIRCAM, já aposentada, no telescópio VISTA, do ESO, no Chile. A RUBIES-UDS-QG-z7 está no centro, mas é fraca demais para aparecer.",
+    "alt": "Campo de céu quase preto pontilhado de estrelas e galáxias minúsculas, com algumas estrelas azuladas mais brilhantes.",
+    "credito": "Crédito: ESO/M. Jarvis et al. (2026) · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso2615d/"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Imagem do post do Universe Today (eso0903a, ESO)",
+    "pagina": 1,
+    "legenda_original": "This composite image is a good example of AGN jets. It shows the galaxy Centaurus A and its bi-lobed jets extending from the active nucleus far beyond the galaxy. These jets can both heat and expel star-forming gas. Image Credit: [ESO/WFI (Optical); MPIfR/ESO/APEX/A.Weiss et al. (Submillimetre); NASA/CXC/CfA/R.Kraft et al. (X-ray); CC BY 4.0]",
+    "legenda_pt": "Centaurus A, uma galáxia próxima com o buraco negro central em atividade, em imagem que soma luz visível, ondas submilimétricas (laranja) e raios X (azul). Os jatos e lobos que saem do núcleo mostram como um buraco negro pode agir sobre o gás à sua volta. Na RUBIES-UDS-QG-z7, os espectros não mostram sinal claro de um núcleo ativo; a atividade no passado é uma hipótese.",
+    "alt": "Galáxia oval luminosa cortada por uma faixa escura de poeira, com lobos alaranjados e azulados que saem do centro em direções opostas, sobre um campo de estrelas.",
+    "credito": "Crédito: ESO/WFI (visível); MPIfR/ESO/APEX/A. Weiss et al. (submilimétrico); NASA/CXC/CfA/R. Kraft et al. (raios X), 2009 · CC BY 4.0, via Universe Today",
+    "url_origem": "https://www.eso.org/public/images/eso0903a/"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Ilustração do post do Universe Today (NRAO)",
+    "pagina": 1,
+    "legenda_original": "This artist's illustration shows how tidal stripping during galaxy interactions can remove a galaxy's star-forming gas. But that creates long tidal tails of gas, and none are found around RUBIES-UDSQG-z7. Instead, it's surrounded by a halo of ejected gas. Image Credit: ALMA (ESO/NAOJ/NRAO), S.Dagnello (NRAO/AUI/NSF)",
+    "legenda_pt": "Ilustração artística de outro caminho para apagar uma galáxia: a força de maré, em um encontro com outra, arranca o gás e forma uma longa cauda. Não é a RUBIES-UDS-QG-z7. Nela, as imagens do James Webb não mostram sinais de fusão recente nem de companheiras, na profundidade alcançada até agora.",
+    "alt": "Desenho de uma galáxia espiral luminosa à direita, de onde sai uma longa cauda de gás avermelhado que se curva para a esquerda.",
+    "credito": "Crédito: ALMA (ESO/NAOJ/NRAO), S. Dagnello (NRAO/AUI/NSF), 2022 · ilustração, reprodução jornalística com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/this-galaxy-has-lots-of-gas-but-refuses-to-form-stars"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "eso1312a (ESO)",
+    "pagina": 1,
+    "legenda_original": "ALMA array from the air. This image shows an aerial view of the Chajnantor Plateau, located at an altitude of 5000 meters in the Chilean Andes, where the array of ALMA antennas is located. The large antennas have a diameter of 12 metres, while 12 smaller antennas with a diameter of 7 metres make up the ALMA Compact Array (ACA). On the horizon, the main peaks from right to left are Cerro Chajnantor, Cerro Toco, and Juriques. This photo was taken in December 2012, four months prior to the ALMA inauguration.",
+    "legenda_pt": "As antenas do ALMA no planalto de Chajnantor, a 5 mil metros de altitude, nos Andes chilenos, em foto aérea de dezembro de 2012. É uma imagem de arquivo, anterior ao estudo: foi com esse conjunto, que funciona como um só telescópio, que a equipe detectou o gás da galáxia.",
+    "alt": "Vista aérea de dezenas de antenas parabólicas brancas espalhadas por um planalto árido e avermelhado, com montanhas no horizonte.",
+    "credito": "Crédito: Clem & Adri Bacri-Normier (wingsforscience.com)/ESO (2012) · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso1312a/"
+  }
+]

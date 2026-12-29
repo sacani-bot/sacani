@@ -1,0 +1,145 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "Ilustração (NASA/NIAC, Fase II)",
+  "pagina": 1,
+  "legenda_original": "Artist illustration depicting a futuristic concept of a revolutionary approach to interplanetary space travel: A multi-use physiologic suite for Studying Torpor in Animals for Space-health in Humans [STASH] Ryan Sprenger",
+  "legenda_pt": "Desenho técnico do conjunto proposto pelo projeto STASH, publicado pela NASA na página da Fase II: duas câmaras cilíndricas com janela, uma delas fora do encaixe, montadas sobre uma base comum. A página numera as peças de 1 a 7, mas não diz o que é cada uma. É um conceito em desenvolvimento, que ainda não voou.",
+  "alt": "Desenho em três dimensões de dois cilindros metálicos com janela quadrada sobre uma placa de base, com sete números apontando as peças.",
+  "credito": "Crédito: Ryan Sprenger/NASA (2026) · imagem publicada pela NASA, reprodução com crédito",
+  "url_origem": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/"
+ },
+ {
+  "id": "fig02",
+  "arquivo": "imagens/fig02.png",
+  "rotulo_original": "Foto (Wikimedia Commons)",
+  "pagina": 1,
+  "legenda_original": "Thirteen-Lined Ground Squirrel Ictidomys tridecemlineatus, Rydell National Wildlife Refuge, Polk County, Minnesota, USA. Date: 17 July 2023. Author: Jasper Shide",
+  "legenda_pt": "Esquilo-terrestre-de-treze-listras (Ictidomys tridecemlineatus) fotografado em julho de 2023, em plena estação ativa, num refúgio de vida selvagem em Minnesota, nos Estados Unidos. É a espécie com que a Fauna Bio trabalha e que Ryan Sprenger pretende estudar primeiro.",
+  "alt": "Esquilo pequeno, pardo, de pé sobre as patas traseiras na beira de um gramado, com listras e pintas no dorso e capim alto ao fundo.",
+  "credito": "Crédito: Jasper Shide/Wikimedia Commons (2023) · CC0 1.0, domínio público",
+  "url_origem": "https://commons.wikimedia.org/wiki/File:Ictidomys_tridecemlineatus_-_Thirteen-Lined_Ground_Squirrel_01.jpg"
+ },
+ {
+  "id": "fig03",
+  "arquivo": "imagens/fig03.png",
+  "rotulo_original": "Foto 1 (NASA/NIAC, Fase I)",
+  "pagina": 1,
+  "legenda_original": "Infrared photograph of a hibernating ground squirrel through an open side cap of the RESPYRS unit. The animal is in the characteristic curled, fetal position with the nose (left) tucked just behind the tail. Visible is the animals’ eye (closed) and ear (both just to the right of the tail). Seen on the top left is the designed viewing window, and on the far side of the chamber, the air circulation holes. Ashley Hermans, Ryan Sprenger",
+  "legenda_pt": "Interior da câmara do RESPYRS, visto em infravermelho pela tampa lateral aberta, com um esquilo-terrestre em hibernação. No alto, à esquerda, aparece a janela de observação; ao fundo, os furos por onde o ar circula. A imagem foi feita em laboratório, na Terra.",
+  "alt": "Imagem em preto e branco do interior de um cilindro metálico; embaixo, um esquilo listrado enrolado; ao fundo, um disco com furos.",
+  "credito": "Crédito: Ashley Hermans e Ryan Sprenger/NASA (2025) · imagem publicada pela NASA, reprodução com crédito",
+  "url_origem": "https://www.nasa.gov/general/studying-torpor-in-animals-for-space-health-in-humans/"
+ },
+ {
+  "id": "fig04",
+  "arquivo": "imagens/fig04.png",
+  "rotulo_original": "Foto 2 (NASA/NIAC, Fase I)",
+  "pagina": 1,
+  "legenda_original": "Infrared photograph of a hibernating ground squirrel through the designed viewing window of the RESPYRS unit. The animal is in the characteristic curled, fetal position with the nose (right) tucked just behind the tail. Ashley Hermans, Ryan Sprenger",
+  "legenda_pt": "O mesmo tipo de cena, agora pela janela de observação do RESPYRS. No plano descrito por Sprenger em 2024, os astronautas às vezes confeririam o animal por uma abertura assim, além de contar com as câmeras de infravermelho. O registro é de um ensaio em solo.",
+  "alt": "Imagem em infravermelho de um esquilo enrolado, com o focinho junto à cauda, dentro de uma câmara metálica com reflexos de luz.",
+  "credito": "Crédito: Ashley Hermans e Ryan Sprenger/NASA (2025) · imagem publicada pela NASA, reprodução com crédito",
+  "url_origem": "https://www.nasa.gov/general/studying-torpor-in-animals-for-space-health-in-humans/"
+ },
+ {
+  "id": "fig05",
+  "arquivo": "imagens/fig05.png",
+  "rotulo_original": "Foto 3 (NASA/NIAC, Fase I)",
+  "pagina": 1,
+  "legenda_original": "RESPYRS (smaller, aluminum unit) integrating with SABL (larger unit) demonstrating a successful physical and mechanical interface between the two units. Ryan Sprenger",
+  "legenda_pt": "A unidade RESPYRS, de alumínio, entra no compartimento de uma unidade SABL, a incubadora que já existe na Estação Espacial Internacional. O teste da Fase I, em solo, mostrou que as duas se encaixam física e mecanicamente. Na parte da frente ficam os circuitos eletrônicos; o cilindro da câmara vai para o fundo.",
+  "alt": "Módulo de alumínio com placas eletrônicas e mangueiras sendo inserido numa caixa metálica com conectores no painel frontal.",
+  "credito": "Crédito: Ryan Sprenger/NASA (2025) · imagem publicada pela NASA, reprodução com crédito",
+  "url_origem": "https://www.nasa.gov/general/studying-torpor-in-animals-for-space-health-in-humans/"
+ },
+ {
+  "id": "fig06",
+  "arquivo": "imagens/fig06.png",
+  "rotulo_original": "Foto 4 (NASA/NIAC, Fase I)",
+  "pagina": 1,
+  "legenda_original": "Thermal properties of the RESPYRS unit within a functioning SABL unit. The smaller RESPYRS unit fits within SABL. This testing confirmed a maintained thermal gradient between the rear (animal side) and forward (electronics, visible) of the RESPYRS unit. Seen in the photograph is the rear temperature (top left number), the forward temperature (top right number), and the SABL set temperature (bottom left, in yellow). Ryan Sprenger",
+  "legenda_pt": "Ensaio térmico do RESPYRS dentro de uma SABL ligada. O termômetro da esquerda, que mede o lado do animal, marca 8,04; o da direita, do lado da eletrônica, 19,59; a tela da SABL indica 5,0 °C. Segundo a legenda da NASA, o teste confirmou que a diferença de temperatura entre os dois lados se mantém.",
+  "alt": "Bancada com fios e placas eletrônicas diante de uma caixa metálica; sobre ela, dois termômetros digitais; à esquerda, uma tela que marca 5,0.",
+  "credito": "Crédito: Ryan Sprenger/NASA (2025) · imagem publicada pela NASA, reprodução com crédito",
+  "url_origem": "https://www.nasa.gov/general/studying-torpor-in-animals-for-space-health-in-humans/"
+ },
+ {
+  "id": "fig07",
+  "arquivo": "imagens/fig07.png",
+  "rotulo_original": "Foto iss069e038998 (NASA)",
+  "pagina": 1,
+  "legenda_original": "iss069e038998 (July 28, 2023) — UAE (United Arab Emirates) astronaut and Expedition 69 Flight Engineer Sultan Alneyadi performs maintenance on the Space Automated Bioproduct Laboratory (SABL), a research incubator. The SABL supports a wide variety of biology and botany investigations, including physics and materials science experiments.",
+  "legenda_pt": "O astronauta Sultan Alneyadi, dos Emirados Árabes Unidos, faz a manutenção da incubadora SABL na Estação Espacial Internacional, em 28 de julho de 2023. É a uma unidade desse tipo que o RESPYRS seria integrado, se um dia for lançado.",
+  "alt": "Astronauta de camiseta escura segura um aparelho diante de um painel de equipamentos cercado de cabos e mangueiras na estação espacial.",
+  "credito": "Crédito: NASA (2023) · domínio público",
+  "url_origem": "https://www.nasa.gov/image-detail/gmt209_19_13_sultan-alneyadi_1007_day-activites-2/"
+ },
+ {
+  "id": "fig08",
+  "arquivo": "imagens/fig08.png",
+  "rotulo_original": "Figura 3 (Puspitasari et al., 2021)",
+  "pagina": 1,
+  "legenda_original": "Figure 3. Schematic description of hibernation as a potential tool for radiation protection in space missions.",
+  "legenda_pt": "Esquema de uma revisão de 2021 que põe lado a lado efeitos da hibernação, em azul, e danos associados a missões espaciais, em laranja, do DNA aos músculos. A seta “Protection” é a hipótese dos autores, montada com estudos em animais: a proteção em astronautas não foi demonstrada. Os números entre colchetes remetem às referências do artigo.",
+  "alt": "Quadro em inglês com seis linhas, DNA, cérebro, coração, sistema imune, termorregulação e músculo, ligando efeitos da hibernação a danos de missões espaciais por uma seta.",
+  "credito": "Crédito: Puspitasari et al. (2021), Life · CC BY 4.0",
+  "url_origem": "https://doi.org/10.3390/life11010054"
+ },
+ {
+  "id": "fig09",
+  "arquivo": "imagens/fig09.png",
+  "rotulo_original": "Figura 1 (Puspitasari et al., 2022)",
+  "pagina": 1,
+  "legenda_original": "Figure 1. Synthetic hibernation induction in rats. (A) Experimental setup for radiation, hypothermia induction, and analysis. Total body irradiation (TBI). (B) The 5′-AMP administration, in combination with a low ambient temperature (Ta 16 °C), decreased their skin temperature (Ts) up to a moderate level of 27–32.9 °C (± 0.1–0.58) and (C) survival following 8 Gy C-ion whole-body irradiation, Hazard ratio (HR). Data are presented as the mean SEM. *P < 0.05 (Saline vs. 5′-AMP).",
+  "legenda_pt": "Experimento de 2022 com ratos, que não hibernam. Em A, o roteiro: irradiação com íons de carbono, injeção e seis horas a 16 °C. Em B, a temperatura da pele cai mais nos animais tratados com a molécula 5′-AMP. Em C, a sobrevivência após 8 grays: as curvas vermelha (soro) e azul (5′-AMP) descem quase juntas, e a diferença entre elas não foi estatisticamente significativa.",
+  "alt": "Três painéis: linha do tempo do experimento, gráfico de temperatura da pele por seis horas e curvas de sobrevivência ao longo de trinta dias.",
+  "credito": "Crédito: Puspitasari et al. (2022), Scientific Reports · CC BY 4.0",
+  "url_origem": "https://doi.org/10.1038/s41598-022-20382-6"
+ },
+ {
+  "id": "fig10",
+  "arquivo": "imagens/fig10.png",
+  "rotulo_original": "Figure 14 (SpaceWorks, 2014)",
+  "pagina": 1,
+  "legenda_original": "Figure 14. Size Comparison for DRA 5.0 TransHab vs. Baseline Torpor-Enabled Habitat",
+  "legenda_pt": "Comparação de um estudo de 2014 da empresa SpaceWorks, financiado pelo NIAC: à esquerda, o módulo de referência da NASA para levar seis pessoas a Marte (9,0 por 8,2 metros); à direita, o módulo imaginado para uma tripulação em torpor (7,5 por 4,3 metros). São projetos no papel, e o torpor humano de que o segundo depende não existe.",
+  "alt": "Dois módulos cilíndricos prateados com logotipo da NASA e cotas em metros; o da direita, para tripulação em torpor, é bem menor.",
+  "credito": "Crédito: SpaceWorks Enterprises (2014), relatório final da Fase I do NIAC/NASA · reprodução jornalística com crédito",
+  "url_origem": "https://www.nasa.gov/wp-content/uploads/2016/04/Bradford_2013_PhI_Torpor.pdf"
+ },
+ {
+  "id": "fig11",
+  "arquivo": "imagens/fig11.png",
+  "rotulo_original": "Figure 16 (SpaceWorks, 2018)",
+  "pagina": 1,
+  "legenda_original": "Figure 16. Torpor Pod and Crew System Implementation",
+  "legenda_pt": "Cápsula de torpor concebida pela SpaceWorks no relatório de 2018. O desenho prevê acesso venoso para sedação e anticoagulantes, sonda para alimentação, estímulo elétrico dos músculos, sensores, coleta de resíduos e ar abaixo de 10 °C. É uma concepção de engenharia, sem relação direta com o STASH e nunca testada em pessoas.",
+  "alt": "Ilustração de um homem deitado numa cápsula, com capuz de oxigênio, sensores e sondas, cercada de rótulos em inglês.",
+  "credito": "Crédito: SpaceWorks Enterprises (2018), relatório final da Fase II do NIAC/NASA · reprodução jornalística com crédito",
+  "url_origem": "https://ntrs.nasa.gov/citations/20180007195"
+ },
+ {
+  "id": "fig12",
+  "arquivo": "imagens/fig12.png",
+  "rotulo_original": "Imagem do post do Universe Today (Figura 18 do relatório da SpaceWorks, 2014, sem os títulos)",
+  "pagina": 1,
+  "legenda_original": "A reference habitation module for a crewed Mars mission compared to its hibernation-based equivalent. Image Credit: NASA",
+  "legenda_pt": "O mesmo módulo de referência da NASA, à esquerda, ao lado da versão mais enxuta do estudo de 2014 da SpaceWorks, à direita: 5,0 por 4,3 metros, contra 7,5 por 4,3 metros da versão básica. Segundo o relatório, esse módulo serviria apenas para levar a tripulação em torpor, sem espaço de reserva para viver acordada. A ilustração mostra um projeto que só existe no papel.",
+  "alt": "Dois módulos cilíndricos prateados com cotas em metros: o da esquerda tem 9,0 por 8,2 metros; o da direita, 5,0 por 4,3 metros.",
+  "credito": "Crédito: SpaceWorks Enterprises/NASA (2014), relatório final da Fase I do NIAC, via Universe Today · reprodução jornalística com crédito",
+  "url_origem": "https://www.universetoday.com/articles/the-stash-hibernation-experiment-enters-phase-ii-development"
+ },
+ {
+  "id": "fig13",
+  "arquivo": "imagens/fig13.png",
+  "rotulo_original": "Foto mcclain-kim-iss-venousstudy (NASA)",
+  "pagina": 1,
+  "legenda_original": "NASA astronaut Anne McClain assists NASA astronaut Jonny Kim with an ultrasound scan aboard the International Space Station. Ultrasound scans help scientists view how blood flow, especially in neck veins, changes in space.",
+  "legenda_pt": "A astronauta Anne McClain ajuda Jonny Kim num exame de ultrassom na Estação Espacial Internacional. Exames assim mostram como o fluxo do sangue, sobretudo nas veias do pescoço, muda no espaço. A foto é de outra pesquisa, sem ligação com o STASH.",
+  "alt": "Dois astronautas num módulo cheio de cabos e computadores; um deles encosta um aparelho de ultrassom na base do pescoço, e a colega opera o equipamento.",
+  "credito": "Crédito: NASA (publicada em 2026) · domínio público",
+  "url_origem": "https://www.nasa.gov/image-detail/mcclain-kim-iss-venousstudy/"
+ }
+]
