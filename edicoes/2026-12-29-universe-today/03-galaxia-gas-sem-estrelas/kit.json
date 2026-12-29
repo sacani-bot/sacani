@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "GALÁXIA QUIESCENTE",
+    "GALÁXIA MORTA",
+    "RUBIES-UDS-QG-Z7",
+    "ALMA",
+    "TELESCÓPIO JAMES WEBB",
+    "JWST",
+    "ESO",
+    "OBSERVATÓRIO EUROPEU DO SUL",
+    "DESERTO DO ATACAMA",
+    "CARBONO IONIZADO",
+    "GÁS FRIO",
+    "HIDROGÊNIO MOLECULAR",
+    "FORMAÇÃO DE ESTRELAS",
+    "EVOLUÇÃO DE GALÁXIAS",
+    "UNIVERSO JOVEM",
+    "AURORA CÓSMICA",
+    "BIG BANG",
+    "DESVIO PARA O VERMELHO",
+    "BURACO NEGRO SUPERMASSIVO",
+    "NÚCLEO ATIVO DE GALÁXIA",
+    "HALO CIRCUNGALÁCTICO",
+    "POEIRA CÓSMICA",
+    "RADIOASTRONOMIA",
+    "INTERFEROMETRIA",
+    "COSMIC DAWN CENTER",
+    "UNIVERSIDADE TÉCNICA DA DINAMARCA",
+    "FRANCESCO VALENTINO",
+    "ASTRONOMY & ASTROPHYSICS",
+    "GALÁXIAS DISTANTES",
+    "COSMOLOGIA"
+  ],
+  "meta_texto": {
+    "chamada": "🌌 O que acontece quando uma galáxia tem gás de sobra e mesmo assim para de fabricar estrelas?",
+    "manchete": "🚨 GALÁXIA “MORTA” NA INFÂNCIA DO UNIVERSO AINDA ESTÁ CERCADA DE GÁS 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra a RUBIES-UDS-QG-z7, a mais distante galáxia de grande massa conhecida que parou de formar estrelas. Nós a vemos como era cerca de 700 milhões de anos após o Big Bang.",
+      "📡 Com as antenas do ALMA, no Chile, os astrônomos encontraram bilhões de massas solares de gás, segundo as estimativas. Cerca de 70% da luz desse gás vem de um halo em volta da galáxia.",
+      "🕳️ O vídeo explica por que um buraco negro é o principal suspeito de ter apagado a galáxia, o que ainda falta confirmar e como a formação de estrelas pode recomeçar no futuro."
+    ],
+    "hashtags": [
+      "#Astronomia",
+      "#Galáxias",
+      "#ALMA",
+      "#JamesWebb",
+      "#ESO",
+      "#BuracoNegro",
+      "#Universo",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Galáxia ‘morta’ do Universo jovem ainda está cercada de gás, diz estudo",
+    "alternativos": [
+      "Galáxia ‘morta’ pode voltar a formar estrelas com o gás que a rodeia",
+      "Buraco negro é suspeito de apagar galáxia que ainda tem muito gás"
+    ],
+    "linha_fina": "Observações com o ALMA indicam que a maior parte do gás está fora da galáxia, vista cerca de 700 milhões de anos após o Big Bang.",
+    "meta_descricao": "Galáxia ‘morta’ vista cerca de 700 milhões de anos após o Big Bang ainda tem muito gás, indica o ALMA. Um buraco negro é suspeito de tê-la apagado.",
+    "slug": "galaxia-morta-cercada-de-gas-alma",
+    "palavra_chave": "galáxia morta",
+    "secundarias": [
+      "galáxia quiescente",
+      "formação de estrelas",
+      "telescópio espacial James Webb",
+      "buraco negro"
+    ],
+    "contagem_palavras": 818,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma galáxia pequena, compacta e avermelhada brilha no centro de uma nuvem de gás tênue, muito maior e alongada na diagonal, contra o fundo escuro do Universo jovem salpicado de galáxias distantes, sem texto na imagem.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, antenas parabólicas brancas em um planalto árido e alto do Atacama apontam para o mesmo ponto do céu noturno estrelado, sob a faixa da Via Láctea, sem pessoas e sem texto na imagem.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, vista próxima de uma galáxia compacta de estrelas avermelhadas, com o centro sem brilho intenso, enquanto filamentos de gás frio e difuso ao redor se curvam de volta na direção dela, sem texto na imagem.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}

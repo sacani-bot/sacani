@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig03.png",
+    "legenda": "Concepção artística de duas estrelas de nêutrons em espiral, com as ondas gravitacionais em roxo. A cena mostra uma fusão natural, não o motor hipotético do estudo.",
+    "credito": "Crédito: ESA (2017) · CC BY-SA 3.0 IGO, via Universe Today",
+    "alt": "Ilustração de duas esferas brancas brilhantes, próximas uma da outra, no centro de ondulações roxas em espiral sobre um fundo preto com estrelas.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "O primeiro motor hipotético, visto de cima (a) e de lado (b): duas esferas presas por uma haste emitem mais ondas gravitacionais para cima e são empurradas para baixo. As setas laranja nas esferas indicam a rotação de cada uma.",
+    "credito": "Crédito: Fell (2026), arXiv:2612.13617 · CC BY 4.0",
+    "alt": "Dois diagramas com duas esferas azuis ligadas por uma haste cinza sobre uma órbita tracejada; setas laranja saem das esferas e, à direita, uma linha ondulada aponta para cima e uma seta preta para baixo.",
+    "antes_do_paragrafo": 8
+  },
+  {
+    "arquivo": "imagens/fig06.png",
+    "legenda": "Antigas antenas de TV em Stuttgart, na Alemanha: as varetas enfileiradas concentram o sinal na direção da fila. O segundo motor aplica um princípio parecido às ondas gravitacionais.",
+    "credito": "Crédito: Zinnmann/Wikimedia Commons (2020) · CC BY-SA 3.0",
+    "alt": "Mastro com duas antenas de televisão formadas por varetas paralelas presas a hastes horizontais e, no alto, uma antena vertical, em contraluz contra céu azul com nuvens.",
+    "antes_do_paragrafo": 13
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "O observatório LIGO em Hanford, nos Estados Unidos, com seus dois braços de 4 quilômetros. O artigo sugere procurar sinais de motores assim em dados de detectores como este; nenhuma busca foi feita.",
+    "credito": "Crédito: LIGO Laboratory (2008) · domínio público",
+    "alt": "Planície árida vista do alto, com um prédio branco e azul à direita de onde partem dois longos tubos claros, um para a esquerda e outro em diagonal até o meio da paisagem.",
+    "antes_do_paragrafo": 17
+  }
+]

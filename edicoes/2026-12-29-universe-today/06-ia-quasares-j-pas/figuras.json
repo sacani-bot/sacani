@@ -1,0 +1,115 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 5,
+    "legenda_original": "Figure 1. Representative photometric SEDs, comparing J-PAS observations (solid curves) with DESI→J-PAS mocks (dashed curves). Each solid/dashed pair corresponds to a distinct individual object with a one-to-one mock counterpart (i.e., the dashed curve is the mock constructed for that same source); the multiple curves shown in each panel are therefore not averaged templates but separate objects plotted together for illustration. Panels correspond to different classes. Curves span the effective 55-band set after reliability masking (Section 2.2). For visual clarity, we display examples with i-band signal-to-noise ratio (S/N) >200; this high-S/N cut is used only for visualization and is not applied elsewhere in the analysis. Within each class, the plotted objects are selected from the subset passing this visualization-only S/N cut (randomly chosen from the eligible set). For legibility, we also omit error bars. We intentionally retain bands with missing flux measurements in J-PAS (visible as gaps) to reflect the real observational coverage.",
+    "legenda_pt": "A assinatura luminosa das quatro classes. No eixo horizontal, a sequência dos filtros do J-PAS; no vertical, o fluxo de luz, em escala logarítmica. Cada linha contínua é um objeto real, e a tracejada ao lado é a versão simulada do mesmo objeto. De cima para baixo: quasares distantes (azul), quasares mais próximos (laranja), galáxias (verde) e estrelas (rosa). As simulações acompanham bem a forma geral e erram em detalhes; nas galáxias e nas estrelas, as quedas verticais são filtros sem medida.",
+    "alt": "Quatro gráficos de linha empilhados, em azul, laranja, verde e rosa, com pares de curvas contínuas e tracejadas quase sobrepostas; os painéis verde e rosa têm quedas verticais abruptas.",
+    "credito": "Crédito: López-Cano et al. (2026), The Astrophysical Journal 1008, 189, doi:10.3847/1538-4357/ae915c · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2. Class balance in our two working datasets: full DESI→J-PAS mocks (source; dashed) versus the labeled J-PAS×DESI subset (target; solid). The y-axis shows the relative frequency per magnitude bin normalized by the total size of the mock catalog (≃1.5 × 10⁶ unique sources); consequently, curves appear on the same percentage scale and trace each other in shape even though absolute counts differ widely (N_Mocks ≫ N_J-PAS; see the total per-class counts in the annotated boxes). The figure includes all objects after our data curation (Section 2.2); no train/validation/test splits or magnitude cuts are applied here.",
+    "legenda_pt": "Quantos objetos de cada tipo existem nos dois conjuntos, conforme o brilho. O eixo horizontal traz a magnitude na banda r (quanto maior o número, mais fraco o objeto), e o vertical, a frequência relativa em escala logarítmica. Linhas contínuas são os dados reais, e tracejadas, as simulações. As caixas dão os totais: 746 quasares distantes entre 52.016 fontes reais, contra 26.767 entre 1.505.722 simuladas. O azul fica muito abaixo do verde das galáxias: a classe mais procurada é também a mais rara.",
+    "alt": "Gráfico de linhas contínuas e tracejadas em preto, verde, rosa, laranja e azul, em função da magnitude de 16 a 24, com caixas que mostram o número total de objetos de cada conjunto.",
+    "credito": "Crédito: López-Cano et al. (2026), The Astrophysical Journal 1008, 189, doi:10.3847/1538-4357/ae915c · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 8,
+    "legenda_original": "Figure 3. Confusion matrices for four complementary evaluations: (top left) J-PAS-supervised model—J-PAS Obs. test, target-only baseline; (top right) No-DA model—mock test, source-domain evaluation on the mock test split; (bottom left) No-DA model—J-PAS Obs. test (zero-shot), transfer of the mock-trained model; and (bottom right) SSDA model—J-PAS Obs. test, the same model after semisupervised adaptation. Cells show counts; the colormap is row normalized to aid visual comparison. Diagonals also list TPR (recall), PPV (precision), and F1 (see Equation (3)) for each class.",
+    "legenda_pt": "Acertos e erros em quatro provas. Cada linha é o tipo verdadeiro do objeto, e cada coluna, a resposta do classificador; a diagonal reúne os acertos, com completude (TPR), precisão (PPV) e índice F1. No alto, o modelo treinado só com dados reais e o treinado e testado em simulações; embaixo, o das simulações aplicado ao céu real e o método combinado. Na comparação dos dois quadros de baixo, as estrelas tomadas por quasares distantes caem de 417 para 39.",
+    "alt": "Quatro tabelas coloridas de quatro por quatro casas, com verde na diagonal e vermelho fora dela, números em cada casa e uma barra vertical de cores à direita.",
+    "credito": "Crédito: López-Cano et al. (2026), The Astrophysical Journal 1008, 189, doi:10.3847/1538-4357/ae915c · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 9,
+    "legenda_original": "Figure 4. Per-class summary diagnostics. Top: F1 scores by class (radar plot) shown for all four regimes (different markers with distinct colors and linestyles). Bottom: per-class ROC curves and AUC values; the low-FPR region (left) is most relevant for building clean follow-up target lists. Both panels reflect the same trend seen in Figure 3: SSDA boosts the quasar subclasses while leaving GALAXY/STAR essentially saturated.",
+    "legenda_pt": "Resumo do desempenho por classe. No alto, um gráfico de radar: quanto mais longe do centro, maior o índice F1. O método combinado (círculos verdes) supera, nos dois eixos dos quasares, os outros treinos testados no céu real e quase empata com eles em estrelas e galáxias; os quadrados azuis são a prova feita em simulações. Embaixo, cada curva mostra a fração de objetos verdadeiros recuperados (vertical) conforme se tolera mais alarme falso (horizontal); contínuas são o método combinado, e pontilhadas e tracejadas, os outros treinos. Quanto mais perto do canto superior esquerdo, melhor.",
+    "alt": "No alto, gráfico circular de radar com quatro eixos e polígonos sobrepostos marcados por círculos, quadrados, triângulos e xis; embaixo, curvas crescentes em azul, laranja, verde e rosa, com três estilos de traço.",
+    "credito": "Crédito: López-Cano et al. (2026), The Astrophysical Journal 1008, 189, doi:10.3847/1538-4357/ae915c · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 13,
+    "legenda_original": "Figure 5. Quasar class probabilities versus redshift across the four regimes (test sets). Each panel shows, as a function of spectroscopic redshift, the binned-median-predicted probabilities P(QSO_high) (blue), P(QSO_low) (orange), and P(GALAXY) (green); shaded bands show a ±⅓σ per-bin dispersion, and the STAR channel is omitted for clarity. Linestyle encodes the true redshift region: solid for z ⩾ 2.1 (true QSO_high) and dashed for z < 2.1 (true QSO_low). From top to bottom: the supervised model baseline, the no-DA model evaluated in its own (mock) domain, the no-DA model transferred as zero-shot to J-PAS, and the SSDA model on J-PAS, each on its respective held-out test set. The vertical dotted line marks the z = 2.1 subclass split, and the horizontal dotted line p = 0.5; the inset quotes the precision (PPV) of each quasar subclass over the full test set.",
+    "legenda_pt": "O que cada modelo responde diante de quasares verdadeiros a distâncias crescentes. O eixo horizontal é o desvio para o vermelho medido por espectroscopia; o vertical, a probabilidade mediana atribuída a quasar distante (azul), quasar mais próximo (laranja) ou galáxia (verde). A linha pontilhada vertical marca a fronteira em 2,1. Os painéis trazem, de cima para baixo, o modelo treinado só com dados reais, o de simulações testado em simulações, o mesmo modelo aplicado ao céu e o método combinado. À esquerda, muitos quasares próximos passam por galáxias.",
+    "alt": "Quatro gráficos empilhados com curvas azuis, laranja e verdes que oscilam entre 0 e 1 ao longo do desvio para o vermelho de 0 a 5, com uma linha pontilhada vertical em 2,1.",
+    "credito": "Crédito: López-Cano et al. (2026), The Astrophysical Journal 1008, 189, doi:10.3847/1538-4357/ae915c · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 14,
+    "legenda_original": "Figure 6. Zoom on the z ≃ 2.1 transition. Predicted probabilities P(QSO_high) (blue), P(QSO_low) (orange), and P(GALAXY) (green) in the narrow window 2.06 ≲ z ≲ 2.14, for the no-DA model on the high-statistics DESI→J-PAS mock training sample, which provides the dense sampling needed to resolve the crossover; linestyles and the dotted guidelines are as in Figure 5. The median P(QSO_high) climbs through 0.5 as z crosses 2.1 while P(QSO_low) symmetrically falls.",
+    "legenda_pt": "A fronteira vista de perto, com o modelo treinado em simulações e aplicado à própria amostra simulada de treino. Conforme o desvio para o vermelho (horizontal) se aproxima de 2,1, a probabilidade de quasar distante (azul) sobe e a de quasar mais próximo (laranja) cai, e as duas se cruzam perto de 0,5. As faixas claras, que indicam a dispersão, se sobrepõem: junto do limite, os filtros não têm nitidez para decidir de que lado o objeto está.",
+    "alt": "Gráfico de linhas em que uma curva azul sobe e uma laranja desce, cruzando-se perto do centro, junto a uma linha pontilhada vertical; uma curva verde segue rente ao zero.",
+    "credito": "Crédito: López-Cano et al. (2026), The Astrophysical Journal 1008, 189, doi:10.3847/1538-4357/ae915c · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 15,
+    "legenda_original": "Figure 7. Per-class diagnostics across regimes. Panels on left the show, from top to bottom: accuracy, F1, TPR/recall. Panels on the right show, from top to bottom: precision/PPV, AUC, and ECE. Within each panel, bars are grouped by true class (QSO_high, QSO_low, GALAXY, STAR); values are printed above the bars, and dashed horizontal lines mark the per-class top-performance model. Colors are fixed across all panels and figures: orange = J-PAS supervised (evaluated on the J-PAS Observations test split), blue = Mocks no-DA in-domain (trained and evaluated on DESI→J-PAS mocks), pink = J-PAS no-DA (trained on mocks, evaluated zero-shot on the J-PAS Observations test split), and green = J-PAS SSDA (mock-pretrained encoder adapted on a small, labeled J-PAS set —15,597 objects, of which only 242 are QSO_high; evaluated on the J-PAS Observations test split).",
+    "legenda_pt": "Seis medidas de desempenho, classe por classe. Laranja é o modelo treinado só com dados reais; azul, o de simulações testado em simulações; rosa, o de simulações aplicado ao céu; verde, o método combinado. Nos quasares distantes, a barra rosa mostra a armadilha: completude alta, de 0,923, com precisão de apenas 0,253. O verde equilibra as duas, em 0,855 e 0,564. No último quadro, o do erro de calibração (ECE), menor é melhor. Estrelas e galáxias já iam bem em quase todos os casos.",
+    "alt": "Seis gráficos de barras em duas colunas, cada um com quatro grupos de barras nas cores laranja, azul, rosa e verde e valores numéricos impressos sobre elas.",
+    "credito": "Crédito: López-Cano et al. (2026), The Astrophysical Journal 1008, 189, doi:10.3847/1538-4357/ae915c · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 15,
+    "legenda_original": "Figure 8. Classwise F1 versus r-band magnitude cuts. Each polygon shows per-class F1 for a specific r-band selection (cuts indicated in the legend). Axes correspond to classes (QSO_high, QSO_low, GALAXY, STAR); the radius encodes F1 in [0, 1] with concentric gridlines for reference. Markers and linestyles match Figure 4. For each magnitude cut, the J-PAS-based regimes are tested on the J-PAS Observations test split, while the “mocks no-DA” pipeline is evaluated employing the mock test split. Because the J-PAS×DESI test set is comparatively small, some cuts leave few objects per class (e.g., only 11 QSO_high for 17 ⩽ r < 19 and 54/28 STAR for 21 ⩽ r < 22 and 22 < r ⩽ 22.5), so apparent swings can be dominated by counting noise and should not be overinterpreted.",
+    "legenda_pt": "O índice F1 por faixa de brilho, dos objetos mais brilhantes (azul, magnitudes 17 a 19) aos mais fracos (vermelho, 22 a 22,5). Quanto mais longe do centro, melhor o desempenho naquela classe; os símbolos distinguem os treinos, e o círculo é o método combinado. Nas duas faixas mais fracas, embaixo, os polígonos encolhem, sobretudo no eixo das estrelas. Os autores pedem cautela com as faixas pouco povoadas: na mais brilhante há só 11 quasares distantes, e nas duas mais fracas, 54 e 28 estrelas.",
+    "alt": "Quatro gráficos circulares de radar, em azul, verde, amarelo e vermelho, cada um com quatro eixos e polígonos sobrepostos; os polígonos dos dois de baixo são mais estreitos.",
+    "credito": "Crédito: López-Cano et al. (2026), The Astrophysical Journal 1008, 189, doi:10.3847/1538-4357/ae915c · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Imagem do post do Universe Today",
+    "pagina": null,
+    "legenda_original": "Artist's illustration of a distant quasar. (Credit: ESO)",
+    "legenda_pt": "Ilustração do quasar ULAS J1120+0641: um buraco negro supermassivo cercado por um disco de gás quente e luminoso, com um jato que parte do centro. É a visão de um artista, e o objeto não faz parte do teste descrito no artigo. Nas imagens de um levantamento como o J-PAS, um quasar distante aparece só como um ponto de luz.",
+    "alt": "Ilustração de um disco espiralado em vermelho, laranja e amarelo, com centro branco brilhante de onde sai um jato fino e claro em diagonal, contra um fundo escuro com estrelas.",
+    "credito": "Crédito: ESO/M. Kornmesser (2011) · CC BY 4.0, via Universe Today",
+    "url_origem": "https://www.eso.org/public/images/eso1122a/"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Foto da reportagem da Agência FAPESP",
+    "pagina": null,
+    "legenda_original": "The JST250 telescope and its JPCam camera at the Javalambre Astrophysical Observatory in Spain (photo: Centro de Estudios de Física del Cosmos de Aragón)",
+    "legenda_pt": "O telescópio JST250, com a câmera JPCam, no Observatório Astrofísico de Javalambre, na Espanha. É com esse conjunto que o levantamento J-PAS fotografa o céu através de dezenas de filtros estreitos, a matéria-prima da classificação feita pela rede neural.",
+    "alt": "Telescópio de estrutura preta e prateada sobre suportes azuis com escadas, visto de baixo dentro de uma cúpula branca aberta para o céu com nuvens.",
+    "credito": "Crédito: Centro de Estudios de Física del Cosmos de Aragón (CEFCA), via Agência FAPESP (2026) · direitos reservados",
+    "url_origem": "https://agencia.fapesp.br/inteligencia-artificial-aprimora-identificacao-de-estrelas-galaxias-e-quasares/59671"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Imagem de acervo (NOIRLab)",
+    "pagina": null,
+    "legenda_original": "The Dark Energy Spectroscopic Instrument (DESI) installed on the Nicholas U. Mayall 4-meter Telescope",
+    "legenda_pt": "O instrumento DESI instalado no telescópio Nicholas U. Mayall, de 4 metros, no Observatório Nacional de Kitt Peak, nos Estados Unidos. Os espectros do DESI deram a identidade dos objetos usados no teste e serviram de base para as simulações que treinaram a rede neural.",
+    "alt": "Interior de uma grande cúpula cinza com um telescópio de armação branca apoiado em uma montagem azul em forma de ferradura, cercado por passarelas e equipamentos.",
+    "credito": "Crédito: KPNO/NOIRLab/NSF/AURA/P. Marenfeld (2020) · CC BY 4.0",
+    "url_origem": "https://noirlab.edu/public/images/noirlab-mayall-desi-4/"
+  }
+]

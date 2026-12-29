@@ -1,0 +1,275 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "FIG. 1. Differential clock comparisons across separated satellites for measuring gravitational waves. Each satellite houses a set of optical lattice clocks, kept in free fall by referencing them to a drag-free mass. The clock laser on the receiving satellite is phase-locked to the laser on the transmitting satellite for common-mode noise rejection. The lasers are additionally referenced to ultra-stable optical cavities in order to minimize excess laser noise across the optical link.",
+    "legenda_pt": "Esquema de um par de satélites. No de cima, o transmissor, o laser do relógio é estabilizado por uma cavidade óptica, interroga átomos presos numa rede de luz e segue para o espaço. No de baixo, o receptor, um segundo laser é travado à fase do feixe que chega e interroga os átomos locais. A massa livre serve de referência em queda livre, e os relógios desbotados são cópias escalonadas no tempo. A distância entre eles é da ordem do comprimento da onda gravitacional procurada.",
+    "alt": "Diagrama com dois blocos, um rosa em cima e um laranja embaixo, cheios de espelhos, lasers e relógios, ligados por um feixe vermelho vertical sobre uma malha cinza ondulada.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "FIG. 2. Interrogation sequences for sensing an oscillating signal. Each sequence begins and ends with a π/2 pulse, which respectively creates and reads out a superposition of the two clock states, while intervening π pulses reverse the sign of the accumulated phase. Shading indicates the sensitivity function, with positive (red) and negative (blue) regions. Ramsey, spin-echo, and dynamical-decoupling sequences with Np π pulses span half a cycle, one cycle, and (Np + 1)/2 cycles, respectively.",
+    "legenda_pt": "Três maneiras de escutar um sinal que oscila. Os pulsos π/2 abrem e encerram a medição; os pulsos π, no meio, invertem o sinal do que os átomos vão acumulando. As faixas vermelhas contam a favor, e as azuis, com o sinal trocado. Assim, a sequência de Ramsey cobre meia oscilação, o eco de spin cobre uma inteira e o desacoplamento dinâmico soma várias, sem que as metades positivas e negativas da onda se anulem.",
+    "alt": "Três ondas senoidais empilhadas, com trechos sombreados em rosa e azul e, abaixo de cada uma, uma linha de pulsos retangulares marcados com as letras gregas pi sobre dois e pi.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 4,
+    "legenda_original": "FIG. 3. Coordinate system to establish the geometry of a gravitational wave source (a merging compact binary in this case). θ and ϕ correspond to the sky-location of the source, which fix the gravitational wave-vector k̂, and the detector polarization basis (ex, ey). The source’s ‘natural’ basis (e′x, e′y) is set by the binary’s angular momentum, L̂, and is rotated from the detector’s basis by a polarization angle ψ.",
+    "legenda_pt": "A geometria do problema. O detector fica na origem dos eixos x, y e z; no alto, à direita, dois corpos compactos giram um em torno do outro. Os ângulos θ e ϕ dizem em que ponto do céu está o par. O ângulo ι mede a inclinação da órbita em relação à linha de visada, e ψ, a rotação da polarização da onda vista pelo detector. São esses os ângulos que a rede de relógios tentaria recuperar a partir do sinal.",
+    "alt": "Desenho em preto e branco de três eixos espessos, uma linha diagonal que parte da origem até duas esferas cinzentas em órbita e vários ângulos indicados por letras gregas.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 5,
+    "legenda_original": "FIG. 4. Antenna pattern for a one-way link of length L = 1 × 10^10 m, calculated using Eq. (11). At f = 1 mHz, we are in the long-wavelength limit (fL/c ≪ 1), where the transfer function is decoupled from the geometric response to transverse waves, leading to a symmetric antenna pattern. For f = 100 mHz, the asymmetry due to the transfer function becomes apparent. [Painéis: (a) f = 1 mHz; (b) f = 100 mHz]",
+    "legenda_pt": "De que direções do céu um enlace de 10 milhões de quilômetros, orientado ao longo do eixo x, capta melhor as ondas. Quanto mais o volume colorido se estende numa direção, maior a resposta. As colunas mostram as polarizações “mais” e “vezes” e a combinação das duas. Na linha de cima, a 1 mili-hertz, o padrão é simétrico; na de baixo, a 100 mili-hertz, ele se abre em pétalas e fica voltado para um dos lados, marca do feixe que só viaja em um sentido.",
+    "alt": "Seis volumes coloridos em caixas tridimensionais: os três de cima são lisos e simétricos, os três de baixo têm muitos lóbulos em forma de pétalas e se projetam para um lado.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 6,
+    "legenda_original": "FIG. 5. Detector response for θ = π/2. The strong asymmetry between the co-propagating (forward) and counter-propagating (backward) directions is driven by the transfer function. The maximum response occurs when the photon and gravitational wave are nearly aligned (k̂ · n̂ ≈ 1), demonstrating coherent phase accumulation. A strict null exists exactly at k̂ = n̂ due to the transverse nature of the metric perturbation.",
+    "legenda_pt": "Resposta do enlace a ondas vindas de diferentes direções do plano equatorial, dadas pelo ângulo ϕ, em radianos. As curvas correspondem a 10 (roxo), 30 (verde) e 100 mili-hertz (vermelho). Quanto maior a frequência, mais oscilações aparecem e mais o pico se desloca para a direita, onde luz e onda gravitacional viajam quase no mesmo sentido e o fóton “surfa” a onda. No alinhamento exato, porém, a resposta cai a zero, porque a onda só deforma o espaço de lado.",
+    "alt": "Gráfico de linhas com três curvas, roxa, verde e vermelha; a vermelha tem vários picos cada vez mais altos para a direita, e todas voltam a zero no fim.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 6,
+    "legenda_original": "FIG. 6. Sky and polarization averaged frequency response of a one-way optical link. The choice of detector baseline length sets a lower limit on frequency band as the detector has a suppressed response for f < c/L, while the sensitivity at high frequencies is constant.",
+    "legenda_pt": "Resposta média do enlace, para todas as direções e polarizações, conforme a frequência da onda, em hertz; os dois eixos são logarítmicos. As curvas comparam satélites separados por 10 milhões (azul), 3 milhões (vermelho) e 1 milhão de quilômetros (verde). Cada uma sobe e depois se estabiliza no mesmo patamar. Quanto maior a separação, mais baixa é a frequência em que o patamar começa: é a distância entre os satélites que define o limite grave do instrumento.",
+    "alt": "Gráfico logarítmico com três curvas, azul, vermelha e verde, que sobem em rampa e se juntam num mesmo patamar horizontal no alto à direita.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 7,
+    "legenda_original": "FIG. 7. Laser noise suppression from finite Rabi frequency pulses for Ω ≪ B. The x-axis has the Rabi frequency Ω normalized to the laser noise bandwidth B, which is set to 70 kHz. The total sequence time T is 100 s.",
+    "legenda_pt": "Pulsos mais lentos filtram o ruído do laser. No eixo horizontal, a rapidez com que o pulso age sobre os átomos (frequência de Rabi, Ω) dividida pela largura de banda do ruído do laser, de 70 quilo-hertz; no vertical, quanto ruído sobra em relação ao de um pulso instantâneo. À direita, nada se ganha. À esquerda, com pulsos suaves, o ruído residual cai para poucos centésimos. O cálculo vale para uma sequência de eco de spin de 100 segundos.",
+    "alt": "Gráfico logarítmico com uma única curva vermelha que sobe da esquerda para a direita e se achata no valor um.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 8,
+    "legenda_original": "FIG. 8. Power spectral density of acceleration noise modeled on LISA Pathfinder data [48]. The upper subplot shows the PSD in units of acceleration, where we see a Brownian noise floor with an excess 1/f^2 component at low frequencies. The lower subplot is in units of the measured Doppler signal.",
+    "legenda_pt": "O tremor residual que perturbaria as massas de referência, num modelo baseado nos dados da missão LISA Pathfinder. Em cima, o ruído de aceleração: alto nas frequências muito baixas, ele desce até um piso constante, atribuído ao movimento browniano. Embaixo, o mesmo ruído convertido no desvio de frequência que o relógio mediria, cada vez menor à medida que a frequência aumenta. Pelas contas dos autores, essa parcela fica bem abaixo do ruído quântico dos átomos.",
+    "alt": "Dois gráficos empilhados: no de cima, uma curva lilás desce e se estabiliza; no de baixo, uma curva azul-escura desce continuamente.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 9,
+    "legenda_original": "FIG. 9. Strain sensitivity for a clock-based gravitational wave detector for a detector with L = 10^10 m. The strain sensitivity of LISA [17] is plotted alongside for comparison. Tmax is the maximum allowed interrogation time for a clock pulse sequence, set by atomic coherence time. Topt is the optimal interrogation time for a given signal frequency. Dashed traces show the residual laser noise contribution alone, using Case I of Table I. Note that this curve is a locus of noise performance over tuning [73–75]. A signal whose frequency is not known in advance is instead searched for as described in Section V C.",
+    "legenda_pt": "Quanto mais baixa a curva, mais tênue é a onda que o instrumento percebe. Nas frequências menores, a LISA (cinza-azulado) leva vantagem; a partir de algumas dezenas de mili-hertz, ela perde sensibilidade e os relógios passam à frente, com medições de até 100 (vermelho) ou 160 segundos (lilás). As linhas tracejadas isolam o ruído do laser. O painel inferior traz o tempo ideal de medição. As curvas dos relógios supõem o cenário mais otimista e o detector sintonizado em cada frequência.",
+    "alt": "Dois gráficos: no de cima, curvas vermelha e lilás em forma de vale largo e uma curva cinza-azulada que sobe depressa e as cruza; no de baixo, duas linhas em dente de serra.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 10,
+    "legenda_original": "FIG. 10. Phase/Amplitude Estimation Protocol. Spin-echo sequences with multiple atomic ensembles (clocks) in a single detector are used measure gravitational wave signals with a known frequency. The resulting measurements are then plotted as a function of measurement start-time in order to extract the phase and amplitude of the detected GW signal using Eq. (32). Note that this protocol could be extended to general dynamical decoupling sequences, with the use of an appropriate sign between consecutive measurements in order to average the signal over long times.",
+    "legenda_pt": "Relógios que largam em momentos diferentes. À esquerda, cinco conjuntos de átomos medem a mesma onda com a sequência de eco de spin, iniciados um pouco depois uns dos outros, e por isso cada um registra um trecho distinto da oscilação. À direita, os cinco resultados, postos na ordem do instante de partida, desenham uma curva ondulada. O ajuste dessa curva revela a amplitude e a fase da onda gravitacional, desde que a frequência dela já seja conhecida.",
+    "alt": "À esquerda, cinco ondas empilhadas com faixas rosa e azuis que se deslocam para a direita a cada linha; à direita, cinco círculos rosados ligados por uma linha pontilhada sinuosa.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 11,
+    "legenda_original": "FIG. 11. Phase and amplitude estimation uncertainty as a function of averaging time for a binary-black hole inspiral signal with source parameters detailed in Table II. The detector uses 5 staggered clocks, with N = 10^7 atoms and laser noise corresponding to Case I in Table I. The purple dashed traces show the systematic bias from the signal chirp, which grows linearly with averaging time.",
+    "legenda_pt": "Medir por mais tempo ajuda, mas tem um limite. As curvas mostram a incerteza na fase (azul, em cima) e na amplitude (vermelho, embaixo) do sinal simulado, conforme as horas de observação, com cinco relógios escalonados: ela despenca nas primeiras horas e depois cai devagar. Os quadrados lilases são um erro de outra natureza, causado pela mudança de frequência da própria onda, que cresce em linha reta com o tempo e acaba por superar o erro estatístico, primeiro na fase e bem mais tarde na amplitude.",
+    "alt": "Dois gráficos empilhados com pontos e curvas que caem rapidamente e se achatam, azul em cima e vermelha embaixo, cruzados por uma linha lilás tracejada ascendente.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 11,
+    "legenda_original": "FIG. 12. Phase and amplitude estimation uncertainty as a function of the number of staggered clocks for a binary-black hole inspiral signal with source parameters detailed in Table II, for an averaging time of 13.8 hours. The detector has N = 10^7 atoms and laser noise corresponding to Case I in Table I. The purple dashed traces show the systematic bias from the signal chirp, which is set by the averaging time and is therefore independent of the number of clocks.",
+    "legenda_pt": "O ganho de pôr mais relógios em cada detector. No eixo horizontal, o número de relógios escalonados, de quatro a dez; no vertical, a incerteza na fase (azul) e na amplitude (vermelho) depois de 13,8 horas de observação simulada. As duas diminuem à medida que se somam relógios. Já o desvio provocado pela mudança de frequência do sinal, em lilás, não se altera, porque depende apenas da duração da medida.",
+    "alt": "Dois gráficos empilhados com pontos e curvas descendentes, azul em cima e vermelha embaixo, e uma linha lilás tracejada horizontal na base de cada um.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 11,
+    "legenda_original": "FIG. 13. Frequency evolution of gravitational waves from compact binary inspirals for various chirp masses, with f = 10 mHz at t = 0.",
+    "legenda_pt": "A pressa dos pesos-pesados. Todas as ondas simuladas partem de 10 mili-hertz, e o gráfico acompanha a frequência ao longo de cem horas. Pares de buracos negros com massa de chirp de 10 mil (roxo) e 5 mil massas solares (rosa) disparam em poucas horas ou em cerca de um dia. Com 2 mil (verde), a subida é gradual; com mil (vermelho) e 500 (azul), o tom quase não muda, o que dá tempo para acumular medidas.",
+    "alt": "Gráfico com cinco curvas que partem do mesmo ponto: a roxa e a rosa sobem quase na vertical, a verde sobe suavemente e a vermelha e a azul ficam quase horizontais.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 12,
+    "legenda_original": "FIG. 14. Effect of signal chirp on an averaged frequency measurement",
+    "legenda_pt": "Por que o detector precisa acompanhar a onda. Em cima, o sinal médio acumulado em trinta horas: com o tempo de medição fixo em 100 segundos (vermelho), ele se esvai depois de poucas horas; quando esse tempo é ajustado à frequência do momento (azul) ou calculado com mais rigor (verde), o sinal se mantém. Embaixo, a causa: a frequência sobe pouco a pouco, de 10 para cerca de 10,3 mili-hertz, num par com massa de chirp de mil massas solares.",
+    "alt": "Dois gráficos: em cima, uma linha verde e azul horizontal, uma vermelha que cai e se achata perto de zero e oscilações tracejadas claras ao fundo; embaixo, uma reta azul ascendente.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure 15",
+    "pagina": 13,
+    "legenda_original": "FIG. 15. Example clock-detector network, with 6 one-way optical links across 3 satellite pairs. Each link has length 10^10 m. The constellation is in a heliocentric orbit at 4 AU, a radius at which the geometric response of the network is effectively constant over measurement averaging times considered in this work.",
+    "legenda_pt": "A rede imaginada no estudo, fora de escala. Três pares de satélites (quadrados pretos) percorrem uma mesma órbita ao redor do Sol, a quatro vezes a distância entre a Terra e o Sol. O segundo e o terceiro par ficam a 30 e a 60 graus do primeiro. As setas vermelhas são os feixes de laser, um em cada sentido, ao longo de 10 bilhões de metros, o que soma seis detectores.",
+    "alt": "Círculo preto com um disco amarelo no centro e, na borda direita, três pares de quadrados pretos ligados por setas vermelhas, com ângulos de 30 e 60 graus marcados.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure 16",
+    "pagina": 14,
+    "legenda_original": "FIG. 16. Posterior distributions for simulated binary inspiral signal at f = 10 mHz, as measured by a clock network, with data averaged over 27 hours. The source parameters, given in Table II, are marked on the plot in red and clearly lie within the estimated posterior distributions.",
+    "legenda_pt": "O que a rede conseguiria deduzir de um par simulado de buracos negros depois de 27 horas. Cada quadro cruza duas grandezas: posição no céu (α e δ), polarização (ψ), inclinação da órbita (ι) e amplitude (A). As manchas azuis indicam os valores mais prováveis, e as linhas vermelhas, os verdadeiros, que caem dentro delas. Há manchas duplicadas: como todos os detectores estão no mesmo plano, a rede não distingue uma posição da sua imagem espelhada.",
+    "alt": "Matriz triangular de quinze quadros com pequenas manchas azuis ovais, histogramas na diagonal e linhas vermelhas cruzadas.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure 17",
+    "pagina": 15,
+    "legenda_original": "FIG. 17. Evolution of sky localization for an binary inspiral at f = 10 mHz with Mc = 1500M⊙ at z = 0.1 as the averaging time is increased.",
+    "legenda_pt": "O endereço no céu vai ficando mais nítido. Para um par simulado com massa de chirp de 1.500 massas solares, as manchas mostram as posições possíveis (α e δ, em radianos) depois de 1,35 hora (azul), 8,1 horas (verde) e 27 horas (vermelho). Com o tempo, várias candidatas desaparecem e as restantes encolhem. Sobram, ainda, alternativas espelhadas acima e abaixo do plano da rede e algum desvio em relação à posição verdadeira, assinalada pelas linhas escuras.",
+    "alt": "Conjunto de um mapa com muitas manchas azuis, algumas verdes e poucas vermelhas, cruzado por linhas escuras, e dois histogramas nas laterais com as mesmas cores.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure 18",
+    "pagina": 15,
+    "legenda_original": "FIG. 18. Sky localization posteriors for a binary inspiral at f = 10 mHz with Mc = 1000M⊙ at z = 0.1 and z = 0.01, with signals averaged over 27 hours.",
+    "legenda_pt": "A distância pesa na precisão. O mesmo tipo de par, com massa de chirp de mil massas solares, foi simulado em dois desvios para o vermelho: 0,1 (azul), mais longe, e 0,01 (vermelho), mais perto. Depois de 27 horas, a região provável no céu é bem menor para a fonte próxima, cujo sinal chega mais forte. Nos dois casos restam duas posições simétricas; as linhas escuras indicam a verdadeira.",
+    "alt": "Mapa com duas manchas azuis alongadas e, dentro delas, duas vermelhas pequenas, cruzado por linhas escuras, com dois histogramas nas laterais.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Figure 19",
+    "pagina": 17,
+    "legenda_original": "FIG. 19. Filter function, |H̃(f)|², for 100 second Ramsey (top) and spin-echo (bottom) sequences with finite Rabi pulses with frequency Ω. The finite Rabi frequency modifies the idealized sinc² response, with both configurations exhibiting characteristic high-frequency roll-off at f ≫ Ω/2π.",
+    "legenda_pt": "Como cada sequência de pulsos reage a ruídos de diferentes frequências, em hertz: valores altos no eixo vertical significam que o ruído passa; baixos, que é barrado. Em cima, a sequência de Ramsey; embaixo, o eco de spin. As cores comparam pulsos instantâneos (lilás) com pulsos mais lentos, de 100 (azul) e 20 hertz (vermelho). Os mais lentos cortam muito melhor o ruído rápido, no lado direito dos gráficos.",
+    "alt": "Dois gráficos logarítmicos com arcos repetidos que viram uma massa densa de linhas lilases, azuis e vermelhas, com queda para a direita.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig20",
+    "arquivo": "imagens/fig20.png",
+    "rotulo_original": "Figure 20",
+    "pagina": 18,
+    "legenda_original": "FIG. 20. Laser noise suppression from finite Rabi frequency pulses for Ramsey and spin-echo sequences with finite Rabi pulses, normalized to the instantaneous pulse case described in Eqs. (A2) and (A4). The x-axis shows the Rabi frequency Ω normalized to the laser noise bandwidth B, which is set to 84 kHz. The total sequence time T is 100 s.",
+    "legenda_pt": "O truque dos pulsos lentos funciona em toda a família de sequências. As curvas comparam a de Ramsey (rosa), o eco de spin (azul-escuro) e o desacoplamento dinâmico com cinco (verde) e nove pulsos π (lilás). No eixo vertical, a fração do ruído do laser que resta em relação a pulsos instantâneos; no horizontal, a rapidez do pulso relativa à banda de ruído, de 84 quilo-hertz neste cálculo. Todas descem praticamente juntas quando o pulso fica mais lento.",
+    "alt": "Gráfico logarítmico com quatro curvas quase sobrepostas que sobem em linha reta e se achatam no valor um.",
+    "credito": "Crédito: Ganapathy et al. (2026), arXiv:2606.01516 · CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "fig21",
+    "arquivo": "imagens/fig21.png",
+    "rotulo_original": "Imagem do comunicado 1 (UC Berkeley)",
+    "pagina": 1,
+    "legenda_original": "Pairs of satellites equipped with optical clocks could detect the stretching of spacetime caused by cataclysmic cosmic events like the merger of black holes. They would work by continuously sending laser pulses to one another (red) and comparing these with the precise frequency of an atomic transition in trapped neutral atoms. Dhruva Ganapathy/UC Berkeley",
+    "legenda_pt": "Ilustração do conceito, feita pelo primeiro autor do estudo: pares de satélites trocam feixes de laser (em vermelho) sobre uma malha que representa o espaço-tempo ondulado pela passagem de uma onda gravitacional. O relógio desenhado no satélite em primeiro plano representa os átomos aprisionados, cuja frequência serve de referência para a luz recebida. Nenhum desses satélites existe: é uma proposta.",
+    "alt": "Desenho de satélites brancos com painéis solares, em pares unidos por feixes vermelhos, sobre uma malha azulada ondulada em fundo azul-escuro; um deles traz um mostrador de relógio.",
+    "credito": "Crédito: Dhruva Ganapathy/UC Berkeley (2026) · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig22",
+    "arquivo": "imagens/fig22.png",
+    "rotulo_original": "Foto do comunicado 1 (UC Berkeley)",
+    "pagina": 1,
+    "legenda_original": "Shimon Kolkowitz, right, with postdocs Dhruva Ganapathy (center) and Shuo Ma in a laboratory where they build extremely precise optical clocks using laser-trapped atoms. Charlotte Buchen Khadra/UC Berkeley",
+    "legenda_pt": "Shimon Kolkowitz (à direita), Dhruva Ganapathy (ao centro) e Shuo Ma no laboratório da Universidade da Califórnia em Berkeley onde constroem relógios ópticos com átomos aprisionados por laser. Kolkowitz e Ganapathy assinam o estudo; Ma, pós-doutorando do grupo, não está entre os autores. A quantidade de cabos, lentes e bancadas dá a medida do que falta miniaturizar antes de um voo espacial.",
+    "alt": "Três homens de pé numa sala escura, atrás de uma bancada coberta de componentes ópticos com brilho azul, vistos por entre dezenas de cabos pendurados.",
+    "credito": "Crédito: Charlotte Buchen Khadra/UC Berkeley (2026) · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig23",
+    "arquivo": "imagens/fig23.png",
+    "rotulo_original": "Imagem do comunicado 2 (UC Berkeley)",
+    "pagina": 1,
+    "legenda_original": "One configuration investigated by the UC Berkeley team involved three satellite pairs in orbit around the sun at a distance four times the Earth-sun distance (4 AU). Dhruva Ganapathy/UC Berkeley",
+    "legenda_pt": "Versão colorida, divulgada pela universidade, do esquema da rede estudada: três pares de satélites em órbita do Sol, a quatro vezes a distância entre a Terra e o Sol. Os pares ocupam posições a 0, 30 e 60 graus, e os dois satélites de cada um trocam lasers ao longo de 10 milhões de quilômetros. O desenho não está em escala.",
+    "alt": "Círculo preto sobre fundo amarelo-alaranjado, com um disco claro no centro e três pares de quadrados pretos ligados por setas vermelhas na borda direita.",
+    "credito": "Crédito: Dhruva Ganapathy/UC Berkeley (2026) · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig24",
+    "arquivo": "imagens/fig24.png",
+    "rotulo_original": "Foto do comunicado 2 (UC Berkeley)",
+    "pagina": 1,
+    "legenda_original": "Kolkowitz with a student in his lab, where he employs lasers to build the world’s most precise atomic clocks. Charlotte Buchen Khadra/UC Berkeley",
+    "legenda_pt": "Shimon Kolkowitz, à esquerda, conversa com um estudante em seu laboratório em Berkeley, entre equipamentos iluminados pelo azul dos lasers. É em bancadas como essas que o grupo desenvolve relógios ópticos de estrôncio, ainda dependentes de ajustes manuais frequentes, algo impossível num satélite, como reconhece o comunicado da universidade.",
+    "alt": "Dois homens de roupa escura, um deles de boné, olham para uma tela portátil numa sala escura com pontos de luz azul ao redor.",
+    "credito": "Crédito: Charlotte Buchen Khadra/UC Berkeley (2026) · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig25",
+    "arquivo": "imagens/fig25.png",
+    "rotulo_original": "Imagem do post do Universe Today",
+    "pagina": 1,
+    "legenda_original": "Strontium optical lattice clock. Credit - NIST",
+    "legenda_pt": "Relógio atômico experimental de estrôncio do JILA, instituto mantido em parceria pelo NIST e pela Universidade do Colorado em Boulder, nos Estados Unidos. Os átomos ficam presos numa rede de luz laser no interior do aparato. A imagem é uma composição de muitas fotos, com longas exposições e outras técnicas para tornar os feixes mais visíveis. Não é o equipamento de Berkeley, mas pertence à mesma família de relógios.",
+    "alt": "Bancada de laboratório repleta de lentes, suportes metálicos e cabos, banhada por intensa luz roxa e vermelha de lasers.",
+    "credito": "Crédito: Ye group and Baxley/JILA/NIST (2012) · domínio público, via Universe Today",
+    "url_origem": "https://commons.wikimedia.org/wiki/File:Strontium_Clock_(12196092854).jpg"
+  },
+  {
+    "id": "fig26",
+    "arquivo": "imagens/fig26.png",
+    "rotulo_original": "Imagem de acervo 1 (NASA)",
+    "pagina": 1,
+    "legenda_original": "In May 2024, technicians inspected the prototype LISA telescope in a darkened clean room at NASA Goddard. Illuminated by a flashlight, the telescope’s structure glows. The prototype is made from a translucent, amber-colored, glass-ceramic material called Zerodur, which is often used in high-precision applications because it resists changes in shape over a wide temperature range. The mirror, near center and coated in gold, reflects a magnified image of part of the telescope. NASA/Dennis Henry",
+    "legenda_pt": "Protótipo de telescópio da LISA, inspecionado em maio de 2024 no centro Goddard, da NASA. A missão espacial de ondas gravitacionais poderia informar à rede de relógios a frequência a procurar. Nela, peças assim enviam e recebem os lasers trocados entre as naves. É equipamento de outra missão, e não dos satélites com relógios propostos no estudo.",
+    "alt": "Peça translúcida cor de âmbar com um espelho dourado redondo, iluminada sobre uma base metálica circular, com pessoas de macacão branco em volta.",
+    "credito": "Crédito: NASA/Dennis Henry (2024) · domínio público",
+    "url_origem": "https://science.nasa.gov/missions/lisa/nasa-partners-advance-lisa-prototype-hardware/"
+  },
+  {
+    "id": "fig27",
+    "arquivo": "imagens/fig27.png",
+    "rotulo_original": "Imagem de acervo 2 (NASA)",
+    "pagina": 1,
+    "legenda_original": "A prototype laser optical module for LISA (Laser Interferometer Space Antenna) rests on a table after testing at NASA’s Goddard Space Flight Center in Greenbelt, Maryland, in May 2025. Xiaozhen Xu, an engineer with Miller Engineering and Research Corp., works in the background. The smaller box to the right is the laser electronics module. Each of the three LISA spacecraft will have a laser system with a frequency reference component and six laser heads. NASA/Sophia Roberts",
+    "legenda_pt": "Protótipo do módulo óptico de laser da LISA, sobre a mesa depois de testes no centro Goddard, da NASA, em maio de 2025; a caixa menor, à direita, abriga a eletrônica, e ao fundo trabalha Xiaozhen Xu, da empresa de engenharia Miller Engineering and Research. A foto mostra um laser em preparação para uma missão espacial de ondas gravitacionais. Não é o laser de relógio atômico proposto no estudo.",
+    "alt": "Caixa metálica com nichos e cabos coloridos sobre uma bancada de aço, com uma pessoa de roupa de sala limpa e uma câmara cilíndrica ao fundo.",
+    "credito": "Crédito: NASA/Sophia Roberts (2025) · domínio público",
+    "url_origem": "https://science.nasa.gov/missions/lisa/nasa-partners-advance-lisa-prototype-hardware/"
+  }
+]

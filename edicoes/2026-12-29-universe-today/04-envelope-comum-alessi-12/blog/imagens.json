@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig12.png",
+    "legenda": "Concepção artística do Alessi12-PCE, fora de escala: a anã branca, à esquerda, e a anã vermelha, à direita, completam uma volta a cada 6,99 horas, com o aglomerado Alessi 12 ao fundo.",
+    "credito": "Crédito: Sasha Levina/UC San Diego (2026) · direitos reservados, reprodução jornalística com crédito",
+    "alt": "Ilustração com uma esfera azul pequena e uma esfera vermelha grande, clara de um lado, sobre uma órbita elíptica, com um enxame de estrelas azuladas ao fundo e rótulos em inglês.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig04.png",
+    "legenda": "A anã branca (WD) aquece sempre a mesma face da companheira, que aparece por inteiro na posição C e se esconde na A. À direita, o brilho do par sobe e desce no ritmo da órbita, e as duas estrelas se movem em sentidos opostos.",
+    "credito": "Crédito: Grondin et al. (2026), The Astrophysical Journal 1013, 25, doi:10.3847/1538-4357/aeac29 · CC BY 4.0",
+    "alt": "Esquema com quatro círculos rotulados de A a D em torno de um círculo azul e um telescópio embaixo; à direita, um gráfico de pontos azuis em duas ondas e outro com uma curva vermelha e uma azul em oposição.",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "imagens/fig15.png",
+    "legenda": "O telescópio Gemini Norte, no alto do Maunakea, no Havaí, um dos usados para observar o par. Foto de arquivo, divulgada em 2021.",
+    "credito": "Crédito: International Gemini Observatory/NOIRLab/NSF/AURA/J. Chu (2021) · CC BY 4.0",
+    "alt": "Cúpula prateada de um telescópio, com aberturas laterais, à esquerda, sobre uma montanha ao pôr do sol; ao fundo, um mar de nuvens e a sombra triangular da montanha.",
+    "antes_do_paragrafo": 9
+  },
+  {
+    "arquivo": "imagens/fig09.png",
+    "legenda": "A eficiência do envelope comum em vários estudos. As duas estrelas no alto são os cenários do Alessi12-PCE, perto de 5% e de 99%; a metade de baixo reúne trabalhos que supuseram um valor único para todos os pares.",
+    "credito": "Crédito: Grondin et al. (2026), The Astrophysical Journal 1013, 25, doi:10.3847/1538-4357/aeac29 · CC BY 4.0",
+    "alt": "Gráfico de barras horizontais azuis de comprimentos variados, uma verde e uma azul-clara, em duas metades separadas por uma linha preta; duas estrelas no alto e uma linha vertical tracejada no valor 1.",
+    "antes_do_paragrafo": 16
+  }
+]

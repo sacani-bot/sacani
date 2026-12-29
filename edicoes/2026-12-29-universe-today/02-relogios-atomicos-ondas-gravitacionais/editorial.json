@@ -1,0 +1,92 @@
+{
+  "cartola": "ONDAS GRAVITACIONAIS",
+  "titulo": "Relógios atômicos em satélites poderiam ouvir buracos negros fora do alcance dos detectores atuais",
+  "linha_fina": "Estudo teórico de Berkeley simula rede de seis naves para a faixa entre a LISA e o LIGO, com exigências acima da tecnologia espacial atual",
+  "chamada_redes": "🕰️ E se relógios atômicos no espaço pudessem ouvir buracos negros?\n🛰️ Estudo simula pares de satélites a 10 milhões de km um do outro, atentos a ondas gravitacionais que os detectores atuais não captam.\n🕳️ É uma proposta teórica e pode levar décadas.\n#OndasGravitacionais #BuracosNegros #Astronomia #GravitationalWaves #BlackHoles",
+  "tags_blog": [
+    "ONDAS GRAVITACIONAIS",
+    "RELÓGIO ATÔMICO",
+    "RELÓGIO ÓPTICO",
+    "RELÓGIO ÓPTICO DE REDE",
+    "BURACOS NEGROS",
+    "BURACO NEGRO DE MASSA INTERMEDIÁRIA",
+    "FUSÃO DE BURACOS NEGROS",
+    "ESTRÔNCIO-87",
+    "LISA",
+    "LISA PATHFINDER",
+    "LIGO",
+    "VIRGO",
+    "KAGRA",
+    "ESA",
+    "NASA",
+    "UC BERKELEY",
+    "SHIMON KOLKOWITZ",
+    "DHRUVA GANAPATHY",
+    "PHYSICAL REVIEW D",
+    "DECI-HERTZ",
+    "EFEITO DOPPLER",
+    "ESPAÇO-TEMPO",
+    "RELATIVIDADE GERAL",
+    "ESTRELAS DE NÊUTRONS",
+    "QUILONOVA",
+    "SENSORES QUÂNTICOS",
+    "LASER",
+    "SATÉLITES",
+    "ASTROFÍSICA",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 5329,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Ganapathy et al. (2026), Gravitational-wave astronomy with a space-based optical clock network, arXiv:2606.01516v2",
+      "url": "https://arxiv.org/abs/2606.01516",
+      "papel": "texto integral lido para a reportagem e origem das figuras do artigo"
+    },
+    {
+      "titulo": "Ganapathy et al. (2026), Physical Review D",
+      "url": "https://doi.org/10.1103/xr78-l2zs",
+      "papel": "registro da publicação na revista; o texto final da revista não foi lido"
+    },
+    {
+      "titulo": "The time is ripe for a new type of gravitational-wave detector: space-based atomic clocks (UC Berkeley)",
+      "url": "https://news.berkeley.edu/2026/12/09/the-time-is-ripe-for-a-new-type-of-gravitational-wave-detector-space-based-atomic-clocks/",
+      "papel": "falas dos pesquisadores, situação atual do laboratório e imagens"
+    },
+    {
+      "titulo": "Hunting Hidden Black Holes With Space-Based Atomic Clocks (Universe Today)",
+      "url": "https://www.universetoday.com/articles/hunting-hidden-black-holes-with-space-based-atomic-clocks",
+      "papel": "post de Andy Tomaswick que originou a matéria e fonte de apoio"
+    },
+    {
+      "titulo": "LISA factsheet (ESA)",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/LISA_factsheet",
+      "papel": "configuração, órbita, adoção e lançamento previsto da LISA"
+    },
+    {
+      "titulo": "LISA (NASA)",
+      "url": "https://science.nasa.gov/mission/lisa/",
+      "papel": "conferência dos dados da missão"
+    },
+    {
+      "titulo": "NASA, Partners Advance LISA Prototype Hardware",
+      "url": "https://science.nasa.gov/missions/lisa/nasa-partners-advance-lisa-prototype-hardware/",
+      "papel": "fotos dos protótipos da LISA"
+    },
+    {
+      "titulo": "Kolkowitz et al. (2016), arXiv:1606.01859",
+      "url": "https://arxiv.org/abs/1606.01859",
+      "papel": "resumo da proposta original com relógios em satélites"
+    },
+    {
+      "titulo": "GW190521, arXiv:2009.01075",
+      "url": "https://arxiv.org/abs/2009.01075",
+      "papel": "resumo: massa do remanescente"
+    },
+    {
+      "titulo": "GW231123, arXiv:2507.08219",
+      "url": "https://arxiv.org/abs/2507.08219",
+      "papel": "resumo: massa total do sistema"
+    }
+  ]
+}

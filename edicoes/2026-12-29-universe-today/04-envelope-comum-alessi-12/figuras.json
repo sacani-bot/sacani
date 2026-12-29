@@ -1,0 +1,156 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 4,
+    "legenda_original": "Figure 1. A χ² cluster membership analysis for Alessi12-PCE. Left: a 3D spatial analysis of Alessi12-PCE (star) relative to the probable cluster members (P > 0.5) of Alessi 12 from T. Cantat-Gaudin et al. (2020; circles, colored by their χ² value), with the cluster center marked by a white cross. Each source is colored by its spatial χ² value (color bar), computed from a combination of R.A. (α), decl. (δ), and parallax (π), following the methodology of G24: lower χ² (bluer) indicates closer consistency with the cluster. Middle: the same, but for a 2D proper motion (μα, μδ) cluster membership analysis. Right: a parallax (π) distribution of the same T. Cantat-Gaudin et al. (2020) cluster members (gray histogram), with Alessi12-PCE’s parallax (blue line) and its uncertainty (light-blue shading) along with the cluster parallax (white dashed line) indicated. The spatial location and kinematics of Alessi12-PCE are highly consistent with those of high-probability members of the Alessi 12 star cluster.",
+    "legenda_pt": "Três testes para saber se o par pertence mesmo ao aglomerado Alessi 12. À esquerda, a posição no céu; no centro, o movimento próprio, que é o deslocamento aparente das estrelas; à direita, a paralaxe, usada para medir distância. A estrela grande é o Alessi12-PCE, a cruz branca é o centro do aglomerado e os tons de azul marcam os membros mais prováveis. Nos três casos, o par (linha azul, no gráfico da direita) cai entre as estrelas do grupo.",
+    "alt": "Dois gráficos de dispersão com nuvens de pontos azuis, amarelos e vermelhos, uma estrela azul e uma cruz branca, ao lado de um histograma cinza com linha azul vertical; embaixo, uma barra de cores do vermelho ao azul.",
+    "credito": "Crédito: Grondin et al. (2026), The Astrophysical Journal 1013, 25, doi:10.3847/1538-4357/aeac29 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 5,
+    "legenda_original": "Figure 2. Multiwavelength spectral energy distribution (SED) of Alessi12-PCE, combining ultraviolet photometry from Swift-UVOT (U, B, UVW1, UVM2, UVW2), optical photometry from Pan-STARRS1 (g, r, i, z, y), and near-infrared photometry from 2MASS (J, H, Ks). Each photometric band is indicated accordingly. The SED reveals the composite nature of the system: a hot WD dominates the ultraviolet and blue optical flux, while an M dwarf companion dominates at red optical and near-infrared wavelengths. A Keck/LRIS spectrum of Alessi12-PCE is also shown, where a zoomed-in region (dashed box) highlights the major WD and MS spectral features. Broad Balmer absorption lines (Hα, Hβ, Hγ, Hδ, and Hϵ) from the WD and molecular bands (TiO5, K I, and Na I) from the main-sequence (MS) star are labeled. Neither the broadband photometry nor the spectrum has been corrected for interstellar reddening.",
+    "legenda_pt": "O brilho do sistema do ultravioleta, à esquerda, ao infravermelho, à direita, medido pelo satélite Swift e pelos levantamentos Pan-STARRS1 e 2MASS (pontos coloridos), com o espectro do telescópio Keck em azul. A anã branca, muito quente, domina a ponta azul e ultravioleta; a anã vermelha domina o vermelho e o infravermelho. No quadro ampliado aparecem as marcas de cada uma: os vales largos do hidrogênio, da anã branca, e as faixas de óxido de titânio, potássio e sódio, da companheira.",
+    "alt": "Gráfico de fluxo por comprimento de onda com pontos coloridos e uma linha azul ondulada; um quadro interno amplia a linha, com um pico estreito e vales rotulados, e curvas coloridas de filtros ocupam a base.",
+    "credito": "Crédito: Grondin et al. (2026), The Astrophysical Journal 1013, 25, doi:10.3847/1538-4357/aeac29 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 7,
+    "legenda_original": "Figure 3. Summary of fitting properties to determine the M dwarf spectral type and WD atmospheric parameters (Teff and log g). Left: flux-space spectral fitting of Alessi12-PCE. Although a broad range of WD atmospheric models provide acceptable fits to the observed continuum (gray), only models containing an M4V companion are consistent within 1σ, demonstrating that the companion’s spectral type is robustly constrained. The best-fitting combined WD+M4V model is shown in pink, and the observed Keck/LRIS spectrum is shown in blue. Right: normalized flux spectral fitting of Alessi12-PCE. Specifically, we fit the higher-order Balmer absorption lines of Hβ, Hγ, Hδ, and Hϵ. The best-fit model (pink) is a WD with Teff = 39,250 K and log g = 8.70. Note that we masked the emission lines present in the cores of each Balmer absorption feature, as these lines are not included in the spectral models. We show them here (blue dashed lines) for reference.",
+    "legenda_pt": "Como a luz misturada foi separada em duas estrelas. À esquerda, o espectro observado no Keck (azul) é reproduzido pela soma (linha avermelhada) de um modelo de anã branca (em cinza, todos os aceitáveis) e um de anã vermelha do tipo M4V (rosado). À direita, o ajuste das quatro linhas de hidrogênio que revelam a temperatura e a gravidade da anã branca. Os trechos tracejados, no centro das linhas, são emissões que os modelos não incluem e que ficaram fora da conta.",
+    "alt": "Dois painéis: à esquerda, uma linha azul irregular quase coberta por uma linha vermelho-escura, com uma curva cinza descendente e outra rosada ascendente; à direita, quatro vales empilhados com picos tracejados no centro.",
+    "credito": "Crédito: Grondin et al. (2026), The Astrophysical Journal 1013, 25, doi:10.3847/1538-4357/aeac29 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 8,
+    "legenda_original": "Figure 4. The orbital variability of Alessi12-PCE. Left panel: a schematic illustrating variability due to a reflection/irradiation effect. Here, the WD irradiates one hemisphere of the tidally locked M dwarf, so the same face always points toward the WD throughout the binary’s orbit. An orbital phase of 0 (“A”) corresponds to the time when the irradiated face is hidden from the observer (minimum observable irradiation), whereas an orbital phase of 0.5 (“C”) is when the M dwarf’s irradiated face is completely in view (maximum observable irradiation). Orbital phases of 0.25 (“B”) and 0.75 (“D”) are where the irradiated regions are partially visible. Top-right panel: a phase-folded r-band ZTF light curve of Alessi12-PCE reveals a periodicity of P = 6.99 hr. We bin the magnitudes over every 0.03 in phase to highlight the system’s general behavior. The light curve is faintest at a phase of 0 and brightest at a phase of 0.5, which aligns with the reflection effect scenario in (1). Bottom-right panel: the phase-folded RVs measured from the Hα Balmer emission line are shown for 31 epochs of Gemini/GMOS spectroscopy (red circles, color-coded by Hα emission width and 16 epochs of Shane/Kast spectroscopy (gray squares). The RVs measured from the Hβ Balmer absorption line from nine epochs of Gemini/GMOS spectroscopy are indicated as blue circles, where different fits from a Monte Carlo analysis of 500 iterations are shown. All data are folded on the light-curve period from above. The Hα emission-line velocities trace the motion of the M dwarf companion, while the Hβ absorption line velocities trace the motion of the WD. These measurements confirm that this period corresponds to the orbital period of Alessi12-PCE. The RVs reach the systematic velocity of the system at orbital phases of 0 and 0.5, again well-matching the reflection effect picture. The Hα RVs are colored by their emission-line width strengths, which are strongest at an orbital phase of 0 and weakest at an orbital phase of 0.5, indicating that the Hα emission lines are likely coming from the irradiated M dwarf in the system.",
+    "legenda_pt": "O movimento do par em uma volta de 6,99 horas, repetida duas vezes nos gráficos. No esquema, a anã branca aquece sempre a mesma face da companheira, que se mostra por inteiro na posição C e se esconde na posição A. À direita, em cima, o brilho sobe e desce no mesmo ritmo. Embaixo, as velocidades: a anã vermelha (círculos avermelhados e quadrados cinza) e a anã branca (azul) se movem em sentidos opostos. O vermelho mais escuro indica emissão de hidrogênio mais forte.",
+    "alt": "Esquema com quatro círculos rotulados de A a D em torno de um círculo azul e um telescópio embaixo; à direita, um gráfico de pontos azuis em duas ondas e outro com uma curva vermelha e uma azul em oposição.",
+    "credito": "Crédito: Grondin et al. (2026), The Astrophysical Journal 1013, 25, doi:10.3847/1538-4357/aeac29 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 11,
+    "legenda_original": "Figure 5. A Monte Carlo analysis to determine the cooling age (tcool; left plot) and mass (MWD; right plot) of the WD in Alessi12-PCE, using the A. Bédard et al. (2020) “thick” DA WD atmospheric models (colored grid). All Monte Carlo results are plotted as small circles, and our previously derived WD Teff and log g are indicated as white circles, indicating the derived WD tcool and MWD.",
+    "legenda_pt": "De duas medidas, temperatura (eixo vertical) e gravidade na superfície (eixo horizontal), saem a idade de resfriamento e a massa da anã branca. Cada quadradinho é um modelo teórico; a cor indica o tempo desde a formação, à esquerda, e a massa, à direita. O círculo branco marca o Alessi12-PCE, e a mancha em volta reúne as simulações que incorporam a incerteza das medidas. O resultado é de cerca de 22 milhões de anos de resfriamento e 1,06 massa solar.",
+    "alt": "Dois painéis com colunas inclinadas de quadradinhos coloridos, do vermelho ao azul, cada um com uma barra de cores e um pequeno círculo branco cercado por uma mancha cinza perto do centro direito.",
+    "credito": "Crédito: Grondin et al. (2026), The Astrophysical Journal 1013, 25, doi:10.3847/1538-4357/aeac29 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 12,
+    "legenda_original": "Figure 6. Location of Alessi12-PCE (pink star) in the Porb–MWD plane, compared with the currently known population of detached WD+MS post-CE binaries. With MWD = 1.06 ± 0.02 M⊙, Alessi12-PCE is the most massive such system associated with an open star cluster. Comparison systems are grouped by the role they play. Cluster systems (diamonds): the only two other detached WD+MS post-CE binaries known in open clusters, V471 Tau (gold) and HZ 9 (coral). Systems with reconstructed pre-CE parameters (circles): S. Torres et al. (2025; cyan) and O. De Marco et al. (2011; dark blue), which derive CE efficiencies (αCE) for their post-CE samples in a manner similar to this work. Long-period samples (squares): N. Yamaguchi et al. (2024a; light green) and N. Yamaguchi et al. (2024b; olive). Broader field population (cornflower blue): additional systems from M. Zorotovic et al. (2010), A. Nebot Gómez-Morán et al. (2011), M. S. Hernandez et al. (2021, 2022a, 2022b), and E. Motherway et al. (2026). The dashed gray line marks the predicted boundary for stable mass transfer (S. Rappaport et al. 1995). This figure is adapted from N. Yamaguchi et al. (2024a).",
+    "legenda_pt": "O lugar do Alessi12-PCE (estrela rosa) entre os pares conhecidos que já passaram pelo envelope comum. O eixo horizontal traz a massa da anã branca, em massas solares; o vertical, a duração da órbita, em dias, com cada marca valendo dez vezes a anterior. Os losangos são os outros dois pares situados em aglomerados, HZ 9 e V471 Tau. Há anãs brancas mais pesadas em pares fora de aglomerados, à direita, mas nenhuma nesse trio. Os quadrados são sistemas de órbita longa.",
+    "alt": "Gráfico de dispersão com muitos círculos azuis, verdes e escuros na parte de baixo, quadrados verdes no alto, dois losangos, uma estrela rosa à direita e uma faixa cinza curva à esquerda.",
+    "credito": "Crédito: Grondin et al. (2026), The Astrophysical Journal 1013, 25, doi:10.3847/1538-4357/aeac29 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 13,
+    "legenda_original": "Figure 7. The pre-CE WD progenitor core mass (solid lines) and radius (dashed lines) evolution of 5.2–5.6 M⊙ MESA models from E. C. Wilson & J. Nordhaus (2020). Only models that (i) reach a WD mass of MWD = 1.06 ± 0.02 M⊙ (black line) in the time span of tform = tcluster − tcool = 113.13 ± 51.29 Myr and (ii) enter a CE phase on the AGB as opposed to the RGB are viable progenitor models (orange, yellow, and green lines). As such, we determine the WD progenitor mass is in the range of Mi = 5.3–5.5 M⊙ (boxed in legend) and, thus, adopt a pre-CE progenitor mass of Mi = 5.4 ± 0.1 M⊙.",
+    "legenda_pt": "A busca pela estrela original. Cada cor é um modelo com massa inicial entre 5,2 e 5,6 massas solares. As linhas grossas mostram o núcleo que viraria a anã branca, e as pontilhadas, o raio da estrela, que dispara no fim da vida. A faixa cinza horizontal é a massa medida hoje; o fundo bege, a janela de tempo permitida pela idade do aglomerado. Pelos critérios da equipe, só os modelos de 5,3, 5,4 e 5,5 massas solares servem.",
+    "alt": "Gráfico com cinco curvas grossas ascendentes em azul, verde, amarelo, laranja e vermelho, cinco curvas pontilhadas das mesmas cores, uma faixa cinza horizontal no alto e uma legenda com três itens dentro de um retângulo.",
+    "credito": "Crédito: Grondin et al. (2026), The Astrophysical Journal 1013, 25, doi:10.3847/1538-4357/aeac29 · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 16,
+    "legenda_original": "Figure 8. Left panels: the CE ejection efficiency αCE (top) and the final orbital separation (bottom) as a function of age along the AGB for a 5.4 M⊙ progenitor. The mid-AGB (green) and late-AGB (blue) MESA profiles from E. C. Wilson & J. Nordhaus (2019) that reproduce the observed final separation of Alessi12-PCE (red line) are marked as circles. The two AGB stages for which envelope ejection occurs at the observed orbital separation differ dramatically in their required CE efficiency: αCE ≈ 0.99 and αCE ≈ 0.05. Insets show zoomed-in views of the shaded regions, highlighting the rapid evolution near these solutions. Right panels: the binding and orbital decay energy profiles of the same two exact AGB evolutionary stages that can reproduce the final separation of Alessi12-PCE. The mid-AGB (top; green) and late-AGB (bottom; blue) plots depict where inside the CE companions of M* = 0.326 M⊙ and M* = 0.414 M⊙ eject the envelope. Shaded blue and green regions represent the portion of the primary’s radius where rapid convection efficiently transports orbital energy to the surface, where it is radiated away. The corresponding black and gray circles show where within the CE those same companions would tidally disrupt if inspiral had continued.",
+    "legenda_pt": "As duas histórias que terminam na órbita de hoje. À esquerda, em função da idade da estrela original, a eficiência em cima e a separação final embaixo; a linha vermelha é a separação observada, e os círculos verde e azul marcam onde o modelo a reproduz. À direita, a energia da órbita (linhas preta e cinza) precisa alcançar a que prende o envelope (linha dourada). As áreas coloridas são as regiões em que a convecção leva essa energia à superfície: fina no primeiro caso, enorme no segundo.",
+    "alt": "Quatro painéis de linhas: à esquerda, duas curvas que mudam bruscamente no fim, com quadros ampliados; à direita, curvas douradas, pretas e cinza cruzadas por uma linha vermelha vertical, com faixa verde em cima e grande área azul embaixo.",
+    "credito": "Crédito: Grondin et al. (2026), The Astrophysical Journal 1013, 25, doi:10.3847/1538-4357/aeac29 · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 17,
+    "legenda_original": "Figure 9. Comparison of CE efficiency (αCE) estimates for WD post-CE binaries from this work and the literature, color-coded by binary type (WD+MS, WD+WD, WD+brown dwarf). The top panel shows previous studies that present individual system estimates for αCE. This includes our model-agnostic range of αCE ≈ 0.03–1.58, which includes the mean measurements for the early-, mid-, and late-AGB CE onset times across our three progenitor masses, along with the αCE values for the two distinct evolutionary times where convective CE models reproduce the final orbital separation of Alessi12-PCE (αCE ≈ 0.05 and ≈0.99; starred). For comparison, we show the individual system estimates of M. Zorotovic et al. (2010), O. De Marco et al. (2011), and S. Torres et al. (2025), with individual measurements overplotted as points on each boxplot. The bottom panel shows constraints derived under the assumption that a single, universal αCE value represents the entire population (M. Zorotovic et al. 2010; P. J. Davis et al. 2012; J. Camacho et al. 2014; M. Zorotovic & M. Schreiber 2022; M. S. Hernandez et al. 2022a; P. Scherbak & J. Fuller 2023; A. Santos-García et al. 2025). These αCE estimates typically cluster around αCE ≈ 0.2–0.4, which reflects both the imposed assumption of αCE being universal and, in several cases, an explicit αCE < 1 prior. We note that this figure only includes studies that measure the αCE parameter directly, but we recognize many additional efforts to constrain the αλ prescription have been made (e.g., G. Nelemans et al. 2000; S. Toonen & G. Nelemans 2013).",
+    "legenda_pt": "A eficiência do envelope comum segundo vários estudos. Em cima, as estimativas feitas sistema por sistema, com as do Alessi12-PCE nas duas primeiras linhas: as estrelas são os dois resultados do modelo com convecção, e a barra, a faixa obtida sem supor esse mecanismo. Embaixo, os trabalhos que procuraram um valor único para todos os pares, em geral em torno de 0,2 a 0,4. A linha tracejada marca eficiência igual a 1, quando toda a energia liberada pela órbita serve para expulsar o gás.",
+    "alt": "Gráfico de barras horizontais azuis de comprimentos variados, uma verde e uma azul-clara, em duas metades separadas por uma linha preta; duas estrelas no alto e uma linha vertical tracejada no valor 1.",
+    "credito": "Crédito: Grondin et al. (2026), The Astrophysical Journal 1013, 25, doi:10.3847/1538-4357/aeac29 · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 18,
+    "legenda_original": "Figure 10. Alessi12-PCE (pink) is shown relative to the initial–final mass relation (IFMR) for single white dwarfs in open clusters from D. R. Miller et al. (2026; blue). Empirical IFMR constraints from D. R. Miller et al. (2026; blue line), along with relations based on PARSEC and MIST stellar models from J. D. Cummings et al. (2018; black lines), are included for comparison. The inferred initial and final masses of Alessi12-PCE are consistent with the IFMR, suggesting that despite its high MWD, it likely formed through single-star evolution rather than a merger.",
+    "legenda_pt": "Quanto uma estrela pesa ao nascer (eixo horizontal) e quanto sobra na anã branca que ela deixa (eixo vertical), em massas solares. Os pontos azuis são anãs brancas solitárias de aglomerados abertos; as linhas resumem a relação entre as duas massas segundo três calibrações. O Alessi12-PCE, em rosa, cai sobre a tendência. É um dos argumentos da equipe de que a anã branca nasceu de uma única estrela, sem fusão.",
+    "alt": "Gráfico de dispersão com pontos azul-claros que sobem da esquerda para a direita, três linhas quebradas (azul contínua, preta tracejada e preta pontilhada) e uma estrela rosa sobre elas.",
+    "credito": "Crédito: Grondin et al. (2026), The Astrophysical Journal 1013, 25, doi:10.3847/1538-4357/aeac29 · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 21,
+    "legenda_original": "Figure A1. Gemini/GMOS spectroscopy of Alessi12-PCE. Each spectrum is constructed by stacking between two and four sequential exposures obtained during a single observing epoch (see Section 3.1.2). We see an emission-line forest extending from ≈ 4900–5400 Å, which is present in a subset of the data. When comparing to C. Melis et al. (2020), this appears to include Fe II lines at 2924 and 5018 Å. There is another strong emission feature at ≈ 5870–5880 Å, which is consistent with He I D3 emission, and this could potentially be a signature of M dwarf activity (A. A. Medina et al. 2020). Further analysis is required to conclusively characterize these features, but this is beyond the scope of this work.",
+    "legenda_pt": "Os nove espectros do sistema obtidos com o telescópio Gemini Norte em 2024, deslocados na vertical para facilitar a leitura. O pico alto perto de 6.560 ångströms, presente em todos, é a emissão de hidrogênio usada para acompanhar o movimento da anã vermelha. Em quatro deles surgem dezenas de picos extras, possivelmente ligados à atividade da estrela, que os autores deixam para análise futura.",
+    "alt": "Nove linhas espectrais coloridas empilhadas, do azul-escuro ao vinho, cada uma com a data ao lado; todas têm um pico alto à direita, e as quatro do meio mostram muitos picos finos adicionais.",
+    "credito": "Crédito: Grondin et al. (2026), The Astrophysical Journal 1013, 25, doi:10.3847/1538-4357/aeac29 · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Artist rendering (UC San Diego)",
+    "pagina": 1,
+    "legenda_original": "Artist rendering of a newly discovered post-common envelope binary in which a white dwarf and an M dwarf orbit each other every seven hours inside the Alessi 12 open star cluster. (cr: Sasha Levina).",
+    "legenda_pt": "Ilustração do Alessi12-PCE: a anã branca, à esquerda, e a anã vermelha do tipo M4V, à direita, giram uma em torno da outra a cada 6,99 horas, com o aglomerado Alessi 12 ao fundo. A face clara da companheira representa o lado aquecido pela vizinha. É uma concepção artística, fora de escala: a anã branca real tem um tamanho comparável ao da Terra.",
+    "alt": "Ilustração com uma esfera azul pequena e uma esfera vermelha grande, clara de um lado, sobre uma órbita elíptica, com um enxame de estrelas azuladas ao fundo e rótulos em inglês.",
+    "credito": "Crédito: Sasha Levina/UC San Diego (2026) · direitos reservados, reprodução jornalística com crédito",
+    "url_origem": "https://today.ucsd.edu/story/probeing-short-lived-common-envelope-phase-binary-stars"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Hot-companion (NASA, via Universe Today)",
+    "pagina": 1,
+    "legenda_original": "Symbiotic variables are binary pairs in orbit around each other inside a common envelope. Credit: NASA",
+    "legenda_pt": "Concepção artística de uma binária simbiótica, em que uma estrela quente e compacta captura gás soprado por uma gigante. Não é um envelope comum: aqui as duas estrelas seguem separadas e trocam matéria à distância, enquanto no envelope comum a companheira gira dentro da própria gigante. A imagem serve de contraste com a fase estudada e não representa o Alessi12-PCE.",
+    "alt": "Ilustração com parte de uma grande estrela amarela manchada no canto inferior esquerdo, uma esfera branca brilhante no canto superior direito e filamentos de gás violeta entre as duas.",
+    "credito": "Crédito: NASA, via Universe Today · conteúdo da NASA, uso informativo com crédito",
+    "url_origem": "https://www.universetoday.com/articles/a-new-framework-to-probe-short-lived-phase-of-binary-stars"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Supernova and Remnant Star Illustration (NASA/Hubble)",
+    "pagina": 1,
+    "legenda_original": "This artist's illustration shows supernova 2013ge, with its companion star at lower right. The companion star is impacted by the blast wave from the supernova, but not destroyed. Over time astronomers observed the ultraviolet (UV) light of the supernova fading, revealing a nearby second source of UV light that maintained brightness. The theory is that the two massive stars evolved together as a binary pair, and that the current survivor siphoned off its partner's outer hydrogen gas shell before it exploded. Eventually, the companion star will also go supernova.",
+    "legenda_pt": "Outro destino possível de estrelas em dupla, sem relação com o Alessi12-PCE. A ilustração mostra a supernova 2013ge, estudada com o telescópio Hubble: a onda de choque atinge a companheira, embaixo à direita, sem destruí-la. Ali explodiu uma estrela de grande massa que, segundo a hipótese dos cientistas, antes havia perdido o hidrogênio para a vizinha. Não é uma supernova do tipo Ia, a que envolve anãs brancas.",
+    "alt": "Ilustração de um clarão branco-rosado à esquerda, com riscos de luz que se espalham pelo fundo azul-escuro, e uma esfera branco-azulada menor embaixo, à direita.",
+    "credito": "Crédito: NASA, ESA, Leah Hustak/STScI (2022) · conteúdo da NASA, uso informativo com crédito",
+    "url_origem": "https://science.nasa.gov/asset/hubble/supernova-and-remnant-star-illustration/"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Sunset and Shadow (NOIRLab, iotw2133a)",
+    "pagina": 1,
+    "legenda_original": "At first glance, this looks like an image of a telescope perched by a sea shore. The telescope — Gemini North, one of the two telescopes that make up the international Gemini Observatory, a Program of NSF NOIRLab — is actually situated at an altitude of over 4000 meters (13,000 feet). The churning waves are a rippling cloud deck, not a choppy sea, over which Maunakea’s shadow stretches for miles. Maunakea’s highest point (far right) is tinged with light from the setting Sun, as shadows fall over Gemini North.",
+    "legenda_pt": "O telescópio Gemini Norte, de 8,1 metros, no alto do Maunakea, no Havaí, a mais de 4 mil metros de altitude. Foi com ele que a equipe obteve, em 2024, os nove espectros que acompanham o movimento das duas estrelas do Alessi12-PCE. Foto de arquivo, divulgada em 2021, sem relação com as noites de observação do estudo.",
+    "alt": "Cúpula prateada de um telescópio, com aberturas laterais, à esquerda, sobre uma montanha ao pôr do sol; ao fundo, um mar de nuvens e a sombra triangular da montanha.",
+    "credito": "Crédito: International Gemini Observatory/NOIRLab/NSF/AURA/J. Chu (2021) · CC BY 4.0",
+    "url_origem": "https://noirlab.edu/public/images/iotw2133a/"
+  }
+]
