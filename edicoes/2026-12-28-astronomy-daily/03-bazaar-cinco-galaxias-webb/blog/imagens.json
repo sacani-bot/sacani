@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística do Bazaar, com cinco galáxias em cerca de 100 mil anos-luz, largura aparente parecida com a do disco da Via Láctea. Formas, cores e posições são escolha do desenho, e não o registro do Webb.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Cinco galáxias próximas no espaço escuro: uma grande e azulada com manchas rosa, uma avermelhada e lisa, uma espiral perturbada de núcleo brilhante e duas pequenas.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística do centro da GLIMPSE-12657, onde o gás gira em torno de um buraco negro estimado em 18 milhões de massas solares. Nenhum telescópio consegue mostrar essa região tão de perto.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Sombra negra de um buraco negro cercada por um disco brilhante de gás alaranjado, com véus azulados de gás e nuvens de poeira avermelhada.",
+    "antes_do_paragrafo": 8
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística da maré gravitacional, com uma galáxia grande que estica faixas de estrelas de uma vizinha pequena. A cauda da GLIMPSE-12645 é apenas possível, e aqui o efeito aparece exagerado.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Galáxia pequena e azulada à esquerda, com duas longas faixas curvas de estrelas, uma delas estendida até uma galáxia grande que ocupa a direita do quadro.",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística do futuro projetado pelos autores, com as galáxias já fundidas em uma elíptica gigante no centro de um aglomerado. É uma previsão, e não uma observação do Bazaar.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Galáxia elíptica gigante e dourada, de brilho difuso, no centro de dezenas de galáxias menores, amareladas e azuladas, sobre fundo negro.",
+    "antes_do_paragrafo": 14
+  }
+]

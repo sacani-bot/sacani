@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "JAMES WEBB",
+    "TELESCÓPIO WEBB",
+    "BAZAAR",
+    "GALÁXIAS",
+    "AGLOMERADO DE GALÁXIAS",
+    "PROTOAGLOMERADO",
+    "FUSÃO DE GALÁXIAS",
+    "EVOLUÇÃO DE GALÁXIAS",
+    "UNIVERSO JOVEM",
+    "BURACO NEGRO",
+    "NÚCLEO ATIVO",
+    "FORMAÇÃO DE ESTRELAS",
+    "GALÁXIA ELÍPTICA",
+    "VIA LÁCTEA",
+    "ABELL S1063",
+    "LENTE GRAVITACIONAL",
+    "GLIMPSE-D",
+    "NIRSPEC",
+    "NIRCAM",
+    "ESPECTROSCOPIA",
+    "DESVIO PARA O VERMELHO",
+    "MARÉ GRAVITACIONAL",
+    "MATÉRIA ESCURA",
+    "COSMOLOGIA",
+    "ASTROFÍSICA",
+    "ASTRONOMIA",
+    "RICHARD PAN",
+    "UNIVERSIDADE TUFTS",
+    "ARXIV",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🌌 Cinco galáxias em fases diferentes, num espaço do tamanho aparente de uma Via Láctea: o Webb encontrou um bazar no Universo jovem.",
+    "manchete": "🚨 CINCO GALÁXIAS ESPREMIDAS NO ESPAÇO DE UMA VIA LÁCTEA: WEBB FLAGRA O POSSÍVEL EMBRIÃO DE UMA GIGANTE 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra o Bazaar, grupo de cinco galáxias visto pelo James Webb como era cerca de 1,7 bilhão de anos depois do Big Bang, e explica como ele foi encontrado por acaso.",
+      "🕳️ Quase toda galáxia ali vive uma fase própria: uma alimenta um buraco negro de 18 milhões de massas solares, outra se apagou há pouco e uma terceira pode estar perdendo estrelas para as vizinhas.",
+      "⚠️ Os autores projetam que o grupo se funda em uma galáxia gigante. O estudo é um preprint sem revisão por pares, e só três das cinco têm distância firme."
+    ],
+    "hashtags": [
+      "#JamesWebb",
+      "#Galáxias",
+      "#Bazaar",
+      "#BuracoNegro",
+      "#Cosmologia",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "James Webb flagra cinco galáxias espremidas num 'bazar', diz estudo",
+    "alternativos": [
+      "James Webb vê cinco galáxias no espaço aparente de uma Via Láctea",
+      "Bazaar: grupo de cinco galáxias pode ser embrião de gigante cósmica"
+    ],
+    "linha_fina": "Preprint descreve o Bazaar, grupo compacto visto cerca de 1,7 bilhão de anos após o Big Bang, em que quase todas as galáxias passam por fases diferentes e que pode formar uma gigante.",
+    "meta_descricao": "James Webb revela o Bazaar, cinco galáxias num espaço aparente de 100 mil anos-luz. Preprint sugere que elas podem se fundir em uma gigante.",
+    "slug": "james-webb-bazaar-cinco-galaxias-protoaglomerado",
+    "palavra_chave": "James Webb",
+    "secundarias": [
+      "Bazaar",
+      "buraco negro",
+      "aglomerado",
+      "Via Láctea"
+    ],
+    "contagem_palavras": 772,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, cinco galáxias muito próximas no espaço escuro: uma grande e azulada com manchas rosa ao centro, uma avermelhada e lisa, uma espiral perturbada de núcleo brilhante e duas pequenas, uma azul e uma dourada, com fios tênues de estrelas entre elas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, aproximação do centro de uma galáxia, com a sombra negra de um buraco negro cercada por um disco brilhante de gás alaranjado, véus azulados de gás e nuvens de poeira avermelhada ao redor.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma galáxia elíptica gigante e dourada, de brilho difuso, no centro de um aglomerado, rodeada por dezenas de galáxias menores, amareladas e azuladas, sobre fundo negro.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

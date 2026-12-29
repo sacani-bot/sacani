@@ -1,0 +1,152 @@
+{
+  "cartola": "EXPLORAÇÃO ESPACIAL · ARTEMIS",
+  "titulo": "Foguete da Artemis III vai à plataforma para um teste contra vazamentos de hidrogênio",
+  "linha_fina": "NASA planeja encher os tanques em 6 de janeiro para avaliar o novo engate, no ponto que vazou nas preparações de Artemis I e II",
+  "chamada_redes": "🚀 O foguete da Artemis III chegou à plataforma sem cápsula e sem estágio superior. Ele não vai voar agora.\n💧 Em 6 de janeiro, a NASA planeja encher os tanques para testar o engate de hidrogênio que redesenhou depois dos vazamentos nas Artemis I e II.\n#ArtemisIII #NASA #SLS #Hidrogênio #SpaceToday",
+  "tags_blog": [
+    "ARTEMIS III",
+    "NASA",
+    "SLS",
+    "SPACE LAUNCH SYSTEM",
+    "HIDROGÊNIO LÍQUIDO",
+    "VAZAMENTO DE HIDROGÊNIO",
+    "TESTE DE ABASTECIMENTO",
+    "ENGATE RÁPIDO",
+    "UMBILICAL",
+    "PLATAFORMA 39B",
+    "CENTRO ESPACIAL KENNEDY",
+    "ESTÁGIO CENTRAL",
+    "PROPULSORES SÓLIDOS",
+    "SHORT STACK",
+    "OXIGÊNIO LÍQUIDO",
+    "PROPELENTE CRIOGÊNICO",
+    "CONTAGEM REGRESSIVA",
+    "ARTEMIS I",
+    "ARTEMIS II",
+    "ARTEMIS IV",
+    "ORION",
+    "BLUE ORIGIN",
+    "SPACEX",
+    "BLUE MOON",
+    "STARSHIP",
+    "RANDY BRESNIK",
+    "LUCA PARMITANO",
+    "PROGRAMA ARTEMIS",
+    "EXPLORAÇÃO ESPACIAL",
+    "FOGUETE LUNAR"
+  ],
+  "estimativa_palavras": 4474,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA (28 de dezembro de 2026). Artemis III SLS Short Stack Arrives at Pad for Tanking Test",
+      "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+      "papel": "fonte principal: chegada à plataforma 39B, trajeto, velocidade e objetivo do teste"
+    },
+    {
+      "titulo": "NASA (22 de dezembro de 2026). NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "papel": "roteiro do teste de abastecimento, horários, volume de propelentes, entrevista coletiva e tripulação"
+    },
+    {
+      "titulo": "NASA (28 de dezembro de 2026). Artemis III SLS Short Stack Rolls to Pad for Tanking Test",
+      "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+      "papel": "saída do prédio de montagem e peso do foguete"
+    },
+    {
+      "titulo": "NASA (23 de dezembro de 2026). NASA Advances Artemis III Rocket Test Preparations, Spacecraft Build",
+      "url": "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/",
+      "papel": "preparativos, espaçador, adaptador e estado da Orion"
+    },
+    {
+      "titulo": "NASA (atualizado em 15 de maio de 2026). NASA Outlines Preliminary Artemis III Mission Plans",
+      "url": "https://www.nasa.gov/missions/artemis/artemis-iii/nasa-outlines-preliminary-artemis-iii-mission-plans/",
+      "papel": "plano preliminar da missão e fala de Jeremy Parsons"
+    },
+    {
+      "titulo": "NASA. Space Launch System Core Stage",
+      "url": "https://www.nasa.gov/reference/space-launch-system-core-stage/",
+      "papel": "ficha técnica do estágio central"
+    },
+    {
+      "titulo": "NASA (outubro de 2026). Artemis III SLS Core Stage Joins Boosters at Kennedy",
+      "url": "https://www.nasa.gov/image-article/artemis-iii-sls-core-stage-joins-boosters-at-kennedy/",
+      "papel": "montagem do estágio central com os propulsores"
+    },
+    {
+      "titulo": "NASA (3 de setembro de 2022). NASA to Stand Down on Artemis I Launch Attempts in Early September, Reviewing Options",
+      "url": "https://www.nasa.gov/blogs/missions/2022/09/03/nasa-to-stand-down-on-artemis-i-launch-attempts-in-early-september-reviewing-options",
+      "papel": "vazamento na segunda tentativa da Artemis I"
+    },
+    {
+      "titulo": "NASA (9 de setembro de 2022). Teams Replace Seals on Artemis I Moon Rocket, Prepare for Tanking Test",
+      "url": "https://www.nasa.gov/blogs/artemis/2022/09/09/teams-replace-seals-on-artemis-i-moon-rocket-prepare-for-tanking-test/",
+      "papel": "troca das vedações e medidas das linhas de hidrogênio"
+    },
+    {
+      "titulo": "NASA (21 de setembro de 2022). Artemis Cryogenic Demonstration Test Concludes, All Objectives Met",
+      "url": "https://www.nasa.gov/blogs/missions/2022/09/21/artemis-cryogenic-demonstration-test-concludes-all-objectives-met/",
+      "papel": "demonstração criogênica da Artemis I"
+    },
+    {
+      "titulo": "NASA. Artemis I",
+      "url": "https://www.nasa.gov/mission/artemis-i/",
+      "papel": "data de lançamento e duração da missão"
+    },
+    {
+      "titulo": "NASA (3 de fevereiro de 2026). Nota sobre o primeiro ensaio geral da Artemis II",
+      "url": "https://www.nasa.gov/?p=960820",
+      "papel": "vazamento e interrupção da contagem"
+    },
+    {
+      "titulo": "NASA (8 de fevereiro de 2026). NASA Conducts Repairs, Analysis Ahead of Next Artemis II Fueling Test",
+      "url": "https://www.nasa.gov/blogs/missions/2026/02/08/nasa-conducts-repairs-analysis-ahead-of-next-artemis-ii-fueling-test/",
+      "papel": "troca de vedações e descrição dos mastros de serviço da cauda"
+    },
+    {
+      "titulo": "NASA (fevereiro de 2026). Nota sobre o segundo ensaio geral da Artemis II",
+      "url": "https://www.nasa.gov/?p=966630",
+      "papel": "abastecimento dentro dos limites"
+    },
+    {
+      "titulo": "NASA. NASA on Track for Future Missions with Initial Artemis II Assessments",
+      "url": "https://www.nasa.gov/missions/artemis/nasa-on-track-for-future-missions-with-initial-artemis-ii-assessments/",
+      "papel": "lançamento, pouso e distância percorrida pela Artemis II"
+    },
+    {
+      "titulo": "Robert Z. Pearlman, Space.com (28 de dezembro de 2026). Reportagem sobre o transporte do foguete da Artemis III",
+      "url": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+      "papel": "transporte, presença de astronautas, volta ao prédio de montagem e módulos previstos"
+    },
+    {
+      "titulo": "Michael Wall, Space.com (23 de outubro de 2026). Reportagem sobre o plano de voo da Artemis III",
+      "url": "https://www.space.com/space-exploration/artemis/nasa-lays-out-plan-for-artemis-3-moon-lander-test-flight-but-when-will-it-launch",
+      "papel": "roteiro da missão, meta de data e fala de Jeremy Parsons"
+    },
+    {
+      "titulo": "Space.com (fevereiro de 2026). Reportagem sobre a persistência dos vazamentos de hidrogênio",
+      "url": "https://www.space.com/space-exploration/artemis/nasa-had-3-years-to-fix-fuel-leaks-on-its-artemis-moon-rocket-why-are-they-still-happening",
+      "papel": "causas em discussão e falas de Honeycutt, Kshatriya e Blackwell-Thompson"
+    },
+    {
+      "titulo": "Michael Wall, Space.com (17 de fevereiro de 2026). Reportagem sobre o segundo abastecimento da Artemis II",
+      "url": "https://www.space.com/space-exploration/artemis/nasa-will-fuel-up-its-artemis-2-moon-rocket-for-the-2nd-time-on-feb-19-will-it-leak-again/",
+      "papel": "abastecimento parcial de 12 de fevereiro e efeito dos vazamentos no calendário da Artemis I"
+    },
+    {
+      "titulo": "Space.com (3 de setembro de 2022). Reportagem sobre o cancelamento da segunda tentativa da Artemis I",
+      "url": "https://www.space.com/artemis-1-launch-scrub-hydrogen-leak",
+      "papel": "manobras para reassentar a vedação"
+    },
+    {
+      "titulo": "Aerospace America (20 de novembro de 2026). NASA tests redesigned SLS fitting meant to prevent hydrogen leaks on Artemis III",
+      "url": "https://aerospaceamerica.aiaa.org/nasa-tests-redesigned-sls-fitting-meant-to-prevent-hydrogen-leaks-on-artemis-iii/",
+      "papel": "descrição do novo engate, conhecida só por trechos exibidos em buscadores; a página não abriu para leitura completa"
+    },
+    {
+      "titulo": "Astronomy Daily, S05E264 (28 de dezembro de 2026). Space News: Astronauts Fit a New Space Station Pump With an Allen Key, and Artemis III’s Rocket Heads for the Pad",
+      "url": "https://www.astronomydaily.io/episodes/space-news-astronauts-fit-a-new-space-station-pump-with-an-allen-key-and-artemis-iiis-rocket-heads-for-the-pad/",
+      "papel": "podcast que levou à notícia"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ARTEMIS III",
+    "NASA",
+    "SLS",
+    "SPACE LAUNCH SYSTEM",
+    "HIDROGÊNIO LÍQUIDO",
+    "VAZAMENTO DE HIDROGÊNIO",
+    "TESTE DE ABASTECIMENTO",
+    "ENGATE RÁPIDO",
+    "UMBILICAL",
+    "PLATAFORMA 39B",
+    "CENTRO ESPACIAL KENNEDY",
+    "ESTÁGIO CENTRAL",
+    "PROPULSORES SÓLIDOS",
+    "SHORT STACK",
+    "OXIGÊNIO LÍQUIDO",
+    "PROPELENTE CRIOGÊNICO",
+    "CONTAGEM REGRESSIVA",
+    "ARTEMIS I",
+    "ARTEMIS II",
+    "ARTEMIS IV",
+    "ORION",
+    "BLUE ORIGIN",
+    "SPACEX",
+    "BLUE MOON",
+    "STARSHIP",
+    "RANDY BRESNIK",
+    "LUCA PARMITANO",
+    "PROGRAMA ARTEMIS",
+    "EXPLORAÇÃO ESPACIAL",
+    "FOGUETE LUNAR"
+  ],
+  "meta_texto": {
+    "chamada": "🚀 A mais leve das moléculas já parou duas vezes a contagem de um dos maiores foguetes do mundo. Agora a NASA vai testar o conserto.",
+    "manchete": "🚨 FOGUETE DA ARTEMIS III CHEGA À PLATAFORMA PARA TESTAR O NOVO ENGATE CONTRA VAZAMENTOS DE HIDROGÊNIO 🚨",
+    "paragrafos": [
+      "🛠️ O vídeo mostra por que a NASA levou à plataforma 39B um foguete ainda incompleto, sem estágio superior e sem cápsula. O alvo é um teste de abastecimento marcado para 6 de janeiro.",
+      "❄️ O plano é bombear cerca de 2,8 milhões de litros de hidrogênio e oxigênio líquidos e parar a contagem logo depois da marca de 30 segundos. Tudo para ver se o engate redesenhado segura o hidrogênio a −253 °C.",
+      "🌍 O vídeo relembra os vazamentos da Artemis I e da Artemis II e explica a missão de hoje: a Artemis III ficará em órbita da Terra, ensaiando acoplamentos. O primeiro pouso está planejado para a Artemis IV, em 2028."
+    ],
+    "hashtags": [
+      "#ArtemisIII",
+      "#NASA",
+      "#SLS",
+      "#Hidrogênio",
+      "#Artemis",
+      "#Kennedy",
+      "#ExploraçãoEspacial",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Artemis III: foguete vai testar novo engate contra vazamento de hidrogênio",
+    "alternativos": [
+      "Artemis III: por que a NASA vai encher o tanque de um foguete incompleto",
+      "Vazamento de hidrogênio: NASA testa em janeiro o engate da Artemis III"
+    ],
+    "linha_fina": "Conjunto parcial do SLS chegou à plataforma 39B em 28 de dezembro e deve ser abastecido em 6 de janeiro, sem lançamento, para pôr à prova uma conexão redesenhada pela NASA.",
+    "meta_descricao": "Artemis III: foguete parcial está na plataforma 39B para um teste em 6 de janeiro, que põe à prova o engate redesenhado contra vazamentos de hidrogênio.",
+    "slug": "artemis-iii-teste-engate-vazamento-hidrogenio",
+    "palavra_chave": "Artemis III",
+    "secundarias": [
+      "vazamento de hidrogênio",
+      "engate rápido",
+      "hidrogênio líquido",
+      "plataforma 39B"
+    ],
+    "contagem_palavras": 790,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, o foguete parado na plataforma ao crepúsculo, só com o estágio central laranja e dois propulsores brancos, sem cápsula no topo, ao lado da torre de serviço metálica, com vapor branco junto à base, sem chamas e sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, corte de um engate rápido de hidrogênio líquido, com tubo metálico de parede dupla encaixado num anel de aço preso à espuma laranja do foguete, anéis escuros de vedação na junta, gelo no metal e um fio de vapor, sem texto.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma cápsula cônica prateada com quatro painéis solares em X se aproxima, em órbita, de um módulo de teste com pernas de pouso abertas, com a curva azul e branca da Terra ao fundo, sem texto.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística de um astronauta na ponta do braço robótico da Estação Espacial, com um módulo de bomba nas mãos. Proporções e detalhes são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Astronauta de traje branco e visor espelhado, de pé sobre um braço robótico, segura uma grande caixa revestida de manta branca, com a Terra azul abaixo.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística da chave Allen usada como alavanca no engate de uma linha de amônia, recurso relatado pelo podcast Astronomy Daily. O formato da conexão é aproximado.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Luva branca de traje espacial segura uma chave Allen encaixada no orifício de uma conexão metálica entre duas mangueiras revestidas.",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística de um módulo de bomba em corte, com as quatro linhas de fluido já conectadas, etapa que ainda falta na reserva. A disposição das peças e o azul do líquido são ilustrativos.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Caixa revestida de manta branca, aberta em corte, mostra motor, bomba, tanque e tubos, com quatro mangueiras ligadas à lateral e a Terra ao fundo.",
+    "antes_do_paragrafo": 14
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística da Estação Espacial Internacional com os radiadores brancos estendidos entre os painéis solares. É por eles que o calor levado pela amônia sai para o espaço.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Vista ampla da estação espacial em órbita, com radiadores brancos sanfonados no centro e painéis solares alaranjados nas pontas, acima da Terra.",
+    "antes_do_paragrafo": 17
+  }
+]
