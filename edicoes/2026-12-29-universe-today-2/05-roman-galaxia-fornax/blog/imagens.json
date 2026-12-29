@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.png",
+    "legenda": "Fornax A, no centro, com a espiral NGC 1317 à esquerda, no campo que o telescópio Roman registrou em 9 horas. O véu e as cascas de estrelas em volta são marcas de fusões.",
+    "credito": "Crédito: NASA, STScI, Caltech/IPAC; processamento: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA",
+    "alt": "Galáxia Fornax A cercada de véus e cascas de estrelas, com a espiral NGC 1317 à esquerda",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig17.png",
+    "legenda": "Ilustração do telescópio espacial Nancy Grace Roman, com o tubo aberto voltado para o observador. O fundo arroxeado é artístico.",
+    "credito": "Crédito: NASA (2026) · ilustração, uso livre com crédito, conforme as diretrizes de mídia da NASA",
+    "alt": "Ilustração do telescópio Roman no espaço, sobre fundo arroxeado com galáxias",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "imagens/fig05.png",
+    "legenda": "Mapa do brilho de Fornax A feito com o telescópio VST, do centro intenso, em azul e violeta, às bordas tênues, em vermelho. L6, L7 e L8 são três dos quatro laços novos do estudo de 2017.",
+    "credito": "Crédito: E. Iodice et al. (2017), The Astrophysical Journal 839, 21 · direitos reservados, reprodução jornalística com crédito",
+    "alt": "Mapa em cores falsas do brilho de Fornax A, com os laços de estrelas L1 a L4 e L6 a L8 marcados",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "Recorte da imagem do Roman, com Fornax A à esquerda. O resto da galáxia anã é a mancha azul muito fraca embaixo, à direita, e não a galáxia azulada e mais brilhante perto do centro.",
+    "credito": "Crédito: NASA, STScI, Caltech/IPAC; processamento: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA, via Universe Today",
+    "alt": "Recorte com Fornax A à esquerda, uma galáxia azulada perto do centro e uma mancha azul muito fraca embaixo, à direita",
+    "antes_do_paragrafo": 14
+  }
+]
