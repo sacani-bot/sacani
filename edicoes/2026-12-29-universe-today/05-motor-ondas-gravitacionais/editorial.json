@@ -1,0 +1,77 @@
+{
+  "cartola": "ONDAS GRAVITACIONAIS · PROPULSÃO",
+  "titulo": "Pesquisador calcula o empuxo e o limite de um motor hipotético movido a ondas gravitacionais",
+  "linha_fina": "Preprint descreve pares de esferas ultradensas que recuariam ao irradiar mais para um lado, sem que exista tecnologia para construí-los",
+  "chamada_redes": "🌌 Duas estrelas de nêutrons presas por uma haste, acelerando como uma maçã em queda.\n🧮 É só conta: um preprint, ainda sem revisão por pares, calcula o empuxo e o limite de um motor hipotético movido a ondas gravitacionais.\n🔩 Material para a haste? Nenhum foi proposto.\n#OndasGravitacionais #Relatividade #Astronomia #GravitationalWaves",
+  "tags_blog": [
+    "ONDAS GRAVITACIONAIS",
+    "MOTOR GRAVITACIONAL",
+    "PROPULSÃO ESPACIAL",
+    "PROPULSÃO AVANÇADA",
+    "RELATIVIDADE GERAL",
+    "ESTRELAS DE NÊUTRONS",
+    "BURACOS NEGROS",
+    "FUSÃO DE BURACOS NEGROS",
+    "SUPERCHUTE",
+    "SUPERKICK",
+    "RECUO GRAVITACIONAL",
+    "MOMENTO LINEAR",
+    "FOGUETE DE FÓTONS",
+    "EMPUXO",
+    "QUADRUPOLO",
+    "MULTIPOLOS",
+    "ANTENA END-FIRE",
+    "ANTENA YAGI",
+    "INTERFERÊNCIA DE ONDAS",
+    "SHAUN FELL",
+    "APPLIED PHYSICS",
+    "ARXIV",
+    "LIGO",
+    "VIRGO",
+    "LISA",
+    "DECIGO",
+    "TECNOASSINATURAS",
+    "SETI",
+    "VIAGEM INTERESTELAR",
+    "ALBERT EINSTEIN"
+  ],
+  "estimativa_palavras": 5028,
+  "nivel_tecnico": "Avançado",
+  "fontes": [
+    {
+      "titulo": "Fell, S. D. B. (2026). The Gravitational Engine: Generating Steady Thrust from Asymmetric Gravitational Wave Emission. Preprint submetido à Classical and Quantum Gravity",
+      "url": "https://arxiv.org/abs/2612.13617",
+      "papel": "fonte principal: texto integral lido para a reportagem e origem dos diagramas dos dois motores"
+    },
+    {
+      "titulo": "Could a Spacecraft Surf Its Own Gravitational Waves? (Andy Tomaswick, Universe Today, 13/12/2026)",
+      "url": "https://www.universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves",
+      "papel": "ponto de partida da reportagem e indicação do artigo"
+    },
+    {
+      "titulo": "González, J. A. e colegas (2007). Supermassive recoil velocities for binary black-hole mergers with antialigned spins. Physical Review Letters 98, 231101",
+      "url": "https://arxiv.org/abs/gr-qc/0702052",
+      "papel": "resumo consultado: recuos de pelo menos 2.500 km/s e previsões anteriores"
+    },
+    {
+      "titulo": "Campanelli, M. e colegas (2007). Maximum gravitational recoil. Physical Review Letters 98, 231102",
+      "url": "https://arxiv.org/abs/gr-qc/0702133",
+      "papel": "resumo consultado: recuo máximo de cerca de 4.000 km/s"
+    },
+    {
+      "titulo": "Hubble detects supermassive black hole kicked out of galactic core (ESA/Hubble, 23/3/2017)",
+      "url": "https://esahubble.org/news/heic1706/",
+      "papel": "dados sobre o buraco negro deslocado na galáxia 3C 186"
+    },
+    {
+      "titulo": "Sellers, L. e colegas (2022). Searching for Intelligent Life in Gravitational Wave Signals Part I: Present Capabilities and Future Horizons",
+      "url": "https://arxiv.org/abs/2212.02065",
+      "papel": "resumo consultado: proposta anterior de usar o LIGO na busca de naves aceleradas"
+    },
+    {
+      "titulo": "Bobrick, A. e Martire, G. (2021). Introducing Physical Warp Drives",
+      "url": "https://arxiv.org/abs/2102.06824",
+      "papel": "resumo consultado: trabalho anterior de dois pesquisadores citados nos agradecimentos"
+    }
+  ]
+}
