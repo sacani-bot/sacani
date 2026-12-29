@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig08.png",
+    "legenda": "A galáxia RUBIES-UDS-QG-z7 está no centro, em uma imagem do telescópio James Webb. A mancha azul sobreposta é o gás detectado pelo ALMA, que se estende muito além das estrelas.",
+    "credito": "Crédito: ALMA(ESO/NAOJ/NRAO)/F. Valentino et al./NASA/ESA/CSA/J. Dunlop, A. Muzzin et al. (2026) · CC BY 4.0",
+    "alt": "Campo de galáxias de várias formas e cores sobre fundo preto; no centro, uma mancha azul alongada com miolo alaranjado.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig14.png",
+    "legenda": "As antenas do ALMA no planalto de Chajnantor, nos Andes chilenos, em foto aérea de arquivo, de dezembro de 2012. O conjunto funciona como um só telescópio.",
+    "credito": "Crédito: Clem & Adri Bacri-Normier (wingsforscience.com)/ESO (2012) · CC BY 4.0",
+    "alt": "Vista aérea de dezenas de antenas parabólicas brancas espalhadas por um planalto árido e avermelhado, com montanhas no horizonte.",
+    "antes_do_paragrafo": 6
+  },
+  {
+    "arquivo": "imagens/fig09.png",
+    "legenda": "As estrelas da galáxia, em vermelho, e o gás ao redor, em azul. A imagem do James Webb foi borrada de propósito, para igualar a resolução da do ALMA; na realidade, as estrelas ocupam uma área bem menor.",
+    "credito": "Crédito: ALMA(ESO/NAOJ/NRAO)/F. Valentino et al./NASA/ESA/CSA/J. Dunlop, A. Muzzin et al. (2026) · CC BY 4.0",
+    "alt": "Mancha difusa azul alongada na diagonal, com um círculo rosado brilhante no centro, sobre fundo preto.",
+    "antes_do_paragrafo": 10
+  },
+  {
+    "arquivo": "imagens/fig02.png",
+    "legenda": "O gás que se afasta (vermelho) e o que se aproxima de nós (azul), em contornos sobre a imagem do James Webb, à esquerda. O quadrado verde marca o centro das estrelas; à direita, os dois componentes aparecem separados por velocidade.",
+    "credito": "Crédito: Valentino et al. (2026), Astronomy & Astrophysics, doi:10.1051/0004-6361/202661551 · CC BY 4.0",
+    "alt": "Dois painéis: à esquerda, fundo escuro granulado com contornos amarelos, vermelhos e azuis dentro de um retângulo branco inclinado; à direita, mapa de manchas claras com uma faixa vermelha e outra azul lado a lado.",
+    "antes_do_paragrafo": 14
+  }
+]
