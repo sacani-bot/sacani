@@ -1,0 +1,115 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 5,
+    "legenda_original": "Figure 1. Left Column: Quick-Look Pipeline (QLP; C. X. Huang et al. (2020)) generated light curves of TESS Sectors 5, 32, and 98 for J045959. Stellar variability has been subtracted using the GP architecture in T. M. Wainer et al. (2026) (see Appendix B). Right Column: Examples of exocomet transits modeled in J045959. Both exocomets demonstrate the characteristic ’shark fin’ morphology with a steep ingress and exponential decay back to baseline in egress. The top panel shows an increase in flux right before ingress, which may be the result of incomplete subtraction of stellar variability or forward scattering of dust in the coma (See Section 4.3 for more details). The exocomet model, over-plotted in cyan, describes both events well.",
+    "legenda_pt": "O brilho de WISE J045959.96-084136.7 ao longo do tempo. À esquerda, os três períodos em que o TESS observou a estrela, já sem a variação própria dela: a faixa em torno de 1,00 é o brilho normal, e cada mergulho é uma passagem. À direita, dois eventos ampliados, com os dados em preto e o modelo de cometa em ciano: queda rápida, recuperação lenta. No de cima, o brilho sobe cerca de 1% antes da queda. O tempo está em dias.",
+    "alt": "Cinco gráficos de pontos pretos: três séries longas com muitos mergulhos estreitos, à esquerda, e dois mergulhos ampliados com uma curva ciano sobreposta, à direita.",
+    "credito": "Crédito: Bell et al. (2026), preprint, arXiv:2612.25147 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 6,
+    "legenda_original": "Figure 2. Left Column: QLP generated light curves of TESS Sectors 1, 28, and 68 for TYC-8830. Stellar variability has been subtracted using the GP architecture of T. M. Wainer et al. (2026) (Appendix B). Right Column: The top panel shows an example of a multi-component exocomet transit modeled in TYC-8830. The transit shows the typical asymmetric transit morphology. The bottom panel shows a short duration, shallow, Gaussian transit observed in TYC-8830 that may be the result of an exocomet, dust dipper, or other transiting debris (see Section 3.3).",
+    "legenda_pt": "O brilho de TYC 8830-410-1 nos três períodos do TESS usados no estudo (à esquerda), com a variação própria da estrela já descontada. À direita, os dois tipos de evento que convivem ali. Em cima, um mergulho assimétrico, com um degrau na descida, reproduzido pela soma de dois cometas (curva ciano). Embaixo, um mergulho raso e simétrico, em forma de sino (curva magenta), que pode ser cometa, nuvem de poeira ou outro tipo de detrito.",
+    "alt": "Cinco gráficos de pontos pretos: três séries longas com mergulhos e lacunas, à esquerda; à direita, um mergulho com degrau e curva ciano e outro simétrico com curva magenta.",
+    "credito": "Crédito: Bell et al. (2026), preprint, arXiv:2612.25147 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 7,
+    "legenda_original": "Figure 3. Size distributions for J045959 and TYC-8830, plotted with the other transiting exocomet systems, the solar system, 3I/ATLAS, and 2I/Borisov (1I/Oumuamua’s estimated radius is smaller than our x-axis lower limit). For J045959 we report a broken power law index of γR<break = 0.12 ± 0.52 below the break point at 1.88 km and γR>break = 4.68 ± 2.42 above the break point. For TYC-8830 we report a power-law index of γR<break = 0.28 ± 1.98 below the break point of 3.37 km and γR>break = 4.1 ± 6.12 above the break point. The distribution for TYC-8830 contains both exocomets and other indeterminate transiting debris.",
+    "legenda_pt": "Quantos corpos de cada tamanho passam diante de cada estrela. O eixo horizontal traz o raio estimado, em quilômetros; o vertical, o número de trânsitos por dia de corpos com pelo menos aquele raio. Verde é J045959; azul-claro, TYC-8830 (cometas e detritos juntos); lilás, RZ Psc; amarelo, Beta Pictoris; as linhas cinzentas pontilhadas, o Sistema Solar. As retas mudam de inclinação no ponto de quebra, menos a de Beta Pictoris, que é uma só. As verticais vermelhas marcam os raios estimados dos visitantes interestelares 2I/Borisov e 3I/ATLAS.",
+    "alt": "Gráfico em escala logarítmica com quatro séries de pontos coloridos que descem da esquerda para a direita, retas ajustadas, linhas cinzentas pontilhadas e duas linhas verticais vermelhas pontilhadas.",
+    "credito": "Crédito: Bell et al. (2026), preprint, arXiv:2612.25147 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 9,
+    "legenda_original": "Figure 4. Exocomets in J045959 plotted as a function of comet radius and semi-major axis. Comet radius appears to increase as semi-major axis increases. The purple dashed line is our best-fit power law to the data from scipy.optimize.curve_fit, which yields a power law index of γ = −0.11 ± 0.58.",
+    "legenda_pt": "Raio estimado dos exocometas de J045959 (eixo vertical, em quilômetros) contra o tamanho estimado da órbita (eixo horizontal, em unidades astronômicas, a distância média entre a Terra e o Sol). Cada ponto é um trânsito, e a linha roxa tracejada é o melhor ajuste. Os raios parecem crescer com a distância, mas os autores atribuem a tendência, com mais probabilidade, a um efeito de linha de visada: vários cometas pequenos vistos como se fossem um só.",
+    "alt": "Gráfico de dispersão em escala logarítmica com pontos cinza espalhados em torno de uma reta roxa tracejada que sobe da esquerda para a direita.",
+    "credito": "Crédito: Bell et al. (2026), preprint, arXiv:2612.25147 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 16,
+    "legenda_original": "Figure 5. GP fit for Sector 32 of J045959. Top panel: The normalized QLP light curve of J045959 Sector 32 before removing stellar variability with a GP. The median GP value is shown with the solid blue line, and the 1σ uncertainties are shaded in blue. The uncertainties are large in regions where exocomet candidates and variability of uncertain origins were masked prior to performing the GP fit. Bottom panel: The normalized QLP light curve of J045959 Sector 32 after removing stellar variability. The exocomet transits are readily identifiable from the detrended baseline.",
+    "legenda_pt": "Como a equipe separou a estrela dos cometas em J045959. No alto, o brilho medido pelo TESS num dos períodos (pontos pretos) e a curva azul que estima a variação da própria estrela; o azul-claro é a margem de incerteza, maior nos trechos em que os possíveis cometas foram encobertos antes do cálculo. Embaixo, o que resta depois de descontada essa variação: uma linha de base plana, em que os mergulhos aparecem com nitidez.",
+    "alt": "Dois gráficos empilhados: no de cima, pontos pretos ondulantes seguidos por uma curva azul com manchas azul-claras; no de baixo, os pontos formam uma faixa plana com vários mergulhos.",
+    "credito": "Crédito: Bell et al. (2026), preprint, arXiv:2612.25147 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 17,
+    "legenda_original": "Figure 6. GP fit for Sector 28 of TYC-8830. Top panel: The normalized QLP light curve of TYC-8830 Sector 28 before removing stellar variability with a GP. The median GP value is shown with the solid blue line, and the 1σ uncertainties are shaded in blue. The uncertainties are large in regions where exocomet candidates and transiting debris were masked out prior to preforming the GP fit. Bottom panel: The normalized QLP light curve of TYC-8830 Sector 28 after removing stellar variability. The exocomet and other debris transits are distinct from the detrended baseline.",
+    "legenda_pt": "A mesma limpeza aplicada a TYC-8830. No painel de cima, o brilho original da estrela varia muito, inclusive com uma queda longa e funda perto do fim do período; a curva azul acompanha essa variação e a faixa azul-clara indica a incerteza do ajuste. No de baixo, com a variação descontada, sobram os mergulhos atribuídos a cometas e a outros detritos, destacados sobre uma base plana. O tempo está em dias e o brilho é relativo ao normal da estrela.",
+    "alt": "Dois gráficos empilhados: no de cima, uma curva preta e azul sobe devagar, despenca e volta a subir; no de baixo, uma faixa plana de pontos com mergulhos isolados e em grupo.",
+    "credito": "Crédito: Bell et al. (2026), preprint, arXiv:2612.25147 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 17,
+    "legenda_original": "Figure 7. From left to right: A classic shark-fin exocomet transit, a classic shark-fin transit with a flux increase before ingress, and a reverse shark-fin transit.",
+    "legenda_pt": "Três formatos de passagem lado a lado. À esquerda, a barbatana de tubarão clássica: queda brusca e retorno gradual do brilho. No centro, a mesma forma, precedida por um leve aumento de luz. À direita, a barbatana invertida, em que o brilho cai aos poucos e se recupera depressa. Os pontos pretos são dados do TESS e a curva ciano é o modelo. A origem da forma invertida não está clara, e os autores deixaram esses eventos fora da análise.",
+    "alt": "Três gráficos lado a lado, cada um com um mergulho de pontos pretos e uma curva ciano; nos dois primeiros a descida é mais íngreme e, no terceiro, a subida.",
+    "credito": "Crédito: Bell et al. (2026), preprint, arXiv:2612.25147 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 18,
+    "legenda_original": "Figure 8. Left: A 2-component exocomet transit. Right: a 2-component Gaussian debris transit.",
+    "legenda_pt": "Quando duas passagens se sobrepõem. À esquerda, dois mínimos próximos reproduzidos pela soma de dois cometas (curva ciano): o brilho começa a voltar, cai outra vez e só então se recupera. À direita, dois mergulhos simétricos descritos por duas curvas em forma de sino (magenta), classificados apenas como detritos em trânsito. Os pontos pretos são os dados do TESS; o eixo vertical é o brilho relativo da estrela e o horizontal, o tempo em dias.",
+    "alt": "Dois gráficos lado a lado, cada um com dois mergulhos vizinhos de pontos pretos; a curva sobreposta é ciano no da esquerda e magenta no da direita.",
+    "credito": "Crédito: Bell et al. (2026), preprint, arXiv:2612.25147 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Ilustração (ESO, eso1432a)",
+    "pagina": 1,
+    "legenda_original": "Artist’s impression of exocomets around Beta Pictoris. This artist’s impression shows exocomets orbiting the star Beta Pictoris. Astronomers analysing observations of nearly 500 individual comets made with the HARPS instrument at ESO’s La Silla Observatory have discovered two families of exocomets around this nearby young star. The first consists of old exocomets that have made multiple passages near the star. The second family, shown in this illustration, consists of younger exocomets on the same orbit, which probably came from the recent breakup of one or more larger objects.",
+    "legenda_pt": "Concepção artística, de 2014, de exocometas em torno de Beta Pictoris, uma das duas estrelas que já tinham cometas estudados em detalhe por trânsito antes deste trabalho. O desenho mostra uma família de cometas jovens na mesma órbita, provavelmente nascidos da quebra recente de um ou mais corpos maiores. Não é uma fotografia nem retrata as duas estrelas do novo estudo: nenhum desses cometas pode ser visto diretamente, só a sombra ou a absorção que eles causam na luz da estrela.",
+    "alt": "Ilustração de uma estrela branco-azulada brilhante atravessada por uma faixa inclinada de poeira alaranjada, com vários cometas de caudas claras ao redor, sobre fundo escuro estrelado.",
+    "credito": "Crédito: ESO/L. Calçada (2014), eso1432a · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso1432a/"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Ilustração de acervo (NASA, satélite TESS)",
+    "pagina": 1,
+    "legenda_original": "Artist's concept of NASA's TESS (Transiting Exoplanet Survey Satellite).",
+    "legenda_pt": "Ilustração do TESS, o satélite da NASA cujos dados de arquivo revelaram os trânsitos descritos no estudo. As quatro câmeras aparecem dentro do anteparo em forma de cone, à esquerda. É uma concepção artística, não uma fotografia do satélite em órbita.",
+    "alt": "Ilustração de um satélite prateado com dois painéis solares azuis, uma antena circular branca e quatro câmeras escuras dentro de um anteparo cônico, diante de um fundo de estrelas.",
+    "credito": "Crédito: NASA's Goddard Space Flight Center (data não informada) · uso livre segundo as diretrizes de mídia da NASA",
+    "url_origem": "https://science.nasa.gov/mission/tess/"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Imagem de acervo (NASA, mosaico do céu do TESS)",
+    "pagina": 1,
+    "legenda_original": "This view of the whole sky was constructed from 96 TESS sectors. By the end of September 2025, when the last image of this mosaic was captured, TESS had discovered 679 exoplanets (blue dots) and 5,165 candidates (orange dots). The glowing arc running through the center is the plane of the Milky Way. The Large Magellanic Cloud can be seen along the bottom edge just left of center. Black areas within the oval indicate regions TESS has not yet imaged.",
+    "legenda_pt": "O céu inteiro visto pelo TESS, num mosaico de 96 setores observados até setembro de 2025. O arco claro é o plano da Via Láctea, e as áreas pretas dentro da oval ainda não tinham sido fotografadas. Os pontos marcam planetas confirmados (azuis) e candidatos (laranja), não exocometas: a imagem de acervo mostra a varredura do céu que também registrou as estrelas do estudo.",
+    "alt": "Mapa oval do céu em tons de cinza-azulado, com um arco claro em forma de U, milhares de pontos azuis e laranja espalhados e algumas faixas e um bloco pretos.",
+    "credito": "Crédito: NASA/MIT/TESS e Veselin Kostov (University of Maryland College Park), 2026 · uso livre segundo as diretrizes de mídia da NASA",
+    "url_origem": "https://science.nasa.gov/missions/tess/nasas-planet-hunting-tess-reveals-dazzling-night-sky/"
+  }
+]

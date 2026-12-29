@@ -1,0 +1,183 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto 1 (NASA)",
+    "pagina": 1,
+    "legenda_original": "This image from NASA’s Nancy Grace Roman Space Telescope showcases a galactic odd couple. Located about 65 million light-years away, the pair includes the textbook spiral galaxy NGC 1317 just left of center and the lenticular galaxy NGC 1316, better known as Fornax A, in the middle. The haze of stars and concentric shells surrounding Fornax A signals a complicated merger history. Since Fornax A has interesting features across the electromagnetic spectrum, from a surplus of exploding stars called type Ia supernovae to radio lobes from its central black hole, it’s an excellent target for different missions to study in a variety of wavelengths. Roman’s broad view helps offer context by capturing the galaxy’s cosmic ecosystem: Other telescopes would have to stitch together over a hundred images across more than a month of observations to cover what Roman captured in just 9 hours in a single frame with similar resolution.",
+    "legenda_pt": "Fornax A, no centro, e a espiral NGC 1317, à esquerda, no campo inteiro registrado pelo telescópio Roman em 9 horas. O véu de estrelas e as cascas concêntricas em volta da galáxia maior denunciam uma história complicada de fusões. As áreas pretas nas bordas acompanham o contorno do campo observado.",
+    "alt": "Galáxia Fornax A cercada de véus e cascas de estrelas, com a espiral NGC 1317 à esquerda",
+    "credito": "Crédito: NASA, STScI, Caltech/IPAC; processamento: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA",
+    "url_origem": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Fornax A Close-Up (NASA)",
+    "pagina": 1,
+    "legenda_original": "Fornax A’s bright core is home to dense dust silhouetted against starlight. Roman’s sensitive infrared Wide Field Instrument detects these faint knots and filaments, offering clues to a major merger in the galaxy's past.",
+    "legenda_pt": "O núcleo brilhante de Fornax A visto pelo Roman. Os fios acastanhados são poeira densa em silhueta contra a luz das estrelas, pista de uma grande fusão no passado da galáxia.",
+    "alt": "Núcleo claro de Fornax A com filamentos de poeira acastanhados",
+    "credito": "Crédito: NASA, STScI, Caltech/IPAC; processamento: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA",
+    "url_origem": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Hubble Spies Cosmic Dust Bunnies (NASA/ESA)",
+    "pagina": 1,
+    "legenda_original": "Like dust bunnies that lurk in corners and under beds, surprisingly complex loops and blobs of cosmic dust lie hidden in the giant elliptical galaxy NGC 1316. This image made from data obtained with the NASA Hubble Space Telescope reveals the dust lanes and star clusters of this giant galaxy that give evidence that it was formed from a past merger of two gas-rich galaxies.",
+    "legenda_pt": "A região central de NGC 1316 na imagem do Hubble divulgada em 2005, com dados de março de 2003. As faixas e manchas escuras são poeira, atribuída ao material de uma ou mais galáxias espirais engolidas.",
+    "alt": "Centro da galáxia NGC 1316 com faixas escuras de poeira, visto pelo Hubble",
+    "credito": "Crédito: NASA, ESA e The Hubble Heritage Team (STScI/AURA); agradecimento: P. Goudfrooij (STScI) (2005) · uso livre com crédito"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "eso1734d (ESO)",
+    "pagina": 1,
+    "legenda_original": "Annotated view of the sky surrounding NGC 1316. This annotated view labels the major galaxies around NGC 1316, a lenticular galaxy that is both in the constellation of Fornax (The Furnace) and in the Fornax Cluster. This astonishingly deep view of the cluster was captured by the VLT Survey Telescope as part of the Fornax Deep Survey.",
+    "legenda_pt": "A vizinhança de NGC 1316 no levantamento profundo de Fornax, feito com o telescópio VST, no Chile, com as principais galáxias identificadas. As auréolas coloridas em torno das estrelas brilhantes são reflexos na óptica do telescópio e da câmera, e não objetos celestes.",
+    "alt": "Campo de estrelas com os nomes das galáxias em torno de NGC 1316",
+    "credito": "Crédito: ESO/A. Grado e L. Limatola (2017) · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso1734d/"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 2 (Iodice et al., 2017)",
+    "pagina": 1,
+    "legenda_original": "Figure 2. Structure of NGC 1316 as it appears in the g band, plotted in surface brightness levels (shown in the colorbar). The image size is ∼ 1 × 0.6 square degrees. The most luminous substructure are marked on the image. The known loops presented by Schweizer (1980) and Richtler et al. (2014) are L1, L2, L3 and L4, while the new and faintest ones found in the deep VST data are on the N-NW. The peculiar sharp boundaries on the S-SE side are delimited by the dashed lines.",
+    "legenda_pt": "Mapa do brilho de NGC 1316 na luz verde-azulada (banda g). As cores vão do centro mais intenso, em azul e violeta, às bordas mais tênues, em vermelho. L1 a L4 são laços já conhecidos; L6, L7 e L8, os laços fracos que o levantamento de 2017 revelou.",
+    "alt": "Mapa em cores falsas do brilho de NGC 1316 com os laços L1 a L8 marcados",
+    "credito": "Crédito: E. Iodice et al. (2017), The Astrophysical Journal 839, 21 · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 3 (Iodice et al., 2017)",
+    "pagina": 1,
+    "legenda_original": "Figure 3. Enlarged regions of the mosaic shown in Fig. 1, of about 1 × 1 square degrees around NGC 1316 in r band, plotted in surface brightness levels (shown in the colorbar). Black lines are the following surface brightness levels: 29.65, 29.9, 30.05, 30.1 mag/arcsec2. The brightest part of close stars were subtracted off. The extended loop in the SW area (L5) and the new faint loop on the NW (L9) are marked on the image. Right Ascension and Declination in degrees are reported on the horizontal and vertical axes.",
+    "legenda_pt": "Os arredores de NGC 1316 na luz vermelha (banda r), com os contornos dos dois laços mais externos: L5, a sudoeste, que chega a cerca de 160 quiloparsecs do centro (uns 520 mil anos-luz), e L9, a noroeste, menor e mais fraco. Os círculos são estrelas brilhantes subtraídas da imagem.",
+    "alt": "Mapa em cores falsas dos arredores de NGC 1316 com os laços L5 e L9 indicados",
+    "credito": "Crédito: E. Iodice et al. (2017), The Astrophysical Journal 839, 21 · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Fornax_A_dwarf (Universe Today, recorte da imagem da NASA)",
+    "pagina": 1,
+    "legenda_original": "It's very faint, but this image shows the loop extending from the Fornax A's lower right. A small blue region near the end of the loop is the remains of the dwarf galaxy that created the loop during merger activity.",
+    "legenda_pt": "Recorte da imagem do Roman com Fornax A à esquerda e, no canto inferior direito, a tênue mancha azul que a NASA descreve como o resto do núcleo de uma galáxia anã desfeita pela fusão. O laço largo formado por ela mal se distingue do fundo.",
+    "alt": "Recorte com Fornax A à esquerda e uma mancha azul muito fraca embaixo, à direita",
+    "credito": "Crédito: NASA, STScI, Caltech/IPAC; processamento: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 11 (Iodice et al., 2017)",
+    "pagina": 1,
+    "legenda_original": "Figure 11. The extracted snapshot at 3 Gyr from the GalMer database for a merging of two giant equal-mass disk galaxies. The total (stars + gas) surface density and the gas surface density are shown in the top left and top right panels, respectively. The stellar kinematics is shown in the middle panels (rotation velocity on the left and velocity dispersion on the right). The bottom panels show the azimuthally-averaged surface brightness profile (left) and the P.A. and ellipticity profiles (right) of the fitted isophotes.",
+    "legenda_pt": "Simulação da fusão de duas galáxias de disco de massa igual, 3 bilhões de anos depois do início. No alto, estrelas com gás (à esquerda) e só o gás (à direita); no meio, a rotação e a dispersão das velocidades das estrelas; embaixo, os perfis de brilho e de forma. É um dos cenários que a equipe comparou com a galáxia real.",
+    "alt": "Seis painéis de uma simulação de fusão de galáxias, com longas caudas de maré",
+    "credito": "Crédito: E. Iodice et al. (2017), The Astrophysical Journal 839, 21 · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Fig. 2 (Serra et al., 2019)",
+    "pagina": 1,
+    "legenda_original": "Fig. 2. Primary-beam corrected, constant column density H i contours overlaid on a r-band image from the Fornax Deep Survey (Iodice et al. 2017). The contour levels are 2.7 × 10^19 × 2^n cm−2 (n = 0, 1, 2, ...). The lowest contour corresponds to a 3σ signal in a single channel at the centre of the H i cube (coincident with NGC 1316) but has lower significance further out. The Gaussian restoring PSF in the bottom-left corner has a FWHM of 36.7'' × 28.1'' and position angle 109 deg. The scale bar in the top-left corner represents 20 kpc (∼ 3.5' at a distance of 20 Mpc). The H i properties of the labelled sources are listed in Table 2.",
+    "legenda_pt": "Em vermelho, o hidrogênio atômico detectado pelo radiotelescópio MeerKAT, sobre a imagem óptica do levantamento de Fornax. As nuvens das caudas TN, ao norte, e TS, ao sul, somam a maior parte desse gás e indicam que a fusão antiga envolveu uma galáxia rica em gás.",
+    "alt": "Contornos vermelhos de hidrogênio sobre imagem em negativo de NGC 1316 e vizinhas",
+    "credito": "Crédito: P. Serra et al. (2019), Astronomy & Astrophysics 628, A122 · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Fig. 1 (Maccagni et al., 2020)",
+    "pagina": 1,
+    "legenda_original": "Fig. 1. Fornax A seen by MeerKAT at 1.44 GHz. The radio emission is in red, as well as the background and foreground sources. The 3-colour composite image (from the gri bands) of the same field of view is taken from the Fornax Deep Survey (Iodice et al. 2017).",
+    "legenda_pt": "Os lobos de rádio de Fornax A, em vermelho, registrados pelo MeerKAT em 1,44 GHz sobre a imagem óptica da mesma região. A galáxia é a mancha clara do centro, e a emissão de rádio se estende muito além das estrelas.",
+    "alt": "Dois enormes lobos vermelhos de emissão de rádio de cada lado da galáxia Fornax A",
+    "credito": "Crédito: F. M. Maccagni et al. (2020), Astronomy & Astrophysics 634, A9 · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "NGC 1317 Close-Up (NASA)",
+    "pagina": 1,
+    "legenda_original": "Unlike the disrupted structure of Fornax A, neighboring galaxy NGC 1317 retains its well-defined spiral arms and a bright ring of young stars surrounding its core. Further analysis of Roman’s observations will help astronomers determine the galaxies’ precise positions and whether an interaction or merger may lie in their future.",
+    "legenda_pt": "NGC 1317 vista de perto pelo Roman: em volta do núcleo alongado, um anel de estrelas jovens salpicado de pontos azulados. Ao contrário da vizinha Fornax A, ela conserva a estrutura espiral bem definida.",
+    "alt": "Galáxia NGC 1317 com núcleo claro cercado por anel de estrelas jovens",
+    "credito": "Crédito: NASA, STScI, Caltech/IPAC; processamento: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA",
+    "url_origem": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Dwarf Galaxy (NASA)",
+    "pagina": 1,
+    "legenda_original": "This hazy blue cluster of stars is a dwarf galaxy, one of many Roman reveals in the background of this image. With far fewer stars than larger galaxies like the Milky Way, dwarf galaxies offer astronomers a window into the early universe and clues about dark matter, while serving as building blocks for larger galaxies over billions of years.",
+    "legenda_pt": "Uma das muitas galáxias anãs que aparecem ao fundo da imagem do Roman. É um objeto diferente da anã desfeita no laço de Fornax A. Galáxias assim, com muito menos estrelas que a Via Láctea, servem de tijolos para as maiores ao longo de bilhões de anos.",
+    "alt": "Nuvem azulada e difusa de estrelas, uma galáxia anã, entre galáxias distantes",
+    "credito": "Crédito: NASA, STScI, Caltech/IPAC; processamento: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA",
+    "url_origem": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Interacting Galaxies (NASA)",
+    "pagina": 1,
+    "legenda_original": "Roman's sensitivity to infrared light and sharp resolution also captured galaxies far beyond Fornax A, revealing their shapes and features despite their extreme distance. This pair is interacting and possibly heading for a merger of its own: look closely at the distorted appearance and streaming tidal tails.",
+    "legenda_pt": "Bem além de Fornax A, um par de galáxias em interação exibe formas distorcidas e longas caudas de maré. A dupla pode estar a caminho da própria fusão.",
+    "alt": "Par de galáxias distorcidas com caudas curvas de estrelas sobre fundo escuro",
+    "credito": "Crédito: NASA, STScI, Caltech/IPAC; processamento: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA",
+    "url_origem": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Gravitationally Lensed Galaxy (NASA)",
+    "pagina": 1,
+    "legenda_original": "Roman’s sharp view also captures distant galaxies whose light is bent and magnified by the gravity of massive objects closer to us. This effect, known as gravitational lensing, allows astronomers to study otherwise faint and distant galaxies across the universe. The foreground galaxy in this field glows orange, and the blue arcs at the left of that are warped views of a distant background galaxy.",
+    "legenda_pt": "Lente gravitacional no campo de Fornax A: os arcos azuis à esquerda da galáxia alaranjada são imagens deformadas de outra galáxia, muito mais distante, cuja luz foi curvada e ampliada pela gravidade.",
+    "alt": "Galáxia alaranjada com pequenos arcos azuis à esquerda, efeito de lente gravitacional",
+    "credito": "Crédito: NASA, STScI, Caltech/IPAC; processamento: Alyssa Pagan (STScI), Joseph DePasquale (STScI), Robert Hurt (Caltech/IPAC), Dario Fadda (STScI), Maxime Rizzo (NASA Goddard) (2026) · uso livre com crédito, conforme as diretrizes de mídia da NASA",
+    "url_origem": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "eso0024a (ESO)",
+    "pagina": 1,
+    "legenda_original": "Colour composite photo of the central area of NGC 1316, a giant elliptical galaxy in the Fornax cluster of galaxies. Many dark dust clouds and lanes are visible. Some of the star-like objects in the field are globular clusters of stars that belong to the galaxy. It is based on CCD exposures, obtained with the 8.2-m VLT/ANTU telescope and the FORS-1 multi-mode instrument through B (blue), V (green-yellow) and I (here rendered as red) filters, respectively. The \"pyramids\" above and below the bright centre of the galaxy and the vertical lines at some of the brighter stars are caused by overexposure (\"CCD bleeding\"). The field measures 6.8 x 6.8 arcmin2, with 0.2 arcsec/pixel. The image quality of this composite is about 0.9 arcsec. North is up and East is left.",
+    "legenda_pt": "A região central de NGC 1316 em imagem do VLT, no Chile, divulgada pelo ESO em 2000. As nuvens escuras são poeira, e alguns dos pontos em volta são aglomerados globulares da própria galáxia. Os riscos verticais no centro e nas estrelas mais brilhantes são defeitos de superexposição.",
+    "alt": "Centro luminoso da galáxia NGC 1316 com nuvens escuras de poeira, em imagem do VLT",
+    "credito": "Crédito: ESO (2000) · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/eso0024a/"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "vst_lombardi_5 (ESO)",
+    "pagina": 1,
+    "legenda_original": "The VLT Survey Telescope (VST) at Cerro Paranal. The VST is a state-of-the-art 2.6-metre telescope equipped with OmegaCAM, a monster 268 megapixel CCD camera with a field of view four times the area of the full Moon. It will survey the visible-light sky. The VST is the result of a joint venture between ESO and the Capodimonte Astronomical Observatory (OAC) of Naples, a research centre of the Italian National Institute for Astrophysics (INAF).",
+    "legenda_pt": "O telescópio VST, de 2,6 metros, dentro da cúpula no Cerro Paranal, no Chile. Foi com ele e com sua câmera de 268 megapixels que o levantamento profundo de Fornax registrou os laços mais tênues de NGC 1316.",
+    "alt": "Telescópio VST dentro da cúpula aberta, com o céu azul ao fundo",
+    "credito": "Crédito: ESO/G. Lombardi (glphoto.it) (2011) · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/vst_lombardi_5/"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Roman_BeautyPass2026-med (NASA)",
+    "pagina": 1,
+    "legenda_original": "Sem legenda na galeria da NASA. Identificação do arquivo: \"Roman_BeautyPass2026\", na seção de ilustrações da nave (\"spacecraft-illustrations\").",
+    "legenda_pt": "Ilustração do telescópio espacial Nancy Grace Roman, com o tubo aberto voltado para o observador. O fundo com galáxias e filamentos arroxeados é artístico.",
+    "alt": "Ilustração do telescópio Roman no espaço, sobre fundo arroxeado com galáxias",
+    "credito": "Crédito: NASA (2026) · ilustração, uso livre com crédito, conforme as diretrizes de mídia da NASA",
+    "url_origem": "https://science.nasa.gov/mission/roman-space-telescope/images/"
+  }
+]

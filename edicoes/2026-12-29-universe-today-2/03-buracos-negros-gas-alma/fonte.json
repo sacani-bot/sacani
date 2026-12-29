@@ -1,0 +1,39 @@
+{
+  "titulo_original": "SALVAGE II: no systematic molecular gas depletion in the central 2 kpc of AGN hosts",
+  "autores": [
+    "Scott Wilkinson",
+    "Chiara Circosta",
+    "Toby Brown",
+    "Sara L. Ellison",
+    "Shoshannah Byrne-Mamahit",
+    "Almudena Alonso-Herrero",
+    "Santiago Garcia-Burillo",
+    "Federico Esposito"
+  ],
+  "instituicoes": [
+    "Departamento de Física e Astronomia, Universidade de Victoria, Canadá",
+    "ESA, Centro Europeu de Astronomia Espacial (ESAC), Espanha",
+    "Instituto de Radioastronomia Milimétrica (IRAM), França",
+    "Centro Herzberg de Pesquisa em Astronomia e Astrofísica, Conselho Nacional de Pesquisa do Canadá",
+    "Centro de Astrobiologia (CAB, CSIC-INTA), Espanha",
+    "Observatório Astronômico Nacional (OAN-IGN), Observatório de Madri, Espanha"
+  ],
+  "veiculo": "Monthly Notices of the Royal Astronomical Society 552(3), stag1796 (publicado on-line em 23 de setembro de 2026); texto lido na versão dos autores, arXiv:2609.25371v1, de 21 de setembro de 2026, registrada como aceita pela revista",
+  "veiculo_curto": "Monthly Notices of the Royal Astronomical Society",
+  "ano": 2026,
+  "volume_paginas": "552(3), stag1796",
+  "doi": "10.1093/mnras/stag1796",
+  "doi_arxiv": "10.48550/arXiv.2609.25371",
+  "arxiv": "2609.25371",
+  "url_principal": "https://doi.org/10.1093/mnras/stag1796",
+  "origem_pauta": "editor",
+  "url_universetoday": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
+  "titulo_universetoday": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
+  "autor_universetoday": "Matthew Williams",
+  "licenca": "Artigo publicado sob Creative Commons Atribuição 4.0 Internacional (CC BY 4.0), segundo o registro da editora no Crossref. As figuras do artigo foram extraídas da versão dos autores no arXiv (2609.25371v1), distribuída sob a licença não exclusiva do arXiv. Fotografia do ESO sob CC BY 4.0; ilustrações de NASA, ESA, CSA e STScI reproduzidas com crédito.",
+  "licenca_curta": "CC BY 4.0 (artigo publicado; figuras da versão do arXiv)",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Wilkinson, S., Circosta, C., Brown, T., Ellison, S. L., Byrne-Mamahit, S., Alonso-Herrero, A., Garcia-Burillo, S., Esposito, F. (2026). SALVAGE II: no systematic molecular gas depletion in the central 2 kpc of AGN hosts. Monthly Notices of the Royal Astronomical Society, 552(3), stag1796. https://doi.org/10.1093/mnras/stag1796. arXiv:2609.25371",
+  "n_paginas": 20,
+  "n_figuras": 14
+}

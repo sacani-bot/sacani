@@ -1,0 +1,189 @@
+[
+ {
+  "id": "fig01",
+  "arquivo": "imagens/fig01.png",
+  "rotulo_original": "Imagem do post (conceito da base)",
+  "pagina": 1,
+  "legenda_original": "NASA's concept of the Moon Base, a permanent outpost on the lunar surface. Credit: NASA",
+  "legenda_pt": "Concepção artística da base lunar que a NASA pretende erguer na região do polo sul, com módulos, veículos e equipamentos espalhados pelo terreno. É uma ilustração: nada disso existe ainda na superfície, e cada peça terá de ser entregue por uma nave.",
+  "alt": "Ilustração de uma planície lunar clara com módulos e veículos espalhados, crateras em sombra, o Sol baixo e a Terra em fase crescente no céu preto.",
+  "credito": "Crédito: NASA (2026) · ilustração, domínio público, via Universe Today",
+  "url_origem": "https://www.universetoday.com/articles/nasa-awards-contract-for-the-moon-bases-transportation-system"
+ },
+ {
+  "id": "fig02",
+  "arquivo": "imagens/fig02.png",
+  "rotulo_original": "Moon Base User's Guide, p. 4",
+  "pagina": 4,
+  "legenda_original": "Moon Base Phased Implementation. Phase 01: 25 launches, 21 landings, ~4,000 kg payload to surface. Phase 02: 27 launches, 24 landings, 60,000 kg payload to surface. Phase 03: 29 launches, 28 landings, 150,000 kg payload to surface. For full, up-to-date phasing implementation details, visit www.nasa.gov/ignition",
+  "legenda_pt": "Quadro das três fases da base no guia da NASA de 2026: 25 lançamentos e 21 pousos na primeira, 27 e 24 na segunda, 29 e 28 na terceira. A carga prevista na superfície sobe de cerca de 4 toneladas para 60 e depois 150 toneladas. São metas de planejamento, e a documentação da base foi atualizada em dezembro.",
+  "alt": "Página preta com três colunas, uma por fase, mostrando ícones de foguete, pouso e peso com os números de lançamentos, pousos e carga, e metas em inglês abaixo.",
+  "credito": "Crédito: NASA, Moon Base User's Guide (2026) · domínio público",
+  "url_origem": "https://www.nasa.gov/ignition/"
+ },
+ {
+  "id": "fig03",
+  "arquivo": "imagens/fig03.png",
+  "rotulo_original": "Foto do comunicado de 26 de maio de 2026",
+  "pagina": 1,
+  "legenda_original": "From left to right, models of the Blue Origin Mark 1 Lunar Lander, Astrolab Crewed Lunar Rover, Lunar Outpost Pegasus rover, and the Firely Elytra Dark orbiter are seen at the conclusion of a news conference to discuss Moon Base, a long-term lunar exploration and infrastructure initiative designed to enable sustained human presence and expanded scientific and commercial activity at the lunar South Pole, Tuesday, May 26, 2026, at the Mary W. Jackson NASA Headquarters building in Washington. NASA/Aubrey Gemignani",
+  "legenda_pt": "Maquetes de veículos comerciais ligados à base, exibidas na sede da NASA em 26 de maio de 2026. Da esquerda para a direita: o módulo de carga Mark 1, da Blue Origin; o jipe tripulado da Astrolab; o jipe Pegasus, da Lunar Outpost; e a nave Elytra Dark, da Firefly.",
+  "alt": "Quatro maquetes sobre uma mesa preta: um módulo de pouso branco e dourado, dois jipes lunares e uma nave dourada, com a bandeira da NASA ao fundo.",
+  "credito": "Crédito: NASA/Aubrey Gemignani (2026) · domínio público",
+  "url_origem": "https://www.nasa.gov/news-release/nasa-provides-update-on-moon-base-rovers-landers-missions/"
+ },
+ {
+  "id": "fig04",
+  "arquivo": "imagens/fig04.png",
+  "rotulo_original": "Foto (Blue Ghost Mission 1)",
+  "pagina": 1,
+  "legenda_original": "Carrying a suite of NASA science and technology, Firefly Aerospace’s Blue Ghost Mission 1 successfully landed at 3:34 a.m. EST on Sunday, March 2, 2025, near a volcanic feature called Mons Latreille within Mare Crisium, a more than 300-mile-wide basin located in the northeast quadrant of the Moon’s near side. Firefly Aerospace",
+  "legenda_pt": "A sombra da Blue Ghost projetada no solo da Lua, com a Terra ao alto, em foto feita pela própria nave da Firefly Aerospace. Ela pousou em 2 de março de 2025 no Mare Crisium, levando instrumentos da NASA em uma entrega comercial.",
+  "alt": "Solo lunar cinzento e cheio de crateras com a sombra de um módulo de pouso de pernas abertas; a Terra aparece como um pequeno disco claro no céu preto.",
+  "credito": "Crédito: Firefly Aerospace (2025) · imagem divulgada pela NASA, reprodução jornalística com crédito",
+  "url_origem": "https://www.nasa.gov/moonbase-systems/"
+ },
+ {
+  "id": "fig05",
+  "arquivo": "imagens/fig05.png",
+  "rotulo_original": "Foto do JPL (PIA26708, figura B)",
+  "pagina": 1,
+  "legenda_original": "Long foam spikes that absorb sound waves and electromagnetic waves cover the walls of a specialized anechoic chamber at JPL where Voyager Technologies’ Griffin-1 underwent electromagnetic interference and electromagnetic compatibility testing. NASA/JPL-Caltech",
+  "legenda_pt": "O módulo de pouso Griffin-1, da Voyager Technologies, em uma câmara do JPL com paredes de espuma que absorvem ondas sonoras e eletromagnéticas. O ensaio verifica se os componentes eletrônicos da nave não interferem uns nos outros. Resultados de testes de naves comerciais são o tipo de material que os engenheiros do novo contrato vão rever.",
+  "alt": "Módulo de pouso com painéis avermelhados e mantas prateadas, apoiado em um suporte com rodas, dentro de uma sala escura revestida de pontas de espuma azuis e cinzentas.",
+  "credito": "Crédito: NASA/JPL-Caltech (2026) · domínio público",
+  "url_origem": "https://www.nasa.gov/missions/moon-base/nasa-jpl-testing-readies-voyager-technologies-lander-for-moon-mission/"
+ },
+ {
+  "id": "fig06",
+  "arquivo": "imagens/fig06.png",
+  "rotulo_original": "Mosaico do polo sul (LROC)",
+  "pagina": 1,
+  "legenda_original": "This mosaic of the Moon’s South Pole was created using images captured by the Lunar Reconnaissance Orbiter Camera (LROC). As the spacecraft passed over the lunar pole every two hours, images were collected over the course of a month to build a complete view of the region from 80° south latitude to the pole. The mosaic contains 288 images, and subtle changes in lighting can be seen where the month-long imaging period began and ended. NASA/GSFC/Arizona State University",
+  "legenda_pt": "Mosaico de 288 imagens da câmera LROC, da sonda Lunar Reconnaissance Orbiter, que cobre a região entre 80 graus de latitude sul e o polo, no centro. As fotos foram reunidas ao longo de um mês. As sombras dentro das crateras dão ideia da dificuldade de escolher onde pousar.",
+  "alt": "Disco em preto e branco com o polo sul da Lua visto de cima, coberto de crateras de vários tamanhos, muitas com o fundo em sombra, e linhas de grade finas.",
+  "credito": "Crédito: NASA/GSFC/Arizona State University (data não informada) · domínio público",
+  "url_origem": "https://www.nasa.gov/moonbase-systems/"
+ },
+ {
+  "id": "fig07",
+  "arquivo": "imagens/fig07.png",
+  "rotulo_original": "Visualização da região do polo sul",
+  "pagina": 1,
+  "legenda_original": "[Lunar South Pole region visualization; a página não publica legenda.]",
+  "legenda_pt": "Visualização do relevo da região do polo sul lunar, com crateras como Shackleton, Shoemaker, Haworth e Cabeus e o Mons Mouton identificados. As cores indicam a altitude do terreno. É nessa região que a NASA pretende instalar a base.",
+  "alt": "Relevo lunar colorido em perspectiva, com tons de azul, verde, amarelo e vermelho e nomes de crateras em branco, como Shackleton, Shoemaker, Haworth, Nobile e Cabeus.",
+  "credito": "Crédito: NASA (2026) · visualização, domínio público",
+  "url_origem": "https://www.nasa.gov/moonbase-systems/"
+ },
+ {
+  "id": "fig08",
+  "arquivo": "imagens/fig08.png",
+  "rotulo_original": "Ilustração (pouso visto de um habitat)",
+  "pagina": 1,
+  "legenda_original": "Artist’s rendering depicting an astronaut in a habitat observing a lunar lander descending to the Moon’s surface near the lunar South Pole. Earth is visible low on the horizon beyond the landing site. NASA",
+  "legenda_pt": "Ilustração de um astronauta que observa, de dentro de um habitat, a descida de um módulo de pouso perto do polo sul da Lua. A nuvem levantada pelo motor representa um problema real de projeto: o jato desloca poeira e detritos que podem atingir equipamentos próximos.",
+  "alt": "Ilustração de um astronauta de costas junto a uma janela de cantos arredondados; lá fora, um módulo de pouso desce com o motor aceso e levanta poeira.",
+  "credito": "Crédito: NASA (2026) · ilustração, domínio público",
+  "url_origem": "https://www.nasa.gov/moonbase-systems/"
+ },
+ {
+  "id": "fig09",
+  "arquivo": "imagens/fig09.png",
+  "rotulo_original": "Ilustração (exterior da base)",
+  "pagina": 1,
+  "legenda_original": "Artist’s rendering depicting astronauts, habitats, rovers, power systems, and cargo operations supporting sustained human activities at the Moon Base near the lunar South Pole. NASA",
+  "legenda_pt": "Ilustração da base em funcionamento, com astronautas, habitats, veículos, sistemas de energia e operações de carga. A cena mostra uma etapa futura do plano, em que os itens entregues por muitas naves diferentes teriam de funcionar juntos.",
+  "alt": "Ilustração de dois astronautas em solo lunar cinzento, com veículos robóticos, módulos cilíndricos, torres solares, naves no céu e a Terra perto do horizonte.",
+  "credito": "Crédito: NASA (2026) · ilustração, domínio público",
+  "url_origem": "https://www.nasa.gov/moonbase/"
+ },
+ {
+  "id": "fig10",
+  "arquivo": "imagens/fig10.png",
+  "rotulo_original": "Ilustração (Multi-Purpose Habitation)",
+  "pagina": 1,
+  "legenda_original": "Artist’s concept of Multi-Purpose Habitation on the lunar surface. The habitat is being designed and developed by the Italian Space Agency in partnership with NASA. NASA",
+  "legenda_pt": "Concepção artística do módulo de habitação que a Agência Espacial Italiana vai projetar e desenvolver. Pelo acordo de 8 de dezembro de 2026, cabe à NASA integrar, lançar e entregar o módulo na superfície, onde astronautas poderão viver por até 30 dias.",
+  "alt": "Ilustração de um módulo cilíndrico sobre rodas, com escada, radiadores laterais e um painel solar vertical alto, em uma planície lunar escura.",
+  "credito": "Crédito: NASA (2026) · ilustração, domínio público",
+  "url_origem": "https://www.nasa.gov/moonbase-phases/"
+ },
+ {
+  "id": "fig11",
+  "arquivo": "imagens/fig11.png",
+  "rotulo_original": "Ilustração (energia de fissão)",
+  "pagina": 1,
+  "legenda_original": "Artist’s concept of a nuclear fission power system on the Moon’s surface. NASA",
+  "legenda_pt": "Concepção artística de um sistema de energia por fissão nuclear na superfície da Lua. A NASA estuda esse tipo de fonte porque ela não depende da luz do Sol, que falta por longos períodos em partes da região polar.",
+  "alt": "Ilustração noturna de um painel radiador vertical alto sobre uma base metálica iluminada, dentro de uma cratera rasa e escura.",
+  "credito": "Crédito: NASA (2026) · ilustração, domínio público",
+  "url_origem": "https://www.nasa.gov/moonbase-systems/"
+ },
+ {
+  "id": "fig12",
+  "arquivo": "imagens/fig12.png",
+  "rotulo_original": "Ilustração (MoonFall)",
+  "pagina": 1,
+  "legenda_original": "The three propulsive drones that make up NASA’s MoonFall mission scout the lunar surface in this artist’s concept. One drone is depicted in the foreground with the other two in the distance. During operations, only one drone will fly at a time. NASA/JPL-Caltech",
+  "legenda_pt": "Concepção artística dos três drones a propulsão da missão MoonFall, prevista para 2028, que vai examinar o terreno perto do polo sul. Um deles aparece em primeiro plano e os outros dois ao longe. Na operação real, segundo a NASA, só um voará de cada vez.",
+  "alt": "Ilustração de um veículo de três pernas com motores acesos sobre a superfície lunar, com dois pontos luminosos ao longe e a Via Láctea ao fundo.",
+  "credito": "Crédito: NASA/JPL-Caltech (2026) · ilustração, domínio público",
+  "url_origem": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+ },
+ {
+  "id": "fig13",
+  "arquivo": "imagens/fig13.png",
+  "rotulo_original": "Ilustração (pontos de luz no polo sul)",
+  "pagina": 1,
+  "legenda_original": "[Texto alternativo da NASA] Digital representation of the lunar South Pole region. The bright points of light scattered across the lunar surface represent surface components that support sustained human and robotic operations near the South Pole.",
+  "legenda_pt": "Representação digital da região do polo sul da Lua. Os pontos de luz simbolizam os componentes de superfície que dariam apoio às operações de astronautas e robôs. A imagem sugere uma base espalhada por vários locais, em vez de um único prédio.",
+  "alt": "Ilustração do limbo lunar em diagonal, com pontos de luz sobre o terreno escuro e a Terra em fase crescente ao lado do Sol.",
+  "credito": "Crédito: NASA (2026) · ilustração, domínio público",
+  "url_origem": "https://www.nasa.gov/moonbase-systems/"
+ },
+ {
+  "id": "fig14",
+  "arquivo": "imagens/fig14.png",
+  "rotulo_original": "Foto do JPL (PIA26708, figura D)",
+  "pagina": 1,
+  "legenda_original": "Microphones are arrayed around Griffin-1 on Aug. 12 during acoustic testing that mimics the intense roar of launch. Giant horns powered by compressed gaseous nitrogen blast the spacecraft with up to 153 decibels inside a sealed acoustic chamber at JPL. NASA/JPL-Caltech",
+  "legenda_pt": "A Griffin-1 cercada de microfones na câmara acústica do JPL, em 12 de agosto de 2026. Cornetas movidas a nitrogênio comprimido submetem a nave a até 153 decibéis para imitar o ruído do lançamento.",
+  "alt": "Módulo de pouso prateado de quatro pernas sobre um suporte com rodas, em uma sala branca, com microfones em hastes ao redor e uma pessoa de jaleco à direita.",
+  "credito": "Crédito: NASA/JPL-Caltech (2026) · domínio público",
+  "url_origem": "https://www.nasa.gov/missions/moon-base/nasa-jpl-testing-readies-voyager-technologies-lander-for-moon-mission/"
+ },
+ {
+  "id": "fig15",
+  "arquivo": "imagens/fig15.png",
+  "rotulo_original": "Foto do JPL (PIA26708, figura C)",
+  "pagina": 1,
+  "legenda_original": "Voyager Technologies’ Griffin-1 lunar lander spins on a special table in a test to measure its mass properties, which enables engineers to look for any unexpected wobbles as they assess how the vehicle will move through space. The test took place in JPL’s Environmental Test Laboratory on July 20. NASA/JPL-Caltech",
+  "legenda_pt": "A Griffin-1 gira sobre uma mesa especial no JPL, em 20 de julho de 2026, e por isso aparece borrada na foto. O ensaio mede como a massa está distribuída e permite procurar oscilações inesperadas, dado necessário para prever como a nave vai se mover no espaço.",
+  "alt": "Nave prateada borrada pelo giro sobre uma mesa de ensaio, em um laboratório claro; à esquerda, pessoas de jaleco, touca e máscara acompanham junto a uma mesa com computador.",
+  "credito": "Crédito: NASA/JPL-Caltech (2026) · domínio público",
+  "url_origem": "https://www.nasa.gov/missions/moon-base/nasa-jpl-testing-readies-voyager-technologies-lander-for-moon-mission/"
+ },
+ {
+  "id": "fig16",
+  "arquivo": "imagens/fig16.png",
+  "rotulo_original": "Foto do JPL (simulador espacial de 25 pés)",
+  "pagina": 1,
+  "legenda_original": "Engineers and technicians use a crane to position Voyager Technologies’ Griffin-1 lunar lander within the 25-Foot Space Simulator at NASA’s Jet Propulsion Laboratory on Aug. 31. The spacecraft recently completed a series of rigorous environmental tests at JPL ahead of launch to the Moon later this year. NASA/JPL-Caltech",
+  "legenda_pt": "Engenheiros e técnicos usam um guindaste para posicionar a Griffin-1 no simulador espacial do JPL, em 31 de agosto de 2026. A câmara reproduz o vácuo e as temperaturas extremas do espaço. Quando a foto foi divulgada, o lançamento era esperado para 2026; depois passou para o início de 2027.",
+  "alt": "Pessoas de jaleco branco e touca observam um módulo de pouso prateado suspenso por um guindaste amarelo na entrada de uma grande câmara cilíndrica escura.",
+  "credito": "Crédito: NASA/JPL-Caltech (2026) · domínio público",
+  "url_origem": "https://www.nasa.gov/missions/moon-base/nasa-jpl-testing-readies-voyager-technologies-lander-for-moon-mission/"
+ },
+ {
+  "id": "fig17",
+  "arquivo": "imagens/fig17.png",
+  "rotulo_original": "Foto de acervo (KSC-20240130-PH-JBS01_0020)",
+  "pagina": 1,
+  "legenda_original": "Photographers at NASA capture the sunset on Tuesday, Jan. 30, 2024, near Vehicle Assembly Building at the agency’s Kennedy Space Center in Florida. The iconic Vehicle Assembly Building, completed in 1966 and currently used for assembly of NASA’s Space Launch System rocket for Artemis missions, remains the only building in which rockets were assembled that carried humans to the surface of another world. NASA/Ben Smegelsky",
+  "legenda_pt": "O Edifício de Montagem de Veículos, no Centro Espacial Kennedy, na Flórida, em foto de arquivo de 30 de janeiro de 2024. É nesse centro que fica o Escritório de Transporte da Base Lunar, atendido pelo novo contrato. O prédio, usado para montar os foguetes das missões Artemis, aparece aqui só para situar o lugar.",
+  "alt": "Prédio alto e retangular, claro com faixas escuras, com a bandeira dos Estados Unidos e o emblema da NASA na fachada, refletido na água ao pôr do sol.",
+  "credito": "Crédito: NASA/Ben Smegelsky (2024) · domínio público",
+  "url_origem": "https://www.nasa.gov/kennedy/"
+ }
+]

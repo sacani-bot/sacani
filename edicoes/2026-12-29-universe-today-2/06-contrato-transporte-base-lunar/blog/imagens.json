@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig09.png",
+    "legenda": "Concepção artística da base lunar em funcionamento, com astronautas, habitats, veículos e torres de energia. Todo esse equipamento teria de ser levado da Terra.",
+    "credito": "Crédito: NASA (2026) · ilustração, domínio público",
+    "alt": "Ilustração de dois astronautas em solo lunar cinzento, com veículos robóticos, módulos cilíndricos, torres solares, naves no céu e a Terra perto do horizonte.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig07.png",
+    "legenda": "Relevo da região do polo sul da Lua, onde a NASA pretende instalar a base. As cores indicam a altitude do terreno, e os nomes identificam crateras e montanhas.",
+    "credito": "Crédito: NASA (2026) · visualização, domínio público",
+    "alt": "Relevo lunar colorido em perspectiva, com tons de azul, verde, amarelo e vermelho e nomes de crateras em branco, como Shackleton, Shoemaker, Haworth, Nobile e Cabeus.",
+    "antes_do_paragrafo": 9
+  },
+  {
+    "arquivo": "imagens/fig04.png",
+    "legenda": "A sombra da Blue Ghost no solo da Lua, com a Terra ao alto, em foto feita pela própria nave depois do pouso de 2 de março de 2025.",
+    "credito": "Crédito: Firefly Aerospace (2025) · imagem divulgada pela NASA, reprodução jornalística com crédito",
+    "alt": "Solo lunar cinzento e cheio de crateras com a sombra de um módulo de pouso de pernas abertas; a Terra aparece como um pequeno disco claro no céu preto.",
+    "antes_do_paragrafo": 12
+  },
+  {
+    "arquivo": "imagens/fig16.png",
+    "legenda": "A Griffin-1 é posicionada com um guindaste no simulador espacial do JPL, laboratório da NASA na Califórnia, em 31 de agosto de 2026. A câmara reproduz o vácuo e as temperaturas extremas do espaço.",
+    "credito": "Crédito: NASA/JPL-Caltech (2026) · domínio público",
+    "alt": "Pessoas de jaleco branco e touca observam um módulo de pouso prateado suspenso por um guindaste amarelo na entrada de uma grande câmara cilíndrica escura.",
+    "antes_do_paragrafo": 15
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "TIANWEN-2",
+    "KAMOʻOALEWA",
+    "2016 HO3",
+    "ASTEROIDES",
+    "AMOSTRA DE ASTEROIDE",
+    "RETORNO DE AMOSTRAS",
+    "QUASE SATÉLITE",
+    "QUASE LUA",
+    "CNSA",
+    "CHINA",
+    "PROGRAMA ESPACIAL CHINÊS",
+    "SONDA ESPACIAL",
+    "LUA",
+    "CRATERA GIORDANO BRUNO",
+    "ORIGEM LUNAR",
+    "CINTURÃO DE ASTEROIDES",
+    "TELESCÓPIO JAMES WEBB",
+    "NIRSPEC",
+    "AUBRITO",
+    "ENSTATITA",
+    "OLDHAMITA",
+    "EFEITO YARKOVSKY",
+    "PILHA DE ENTULHO",
+    "311P/PANSTARRS",
+    "HAYABUSA2",
+    "OSIRIS-REX",
+    "BENNU",
+    "ASTROFORGE",
+    "MINERAÇÃO DE ASTEROIDES",
+    "EXPLORAÇÃO ESPACIAL"
+  ],
+  "meta_texto": {
+    "chamada": "🛰️ Uma sonda girou junto com uma rocha de cerca de 20 metros para conseguir tocá-la!",
+    "manchete": "🚨 SONDA CHINESA TOCA QUASE SATÉLITE DA TERRA E COLHE MATERIAL QUE PODE REVELAR SE ELE VEIO DA LUA 🚨",
+    "paragrafos": [
+      "☄️ O vídeo mostra como a Tianwen-2 desceu até o asteroide Kamoʻoalewa, que gira a cada 28 minutos, e recolheu material com escova e jatos de gás, segundo a agência espacial chinesa.",
+      "🌕 Você vai entender por que se suspeitou que essa rocha fosse um pedaço da Lua e por que os dados recentes do telescópio James Webb pesam contra a ideia, sem encerrar a questão.",
+      "📦 Nada chegou à Terra ainda, e a quantidade recolhida não foi divulgada. A cápsula é esperada em novembro de 2027, e a nave segue depois rumo a um objeto com cauda de cometa. 🚀"
+    ],
+    "hashtags": [
+      "#Tianwen2",
+      "#Kamooalewa",
+      "#Asteroides",
+      "#Lua",
+      "#JamesWebb",
+      "#ExploraçãoEspacial",
+      "#Astronomia",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Tianwen-2 colhe amostra do asteroide Kamoʻoalewa, “quase lua” da Terra",
+    "alternativos": [
+      "Pedaço da Lua? Sonda chinesa colhe amostra do asteroide Kamoʻoalewa",
+      "Sonda chinesa colhe amostra de asteroide que gira a cada 28 minutos"
+    ],
+    "linha_fina": "Sonda igualou o giro de 28 minutos de uma rocha de cerca de 20 metros, mas o material só deve chegar à Terra em novembro de 2027.",
+    "meta_descricao": "Tianwen-2 colheu amostra do asteroide Kamoʻoalewa, diz a China. Material deve chegar em novembro de 2027 e pode indicar se ele veio da Lua.",
+    "slug": "tianwen-2-amostra-asteroide-kamooalewa",
+    "palavra_chave": "Tianwen-2",
+    "secundarias": [
+      "asteroide Kamoʻoalewa",
+      "sonda chinesa",
+      "amostra de asteroide",
+      "quase lua da Terra"
+    ],
+    "contagem_palavras": 832,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma sonda com dois painéis solares circulares e um braço de coleta estendido se aproxima de uma pequena rocha clara, alongada e rachada, pouco maior que ela, iluminada de lado pelo Sol contra o céu preto, sem texto nem bandeiras.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, visão aproximada da ponta de um braço robótico com escovas junto ao chão claro e áspero do asteroide, enquanto jatos de gás soltam grãos que flutuam quase sem gravidade, com a sombra do braço ao lado, sem texto.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma pequena cápsula de retorno sem marcas se afasta da sonda no espaço, com a Terra azul iluminada pelo Sol ao fundo e a Lua pequena e distante, sem texto nem bandeiras.",
+      "paragrafo": "antes do parágrafo 17"
+    }
+  ]
+}

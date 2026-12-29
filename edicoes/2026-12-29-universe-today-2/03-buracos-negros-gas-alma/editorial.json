@@ -1,0 +1,77 @@
+{
+ "cartola": "BURACOS NEGROS · ALMA",
+ "titulo": "Galáxias com buraco negro ativo têm, no centro, tanto gás quanto as galáxias quietas",
+ "linha_fina": "Dados de arquivo do ALMA sobre 70 galáxias próximas não mostram falta sistemática do combustível das estrelas",
+ "chamada_redes": "🕳️ Buracos negros ativos esvaziam o centro de suas galáxias?\n📡 Em 70 galáxias próximas, dados de arquivo do ALMA não mostram falta sistemática de gás.\n⏳ O efeito pode ser menor, ou vir depois que o núcleo se apaga.\n#BuracoNegro #Astronomia #ALMA #BlackHoles #Galaxies",
+ "tags_blog": [
+  "BURACO NEGRO",
+  "BURACO NEGRO SUPERMASSIVO",
+  "NÚCLEO GALÁCTICO ATIVO",
+  "AGN",
+  "GALÁXIAS",
+  "EVOLUÇÃO DAS GALÁXIAS",
+  "FORMAÇÃO DE ESTRELAS",
+  "GÁS MOLECULAR",
+  "MONÓXIDO DE CARBONO",
+  "HIDROGÊNIO MOLECULAR",
+  "ALMA",
+  "ATACAMA",
+  "CHAJNANTOR",
+  "NRAO",
+  "ESO",
+  "SDSS",
+  "SALVAGE",
+  "SCOTT WILKINSON",
+  "SARA ELLISON",
+  "UNIVERSIDADE DE VICTORIA",
+  "QUEEN'S UNIVERSITY",
+  "MNRAS",
+  "RETROALIMENTAÇÃO DE BURACO NEGRO",
+  "JATOS RELATIVÍSTICOS",
+  "RADIOASTRONOMIA",
+  "DIAGRAMA WHAN",
+  "CID FERNANDES",
+  "RAIOS X",
+  "SIMULAÇÕES COSMOLÓGICAS",
+  "ASTRONOMIA"
+ ],
+ "estimativa_palavras": 4987,
+ "nivel_tecnico": "Intermediário",
+ "fontes": [
+  {
+   "titulo": "Wilkinson et al. (2026), SALVAGE II: no systematic molecular gas depletion in the central 2 kpc of AGN hosts (MNRAS 552(3), stag1796)",
+   "url": "https://doi.org/10.1093/mnras/stag1796",
+   "papel": "artigo principal, publicado; registro bibliográfico"
+  },
+  {
+   "titulo": "SALVAGE II, versão dos autores no arXiv (2609.25371)",
+   "url": "https://arxiv.org/abs/2609.25371",
+   "papel": "texto integral lido para a reportagem e origem das figuras"
+  },
+  {
+   "titulo": "SALVAGE I, primeiro artigo do catálogo (arXiv:2511.06775)",
+   "url": "https://arxiv.org/abs/2511.06775",
+   "papel": "construção do catálogo, números do arquivo do ALMA e versões do CASA"
+  },
+  {
+   "titulo": "Archive Treasure Hunt Finds Black Holes Aren’t Depleting Their Galaxies’ Cores of Star-Forming Gas (NRAO, via Newswise)",
+   "url": "https://www.newswise.com/articles/archive-treasure-hunt-finds-black-holes-aren-t-depleting-their-galaxies-cores-of-star-forming-gas",
+   "papel": "comunicado: falas de Scott Wilkinson e volume de dados processado"
+  },
+  {
+   "titulo": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All (Universe Today)",
+   "url": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
+   "papel": "ponto de partida e informação sobre o doutorado de Wilkinson"
+  },
+  {
+   "titulo": "Cid Fernandes et al. (2011), A comprehensive classification of galaxies in the SDSS (arXiv:1012.4426)",
+   "url": "https://arxiv.org/abs/1012.4426",
+   "papel": "autoria e instituição do diagrama WHaN"
+  },
+  {
+   "titulo": "Antenas do ALMA no Chajnantor (ESO, ann13016a)",
+   "url": "https://www.eso.org/public/images/ann13016a/",
+   "papel": "fotografia do observatório"
+  }
+ ]
+}

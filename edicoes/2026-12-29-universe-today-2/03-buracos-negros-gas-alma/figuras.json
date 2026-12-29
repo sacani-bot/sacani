@@ -1,0 +1,156 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 5,
+    "legenda_original": "Figure 1. A summary of the spectral stacking input data and resulting spectra for SDSS ObjID 587741490891325518. The top row shows the original moment 1 map (left) and the three options for moment maps used as input to stackarator. Proceeding from left to right, the options are the moment 1 map extrapolated to non-detected spaxels using a best-fit exponential disk model, the model moment 1 map generated using only the morphology data from the optical imaging, and the same model moment 1 map but rotated by 180 degrees. Along the bottom row are the resulting stacked spectra for the inner (red), outer (blue), and total (green) regions. In the top right corner of the bottom panels is the total molecular gas mass reported for this galaxy, along with its S/N and difference from the molecular gas mass measured using co-add methods in Wilkinson et al. (2026). When available (like this case), the extrapolated moment 1 map measures reasonable molecular gas mass, with a strong S/N. In cases where the moment 1 map is not available, the model moment 1 map with the better S/N (in this case, the rotated model) produces a consistent molecular gas mass measurement, albeit with a larger line width indicating small errors in the spaxel velocity estimates.",
+    "legenda_pt": "Como recuperar um sinal fraco de gás numa galáxia. Em cima, mapas de velocidade: em azul, o gás que se aproxima em relação ao centro da galáxia; em vermelho, o que se afasta. O primeiro é o observado; os demais completam ou simulam a rotação do disco. Embaixo, os espectros somados depois de corrigir esse movimento, para o centro (laranja), a periferia (azul) e o total (verde). Quando o modelo gira no sentido errado, o pico se parte em dois; no sentido certo, volta a ser um só.",
+    "alt": "Quatro mapas de velocidade em azul e vermelho na fileira de cima e quatro gráficos de espectro com curvas laranja, azul e verde na de baixo.",
+    "credito": "Crédito: Wilkinson et al. (2026), Monthly Notices of the Royal Astronomical Society, doi:10.1093/mnras/stag1796; figura da versão arXiv:2609.25371 · licença não exclusiva do arXiv (artigo publicado: CC BY 4.0)",
+    "url_origem": "https://arxiv.org/abs/2609.25371"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 7,
+    "legenda_original": "Figure 2. An Euler diagram representing the relative size and overlap of the six AGN classes used in this work. The area of each ellipse is proportional to number of targets classified by that AGN class, and the area of overlapping regions is approximately proportional to the overlap between each category (gray numbers). Regions with no quantity label (gray number) can be assumed to be zero.",
+    "legenda_pt": "As seis maneiras de reconhecer um núcleo ativo usadas no estudo e o quanto elas coincidem. Cada elipse é um método, com área proporcional ao número de galáxias; os números em cinza contam as que caem em cada região. A maior, em laranja, reúne os núcleos ativos fortes de um dos diagramas ópticos. Infravermelho médio e raios X identificam poucos casos. São 81 galáxias ao todo, das quais 70 encontraram pares adequados para a comparação.",
+    "alt": "Diagrama com seis elipses coloridas sobrepostas, rotuladas em inglês, com números em cinza dentro das regiões.",
+    "credito": "Crédito: Wilkinson et al. (2026), Monthly Notices of the Royal Astronomical Society, doi:10.1093/mnras/stag1796; figura da versão arXiv:2609.25371 · licença não exclusiva do arXiv (artigo publicado: CC BY 4.0)",
+    "url_origem": "https://arxiv.org/abs/2609.25371"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 9,
+    "legenda_original": "Figure 3. Left: BPT diagram of SALVAGE AGN (pink diamonds) and non-AGN (blue circles) that meet the parent sample selection (e.g., CO detections and not viewed edge-on) and any of the AGN selection criteria, compared with all of SDSS (grey shading). The black dot-dash line represents the Kauffmann et al. (2003a) AGN/SF demarcation and the black dashed line represents the Kewley et al. (2001) AGN criterion. Centre: WHaN diagram of SALVAGE AGN and non-AGN with the Cid Fernandes et al. (2011) star forming, sAGN, wAGN, and retired classifications represented by black dashed lines. Right: SFR-X-ray relation for the SALVAGE sample. The black dot-dashed line represents the Ranalli et al. (2003) SFR-X-ray relation and the black dashed line represents 0.6 dex higher X-ray luminosity than expected from star formation. Pink diamonds show SALVAGE AGN and no non-AGN are detected in X-ray. Arrows represent AGN and non-AGN with upper limits from eROSITA. ∼ 30% of SALVAGE does not have any X-ray information and is not included in this plot.",
+    "legenda_pt": "Três testes para separar núcleos ativos (losangos rosados) das demais galáxias (círculos azuis). À esquerda e no centro, os eixos comparam a força de linhas de luz emitidas por hidrogênio, nitrogênio e oxigênio; as curvas e retas tracejadas marcam as fronteiras entre as classes. À direita, a taxa de formação de estrelas aparece contra o brilho em raios X: quem está abaixo da linha tracejada brilha mais do que as estrelas explicariam. As setas são limites superiores do telescópio eROSITA, sem detecção.",
+    "alt": "Três gráficos de dispersão lado a lado, com losangos rosados, círculos azuis, fundo cinza e linhas tracejadas; o da direita tem setas horizontais.",
+    "credito": "Crédito: Wilkinson et al. (2026), Monthly Notices of the Royal Astronomical Society, doi:10.1093/mnras/stag1796; figura da versão arXiv:2609.25371 · licença não exclusiva do arXiv (artigo publicado: CC BY 4.0)",
+    "url_origem": "https://arxiv.org/abs/2609.25371"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 9,
+    "legenda_original": "Figure 4. The positions of SALVAGE AGN (pink diamonds) and non-AGN (blue circles) on the SFMS before control matching is conducted. All of SDSS DR7 (z < 0.1) is shown as a black 2D histogram in the background for context. The solid red line shows a linear fit to all star forming galaxies as classified by the Kauffmann et al. (2003b) criterion on the BPT diagram to guide the eye and the dashed red lines show ±0.3 dex above and below the SFMS. Both the AGN and non-AGN samples in SALVAGE tend to have high stellar masses as they are easier to observe with ALMA (see Wilkinson et al. 2026, for a full discussion). However, the AGN span a range of stellar masses and SFRs with many similar non-AGN controls available.",
+    "legenda_pt": "Massa em estrelas (eixo horizontal) e ritmo de formação estelar (vertical), ambos em escala logarítmica. O fundo cinza reúne as galáxias próximas do levantamento SDSS; a linha vermelha é a sequência principal, a faixa em que se alinham as galáxias que fabricam estrelas. Os núcleos ativos (losangos rosados) e as galáxias de comparação (círculos azuis) se misturam em boa parte do gráfico, o que permite formar pares parecidos. A amostra pende para massas altas, mais fáceis de detectar com o ALMA.",
+    "alt": "Gráfico de dispersão com losangos rosados e círculos azuis sobre fundo cinza, cortado por uma linha vermelha ascendente e duas tracejadas.",
+    "credito": "Crédito: Wilkinson et al. (2026), Monthly Notices of the Royal Astronomical Society, doi:10.1093/mnras/stag1796; figura da versão arXiv:2609.25371 · licença não exclusiva do arXiv (artigo publicado: CC BY 4.0)",
+    "url_origem": "https://arxiv.org/abs/2609.25371"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 10,
+    "legenda_original": "Figure 5. Images for 20 example AGN with strong global CO detections. On the left are the 1’ × 1’ cutouts from the DESI-LS (centred on the SDSS fibre) and on the right are the CO moment 0 maps (centred on the ALMA observation RA and Dec. and with a scale matched to the 1 arcmin optical cutouts). The galaxies are ordered according to their ΔSFR, which is listed in the bottom left of the optical images. At the top of the CO maps we show the beam size and a 5 kpc scale bar and along the bottom of the CO moment 0 maps, we report the value of log(∇fgas). The distribution of the full sample of log(∇fgas) is presented in Figure 6.",
+    "legenda_pt": "Vinte galáxias de núcleo ativo vistas de dois jeitos. À esquerda, em luz visível, com espirais, barras e sinais de interação; à direita, na mesma escala, o gás molecular traçado pelo monóxido de carbono, do azul-escuro (fraco) ao amarelo (intenso). O círculo em cada mapa indica a resolução, e a barra vale 5 quiloparsecs, cerca de 16 mil anos-luz. Na maioria o centro brilha, mas há casos de gás espalhado ou mais escasso no meio.",
+    "alt": "Mosaico com vinte fotos coloridas de galáxias à esquerda e vinte mapas em azul e amarelo sobre fundo branco à direita.",
+    "credito": "Crédito: Wilkinson et al. (2026), Monthly Notices of the Royal Astronomical Society, doi:10.1093/mnras/stag1796; figura da versão arXiv:2609.25371 · licença não exclusiva do arXiv (artigo publicado: CC BY 4.0)",
+    "url_origem": "https://arxiv.org/abs/2609.25371"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 10,
+    "legenda_original": "Figure 6. Left: The distribution of log(fgas, inner) (top panel) and log(fgas, outer) (bottom panel) for all AGN in SALVAGE (including all AGN selection methods and before requiring successful control matching). The black dashed line represents the median of the distribution, excluding upper limits (yellow dotted distribution). Right: The distribution of log(∇fgas), equivalent to log(fgas, inner/fgas, outer), for all AGN in SALVAGE. The black dashed line shows the median of the AGN population (log(∇fgas) = 0) excluding upper limits (yellow dotted distribution) and lower limits (green dotted distribution). Approximately equal numbers of AGN have higher/lower gas fractions in the central regions compared to their outer regions, and in general, there is a large diversity of molecular gas profiles.",
+    "legenda_pt": "Quanto gás molecular existe em relação às estrelas nas 81 galáxias de núcleo ativo. À esquerda, a contagem para a região central (em cima) e para a periferia (embaixo), em escala logarítmica; à direita, a razão entre as duas. A linha tracejada marca a mediana, e os contornos pontilhados são casos em que só se conhece um limite. A razão mediana é zero nessa escala: centro e periferia têm, em termos relativos, a mesma quantidade de gás, com muita variedade individual.",
+    "alt": "Três histogramas rosados, dois empilhados à esquerda e um maior à direita, com linhas tracejadas verticais e contornos pontilhados amarelos e verdes.",
+    "credito": "Crédito: Wilkinson et al. (2026), Monthly Notices of the Royal Astronomical Society, doi:10.1093/mnras/stag1796; figura da versão arXiv:2609.25371 · licença não exclusiva do arXiv (artigo publicado: CC BY 4.0)",
+    "url_origem": "https://arxiv.org/abs/2609.25371"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 12,
+    "legenda_original": "Figure 7. The distributions of ΔΣmol, inner (left panel), Δfgas, inner (middle panel), and Δ∇fgas (right panel), each quantifying the difference between the central molecular gas reservoir of the AGN from the controls, are shown as pink histograms. Grey histograms represent the same metrics for non-AGN matched to their own non-AGN controls to demonstrate the typical variance of this metric for non-AGN. The median of the AGN distributions are shown as pink dashed lines and the non-AGN distributions are black, with the values of these median reported in the top right corner. Upper limits and lower limits are included in the histograms, but also shown separately as yellow and green dotted lines, respectively.",
+    "legenda_pt": "O resultado central do estudo. Os histogramas rosados mostram quanto cada núcleo ativo difere das galáxias parecidas sem atividade; os cinzentos repetem o exercício entre galáxias inativas, para medir a variação natural. Da esquerda para a direita: densidade de gás no centro, fração de gás no centro e razão entre as frações do centro e da periferia. O zero significa nenhuma diferença. A fração central fica praticamente no zero; as outras duas medianas aparecem deslocadas para valores positivos.",
+    "alt": "Três histogramas lado a lado com barras rosadas e cinzentas sobrepostas e linhas tracejadas verticais.",
+    "credito": "Crédito: Wilkinson et al. (2026), Monthly Notices of the Royal Astronomical Society, doi:10.1093/mnras/stag1796; figura da versão arXiv:2609.25371 · licença não exclusiva do arXiv (artigo publicado: CC BY 4.0)",
+    "url_origem": "https://arxiv.org/abs/2609.25371"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 13,
+    "legenda_original": "Figure 8. The median difference between AGN and their controls in Σmol, inner (top panel), fgas, inner (middle panel), and ∇fgas (bottom panel), split across the different AGN classification methods. The errorbars represent the standard error on the median and the black dashed line is set at zero to guide the eye. Above each point is the number of AGN classified by the method and successfully matched to controls. Regardless of the AGN classification method and measure of central gas, AGN typically have normal or enhanced central molecular gas compared to their controls.",
+    "legenda_pt": "A mesma comparação, separada pelo método que identificou o núcleo ativo. Cada ponto é a mediana do grupo, com sua barra de erro, e o número acima diz quantas galáxias entraram na conta. No painel do meio, o da fração de gás central, dois grupos ópticos (K01 e wAGN) ficam abaixo de zero, mas com significância de apenas 1,5 e 1,8 sigma. Os grupos de infravermelho e de raios X têm duas e quatro galáxias, pouco para qualquer conclusão.",
+    "alt": "Três gráficos empilhados com sete pontos rosados cada um, barras de erro verticais e uma linha tracejada no zero.",
+    "credito": "Crédito: Wilkinson et al. (2026), Monthly Notices of the Royal Astronomical Society, doi:10.1093/mnras/stag1796; figura da versão arXiv:2609.25371 · licença não exclusiva do arXiv (artigo publicado: CC BY 4.0)",
+    "url_origem": "https://arxiv.org/abs/2609.25371"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 14,
+    "legenda_original": "Figure 9. The difference between the central gas fraction of AGN and their controls, Δfgas, inner, as a function of various host galaxies properties. In each panel, the AGN sample is shown as pink circles, except for K01 AGN (blue stars) and wAGN (orange triangles) to identify any reason these AGN classifications have a negative median Δfgas, inner. To guide the eye, there is a black dotted line at Δfgas, inner (representing no difference from matched controls) and the running median of the AGN sample is shown as black squares. The Pearson correlation coefficient (r) and its associated p-value is given at the top of each panel.",
+    "legenda_pt": "A diferença na fração de gás central (eixo vertical) confrontada com nove propriedades das galáxias, entre elas massa, ritmo de formação estelar, tamanho da região medida e luminosidade do núcleo. Estrelas azuis e losangos laranja destacam os dois grupos com indício de menos gás; os quadrados pretos seguem a mediana. Os dois grupos não se concentram em nenhum canto dos gráficos, e não há correlação significativa com a luminosidade. Na linha do meio, os pontos desenham uma curva em forma de U.",
+    "alt": "Grade de nove gráficos de dispersão com círculos rosados, estrelas azuis, losangos laranja e quadrados pretos ligados por linhas.",
+    "credito": "Crédito: Wilkinson et al. (2026), Monthly Notices of the Royal Astronomical Society, doi:10.1093/mnras/stag1796; figura da versão arXiv:2609.25371 · licença não exclusiva do arXiv (artigo publicado: CC BY 4.0)",
+    "url_origem": "https://arxiv.org/abs/2609.25371"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 20,
+    "legenda_original": "Figure A1. A comparison between the real and synthetic moment 1 map for SDSS Object 587727220865040712. The left panel shows the moment 1 map from the PHANGS pipeline. The centre panel shows the moment 1 map created using KinMS and the optical morphology measurements from SDSS. The right panel shows the difference between these two maps.",
+    "legenda_pt": "Teste do método que simula a rotação de uma galáxia a partir da sua forma em luz visível. À esquerda, as velocidades do gás medidas pelo ALMA; no centro, as previstas pelo modelo; à direita, a diferença entre os dois mapas, em quilômetros por segundo. O maior desvio é de 40,4 quilômetros por segundo, bem menor que a velocidade de rotação típica, de 200 a 300. Por isso o modelo serve para alinhar e somar sinais fracos.",
+    "alt": "Três mapas quadrados em tons de azul e vermelho com barras de cor: um pequeno, um grande que ocupa o quadro e outro pequeno.",
+    "credito": "Crédito: Wilkinson et al. (2026), Monthly Notices of the Royal Astronomical Society, doi:10.1093/mnras/stag1796; figura da versão arXiv:2609.25371 · licença não exclusiva do arXiv (artigo publicado: CC BY 4.0)",
+    "url_origem": "https://arxiv.org/abs/2609.25371"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure B1",
+    "pagina": 20,
+    "legenda_original": "Figure B1. The distributions of ΔΣmol, inner (left panel), Δfgas, inner (middle panel), and Δ∇fgas (right panel) when using the αCO prescription from Schinnerer & Leroy (2024). Grey histograms represent the same metrics for non-AGN matched to their own non-AGN controls to demonstrate the typical variance of this metric for non-AGN. The median of the AGN distributions are shown as pink dashed lines and the non-AGN distributions are black, with the values of these median reported in the top right corner. Upper limits and lower limits are included in the histograms, but also shown separately as yellow and green dotted lines, respectively.",
+    "legenda_pt": "A comparação entre núcleos ativos (rosa) e galáxias inativas (cinza) refeita com outra receita para converter a luz do monóxido de carbono em massa de gás, que varia conforme a composição química e a densidade de estrelas. Os três painéis medem densidade de gás no centro, fração de gás no centro e razão entre centro e periferia. O pequeno excesso de densidade encolhe para 0,07 ± 0,05 dex, e a fração central continua igual, dentro da margem de erro.",
+    "alt": "Três histogramas lado a lado com barras rosadas e cinzentas sobrepostas, linhas tracejadas e contornos pontilhados.",
+    "credito": "Crédito: Wilkinson et al. (2026), Monthly Notices of the Royal Astronomical Society, doi:10.1093/mnras/stag1796; figura da versão arXiv:2609.25371 · licença não exclusiva do arXiv (artigo publicado: CC BY 4.0)",
+    "url_origem": "https://arxiv.org/abs/2609.25371"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Ilustração do post do Universe Today (1)",
+    "pagina": 1,
+    "legenda_original": "This artist's illustration shows an AGN emitting jets and radiation as it accretes gas. Credit: NASA/ESA/CSA/Joseph Olmsted (STScI)",
+    "legenda_pt": "Concepção artística de um núcleo galáctico ativo. O buraco negro, o pequeno disco escuro no centro, é rodeado por gás que espirala, se aquece e brilha antes de cair; um jato estreito de partículas escapa na perpendicular ao disco. É por processos desse tipo, em forma de radiação, ventos e jatos, que o buraco negro poderia aquecer ou expulsar o gás da galáxia. Trata-se de uma ilustração, sem relação com uma galáxia específica do estudo.",
+    "alt": "Ilustração de um disco alaranjado de gás em torno de uma esfera preta, com um feixe branco subindo do centro.",
+    "credito": "Crédito: NASA, ESA, CSA, Joseph Olmsted (STScI) (sem data na legenda) · ilustração, reprodução com crédito, via Universe Today",
+    "url_origem": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Ilustração do post do Universe Today (2)",
+    "pagina": 1,
+    "legenda_original": "Artist's depiction of a pair of active black holes at the heart of two merging galaxies, each with its own disk and jet. Credit: NASA, ESA, Joseph Olmsted (STScI)",
+    "legenda_pt": "Concepção artística de dois buracos negros ativos no coração de galáxias em fusão, cada um com seu disco de gás e seu jato. O par ilustra outro trabalho, sem ligação direta com a amostra analisada com o ALMA. Serve para lembrar que um núcleo ativo depende de combustível: o gás que alimenta o buraco negro também é a matéria-prima de novas estrelas, e colisões entre galáxias podem empurrá-lo para o centro.",
+    "alt": "Ilustração de um disco vermelho e laranja com esfera preta e feixe azulado em primeiro plano, e outro disco pequeno com jatos ao fundo.",
+    "credito": "Crédito: NASA, ESA, Joseph Olmsted (STScI) (2024) · ilustração, reprodução com crédito, via Universe Today",
+    "url_origem": "https://science.nasa.gov/missions/hubble/nasas-hubble-chandra-find-supermassive-black-hole-duo/"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "ann13016a (ESO)",
+    "pagina": 1,
+    "legenda_original": "Antennas of the Atacama Large Millimeter/submillimeter Array (ALMA), on the Chajnantor Plateau in the Chilean Andes. The Large and Small Magellanic Clouds, two companion galaxies to our own Milky Way galaxy, can be seen as bright smudges in the night sky, in the centre of the photograph. Credit: ESO/C. Malin (christophmalin.com)",
+    "legenda_pt": "Antenas do ALMA à noite no planalto de Chajnantor, nos Andes chilenos, a cerca de 5 mil metros de altitude. No céu, no centro da foto, as manchas claras são a Grande e a Pequena Nuvem de Magalhães, galáxias companheiras da Via Láctea. O conjunto capta ondas de rádio milimétricas, como as do monóxido de carbono que denuncia o gás frio. O estudo reaproveitou observações já guardadas no arquivo público do observatório.",
+    "alt": "Antenas parabólicas brancas num terreno plano à noite, sob céu estrelado com duas manchas claras.",
+    "credito": "Crédito: ESO/C. Malin (2013), imagem ann13016a · CC BY 4.0",
+    "url_origem": "https://www.eso.org/public/images/ann13016a/"
+  }
+]

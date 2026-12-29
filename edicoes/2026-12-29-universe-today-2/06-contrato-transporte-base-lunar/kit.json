@@ -1,0 +1,92 @@
+{
+ "tags_maiusculas": [
+  "NASA",
+  "BASE LUNAR",
+  "MOON BASE",
+  "TENS",
+  "CONTRATO DA NASA",
+  "A.I. SOLUTIONS",
+  "CENTRO ESPACIAL KENNEDY",
+  "PROGRAMA ARTEMIS",
+  "ARTEMIS III",
+  "ARTEMIS IV",
+  "LUA",
+  "POLO SUL DA LUA",
+  "CLPS",
+  "VADR",
+  "GRIFFIN-1",
+  "BLUE GHOST",
+  "FIREFLY AEROSPACE",
+  "BLUE ORIGIN",
+  "SPACEX",
+  "VOYAGER TECHNOLOGIES",
+  "INTUITIVE MACHINES",
+  "MÓDULO DE POUSO LUNAR",
+  "CARGA LUNAR",
+  "TESTES DE NAVES ESPACIAIS",
+  "JPL",
+  "MOONFALL",
+  "JIPE PROMISE",
+  "AGÊNCIA ESPACIAL ITALIANA",
+  "EXPLORAÇÃO ESPACIAL",
+  "SPACE TODAY"
+ ],
+ "meta_texto": {
+  "chamada": "🌕 Antes de mandar uma base inteira para a Lua, alguém precisa conferir as contas de quem faz o frete!",
+  "manchete": "🚨 NASA CONTRATA ENGENHEIROS PARA CONFERIR AS NAVES QUE VÃO ABASTECER A BASE LUNAR 🚨",
+  "paragrafos": [
+   "🔍 O vídeo mostra o novo contrato da NASA com a empresa a.i. solutions, que vai analisar projetos e testes das naves comerciais da base lunar. O valor pode chegar a US$ 45,8 milhões e não compra nenhum foguete.",
+   "🚀 O vídeo explica o tamanho do desafio: o plano de abril soma 81 lançamentos, 73 pousos e cerca de 214 toneladas de carga. Das quatro missões comerciais lançadas até novembro, só uma teve êxito completo.",
+   "🛰️ Você também vai ver como uma nave lunar é sacudida, aquecida, congelada e exposta a um barulho de 153 decibéis antes de voar, e o que ainda falta saber sobre esse trabalho, que começa em 4 de janeiro."
+  ],
+  "hashtags": [
+   "#BaseLunar",
+   "#NASA",
+   "#Artemis",
+   "#MoonBase",
+   "#Lua",
+   "#ExploraçãoEspacial",
+   "#Astronomia",
+   "#SpaceToday"
+  ]
+ },
+ "seo": {
+  "titulo": "Base na Lua: NASA paga até US$ 45,8 milhões para conferir naves de carga",
+  "alternativos": [
+   "Base na Lua terá ‘segunda opinião’ sobre as naves que levarão a carga",
+   "Carga para a Lua: só uma de quatro missões comerciais teve êxito completo"
+  ],
+  "linha_fina": "Contrato com a a.i. solutions prevê análise independente de projetos e testes das empresas que vão levar carga à futura base lunar, sem comprar foguete.",
+  "meta_descricao": "Base na Lua: NASA contrata engenheiros por até US$ 45,8 milhões para revisar projetos e testes das naves comerciais que levarão a carga.",
+  "slug": "base-na-lua-nasa-revisao-naves",
+  "palavra_chave": "base na Lua",
+  "secundarias": [
+   "base lunar",
+   "naves comerciais",
+   "contrato da NASA",
+   "polo sul da Lua"
+  ],
+  "contagem_palavras": 838,
+  "contagem_paragrafos": 18
+ },
+ "briefing_imagens": [
+  {
+   "n": 1,
+   "posicao": "abertura",
+   "cena": "Em formato 16:9, um módulo de pouso de carga sem marcas, com quatro pernas, desce sobre um planalto cinzento do polo sul lunar, com sombras longas, poeira lançada rente ao solo pelo motor e a Terra pequena no céu preto.",
+   "paragrafo": "antes do parágrafo 1"
+  },
+  {
+   "n": 2,
+   "posicao": "meio",
+   "cena": "Em formato 16:9, uma base lunar em construção no polo sul, com módulos cilíndricos, painéis solares verticais, um jipe robótico e contêineres de carga espalhados sob luz rasante do Sol e céu preto sem nuvens.",
+   "paragrafo": "antes do parágrafo 9"
+  },
+  {
+   "n": 3,
+   "posicao": "parte final",
+   "cena": "Em formato 16:9, um módulo de pouso lunar genérico dentro de uma grande câmara de vácuo cilíndrica de paredes metálicas, iluminado por lâmpadas intensas que imitam o Sol, coberto de fios e sensores, sem pessoas nem logotipos.",
+   "paragrafo": "antes do parágrafo 14"
+  }
+ ]
+}

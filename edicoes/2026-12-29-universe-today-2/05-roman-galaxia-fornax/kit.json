@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "FORNAX A",
+    "NGC 1316",
+    "NGC 1317",
+    "TELESCÓPIO ROMAN",
+    "NANCY GRACE ROMAN",
+    "NASA",
+    "FUSÃO DE GALÁXIAS",
+    "AGLOMERADO DE FORNAX",
+    "GALÁXIA LENTICULAR",
+    "GALÁXIA ESPIRAL",
+    "GALÁXIA ANÃ",
+    "GALÁXIA ELÍPTICA",
+    "CAUDAS DE MARÉ",
+    "CASCAS DE ESTRELAS",
+    "ARQUEOLOGIA GALÁCTICA",
+    "BURACO NEGRO SUPERMASSIVO",
+    "LOBOS DE RÁDIO",
+    "RADIOGALÁXIA",
+    "SUPERNOVA TIPO IA",
+    "ENERGIA ESCURA",
+    "LENTE GRAVITACIONAL",
+    "HIDROGÊNIO ATÔMICO",
+    "POEIRA CÓSMICA",
+    "MEERKAT",
+    "TELESCÓPIO VST",
+    "ESO",
+    "TELESCÓPIO HUBBLE",
+    "EVOLUÇÃO DAS GALÁXIAS",
+    "PRIMEIRAS IMAGENS DO ROMAN",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "🌌 Uma mancha azul quase invisível é o que resta do núcleo de uma galáxia inteira, e o telescópio Roman a fotografou!",
+    "manchete": "🚨 TELESCÓPIO ROMAN FLAGRA OS RESTOS DE GALÁXIAS ENGOLIDAS EM VOLTA DE FORNAX A 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra a imagem que o telescópio Roman, da NASA, fez da galáxia Fornax A, a cerca de 65 milhões de anos-luz. Tudo coube num único campo, registrado em 9 horas.",
+      "🧩 Laços, cascas e fios de estrelas são os destroços de uma fusão iniciada há perto de 3 bilhões de anos. O Roman separa as estrelas uma a uma e pode ajudar a descobrir a origem de cada pedaço.",
+      "💥 O vídeo mostra também a poeira do centro, o gás achado por um radiotelescópio na África do Sul e um mistério em aberto: quatro supernovas do tipo Ia desde 1980, excesso sem causa conhecida."
+    ],
+    "hashtags": [
+      "#FornaxA",
+      "#TelescópioRoman",
+      "#NASA",
+      "#Galáxias",
+      "#Astronomia",
+      "#Universo",
+      "#Supernova",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Fornax A: telescópio Roman separa estrelas de uma fusão de galáxias",
+    "alternativos": [
+      "Telescópio Roman fotografa em 9 horas os laços da galáxia Fornax A",
+      "Fornax A exibe o que sobrou de uma galáxia anã em imagem da NASA"
+    ],
+    "linha_fina": "Imagem da NASA feita em 9 horas mostra, estrela por estrela, os arcos deixados por galáxias engolidas e abre caminho para buscar a origem de cada um.",
+    "meta_descricao": "Fornax A em 9 horas: telescópio Roman mostra, uma a uma, estrelas dos laços deixados por uma fusão iniciada há cerca de 3 bilhões de anos.",
+    "slug": "fornax-a-telescopio-roman-fusao-galaxias",
+    "palavra_chave": "Fornax A",
+    "secundarias": [
+      "telescópio Roman",
+      "fusão de galáxias",
+      "galáxia lenticular",
+      "NGC 1316"
+    ],
+    "contagem_palavras": 819,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma grande galáxia lenticular de núcleo dourado, sem braços espirais, envolta por cascas concêntricas e laços pálidos de estrelas que se estendem muito além do corpo brilhante, com uma pequena espiral intacta à esquerda, sobre fundo escuro, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, close de um arco tênue na periferia de uma galáxia, resolvido em milhares de pontos de luz individuais, alguns azulados e outros alaranjados, com pequenas galáxias distantes ao fundo, sem texto.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, uma galáxia anã azulada e difusa sendo desfeita pela gravidade, com as estrelas esticadas num laço largo e pálido que se curva em direção a uma galáxia muito maior, dourada, ao fundo, sem texto.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

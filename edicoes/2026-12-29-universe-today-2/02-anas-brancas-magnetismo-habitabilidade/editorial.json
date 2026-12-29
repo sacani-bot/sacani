@@ -1,0 +1,67 @@
+{
+  "cartola": "ANÃS BRANCAS",
+  "titulo": "Campo magnético de estrela morta poderia manter planeta rochoso aquecido por bilhões de anos",
+  "linha_fina": "Modelo indica que correntes elétricas compensariam em parte a luz perdida por uma anã branca, no cenário mais favorável",
+  "chamada_redes": "🧲 Uma estrela morta ainda poderia aquecer um planeta?\n⚡ Modelo calcula que correntes elétricas induzidas por uma anã branca magnética estenderiam a fase temperada de um mundo rochoso.\n🌡️ É um limite superior, e nenhum planeta assim foi observado.\n#Astronomia #AnãsBrancas #Exoplanetas #WhiteDwarf #Astrobiology",
+  "tags_blog": [
+    "ANÃS BRANCAS",
+    "ANÃ BRANCA MAGNÉTICA",
+    "CAMPO MAGNÉTICO",
+    "INDUÇÃO UNIPOLAR",
+    "AQUECIMENTO POR INDUÇÃO",
+    "DISSIPAÇÃO ÔHMICA",
+    "ZONA HABITÁVEL",
+    "HABITABILIDADE PLANETÁRIA",
+    "EXOPLANETAS",
+    "PLANETAS ROCHOSOS",
+    "ÁGUA LÍQUIDA",
+    "EVOLUÇÃO ESTELAR",
+    "MORTE DAS ESTRELAS",
+    "RESFRIAMENTO ESTELAR",
+    "INTERAÇÃO ESTRELA-PLANETA",
+    "ONDAS DE ALFVÉN",
+    "LIMITE DE ROCHE",
+    "MIGRAÇÃO ORBITAL",
+    "ATMOSFERA DE EXOPLANETAS",
+    "IO E JÚPITER",
+    "WD 1856 B",
+    "WD 0816-310",
+    "J1328−1450",
+    "TELESCÓPIO JAMES WEBB",
+    "VERY LARGE TELESCOPE",
+    "UNIVERSIDADE SUN YAT-SEN",
+    "THE ASTROPHYSICAL JOURNAL",
+    "ASTROBIOLOGIA",
+    "VIDA FORA DA TERRA",
+    "FUTURO DO SOL"
+  ],
+  "estimativa_palavras": 4802,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Planetary Habitable Zones around Magnetized White Dwarfs (Wang et al., The Astrophysical Journal 1013:224, 2026)",
+      "url": "https://doi.org/10.3847/1538-4357/aec689",
+      "papel": "texto integral lido para a reportagem e origem das figuras do estudo"
+    },
+    {
+      "titulo": "How White Dwarf Magnetism Could Power Alien Habitability (Universe Today, Laurence Tognetti, 29/12/2026)",
+      "url": "https://www.universetoday.com/articles/how-white-dwarf-magnetism-could-power-alien-habitability",
+      "papel": "texto de apoio que levou ao artigo e origem da ilustração do campo magnético"
+    },
+    {
+      "titulo": "ESO, comunicado eso2403 sobre a anã branca magnética WD 0816-310 (26/2/2024)",
+      "url": "https://www.eso.org/public/news/eso2403/",
+      "papel": "contexto sobre magnetismo e restos planetários e origem de uma ilustração"
+    },
+    {
+      "titulo": "ESO, comunicado eso2613 sobre o disco duplo de J1328−1450 (27/10/2026)",
+      "url": "https://www.eso.org/public/news/eso2613/",
+      "papel": "contexto sobre corpos rochosos sobreviventes e origem de uma ilustração"
+    },
+    {
+      "titulo": "NASA Exoplanet Archive",
+      "url": "https://exoplanetarchive.ipac.caltech.edu/",
+      "papel": "conferência das órbitas e massas de WD 1856 b e KMT-2020-BLG-0414L b"
+    }
+  ]
+}

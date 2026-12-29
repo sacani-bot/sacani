@@ -1,0 +1,36 @@
+{
+  "titulo_original": "Planetary Habitable Zones around Magnetized White Dwarfs",
+  "autores": [
+    "Xueyuan Wang",
+    "Cong Yu",
+    "Bo Ma",
+    "Di-Chang Chen",
+    "Jianheng Guo"
+  ],
+  "instituicoes": [
+    "Universidade Sun Yat-sen, Zhuhai (China)",
+    "Centro de Ciência do CSST para a Área da Grande Baía Guangdong-Hong Kong-Macau, Zhuhai (China)",
+    "Universidade de Ciência e Tecnologia de Macau (China)",
+    "Centro Internacional de Supernovas, Laboratório-Chave de Yunnan, Kunming (China)",
+    "Observatórios de Yunnan, Academia Chinesa de Ciências, Kunming (China)",
+    "Universidade da Academia Chinesa de Ciências, Pequim (China)",
+    "Laboratório-Chave de Estrutura e Evolução de Objetos Celestes, Academia Chinesa de Ciências, Kunming (China)"
+  ],
+  "veiculo": "The Astrophysical Journal",
+  "veiculo_curto": "The Astrophysical Journal",
+  "ano": 2026,
+  "volume_paginas": "1013:224 (13 p.)",
+  "doi": "10.3847/1538-4357/aec689",
+  "arxiv": "2611.33711",
+  "url_principal": "https://doi.org/10.3847/1538-4357/aec689",
+  "origem_pauta": "editor",
+  "url_universetoday": "https://www.universetoday.com/articles/how-white-dwarf-magnetism-could-power-alien-habitability",
+  "titulo_universetoday": "How White Dwarf Magnetism Could Power Alien Habitability",
+  "autor_universetoday": "Laurence Tognetti, MSc",
+  "licenca": "Artigo e figuras: Creative Commons Atribuição 4.0 (CC BY 4.0). Post de apoio do Universe Today: CC BY 4.0. Ilustrações de acervo do ESO: CC BY 4.0. A ilustração do post segue o crédito da legenda",
+  "licenca_curta": "CC BY 4.0; ilustração do post conforme o crédito da legenda",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Wang, X., Yu, C., Ma, B., Chen, D.-C., Guo, J. (2026). Planetary Habitable Zones around Magnetized White Dwarfs. The Astrophysical Journal, 1013, 224. https://doi.org/10.3847/1538-4357/aec689",
+  "n_paginas": 13,
+  "n_figuras": 11
+}

@@ -1,0 +1,107 @@
+{
+ "cartola": "GALÁXIAS · TELESCÓPIO ROMAN",
+ "titulo": "Telescópio Roman mostra em detalhe a galáxia Fornax A, ainda moldada por uma fusão de bilhões de anos",
+ "linha_fina": "Imagem da NASA separa uma a uma as estrelas dos laços que as galáxias engolidas deixaram e ajuda a buscar a origem de cada pedaço",
+ "chamada_redes": "🌌 Uma mancha azul quase invisível é o que resta do núcleo de uma galáxia inteira.\n🔭 O telescópio Roman fotografou Fornax A em 9 horas, com os laços de estrelas deixados por uma fusão iniciada há cerca de 3 bilhões de anos.\n🧩 Agora, os astrônomos querem saber de quem era cada pedaço.\n#Astronomia #FornaxA #NASARoman #Galaxies",
+ "tags_blog": [
+  "FORNAX A",
+  "NGC 1316",
+  "NGC 1317",
+  "TELESCÓPIO ROMAN",
+  "NANCY GRACE ROMAN",
+  "NASA",
+  "FUSÃO DE GALÁXIAS",
+  "AGLOMERADO DE FORNAX",
+  "GALÁXIA LENTICULAR",
+  "GALÁXIA ESPIRAL",
+  "GALÁXIA ANÃ",
+  "GALÁXIA ELÍPTICA",
+  "CAUDAS DE MARÉ",
+  "CASCAS DE ESTRELAS",
+  "ARQUEOLOGIA GALÁCTICA",
+  "BURACO NEGRO SUPERMASSIVO",
+  "LOBOS DE RÁDIO",
+  "RADIOGALÁXIA",
+  "SUPERNOVA TIPO IA",
+  "ENERGIA ESCURA",
+  "LENTE GRAVITACIONAL",
+  "HIDROGÊNIO ATÔMICO",
+  "POEIRA CÓSMICA",
+  "MEERKAT",
+  "TELESCÓPIO VST",
+  "ESO",
+  "TELESCÓPIO HUBBLE",
+  "EVOLUÇÃO DAS GALÁXIAS",
+  "PRIMEIRAS IMAGENS DO ROMAN",
+  "ASTRONOMIA"
+ ],
+ "estimativa_palavras": 5425,
+ "nivel_tecnico": "Intermediário",
+ "fontes": [
+  {
+   "titulo": "In Single New Image, NASA’s Roman Captures Galaxy in Flux (NASA Science, 7/12/2026)",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+   "papel": "fonte principal, lida na íntegra; origem das falas e da maior parte das imagens do Roman"
+  },
+  {
+   "titulo": "Primeiras imagens do telescópio Roman (NASA)",
+   "url": "https://www.nasa.gov/RomanFirstImages/",
+   "papel": "trecho sobre Fornax A: cascas tridimensionais e estrelas individuais"
+  },
+  {
+   "titulo": "The Roman's Detailed View of a Changing Galaxy (Universe Today, Evan Gough, 11/12/2026)",
+   "url": "https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy",
+   "papel": "texto que indicou o assunto e origem do recorte do laço"
+  },
+  {
+   "titulo": "Iodice et al. (2017), The Fornax Deep Survey with VST. II. Fornax A, The Astrophysical Journal 839, 21",
+   "url": "https://arxiv.org/abs/1703.07989",
+   "papel": "texto integral lido; laços, cores, massa e hipótese das duas fases; origem de três figuras"
+  },
+  {
+   "titulo": "Serra et al. (2019), Neutral hydrogen gas within and around NGC 1316, Astronomy & Astrophysics 628, A122",
+   "url": "https://arxiv.org/abs/1907.08265",
+   "papel": "texto integral lido; gás das caudas, poeira e proporção da fusão; origem de uma figura"
+  },
+  {
+   "titulo": "Maccagni et al. (2020), The flickering nuclear activity of Fornax A, Astronomy & Astrophysics 634, A9",
+   "url": "https://arxiv.org/abs/1911.09424",
+   "papel": "resumo, introdução e conclusões; atividade do buraco negro e lobos de rádio; origem de uma figura"
+  },
+  {
+   "titulo": "Revealing Galactic Secrets (ESO, eso1734, 25/10/2017)",
+   "url": "https://www.eso.org/public/news/eso1734/",
+   "papel": "massa do buraco negro, histórico dos arcos e imagem da vizinhança"
+  },
+  {
+   "titulo": "Hubble Spies Cosmic Dust Bunnies (NASA/Hubble, 31/3/2005)",
+   "url": "https://science.nasa.gov/missions/hubble/hubble-spies-cosmic-dust-bunnies/",
+   "papel": "poeira do núcleo e interpretação da época"
+  },
+  {
+   "titulo": "Stritzinger et al. (2010), sobre as supernovas de NGC 1316",
+   "url": "https://arxiv.org/abs/1009.4390",
+   "papel": "resumo e introdução; quatro supernovas e distância"
+  },
+  {
+   "titulo": "Cantiello et al. (2013), distância de NGC 1316",
+   "url": "https://arxiv.org/abs/1302.7132",
+   "papel": "resumo; medida alternativa de distância"
+  },
+  {
+   "titulo": "Goudfrooij et al. (2001), aglomerados estelares de NGC 1316",
+   "url": "https://arxiv.org/abs/astro-ph/0107533",
+   "papel": "resumo; idade estimada da fusão"
+  },
+  {
+   "titulo": "Venhola et al. (2018), The Fornax Deep Survey with the VST: IV, Astronomy & Astrophysics 620, A165",
+   "url": "https://arxiv.org/abs/1810.00550",
+   "papel": "contagem de galáxias do aglomerado"
+  },
+  {
+   "titulo": "Wide Field Instrument e High-Latitude Wide-Area Survey (NASA)",
+   "url": "https://science.nasa.gov/mission/roman-space-telescope/",
+   "papel": "dados da câmera e do levantamento de grande área"
+  }
+ ]
+}
