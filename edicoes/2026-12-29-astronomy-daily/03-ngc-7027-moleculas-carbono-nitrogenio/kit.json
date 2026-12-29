@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "NGC 7027",
+    "NEBULOSA PLANETÁRIA",
+    "NEBULOSA BESOURO-JOIA",
+    "JAMES WEBB",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "NIRSPEC",
+    "NASA",
+    "HAPS",
+    "CIANO-HAPS",
+    "HIDROCARBONETOS AROMÁTICOS POLICÍCLICOS",
+    "CARBONO",
+    "NITROGÊNIO",
+    "DEUTÉRIO",
+    "FULIGEM CÓSMICA",
+    "MOLÉCULAS NO ESPAÇO",
+    "ASTROQUÍMICA",
+    "QUÍMICA QUÂNTICA",
+    "ESPECTROSCOPIA",
+    "INFRAVERMELHO",
+    "RADIOASTRONOMIA",
+    "TMC-1",
+    "MEIO INTERESTELAR",
+    "EVOLUÇÃO ESTELAR",
+    "MORTE DE ESTRELAS",
+    "CONSTELAÇÃO DO CISNE",
+    "UNIVERSIDADE CHAPMAN",
+    "ASTRONOMY & ASTROPHYSICS",
+    "ASTRONOMIA",
+    "CIÊNCIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🔥 Parentes da fuligem do churrasco, com nitrogênio na borda, podem estar em volta de uma estrela que morre a 3 mil anos-luz daqui.",
+    "manchete": "🚨 WEBB VÊ POSSÍVEL SINAL DE FULIGEM COM NITROGÊNIO EM VOLTA DE UMA ESTRELA QUE MORRE 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra a marca infravermelha que o James Webb registrou na nebulosa NGC 7027 e por que ela pode vir de moléculas de carbono com nitrogênio na borda.",
+      "🧪 Até agora, essa família só tinha sido detectada por rádio, em nuvens frias e escuras. O vídeo explica como 27 moléculas medidas ou calculadas indicaram onde procurar no infravermelho.",
+      "⚠️ A detecção é chamada de plausível pelos próprios autores, porque se apoia em uma só marca. O vídeo conta o que falta observar para confirmar a ideia."
+    ],
+    "hashtags": [
+      "#NGC7027",
+      "#JamesWebb",
+      "#NASA",
+      "#Astroquímica",
+      "#Nebulosa",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "NGC 7027 pode ter 'fuligem' com nitrogênio, aponta estudo com o Webb",
+    "alternativos": [
+      "NGC 7027: Webb vê possível sinal de moléculas de carbono com nitrogênio",
+      "Webb registra marca que pode ser de 'fuligem' com nitrogênio em nebulosa"
+    ],
+    "linha_fina": "Marca infravermelha em 4,5 micrômetros coincide com a assinatura de moléculas até agora detectadas só em nuvens frias, mas os autores tratam a detecção como plausível.",
+    "meta_descricao": "NGC 7027: marca infravermelha vista pelo Webb pode vir de moléculas de carbono com nitrogênio. Detecção é plausível e ainda precisa de confirmação.",
+    "slug": "ngc-7027-webb-fuligem-nitrogenio-ciano-haps",
+    "palavra_chave": "NGC 7027",
+    "secundarias": [
+      "James Webb",
+      "ciano-HAPs",
+      "nebulosa planetária",
+      "hidrocarbonetos aromáticos policíclicos"
+    ],
+    "contagem_palavras": 796,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma nebulosa planetária compacta de gás brilhante, com filamentos de poeira escura, em torno de uma estrela central pequena, branco-azulada e muito quente.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, uma molécula plana de anéis hexagonais de carbono, com hidrogênios claros na borda e um grupo de carbono e nitrogênio, este em azul, apontando para fora.",
+      "paragrafo": "antes do parágrafo 4"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, grãos escuros e porosos de fuligem cósmica em primeiro plano, afastando-se de uma estrela no fim da vida, com a nebulosa laranja e verde-azulada desfocada ao fundo.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

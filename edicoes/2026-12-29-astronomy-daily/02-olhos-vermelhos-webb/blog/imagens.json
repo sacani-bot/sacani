@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística da galáxia jovem, com dois pontos vermelhos longe do centro. O desenho exagera o brilho e a distância entre os pontos e inventa os detalhes da galáxia, que ninguém viu com essa nitidez.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Ilustração de uma galáxia azulada de centro claro, cortada por faixas escuras de poeira, com dois pontos de luz vermelha, um acima do outro, na borda direita.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística, em corte, de uma hipótese para um pequeno ponto vermelho: um buraco negro escondido num casulo de gás denso. O modelo está em debate, e ninguém observou essa estrutura diretamente.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Ilustração em corte de uma esfera de gás vermelho e denso, aberta de um lado, com um disco luminoso em torno de um buraco negro no interior.",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística da lente gravitacional, fora de escala: a massa de um aglomerado de galáxias desvia a luz de uma galáxia distante, à esquerda, que chega por mais de um caminho ao ponto azul à direita, onde está o observador.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Ilustração de uma galáxia azul à esquerda, um aglomerado de galáxias douradas no centro e dois feixes azuis que o contornam e se encontram num ponto à direita.",
+    "antes_do_paragrafo": 8
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística de um cenário entre vários: buracos negros de massa intermediária nascidos em aglomerados de estrelas de uma galáxia jovem. A cena é hipotética e fora de escala.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Ilustração do disco azulado de uma galáxia, com cinco aglomerados de estrelas de miolo vermelho espalhados por ele e o centro claro e dourado ao fundo, à direita.",
+    "antes_do_paragrafo": 15
+  }
+]

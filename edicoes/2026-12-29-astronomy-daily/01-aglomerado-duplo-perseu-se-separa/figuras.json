@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do Aglomerado Duplo de Perseu: dois agrupamentos de estrelas jovens e azuladas, com algumas supergigantes vermelhas entre elas. Vizinhos no céu e parecidos em idade e distância, NGC 869 e NGC 884 não formam um par preso pela gravidade, segundo o novo estudo.",
+    "legenda_pt": "Concepção artística do Aglomerado Duplo de Perseu: dois agrupamentos de estrelas jovens e azuladas, com algumas supergigantes vermelhas entre elas. Vizinhos no céu e parecidos em idade e distância, NGC 869 e NGC 884 não formam um par preso pela gravidade, segundo o novo estudo.",
+    "alt": "Dois aglomerados densos de estrelas azuladas lado a lado no espaço escuro, com algumas estrelas alaranjadas espalhadas ao redor",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um aglomerado jovem em expansão. Os rastros finos de luz, perto das bordas, são um recurso do desenho para indicar o movimento das estrelas para fora do centro, que não seria visível a olho nu. No estudo, o sinal de expansão é mais forte e coerente em NGC 884.",
+    "legenda_pt": "Concepção artística de um aglomerado jovem em expansão. Os rastros finos de luz, perto das bordas, são um recurso do desenho para indicar o movimento das estrelas para fora do centro, que não seria visível a olho nu. No estudo, o sinal de expansão é mais forte e coerente em NGC 884.",
+    "alt": "Aglomerado denso de estrelas azuladas com três estrelas alaranjadas ao redor e rastros finos de luz perto das bordas da imagem",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de dois aglomerados vistos quase na mesma linha de visada, um mais perto e outro mais ao fundo. A diferença de tamanho e de distância foi exagerada no desenho para mostrar como as bordas podem parecer misturadas no céu sem que as estrelas estejam de fato juntas.",
+    "legenda_pt": "Concepção artística de dois aglomerados vistos quase na mesma linha de visada, um mais perto e outro mais ao fundo. A diferença de tamanho e de distância foi exagerada no desenho para mostrar como as bordas podem parecer misturadas no céu sem que as estrelas estejam de fato juntas.",
+    "alt": "Aglomerado grande de estrelas azuladas ao lado de outro menor e mais fraco, com as bordas misturadas e várias estrelas alaranjadas",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um futuro imaginado: os dois aglomerados, à esquerda e à direita no braço externo, já distantes no disco da Via Láctea. Nas simulações, a separação chega a cerca de 3.300 anos-luz em 100 milhões de anos. Tamanhos, brilhos, distância e os demais agrupamentos são escolhas do desenho.",
+    "legenda_pt": "Concepção artística de um futuro imaginado: os dois aglomerados, à esquerda e à direita no braço externo, já distantes no disco da Via Láctea. Nas simulações, a separação chega a cerca de 3.300 anos-luz em 100 milhões de anos. Tamanhos, brilhos, distância e os demais agrupamentos são escolhas do desenho.",
+    "alt": "Disco de uma galáxia espiral visto do alto em ângulo, com grupos brilhantes de estrelas azuladas à esquerda e à direita no braço externo",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]

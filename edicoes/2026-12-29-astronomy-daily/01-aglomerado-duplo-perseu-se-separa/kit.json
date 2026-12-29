@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "AGLOMERADO DUPLO DE PERSEU",
+    "AGLOMERADO DUPLO",
+    "NGC 869",
+    "NGC 884",
+    "H E CHI PERSEI",
+    "PERSEU",
+    "CASSIOPEIA",
+    "AGLOMERADO ABERTO",
+    "AGLOMERADO BINÁRIO",
+    "AGLOMERADOS ESTELARES",
+    "ESTRELAS JOVENS",
+    "ESTRELAS AZUIS",
+    "SUPERGIGANTES VERMELHAS",
+    "GRAVIDADE",
+    "VELOCIDADE DE ESCAPE",
+    "VELOCIDADE RADIAL",
+    "SATÉLITE GAIA",
+    "GAIA DR3",
+    "LAMOST",
+    "SIMULAÇÃO DE N CORPOS",
+    "VIA LÁCTEA",
+    "BRAÇO DE PERSEU",
+    "EVOLUÇÃO ESTELAR",
+    "FORMAÇÃO DE ESTRELAS",
+    "DINÂMICA ESTELAR",
+    "MNRAS",
+    "ASTROFÍSICA",
+    "ASTRONOMIA",
+    "CIÊNCIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "✨ Eles são vizinhos, jovens e parecidos, mas a gravidade não dá conta de segurar os dois aglomerados mais famosos de Perseu, segundo um novo estudo.",
+    "manchete": "🚨 O AGLOMERADO DUPLO DE PERSEU NÃO É UM PAR LIGADO E DEVE SE SEPARAR, INDICA ESTUDO 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como uma equipe internacional calculou em cerca de 0,8% a chance de NGC 869 e NGC 884, o Aglomerado Duplo de Perseu, estarem presos um ao outro pela gravidade.",
+      "⚖️ A dupla soma cerca de 11 mil massas solares, e precisaria de umas 260 mil para ter 50% de chance de ficar unida. Nas simulações, a distância chega a uns 3.300 anos-luz em 100 milhões de anos.",
+      "🌌 O vídeo conta também o que diz um segundo trabalho, que chega perto da mesma conclusão com outros números, e por que a medida de velocidade ainda é o ponto fraco."
+    ],
+    "hashtags": [
+      "#AglomeradoDuplo",
+      "#Perseu",
+      "#Estrelas",
+      "#Gaia",
+      "#ViaLáctea",
+      "#Astronomia",
+      "#Astrofísica",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Aglomerado Duplo de Perseu não é um par ligado e se separa, diz estudo",
+    "alternativos": [
+      "Aglomerado Duplo de Perseu tem 0,8% de chance de ser um par, diz estudo",
+      "Aglomerado Duplo de Perseu: vizinhos 'de malas prontas', aponta estudo"
+    ],
+    "linha_fina": "Contas com dados do satélite Gaia dão cerca de 0,8% de chance de NGC 869 e NGC 884 estarem presos pela gravidade, e simulações os levam a uns 3.300 anos-luz de distância em 100 milhões de anos.",
+    "meta_descricao": "Aglomerado Duplo de Perseu: estudo dá cerca de 0,8% de chance de NGC 869 e NGC 884 estarem ligados pela gravidade e simula a separação dos dois.",
+    "slug": "aglomerado-duplo-perseu-ngc-869-ngc-884-separacao",
+    "palavra_chave": "Aglomerado Duplo de Perseu",
+    "secundarias": [
+      "NGC 869",
+      "NGC 884",
+      "aglomerado binário",
+      "Gaia"
+    ],
+    "contagem_palavras": 804,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, dois aglomerados de estrelas jovens e azuladas lado a lado no espaço escuro, o da esquerda um pouco mais rico, com algumas supergigantes vermelhas espalhadas e um campo denso de estrelas fracas ao fundo.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, um aglomerado jovem de estrelas azuladas com três supergigantes vermelhas, visto de frente, com rastros finos de luz que partem do centro para fora e sugerem expansão lenta.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, o disco espiral da Via Láctea visto em ângulo, com dois pequenos grupos de estrelas azuladas bem afastados um do outro, num futuro imaginado, sem colisão nem ponte de gás entre eles.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

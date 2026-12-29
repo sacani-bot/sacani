@@ -1,0 +1,62 @@
+{
+  "cartola": "ESTRELAS · VIA LÁCTEA",
+  "titulo": "Aglomerado Duplo de Perseu não forma um par ligado e deve se separar, indicam cálculos",
+  "linha_fina": "Estudo estima em 0,8% a chance de a gravidade unir NGC 869 e NGC 884; outro trabalho concorda, mas com folga bem menor",
+  "chamada_redes": "✨ Eles são vizinhos, têm idades parecidas e passavam por um casal perfeito.\n🔭 Mas os cálculos de um novo estudo dão só 0,8% de chance de que a gravidade una os dois aglomerados de Perseu, que devem se afastar ao longo de milhões de anos.\n#Astronomia #Estrelas #ViaLáctea #Gaia #DoubleCluster",
+  "tags_blog": [
+    "AGLOMERADO DUPLO DE PERSEU",
+    "AGLOMERADO DUPLO",
+    "NGC 869",
+    "NGC 884",
+    "H E CHI PERSEI",
+    "PERSEU",
+    "CASSIOPEIA",
+    "AGLOMERADO ABERTO",
+    "AGLOMERADO BINÁRIO",
+    "AGLOMERADOS ESTELARES",
+    "ESTRELAS JOVENS",
+    "ESTRELAS AZUIS",
+    "SUPERGIGANTES VERMELHAS",
+    "GRAVIDADE",
+    "VELOCIDADE DE ESCAPE",
+    "VELOCIDADE RADIAL",
+    "SATÉLITE GAIA",
+    "GAIA DR3",
+    "LAMOST",
+    "SIMULAÇÃO DE N CORPOS",
+    "VIA LÁCTEA",
+    "BRAÇO DE PERSEU",
+    "EVOLUÇÃO ESTELAR",
+    "FORMAÇÃO DE ESTRELAS",
+    "DINÂMICA ESTELAR",
+    "MNRAS",
+    "ASTROFÍSICA",
+    "ASTRONOMIA",
+    "CIÊNCIA",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4571,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Al, Z.; Casado, J.; Sánchez-Sanjuán, S. et al. (2026). Revisiting the Double Cluster in Perseus: are NGC 869 and NGC 884 a true binary system? Monthly Notices of the Royal Astronomical Society, 554(2), stag2280",
+      "url": "https://doi.org/10.1093/mnras/stag2280",
+      "papel": "artigo principal, publicado em 26/11/2026; texto integral lido na versão arXiv:2611.27262"
+    },
+    {
+      "titulo": "Cai, Y.; Hu, Q.; Dai, Y. et al. (2026). Overlapping twins: Mapping the stellar overlap and probing the kinematics of h and χ Persei. Astronomy & Astrophysics, aceito",
+      "url": "https://arxiv.org/abs/2612.37021",
+      "papel": "segundo trabalho, de outra equipe, lido na versão do arXiv"
+    },
+    {
+      "titulo": "Taşdemir et al. (2026), arXiv:2601.16252, aceito na Research in Astronomy and Astrophysics",
+      "url": "https://arxiv.org/abs/2601.16252",
+      "papel": "terceiro trabalho, consultado no resumo e em trechos"
+    },
+    {
+      "titulo": "Astronomy Daily, episódio de 29/12/2026",
+      "url": "https://www.astronomydaily.io/episodes/space-news-the-double-cluster-is-drifting-apart-and-artemis-iiis-rocket-reaches-the-pad/",
+      "papel": "podcast que levou à notícia"
+    }
+  ]
+}

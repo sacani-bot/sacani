@@ -1,0 +1,102 @@
+{
+  "cartola": "ASTROQUÍMICA · JAMES WEBB",
+  "titulo": "Webb capta sinal que pode ser de moléculas de carbono com nitrogênio em volta de uma estrela que morre",
+  "linha_fina": "Marca infravermelha na nebulosa NGC 7027 coincide com a de ciano-HAPs, até hoje vistos só em nuvens frias; autores falam em detecção “plausível”",
+  "chamada_redes": "🔭 A fuligem da torrada queimada tem parentes no espaço, e o Webb pode ter visto uma versão com nitrogênio.\n💫 O sinal vem da NGC 7027, nebulosa a cerca de 3 mil anos-luz. É uma marca só, e os autores falam em detecção “plausível”.\n#JamesWebb #NGC7027 #Astroquímica #Astronomia #JWST",
+  "tags_blog": [
+    "NGC 7027",
+    "NEBULOSA PLANETÁRIA",
+    "NEBULOSA BESOURO-JOIA",
+    "JAMES WEBB",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "NIRSPEC",
+    "NASA",
+    "HAPS",
+    "CIANO-HAPS",
+    "HIDROCARBONETOS AROMÁTICOS POLICÍCLICOS",
+    "CARBONO",
+    "NITROGÊNIO",
+    "DEUTÉRIO",
+    "FULIGEM CÓSMICA",
+    "MOLÉCULAS NO ESPAÇO",
+    "ASTROQUÍMICA",
+    "QUÍMICA QUÂNTICA",
+    "ESPECTROSCOPIA",
+    "INFRAVERMELHO",
+    "RADIOASTRONOMIA",
+    "TMC-1",
+    "MEIO INTERESTELAR",
+    "EVOLUÇÃO ESTELAR",
+    "MORTE DE ESTRELAS",
+    "CONSTELAÇÃO DO CISNE",
+    "UNIVERSIDADE CHAPMAN",
+    "ASTRONOMY & ASTROPHYSICS",
+    "ASTRONOMIA",
+    "CIÊNCIA",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4375,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Boersma, C.; Esposito, V. J. et al. (2026). Plausible first infrared detection of cyano-PAHs in the planetary nebula NGC 7027. Astronomy & Astrophysics, 716, L8",
+      "url": "https://doi.org/10.1051/0004-6361/202663261",
+      "papel": "artigo da notícia; lidos o resumo oficial e a legenda da figura (o texto integral não abriu)"
+    },
+    {
+      "titulo": "Boersma, C. et al. (2026). JWST: Deuterated PAHs, PAH-nitriles, and PAH Overtone and Combination Bands II. arXiv:2612.29666",
+      "url": "https://arxiv.org/abs/2612.29666",
+      "papel": "segundo artigo da mesma equipe, sobre os mesmos dados, lido na íntegra"
+    },
+    {
+      "titulo": "Boersma, C. et al. (2023). Primeiro artigo da série sobre o programa 1591 do Webb. The Astrophysical Journal, 959, 74; arXiv:2310.05774",
+      "url": "https://arxiv.org/abs/2310.05774",
+      "papel": "dados da observação, distância, idade e temperatura da estrela"
+    },
+    {
+      "titulo": "Universidade Chapman, no Phys.org (28/12/2026). First infrared detection of class of carbon-based molecules offers new insights into the life cycle of stars",
+      "url": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html",
+      "papel": "comunicado, origem da declaração de Vincent Esposito"
+    },
+    {
+      "titulo": "McGuire, B. A. et al. (2018). Benzonitrila na TMC-1. Science, 359, 202",
+      "url": "https://arxiv.org/abs/1801.04228",
+      "papel": "contexto: detecção por rádio"
+    },
+    {
+      "titulo": "McGuire, B. A. et al. (2021). Cianonaftalenos na TMC-1. Science, 371, 1265",
+      "url": "https://arxiv.org/abs/2103.09984",
+      "papel": "contexto: detecção por rádio"
+    },
+    {
+      "titulo": "Wenzel, G. et al. (2024). 1-cianopireno na TMC-1. Science",
+      "url": "https://arxiv.org/abs/2410.00657",
+      "papel": "contexto: detecção por rádio e parcela do carbono em HAPs"
+    },
+    {
+      "titulo": "Wenzel, G. et al. (2025). Cianocoroneno na TMC-1. The Astrophysical Journal Letters, 984, L36",
+      "url": "https://arxiv.org/abs/2504.05232",
+      "papel": "contexto: detecção por rádio"
+    },
+    {
+      "titulo": "NASA (18/6/2020). Hubble Provides Holistic View of Stars Gone Haywire",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-provides-holistic-view-of-stars-gone-haywire/",
+      "papel": "contexto sobre a NGC 7027 e o apelido"
+    },
+    {
+      "titulo": "Gillett, F. C.; Forrest, W. J.; Merrill, K. M. (1973). 8-13-micron spectra of NGC 7027, BD +30 3639, and NGC 6572. The Astrophysical Journal, 183, 87",
+      "url": "https://adsabs.harvard.edu/pdf/1973ApJ...183...87G",
+      "papel": "contexto histórico, conferido por resumo de busca"
+    },
+    {
+      "titulo": "Allamandola, L. J.; Tielens, A. G. G. M.; Barker, J. R. (1985). Polycyclic aromatic hydrocarbons and the unidentified infrared emission bands: auto exhaust along the Milky Way. The Astrophysical Journal, 290, L25",
+      "url": "https://ntrs.nasa.gov/citations/19850046049",
+      "papel": "contexto histórico, conferido por resumo de busca"
+    },
+    {
+      "titulo": "Astronomy Daily, S5E265",
+      "url": "https://www.astronomydaily.io/episodes/space-news-the-double-cluster-is-drifting-apart-and-artemis-iiis-rocket-reaches-the-pad/",
+      "papel": "podcast que levou à notícia"
+    }
+  ]
+}

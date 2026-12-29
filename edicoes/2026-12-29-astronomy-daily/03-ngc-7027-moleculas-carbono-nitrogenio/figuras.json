@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de uma nebulosa planetária compacta, vista entre nuvens escuras de poeira: no centro, a estrela pequena e muito quente que perdeu as camadas externas; em volta, a casca de gás brilhante. É o tipo de ambiente em que o Webb registrou o sinal analisado na NGC 7027. Cores, formas e nuvens são escolha do desenho.",
+    "legenda_pt": "Concepção artística de uma nebulosa planetária compacta, vista entre nuvens escuras de poeira: no centro, a estrela pequena e muito quente que perdeu as camadas externas; em volta, a casca de gás brilhante. É o tipo de ambiente em que o Webb registrou o sinal analisado na NGC 7027. Cores, formas e nuvens são escolha do desenho.",
+    "alt": "Ilustração de uma casca oval de gás laranja, rosa e verde-claro, com um pequeno ponto branco-azulado no centro, vista entre duas grandes nuvens escuras de poeira.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística, ampliada muito além do que o olho alcança, de um hidrocarboneto aromático policíclico: anéis hexagonais de carbono numa folha plana, com um grupo carbono-nitrogênio preso à borda. É a vibração dessa ligação que deixa marca perto de 4,5 micrômetros no infravermelho. Cores e tamanhos dos átomos são convenção do desenho.",
+    "legenda_pt": "Concepção artística, ampliada muito além do que o olho alcança, de um hidrocarboneto aromático policíclico: anéis hexagonais de carbono numa folha plana, com um grupo carbono-nitrogênio preso à borda. É a vibração dessa ligação que deixa marca perto de 4,5 micrômetros no infravermelho. Cores e tamanhos dos átomos são convenção do desenho.",
+    "alt": "Ilustração de uma molécula plana de anéis hexagonais, com esferas escuras de carbono, esferas claras de hidrogênio na borda e um grupo com nitrogênio azul apontando para fora.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um radiotelescópio sob um céu cortado por nuvens escuras de poeira. Foi por ondas de rádio, em nuvens frias e escuras, que as moléculas da mesma família tinham sido identificadas até agora; no ambiente quente de uma nebulosa planetária, a busca passa para o infravermelho. A antena e o céu são genéricos.",
+    "legenda_pt": "Concepção artística de um radiotelescópio sob um céu cortado por nuvens escuras de poeira. Foi por ondas de rádio, em nuvens frias e escuras, que as moléculas da mesma família tinham sido identificadas até agora; no ambiente quente de uma nebulosa planetária, a busca passa para o infravermelho. A antena e o céu são genéricos.",
+    "alt": "Ilustração de uma grande antena parabólica à noite, num campo de capim seco, sob um céu estrelado com faixas escuras de poeira e nuvens claras perto do horizonte.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de grãos de fuligem cósmica, em primeiro plano, levados para longe de uma estrela no fim da vida, cuja nebulosa brilha ao fundo. A cena mostra como o material rico em carbono pode se espalhar pelo espaço entre as estrelas. O tamanho dos grãos e a distância entre eles estão fora de escala.",
+    "legenda_pt": "Concepção artística de grãos de fuligem cósmica, em primeiro plano, levados para longe de uma estrela no fim da vida, cuja nebulosa brilha ao fundo. A cena mostra como o material rico em carbono pode se espalhar pelo espaço entre as estrelas. O tamanho dos grãos e a distância entre eles estão fora de escala.",
+    "alt": "Ilustração de grãos escuros e porosos, feitos de pequenas esferas agrupadas, em primeiro plano, com uma nebulosa laranja e verde-azulada desfocada ao fundo e um ponto branco no centro.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]

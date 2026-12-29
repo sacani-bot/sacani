@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística da galáxia jovem, com dois pontos vermelhos longe do centro. O desenho exagera o brilho e a distância entre os pontos e inventa os detalhes da galáxia, que ninguém viu com essa nitidez.",
+    "legenda_pt": "Concepção artística da galáxia jovem, com dois pontos vermelhos longe do centro. O desenho exagera o brilho e a distância entre os pontos e inventa os detalhes da galáxia, que ninguém viu com essa nitidez.",
+    "alt": "Ilustração de uma galáxia azulada de centro claro, cortada por faixas escuras de poeira, com dois pontos de luz vermelha, um acima do outro, na borda direita.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística, em corte, da hipótese favorita para um pequeno ponto vermelho: um buraco negro cercado por um disco quente e escondido dentro de um casulo de gás denso, que brilha em vermelho. Trata-se de um modelo em debate; ninguém observou essa estrutura diretamente.",
+    "legenda_pt": "Concepção artística, em corte, da hipótese favorita para um pequeno ponto vermelho: um buraco negro cercado por um disco quente e escondido dentro de um casulo de gás denso, que brilha em vermelho. Trata-se de um modelo em debate; ninguém observou essa estrutura diretamente.",
+    "alt": "Ilustração em corte de uma esfera de gás vermelho e denso, aberta de um lado, com um disco luminoso em torno de um buraco negro no interior.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística da lente gravitacional, fora de escala: a luz de uma galáxia distante, à esquerda, é desviada pela massa de um aglomerado de galáxias e chega por mais de um caminho ao observador, no ponto azul à direita. Por isso a mesma galáxia aparece ampliada e repetida.",
+    "legenda_pt": "Concepção artística da lente gravitacional, fora de escala: a luz de uma galáxia distante, à esquerda, é desviada pela massa de um aglomerado de galáxias e chega por mais de um caminho ao observador, no ponto azul à direita. Por isso a mesma galáxia aparece ampliada e repetida.",
+    "alt": "Ilustração de uma galáxia azul à esquerda, um aglomerado de galáxias douradas no centro e dois feixes azuis que o contornam e se encontram num ponto à direita.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um cenário entre os vários discutidos: buracos negros de massa intermediária nasceriam em aglomerados de estrelas no disco de uma galáxia jovem e, com o tempo, migrariam para o centro. O brilho vermelho marca onde eles estariam. A cena é hipotética e está fora de escala.",
+    "legenda_pt": "Concepção artística de um cenário entre os vários discutidos: buracos negros de massa intermediária nasceriam em aglomerados de estrelas no disco de uma galáxia jovem e, com o tempo, migrariam para o centro. O brilho vermelho marca onde eles estariam. A cena é hipotética e está fora de escala.",
+    "alt": "Ilustração do disco azulado de uma galáxia, com cinco aglomerados de estrelas de miolo vermelho espalhados por ele e o centro claro e dourado ao fundo, à direita.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]

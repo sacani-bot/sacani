@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "PEQUENOS PONTOS VERMELHOS",
+    "LITTLE RED DOTS",
+    "OLHOS VERMELHOS",
+    "RED EYES",
+    "JAMES WEBB",
+    "TELESCÓPIO ESPACIAL JAMES WEBB",
+    "JWST",
+    "NIRCAM",
+    "LENTE GRAVITACIONAL",
+    "AGLOMERADO DE GALÁXIAS",
+    "PLCK G004.5-19.5",
+    "PROGRAMA VENUS",
+    "BURACOS NEGROS",
+    "BURACO NEGRO DE MASSA INTERMEDIÁRIA",
+    "BURACO NEGRO SUPERMASSIVO",
+    "GALÁXIAS",
+    "GALÁXIAS DISTANTES",
+    "UNIVERSO JOVEM",
+    "BIG BANG",
+    "EVOLUÇÃO DE GALÁXIAS",
+    "AGLOMERADOS DE ESTRELAS",
+    "INFRAVERMELHO",
+    "DESVIO PARA O VERMELHO",
+    "UNIVERSIDADE DE TÓQUIO",
+    "OBSERVATÓRIO DO VALONGO",
+    "UFRJ",
+    "COSMOLOGIA",
+    "ASTROFÍSICA",
+    "ASTRONOMIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🔴 Um aglomerado de galáxias serviu de lente e mostrou dois pontos vermelhos onde, sem ajuda, o James Webb veria uma galáxia comum.",
+    "manchete": "🚨 JAMES WEBB SEPARA DOIS PEQUENOS PONTOS VERMELHOS ESCONDIDOS NUMA MESMA GALÁXIA DO UNIVERSO JOVEM 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como o James Webb separou dois pequenos pontos vermelhos, a cerca de 490 anos-luz um do outro, numa galáxia vista uns 700 milhões de anos após o Big Bang.",
+      "🌌 A ajuda veio de um aglomerado de galáxias que ampliou a imagem cerca de 11 vezes. Na simulação sem essa lente, a dupla se mistura à galáxia e passa despercebida.",
+      "🕳️ Buracos negros dentro de casulos de gás são uma hipótese para esses objetos, ainda sem confirmação. Faltam espectros, e os próprios autores tratam a origem do par como especulativa."
+    ],
+    "hashtags": [
+      "#JamesWebb",
+      "#PontosVermelhos",
+      "#LenteGravitacional",
+      "#BuracosNegros",
+      "#Galáxias",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Pequenos pontos vermelhos: Webb separa dois numa só galáxia, diz estudo",
+    "alternativos": [
+      "Pequenos pontos vermelhos podem se esconder em galáxias comuns, sugere estudo",
+      "James Webb separa dois pontos vermelhos com a ajuda de uma lente gravitacional"
+    ],
+    "linha_fina": "Ampliada cerca de 11 vezes por um aglomerado de galáxias, a dupla apelidada de Olhos Vermelhos sugere que outros pares podem estar passando despercebidos.",
+    "meta_descricao": "Pequenos pontos vermelhos: com uma lente gravitacional, o James Webb separa dois numa mesma galáxia, a cerca de 490 anos-luz um do outro.",
+    "slug": "pequenos-pontos-vermelhos-olhos-vermelhos-james-webb",
+    "palavra_chave": "pequenos pontos vermelhos",
+    "secundarias": [
+      "James Webb",
+      "lente gravitacional",
+      "buraco negro",
+      "aglomerado de galáxias"
+    ],
+    "contagem_palavras": 821,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, pequena galáxia irregular e azulada do universo jovem, cheia de nós de estrelas recém-formadas, com dois pontos vermelhos compactos lado a lado, longe do centro, sobre fundo escuro.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, esfera de gás denso e avermelhado, aberta em corte de um lado, revela no interior um disco luminoso e quente em torno de um buraco negro escuro.",
+      "paragrafo": "antes do parágrafo 5"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, galáxia jovem vista de cima, com aglomerados compactos de estrelas de brilho avermelhado espalhados pelo disco azulado, em torno de um centro luminoso.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}
