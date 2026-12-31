@@ -230,3 +230,7 @@ O roteiro usa `export const meta` e `await` no nível mais alto, e conta com fun
 - Nenhum arquivo entregue pode conter caminhos da máquina nem anotações de trabalho: tudo o que está em `edicoes/` é publicável.
 - Endereço recusado pelo proxy não é contornado: o agente anota e segue. Quem pede a liberação de um host é quem coordena a edição.
 - Os agentes do roteiro não fazem commit. Quem coordena a edição grava um commit de andamento no ramo de trabalho da sessão quando cada execução termina e, no fim da edição, o commit final, o pull request para a `main` e o merge, sem esperar clique do usuário (decisão "Automático"; comandos na seção "Git" de `CLAUDE.md`).
+
+## Vídeo especial
+
+`especial-pesquisa.workflow.js`, `especial-revisao.workflow.js` e `especial-prova.workflow.js` não são da newsletter: servem à skill `video-especial` (`.claude/skills/video-especial/SKILL.md`). Os argumentos estão no comentário do alto de cada um, e `node tools/qa/tarefas_especial.js` confere os três sem chamar agente nenhum.
