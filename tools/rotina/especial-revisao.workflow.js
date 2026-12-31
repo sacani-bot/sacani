@@ -9,14 +9,17 @@ export const meta = {
 //   palavras                total de palavras de fala (monta.py informa)
 //   blocos: [{ id: 'A', partes: 'p00 a p09', dica }]     um checador por bloco de umas 5.000 palavras; na dica, onde estão as fontes e os pontos perigosos do bloco
 //   fontes                  uma ou duas frases: qual é a fonte primária, em que arquivos está e como se lê
-//   relogio                 a conta para a hora de Brasília, se o tema tem horário
+//   relogio                 uma frase com a conta para a hora de Brasília, se o tema tem horário (não é o objeto "relogio" do especial.json)
 //   base                    caminho da transcrição que o editor mandou como base, se houve
+//   curta: { id: '1-hora', palavras: 9500 }     versão curta que o revisor de ritmo propõe (padrão: esta, se o roteiro passa de 12 mil palavras; false = nenhuma)
 //   prazo                   minutos por revisor (padrão 45)
-//   so: ['voz', 'fatos-A']  roda só estes (para repetir um que falhou)
+//   so: ['voz', 'fatos-A']  roda só estes: para repetir um que falhou, ou para dividir em duas chamadas, porque a ferramenta Workflow roda oito agentes ao mesmo tempo
 // }
 // Antes de chamar: cp -r $S/roteiro/partes $S/revisao/v1 (a versão congelada). Quem coordena aplica os achados na versão viva enquanto os outros ainda leem.
-const { S, raiz, hoje, tema, partes, palavras, blocos = [], fontes = '', relogio = '', base = '', prazo = 45, so = [] } = args
+const { S, raiz, hoje, tema, partes, palavras, blocos = [], fontes = '', relogio = '', base = '', prazo = 45, so = [], curta = palavras > 12000 && { id: '1-hora', palavras: 9500 } } = args
 if (!S || !raiz || !hoje || !tema || !partes || !palavras || !blocos.length || blocos.some(b => !b.id || !b.partes)) throw new Error('args incompletos: S, raiz, hoje, tema, partes, palavras e blocos [{ id, partes, dica }]')
+if (typeof relogio !== 'string') throw new Error('"relogio" é uma frase, não o objeto do especial.json')
+if (!Number.isInteger(palavras)) throw new Error(`"palavras" é número inteiro, sem ponto nem texto (recebi ${JSON.stringify(palavras)})`)
 const F = `${raiz}/.claude/skills/video-especial/formatos.md`
 
 const texto = { type: 'string' }
@@ -71,7 +74,7 @@ Relatório: ${S}/revisao/fatos-${b.id}.md`
 
 const VOZ = `${COMUM}
 SEU RECORTE: voz e língua. Você é preparador de texto de TV e rádio, brasileiro, com ouvido fino. Leia o roteiro INTEIRO em voz alta na cabeça, só as linhas de fala.
-Procure, com contagem e exemplos (python3 -I ${raiz}/tools/especial/monta.py ${S} --so-confere --tiques dá um começo de conta):
+Procure, com contagem e exemplos (python3 -I ${raiz}/tools/especial/monta.py ${S} --partes ${S}/revisao/v1 --tiques dá um começo de conta):
 1. Marcas de texto de máquina: frase de efeito fechando todo parágrafo ou toda parte, paralelismo repetido, antítese fácil, trio de itens, frase nominal solta em excesso, aforismo, moral da história, a mesma palavra de arranque ("Só que", "Era o", "Ninguém", "Faltava", "E tem"). Conte cada tique no texto inteiro e diga quais ocorrências cortar ou trocar.
 2. Começos e finais de todas as partes: classifique o tipo (hora ou data, cena, fala, gancho, ironia, moral) e aponte repetição de molde.
 3. DUPLO SENTIDO quando falado em voz alta (gíria, palavrão involuntário, cacofonia, número que vira outra coisa). O texto escrito não mostra; o ouvido pega.
@@ -90,7 +93,7 @@ SEU RECORTE: ritmo e retenção. Você é diretor de documentário longo para Yo
 5. Explicação aparece quando a pessoa já quer saber, ou trava a cena?
 6. Os fios que atravessam o roteiro (liste-os): cada um é plantado, lembrado e pago? Algum some? Algum cansa?
 7. O fim emociona sem apelar? Depois do clímax, quanto tempo sobra, e em que ordem? Proponha até três alternativas de última frase, se achar melhor.
-8. VERSÃO DE 1 HORA: escreva em ${S}/regras/1-hora-proposta.txt as regras de corte para chegar a umas 9.500 palavras, no formato de ${F}, seção 5, e ensaie até dar "0 erros": python3 -I ${raiz}/tools/especial/versao.py ${S}/revisao/v1 ${S}/regras/1-hora-proposta.txt ${S}/tmp/1-hora-proposta. Cada retorno a algo plantado numa parte cortada pede emenda. Leia a versão curta inteira depois de cortar. Nas observações, diga que capítulos voltariam para fazer 90 minutos e o que ajustar em cada um.
+${curta ? `8. VERSÃO CURTA (${curta.id}): escreva em ${S}/regras/${curta.id}-proposta.txt as regras de corte para chegar a umas ${curta.palavras} palavras, no formato de ${F}, seção 5, e ensaie até dar "0 erros": python3 -I ${raiz}/tools/especial/versao.py ${S}/revisao/v1 ${S}/regras/${curta.id}-proposta.txt ${S}/tmp/${curta.id}-proposta. Cada retorno a algo plantado numa parte cortada pede emenda. Leia a versão curta inteira depois de cortar.` : '8. Este vídeo não tem versão curta.'}
 Relatório: ${S}/revisao/ritmo.md`
 
 const LEIGO = `${COMUM}
@@ -110,7 +113,7 @@ SEU RECORTE: originalidade, direito autoral e aspas.
 ${base ? `1. O editor mandou o texto de OUTRO criador (${base}) só como base de tema. Nada dele pode ter sido copiado. Compare por programa (sequências de 5 ou mais palavras em comum, depois de limpar marcas de tempo e pontuação; frases com alta sobreposição) e lendo os dois de verdade: a mesma comparação do dia a dia, a mesma piada, a mesma ordem de cenas dentro de um trecho, o mesmo gancho de abertura ou de fecho, a mesma escolha de citações em sequência. Diga o que é coincidência inevitável (fato histórico, citação famosa) e o que precisa mudar, com a correção.` : '1. Não houve texto-base nesta produção: pule este item.'}
 2. Procure frases que sejam tradução próxima de texto protegido: comentário de editor em transcrição anotada, livro, reportagem, verbete da Wikipédia. Expressão própria de autor precisa de outra redação ou de crédito.
 3. Letra de música, poema, jornal e livro: há trecho citado além do razoável?
-4. ASPAS: grave ${S}/apoio/falas.tsv, com as colunas de ${F}, seção 6: uma linha para CADA trecho entre aspas do roteiro, na ordem em que aparece, com quem disse e quando, o original e o arquivo e a linha onde está. Aspas que não são fala (título, palavra destacada) levam um hífen em quem. Fala que você não achar no disco fica com o original vazio e vira achado "duvida".
+4. ASPAS: grave ${S}/revisao/falas.tsv, com as colunas de ${F}, seção 6: uma linha para CADA trecho entre aspas das linhas de fala (as linhas entre colchetes ficam de fora), na ordem em que aparece, com quem disse e quando, o original e o arquivo e a linha onde está. Aspas que não são fala (título, palavra destacada) levam um hífen em quem. Fala que você não achar no disco fica com o original vazio e vira achado "duvida".
 5. Imagem e som pedidos nas linhas entre colchetes: o que não é livre (jornal, revista, TV, agência, museu, leilão, música, foto soviética ou chinesa) está avisado como material de terceiro? Há alternativa livre?
 Relatório: ${S}/revisao/originalidade.md`
 
@@ -122,14 +125,14 @@ SEU RECORTE: historiador(a) do assunto e leitor(a) crítico(a). O pedido do edit
 4. LENDAS: o roteiro repete alguma lenda do tema como fato? Ou desmente mal alguma?
 5. COERÊNCIA INTERNA: datas, idades, contagens e nomes que se contradizem entre partes; promessa feita e não cumprida; a mesma informação dada duas vezes; alguém apresentado duas vezes ou nunca.
 6. O que é de hoje está atual em ${hoje} e justo com os dois lados?
-Nos achados, use "melhoria" para as inclusões do item 1: no campo trecho, a frase exata DEPOIS da qual o texto novo entra; no campo correcao, só o texto novo.
+Nos achados, use "melhoria" para as inclusões do item 1: no campo trecho, a frase exata depois da qual o texto novo entra; no campo correcao, essa mesma frase seguida do texto novo, pronta para colar no lugar. Diga também, no problema, que trecho de tamanho parecido pode sair: o roteiro não deve crescer.
 Relatório: ${S}/revisao/historia.md`
 
-const todos = [
+const quem = [
   ...blocos.map(b => [`fatos-${b.id}`, 'Fatos', FATOS(b)]),
   ['voz', 'Texto', VOZ], ['ritmo', 'Texto', RITMO], ['leigo', 'Texto', LEIGO], ['originalidade', 'Texto', ORIG], ['historia', 'Texto', HIST],
-].filter(([id]) => !so.length || so.includes(id))
-if (!todos.length) throw new Error(`"so" não casou com nenhum revisor: ${so.join(', ')}`)
+], semPar = so.filter(x => !quem.some(([id]) => id === x)), todos = quem.filter(([id]) => !so.length || so.includes(id))
+if (semPar.length) throw new Error(`"so" traz revisor que não existe: ${semPar.join(', ')} (valem: ${quem.map(([id]) => id).join(', ')})`)
 log(`${todos.length} revisores em paralelo; relatórios em ${S}/revisao antes do retorno`)
 const r = await parallel(todos.map(([id, phase, p]) => () => agent(p, { label: id, phase, schema: ACHADOS, agentType: 'general-purpose' }).then(v => v && { id, ...v })))
 const faltou = todos.filter((_, i) => !r[i]).map(([id]) => id)

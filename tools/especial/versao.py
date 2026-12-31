@@ -24,7 +24,9 @@ def corta(inteiro, regras, destino):
         k, _, r = l.partition(" ")
         if at is None or k not in ("CORTA", "TROCA", "TROCA2") or not r: erros.append(f"regra {n} não entendida: {l[:70]}"); continue
         ops[at].append((n, k, r))
-    D = Path(destino); D.mkdir(parents=True, exist_ok=True); [f.unlink() for f in D.glob("p[0-9][0-9].md")]
+    D = Path(destino)
+    if D.resolve() == Path(inteiro).resolve(): sys.exit("ERRO: o destino da versão curta é a própria pasta das partes")
+    D.mkdir(parents=True, exist_ok=True); [f.unlink() for f in D.glob("p[0-9][0-9].md")]
     fs = sorted(Path(inteiro).glob("p[0-9][0-9].md")); existe = {f.stem for f in fs}
     erros += [f"parte que não existe no roteiro completo: {x}" for x in sorted((fora | set(ops)) - existe)]
     erros += [f"regras para {x}, que está em FORA" for x in sorted(fora & set(ops))]
@@ -40,7 +42,7 @@ def corta(inteiro, regras, destino):
             if t.count(x) != 1: erros.append(f"regra {n} ({f.stem}): achei {t.count(x)} vezes: {x[:70]}"); continue
             i = t.index(x); j = t.find(y, i) + len(y) if sep else i + len(x)
             if sep and t.find(y, i) < 0: erros.append(f"regra {n} ({f.stem}): não achei o fim: {y[:70]}"); continue
-            t = t[:i] + novo.replace(" // ", "\n\n") + t[j:]
+            t = t[:i] + re.sub(r"(?:^|\s+)//(?:\s+|$)", "\n\n", novo) + t[j:]
             t = re.sub(r"\n{3,}", "\n\n", re.sub(r"(?m)^ +| +$", "", re.sub(r" {2,}", " ", t)))
         (D / f.name).write_text(t.strip() + "\n", encoding="utf-8")
     return erros

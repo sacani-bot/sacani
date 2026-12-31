@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Testa todo endereço clicável de um ou mais Word, um site de cada vez para não levar bloqueio por excesso de pedidos.
+"""Testa todo endereço clicável de um ou mais Word, até oito sites ao mesmo tempo e um pedido de cada vez em cada um, para não levar bloqueio.
 
 Uso: enlaces.py documento.docx [outro.docx …]
-Mostra só o que não abriu, separado em: não existe (consertar), a rede da sessão não alcança (marcar com (*) na lista de fontes) e o site pediu calma ou recusa programa (abrir à mão).
+Mostra só o que não abriu, separado em: não existe (consertar), a rede da sessão não alcança (marcar com (*) na lista de fontes) e o site pediu calma ou recusa programa (abrir à mão; sem isso, também leva (*)).
 """
 import re, subprocess, sys, time, zipfile, html
 from collections import defaultdict
@@ -35,7 +35,7 @@ def site(us):
 
 with ThreadPoolExecutor(8) as ex: list(ex.map(site, por_site.values()))
 print(f"{len(urls)} endereços em {len(por_site)} sites: {len(urls) - len(ruins)} abriram")
-for k, t in (("erro", "NÃO EXISTE OU DEU ERRO (consertar)"), ("rede", "A REDE DA SESSÃO NÃO ALCANÇA (marcar com (*) nas fontes)"), ("calma", "O SITE RECUSA PROGRAMA OU PEDIU CALMA (abrir à mão)")):
+for k, t in (("erro", "NÃO EXISTE OU DEU ERRO (consertar)"), ("rede", "A REDE DA SESSÃO NÃO ALCANÇA (marcar com (*) nas fontes)"), ("calma", "O SITE RECUSA PROGRAMA OU PEDIU CALMA (abrir à mão; sem isso, também leva (*))")):
     l = sorted(x for x in ruins if x[0] == k)
     if l: print(f"\n{t}: {len(l)}"); [print(f"  {c}  {u}") for _, c, u in l]
 sys.exit(any(x[0] == "erro" for x in ruins))

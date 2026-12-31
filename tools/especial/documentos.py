@@ -5,7 +5,7 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
-from comum import ENLACES, MARCA, hm, mil, mm, total
+from comum import ENDERECO, ENLACES, MARCA, hm, mil, mm, total
 
 AZUL, LARANJA, CINZA, CLARO, LINK = "14304F", "B4551D", "555555", "8A8A8A", "1F6F8B"
 CORES = {"IMAGEM": LINK, "VÍDEO": LINK, "ÁUDIO": "7A3E9D", "FONTE": "6B6B6B", "NOTA": "A33B2E"}
@@ -15,6 +15,7 @@ cor = RGBColor.from_string
 def base(margens, corpo, depois, linha, estilos):
     """Documento A4 em Calibri. margens = (lados, topo, pé) em cm; estilos = [(nome, tamanho, cor, antes, depois)]."""
     d = Document(); s = d.sections[0]
+    for l in d.styles.element.iter(qn("w:lang")): l.set(qn("w:val"), "pt-BR")     # senão o Word sublinha o texto todo como erro de inglês
     s.page_width, s.page_height = Cm(21), Cm(29.7); s.left_margin = s.right_margin = Cm(margens[0]); s.top_margin = Cm(margens[1]); s.bottom_margin = Cm(margens[2])
     st = d.styles["Normal"]; st.font.name = "Calibri"; st.element.rPr.rFonts.set(qn("w:eastAsia"), "Calibri"); st.font.size = Pt(corpo)
     st.paragraph_format.space_after = Pt(depois); st.paragraph_format.line_spacing = linha
@@ -64,7 +65,7 @@ def pdfs(docxs):
 # ---------- roteiro ----------
 def com_enlaces(cfg, par, texto, tam, c):
     """Escreve a deixa e torna clicável todo endereço e todo código de arquivo conhecido."""
-    regras = [(re.compile(r"https?://[^\s)\]>\"”]+[^\s)\]>\"”.,;:]"), "{0}")] + [(re.compile(k), v) for k, v in {**cfg["enlaces"], **ENLACES}.items()]
+    regras = [(re.compile(r"https?://" + ENDERECO), "{0}")] + [(re.compile(k), v) for k, v in {**cfg["enlaces"], **ENLACES}.items()]
     achados = []
     for ordem, (rx, alvo) in enumerate(regras):
         for m in rx.finditer(texto):
@@ -85,27 +86,28 @@ def doc_roteiro(cfg, partes, saida, edicao=False, apresentacao=None, espaco=None
     def pequeno(txt, c=CINZA, tam=10.5, depois=3):
         p = d.add_paragraph(); r = p.add_run(txt); r.font.size = Pt(tam); r.font.color.rgb = cor(c); p.paragraph_format.space_after = Pt(depois); p.paragraph_format.line_spacing = 1.1; return p
     pequeno(f"{'Versão de edição, com imagens, áudios e fontes' if edicao else 'Versão de leitura'}. {mil(n)} palavras de fala, cerca de {n / ppm:.0f} minutos.", AZUL)
-    pequeno(apresentacao or cfg["apresentacao"])
+    pequeno(apresentacao or cfg["apresentacao"] + ("" if edicao else " As fontes de cada trecho estão na versão de edição."))
     if edicao:
         pequeno("Mapa das partes", LARANJA, depois=2).runs[0].bold = True
         tb = d.add_table(rows=0, cols=3); tb.autofit = False; ac = 0; larg = (9.6, 3.8, 2.8)
         for col, w in zip(tb.columns, larg): col.width = Cm(w)
         for k, p in enumerate(partes, 1):
-            for cel, tx, w in zip(tb.add_row().cells, (f"{k}. {p['nome']}", f"começa em {mm(ac, ppm)}", f"dura {mm(p['n'], ppm)}"), larg):
+            for cel, tx, w in zip(tb.add_row().cells, (f"{k}. {p['nome']}".replace("*", ""), f"começa em {mm(ac, ppm)}", f"dura {mm(p['n'], ppm)}"), larg):
                 cel.width = Cm(w); cp = cel.paragraphs[0]; cp.paragraph_format.space_after = Pt(1); cp.paragraph_format.line_spacing = 1.0; cp.add_run(tx).font.size = Pt(9.5)
             ac += p["n"]
     ac = 0
     for k, p in enumerate(partes, 1):
-        d.add_heading(f"{k}. {p['nome']}", level=1)
+        d.add_heading(f"{k}. {p['nome']}".replace("*", ""), level=1)
         if edicao: pequeno(f"começa em {mm(ac, ppm)}, dura {mm(p['n'], ppm)}", CLARO, 9, 6).paragraph_format.keep_with_next = True
         ac += p["n"]
-        for i in p["itens"]:
+        for j0, i in enumerate(p["itens"]):
             m = MARCA.match(i)
             if m and not edicao: continue
-            q = d.add_paragraph()
+            q = d.add_paragraph(); segue = edicao and j0 + 1 < len(p["itens"]) and MARCA.match(p["itens"][j0 + 1])     # a nota fica colada ao trecho de que fala
+            if segue: q.paragraph_format.space_after = Pt(3)
             if m:
-                q.paragraph_format.left_indent = Cm(0.6); q.paragraph_format.space_after = Pt(4); q.paragraph_format.line_spacing = 1.0
-                r = q.add_run(m[1] + "  "); r.bold = True; r.font.size = Pt(9); r.font.color.rgb = cor(CORES[m[1]]); com_enlaces(cfg, q, m[2], 9, CORES[m[1]])
+                q.paragraph_format.left_indent = Cm(0.6); q.paragraph_format.space_after = Pt(3 if segue else 12); q.paragraph_format.line_spacing = 1.0
+                r = q.add_run(m[1] + "  "); r.bold = True; r.font.size = Pt(9); r.font.color.rgb = cor(CORES[m[1]]); com_enlaces(cfg, q, re.sub(r"\*(.+?)\*", r"\1", m[2]), 9, CORES[m[1]])
             else:
                 q.paragraph_format.widow_control = True
                 for j, seg in enumerate(re.split(r"\*(.+?)\*", i)):
@@ -114,7 +116,7 @@ def doc_roteiro(cfg, partes, saida, edicao=False, apresentacao=None, espaco=None
 
 
 # ---------- dossiê ----------
-SEG = re.compile(r"\[([^\]]+)\]\((https?://[^)\s]+)\)|(https?://[^\s)|]+[^\s)|.,;:])|\*\*(.+?)\*\*|\*([^*]+?)\*")
+SEG = re.compile(r"\[([^\]]+)\]\((https?://(?:\([^\s()]*\)|[^\s()])+)\)|(https?://" + ENDERECO + r")|\*\*(.+?)\*\*|(?<!\()\*(?!\))([^*]+?)(?<!\()\*(?!\))")
 UTIL = 21 - 3.8
 
 
@@ -174,7 +176,7 @@ def doc_dossie(md, saida, titulo, apresentacao):
         elif l.startswith("|"):
             bl = []
             while i < len(ls) and ls[i].startswith("|"): bl.append([c.strip() for c in ls[i].strip().strip("|").split("|")]); i += 1
-            bl = [x for x in bl if not all(re.fullmatch(r":?-{2,}:?", c or "--") for c in x)]; ruim = [x for x in bl if len(x) != len(bl[0])]
+            bl = [x for x in bl if not all(re.fullmatch(r":?-+:?", c or "-") for c in x)]; ruim = [x for x in bl if len(x) != len(bl[0])]
             if ruim: sys.exit(f"ERRO: tabela do dossiê com número de colunas diferente: {ruim[0]}")
             tabela(d, bl); continue
         elif re.match(r"[-*] ", l): p = d.add_paragraph(style="List Bullet"); p.paragraph_format.space_after = Pt(3); rico(p, l[2:].strip(), miudo)

@@ -4,21 +4,25 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 MARCA = re.compile(r"^\[(IMAGEM|VÍDEO|ÁUDIO|FONTE|NOTA)\s*:\s*(.+)\]$")
-PADRAO = {"apresentacao": "Roteiro do vídeo especial do Space Today. Texto original, com as fontes de cada trecho.", "ppm": 150, "espaco": 1.36,
-          "relogio": None, "enlaces": {}, "sem_enlace": [], "versoes": []}
+DEIXA = re.compile(r"\[\s*(IMAGEM|V[ÍI]DEO|[ÁA]UDIO|FONTE|NOTA)\b", re.I)     # qualquer coisa que pareça deixa, para achar a que saiu do formato
+PADRAO = {"apresentacao": "Roteiro do vídeo especial do Space Today. Texto original.", "ppm": 150, "espaco": 1.36,
+          "relogio": None, "acontecimento": None, "enlaces": {}, "sem_enlace": [], "versoes": []}
+# resto de um endereço: aceita parênteses em par e não leva a pontuação do fim
+ENDERECO = r"(?:\([^\s()]*\)|[^\s()\[\]<>|\"”])*(?:\([^\s()]*\)|[^\s()\[\]<>|\"”.,;:])"
 # códigos que viram link sozinhos; o especial.json acrescenta os do tema em "enlaces" ({0} é o código inteiro, {1} o primeiro grupo)
 ENLACES = {r"\bPIA\d{5}\b": "https://images.nasa.gov/details/{0}", r"\bNHQ\d{12}\b": "https://images.nasa.gov/details/{0}",
            r"\bart\d{3}e\d{6}\b": "https://images.nasa.gov/details/{0}", r"\bGSFC_\d{8}_[\w-]+\b": "https://images.nasa.gov/details/{0}",
-           r"\barXiv:(\d{4}\.\d{4,5})(?:v\d+)?\b": "https://arxiv.org/abs/{1}", r"\b10\.\d{4,9}/[^\s)\]>\"”]+[^\s)\]>\"”.,;:]": "https://doi.org/{0}"}
+           r"\barXiv:(\d{4}\.\d{4,5})(?:v\d+)?\b": "https://arxiv.org/abs/{1}", r"\b10\.\d{4,9}/" + ENDERECO: "https://doi.org/{0}"}
 
-PROIBIDAS = ["além disso", "no entanto", "vale ressaltar", "vale destacar", "vale lembrar", "vale a pena lembrar", "em suma", "em resumo", "por fim", "em conclusão",
+# começo de palavra ou de expressão; \b no fim fecha a palavra
+PROIBIDAS = ["além disso", "no entanto", "vale ressaltar", "vale destacar", "vale lembrar", "vale a pena lembrar", r"em suma\b", "em resumo", "por fim", "em conclusão",
              "fascinante", "incrível", "incríveis", "surpreendente", "revolucionári", "impressionante", "intrigante", "inovador", "é importante notar", "é importante destacar",
-             "é fundamental", "dessa forma", "desse modo", "sendo assim", "diante disso", "dito isso", "mergulhar n", "mergulho n", "desvendar", "fronteira final", "dança cósmica",
-             "palco cósmico", "nos dias de hoje", "no mundo atual", "ademais", "outrossim", "isso significa que", "um marco", "divisor de águas", "sem precedentes", "épic",
+             "é fundamental", "dessa forma", "desse modo", "sendo assim", "diante disso", "dito isso", "mergulhar em", "mergulhar n", "mergulho n", "desvendar", "fronteira final", "dança cósmica",
+             "palco cósmico", "nos dias de hoje", "no mundo atual", "ademais", "outrossim", "isso significa que", r"um marco\b", "divisor de águas", "sem precedentes", "épic",
              "literalmente", "absolutamente", "completamente", "totalmente", "por outro lado", "nada mais nada menos", "deixe o like", "inscreva"]
 TIQUES = {"ninguém": r"\bningu[eé]m\b", "só que": r"\bs[óo] que\b", "faltava(m)": r"\bfaltavam?\b", "frase que começa com Era": r"(?:^|[.?!…]\s+)Era\b", "frase que começa com E": r"(?:^|[.?!…]\s+)E\b",
           "frase que começa com Mas": r"(?:^|[.?!…]\s+)Mas\b", "frase que começa com Aí": r"(?:^|[.?!…]\s+)A[íi]\b", "nunca": r"\bnunca\b", "pela(s) nossa(s) conta(s)": r"\bpelas? nossas? contas?\b"}
-HORA_OU_DATA = re.compile(r"\b(horas?|manhã|tarde|noite|madrugada|meia-noite|meio-dia|segunda|terça|quarta|quinta|sexta|sábado|domingo|janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\b", re.I)
+HORA_OU_DATA = re.compile(r"\b(horas?|manhã|tarde|noite|madrugada|meia-noite|meio-dia|(?:segunda|terça|quarta|quinta|sexta)-feira|sábado|domingo|janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\b", re.I)
 
 mil = lambda n: f"{n:,}".replace(",", ".")
 pal = lambda t: len(re.findall(r"[^\W_]+(?:[-'’.,][^\W_]+)*", t))
@@ -48,7 +52,7 @@ def le_partes(pasta):
     """Lê p00.md, p01.md…: a primeira linha é "## Título da parte"; o resto, fala e linhas entre colchetes."""
     out = []
     for f in sorted(Path(pasta).glob("p[0-9][0-9].md")):
-        ls = [l.strip() for l in f.read_text(encoding="utf-8").splitlines() if l.strip()]
+        ls = [re.sub("[“”]", '"', l.strip()) for l in f.read_text(encoding="utf-8").splitlines() if l.strip()]
         if not ls or not ls[0].startswith("## "): sys.exit(f"ERRO: {f.name}: a primeira linha tem de ser '## Título da parte'")
         p = {"id": f.stem, "nome": ls[0][3:].strip(), "itens": ls[1:]}; p["n"] = sum(pal(i) for i in fala(p)); out.append(p)
     if not out: sys.exit(f"ERRO: nenhuma parte pNN.md em {pasta}")
@@ -62,10 +66,13 @@ def confere_estilo(partes):
         onde = f"[{p['id']}] "
         if not any(i.startswith("[FONTE") for i in p["itens"]): avisos.append(onde + "parte sem nenhuma linha [FONTE: …]")
         for i in p["itens"]:
-            if MARCA.match(i): continue
-            if i.startswith(("[", "#", ">", "|", "- ")): erros.append(onde + "linha fora do formato: " + i[:80]); continue
+            if MARCA.match(i):
+                if DEIXA.search(i, 1): erros.append(onde + "duas deixas na mesma linha: " + i[:80])
+                continue
+            if i.startswith(("[", "#", ">", "|", "- ", "* ", "<<<", "===")) or DEIXA.search(i): erros.append(onde + "linha fora do formato (deixa vai em linha própria): " + i[:80]); continue
+            if "**" in i: erros.append(onde + "negrito não existe na fala; use *itálico*: " + i[:80])
             low = i.lower()
-            avisos += [f"{onde}'{x}': …{i[max(0, low.find(x) - 45):low.find(x) + 45]}…" for x in PROIBIDAS if x in low]
+            avisos += [f"{onde}'{m[0]}': …{i[max(0, m.start() - 45):m.end() + 45]}…" for m in (re.search(r"\b" + x, low) for x in PROIBIDAS) if m]
             if re.search(r"[—–]", i): avisos.append(onde + "travessão: " + i[:70])
             if re.search(r"n[ãa]o (é|era|foi|são|eram) (só|apenas|somente|um|uma|o|a)\b[^.?!]{0,80}[,.;] (é|era|foi|são|eram) ", low): avisos.append(onde + "fórmula 'não é X, é Y': " + i[:110])
             if re.search(r"\b\d{1,3}(?:\.\d{3})+\b", i) and len(re.findall(r"\d[\d.,]*", i)) > 7: avisos.append(onde + "muitos números no parágrafo: " + i[:80])
@@ -85,19 +92,29 @@ def tiques(partes):
         ini, fim = frases(f[0])[0], frases(f[-1])[-1]; r = bool(HORA_OU_DATA.search(ini)); relogio += r
         out.append(f"  {p['id']} {'(hora/data) ' if r else ''}{ini[:88]}\n      … {fim[:92]}")
     t = "\n".join(x for p in partes for x in fala(p)); n = total(partes)
-    out.append(f"{relogio} de {len(partes)} partes abrem com hora ou data")
+    out.append(f"{relogio} de {len(partes)} partes abrem com hora ou data" + (" (passa de um terço)" if relogio * 3 > len(partes) else ""))
+    fechos = [frases(i)[-1] for p in partes for i in fala(p) if len(frases(i)) > 1]; curtos = sum(pal(f) <= 6 and '"' not in f for f in fechos)
+    out.append(f"{curtos} de {len(fechos)} parágrafos fecham em frase de até seis palavras ({round(100 * curtos / max(1, len(fechos)))}%): nas cenas calmas, junte com a anterior")
     out.append("CACOETES (vezes; a cada mil palavras): " + "; ".join(f"{k} {c} ({c / n * 1000:.1f})" for k, r in TIQUES.items() for c in [len(re.findall(r, t, re.M | re.I))]))
     return "\n".join(out)
+
+
+COLUNAS = {"audios.tsv": "parte tempo quem original legenda arquivo endereco minuto".split(), "falas.tsv": "parte fala quem original".split(), "imagens.tsv": "parte mostra codigo endereco credito dono fazer".split()}
 
 
 def tsv(arq):
     """Lê uma tabela separada por tabulação, com cabeçalho; devolve lista de dicionários ([] se o arquivo não existe)."""
     if not Path(arq).exists(): return []
-    with open(arq, encoding="utf-8", newline="") as f:
-        return [{k.strip(): (v or "").strip() for k, v in l.items() if k} for l in csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE) if any(l.values())]
+    with open(arq, encoding="utf-8-sig", newline="") as f: ls = [[c.strip() for c in l] for l in csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE) if any(c.strip() for c in l)]
+    nome = Path(arq).name; cab = ls[0] if ls else []; falta = [c for c in COLUNAS[nome] if c not in cab]
+    if falta: sys.exit(f"ERRO: {nome}: faltam no cabeçalho as colunas {', '.join(falta)} (escreva como em formatos.md, sem acento)")
+    ruim = [n for n, l in enumerate(ls[1:], 2) if len(l) > len(cab) or (nome == "imagens.tsv" and not dict(zip(cab, l)).get("dono"))]
+    if ruim: sys.exit(f"ERRO: {nome}: linhas com tabulação a mais ou sem dono: {', '.join(map(str, ruim))}")
+    return [{c: (l[k] if k < len(l) else "") for k, c in enumerate(cab)} for l in ls[1:]]
 
 
 cel = lambda t: re.sub(r"\s+", " ", t.replace("|", "/")).strip()
+elo = lambda nome, url: f"[{cel(nome).replace('[', '(').replace(']', ')')}]({url.strip().replace(' ', '%20').replace('(', '%28').replace(')', '%29')})" if url else cel(nome)     # parêntese no endereço quebraria o link
 parte_n = lambda ids: ", ".join(str(int(x[1:]) + 1) for x in re.findall(r"p\d\d", ids)) or "—"
 
 
@@ -110,25 +127,37 @@ def quando(cfg, t):
 
 
 def tabela_audios(cfg):
-    ls = tsv(cfg["S"] / "apoio/audios.tsv"); chave = lambda l: (re.sub(r"\D", "", l["tempo"]).zfill(9) if re.fullmatch(r"-?\d+:\d\d:\d\d", l["tempo"]) else "", l["parte"])
+    ls = tsv(cfg["S"] / "apoio/audios.tsv"); chave = lambda l: ((-1 if l["tempo"][0] == "-" else 1) * int(re.sub(r"\D", "", l["tempo"])) if re.fullmatch(r"-?\d+:\d\d:\d\d", l["tempo"]) else -10**9, l["parte"])
     rot = (cfg["relogio"] or {}).get("rotulo", "Quando"); out = [f"| Parte | {rot} | Quem | O que se ouve | Arquivo e minuto |", "|---|---|---|---|---|"]
     for l in sorted(ls, key=chave):
-        leg = f" *{cel(l['legenda'])}*" if l.get("legenda") else ""; arq = f"[{cel(l['arquivo'])}]({l['endereco']})" if l.get("endereco") else cel(l["arquivo"])
+        leg = f" *{cel(l['legenda'])}*" if l.get("legenda") else ""; arq = elo(l["arquivo"], l.get("endereco"))
         out.append(f"| {parte_n(l['parte'])} | {quando(cfg, l['tempo'])} | {cel(l['quem'])} | {cel(l['original'])}{leg} | {arq}{', ' + l['minuto'] if l.get('minuto') else ''} |")
     return "\n".join(out), [f"áudio sem legenda em português: {l['arquivo']} {l['minuto']}" for l in ls if not l.get("legenda")] + [f"áudio sem minuto: {l['arquivo']}" for l in ls if not l.get("minuto")]
 
 
-def tabela_imagens(cfg, terceiros):
-    livre = lambda l: l.get("dono", "").lower() in ("", "livre", "nasa"); ls = [l for l in tsv(cfg["S"] / "apoio/imagens.tsv") if livre(l) != terceiros]; ls.sort(key=lambda l: l["parte"])
-    if terceiros: return "\n".join(["| Parte | O quê | De quem é | O que fazer |", "|---|---|---|---|"] + [f"| {parte_n(l['parte'])} | {cel(l['mostra'])} | {cel(l['dono'])} | {cel(l.get('fazer', ''))} |" for l in ls])
-    alvo = lambda l: f"[{cel(l['codigo'] or 'abrir')}]({l['endereco']})" if l.get("endereco") else cel(l["codigo"])
-    return "\n".join(["| Parte | O que mostra | Arquivo | Crédito |", "|---|---|---|---|"] + [f"| {parte_n(l['parte'])} | {cel(l['mostra'])} | {alvo(l)} | {cel(l.get('credito', ''))} |" for l in ls])
+def imagens(cfg, partes):
+    """Linhas de apoio/imagens.tsv. A parte que ninguém preencheu sai do roteiro: é a que cita o código numa linha [IMAGEM: …] ou [VÍDEO: …]."""
+    ls = tsv(cfg["S"] / "apoio/imagens.tsv"); deixas = [(p["id"], "\n".join(i for i in p["itens"] if i.startswith(("[IMAGEM", "[VÍDEO")))) for p in partes]
+    for l in ls:
+        cods = [re.escape(l["codigo"])] if l["codigo"] and any(l["codigo"] in t for _, t in deixas) else [re.escape(c.strip()) for c in re.split(r"[;,()]|\s/\s", l["codigo"]) if len(c.strip()) > 4 and re.search(r"[\d_]|\.(?:jpe?g|png|tiff?|gif|mp4|mov|webm|svg)$", c.strip(), re.I)]     # "Wikimedia Commons" não é código
+        if cods and not re.search(r"p\d\d", l["parte"]): l["parte"] = " ".join(p for p, t in deixas if re.search(r"(?<![\w-])(?:" + "|".join(cods) + r")(?![\w-])", t, re.I))
+    return ls
+
+
+def tabela_imagens(cfg, partes, terceiros):
+    """Devolve (tabela, avisos): as livres, com link e crédito, ou as que têm dono, com o que fazer."""
+    livre = lambda l: l.get("dono", "").lower() in ("", "livre", "nasa"); ls = [l for l in imagens(cfg, partes) if livre(l) != terceiros]; ls.sort(key=lambda l: l["parte"] or "z")
+    sem = [l for l in ls if not re.search(r"p\d\d", l["parte"])]; av = [f"imagens.tsv: {len(sem)} {'com dono' if terceiros else 'livres'} sem parte: nenhuma linha [IMAGEM: …] cita o código (preencha a coluna, ou apague a linha que não vai ser usada)"] if sem else []
+    if terceiros: return "\n".join(["| Parte | O quê | De quem é | O que fazer |", "|---|---|---|---|"] + [f"| {parte_n(l['parte'])} | {cel(l['mostra'])} | {cel(l['dono'])} | {cel(l.get('fazer', ''))} |" for l in ls]), av
+    nota = lambda l: "; ".join(x for x in (l.get("fazer", ""), "abra antes de usar" if l.get("conferida", "").lower() in ("não", "nao") else "") if x)
+    return "\n".join(["| Parte | O que mostra | Arquivo | Crédito |", "|---|---|---|---|"] + [f"| {parte_n(l['parte'])} | {cel(l['mostra'])}{' (' + cel(nota(l)) + ')' if nota(l) else ''} | {elo(l['codigo'] or 'abrir', l.get('endereco'))} | {cel(l.get('credito', ''))} |" for l in ls]), av
 
 
 def semelhanca(a, b):
-    """0 a 1 entre duas falas já normalizadas; um pedaço de uma fala maior também conta."""
+    """0 a 1 entre duas falas já normalizadas; um pedaço de uma fala maior também conta, e conta mais na fala de que ele é parte maior."""
+    if a and f" {a} " in f" {b} ": return 1.0 if a == b else 0.9 + 0.09 * len(a) / len(b)
     r = difflib.SequenceMatcher(None, a, b).ratio(); pa = set(a.split()); c = len(pa & set(b.split())) / max(1, len(pa))
-    return r if r >= 0.45 else 0.4 if c >= 0.75 else 0.0
+    return r if r >= 0.7 else 0.4 if c >= 0.75 and len(pa) >= 3 else 0.0
 
 
 def casa_em_ordem(qs, ls):
@@ -167,6 +196,23 @@ def tabela_falas(cfg, partes):
     return "\n".join(out).strip(), falta, quantas
 
 
+PEDE = re.compile(r"\bconfirm(?:ar|e)\b|\bconf(?:erir|ira)\b|\bche(?:car|que)\b|\bverifi(?:car|que)\b|\bnão confirmad[oa]s?\b", re.I)
+BUSCA = re.compile(r"\bresultados? de busca\b|\b(?:só|apenas|lid[oa]s?|vist[oa]s?|achad[oa]s?)(?: só| apenas)? (?:em|na|pela|por) busca\b", re.I)
+
+
+def tabela_confirmar(partes):
+    """O que pede conferência antes da gravação (nas notas) ou só foi visto em resultado de busca (notas e fontes), com o começo do trecho falado a que se refere."""
+    out = []
+    for p in partes:
+        trecho = ""
+        for i in p["itens"]:
+            m = MARCA.match(i)
+            if not m: ws = i.split(); trecho = " ".join(ws[:9]).rstrip(".,;:") + "…" if len(ws) > 9 else i
+            elif m[1] == "NOTA" and (PEDE.search(m[2]) or BUSCA.search(m[2])): out.append(f"| {int(p['id'][1:]) + 1} | {cel(trecho)} | {cel(m[2])} |")
+            else: out += [f"| {int(p['id'][1:]) + 1} | {cel(trecho)} | {cel(s)} |" for s in re.split(r"(?<=[.;]) ", m[2]) if BUSCA.search(s)]
+    return "\n".join(["| Parte | Trecho que começa em | O que confirmar |", "|---|---|---|"] + out) if out else "Nenhuma nota do roteiro pede confirmação."
+
+
 def tabela_versao(cfg, inteiro, v, curtas):
     ppm = cfg["ppm"]; out = ["| Parte na versão completa | Título | Começa em | Dura |", "|---|---|---|---|"]; ac = 0
     for p in curtas: out.append(f"| {int(p['id'][1:]) + 1} | {p['nome']} | {mm(ac, ppm)} | {mm(p['n'], ppm)} |"); ac += p["n"]
@@ -178,5 +224,8 @@ def tabela_versao(cfg, inteiro, v, curtas):
 def tabela_devolve(cfg, inteiro, v, curtas):
     """Capítulos que voltam para fazer uma versão intermediária: v["devolve"] = {"p08": "o que ajustar", …}"""
     ppm = cfg["ppm"]; d = v.get("devolve") or {}; ps = [p for p in inteiro if p["id"] in d]; soma = total(ps); t = total(curtas)
-    out = [f"Devolva à versão {v.get('rotulo', v['id'])} {'este capítulo' if len(ps) == 1 else f'estes {len(ps)} capítulos'}, por inteiro, como no roteiro completo. São mais {round(soma / ppm)} minutos: o vídeo fica com cerca de {hm(t + soma, ppm)}.", "", "| Capítulo | Quanto soma | O que ajustar |", "|---|---|---|"]
+    mau = sorted(set(d) - ({p["id"] for p in inteiro} - {p["id"] for p in curtas}))
+    if mau: raise ValueError(f"\"devolve\" da versão {v['id']}: {', '.join(mau)} não existe ou não saiu da versão curta")
+    if not ps: return ""
+    out = [f"### Para chegar a cerca de {hm(t + soma, ppm)}", "", f"Devolva à versão {v.get('rotulo', v['id'])} {'este capítulo' if len(ps) == 1 else f'estes {len(ps)} capítulos'}, por inteiro, como no roteiro completo. São mais {round(soma / ppm)} minutos: o vídeo fica com cerca de {hm(t + soma, ppm)}.", "", "| Capítulo | Quanto soma | O que ajustar |", "|---|---|---|"]
     return "\n".join(out + [f"| {int(p['id'][1:]) + 1}, {p['nome']} | {mm(p['n'], ppm)} | {cel(d[p['id']])} |" for p in ps])

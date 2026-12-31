@@ -4,8 +4,6 @@ O roteiro completo tem cerca de {{PALAVRAS}} palavras e {{DURACAO}} de fala, em 
 
 {{VERSAO 1-hora}}
 
-### Para chegar a 90 minutos
-
 {{DEVOLVE 1-hora}}
 
 ### Para publicar
