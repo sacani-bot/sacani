@@ -6,6 +6,7 @@ export const meta = {
 // args: {
 //   S, raiz, hoje        pasta de trabalho, repositório e data por extenso
 //   tema                 'a missão Apollo 11, da NASA, de julho de 1969'
+//   n                    dois dígitos entre aspas ('01', '02'…), sem repetir nem entre uma chamada e outra: vira o nome do dossiê e a pasta de downloads do agente
 //   temas:    [{ n, chave, rotulo, texto }]            um pesquisador por tema; o texto traz as perguntas (cardápio na skill video-especial)
 //   acervo:   { n, momentos }                          catálogo de imagens, filmes e áudios, na ordem dos momentos da história
 //   leitores: [{ n, chave, rotulo, trecho, foco }]     um leitor por pedaço da fonte primária, que é lida inteira
@@ -58,7 +59,7 @@ O que procurar: ${t.foco}
 E sempre: as falas que emocionam, fazem rir ou assustam; o que as pessoas dizem quando acham que ninguém ouve; os silêncios; o que saiu do plano; o cansaço e o medo; o que elas veem, nas palavras delas; o que o público ficou sabendo naquela hora e o que só se soube depois; a explicação de cada passo técnico em linguagem que um leigo acompanhe.
 
 No dossiê, além das seções do LEIA.md:
-- abra com \`## Linha do tempo\`: o horário da fonte, a hora de Brasília da época e o acontecimento, com o arquivo e a linha de origem;
+- abra com \`## Linha do tempo\`: a data ou o horário da fonte, a hora de Brasília da época (só se o LEIA.md traz o relógio) e o acontecimento, com o arquivo e a linha de origem;
 - em \`## Falas\`, copie a fala exata do texto, com o horário e a linha, diga se o público ouviu na hora ou se é gravação interna, e traduza para um português falado, natural e fiel; quando houver áudio oficial, dê o arquivo e o minuto MEDIDO no som (python3 -I ${raiz}/tools/especial/ouve.py), nunca deduzido do horário;
 - em \`## O que saiu do plano\`, cada imprevisto com causa, risco real e solução.
 Comentário de editor, de historiador ou de site que acompanha a fonte costuma ter dono: use o fato, com crédito, e nunca copie a redação.` + FIM(t.n, t.chave)
@@ -66,7 +67,7 @@ Comentário de editor, de historiador ou de site que acompanha a fonte costuma t
 const imagens = a => ABRE + `SEU TEMA: o acervo de imagens, filmes e áudios que o editor pode pôr no vídeo.
 Momentos da história, em ordem: ${a.momentos}
 
-Entregue ${S}/dossie/imagens.tsv, com as colunas de ${F}, seção 6: de 50 a 80 itens na ordem da história, com prioridade para o que é de domínio público ou de licença livre. Os capítulos ainda não existem: deixe a coluna parte vazia e diga na coluna momento onde a imagem serve. Na coluna codigo, um código só, sem texto em volta: é por ele que a imagem vai ser citada no roteiro. Abra de verdade uma amostra de pelo menos vinte e cinco: o endereço funciona? a imagem mostra o que a legenda diz? não é montagem, imagem espelhada, cena de outra missão? Marque sim na coluna conferida só nas que você viu. As categorias do Wikimedia Commons e a busca da NASA (images-api.nasa.gov) dão código, endereço, crédito e licença; peça uma de cada vez, porque os dois bloqueiam excesso de pedidos.
+Entregue ${S}/dossie/imagens.tsv, com as colunas de ${F}, seção 6: ${prazo > 30 ? 'de 50 a 80' : 'de 15 a 30'} itens na ordem da história, com prioridade para o que é de domínio público ou de licença livre. Os capítulos ainda não existem: deixe a coluna parte vazia e diga na coluna momento onde a imagem serve. Na coluna codigo, um código só, sem texto em volta: é por ele que a imagem vai ser citada no roteiro. Abra de verdade uma amostra de pelo menos ${prazo > 30 ? 'vinte e cinco' : 'dez'}: o endereço funciona? a imagem mostra o que a legenda diz? não é montagem, imagem espelhada, cena de outra missão? Marque sim na coluna conferida só nas que você viu. As categorias do Wikimedia Commons e a busca da NASA (images-api.nasa.gov) dão código, endereço, crédito e licença; peça uma de cada vez, porque os dois bloqueiam excesso de pedidos.
 No dossiê, escreva: os filmes e transmissões originais, com endereço, duração, crédito e o que aparece em que minuto (só minuto visto por você); os áudios oficiais e onde baixar; os Cuidados (legenda oficial errada, montagem, imagem espelhada, material de terceiros que circula como se fosse de agência espacial); e, para cada imagem importante que tem dono, uma alternativa livre. Este levantamento não tem fim: pare no prazo com o que estiver conferido.` + FIM(a.n, 'acervo')
 
 const auditoria = b => ABRE + `SEU MATERIAL: ${b.arquivo}, a transcrição (ou o texto) de outro autor que o editor mandou só como base de tema. Leia inteira; número colado no começo de linha costuma ser carimbo de tempo.

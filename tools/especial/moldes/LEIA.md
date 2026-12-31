@@ -2,7 +2,7 @@
 
 Vídeo especial do canal Space Today, de Sérgio Sacani. Tema: {{TEMA}}.
 Pasta de trabalho: `{{S}}` (chame de `$S`). Nada do vídeo vai para o repositório nem para fora desta máquina. Você grava só em `$S/dossie/` e em `$S/fontes/web/<seu-número>/`; o resto da pasta é de quem coordena.
-O produto final é um roteiro longo, em português do Brasil, para ser falado. O dossiê que você escreve é a matéria-prima: precisa ter fatos exatos, com fonte, e cenas com detalhe humano.
+O produto final é um roteiro de vídeo, em português do Brasil, para ser falado. O dossiê que você escreve é a matéria-prima: precisa ter fatos exatos, com fonte, e cenas com detalhe humano.
 
 ## Fontes já baixadas (leia o que for do seu tema)
 

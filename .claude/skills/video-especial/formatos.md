@@ -18,7 +18,7 @@
 | `regras/1-hora.txt` | os cortes da versão curta |
 | `revisao/v1/`, `revisao/*.md` | a versão congelada para os revisores e os relatórios deles; o de originalidade grava também `revisao/falas.tsv` |
 | `apoio/` | as seções do dossiê de apoio e as tabelas `audios.tsv`, `falas.tsv` e `imagens.tsv`; só você escreve aqui, e as duas últimas são copiadas quando o agente que as fez devolve |
-| `prova/` | `v2/`, o texto congelado para a prova final, as listas de frases novas e as anotações dos leitores |
+| `prova/` | `v2/`, a cópia do texto no começo da prova final (para `novas.py` achar o que entrou depois), as listas de frases novas e as anotações dos leitores |
 | `entrega/` | os Word, os PDF e o zip dos arquivos de trabalho |
 
 ```json
@@ -48,10 +48,10 @@
 
 O Sérgio fala este texto sozinho, em voz alta. Escreva para o ouvido: quem ouve não vê aspas, não vê parágrafo e não volta a página.
 
-- **Conversa.** "A gente", "você", "vocês". Frase curta, em média de dez palavras. Parágrafo de duas a quatro frases; uma frase boa pode ficar sozinha. Voz ativa, português falado e correto ("ter que", "pra" só dentro de fala).
+- **Conversa.** "A gente", "você", "vocês". Frase curta, em média de dez palavras. Parágrafo de duas a quatro frases; uma frase boa pode ficar sozinha. Voz ativa, português falado e correto: "ter que", e não "ter de"; "para" na narração, e "pra" só entre aspas, na boca de alguém.
 - **Cena antes de explicação.** Lugar, hora, quem está ali, o que está em jogo. A explicação entra quando a pessoa já quer saber, com uma comparação do dia a dia que não distorça (refaça a conta da escala).
 - **Número para ouvir.** Por extenso, arredondado, com a unidade dita, no máximo uns dois por frase. O valor exato fica no dossiê de apoio.
-- **Hora de Brasília.** Combine uma vez, quando a contagem começa ("daqui em diante, o relógio é o nosso"), e depois diga só a hora. "Em Brasília" volta apenas quando conta alguma coisa: aqui já era Natal. Quando a hora de lá faz a cena, vale a de lá, dita assim ("quatro da tarde, lá"). Hora que não situa nem aperta sai. Nunca dois fusos na mesma frase.
+- **Hora de Brasília.** Combine uma vez, quando a contagem começa ("daqui em diante, o relógio é o nosso"), e depois diga só a hora. "Em Brasília" volta apenas quando conta alguma coisa: aqui já era Natal. Quando a hora de lá faz a cena, vale a de lá, dita assim ("quatro da tarde, lá"). Corte a hora que não situa a cena nem aumenta a tensão. Nunca dois fusos na mesma frase.
 - **Fala entre aspas retas (") só a que existe**, traduzida para o português que alguém falaria. Dá para saber de ouvido quem fala: o nome vem logo antes ou logo depois.
 - **Nada inventado:** nem gesto, nem pensamento, nem clima, nem sentimento. O que não tem fonte não entra.
 - **O tamanho da certeza aparece na fala.** Lembrança de décadas depois: "contou trinta anos depois". Lenda: "contam que". Conta nossa: "pelas nossas contas". Estimativa: "a estimativa da época". Plano é plano, preprint é preprint.
@@ -86,7 +86,7 @@ Parágrafo de fala.
 [NOTA: aviso ao editor: resultado de busca, tradução nossa, cuidado com a cena]
 ```
 
-As linhas entre colchetes ficam logo depois do trecho a que se referem, uma por linha, e só saem na versão de edição. As partes vão de `p00` em diante, sem buraco. Todo capítulo tem pelo menos uma `[FONTE: …]`. O que só foi visto em resultado de busca leva `[NOTA: resultado de busca, confirmar antes de gravar]`: `monta.py` junta essas notas (e as que dizem "confirmar", "conferir", "checar" ou "não confirmado") na lista "Antes de gravar, confirme", no alto do dossiê de apoio.
+As linhas entre colchetes ficam logo depois do trecho a que se referem, uma por linha, e só saem na versão de edição. As partes vão de `p00` em diante, sem buraco. Todo capítulo tem pelo menos uma `[FONTE: …]`. O que só foi visto em resultado de busca leva `[NOTA: resultado de busca, confirmar antes de gravar]`: `monta.py` junta essas notas (e as que dizem "confirmar", "conferir", "checar", "verificar", "não conferido" ou "veio da busca") na lista "Antes de gravar, confirme", no alto do dossiê de apoio.
 
 ## 4. O plano (`roteiro/plano.md`)
 
@@ -108,15 +108,15 @@ TROCA trecho exato => texto novo
 TROCA2 Primeiras palavras ... últimas palavras. => texto novo // e aqui começa outro parágrafo
 ```
 
-`CORTA` e `TROCA2` vão do início ao fim, incluídos os dois. Cada início (e cada trecho de `TROCA`) aparece uma vez só na parte. `TROCA ## Título => ## Outro título` muda o título. Se uma correção no texto completo mexer num trecho citado aqui, `monta.py` acusa a regra que não casou.
+`CORTA` e `TROCA2` vão do início ao fim, incluídos os dois. Cada início (e cada trecho de `TROCA`) aparece uma vez só na parte, e cada fim, uma vez só depois do início. `TROCA ## Título => ## Outro título` muda o título. Se uma correção no texto completo mexer num trecho citado aqui, `monta.py` acusa a regra que não casou.
 
 ## 6. Tabelas do dossiê de apoio
 
-Texto separado por tabulação, com o cabeçalho na primeira linha, exatamente com os nomes abaixo, em `$S/apoio/`. A coluna `parte` leva o arquivo (`p13`; mais de uma, `p13 p20`); no documento sai o número que o editor vê.
+Texto separado por tabulação, com o cabeçalho na primeira linha, exatamente com os nomes abaixo, em `$S/apoio/`. A coluna `parte` leva o arquivo (`p13`; mais de uma, `p13 p20`); no documento sai o número que o editor vê, 14. Vale também para as tabelas escritas à mão, como a linha do tempo. Coluna vazia também leva a sua tabulação.
 
-- `audios.tsv`: `parte`, `tempo` (HHH:MM:SS de missão, ou data e hora), `quem` ("Fulano, rádio"), `original` (entre aspas), `legenda` (a tradução, igual à do roteiro), `arquivo`, `endereco`, `minuto` (medido no som: "14min03").
+- `audios.tsv`: `parte`, `tempo` (HHH:MM:SS de missão, ou data e hora), `quem` ("Fulano, rádio"), `original` (entre aspas), `legenda` (a tradução, igual à do roteiro; " / " separa quem fala), `arquivo`, `endereco`, `minuto` (medido no som: "14min03").
 - `falas.tsv`: `parte`, `fala` (como está no roteiro, sem as aspas), `quem` ("069:34:12 Fulano, gravador de bordo" ou "Fulana, entrevista de 1999"; um hífen se as aspas não são fala de ninguém), `original` (vazio se só foi lida em tradução), `fonte` (arquivo e linha, uso interno). `monta.py` casa cada fala do roteiro atual com esta tabela e lista as que ficaram sem par.
-- `imagens.tsv`: `parte` (pode ficar vazia: `monta.py` usa os capítulos que citam o código numa linha `[IMAGEM]` ou `[VÍDEO]`), `momento`, `mostra`, `codigo` (um só, igual ao citado no roteiro), `endereco`, `credito`, `dono` ("livre" ou o nome do dono), `fazer` (para as que têm dono: pedir licença, trocar por qual), `conferida` (sim ou não). As livres e as de terceiros saem em tabelas separadas.
+- `imagens.tsv`: `parte` (pode ficar vazia: `monta.py` usa os capítulos que citam o código numa linha `[IMAGEM]` ou `[VÍDEO]`), `momento`, `mostra`, `codigo` (um só, igual ao citado no roteiro), `endereco`, `credito`, `dono` ("livre", "domínio público" ou o nome do dono), `fazer` (para as que têm dono: pedir licença, trocar por qual), `conferida` (sim ou não). As livres e as de terceiros saem em tabelas separadas.
 
 Marcas que `monta.py` preenche nas seções `apoio/NN-*.md`: `{{CONFIRMAR}}`, `{{AUDIOS}}`, `{{IMAGENS}}`, `{{TERCEIROS}}`, `{{FALAS}}`, `{{VERSAO 1-hora}}` (mapa da curta e o que saiu), `{{DEVOLVE 1-hora}}` (como chegar à intermediária; vazia se ninguém a pediu), `{{PALAVRAS}}`, `{{DURACAO}}`, `{{CAPITULOS}}` e as três últimas com o nome da versão (`{{DURACAO 1-hora}}`). Número de palavras e duração nunca são digitados à mão: envelhecem na primeira correção.
 
@@ -131,7 +131,7 @@ trecho novo (vazio apaga)
 >>>
 ```
 
-`python3 -I $R/tools/especial/trocas.py $S/roteiro/partes $S/revisao/correcoes-1.txt`. Troca que não casa é listada e as outras entram; rodar de novo não repete as já feitas. Para incluir um parágrafo, o trecho de hoje aparece dos dois lados, com o novo embaixo: sem isso, a frase que servia de âncora some.
+`python3 -I $R/tools/especial/trocas.py $S/roteiro/partes $S/revisao/correcoes-1.txt`. Troca que não casa é listada e as outras entram; rodar de novo não repete as já feitas. Para incluir um parágrafo, repita o trecho de hoje e ponha o novo embaixo: ele entra depois do parágrafo daquele trecho e das linhas entre colchetes que pertencem a ele. Sem repetir, a frase que servia de âncora some.
 
 ## 8. Texto de tema para um pesquisador
 

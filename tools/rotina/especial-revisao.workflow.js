@@ -4,7 +4,7 @@ export const meta = {
   phases: [{ title: 'Fatos' }, { title: 'Texto' }],
 }
 // args: {
-//   S, raiz, hoje, tema     como na pesquisa
+//   S, raiz, hoje, tema     como na pesquisa; duracao também, quando o editor pediu uma
 //   partes                  'p00 a p36'
 //   palavras                total de palavras de fala (monta.py informa)
 //   blocos: [{ id: 'A', partes: 'p00 a p09', dica }]     um checador por bloco de umas 5.000 palavras; na dica, onde estão as fontes e os pontos perigosos do bloco
@@ -16,9 +16,10 @@ export const meta = {
 //   so: ['voz', 'fatos-A']  roda só estes: para repetir um que falhou, ou para dividir em duas chamadas, porque a ferramenta Workflow roda oito agentes ao mesmo tempo
 // }
 // Antes de chamar: cp -r $S/roteiro/partes $S/revisao/v1 (a versão congelada). Quem coordena aplica os achados na versão viva enquanto os outros ainda leem.
-const { S, raiz, hoje, tema, partes, palavras, blocos = [], fontes = '', relogio = '', base = '', prazo = 45, so = [], curta = palavras > 12000 && { id: '1-hora', palavras: 9500 } } = args
+const { S, raiz, hoje, tema, duracao = '', partes, palavras, blocos = [], fontes = '', relogio = '', base = '', prazo = 45, so = [], curta = palavras > 12000 && { id: '1-hora', palavras: 9500 } } = args
 if (!S || !raiz || !hoje || !tema || !partes || !palavras || !blocos.length || blocos.some(b => !b.id || !b.partes)) throw new Error('args incompletos: S, raiz, hoje, tema, partes, palavras e blocos [{ id, partes, dica }]')
 if (typeof relogio !== 'string') throw new Error('"relogio" é uma frase, não o objeto do especial.json')
+if (typeof base !== 'string') throw new Error('"base" é o caminho do arquivo, não o objeto da pesquisa')
 if (!Number.isInteger(palavras)) throw new Error(`"palavras" é número inteiro, sem ponto nem texto (recebi ${JSON.stringify(palavras)})`)
 const F = `${raiz}/.claude/skills/video-especial/formatos.md`
 
@@ -47,7 +48,7 @@ const ACHADOS = {
   required: ['resumo', 'achados', 'observacoes'],
 }
 
-const COMUM = `Você revisa um roteiro de vídeo longo, em português do Brasil, sobre ${tema}, para o canal de divulgação Space Today. O apresentador vai falar esse texto sozinho, em voz alta, para um público curioso que não é especialista. São as partes ${partes}, cerca de ${palavras} palavras de fala (uns ${Math.round(palavras / 150)} minutos). Hoje é ${hoje}.
+const COMUM = `Você revisa um roteiro de vídeo, em português do Brasil, sobre ${tema}, para o canal de divulgação Space Today. O apresentador vai falar esse texto sozinho, em voz alta, para um público curioso que não é especialista. São as partes ${partes}, cerca de ${palavras} palavras de fala (uns ${Math.round(palavras / 150)} minutos). Hoje é ${hoje}.
 
 ARQUIVOS (só leitura)
 - O roteiro a revisar, congelado: ${S}/revisao/v1/pNN.md, um arquivo por capítulo (p00 é a parte 1). Linhas entre colchetes ([IMAGEM: …], [ÁUDIO: …], [VÍDEO: …], [FONTE: …], [NOTA: …]) são orientação para o editor, não são fala. O roteiro vivo, em ${S}/roteiro/partes, vai mudar enquanto você lê: não acompanhe e não compare. Quem coordena adapta.
@@ -118,7 +119,7 @@ ${base ? `1. O editor mandou o texto de OUTRO criador (${base}) só como base de
 Relatório: ${S}/revisao/originalidade.md`
 
 const HIST = `${COMUM}
-SEU RECORTE: historiador(a) do assunto e leitor(a) crítico(a). O pedido do editor foi "um roteiro o mais completo possível". Leia o roteiro INTEIRO e, de cada dossiê, o começo, as cenas e as contradições.
+SEU RECORTE: historiador(a) do assunto e leitor(a) crítico(a). O pedido do editor foi ${duracao ? `um roteiro de ${duracao}, sem enchimento` : '"um roteiro o mais completo possível"'}. Leia o roteiro INTEIRO e, de cada dossiê, o começo, as cenas e as contradições.
 1. O QUE FALTA: até doze coisas importantes ou saborosas que estão nos dossiês e ficaram de fora, em ordem de valor para o público. Para cada uma: por que importa, a fonte, onde entra e o texto pronto, na voz da casa, com até 90 palavras. Pense em: decisão, engenharia, gente do chão, mulheres, corpo e vida cotidiana, ciência, Brasil, imprensa, críticas, o que deu errado, o que mudou.
 2. O QUE SOBRA: trechos que tomam tempo sem acrescentar.
 3. NUANCE: causa única onde houve várias; herói sozinho onde houve equipe; só um lado da história (mortos de um lado só, passado incômodo omitido); morte, doença, vício, prisão política e guerra tratados com respeito e sem exploração; quem é citado pelo nome e quem é apagado.

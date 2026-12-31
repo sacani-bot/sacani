@@ -16,7 +16,7 @@ const TESTE = {
 };
 const MAUS = {     // argumento torto tem de parar antes de gastar agente
   pesquisa: [[{ acervo: { n: '02' } }, 'momentos'], [{ base: { n: '04' } }, 'arquivo'], [{ base: { n: '01', arquivo: 'x' } }, 'mesmo número']],
-  revisao: [[{ so: ['voz', 'história'] }, 'não existe: história'], [{ palavras: '18.000' }, 'número inteiro'], [{ relogio: { zero: 'x' } }, 'é uma frase']],
+  revisao: [[{ so: ['voz', 'história'] }, 'não existe: história'], [{ palavras: '18.000' }, 'número inteiro'], [{ relogio: { zero: 'x' } }, 'é uma frase'], [{ base: { arquivo: 'x' } }, 'é o caminho do arquivo']],
   prova: [[{ curta: { pasta: 'x' } }, 'falta "id"'], [{ novas: [{ id: 'A' }] }, 'falta "arquivo"'], [{ metades: ['p00 a p18'] }, 'falta "id"']],
 };
 const ESPERADOS = { pesquisa: 4, revisao: 6, prova: 5 };

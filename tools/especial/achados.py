@@ -9,7 +9,7 @@ import argparse, json, sys
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("journal"); ap.add_argument("--vistos", type=int, default=0); ap.add_argument("--gravidade", default=""); ap.add_argument("--parte", default=""); ap.add_argument("--curto", action="store_true")
 a = ap.parse_args(); n = 0; peso = {"erro": 0, "imprecisao": 1, "costura": 1, "duvida": 2, "lingua": 3, "melhoria": 4}; linhas = []
-for l in open(a.journal, encoding="utf-8"):
+for l in open(a.journal, encoding="utf-8", errors="replace"):
     try: linhas.append(json.loads(l))
     except ValueError: pass      # linha ainda sendo escrita
 quem = {l["agentId"]: l.get("label", "") for l in linhas if l.get("type") == "started"}; voltou = {l.get("agentId") for l in linhas if l.get("type") == "result" and l.get("result", l.get("value"))}
@@ -26,7 +26,7 @@ for l in linhas:
     for k, x in enumerate(sorted(r.get("achados") or [], key=lambda x: peso.get(x.get("gravidade"), 9)), 1):
         onde = x.get("parte") or x.get("arquivo") or ""
         if (a.gravidade and x.get("gravidade") not in a.gravidade.split(",")) or (a.parte and a.parte not in onde): continue
-        print(f"\n{k}. [{x.get('gravidade')}] {onde}\n   trecho:   {x.get('trecho')}\n   problema: {x.get('problema')}\n   correção: {x.get('correcao')}\n   fonte:    {x.get('fonte')}")
+        print(f"\n{k}. [{x.get('gravidade')}] {onde}\n   trecho:   {x.get('trecho')}\n   problema: {x.get('problema')}\n   correção: {x.get('correcao')}" + (f"\n   fonte:    {x['fonte']}" if x.get("fonte") else ""))
     for x in r.get("destaques") or []: print(f"  [{x.get('confianca')}] {x.get('fato')}  ({x.get('fonte')})")
     for c in ("surpresas", "observacoes", "contradicoes", "nao_confirmado", "hosts_bloqueados"):
         if r.get(c): print(f"\n{c}: {r[c] if isinstance(r[c], str) else '; '.join(map(str, r[c]))}")

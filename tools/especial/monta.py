@@ -14,7 +14,7 @@ Sai com código 1 se houver ERRO; aviso é para olhar e decidir.
 import argparse, os, re, subprocess, sys, time, zipfile
 from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from comum import (carrega, confere_estilo, fala, hm, le_partes, mil, mm, tabela_audios, tabela_confirmar, tabela_devolve, tabela_falas, tabela_imagens, tabela_versao, tiques, total)
+from comum import (carrega, confere_estilo, fala, hm, imagens, le_partes, mil, mm, parte_n, tabela_audios, tabela_confirmar, tabela_devolve, tabela_falas, tabela_imagens, tabela_versao, tiques, total)
 from versao import corta
 
 
@@ -40,14 +40,19 @@ def dossie(cfg, partes, curtas):
             try: return tabela_devolve(cfg, partes, versoes[arg], ps)
             except ValueError as x: erros.append(str(x)); return ""
         if k == "CONFIRMAR": return tabela_confirmar(partes)
-        if k == "AUDIOS": t, a = tabela_audios(cfg); avisos.extend(a); return t
+        if k == "AUDIOS": t, a = tabela_audios(cfg, partes); avisos.extend(a); return t
         if k in ("IMAGENS", "TERCEIROS"): t, a = tabela_imagens(cfg, partes, k == "TERCEIROS"); avisos.extend(a); return t
         if k == "FALAS":
-            t, falta, n = tabela_falas(cfg, partes); print(f"falas entre aspas: {n}, sem par: {len(falta)}")
+            t, falta, n, duvida = tabela_falas(cfg, partes); print(f"falas entre aspas: {n}, sem par: {len(falta)}")
+            avisos.extend(f"fala diferente da linha de falas.tsv com que casou [{p}]: \"{x[:90]}\" com \"{y[:90]}\": confira o original" for p, x, y in duvida)
+            if n and not (cfg["S"] / "apoio/falas.tsv").exists(): avisos.append(f"apoio/falas.tsv não existe: a seção das {n} falas vai sair vazia no dossiê")
             avisos.extend(f"fala sem original em falas.tsv [{p}]: \"{x[:90]}\"" for p, x in falta if (cfg["S"] / "apoio/falas.tsv").exists())     # antes da revisão a tabela ainda não existe
             return t
         erros.append(f"marca desconhecida no dossiê: {m[0]}"); return m[0]
     t = "\n\n".join(re.sub(r"<!--.*?-->\n*", "", f.read_text(encoding="utf-8"), flags=re.S).strip() for f in fs)     # os comentários do molde são recado para quem escreve
+    cods = "p\\d\\d"; t = re.sub(r"(?m)^[ \t]*\|.*$", lambda m: re.sub(rf"(?<=\|)\s*({cods}(?:(?:\s*[,;]\s*|\s+e\s+|\s+){cods})*)\s*(?=\|)", lambda c: f" {parte_n(c[1])} ", m[0]), t)     # p13 numa célula sai 14, o número que o editor vê
+    crus = sorted({x for x in re.findall(rf"(?<![\w/.-]){cods}(?![\w/-])", t)} & {p["id"] for p in partes})
+    if crus: avisos.append("dossiê: no texto corrido vai o número que o editor vê: " + ", ".join(f"{x} é a parte {parte_n(x)}" for x in crus))
     vazias = [x.strip() for x in re.findall(r"^#{2,3} ([^\n]+)\n+(?:\|[^\n]*\|\n\|[-| ]+\|\s*)?(?=#|\Z)", t, re.M) if not re.search(r"^## " + re.escape(x) + r"\n+### ", t, re.M)]
     if vazias: avisos.append("dossiê: seções ainda vazias (preencha ou apague): " + "; ".join(vazias))
     t = re.sub(r"\{\{([^}\n]+)\}\}", marca, t) + "\n"; ordem = iter(range(1, 100)); t = re.sub(r"(?m)^## \d+\. ", lambda _: f"## {next(ordem)}. ", t)     # seção apagada não deixa buraco na numeração
@@ -57,6 +62,9 @@ def dossie(cfg, partes, curtas):
         n = l.strip().strip("|").count("|"); cab = n if cab is None else cab
         if n != cab: erros.append(f"dossiê: linha de tabela com número de colunas diferente do cabeçalho: {l[:100]}")
     avisos += [f"dossiê: tabela sem nenhuma linha em \"{x.strip()}\"" for x in re.findall(r"(?m)^#{2,3} ([^\n]+)\n(?:(?!#)[^\n|]*\n)*\|[^\n]*\|\n\|[-| ]+\|\n(?!\|)", t) if x.strip() not in vazias]
+    cat = [l["codigo"] for l in imagens(cfg, partes) if l["codigo"]]; fora = [(p["id"], i) for p in partes for i in p["itens"] if cat and i.startswith(("[IMAGEM", "[VÍDEO")) and not any(c in i for c in cat)]
+    if fora: avisos.append(f"{len(fora)} linhas [IMAGEM] ou [VÍDEO] não citam nenhum código de apoio/imagens.tsv e ficam fora do guia de imagens: {' '.join(sorted({p for p, _ in fora}))}")
+    avisos += [f"imagem com dono fora do guia de imagens [{p}] (precisa de linha em apoio/imagens.tsv): {i[:110]}" for p, i in fora if re.search(r"\bdon[oa]\b|\bdireitos\b|\bsó com licença|\bpedir\b|\bterceiros?\b|©", i, re.I)]
     if sem: avisos.append("dossiê: a versão curta ainda não está em \"versoes\", no especial.json, e o texto de apoio fala dela")
     return t, erros, avisos
 
@@ -98,7 +106,9 @@ def main():
     if (S / "inicio").exists(): print(f"{hm((time.time() - int((S / 'inicio').read_text())) / 60 * ppm, ppm)} desde o começo do trabalho")
     for k, p in enumerate(partes, 1): print(f"  {k:2d}. {p['id']} {p['nome'][:54]:54s} {p['n']:5d} pal {mm(p['n'], ppm):>8s}  começa em {mm(ac, ppm)}"); ac += p["n"]
     if cfg["acontecimento"]:
-        x = cfg["acontecimento"]; antes = sum(p["n"] for p in partes if p["id"] < x); print(f"o acontecimento ({x}) começa aos {mm(antes, ppm)}: {round(100 * antes / n)}% do vídeo")
+        x = cfg["acontecimento"]; ids = [p["id"] for p in partes]; antes = sum(p["n"] for p in partes[:ids.index(x)]) if x in ids else 0
+        if x in ids: print(f"o acontecimento ({x}, {partes[ids.index(x)]['nome']}) começa aos {mm(antes, ppm)}: {round(100 * antes / n)}% do que está escrito")
+        else: (avisos if a.so_confere or a.partes else erros).append(f"\"acontecimento\", no especial.json: a parte {x} ainda não existe (escreva como \"p09\")")
         if antes * 4 > n: avisos.append(f"o acontecimento ({x}) começa depois de um quarto do vídeo: corte, encurte ou mude de lugar o que vem antes")
     if a.tiques: print(tiques(partes))
     if a.partes: print(f"{len(erros)} erros, {len(avisos)} avisos"); [print("  -", x) for x in erros + avisos]; return bool(erros)
@@ -121,6 +131,8 @@ def main():
         if texto: x = arq("dossie-de-apoio"); dc = cfg.get("dossie") or {}; doc_dossie(texto, x, dc.get("titulo", cfg["titulo"] + ": dossiê de apoio"), [dc.get("apresentacao", "Material de apoio ao roteiro do vídeo especial.")]); lista.append((x, []))
         pg = pdfs([x for x, _ in lista])
         for x, ps in lista: e, w = confere_word(x, [f for p in ps for f in fala(p)], pg[x]); erros += e; avisos += w; print(f"{os.path.basename(x)[:-5]}: {pg[x]} páginas")
+        velhos = sorted(f.name for f in D.iterdir() if f.suffix in (".docx", ".pdf") and str(f.with_suffix(".docx")) not in pg)
+        if velhos: avisos.append("na pasta de entrega há documento de outra montagem (apague antes de enviar): " + ", ".join(velhos))
         pacote(S, D / f"{cfg['nome']}-arquivos-de-trabalho.zip"); print("gravado em", D)
     print(f"{len(erros)} erros, {len(avisos)} avisos"); [print("ERRO:", x) for x in erros]; [print("  aviso:", x) for x in avisos]
     return bool(erros)

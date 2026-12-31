@@ -16,8 +16,8 @@ ENLACES = {r"\bPIA\d{5}\b": "https://images.nasa.gov/details/{0}", r"\bNHQ\d{12}
 
 # começo de palavra ou de expressão; \b no fim fecha a palavra
 PROIBIDAS = ["além disso", "no entanto", "vale ressaltar", "vale destacar", "vale lembrar", "vale a pena lembrar", r"em suma\b", "em resumo", "por fim", "em conclusão",
-             "fascinante", "incrível", "incríveis", "surpreendente", "revolucionári", "impressionante", "intrigante", "inovador", "é importante notar", "é importante destacar",
-             "é fundamental", "dessa forma", "desse modo", "sendo assim", "diante disso", "dito isso", "mergulhar em", "mergulhar n", "mergulho n", "desvendar", "fronteira final", "dança cósmica",
+             "fascinante", "incrível", "incríve", "incrivel", "surpreendente", "revolucionári", "impressionante", "intrigante", "inovador", "é importante notar", "é importante destacar",
+             "é fundamental", "dessa forma", "desta forma", "desse modo", "deste modo", "sendo assim", "diante disso", "dito isso", "vamos mergulhar", r"mergulh\w+ (?:em|n[oa]s?) (?:\w+ ){0,2}(?:mundo|universo|histórias?|temas?|assunto|mistérios?|jornada|detalhes)\b", "desvend", "fronteira final", "dança cósmica",
              "palco cósmico", "nos dias de hoje", "no mundo atual", "ademais", "outrossim", "isso significa que", r"um marco\b", "divisor de águas", "sem precedentes", "épic",
              "literalmente", "absolutamente", "completamente", "totalmente", "por outro lado", "nada mais nada menos", "deixe o like", "inscreva"]
 TIQUES = {"ninguém": r"\bningu[eé]m\b", "só que": r"\bs[óo] que\b", "faltava(m)": r"\bfaltavam?\b", "frase que começa com Era": r"(?:^|[.?!…]\s+)Era\b", "frase que começa com E": r"(?:^|[.?!…]\s+)E\b",
@@ -79,6 +79,7 @@ def confere_estilo(partes):
             m = re.search(r"\b(de|do|da|que|e|a|o|em|no|na|um|uma|para|com|se|por) \1\b", low)
             if m: avisos.append(f"{onde}palavra repetida '{m[0]}': …{i[max(0, m.start() - 40):m.end() + 40]}…")
             avisos += [f"{onde}frase longa ({pal(f)} palavras): {f[:90]}" for f in frases(i) if pal(f) > 38]
+            if not re.search(r"[.?!…:][\"')*]*$", i): avisos.append(onde + "parágrafo sem ponto no fim (linha quebrada ou corte pela metade): …" + i[-80:])
             if i.count('"') % 2: avisos.append(onde + "aspas sem par: " + i[:80])
     return erros, avisos
 
@@ -108,8 +109,8 @@ def tsv(arq):
     with open(arq, encoding="utf-8-sig", newline="") as f: ls = [[c.strip() for c in l] for l in csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE) if any(c.strip() for c in l)]
     nome = Path(arq).name; cab = ls[0] if ls else []; falta = [c for c in COLUNAS[nome] if c not in cab]
     if falta: sys.exit(f"ERRO: {nome}: faltam no cabeçalho as colunas {', '.join(falta)} (escreva como em formatos.md, sem acento)")
-    ruim = [n for n, l in enumerate(ls[1:], 2) if len(l) > len(cab) or (nome == "imagens.tsv" and not dict(zip(cab, l)).get("dono"))]
-    if ruim: sys.exit(f"ERRO: {nome}: linhas com tabulação a mais ou sem dono: {', '.join(map(str, ruim))}")
+    ruim = [n for n, l in enumerate(ls[1:], 2) if len(l) not in (len(cab), 3 if nome == "falas.tsv" else 0) or (nome == "imagens.tsv" and not dict(zip(cab, l)).get("dono"))]
+    if ruim: sys.exit(f"ERRO: {nome}: linhas com tabulação a mais ou a menos (a coluna vazia também leva a sua), ou sem dono: {', '.join(map(str, ruim))}")
     return [{c: (l[k] if k < len(l) else "") for k, c in enumerate(cab)} for l in ls[1:]]
 
 
@@ -126,13 +127,27 @@ def quando(cfg, t):
     return f"{d.day}/{d.month}, {d.hour}h{d.minute:02d}"
 
 
-def tabela_audios(cfg):
+def legendas_velhas(ls, partes):
+    """Pedaços de legenda parecidos com uma fala da mesma parte, mas não iguais: a fala mudou numa correção e audios.tsv ficou para trás."""
+    ditas, out = {}, []
+    for p in partes: ditas[p["id"]] = [norm(x) for i in fala(p) for qs in [re.findall(r'"([^"]+)"', i)] for x in qs + [" ".join(qs)]]     # a última junta a fala partida por "disse Fulano"
+    for l in ls:
+        aqui = [x for p in re.findall(r"p\d\d", l["parte"]) for x in ditas.get(p, []) if len(x.split()) > 2]
+        for trecho in re.split(r"\s+/\s+|\s*\[?(?:…|\.\.\.)\]?\s*", l["legenda"]):     # " / " separa quem fala
+            n = norm(trecho)
+            if len(n.split()) < 3 or not aqui: continue
+            r = max(1 if f" {n} " in f" {x} " or f" {x} " in f" {n} " else difflib.SequenceMatcher(None, n.split(), x.split()).ratio() for x in aqui)
+            if 0.5 <= r < 1: out.append(f"legenda de áudio diferente da fala do roteiro [{l['parte']}] (acerte em audios.tsv, ou a fala): {trecho}")
+    return out
+
+
+def tabela_audios(cfg, partes=()):
     ls = tsv(cfg["S"] / "apoio/audios.tsv"); chave = lambda l: ((-1 if l["tempo"][0] == "-" else 1) * int(re.sub(r"\D", "", l["tempo"])) if re.fullmatch(r"-?\d+:\d\d:\d\d", l["tempo"]) else -10**9, l["parte"])
     rot = (cfg["relogio"] or {}).get("rotulo", "Quando"); out = [f"| Parte | {rot} | Quem | O que se ouve | Arquivo e minuto |", "|---|---|---|---|---|"]
     for l in sorted(ls, key=chave):
         leg = f" *{cel(l['legenda'])}*" if l.get("legenda") else ""; arq = elo(l["arquivo"], l.get("endereco"))
         out.append(f"| {parte_n(l['parte'])} | {quando(cfg, l['tempo'])} | {cel(l['quem'])} | {cel(l['original'])}{leg} | {arq}{', ' + l['minuto'] if l.get('minuto') else ''} |")
-    return "\n".join(out), [f"áudio sem legenda em português: {l['arquivo']} {l['minuto']}" for l in ls if not l.get("legenda")] + [f"áudio sem minuto: {l['arquivo']}" for l in ls if not l.get("minuto")]
+    return "\n".join(out), legendas_velhas(ls, partes) + [f"áudio sem legenda em português: {l['arquivo']} {l['minuto']}" for l in ls if not l.get("legenda")] + [f"áudio sem minuto: {l['arquivo']}" for l in ls if not l.get("minuto")]
 
 
 def imagens(cfg, partes):
@@ -146,8 +161,9 @@ def imagens(cfg, partes):
 
 def tabela_imagens(cfg, partes, terceiros):
     """Devolve (tabela, avisos): as livres, com link e crédito, ou as que têm dono, com o que fazer."""
-    livre = lambda l: l.get("dono", "").lower() in ("", "livre", "nasa"); ls = [l for l in imagens(cfg, partes) if livre(l) != terceiros]; ls.sort(key=lambda l: l["parte"] or "z")
+    livre = lambda l: norm(l.get("dono", "")) in ("", "livre", "nasa", "dominio publico"); ls = [l for l in imagens(cfg, partes) if livre(l) != terceiros]; ls.sort(key=lambda l: l["parte"] or "z")
     sem = [l for l in ls if not re.search(r"p\d\d", l["parte"])]; av = [f"imagens.tsv: {len(sem)} {'com dono' if terceiros else 'livres'} sem parte: nenhuma linha [IMAGEM: …] cita o código (preencha a coluna, ou apague a linha que não vai ser usada)"] if sem else []
+    if terceiros: av += [f"imagens.tsv: {l['mostra'][:60]} tem dono ({l['dono']}) e a coluna fazer está vazia" for l in ls if not l.get("fazer")]
     if terceiros: return "\n".join(["| Parte | O quê | De quem é | O que fazer |", "|---|---|---|---|"] + [f"| {parte_n(l['parte'])} | {cel(l['mostra'])} | {cel(l['dono'])} | {cel(l.get('fazer', ''))} |" for l in ls]), av
     nota = lambda l: "; ".join(x for x in (l.get("fazer", ""), "abra antes de usar" if l.get("conferida", "").lower() in ("não", "nao") else "") if x)
     return "\n".join(["| Parte | O que mostra | Arquivo | Crédito |", "|---|---|---|---|"] + [f"| {parte_n(l['parte'])} | {cel(l['mostra'])}{' (' + cel(nota(l)) + ')' if nota(l) else ''} | {elo(l['codigo'] or 'abrir', l.get('endereco'))} | {cel(l.get('credito', ''))} |" for l in ls]), av
@@ -174,9 +190,19 @@ def casa_em_ordem(qs, ls):
     return out
 
 
+def cabe(xs, alvo):
+    """As falas do roteiro (xs), juntas e na ordem, estão inteiras dentro da linha da tabela? Tudo normalizado."""
+    i, alvo = 0, f" {alvo} "
+    for x in xs:
+        i = alvo.find(f" {x} ", i)
+        if i < 0: return False
+        i += len(x) + 1
+    return True
+
+
 def tabela_falas(cfg, partes):
-    """Casa cada fala entre aspas do roteiro atual com o original de apoio/falas.tsv. Devolve (tabela, falas sem par, quantas falas há)."""
-    ls = tsv(cfg["S"] / "apoio/falas.tsv"); ns = [norm(l["fala"]) for l in ls]; out, falta, quantas = [], [], 0
+    """Casa cada fala entre aspas do roteiro atual com o original de apoio/falas.tsv. Devolve (tabela, falas sem par, quantas falas há, pares duvidosos)."""
+    ls = tsv(cfg["S"] / "apoio/falas.tsv"); ns = [norm(l["fala"]) for l in ls]; out, falta, quantas, duvida = [], [], 0, []
     for p in partes:
         qs = [x for i in fala(p) for x in re.findall(r'"([^"]+)"', i)]; quantas += len(qs); nq = [norm(x) for x in qs]
         daqui = [k for k, l in enumerate(ls) if l["parte"] == p["id"]]; casa = {j: daqui[i] for j, i in casa_em_ordem(nq, [ns[k] for k in daqui]).items()}; linhas = []
@@ -185,19 +211,22 @@ def tabela_falas(cfg, partes):
             if k is None:       # o capítulo mudou de lugar, ou a fala volta em outro capítulo
                 r, k = max(((difflib.SequenceMatcher(None, nq[j], n).ratio(), i) for i, n in enumerate(ns)), default=(0, None))
                 if r < 0.8: falta.append((p["id"], x)); continue
-            if ls[k]["quem"] == "-": continue      # aspas que não são fala de ninguém (título, palavra destacada)
+            if ls[k]["quem"] == "-":      # aspas que não são fala de ninguém (título, palavra destacada)
+                if nq[j] != ns[k]: duvida.append((p["id"], x, ls[k]["fala"]))
+                continue
             if linhas and linhas[-1][0] == k: linhas[-1][1].append(x)
             else: linhas.append((k, [x]))
         if linhas: out += ["", f"### Parte {int(p['id'][1:]) + 1}. {p['nome']}", "", "| Quem e quando | Original | No roteiro |", "|---|---|---|"]
         for k, xs in linhas:
+            if not cabe([norm(x) for x in xs], ns[k]): duvida.append((p["id"], " … ".join(xs), ls[k]["fala"]))
             t = xs[0]
             for y in xs[1:]: t += (" " if t[-1] in ".!?…,;:" else " … ") + y
             out.append(f"| {cel(ls[k]['quem'])} | {cel(ls[k]['original']) or '—'} | {cel(t)} |")
-    return "\n".join(out).strip(), falta, quantas
+    return "\n".join(out).strip(), falta, quantas, duvida
 
 
-PEDE = re.compile(r"\bconfirm(?:ar|e)\b|\bconf(?:erir|ira)\b|\bche(?:car|que)\b|\bverifi(?:car|que)\b|\bnão confirmad[oa]s?\b", re.I)
-BUSCA = re.compile(r"\bresultados? de busca\b|\b(?:só|apenas|lid[oa]s?|vist[oa]s?|achad[oa]s?)(?: só| apenas)? (?:em|na|pela|por) busca\b", re.I)
+PEDE = re.compile(r"\bconfirm(?:ar|e)\b|\b(?:falta|sem) confirmação\b|\b(?:re)?conf(?:erir|ira)\b|\bche(?:car|que)\b|\bverifi(?:car|que)\b|\bnão (?:foi |foram |está |estão )?(?:confirm|confer|checa|verific|medi)\w*", re.I)
+BUSCA = re.compile(r"\b(?:resultados?|resumos?|trechos?) d[ae] busca\b|\bve(?:io|m) d[ae] busca\b|\bWebSearch\b|\b(?:só|apenas|lid[oa]s?|vist[oa]s?|achad[oa]s?)(?: só| apenas)? (?:em|na|pela|por) busca\b", re.I)
 
 
 def tabela_confirmar(partes):

@@ -6,7 +6,7 @@ Regras (uma por linha; // no começo é comentário):
   CORTA início ... fim              tira do início ao fim, incluídos os dois (ou só a frase, sem " ... ")
   TROCA velho => novo               troca o trecho
   TROCA2 início ... fim => novo     troca do início ao fim por um texto novo (" // " no texto novo abre parágrafo)
-Cada início e cada trecho de TROCA tem de aparecer uma vez só na parte.
+Cada início e cada trecho de TROCA tem de aparecer uma vez só na parte; cada fim, uma vez só depois do início.
 """
 import re, sys
 from pathlib import Path
@@ -40,8 +40,9 @@ def corta(inteiro, regras, destino):
                 r, novo = r.split(" => ")
             x, sep, y = r.partition(" ... ") if k != "TROCA" else (r, "", "")
             if t.count(x) != 1: erros.append(f"regra {n} ({f.stem}): achei {t.count(x)} vezes: {x[:70]}"); continue
-            i = t.index(x); j = t.find(y, i) + len(y) if sep else i + len(x)
-            if sep and t.find(y, i) < 0: erros.append(f"regra {n} ({f.stem}): não achei o fim: {y[:70]}"); continue
+            i = t.index(x); j = i + len(x); vezes = t.count(y, j) if sep else 1
+            if vezes != 1: erros.append(f"regra {n} ({f.stem}): achei o fim {vezes} vezes depois do início (tem de ser uma): {y[:70]}"); continue
+            if sep: j = t.index(y, j) + len(y)
             t = t[:i] + re.sub(r"(?:^|\s+)//(?:\s+|$)", "\n\n", novo) + t[j:]
             t = re.sub(r"\n{3,}", "\n\n", re.sub(r"(?m)^ +| +$", "", re.sub(r" {2,}", " ", t)))
         (D / f.name).write_text(t.strip() + "\n", encoding="utf-8")
