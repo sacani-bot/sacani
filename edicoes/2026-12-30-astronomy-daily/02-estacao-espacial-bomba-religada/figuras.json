@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de dois astronautas junto à treliça da Estação Espacial Internacional, encaixando uma mangueira de fluido em um módulo de bomba. A cena ilustra a etapa concluída na caminhada de 29 de dezembro: a ligação das quatro linhas da unidade reserva. O formato arredondado do módulo, a espessura da mangueira e os trajes são escolhas do desenho.",
+    "legenda_pt": "Concepção artística de dois astronautas junto à treliça da Estação Espacial Internacional, encaixando uma mangueira de fluido em um módulo de bomba. A cena ilustra a etapa concluída na caminhada de 29 de dezembro: a ligação das quatro linhas da unidade reserva. O formato arredondado do módulo, a espessura da mangueira e os trajes são escolhas do desenho.",
+    "alt": "Dois astronautas de traje branco e visor espelhado trabalham com uma mangueira de fluido em um módulo revestido de manta branca, sobre a treliça da estação, com a Terra ao fundo.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística dos dois circuitos externos de resfriamento, representados por dois pares de tubos que seguem pela treliça até radiadores brancos. O azul e o âmbar foram acrescentados para distinguir os circuitos; não são as cores reais. Com os dois em operação, a estação recupera a redundância; o traçado é simplificado.",
+    "legenda_pt": "Concepção artística dos dois circuitos externos de resfriamento, representados por dois pares de tubos que seguem pela treliça até radiadores brancos. O azul e o âmbar foram acrescentados para distinguir os circuitos; não são as cores reais. Com os dois em operação, a estação recupera a redundância; o traçado é simplificado.",
+    "alt": "Dois tubos azuis à esquerda e dois âmbar à direita percorrem a treliça da estação, entre radiadores brancos sanfonados e painéis solares, com a Terra abaixo.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um astronauta ao lado do módulo de bomba retirado, já preso a uma plataforma externa de armazenamento na treliça. A cena ilustra o destino da unidade que falhou, guardada do lado de fora da estação no fim da caminhada. Formato da plataforma e tamanho do módulo são aproximados.",
+    "legenda_pt": "Concepção artística de um astronauta ao lado do módulo de bomba retirado, já preso a uma plataforma externa de armazenamento na treliça. A cena ilustra o destino da unidade que falhou, guardada do lado de fora da estação no fim da caminhada. Formato da plataforma e tamanho do módulo são aproximados.",
+    "alt": "Astronauta com visor espelhado segura um corrimão amarelo ao lado de um módulo em forma de caixa, revestido de manta branca e fixado a uma plataforma externa; a Terra aparece ao fundo.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística do interior de um laboratório da estação, com parte dos equipamentos acesa e parte na penumbra. A imagem ilustra a etapa seguinte ao conserto: religar, ao longo de dias, sistemas e experimentos não essenciais desligados depois da parada do circuito. A disposição dos equipamentos é imaginada.",
+    "legenda_pt": "Concepção artística do interior de um laboratório da estação, com parte dos equipamentos acesa e parte na penumbra. A imagem ilustra a etapa seguinte ao conserto: religar, ao longo de dias, sistemas e experimentos não essenciais desligados depois da parada do circuito. A disposição dos equipamentos é imaginada.",
+    "alt": "Corredor de um módulo de laboratório em órbita, sem pessoas, com luzes verdes e câmaras iluminadas à esquerda e a maior parte dos equipamentos na penumbra à direita.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]

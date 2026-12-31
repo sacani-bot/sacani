@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ESTAÇÃO ESPACIAL INTERNACIONAL",
+    "ESTAÇÃO ESPACIAL",
+    "ISS",
+    "NASA",
+    "CAMINHADA ESPACIAL",
+    "ASTRONAUTAS",
+    "ANIL MENON",
+    "JOSHUA KUTRYK",
+    "STEVE BOWEN",
+    "AGÊNCIA ESPACIAL CANADENSE",
+    "CSA",
+    "BOMBA DE AMÔNIA",
+    "AMÔNIA",
+    "CIRCUITO DE RESFRIAMENTO",
+    "SISTEMA DE REFRIGERAÇÃO",
+    "CONTROLE TÉRMICO",
+    "RADIADORES",
+    "REDUNDÂNCIA",
+    "CANADARM2",
+    "BRAÇO ROBÓTICO",
+    "EXPEDIÇÃO 75",
+    "RECORDE CANADENSE",
+    "REPARO NO ESPAÇO",
+    "MANUTENÇÃO ESPACIAL",
+    "ENGENHARIA ESPACIAL",
+    "EXPLORAÇÃO ESPACIAL",
+    "VOO ESPACIAL TRIPULADO",
+    "CIÊNCIA",
+    "ASTRONOMIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "❄️ A bomba nova da Estação Espacial entrou em serviço, e o segundo circuito de resfriamento voltou depois de oito dias parado.",
+    "manchete": "🚨 BOMBA NOVA FUNCIONA E ESTAÇÃO ESPACIAL VOLTA A TER OS DOIS CIRCUITOS DE RESFRIAMENTO 🚨",
+    "paragrafos": [
+      "🧑‍🚀 O vídeo mostra como Anil Menon, da NASA, e Joshua Kutryk, da Agência Espacial Canadense, conectaram as quatro linhas de amônia da bomba reserva numa caminhada espacial de 6 horas e 27 minutos.",
+      "🌅 Antes de ligar as mangueiras, a dupla esperou cerca de 30 minutos para a pressão da amônia cair com a temperatura da estação. Depois, o controle em solo ligou a bomba.",
+      "🔌 O circuito B opera normalmente, segundo a NASA, mas religar os equipamentos desligados ainda leva dias. A causa da falha, ocorrida em 21 de dezembro, não foi divulgada."
+    ],
+    "hashtags": [
+      "#EstaçãoEspacial",
+      "#ISS",
+      "#NASA",
+      "#CaminhadaEspacial",
+      "#Astronautas",
+      "#Espaço",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Estação Espacial volta a ter os dois circuitos de resfriamento ativos",
+    "alternativos": [
+      "Estação Espacial religa circuito de amônia após oito dias de pane",
+      "Bomba nova funciona e Estação Espacial recupera resfriamento completo"
+    ],
+    "linha_fina": "Na terceira caminhada em seis dias, Anil Menon e Joshua Kutryk conectaram as quatro linhas de amônia da bomba reserva; a causa da falha segue sem divulgação.",
+    "meta_descricao": "Estação Espacial recupera o segundo circuito de resfriamento após caminhada de 6 horas e 27 minutos; causa da falha da bomba não foi divulgada.",
+    "slug": "estacao-espacial-dois-circuitos-resfriamento-bomba-amonia",
+    "palavra_chave": "Estação Espacial",
+    "secundarias": [
+      "linhas de amônia",
+      "caminhada espacial",
+      "circuito B",
+      "Joshua Kutryk"
+    ],
+    "contagem_palavras": 801,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, dois astronautas de traje branco e visor espelhado, sem rosto visível, encaixam uma mangueira metálica de fluido num módulo revestido de manta branca, sobre a treliça da estação, com a Terra ao fundo.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, treliça da estação com dois pares de tubos, um azul e outro âmbar para distinguir os circuitos, que seguem até radiadores brancos sanfonados, entre painéis solares, com a Terra abaixo.",
+      "paragrafo": "antes do parágrafo 12"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, interior de um módulo de laboratório em órbita, sem pessoas, com luzes verdes e câmaras iluminadas à esquerda e a maior parte dos equipamentos ainda na penumbra à direita.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

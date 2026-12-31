@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um planeta rochoso em órbita muito próxima de uma anã branca magnética. As linhas luminosas são um recurso visual: representam o campo magnético, que seria invisível. No modelo do estudo, a cerca de 0,02 unidade astronômica, o movimento relativo entre planeta e campo gera corrente elétrica e calor. Nenhum planeta rochoso assim foi encontrado.",
+    "legenda_pt": "Concepção artística de um planeta rochoso em órbita muito próxima de uma anã branca magnética. As linhas luminosas são um recurso visual: representam o campo magnético, que seria invisível. No modelo do estudo, a cerca de 0,02 unidade astronômica, o movimento relativo entre planeta e campo gera corrente elétrica e calor. Nenhum planeta rochoso assim foi encontrado.",
+    "alt": "Planeta rochoso cinzento, com crateras, em primeiro plano; ao fundo, à direita, uma pequena estrela branco-azulada cercada por linhas luminosas em arco.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um planeta rochoso em corte, vista que não existiria a olho nu. Os fios azulados simbolizam a corrente elétrica que liga o planeta à anã branca, ao longe. O brilho alaranjado está no ar porque, no modelo, quase todo o calor nasce na atmosfera, e não na rocha. É um esquema, sem escala: o brilho, o núcleo e os fios são escolhas do desenho.",
+    "legenda_pt": "Concepção artística de um planeta rochoso em corte, vista que não existiria a olho nu. Os fios azulados simbolizam a corrente elétrica que liga o planeta à anã branca, ao longe. O brilho alaranjado está no ar porque, no modelo, quase todo o calor nasce na atmosfera, e não na rocha. É um esquema, sem escala: o brilho, o núcleo e os fios são escolhas do desenho.",
+    "alt": "Planeta rochoso com uma fatia removida, que mostra manto escuro e núcleo metálico; a camada de ar em volta brilha em laranja, e fios azulados a ligam a um ponto branco-azulado à esquerda, sobre fundo preto.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística que põe lado a lado uma anã branca e um planeta rochoso do tamanho da Terra, para comparar dimensões. A estrela morta tem porte parecido com o do planeta, embora concentre massa comparável à do Sol. A proximidade é só para a comparação: no modelo, milhões de quilômetros separam os dois.",
+    "legenda_pt": "Concepção artística que põe lado a lado uma anã branca e um planeta rochoso do tamanho da Terra, para comparar dimensões. A estrela morta tem porte parecido com o do planeta, embora concentre massa comparável à do Sol. A proximidade é só para a comparação: no modelo, milhões de quilômetros separam os dois.",
+    "alt": "Esfera branco-azulada brilhante à esquerda e, à direita, um planeta rochoso com crateras do mesmo tamanho, metade iluminado e metade na sombra, sobre fundo preto.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um campo de antenas de rádio de baixa frequência à noite. Segundo os autores, a interação magnética entre a anã branca e o planeta poderia acelerar elétrons e produzir emissão de rádio nessa faixa, um dos sinais possíveis a procurar. A instalação é imaginária e não representa um observatório real.",
+    "legenda_pt": "Concepção artística de um campo de antenas de rádio de baixa frequência à noite. Segundo os autores, a interação magnética entre a anã branca e o planeta poderia acelerar elétrons e produzir emissão de rádio nessa faixa, um dos sinais possíveis a procurar. A instalação é imaginária e não representa um observatório real.",
+    "alt": "Dezenas de armações metálicas baixas em forma de pirâmide, em fileiras sobre uma malha no chão de uma planície seca, à noite, sob a Via Láctea.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]

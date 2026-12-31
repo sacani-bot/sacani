@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um asteroide rochoso pequeno e irregular, iluminado pelo Sol de um lado só, com a Terra ao longe apenas como referência. Corpos assim, de poucos metros a dezenas de metros, podem cambalear enquanto giram. A cena não indica aproximação perigosa.",
+    "legenda_pt": "Concepção artística de um asteroide rochoso pequeno e irregular, iluminado pelo Sol de um lado só, com a Terra ao longe apenas como referência. Corpos assim, de poucos metros a dezenas de metros, podem cambalear enquanto giram. A cena não indica aproximação perigosa.",
+    "alt": "Rocha espacial irregular e cheia de marcas em primeiro plano, com um lado iluminado e o outro na sombra, e a Terra pequena ao fundo.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística da rotação cambaleante: a mesma rocha alongada aparece em cinco posições, lado a lado, como numa fotografia de múltipla exposição. Em vez de girar em torno de um eixo fixo, ela muda de orientação enquanto gira. A sequência é um recurso do desenho, não algo visível a olho nu.",
+    "legenda_pt": "Concepção artística da rotação cambaleante: a mesma rocha alongada aparece em cinco posições, lado a lado, como numa fotografia de múltipla exposição. Em vez de girar em torno de um eixo fixo, ela muda de orientação enquanto gira. A sequência é um recurso do desenho, não algo visível a olho nu.",
+    "alt": "Cinco posições, lado a lado, de uma mesma rocha alongada no espaço negro, em inclinações variadas, sob luz lateral.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um telescópio de dois metros numa cúpula aberta, à noite, em paisagem vulcânica inspirada no Observatório do Teide, em Tenerife. O levantamento mediu ali a variação de brilho dos asteroides para descobrir como giram. O desenho da cúpula e do instrumento é ilustrativo.",
+    "legenda_pt": "Concepção artística de um telescópio de dois metros numa cúpula aberta, à noite, em paisagem vulcânica inspirada no Observatório do Teide, em Tenerife. O levantamento mediu ali a variação de brilho dos asteroides para descobrir como giram. O desenho da cúpula e do instrumento é ilustrativo.",
+    "alt": "Cúpula de observatório aberta à noite, com um telescópio dentro, sobre terreno vulcânico com um vulcão e a Via Láctea ao fundo.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística, em corte, do interior possível de um asteroide pequeno: blocos e grãos unidos por uma coesão modesta. Segundo o estudo, os cambaleantes rápidos precisam de alguma coesão, mas não de um interior maciço. O corte e o arranjo dos blocos são escolhas do desenho.",
+    "legenda_pt": "Concepção artística, em corte, do interior possível de um asteroide pequeno: blocos e grãos unidos por uma coesão modesta. Segundo o estudo, os cambaleantes rápidos precisam de alguma coesão, mas não de um interior maciço. O corte e o arranjo dos blocos são escolhas do desenho.",
+    "alt": "Asteroide irregular com uma fatia retirada, mostrando blocos de rocha de vários tamanhos presos em material fino e escuro.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]

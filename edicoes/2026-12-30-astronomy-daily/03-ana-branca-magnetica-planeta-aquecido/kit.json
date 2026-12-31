@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ANÃ BRANCA",
+    "ANÃS BRANCAS MAGNÉTICAS",
+    "INDUÇÃO UNIPOLAR",
+    "CAMPO MAGNÉTICO",
+    "PLANETA ROCHOSO",
+    "EXOPLANETAS",
+    "ZONA HABITÁVEL",
+    "HABITABILIDADE",
+    "ESTRELA MORTA",
+    "EVOLUÇÃO ESTELAR",
+    "MORTE DAS ESTRELAS",
+    "AQUECIMENTO POR INDUÇÃO",
+    "CORRENTE ELÉTRICA",
+    "ATMOSFERA PLANETÁRIA",
+    "MIGRAÇÃO PLANETÁRIA",
+    "ROTAÇÃO ESTELAR",
+    "LIMITE DE ROCHE",
+    "JÚPITER",
+    "IO",
+    "WD 1856 B",
+    "JAMES WEBB",
+    "INFRAVERMELHO",
+    "RADIOASTRONOMIA",
+    "MODELO TEÓRICO",
+    "XUEYUAN WANG",
+    "UNIVERSIDADE SUN YAT-SEN",
+    "THE ASTROPHYSICAL JOURNAL",
+    "ASTROFÍSICA",
+    "ASTROBIOLOGIA",
+    "ASTRONOMIA"
+  ],
+  "meta_texto": {
+    "chamada": "⚡ Uma estrela que já morreu ainda poderia aquecer um planeta? Um modelo teórico diz que sim, com eletricidade!",
+    "manchete": "🚨 ESTRELA MORTA E MAGNÉTICA PODERIA MANTER UM PLANETA AQUECIDO POR BILHÕES DE ANOS, CALCULA ESTUDO 🚨",
+    "paragrafos": [
+      "🌌 O vídeo mostra como o campo magnético de uma anã branca, o caroço que sobra de uma estrela como o Sol, poderia gerar corrente elétrica e calor num planeta rochoso muito próximo.",
+      "🔥 No melhor caso, o planeta passaria de 2,9 a 4,4 vezes mais tempo entre 0 °C e 100 °C do que só com a luz da estrela. O truque depende de estrela e planeta girarem em ritmos diferentes.",
+      "⚠️ O vídeo explica também os limites. É um modelo teórico, ninguém achou um planeta rochoso assim, e a conta trata só de temperatura, sem prever água líquida nem vida. 🔭"
+    ],
+    "hashtags": [
+      "#AnãBranca",
+      "#Exoplanetas",
+      "#CampoMagnético",
+      "#ZonaHabitável",
+      "#Astrofísica",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Anã branca poderia esquentar um planeta com eletricidade, diz estudo",
+    "alternativos": [
+      "Anã branca pode virar 'dínamo' e aquecer planeta rochoso, sugere modelo",
+      "Anã branca: eletricidade poderia adiar o frio num planeta, diz estudo"
+    ],
+    "linha_fina": "Modelo teórico calcula que a corrente elétrica induzida pelo campo da estrela poderia, no melhor caso, prolongar de 2,9 a 4,4 vezes a fase de temperatura amena de um planeta rochoso.",
+    "meta_descricao": "Anã branca magnética poderia aquecer um planeta rochoso com eletricidade por bilhões de anos, calcula modelo. Nenhum mundo assim foi encontrado.",
+    "slug": "ana-branca-magnetica-planeta-aquecido-inducao",
+    "palavra_chave": "anã branca",
+    "secundarias": [
+      "indução unipolar",
+      "campo magnético",
+      "planeta rochoso",
+      "zona habitável"
+    ],
+    "contagem_palavras": 807,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, planeta rochoso cinzento, estéril e cheio de crateras em primeiro plano, com uma anã branca pequena e branco-azulada ao fundo, à direita, cercada por linhas luminosas em arco que simbolizam o campo magnético, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, planeta rochoso com uma fatia removida, manto escuro e núcleo metálico, envolto por uma camada de ar que brilha em laranja; fios azulados simbolizam a corrente e o ligam a uma anã branca distante, contra fundo preto, sem texto.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, dezenas de antenas metálicas baixas em forma de pirâmide, alinhadas numa planície seca à noite, sob a Via Láctea, numa instalação imaginária de rádio de baixa frequência, sem pessoas e sem texto.",
+      "paragrafo": "antes do parágrafo 15"
+    }
+  ]
+}

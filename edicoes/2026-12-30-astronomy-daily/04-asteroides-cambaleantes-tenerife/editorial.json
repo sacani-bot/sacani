@@ -1,0 +1,62 @@
+{
+  "cartola": "ASTEROIDES · ROTAÇÃO",
+  "titulo": "Um em cada seis asteroides pequenos e velozes de um levantamento cambaleia enquanto gira",
+  "linha_fina": "Telescópios em Tenerife confirmam 32 rochas com rotação cambaleante, movimento que o atrito interno deveria apagar depressa; a causa segue em aberto",
+  "chamada_redes": "🪨 Eles giram rápido e ainda balançam.\n🔭 Com telescópios em Tenerife, astrônomos confirmaram 32 asteroides pequenos que cambaleiam enquanto giram. Um deles, de cerca de 7 metros, tem ritmos de 71 e 129 segundos. A causa ainda é hipótese, e o estudo não aponta ameaça.\n#Asteroides #Astronomia #Tenerife #Asteroids #Space",
+  "tags_blog": [
+    "ASTEROIDES PEQUENOS",
+    "ASTEROIDES",
+    "ASTEROIDE CAMBALEANTE",
+    "ROTAÇÃO CAMBALEANTE",
+    "TUMBLERS",
+    "2025 FB8",
+    "2025 YM9",
+    "ASTEROIDES PRÓXIMOS DA TERRA",
+    "ROTADORES RÁPIDOS",
+    "ROTAÇÃO DE ASTEROIDES",
+    "PRECESSÃO",
+    "EFEITO YORP",
+    "LUZ SOLAR",
+    "PILHA DE ESCOMBROS",
+    "COESÃO",
+    "REGOLITO LUNAR",
+    "CURVA DE LUZ",
+    "FOTOMETRIA",
+    "TWO-METER TWIN TELESCOPE",
+    "OBSERVATÓRIO DO TEIDE",
+    "TENERIFE",
+    "ILHAS CANÁRIAS",
+    "INSTITUTO DE ASTROFÍSICA DE CANARIAS",
+    "COLISÕES ESPACIAIS",
+    "SISTEMA SOLAR",
+    "CIÊNCIA PLANETÁRIA",
+    "ASTRONOMY & ASTROPHYSICS",
+    "ASTRONOMIA",
+    "CIÊNCIA",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4437,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Alarcon, M. R.; Scheeres, D. J.; Licandro, J.; Benson, C. J.; Serra-Ricart, M. (2026). A dedicated survey of fast-rotating near-Earth asteroids with the Two-meter Twin Telescope. II. Tumblers. Astronomy & Astrophysics, 716, A122. DOI 10.1051/0004-6361/202662928",
+      "url": "https://arxiv.org/abs/2611.31871",
+      "papel": "fonte principal, lida na versão aberta do arXiv; a página da revista não foi consultada"
+    },
+    {
+      "titulo": "Alarcon, M. R.; Licandro, J.; Serra-Ricart, M. (2026). Primeiro artigo da série sobre asteroides de rotação rápida. Astronomy & Astrophysics, 707, A262",
+      "url": "https://arxiv.org/abs/2602.18562",
+      "papel": "contexto sobre a primeira parte do levantamento"
+    },
+    {
+      "titulo": "Lee et al. (2021), sobre a mudança de rotação do asteroide 2012 TC4",
+      "url": "https://arxiv.org/abs/2012.08771",
+      "papel": "contexto, consultado em resultado de busca"
+    },
+    {
+      "titulo": "Astronomy Daily, S5E266: Space News: 76 Comets Found at Another Star, and the Space Station Pump Is Fixed",
+      "url": "https://www.astronomydaily.io/episodes/space-news-76-comets-found-at-another-star-and-the-space-station-pump-is-fixed/",
+      "papel": "podcast que levou à notícia"
+    }
+  ]
+}

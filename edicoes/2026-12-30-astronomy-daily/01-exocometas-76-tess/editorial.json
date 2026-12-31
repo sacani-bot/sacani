@@ -1,0 +1,57 @@
+{
+  "cartola": "EXOCOMETAS · TESS",
+  "titulo": "Quedas tortas na luz de uma estrela indicam 76 passagens de cometas em 106 dias de dados",
+  "linha_fina": "Preprint com arquivos do satélite TESS relata a maior taxa já vista de exocometas em trânsito e acha outros três em uma segunda estrela",
+  "chamada_redes": "☄️ A luz cai de repente e volta devagar: é a assinatura de um cometa diante de outra estrela.\n🔭 Em 106 dias de dados do TESS, uma equipe contou 76 passagens assim. Ninguém viu os cometas, só as sombras. O estudo é um preprint, sem revisão por pares.\n#Exocometas #TESS #Astronomia #Exocomets #Space",
+  "tags_blog": [
+    "EXOCOMETAS",
+    "COMETAS",
+    "76 COMETAS",
+    "WISE J045959.96-084136.7",
+    "J045959",
+    "TYC 8830-410-1",
+    "TESS",
+    "NASA",
+    "TRÂNSITO ASTRONÔMICO",
+    "CURVA DE LUZ",
+    "QUEDA DE BRILHO",
+    "DISCO DE DETRITOS",
+    "DISCO DE DETRITOS EXTREMO",
+    "POEIRA CÓSMICA",
+    "COLISÕES CÓSMICAS",
+    "RZ PSC",
+    "BETA PICTORIS",
+    "NÚCLEO DE COMETA",
+    "COMA E CAUDA",
+    "AISLYN BELL",
+    "UNIVERSIDADE JOHNS HOPKINS",
+    "SISTEMAS PLANETÁRIOS",
+    "FORMAÇÃO DE PLANETAS",
+    "ESTRELA ALARANJADA",
+    "PREPRINT",
+    "ARXIV",
+    "ASTROFÍSICA",
+    "ASTRONOMIA",
+    "CIÊNCIA",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4441,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Bell, A. et al. (2026). Two New Transiting Exocomet Systems from TESS: A Complete Survey of Extreme Debris Disks. Preprint no arXiv, submetido a ApJ Letters, sem revisão por pares",
+      "url": "https://arxiv.org/abs/2612.25147",
+      "papel": "fonte principal, texto integral lido para a reportagem"
+    },
+    {
+      "titulo": "Melis, C. et al. (2021). Highly Structured Inner Planetary System Debris around the Intermediate Age Sun-like Star TYC 8830 410 1. The Astrophysical Journal 923, 90 (versão do arXiv)",
+      "url": "https://arxiv.org/abs/2104.06448",
+      "papel": "contexto sobre a segunda estrela e a hipótese de colisão de planetas"
+    },
+    {
+      "titulo": "Astronomy Daily: Space News: 76 Comets Found at Another Star, and the Space Station Pump Is Fixed",
+      "url": "https://www.astronomydaily.io/episodes/space-news-76-comets-found-at-another-star-and-the-space-station-pump-is-fixed/",
+      "papel": "podcast que levou à notícia"
+    }
+  ]
+}
