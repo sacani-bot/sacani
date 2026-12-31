@@ -1,0 +1,162 @@
+{
+  "cartola": "ESTAÇÃO ESPACIAL · MANUTENÇÃO",
+  "titulo": "Estação Espacial volta a ter dois circuitos de refrigeração após três caminhadas em seis dias",
+  "linha_fina": "Astronautas ligaram as quatro linhas de amônia, e a bomba reserva entrou em operação; a causa da pane ainda não foi divulgada",
+  "chamada_redes": "🛰️ Oito dias depois da pane, a Estação Espacial voltou a ter dois circuitos de refrigeração.\n👨‍🚀 Na terceira caminhada em seis dias, dois astronautas esperaram a pressão da amônia baixar e ligaram a bomba reserva. A causa da falha segue sem explicação.\n#EstacaoEspacial #ISS #NASA #Spacewalk",
+  "tags_blog": [
+    "ESTAÇÃO ESPACIAL INTERNACIONAL",
+    "ESTAÇÃO ESPACIAL",
+    "ISS",
+    "NASA",
+    "CAMINHADA ESPACIAL",
+    "ASTRONAUTAS",
+    "ANIL MENON",
+    "JOSHUA KUTRYK",
+    "STEVE BOWEN",
+    "AGÊNCIA ESPACIAL CANADENSE",
+    "CSA",
+    "BOMBA DE AMÔNIA",
+    "AMÔNIA",
+    "CIRCUITO DE RESFRIAMENTO",
+    "SISTEMA DE REFRIGERAÇÃO",
+    "CONTROLE TÉRMICO",
+    "RADIADORES",
+    "REDUNDÂNCIA",
+    "CANADARM2",
+    "BRAÇO ROBÓTICO",
+    "EXPEDIÇÃO 75",
+    "RECORDE CANADENSE",
+    "REPARO NO ESPAÇO",
+    "MANUTENÇÃO ESPACIAL",
+    "ENGENHARIA ESPACIAL",
+    "EXPLORAÇÃO ESPACIAL",
+    "VOO ESPACIAL TRIPULADO",
+    "CIÊNCIA",
+    "ASTRONOMIA",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4342,
+  "nivel_tecnico": "Iniciante",
+  "fontes": [
+    {
+      "titulo": "NASA (29/12/2026). Astronauts Complete Spacewalk, Restore Station Cooling Functionality",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+      "papel": "fonte principal: balanço da terceira caminhada"
+    },
+    {
+      "titulo": "NASA (29/12/2026). Spacewalk Begins to Complete Pump Module Installation on Station",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/",
+      "papel": "início da caminhada"
+    },
+    {
+      "titulo": "NASA (29/12/2026). Spacewalkers Prepare to Exit Station and Complete Thermal Maintenance",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalkers-prepare-to-exit-station-and-complete-thermal-maintenance/",
+      "papel": "preparação e horários previstos"
+    },
+    {
+      "titulo": "Space.com, Robert Z. Pearlman (29/12/2026). Cobertura da terceira caminhada",
+      "url": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+      "papel": "sequência do trabalho, falas e recordes"
+    },
+    {
+      "titulo": "NASA (21/12/2026). Boletim sobre a pane no sistema térmico da estação",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/",
+      "papel": "a pane e os equipamentos desligados"
+    },
+    {
+      "titulo": "NASA (24/12/2026). Astronauts Complete First Spacewalk for Thermal Repairs",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+      "papel": "primeira caminhada"
+    },
+    {
+      "titulo": "NASA (26/12/2026). NASA “Go” for U.S. Spacewalk 103 to Replace Pump Module",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/",
+      "papel": "importância da redundância"
+    },
+    {
+      "titulo": "NASA (27/12/2026). Balanço da segunda caminhada",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+      "papel": "segunda caminhada"
+    },
+    {
+      "titulo": "Space.com (24/12/2026). Cobertura da primeira caminhada",
+      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+      "papel": "engate travado e tempos"
+    },
+    {
+      "titulo": "Space.com (27/12/2026). Cobertura da segunda caminhada",
+      "url": "https://www.space.com/space-exploration/international-space-station/watch-2-astronauts-take-a-year-end-spacewalk-to-repair-vital-iss-cooling-system-today",
+      "papel": "massa da bomba e tempos"
+    },
+    {
+      "titulo": "NASA. Active Thermal Control System (ATCS) Overview",
+      "url": "https://www.nasa.gov/wp-content/uploads/2021/02/473486main_iss_atcs_overview.pdf",
+      "papel": "descrição de projeto do sistema"
+    },
+    {
+      "titulo": "Space.com (2010). Perguntas e respostas sobre a falha da bomba",
+      "url": "https://www.space.com/8900-faq-international-space-station-cooling-system-pump-failure.html",
+      "papel": "funcionamento do sistema"
+    },
+    {
+      "titulo": "Space.com (2010). Caminhada de 7 de agosto de 2010",
+      "url": "https://www.space.com/8906-record-setting-spacewalk-space-station-falls-short-repairs.html",
+      "papel": "troca de 2010"
+    },
+    {
+      "titulo": "Space.com (2010). Caminhada de 11 de agosto de 2010",
+      "url": "https://www.space.com/8929-space-station-astronauts-remove-faulty-pump-urgent-repairs.html",
+      "papel": "troca de 2010"
+    },
+    {
+      "titulo": "Space.com (16/8/2010). Conclusão da troca de 2010",
+      "url": "https://www.space.com/8957-success-orbit-astronauts-replace-vital-space-station-cooling-pump.html",
+      "papel": "troca de 2010"
+    },
+    {
+      "titulo": "Space.com (2013). Caminhada de 21 de dezembro de 2013",
+      "url": "https://www.space.com/24059-space-station-astronauts-spacewalk-remove-pump.html",
+      "papel": "troca de 2013"
+    },
+    {
+      "titulo": "NASA (2013). Spacewalkers Complete Installation of Ammonia Pump Module",
+      "url": "https://www.nasa.gov/content/spacewalkers-complete-installation-of-ammonia-pump-module",
+      "papel": "troca de 2013"
+    },
+    {
+      "titulo": "NASA. Biografia de Anil Menon",
+      "url": "https://www.nasa.gov/humans-in-space/astronauts/anil-menon/",
+      "papel": "trajetória de Anil Menon"
+    },
+    {
+      "titulo": "CBS News (29/12/2026). Reportagem sobre a troca da bomba",
+      "url": "https://www.cbsnews.com/news/spacewalkers-restore-normal-cooling-space-station-pump-replacement/",
+      "papel": "consultada só em resumo de busca: número de trocas e de reservas"
+    },
+    {
+      "titulo": "CBC (29/12/2026). Reportagem sobre a caminhada",
+      "url": "https://www.cbc.ca/news/science/spacewalk-cooling-pump-replacement-airlock-9.7475754",
+      "papel": "consultada só em resumo de busca: dificuldade com a escotilha"
+    },
+    {
+      "titulo": "CBC (30/12/2026). Entrevista com Joshua Kutryk",
+      "url": "https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-cooling-pump-replacement-borrowed-time-9.7477515",
+      "papel": "consultada só em resumo de busca: situação a bordo"
+    },
+    {
+      "titulo": "Space.com (21/12/2026). Reportagem sobre a pane no circuito B",
+      "url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+      "papel": "ocupação contínua e fim previsto da estação"
+    },
+    {
+      "titulo": "Space.com (outubro de 2026). Reportagem sobre a primeira caminhada de Joshua Kutryk",
+      "url": "https://www.space.com/space-exploration/international-space-station/iss-astronaut-will-conduct-canadas-1st-spacewalk-in-7-years-on-oct-29-watch-it-live",
+      "papel": "estreia de Joshua Kutryk em caminhadas espaciais"
+    },
+    {
+      "titulo": "Astronomy Daily (30/12/2026). Space News: 76 Comets Found at Another Star, and the Space Station Pump Is Fixed",
+      "url": "https://www.astronomydaily.io/episodes/space-news-76-comets-found-at-another-star-and-the-space-station-pump-is-fixed/",
+      "papel": "podcast que levou à notícia"
+    }
+  ]
+}

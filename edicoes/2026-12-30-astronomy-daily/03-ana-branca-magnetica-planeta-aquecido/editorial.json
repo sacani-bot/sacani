@@ -1,0 +1,72 @@
+{
+  "cartola": "ANÃS BRANCAS · EXOPLANETAS",
+  "titulo": "Modelo calcula como uma anã branca magnética poderia aquecer um planeta rochoso com eletricidade",
+  "linha_fina": "No melhor caso, a fase entre 0 °C e 100 °C duraria de 2,9 a 4,4 vezes mais do que só com a luz; nenhum planeta assim foi achado",
+  "chamada_redes": "🔥 Uma estrela morta esfria por bilhões de anos. E o planeta ao lado?\n🧲 Um modelo calcula que o campo magnético de uma anã branca poderia gerar eletricidade e calor num mundo rochoso. É o melhor caso, e nenhum planeta assim foi encontrado.\n#Astronomia #AnãBranca #Exoplanetas #WhiteDwarf",
+  "tags_blog": [
+    "ANÃ BRANCA",
+    "ANÃS BRANCAS MAGNÉTICAS",
+    "INDUÇÃO UNIPOLAR",
+    "CAMPO MAGNÉTICO",
+    "PLANETA ROCHOSO",
+    "EXOPLANETAS",
+    "ZONA HABITÁVEL",
+    "HABITABILIDADE",
+    "ESTRELA MORTA",
+    "EVOLUÇÃO ESTELAR",
+    "MORTE DAS ESTRELAS",
+    "AQUECIMENTO POR INDUÇÃO",
+    "CORRENTE ELÉTRICA",
+    "ATMOSFERA PLANETÁRIA",
+    "MIGRAÇÃO PLANETÁRIA",
+    "ROTAÇÃO ESTELAR",
+    "LIMITE DE ROCHE",
+    "JÚPITER",
+    "IO",
+    "WD 1856 B",
+    "JAMES WEBB",
+    "INFRAVERMELHO",
+    "RADIOASTRONOMIA",
+    "MODELO TEÓRICO",
+    "XUEYUAN WANG",
+    "UNIVERSIDADE SUN YAT-SEN",
+    "THE ASTROPHYSICAL JOURNAL",
+    "ASTROFÍSICA",
+    "ASTROBIOLOGIA",
+    "ASTRONOMIA"
+  ],
+  "estimativa_palavras": 4532,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Wang, X.; Yu, C.; Ma, B.; Chen, D.-C.; Guo, J. (2026). Planetary Habitable Zones around Magnetized White Dwarfs. The Astrophysical Journal, 1013, 224",
+      "url": "https://doi.org/10.3847/1538-4357/aec689",
+      "papel": "artigo que é o tema da reportagem"
+    },
+    {
+      "titulo": "Planetary Habitable Zones around Magnetized White Dwarfs, versão aberta no arXiv (2611.33711v1, 25/11/2026)",
+      "url": "https://arxiv.org/abs/2611.33711",
+      "papel": "texto integral lido para a reportagem"
+    },
+    {
+      "titulo": "Bagnulo, S.; Landstreet, J. D. (2021), censo de anãs brancas magnéticas na vizinhança do Sol",
+      "url": "https://arxiv.org/abs/2106.11109",
+      "papel": "contexto sobre campos magnéticos, consultado pelo resumo"
+    },
+    {
+      "titulo": "Limbach et al. (2025), observação de WD 1856 b com o telescópio James Webb",
+      "url": "https://arxiv.org/abs/2504.16982",
+      "papel": "contexto sobre a temperatura do planeta, consultado pelo resumo"
+    },
+    {
+      "titulo": "NASA’s Webb Studies How Planet Survived Death of its Star (Nasa)",
+      "url": "https://science.nasa.gov/missions/webb/nasas-webb-studies-how-planet-survived-death-of-its-star/",
+      "papel": "contexto sobre o planeta gigante WD 1856 b"
+    },
+    {
+      "titulo": "Space News: 76 Comets Found at Another Star, and the Space Station Pump Is Fixed (Astronomy Daily, 30/12/2026)",
+      "url": "https://www.astronomydaily.io/episodes/space-news-76-comets-found-at-another-star-and-the-space-station-pump-is-fixed/",
+      "papel": "podcast que levou à notícia"
+    }
+  ]
+}

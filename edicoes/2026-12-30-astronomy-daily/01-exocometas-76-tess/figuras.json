@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.jpg",
+    "rotulo_original": "Ilustração 1",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um exocometa passando na frente de sua estrela. A cabeça densa de gás e poeira entra primeiro e a cauda larga vem atrás: por isso o brilho cai de repente e volta devagar. Ninguém viu esses cometas; o que os telescópios registram é só a queda de luz.",
+    "legenda_pt": "Concepção artística de um exocometa passando na frente de sua estrela. A cabeça densa de gás e poeira entra primeiro e a cauda larga vem atrás: por isso o brilho cai de repente e volta devagar. Ninguém viu esses cometas; o que os telescópios registram é só a queda de luz.",
+    "alt": "Disco inteiro de uma estrela alaranjada com um cometa de cabeça escura e compacta à frente dele e uma cauda de poeira acinzentada que se alarga para a direita, além da borda da estrela.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.jpg",
+    "rotulo_original": "Ilustração 2",
+    "pagina": 1,
+    "legenda_original": "Concepção artística, em vista aproximada, do núcleo de um cometa aquecido pela estrela. Jatos de gás e poeira saem do gelo e formam a coma, a nuvem que bloqueia a luz. O núcleo, de poucos quilômetros, é pequeno demais para ser notado; aqui ele aparece ampliado.",
+    "legenda_pt": "Concepção artística, em vista aproximada, do núcleo de um cometa aquecido pela estrela. Jatos de gás e poeira saem do gelo e formam a coma, a nuvem que bloqueia a luz. O núcleo, de poucos quilômetros, é pequeno demais para ser notado; aqui ele aparece ampliado.",
+    "alt": "Núcleo escuro e irregular de um cometa em primeiro plano, com jatos claros de gás e poeira saindo do lado iluminado por uma estrela.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.jpg",
+    "rotulo_original": "Ilustração 3",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de um disco de detritos extremo, o tipo de ambiente que a equipe vasculhou em 25 sistemas. Corpos rochosos se chocam perto da estrela e espalham poeira quente. A cena é uma hipótese para explicar tanta poeira, não um registro de colisão observada.",
+    "legenda_pt": "Concepção artística de um disco de detritos extremo, o tipo de ambiente que a equipe vasculhou em 25 sistemas. Corpos rochosos se chocam perto da estrela e espalham poeira quente. A cena é uma hipótese para explicar tanta poeira, não um registro de colisão observada.",
+    "alt": "Dois corpos rochosos em choque, com fragmentos e nuvens de poeira ocre, e um disco de detritos que se estende até uma estrela alaranjada ao fundo.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.jpg",
+    "rotulo_original": "Ilustração 4",
+    "pagina": 1,
+    "legenda_original": "Concepção artística de seis cometas em torno da mesma estrela, com as caudas apontadas para longe dela. O estudo conta passagens na frente da estrela, e não mostra o aspecto dos corpos; a quantidade, a posição e o tamanho exagerado deles nesta cena são escolhas do desenho.",
+    "legenda_pt": "Concepção artística de seis cometas em torno da mesma estrela, com as caudas apontadas para longe dela. O estudo conta passagens na frente da estrela, e não mostra o aspecto dos corpos; a quantidade, a posição e o tamanho exagerado deles nesta cena são escolhas do desenho.",
+    "alt": "Vista ampla de uma estrela alaranjada cercada por um disco de poeira, com seis cometas de caudas claras voltadas para fora.",
+    "credito": "Crédito: Space Today · concepção artística gerada por inteligência artificial"
+  }
+]

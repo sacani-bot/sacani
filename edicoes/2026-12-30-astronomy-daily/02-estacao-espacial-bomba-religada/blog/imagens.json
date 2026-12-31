@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística de dois astronautas encaixando uma linha de fluido no módulo de bomba da Estação Espacial. O formato das peças e os trajes são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Dois astronautas de traje branco e visor espelhado trabalham com uma mangueira de fluido em um módulo revestido de manta branca, sobre a treliça da estação, com a Terra ao fundo.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística dos dois circuitos externos de resfriamento, com tubos que seguem até os radiadores brancos. O azul e o âmbar só distinguem os circuitos e não são as cores reais.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Dois tubos azuis à esquerda e dois âmbar à direita percorrem a treliça da estação, entre radiadores brancos sanfonados e painéis solares, com a Terra abaixo.",
+    "antes_do_paragrafo": 12
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística da bomba retirada, já presa a uma plataforma externa da estação. O formato da plataforma e o tamanho do módulo são aproximados.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Astronauta com visor espelhado segura um corrimão amarelo ao lado de um módulo em forma de caixa, revestido de manta branca e fixado a uma plataforma externa; a Terra aparece ao fundo.",
+    "antes_do_paragrafo": 14
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística de um laboratório da estação com parte dos equipamentos ainda na penumbra. O religamento dos sistemas não essenciais deve levar dias.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Corredor de um módulo de laboratório em órbita, sem pessoas, com luzes verdes e câmaras iluminadas à esquerda e a maior parte dos equipamentos na penumbra à direita.",
+    "antes_do_paragrafo": 16
+  }
+]

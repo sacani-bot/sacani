@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística de um planeta rochoso hipotético perto de uma anã branca magnética. As linhas luminosas são um recurso visual, já que o campo magnético é invisível.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Planeta rochoso cinzento, com crateras, em primeiro plano; ao fundo, à direita, uma pequena estrela branco-azulada cercada por linhas luminosas em arco.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística que compara uma anã branca e um planeta do porte da Terra. Os dois aparecem lado a lado só para mostrar o tamanho; no modelo, 3 milhões de quilômetros os separam.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Esfera branco-azulada brilhante à esquerda e, à direita, um planeta rochoso com crateras do mesmo tamanho, metade iluminado e metade na sombra, sobre fundo preto.",
+    "antes_do_paragrafo": 3
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística de um planeta rochoso em corte, ligado à anã branca por fios que simbolizam a corrente elétrica. O brilho está no ar porque, no modelo, quase todo o calor nasce na atmosfera.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Planeta rochoso com uma fatia removida, que mostra manto escuro e núcleo metálico; a camada de ar em volta brilha em laranja, e fios azulados a ligam a um ponto branco-azulado à esquerda, sobre fundo preto.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística de antenas de rádio de baixa frequência, faixa em que a interação entre estrela e planeta poderia deixar um sinal. A instalação é imaginária.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Dezenas de armações metálicas baixas em forma de pirâmide, em fileiras sobre uma malha no chão de uma planície seca, à noite, sob a Via Láctea.",
+    "antes_do_paragrafo": 15
+  }
+]

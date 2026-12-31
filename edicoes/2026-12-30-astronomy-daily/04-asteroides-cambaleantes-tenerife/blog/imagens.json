@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística de um asteroide rochoso pequeno e irregular, com a Terra ao longe apenas como referência. A forma real desses corpos é desconhecida, e a cena não indica aproximação perigosa.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Rocha espacial irregular e cheia de marcas em primeiro plano, com um lado iluminado e o outro na sombra, e a Terra pequena ao fundo.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística da rotação cambaleante, com a mesma rocha em cinco posições. Em vez de girar em torno de um eixo fixo no espaço, ela muda de orientação enquanto gira.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Cinco posições, lado a lado, de uma mesma rocha alongada no espaço negro, em inclinações variadas, sob luz lateral.",
+    "antes_do_paragrafo": 4
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística de um telescópio de 2 metros em cúpula aberta, inspirada no Observatório do Teide, em Tenerife. O desenho da cúpula e do instrumento é ilustrativo.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Cúpula de observatório aberta à noite, com um telescópio dentro, sobre terreno vulcânico com um vulcão e a Via Láctea ao fundo.",
+    "antes_do_paragrafo": 6
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística, em corte, do interior possível de um asteroide pequeno, com blocos e grãos unidos por uma coesão modesta. O arranjo é uma escolha do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Asteroide irregular com uma fatia retirada, mostrando blocos de rocha de vários tamanhos presos em material fino e escuro.",
+    "antes_do_paragrafo": 12
+  }
+]

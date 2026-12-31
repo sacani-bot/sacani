@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ASTEROIDES PEQUENOS",
+    "ASTEROIDES",
+    "ASTEROIDE CAMBALEANTE",
+    "ROTAÇÃO CAMBALEANTE",
+    "TUMBLERS",
+    "2025 FB8",
+    "2025 YM9",
+    "ASTEROIDES PRÓXIMOS DA TERRA",
+    "ROTADORES RÁPIDOS",
+    "ROTAÇÃO DE ASTEROIDES",
+    "PRECESSÃO",
+    "EFEITO YORP",
+    "LUZ SOLAR",
+    "PILHA DE ESCOMBROS",
+    "COESÃO",
+    "REGOLITO LUNAR",
+    "CURVA DE LUZ",
+    "FOTOMETRIA",
+    "TWO-METER TWIN TELESCOPE",
+    "OBSERVATÓRIO DO TEIDE",
+    "TENERIFE",
+    "ILHAS CANÁRIAS",
+    "INSTITUTO DE ASTROFÍSICA DE CANARIAS",
+    "COLISÕES ESPACIAIS",
+    "SISTEMA SOLAR",
+    "CIÊNCIA PLANETÁRIA",
+    "ASTRONOMY & ASTROPHYSICS",
+    "ASTRONOMIA",
+    "CIÊNCIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "☄️ Eles têm de poucos metros a pouco mais de cem, giram depressa e ainda balançam como uma bola mal lançada.",
+    "manchete": "🚨 TELESCÓPIOS EM TENERIFE CONFIRMAM 32 ASTEROIDES PEQUENOS QUE CAMBALEIAM ENQUANTO GIRAM 🚨",
+    "paragrafos": [
+      "🔭 O vídeo mostra como cinco pesquisadores confirmaram 32 asteroides pequenos e próximos da Terra que giram rápido e cambaleiam, a partir das variações de brilho medidas em Tenerife.",
+      "⏱️ O destaque é o 2025 FB8, de cerca de 7 metros. O mais curto dos seus dois ritmos dura 71 segundos, e o cambaleio aparece em 25 de 156 rotadores rápidos da amostra.",
+      "☀️ Colisões antigas e o empurrão da luz do Sol estão entre as hipóteses. O vídeo explica o que falta para testá-las e lembra que o artigo não aponta ameaça à Terra."
+    ],
+    "hashtags": [
+      "#Asteroides",
+      "#2025FB8",
+      "#Tenerife",
+      "#SistemaSolar",
+      "#EfeitoYORP",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Asteroides pequenos cambaleiam enquanto giram depressa, aponta estudo",
+    "alternativos": [
+      "Asteroides pequenos e velozes também cambaleiam, mostram telescópios em Tenerife",
+      "Um em cada seis asteroides de giro rápido cambaleia em amostra de 156 objetos"
+    ],
+    "linha_fina": "Levantamento em Tenerife confirma 32 asteroides pequenos com rotação cambaleante, entre eles um de cerca de 7 metros cujo ritmo mais curto dura 71 segundos.",
+    "meta_descricao": "Asteroides pequenos próximos da Terra giram rápido e cambaleiam: estudo confirma 32 casos e acha o movimento em 16% dos rotadores rápidos da amostra.",
+    "slug": "asteroides-pequenos-cambaleiam-enquanto-giram-tenerife",
+    "palavra_chave": "asteroides pequenos",
+    "secundarias": [
+      "2025 FB8",
+      "rotadores rápidos",
+      "efeito YORP",
+      "Observatório do Teide"
+    ],
+    "contagem_palavras": 793,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, asteroide rochoso pequeno e irregular em primeiro plano, com blocos e rachaduras, iluminado pelo Sol de um lado só, e a Terra minúscula e distante à direita, contra o fundo preto do espaço.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a mesma rocha alongada em cinco posições lado a lado, em inclinações variadas, como numa fotografia de múltipla exposição, sob luz lateral e contra o espaço negro.",
+      "paragrafo": "antes do parágrafo 4"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, asteroide pequeno e irregular com uma fatia retirada, mostrando blocos de rocha de vários tamanhos presos em material fino e escuro, com luz solar de um lado só.",
+      "paragrafo": "antes do parágrafo 12"
+    }
+  ]
+}

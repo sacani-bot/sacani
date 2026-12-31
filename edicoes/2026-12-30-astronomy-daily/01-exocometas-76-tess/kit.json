@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "EXOCOMETAS",
+    "COMETAS",
+    "76 COMETAS",
+    "WISE J045959.96-084136.7",
+    "J045959",
+    "TYC 8830-410-1",
+    "TESS",
+    "NASA",
+    "TRÂNSITO ASTRONÔMICO",
+    "CURVA DE LUZ",
+    "QUEDA DE BRILHO",
+    "DISCO DE DETRITOS",
+    "DISCO DE DETRITOS EXTREMO",
+    "POEIRA CÓSMICA",
+    "COLISÕES CÓSMICAS",
+    "RZ PSC",
+    "BETA PICTORIS",
+    "NÚCLEO DE COMETA",
+    "COMA E CAUDA",
+    "AISLYN BELL",
+    "UNIVERSIDADE JOHNS HOPKINS",
+    "SISTEMAS PLANETÁRIOS",
+    "FORMAÇÃO DE PLANETAS",
+    "ESTRELA ALARANJADA",
+    "PREPRINT",
+    "ARXIV",
+    "ASTROFÍSICA",
+    "ASTRONOMIA",
+    "CIÊNCIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "☄️ Cinco vezes por semana, em média, a luz desta estrela cai como se um cometa passasse na frente dela.",
+    "manchete": "🚨 76 PASSAGENS DE COMETAS EM UMA SÓ ESTRELA: SATÉLITE DA NASA REGISTRA RITMO RECORDE DE QUEDAS DE LUZ 🚨",
+    "paragrafos": [
+      "🛰️ O vídeo mostra como o satélite TESS, da NASA, registrou 76 quedas de luz atribuídas a cometas em uma única estrela, em 106 dias de observação. É a maior taxa já detectada, segundo a equipe.",
+      "☄️ Ninguém viu os cometas. A pista é a forma da queda, com um degrau quando entra a cabeça de poeira e uma rampa quando passa a cauda. Uma segunda estrela teve três cometas e 29 eventos sem classificação.",
+      "⚠️ O vídeo explica também o que falta saber. Os tamanhos são estimativas de um modelo, alguns sinais seguem sem explicação e o trabalho ainda não passou por revisão por pares."
+    ],
+    "hashtags": [
+      "#Exocometas",
+      "#Cometas",
+      "#TESS",
+      "#NASA",
+      "#Estrelas",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Exocometas: uma só estrela tem 76 passagens em 106 dias, aponta estudo",
+    "alternativos": [
+      "Exocometas em série: estrela perde luz cinco vezes por semana, diz estudo",
+      "Exocometas deixam 'degrau e rampa' na luz de duas estrelas, aponta estudo"
+    ],
+    "linha_fina": "Preprint com dados do satélite TESS atribui a cometas 76 quedas de luz em uma estrela e três em outra, onde mais 29 eventos seguem sem classificação.",
+    "meta_descricao": "Exocometas: preprint com dados do TESS conta 76 passagens em uma só estrela, em 106 dias. Tamanhos são estimados por modelo, e ninguém viu os corpos.",
+    "slug": "exocometas-76-passagens-estrela-j045959-tess",
+    "palavra_chave": "exocometas",
+    "secundarias": [
+      "TESS",
+      "cometas",
+      "J045959",
+      "discos de detritos"
+    ],
+    "contagem_palavras": 788,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, o disco inteiro de uma estrela alaranjada com um cometa à frente, de cabeça escura e compacta, seguida por uma cauda de poeira acinzentada que se alarga e rareia para além da borda da estrela.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista aproximada do núcleo escuro e irregular de um cometa, com jatos claros de gás e poeira no lado iluminado pela estrela e uma nuvem tênue em volta.",
+      "paragrafo": "antes do parágrafo 6"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, vista ampla de uma estrela alaranjada cercada por um disco de poeira, com seis cometas em posições diferentes e caudas claras apontadas para longe da estrela.",
+      "paragrafo": "antes do parágrafo 16"
+    }
+  ]
+}

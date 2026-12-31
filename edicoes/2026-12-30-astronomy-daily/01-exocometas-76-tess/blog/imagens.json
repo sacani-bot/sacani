@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "imagens/fig01.jpg",
+    "legenda": "Concepção artística de um exocometa diante de sua estrela. A cabeça densa entra primeiro e a cauda rala vem atrás, por isso a luz cai de repente e volta devagar.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Disco inteiro de uma estrela alaranjada com um cometa de cabeça escura e compacta à frente dele e uma cauda de poeira acinzentada que se alarga para a direita, além da borda da estrela.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "imagens/fig02.jpg",
+    "legenda": "Concepção artística do núcleo de um cometa aquecido pela estrela, visto de perto. O gelo libera gás e poeira, e é essa nuvem que bloqueia a luz.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Núcleo escuro e irregular de um cometa em primeiro plano, com jatos claros de gás e poeira saindo do lado iluminado por uma estrela.",
+    "antes_do_paragrafo": 6
+  },
+  {
+    "arquivo": "imagens/fig03.jpg",
+    "legenda": "Concepção artística de um disco de detritos extremo, com corpos rochosos em choque perto da estrela. A cena ilustra uma hipótese e não registra colisão observada.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Dois corpos rochosos em choque, com fragmentos e nuvens de poeira ocre, e um disco de detritos que se estende até uma estrela alaranjada ao fundo.",
+    "antes_do_paragrafo": 9
+  },
+  {
+    "arquivo": "imagens/fig04.jpg",
+    "legenda": "Concepção artística de cometas em torno da mesma estrela, com as caudas apontadas para longe dela. Quantidade, posição e tamanho dos corpos são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Vista ampla de uma estrela alaranjada cercada por um disco de poeira, com seis cometas de caudas claras voltadas para fora.",
+    "antes_do_paragrafo": 16
+  }
+]
