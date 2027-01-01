@@ -1,0 +1,122 @@
+{
+  "cartola": "EXOPLANETAS · ATMOSFERAS",
+  "titulo": "Fronteira entre mundos com e sem atmosfera deve ser larga e mudar com a estrela, defende revisão",
+  "linha_fina": "Artigo na Nature Astronomy reavalia a “linha costeira cósmica”, usada na busca por ar em planetas rochosos fora do Sistema Solar",
+  "chamada_redes": "🌊 Existe uma “praia” que separa os planetas com ar dos planetas sem ar?\n🪐 Uma revisão na Nature Astronomy argumenta que essa fronteira dificilmente é nítida: seria uma faixa larga, que muda conforme a estrela.\n🔭 O telescópio James Webb começa a testar a ideia.\n#Exoplanetas #Astronomia #JamesWebb #Exoplanets",
+  "tags_blog": [
+    "LINHA COSTEIRA CÓSMICA",
+    "COSMIC SHORELINE",
+    "EXOPLANETAS",
+    "EXOPLANETAS ROCHOSOS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "ESCAPE ATMOSFÉRICO",
+    "VELOCIDADE DE ESCAPE",
+    "ANÃS VERMELHAS",
+    "ANÃS M",
+    "RADIAÇÃO ESTELAR",
+    "RAIOS X",
+    "ULTRAVIOLETA EXTREMO",
+    "ZONA HABITÁVEL",
+    "HABITABILIDADE",
+    "MUNDOS DE LAVA",
+    "OCEANO DE MAGMA",
+    "VULCANISMO",
+    "TELESCÓPIO JAMES WEBB",
+    "TELESCÓPIO HUBBLE",
+    "ROCKY WORLDS",
+    "TRAPPIST-1",
+    "55 CANCRI E",
+    "LHS 1140 B",
+    "GJ 3929 B",
+    "SISTEMA SOLAR",
+    "JOHNS HOPKINS",
+    "NATURE ASTRONOMY",
+    "ASTROBIOLOGIA",
+    "ASTRONOMIA",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 2893,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Lustig-Yaeger, J.; Stevenson, K. B. (2026). The cosmic shoreline and the fate of rocky exoplanet atmospheres. Nature Astronomy",
+      "url": "https://doi.org/10.1038/s41550-026-03044-9",
+      "papel": "resumo e página da revista, base da reportagem (texto completo de acesso fechado)"
+    },
+    {
+      "titulo": "Astrobiology.com: The Cosmic Shoreline And The Fate Of Rocky Exoplanet Atmospheres",
+      "url": "https://astrobiology.com/2026/12/31/the-cosmic-shoreline-and-the-fate-of-rocky-exoplanet-atmospheres/",
+      "papel": "post de origem e reprodução de duas figuras do artigo"
+    },
+    {
+      "titulo": "Berta-Thompson, Z. K.; Wachiraphan, P.; Murray, C. (2026). The 3D Cosmic Shoreline for Nurturing Planetary Atmospheres",
+      "url": "https://arxiv.org/abs/2507.02136",
+      "papel": "estudo de apoio, em acesso aberto, e origem de três figuras"
+    },
+    {
+      "titulo": "Ji, X.; Chatterjee, R. D.; Coy, B. P.; Kite, E. S. (2025). The Cosmic Shoreline Revisited. The Astrophysical Journal",
+      "url": "https://arxiv.org/abs/2504.19872",
+      "papel": "estudo de apoio, em acesso aberto, e origem de uma figura"
+    },
+    {
+      "titulo": "Segura, A. e outros (2026). Stellar impact on exoplanetary atmospheric evolution and habitability (submetido)",
+      "url": "https://arxiv.org/abs/2607.27531",
+      "papel": "revisão de apoio, em acesso aberto, e origem de uma figura"
+    },
+    {
+      "titulo": "Zahnle e Catling (2017), The cosmic shoreline",
+      "url": "https://arxiv.org/abs/1702.03386",
+      "papel": "resumo consultado para contexto"
+    },
+    {
+      "titulo": "Pass, Charbonneau e Vanderburg (2025), The receding cosmic shoreline of mid-to-late M dwarfs",
+      "url": "https://arxiv.org/abs/2504.01182",
+      "papel": "resumo consultado para contexto"
+    },
+    {
+      "titulo": "Xue e outros (2025), primeiros resultados do Rocky Worlds: GJ 3929 b",
+      "url": "https://arxiv.org/abs/2508.12516",
+      "papel": "resumo consultado para contexto"
+    },
+    {
+      "titulo": "Kreidberg e Stevenson (2025), A first look at rocky exoplanets with JWST",
+      "url": "https://arxiv.org/abs/2507.00933",
+      "papel": "resumo consultado para contexto"
+    },
+    {
+      "titulo": "Hu e outros (2024), A secondary atmosphere on the rocky exoplanet 55 Cancri e",
+      "url": "https://arxiv.org/abs/2405.04744",
+      "papel": "resumo consultado para contexto"
+    },
+    {
+      "titulo": "Teske e outros (2025), A thick volatile atmosphere on the ultrahot super-Earth TOI-561 b",
+      "url": "https://arxiv.org/abs/2509.17231",
+      "papel": "resumo consultado para contexto"
+    },
+    {
+      "titulo": "Nguyen e outros (2026), An evolving cosmic shoreline and sandbar bounding the rocky airless valley",
+      "url": "https://arxiv.org/abs/2608.23912",
+      "papel": "resumo consultado para contexto"
+    },
+    {
+      "titulo": "Cherubim e outros (2026), Helium escaping from the atmosphere of a nearby rocky exoplanet",
+      "url": "https://arxiv.org/abs/2607.14326",
+      "papel": "resumo consultado para contexto"
+    },
+    {
+      "titulo": "Bennett e outros (2026), No helium detected in LHS 1140 b (preprint)",
+      "url": "https://arxiv.org/abs/2608.13473",
+      "papel": "resumo consultado para contexto"
+    },
+    {
+      "titulo": "Ih e outros (2026), Do rocky planets around M stars have atmospheres?",
+      "url": "https://arxiv.org/abs/2508.08253",
+      "papel": "resumo consultado para contexto"
+    },
+    {
+      "titulo": "Espinoza e outros (2025), espectros de TRAPPIST-1 e",
+      "url": "https://arxiv.org/abs/2509.05414",
+      "papel": "resumo consultado para contexto"
+    }
+  ]
+}

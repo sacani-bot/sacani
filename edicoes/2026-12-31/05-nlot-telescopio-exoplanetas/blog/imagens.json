@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+    "legenda": "Concepção artística de um grande telescópio no deserto frio de Hanle, na Índia, onde o NLOT é proposto. O observatório ainda não existe: a cúpula, o relevo e a luz rasante combinada com a Via Láctea são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Cúpula metálica de telescópio aberta no alto de um morro árido, com vale seco, montanhas nevadas e céu estrelado ao fundo.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+    "legenda": "Concepção artística de um telescópio de espelho segmentado, solução estudada para o NLOT. O desenho não está em escala: com 13,7 metros de diâmetro, o espelho proposto seria bem maior diante da pessoa. Estrutura e número de segmentos são ilustrativos.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Telescópio com espelho de segmentos hexagonais dentro de uma cúpula aberta ao anoitecer, com uma pessoa de capacete branco, de costas, à frente.",
+    "antes_do_paragrafo": 3
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+    "legenda": "Concepção artística de uma rede de difração, peça que separa a luz em cores e revela linhas escuras de absorção. O caminho do feixe foi simplificado, e as cores são escolha do desenho: o espectrógrafo estudado trabalharia no infravermelho próximo.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Rede de difração em suporte preto abre um feixe branco em leque de cores, do violeta ao vermelho, sobre uma superfície com linhas escuras.",
+    "antes_do_paragrafo": 8
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+    "legenda": "Concepção artística de um planeta gigante em trânsito diante da estrela. A luz que atravessa a borda da atmosfera, aqui um fio alaranjado, carrega a marca das moléculas. Cores, brilho e tamanho relativo dos astros são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Disco amarelo-claro de uma estrela sobre fundo preto, com um planeta escuro e redondo à direita do centro, de borda fina alaranjada.",
+    "antes_do_paragrafo": 13
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "LINHA COSTEIRA CÓSMICA",
+    "COSMIC SHORELINE",
+    "EXOPLANETAS",
+    "EXOPLANETAS ROCHOSOS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "ESCAPE ATMOSFÉRICO",
+    "VELOCIDADE DE ESCAPE",
+    "ANÃS VERMELHAS",
+    "ANÃS M",
+    "RADIAÇÃO ESTELAR",
+    "RAIOS X",
+    "ULTRAVIOLETA EXTREMO",
+    "ZONA HABITÁVEL",
+    "HABITABILIDADE",
+    "MUNDOS DE LAVA",
+    "OCEANO DE MAGMA",
+    "VULCANISMO",
+    "TELESCÓPIO JAMES WEBB",
+    "TELESCÓPIO HUBBLE",
+    "ROCKY WORLDS",
+    "TRAPPIST-1",
+    "55 CANCRI E",
+    "LHS 1140 B",
+    "GJ 3929 B",
+    "SISTEMA SOLAR",
+    "JOHNS HOPKINS",
+    "NATURE ASTRONOMY",
+    "ASTROBIOLOGIA",
+    "ASTRONOMIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🌊 Existe uma praia no Universo que separa os mundos com ar dos mundos sem ar, e ela pode ser bem mais larga do que parecia!",
+    "manchete": "🚨 LINHA COSTEIRA CÓSMICA: A FRONTEIRA ENTRE MUNDOS COM E SEM ATMOSFERA PODE SER UMA ZONA LARGA, DIZ REVISÃO 🚨",
+    "paragrafos": [
+      "🪐 O vídeo mostra o que é a linha costeira cósmica, a divisão entre corpos com e sem atmosfera observada no Sistema Solar, e por que ela virou uma hipótese a testar em planetas rochosos de outras estrelas.",
+      "🔴 O vídeo explica por que as anãs vermelhas são o campo de provas: elas facilitam a busca por atmosferas, mas castigam os planetas com radiação de alta energia, enquanto o interior deles pode repor o gás perdido.",
+      "🔭 O vídeo apresenta ainda casos estudados com o James Webb, da provável rocha nua ao mundo de lava com indícios de ar, e a conclusão da revisão: a fronteira dificilmente é nítida e depende da estrela."
+    ],
+    "hashtags": [
+      "#LinhaCosteiraCósmica",
+      "#Exoplanetas",
+      "#JamesWebb",
+      "#AnãsVermelhas",
+      "#Astrobiologia",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Linha costeira cósmica deve ser uma 'praia larga', aponta estudo",
+    "alternativos": [
+      "Linha costeira cósmica: quais exoplanetas rochosos conseguem manter o ar?",
+      "Linha costeira cósmica deve variar de estrela para estrela, aponta estudo"
+    ],
+    "linha_fina": "Revisão na Nature Astronomy argumenta que a fronteira entre mundos rochosos com e sem atmosfera depende da estrela e da disputa entre perda e reposição de gases.",
+    "meta_descricao": "Linha costeira cósmica: revisão argumenta que a fronteira entre exoplanetas rochosos com e sem atmosfera é larga e depende da estrela.",
+    "slug": "linha-costeira-cosmica-atmosferas-exoplanetas-rochosos",
+    "palavra_chave": "linha costeira cósmica",
+    "secundarias": [
+      "exoplanetas rochosos",
+      "anãs vermelhas",
+      "velocidade de escape",
+      "James Webb"
+    ],
+    "contagem_palavras": 831,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, plano geral do espaço com um planeta rochoso de relevo ocre à direita, fina camada clara de atmosfera na borda iluminada e lado noturno escuro, e uma anã vermelha ao longe, à esquerda, sem texto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, a borda de uma anã vermelha com um grande arco de plasma à esquerda e, à direita, um planeta rochoso com crateras, do qual um véu azulado de gás escapa no sentido oposto ao da estrela, sem texto.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, dois planetas rochosos lado a lado, um menor, cinzento, sem ar e cheio de crateras, à esquerda, e outro maior, avermelhado, cortado pelo quadro, com nuvens claras e atmosfera na borda, à direita, sem texto.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "titulo_original": "Exoplanet atmospheric characterization with ELT/MICADO through simulated long-slit spectroscopy of AF Lep b",
+  "autores": [
+    "P. Palma-Bifani",
+    "P. Requeijo",
+    "P. Baudoz",
+    "G. Chauvin",
+    "E. Huby",
+    "A. Radcliffe",
+    "A. Denis",
+    "B. Charnay",
+    "M. Ravet",
+    "Y. Clenet",
+    "M. Bonnefoy"
+  ],
+  "instituicoes": [
+    "LIRA, Observatoire de Paris, Univ. PSL, Sorbonne Univ., Univ. de Paris, CNRS (Meudon, França)",
+    "Max-Planck-Institut für Astronomie (Heidelberg, Alemanha)",
+    "Laboratoire Lagrange, Univ. Côte d'Azur, CNRS, Observatoire de la Côte d'Azur (Nice, França)",
+    "Aix Marseille Univ., CNRS, CNES, LAM (Marselha, França)",
+    "Univ. Grenoble Alpes, CNRS, IPAG (Grenoble, França)"
+  ],
+  "veiculo": "arXiv (arXiv:2612.37662v1, enviado em 22 de dezembro de 2026); manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026",
+  "veiculo_curto": "arXiv (manuscrito em formato A&A, com data de aceitação)",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2612.37662",
+  "arxiv": "2612.37662",
+  "url_principal": "https://arxiv.org/abs/2612.37662",
+  "url_astrobiology": "https://astrobiology.com/2026/12/31/exoplanet-atmospheric-characterization-with-elt-micado-through-simulated-long-slit-spectroscopy-of-af-lep-b/",
+  "licenca": "Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0), a licença da versão do arXiv de onde saíram as figuras",
+  "licenca_curta": "CC BY-SA 4.0 (versão do arXiv)",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "citacao_completa": "P. Palma-Bifani, P. Requeijo, P. Baudoz, G. Chauvin, E. Huby, A. Radcliffe, A. Denis, B. Charnay, M. Ravet, Y. Clenet, M. Bonnefoy (2026). Exoplanet atmospheric characterization with ELT/MICADO through simulated long-slit spectroscopy of AF Lep b. arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026. https://doi.org/10.48550/arXiv.2612.37662",
+  "n_paginas": 21,
+  "n_figuras": 31
+}

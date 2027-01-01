@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "VIDA EM MARTE",
+    "MARTE",
+    "ASTROBIOLOGIA",
+    "MICRÓBIOS",
+    "EXTREMÓFILOS",
+    "PERCLORATO",
+    "SALMOURA",
+    "DELIQUESCÊNCIA",
+    "SAIS HIGROSCÓPICOS",
+    "ÁGUA LÍQUIDA",
+    "ATIVIDADE DE ÁGUA",
+    "ENDÓSPOROS",
+    "DORMÊNCIA",
+    "RADIAÇÃO",
+    "ULTRAVIOLETA",
+    "TUBOS DE LAVA",
+    "SUBSOLO DE MARTE",
+    "HABITABILIDADE",
+    "BIOSSINATURAS",
+    "MOLÉCULAS ORGÂNICAS",
+    "VIKING",
+    "PHOENIX",
+    "CURIOSITY",
+    "PERSEVERANCE",
+    "ROSALIND FRANKLIN",
+    "MARS LIFE EXPLORER",
+    "PNAS NEXUS",
+    "DIRK SCHULZE-MAKUCH",
+    "KAI WALDEMAR FINSTER",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🧂 Se houver vida em Marte hoje, ela talvez esteja dormindo debaixo de uma crosta de sal.",
+    "manchete": "🚨 VIDA EM MARTE HOJE? ESTUDO PROPÕE COMO UM MICRÓBIO PODERIA RESISTIR ESCONDIDO NO SAL 🚨",
+    "paragrafos": [
+      "🔴 O vídeo mostra as cinco estratégias que dois pesquisadores propõem para uma vida hipotética resistir perto da superfície de Marte, entre frio extremo, secura e radiação. Nenhuma vida foi detectada no planeta.",
+      "🦠 O micróbio imaginado viveria a 1 ou 2 milímetros da superfície de uma crosta de sal. Ele passaria quase todo o tempo dormente e acordaria por menos de 100 horas por ano marciano.",
+      "🔎 O vídeo explica também onde procurar, do interior dos depósitos de sal aos tubos de lava, e por que as próximas missões de perfuração ainda não têm esses lugares como alvo."
+    ],
+    "hashtags": [
+      "#Marte",
+      "#VidaEmMarte",
+      "#Astrobiologia",
+      "#Micróbios",
+      "#Extremófilos",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Vida em Marte poderia 'dormir' sob o sal quase o ano todo, diz estudo",
+    "alternativos": [
+      "Vida em Marte hoje teria de combinar cinco estratégias, propõe estudo",
+      "Vida em Marte: onde um micróbio hipotético poderia se esconder hoje"
+    ],
+    "linha_fina": "Artigo de perspectiva propõe cinco estratégias para um micróbio hipotético resistir perto da superfície marciana e indica onde procurar; nenhuma vida foi detectada no planeta.",
+    "meta_descricao": "Vida em Marte hoje? Estudo propõe cinco estratégias para um micróbio hipotético resistir ao frio, à secura e à radiação, e indica onde procurar.",
+    "slug": "vida-em-marte-microbio-hipotetico-crosta-de-sal",
+    "palavra_chave": "vida em Marte",
+    "secundarias": [
+      "superfície de Marte",
+      "água líquida",
+      "sais higroscópicos",
+      "tubos de lava"
+    ],
+    "contagem_palavras": 810,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, plano geral, em preto e branco, de uma planície marciana com o Sol baixo, placas claras e rachadas de crosta de sal no solo, rochas escuras e colinas em camadas ao fundo.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, bloco de crosta de sal translúcida em corte, ampliado, sobre o solo avermelhado de Marte, com uma faixa fina e esverdeada de micróbios hipotéticos no interior dos cristais.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, macrofotografia de cristais de sal entre grãos de solo avermelhado: alguns secos, um deles molhado e com gotas de salmoura, e vestígios de geada nos grãos.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

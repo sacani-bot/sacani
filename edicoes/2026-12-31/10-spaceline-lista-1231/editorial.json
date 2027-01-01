@@ -1,0 +1,92 @@
+{
+  "cartola": "BIOLOGIA ESPACIAL · SPACELINE",
+  "titulo": "Sementes que voaram na Artemis I germinam como as da Terra; lista da NASA reúne 31 artigos",
+  "linha_fina": "Relação nº 1.231 traz ainda a busca pelo pior perigo do voo espacial, um ano na Antártida, o risco de vertigem e aparelhos médicos em órbita",
+  "chamada_redes": "🌱 Elas foram até a Lua na Artemis I, voltaram e germinaram como as sementes que ficaram na Terra.\n🚀 O artigo abre a lista SPACELINE nº 1.231, da NASA, com 31 trabalhos sobre a vida no espaço, do coração na Antártida ao risco de vertigem em órbita.\n#ArtemisI #MedicinaEspacial #SpaceBiology #NASA",
+  "tags_blog": [
+    "SPACELINE",
+    "NASA",
+    "ARTEMIS I",
+    "SEMENTES NO ESPAÇO",
+    "ARABIDOPSIS",
+    "NAVE ORION",
+    "LUA",
+    "MISSÃO A MARTE",
+    "BIOLOGIA ESPACIAL",
+    "SPACE BIOLOGY",
+    "MEDICINA ESPACIAL",
+    "SPACE MEDICINE",
+    "ASTRONAUTAS",
+    "MICROGRAVIDADE",
+    "GRAVIDADE ARTIFICIAL",
+    "RADIAÇÃO ESPACIAL",
+    "AGRICULTURA ESPACIAL",
+    "AMINOÁCIDOS",
+    "RISCOS DO VOO ESPACIAL",
+    "SAÚDE DOS ASTRONAUTAS",
+    "ESTAÇÃO CONCORDIA",
+    "ANTÁRTIDA",
+    "SISTEMA NERVOSO AUTÔNOMO",
+    "VARIABILIDADE DA FREQUÊNCIA CARDÍACA",
+    "VERTIGEM POSICIONAL",
+    "OUVIDO INTERNO",
+    "TURISMO ESPACIAL",
+    "POLARIS DAWN",
+    "TELEMEDICINA",
+    "NPJ MICROGRAVITY"
+  ],
+  "estimativa_palavras": 4810,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "NASA Spaceline Current Awareness List #1,231 31 December 2026 (Space Life Science Research Results) (Astrobiology.com, Keith Cowing, 31 de dezembro de 2026)",
+      "url": "https://astrobiology.com/2026/12/31/nasa-spaceline-current-awareness-list-1231-31-december-2026-space-life-science-research-results/",
+      "papel": "compilação que motivou a matéria: reprodução integral da lista nº 1.231, com os 31 itens, notas e financiamentos"
+    },
+    {
+      "titulo": "The Artemis I mission reshaped seed amino acid composition and post-flight plant growth in a genotype-dependent manner (Thomson et al., npj Microgravity, 2026, versão aceita)",
+      "url": "https://doi.org/10.1038/s41526-026-00693-y",
+      "papel": "texto integral lido para a reportagem e origem das figuras fig01 e fig02"
+    },
+    {
+      "titulo": "The search for spaceflight’s worst hazard: a network analysis of NASA’s human system risks (Reynolds e Antonsen, npj Microgravity, 2026, versão aceita)",
+      "url": "https://doi.org/10.1038/s41526-026-00692-z",
+      "papel": "texto integral lido para a reportagem e origem das figuras fig03 e fig04"
+    },
+    {
+      "titulo": "Non-linear trajectories of nocturnal cardiac autonomic regulation during a year-long Antarctic overwintering at Concordia station (Marschall von Bieberstein et al., Frontiers in Physiology, 21 de dezembro de 2026)",
+      "url": "https://doi.org/10.3389/fphys.2026.1957862",
+      "papel": "texto integral lido para a reportagem e origem da figura fig05"
+    },
+    {
+      "titulo": "Benign paroxysmal positional vertigo in spaceflight: a clinical challenge for astronauts and space tourists? (van den Nieuwenhof et al., Frontiers in Physiology, 18 de dezembro de 2026)",
+      "url": "https://doi.org/10.3389/fphys.2026.2009591",
+      "papel": "artigo de perspectiva lido na íntegra e origem da figura fig06"
+    },
+    {
+      "titulo": "Assessing multi-functional integrated medical device performance for future space operations (Haddix, Miller e Lewandowski, npj Microgravity, 2026, versão aceita)",
+      "url": "https://doi.org/10.1038/s41526-026-00681-2",
+      "papel": "texto integral lido para a reportagem e origem das figuras fig07 e fig08"
+    },
+    {
+      "titulo": "Resumos de dez itens da lista no PubMed (Ding, Alptekin, Lacombe, Sexton, Lu, Ma, Minoretti, Xu, Li e Abdelatif, com colegas)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228675",
+      "papel": "só os resumos lidos, para o panorama final; os demais itens foram citados pela referência ou pelo trecho dado na lista"
+    },
+    {
+      "titulo": "The long winter ahead (ESA)",
+      "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Concordia/The_long_winter_ahead",
+      "papel": "temperatura de inverno em Concordia, consultada por resultado de busca"
+    },
+    {
+      "titulo": "NASA Space Biology Program Digital AVATAR Challenge (Astrobiology.com, 25 de novembro de 2026)",
+      "url": "https://astrobiology.com/2026/11/25/nasa-space-biology-program-digital-avatar-challenge/",
+      "papel": "contexto sobre a Artemis II e os chips de tecidos da tripulação"
+    },
+    {
+      "titulo": "NASA Spaceline Current Awareness List #1,230 18 December 2026 (Astrobiology.com)",
+      "url": "https://astrobiology.com/2026/12/18/nasa-spaceline-current-awareness-list-1230-18-december-2026-space-life-science-research-results/",
+      "papel": "data prevista para a lista nº 1.232"
+    }
+  ]
+}

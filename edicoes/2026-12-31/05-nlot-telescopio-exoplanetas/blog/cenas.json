@@ -1,0 +1,34 @@
+[
+ {
+  "n": 1,
+  "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+  "cena": "Plano geral de uma grande cúpula metálica de telescópio, aberta, no alto de um morro do deserto frio de grande altitude de Hanle, na Índia, com luz rasante no relevo, montanhas nevadas ao fundo e a Via Láctea no céu.",
+  "trecho": "A proposta do NLOT, telescópio de 13,7 metros em Hanle, na Índia",
+  "legenda": "Concepção artística de um grande telescópio no deserto frio de Hanle, na Índia, onde o NLOT é proposto. O observatório ainda não existe: a cúpula, o relevo e a luz rasante combinada com a Via Láctea são escolhas do desenho.",
+  "alt": "Cúpula metálica de telescópio aberta no alto de um morro árido, com vale seco, montanhas nevadas e céu estrelado ao fundo."
+ },
+ {
+  "n": 2,
+  "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+  "cena": "Detalhe de uma rede de difração em suporte metálico preto, que abre um feixe branco num leque de cores, projetado como espectro com linhas escuras finas.",
+  "trecho": "Como o espectrógrafo échelle de alta resolução separa a luz em milhares de linhas",
+  "legenda": "Concepção artística de uma rede de difração, peça que separa a luz em cores e revela linhas escuras de absorção. O caminho do feixe foi simplificado, e as cores são escolha do desenho: o espectrógrafo estudado trabalharia no infravermelho próximo.",
+  "alt": "Rede de difração em suporte preto abre um feixe branco em leque de cores, do violeta ao vermelho, sobre uma superfície com linhas escuras."
+ },
+ {
+  "n": 3,
+  "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+  "cena": "O disco inteiro de uma estrela amarelo-clara, com um planeta gigante em trânsito: um círculo escuro à direita do centro, com fina borda alaranjada.",
+  "trecho": "O trânsito de Júpiteres ultraquentes como WASP-76 b e a luz filtrada pela atmosfera",
+  "legenda": "Concepção artística de um planeta gigante em trânsito diante da estrela. A luz que atravessa a borda da atmosfera, aqui um fio alaranjado, carrega a marca das moléculas. Cores, brilho e tamanho relativo dos astros são escolhas do desenho.",
+  "alt": "Disco amarelo-claro de uma estrela sobre fundo preto, com um planeta escuro e redondo à direita do centro, de borda fina alaranjada."
+ },
+ {
+  "n": 4,
+  "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+  "cena": "Interior da cúpula, com um telescópio de espelho primário formado por muitos segmentos hexagonais, estrutura de treliça e uma pessoa de capacete, de costas, ao pé do espelho.",
+  "trecho": "O espelho segmentado de 13,7 metros e a escala do telescópio proposto",
+  "legenda": "Concepção artística de um telescópio de espelho segmentado, solução estudada para o NLOT. O desenho não está em escala: com 13,7 metros de diâmetro, o espelho proposto seria bem maior diante da pessoa. Estrutura e número de segmentos são ilustrativos.",
+  "alt": "Telescópio com espelho de segmentos hexagonais dentro de uma cúpula aberta ao anoitecer, com uma pessoa de capacete branco, de costas, à frente."
+ }
+]

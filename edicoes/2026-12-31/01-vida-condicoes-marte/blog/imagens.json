@@ -1,0 +1,30 @@
+[
+ {
+  "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+  "legenda": "Concepção artística de uma planície de Marte com o Sol baixo e crostas de sal rachadas sobre o solo. Depósitos de sal que absorvem água estão entre os alvos sugeridos pelos autores; o preto e branco, o relevo e a extensão do sal são escolhas do desenho.",
+  "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+  "alt": "Imagem em preto e branco de planície rochosa com placas claras de sal rachado em primeiro plano, colinas ao fundo e Sol pequeno e baixo no céu.",
+  "antes_do_paragrafo": 1
+ },
+ {
+  "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+  "legenda": "Concepção artística de um bloco de crosta de sal em corte ampliado, com uma faixa de micróbios hipotéticos abrigada sob os cristais. Na proposta, eles viveriam a um ou dois milímetros da superfície; cor, escala e posição da faixa são escolhas do desenho.",
+  "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+  "alt": "Bloco de cristais de sal translúcidos com fina faixa esverdeada no interior, apoiado em solo avermelhado, com deserto desfocado ao fundo.",
+  "antes_do_paragrafo": 8
+ },
+ {
+  "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+  "legenda": "Concepção artística de cristais de sal que captam vapor de água do ar e se cobrem de salmoura, processo chamado deliquescência. A ampliação, a geada e o tamanho das gotas são escolhas do desenho; em Marte, a água líquida é extremamente escassa.",
+  "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+  "alt": "Cristais translúcidos entre grãos avermelhados com geada; um cristal está molhado e tem duas gotas na ponta.",
+  "antes_do_paragrafo": 13
+ },
+ {
+  "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+  "legenda": "Concepção artística de um robô no interior de um tubo de lava em Marte, iluminado por uma abertura no teto. As cavernas protegeriam da radiação e são alvo sugerido para missões futuras; o robô e as dimensões são escolhas do desenho.",
+  "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+  "alt": "Caverna escura de rocha com feixe de luz vindo de abertura no teto, monte de areia avermelhada e robô com rodas de farol aceso.",
+  "antes_do_paragrafo": 15
+ }
+]

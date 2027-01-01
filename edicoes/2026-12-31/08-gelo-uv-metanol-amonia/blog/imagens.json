@@ -1,0 +1,30 @@
+[
+ {
+  "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+  "legenda": "Concepção artística de gelo de metanol e amônia sobre um disco de quartzo, irradiado em câmara de ultravácuo. O brilho violeta é escolha do desenho, porque o ultravioleta real é invisível; a posição da lâmpada e do tubo de gás foi simplificada.",
+  "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+  "alt": "Disco transparente coberto de gelo, preso a uma placa dourada dentro de uma câmara metálica, com tubo fino e janela de luz violeta à direita.",
+  "antes_do_paragrafo": 1
+ },
+ {
+  "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+  "legenda": "Concepção artística de um grão de poeira interestelar em corte, com núcleo mineral e manto de gelo, onde a radiação ultravioleta desencadeia reações químicas. Corte, ampliação, feixes visíveis e pontos violeta são escolhas do desenho; o estudo usou gelo de laboratório.",
+  "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+  "alt": "Grão rochoso marrom em corte, envolto por camada de gelo translúcido com pequenos pontos violeta, contra fundo escuro.",
+  "antes_do_paragrafo": 7
+ },
+ {
+  "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+  "legenda": "Concepção artística do resíduo orgânico que permanece sobre o disco de quartzo depois que o gelo irradiado é aquecido à temperatura ambiente. A película marrom e avermelhada segue a descrição do artigo; o desenho das manchas e dos cristais é ilustrativo.",
+  "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+  "alt": "Disco de quartzo transparente sobre superfície cinza-clara, com película irregular marrom e avermelhada no centro e pequenos cristais.",
+  "antes_do_paragrafo": 14
+ },
+ {
+  "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+  "legenda": "Concepção artística de um asteroide escuro e coberto de rochas, inspirado em Bennu, cujas amostras têm onze fórmulas moleculares em comum com os resíduos do laboratório. O relevo e a iluminação são escolhas do desenho, não uma imagem de sonda.",
+  "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+  "alt": "Asteroide cinza-escuro coberto de blocos de rocha, iluminado de lado, contra o espaço preto.",
+  "antes_do_paragrafo": 15
+ }
+]

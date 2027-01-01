@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "GELO INTERESTELAR",
+    "AMINOÁCIDOS",
+    "ASTROBIOLOGIA",
+    "ASTROQUÍMICA",
+    "METANOL",
+    "AMÔNIA",
+    "RADIAÇÃO ULTRAVIOLETA",
+    "QUÍMICA PREBIÓTICA",
+    "ORIGEM DA VIDA",
+    "MOLÉCULAS ORGÂNICAS",
+    "MATÉRIA ORGÂNICA",
+    "FÓRMULAS MOLECULARES",
+    "ISÔMEROS",
+    "SPACEMOUSE",
+    "ORBITRAP",
+    "ESPECTROMETRIA DE MASSAS",
+    "HEXAMETILENOTETRAMINA",
+    "MARCAÇÃO ISOTÓPICA",
+    "ASTEROIDE BENNU",
+    "OSIRIS-REX",
+    "METEORITOS",
+    "METEORITO MURCHISON",
+    "CONDRITOS CARBONÁCEOS",
+    "POEIRA INTERESTELAR",
+    "NITROGÊNIO",
+    "ASTROFÍSICA DE LABORATÓRIO",
+    "HARVARD",
+    "SMITHSONIAN",
+    "CALTECH",
+    "THE ASTROPHYSICAL JOURNAL"
+  ],
+  "meta_texto": {
+    "chamada": "🧊 O que sobra quando um gelo parecido com o do espaço passa quase quatro dias sob luz ultravioleta?",
+    "manchete": "🚨 GELO DE LABORATÓRIO QUE IMITA O DO ESPAÇO GERA 17 FÓRMULAS COMPATÍVEIS COM AMINOÁCIDOS 🚨",
+    "paragrafos": [
+      "🔬 O vídeo mostra como pesquisadores congelaram metanol e amônia a quase 200 graus negativos ou menos, iluminaram o gelo com ultravioleta e, depois de aquecê-lo, encontraram uma película marrom e vermelha.",
+      "🧪 O resíduo tem 1.359 fórmulas moleculares. A equipe identificou 17 compatíveis com aminoácidos, 15 delas de aminoácidos usados nas proteínas. Onze coincidem com fórmulas relatadas em amostras do asteroide Bennu. ☄️",
+      "⚠️ O vídeo explica também o limite do teste. A análise revela a fórmula, mas não distingue moléculas diferentes feitas com os mesmos átomos. Falta confirmar se são mesmo aminoácidos. 🧬"
+    ],
+    "hashtags": [
+      "#GeloInterestelar",
+      "#Aminoácidos",
+      "#Astrobiologia",
+      "#Astroquímica",
+      "#Bennu",
+      "#OrigemDaVida",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Gelo interestelar simulado gera 17 fórmulas compatíveis com aminoácidos",
+    "alternativos": [
+      "Gelo interestelar de laboratório gera 1.359 fórmulas químicas, diz estudo",
+      "Aminoácidos no gelo? Teste de laboratório acha 17 fórmulas compatíveis"
+    ],
+    "linha_fina": "Experimento de laboratório com metanol, amônia e luz ultravioleta deixou um resíduo rico em nitrogênio, mas a análise ainda não distingue aminoácidos de outras moléculas com a mesma fórmula.",
+    "meta_descricao": "Gelo interestelar simulado em laboratório gera 17 fórmulas compatíveis com aminoácidos; a análise ainda não confirma a identidade das moléculas.",
+    "slug": "gelo-interestelar-simulado-formulas-aminoacidos",
+    "palavra_chave": "gelo interestelar",
+    "secundarias": [
+      "aminoácidos",
+      "radiação ultravioleta",
+      "asteroide Bennu",
+      "metanol e amônia"
+    ],
+    "contagem_palavras": 783,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, dentro de uma câmara de ultravácuo, um disco de quartzo coberto por gelo fino, preso a uma placa dourada, recebe luz ultravioleta, representada em violeta, de uma janela à direita; um tubo fino de gás aponta para o disco.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, grande ampliação em corte de um grão de poeira interestelar: núcleo rochoso escuro envolto por manto de gelo translúcido, com feixes de luz vindos do alto à esquerda e pontos violeta dentro do gelo.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, visão macro, levemente inclinada, do disco de quartzo já aquecido à temperatura ambiente, com película irregular marrom e avermelhada concentrada no centro e pequenos cristais.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "cartola": "EXOPLANETAS · ELT",
+  "titulo": "Simulação indica o que o ELT poderá ler na atmosfera do planeta AF Lep b em 30 minutos",
+  "linha_fina": "Em testes de computador, o instrumento MICADO recupera temperatura, química e nuvens com erro abaixo de 1%, mesmo sob a luz da estrela",
+  "chamada_redes": "🔭 O maior telescópio óptico do mundo ainda está em obras, mas já \"observou\" um planeta no computador.\n🪐 Em 30 minutos simulados, o MICADO, do ELT, recuperou as propriedades de um sósia de AF Lep b com erro menor que 1%.\n#Exoplanetas #ELT #MICADO #Exoplanets #Astronomy",
+  "tags_blog": [
+    "MICADO",
+    "ELT",
+    "AF LEP B",
+    "EXOPLANETAS",
+    "ATMOSFERA DE EXOPLANETAS",
+    "IMAGEM DIRETA",
+    "ESPECTROSCOPIA",
+    "ESPECTROSCOPIA DE FENDA LONGA",
+    "EXTREMELY LARGE TELESCOPE",
+    "TELESCÓPIO GIGANTE",
+    "ESO",
+    "VLT",
+    "GRAVITY",
+    "SPHERE",
+    "SPECKLES",
+    "ÓPTICA ADAPTATIVA",
+    "INFRAVERMELHO PRÓXIMO",
+    "PLANETAS GIGANTES",
+    "GIGANTES GASOSOS",
+    "PLANETAS JOVENS",
+    "SIMULAÇÃO",
+    "FORMOSA",
+    "MISTHIC",
+    "OBSERVATÓRIO DE PARIS",
+    "FORMAÇÃO DE PLANETAS",
+    "METALICIDADE",
+    "CHILE",
+    "ASTROBIOLOGIA",
+    "ASTRONOMIA",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4923,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Exoplanet atmospheric characterization with ELT/MICADO through simulated long-slit spectroscopy of AF Lep b (arXiv:2612.37662v1)",
+      "url": "https://arxiv.org/abs/2612.37662",
+      "papel": "texto integral lido para a reportagem e origem das figuras"
+    },
+    {
+      "titulo": "Astrobiology.com, 31 de dezembro de 2026",
+      "url": "https://astrobiology.com/2026/12/31/exoplanet-atmospheric-characterization-with-elt-micado-through-simulated-long-slit-spectroscopy-of-af-lep-b/",
+      "papel": "origem da pauta"
+    }
+  ]
+}

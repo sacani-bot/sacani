@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Fig. 1",
+    "pagina": 1,
+    "legenda_original": "Fig. 1 | Environmental set up, flight timeline, and environmental conditions experienced by seed samples during the Artemis I mission. a A diagram depicting the position of the sample enclosure internal components including the environmental data loggers (center light grey device), radiation area monitor (RAM; let thin dark grey rectangular block) and crew active dosimeter (CAD; right thicker gray rectangular block), and samples housed in Falcon tubes. b top views of the internal sample layout, illustrating the spatial arrangement of biological samples and environmental monitoring hardware within the container c Placement of upper and lower sample containers within Science Bag 1. The relative positions of the upper and lower seed containers are shown within the flight-certified soft stowage bag. d Temperature (°F) and e relative humidity (%) recorded by upper and lower data loggers during the mission. Vertical dashed lines indicate major mission events (launch, lunar approach, and landing).",
+    "legenda_pt": "Como as sementes viajaram na Artemis I: tubos e sensores dentro das caixas, empilhadas numa bolsa da cápsula Orion (à esquerda), e os registros de temperatura, em graus Fahrenheit, e de umidade relativa (à direita). As curvas dos sensores de cima (azul) e de baixo (vermelho) quase coincidem, sinal de que o ambiente era uniforme dentro da bolsa.",
+    "alt": "Desenhos das caixas com tubos de sementes e sensores, ao lado de dois gráficos de temperatura e de umidade ao longo da missão, com linhas tracejadas no lançamento, nas aproximações da Lua e no pouso.",
+    "credito": "Crédito: Thomson et al. (2026), npj Microgravity, DOI 10.1038/s41526-026-00693-y · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Fig. 3",
+    "pagina": 1,
+    "legenda_original": "Fig. 3 | Seed germination and viability are maintained following the Artemis I mission. a Experimental overview. Dry seeds from synchronous ground controls (SGC) and lunar flight (Flight) samples were assessed for germination and early seedling establishment. Illustration made with BioRender.com. b Representative images of 5-day-old seedlings derived from SGC and Flight seeds for Col-0, ipms1, ahass2, and omr1. Red arrows indicate seeds that failed to germinate or exhibited compromised viability. Scale bars indicate 1 cm. c Germination and d viability percentage for SGC (grey circles) and Flight (blue circles) samples across genotypes. Each point represents a biological replicate (n = 3); horizontal bars indicate the mean. Welch’s two-sample t-tests for statistical comparisons were performed within genotype; “ns” denotes not significant differences between SGC and Flight samples. a Generated using Biorender.com. DAS, days after stratification.",
+    "legenda_pt": "Plântulas de Arabidopsis com cinco dias, nascidas de sementes que ficaram na Terra (SGC) e de sementes que voaram na Artemis I (Flight), nas quatro linhagens estudadas. Os gráficos mostram a porcentagem de germinação e de viabilidade: em nenhuma linhagem a diferença entre voo e solo foi significativa (ns).",
+    "alt": "Oito placas com fileiras de plântulas verdes, controle em terra à esquerda e voo à direita, ao lado de gráficos de germinação e viabilidade com pontos cinza e azuis.",
+    "credito": "Crédito: Thomson et al. (2026), npj Microgravity, DOI 10.1038/s41526-026-00693-y · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Fig. 1",
+    "pagina": 1,
+    "legenda_original": "Fig. 1 | Causal adhesions between spaceflight hazards and MLOs. Hazards follow one of 2 possible patterns of adhesion: moderate amounts of connectivity to all MLOs (DistEarth, IsoCon), or small amounts of connectivity to mission-performance outcomes (LOMO and TP) but large connectivity to health outcomes (LTH, LOCL, Evac) (AG, HCE, Rad). Abbreviations are as in Table 1.",
+    "legenda_pt": "Quantos caminhos independentes ligam cada perigo do voo espacial a cada desfecho da missão, na rede de riscos da NASA. Gravidade alterada (AG, amarelo) e ambiente fechado e hostil (HCE, verde) se esticam para os desfechos de saúde: saúde de longo prazo (LTH), perda de vida da tripulação (LOCL) e necessidade de evacuação (Evac).",
+    "alt": "Gráfico de radar com seis eixos e cinco linhas coloridas; as linhas amarela e verde formam pontas longas em LTH, LOCL e Evac, e as demais ficam mais perto do centro.",
+    "credito": "Crédito: Reynolds e Antonsen (2026), npj Microgravity, DOI 10.1038/s41526-026-00692-z · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Fig. 3",
+    "pagina": 1,
+    "legenda_original": "Fig. 3 | Share of total alpha-centrality for each hazard across the range of alpha coefficient values.",
+    "legenda_pt": "Parcela da influência total de cada perigo conforme muda o coeficiente alfa, que regula o peso dos caminhos longos na rede. A fatia da gravidade alterada (AG, amarelo) quase não muda, a da distância da Terra (DistEarth, verde) cresce e as da radiação (Rad) e do isolamento (IsoCon) encolhem.",
+    "alt": "Dez barras empilhadas, de alfa 0,1 a 1, divididas em cinco cores; a faixa amarela da base permanece perto de um quarto do total e a verde aumenta da esquerda para a direita.",
+    "credito": "Crédito: Reynolds e Antonsen (2026), npj Microgravity, DOI 10.1038/s41526-026-00692-z · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 1,
+    "legenda_original": "Nightly (00:00–06:00) HRV values across the isolation period. Observed means and 95% confidence interval (calculated as the monthly mean ± 1.96 × standard error) are represented by the black line and vertical bars; the model predicted by the linear mixed-effects model is represented by the blue curve, with the blue shaded area representing the 95% confidence interval of the fitted values, derived from the model’s variance–covariance matrix (fit ± 1.96 × √diag(X S XT)). The grey shaded area indicates the polar night period which lasts from May 4 to August 8 at Concordia Station. Panels show (A) Mean HR, (B) log HF power, (C) log SD1, (D) log LF/HF ratio, (E) log LF n.u., (F) DFA1, and (G) log SD2/SD1 ratio. Measurements available per month: Nov: 10, Dec: 17, Jan: 22, Feb: 21, Mar: 21, Apr: 22, May: 21, Jun: 22, Jul: 20, Aug: 21, Sep: 21, Oct: 21.",
+    "legenda_pt": "Medidas do coração na madrugada, da meia-noite às seis, ao longo de um ano na estação Concordia: médias mensais observadas (preto), curva do modelo (azul) e período da noite polar (faixa cinza). A potência de alta frequência (B) cai e depois se recupera, enquanto a razão LF/HF (D) e o índice DFA1 (F) sobem e depois recuam; as barras e faixas largas mostram a incerteza.",
+    "alt": "Sete gráficos de linhas, de novembro a outubro, com pontos pretos e barras de erro, curva azul com faixa sombreada e área cinza entre maio e agosto.",
+    "credito": "Crédito: Marschall von Bieberstein et al. (2026), Frontiers in Physiology, DOI 10.3389/fphys.2026.1957862 · CC BY"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 1,
+    "legenda_original": "Potential impact of spaceflight on the manifestation of BPPV. Launch and re-entry expose spaceflight participants to substantial G alterations and mechanical vibrations, both of which may increase the likelihood of otoconial dislodgement and BPPV provocation. Once in orbit, the absence of G loading on the otoconia makes the manifestation of BPPV highly unpredictable, both in terms of whether symptoms would occur at all, how they would present and how they could be treated. This illustration was made using Biorender®. Created in BioRender. Van den nieuwenhof, D. (2026) https://biorender.com/ 80lpwo7.",
+    "legenda_pt": "Esquema das hipóteses sobre a vertigem posicional no espaço: a vibração e as mudanças de carga no lançamento e na reentrada podem soltar os cristais do ouvido interno (acima), e na microgravidade o efeito dos cristais soltos é imprevisível (abaixo). É uma ilustração conceitual, não um resultado medido em astronautas.",
+    "alt": "Ilustração em tons de roxo com o ouvido interno, a camada de cristais ampliada, um astronauta e setas para os efeitos da vibração e da microgravidade e para quatro perguntas em aberto.",
+    "credito": "Crédito: van den Nieuwenhof et al. (2026), criada no BioRender, Frontiers in Physiology, DOI 10.3389/fphys.2026.2009591 · CC BY"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Fig. 2",
+    "pagina": 1,
+    "legenda_original": "Fig. 2 | MIM devices and peripheral attachments. Top: Tempus Pro™ side and front views along with associated peripheral attachments. Bottom: LifeBot 10® top and front views along with associated peripheral instruments. Both MIM devices feature a touchscreen display and push buttons and can run off battery or main line power. Peripheral instruments connect to the MIM devices via ports along the side of the device. Peripherals are manufactured by third-party vendors and are not cross-compatible.",
+    "legenda_pt": "Os dois aparelhos médicos comerciais avaliados para uso no espaço, com seus acessórios: o Tempus Pro (em cima) e o LifeBot 10 (embaixo). Cada um reúne num só corpo o monitoramento de sinais vitais, ferramentas de exame e ultrassom, mas os acessórios de um não servem no outro.",
+    "alt": "Fotos de dois aparelhos pretos portáteis com tela, vistos de lado e de frente, e dos cabos, sondas e braçadeiras que se ligam a cada um.",
+    "credito": "Crédito: Haddix et al. (2026), npj Microgravity, DOI 10.1038/s41526-026-00681-2 · CC BY-NC-ND 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Fig. 9",
+    "pagina": 1,
+    "legenda_original": "Fig. 9 | Physician grades for ultrasound images taken by participants during the Exploration Medical Ground Demonstration, stratified by task (IJV or RUQ) and MIM device. Top-left: A description of the grading rubric used by the NASA physicians. Each dot represents the mean grade calculated for each of the six participants, with error bars showing the standard error of the mean. Participants were allowed to take a second, additional ultrasound image, but this was not mandatory. The internal jugular vein (IJV) task was not performed with the Tempus Pro™.",
+    "legenda_pt": "Notas de 1 a 5 dadas por médicos às imagens de ultrassom feitas por seis participantes sem formação médica, em terra. As imagens da veia jugular interna (IJV, no alto à direita) ficaram em geral acima das do quadrante superior direito do abdome (RUQ, embaixo), a tarefa mais difícil.",
+    "alt": "Tabela com os critérios das notas de 1 a 5 e três gráficos com pontos coloridos, um por participante, comparando a primeira e a segunda imagem.",
+    "credito": "Crédito: Haddix et al. (2026), npj Microgravity, DOI 10.1038/s41526-026-00681-2 · CC BY-NC-ND 4.0"
+  }
+]

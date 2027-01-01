@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+    "legenda": "Concepção artística de um planeta oceânico com uma face sempre voltada para uma anã vermelha, o tipo de mundo simulado no ThousandWorlds. A forma das nuvens, o gelo nos polos, as cores e a distância até a estrela são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Planeta azul com nuvens agrupadas e gelo nos polos, iluminado à esquerda por uma pequena estrela avermelhada; a metade direita está no escuro.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+    "legenda": "Concepção artística da passagem do lado diurno ao noturno em um planeta oceânico: nuvens de tempestade sobre mar aberto, gelo sob céu escuro. O corte na água e a distância encurtada entre os dois ambientes são recursos do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Oceano visto acima e abaixo da superfície, com grande nuvem de tempestade e luz alaranjada à esquerda e placa de gelo flutuante sob céu escuro à direita.",
+    "antes_do_paragrafo": 5
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+    "legenda": "Concepção artística de um centro de supercomputação como os que rodam modelos climáticos globais, em que uma simulação pode custar até um milhão de horas de processador. A sala é genérica e não retrata uma instalação real.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Imagem em preto e branco de um corredor entre gabinetes de computadores com pequenas luzes, com a silhueta de uma pessoa ao fundo.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+    "legenda": "Concepção artística de três climas possíveis entre os simulados: um mundo todo congelado, um com oceano aberto e uma estufa úmida coberta de vapor. Os planetas não estariam juntos assim; cores, tamanhos e proximidade são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Três planetas lado a lado no espaço: um branco de gelo com rachaduras, um azul com nuvens e um coberto por nuvens espessas de cor creme.",
+    "antes_do_paragrafo": 14
+  }
+]

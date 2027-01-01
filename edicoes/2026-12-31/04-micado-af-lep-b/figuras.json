@@ -1,0 +1,312 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Fig. 1. Left panel: Distribution of a selection of the currently known exoplanets as a function of semi-major axis and mass (Extrasolar Planets Encyclopaedia). Directly imaged companions are highlighted as orange squares, with AF Lep b in blue. Middle panel: Color-magnitude diagram showing the overlap between field brown dwarfs (gray) and directly imaged companions (orange), extracted from Best et al. (2025). Right panel: Synthetic spectrum corresponding to the AF Lep b-like atmosphere used in this work, extracted from the Exo-REM k26 models (Radcliffe et al. 2026). The band classification is marked, and the orange region indicates the HK band of MICADO LSS.",
+    "legenda_pt": "Três retratos do alvo. À esquerda, massa (em massas de Júpiter) contra separação em milissegundos de arco dos exoplanetas conhecidos: os de imagem direta, em laranja, ocupam o canto dos mundos maciços e afastados. No centro, um diagrama de cor e magnitude mostra que esses companheiros se sobrepõem às anãs marrons isoladas, em cinza. À direita, o espectro sintético usado na simulação, com a faixa HK do MICADO destacada. AF Lep b aparece em azul.",
+    "alt": "Três painéis: dois gráficos de dispersão com pontos cinza, quadrados laranja e um quadrado azul, e uma curva azul de fluxo com faixa vertical laranja.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Fig. 2. View of the PSF temporal sampling at λ = 1.5 µm. The first five columns show individual phase screens sampled at 1 Hz, with the speckle field varying. The rightmost column shows the normalized 30-second integrated exposure (comprising the average of 30 individual screens). Note the significant stabilization of the speckle field following the 30-second integration.",
+    "legenda_pt": "Como a turbulência do ar entra na simulação. Cada quadro das cinco primeiras colunas é a imagem da estrela em um instante, amostrada uma vez por segundo no comprimento de onda de 1,5 micrômetro; os grãos luminosos em volta do centro, os speckles, mudam de um quadro para o outro. A coluna da direita traz a média de 30 quadros, equivalente a uma exposição de 30 segundos, na qual o padrão fica bem mais estável. A sequência completa tem 1.800 quadros.",
+    "alt": "Grade de imagens de uma estrela com seis raios e granulado ao redor, em tons de roxo e amarelo; a última coluna é mais lisa.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 4,
+    "legenda_original": "Fig. 3. Integrated 30-second PSF at 1.5 µm illustrating the slit geometry. The white rectangles highlight the regions used to characterize the stellar speckle contribution. The white points forming an arc indicate the companion position (AF Lep b at 217 mas), as the sequence tracks the planet’s motion due to Earth’s rotation. The initial position is at 30°, while the final position is at 90°, with 60 anticlockwise exposures. The black rectangle indicates the planetary slit PSF position. Note that while the MICADO long slit is 15\" long, here we simulate a sub-region.",
+    "legenda_pt": "Geometria da fenda sobre a imagem simulada da estrela, integrada por 30 segundos em 1,5 micrômetro. Os eixos dão a distância ao astro em milissegundos de arco. Os retângulos brancos são as 60 posições da fenda que acompanha AF Lep b, a 217 milissegundos de arco, enquanto a rotação da Terra desloca o planeta de 30 para 90 graus; o arco branco marca o companheiro. O retângulo preto, no centro, é a região de onde sai o perfil de luz usado para o planeta.",
+    "alt": "Estrela saturada com seis raios pontilhados sobre fundo roxo; à esquerda, um leque de retângulos brancos em arco; no centro, um retângulo preto.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 4,
+    "legenda_original": "Fig. 4. Left: The stellar LSS PSF speckle contribution. As the field rotates and the pupil is fixed, the diffraction features vary across the slit. Right: The planetary LSS PSF contribution, which remains fixed and centered within the slit. The flux is integrated over the 20 mas slit width during each exposure (horizontal axis). The planet contribution is scaled by a factor of 1.5×10⁻⁴ for visualization.",
+    "legenda_pt": "O que cai dentro da fenda ao longo da sequência. O eixo vertical é a posição na fenda, em milissegundos de arco; cada coluna é uma exposição, identificada pelo ângulo de posição. À esquerda, a luz espalhada da estrela varia de coluna para coluna e fica mais forte perto dos braços que sustentam o espelho secundário, no começo e no fim. À direita, o sinal do planeta permanece centrado; ele foi multiplicado por 1,5×10⁻⁴ para reproduzir o contraste.",
+    "alt": "Dois blocos de colunas coloridas: o da esquerda com manchas irregulares roxas e amarelas, o da direita preto com uma faixa horizontal rosada no centro.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 5,
+    "legenda_original": "Fig. 5. LSS PSF behavior for the planetary (pink) and stellar speckles (blue) components at the planetary position. The level of the signal of the planetary component was multiplied by 1.5×10⁻⁴ to highlight the contrast level.",
+    "legenda_pt": "Variação da luz captada na posição do planeta conforme o comprimento de onda, entre 1,5 e 2,5 micrômetros. As linhas azuis são os speckles da estrela, uma para cada exposição; a linha rosa é a contribuição do planeta, multiplicada pelo contraste de 1,5×10⁻⁴. A escala vertical é logarítmica. Em boa parte das exposições a luz estelar fica abaixo do nível do planeta, mas em algumas ela ondula e chega a superá-lo.",
+    "alt": "Gráfico de linhas: muitas curvas azuis onduladas e uma linha rosa quase horizontal na parte superior.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 5,
+    "legenda_original": "Fig. 6. Stellar (gray) and planetary (pink) models in units of photon density for AF Lep A- and b-like objects, respectively. The spectra are normalized so that the integrated photon count over the K band filter equals exactly 1.",
+    "legenda_pt": "Espectros sintéticos que alimentam a simulação, em densidade de fótons por comprimento de onda. Em cinza, o modelo de uma estrela semelhante a AF Lep A; em rosa, o de um planeta semelhante a AF Lep b. Os dois foram normalizados para que a soma de fótons na banda K, cujo filtro aparece tracejado, seja igual a um. O planeta exibe dois grandes morros separados por vales de absorção, enquanto o brilho da estrela cai de modo suave.",
+    "alt": "Curva cinza descendente com linhas finas e curva rosa com dois morros largos; um contorno tracejado marca a faixa do filtro.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 8,
+    "legenda_original": "Fig. 7. Posterior distributions for the exposures at contrast of 1.5 × 10⁻⁴ without stellar speckles (□ in Table 1). Orange tones show the posteriors for three individual exposures in the sequence, while the gray contours represent the concatenated posterior across the 60 exposures. The black vertical dashed lines show the true injected values.",
+    "legenda_pt": "Resultado da análise quando a estrela é retirada da simulação. Os histogramas mostram os valores prováveis da temperatura efetiva, em kelvins, e da metalicidade; os contornos mostram os dois parâmetros juntos. Em tons de laranja, três exposições isoladas de 30 segundos; em preto e cinza, a combinação das 60. As linhas tracejadas indicam os valores inseridos. Exposições individuais são precisas, mas se deslocam umas em relação às outras; a soma das 60 absorve essa variação.",
+    "alt": "Gráfico de canto com dois histogramas e um painel de contornos em laranja e cinza, com linhas tracejadas pretas.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 8,
+    "legenda_original": "Fig. 8. Posterior distributions comparing the concatenated baseline MICADO results in orange (same as gray in Figure 7) with the SPHERE+GRAVITY-like posteriors in purple (□ vs c in Table 1).",
+    "legenda_pt": "Comparação simulada entre o MICADO, em laranja, e um conjunto de dados semelhante ao do SPHERE com o GRAVITY, em roxo, para o mesmo planeta artificial. Os painéis mostram a temperatura efetiva e a metalicidade, com o valor verdadeiro em preto. As distribuições do MICADO são estreitas e ficam perto do alvo, 749 kelvins com margem de 1; as dos instrumentos atuais se espalham, com 744 kelvins e margem de cerca de 20. A luz da estrela não entra nesta comparação.",
+    "alt": "Gráfico de canto com contornos roxos amplos e um pequeno alvo laranja no centro; histogramas roxos largos e barras laranja estreitas.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 9,
+    "legenda_original": "Fig. 9. Simulated data (gray) and corresponding best-fit models for the SPHERE+GRAVITY-like observations (purple) and a single MICADO exposure (orange). An arbitrary vertical flux offset has been applied to the SPHERE+GRAVITY spectra for visualization.",
+    "legenda_pt": "Espectros simulados e seus melhores ajustes, com fluxo no eixo vertical e comprimento de onda em micrômetros no horizontal. Em roxo, os dados ao estilo do SPHERE e do GRAVITY, com poucos pontos e uma lacuna entre as duas faixas; em laranja, uma única exposição do MICADO, contínua e cheia de linhas finas. As curvas roxas foram deslocadas para cima só para facilitar a leitura.",
+    "alt": "Duas curvas roxas suaves na parte superior e uma faixa laranja densa e recortada na inferior.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 9,
+    "legenda_original": "Fig. 10. Posterior distributions in the absence of stellar contamination across varying planet-to-star contrasts (⋄’s and □ in Table 1). The baseline scenario (orange) is compared to cases where the contrast is scaled by 10× (blue), 0.1× (green), and 0.01× (red). This corner plot shows two diagonals, with the second providing a zoomed-in view of the three brightest scenarios.",
+    "legenda_pt": "Efeito do brilho do planeta sobre a precisão, sem a luz da estrela. As cores indicam o contraste: azul para um planeta dez vezes mais brilhante que AF Lep b, laranja para o caso de referência, verde para dez vezes mais fraco e vermelho para cem vezes mais fraco. Os histogramas superiores ampliam os casos mais estreitos. Quanto mais fraco o planeta, mais larga a faixa de respostas: em temperatura, a margem passa de cerca de 1 kelvin para cerca de 47.",
+    "alt": "Gráfico de canto com histogramas azuis, laranja, verdes e vermelhos; contorno vermelho amplo em torno de um núcleo pequeno.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 9,
+    "legenda_original": "Fig. 11. Posterior distributions analogous to Figure 7, but including stellar speckle contamination (⋆ in Table 1). Adding stellar speckles and removing the continuum together degrade the individual exposure constraints by roughly a factor of two, yet the sequential exposures behave more stably over time. Consequently, the combined posterior shape is also approximately a factor of two wider than the speckle-free case.",
+    "legenda_pt": "A mesma análise de temperatura e metalicidade, agora com os speckles da estrela na simulação. Os tons de laranja são três exposições isoladas e o preto é a combinação das 60; o tracejado marca o valor inserido. Segundo os autores, a contaminação e a retirada do contínuo alargam as margens por um fator próximo de dois, mas as exposições sucessivas concordam melhor entre si. O conjunto devolve 749 kelvins, para um valor verdadeiro de 750.",
+    "alt": "Gráfico de canto com contornos laranja sobrepostos sobre fundo cinza e dois histogramas com linhas tracejadas.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 10,
+    "legenda_original": "Fig. 12. Simulation and best-fit spectral decomposition obtained with the ForMoSA HCI+HDS mode for the 1st exposure of the stellar-contaminated AF Lep b-like simulation. The simulated MICADO data are shown in black (with a vertical offset for visualization), alongside the combined best-fit model in brown. This model is further decomposed into the continuum-free planetary contribution (orange) and the stellar speckle model (gray). The bottom panel displays the residuals (data - final combined model) in brown.",
+    "legenda_pt": "Como o programa separa o planeta da estrela em uma única exposição simulada. Em preto, os dados, deslocados para cima; em marrom, o modelo completo, que soma os speckles da estrela, em cinza, e as linhas do planeta sem o contínuo, em laranja. O painel inferior mostra o que sobra quando o modelo é subtraído dos dados, em torno de zero. O sinal do planeta é uma franja rasa ao lado da luz estelar.",
+    "alt": "Curvas preta, marrom e cinza onduladas e descendentes sobre uma linha laranja junto de zero; abaixo, uma faixa marrom horizontal.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 10,
+    "legenda_original": "Fig. 13. Comparison of concatenated posterior distributions for AF Lep b (contrast = 1.5×10⁻⁴) simulations for three cases: without stellar contamination fitted with the continuum (blue; □ in Table 1), without stellar contamination fitted with the continuum removed (green; □ in Table 1), and with stellar contamination fitted with the continuum removed (orange; ⋆ in Table 1).",
+    "legenda_pt": "De onde vem a perda de precisão. Os três casos usam o mesmo contraste de AF Lep b: sem estrela e com o contínuo, em azul; sem estrela e com o contínuo removido, em verde; com estrela e contínuo removido, em laranja. As distribuições de temperatura e metalicidade se alargam nessa ordem. Os autores atribuem cerca de metade da perda à remoção do contínuo e metade aos speckles. O ponto e as linhas tracejadas marcam os valores inseridos.",
+    "alt": "Gráfico de canto com contornos concêntricos azul, verde e laranja e histogramas das mesmas cores.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 12,
+    "legenda_original": "Fig. 14. Posterior standard deviation (σ, inverted y-axis) versus absolute bias (∆θ = |θ_ret − θ_true|) for each parameter. The metrics are compared across three separations (speckle-free: solid lines/circles; 217 mas: dashed/squares; 50 mas: dotted/squares) and three planet-to-star contrasts (baseline 1.5×10⁻⁴ in orange, 1.5×10⁻⁵ in green, and 1.5×10⁻⁶ in red). Purple diamonds with orange outlines show the SPHERE+GRAVITY-like results. The black cross and black star represent the \"perfect\" Exo-REM and the pure stellar contamination (no planetary signal) cases, respectively.",
+    "legenda_pt": "Precisão contra exatidão para seis parâmetros: temperatura, gravidade, metalicidade, razão carbono-oxigênio, velocidade radial e sedimentação das nuvens. O eixo horizontal é o desvio em relação ao valor verdadeiro; o vertical, invertido, é a margem de erro, de modo que os melhores casos ficam no alto, à esquerda. Laranja, verde e vermelho indicam planetas cada vez mais fracos. O losango roxo representa SPHERE e GRAVITY; a cruz, o modelo perfeito; a estrela preta, a simulação sem planeta.",
+    "alt": "Seis painéis com círculos, quadrados, losangos e barras horizontais coloridas descendo da esquerda para a direita; barra de cores à direita.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure A.1",
+    "pagina": 15,
+    "legenda_original": "Fig. A.1. K band contrast versus angular semi-major axis (in mas) for known directly imaged exoplanets. The colorbar indicates the apparent K band magnitude of each target.",
+    "legenda_pt": "Planetas já fotografados que poderiam compor um levantamento com o MICADO. O eixo horizontal é o semieixo maior da órbita, em milissegundos de arco; o vertical é o contraste entre planeta e estrela na banda K, em escala logarítmica. A cor indica a magnitude aparente do companheiro, do amarelo, mais brilhante, ao roxo, mais fraco. AF Lep b aparece perto de 10⁻⁴, na metade dos objetos mais próximos de suas estrelas; GJ 504 b está entre os de menor contraste.",
+    "alt": "Gráfico de dispersão com círculos do amarelo ao roxo escuro, alguns com nomes e setas, e barra de cores no canto inferior.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure B.1",
+    "pagina": 16,
+    "legenda_original": "Fig. B.1. MICADO PSF simulation generated with MISTHIC for a zenith angle of 50° and the parameters listed in Table B.1. Top panel: Flux integrated over the wavelength range. The vertical asymmetry due to atmospheric dispersion is visible. Bottom panel: Vertical cross-section of the PSF core as a function of wavelength. The chromatic shift in the centroid position follows the atmospheric dispersion. The 20 mas slit width is indicated by the white rectangles in both panels (vertical in the top panel and horizontal in the bottom panel). To prevent wavelength-dependent flux loss, the slit must remain aligned with the parallactic angle (as in the top panel), ensuring that atmospheric dispersion occurs along the slit length.",
+    "legenda_pt": "O desvio que a atmosfera impõe às cores. No alto, a imagem simulada da estrela somada em todos os comprimentos de onda, a 50 graus do zênite, sem turbulência, com a dispersão alongando a figura na vertical. Embaixo, um corte pelo centro mostra que a posição da luz muda com o comprimento de onda, em dezenas de milissegundos de arco. As faixas brancas dão a largura da fenda, de 20 milissegundos: se ela não acompanhar a direção do desvio, perde luz.",
+    "alt": "Em cima, estrela amarela com seis raios sobre fundo preto; embaixo, uma faixa amarela que desce em curva da esquerda para a direita.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure C.1",
+    "pagina": 17,
+    "legenda_original": "Fig. C.1. Sequence of 60 simulated 30-second exposures for the AF Lep b scenario, tracking the companion as it passes between two telescope spider arms (from a position angle of 30° at the bottom to 89° at the top). The horizontal axis covers the MICADO LSS HK band wavelength range, while the vertical axis displays the extracted flux in photon counts, with an arbitrary offset applied to separate successive exposures.",
+    "legenda_pt": "As 60 exposições simuladas de 30 segundos antes da adição de ruído, empilhadas com deslocamento arbitrário. Cada linha é um espectro entre 1,5 e 2,5 micrômetros, e a cor indica a quantidade de fótons, do roxo escuro ao amarelo. A sequência começa embaixo, a 30 graus, e termina no alto, a 89 graus. Nas duas pontas, quando a fenda se aproxima dos braços do telescópio, a luz da estrela aumenta e as curvas ficam amareladas e onduladas.",
+    "alt": "Dezenas de linhas horizontais empilhadas, roxas no meio e amareladas no topo e na base à esquerda, com barra de cores.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig18",
+    "arquivo": "imagens/fig18.png",
+    "rotulo_original": "Figure D.1",
+    "pagina": 18,
+    "legenda_original": "Fig. D.1. Wavelength zoomed view of one exposure of the AF Lep b-like planet without stellar contamination. The data and uncertainties are in orange, while the best-fit model is in black. The bottom panel displays the residuals in units of σ, representing the number of standard deviations each observed data point deviates from the best-fit model.",
+    "legenda_pt": "Um trecho estreito do espectro simulado, entre 1,700 e 1,705 micrômetro, sem a luz da estrela. Em laranja, os dados de uma exposição de 30 segundos com suas margens de erro; em preto, o melhor ajuste. Os vales são linhas de absorção da atmosfera artificial. O painel de baixo mostra a diferença entre dados e modelo, medida em desvios-padrão, e o pequeno histograma lateral resume como ela se distribui em torno de zero.",
+    "alt": "Linhas laranja e preta quase coincidentes, com picos e vales; abaixo, uma linha cinza em torno de zero e um histograma lateral.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig19",
+    "arquivo": "imagens/fig19.png",
+    "rotulo_original": "Figure D.2",
+    "pagina": 18,
+    "legenda_original": "Fig. D.2. Posterior distributions for the sequence of exposures at a contrast of 1.5×10⁻⁴ without stellar speckle contamination. Same as Figure 7, but for all free parameters.",
+    "legenda_pt": "Todos os parâmetros ajustados no caso sem a luz da estrela: temperatura efetiva, gravidade, metalicidade, razão carbono-oxigênio, velocidade radial e sedimentação das nuvens. A diagonal traz o histograma de cada um, e os demais painéis cruzam os parâmetros dois a dois. Os tons de laranja são três exposições isoladas; o cinza e o preto, a combinação das 60. Os pontos e tracejados marcam os valores inseridos, que nem sempre caem dentro das manchas individuais.",
+    "alt": "Gráfico de canto triangular com seis histogramas na diagonal e quinze painéis de contornos em laranja e cinza.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig20",
+    "arquivo": "imagens/fig20.png",
+    "rotulo_original": "Figure D.3",
+    "pagina": 18,
+    "legenda_original": "Fig. D.3. Same as Figure 8, but for all free parameters.",
+    "legenda_pt": "A comparação simulada entre o MICADO, em laranja, e a dupla SPHERE e GRAVITY, em roxo, estendida aos seis parâmetros do modelo. Cada painel cruza dois deles; a diagonal mostra as distribuições individuais, e o preto indica o valor verdadeiro. As manchas roxas ocupam boa parte dos quadros, enquanto as laranja se reduzem a um ponto. Na velocidade radial, a diferença é grande: 10,51 quilômetros por segundo com margem de 0,02, contra 11 com margem de 5 a 6.",
+    "alt": "Gráfico de canto triangular com manchas roxas largas e pequenos círculos laranja no centro de cada painel.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig21",
+    "arquivo": "imagens/fig21.png",
+    "rotulo_original": "Figure D.4",
+    "pagina": 18,
+    "legenda_original": "Fig. D.4. Same as Figure 10, but for all free parameters. This corner plot features two diagonals, where the second diagonal provides a zoomed-in view of the two brightest scenarios.",
+    "legenda_pt": "Os seis parâmetros do modelo para quatro níveis de contraste, sem a luz da estrela. Azul, laranja, verde e vermelho correspondem a planetas progressivamente mais fracos, do dez vezes mais brilhante que AF Lep b ao cem vezes mais fraco. A segunda diagonal de histogramas amplia os casos mais estreitos, que sumiriam na escala principal. As manchas vermelhas dominam os quadros: com menos fótons, mais combinações de parâmetros explicam o mesmo espectro.",
+    "alt": "Gráfico de canto triangular com manchas vermelhas extensas, núcleos verdes pequenos e duas diagonais de histogramas.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig22",
+    "arquivo": "imagens/fig22.png",
+    "rotulo_original": "Figure D.5",
+    "pagina": 19,
+    "legenda_original": "Fig. D.5. Same as Figure 11, but for all free parameters.",
+    "legenda_pt": "O conjunto completo de parâmetros para o caso mais próximo do real: planeta com o contraste de AF Lep b, a 217 milissegundos de arco, e speckles da estrela incluídos. Os tons de laranja representam três exposições de 30 segundos, e o cinza com contorno preto, as 60 combinadas. Os pontos pretos mostram os valores inseridos. As manchas laranja se sobrepõem bastante, sinal de que as exposições sucessivas concordam entre si.",
+    "alt": "Gráfico de canto triangular com contornos laranja sobrepostos, bordas cinza e seis histogramas na diagonal.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig23",
+    "arquivo": "imagens/fig23.png",
+    "rotulo_original": "Figure D.6",
+    "pagina": 19,
+    "legenda_original": "Fig. D.6. Concatenated posterior distributions across all free parameters, comparing the AF Lep b contrast (1.5 × 10⁻⁴) simulation for three cases: without stellar contamination fitted with the continuum (blue), without stellar contamination fitted with the continuum removed (green), and with stellar contamination fitted with the continuum removed (orange).",
+    "legenda_pt": "Os seis parâmetros nos três cenários que isolam as fontes de perda, sempre com as 60 exposições combinadas. Azul: sem estrela e com o contínuo. Verde: sem estrela e com o contínuo removido. Laranja: com estrela e contínuo removido. Em quase todos os painéis as manchas se encaixam uma dentro da outra, na ordem azul, verde e laranja, e seguem em torno do valor inserido, marcado em preto.",
+    "alt": "Gráfico de canto triangular com contornos concêntricos azuis, verdes e laranja e histogramas das mesmas cores.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig24",
+    "arquivo": "imagens/fig24.png",
+    "rotulo_original": "Figure D.7",
+    "pagina": 19,
+    "legenda_original": "Fig. D.7. Full posterior distributions across all free parameters for the concatenated sequences at varying contrasts, including stellar speckle contamination at a fixed separation of 217 mas. This corner plot features two diagonals, where the second diagonal provides a zoomed-in view of the two brightest scenarios.",
+    "legenda_pt": "Efeito do contraste com a luz da estrela incluída e a separação fixa em 217 milissegundos de arco. As cores vão do planeta mais brilhante, em azul, ao cem vezes mais fraco que AF Lep b, em vermelho. A segunda diagonal amplia os dois casos mais brilhantes. Para o planeta dez vezes mais fraco, em verde, a margem em temperatura é de cerca de 12 kelvins; para o cem vezes mais fraco, chega a cerca de 75, e a mancha quase enche os painéis.",
+    "alt": "Gráfico de canto triangular com grandes manchas vermelhas, núcleos verdes e duas diagonais de histogramas coloridos.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig25",
+    "arquivo": "imagens/fig25.png",
+    "rotulo_original": "Figure D.8",
+    "pagina": 19,
+    "legenda_original": "Fig. D.8. Full posterior distributions across all free parameters for the concatenated sequences at varying angular separations (50, 100, 150, 217, and 300 mas), including stellar speckle contamination at a fixed contrast of 1.5 × 10⁻⁴.",
+    "legenda_pt": "Efeito da distância aparente entre planeta e estrela, com o contraste de AF Lep b e os speckles incluídos. A legenda interna identifica 50 milissegundos de arco em azul, 100 em laranja, 150 em verde e 217 em vermelho. A mancha azul, a do planeta mais próximo do astro, é a mais larga em todos os painéis; as outras três são parecidas. Os centros permanecem perto dos valores inseridos, em preto.",
+    "alt": "Gráfico de canto triangular com contornos concêntricos: azul por fora, depois laranja, verde e vermelho.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig26",
+    "arquivo": "imagens/fig26.png",
+    "rotulo_original": "Figure D.9",
+    "pagina": 20,
+    "legenda_original": "Fig. D.9. Zoomed-in spectral region of the idealized, noiseless Exo-REM k26 AF Lep b model. The input data are shown in blue, with the corresponding best-fit model overlaid in black. The bottom panel displays the residuals scaled by the uncertainties.",
+    "legenda_pt": "O mesmo trecho estreito do espectro, entre 1,700 e 1,705 micrômetro, no caso ideal: modelo do planeta sem ruído, sem turbulência e sem estrela. A curva azul dos dados fica escondida sob a preta, do melhor ajuste. O painel inferior mostra os resíduos divididos pelas incertezas, próximos de zero. Esse teste estabelece o melhor desempenho possível do método de análise.",
+    "alt": "Linha preta com picos e vales cobrindo uma linha azul; abaixo, uma linha cinza quase plana e um pequeno histograma lateral.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig27",
+    "arquivo": "imagens/fig27.png",
+    "rotulo_original": "Figure D.10",
+    "pagina": 20,
+    "legenda_original": "Fig. D.10. Posterior distributions for the fit of the idealized, noiseless Exo-REM k26 model at our selected AF Lep b-scenario values.",
+    "legenda_pt": "Resultado do ajuste no caso ideal, sem nenhum efeito do instrumento ou do ar, para os seis parâmetros. As manchas azuis mostram as combinações prováveis, e os pontos pretos, os valores usados. As escalas são muito estreitas: a temperatura sai como 749,98 kelvins, com margem de 0,04. Segundo os autores, essas margens são, em geral, dez vezes menores que as do MICADO simulado sem a luz da estrela.",
+    "alt": "Gráfico de canto triangular com manchas azuis em três tons, pontos pretos e histogramas azuis na diagonal.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig28",
+    "arquivo": "imagens/fig28.png",
+    "rotulo_original": "Figure D.11",
+    "pagina": 20,
+    "legenda_original": "Fig. D.11. Posterior distributions for the first seven exposures of the pure stellar speckle control case at a separation of 50 mas.",
+    "legenda_pt": "Teste de controle sem planeta nenhum: só a luz espalhada da estrela, a 50 milissegundos de arco. Cada cor é uma das sete primeiras exposições, de 30 a 36 graus. O programa devolve valores que saltam de uma exposição para a outra, com temperaturas entre 636 e 948 kelvins, e as manchas cobrem quase todos os painéis. É a assinatura de um ajuste dominado pelos speckles; os pontos pretos lembram os valores do planeta de referência.",
+    "alt": "Gráfico de canto triangular com painéis cobertos por pontos e contornos de sete cores misturadas.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig29",
+    "arquivo": "imagens/fig29.png",
+    "rotulo_original": "Figure D.12",
+    "pagina": 20,
+    "legenda_original": "Fig. D.12. Concatenated posterior distributions (60 exposures) for the pure stellar speckle control case and the scenario containing a planet at contrast of 1.5 × 10⁻⁶ and separation of 50 mas.",
+    "legenda_pt": "O limite extremo do teste. Em azul, a simulação só com a estrela; em laranja, a que inclui um planeta cem vezes mais fraco que AF Lep b, a 50 milissegundos de arco. As duas ocupam quase toda a faixa permitida, mas a laranja se concentra em algumas regiões, em especial na sedimentação das nuvens, no último painel. Os autores leem isso como uma sensibilidade fraca ao sinal do planeta.",
+    "alt": "Gráfico de canto triangular com painéis preenchidos em laranja e contornos azuis; histogramas largos nas duas cores.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig30",
+    "arquivo": "imagens/fig30.png",
+    "rotulo_original": "Figure E.1",
+    "pagina": 21,
+    "legenda_original": "Fig. E.1. Heatmap representing the RMSE variations for each free parameter. The y-axis represents the contrast (c_p) and the x-axis the separation between the planet and the star in mas. Each parameter is displayed as a sub-grid corresponding to the simulation scenarios detailed in Table 1.",
+    "legenda_pt": "Erro combinado, que soma precisão e exatidão, em porcentagem, para cada parâmetro. Em cada bloco, as linhas são os contrastes, do planeta mais brilhante ao mais fraco, e as colunas são as separações, de 50 a 300 milissegundos de arco, mais o caso sem estrela. Quanto mais escuro, pior. Nas condições de AF Lep b, todos os valores ficam abaixo de 1%; com o planeta cem vezes mais fraco, a metalicidade chega a 63% na mesma separação.",
+    "alt": "Seis blocos de quadrados com números, do verde-claro ao preto, com barra de cores vertical à direita.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  },
+  {
+    "id": "fig31",
+    "arquivo": "imagens/fig31.png",
+    "rotulo_original": "Figure E.2",
+    "pagina": 21,
+    "legenda_original": "Fig. E.2. Visualization of the Exo-REM k26 grid spectral sensitivity. The baseline AF Lep b-like model is shown in black, plotted four times with arbitrary vertical flux offsets. For each sequence, as indicated on the right, a single parameter is varied by a specific amount while keeping all other underlying parameters fixed; the resulting spectral variations are plotted in color. The uppermost spectra shows the actual SPHERE+GRAVITY observations (gray) compared to the baseline Exo-REM k26 model used in this work (black).",
+    "legenda_pt": "Como cada propriedade altera o espectro do planeta artificial. O modelo de referência, em preto, aparece quatro vezes; em cores, a mudança provocada por aumentar ou diminuir a gravidade, a metalicidade, a razão carbono-oxigênio e a sedimentação das nuvens, uma de cada vez. No alto, as observações reais de AF Lep b com o SPHERE e o GRAVITY, em cinza, ao lado do modelo, em preto. Os dois não coincidem por completo, o que os autores reconhecem.",
+    "alt": "Quatro faixas espectrais pretas com bordas coloridas empilhadas; no topo, pontos cinza e pretos quase sobrepostos.",
+    "credito": "Crédito: P. Palma-Bifani et al. (2026), arXiv:2612.37662v1, manuscrito no formato da Astronomy & Astrophysics, com data de aceitação de 13 de novembro de 2026 · CC BY-SA 4.0"
+  }
+]

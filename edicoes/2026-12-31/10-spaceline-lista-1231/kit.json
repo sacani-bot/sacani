@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "SPACELINE",
+    "NASA",
+    "ARTEMIS I",
+    "SEMENTES NO ESPAÇO",
+    "ARABIDOPSIS",
+    "NAVE ORION",
+    "LUA",
+    "MISSÃO A MARTE",
+    "BIOLOGIA ESPACIAL",
+    "SPACE BIOLOGY",
+    "MEDICINA ESPACIAL",
+    "SPACE MEDICINE",
+    "ASTRONAUTAS",
+    "MICROGRAVIDADE",
+    "GRAVIDADE ARTIFICIAL",
+    "RADIAÇÃO ESPACIAL",
+    "AGRICULTURA ESPACIAL",
+    "AMINOÁCIDOS",
+    "RISCOS DO VOO ESPACIAL",
+    "SAÚDE DOS ASTRONAUTAS",
+    "ESTAÇÃO CONCORDIA",
+    "ANTÁRTIDA",
+    "SISTEMA NERVOSO AUTÔNOMO",
+    "VARIABILIDADE DA FREQUÊNCIA CARDÍACA",
+    "VERTIGEM POSICIONAL",
+    "OUVIDO INTERNO",
+    "TURISMO ESPACIAL",
+    "POLARIS DAWN",
+    "TELEMEDICINA",
+    "NPJ MICROGRAVITY"
+  ],
+  "meta_texto": {
+    "chamada": "🌱 O que acontece com uma semente que vai até a Lua e volta? O estudo que abre a lista da NASA traz uma resposta! 🌕",
+    "manchete": "🚨 SEMENTES QUE FORAM À LUA NA ARTEMIS I GERMINARAM COMO AS QUE FICARAM NA TERRA, E O ESTUDO ABRE A LISTA DA NASA 🚨",
+    "paragrafos": [
+      "🌱 O vídeo mostra o estudo que abre a lista SPACELINE nº 1.231: sementes de Arabidopsis passaram 25 dias na missão Artemis I e germinaram sem diferença significativa em relação às que ficaram em terra. 🌕",
+      "🧭 Você vai ver também uma análise que procura o pior perigo do voo espacial numa rede de 29 riscos e um ano de registros do coração de 22 homens na estação Concordia, na Antártida. ❄️",
+      "👂 E ainda: por que a vertigem posicional preocupa quem estuda astronautas e turistas espaciais, mesmo sem caso relatado no espaço, e como dois aparelhos médicos comerciais se saíram em testes para viagens longas. 🚀"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#ArtemisI",
+      "#NASA",
+      "#Lua",
+      "#MedicinaEspacial",
+      "#BiologiaEspacial",
+      "#Astronautas",
+      "#Concordia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Sementes da Artemis I germinam como as da Terra após a Lua, diz estudo",
+    "alternativos": [
+      "Sementes da Artemis I abrem lista da NASA com 31 artigos sobre o espaço",
+      "Da semente ao ouvido: os 31 artigos da lista SPACELINE nº 1.231 da NASA"
+    ],
+    "linha_fina": "A lista SPACELINE nº 1.231, compilada para a NASA, reúne 31 artigos, das sementes que foram à Lua aos riscos do voo espacial, ao inverno na Antártida, à vertigem posicional e a aparelhos médicos.",
+    "meta_descricao": "Sementes da Artemis I germinaram sem diferença significativa das mantidas em terra; o estudo abre a lista SPACELINE da NASA, com 31 artigos.",
+    "slug": "sementes-artemis-i-lista-spaceline-nasa",
+    "palavra_chave": "sementes da Artemis I",
+    "secundarias": [
+      "lista SPACELINE",
+      "medicina espacial",
+      "gravidade alterada",
+      "vertigem posicional"
+    ],
+    "contagem_palavras": 800,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, uma nave tripulável cônica, com módulo de serviço cilíndrico e quatro painéis solares em X, passa perto da superfície cinzenta e cheia de crateras da Lua, com a Terra pequena ao fundo no céu preto.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, detalhe de um tubo plástico transparente de laboratório com sementes marrons minúsculas de Arabidopsis, sobre uma bancada branca, diante de vasos com rosetas verdes jovens da planta, sem pessoas na cena.",
+      "paragrafo": "antes do parágrafo 7"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, corte ampliado do ouvido interno, com os três canais semicirculares e a cóclea em espiral encaixados no osso poroso, e um canal aberto que mostra cristais brancos minúsculos soltos no líquido.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

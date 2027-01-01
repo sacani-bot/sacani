@@ -1,0 +1,92 @@
+{
+  "cartola": "ASTROBIOLOGIA · MAR PROFUNDO",
+  "titulo": "Enzima de bactéria da Fossa das Marianas funciona sob alta pressão, mas talvez não tenha evoluído para isso",
+  "linha_fina": "Estudo descreve uma “rolha” que limita a entrada de água e, em simulações, uma tampa cujo abre e fecha depende da pressão",
+  "chamada_redes": "🌊 Uma bactéria achada a 10.897 metros de profundidade tem uma enzima que continua ativa sob alta pressão.\n🧬 O segredo inclui uma “rolha” contra a água. E a análise evolutiva sugere que isso é herança, sem adaptação específica ao abismo.\n#Astrobiologia #FossaDasMarianas #Extremófilos #Astrobiology #DeepSea",
+  "tags_blog": [
+    "FOSSA DAS MARIANAS",
+    "THERMAEROBACTER MARIANENSIS",
+    "MALATO DESIDROGENASE",
+    "ENZIMAS",
+    "ALTA PRESSÃO",
+    "PRESSÃO HIDROSTÁTICA",
+    "CHALLENGER DEEP",
+    "MAR PROFUNDO",
+    "BACTÉRIAS",
+    "EXTREMÓFILOS",
+    "ASTROBIOLOGIA",
+    "PROTEÍNAS",
+    "BIOLOGIA ESTRUTURAL",
+    "CRISTALOGRAFIA DE RAIOS X",
+    "DINÂMICA MOLECULAR",
+    "SIMULAÇÃO COMPUTACIONAL",
+    "DICROÍSMO CIRCULAR",
+    "PONTES SALINAS",
+    "SÍTIO ATIVO",
+    "CICLO DE KREBS",
+    "EVOLUÇÃO",
+    "CHLOROFLEXUS AURANTIACUS",
+    "MORITELLA",
+    "TERMÓFILOS",
+    "VIDA EM AMBIENTES EXTREMOS",
+    "EUROPA",
+    "OCEANOS SUBTERRÂNEOS",
+    "LUAS GELADAS",
+    "GRENOBLE",
+    "JOURNAL OF MOLECULAR BIOLOGY"
+  ],
+  "estimativa_palavras": 2833,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Madern, D. et al. (2026). Structure-function-dynamics study of malate dehydrogenase from the deep-sea bacterium Thermaerobacter marianensis explains its pressure-dependent behavior. Journal of Molecular Biology, 170155",
+      "url": "https://doi.org/10.1016/j.jmb.2026.170155",
+      "papel": "artigo de acesso fechado que motivou a reportagem; lidos o resumo e o resumo gráfico"
+    },
+    {
+      "titulo": "Registro do artigo no PubMed (PMID 43240789)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240789/",
+      "papel": "resumo integral, autores e afiliações"
+    },
+    {
+      "titulo": "Structure-function-dynamics Study Of Malate Dehydrogenase From The Deep-sea Bacterium Thermaerobacter marianensis (Astrobiology.com)",
+      "url": "https://astrobiology.com/2026/12/31/structure-function-dynamics-study-of-malate-dehydrogenase-from-the-deep-sea-bacterium-thermaerobacter-marianensis-explains-its-pressure-dependent-behavior/",
+      "papel": "post que originou a reportagem e origem do resumo gráfico"
+    },
+    {
+      "titulo": "Han, C. et al. (2010). Complete genome sequence of Thermaerobacter marianensis type strain (7p75aT). Standards in Genomic Sciences, 3, 337-345",
+      "url": "https://doi.org/10.4056/sigs.1373474",
+      "papel": "origem, fisiologia, genoma e parentes da bactéria; micrografia"
+    },
+    {
+      "titulo": "Penhallurick, R. W.; Ichiye, T. (2021). Pressure Adaptations in Deep-Sea Moritella Dihydrofolate Reductases: Compressibility versus Stability. Biology, 10, 1211",
+      "url": "https://doi.org/10.3390/biology10111211",
+      "papel": "efeito da pressão sobre proteínas, comparação com outra enzima e origem de duas figuras"
+    },
+    {
+      "titulo": "Kalimeri, M. et al. (2014). Interface Matters: The Stiffness Route to Stability of a Thermophilic Tetrameric Malate Dehydrogenase. PLOS ONE",
+      "url": "https://doi.org/10.1371/journal.pone.0113895",
+      "papel": "estudo anterior da enzima de Chloroflexus aurantiacus"
+    },
+    {
+      "titulo": "Registro 7AOB do Protein Data Bank",
+      "url": "https://www.rcsb.org/structure/7AOB",
+      "papel": "dados da estrutura depositada em 2020"
+    },
+    {
+      "titulo": "How A Deep-sea Protein Adapts To An Extreme Environment (Astrobiology.com)",
+      "url": "https://astrobiology.com/2026/09/11/how-a-deep-sea-protein-adapts-to-an-extreme-environment/",
+      "papel": "pesquisa da Universidade de Kyushu sobre a proteína PoXeR"
+    },
+    {
+      "titulo": "Jebbar e Li (2026). Editorial: Life under pressure. Frontiers in Microbiology",
+      "url": "https://doi.org/10.3389/fmicb.2026.1804037",
+      "papel": "panorama dos micróbios que dependem de alta pressão"
+    },
+    {
+      "titulo": "del Moral, A. et al. (2025). Microbes from ambient-pressure analogues offer insights into possible life in Europa’s high-pressure subsurface ocean. Frontiers in Microbiology",
+      "url": "https://doi.org/10.3389/fmicb.2025.1639438",
+      "papel": "pressão no oceano de Europa e cultivo de micróbios"
+    }
+  ]
+}

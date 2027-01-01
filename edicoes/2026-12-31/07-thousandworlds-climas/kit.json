@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "THOUSANDWORLDS",
+    "CLIMA DE EXOPLANETAS",
+    "EXOPLANETAS",
+    "PLANETAS HABITÁVEIS",
+    "ZONA HABITÁVEL",
+    "HABITABILIDADE",
+    "ASTROBIOLOGIA",
+    "BIOASSINATURAS",
+    "VIDA FORA DA TERRA",
+    "MODELOS CLIMÁTICOS",
+    "SIMULAÇÃO CLIMÁTICA",
+    "EMULADOR CLIMÁTICO",
+    "APRENDIZADO DE MÁQUINA",
+    "INTELIGÊNCIA ARTIFICIAL",
+    "APRENDIZADO PROFUNDO",
+    "PROCESSOS GAUSSIANOS",
+    "GPLFR",
+    "REDES NEURAIS",
+    "NEURIPS 2026",
+    "PLANETAS OCEÂNICOS",
+    "ROTAÇÃO TRAVADA",
+    "ANÃS VERMELHAS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "EXOCAM",
+    "EXOPLASIM",
+    "TRAPPIST-1E",
+    "PROXIMA CENTAURI B",
+    "TELESCÓPIO JAMES WEBB",
+    "SUPERCOMPUTADORES",
+    "UNIVERSIDADE DE CAMBRIDGE"
+  ],
+  "meta_texto": {
+    "chamada": "🌊 Como prever o clima de um planeta que ninguém visitou, sem gastar até 1 milhão de horas de processador em cada tentativa? 🪐",
+    "manchete": "🚨 IA APRENDE A IMITAR O CLIMA DE EXOPLANETAS COM 1.689 SIMULAÇÕES DE COMPUTADOR 🚨",
+    "paragrafos": [
+      "🪐 O vídeo mostra o ThousandWorlds, um banco aberto com 1.689 simulações do clima de planetas oceânicos que têm um lado sempre no dia e o outro sempre na noite. São mundos de computador, não planetas observados.",
+      "🤖 Dez métodos foram testados para imitar essas simulações. O melhor errou, em média, menos do que dois modelos climáticos de referência divergem entre si, mas ainda erra 9,9 °C na temperatura da superfície. 🌡️",
+      "🔭 Você vai entender por que o clima pesa na busca por sinais de vida, quanto custa simular um planeta inteiro e o que esses programas ainda não conseguem prever bem. 🌊"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Exoplanetas",
+      "#Astrobiologia",
+      "#InteligênciaArtificial",
+      "#Clima",
+      "#ThousandWorlds",
+      "#Astronomia",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Clima de exoplanetas ganha banco de testes com 1.689 simulações",
+    "alternativos": [
+      "Clima de exoplanetas: IA imita simulações caras, mas ainda erra 9,9 °C",
+      "Clima de exoplanetas: dez métodos disputam a mesma prova, diz estudo"
+    ],
+    "linha_fina": "O ThousandWorlds reúne resultados de cinco modelos climáticos para treinar programas que imitam o clima de planetas oceânicos; o melhor deles erra, em média, menos do que dois modelos de referência divergem entre si.",
+    "meta_descricao": "Banco aberto reúne 1.689 simulações do clima de exoplanetas para treinar IA; o melhor método ainda erra 9,9 °C na temperatura da superfície.",
+    "slug": "clima-de-exoplanetas-thousandworlds-simulacoes-ia",
+    "palavra_chave": "clima de exoplanetas",
+    "secundarias": [
+      "ThousandWorlds",
+      "modelos climáticos",
+      "inteligência artificial",
+      "rotação travada"
+    ],
+    "contagem_palavras": 808,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, plano geral, do espaço, de um planeta coberto de oceano com uma face voltada para uma pequena estrela anã vermelha: um agrupamento de nuvens no centro do lado diurno, gelo perto dos polos e o lado noturno totalmente escuro.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, vista dividida pela linha d'água em um oceano global: nuvem de tempestade alta sob luz alaranjada à esquerda, nuvens finas no meio e, à direita, gelo flutuante sob céu limpo e escuro, com a parte submersa do gelo visível.",
+      "paragrafo": "antes do parágrafo 5"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, três planetas de tamanhos parecidos lado a lado, iluminados pela esquerda: um coberto de gelo rachado, um com oceano e nuvens e um envolto em nuvens espessas de cor creme.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

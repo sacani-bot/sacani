@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+    "legenda": "Concepção artística de uma nave como a Orion perto da Lua, no tipo de viagem que levou sementes de Arabidopsis na missão Artemis I. O enquadramento, a luz e as distâncias aparentes são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Nave cônica com quatro painéis solares abertos sobre a superfície cinzenta e cheia de crateras da Lua, com a Terra pequena no céu preto.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+    "legenda": "Concepção artística de sementes minúsculas de Arabidopsis em um tubo de laboratório, diante de rosetas já crescidas em vaso, o começo e o fim do experimento. O arranjo e o tamanho das rosetas são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Tubo transparente com sementes marrons muito pequenas em primeiro plano e plantas baixas de folhas verdes em roseta, em vasos, ao fundo.",
+    "antes_do_paragrafo": 7
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+    "legenda": "Concepção artística de uma estação inspirada na Concordia, isolada no platô antártico durante a noite polar, ambiente usado como análogo de viagens espaciais longas. Os detalhes dos prédios, as luzes e o brilho do céu são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Duas torres cilíndricas brancas sobre pernas metálicas, ligadas por uma passarela, com janelas acesas em uma planície de neve escura e vazia, sob céu com estrelas.",
+    "antes_do_paragrafo": 12
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+    "legenda": "Concepção artística do ouvido interno, com um dos canais semicirculares aberto e cristais de carbonato de cálcio soltos no líquido, a origem da vertigem posicional. O corte, as cores e o tamanho ampliado dos cristais são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Três canais em arco e a cóclea em espiral, em tons de marfim e rosa, encaixados em osso poroso; um canal aberto mostra pequenos cristais brancos no fundo.",
+    "antes_do_paragrafo": 14
+  }
+]

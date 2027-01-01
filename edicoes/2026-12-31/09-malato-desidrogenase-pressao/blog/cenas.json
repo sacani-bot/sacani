@@ -1,0 +1,34 @@
+[
+ {
+  "n": 1,
+  "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+  "cena": "Plano geral do fundo de uma fossa oceânica: um equipamento de pesquisa sem tripulação, com armação de metal e esferas de vidro, pousado na lama clara, que só as próprias lâmpadas iluminam em meio à escuridão total.",
+  "trecho": "A origem da bactéria Thermaerobacter marianensis, isolada de lama da Fossa das Marianas a 10.897 metros de profundidade.",
+  "legenda": "Concepção artística de um equipamento de pesquisa no fundo de uma fossa oceânica, ambiente como o da lama de onde saiu a bactéria Thermaerobacter marianensis. O modelo do equipamento, o relevo e a iluminação são escolhas do desenho.",
+  "alt": "Equipamento de metal com esferas de vidro e duas lâmpadas acesas, pousado em lama clara no fundo escuro do oceano."
+ },
+ {
+  "n": 2,
+  "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+  "cena": "Detalhe molecular da enzima: quatro subunidades lado a lado, verde, azul-clara, amarela e magenta, com uma fresta estreita no centro e moléculas de água concentradas do lado de fora.",
+  "trecho": "A cavidade reduzida na interface das quatro partes da malato desidrogenase, que limita a entrada de água.",
+  "legenda": "Concepção artística de uma enzima formada por quatro partes, com uma cavidade estreita no centro e moléculas de água em volta. Cores, brilho e tamanhos são escolhas do desenho; a forma é aproximada e não reproduz a estrutura cristalográfica.",
+  "alt": "Quatro blocos de proteína, verde, azul-claro, amarelo e magenta, em torno de uma fresta central, cercados de moléculas de água vermelhas e brancas."
+ },
+ {
+  "n": 3,
+  "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+  "cena": "Ampliação microscópica de bactérias em forma de bastão, em tom âmbar, retas e levemente curvas, sobre grãos cinzentos de sedimento marinho.",
+  "trecho": "A bactéria que produz a enzima: células em bastão, de 2 a 7 micrômetros de comprimento, e a origem evolutiva de sua resistência à pressão.",
+  "legenda": "Concepção artística de bactérias em forma de bastão entre grãos de sedimento marinho, numa ampliação impossível a olho nu. O formato segue a descrição da Thermaerobacter marianensis; as cores, a textura e a quantidade de células são escolhas do desenho.",
+  "alt": "Bactérias alongadas em tom âmbar, muito ampliadas, sobre grãos minerais cinzentos."
+ },
+ {
+  "n": 4,
+  "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+  "cena": "Corte de uma lua gelada: crosta de gelo rachada em cima, oceano escuro embaixo e fundo rochoso, com Júpiter no céu negro.",
+  "trecho": "O contexto astrobiológico: oceanos sob alta pressão em luas geladas como Europa, comparação feita pela redação.",
+  "legenda": "Concepção artística de Europa, lua de Júpiter, em corte, com a crosta de gelo sobre um oceano e o fundo rochoso. O corte, as cores, a claridade na água e as espessuras são escolhas do desenho, sem escala; a comparação é da redação, não do estudo.",
+  "alt": "Corte de uma lua gelada com crosta de gelo, oceano escuro e fundo rochoso, e Júpiter no céu."
+ }
+]

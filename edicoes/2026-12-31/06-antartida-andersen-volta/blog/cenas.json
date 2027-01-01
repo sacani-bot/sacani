@@ -1,0 +1,34 @@
+[
+  {
+    "n": 1,
+    "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+    "cena": "Avião cargueiro quadrimotor a jato, de asa alta, parado na pista de gelo sob céu azul profundo, com faixas de cirros e nuvens lenticulares ao longe.",
+    "trecho": "O fim da espera: o céu abre em 28 de dezembro e o avião chega para buscar a equipe",
+    "legenda": "Concepção artística de um grande cargueiro a jato na pista de gelo, sob cirros finos e nuvens em forma de lente, como no céu descrito em 28 de dezembro. A pintura do avião, o relevo e a posição das nuvens são escolhas do desenho.",
+    "alt": "Cargueiro a jato branco de asa alta em pista de gelo branca, sob céu azul com nuvens finas."
+  },
+  {
+    "n": 2,
+    "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+    "cena": "Corte do lago Untersee: a camada de gelo permanente em cima e, no fundo escuro, tapetes de micróbios com estromatólitos cônicos.",
+    "trecho": "O lago Untersee, objeto da temporada de pesquisa que terminou em meados de dezembro",
+    "legenda": "Concepção artística de um corte do lago Untersee, com o gelo permanente em cima e os estromatólitos cônicos, erguidos por micróbios, no fundo. O corte não existe a olho nu; cores, luz, profundidade e proporções são escolhas do desenho.",
+    "alt": "Corte de lago coberto de gelo, com montanhas acima e cones escuros de micróbios no fundo."
+  },
+  {
+    "n": 3,
+    "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+    "cena": "Base aérea de cabanas sobre o gelo durante nevasca em plena claridade, com ondulações de neve no chão, uma corda-guia em estacas de bambu e horizonte apagado.",
+    "trecho": "Os treze dias de tempo cinzento que prenderam a equipe na base aérea",
+    "legenda": "Concepção artística de uma base aérea na Antártida durante uma nevasca, com três cabanas que somem aos poucos na neve soprada, ao lado de uma corda-guia. A cena ilustra o tempo fechado que adiou a partida; a forma e a disposição das cabanas são escolhas do desenho.",
+    "alt": "Três cabanas sobre esquis em nevasca clara, com corda-guia presa a estacas e horizonte apagado."
+  },
+  {
+    "n": 4,
+    "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+    "cena": "Vista aérea da borda do continente antártico: plataforma de gelo branca, mar azul-escuro com icebergs e a asa do avião no quadro.",
+    "trecho": "A volta para casa: o voo da Antártida à Cidade do Cabo, sobre o oceano Austral",
+    "legenda": "Concepção artística de uma vista aérea da costa da Antártida, onde a plataforma de gelo termina no oceano Austral, no caminho de volta à Cidade do Cabo. A asa, a altitude, o ângulo e a distribuição dos icebergs são escolhas do desenho.",
+    "alt": "Vista aérea de falésia de gelo branca diante de mar azul-escuro com icebergs, sob asa de avião."
+  }
+]

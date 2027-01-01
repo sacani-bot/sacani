@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+    "legenda": "Concepção artística de um grande cargueiro a jato na pista de gelo, sob cirros finos e nuvens em forma de lente, como no céu descrito em 28 de dezembro. A pintura do avião, o relevo e a posição das nuvens são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Cargueiro a jato branco de asa alta em pista de gelo branca, sob céu azul com nuvens finas.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+    "legenda": "Concepção artística de um corte do lago Untersee, com o gelo permanente em cima e os estromatólitos cônicos, erguidos por micróbios, no fundo. O corte não existe a olho nu; cores, luz, profundidade e proporções são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Corte de lago coberto de gelo, com montanhas acima e cones escuros de micróbios no fundo.",
+    "antes_do_paragrafo": 9
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+    "legenda": "Concepção artística de uma base aérea na Antártida durante uma nevasca, com três cabanas que somem aos poucos na neve soprada, ao lado de uma corda-guia. A cena ilustra o tempo fechado que adiou a partida; a forma e a disposição das cabanas são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Três cabanas sobre esquis em nevasca clara, com corda-guia presa a estacas e horizonte apagado.",
+    "antes_do_paragrafo": 13
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+    "legenda": "Concepção artística de uma vista aérea da costa da Antártida, onde a plataforma de gelo termina no oceano Austral, no caminho de volta à Cidade do Cabo. A asa, a altitude, o ângulo e a distribuição dos icebergs são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Vista aérea de falésia de gelo branca diante de mar azul-escuro com icebergs, sob asa de avião.",
+    "antes_do_paragrafo": 16
+  }
+]

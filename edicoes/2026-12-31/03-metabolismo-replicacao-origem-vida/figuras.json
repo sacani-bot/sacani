@@ -1,0 +1,12 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 2,
+    "legenda_original": "Structural fossils that link replication and metabolism. (A) The cationic nest is a shared chemical motif where the polypeptide backbone is oriented to electrostatically interact with anions like phosphate groups in nucleotides and iron–sulfur clusters in redox enzymes. (B) The Rossmann fold can bind both redox and nucleotide cofactors (examples from the NiFeSe hydrogenase PDB ID 4KL8 and the Ras GTPase PDB ID 5P21). (C) Integration of redox and nucleotide binding functions in the RNA methyltranserfase MiaB PDB ID 7MJY.",
+    "legenda_pt": "Três escalas do mesmo encaixe, em modelos de moléculas atuais. Em A, o “ninho catiônico”: um peptídeo curto se curva em torno de um aglomerado de ferro e enxofre (4Fe-4S, no alto) ou de um fosfato (PO4, embaixo). Em B, a dobra de Rossmann acomoda ferro-enxofre numa hidrogenase e um nucleotídeo numa GTPase. Em C, a enzima MiaB (bege) reúne RNA (roxo), o cofator SAM e dois aglomerados de ferro-enxofre (FeS, em amarelo e laranja). Para os autores, são fósseis estruturais que ligam metabolismo e replicação.",
+    "alt": "Modelos moleculares em três painéis: peptídeos curvos em torno de esferas coloridas, duas proteínas em fitas bege e uma proteína maior, também bege, com um trecho de RNA roxo e esferas amarelas e laranja.",
+    "credito": "Crédito: Nanda e Falkowski (2026), Journal of the Royal Society Interface, 23, 20260249, doi:10.1098/rsif.2026.0249 · CC BY 4.0"
+  }
+]
