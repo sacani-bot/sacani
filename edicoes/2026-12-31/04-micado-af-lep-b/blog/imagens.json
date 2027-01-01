@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+    "legenda": "Concepção artística de AF Lep b, gigante gasoso jovem, com a estrela AF Lep ao fundo. As faixas de nuvens, o brilho vermelho no lado noturno e o tamanho aparente da estrela são escolhas do desenho: nenhum telescópio mostra o planeta com esse detalhe.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Planeta gigante gasoso com faixas creme, âmbar e marrons, lado noturno com brilho vermelho-escuro e uma estrela branco-amarelada à esquerda",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+    "legenda": "Concepção artística de uma fenda de espectrógrafo, que deixa passar só uma faixa estreita de luz, depois separada por comprimento de onda. As cores visíveis são escolha do desenho: a banda HK simulada fica no infravermelho, e a peça não reproduz a do MICADO.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Placa metálica preta com fenda vertical sobre uma mancha de luz branca e, ao fundo, uma faixa de luz com as cores do arco-íris",
+    "antes_do_paragrafo": 6
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+    "legenda": "Concepção artística de um telescópio de espelho segmentado, inspirado no ELT. A cena não está em escala: o espelho real terá 39 metros, bem maior em relação às pessoas do que aparece aqui. Estrutura, número de segmentos e iluminação também são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Telescópio com espelho de segmentos hexagonais e treliça de aço em uma cúpula aberta, três pessoas de capacete à esquerda e montanhas desérticas ao fundo",
+    "antes_do_paragrafo": 11
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+    "legenda": "Concepção artística de um planeta gigante pouco luminoso em uma região de formação estelar, um dos tipos de alvo propostos para o MICADO. O mundo é imaginário; as cores e o brilho das nuvens de gás foram realçados no desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Planeta gigante escuro com a borda direita iluminada, diante de nuvens avermelhadas de gás e poeira, com uma estrela alaranjada no alto à direita",
+    "antes_do_paragrafo": 16
+  }
+]

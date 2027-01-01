@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "ORIGEM DA VIDA",
+    "METABOLISMO",
+    "REPLICAÇÃO",
+    "METABOLISMO PRIMEIRO",
+    "REPLICAÇÃO PRIMEIRO",
+    "COEVOLUÇÃO",
+    "FÓSSEIS MOLECULARES",
+    "FERRO-ENXOFRE",
+    "FOSFATO",
+    "PEPTÍDEOS",
+    "AMINOÁCIDOS",
+    "PROTEÍNAS",
+    "ENZIMAS",
+    "DOBRA DE ROSSMANN",
+    "FERREDOXINA",
+    "AMBIDOXINA",
+    "DNA",
+    "RNA",
+    "REPARO DO DNA",
+    "REAÇÕES REDOX",
+    "CONDENSADOS",
+    "LUCA",
+    "QUÍMICA PREBIÓTICA",
+    "FONTES HIDROTERMAIS",
+    "TERRA PRIMITIVA",
+    "ASTROBIOLOGIA",
+    "BIOQUÍMICA",
+    "UNIVERSIDADE RUTGERS",
+    "CIÊNCIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🧬 O que veio primeiro na história da vida, a química que dá energia ou a molécula que se copia?",
+    "manchete": "🚨 METABOLISMO OU REPLICAÇÃO? DUPLA PROPÕE QUE OS DOIS SURGIRAM JUNTOS NA ORIGEM DA VIDA 🚨",
+    "paragrafos": [
+      "🥚 O vídeo mostra por que a origem da vida lembra o dilema do ovo e da galinha e apresenta a proposta de dois pesquisadores da Universidade Rutgers, que recusam a escolha entre metabolismo e replicação.",
+      "🔬 As pistas estão em proteínas atuais. Um encaixe minúsculo, chamado ninho, segura tanto o fosfato do DNA e do RNA quanto aglomerados de ferro e enxofre que movimentam elétrons.",
+      "⚠️ O vídeo também explica os limites da ideia. O artigo é teórico, não traz experimento novo e cita simulações que contrariam parte do argumento, ainda à espera de testes em laboratório."
+    ],
+    "hashtags": [
+      "#OrigemDaVida",
+      "#Astrobiologia",
+      "#Metabolismo",
+      "#DNA",
+      "#RNA",
+      "#Bioquímica",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Origem da vida pode ter unido metabolismo e replicação, propõe artigo",
+    "alternativos": [
+      "Origem da vida: artigo propõe que metabolismo e replicação surgiram juntos",
+      "Origem da vida e o dilema do ovo e da galinha: dupla propõe coevolução"
+    ],
+    "linha_fina": "Artigo teórico reúne pistas em proteínas atuais e propõe que a química da energia e a cópia da informação genética evoluíram em dependência mútua.",
+    "meta_descricao": "Origem da vida: artigo teórico propõe que metabolismo e replicação surgiram juntos, com base em fósseis moleculares guardados em proteínas atuais.",
+    "slug": "origem-da-vida-metabolismo-replicacao-juntos",
+    "palavra_chave": "origem da vida",
+    "secundarias": [
+      "metabolismo",
+      "replicação",
+      "fósseis moleculares",
+      "ferro-enxofre"
+    ],
+    "contagem_palavras": 773,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, plano geral de um campo de fontes hidrotermais no fundo do oceano da Terra primitiva: chaminés minerais com crostas alaranjadas e amareladas soltam colunas de fluido escuro, entre rochas, sem animais nem plantas.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, detalhe ampliado de uma cadeia de peptídeo, feita de esferas cinza, azuis e vermelhas, curvada como um ninho em torno de um cubo de quatro esferas laranja e quatro amarelas ligadas por hastes, o aglomerado de ferro-enxofre.",
+      "paragrafo": "antes do parágrafo 6"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, gotículas arredondadas cor de âmbar em água escura, como vistas ao microscópio; no centro, duas gotículas grandes se fundem por um gargalo, com filamentos finos no interior.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

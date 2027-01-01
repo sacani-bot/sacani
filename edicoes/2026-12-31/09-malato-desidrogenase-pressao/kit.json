@@ -1,0 +1,93 @@
+{
+  "tags_maiusculas": [
+    "FOSSA DAS MARIANAS",
+    "THERMAEROBACTER MARIANENSIS",
+    "MALATO DESIDROGENASE",
+    "ENZIMAS",
+    "ALTA PRESSÃO",
+    "PRESSÃO HIDROSTÁTICA",
+    "CHALLENGER DEEP",
+    "MAR PROFUNDO",
+    "BACTÉRIAS",
+    "EXTREMÓFILOS",
+    "ASTROBIOLOGIA",
+    "PROTEÍNAS",
+    "BIOLOGIA ESTRUTURAL",
+    "CRISTALOGRAFIA DE RAIOS X",
+    "DINÂMICA MOLECULAR",
+    "SIMULAÇÃO COMPUTACIONAL",
+    "DICROÍSMO CIRCULAR",
+    "PONTES SALINAS",
+    "SÍTIO ATIVO",
+    "CICLO DE KREBS",
+    "EVOLUÇÃO",
+    "CHLOROFLEXUS AURANTIACUS",
+    "MORITELLA",
+    "TERMÓFILOS",
+    "VIDA EM AMBIENTES EXTREMOS",
+    "EUROPA",
+    "OCEANOS SUBTERRÂNEOS",
+    "LUAS GELADAS",
+    "GRENOBLE",
+    "JOURNAL OF MOLECULAR BIOLOGY"
+  ],
+  "meta_texto": {
+    "chamada": "🌊 Como uma proteína continua trabalhando sob uma pressão mil vezes maior que a do nível do mar?",
+    "manchete": "🚨 ENZIMA DE BACTÉRIA DA FOSSA DAS MARIANAS TEM “ROLHA” QUE LIMITA A ENTRADA DE ÁGUA SOB ALTA PRESSÃO 🚨",
+    "paragrafos": [
+      "🦠 O vídeo mostra a Thermaerobacter marianensis, bactéria tirada da lama a 10.897 metros de profundidade, e uma enzima dela que continua estável e ativa sob alta pressão.",
+      "🔬 A estrutura em cristal revelou uma cavidade menor, protegida por uma espécie de rolha contra a água. Nas simulações, a porta da enzima abre e fecha melhor perto da pressão ideal. 💻",
+      "🧬 O vídeo explica também a reviravolta do estudo. A análise evolutiva sugere que essa resistência não surgiu como adaptação específica ao abismo, e sim como herança da origem do gênero da bactéria."
+    ],
+    "hashtags": [
+      "#FossaDasMarianas",
+      "#MarProfundo",
+      "#Enzimas",
+      "#Bactérias",
+      "#Astrobiologia",
+      "#Extremófilos",
+      "#Evolução",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Bactéria das Marianas tem enzima com 'rolha' contra a água, diz estudo",
+    "alternativos": [
+      "Bactéria das Marianas: resistência de enzima à pressão pode ser herança",
+      "Enzima de bactéria da Fossa das Marianas resiste à pressão, diz estudo"
+    ],
+    "linha_fina": "Cavidade menor e uma alça que abre e fecha com mais facilidade nas simulações ajudam a explicar como a malato desidrogenase funciona sob alta pressão, traço que parece herdado e não moldado pelo abismo.",
+    "meta_descricao": "Bactéria das Marianas tem enzima que limita a entrada de água e segue ativa sob alta pressão; análise sugere herança evolutiva do gênero.",
+    "slug": "bacteria-das-marianas-enzima-alta-pressao",
+    "palavra_chave": "bactéria das Marianas",
+    "secundarias": [
+      "malato desidrogenase",
+      "Thermaerobacter marianensis",
+      "Fossa das Marianas",
+      "alta pressão"
+    ],
+    "contagem_palavras": 784,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, plano geral do fundo de uma fossa oceânica, com um equipamento de pesquisa sem tripulação, de armação metálica e esferas de vidro, pousado na lama clara e iluminado só pelas próprias lâmpadas em meio à escuridão total.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, detalhe molecular de uma enzima com quatro subunidades lado a lado, verde, azul-clara, amarela e magenta, uma fresta estreita no centro e moléculas de água concentradas do lado de fora.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, ampliação microscópica de bactérias em forma de bastão, em tom âmbar, retas e levemente curvas, sobre grãos cinzentos de sedimento marinho.",
+      "paragrafo": "antes do parágrafo 14"
+    }
+  ]
+}

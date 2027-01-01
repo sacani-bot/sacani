@@ -1,0 +1,32 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Foto de destaque (sem número)",
+    "pagina": 1,
+    "legenda_original": "Our ride from Antarctica to Cape Town awaits. -- Dale Andersen",
+    "legenda_pt": "O avião que levaria a equipe da Antártida à Cidade do Cabo, em foto de Dale Andersen. A fuselagem traz a palavra “Antarctica” e o modelo, Il-76TD-90VD, e a cauda leva o desenho do continente.",
+    "alt": "Grande jato cargueiro branco e vermelho, de asa alta e cauda em T, com a palavra Antarctica na fuselagem, sobre uma planície de neve; em primeiro plano, uma bandeirola vermelha num monte de neve.",
+    "credito": "Crédito: Dale T. Andersen (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Tela de rastreamento de voo no corpo do texto (sem número)",
+    "pagina": 1,
+    "legenda_original": "Here comes the plane – Flight Aware",
+    "legenda_pt": "Tela do serviço Flightradar24 com o voo ACY9010, em vermelho, já ao sul da Cidade do Cabo e a caminho da Antártida. O painel registra a partida às 8h14 no horário local (6h14 UTC), altitude de 32.025 pés (cerca de 9.760 metros) e velocidade de 488 nós (cerca de 904 km/h). A legenda do relato credita a imagem ao FlightAware, mas a marca na tela é a do Flightradar24.",
+    "alt": "Mapa do Atlântico Sul entre a América do Sul, a África e a Antártida, com dezenas de aviões amarelos sobre os continentes e um avião vermelho, o voo ACY9010, sozinho no oceano ao sul da África; à esquerda, painel com os dados do voo.",
+    "credito": "Crédito: Flightradar24 (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Quadro de webcam no corpo do texto (sem número)",
+    "pagina": 1,
+    "legenda_original": "Webcam image of our plane on the runway as boarding started",
+    "legenda_pt": "Quadro da webcam “Parking zone”, da base aérea Ultima, feito quando o embarque começava, segundo a legenda do relato. O avião aparece à esquerda, sob céu limpo, e a neve está marcada por pneus e esteiras. O carimbo indica 28 de dezembro, 14:10:18, sem informar o fuso.",
+    "alt": "Vista ampla de uma planície de neve sob céu azul, com um jato branco e vermelho estacionado à esquerda, contêineres vermelho e azul, um módulo escuro com o logotipo Ultima Antarctic Logistics, uma barraca azul em cúpula e veículos de esteira à direita.",
+    "credito": "Crédito: webcam da Ultima Antarctic Logistics (2026), via Astrobiology.com · direitos reservados, reprodução jornalística com crédito"
+  }
+]

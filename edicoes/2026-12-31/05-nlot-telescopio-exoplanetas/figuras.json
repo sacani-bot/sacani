@@ -1,0 +1,162 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1. (Top) Location of the most commonly used spectrographs for HRCCS analysis. The list is based on Table 1 in I. A. Snellen (2025) (all references therein), except for the IGRINS-1 instrument which has since been shifted from its original location in 2024. (Bottom) The visibility window in declination of exoplanet targets from the location of NLOT for the list of confirmed exoplanets. We choose an airmass upper limit of 2.0 corresponding to a minimum altitude of 30° above the horizon at Hanle. Please see Figure 11 to see the same plot with for each planet class defined in Section 2.1.",
+    "legenda_pt": "No mapa, a localização dos espectrógrafos de alta resolução mais usados no estudo de atmosferas de exoplanetas. As cores indicam a faixa de luz, do visível ao infravermelho; o tamanho do círculo, a abertura do telescópio; círculos vazados são instrumentos planejados ou em construção. A estrela laranja marca o NLOT, proposto para Hanle, na Índia. Embaixo, os exoplanetas confirmados no céu, coloridos pelo brilho da estrela na banda K. Acima da linha azul tracejada, na declinação de −27,2 graus, ficam os que o telescópio alcançaria em boa altura.",
+    "alt": "Mapa-múndi com círculos coloridos e uma estrela laranja no norte da Índia; abaixo, gráfico do céu com milhares de pontos, três estrelas amarelas e linha azul tracejada horizontal.",
+    "credito": "Crédito: Dash, Dubey e Majumdar (2026), preprint submetido à PASP, sem revisão por pares, arXiv:2612.37523 · © os autores, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 4,
+    "legenda_original": "Figure 2. The comparison of visibilities for all confirmed exoplanets throughout the year from Hanle with the visibilities computed at Mauna Kea and Cerro Paranal - the locations of most HRCCS spectrographs in the Northern and Southern hemispheres respectively. We choose to plot only those targets that are visible continuously above the 30° horizon for at least 3 hours. Both Hanle and Mauna Kea capture the densely populated Kepler field as seen in the bottom panel in Figure 1, with Hanle having 30 more observing windows per year in that declination range. The spread in number of nights for the same declination for each location represents a seasonal effect (with the number of hours before and after astronomical twilight being higher in the winter), which is modulated by the right ascension (RA) of exoplanetary systems.",
+    "legenda_pt": "Quantas noites por ano cada exoplaneta fica pelo menos três horas seguidas a mais de 30 graus de altura, conforme a declinação, que é a latitude projetada no céu. Azul é Hanle; laranja, Mauna Kea, no Havaí; vermelho, Cerro Paranal, no Chile. O sítio indiano leva vantagem no céu do norte, onde está o campo do telescópio Kepler, e perde o extremo sul, domínio do Paranal. As estrelas amarelas marcam os três planetas simulados em detalhe no estudo.",
+    "alt": "Gráfico de dispersão com três faixas curvas de pontos, azul, laranja e vermelha, e três estrelas amarelas rotuladas com nomes de planetas.",
+    "credito": "Crédito: Dash, Dubey e Majumdar (2026), preprint submetido à PASP, sem revisão por pares, arXiv:2612.37523 · © os autores, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 5,
+    "legenda_original": "Figure 3. Number of observing opportunities per year from Hanle for observing exoplanets in (Left) transmission and (Right) emission. For transiting exoplanets, a contiguous observing block at night needs to cover at least 50% of the transit of the planet with an additional 30 minute out-of-transit baseline. For exoplanets that can be observed in emission, we consider a coverage between orbital phases of 0.3-0.45 and 0.55-0.70, which are between the two quadrature points but without considering the duration of an occultation. The threshold for exoplanets in emission needs to happen in ≥2 hour observing blocks with the maximum velocity separation found from a 4 hour observing block. Both methods of observation showcase a larger number of observing opportunities for short-period exoplanets, as expected.",
+    "legenda_pt": "Oportunidades anuais de observação a partir de Hanle em função do período orbital, em escala logarítmica. À esquerda, trânsitos, quando o planeta passa diante da estrela; à direita, janelas para captar a luz do lado diurno. Cada ponto é um planeta e a cor indica a classe, dos rochosos aos jupiterianos ultraquentes. Quem dá a volta na estrela em poucos dias oferece dezenas de chances por ano; os de órbita longa, uma ou nenhuma. As estrelas amarelas são os três alvos simulados.",
+    "alt": "Dois gráficos de dispersão lado a lado, com pontos coloridos que descem da esquerda para a direita e três estrelas amarelas em cada um.",
+    "credito": "Crédito: Dash, Dubey e Majumdar (2026), preprint submetido à PASP, sem revisão por pares, arXiv:2612.37523 · © os autores, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 7,
+    "legenda_original": "Figure 4. SNR⋆ versus best-case |∆vpl| for the host stars of all confirmed exoplanets using observability criteria for (left) transmission and (right) emission blocks. The best systems fulfilling the requirements of high photon counts as well as a high-velocity difference for the planet during an observation are systems with hot Jovians.",
+    "legenda_pt": "No eixo vertical, a qualidade do sinal da estrela hospedeira acumulado em um bloco de observação; no horizontal, quanto a velocidade do planeta muda nesse intervalo, em quilômetros por segundo. À esquerda, trânsitos; à direita, blocos de quatro horas do lado diurno. A linha vertical marca 15 quilômetros por segundo, três vezes a resolução suposta do instrumento: é exigência só na emissão, e a área cinza reúne os planetas lentos demais. Os melhores alvos ficam no alto e à direita.",
+    "alt": "Dois gráficos de dispersão com nuvens densas de pontos coloridos, linha vertical tracejada, área cinza à esquerda no segundo painel e três estrelas amarelas.",
+    "credito": "Crédito: Dash, Dubey e Majumdar (2026), preprint submetido à PASP, sem revisão por pares, arXiv:2612.37523 · © os autores, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 8,
+    "legenda_original": "Figure 5. Best possible SNRplanet values versus |∆vpl| for exoplanets observed in transmission (left panels) and emission (right panel) for (top) single observing blocks and (bottom) by scaling the SNRplanet by the square root of the number of transmission or emission opportunities available across a year of observation starting 1 January 2027.",
+    "legenda_pt": "A previsão central da calculadora nlotsim: a relação sinal-ruído do planeta contra a variação de sua velocidade. Em cima, o melhor bloco único de observação; embaixo, a soma de todas as oportunidades de um ano, que é um teto teórico. À esquerda, trânsitos; à direita, luz do lado diurno. A linha horizontal marca o valor 5, limiar de detecção adotado pelos autores. Jupiterianos quentes, em vermelho, passam com mais facilidade; superterras, em azul, ficam quase todas abaixo.",
+    "alt": "Quatro gráficos de dispersão em duas fileiras, com pontos coloridos, linha horizontal traço-ponto, linhas verticais e três estrelas amarelas rotuladas em cada painel.",
+    "credito": "Crédito: Dash, Dubey e Majumdar (2026), preprint submetido à PASP, sem revisão por pares, arXiv:2612.37523 · © os autores, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 12,
+    "legenda_original": "Figure 6. The variation of airmass in the synthetic nights considered in this study:(Top) one night for WASP-76 b covering a partial transit with exposures taken after egress, (Middle) two nights of full transits for WASP-77 A b with out-of-transit exposures before and after ingress and egress respectively, and (Bottom) four nights for HAT-P-11 b with two of them covering full transits with exposures taken before and after ingress and two nights covering partial transits with exposures taken either before ingress or after egress.",
+    "legenda_pt": "As noites simuladas para os três planetas: uma para WASP-76 b, duas para WASP-77 A b e quatro para HAT-P-11 b. O eixo vertical mostra a massa de ar, isto é, quanta atmosfera terrestre a luz atravessa: 1 corresponde ao zênite e 2, a 30 graus de altura. O horizontal traz a fase orbital, com zero no meio do trânsito. Cada ponto é uma exposição, e a faixa cinza delimita o trânsito. Algumas noites cobrem só parte dele.",
+    "alt": "Três gráficos empilhados com curvas pontilhadas em forma de U ou ascendentes, em azul, verde, laranja e vermelho, sobre uma faixa vertical cinza.",
+    "credito": "Crédito: Dash, Dubey e Majumdar (2026), preprint submetido à PASP, sem revisão por pares, arXiv:2612.37523 · © os autores, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 15,
+    "legenda_original": "Figure 7. Retrieved vrest − KP maps from cross-correlation with the injected template spectrum for the case of WASP-76 b. All represents the cross-correlation directly with the spectrum injected in the synthetic night of observation and showcases very tight contours for both retrieved parameters, while the molecule-wise maps represent cross-correlation with spectral templates constructed by assuming the presence of just that species alone (along-side H2 and He). Both H2O and CO being highly abundant contribute the most to the detectability of this exoplanet, while OH is not detectable (but still has an upper limit for abundance estimation from Figure 14).",
+    "legenda_pt": "Teste de detecção com uma única noite simulada de WASP-76 b. Cada mapa compara combinações de velocidade do sistema, no eixo horizontal, e velocidade orbital do planeta, no vertical; as cores dizem com quantos sigmas cada combinação é rejeitada diante da melhor, a mais escura. As marcas verdes apontam os valores injetados pelos autores. Com o modelo completo, com água e com monóxido de carbono, a mancha é compacta e cai no alvo; com hidroxila (OH), espalha-se, sem detecção.",
+    "alt": "Quatro mapas de cores lado a lado, com pequena mancha escura central nos três primeiros, manchas largas e irregulares no quarto, marcas verdes em cruz e barra de cores.",
+    "credito": "Crédito: Dash, Dubey e Majumdar (2026), preprint submetido à PASP, sem revisão por pares, arXiv:2612.37523 · © os autores, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure 8",
+    "pagina": 17,
+    "legenda_original": "Figure 8. Retrieved vrest − KP maps from cross-correlation with the injected template spectrum for the case of WASP-77A b. All represents the cross-correlation directly with the spectrum injected in the two synthetic nights of observation. While the injected signal is detectable for both synthetic nights (top row), the shape of the contours differs for each night. Combining both nights provides a much tighter detection (bottom row left panel). The combined H2O detection (bottom row right panel) is also tight and very similar to the combined total detection, showcasing that almost all the signal is coming from cross-correlation with H2O lines.",
+    "legenda_pt": "Duas noites simuladas de WASP-77 A b. Na fileira de cima, cada noite isolada: o sinal aparece perto dos valores injetados, indicados pelas marcas verdes, mas a forma da mancha muda de uma para outra. Embaixo, a soma das duas, com todas as moléculas e só com água. As cores indicam, em sigmas, a rejeição de cada par de velocidades em relação ao melhor. A combinação estreita a mancha, e os dois mapas inferiores quase iguais mostram que a água domina o sinal.",
+    "alt": "Quatro mapas de cores em duas fileiras, cada um com mancha oval escura no centro sobre fundo amarelo-claro, marcas verdes em cruz e barras de cores.",
+    "credito": "Crédito: Dash, Dubey e Majumdar (2026), preprint submetido à PASP, sem revisão por pares, arXiv:2612.37523 · © os autores, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure 9",
+    "pagina": 19,
+    "legenda_original": "Figure 9. Retrieved vrest − KP maps from cross-correlation with the injected template spectrum for the case of HAT-P-11 b. All represents the cross-correlation directly with the spectrum injected in the four synthetic nights of observation. While the injected signal is only marginally constrained for all synthetic nights (top row), the shape of the contours varies per night. Combining all four nights provides a much tighter constraint on the retrieved parameters (bottom row left-most panel). The combined CH4 and NH3 maps (bottom row middle and right-most panels) also showcase detections for each molecular template separately, but each with much looser contours compared to the case with all molecules included.",
+    "legenda_pt": "O caso mais difícil, HAT-P-11 b, em quatro noites simuladas. Em cima, cada noite sozinha: a faixa escura diagonal é longa e surgem estruturas espúrias, porque a velocidade do planeta muda pouco durante o trânsito e as duas grandezas dos eixos se confundem. Embaixo, a soma das quatro noites com todas as moléculas, só com metano e só com amônia. A faixa encolhe e passa pelos valores injetados, nas marcas verdes, embora continue alongada nos mapas de cada molécula.",
+    "alt": "Sete mapas de cores em duas fileiras, com faixas diagonais escuras sobre fundo amarelo-claro, marcas verdes em cruz e barras de cores.",
+    "credito": "Crédito: Dash, Dubey e Majumdar (2026), preprint submetido à PASP, sem revisão por pares, arXiv:2612.37523 · © os autores, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure 10",
+    "pagina": 28,
+    "legenda_original": "Figure 10. Cumulative number of confirmed exoplanets reaching SNRplanet = 5 as a function of the number of co-added events, for transmission (left) and emission (right). Solid lines give the number reaching the threshold within a given number of events, separated by planet class with the total for all classes in black. The dashed black line additionally requires that this many events are available within a year from Hanle, after applying a 72% usable-night fraction reported in G. Anupama et al. (2022). Dotted vertical lines mark 3, 5 and 10 events.",
+    "legenda_pt": "Quantos planetas se tornam detectáveis à medida que se somam observações, de uma a cem. À esquerda, trânsitos; à direita, luz do lado diurno. As linhas coloridas separam as classes e a preta contínua soma todas. A preta tracejada conta só os planetas que oferecem esse número de eventos em um ano, descontadas as noites ruins de Hanle. Nos trânsitos, a distância entre as duas linhas pretas cresce depois de alguns eventos: falta calendário, não apenas luz.",
+    "alt": "Dois gráficos de linhas em degraus, com curvas coloridas, uma preta contínua e uma preta tracejada, e três linhas verticais pontilhadas.",
+    "credito": "Crédito: Dash, Dubey e Majumdar (2026), preprint submetido à PASP, sem revisão por pares, arXiv:2612.37523 · © os autores, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure 11",
+    "pagina": 28,
+    "legenda_original": "Figure 11. The visibility window in declination of exoplanet targets from the location of NLOT for the list of confirmed exoplanets, now grouped (and coloured) by the exoplanet classes as defined in Section 2.1.",
+    "legenda_pt": "O céu dos exoplanetas confirmados, separado por classe de tamanho e temperatura. Cada quadro destaca em cor uma classe e deixa as demais em cinza-claro; os eixos são as coordenadas celestes. Abaixo da linha azul tracejada, na área sombreada, estão os planetas que não sobem a pelo menos 30 graus em Hanle. O aglomerado no alto, à direita, é o campo observado pelo telescópio Kepler, e a curva é a eclíptica, seguida pela missão K2. Todas as classes têm representantes ao alcance.",
+    "alt": "Seis quadros com pontos coloridos espalhados, um aglomerado denso no canto superior direito, uma curva ondulada e uma linha azul tracejada horizontal.",
+    "credito": "Crédito: Dash, Dubey e Majumdar (2026), preprint submetido à PASP, sem revisão por pares, arXiv:2612.37523 · © os autores, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure 12",
+    "pagina": 29,
+    "legenda_original": "Figure 12. The signal contrast between the exoplanet and its host star in (left) transmission and (right) emission. For transmission, we have assumed that rocky exoplanets and super-Earths have water rich atmospheres, while more massive exoplanets have H2-He dominated atmospheres. The flux ratio in emission comes from assuming blackbodies at the effective and equilibrium temperatures for the star and exoplanet respectively, with these values and their radii obtained from the downloaded archive data. Hot and ultra-hot Jovians always have the best signal contrasts whereas rocky exoplanets and super-Earths have the worst. The contrast also increases with decreasing orbital period which means that the ultra-hot rocky and super-Earth population also have better contrasts in emission due to their high equilibrium temperatures. We note that for flux ratios in emission we have simply calculated the contrast at a particular wavelength of 2.159 µm, but a more robust scaling will need an integration of the black body spectrum over the wavelength before division.",
+    "legenda_pt": "O tamanho do desafio: quanto do brilho da estrela corresponde ao sinal do planeta, conforme o período orbital, em escala logarítmica. À esquerda, a contribuição da atmosfera no trânsito; à direita, a razão entre a luz do lado diurno e a da estrela em 2,159 micrômetros. Jupiterianos quentes e ultraquentes, em vermelho, ocupam o topo; superterras e rochosos, a base. Na transmissão, o cálculo supõe vapor d’água nos planetas pequenos e hidrogênio com hélio nos maiores.",
+    "alt": "Dois gráficos de dispersão com nuvens de pontos vermelhos, verdes e azuis em faixas que descem para a direita, com escalas logarítmicas.",
+    "credito": "Crédito: Dash, Dubey e Majumdar (2026), preprint submetido à PASP, sem revisão por pares, arXiv:2612.37523 · © os autores, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure 13",
+    "pagina": 29,
+    "legenda_original": "Figure 13. A 3-parameter retrieval corner plot for WASP-76 b showcasing a retrieved value of log(S) very close to zero, indicating a preferred scale factor of ∼1 as expected from reprocessing our model templates before cross-correlation with detrended datasets.",
+    "legenda_pt": "Um teste de controle com WASP-76 b: o programa recebe o mesmo espectro injetado e tenta recuperar só três números, a velocidade do sistema, a velocidade orbital do planeta e um fator de escala. As curvas mostram a probabilidade de cada valor, e as manchas, como eles se relacionam aos pares. As linhas vermelhas tracejadas são os valores verdadeiros. O fator de escala sai próximo de zero em logaritmo, como esperado, mas as velocidades aparecem um pouco deslocadas.",
+    "alt": "Diagrama triangular com três curvas em forma de sino, três painéis de manchas concêntricas em azul-acinzentado e lilás, e linhas vermelhas tracejadas.",
+    "credito": "Crédito: Dash, Dubey e Majumdar (2026), preprint submetido à PASP, sem revisão por pares, arXiv:2612.37523 · © os autores, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure 14",
+    "pagina": 30,
+    "legenda_original": "Figure 14. A free-retrieval corner plot and the retrieved median P-T profile with 1-σ contours for the case of one partial simulated transit with WASP-76 b.",
+    "legenda_pt": "O que a análise recupera da atmosfera de WASP-76 b com um único trânsito parcial simulado. O triângulo de painéis mostra a probabilidade de cada parâmetro e as relações entre eles: temperatura em laranja, órbita em azul, escala em lilás e química em verde. No alto, à direita, a temperatura e as abundâncias por pressão; tracejado é o que foi injetado. Água e monóxido de carbono ficam bem delimitados, com a água abaixo do valor verdadeiro; a hidroxila tem só limite superior.",
+    "alt": "Diagrama triangular com dezenas de painéis de manchas concêntricas em laranja, azul, lilás e verde, e dois gráficos menores de linhas no canto superior direito.",
+    "credito": "Crédito: Dash, Dubey e Majumdar (2026), preprint submetido à PASP, sem revisão por pares, arXiv:2612.37523 · © os autores, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure 15",
+    "pagina": 30,
+    "legenda_original": "Figure 15. A free-retrieval corner plot and the retrieved median P-T profile with 1-σ contours for the case of two simulated transits with WASP-77A b.",
+    "legenda_pt": "A mesma análise para WASP-77 A b, com dois trânsitos simulados. Em azul, as velocidades são recuperadas perto dos valores injetados, em vermelho tracejado. Em verde, a água aparece com margem larga e o monóxido de carbono, só como limite superior, por causa da longa cauda para valores baixos. No gráfico de temperatura, à direita, a curva recuperada, em laranja, é mais quente que a injetada na região sondada, a faixa cinza. Parâmetros de curva achatada não foram determinados.",
+    "alt": "Diagrama triangular de painéis com manchas concêntricas em laranja, azul, lilás e verde, com gráficos de temperatura e de abundâncias no canto superior direito.",
+    "credito": "Crédito: Dash, Dubey e Majumdar (2026), preprint submetido à PASP, sem revisão por pares, arXiv:2612.37523 · © os autores, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure 16",
+    "pagina": 30,
+    "legenda_original": "Figure 16. A free-retrieval corner plot and the retrieved median P-T profile with 1-σ contours for the case of four simulated transits with HAT-P-11 b.",
+    "legenda_pt": "Resultado para HAT-P-11 b, com quatro trânsitos simulados. Os painéis seguem o mesmo código de cores: temperatura em laranja, órbita em azul, escala em lilás e química em verde. Amônia e metano têm abundâncias amplas e presas uma à outra, como mostra a mancha diagonal entre os dois; água e sulfeto de hidrogênio recebem apenas limites superiores. À direita, a temperatura recuperada fica acima da injetada, em vermelho tracejado, tendência que se repete nos três planetas do estudo.",
+    "alt": "Diagrama triangular de painéis com manchas concêntricas em laranja, azul, lilás e verde, uma delas em diagonal estreita, e dois gráficos de linhas no canto superior direito.",
+    "credito": "Crédito: Dash, Dubey e Majumdar (2026), preprint submetido à PASP, sem revisão por pares, arXiv:2612.37523 · © os autores, reprodução para fins jornalísticos"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+    "legenda": "Concepção artística de um equipamento de pesquisa no fundo de uma fossa oceânica, ambiente como o da lama de onde saiu a bactéria Thermaerobacter marianensis. O modelo do equipamento, o relevo e a iluminação são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Equipamento de metal com esferas de vidro e duas lâmpadas acesas, pousado em lama clara no fundo escuro do oceano.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+    "legenda": "Concepção artística de uma enzima formada por quatro partes, com uma cavidade estreita no centro e moléculas de água em volta. Cores, brilho e tamanhos são escolhas do desenho; a forma é aproximada e não reproduz a estrutura cristalográfica.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Quatro blocos de proteína, verde, azul-claro, amarelo e magenta, em torno de uma fresta central, cercados de moléculas de água vermelhas e brancas.",
+    "antes_do_paragrafo": 8
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+    "legenda": "Concepção artística de bactérias em forma de bastão entre grãos de sedimento marinho, numa ampliação impossível a olho nu. O formato segue a descrição da Thermaerobacter marianensis; as cores, a textura e a quantidade de células são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Bactérias alongadas em tom âmbar, muito ampliadas, sobre grãos minerais cinzentos.",
+    "antes_do_paragrafo": 14
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+    "legenda": "Concepção artística de Europa, lua de Júpiter, em corte, com a crosta de gelo sobre um oceano e o fundo rochoso. O corte, as cores, a claridade na água e as espessuras são escolhas do desenho, sem escala; a comparação é da redação, não do estudo.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Corte de uma lua gelada com crosta de gelo, oceano escuro e fundo rochoso, e Júpiter no céu.",
+    "antes_do_paragrafo": 16
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+    "legenda": "Concepção artística de um planeta rochoso com atmosfera fina na órbita de uma anã vermelha, o tipo de estrela em que a linha costeira cósmica começa a ser testada. Relevo, cores e distância entre os dois são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Planeta rochoso ocre com fina borda atmosférica clara, à direita, e uma pequena estrela alaranjada ao longe, à esquerda.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+    "legenda": "Concepção artística de uma atmosfera escapando de um planeta rochoso sob a radiação de alta energia de uma anã vermelha ativa. A cor e o brilho do gás, as crateras e a proximidade da estrela são escolhas do desenho, fora de escala.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Estrela alaranjada com arco de plasma à esquerda e planeta rochoso com crateras à direita, com um véu azulado de gás se afastando dele.",
+    "antes_do_paragrafo": 8
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+    "legenda": "Concepção artística de dois mundos rochosos em lados opostos da linha costeira cósmica: um sem ar, com crateras, e outro maior, com nuvens e atmosfera. Cores, tamanhos, proximidade e o brilho alaranjado na borda do mundo sem ar são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Planeta cinzento com crateras ao lado de um planeta maior, avermelhado, com nuvens claras e borda atmosférica tênue.",
+    "antes_do_paragrafo": 13
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+    "legenda": "Concepção artística da superfície de um mundo de lava ultraquente, onde gases liberados pelo oceano de magma poderiam repor a atmosfera perdida para o espaço. A paisagem, as cores e o tamanho da estrela no céu são imaginados.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Magma incandescente entre rochas escuras, com vapores, céu âmbar e uma grande estrela alaranjada no horizonte.",
+    "antes_do_paragrafo": 14
+  }
+]

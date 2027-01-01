@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "MICADO",
+    "ELT",
+    "AF LEP B",
+    "EXOPLANETAS",
+    "ATMOSFERA DE EXOPLANETAS",
+    "IMAGEM DIRETA",
+    "ESPECTROSCOPIA",
+    "ESPECTROSCOPIA DE FENDA LONGA",
+    "EXTREMELY LARGE TELESCOPE",
+    "TELESCÓPIO GIGANTE",
+    "ESO",
+    "VLT",
+    "GRAVITY",
+    "SPHERE",
+    "SPECKLES",
+    "ÓPTICA ADAPTATIVA",
+    "INFRAVERMELHO PRÓXIMO",
+    "PLANETAS GIGANTES",
+    "GIGANTES GASOSOS",
+    "PLANETAS JOVENS",
+    "SIMULAÇÃO",
+    "FORMOSA",
+    "MISTHIC",
+    "OBSERVATÓRIO DE PARIS",
+    "FORMAÇÃO DE PLANETAS",
+    "METALICIDADE",
+    "CHILE",
+    "ASTROBIOLOGIA",
+    "ASTRONOMIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 O telescópio gigante ELT ainda nem abriu os olhos, mas uma simulação já indica o que ele poderá ler no ar de outro mundo!",
+    "manchete": "🚨 SIMULAÇÃO INDICA QUE O MICADO, DO ELT, PODERÁ DECIFRAR A ATMOSFERA DE UM EXOPLANETA EM 30 MINUTOS 🚨",
+    "paragrafos": [
+      "🪐 O vídeo mostra como pesquisadores simularam 30 minutos de observação de um planeta como AF Lep b, gigante jovem a 87 anos-luz, com o MICADO, primeiro instrumento do telescópio ELT.",
+      "💻 No teste, feito só em computador, temperatura e composição do planeta artificial foram recuperadas com erro abaixo de 1%, mesmo com a luz da estrela atrapalhando. Segundo os autores, um programa de nove horas do GRAVITY cairia para meia hora.",
+      "⚠️ O vídeo explica também os limites: o ELT só deve começar a observar em 2030, e a simulação deixou de fora efeitos como a absorção da luz pelo ar da Terra."
+    ],
+    "hashtags": [
+      "#MICADO",
+      "#ELT",
+      "#AFLepb",
+      "#Exoplanetas",
+      "#Telescópio",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "MICADO poderá ler a atmosfera de exoplaneta em meia hora, diz estudo",
+    "alternativos": [
+      "MICADO, do ELT, faz 'simulado com gabarito' antes de observar exoplanetas",
+      "ELT poderá estudar o planeta AF Lep b em 30 minutos, indica simulação"
+    ],
+    "linha_fina": "Simulações do primeiro instrumento do ELT recuperam temperatura e composição de um planeta como AF Lep b com erro abaixo de 1%, mesmo com a luz da estrela nos dados.",
+    "meta_descricao": "MICADO, do ELT, poderá analisar a atmosfera de um planeta como AF Lep b em 30 minutos, com erro abaixo de 1%, segundo simulações.",
+    "slug": "micado-elt-atmosfera-exoplaneta-af-lep-b-simulacao",
+    "palavra_chave": "MICADO",
+    "secundarias": [
+      "AF Lep b",
+      "ELT",
+      "exoplanetas",
+      "imagem direta"
+    ],
+    "contagem_palavras": 809,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, planeta gigante gasoso jovem com faixas de nuvens creme, âmbar e marrons no lado iluminado e brilho vermelho-escuro no lado noturno, com a estrela branco-amarelada ao longe, à esquerda.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, detalhe de uma placa metálica preta com fenda vertical estreita no centro de uma mancha de luz branca e, atrás dela, um elemento óptico e uma faixa com as cores do arco-íris sobre a mesa.",
+      "paragrafo": "antes do parágrafo 6"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, interior da cúpula aberta de um telescópio gigante, com espelho de segmentos hexagonais em treliça de aço, três pessoas de capacete ao longe, sem rosto visível, e montanhas desérticas sob céu azul-escuro.",
+      "paragrafo": "antes do parágrafo 11"
+    }
+  ]
+}

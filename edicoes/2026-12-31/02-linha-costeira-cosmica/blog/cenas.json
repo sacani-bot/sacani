@@ -1,0 +1,34 @@
+[
+ {
+  "n": 1,
+  "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+  "cena": "Plano geral do espaço: à direita, um planeta rochoso de relevo ocre, com fina camada clara de atmosfera na borda iluminada e o lado noturno escuro; à esquerda, ao longe, uma anã vermelha.",
+  "trecho": "A pergunta central: quais exoplanetas rochosos conseguem manter atmosfera",
+  "legenda": "Concepção artística de um planeta rochoso com atmosfera fina na órbita de uma anã vermelha, o tipo de estrela em que a linha costeira cósmica começa a ser testada. Relevo, cores e distância entre os dois são escolhas do desenho.",
+  "alt": "Planeta rochoso ocre com fina borda atmosférica clara, à direita, e uma pequena estrela alaranjada ao longe, à esquerda."
+ },
+ {
+  "n": 2,
+  "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+  "cena": "À esquerda, a borda de uma anã vermelha com um grande arco de plasma; à direita, um planeta rochoso com crateras, do qual um véu azulado de gás escapa no sentido oposto ao da estrela.",
+  "trecho": "O escape atmosférico provocado pela radiação de alta energia da estrela",
+  "legenda": "Concepção artística de uma atmosfera escapando de um planeta rochoso sob a radiação de alta energia de uma anã vermelha ativa. A cor e o brilho do gás, as crateras e a proximidade da estrela são escolhas do desenho, fora de escala.",
+  "alt": "Estrela alaranjada com arco de plasma à esquerda e planeta rochoso com crateras à direita, com um véu azulado de gás se afastando dele."
+ },
+ {
+  "n": 3,
+  "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+  "cena": "Dois planetas rochosos: à esquerda, um menor, cinzento, sem ar e cheio de crateras; à direita, outro maior, avermelhado, cortado pelo quadro, com nuvens claras e atmosfera na borda.",
+  "trecho": "Os dois lados da linha costeira cósmica: mundos sem ar e mundos com atmosfera",
+  "legenda": "Concepção artística de dois mundos rochosos em lados opostos da linha costeira cósmica: um sem ar, com crateras, e outro maior, com nuvens e atmosfera. Cores, tamanhos, proximidade e o brilho alaranjado na borda do mundo sem ar são escolhas do desenho.",
+  "alt": "Planeta cinzento com crateras ao lado de um planeta maior, avermelhado, com nuvens claras e borda atmosférica tênue."
+ },
+ {
+  "n": 4,
+  "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+  "cena": "Vista da superfície de um mundo de lava: placas e rochas escuras sobre magma incandescente, vapores subindo para um céu âmbar e enevoado, e a estrela enorme no horizonte.",
+  "trecho": "Mundos de lava ultraquentes que podem sustentar atmosfera ligada a um oceano de magma",
+  "legenda": "Concepção artística da superfície de um mundo de lava ultraquente, onde gases liberados pelo oceano de magma poderiam repor a atmosfera perdida para o espaço. A paisagem, as cores e o tamanho da estrela no céu são imaginados.",
+  "alt": "Magma incandescente entre rochas escuras, com vapores, céu âmbar e uma grande estrela alaranjada no horizonte."
+ }
+]

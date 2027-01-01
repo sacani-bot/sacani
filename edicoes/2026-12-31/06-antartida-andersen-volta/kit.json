@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "DALE ANDERSEN",
+    "ANTÁRTIDA",
+    "VOLTA DA ANTÁRTIDA",
+    "LAGO UNTERSEE",
+    "ASTROBIOLOGIA",
+    "INSTITUTO SETI",
+    "CENTRO CARL SAGAN",
+    "ASTROBIOLOGY.COM",
+    "KEITH COWING",
+    "RELATO DE CAMPO",
+    "EXPEDIÇÃO ANTÁRTICA",
+    "BASE AÉREA ULTIMA",
+    "ULTIMA ANTARCTIC LOGISTICS",
+    "PISTA DE GELO",
+    "TERRA DA RAINHA MAUD",
+    "CIDADE DO CABO",
+    "ILYUSHIN IL-76",
+    "AVIÃO CARGUEIRO",
+    "FLIGHTRADAR24",
+    "NUVENS LENTICULARES",
+    "NUVENS CIRROS",
+    "BRANCO TOTAL",
+    "TEMPESTADE ANTÁRTICA",
+    "CIANOBACTÉRIAS",
+    "ESTROMATÓLITOS",
+    "TAPETES MICROBIANOS",
+    "TERRA PRIMITIVA",
+    "MARTE",
+    "LUAS GELADAS",
+    "OCEANO AUSTRAL"
+  ],
+  "meta_texto": {
+    "chamada": "✈️ O céu abriu na Antártida, o avião chegou e a equipe de Dale Andersen finalmente voltou para casa!",
+    "manchete": "🚨 DEPOIS DE TREZE DIAS DE CÉU CINZA NA ANTÁRTIDA, O AVIÃO CHEGA E A EQUIPE DE DALE ANDERSEN VOLTA PARA CASA 🚨",
+    "paragrafos": [
+      "🌤️ O vídeo mostra como o céu se abriu em 28 de dezembro sobre a base aérea Ultima, na Antártida, depois de treze dias de tempo cinzento, e um cargueiro Il-76 chegou para buscar a equipe de Dale Andersen.",
+      "🧊 Você vai rever a temporada no lago Untersee, coberto por cerca de 3 metros de gelo permanente, onde micróbios erguem cones parecidos com os da Terra de 3,45 bilhões de anos atrás.",
+      "🏠 E vai saber o que Andersen contou no dia 30, com todos já em casa, e o que o relato ainda não informa, como os resultados científicos da expedição. 🔬"
+    ],
+    "hashtags": [
+      "#SpaceToday",
+      "#Antártida",
+      "#DaleAndersen",
+      "#Astrobiologia",
+      "#LagoUntersee",
+      "#InstitutoSETI",
+      "#Il76",
+      "#Ciência"
+    ]
+  },
+  "seo": {
+    "titulo": "Volta da Antártida: equipe chega em casa após 13 dias de céu cinza",
+    "alternativos": [
+      "Dale Andersen e equipe deixam a Antártida após treze dias de céu cinza",
+      "Céu abre na Antártida, e equipe do lago Untersee enfim volta para casa"
+    ],
+    "linha_fina": "Em relato publicado em 31 de dezembro, o astrobiólogo Dale Andersen conta como o céu se abriu sobre a base aérea Ultima no dia 28 e informa que toda a equipe da temporada no lago Untersee já está em casa.",
+    "meta_descricao": "Volta da Antártida: após treze dias de céu cinza, avião busca a equipe de Dale Andersen, que estudou o lago Untersee; todos já estão em casa.",
+    "slug": "volta-da-antartida-dale-andersen-lago-untersee",
+    "palavra_chave": "volta da Antártida",
+    "secundarias": [
+      "Dale Andersen",
+      "lago Untersee",
+      "base aérea Ultima",
+      "Cidade do Cabo"
+    ],
+    "contagem_palavras": 815,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, avião cargueiro quadrimotor a jato, de asa alta, parado numa pista de gelo antártica sob céu azul profundo, com faixas de cirros e nuvens lenticulares ao longe, sem pessoas, textos ou logotipos.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, corte do lago Untersee, com a camada de gelo permanente em cima e, no fundo escuro, tapetes de micróbios com estromatólitos cônicos de até meio metro, sem pessoas ou textos.",
+      "paragrafo": "antes do parágrafo 9"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, base aérea de cabanas sobre o gelo durante nevasca em plena claridade, com ondulações de neve no chão, uma corda-guia em estacas de bambu e horizonte apagado, sem pessoas, textos ou logotipos.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

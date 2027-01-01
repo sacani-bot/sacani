@@ -1,0 +1,34 @@
+[
+ {
+  "n": 1,
+  "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+  "cena": "Plano geral, em preto e branco, de uma planície marciana com o Sol baixo, placas claras e rachadas de crosta de sal no solo, rochas escuras e colinas em camadas ao fundo.",
+  "trecho": "O ambiente atual da superfície de Marte e as crostas de sal como possível refúgio",
+  "legenda": "Concepção artística de uma planície de Marte com o Sol baixo e crostas de sal rachadas sobre o solo. Depósitos de sal que absorvem água estão entre os alvos sugeridos pelos autores; o preto e branco, o relevo e a extensão do sal são escolhas do desenho.",
+  "alt": "Imagem em preto e branco de planície rochosa com placas claras de sal rachado em primeiro plano, colinas ao fundo e Sol pequeno e baixo no céu."
+ },
+ {
+  "n": 2,
+  "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+  "cena": "Bloco de crosta de sal translúcida em corte, ampliado, sobre o solo avermelhado de Marte, com uma faixa fina e esverdeada de micróbios hipotéticos no interior dos cristais.",
+  "trecho": "O micróbio hipotético que viveria de um a dois milímetros abaixo da superfície da crosta de sal",
+  "legenda": "Concepção artística de um bloco de crosta de sal em corte ampliado, com uma faixa de micróbios hipotéticos abrigada sob os cristais. Na proposta, eles viveriam a um ou dois milímetros da superfície; cor, escala e posição da faixa são escolhas do desenho.",
+  "alt": "Bloco de cristais de sal translúcidos com fina faixa esverdeada no interior, apoiado em solo avermelhado, com deserto desfocado ao fundo."
+ },
+ {
+  "n": 3,
+  "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+  "cena": "Macrofotografia de cristais de sal entre grãos de solo avermelhado: alguns secos, um deles molhado e com gotas de salmoura, e vestígios de geada nos grãos.",
+  "trecho": "A deliquescência: sais higroscópicos que captam água do vapor da atmosfera",
+  "legenda": "Concepção artística de cristais de sal que captam vapor de água do ar e se cobrem de salmoura, processo chamado deliquescência. A ampliação, a geada e o tamanho das gotas são escolhas do desenho; em Marte, a água líquida é extremamente escassa.",
+  "alt": "Cristais translúcidos entre grãos avermelhados com geada; um cristal está molhado e tem duas gotas na ponta."
+ },
+ {
+  "n": 4,
+  "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+  "cena": "Interior de um grande tubo de lava marciano, com um feixe de luz que entra por uma abertura no teto sobre um monte de areia e um robô de seis rodas que ilumina a parede.",
+  "trecho": "Tubos de lava e subsolo como alvos de futuras missões de busca por vida",
+  "legenda": "Concepção artística de um robô no interior de um tubo de lava em Marte, iluminado por uma abertura no teto. As cavernas protegeriam da radiação e são alvo sugerido para missões futuras; o robô e as dimensões são escolhas do desenho.",
+  "alt": "Caverna escura de rocha com feixe de luz vindo de abertura no teto, monte de areia avermelhada e robô com rodas de farol aceso."
+ }
+]

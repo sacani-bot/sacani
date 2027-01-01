@@ -1,0 +1,30 @@
+[
+  {
+    "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+    "legenda": "Concepção artística de um campo de fontes hidrotermais no oceano da Terra primitiva, ambiente rico em compostos de ferro e enxofre. A forma das chaminés, as cores e a iluminação são escolhas do desenho; ali, a olho nu, seria escuro.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Chaminés minerais com crostas alaranjadas e amareladas soltam colunas de fluido escuro no fundo de um oceano azul, ao lado de um campo de rochas.",
+    "antes_do_paragrafo": 1
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+    "legenda": "Concepção artística de um peptídeo curvado como ninho em torno de um aglomerado de ferro (laranja) e enxofre (amarelo). Essa ampliação não existiria a olho nu; cores, hastes, proporções e número de átomos são escolhas do desenho, não um modelo molecular.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Cadeia curva de esferas cinza, azuis e vermelhas acolhe um cubo formado por esferas laranja e amarelas ligadas por hastes.",
+    "antes_do_paragrafo": 6
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+    "legenda": "Concepção artística de uma proteína de reparo presa ao DNA, com uma abertura desenhada para mostrar o aglomerado de ferro-enxofre em seu interior. A ampliação não existiria a olho nu; abertura, cores, brilho, posição e proporções são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Dupla hélice azul-clara atravessa uma proteína cinza e rugosa; por uma abertura nela se vê um aglomerado de esferas laranja e amarelas.",
+    "antes_do_paragrafo": 12
+  },
+  {
+    "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+    "legenda": "Concepção artística de condensados, gotículas sem membrana formadas por peptídeos e RNA, que podem ter concentrado ingredientes da química pré-biótica. A escala é microscópica; a cor âmbar, as bordas brilhantes e os filamentos internos são escolhas do desenho.",
+    "credito": "Ilustração: Space Today, gerada por inteligência artificial",
+    "alt": "Duas gotículas grandes cor de âmbar, com filamentos finos dentro, unem-se por um gargalo, cercadas de gotículas menores em fundo azul-escuro.",
+    "antes_do_paragrafo": 14
+  }
+]

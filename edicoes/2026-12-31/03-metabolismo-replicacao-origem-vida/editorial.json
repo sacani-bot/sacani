@@ -1,0 +1,52 @@
+{
+  "cartola": "ORIGEM DA VIDA",
+  "titulo": "Metabolismo e replicação podem ter surgido juntos na origem da vida, propõem pesquisadores",
+  "linha_fina": "Artigo de perspectiva reúne “fósseis moleculares” guardados em proteínas atuais para recusar a escolha entre energia e informação",
+  "chamada_redes": "🧬 O que veio primeiro na origem da vida, a energia ou a informação?\n🔬 Dois pesquisadores da Rutgers propõem que metabolismo e replicação surgiram juntos e buscam pistas nas proteínas de hoje. É uma hipótese, ainda sem demonstração.\n#OrigemDaVida #Astrobiologia #Bioquímica #OriginOfLife #Astrobiology",
+  "tags_blog": [
+    "ORIGEM DA VIDA",
+    "METABOLISMO",
+    "REPLICAÇÃO",
+    "METABOLISMO PRIMEIRO",
+    "REPLICAÇÃO PRIMEIRO",
+    "COEVOLUÇÃO",
+    "FÓSSEIS MOLECULARES",
+    "FERRO-ENXOFRE",
+    "FOSFATO",
+    "PEPTÍDEOS",
+    "AMINOÁCIDOS",
+    "PROTEÍNAS",
+    "ENZIMAS",
+    "DOBRA DE ROSSMANN",
+    "FERREDOXINA",
+    "AMBIDOXINA",
+    "DNA",
+    "RNA",
+    "REPARO DO DNA",
+    "REAÇÕES REDOX",
+    "CONDENSADOS",
+    "LUCA",
+    "QUÍMICA PREBIÓTICA",
+    "FONTES HIDROTERMAIS",
+    "TERRA PRIMITIVA",
+    "ASTROBIOLOGIA",
+    "BIOQUÍMICA",
+    "UNIVERSIDADE RUTGERS",
+    "CIÊNCIA",
+    "SPACE TODAY"
+  ],
+  "estimativa_palavras": 4968,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Nanda, V.; Falkowski, P. G. (2026). The primary conundrum in the origin of life: metabolism versus replication. Journal of the Royal Society Interface, 23(245), 20260249",
+      "url": "https://doi.org/10.1098/rsif.2026.0249",
+      "papel": "texto integral lido para a reportagem e origem da figura"
+    },
+    {
+      "titulo": "Astrobiology.com: The Primary Conundrum In The Origin Of Life: Metabolism Versus Replication",
+      "url": "https://astrobiology.com/2026/12/31/the-primary-conundrum-in-the-origin-of-life-metabolism-versus-replication/",
+      "papel": "post que indicou o artigo"
+    }
+  ]
+}

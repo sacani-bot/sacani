@@ -1,0 +1,92 @@
+{
+  "tags_maiusculas": [
+    "NLOT",
+    "TELESCÓPIO NLOT",
+    "EXOPLANETAS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "ATMOSFERA",
+    "TELESCÓPIO",
+    "TELESCÓPIO GIGANTE",
+    "ÍNDIA",
+    "HANLE",
+    "HIMALAIA",
+    "ASTRONOMIA INDIANA",
+    "ESPECTROSCOPIA",
+    "ESPECTRÓGRAFO",
+    "ALTA RESOLUÇÃO",
+    "INFRAVERMELHO PRÓXIMO",
+    "CORRELAÇÃO CRUZADA",
+    "TRÂNSITO PLANETÁRIO",
+    "JÚPITER QUENTE",
+    "JÚPITER ULTRAQUENTE",
+    "SUBNETUNOS",
+    "SUPERTERRAS",
+    "WASP-76 B",
+    "WASP-77 A B",
+    "HAT-P-11 B",
+    "ÁGUA",
+    "MONÓXIDO DE CARBONO",
+    "METANO",
+    "SIMULAÇÃO",
+    "ASTRONOMIA",
+    "SPACE TODAY"
+  ],
+  "meta_texto": {
+    "chamada": "🔭 E se um telescópio gigante no Himalaia pudesse ler o ar de outros mundos?",
+    "manchete": "🚨 TELESCÓPIO PROPOSTO NA ÍNDIA PODERIA ALCANÇAR, NO MELHOR CASO, A ATMOSFERA DE 131 EXOPLANETAS EM UM TRÂNSITO CADA 🚨",
+    "paragrafos": [
+      "🏔️ O vídeo mostra o NLOT, telescópio de 13,7 metros proposto para Hanle, na Índia. Ele ainda não existe, mas três pesquisadores calcularam quais atmosferas de exoplanetas poderia detectar.",
+      "🪐 No melhor caso, seriam 131 planetas em um único trânsito e 268 em uma observação de quatro horas do lado diurno. Os gigantes quentes dominam as duas listas.",
+      "💻 O vídeo mostra também o teste com três planetas simulados. WASP-76 b pediu uma noite, WASP-77 A b pediu duas e HAT-P-11 b, quatro. O estudo ainda não passou por revisão por pares. 🌌"
+    ],
+    "hashtags": [
+      "#NLOT",
+      "#Exoplanetas",
+      "#Telescópio",
+      "#Índia",
+      "#Atmosferas",
+      "#Astronomia",
+      "#Ciência",
+      "#SpaceToday"
+    ]
+  },
+  "seo": {
+    "titulo": "Telescópio NLOT, no melhor caso, 'farejaria' o ar de centenas de mundos",
+    "alternativos": [
+      "Telescópio NLOT: simulação estima até 131 atmosferas em um trânsito cada",
+      "Telescópio NLOT, proposto na Índia, é testado em três mundos simulados"
+    ],
+    "linha_fina": "Simulação estima que o telescópio de 13,7 metros proposto para a Índia alcançaria, no melhor caso, a atmosfera de 131 exoplanetas em um único trânsito de cada um, mas testes mais realistas pedem mais noites.",
+    "meta_descricao": "Telescópio NLOT, proposto para a Índia, alcançaria no melhor caso 131 atmosferas de exoplanetas em um trânsito cada, estima simulação.",
+    "slug": "telescopio-nlot-india-atmosferas-exoplanetas",
+    "palavra_chave": "telescópio NLOT",
+    "secundarias": [
+      "atmosferas de exoplanetas",
+      "Hanle",
+      "espectrógrafo",
+      "Júpiter ultraquente"
+    ],
+    "contagem_palavras": 823,
+    "contagem_paragrafos": 18
+  },
+  "briefing_imagens": [
+    {
+      "n": 1,
+      "posicao": "abertura",
+      "cena": "Em formato 16:9, plano geral de uma grande cúpula metálica de telescópio, aberta, no alto de um morro do deserto frio de Hanle, na Índia, com luz rasante no relevo, montanhas nevadas ao fundo e a Via Láctea no céu.",
+      "paragrafo": "antes do parágrafo 1"
+    },
+    {
+      "n": 2,
+      "posicao": "meio",
+      "cena": "Em formato 16:9, detalhe de uma rede de difração em suporte metálico preto, que abre um feixe branco num leque de cores, projetado como espectro com linhas escuras finas.",
+      "paragrafo": "antes do parágrafo 8"
+    },
+    {
+      "n": 3,
+      "posicao": "parte final",
+      "cena": "Em formato 16:9, o disco inteiro de uma estrela amarelo-clara, com um planeta gigante em trânsito, visto como um círculo escuro à direita do centro, com fina borda alaranjada.",
+      "paragrafo": "antes do parágrafo 13"
+    }
+  ]
+}

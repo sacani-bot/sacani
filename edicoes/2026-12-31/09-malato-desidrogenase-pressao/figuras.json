@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Graphical Abstract",
+    "pagina": 1,
+    "legenda_original": "Graphical Abstract — Journal of Molecular Biology",
+    "legenda_pt": "Resumo gráfico do artigo. À esquerda, a pressão vai de 0,1 MPa, na superfície, a 110 MPa, no mar profundo; no gráfico, uma enzima ganha atividade com a pressão até cerca de 200 MPa e depois perde (círculos vermelhos), enquanto outra só perde (triângulos). Embaixo, dois recortes de estruturas de proteína, com pontos dispersos ao redor.",
+    "alt": "Escala de pressão do mar, gráfico de atividade enzimática em função da pressão e dois cortes de estrutura de proteína",
+    "credito": "Crédito: Madern et al. (2026), Journal of Molecular Biology · © Elsevier, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 3,
+    "legenda_original": "Figure 2. Scanning electron micrograph of T. marianensis 7p75aT",
+    "legenda_pt": "A bactéria Thermaerobacter marianensis, linhagem 7p75aT, vista ao microscópio eletrônico de varredura: bastonetes finos e alongados, ao lado de uma barra de escala de 2 micrômetros. A imagem é de outro estudo, o do genoma da espécie, publicado em 2010.",
+    "alt": "Micrografia em preto e branco de bactérias em forma de bastonete, com barra de escala de 2 micrômetros",
+    "credito": "Crédito: Han et al. (2010), Standards in Genomic Sciences · CC BY"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 7,
+    "legenda_original": "Figure 3. Cavities (dark blue) and clefts (pink) in Moritella DHFRs. Ribbon representation of MyDHFR. Unique residues of MyDHFR shown in wire. Cavities discussed in text near-unique residues of MyDHFR identified by arrows. Ligands NADPH and DHF shown in transparent CPK. Met20 (yellow), CD (cyan), FG (green) and GH (magenta) loops are also indicated. Right inset: rotated depiction of adenosine-binding domain with Tyr103 Oη…Leu78 O hydrogen bond (blue dashed line).",
+    "legenda_pt": "Cavidades internas (azul-escuro) e fendas (rosa) em outra enzima, a di-hidrofolato redutase de Moritella yayanosii, bactéria isolada a cerca de 11 quilômetros de profundidade. O modelo vem de outro estudo, de 2021, feito por simulação de computador; não é a malato desidrogenase da reportagem. Em laranja, os aminoácidos próprios dessa versão da enzima.",
+    "alt": "Modelo em fitas de uma proteína com cavidades em azul-escuro, fendas em rosa e alças coloridas",
+    "credito": "Crédito: Penhallurick e Ichiye (2021), Biology · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 8,
+    "legenda_original": "Figure 4. Cavity 2 and cleft 2 near Res103. (a) Cavity 2 (dark blue) and solvent-accessible cleft 2 (pink) along helix E across from Cys103 in MpDHFR merge at 800 bar, providing solvent access to the internal cavity. (b) Cleft 2 remains separated from cavity 2 by Tyr103 (orange) in MyDHFR, possibly preventing solvent penetration into the cavity.",
+    "legenda_pt": "Como um único aminoácido pode barrar a água, em simulações de outra enzima, a di-hidrofolato redutase de bactérias Moritella. Em (a), na espécie isolada a cerca de 2,9 quilômetros, a fenda (rosa) se une à cavidade interna (azul) a 800 bar; em (b), na espécie de cerca de 11 quilômetros, a tirosina 103 (laranja) mantém as duas separadas. A figura é de um estudo de 2021, não do artigo sobre a malato desidrogenase.",
+    "alt": "Dois painéis com detalhe de proteína: à esquerda, fenda rosa encostada na cavidade azul; à direita, anel laranja entre as duas",
+    "credito": "Crédito: Penhallurick e Ichiye (2021), Biology · CC BY 4.0"
+  }
+]

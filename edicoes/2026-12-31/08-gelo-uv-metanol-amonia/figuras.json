@@ -1,0 +1,172 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Front (A) and side (B) photos of the SPACEMOUSE UHV experimental setup. Major components of the system, including the main UHV chamber, load-lock chamber, cryostat, rotary stage, doser, QMS, UV lamp, photodiode assembly, and transporter arms, are indicated. (C) Interior view of the main UHV chamber through the viewport, showing the cryogenic sample assembly, including the radiation shield, sample holder, removable sample plate, and substrate.",
+    "legenda_pt": "O SPACEMOUSE, equipamento de vácuo ultra-alto em que os gelos foram produzidos, visto de frente (A) e de lado (B). Os números indicam, entre outras peças, os braços que transportam a amostra (1 e 2), o criorresfriador de hélio (3), o dosador de gás (5), o espectrômetro de massa (7) e a lâmpada ultravioleta (8). Em C, o interior da câmara principal pela janela: a placa dourada segura o disco transparente sobre o qual o gelo cresce enquanto recebe luz.",
+    "alt": "Fotografias de um equipamento metálico de laboratório com câmara esférica, tubos e cabos, marcadas com números, e um detalhe circular do interior da câmara.",
+    "credito": "Crédito: Maney et al. (2026), The Astrophysical Journal, 1014, 72, doi:10.3847/1538-4357/aec13c · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 6,
+    "legenda_original": "Representative residue formed from UV irradiation of CH3OH:NH3 (2:1 gas mixture) ice on a quartz substrate. (A) Full substrate showing spatially nonuniform brown and red film concentrated near the center. (B) Zoomed view highlighting submillimeter crystalline features associated with the UV irradiation footprint.",
+    "legenda_pt": "O que sobra quando o gelo some. Em A, o disco de quartzo inteiro, com a película irregular marrom e avermelhada que restou depois de o gelo de metanol e amônia ser irradiado e aquecido até a temperatura ambiente; a barra mede 4 milímetros. Em B, um trecho ampliado, com barra de 1 milímetro, mostra estruturas cristalinas menores que um milímetro na área atingida pela luz ultravioleta. É esse resíduo, resistente à evaporação, que foi dissolvido e analisado.",
+    "alt": "Duas fotografias: um disco transparente de borda dourada com manchas marrons, brancas e azuladas, e um detalhe ampliado com pequenos riscos brilhantes.",
+    "credito": "Crédito: Maney et al. (2026), The Astrophysical Journal, 1014, 72, doi:10.3847/1538-4357/aec13c · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 7,
+    "legenda_original": "Comparison of three residue solutions (S1, S2, and S3) analyzed by Orbitrap mass spectrometry following UV irradiation of CH3OH:NH3 ices for 46 hr at 50 K (S1), 46 hr at 75 K (S2), and 92 hr at 75 K (S3). In the bottom panel, detected CHN- and CHNO-bearing products are labeled.",
+    "legenda_pt": "Espectros de massa de três resíduos. O eixo horizontal traz a razão entre massa e carga dos íons; o vertical, a intensidade normalizada do sinal. De baixo para cima: gelo a 50 kelvins irradiado por 46 horas (S1), a 75 kelvins por 46 horas (S2) e a 75 kelvins por 92 horas (S3). Cada linha é um íon, e as fórmulas dos sinais mais fortes estão escritas no painel inferior. C6H12N4 é a fórmula da hexametilenotetramina; C7H14N4, a de sua versão com um grupo metil.",
+    "alt": "Três gráficos empilhados com linhas verticais finas em tons de azul, entre 50 e 300 no eixo de massa; o inferior tem fórmulas químicas anotadas com setas.",
+    "credito": "Crédito: Maney et al. (2026), The Astrophysical Journal, 1014, 72, doi:10.3847/1538-4357/aec13c · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 8,
+    "legenda_original": "Assigned CHNO molecular formulae identified in experiments S1–3 under non-FA and FA analysis conditions. (A) Total number of assigned CHNO molecular formulae for each experiment. (B) and (C) Histograms showing the distribution of assigned CHNO molecular formulae as a function of observed m/z for the non-FA (left) and FA (right) analyses. Summary statistics for each experiment are provided in Table 3.",
+    "legenda_pt": "Quantas fórmulas moleculares foram atribuídas em cada experimento. Em A, as barras azuis são as análises sem ácido fórmico e as laranja, as com o ácido, que facilita a detecção de certos compostos; a contagem cresce do gelo a 50 kelvins por 46 horas para o de 75 kelvins por 92 horas. Em B e C, a distribuição dessas fórmulas por massa, sem e com o ácido. Como temperatura, duração e dose de luz variaram juntas, o gráfico não separa o efeito de cada uma.",
+    "alt": "Gráfico de barras azuis e laranja para três experimentos e, abaixo, dois histogramas em degraus nas mesmas cores.",
+    "credito": "Crédito: Maney et al. (2026), The Astrophysical Journal, 1014, 72, doi:10.3847/1538-4357/aec13c · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 8,
+    "legenda_original": "Van Krevelen comparison of ice residues produced in this work and by G. Danger et al. (2021). (A) CH3OH:NH3 residue S3 (75 K, 92 hr) and (B) H2O:CH3OH:NH3 preaccretional residue, restricted to the common 147–300 Da mass range. For this comparison, S3 peaks were required to have S/N ≥ 3, and assignments were restricted to a 3 ppm mass tolerance and DBE = 0–20 (Appendix D). Formulae are classified as CHNO, CHO, or CHN. Black outlines indicate molecular formulae (C, H, N, and O composition) detected in both residues. Marker area scales logarithmically with ion intensity and is normalized independently within each dataset. Small, medium, and large marker sizes correspond approximately to intensities of 10^3, 10^5, and 10^7 for S3 and 10^4, 10^6, and 10^8 for the G. Danger et al. (2021) residue, respectively.",
+    "legenda_pt": "Mapa de composição dos resíduos: cada ponto é uma fórmula, posicionada pela razão entre oxigênio e carbono (horizontal) e entre hidrogênio e carbono (vertical). Laranja indica fórmulas com C, H, N e O; azul, sem nitrogênio; verde, sem oxigênio. Em A, o gelo sem água deste estudo; em B, um gelo com água de Danger e colegas (2021). O contorno preto marca fórmulas presentes nos dois. O resíduo sem água alcança valores mais altos de hidrogênio; o outro reúne mais fórmulas pobres nesse elemento.",
+    "alt": "Dois gráficos de dispersão empilhados com pontos laranja, azuis e verdes de tamanhos variados, parte deles com contorno preto.",
+    "credito": "Crédito: Maney et al. (2026), The Astrophysical Journal, 1014, 72, doi:10.3847/1538-4357/aec13c · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 10,
+    "legenda_original": "Top: calibrated Orbitrap ESI(+) mass spectra from the non-FA residue solution showing molecular formulae consistent with glycine, alanine, AIB, proline, and valine in the residue produced from a CH3OH:NH3 ice irradiated for 92 hr at 75 K (S3), compared to a nonirradiated blank experiment (SB 1). Bottom: corresponding isotopically shifted detections in the non-FA residue solution produced from a 13CH3OH:15NH3 ice irradiated for 92 hr at 75 K (S5), compared to a nonirradiated blank experiment (SB 2). Spectra are plotted as Δm/z relative to the assigned theoretical monoisotopic [M + H]+ masses of the assigned formulae and normalized to the intensity of the assigned feature in each panel. Vertical dotted lines indicate the assigned [M + H]+ masses (Δm/z = 0). Insets provide an expanded view of the weaker glycine signal in both experiments.",
+    "legenda_pt": "Sinais com massa compatível com glicina, alanina, ácido aminoisobutírico, prolina e valina, da esquerda para a direita. A linha pontilhada no zero é a massa teórica. Em cima, o gelo comum; embaixo, o gelo feito com carbono-13 e nitrogênio-15, em que os picos reaparecem deslocados pelo peso extra (Δm). O deslocamento mostra que os átomos vieram do gelo, não de contaminação. O sinal da glicina é fraco e aparece ampliado. A massa não distingue moléculas de mesma fórmula.",
+    "alt": "Dez pequenos gráficos em duas fileiras, com picos estreitos azul-escuros em cima e roxos embaixo, e detalhes ampliados nos dois primeiros.",
+    "credito": "Crédito: Maney et al. (2026), The Astrophysical Journal, 1014, 72, doi:10.3847/1538-4357/aec13c · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 11,
+    "legenda_original": "Calibrated Orbitrap ESI(+) spectra for proline- and valine-consistent formulae in residues S1 (50 K, 46 hr), S2 (75 K, 46 hr), and S3 (75 K, 92 hr) versus a nonirradiated blank (SB 1), plotted relative to theoretical protonated masses and normalized to the S3 peak. The dashed line marks the confidence threshold (NLscience/NLblank > 100), which only S3 exceeds, demonstrating greater detectability in the warmer, longer-duration, higher-dose experiment.",
+    "legenda_pt": "Os sinais compatíveis com prolina (à esquerda) e valina (à direita) em três resíduos. Os tons de azul, do claro ao escuro, correspondem ao gelo a 50 kelvins por 46 horas, a 75 kelvins por 46 horas e a 75 kelvins por 92 horas. A linha tracejada é o limiar de confiança: o sinal precisa superar cem vezes o do experimento de controle, sem luz. Só o resíduo mais quente, de maior duração e maior dose passa dele; nos outros dois há pico, mas abaixo do critério.",
+    "alt": "Dois gráficos lado a lado com picos centrais em três tons de azul e uma linha tracejada horizontal cinza.",
+    "credito": "Crédito: Maney et al. (2026), The Astrophysical Journal, 1014, 72, doi:10.3847/1538-4357/aec13c · CC BY 4.0"
+  },
+  {
+    "id": "fig08",
+    "arquivo": "imagens/fig08.png",
+    "rotulo_original": "Figure A1",
+    "pagina": 15,
+    "legenda_original": "Comparison of SPACEMOUSE TPD profiles (solid lines) with SPACEKITTEN peak desorption temperatures (dotted lines) for CH4, NH3, and CH3OH. Traces are independently normalized to their peak intensities to facilitate comparison of desorption temperatures.",
+    "legenda_pt": "Teste do termômetro. As curvas mostram metano (roxo), amônia (azul) e metanol (rosa) escapando do gelo conforme a temperatura sobe no SPACEMOUSE; as linhas pontilhadas marcam o pico medido em outro equipamento, o SPACEKITTEN, cujo sensor fica na própria placa da amostra. As curvas foram normalizadas e deslocadas na vertical para facilitar a comparação. A diferença entre os dois aparelhos é menor que 5 kelvins, o que sustenta as temperaturas informadas no estudo.",
+    "alt": "Três curvas coloridas empilhadas, cada uma com um pico, e linhas verticais pontilhadas próximas dos picos; eixo de temperatura de 25 a 200 kelvins.",
+    "credito": "Crédito: Maney et al. (2026), The Astrophysical Journal, 1014, 72, doi:10.3847/1538-4357/aec13c · CC BY 4.0"
+  },
+  {
+    "id": "fig09",
+    "arquivo": "imagens/fig09.png",
+    "rotulo_original": "Figure B1",
+    "pagina": 15,
+    "legenda_original": "Comparison of the manufacturer-reported VUV emission spectrum of the H2D2 lamp (Hamamatsu Photonics K.K. L11798 through a MgF2 window) with Gaussian fits of CH3OH and NH3 wavelength-dependent ice absorption cross sections, σ(λ) measured at 8 K (G. A. Cruz-Diaz et al. 2014). Shaded areas indicate the wavelength regions where lamp photons overlap the photoactive bands of each ice.",
+    "legenda_pt": "A luz da lâmpada e o que o gelo absorve. Em cinza, o fluxo de fótons por comprimento de onda, segundo o fabricante, com pico forte perto de 160 nanômetros. Em rosa e azul, a capacidade de absorção dos gelos de metanol e de amônia, ajustada a medidas feitas a 8 kelvins por Cruz-Diaz e colegas (2014). As áreas sombreadas mostram onde a emissão coincide com a absorção: é nessa faixa que os fótons conseguem quebrar as moléculas e iniciar a química.",
+    "alt": "Gráfico com uma curva cinza de pico agudo perto de 160 nanômetros, duas curvas suaves rosa e azul e áreas sombreadas em lilás e azul-claro.",
+    "credito": "Crédito: Maney et al. (2026), The Astrophysical Journal, 1014, 72, doi:10.3847/1538-4357/aec13c · CC BY 4.0"
+  },
+  {
+    "id": "fig10",
+    "arquivo": "imagens/fig10.png",
+    "rotulo_original": "Figure C1",
+    "pagina": 15,
+    "legenda_original": "Quadratic calibration curves were generated by identifying consistent peaks across residues S1–5. A separate calibration using 12 amino acid standards was included as a reference to validate the mass accuracy.",
+    "legenda_pt": "Ajuste fino da balança molecular. Cada ponto compara a massa medida com a teórica, e o eixo vertical dá o erro em partes por milhão. As curvas são os ajustes usados para corrigir cada conjunto de dados: os resíduos sem e com ácido fórmico (FA) e, em cinza, doze aminoácidos comprados como padrão de comparação. O erro bruto chega a cerca de 10 partes por milhão nas massas menores. Curvas parecidas indicam que o instrumento se manteve estável entre as sessões.",
+    "alt": "Curvas coloridas em forma de arco que descem da esquerda para a direita, com pontos espalhados perto delas e uma linha tracejada no zero.",
+    "credito": "Crédito: Maney et al. (2026), The Astrophysical Journal, 1014, 72, doi:10.3847/1538-4357/aec13c · CC BY 4.0"
+  },
+  {
+    "id": "fig11",
+    "arquivo": "imagens/fig11.png",
+    "rotulo_original": "Figure D1",
+    "pagina": 16,
+    "legenda_original": "N-rich molecular formulae in the S3 (75 K, 92 hr) residue form distinct CH2-linked homologous series with constant N and O content and an approximately constant Kendrick mass defect. Gray points show other assigned CHNO formulae.",
+    "legenda_pt": "Famílias de moléculas em fila. O eixo horizontal é a massa em uma escala na qual o grupo CH2 vale exatamente 14; o vertical mostra o pequeno desvio de cada fórmula em relação ao número inteiro. Nesse sistema, moléculas que diferem apenas por um CH2 caem na mesma linha horizontal. Triângulos, losangos e círculos são séries com dois, três e quatro nitrogênios; os quadrados laranja têm quatro nitrogênios e um oxigênio. O alinhamento reforça a atribuição das fórmulas ricas em nitrogênio.",
+    "alt": "Quatro fileiras horizontais de símbolos azuis e laranja ligados por linhas, com fórmulas químicas escritas acima e pontos cinza-claros ao fundo.",
+    "credito": "Crédito: Maney et al. (2026), The Astrophysical Journal, 1014, 72, doi:10.3847/1538-4357/aec13c · CC BY 4.0"
+  },
+  {
+    "id": "fig12",
+    "arquivo": "imagens/fig12.png",
+    "rotulo_original": "Figure E1",
+    "pagina": 17,
+    "legenda_original": "A comparison of TPD QMS traces 17, 31, 45, and 61 m/z from a nonirradiated (SB1 = Science Blank 1, 50 K, 46 hr) and an irradiated sample (S6 = Science 6, 75 K, 92 hr).",
+    "legenda_pt": "O que evapora durante o aquecimento. Cada painel acompanha um fragmento, identificado pela razão entre massa e carga (17, 31, 45 e 61), enquanto a temperatura sobe até 300 kelvins. Em cinza, o gelo que não recebeu luz; em cores, o irradiado. O sinal 31, típico do metanol, diminui no gelo irradiado, enquanto 45 e 61 aparecem. Os autores usam os dados só como tendência geral, porque um mesmo valor pode vir de moléculas diferentes.",
+    "alt": "Quatro gráficos com curvas irregulares em azul, rosa, verde e roxo, cheias de picos agudos, comparadas a curvas cinza.",
+    "credito": "Crédito: Maney et al. (2026), The Astrophysical Journal, 1014, 72, doi:10.3847/1538-4357/aec13c · CC BY 4.0"
+  },
+  {
+    "id": "fig13",
+    "arquivo": "imagens/fig13.png",
+    "rotulo_original": "Figure E2",
+    "pagina": 18,
+    "legenda_original": "Representative optical images acquired during TPD of an irradiated ice residue (CH3OH:CH3^13CN). The sequence shows morphological evolution during heating, from the initially smooth ice/residue film at 75 K to pore/void formation and restructuring at 150–200 K, followed by the refractory residue at 300 K.",
+    "legenda_pt": "O gelo irradiado durante o aquecimento, fotografado a 75, 150, 175, 200 e 300 kelvins, da esquerda para a direita. A película começa lisa e uniforme, abre poros e cavidades entre 150 e 200 kelvins, quando os compostos voláteis escapam, e termina como resíduo sólido com textura. Atenção à amostra: a sequência registra um gelo de metanol com acetonitrila marcada com carbono-13, e não a mistura de metanol e amônia que é o centro do estudo.",
+    "alt": "Cinco fotografias em sequência de uma superfície circular escura que ganha manchas claras, bolhas e, na última, uma película translúcida.",
+    "credito": "Crédito: Maney et al. (2026), The Astrophysical Journal, 1014, 72, doi:10.3847/1538-4357/aec13c · CC BY 4.0"
+  },
+  {
+    "id": "fig14",
+    "arquivo": "imagens/fig14.png",
+    "rotulo_original": "Figure F1",
+    "pagina": 18,
+    "legenda_original": "Calibrated Orbitrap ESI(+) mass spectra of residues S3–5 highlighting methyl-HMT (C7H14N4) and its isotopic mass shifts following 15N and 13C,15N substitution. Spectra are normalized to the methyl-HMT peak.",
+    "legenda_pt": "A prova dos isótopos. O pico atribuído à metil-hexametilenotetramina (C7H14N4) aparece no resíduo comum, em azul-escuro; desloca-se 3,99 unidades de massa quando a amônia leva nitrogênio-15, em verde; e 11,01 unidades quando o metanol também leva carbono-13, em roxo. Os saltos correspondem a quatro átomos de nitrogênio e sete de carbono, exatamente os da fórmula. O resultado confirma a fórmula e indica que esses átomos saíram do gelo irradiado.",
+    "alt": "Três gráficos empilhados, cada um com um pico vertical alto em posição diferente, em azul-escuro, verde e roxo, com setas duplas indicando distâncias.",
+    "credito": "Crédito: Maney et al. (2026), The Astrophysical Journal, 1014, 72, doi:10.3847/1538-4357/aec13c · CC BY 4.0"
+  },
+  {
+    "id": "fig15",
+    "arquivo": "imagens/fig15.png",
+    "rotulo_original": "Figure F2",
+    "pagina": 19,
+    "legenda_original": "Calibrated Orbitrap ESI(+) mass spectra of molecular formulae consistent with glycine, alanine, AIB, proline, and valine in residue S4, produced from a CH3OH:15NH3 ice irradiated for 92 hr at 75 K, compared with a nonirradiated blank (SB2). Spectra are plotted as Δm/z relative to the assigned theoretical monoisotopic [M + H]+ masses of the corresponding 15N-labeled formulae. Vertical dotted lines indicate the assigned masses (Δm/z = 0).",
+    "legenda_pt": "Os mesmos cinco sinais procurados no resíduo feito com amônia de nitrogênio-15, em verde, contra o controle sem luz, em cinza. A massa esperada fica na linha pontilhada do zero. Há picos no lugar previsto para as fórmulas compatíveis com alanina, ácido aminoisobutírico, prolina e valina. No primeiro painel, o da glicina, existe um sinal fraco, ampliado no detalhe, mas abaixo do limiar de detecção de mil unidades; por isso ele leva a marca “n.d.”, não detectado.",
+    "alt": "Cinco pequenos gráficos em fila com picos verdes e cinza; o primeiro traz um detalhe ampliado e uma linha tracejada horizontal.",
+    "credito": "Crédito: Maney et al. (2026), The Astrophysical Journal, 1014, 72, doi:10.3847/1538-4357/aec13c · CC BY 4.0"
+  },
+  {
+    "id": "fig16",
+    "arquivo": "imagens/fig16.png",
+    "rotulo_original": "Figure G1",
+    "pagina": 19,
+    "legenda_original": "Orbitrap ESI(+) mass spectrum of a dissolved blank sample (SB1), highlighting dominant background peaks and recurring mass-difference series. Colored segments indicate peaks participating in common solvent- and polymer-related background patterns.",
+    "legenda_pt": "A sujeira inevitável. Este é o espectro do controle que passou por tudo, menos pela luz ultravioleta. Os picos se organizam em séries com espaçamento regular, marcadas em cores: água, metanol, fragmentos com carbono e oxigênio e polietilenoglicol (PEG), polímero comum em laboratório. São sinais de fundo do solvente e do instrumento, não produtos do gelo. Qualquer pico do resíduo que coincidisse com um destes foi retirado da análise, segundo os autores.",
+    "alt": "Espectro com linhas verticais azuis, lilases, laranja e verdes e caixas com valores de massa apontando os picos mais altos.",
+    "credito": "Crédito: Maney et al. (2026), The Astrophysical Journal, 1014, 72, doi:10.3847/1538-4357/aec13c · CC BY 4.0"
+  },
+  {
+    "id": "fig17",
+    "arquivo": "imagens/fig17.png",
+    "rotulo_original": "Figure H1",
+    "pagina": 20,
+    "legenda_original": "Calibrated Orbitrap ESI+ mass spectra of the S3 residue produced from UV irradiation of CH3OH:NH3 ice at 75 K for 92 hr, compared with a nonirradiated blank (SB1). Each panel shows one amino-acid-consistent molecular formula with the theoretical mass (orange dashed line), the ±5 ppm formula assignment window (gray), the adjacent 5–10 ppm region (hatched), and the detection thresholds (gray dashed lines). Annotated ppm values give the calibrated mass error; contam. indicates a blank peak within ±3 ppm with an intensity ≥1% of the science peak intensity, and n.d. indicates no detection.",
+    "legenda_pt": "As 21 fórmulas procuradas no resíduo de 75 kelvins e 92 horas, uma por painel, na análise sem ácido fórmico. A linha laranja tracejada é a massa teórica; a faixa cinza, a tolerância de 5 partes por milhão; o círculo, o pico observado. Azul é o gelo irradiado e cinza-claro, o controle. O número em laranja dá o erro de massa; “contam.” indica contaminação e “n.d.”, não detectado. Os painéis mostram só íons com próton: algumas fórmulas foram detectadas de outro modo.",
+    "alt": "Grade de 21 pequenos gráficos em sete fileiras e três colunas, com picos azuis e cinza e uma linha laranja tracejada no centro de cada um.",
+    "credito": "Crédito: Maney et al. (2026), The Astrophysical Journal, 1014, 72, doi:10.3847/1538-4357/aec13c · CC BY 4.0"
+  }
+]

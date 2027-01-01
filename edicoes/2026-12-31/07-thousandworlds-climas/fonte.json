@@ -1,0 +1,34 @@
+{
+  "titulo_original": "ThousandWorlds: A benchmark for emulating the climates of potentially habitable exoplanets",
+  "autores": [
+    "Edward T. Stevenson",
+    "Mei Ting Mak",
+    "Eric Wolf",
+    "Denis E. Sergeev",
+    "Tobi Hammond",
+    "N. J. Mayne",
+    "Miles Cranmer"
+  ],
+  "instituicoes": [
+    "University of Cambridge",
+    "University of Oxford",
+    "University of Colorado Boulder",
+    "University of Bristol",
+    "Purdue University",
+    "University of Exeter"
+  ],
+  "veiculo": "40th Conference on Neural Information Processing Systems (NeurIPS 2026), trilha Evaluations & Datasets (aceito, segundo o registro do arXiv); texto lido: arXiv:2606.18338v4 [cs.LG], de 21 de dezembro de 2026",
+  "veiculo_curto": "NeurIPS 2026 (aceito) · arXiv:2606.18338",
+  "ano": 2026,
+  "volume_paginas": "",
+  "doi": "10.48550/arXiv.2606.18338",
+  "arxiv": "2606.18338",
+  "url_principal": "https://arxiv.org/abs/2606.18338",
+  "url_astrobiology": "https://astrobiology.com/2026/12/31/thousandworlds-a-benchmark-for-emulating-the-climates-of-potentially-habitable-exoplanets/",
+  "licenca": "Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)",
+  "licenca_curta": "CC BY 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+  "citacao_completa": "Stevenson, E. T., Mak, M. T., Wolf, E., Sergeev, D. E., Hammond, T., Mayne, N. J., & Cranmer, M. (2026). ThousandWorlds: A benchmark for emulating the climates of potentially habitable exoplanets. NeurIPS 2026, Evaluations & Datasets Track (aceito). arXiv:2606.18338v4 [cs.LG]. https://doi.org/10.48550/arXiv.2606.18338",
+  "n_paginas": 47,
+  "n_figuras": 7
+}

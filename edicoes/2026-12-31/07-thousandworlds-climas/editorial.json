@@ -1,0 +1,52 @@
+{
+  "cartola": "EXOPLANETAS · CLIMA",
+  "titulo": "Banco com 1.689 simulações testa programas que imitam o clima de exoplanetas oceânicos",
+  "linha_fina": "Em planetas calculados por dois modelos de ponta, o melhor emulador errou, em média, menos do que os próprios modelos divergem entre si",
+  "chamada_redes": "🌊 Um lado em dia eterno, o outro em noite sem fim, e um oceano sem praias.\n💻 O ThousandWorlds reúne 1.689 climas simulados para ensinar máquinas a imitar a atmosfera de planetas assim. O melhor método ainda erra, em média, 9,9 graus na superfície.\n#Exoplanetas #Astrobiologia #InteligenciaArtificial #Exoplanets #MachineLearning",
+  "tags_blog": [
+    "THOUSANDWORLDS",
+    "CLIMA DE EXOPLANETAS",
+    "EXOPLANETAS",
+    "PLANETAS HABITÁVEIS",
+    "ZONA HABITÁVEL",
+    "HABITABILIDADE",
+    "ASTROBIOLOGIA",
+    "BIOASSINATURAS",
+    "VIDA FORA DA TERRA",
+    "MODELOS CLIMÁTICOS",
+    "SIMULAÇÃO CLIMÁTICA",
+    "EMULADOR CLIMÁTICO",
+    "APRENDIZADO DE MÁQUINA",
+    "INTELIGÊNCIA ARTIFICIAL",
+    "APRENDIZADO PROFUNDO",
+    "PROCESSOS GAUSSIANOS",
+    "GPLFR",
+    "REDES NEURAIS",
+    "NEURIPS 2026",
+    "PLANETAS OCEÂNICOS",
+    "ROTAÇÃO TRAVADA",
+    "ANÃS VERMELHAS",
+    "ATMOSFERAS DE EXOPLANETAS",
+    "EXOCAM",
+    "EXOPLASIM",
+    "TRAPPIST-1E",
+    "PROXIMA CENTAURI B",
+    "TELESCÓPIO JAMES WEBB",
+    "SUPERCOMPUTADORES",
+    "UNIVERSIDADE DE CAMBRIDGE"
+  ],
+  "estimativa_palavras": 4965,
+  "nivel_tecnico": "Intermediário",
+  "fontes": [
+    {
+      "titulo": "Stevenson, E. T. et al. (2026). ThousandWorlds: A benchmark for emulating the climates of potentially habitable exoplanets. NeurIPS 2026, Evaluations & Datasets Track (aceito). arXiv:2606.18338v4",
+      "url": "https://doi.org/10.48550/arXiv.2606.18338",
+      "papel": "texto integral lido para a reportagem e origem das figuras"
+    },
+    {
+      "titulo": "Astrobiology.com, 31 de dezembro de 2026",
+      "url": "https://astrobiology.com/2026/12/31/thousandworlds-a-benchmark-for-emulating-the-climates-of-potentially-habitable-exoplanets/",
+      "papel": "indicação da notícia do dia"
+    }
+  ]
+}

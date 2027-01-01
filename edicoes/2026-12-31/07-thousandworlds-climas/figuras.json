@@ -1,0 +1,72 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Figure 1",
+    "pagina": 3,
+    "legenda_original": "Figure 1: Dataset overview. Output fields are defined on a 32 × 64 latitude–longitude grid. There are 53 fields in total and ∼10⁵ output dimensions.",
+    "legenda_pt": "O banco de dados em três quadros. À esquerda, o total de 1.689 simulações, representado por três planetas ilustrativos, que não são imagens de mundos reais. No centro, o que entra no emulador: oito características do planeta e da estrela (raio, gravidade, rotação, pressão, gás carbônico, metano, fluxo e temperatura estelar) e uma etiqueta que identifica o modelo climático de origem. À direita, o que deve sair: mapas globais de temperatura, umidade, nuvens, ventos e radiação, 53 ao todo, em grade de 32 por 64 pontos.",
+    "alt": "Esquema em três quadros: três planetas ilustrados sobrepostos, uma lista de parâmetros com ícones e pilhas de pequenos mapas coloridos com os nomes das variáveis.",
+    "credito": "Crédito: Stevenson et al. (2026), NeurIPS 2026 (aceito), arXiv:2606.18338v4 · CC BY 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Figure 2",
+    "pagina": 22,
+    "legenda_original": "Figure 2: Observation patterns in the full dataset (Multi-partial). Each row is a distinct observation pattern occurring within one GCM, and the right-hand column counts the simulations sharing it. Columns are the 53 fields: three single-level variables, then five 3D variables on the common 10-level pressure grid ordered surface to top. Unobserved fields come in three kinds (Section 3.3): uppermost pressure levels (blue), lowermost pressure levels (orange), and entire variables (purple). Missingness is blockwise: a simulation either provides a field on the full spatial grid or not at all, and patterns are shared across simulator and study blocks rather than varying per example. The 48-field complete-observation subsets (Section 3.5) drop the top level of each 3D variable and exclude the simulations still missing any remaining field.",
+    "legenda_pt": "Onde há lacunas no banco completo. Cada linha é um padrão de dados de um dos cinco modelos climáticos; cada quadradinho, um dos 53 campos, com os níveis da atmosfera ordenados da superfície para o topo no sentido das setas. Cinza é dado presente; azul, falta nos níveis mais altos; laranja, nos mais baixos; roxo, variável inteira ausente. Os números à direita contam as simulações de cada padrão e, entre parênteses, o total do modelo. O caso mais comum é a falta do nível mais alto no ExoPlaSim.",
+    "alt": "Grade de quadradinhos cinza com alguns azuis, laranja e roxos, organizada em linhas por modelo climático e em colunas por variável, com contagens à direita.",
+    "credito": "Crédito: Stevenson et al. (2026), NeurIPS 2026 (aceito), arXiv:2606.18338v4 · CC BY 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Figure 3",
+    "pagina": 36,
+    "legenda_original": "Figure 3: Per-example relative RMSE distribution for GPLFR on Multi-partial, grouped by variable. Each point is one example ((planet, GCM) combination). The dashed line at 1 marks the GCM-disagreement threshold. Boxes show the interquartile range; whiskers extend to 1.5× IQR. Scores are from training seed 0.",
+    "legenda_pt": "O erro do melhor emulador, o GPLFR, caso a caso, em escala logarítmica. Cada ponto é uma combinação de planeta e modelo climático; a linha tracejada no valor 1 marca o ponto em que o erro do emulador iguala a divergência entre os dois modelos de referência. As caixas reúnem a metade central dos casos, com a mediana no traço grosso. Em todas as variáveis a mediana fica abaixo da linha, mas há pontos acima dela, um dos quais chega a cerca de 5 na temperatura da superfície.",
+    "alt": "Oito caixas verticais azul-claras com pontos espalhados, uma por variável, em gráfico de eixo vertical logarítmico com linha tracejada horizontal no valor 1.",
+    "credito": "Crédito: Stevenson et al. (2026), NeurIPS 2026 (aceito), arXiv:2606.18338v4 · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 4",
+    "pagina": 37,
+    "legenda_original": "Figure 4: Spatial maps of temperature with superimposed wind vectors at relative isobar σ3 ≈ 0.72 (this would be around the mid-troposphere on Earth) for four test examples. Simulations 28 and 1581 are the two worst predicted by our strongest baseline (GPLFR), while simulations 16 and 1629 give more typical predictions.",
+    "legenda_pt": "Temperatura do ar, em kelvins, e ventos (setas) em altitude intermediária da atmosfera, para quatro planetas simulados, um por coluna. As dez primeiras linhas são as previsões dos dez métodos; a última, o resultado do modelo climático completo, que serve de gabarito. As duas colunas da esquerda são casos típicos; as duas da direita, os piores do melhor emulador, o GPLFR, que ali suaviza a mancha quente central do primeiro e superaquece o segundo. Cada coluna tem a própria escala de cores.",
+    "alt": "Quatro colunas e onze linhas de mapas ovais do globo em tons de azul, amarelo e vermelho, cobertos por pequenas setas, com barras de cor na base.",
+    "credito": "Crédito: Stevenson et al. (2026), NeurIPS 2026 (aceito), arXiv:2606.18338v4 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 5",
+    "pagina": 38,
+    "legenda_original": "Figure 5: Absorbed shortwave radiation (ASR) maps for four test examples. Simulations 28 and 1581 are the two worst predicted by our strongest baseline (GPLFR), while simulations 16 and 1629 give more typical predictions.",
+    "legenda_pt": "Quanta luz da estrela cada planeta simulado absorve, em watts por metro quadrado, nos mesmos quatro casos dos mapas de temperatura. Azul-escuro é absorção perto de zero, no lado de noite permanente; amarelo e vermelho, a região iluminada, que nunca muda de lugar nesses mundos. A última linha é o gabarito do modelo climático; as demais, as previsões dos dez métodos. A mancha central aparece em todos, mas os detalhes internos variam, e alguns métodos põem absorção tênue no lado escuro. Cada coluna tem a própria escala.",
+    "alt": "Quatro colunas e onze linhas de mapas ovais azul-escuros, cada um com uma mancha central de bordas claras e miolo vermelho, com barras de cor na base.",
+    "credito": "Crédito: Stevenson et al. (2026), NeurIPS 2026 (aceito), arXiv:2606.18338v4 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 6",
+    "pagina": 39,
+    "legenda_original": "Figure 6: Dayside and nightside vertical profiles of area-weighted mean temperature and specific humidity for four test examples. Simulations 28 and 1581 are the two worst predicted by our strongest baseline (GPLFR), while simulations 16 and 1629 give more typical predictions.",
+    "legenda_pt": "Como temperatura (duas linhas de cima) e umidade (duas de baixo) mudam com a altitude, nos lados diurno e noturno de quatro planetas simulados. O eixo vertical é a pressão, em bar: a superfície fica embaixo e o alto da atmosfera, em cima. A linha preta grossa é o modelo climático completo; as coloridas, os dez métodos, com o GPLFR em azul. Nas duas colunas da esquerda, casos típicos, a maioria das curvas acompanha a preta; nas da direita, os casos difíceis, elas se espalham mais.",
+    "alt": "Dezesseis pequenos gráficos de linhas em quatro linhas e quatro colunas, com várias curvas coloridas e uma curva preta mais grossa em cada um.",
+    "credito": "Crédito: Stevenson et al. (2026), NeurIPS 2026 (aceito), arXiv:2606.18338v4 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 7",
+    "pagina": 40,
+    "legenda_original": "Figure 7: Predicted (y-axis) versus true (x-axis) values for six climate diagnostics across the Multi-partial test set. Each point is one test example; the line marks perfect prediction. Points are coloured by the source GCM. Mean surface T: area-weighted global-mean surface temperature. Day–night ∆T: area-weighted mean dayside minus nightside surface temperature. Water vapour path: total mass of water vapour in an atmospheric column, integrated over pressure levels and area-weighted over the globe. Near-surface dayside cloud: cloud fraction at the lowest pressure level, averaged over dayside grid cells. Peak jet speed: maximum of the longitudinally averaged E–W wind over latitudes and pressure levels. Ice fraction: fraction of surface area with Tsurf < 273 K.",
+    "legenda_pt": "Seis indicadores de clima, um por coluna: temperatura média da superfície, contraste entre dia e noite, vapor d'água, nuvens baixas do lado diurno, velocidade máxima da corrente de jato e fração da superfície abaixo de 273 K. Em cada quadro, o valor do modelo climático está na horizontal e o previsto pelo método, na vertical; quanto mais perto da diagonal, melhor. Laranja são simulações do UM; azul, do ExoCAM. Nuvens e gelo têm pontos mais dispersos que temperatura e vapor.",
+    "alt": "Sessenta pequenos gráficos de dispersão em dez linhas e seis colunas, com pontos laranja e azuis ao redor de uma linha diagonal cinza.",
+    "credito": "Crédito: Stevenson et al. (2026), NeurIPS 2026 (aceito), arXiv:2606.18338v4 · CC BY 4.0"
+  }
+]

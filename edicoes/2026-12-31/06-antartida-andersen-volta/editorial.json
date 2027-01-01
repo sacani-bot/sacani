@@ -1,0 +1,77 @@
+{
+  "cartola": "ANTÁRTIDA · ASTROBIOLOGIA",
+  "titulo": "Após treze dias de céu cinza, avião busca a equipe de Dale Andersen na Antártida e todos voltam para casa",
+  "linha_fina": "Cargueiro Il-76 saiu da Cidade do Cabo em 28 de dezembro, dez dias após a data planejada, e encerrou a temporada no lago Untersee",
+  "chamada_redes": "✈️ Depois de treze dias de cinza, o céu abriu na base aérea Ultima, na Antártida, e um cargueiro Il-76 foi buscar a equipe de Dale Andersen.\n🧊 O voo atrasou dez dias em meio a uma nevasca e duas tempestades. Em 30 de dezembro, todos já estavam em casa.\n#Antártida #Astrobiologia #LagoUntersee #Antarctica #Astrobiology",
+  "tags_blog": [
+    "DALE ANDERSEN",
+    "ANTÁRTIDA",
+    "VOLTA DA ANTÁRTIDA",
+    "LAGO UNTERSEE",
+    "ASTROBIOLOGIA",
+    "INSTITUTO SETI",
+    "CENTRO CARL SAGAN",
+    "ASTROBIOLOGY.COM",
+    "KEITH COWING",
+    "RELATO DE CAMPO",
+    "EXPEDIÇÃO ANTÁRTICA",
+    "BASE AÉREA ULTIMA",
+    "ULTIMA ANTARCTIC LOGISTICS",
+    "PISTA DE GELO",
+    "TERRA DA RAINHA MAUD",
+    "CIDADE DO CABO",
+    "ILYUSHIN IL-76",
+    "AVIÃO CARGUEIRO",
+    "FLIGHTRADAR24",
+    "NUVENS LENTICULARES",
+    "NUVENS CIRROS",
+    "BRANCO TOTAL",
+    "TEMPESTADE ANTÁRTICA",
+    "CIANOBACTÉRIAS",
+    "ESTROMATÓLITOS",
+    "TAPETES MICROBIANOS",
+    "TERRA PRIMITIVA",
+    "MARTE",
+    "LUAS GELADAS",
+    "OCEANO AUSTRAL"
+  ],
+  "estimativa_palavras": 4419,
+  "nivel_tecnico": "Iniciante",
+  "fontes": [
+    {
+      "titulo": "Dale T. Andersen (2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 31 December 2026: Heading Home. Astrobiology.com (relato de campo editado por Keith Cowing), 31 de dezembro de 2026",
+      "url": "https://astrobiology.com/2026/12/31/astrobiologist-dale-andersens-antarctic-field-report-31-december-2026-heading-home/",
+      "papel": "texto integral lido para a reportagem e origem das três figuras; não há artigo científico associado"
+    },
+    {
+      "titulo": "Astrobiology.com (16 de outubro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: Preview: Fall 2026 Lake Untersee Field Season",
+      "url": "https://astrobiology.com/2026/10/16/astrobiologist-dale-andersens-antarctic-field-report-preview-fall-2026-lake-untersee-field-season/",
+      "papel": "objetivos da temporada, descrição do lago e da base, aviões e datação"
+    },
+    {
+      "titulo": "Astrobiology.com (26 de outubro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 26 October 2026: Flying South",
+      "url": "https://astrobiology.com/2026/10/26/astrobiologist-dale-andersens-antarctic-field-report-26-october-2026-flying-south/",
+      "papel": "horários e modelo do avião do voo de ida"
+    },
+    {
+      "titulo": "Astrobiology.com (10 de dezembro de 2026). Habitat filtering shapes bacterial and eukaryotic community structure and connectivity across desiccated, pond, and lake mat habitats in the Untersee Oasis, Antarctica (Applied and Environmental Microbiology)",
+      "url": "https://astrobiology.com/2026/12/10/habitat-filtering-shapes-bacterial-and-eukaryotic-community-structure-and-connectivity-across-desiccated-pond-and-lake-mat-habitats-in-the-untersee-oasis-antarctica/",
+      "papel": "resumo do artigo sobre os tapetes microbianos, trabalho anterior a esta temporada"
+    },
+    {
+      "titulo": "Astrobiology.com (15 de dezembro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 15 December 2026: Traverse Back To Ultima Ice Runway Airbase Completed",
+      "url": "https://astrobiology.com/2026/12/15/astrobiologist-dale-andersens-antarctic-field-report-15-december-2026-traverse-back-to-ultima-ice-runway-airbase-completed/",
+      "papel": "travessia de volta, partida prevista para o dia 18 e equipamento guardado; consultado pela apuração de edição anterior"
+    },
+    {
+      "titulo": "Astrobiology.com (22 de dezembro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 22 December 2026: Storm Force Winds All Day",
+      "url": "https://astrobiology.com/2026/12/22/astrobiologist-dale-andersens-antarctic-field-report-22-december-2026-storm-force-winds-all-day/",
+      "papel": "citação e condições na segunda tempestade; consultado pela apuração de edição anterior"
+    },
+    {
+      "titulo": "Astrobiology.com (26 de dezembro de 2026). Astrobiologist Dale Andersen’s Antarctic Field Report: 26 December 2026: Weather Improving",
+      "url": "https://astrobiology.com/2026/12/26/astrobiologist-dale-andersens-antarctic-field-report-26-december-2026-weather-improving/",
+      "papel": "balanço das tempestades e previsão para o dia 28; consultado pela apuração de edição anterior"
+    }
+  ]
+}

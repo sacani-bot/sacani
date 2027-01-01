@@ -1,0 +1,52 @@
+{
+ "cartola": "ASTROQUÍMICA · GELO INTERESTELAR",
+ "titulo": "Gelo de laboratório sob luz ultravioleta gera 17 fórmulas compatíveis com aminoácidos",
+ "linha_fina": "Resíduos de metanol e amônia coincidem em parte com o asteroide Bennu, mas o método não identifica as moléculas",
+ "chamada_redes": "🧊 Metanol, amônia, frio extremo e até 92 horas de luz ultravioleta.\n🔬 Os resíduos revelaram 1.359 fórmulas químicas. Ao todo, 17 são compatíveis com aminoácidos.\n☄️ Onze coincidem com as relatadas no asteroide Bennu. Falta confirmar quais moléculas são.\n#Astroquímica #Astrobiologia #Bennu #Astrochemistry",
+ "tags_blog": [
+  "GELO INTERESTELAR",
+  "AMINOÁCIDOS",
+  "ASTROBIOLOGIA",
+  "ASTROQUÍMICA",
+  "METANOL",
+  "AMÔNIA",
+  "RADIAÇÃO ULTRAVIOLETA",
+  "QUÍMICA PREBIÓTICA",
+  "ORIGEM DA VIDA",
+  "MOLÉCULAS ORGÂNICAS",
+  "MATÉRIA ORGÂNICA",
+  "FÓRMULAS MOLECULARES",
+  "ISÔMEROS",
+  "SPACEMOUSE",
+  "ORBITRAP",
+  "ESPECTROMETRIA DE MASSAS",
+  "HEXAMETILENOTETRAMINA",
+  "MARCAÇÃO ISOTÓPICA",
+  "ASTEROIDE BENNU",
+  "OSIRIS-REX",
+  "METEORITOS",
+  "METEORITO MURCHISON",
+  "CONDRITOS CARBONÁCEOS",
+  "POEIRA INTERESTELAR",
+  "NITROGÊNIO",
+  "ASTROFÍSICA DE LABORATÓRIO",
+  "HARVARD",
+  "SMITHSONIAN",
+  "CALTECH",
+  "THE ASTROPHYSICAL JOURNAL"
+ ],
+ "estimativa_palavras": 4657,
+ "nivel_tecnico": "Intermediário",
+ "fontes": [
+  {
+   "titulo": "Maney et al. (2026), Organic Complexity in UV-irradiated CH3OH:NH3 Ice Residues, The Astrophysical Journal, 1014, 72",
+   "url": "https://doi.org/10.3847/1538-4357/aec13c",
+   "papel": "texto integral lido para a reportagem e origem das figuras"
+  },
+  {
+   "titulo": "Astrobiology.com: Organic Complexity in UV-irradiated CH3OH:NH3 Ice Residues",
+   "url": "https://astrobiology.com/2026/12/31/organic-complexity-in-uv-irradiated-ch3ohnh3-ice-residues/",
+   "papel": "publicação que indicou o artigo"
+  }
+ ]
+}

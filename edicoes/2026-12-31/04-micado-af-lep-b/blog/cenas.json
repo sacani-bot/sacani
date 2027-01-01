@@ -1,0 +1,34 @@
+[
+ {
+  "n": 1,
+  "arquivo": "blog/ilustracoes/ilustracao1.jpg",
+  "cena": "Planeta gigante gasoso jovem, com faixas de nuvens creme, âmbar e marrons no lado iluminado e brilho vermelho-escuro no lado noturno; à esquerda, ao longe, a estrela branco-amarelada.",
+  "trecho": "AF Lep b, o planeta gigante jovem usado como modelo nas simulações do MICADO",
+  "legenda": "Concepção artística de AF Lep b, gigante gasoso jovem, com a estrela AF Lep ao fundo. As faixas de nuvens, o brilho vermelho no lado noturno e o tamanho aparente da estrela são escolhas do desenho: nenhum telescópio mostra o planeta com esse detalhe.",
+  "alt": "Planeta gigante gasoso com faixas creme, âmbar e marrons, lado noturno com brilho vermelho-escuro e uma estrela branco-amarelada à esquerda"
+ },
+ {
+  "n": 2,
+  "arquivo": "blog/ilustracoes/ilustracao2.jpg",
+  "cena": "Detalhe de uma placa metálica preta com uma fenda vertical estreita no centro de uma mancha de luz branca; atrás dela, um elemento óptico e uma faixa com as cores do arco-íris sobre a mesa.",
+  "trecho": "Como funciona a espectroscopia de fenda longa: a fenda seleciona a luz do planeta e o espectrógrafo a separa por comprimento de onda",
+  "legenda": "Concepção artística de uma fenda de espectrógrafo, que deixa passar só uma faixa estreita de luz, depois separada por comprimento de onda. As cores visíveis são escolha do desenho: a banda HK simulada fica no infravermelho, e a peça não reproduz a do MICADO.",
+  "alt": "Placa metálica preta com fenda vertical sobre uma mancha de luz branca e, ao fundo, uma faixa de luz com as cores do arco-íris"
+ },
+ {
+  "n": 3,
+  "arquivo": "blog/ilustracoes/ilustracao3.jpg",
+  "cena": "Interior da cúpula aberta de um grande telescópio, com espelho de segmentos hexagonais preso a uma treliça de aço, três pessoas de capacete ao longe e montanhas desérticas sob céu azul-escuro.",
+  "trecho": "O espelho de 39 metros do ELT e o ganho de tempo: 30 minutos simulados contra 9 horas do programa com o GRAVITY",
+  "legenda": "Concepção artística de um telescópio de espelho segmentado, inspirado no ELT. A cena não está em escala: o espelho real terá 39 metros, bem maior em relação às pessoas do que aparece aqui. Estrutura, número de segmentos e iluminação também são escolhas do desenho.",
+  "alt": "Telescópio com espelho de segmentos hexagonais e treliça de aço em uma cúpula aberta, três pessoas de capacete à esquerda e montanhas desérticas ao fundo"
+ },
+ {
+  "n": 4,
+  "arquivo": "blog/ilustracoes/ilustracao4.jpg",
+  "cena": "Planeta gigante escuro, com a borda direita iluminada, diante de nuvens avermelhadas de gás e poeira e muitas estrelas; no alto, à direita, a estrela alaranjada que o ilumina.",
+  "trecho": "Os próximos alvos propostos: mundos mais fracos, mais velhos e mais distantes, inclusive em regiões de formação estelar",
+  "legenda": "Concepção artística de um planeta gigante pouco luminoso em uma região de formação estelar, um dos tipos de alvo propostos para o MICADO. O mundo é imaginário; as cores e o brilho das nuvens de gás foram realçados no desenho.",
+  "alt": "Planeta gigante escuro com a borda direita iluminada, diante de nuvens avermelhadas de gás e poeira, com uma estrela alaranjada no alto à direita"
+ }
+]

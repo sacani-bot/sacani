@@ -1,0 +1,32 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Table 1",
+    "pagina": 3,
+    "legenda_original": "Table 1 Multiparameter comparison of documented extremophile tolerances against the combined requirements for Martian near-surface habitability. No single characterized organism has documented tolerance across all five stress axes simultaneously, illustrating the “multiextremophile gap.”",
+    "legenda_pt": "O que Marte exigiria e o que os micróbios mais resistentes da Terra oferecem. A primeira linha reúne as exigências do ambiente marciano raso; as demais mostram cinco organismos ou grupos terrestres. As colunas trazem a atividade de água mínima para crescer (aw), a tolerância à radiação, a faixa de temperatura, a dormência documentada e a principal limitação de cada um. Os números azuis são referências do artigo. Nenhum organismo caracterizado cumpre todas as exigências ao mesmo tempo.",
+    "alt": "Tabela em inglês com fundo branco, seis colunas e seis linhas de dados: a primeira traz as exigências de Marte e as outras, nomes de microrganismos terrestres.",
+    "credito": "Crédito: Schulze-Makuch & Finster (2026), PNAS Nexus 6(1), pgag420, doi:10.1093/pnasnexus/pgag420 · CC BY-NC 4.0"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Table 2",
+    "pagina": 5,
+    "legenda_original": "Table 2 Eutectic temperatures and water activities of Mars-relevant brines compared with the H2O2–water system.",
+    "legenda_pt": "Até que temperatura cada mistura continuaria líquida. A segunda coluna traz o ponto eutético, a menor temperatura em que a salmoura resiste sem congelar; a terceira, a atividade de água nesse ponto, medida de quanta água fica disponível para uma célula. O perclorato de magnésio chega a −57 °C, praticamente o mesmo que a mistura de água com 35% de peróxido de hidrogênio. Vários valores não foram determinados, e o do peróxido é uma estimativa dos autores.",
+    "alt": "Tabela em inglês com fundo branco, quatro colunas e seis linhas: sais e uma mistura de peróxido de hidrogênio, com temperaturas em graus Celsius, atividade de água e referências.",
+    "credito": "Crédito: Schulze-Makuch & Finster (2026), PNAS Nexus 6(1), pgag420, doi:10.1093/pnasnexus/pgag420 · CC BY-NC 4.0"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Table 3",
+    "pagina": 6,
+    "legenda_original": "Table 3 Qualitative scoring from absent/inaccessible to strongly favorable of five candidate target environments against three of the adaptation strategies reviewed above and near-term mission accessibility. Scores reflect judgment based on the evidence discussed in this Perspective, not a formal quantitative model.",
+    "legenda_pt": "Onde procurar, segundo os autores. Cinco ambientes marcianos recebem notas de “ausente ou inacessível” a “muito favorável” em proteção física, compatibilidade com a dormência, presença de salmouras e acesso para missões próximas. Os depósitos de sais que absorvem água são os únicos com acesso favorável, mas protegem pouco; os tubos de lava protegem muito, com acesso difícil. As notas são um julgamento qualitativo dos autores, não o resultado de um modelo.",
+    "alt": "Tabela em inglês com fundo branco, cinco colunas e cinco linhas: ambientes de Marte avaliados com expressões que vão de ausente ou inacessível a muito favorável.",
+    "credito": "Crédito: Schulze-Makuch & Finster (2026), PNAS Nexus 6(1), pgag420, doi:10.1093/pnasnexus/pgag420 · CC BY-NC 4.0"
+  }
+]

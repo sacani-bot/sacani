@@ -1,0 +1,72 @@
+[
+  {
+    "id": "fig01",
+    "arquivo": "imagens/fig01.png",
+    "rotulo_original": "Fig. 1 do artigo (imagem de destaque do post)",
+    "pagina": 1,
+    "legenda_original": "The cosmic shoreline divides Solar System bodies with atmospheres from those without.",
+    "legenda_pt": "A linha costeira cósmica, em azul, no diagrama do artigo da Nature Astronomy: a velocidade de escape cresce para a direita e a radiação recebida da estrela cresce para cima. Vênus e Terra ficam do lado que favorece a atmosfera, Mercúrio e a Lua do outro, e Marte aparece sobre a linha. Os eixos são logarítmicos.",
+    "alt": "Gráfico de radiação recebida contra velocidade de escape, com asteroides, luas, planetas do Sistema Solar e exoplanetas em grupos coloridos e uma linha azul diagonal que os divide.",
+    "credito": "Crédito: J. Lustig-Yaeger e K. B. Stevenson (2026), Nature Astronomy, via Astrobiology.com · © Springer Nature, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig02",
+    "arquivo": "imagens/fig02.png",
+    "rotulo_original": "Fig. 2 do artigo",
+    "pagina": 1,
+    "legenda_original": "The cosmic shoreline forms a testable hypothesis for the growing population of rocky exoplanets.",
+    "legenda_pt": "Os mesmos planetas mudam de lado conforme a régua. No painel de cima, que usa a radiação total recebida hoje, os mundos de TRAPPIST-1 ficam abaixo da faixa azul ou junto dela; no de baixo, que usa a radiação ultravioleta extrema e de raios X acumulada, todos aparecem acima, onde a atmosfera é menos provável. As cores indicam a massa da estrela.",
+    "alt": "Dois gráficos empilhados, com uma faixa azul diagonal e sistemas de exoplanetas ligados por linhas; no painel inferior os exoplanetas aparecem mais altos em relação à faixa.",
+    "credito": "Crédito: J. Lustig-Yaeger e K. B. Stevenson (2026), Nature Astronomy, via Astrobiology.com · © Springer Nature, reprodução para fins jornalísticos"
+  },
+  {
+    "id": "fig03",
+    "arquivo": "imagens/fig03.png",
+    "rotulo_original": "Fig. 8 (Segura e outros)",
+    "pagina": 15,
+    "legenda_original": "Fig. 8 Atmospheric loss and retention for exoplanets and planetary bodies in the solar system. The planetary capacity of retaining an atmosphere by gravity is represented with the escape velocity, thermal escape is accounted for with the insolation. Planetary bodies at the left of I ∝ v_esc^4 the power law (turquoise line) may not retain an atmosphere, being vesc, the escape velocity. See the original figure in Zahnle and Catling (2017) for more details.",
+    "legenda_pt": "A versão clássica do diagrama, de Kevin Zahnle e David Catling (2017), reproduzida em outro estudo, a revisão de Antígona Segura e colegas. A reta turquesa marca a relação com a quarta potência da velocidade de escape; corpos à esquerda dela podem não reter atmosfera. Os triângulos dourados mostram Proxima b em três idades.",
+    "alt": "Gráfico de insolação contra velocidade de escape com corpos do Sistema Solar identificados, exoplanetas em pontos coloridos e uma reta turquesa diagonal.",
+    "credito": "Crédito: A. Segura e outros (2026), arXiv:2607.27531, a partir de Zahnle e Catling (2017) · CC BY 4.0"
+  },
+  {
+    "id": "fig04",
+    "arquivo": "imagens/fig04.png",
+    "rotulo_original": "Figure 3 (Berta-Thompson e outros)",
+    "pagina": 9,
+    "legenda_original": "Figure 3. The same cosmic shoreline as the top row of Figure 2, but expressed as an animation that is available in the HTML version of the article, showing the 3D shape of the cosmic shoreline by stepping through slices of changing stellar luminosity.",
+    "legenda_pt": "A costa como faixa de probabilidade, em outro estudo, de Zach Berta-Thompson e colegas: na cor de areia, mundos provavelmente sem atmosfera; no azul, mundos que provavelmente a têm. O quadro vale para estrelas de luminosidade próxima à do Sol, e as linhas tracejadas marcam probabilidades de 5%, 50% e 95%.",
+    "alt": "Gráfico dividido em uma área cor de areia à esquerda e uma azul à direita, com transição gradual; Mercúrio, Lua e Ceres na areia; Vênus, Terra, Marte e os gigantes no azul.",
+    "credito": "Crédito: Z. K. Berta-Thompson, P. Wachiraphan e C. Murray (2026), arXiv:2507.02136 · CC BY 4.0"
+  },
+  {
+    "id": "fig05",
+    "arquivo": "imagens/fig05.png",
+    "rotulo_original": "Figure 3 (Ji e outros)",
+    "pagina": 12,
+    "legenda_original": "Figure 3. Cosmic Shoreline Revisited: critical instellations for atmospheric retention vs. planetary escape velocity across different escape models/compositions binned by host-star mass and probing a range of volatile abundances. The right y-axis also shows the corresponding equilibrium temperature (Teq), assuming zero albedo and full heat redistribution. The top row shows results for CO2-dominated atmospheres, the middle row shows CH4-dominated atmospheres, and the bottom row shows N2-dominated atmospheres. Each column corresponds to a specific range of host stellar masses. Blue, yellow and red lines indicate a 90% probability of atmosphere retention with initial volatile fractions of 10−4, 10−3 and 10−2 of the planetary mass, respectively. The shaded regions in blue, yellow and red represent a 50–99% probability of atmosphere retention. The hatched region above the 50% red line represents conditions where planets are unlikely to retain an atmospheres even if volatile-rich. For comparison, the thick gray line reproduces the XUV-driven cosmic shoreline from Fig. 2 of K. J. Zahnle & D. C. Catling (2017), with cumulative XUV flux converted to bolometric flux to match our y-axis, using the relation S = FXUV(L∗/L⊙)0.6 (their Eq. 27). The horizontal dashed gray lines mark the runaway greenhouse limit from R. k. Kopparapu et al. (2013). Venus (♀), Earth(⊕) are plotted for reference. The symbols mark exoplanet targets from four different samples (Sec. 4.3.1). For planets with both radius and mass measurements, the density—scaled to that of a planet with Earth-like composition (ρ⊕,s(Rp))—is color-coded. Lower densities may suggest thicker atmospheres or higher volatile content. Planets with confirmed (55 Cnc e) and tentative (TOI-431 b, LHS 1478 b) atmosphere detections are labeled. Crosses denote planets with thick atmosphere ruled out: TRAPPIST-1 c, b, GJ 1132 b, GJ 1252 b, LTT 1445 A b, GJ 486 b, TOI-1468 b, GJ 367 b and TOI-1685 b (left to right). See Table 3 and Sec. 4.3.2 for planet-by-planet details.",
+    "legenda_pt": "Não há uma costa única: neste outro estudo, de Xuan Ji e colegas, ela muda com o gás da atmosfera (linhas de painéis) e com a massa da estrela (colunas). As curvas azul, amarela e vermelha supõem estoques iniciais crescentes de voláteis, e a cinza é a costa clássica de 2017. Estrelas marcam atmosferas confirmadas ou tentativas; os X, planetas em que uma atmosfera espessa foi descartada.",
+    "alt": "Grade de quinze gráficos de radiação recebida contra velocidade de escape, com curvas azuis, amarelas e vermelhas envoltas em faixas e planetas marcados por símbolos coloridos.",
+    "credito": "Crédito: X. Ji, R. D. Chatterjee, B. P. Coy e E. S. Kite (2025), The Astrophysical Journal, arXiv:2504.19872 · CC BY 4.0"
+  },
+  {
+    "id": "fig06",
+    "arquivo": "imagens/fig06.png",
+    "rotulo_original": "Figure 9 (Berta-Thompson e outros)",
+    "pagina": 14,
+    "legenda_original": "Figure 9. Cosmic shoreline predictions highlighting the JWST Rocky Worlds targets being observed in thermal emission at 15 µm with JWST/MIRI. These panels are strongly zoomed relative to Figures 2, 3, and 5 to show detail on the positions of each planet relative to the shoreline. By spanning a broad range of stellar luminosity, escape velocity, and bolometric flux, the Rocky Worlds planets will provide sensitive tests of the shoreline model proposed here and/or refinement to its parameters.",
+    "legenda_pt": "Os nove alvos do programa Rocky Worlds, do telescópio James Webb, circulados em laranja sobre a costa calculada no estudo de Zach Berta-Thompson e colegas. Cada painel reúne estrelas de uma faixa de luminosidade, da mais brilhante à mais fraca. Espalhados dos dois lados da fronteira, os alvos servem para testá-la.",
+    "alt": "Três gráficos lado a lado, cada um com área cor de areia à esquerda e azul à direita, e planetas circulados em laranja com seus nomes.",
+    "credito": "Crédito: Z. K. Berta-Thompson, P. Wachiraphan e C. Murray (2026), arXiv:2507.02136 · CC BY 4.0"
+  },
+  {
+    "id": "fig07",
+    "arquivo": "imagens/fig07.png",
+    "rotulo_original": "Figure 10 (Berta-Thompson e outros)",
+    "pagina": 15,
+    "legenda_original": "Figure 10. The cosmic shoreline model from this paper, transformed into planet semimajor axis a and planet radius Rp, and and compared to liquid-water habitable zone. Approximate main-sequence spectral types and stellar masses are provided for reference. Smaller Earth-size rocky planets (a) are less able to retain atmospheres than larger super-Earths (b), such that Earth-size planets in the habitable zone of the lowest mass stars have likely lost their atmospheres.",
+    "legenda_pt": "Onde a zona habitável, em verde, cruza a costa cósmica, no estudo de Zach Berta-Thompson e colegas. À esquerda, planetas de tamanho próximo ao da Terra; à direita, superterras rochosas. Embaixo, junto às estrelas mais fracas, a faixa verde entra na área cor de areia: ali o planeta pode ter a temperatura certa e já ter perdido o ar.",
+    "alt": "Dois gráficos de luminosidade da estrela contra distância orbital, com uma faixa verde diagonal da zona habitável que cruza a fronteira entre a área cor de areia e a azul.",
+    "credito": "Crédito: Z. K. Berta-Thompson, P. Wachiraphan e C. Murray (2026), arXiv:2507.02136 · CC BY 4.0"
+  }
+]
