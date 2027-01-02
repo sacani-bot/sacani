@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import inspect
 import sys
 from pathlib import Path
 
@@ -239,3 +240,83 @@ def test_recusa_por_login_tem_caso_proprio():
         "Use --cookies-from-browser or --cookies for the authentication.")
     assert not e_recusa_por_login("HTTP Error 404: Not Found")
     assert "github" not in MENSAGEM_LOGIN.lower()
+
+
+def test_recusa_por_login_nao_aborta_antes_dos_cookies():
+    """A tentativa com cookies existe para resolver justamente essa recusa.
+
+    Abortar no primeiro "sign in to confirm" fazia o arquivo de cookies nunca
+    ser usado: o usuário instalava a extensão, salvava, tentava de novo e
+    recebia a mesma mensagem.
+    """
+    from app import baixador
+
+    erro = Exception("Sign in to confirm you're not a bot")
+    assert baixador._vale_tentar_de_novo(erro), "tem de seguir para o caminho seguinte"
+    fonte = inspect.getsource(baixador.obter_info_bruta) + inspect.getsource(baixador.baixar)
+    assert "raise PrecisaLogin" not in fonte.split("if info is None")[0], (
+        "nenhum aborto por login antes de esgotar os caminhos")
+
+
+def test_cookies_salvos_destravam_o_video(tmp_path, monkeypatch):
+    """O teste que prova a função inteira, do arquivo salvo ao vídeo liberado."""
+    import types
+
+    from app import baixador
+
+    arquivo = tmp_path / "cookies.txt"
+    arquivo.write_text("# Netscape HTTP Cookie File\n"
+                       ".youtube.com\tTRUE\t/\tTRUE\t1800000000\tSID\tx\n",
+                       encoding="utf-8")
+    monkeypatch.setattr(baixador, "arquivo_de_cookies", lambda: arquivo)
+    tentadas = []
+
+    class FalsoYDL:
+        def __init__(self, opcoes):
+            self.opcoes = opcoes
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *_):
+            return False
+
+        def extract_info(self, url, download=False):
+            com_cookies = "cookiefile" in self.opcoes
+            tentadas.append("cookies" if com_cookies else "sem cookies")
+            if com_cookies:
+                return {"id": "X", "title": "liberado", "duration": 60, "formats": []}
+            raise Exception("ERROR: Sign in to confirm you're not a bot")
+
+    monkeypatch.setattr(baixador, "_importar_ytdlp",
+                        lambda: types.SimpleNamespace(YoutubeDL=FalsoYDL))
+    assert baixador.obter_info_bruta("https://youtu.be/X")["title"] == "liberado"
+    assert "cookies" in tentadas, "a tentativa com cookies tem de ser alcançada"
+
+
+def test_sem_saida_explica_o_login_em_vez_de_despejar_o_yt_dlp(tmp_path, monkeypatch):
+    import types
+
+    from app import baixador
+
+    monkeypatch.setattr(baixador, "arquivo_de_cookies", lambda: None)
+
+    class SempreRecusa:
+        def __init__(self, _):
+            pass
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *_):
+            return False
+
+        def extract_info(self, url, download=False):
+            raise Exception("ERROR: Sign in to confirm you're not a bot. "
+                            "See https://github.com/yt-dlp/yt-dlp/wiki/FAQ")
+
+    monkeypatch.setattr(baixador, "_importar_ytdlp",
+                        lambda: types.SimpleNamespace(YoutubeDL=SempreRecusa))
+    with pytest.raises(baixador.PrecisaLogin) as capturado:
+        baixador.obter_info_bruta("https://youtu.be/X")
+    assert "github" not in str(capturado.value).lower()

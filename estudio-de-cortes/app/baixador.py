@@ -239,8 +239,6 @@ def obter_info_bruta(url: str) -> dict:
             # falhou o plano B, não o vídeo: segue para o caminho seguinte
             if _falha_do_plano_b(exc):
                 continue
-            if e_recusa_por_login(exc):
-                raise PrecisaLogin(MENSAGEM_LOGIN) from exc
             if not _vale_tentar_de_novo(exc):
                 raise ErroDownload(
                     f"Não consegui ler o vídeo: {limpar_mensagem(exc)}") from exc
@@ -374,8 +372,6 @@ def baixar(url: str, destino: Path, *, modo: str = "ambos",
             # falhou o plano B, não o vídeo: segue para o caminho seguinte
             if _falha_do_plano_b(exc):
                 continue
-            if e_recusa_por_login(exc):
-                raise PrecisaLogin(MENSAGEM_LOGIN) from exc
             if not _vale_tentar_de_novo(exc):
                 raise ErroDownload(
                     f"Falha ao baixar: {limpar_mensagem(exc)}") from exc
