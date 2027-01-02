@@ -137,12 +137,55 @@ def test_legenda_manual_ganha_da_automatica():
 # --------------------------------------------------------------- download --
 
 def test_erro_de_cookie_nao_sequestra_a_mensagem():
-    """O usuário lia 'could not find chrome cookies database' e ia olhar o navegador."""
+    """O usuário lia o erro do plano B e ia procurar defeito no navegador."""
     from app.baixador import _erro_mais_util
 
-    escolhido = _erro_mais_util([Exception("could not find chrome cookies database"),
-                                 Exception("Sign in to confirm you're not a bot")])
+    escolhido = _erro_mais_util([
+        ("", Exception("Sign in to confirm you're not a bot")),
+        ("cookies do Chrome", Exception("Could not copy Chrome cookie database"))])
     assert "bot" in str(escolhido)
+
+
+@pytest.mark.parametrize("texto", [
+    "Could not copy Chrome cookie database",      # o erro real do usuário
+    "could not find chrome cookies database",     # a variante que eu filtrava
+    "Permission denied reading Safari cookies",
+    "unsupported browser: opera",
+])
+def test_falha_de_navegador_nao_e_veredito_sobre_o_video(texto):
+    """Este é o defeito que derrubou o teste do usuário.
+
+    Ler cookies do navegador é plano B, e falha quase sempre: o banco do Chrome
+    fica travado enquanto o Chrome está aberto — e ele está aberto justamente
+    para usar o aplicativo. Antes esse erro passava por recusa definitiva do
+    YouTube, abortava a busca pelos caminhos restantes e ainda aparecia como a
+    explicação final.
+    """
+    from app.baixador import _falha_do_plano_b, _vale_tentar_de_novo
+
+    erro = Exception(texto)
+    assert _falha_do_plano_b(erro), "tem de ser reconhecido como falha do plano B"
+    # o teste de continuar vinha só daqui, e era aqui que a busca morria
+    assert _falha_do_plano_b(erro) or _vale_tentar_de_novo(erro)
+
+
+def test_mensagem_perde_cores_e_erros_repetidos():
+    from app.baixador import limpar_mensagem
+
+    cru = "\x1b[0;31mERROR:\x1b[0m \x1b[0;31mERROR:\x1b[0m Could not copy"
+    assert limpar_mensagem(cru) == "Could not copy"
+
+
+def test_arquivo_de_cookies_vem_antes_do_navegador(tmp_path, monkeypatch):
+    """A saída de emergência tem de ser tentada antes do plano que quase sempre falha."""
+    from app import baixador
+
+    arquivo = tmp_path / "cookies.txt"
+    arquivo.write_text("# Netscape HTTP Cookie File\n", encoding="utf-8")
+    monkeypatch.setattr(baixador, "arquivo_de_cookies", lambda: arquivo)
+    rotulos = [r for r, _ in baixador._estrategias()]
+    assert any("arquivo" in r for r in rotulos)
+    assert rotulos.index(next(r for r in rotulos if "arquivo" in r)) <= 2
 
 
 def test_sem_ffmpeg_nao_pede_formato_que_precisa_dele():

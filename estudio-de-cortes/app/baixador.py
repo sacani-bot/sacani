@@ -98,11 +98,23 @@ def _navegador_instalado(navegador: str) -> bool:
     return bool(caminho) and (Path.home() / caminho).exists()
 
 
+def arquivo_de_cookies() -> Path | None:
+    """`cookies.txt` colocado pelo usuário na pasta de dados do aplicativo."""
+    for nome in ("cookies.txt", "youtube-cookies.txt"):
+        caminho = config.dir_dados.parent / nome
+        if caminho.is_file() and caminho.stat().st_size > 0:
+            return caminho
+    return None
+
+
 def _estrategias(usar_cookies: bool = True):
     """(rótulo, opções extras) para cada tentativa, em ordem de preferência."""
     yield "", {}
     yield "cliente de realidade virtual", {
         "extractor_args": {"youtube": {"player_client": ["android_vr"]}}}
+    if usar_cookies and (arquivo := arquivo_de_cookies()):
+        # antes dos cookies do navegador: este não depende de banco destravado
+        yield "arquivo de cookies", {"cookiefile": str(arquivo)}
     if usar_cookies:
         for navegador in NAVEGADORES:
             if not _navegador_instalado(navegador):
@@ -114,16 +126,47 @@ def _estrategias(usar_cookies: bool = True):
         "extractor_args": {"youtube": {"player_client": ["tv_simply", "mweb", "ios"]}}}
 
 
-_RUIDO = ("cookies database", "could not find", "cookiesfrombrowser",
-          "unsupported browser", "keyring", "no such file or directory")
+_RE_ANSI = re.compile(r"\x1b\[[0-9;]*m")
+_RE_ERRO_REPETIDO = re.compile(r"^(?:ERROR:\s*)+", re.IGNORECASE)
 
 
-def _erro_mais_util(erros: list[Exception]) -> Exception | None:
-    """O primeiro erro que fala do YouTube, não do plano B que falhou depois."""
-    for erro in erros:
-        if not any(marca in str(erro).lower() for marca in _RUIDO):
+def limpar_mensagem(erro: object) -> str:
+    """Tira as cores do terminal e os "ERROR: ERROR:" que o yt-dlp empilha."""
+    texto = _RE_ANSI.sub("", str(erro)).strip()
+    return _RE_ERRO_REPETIDO.sub("", texto).strip()
+
+
+def _falha_do_plano_b(erro: Exception) -> bool:
+    """A tentativa falhou por causa da própria tentativa, não do vídeo.
+
+    Ler os cookies do navegador é um plano B. Quando ele falha — e falha quase
+    sempre, porque o banco do Chrome fica travado enquanto o Chrome está
+    aberto, e o navegador está aberto justamente para usar este aplicativo —
+    isso não diz nada sobre o vídeo. Antes dizia: o erro passava por recusa
+    definitiva, abortava a busca e ainda aparecia como a explicação final.
+    """
+    texto = limpar_mensagem(erro).lower()
+    return any(marca in texto for marca in (
+        "cookie", "keyring", "unsupported browser", "browser",
+        "could not copy", "could not find", "no such file or directory",
+        "permission denied", "operation not permitted", "locked",
+    ))
+
+
+def _erro_mais_util(erros: list[tuple[str, Exception]]) -> Exception | None:
+    """A recusa do YouTube vale mais que a falha de um caminho alternativo.
+
+    A escolha é pela origem do erro, não pelo texto dele: antes era por texto,
+    e bastou o yt-dlp dizer "cookie database" em vez de "cookies database"
+    para a mensagem errada voltar a ganhar.
+    """
+    for rotulo, erro in erros:
+        if "cookies" not in rotulo and not _falha_do_plano_b(erro):
             return erro
-    return erros[0] if erros else None
+    for _, erro in erros:
+        if not _falha_do_plano_b(erro):
+            return erro
+    return erros[0][1] if erros else None
 
 
 def _esperar_se_excesso(erro: Exception) -> bool:
@@ -164,23 +207,27 @@ def obter_info_bruta(url: str) -> dict:
     yt_dlp = _importar_ytdlp()
     opcoes = {**_opcoes_base(), "skip_download": True}
 
-    erros: list[Exception] = []
+    erros: list[tuple[str, Exception]] = []
     info = None
-    for _, extras in _estrategias():
+    for rotulo, extras in _estrategias():
         try:
             with yt_dlp.YoutubeDL({**opcoes, **extras}) as ydl:
                 info = ydl.extract_info(url, download=False)
             break
         except Exception as exc:
-            erros.append(exc)
+            erros.append((rotulo, exc))
             _esperar_se_excesso(exc)
+            # falhou o plano B, não o vídeo: segue para o caminho seguinte
+            if _falha_do_plano_b(exc):
+                continue
             if not _vale_tentar_de_novo(exc):
-                raise ErroDownload(f"Não consegui ler o vídeo: {exc}") from exc
+                raise ErroDownload(
+                    f"Não consegui ler o vídeo: {limpar_mensagem(exc)}") from exc
     if info is None:
         melhor = _erro_mais_util(erros)
         raise ErroDownload(
-            f"Não consegui ler o vídeo, mesmo tentando outros caminhos: {melhor}"
-        ) from melhor
+            "Não consegui ler o vídeo, mesmo tentando outros caminhos: "
+            f"{limpar_mensagem(melhor)}") from melhor
 
     if info.get("_type") == "playlist":
         entradas = info.get("entries") or []
@@ -299,17 +346,24 @@ def baixar(url: str, destino: Path, *, modo: str = "ambos",
         except DownloadCancelado:
             raise
         except Exception as exc:
-            erros.append(exc)
+            erros.append((rotulo, exc))
             _esperar_se_excesso(exc)
+            # falhou o plano B, não o vídeo: segue para o caminho seguinte
+            if _falha_do_plano_b(exc):
+                continue
             if not _vale_tentar_de_novo(exc):
-                raise ErroDownload(f"Falha ao baixar: {exc}") from exc
+                raise ErroDownload(
+                    f"Falha ao baixar: {limpar_mensagem(exc)}") from exc
 
     if info is None:
         raise ErroDownload(
-            f"O YouTube recusou este vídeo nas {len(tentados)} tentativas que fiz "
-            f"({', '.join(tentados)}). Costuma resolver abrir o vídeo no Chrome ou "
-            f"no Safari, entrar na sua conta, assistir alguns segundos e tentar de "
-            f"novo aqui. Último erro: {_erro_mais_util(erros)}"
+            f"O YouTube recusou este vídeo nas {len(tentados)} tentativas que fiz. "
+            f"Duas saídas: abrir o vídeo no navegador, entrar na sua conta, assistir "
+            f"alguns segundos e tentar de novo aqui; ou, se insistir, instalar no "
+            f"navegador uma extensão de exportar cookies, salvar o arquivo como "
+            f"cookies.txt em {config.dir_dados.parent} e tentar outra vez. "
+            f"O modo 'Só a transcrição' costuma funcionar mesmo quando o download "
+            f"falha. Último erro: {limpar_mensagem(_erro_mais_util(erros))}"
         ) from _erro_mais_util(erros)
 
     if info.get("_type") == "playlist":
