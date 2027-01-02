@@ -296,6 +296,62 @@ def instalar_o_resto(python_venv, codigo):
         anotar(detalhe="transcrição indisponível: {}".format(erro))
 
 
+def _subir_servidor(python_venv, codigo, ambiente, porta, registro):
+    """Inicia o servidor guardando a saída dele num arquivo.
+
+    A saída ia para o lixo. Quando o servidor morria ao iniciar, o motivo morria
+    junto e sobrava "o aplicativo fechou sozinho", que não ajuda ninguém —
+    nem quem usa, nem quem conserta.
+    """
+    try:
+        registro.unlink()
+    except OSError:
+        pass
+    saida = open(registro, "wb")
+    return subprocess.Popen(
+        [str(python_venv), "-m", "uvicorn", "app.main:app",
+         "--host", "127.0.0.1", "--port", str(porta)],
+        cwd=str(codigo), env=ambiente, stdout=saida, stderr=subprocess.STDOUT)
+
+
+def _ler_registro(registro):
+    try:
+        return registro.read_text(encoding="utf-8", errors="replace").strip()
+    except OSError:
+        return ""
+
+
+def _nucleo_saudavel(python_venv):
+    """O essencial está realmente importável, ou só parece instalado?
+
+    A marca de "já instalado" é gravada quando o pip termina; se o aplicativo
+    for fechado durante a instalação de fundo, o ambiente pode ficar pela
+    metade com a marca no lugar, e aí ninguém reinstala nada.
+    """
+    try:
+        return subprocess.run(
+            [str(python_venv), "-c",
+             "import fastapi, uvicorn, pydantic, yt_dlp, certifi"],
+            capture_output=True, timeout=120).returncode == 0
+    except Exception:
+        return False
+
+
+def _reinstalar_nucleo(python_venv, codigo):
+    requisitos = codigo / "requirements-nucleo.txt"
+    marcador = python_venv.parent.parent / ".nucleo-ok"
+    try:
+        marcador.unlink()
+    except OSError:
+        pass
+    ok = rodar([str(python_venv), "-m", "pip", "install", "--upgrade",
+                "--force-reinstall", "-r", str(requisitos)]) == 0
+    if ok and _nucleo_saudavel(python_venv):
+        marcador.write_text(assinatura(requisitos), encoding="utf-8")
+        return True
+    return False
+
+
 def preparar_e_iniciar():
     codigo, apoio = raiz_do_codigo(), pasta_de_apoio()
     venv = apoio / "ambiente"
@@ -336,6 +392,15 @@ def preparar_e_iniciar():
                 return
             marcador_nucleo.write_text(assinatura(requisitos_nucleo), encoding="utf-8")
 
+        anotar(titulo="Quase lá", mensagem="Conferindo a instalação…", pct=86)
+        if not _nucleo_saudavel(python_venv):
+            anotar(mensagem="A instalação anterior ficou incompleta. Refazendo…",
+                   pct=70, detalhe="ambiente incompleto; reinstalando o essencial")
+            if not _reinstalar_nucleo(python_venv, codigo):
+                falhar("Não consegui refazer a instalação. Verifique sua conexão "
+                       "com a internet e abra o aplicativo de novo.")
+                return
+
         anotar(titulo="Quase lá", mensagem="Conferindo os programas de vídeo…", pct=88)
         if not procurar_ffmpeg():
             with _trava:
@@ -374,15 +439,38 @@ def preparar_e_iniciar():
             ambiente["SSL_CERT_FILE"] = certificados
             ambiente["REQUESTS_CA_BUNDLE"] = certificados
 
-        servidor = subprocess.Popen(
-            [str(python_venv), "-m", "uvicorn", "app.main:app",
-             "--host", "127.0.0.1", "--port", str(porta)],
-            cwd=str(codigo), env=ambiente,
-            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        registro = apoio / "ultimo-erro.txt"
+        servidor = _subir_servidor(python_venv, codigo, ambiente, porta, registro)
 
         for _ in range(240):
             if servidor.poll() is not None:
-                falhar("O aplicativo fechou sozinho ao iniciar.")
+                # Uma tentativa de conserto antes de desistir: o ambiente pode
+                # ter ficado pela metade se o aplicativo foi fechado durante a
+                # instalação de fundo, que baixa mais de 150 MB.
+                motivo = _ler_registro(registro)
+                anotar(detalhe=motivo.splitlines()[-1][:160] if motivo else
+                       "o servidor saiu sem dizer nada")
+                # Reinstalar só serve para ambiente quebrado. Se o essencial
+                # importa bem, o defeito é outro e refazer tudo só faz esperar.
+                if _nucleo_saudavel(python_venv):
+                    falhar("O aplicativo fechou sozinho ao iniciar. "
+                           f"O motivo está em {registro} — me mande esse arquivo.",
+                           motivo[-1200:] if motivo else "")
+                    return
+                anotar(titulo="Consertando a instalação",
+                       mensagem="Algo no ambiente ficou incompleto. "
+                                "Refazendo — leva um ou dois minutos.", pct=60)
+                if _reinstalar_nucleo(python_venv, codigo):
+                    servidor = _subir_servidor(python_venv, codigo, ambiente,
+                                               porta, registro)
+                    if servidor.poll() is None:
+                        anotar(titulo="Abrindo o aplicativo",
+                               mensagem="Conserto feito. Ligando…", pct=95)
+                        continue
+                    motivo = _ler_registro(registro)
+                falhar("O aplicativo fechou sozinho ao iniciar. "
+                       f"O motivo está em {registro} — me mande esse arquivo.",
+                       motivo[-1200:] if motivo else "")
                 return
             with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
                 s.settimeout(0.4)
