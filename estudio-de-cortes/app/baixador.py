@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import re
+import sys
+import time
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable
@@ -69,6 +71,32 @@ def _importar_ytdlp():
 
 NAVEGADORES = ("chrome", "safari", "edge", "firefox", "brave", "chromium", "opera")
 
+# Onde cada navegador guarda o perfil, por sistema. Serve só para não tentar
+# cookies de navegador que não está instalado.
+_PERFIS = {
+    "darwin": {"chrome": "Library/Application Support/Google/Chrome",
+               "safari": "Library/Safari", "edge": "Library/Application Support/Microsoft Edge",
+               "firefox": "Library/Application Support/Firefox",
+               "brave": "Library/Application Support/BraveSoftware/Brave-Browser",
+               "chromium": "Library/Application Support/Chromium",
+               "opera": "Library/Application Support/com.operasoftware.Opera"},
+    "win32": {"chrome": "AppData/Local/Google/Chrome/User Data",
+              "edge": "AppData/Local/Microsoft/Edge/User Data",
+              "firefox": "AppData/Roaming/Mozilla/Firefox",
+              "brave": "AppData/Local/BraveSoftware/Brave-Browser/User Data",
+              "chromium": "AppData/Local/Chromium/User Data",
+              "opera": "AppData/Roaming/Opera Software/Opera Stable"},
+    "linux": {"chrome": ".config/google-chrome", "firefox": ".mozilla/firefox",
+              "brave": ".config/BraveSoftware/Brave-Browser",
+              "chromium": ".config/chromium", "opera": ".config/opera"},
+}
+
+
+def _navegador_instalado(navegador: str) -> bool:
+    chave = sys.platform if sys.platform in _PERFIS else "linux"
+    caminho = _PERFIS[chave].get(navegador)
+    return bool(caminho) and (Path.home() / caminho).exists()
+
 
 def _estrategias(usar_cookies: bool = True):
     """(rótulo, opções extras) para cada tentativa, em ordem de preferência."""
@@ -77,11 +105,33 @@ def _estrategias(usar_cookies: bool = True):
         "extractor_args": {"youtube": {"player_client": ["android_vr"]}}}
     if usar_cookies:
         for navegador in NAVEGADORES:
+            if not _navegador_instalado(navegador):
+                continue
             yield f"cookies do {navegador.capitalize()}", {
                 "cookiesfrombrowser": (navegador,)}
     # último recurso: clientes que já funcionaram no passado e podem voltar
     yield "outros clientes", {
         "extractor_args": {"youtube": {"player_client": ["tv_simply", "mweb", "ios"]}}}
+
+
+_RUIDO = ("cookies database", "could not find", "cookiesfrombrowser",
+          "unsupported browser", "keyring", "no such file or directory")
+
+
+def _erro_mais_util(erros: list[Exception]) -> Exception | None:
+    """O primeiro erro que fala do YouTube, não do plano B que falhou depois."""
+    for erro in erros:
+        if not any(marca in str(erro).lower() for marca in _RUIDO):
+            return erro
+    return erros[0] if erros else None
+
+
+def _esperar_se_excesso(erro: Exception) -> bool:
+    """429 é excesso de pedidos, não recusa: espera e deixa tentar de novo."""
+    if "429" in str(erro) or "too many requests" in str(erro).lower():
+        time.sleep(4.0)
+        return True
+    return False
 
 
 def _vale_tentar_de_novo(erro: Exception) -> bool:
@@ -91,6 +141,7 @@ def _vale_tentar_de_novo(erro: Exception) -> bool:
         "403", "forbidden", "unable to download video data",
         "sign in to confirm", "not a bot", "player response", "nsig",
         "unable to extract", "precondition check failed", "failed to extract",
+        "429", "too many requests",
     ))
 
 
@@ -113,7 +164,7 @@ def obter_info_bruta(url: str) -> dict:
     yt_dlp = _importar_ytdlp()
     opcoes = {**_opcoes_base(), "skip_download": True}
 
-    ultimo_erro: Exception | None = None
+    erros: list[Exception] = []
     info = None
     for _, extras in _estrategias():
         try:
@@ -121,13 +172,15 @@ def obter_info_bruta(url: str) -> dict:
                 info = ydl.extract_info(url, download=False)
             break
         except Exception as exc:
-            ultimo_erro = exc
+            erros.append(exc)
+            _esperar_se_excesso(exc)
             if not _vale_tentar_de_novo(exc):
                 raise ErroDownload(f"Não consegui ler o vídeo: {exc}") from exc
     if info is None:
+        melhor = _erro_mais_util(erros)
         raise ErroDownload(
-            f"Não consegui ler o vídeo, mesmo tentando outros caminhos: {ultimo_erro}"
-        ) from ultimo_erro
+            f"Não consegui ler o vídeo, mesmo tentando outros caminhos: {melhor}"
+        ) from melhor
 
     if info.get("_type") == "playlist":
         entradas = info.get("entries") or []
@@ -233,7 +286,7 @@ def baixar(url: str, destino: Path, *, modo: str = "ambos",
     elif modo == "ambos" and config.tem_ffmpeg:
         opcoes["merge_output_format"] = "mp4"
 
-    info, ultimo_erro, tentados = None, None, []
+    info, erros, tentados = None, [], []
     for rotulo, extras in _estrategias():
         tentados.append(rotulo or "caminho normal")
         if rotulo and ao_progredir:
@@ -246,7 +299,8 @@ def baixar(url: str, destino: Path, *, modo: str = "ambos",
         except DownloadCancelado:
             raise
         except Exception as exc:
-            ultimo_erro = exc
+            erros.append(exc)
+            _esperar_se_excesso(exc)
             if not _vale_tentar_de_novo(exc):
                 raise ErroDownload(f"Falha ao baixar: {exc}") from exc
 
@@ -255,8 +309,8 @@ def baixar(url: str, destino: Path, *, modo: str = "ambos",
             f"O YouTube recusou este vídeo nas {len(tentados)} tentativas que fiz "
             f"({', '.join(tentados)}). Costuma resolver abrir o vídeo no Chrome ou "
             f"no Safari, entrar na sua conta, assistir alguns segundos e tentar de "
-            f"novo aqui. Último erro: {ultimo_erro}"
-        ) from ultimo_erro
+            f"novo aqui. Último erro: {_erro_mais_util(erros)}"
+        ) from _erro_mais_util(erros)
 
     if info.get("_type") == "playlist":
         info = (info.get("entries") or [{}])[0]

@@ -1,0 +1,21 @@
+# Tudo, incluindo o que vem em segundo plano depois que a tela já abriu.
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.6
+yt-dlp>=2026.1.1
+certifi>=2024.2.2
+
+# ffmpeg empacotado, para quem não tem Homebrew nem winget.
+imageio-ffmpeg>=0.5.1
+
+# Transcrição local (roda offline, sem chave de API).
+faster-whisper>=1.0.3
+
+# Decodificador de áudio do faster-whisper. A versão é exigida: as antigas não
+# aceitam os argumentos que ele passa, e a transcrição morre na primeira linha.
+av>=12.0.0
+
+# Pacote de conteúdo (só com a chave da Anthropic cadastrada).
+anthropic>=0.40
+python-docx>=1.1.0
+reportlab>=4.1.0

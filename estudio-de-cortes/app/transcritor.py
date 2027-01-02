@@ -85,6 +85,17 @@ def transcrever(audio: Path, *, tamanho: str | None = None, idioma: str | None =
             vad_parameters={"min_silence_duration_ms": 500},
             condition_on_previous_text=False,     # evita loops de repetição
         )
+    except TypeError as exc:
+        # PyAV velho: o faster-whisper chama av.open() com argumentos que a
+        # versão antiga não conhece. Sem esta tradução o usuário lê
+        # "open() got an unexpected keyword argument" e não tem o que fazer.
+        if "metadata_errors" in str(exc) or "unexpected keyword" in str(exc):
+            raise ErroTranscricao(
+                "O componente de áudio da transcrição está desatualizado nesta "
+                "máquina. Feche o aplicativo e abra de novo: ele se atualiza "
+                "sozinho. Enquanto isso, o modo 'Só a transcrição' usa as "
+                "legendas do YouTube e não depende deste componente.") from exc
+        raise ErroTranscricao(f"Falha ao transcrever: {exc}") from exc
     except Exception as exc:
         raise ErroTranscricao(f"Falha ao transcrever: {exc}") from exc
 

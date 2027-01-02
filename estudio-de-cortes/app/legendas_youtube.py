@@ -12,6 +12,7 @@ from __future__ import annotations
 import html
 import json
 import re
+import time
 from typing import Iterable, Sequence
 
 from .legendas import normalizar_segmentos
@@ -200,6 +201,33 @@ def agrupar(segmentos: Sequence[dict], janela: float = 6.0) -> list[dict]:
          "texto": " ".join(b["textos"]).strip()} for b in agrupados)
 
 
+def _buscar(endereco: str, tentativas: int = 5) -> str:
+    """Baixa a legenda, repetindo quando o YouTube responde 429 (excesso)."""
+    import yt_dlp
+
+    espera, ultimo = 3.0, None
+    for tentativa in range(tentativas):
+        try:
+            with yt_dlp.YoutubeDL({"quiet": True, "no_warnings": True}) as ydl:
+                return ydl.urlopen(endereco).read().decode("utf-8", errors="replace")
+        except Exception as erro:
+            ultimo = erro
+            texto = str(erro).lower()
+            if "429" not in texto and "too many requests" not in texto:
+                raise
+            if tentativa >= tentativas - 1:
+                break
+            # o próprio YouTube às vezes diz quanto esperar; quando diz, manda ele
+            pedido = getattr(getattr(erro, "response", None), "headers", {})
+            try:
+                espera = max(espera, min(60.0, float(pedido.get("Retry-After", 0))))
+            except (TypeError, ValueError):
+                pass
+            time.sleep(espera)
+            espera = min(espera * 2, 30.0)      # 3, 6, 12, 24 s
+    raise SemLegendas(f"O YouTube pediu para esperar ({ultimo}).")
+
+
 def obter_transcricao(url: str, idioma: str = "auto", info: dict | None = None) -> dict:
     """Transcrição pronta a partir das legendas do YouTube, sem baixar mídia."""
     from . import baixador
@@ -214,10 +242,7 @@ def obter_transcricao(url: str, idioma: str = "auto", info: dict | None = None) 
     codigo, endereco, e_automatica = faixa
     formato = next((f for f in FORMATOS if f"fmt={f}" in endereco), "")
 
-    import yt_dlp
-
-    with yt_dlp.YoutubeDL({"quiet": True, "no_warnings": True}) as ydl:
-        bruto = ydl.urlopen(endereco).read().decode("utf-8", errors="replace")
+    bruto = _buscar(endereco)
 
     segmentos = agrupar(interpretar(bruto, formato))
     if not segmentos:

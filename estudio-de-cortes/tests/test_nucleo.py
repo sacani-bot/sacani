@@ -1,0 +1,153 @@
+"""Rede de proteção: cada teste aqui guarda um defeito que já aconteceu."""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+from app import cortador, legendas, legendas_youtube, midia, momentos  # noqa: E402
+from app.momentos import Fala  # noqa: E402
+
+
+def falar(textos, passo=5.0):
+    return [{"inicio": i * passo, "fim": (i + 1) * passo, "texto": t}
+            for i, t in enumerate(textos)]
+
+
+# --------------------------------------------------------------- legendas --
+
+def test_timestamp_passa_de_uma_hora():
+    assert legendas.formatar_timestamp(3661.234) == "01:01:01,234"
+    assert legendas.formatar_relogio(95) == "01:35"
+
+
+def test_srt_numera_do_um():
+    srt = legendas.para_srt(falar(["um", "dois"]))
+    assert srt.splitlines()[0] == "1"
+    assert "-->" in srt
+
+
+# ------------------------------------------------------------- stopwords --
+
+@pytest.mark.parametrize("palavra", ["então", "não", "você", "and", "the", "that"])
+def test_stopword_acentuada_e_inglesa_esta_normalizada(palavra):
+    """O texto era normalizado e a lista não: 'então' virava palavra-chave.
+
+    'and' simplesmente faltava na lista do inglês.
+    """
+    assert momentos.normalizar(palavra) in momentos.STOPWORDS
+
+
+def test_palavras_chave_ignoram_enchimento():
+    segs = falar(["então né pessoal", "o exoplaneta tem atmosfera de metano",
+                  "então né", "a atmosfera do exoplaneta surpreendeu"] * 3)
+    chaves = momentos.palavras_chave(segs)
+    assert "entao" not in chaves and "ne" not in chaves
+    assert any(c in chaves for c in ("exoplaneta", "atmosfera"))
+
+
+# --------------------------------------------------------------- momentos --
+
+def test_momentos_nao_se_sobrepoem():
+    segs = falar([f"descoberta número {i} sobre a atmosfera do planeta" for i in range(40)])
+    ms = momentos.encontrar_momentos(segs, quantidade=5, dur_min=30, dur_max=60)
+    intervalos = sorted((m.inicio, m.fim) for m in ms)
+    assert all(intervalos[i][1] <= intervalos[i + 1][0] for i in range(len(intervalos) - 1))
+
+
+def test_nao_completa_com_enchimento():
+    """Pedir 8 num vídeo fraco devolvia 8; agora devolve só o que se sustenta."""
+    segs = falar(["é", "né", "então", "tá", "hum"] * 14)
+    assert len(momentos.encontrar_momentos(segs, quantidade=8, dur_min=30, dur_max=60)) <= 4
+
+
+def test_titulo_sai_de_frase_inteira():
+    """Antes o título era uma fatia de tempo: 'Light years wide, making it'."""
+    falas = [Fala(0, 0, 5, "anos-luz de largura, maior que a própria galáxia.", 1.0),
+             Fala(1, 5, 12, "O rastro é uma trilha de estrelas deixada pelo buraco negro "
+                            "que escapou da galáxia onde nasceu.", 2.0)]
+    titulo = momentos._titulo_da_janela(falas)
+    assert titulo.startswith("O rastro")
+
+
+def test_titulo_sem_pontuacao_nao_quebra():
+    falas = [Fala(0, 0, 5, "legenda automática sem ponto final nenhum", 1.0)]
+    assert momentos._titulo_da_janela(falas).startswith("Legenda")
+
+
+# ---------------------------------------------------------------- cortes ---
+
+def test_corte_curto_demais_cresce():
+    segs = falar([f"fala {i}" for i in range(30)], passo=4.0)
+    m = momentos.Momento(1, 10.3, 21.7, 1.0, "t", "x", [])
+    ajustado = cortador.ajustar_para_falas([m], segs, dur_min=30, dur_max=60)[0]
+    assert ajustado.duracao >= 30
+
+
+def test_corte_no_fim_do_video_puxa_o_comeco():
+    """No fim não há para onde esticar: o começo é que recua."""
+    segs = falar([f"fala {i}" for i in range(50)], passo=4.0)
+    m = momentos.Momento(1, 175.0, 200.0, 1.0, "t", "x", [])
+    ajustado = cortador.ajustar_para_falas([m], segs, dur_min=30, dur_max=60,
+                                           duracao_video=200.0)[0]
+    assert ajustado.duracao >= 30 and ajustado.fim <= 200.0
+
+
+# --------------------------------------------------------------- arquivos --
+
+def test_nome_seguro_tira_o_que_quebra_o_sistema():
+    assert midia.nome_seguro("Ação — 2024 | Parte 1") == "Acao-2024-Parte-1"
+    assert midia.nome_seguro("CON") != "CON"          # nome reservado no Windows
+    assert "/" not in midia.nome_seguro("a/b")
+
+
+def test_comando_de_corte_busca_antes_de_abrir():
+    comando = midia.montar_comando_corte("ffmpeg", Path("e.mp4"), Path("s.mp4"),
+                                         10.0, 40.0, tem_video=True)
+    assert comando.index("-ss") < comando.index("-i")
+
+
+# --------------------------------------------------------------- legendas --
+
+def test_srv1_respeita_duracao_e_desescapa_duas_vezes():
+    xml = ('<transcript><text start="1.0" dur="2.5">o &amp;quot;buraco&amp;quot; '
+           'negro</text></transcript>')
+    segs = legendas_youtube._ler_srv(xml)
+    assert segs[0]["fim"] == pytest.approx(3.5)
+    assert '"buraco"' in segs[0]["texto"]
+
+
+def test_idioma_da_familia_vem_antes_da_variante():
+    """'en' chegava antes de 'pt-BR-x-auto' numa transcrição pedida em pt."""
+    ordem = legendas_youtube._ordenar_idiomas(["en", "pt-BR-x-auto", "es"])
+    assert ordem[0].startswith("pt")
+
+
+def test_legenda_manual_ganha_da_automatica():
+    info = {"subtitles": {"pt": [{"ext": "json3", "url": "u-manual"}]},
+            "automatic_captions": {"pt": [{"ext": "json3", "url": "u-auto"}]}}
+    codigo, endereco, automatica = legendas_youtube.escolher_faixa(info, "pt")
+    assert endereco == "u-manual" and automatica is False
+
+
+# --------------------------------------------------------------- download --
+
+def test_erro_de_cookie_nao_sequestra_a_mensagem():
+    """O usuário lia 'could not find chrome cookies database' e ia olhar o navegador."""
+    from app.baixador import _erro_mais_util
+
+    escolhido = _erro_mais_util([Exception("could not find chrome cookies database"),
+                                 Exception("Sign in to confirm you're not a bot")])
+    assert "bot" in str(escolhido)
+
+
+def test_sem_ffmpeg_nao_pede_formato_que_precisa_dele():
+    """Pedir '+' sem ffmpeg fazia o yt-dlp abortar em vez de baixar algo."""
+    from app.baixador import _seletor_formato
+
+    assert "+" not in _seletor_formato("ambos", None, tem_ffmpeg=False)
+    assert "+" in _seletor_formato("ambos", None, tem_ffmpeg=True)

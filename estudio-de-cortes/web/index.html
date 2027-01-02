@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estúdio de Cortes</title>
+<link rel="stylesheet" href="/estatico/estilo.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>">
+</head>
+<body>
+<div class="container">
+
+  <header class="topo">
+    <div class="logo">🎬</div>
+    <div>
+      <h1>Estúdio de Cortes</h1>
+      <p>Baixa do YouTube, transcreve, acha os momentos e recorta clipes de 30 a 60 segundos.</p>
+    </div>
+    <div class="capacidades" id="capacidades"></div>
+  </header>
+
+  <!-- ============================ ENTRADA ============================ -->
+  <section id="tela-entrada">
+    <div class="painel">
+      <h2>1 · Link do vídeo</h2>
+      <div class="linha-url">
+        <input type="url" id="url" placeholder="https://www.youtube.com/watch?v=..."
+               autocomplete="off" spellcheck="false">
+        <button id="btn-verificar" class="pequeno">Verificar</button>
+      </div>
+      <div id="preview" class="preview-video oculto"></div>
+      <div id="erro-url" class="erro-caixa oculto"></div>
+    </div>
+
+    <div class="painel">
+      <h2>2 · O que você quer</h2>
+      <div class="modos" id="modos">
+        <button class="modo" data-modo="transcricao" aria-pressed="true">
+          <span class="icone">📝</span>
+          <span class="nome">Só a transcrição</span>
+          <span class="desc">Não baixa vídeo. Pega a legenda do YouTube em segundos.</span>
+        </button>
+        <button class="modo" data-modo="audio" aria-pressed="false">
+          <span class="icone">🎵</span>
+          <span class="nome">Só o áudio</span>
+          <span class="desc">Arquivo .m4a, sem imagem. Ideal para podcast.</span>
+        </button>
+        <button class="modo" data-modo="video" aria-pressed="false">
+          <span class="icone">🎬</span>
+          <span class="nome">Só o vídeo</span>
+          <span class="desc">Trilha de imagem pura, sem som.</span>
+        </button>
+        <button class="modo" data-modo="ambos" aria-pressed="false">
+          <span class="icone">🎞️</span>
+          <span class="nome">Vídeo + áudio</span>
+          <span class="desc">Arquivo .mp4 completo, em alta qualidade.</span>
+        </button>
+      </div>
+
+      <div class="checks">
+        <label class="check" id="check-transcrever-wrap">
+          <input type="checkbox" id="transcrever" checked>
+          <span>Transcrever o áudio</span>
+        </label>
+        <label class="check" id="check-cortes-wrap">
+          <input type="checkbox" id="gerar_cortes" checked>
+          <span>Gerar os cortes automáticos</span>
+        </label>
+        <label class="check" id="check-ia-wrap">
+          <input type="checkbox" id="usar_ia">
+          <span>Escolher os momentos com IA</span>
+        </label>
+      </div>
+
+      <details class="avancado">
+        <summary>Opções avançadas</summary>
+        <div class="grade">
+          <div><label class="rotulo" for="qtd_cortes">Quantidade de cortes</label>
+            <input type="number" id="qtd_cortes" value="8" min="1" max="40"></div>
+          <div><label class="rotulo" for="dur_min">Duração mínima (s)</label>
+            <input type="number" id="dur_min" value="30" min="5" max="600"></div>
+          <div><label class="rotulo" for="dur_max">Duração máxima (s)</label>
+            <input type="number" id="dur_max" value="60" min="5" max="900"></div>
+          <div id="campo-qualidade"><label class="rotulo" for="altura_max">Qualidade do vídeo</label>
+            <select id="altura_max">
+              <option value="">A melhor disponível</option>
+              <option value="2160">Até 2160p (4K)</option>
+              <option value="1080">Até 1080p</option>
+              <option value="720">Até 720p</option>
+              <option value="480">Até 480p</option>
+            </select></div>
+          <div><label class="rotulo" for="idioma">Idioma do áudio</label>
+            <select id="idioma">
+              <option value="auto">Detectar automaticamente</option>
+              <option value="pt">Português</option>
+              <option value="en">Inglês</option>
+              <option value="es">Espanhol</option>
+            </select></div>
+          <div><label class="rotulo" for="modelo_whisper">Modelo de transcrição</label>
+            <select id="modelo_whisper"></select></div>
+        </div>
+      </details>
+    </div>
+
+    <button id="btn-comecar" class="principal" style="width:100%;padding:15px;font-size:16px">
+      Processar vídeo
+    </button>
+
+    <div class="painel" id="painel-historico" style="margin-top:24px">
+      <h2>Vídeos anteriores</h2>
+      <div id="historico"></div>
+    </div>
+  </section>
+
+  <!-- =========================== PROGRESSO =========================== -->
+  <section id="tela-progresso" class="oculto">
+    <div class="painel">
+      <div class="status-linha">
+        <span class="etapa" id="prog-etapa">iniciando…</span>
+        <span class="pct" id="prog-pct">0%</span>
+      </div>
+      <div class="barra" id="prog-barra"><i></i></div>
+      <div class="detalhe" id="prog-detalhe"></div>
+      <div class="registro" id="prog-registro"></div>
+      <div class="barra-acoes" style="margin:16px 0 0">
+        <button id="btn-cancelar" class="perigo pequeno">Cancelar</button>
+        <button id="btn-segundo-plano" class="pequeno">Deixar rodando e voltar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================== RESULTADO =========================== -->
+  <section id="tela-resultado" class="oculto">
+    <div class="painel">
+      <div class="barra-acoes">
+        <button id="btn-novo" class="pequeno">← Outro vídeo</button>
+        <button id="btn-zip-tudo" class="pequeno">Baixar tudo (.zip)</button>
+      </div>
+      <div id="res-avisos"></div>
+      <div id="res-cabecalho"></div>
+
+      <div class="abas" role="tablist">
+        <button class="aba" data-aba="arquivo" role="tab" aria-selected="true">Arquivo</button>
+        <button class="aba" data-aba="transcricao" role="tab" aria-selected="false">
+          Transcrição<span class="contador" id="cont-transcricao">0</span></button>
+        <button class="aba" data-aba="momentos" role="tab" aria-selected="false">
+          Momentos<span class="contador" id="cont-momentos">0</span></button>
+        <button class="aba" data-aba="cortes" role="tab" aria-selected="false">
+          Cortes<span class="contador" id="cont-cortes">0</span></button>
+        <button class="aba" data-aba="pacote" role="tab" aria-selected="false">
+          Pacote completo<span class="contador" id="cont-pacote">0</span></button>
+      </div>
+
+      <div id="painel-arquivo" class="conteudo-aba"></div>
+      <div id="painel-transcricao" class="conteudo-aba oculto"></div>
+      <div id="painel-momentos" class="conteudo-aba oculto"></div>
+      <div id="painel-cortes" class="conteudo-aba oculto"></div>
+      <div id="painel-pacote" class="conteudo-aba oculto"></div>
+    </div>
+  </section>
+
+</div>
+<script src="/estatico/app.js"></script>
+</body>
+</html>

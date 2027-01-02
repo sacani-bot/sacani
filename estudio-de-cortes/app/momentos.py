@@ -40,7 +40,7 @@ _STOPWORDS_BRUTAS = {
     "tive", "toda", "todas", "todo", "todos", "tudo", "tá", "têm", "um", "uma", "umas",
     "uns", "vai", "vamos", "vem", "ver", "vez", "vezes", "vou", "você", "vocês",
     # inglês
-    "about", "after", "all", "also", "an", "any", "are", "as", "at", "back", "be",
+    "about", "after", "all", "also", "an", "and", "any", "are", "as", "at", "back", "be",
     "because", "been", "before", "being", "but", "by", "can", "could", "did", "do",
     "does", "doing", "down", "each", "even", "for", "from", "get", "go",
     "going", "got", "had", "has", "have", "he", "her", "here", "him", "his", "how",
@@ -94,6 +94,7 @@ SUPERLATIVOS = {
 _RE_NUMERO = re.compile(r"\b\d[\d.,]*\s?(?:%|por\s?cento|percent|mil|milh(?:o|õ)es|k|x)?\b")
 _RE_PALAVRA = re.compile(r"[a-z0-9]+")
 _RE_FIM_FRASE = re.compile(r"[.!?…]['\"”)\]]*\s*$")
+_RE_FRASE = re.compile(r"(?<=[.!?])\s+")
 _RE_ESPACOS = re.compile(r"\s+")
 
 
@@ -223,15 +224,54 @@ def pontuar_falas(falas: list[Fala]) -> list[Fala]:
     return falas
 
 
+def _aparar(texto: str, limite: int = 80) -> str:
+    texto = _RE_ESPACOS.sub(" ", texto).strip(" -–—\"'")
+    if len(texto) > limite:
+        texto = texto[:limite].rsplit(" ", 1)[0].rstrip(",;:.") + "…"
+    return texto[:1].upper() + texto[1:] if texto else ""
+
+
+def _tem_conteudo(falas: Sequence[Fala]) -> bool:
+    """A janela diz alguma coisa, ou é só muleta de linguagem?
+
+    Sem esta conferência, um vídeo inteiro de "é… né… então…" devolvia a lista
+    cheia de momentos: todas as janelas empatavam, e o piso relativo, por ser
+    uma fração do melhor, não tinha como separar nada.
+    """
+    densas = {normalizar(p).strip(".,;:!?") for fala in falas
+              for p in fala.texto.split()}
+    densas = {p for p in densas if len(p) > 3 and p not in STOPWORDS}
+    return len(densas) >= 3
+
+
 def _titulo_da_janela(falas: Sequence[Fala]) -> str:
-    """A fala mais forte vira título, cortada em palavra inteira."""
+    """Título vindo de uma frase inteira da janela.
+
+    As falas de uma legenda são fatias de tempo, não frases: começam e terminam
+    onde o relógio manda. Usar a fala mais forte como título produzia coisas
+    como "Light years wide, making it bigger than" — verdadeiro, porém ilegível.
+    Aqui a janela é remontada como texto e o título sai de uma frase de verdade;
+    só quando não há pontuação nenhuma é que a fala mais forte volta a valer.
+    """
     if not falas:
         return "Momento"
+
+    inteiro = _RE_ESPACOS.sub(" ", " ".join(f.texto for f in falas)).strip()
+    frases = [f.strip() for f in _RE_FRASE.split(inteiro) if f.strip()]
+
+    # Frases curtas demais são interjeição ("Ding!"); longas demais, parágrafo.
+    uteis = [f for f in frases if 25 <= len(f) <= 220]
+    if uteis:
+        def informatividade(frase: str) -> tuple[int, int, int]:
+            palavras = [normalizar(p) for p in frase.split()]
+            densas = sum(1 for p in palavras if p and p not in STOPWORDS and len(p) > 2)
+            # Uma frase que começa em maiúscula começa no começo; as outras são
+            # rabo de frase anterior, que vira título truncado e feio.
+            return (int(frase[:1].isupper()), densas, -abs(len(frase) - 90))
+        return _aparar(max(uteis, key=informatividade)) or "Momento"
+
     melhor = max(falas, key=lambda f: (f.nota, len(f.texto)))
-    texto = _RE_ESPACOS.sub(" ", melhor.texto).strip(" -–—\"'")
-    if len(texto) > 80:
-        texto = texto[:80].rsplit(" ", 1)[0].rstrip(",;:.") + "…"
-    return texto[:1].upper() + texto[1:] if texto else "Momento"
+    return _aparar(melhor.texto) or "Momento"
 
 
 def gerar_candidatas(falas: Sequence[Fala], dur_min: float,
@@ -350,6 +390,10 @@ def encontrar_momentos(segmentos: Iterable[Mapping], *, quantidade: int = 8,
             escolhidas.append(cand)
         if len(escolhidas) >= quantidade:
             break
+
+    # Piso absoluto antes do relativo: o relativo é uma fração do melhor, então
+    # num vídeo fraco o melhor também passa. Janela sem conteúdo sai fora aqui.
+    escolhidas = [c for c in escolhidas if _tem_conteudo(falas[c[1]:c[2] + 1])]
 
     if escolhidas:
         piso = escolhidas[0][0] * limiar_relativo

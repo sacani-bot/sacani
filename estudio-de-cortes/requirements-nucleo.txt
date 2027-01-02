@@ -1,0 +1,9 @@
+# Só o necessário para o aplicativo abrir e baixar vídeos: instala em segundos.
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.6
+yt-dlp>=2026.1.1
+
+# Lista de autoridades certificadoras. O Python do python.org no macOS não usa
+# o cofre do sistema; sem isto toda conexão HTTPS falha.
+certifi>=2024.2.2
