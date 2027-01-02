@@ -37,11 +37,13 @@ O aplicativo tenta vários caminhos sozinho e a falha de um nunca interrompe os
 outros. O que mais resolve é abrir o vídeo no navegador, entrar na sua conta,
 assistir alguns segundos e tentar de novo.
 
-Se o YouTube insistir em pedir login, há uma saída de emergência: instale no
-navegador uma extensão de exportar cookies, salve o arquivo como `cookies.txt`
-na pasta de dados do aplicativo (o próprio erro mostra o caminho) e tente de
-novo. Isso funciona mesmo com o navegador aberto, ao contrário da leitura
-automática de cookies — o Chrome mantém o banco travado enquanto está em uso.
+Se o YouTube insistir em pedir login, o aplicativo avisa com um botão
+**Resolver agora**, que leva a **Opções avançadas → Cookies do YouTube**. Lá
+está o passo a passo: instalar a extensão *Get cookies.txt LOCALLY*, exportar
+com o YouTube aberto e logado, e colar o conteúdo no campo. Não é preciso
+achar pasta nenhuma. Isso funciona mesmo com o navegador aberto, ao contrário
+da leitura automática — o Chrome mantém o banco de cookies travado enquanto
+está em uso, e ele está em uso justamente para ver este aplicativo.
 
 O modo **Só a transcrição** costuma funcionar mesmo quando o download falha.
 

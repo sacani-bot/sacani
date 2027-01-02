@@ -19,7 +19,7 @@ from fastapi.responses import (FileResponse, HTMLResponse, JSONResponse,
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, field_validator
 
-from . import __version__, baixador, ia, segredos, transcritor
+from . import __version__, baixador, cookies, ia, segredos, transcritor
 from .config import config
 from .jobs import gerenciador
 from .midia import nome_seguro
@@ -90,6 +90,10 @@ class PedidoPasta(BaseModel):
 
 class PedidoChave(BaseModel):
     chave: str = ""
+
+
+class PedidoCookies(BaseModel):
+    conteudo: str = ""
 
 
 # -------------------------------------------------------------- arquivos ---
@@ -199,6 +203,7 @@ def _resposta_com_range(caminho: Path, request: Request):
 @app.get("/api/config")
 def rota_config() -> dict:
     return {"versao": __version__, "tem_ffmpeg": config.tem_ffmpeg,
+            "tem_cookies": cookies.estado()["configurado"],
             "tem_whisper": config.tem_whisper, "tem_ia": config.tem_ia,
             "modelo_whisper": config.modelo_whisper,
             "modelos_whisper": list(transcritor.TAMANHOS),
@@ -224,10 +229,33 @@ def rota_gravar_chave(pedido: PedidoChave) -> dict:
     return segredos.resumo()
 
 
+@app.get("/api/cookies")
+def rota_cookies() -> dict:
+    return cookies.estado()
+
+
+@app.post("/api/cookies")
+def rota_gravar_cookies(pedido: PedidoCookies) -> dict:
+    conteudo = pedido.conteudo or ""
+    if not conteudo.strip():
+        return cookies.remover()
+    try:
+        return cookies.gravar(conteudo)
+    except cookies.CookiesInvalidos as erro:
+        raise HTTPException(status_code=400, detail=str(erro))
+
+
+@app.delete("/api/cookies")
+def rota_apagar_cookies() -> dict:
+    return cookies.remover()
+
+
 @app.get("/api/info")
 def rota_info(url: str = Query(...)) -> dict:
     try:
         return baixador.obter_info(url)
+    except baixador.PrecisaLogin as exc:
+        raise HTTPException(status_code=401, detail=str(exc))
     except baixador.ErroDownload as exc:
         raise HTTPException(status_code=400, detail=str(exc))
 

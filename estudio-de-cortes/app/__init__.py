@@ -1,3 +1,3 @@
 """Estúdio de Cortes — baixa vídeos do YouTube, transcreve e recorta."""
 
-__version__ = "2.0.2"
+__version__ = "2.0.3"

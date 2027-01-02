@@ -21,6 +21,10 @@ _RE_URL_YOUTUBE = re.compile(
 )
 
 
+class PrecisaLogin(RuntimeError):
+    """O YouTube exigiu uma sessão autenticada para este vídeo."""
+
+
 class ErroDownload(RuntimeError):
     pass
 
@@ -99,12 +103,10 @@ def _navegador_instalado(navegador: str) -> bool:
 
 
 def arquivo_de_cookies() -> Path | None:
-    """`cookies.txt` colocado pelo usuário na pasta de dados do aplicativo."""
-    for nome in ("cookies.txt", "youtube-cookies.txt"):
-        caminho = config.dir_dados.parent / nome
-        if caminho.is_file() and caminho.stat().st_size > 0:
-            return caminho
-    return None
+    """Cookies que o usuário colou na própria tela do aplicativo."""
+    from . import cookies
+
+    return cookies.usavel()
 
 
 def _estrategias(usar_cookies: bool = True):
@@ -177,6 +179,23 @@ def _esperar_se_excesso(erro: Exception) -> bool:
     return False
 
 
+def e_recusa_por_login(erro: object) -> bool:
+    texto = limpar_mensagem(erro).lower()
+    return ("sign in to confirm" in texto or "not a bot" in texto
+            or "confirm you" in texto and "bot" in texto
+            or "login required" in texto or "age-restricted" in texto
+            or "private video" in texto and "sign in" in texto)
+
+
+MENSAGEM_LOGIN = (
+    "O YouTube está pedindo login para liberar este vídeo — acontece de vez em "
+    "quando, e não é defeito do aplicativo nem do seu computador. A solução é "
+    "dar a ele os cookies de uma sessão sua já conectada. Abra 'Opções "
+    "avançadas' aqui na tela, em 'Cookies do YouTube', que o passo a passo "
+    "está lá: são dois minutos, e vale para todos os vídeos seguintes."
+)
+
+
 def _vale_tentar_de_novo(erro: Exception) -> bool:
     """Só insiste quando o erro tem cara de recusa do YouTube."""
     texto = str(erro).lower()
@@ -220,11 +239,15 @@ def obter_info_bruta(url: str) -> dict:
             # falhou o plano B, não o vídeo: segue para o caminho seguinte
             if _falha_do_plano_b(exc):
                 continue
+            if e_recusa_por_login(exc):
+                raise PrecisaLogin(MENSAGEM_LOGIN) from exc
             if not _vale_tentar_de_novo(exc):
                 raise ErroDownload(
                     f"Não consegui ler o vídeo: {limpar_mensagem(exc)}") from exc
     if info is None:
         melhor = _erro_mais_util(erros)
+        if e_recusa_por_login(melhor):
+            raise PrecisaLogin(MENSAGEM_LOGIN) from melhor
         raise ErroDownload(
             "Não consegui ler o vídeo, mesmo tentando outros caminhos: "
             f"{limpar_mensagem(melhor)}") from melhor
@@ -351,11 +374,15 @@ def baixar(url: str, destino: Path, *, modo: str = "ambos",
             # falhou o plano B, não o vídeo: segue para o caminho seguinte
             if _falha_do_plano_b(exc):
                 continue
+            if e_recusa_por_login(exc):
+                raise PrecisaLogin(MENSAGEM_LOGIN) from exc
             if not _vale_tentar_de_novo(exc):
                 raise ErroDownload(
                     f"Falha ao baixar: {limpar_mensagem(exc)}") from exc
 
     if info is None:
+        if e_recusa_por_login(_erro_mais_util(erros)):
+            raise PrecisaLogin(MENSAGEM_LOGIN) from _erro_mais_util(erros)
         raise ErroDownload(
             f"O YouTube recusou este vídeo nas {len(tentados)} tentativas que fiz. "
             f"Duas saídas: abrir o vídeo no navegador, entrar na sua conta, assistir "

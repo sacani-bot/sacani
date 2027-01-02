@@ -194,3 +194,48 @@ def test_sem_ffmpeg_nao_pede_formato_que_precisa_dele():
 
     assert "+" not in _seletor_formato("ambos", None, tem_ffmpeg=False)
     assert "+" in _seletor_formato("ambos", None, tem_ffmpeg=True)
+
+
+# --------------------------------------------------------------- cookies --
+
+def test_cookies_recusam_texto_que_nao_e_cookie(tmp_path, monkeypatch):
+    from app import cookies
+
+    monkeypatch.setattr(cookies, "caminho", lambda: tmp_path / "cookies.txt")
+    for lixo in ("", "   ", "isso não é cookie", "# só comentário"):
+        with pytest.raises(cookies.CookiesInvalidos):
+            cookies.gravar(lixo)
+
+
+def test_cookies_exigem_dominio_do_youtube(tmp_path, monkeypatch):
+    """Exportar a aba errada é o engano mais provável; melhor avisar na hora."""
+    from app import cookies
+
+    monkeypatch.setattr(cookies, "caminho", lambda: tmp_path / "cookies.txt")
+    outro = ".exemplo.com\tTRUE\t/\tTRUE\t1800000000\tNOME\tvalor"
+    with pytest.raises(cookies.CookiesInvalidos, match="YouTube"):
+        cookies.gravar(outro)
+
+
+def test_cookies_validos_sao_guardados_so_para_o_dono(tmp_path, monkeypatch):
+    from app import cookies
+
+    alvo = tmp_path / "cookies.txt"
+    monkeypatch.setattr(cookies, "caminho", lambda: alvo)
+    bom = (".youtube.com\tTRUE\t/\tTRUE\t1800000000\tLOGIN_INFO\tabc\n"
+           ".youtube.com\tTRUE\t/\tTRUE\t1800000000\tSID\tdef")
+    assert cookies.gravar(bom)["total"] == 2
+    assert alvo.read_text(encoding="utf-8").startswith("# Netscape HTTP Cookie File")
+    assert alvo.stat().st_mode & 0o077 == 0        # é credencial
+    assert cookies.remover()["configurado"] is False
+
+
+def test_recusa_por_login_tem_caso_proprio():
+    """A mensagem crua do yt-dlp despeja dois endereços do GitHub no usuário."""
+    from app.baixador import MENSAGEM_LOGIN, e_recusa_por_login
+
+    assert e_recusa_por_login(
+        "ERROR: [youtube] X: Sign in to confirm you're not a bot. "
+        "Use --cookies-from-browser or --cookies for the authentication.")
+    assert not e_recusa_por_login("HTTP Error 404: Not Found")
+    assert "github" not in MENSAGEM_LOGIN.lower()

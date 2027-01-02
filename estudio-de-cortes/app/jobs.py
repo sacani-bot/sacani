@@ -66,6 +66,7 @@ class Job:
     pacote_progresso: float = 0.0
     pacote_detalhe: str = ""
     pacote_erro: str = ""
+    precisa_login: bool = False
 
     criado_em: float = field(default_factory=time.time)
     atualizado_em: float = field(default_factory=time.time)
@@ -229,6 +230,11 @@ class GerenciadorJobs:
             job.status, job.etapa = "cancelado", "cancelado"
             self._anotar(job, "Job cancelado.", "aviso")
             self._salvar(job)
+        except baixador.PrecisaLogin as exc:
+            job.status, job.etapa = "erro", "erro"
+            job.erro, job.precisa_login = str(exc), True
+            self._anotar(job, "O YouTube pediu login para este vídeo.", "aviso")
+            self._salvar(job)
         except Exception as exc:
             job.status, job.etapa = "erro", "erro"
             job.erro = str(exc) or exc.__class__.__name__
@@ -267,6 +273,8 @@ class GerenciadorJobs:
             job.duracao = float(info.get("duracao") or 0.0)
             job.thumb = info.get("thumb") or ""
             job.id_video = info.get("id") or ""
+        except baixador.PrecisaLogin:
+            raise                    # caso próprio: tem solução e tela própria
         except baixador.ErroDownload as erro:
             self._anotar(job, f"Não consegui ler os dados do vídeo: {erro}", "aviso")
 

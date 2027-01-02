@@ -21,6 +21,13 @@
 
   <!-- ============================ ENTRADA ============================ -->
   <section id="tela-entrada">
+    <div id="alerta-login" class="painel oculto"
+         style="border-color:var(--aviso);background:color-mix(in srgb,var(--aviso) 8%,var(--painel))">
+      <h2 style="color:var(--aviso)">O YouTube pediu login</h2>
+      <p id="alerta-login-texto" style="margin:0 0 14px;font-size:14.5px"></p>
+      <button class="principal pequeno" id="btn-ir-cookies">Resolver agora →</button>
+    </div>
+
     <div class="painel">
       <h2>1 · Link do vídeo</h2>
       <div class="linha-url">
@@ -98,6 +105,35 @@
             </select></div>
           <div><label class="rotulo" for="modelo_whisper">Modelo de transcrição</label>
             <select id="modelo_whisper"></select></div>
+        </div>
+
+        <div id="secao-cookies" style="margin-top:22px;padding-top:18px;
+             border-top:1px solid var(--borda)">
+          <strong style="font-size:14.5px">Cookies do YouTube</strong>
+          <div id="estado-cookies" class="chave-estado"></div>
+          <p style="font-size:13.5px;color:var(--texto-fraco);margin:10px 0">
+            Use isto quando o YouTube pedir login. Os cookies ficam só neste
+            computador, num arquivo que só você pode ler.</p>
+          <ol style="font-size:13.5px;color:var(--texto-fraco);
+                     margin:0 0 12px;padding-left:20px;line-height:1.75">
+            <li>Instale no seu navegador a extensão
+              <strong>Get cookies.txt LOCALLY</strong> (Chrome ou Firefox).</li>
+            <li>Abra o <strong>youtube.com</strong> numa aba e confirme que
+              você está conectado na sua conta.</li>
+            <li>Com essa aba aberta, clique na extensão e escolha
+              <strong>Export</strong> — ela copia ou baixa o arquivo.</li>
+            <li>Cole o conteúdo inteiro aqui embaixo e salve.</li>
+          </ol>
+          <textarea id="campo-cookies" rows="4" spellcheck="false"
+            placeholder="# Netscape HTTP Cookie File&#10;.youtube.com&#9;TRUE&#9;/&#9;TRUE&#9;..."
+            style="font-family:ui-monospace,Menlo,monospace;font-size:12px"></textarea>
+          <div class="barra-acoes" style="margin:10px 0 0">
+            <button class="principal pequeno" id="btn-salvar-cookies">Salvar cookies</button>
+            <button class="pequeno" id="btn-arquivo-cookies">Escolher o arquivo…</button>
+            <button class="pequeno perigo oculto" id="btn-apagar-cookies">Apagar</button>
+            <input type="file" id="arquivo-cookies" accept=".txt" class="oculto">
+          </div>
+          <div id="retorno-cookies" class="chave-estado"></div>
         </div>
       </details>
     </div>

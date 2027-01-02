@@ -185,8 +185,11 @@ async function verificarUrl() {
           ${info.resolucoes?.length ? ` · até ${info.resolucoes[0]}p` : ''}</div></div>`;
     $('#preview').classList.remove('oculto');
   } catch (erro) {
-    $('#erro-url').textContent = erro.message;
-    $('#erro-url').classList.remove('oculto');
+    if (/pedindo login|Opções avançadas/i.test(erro.message)) mostrarAlertaLogin(erro.message);
+    else {
+      $('#erro-url').textContent = erro.message;
+      $('#erro-url').classList.remove('oculto');
+    }
   } finally { botao.disabled = false; botao.textContent = 'Verificar'; }
 }
 
@@ -244,7 +247,11 @@ async function atualizarProgresso() {
   if (job.finalizado) {
     clearInterval(estado.timer); estado.timer = null;
     carregarHistorico();
-    if (job.status === 'erro') { mostrarTela('entrada'); avisar(`Falhou: ${job.erro}`, 'ruim'); }
+    if (job.status === 'erro') {
+      mostrarTela('entrada');
+      if (job.precisa_login) mostrarAlertaLogin(job.erro);
+      else avisar(`Falhou: ${job.erro}`, 'ruim');
+    }
     else if (job.status === 'cancelado') { mostrarTela('entrada'); avisar('Cancelado.'); }
     else mostrarResultado(job);
   }
@@ -561,6 +568,50 @@ function acompanharPacote(id) {
   }, 2500);
 }
 
+/* -------------------------------------------------------------- cookies -- */
+
+async function carregarCookies() {
+  let e = { configurado: false };
+  try { e = await api('/api/cookies'); } catch { return; }
+  $('#estado-cookies').textContent = e.configurado
+    ? `✓ ${e.total} cookie(s) guardados em ${e.quando}`
+    : 'Nenhum cookie guardado ainda.';
+  $('#estado-cookies').classList.toggle('ok', !!e.configurado);
+  $('#btn-apagar-cookies').classList.toggle('oculto', !e.configurado);
+  if (estado.config) estado.config.tem_cookies = e.configurado;
+}
+
+function abrirCookies() {
+  const avancado = $('.avancado');
+  avancado.open = true;
+  $('#secao-cookies').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  setTimeout(() => $('#campo-cookies').focus(), 420);
+}
+
+async function salvarCookies(conteudo) {
+  const retorno = $('#retorno-cookies');
+  retorno.classList.remove('ok');
+  retorno.textContent = 'Conferindo…';
+  try {
+    const e = await api('/api/cookies', { method: 'POST',
+      body: JSON.stringify({ conteudo }) });
+    retorno.textContent = `✓ ${e.total} cookie(s) guardados. Pode tentar o vídeo de novo.`;
+    retorno.classList.add('ok');
+    $('#campo-cookies').value = '';
+    $('#alerta-login').classList.add('oculto');
+    await carregarCookies();
+    avisar('Cookies guardados.', 'ok');
+  } catch (erro) {
+    retorno.textContent = erro.message;
+  }
+}
+
+function mostrarAlertaLogin(mensagem) {
+  $('#alerta-login-texto').textContent = mensagem;
+  $('#alerta-login').classList.remove('oculto');
+  $('#alerta-login').scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
 /* ------------------------------------------------------------ histórico - */
 
 async function carregarHistorico() {
@@ -589,6 +640,29 @@ function ligarEventos() {
   $('#url').addEventListener('keydown', (e) => { if (e.key === 'Enter') comecar(); });
   $('#url').addEventListener('paste', () => setTimeout(verificarUrl, 60));
   $('#btn-comecar').addEventListener('click', comecar);
+
+  $('#btn-ir-cookies').addEventListener('click', abrirCookies);
+  $('#btn-salvar-cookies').addEventListener('click', () => {
+    const v = $('#campo-cookies').value.trim();
+    if (!v) { $('#retorno-cookies').textContent = 'Cole o conteúdo do arquivo primeiro.'; return; }
+    salvarCookies(v);
+  });
+  $('#btn-arquivo-cookies').addEventListener('click', () => $('#arquivo-cookies').click());
+  $('#arquivo-cookies').addEventListener('change', async (e) => {
+    const f = e.target.files[0];
+    if (f) salvarCookies(await f.text());
+    e.target.value = '';
+  });
+  $('#btn-apagar-cookies').addEventListener('click', async () => {
+    await api('/api/cookies', { method: 'DELETE' });
+    $('#retorno-cookies').textContent = 'Cookies apagados.';
+    carregarCookies();
+  });
+  // colar o arquivo inteiro já salva, sem precisar clicar em nada
+  $('#campo-cookies').addEventListener('paste', (e) => {
+    const t = (e.clipboardData || window.clipboardData).getData('text');
+    if (t && t.split('\n').length > 3) { e.preventDefault(); salvarCookies(t); }
+  });
 
   $('#btn-cancelar').addEventListener('click', async () => {
     if (!estado.jobId) return;
@@ -643,6 +717,7 @@ function ligarEventos() {
 (async function iniciar() {
   ligarEventos();
   await carregarConfig();
+  await carregarCookies();
   await carregarHistorico();
   setInterval(() => {
     if (!$('#tela-entrada').classList.contains('oculto')) carregarHistorico();
