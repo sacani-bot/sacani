@@ -3,3 +3,4 @@ Fontes embutidas nas páginas da newsletter (subconjunto latino, formato WOFF2),
 - Source Serif 4 (Adobe) — corpo do texto
 - IBM Plex Sans (IBM) — cartolas, legendas e interface
 Origem dos arquivos: pacotes @fontsource-variable/fraunces, @fontsource-variable/source-serif-4 e @fontsource/ibm-plex-sans (npm).
+- STIX Two Math (STIX Fonts Project Authors) — equações dos cadernos de aula (tools/aula); pacote @fontsource/stix-two-math
